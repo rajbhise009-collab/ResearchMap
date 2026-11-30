@@ -1,5 +1,5 @@
 {
-  "n": 101,
+  "n": 104,
   "items": [
     {
       "from_claim_id": "openalex:W2788235370:c3",
@@ -1010,6 +1010,36 @@
       "b_paper_id": "openalex:W7162303005",
       "b_text": "Intense online communication with larger friend groups was positively associated with mental well-being among 15-year-olds (b = 1.03, 95% CI: 0.44-1.62).",
       "explanation": "Claim A examines general screen and electronic communication time, whereas Claim B specifically measures communication with larger friend groups, meaning both findings can independently coexist."
+    },
+    {
+      "from_claim_id": "openalex:W2908500884:c1",
+      "to_claim_id": "openalex:W7114914688:c4",
+      "similarity": 0.8112477660179138,
+      "a_paper_id": "openalex:W2908500884",
+      "a_text": "The magnitude of association between social media use and depressive symptoms is larger for adolescent girls than for boys.",
+      "b_paper_id": "openalex:W7114914688",
+      "b_text": "The association between relational information pollution and depressive symptoms is equivalent across younger and older adolescent age groups.",
+      "explanation": "Claim A addresses gender differences in the association between social media use and depressive symptoms, whereas Claim B focuses on age invariance regarding relational information pollution."
+    },
+    {
+      "from_claim_id": "openalex:W7114914688:c4",
+      "to_claim_id": "openalex:W7220393051:c5",
+      "similarity": 0.8077038526535034,
+      "a_paper_id": "openalex:W7114914688",
+      "a_text": "The association between relational information pollution and depressive symptoms is equivalent across younger and older adolescent age groups.",
+      "b_paper_id": "openalex:W7220393051",
+      "b_text": "The association between social media use and depressive symptoms was generally stronger among female adolescents than male adolescents.",
+      "explanation": "Claim A addresses the equivalence of an association across age groups for relational information pollution, whereas Claim B addresses gender differences in the association with general social media use."
+    },
+    {
+      "from_claim_id": "openalex:W7114914688:c2",
+      "to_claim_id": "openalex:W7221031988:c1",
+      "similarity": 0.8016384840011597,
+      "a_paper_id": "openalex:W7114914688",
+      "a_text": "Relational information pollution on social media has a significant positive association with depressive symptoms among adolescents and young adults (\u03b2 = .08, p < .01).",
+      "b_paper_id": "openalex:W7221031988",
+      "b_text": "Social media use has a very small linear association with depression outcomes in young people (pooled r = .08, 95% CI [0.04, 0.11]).",
+      "explanation": "The claims evaluate different constructs, with one examining a specific negative online experience (relational information pollution) and the other evaluating overall social media use."
     }
   ]
 }

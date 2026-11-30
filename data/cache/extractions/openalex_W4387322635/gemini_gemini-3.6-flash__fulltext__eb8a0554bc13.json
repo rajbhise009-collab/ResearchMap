@@ -1,0 +1,238 @@
+{
+  "paper_id": "openalex:W4387322635",
+  "claims": [
+    {
+      "id": "openalex:W4387322635:c1",
+      "paper_id": "openalex:W4387322635",
+      "text": "Under the NP-EO framework, assuming continuous conditional density functions Fy,s spanning (0, 1), there exist non-negative constants c*a and c*b such that the likelihood ratio classifier with group-specific thresholds is an NP-EO oracle classifier.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387322635:c2",
+      "paper_id": "openalex:W4387322635",
+      "text": "The NP-EO oracle classifier is invariant to changes in class label proportions IP(Y=0) when conditional distributions X | (Y=y, S=s) and S | (Y=y) remain constant.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387322635:c3",
+      "paper_id": "openalex:W4387322635",
+      "text": "The NP-EOOP umbrella algorithm guarantees that the population type I error is bounded by alpha with probability at least 1 - delta.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387322635:c4",
+      "paper_id": "openalex:W4387322635",
+      "text": "The NP-EOOP umbrella algorithm guarantees that the type II error disparity is bounded by epsilon with probability at least 1 - gamma - xi(n1a, n1b), where xi vanishes as sample sizes diverge.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387322635:c5",
+      "paper_id": "openalex:W4387322635",
+      "text": "The NP-EOMP umbrella algorithm controls the population type I error under alpha with probability at least 1 - delta minus exponential terms that decay with n0.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387322635:c6",
+      "paper_id": "openalex:W4387322635",
+      "text": "In Simulation 1 with alpha=0.1 and epsilon=0.1, FairBayes achieves an NP violation rate of 1.0, while NP-EOOP achieves 0.0 and NP-EOMP achieves 0.029.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387322635:c7",
+      "paper_id": "openalex:W4387322635",
+      "text": "In Simulation 1 with alpha=0.1 and epsilon=0.1, CSL yields an NP violation rate of 0.639 and an EO violation rate of 0.333, exceeding target thresholds delta = gamma = 0.05.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387322635:c8",
+      "paper_id": "openalex:W4387322635",
+      "text": "On the Taiwanese credit card dataset with alpha=0.1, delta=0.1, epsilon=0.05, and gamma=0.1, standard NP classification yields an EO violation rate of 0.456.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387322635:c9",
+      "paper_id": "openalex:W4387322635",
+      "text": "On the Taiwanese credit card dataset, NP-EOOP and NP-EOMP achieve EO violation rates of 0.027 and 0.047, respectively.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387322635:c10",
+      "paper_id": "openalex:W4387322635",
+      "text": "On the Adult dataset with alpha=0.1, delta=0.15, epsilon=0.15, and gamma=0.15, the classical classifier yields an NP violation rate of 0.221 and an EO violation rate of 0.333.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4387322635:e1",
+      "claim_id": "openalex:W4387322635:c1",
+      "description": "Theorem 1 states that under assumptions (i)-(iii), there exist two non-negative constants c*a and c*b such that phi# c*a, c*b is an NP-EO oracle classifier, proven via the generalized Neyman-Pearson lemma.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W4387322635:e2",
+      "claim_id": "openalex:W4387322635:c2",
+      "description": "Proposition 1 proves that an NP-EO oracle classifier is invariant to changes in IP(Y=0) when conditional distributions X | (Y=y, S=s) and S | (Y=y) stay the same.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W4387322635:e3",
+      "claim_id": "openalex:W4387322635:c3",
+      "description": "Theorem 2 part (a) proves IP(R0(phi*) > alpha) <= delta when min{n0a, n0b} >= log(delta/2)/log(1-alpha).",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W4387322635:e4",
+      "claim_id": "openalex:W4387322635:c4",
+      "description": "Theorem 2 part (b) proves IP(|Ra1(phi*) - Rb1(phi*)| > epsilon) <= gamma + xi(n1a, n1b), where xi(n1a, n1b) converges to 0 as n1a and n1b diverge.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W4387322635:e5",
+      "claim_id": "openalex:W4387322635:c5",
+      "description": "Theorem 3 part (a) establishes IP(R0(phi**) > alpha) <= delta + 2e^{-1/32 n0(pa|0 - eta/8)eta^2} + 2e^{-1/32 n0(pb|0 - eta/8)eta^2} + 2e^{-1/32 n0 eta^2} + 2e^{-1/2 n0 eta^2}.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W4387322635:e6",
+      "claim_id": "openalex:W4387322635:c6",
+      "description": "Table 1 records NP violation rates for alpha = 0.10, epsilon = 0.10 as 0(0.0) for NP-EOOP, 0.029(53.1) for NP-EOMP, and 1(0.0) for FairBayes over 1,000 repetitions.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W4387322635:e7",
+      "claim_id": "openalex:W4387322635:c7",
+      "description": "Table 1 lists the NP violation rate of CSL as 0.639(152.0) and EO violation rate as 0.333(149.1) under alpha=0.10, epsilon=0.10.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W4387322635:e8",
+      "claim_id": "openalex:W4387322635:c8",
+      "description": "Table 2 shows the standard NP classifier on the credit card dataset has an EO violation rate of 0.456(157.6) and average type II error disparity of 0.050.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W4387322635:e9",
+      "claim_id": "openalex:W4387322635:c9",
+      "description": "Table 2 shows NP-EOOP and NP-EOMP achieve EO violation rates of 0.027(51.3) and 0.047(67.0) respectively on the credit card dataset, below the target gamma=0.1.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W4387322635:e10",
+      "claim_id": "openalex:W4387322635:c10",
+      "description": "Table 2 in Supplementary Material F.1 reports the classical classifier on the Adult dataset has an NP violation rate of 0.221(131.3) and an EO violation rate of 0.333(149.1), both exceeding 0.15.",
+      "strength": 0.95
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4387322635:m1",
+      "paper_id": "openalex:W4387322635",
+      "name": "NP-EOOP Umbrella Algorithm",
+      "description": "A post-processing procedure using order statistics on split left-out data with one pair of group-wise NP pivots to select score thresholds satisfying population-level NP and relaxed EO constraints with high probability.",
+      "datasets": [
+        "Taiwanese credit card dataset",
+        "Adult dataset",
+        "Synthetic Gaussian simulation datasets"
+      ],
+      "conditions": [
+        "Continuous scoring function T(X, S) with strictly monotone distribution function on common support",
+        "Deterministic sample sizes satisfying min{n0a, n0b} >= log(delta/2) / log(1 - alpha)"
+      ]
+    },
+    {
+      "id": "openalex:W4387322635:m2",
+      "paper_id": "openalex:W4387322635",
+      "name": "NP-EOMP Umbrella Algorithm",
+      "description": "A generalized post-processing umbrella algorithm searching across multiple pairs of pivots to maintain overall empirical type I error control while selecting thresholds that minimize empirical type II error under EO constraints.",
+      "datasets": [
+        "Taiwanese credit card dataset",
+        "Adult dataset",
+        "Synthetic Gaussian simulation datasets"
+      ],
+      "conditions": [
+        "Continuous scoring function T(X, S) with strictly monotone distribution function",
+        "n0 >= log(delta) / log(1 - alpha)",
+        "ny,a is binomial(ny, pa|y)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4387322635:l1",
+      "paper_id": "openalex:W4387322635",
+      "text": "NP-EOOP follows a conservative approach by separately controlling conditional type I errors Ra0 and Rb0 under alpha, which can lead to unnecessarily small R0 and increased type II error (reduced power).",
+      "normalized_category": "statistical-power-loss",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4387322635:l2",
+      "paper_id": "openalex:W4387322635",
+      "text": "NP-EOMP only provides an approximate 1 - delta type I error control with finite-sample exponential slack terms rather than the strict 1 - delta guarantee.",
+      "normalized_category": "theoretical-guarantee-slack",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4387322635:l3",
+      "paper_id": "openalex:W4387322635",
+      "text": "The plug-in rule FPIR lacks population-level theoretical guarantees for type I error and type II error disparity.",
+      "normalized_category": "lack-of-theoretical-guarantees",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W4387322635:l4",
+      "paper_id": "openalex:W4387322635",
+      "text": "Cost-sensitive learning approaches struggle with determining appropriate error costs due to lack of established application standards and misspecification risks, and inherently lack high-probability guarantees.",
+      "normalized_category": "hyperparameter-tuning",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4387322635:f1",
+      "paper_id": "openalex:W4387322635",
+      "text": "Extend the framework to multiple constraints concerning social norms, including multiple sensitive attributes (such as race and gender) or multi-level sensitive attributes.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4387322635:f2",
+      "paper_id": "openalex:W4387322635",
+      "text": "Work with parametric models such as linear discriminant analysis (LDA) to derive model-specific NP-EO classifiers addressing small sample sizes and satisfying oracle inequalities.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4387322635:f3",
+      "paper_id": "openalex:W4387322635",
+      "text": "Investigate replacing the type I error constraint with other efficiency constraints or incorporating multiple fairness metrics such as Equalized Odds.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4387322635:f4",
+      "paper_id": "openalex:W4387322635",
+      "text": "Conduct a theory-oriented investigation on non-parametric density ratio plug-in estimators under the NP-EO paradigm.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-11-30T17:11:31.255749Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

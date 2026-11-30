@@ -1,0 +1,75 @@
+{
+  "paper_id": "openalex:W7114914688",
+  "claims": [
+    {
+      "id": "openalex:W7114914688:c1",
+      "paper_id": "openalex:W7114914688",
+      "text": "Relational information pollution describes the extent to which users are exposed to harmful, polluted content about their social environment on social media.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7114914688:c2",
+      "paper_id": "openalex:W7114914688",
+      "text": "Relational information pollution on social media has a significant positive association with depressive symptoms among adolescents and young adults (β = .08, p < .01).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7114914688:c3",
+      "paper_id": "openalex:W7114914688",
+      "text": "The association between relational information pollution and depressive symptoms is equivalent across gender.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7114914688:c4",
+      "paper_id": "openalex:W7114914688",
+      "text": "The association between relational information pollution and depressive symptoms is equivalent across younger and older adolescent age groups.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7114914688:e1",
+      "claim_id": "openalex:W7114914688:c2",
+      "description": "Multivariate linear regression of 1002 Spanish participants aged 14 to 18 showed β = .08, p < .01 after controlling for personality, social media mindsets, digital stress, social support, demographics, use frequency, and response bias.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7114914688:e2",
+      "claim_id": "openalex:W7114914688:c3",
+      "description": "Multiple-group analyses across gender models indicated equivalence in results between boys and girls.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7114914688:e3",
+      "claim_id": "openalex:W7114914688:c4",
+      "description": "Multiple-group analyses across age groups indicated equivalence in results between younger and older participants.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7114914688:m1",
+      "paper_id": "openalex:W7114914688",
+      "name": "Multivariate linear regression and multiple-group analyses",
+      "description": "Cross-sectional survey analyses examining associations between exposure to relational information pollution and depressive symptoms while controlling for potential confounders and testing equivalence across age and gender subgroups.",
+      "datasets": [
+        "Nationally representative survey of Spanish adolescents and young adults aged 14 to 18 (N = 1002)"
+      ],
+      "conditions": [
+        "Controlling for personality characteristics, social media use mindsets, digital stress, social support, sociodemographic characteristics, frequency of social media use, and systematic response bias"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-11-30T17:11:32.088694Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

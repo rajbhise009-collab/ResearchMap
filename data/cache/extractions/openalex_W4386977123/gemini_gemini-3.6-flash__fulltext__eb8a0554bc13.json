@@ -1,0 +1,156 @@
+{
+  "paper_id": "openalex:W4386977123",
+  "claims": [
+    {
+      "id": "openalex:W4386977123:c1",
+      "paper_id": "openalex:W4386977123",
+      "text": "Personalization and conventional similarity-based implementations of algorithmic fairness stand in fundamental tension.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386977123:c2",
+      "paper_id": "openalex:W4386977123",
+      "text": "Sensitive attributes serve as coarse and problematic proxies for user values when constructing groups for algorithmic fairness.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386977123:c3",
+      "paper_id": "openalex:W4386977123",
+      "text": "User search history underdetermines user values, is noisy, and fails to guarantee temporal stability for fairness groupings.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386977123:c4",
+      "paper_id": "openalex:W4386977123",
+      "text": "Equity defined across quality of information or speed of access to information is technically infeasible to operationalize in personalized retrieval.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386977123:c5",
+      "paper_id": "openalex:W4386977123",
+      "text": "Infinite personalization violates epsilon-equity fairness by rendering some pieces of information unreachable within a fixed window of additional queries.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386977123:c6",
+      "paper_id": "openalex:W4386977123",
+      "text": "Epsilon-equity fairness establishes an upper bound of query additions to guarantee baseline access to information without requiring grouping or comparisons between users.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4386977123:e1",
+      "claim_id": "openalex:W4386977123:c1",
+      "description": "Personalization treats each individual distinctly by tailoring outputs to specific situations, whereas fairness traditionally demands treating individuals or comparable groups similarly.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4386977123:e2",
+      "claim_id": "openalex:W4386977123:c2",
+      "description": "Conditioning groups on sensitive attributes assumes individuals with the same attribute share identical lived experiences and values, homogenizing minority groups and only ensuring parity for the average member.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4386977123:e3",
+      "claim_id": "openalex:W4386977123:c3",
+      "description": "Distinct underlying values are consistent with identical search histories due to situational demands, and subsequent distinct queries can diverge identical histories into fundamentally different groups over time.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4386977123:e4",
+      "claim_id": "openalex:W4386977123:c4",
+      "description": "Equalizing information quality requires impossible control over existing topic information, while equalizing speed would require intentionally slowing down fast disambiguations or impossibly accelerating slow queries.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4386977123:e5",
+      "claim_id": "openalex:W4386977123:c5",
+      "description": "Under infinite personalization, the probability of recommending relevant content c_i can remain below threshold theta even after epsilon query additions, rendering orthogonal content practically unreachable.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4386977123:e6",
+      "claim_id": "openalex:W4386977123:c6",
+      "description": "Definition 5.2 defines epsilon-Equity fairness such that for any content c_i in C, adding at most epsilon queries to user history ensures P(c_i | h_{j,t+epsilon}) >= theta.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4386977123:m1",
+      "paper_id": "openalex:W4386977123",
+      "name": "Epsilon-Equity Fairness Framework",
+      "description": "A theoretical formulation bounding the number of query additions (epsilon) required for any user history to exceed a relevance probability threshold (theta) for any available piece of content.",
+      "datasets": [],
+      "conditions": [
+        "Assumes existing information is present in the corpus",
+        "Applicable to personalized recommendation and search engine disambiguation"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4386977123:l1",
+      "paper_id": "openalex:W4386977123",
+      "text": "The operationalization of epsilon-equity fairness considers cases where relevant content does not exist as out of scope, focusing purely on access.",
+      "normalized_category": "scope-restriction",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4386977123:l2",
+      "paper_id": "openalex:W4386977123",
+      "text": "Establishing a baseline level of equity for all users and determining whether considerations should be domain-specific or universal remain unresolved conceptual and practical challenges.",
+      "normalized_category": "operationalization-challenge",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4386977123:l3",
+      "paper_id": "openalex:W4386977123",
+      "text": "Prior group calibration methods in news domains can contribute to hegemonic regimes of representation, limiting their use to settings where users value less diversity.",
+      "normalized_category": "representation-bias",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W4386977123:l4",
+      "paper_id": "openalex:W4386977123",
+      "text": "Existing fairness constraints enforced at individual deployment rounds do not guarantee long-term aggregate parity in recommender systems.",
+      "normalized_category": "temporal-instability",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4386977123:f1",
+      "paper_id": "openalex:W4386977123",
+      "text": "Develop algorithms that create arbitrary injections fabricating similarities or links between disjoint parts of the training data manifold to maintain interconnectivity.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4386977123:f2",
+      "paper_id": "openalex:W4386977123",
+      "text": "Develop formal metrics to quantify epistemic utility based on behavioral signals such as tool use, frustration, and task completion time, and evaluate utility distributions for non-users.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4386977123:f3",
+      "paper_id": "openalex:W4386977123",
+      "text": "Design user control mechanisms over exploration degrees in recommender systems, including pre-prediction prompts, history resets, and manual preference filters.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-11-30T17:11:31.255244Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

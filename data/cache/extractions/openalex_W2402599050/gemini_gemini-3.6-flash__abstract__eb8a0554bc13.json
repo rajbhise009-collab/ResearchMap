@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W2402599050",
+  "claims": [
+    {
+      "id": "openalex:W2402599050:c1",
+      "paper_id": "openalex:W2402599050",
+      "text": "Coronary artery disease rates in many European countries are less than half what they were in the early 1980s.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2402599050:c2",
+      "paper_id": "openalex:W2402599050",
+      "text": "The elimination of health risk behaviours would make it possible to prevent at least 80% of cardiovascular diseases.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2402599050:c3",
+      "paper_id": "openalex:W2402599050",
+      "text": "The elimination of health risk behaviours would make it possible to prevent 40% of cancers.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2402599050:e1",
+      "claim_id": "openalex:W2402599050:c1",
+      "description": "CAD rates are now less than half what they were in the early 1980s in many countries in Europe, due to preventive measures including the success of smoking legislation.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2402599050:e2",
+      "claim_id": "openalex:W2402599050:c2",
+      "description": "Prevention is effective: the elimination of health risk behaviours would make it possible to prevent at least 80% of CVDs and even 40% of cancers.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2402599050:e3",
+      "claim_id": "openalex:W2402599050:c3",
+      "description": "the elimination of health risk behaviours would make it possible to prevent at least 80% of CVDs and even 40% of cancers.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2402599050:m1",
+      "paper_id": "openalex:W2402599050",
+      "name": "6th European Joint Task Force evidence-based consensus guideline development",
+      "description": "Appraisal of current evidence and formulation of consensus recommendations across 10 professional societies using ESC classes of recommendation and levels of evidence grading.",
+      "datasets": [],
+      "conditions": [
+        "Cardiovascular disease prevention in clinical practice and population-based interventions"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2402599050:l1",
+      "paper_id": "openalex:W2402599050",
+      "text": "The ESC grading system based on classes of recommendation and levels of evidence may be less suitable to measure the impact of prevention strategies, particularly those related to behavioural issues and population-based interventions.",
+      "normalized_category": "grading-system-suitability",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2402599050:l2",
+      "paper_id": "openalex:W2402599050",
+      "text": "Preventive measures suffer from poor implementation in clinical practice despite established efficacy.",
+      "normalized_category": "poor-implementation",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-11-30T17:11:30.841141Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}
