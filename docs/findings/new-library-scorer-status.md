@@ -16,10 +16,10 @@ and produced zero".
 | library | papers | claims read | disagreement check | confirmed contradictions | persistent limitations | orphaned future work | structural holes |
 |:--|--:|--:|:--|--:|--:|:--|:--|
 | llm-calibration | 113 | 113 (100%) | 437 / 437 pairs | 0 (of 2 flagged) | 1 | 63 | 12 (2 substantive) |
-| diet-and-mortality | 105 | 105 (100%) | 160 / 160 pairs | 5 (of 10 flagged) | 2 | 7 | 0 (0 substantive) |
-| ml-fairness | 119 | 119 (100%) | 94 / 94 pairs | 0 | 1 | 69 | 11 (2 substantive) |
-| nudge-effectiveness | 45 | 45 (100%) | 23 / 23 pairs | 0 | 2 | 7 | 0 (0 substantive) |
-| social-media-teen-mental-health | 114 | 113 (99%) | 235 / 235 pairs | 2 (of 9 flagged) | 4 | 26 | 0 (0 substantive) |
+| diet-and-mortality | 107 | 107 (100%) | 160 / 160 pairs | 5 (of 10 flagged) | 2 | 8 | 0 (0 substantive) |
+| ml-fairness | 121 | 121 (100%) | 94 / 94 pairs | 0 | 1 | 70 | 4 (0 substantive) |
+| nudge-effectiveness | 47 | 47 (100%) | 23 / 23 pairs | 0 | 2 | 8 | 1 (0 substantive) |
+| social-media-teen-mental-health | 116 | 115 (99%) | 238 / 238 pairs | 2 (of 9 flagged) | 4 | 27 | 2 (0 substantive) |
 <!-- /gen:scorer-status -->
 
 "Pairs" are shortlisted claim pairs. Diet and ML-fairness: cosine

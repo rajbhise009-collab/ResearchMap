@@ -2,6 +2,30 @@
 
 One entry per weekly growth run (newest first).
 
+## 2026-11-30
+
+- diet-and-mortality: 2 papers added
+- ml-fairness: 2 papers added
+- nudge-effectiveness: 2 papers added
+- social-media-teen-mental-health: 2 papers added
+- new library ego-depletion: waiting for money
+- diet-and-mortality: results shown 14 -> 15 (+1 new, -0 no longer shown); 0 flagged disagreements (not yet checked)
+- ml-fairness: results shown 72 -> 71 (+1 new, -2 no longer shown); 0 flagged disagreements (not yet checked); 9 set-aside item(s) dropped (never shown)
+-   - no longer shown: opp-ml-fairness-hole-w4385416124-w2725155646 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+-   - no longer shown: opp-ml-fairness-hole-w2904642422-w4385416124 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+-   - dropped (was set_aside, never shown): opp-ml-fairness-hole-w2157928966-w2784397426 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+-   - dropped (was set_aside, never shown): opp-ml-fairness-hole-w2040825624-w3043023066 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+-   - dropped (was set_aside, never shown): opp-ml-fairness-hole-w1988368118-w2892038960 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+-   - dropped (was set_aside, never shown): opp-ml-fairness-hole-w1979769549-w2784397426 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+-   - dropped (was set_aside, never shown): opp-ml-fairness-hole-w2963174898-w4220718380 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+-   - dropped (was set_aside, never shown): opp-ml-fairness-hole-w2157928966-w3043023066 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+-   - dropped (was set_aside, never shown): opp-ml-fairness-hole-w2040825624-w2725155646 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+-   - dropped (was set_aside, never shown): opp-ml-fairness-hole-w2963174898-w2788416960 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+-   - dropped (was set_aside, never shown): opp-ml-fairness-hole-w2963174898-w2784397426 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+- nudge-effectiveness: results shown 9 -> 10 (+1 new, -0 no longer shown); 0 flagged disagreements (not yet checked)
+- social-media-teen-mental-health: results shown 32 -> 33 (+1 new, -0 no longer shown); 0 flagged disagreements (not yet checked)
+- spend recorded ₹19.58; remaining ₹112.90
+
 ## 2026-11-23
 
 - diet-and-mortality: 0 papers added

@@ -1,0 +1,188 @@
+{
+ "date": "2026-11-30",
+ "parent_commit": "8ab3b08a7f51961c92d928d54cea70adf361fd37",
+ "libraries": {
+  "llm-calibration": {
+   "papers": 113,
+   "results": 66,
+   "set_aside": 10,
+   "flagged_not_checked": 0,
+   "opportunities_sha256": "7f21e33111392ad66f50d9c30db00a5660a9d29dfd1bc696f52798beeb05b809"
+  },
+  "diet-and-mortality": {
+   "papers": 107,
+   "results": 15,
+   "set_aside": 5,
+   "flagged_not_checked": 0,
+   "opportunities_sha256": "808daacbc1389b9230a7622f62ba0cbf21e9c606902d1d4731087ebd6f1a7c3c"
+  },
+  "ml-fairness": {
+   "papers": 121,
+   "results": 71,
+   "set_aside": 4,
+   "flagged_not_checked": 0,
+   "opportunities_sha256": "f8ff1c4dfa5262447db2b4d6321ffecb63af4b6283fe3040ae83fc03dc985f34"
+  },
+  "nudge-effectiveness": {
+   "papers": 47,
+   "results": 10,
+   "set_aside": 1,
+   "flagged_not_checked": 0,
+   "opportunities_sha256": "d7d0ee1b7ee776ee67a260191581ce2e148f6bb1bf22d18239d15d8069b0e02a"
+  },
+  "social-media-teen-mental-health": {
+   "papers": 116,
+   "results": 33,
+   "set_aside": 9,
+   "flagged_not_checked": 3,
+   "opportunities_sha256": "5948b1b2644c9498d86e3e23827f038c5c70020bfdc76a12258a78be8e4735a7"
+  }
+ },
+ "ledger_inr": 1337.0976,
+ "ledger_cap_inr": 1359.04952,
+ "gates": [
+  {
+   "gate": "typecheck",
+   "ok": true
+  },
+  {
+   "gate": "production build (+ consistency before and after)",
+   "ok": true
+  },
+  {
+   "gate": "full tests",
+   "ok": true
+  },
+  {
+   "gate": "docs check",
+   "ok": true
+  },
+  {
+   "gate": "consistency script",
+   "ok": true
+  },
+  {
+   "gate": "banned-phrase tests",
+   "ok": true
+  },
+  {
+   "gate": "search regression suite",
+   "ok": true
+  },
+  {
+   "gate": "hardening tests (Part 3)",
+   "ok": true
+  },
+  {
+   "gate": "browser hunt (Part 3)",
+   "ok": true
+  },
+  {
+   "gate": "smoke checks on the build",
+   "ok": true
+  }
+ ],
+ "results_changed": {
+  "llm-calibration": {
+   "shown_before": 66,
+   "shown_after": 66,
+   "removed_shown": [],
+   "removed_not_shown": [],
+   "verdict_changed": []
+  },
+  "diet-and-mortality": {
+   "shown_before": 14,
+   "shown_after": 15,
+   "removed_shown": [],
+   "removed_not_shown": [],
+   "verdict_changed": []
+  },
+  "ml-fairness": {
+   "shown_before": 72,
+   "shown_after": 71,
+   "removed_shown": [
+    {
+     "id": "opp-ml-fairness-hole-w4385416124-w2725155646",
+     "headline": "\u201cDuelling Double-Deep Q-Network (DDQN) Bias Mitigation Framework\u201d might solve a problem reported by \u201cData Decisions and Theoretical Implications when Adversarially Learning Fair Representations\u201d",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    },
+    {
+     "id": "opp-ml-fairness-hole-w2904642422-w4385416124",
+     "headline": "\u201cOne-Network Adversarial Fairness\u201d might solve a problem reported by \u201cAlgorithmic fairness and bias mitigation for clinical machine learning with deep reinforcement learning\u201d",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    }
+   ],
+   "removed_not_shown": [
+    {
+     "id": "opp-ml-fairness-hole-w2157928966-w2784397426",
+     "headline": "\u201cData Massaging for Non-Discrimination\u201d might solve a problem reported by \u201cMitigating Unwanted Biases with Adversarial Learning\u201d",
+     "was": "set_aside",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    },
+    {
+     "id": "opp-ml-fairness-hole-w2040825624-w3043023066",
+     "headline": "\u201cFairness-aware Regularization for Probabilistic Discriminative Models\u201d might solve a problem reported by \u201cAn empirical characterization of fair machine learning for clinical risk prediction\u201d",
+     "was": "set_aside",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    },
+    {
+     "id": "opp-ml-fairness-hole-w1988368118-w2892038960",
+     "headline": "\u201cLocal techniques for conditional discrimination\u201d might solve a problem reported by \u201cFairness through Causal Awareness\u201d",
+     "was": "set_aside",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    },
+    {
+     "id": "opp-ml-fairness-hole-w1979769549-w2784397426",
+     "headline": "\u201cReject option probabilistic classification for discrimination reduction\u201d might solve a problem reported by \u201cMitigating Unwanted Biases with Adversarial Learning\u201d",
+     "was": "set_aside",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    },
+    {
+     "id": "opp-ml-fairness-hole-w2963174898-w4220718380",
+     "headline": "\u201cProbabilistic Convex Optimization Pre-Processing\u201d might solve a problem reported by \u201cEvaluation and Mitigation of Racial Bias in Clinical Machine Learning Models: Scoping Review\u201d",
+     "was": "set_aside",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    },
+    {
+     "id": "opp-ml-fairness-hole-w2157928966-w3043023066",
+     "headline": "\u201cData Massaging for Non-Discrimination\u201d might solve a problem reported by \u201cAn empirical characterization of fair machine learning for clinical risk prediction\u201d",
+     "was": "set_aside",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    },
+    {
+     "id": "opp-ml-fairness-hole-w2040825624-w2725155646",
+     "headline": "\u201cFairness-aware Regularization for Probabilistic Discriminative Models\u201d might solve a problem reported by \u201cData Decisions and Theoretical Implications when Adversarially Learning Fair Representations\u201d",
+     "was": "set_aside",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    },
+    {
+     "id": "opp-ml-fairness-hole-w2963174898-w2788416960",
+     "headline": "\u201cProbabilistic Convex Optimization Pre-Processing\u201d might solve a problem reported by \u201cLearning Adversarially Fair and Transferable Representations\u201d",
+     "was": "set_aside",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    },
+    {
+     "id": "opp-ml-fairness-hole-w2963174898-w2784397426",
+     "headline": "\u201cProbabilistic Convex Optimization Pre-Processing\u201d might solve a problem reported by \u201cMitigating Unwanted Biases with Adversarial Learning\u201d",
+     "was": "set_aside",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    }
+   ],
+   "verdict_changed": []
+  },
+  "nudge-effectiveness": {
+   "shown_before": 9,
+   "shown_after": 10,
+   "removed_shown": [],
+   "removed_not_shown": [],
+   "verdict_changed": []
+  },
+  "social-media-teen-mental-health": {
+   "shown_before": 32,
+   "shown_after": 33,
+   "removed_shown": [],
+   "removed_not_shown": [],
+   "verdict_changed": []
+  }
+ }
+}
