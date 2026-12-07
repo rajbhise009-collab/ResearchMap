@@ -31,8 +31,14 @@ export const DEFAULT_SITE_URL = site.siteUrl;
 export const SITE_URL: string = (process.env.NEXT_PUBLIC_SITE_URL || DEFAULT_SITE_URL)
   .replace(/\/+$/, "");
 
-/** True only for Vercel production builds; every other build is noindex. */
-export const IS_PRODUCTION: boolean = process.env.VERCEL_ENV === "production";
+/** FROZEN COPY (branch snapshot/2026-12, tag application-snapshot-2026-12):
+ *  this build is never indexed, whatever VERCEL_ENV says. Canonical links
+ *  still point at SITE_URL (www.research-map.com), the live site. */
+export const FROZEN_COPY = true;
+export const FROZEN_DATE = "7 December 2026";
+
+/** Never true on the frozen copy, so every page is noindex. */
+export const IS_PRODUCTION: boolean = false;
 
 /** Absolute URL for a site path (always trailing-slash, like the export). */
 export function absUrl(path: string, lib?: string | null): string {

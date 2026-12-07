@@ -1,7 +1,7 @@
 import "./globals.css";
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
-import { site, SITE_URL, IS_PRODUCTION, NON_AFFILIATION } from "../lib/site";
+import { site, SITE_URL, IS_PRODUCTION, NON_AFFILIATION, FROZEN_DATE } from "../lib/site";
 import { ogImageFor } from "../lib/meta";
 import { getLanguage } from "../lib/data";
 import { DevModeProvider, DevBanner } from "./components/DevMode";
@@ -113,6 +113,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </header>
 
             <main id="main">
+              <p className="frozen-note" role="note"
+                 style={{ margin: "0 auto", padding: "0.5rem 1rem", maxWidth: "72rem", fontSize: "0.9rem",
+                          borderBottom: "1px solid currentColor", opacity: 0.85 }}>
+                Frozen copy of research-map.com as it was on {FROZEN_DATE}. It does not change.
+                The live site is <a href={SITE_URL + "/"}>{SITE_URL.replace(/^https?:\/\//, "")}</a>.
+              </p>
               <DevBanner note={lang.dev.on_note} />
               {children}
             </main>
