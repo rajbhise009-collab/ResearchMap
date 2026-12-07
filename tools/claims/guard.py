@@ -378,8 +378,17 @@ def report(base: str, claims_res: list[dict], sitemap_res: list[dict] | None) ->
     return not bad and not sbad, "\n".join(L)
 
 
+def failing_claims(text: str) -> list[str]:
+    """The claims that no longer hold, from a report: 'c02 /about/ total >= 500: ...'."""
+    return [ln.strip()[len("FAIL"):].strip() for ln in text.splitlines()
+            if ln.strip().startswith("FAIL") and re.match(r"FAIL\s+c\d+", ln.strip())]
+
+
 def issue_body(base: str, text: str, where: str) -> str:
-    return "\n".join([
+    bad = failing_claims(text)
+    which = (["**Claims that no longer hold** (cNN = row NN of the private list):", ""]
+             + [f"- {b}" for b in bad] + [""]) if bad else []
+    return "\n".join(which + [
         f"**Application claims check failed** ({where}) against {base}.", "",
         "Something a reviewer could check on research-map.com no longer matches the "
         "owner's list (config/application-claims.json, from the private list), or a URL from the "

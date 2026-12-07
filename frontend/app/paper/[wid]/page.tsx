@@ -5,6 +5,7 @@ import {
 } from "../../../lib/data";
 import { pageMeta, clip } from "../../../lib/meta";
 import PaperDetailClient from "./PaperDetailClient";
+import StatusChange, { type StatusChangeRecord } from "../../components/StatusChange";
 
 export function generateStaticParams() {
   return allPaperWidsAcrossLibraries().map((wid) => ({ wid }));
@@ -13,6 +14,7 @@ export function generateStaticParams() {
 interface PaperRecord {
   title?: string | null; year?: number | string | null; venue?: string | null;
   abstract_only?: boolean;
+  status_change?: StatusChangeRecord;
 }
 
 // Built from data at build time: the owning library's own record.
@@ -37,6 +39,13 @@ export function generateMetadata({ params }: { params: { wid: string } }): Metad
 }
 
 export default function PaperDetail({ params }: { params: { wid: string } }) {
-  return <PaperDetailClient wid={params.wid} lang={getLanguage()}
-                            owners={ownersOf("paper", params.wid)} />;
+  const lib = primaryOwner("paper", params.wid);
+  const change = lib ? readFromLibrary<PaperRecord>(lib, `paper/${params.wid}.json`).status_change : undefined;
+  return (
+    <>
+      {change && <StatusChange change={change} what="paper" />}
+      <PaperDetailClient wid={params.wid} lang={getLanguage()}
+                         owners={ownersOf("paper", params.wid)} />
+    </>
+  );
 }

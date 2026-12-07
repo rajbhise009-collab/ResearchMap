@@ -284,3 +284,22 @@ def test_check_build_reads_the_static_export(tmp_path, monkeypatch):
     (out / "about" / "index.html").write_text(PAGE.replace("107", "106"))     # a count shrank
     assert g.main(["check-build", str(out)]) == 1
     assert g.main(["check-build", str(tmp_path / "nothing")]) == 1
+
+
+def test_the_issue_names_the_claim_that_fell_below_its_number(tmp_path, monkeypatch):
+    """A headline total below a claimed number fails, and the Issue says
+    which claim (cNN = row NN of the private list) and what it needs."""
+    monkeypatch.setenv("GROW_ISSUE_DIR", str(tmp_path / "issues"))
+    out = tmp_path / "out"
+    (out / "about").mkdir(parents=True)
+    (out / "index.html").write_text("<main>home</main>")
+    (out / "about" / "index.html").write_text(PAGE.replace("( 107 papers)", "( 6 papers)"))   # 119 < 220
+    claims = [{"id": "c01", "url": "/", "expect": "element: main"},
+              {"id": "c02", "url": "/about/", "expect": "total >= 220: ({n} papers)"}]
+    monkeypatch.setattr(g, "load_claims", lambda path=None: claims)
+    monkeypatch.setattr(g, "frozen_urls", lambda path=None: [])
+    assert g.main(["check-build", str(out), "--issue"]) == 1
+    body = json.loads(next((tmp_path / "issues").glob("Application*.json")).read_text())["body"]
+    head = body.split("**Application claims check failed**")[0]
+    assert "row NN of the private list" in head and "c02  /about/  total >= 220" in head and "119" in head
+    assert "c01" not in head
