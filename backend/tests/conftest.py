@@ -89,6 +89,8 @@ def _no_inherited_money_config(monkeypatch):
     it sets it itself."""
     monkeypatch.delenv("MONEY_CONFIG_PATH", raising=False)
     monkeypatch.delenv("RUN_CAP_LEDGER_INR", raising=False)
+    for k in ("SPEND_CATEGORY", "BRIEF_ID", "BRIEF_CAP_LEDGER_INR"):     # the brief category
+        monkeypatch.delenv(k, raising=False)
 
 
 
@@ -135,6 +137,7 @@ _NEVER_SKIP_ON_RUNNER = (
     "backend/tests/api/test_consistency.py",         # cross-surface consistency
     "backend/tests/api/test_hardening.py",           # incl. no full text shipped
     "backend/tests/api/test_query_privacy.py",       # search text never leaves the browser
+    "backend/tests/api/test_frozen_urls.py",         # outside review: no URL or claim removed
     "backend/tests/extraction/test_money.py",        # the money rule
     "backend/tests/extraction/test_spend_ledger.py",
     "backend/tests/extraction/test_spend_gate.py",

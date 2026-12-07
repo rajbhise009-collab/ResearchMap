@@ -44,6 +44,8 @@ The governing rule is **LLMs extract, code reasons**. See `CLAUDE.md`.
 | Language-model reliability | How language models express confidence, when they should refuse to answer, how uncertainty is measured, and why they state false things as fact |
 | Diet and all-cause mortality | What the epidemiology and trial literature says about diet and mortality-related outcomes (not dietary or medical advice) |
 | Algorithmic fairness in machine learning | Fairness definitions and metrics, incompatibility results, bias-mitigation methods and audits |
+| Nudges and choice architecture | Whether defaults, reminders, social-norm messages and other changes to how choices are presented change what people do (not policy or professional advice) |
+| Social media and adolescent mental health | What studies find about young people's social-media and screen use and their depression, anxiety, loneliness and well-being (not medical or parenting advice) |
 
 Current counts (papers, how many were read in full, what was checked by hand)
 are generated from the data and shown on the site's **Method** page. Libraries

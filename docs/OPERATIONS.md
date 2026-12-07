@@ -46,6 +46,14 @@ validation test (tag `llm-cal-baseline-v1`).
   an earlier run submitted are collected on top of it, because they were
   approved when submitted. The same figure is also set as a call-time ledger
   cap for the run.
+- **Briefs, capped separately** (`brief_cap_inr`, default ₹250 per brief).
+  A brief run spends only inside `money.brief_budget(<brief id>)`: its calls
+  are tagged `category: brief` in the ledger and refused once that brief's
+  spend would pass `brief_cap_inr` (a lower cap may be passed, never a
+  higher one) or the ceiling. The weekly run's per-run cap does not apply to
+  a brief, and a brief's cap does not apply to growth. A call tagged brief
+  outside `brief_budget()` is refused. `python -m backend.app.extraction.money`
+  prints `brief_cap_inr` and the spend by category.
 - **Target:** `target_papers_per_run` (default 55) across all growing
   libraries, split by fair rotation. A run that cannot afford its target, or
   whose libraries run out of in-scope candidates, adds fewer papers. Its
@@ -201,6 +209,7 @@ It uses OpenAlex filter calls (credits) and no Gemini call.
 | Weekly grow — <date> | **paused** | Nothing; set `paused` to false to resume. |
 | Weekly grow — <date> | **… LIVE CHECK FAILED** | Roll back (below). |
 | Weekly grow — <date> | **publish gates failed … (infrastructure: could not install test browser; not a site failure …)** | Nothing: the runner could not install Chromium. Paid batches were collected and nothing new was started; the next run republishes by itself. |
+| Application claims check failing | (open, label `application`) | A claim in `config/application-claims.json` no longer holds, or a URL of the frozen December 2026 sitemap no longer resolves (see "Outside review" below). From daily health: the live site; roll back in Vercel if a deploy broke it. From a weekly run's gate: the site was not changed. Closes itself on the first daily pass. |
 | Daily health check failing | (open) | **site check failed**: the live site failed its checks. It closes itself when they pass again. |
 | Daily health: could not install test browser | (open) | **infrastructure**, not the site: Chromium could not be installed on two runs in a row the same day (the live check passed). Run Daily health again by hand; it closes itself on the first full pass. |
 
@@ -471,6 +480,36 @@ on main. The rest of the run's work is on `grow/<date>`.
 1. Fix the cause, on the branch or on main.
 2. Merge `grow/<date>` into main, or delete it if the fix is on main.
 3. Delete the branch. The next run returns to normal.
+
+## Outside review: claims guard and frozen URLs (until 2027-05-31)
+
+Nothing a reviewer could check on research-map.com may break, disappear or
+become untrue before 31 May 2027 (CLAUDE.md, "Add, never remove").
+
+- **The claims.** The owner keeps the list privately
+  (`~/ResearchMap-private/application-claims.md`: claim | URL | expected).
+  `python tools/claims/guard.py sync` writes `config/application-claims.json`
+  with the URL and expected text only; the claims' wording never enters the
+  repo. Expected forms: `text: …`, `element: …`, `count >= N: … {n} …`,
+  `total >= N: … {n} …`, and `json <path>` for a `.json` URL. Counts may
+  grow, never shrink below N or vanish.
+- **The frozen URLs.** `backend/tests/fixtures/sitemap-2026-12.txt` (749
+  URLs, 7 Dec 2026). Each must give 200, or one redirect to the canonical
+  host that then gives 200. Never delete a line.
+- **Where it runs:**
+  - daily health, against the live site (`python tools/claims/guard.py check --sitemap --issue`);
+  - weekly grow, as the publish gate "application claims + frozen URLs
+    (built site)", against the build about to be published;
+  - `backend/tests/api/test_frozen_urls.py` in the full test suite (no skip on the runner).
+- **A failure** opens or updates ONE Issue, "Application claims check
+  failing", label `application`. Daily health closes it on a full pass; a
+  weekly gate never closes it.
+- **Check by hand:** `.venv/bin/python tools/claims/guard.py check --sitemap`
+  (live) or `... check http://127.0.0.1:8799 --sitemap` against a local build.
+- **The frozen copy:** tag `application-snapshot-2026-12`, deployable from
+  branch `snapshot/2026-12` as its own static site (no workflows, noindex,
+  canonical links to www.research-map.com), served at v1.research-map.com.
+  Archived captures: `docs/archive.md`.
 
 ## Secrets and variables
 

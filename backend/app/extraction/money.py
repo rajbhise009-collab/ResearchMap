@@ -14,10 +14,22 @@ is config/growth.json (backend/app/grow/plan.py):
 
   run_budget = min(per_run_cost_cap_inr, manual run_budget_inr, available)
   available  = remaining - batches submitted but not yet billed
+
+Two spend categories, capped separately, both under the one ceiling:
+
+  growth  the weekly run (the default). Its per-run cap is set by the run as
+          RUN_CAP_LEDGER_INR (an absolute ledger total).
+  brief   one brief run, entered only through `brief_budget(brief_id)`. Its
+          cap is brief_cap_inr (config/money.json, default ₹250) per brief,
+          set as BRIEF_CAP_LEDGER_INR; the growth cap does not apply to it.
+          A paid call tagged brief outside brief_budget() is refused.
+
+Whichever category, a call is also refused past the ceiling.
 """
 
 from __future__ import annotations
 
+import contextlib
 import datetime as dt
 import json
 import os
@@ -59,16 +71,85 @@ def remaining_inr(cfg: dict, cumulative_inr: float, entries: list[dict]) -> floa
     return max(0.0, rem)
 
 
+GROWTH, BRIEF = "growth", "brief"
+DEFAULT_BRIEF_CAP_INR = 250.0
+
+
+def category() -> str:
+    """The spend category of the current process: brief only inside
+    brief_budget() (SPEND_CATEGORY=brief), growth otherwise."""
+    c = (os.environ.get("SPEND_CATEGORY") or GROWTH).strip().lower()
+    if c not in (GROWTH, BRIEF):
+        raise ValueError(f"SPEND_CATEGORY must be {GROWTH} or {BRIEF}, not {c!r}")
+    return c
+
+
+def brief_cap_inr(cfg: dict | None = None) -> float:
+    cfg = load() if cfg is None else cfg
+    return float((cfg or {}).get("brief_cap_inr", DEFAULT_BRIEF_CAP_INR))
+
+
 def effective_cap_inr(cumulative_inr: float, entries: list[dict]) -> float | None:
-    """Ledger-terms ceiling: the money rule, further lowered by a per-run cap
-    (RUN_CAP_LEDGER_INR, an absolute ledger total set by a manual weekly run
-    with run_budget_inr) when one is in force."""
+    """Ledger-terms ceiling: the money rule, further lowered by the cap of the
+    current spend category:
+      growth: a per-run cap (RUN_CAP_LEDGER_INR, an absolute ledger total set
+              by the weekly run) when one is in force;
+      brief:  BRIEF_CAP_LEDGER_INR (set by brief_budget()); without it a brief
+              may spend nothing (cap = what is already spent)."""
     cfg = load()
     cap = None if cfg is None else cumulative_inr + remaining_inr(cfg, cumulative_inr, entries)
+    if category() == BRIEF:
+        b = os.environ.get("BRIEF_CAP_LEDGER_INR")
+        bcap = float(b) if b else cumulative_inr          # outside brief_budget(): refuse every call
+        return bcap if cap is None else min(cap, bcap)
     run_cap = os.environ.get("RUN_CAP_LEDGER_INR")
     if run_cap:
         cap = float(run_cap) if cap is None else min(cap, float(run_cap))
     return cap
+
+
+@contextlib.contextmanager
+def brief_budget(brief_id: str, cap_inr: float | None = None):
+    """Spend for ONE brief: every paid call inside is tagged brief (with its
+    id) and refused once this brief's spend would pass brief_cap_inr (or the
+    lower cap_inr given; never a higher one) or the ceiling. The growth
+    per-run cap does not apply inside, and is restored on exit."""
+    if not brief_id or not str(brief_id).strip():
+        raise ValueError("a brief needs an id")
+    from backend.app.extraction.spend_ledger import SpendLedger
+    limit = brief_cap_inr()
+    if cap_inr is not None:
+        limit = min(limit, max(0.0, float(cap_inr)))
+    keys = ("SPEND_CATEGORY", "BRIEF_ID", "BRIEF_CAP_LEDGER_INR", "RUN_CAP_LEDGER_INR")
+    saved = {k: os.environ.get(k) for k in keys}
+    os.environ.pop("RUN_CAP_LEDGER_INR", None)
+    os.environ["SPEND_CATEGORY"] = GROWTH          # read the start total without a brief cap
+    start = SpendLedger.load()._read().cumulative_inr
+    os.environ.update(SPEND_CATEGORY=BRIEF, BRIEF_ID=str(brief_id),
+                      BRIEF_CAP_LEDGER_INR=repr(start + limit))
+    try:
+        yield {"brief_id": str(brief_id), "cap_inr": limit, "ledger_at_start_inr": start}
+    finally:
+        for k, v in saved.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+
+
+def entry_tags() -> dict:
+    """Fields added to a ledger entry recorded now: brief spend is marked
+    with its category and id; growth entries keep their historical shape."""
+    if category() == BRIEF:
+        return {"category": BRIEF, "brief_id": os.environ.get("BRIEF_ID") or ""}
+    return {}
+
+
+def spent_by_category(entries: list[dict]) -> dict:
+    out = {GROWTH: 0.0, BRIEF: 0.0}
+    for e in entries:
+        out[BRIEF if e.get("category") == BRIEF else GROWTH] += float(e.get("cost_inr", 0.0))
+    return {k: round(v, 2) for k, v in out.items()}
 
 
 def pending_commitments() -> list[dict]:
@@ -118,6 +199,8 @@ def status(today: dt.date | None = None, manual_cap_inr: float | None = None) ->
     out["per_run_cost_cap_inr"] = st.per_run_cost_cap_inr
     out["target_papers_per_run"] = st.target_papers_per_run
     out["run_budget_inr"] = plan.run_budget_inr(st, avail, manual_cap_inr)
+    out["brief_cap_inr"] = brief_cap_inr(cfg)
+    out["spent_by_category_inr"] = spent_by_category(led.entries)
     return out
 
 

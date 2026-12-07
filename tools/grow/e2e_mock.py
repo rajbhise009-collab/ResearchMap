@@ -25,7 +25,8 @@ build. Scenarios:
      (recorded resolved on publish); one whose data conflicts with main holds
      new spending until the owner records it resolved (branches never deleted)
   9  pause (config/growth.json) then resume
- 10  daily health: site down -> Issue opened; site up -> Issue closed. No test
+ 10  daily health: site down -> Issue opened (and the application-claims
+     Issue); site up -> both closed. No test
      browser (infrastructure) with the site up: the live check runs, no
      Issue, a retry marker; on the retry: ONE infrastructure Issue, never
      the site Issue; site down without a browser is still a site failure
@@ -86,6 +87,7 @@ which exits 1 unless <rev>'s tree, marker left out, is the tested tree.
 from __future__ import annotations
 
 import json
+import re
 import os
 import shutil
 import subprocess
@@ -775,11 +777,21 @@ def main() -> int:
         r = subprocess.run([PY, "tools/grow/health.py"], cwd=WORK, capture_output=True, text=True, env=e)
         hp = ISSUES / "Daily-health-check-failing.json"
         check(10, r.returncode == 1 and json.loads(hp.read_text())["state"] == "open", "site down -> Issue opened")
+        ap = ISSUES / "Application-claims-check-failing.json"
+        claims_cmd = [PY, "tools/claims/guard.py", "check", "--sitemap", "--issue"]      # daily-health.yml, job claims
+        r = subprocess.run(claims_cmd, cwd=WORK, capture_output=True, text=True, env=e)
+        check(10, r.returncode == 1 and ap.exists() and json.loads(ap.read_text())["state"] == "open"
+              and "application" in json.loads(ap.read_text())["labels"],
+              "site down -> the ONE application-claims Issue opened too (label application)", r.stdout[-600:])
         sync_main()
         sh(["npm", "run", "build"], cwd=WORK / "frontend", env={**os.environ, "NEXT_PUBLIC_SITE_URL": SITE})
         r = subprocess.run([PY, "tools/grow/health.py"], cwd=WORK, capture_output=True, text=True, env=env("x"))
         check(10, r.returncode == 0 and json.loads(hp.read_text())["state"] == "closed", "site up -> Issue closed",
               r.stdout[-600:])
+        r = subprocess.run(claims_cmd, cwd=WORK, capture_output=True, text=True, env=env("x"))
+        check(10, r.returncode == 0 and json.loads(ap.read_text())["state"] == "closed" and re.search(r"(\d+)/\1 hold", r.stdout)
+              and re.search(r"(\d+)/\1 resolve", r.stdout),
+              "site up -> every application claim and frozen URL holds; that Issue closed", r.stdout[-900:])
         ip = ISSUES / "Daily-health--could-not-install-test-browser.json"
         gho = OUT / "health-github-output"
         gho.write_text("")

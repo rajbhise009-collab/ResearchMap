@@ -385,7 +385,27 @@ def gates(*, after_preflight: bool = False) -> list[dict]:
                                    check=False, timeout=3600, env={"HUNT_BASE": base}, no_secrets=True))
         res.append(_gate_result(name, r))
         say(f"gate {'PASS' if r.returncode == 0 else 'FAIL'}: {name}")
+    res.append(claims_gate(built))
     return res
+
+
+CLAIMS_GATE = "application claims + frozen URLs (built site)"
+
+
+def claims_gate(built: bool) -> dict:
+    """Outside review (until 2027-05-31): the build about to be published
+    must keep every claim in config/application-claims.json true and every
+    URL of the frozen December 2026 sitemap present. Reads the static export
+    (no server, no browser). A
+    failure also opens or updates the ONE `application` Issue (never closed
+    here: a pass on a build says nothing about the live site; daily health
+    closes it)."""
+    if not built:
+        return {"gate": CLAIMS_GATE, "ok": False, "tail": "not run: the build failed"}
+    r = sh([PY, "tools/claims/guard.py", "check-build", str(FE / "out"), "--issue"],
+           check=False, timeout=600, no_secrets=True)
+    say(f"gate {'PASS' if r.returncode == 0 else 'FAIL'}: {CLAIMS_GATE}")
+    return _gate_result(CLAIMS_GATE, r)
 
 
 def fingerprint(date: str, gate_res: list[dict] | None, ledger: tuple[float, float],
