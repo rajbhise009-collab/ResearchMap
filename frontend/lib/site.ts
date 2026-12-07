@@ -16,6 +16,8 @@ export interface SiteConfig {
   repoIsPublic: boolean;
   siteUrl: string;
   vercelHost: string;
+  /** The brief request form (/briefs/); "<FORM URL>" until it exists. */
+  briefRequestUrl?: string;
 }
 
 export const site: SiteConfig = config as SiteConfig;

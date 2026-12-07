@@ -8,6 +8,7 @@ import {
   getSiteFacts, primaryOwner,
 } from "../lib/data";
 import { absUrl } from "../lib/site";
+import { getBriefs } from "../lib/briefs";
 
 export const dynamic = "force-static";
 
@@ -21,6 +22,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
                    "/privacy/", "/terms/", "/contact/"];
   return [
     ...statics.map((p) => ({ url: absUrl(p) })),
+    { url: absUrl("/briefs/") },
+    ...getBriefs().map((b) => ({ url: absUrl(`/briefs/${b.slug}/`) })),
     ...getFindings().map((f) => ({ url: absUrl(`/findings/${f.slug}/`) })),
     ...allOpportunitySlugsAcrossLibraries().map((s) => ({
       url: absUrl(`/gap/${s}/`), lastModified: when(primaryOwner("opportunity", s)?.slug) })),
