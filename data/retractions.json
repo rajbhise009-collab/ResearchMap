@@ -1,0 +1,44 @@
+{
+ "note": "Papers OpenAlex marks is_retracted=true. Only flags are kept: an absent flag is not evidence that a paper stands (OpenAlex's flag can lag), so the site never says 'not retracted'.",
+ "source": "OpenAlex works is_retracted (filter ids.openalex, select id,is_retracted)",
+ "checked_on": "2026-12-08",
+ "n_checked": 504,
+ "n_found": 502,
+ "calls": 11,
+ "retracted": {
+  "W2166000498": {
+   "libraries": [
+    "diet-and-mortality"
+   ],
+   "title": "RETRACTED: Primary Prevention of Cardiovascular Disease with a Mediterranean Diet"
+  }
+ },
+ "not_found_in_openalex": [
+  "W1518252434",
+  "W1819662813",
+  "W2105794235",
+  "W2753845591",
+  "W2900885930",
+  "W2963808661",
+  "W3121878117",
+  "W3125531654",
+  "W3214671430",
+  "W4296186062",
+  "W4308902180",
+  "W4322717046",
+  "W4353007635",
+  "W4386561859",
+  "W4386564359",
+  "W4387635169",
+  "W4388787841",
+  "W4390528749",
+  "W4391901281",
+  "W4399026321",
+  "W4399423107",
+  "W4400222628",
+  "W4401477103",
+  "W4402508807",
+  "W4405714852",
+  "W4406072399"
+ ]
+}
