@@ -384,11 +384,24 @@ embedding call would raise, and the ledger is checked byte for byte):
 - the change is recorded in the changelog and in
   `docs/releases/<date>-removals.json`.
 
-Removed papers can never re-enter through weekly growth.
+Removed papers can never re-enter through weekly growth. A removed paper's
+page is retired, not deleted: it stays live with a status line giving the
+decision's date and reason (see "Results that leave a library").
 
 ## Results that leave a library
 
-Every weekly run records each result that leaves, together with the rule
+A result that leaves is **retired, never removed** (until 2027-05-31 and
+after): its page stays live at the same URL with a dated status line at the
+top ("Status changed on <date>: now addressed | partly addressed | merged |
+set aside | no longer listed"), the reason, and links to the papers that
+caused it. It leaves the result lists, the counts and search, and stays in
+the sitemap and in the library page's "Changed since" list
+(`changes.json`). The record is `data/domains/<slug>/reasoning/retired.json`
+(written by the export, `backend/app/api/retirement.py`): each item is dated
+once, when it first left, and comes back as a result if a later run lists it
+again. Papers that leave (merged, removed) are retired the same way.
+
+Every weekly run also records each result that leaves, together with the rule
 that removed it, in three places:
 
 - the Issue;

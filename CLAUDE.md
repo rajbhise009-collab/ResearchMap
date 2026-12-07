@@ -49,6 +49,14 @@ research-map.com is under outside review; reviewers may visit until about
 - **No URL, page, library, finding or claim on research-map.com may be
   removed or moved.** Pages may be improved and new ones added. Counts may
   grow, never shrink below what a claim states.
+- **Retire, never remove.** A result or paper that leaves a library
+  (addressed, partly addressed, set aside, merged, removed by an owner
+  decision) keeps its URL live with a dated status line ("Status changed on
+  <date>: <status>"), the reason and links to the papers that caused it. It
+  leaves the result lists, counts and search, and stays in the sitemap and
+  the library's "Changed since" list (`backend/app/api/retirement.py`,
+  `data/domains/<slug>/reasoning/retired.json`). Status change is the only
+  path; deleting a page stays blocked by the guard.
 - **No pricing, ads, paid sign-ups or company wording** on the site.
 - Enforced by `tools/claims/guard.py`: every claim in
   `config/application-claims.json` (URL + expected text only; the claims'

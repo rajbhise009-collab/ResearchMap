@@ -192,8 +192,19 @@ def status_block(rec: dict) -> dict:
             "cause_paper_ids": rec.get("cause_paper_ids", [])}
 
 
+def _current_caveats(rec: dict, library_papers: int | None) -> dict:
+    """A retired card's caveats describe the library as it is NOW (its size
+    changes as it grows); everything else stays as it was."""
+    c = rec.get("consumer")
+    if library_papers is None or not isinstance(c, dict) or not c.get("caveats") or "caveats" not in rec:
+        return rec
+    from backend.app.api import language as lang_mod
+    return {**rec, "library_papers": library_papers,
+            "consumer": {**c, "caveats": lang_mod.caveats_for({**rec, "library_papers": library_papers})}}
+
+
 def retire_dir(slug: str, directory: Path, keep: set[str], kind: str, *,
-               reg: dict, root: Path | None = None) -> list[str]:
+               reg: dict, root: Path | None = None, library_papers: int | None = None) -> list[str]:
     """In an export directory (opportunity/ or paper/): every file whose item
     is not in `keep` is retired instead of deleted. Records new departures
     (with the file's last public record), re-emits every retired item, and
@@ -210,7 +221,8 @@ def retire_dir(slug: str, directory: Path, keep: set[str], kind: str, *,
         st = result_status(slug, f.stem, root) if kind == "result" else paper_status(slug, f.stem, root)
         bucket[f.stem] = {"date": today(), **st, "record": rec}
     for stem, r in bucket.items():
-        out = {**r["record"], "status_change": status_block(r)}
+        rec = _current_caveats(r["record"], library_papers) if kind == "result" else r["record"]
+        out = {**rec, "status_change": status_block(r)}
         (directory / f"{stem}.json").write_text(json.dumps(out))
     return sorted(bucket)
 

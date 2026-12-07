@@ -51,6 +51,25 @@ paid API call.
   the registered run reproduces from (main 77f6c8d), and v1 reads only
   those. Result, protocol and tests unchanged; one test added. Passes on the
   failed run's own tree; that branch is republished (zero spend) after merge.
+- **The guard then blocked this week's growth** (gates_only on the runner):
+  regenerating with this week's papers removed 7 live gap pages
+  (method-transfer leads recomputed: 3 ML fairness, 1 nudges, 2 social
+  media; one ML-fairness open question answered). Owner decision: keep the
+  guard, change how growth retires results.
+- **Retire, never remove** (`backend/app/api/retirement.py`): a result or
+  paper that leaves keeps its page with "Status changed on <date>: <status>",
+  the reason and links to the papers behind it; it leaves the lists, counts
+  and search; it stays in the sitemap and the library page's "Changed since"
+  list (`changes.json`). Statuses come from the recorded data (addressals,
+  merges, owner removals, the recompute rule), never an LLM. The record,
+  `data/domains/<slug>/reasoning/retired.json`, dates each item once. The
+  consistency script now requires sitemap = listed + retired, and no retired
+  item listed or searchable. Retired cards' library-size caveat follows the
+  library's current size. The guard's Issue lists the claims that no longer
+  hold (cNN = row NN of the private list).
+- Proven on this week's real data in a throwaway worktree: regenerate ->
+  exactly the 7 pages retired, build passes, consistency OK, the guard
+  passes (16/16 claims, 749/749 URLs), full suite 1123 passed.
 - README: the libraries table now lists all five (it listed three).
 - **Found, not changed**: research-map.com has no MX records, so the
   contact address on the site cannot receive mail; `/findings/` itself is a

@@ -437,7 +437,7 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
     _keep_opp = {f"{o['slug']}.json" for o in opportunity_summaries}
     _reg = retirement.load(slug)
     retirement.retire_dir(slug, paper_dir, _keep, "paper", reg=_reg)
-    retirement.retire_dir(slug, opp_dir, _keep_opp, "result", reg=_reg)
+    retirement.retire_dir(slug, opp_dir, _keep_opp, "result", reg=_reg, library_papers=len(entries))
     retirement.save(slug, _reg)
     (lib_dir / "changes.json").write_text(json.dumps(retirement.changes(slug, _reg)))
     # per-library builder wrote `wid` and a sorted-list `terms`, which
