@@ -1,5 +1,5 @@
 {
-  "n": 90,
+  "n": 94,
   "items": [
     {
       "from_claim_id": "openalex:W2109401990:c4",
@@ -900,6 +900,46 @@
       "b_paper_id": "openalex:W7221647136",
       "b_text": "High diet quality was associated with lower risk of all-cause mortality (HR: 0.81 [95% CI: 0.77-0.85]).",
       "explanation": "Both claims independently find that higher diet quality scores are associated with a significant reduction in all-cause mortality."
+    },
+    {
+      "from_claim_id": "openalex:W2152436391:c1",
+      "to_claim_id": "openalex:W3194401096:c5",
+      "similarity": 0.8183422088623047,
+      "a_paper_id": "openalex:W2152436391",
+      "a_text": "A higher degree of adherence to the Mediterranean diet is associated with a reduction in total mortality.",
+      "b_paper_id": "openalex:W3194401096",
+      "b_text": "Adherence to the Mediterranean diet reduces overall mortality and cardiovascular mortality in prospective studies.",
+      "explanation": "Both claims assert that adherence to the Mediterranean diet is associated with a reduction in total or overall mortality."
+    },
+    {
+      "from_claim_id": "openalex:W2152436391:c2",
+      "to_claim_id": "openalex:W3194401096:c5",
+      "similarity": 0.8122343420982361,
+      "a_paper_id": "openalex:W2152436391",
+      "a_text": "Greater adherence to the Mediterranean diet is inversely associated with death due to coronary heart disease.",
+      "b_paper_id": "openalex:W3194401096",
+      "b_text": "Adherence to the Mediterranean diet reduces overall mortality and cardiovascular mortality in prospective studies.",
+      "explanation": "Both claims assert that adherence to the Mediterranean diet is associated with reduced cardiovascular or coronary heart disease mortality."
+    },
+    {
+      "from_claim_id": "openalex:W2152436391:c2",
+      "to_claim_id": "openalex:W3194401096:c1",
+      "similarity": 0.805904746055603,
+      "a_paper_id": "openalex:W2152436391",
+      "a_text": "Greater adherence to the Mediterranean diet is inversely associated with death due to coronary heart disease.",
+      "b_paper_id": "openalex:W3194401096",
+      "b_text": "Adherence to the Mediterranean diet reduces the incidence of cardiovascular outcomes.",
+      "explanation": "Both claims indicate that adherence to the Mediterranean diet is associated with a protective effect against cardiovascular disease and related mortality."
+    },
+    {
+      "from_claim_id": "openalex:W2152436391:c2",
+      "to_claim_id": "openalex:W2917793655:c4",
+      "similarity": 0.8036871552467346,
+      "a_paper_id": "openalex:W2152436391",
+      "a_text": "Greater adherence to the Mediterranean diet is inversely associated with death due to coronary heart disease.",
+      "b_paper_id": "openalex:W2917793655",
+      "b_text": "Better conformity with the traditional Mediterranean diet is associated with reductions in rates of coronary heart disease.",
+      "explanation": "Both claims indicate that higher adherence to the Mediterranean diet is associated with reduced risk or mortality from coronary heart disease."
     }
   ]
 }

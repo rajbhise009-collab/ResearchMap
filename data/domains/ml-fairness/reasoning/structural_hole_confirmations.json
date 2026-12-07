@@ -338,5 +338,55 @@
     "b_pid": "openalex:W4402747641",
     "method": "FairSEP",
     "limitation": "The systematic review methodology primarily centered on a computer science perspective and evaluated the top 100 search engine results per query combination."
+  },
+  "opp:hole:W2808105152->W4386977123": {
+    "verdict": "not_addressing",
+    "reason": "Extending theoretical fairness definitions to set-level selection does not resolve Paper B's limitation regarding content non-existence or the supply-side absence of relevant items.",
+    "prompt_hash": "ccd1f406f789",
+    "detector_model": "gemini:gemini-flash-latest",
+    "a_pid": "openalex:W2808105152",
+    "b_pid": "openalex:W4386977123",
+    "method": "Theoretical Analysis of Fairness Conditions",
+    "limitation": "The operationalization of epsilon-equity fairness considers cases where relevant content does not exist as out of scope, focusing purely on access."
+  },
+  "opp:hole:W4416191447->W4386977123": {
+    "verdict": "not_addressing",
+    "reason": "FL-BIAS diagnoses feature behavior across subgroups in existing data, which does not address Paper B's limitation regarding content scarcity or the non-existence of relevant content.",
+    "prompt_hash": "ccd1f406f789",
+    "detector_model": "gemini:gemini-flash-latest",
+    "a_pid": "openalex:W4416191447",
+    "b_pid": "openalex:W4386977123",
+    "method": "Feature-Level Bias Identification And Sensemaking (FL-BIAS)",
+    "limitation": "The operationalization of epsilon-equity fairness considers cases where relevant content does not exist as out of scope, focusing purely on access."
+  },
+  "opp:hole:W2963174898->W4386977123": {
+    "verdict": "not_addressing",
+    "reason": "Pre-processing existing data distributions via convex optimization does not resolve the structural absence of relevant content in an information retrieval corpus.",
+    "prompt_hash": "ccd1f406f789",
+    "detector_model": "gemini:gemini-flash-latest",
+    "a_pid": "openalex:W2963174898",
+    "b_pid": "openalex:W4386977123",
+    "method": "Probabilistic Convex Optimization Pre-Processing",
+    "limitation": "The operationalization of epsilon-equity fairness considers cases where relevant content does not exist as out of scope, focusing purely on access."
+  },
+  "opp:hole:W4386977123->W2524301210": {
+    "verdict": "not_addressing",
+    "reason": "Epsilon-equity fairness circumvents interpersonal comparisons in epistemic utility rather than providing a way to observe or measure the unobservable construct space highlighted in Paper B's worldview framework.",
+    "prompt_hash": "ccd1f406f789",
+    "detector_model": "gemini:gemini-flash-latest",
+    "a_pid": "openalex:W4386977123",
+    "b_pid": "openalex:W2524301210",
+    "method": "Epsilon-Equity Fairness Framework",
+    "limitation": "The construct space is inherently unobservable in real-world settings, making direct measurement of construct space features and distances impossible without adopting explicit worldview axioms."
+  },
+  "opp:hole:W4416191447->W4288414189": {
+    "verdict": "not_addressing",
+    "reason": "Paper A's feature-level algorithmic bias diagnostic framework does not address Paper B's limitation regarding the participant pool of crowdworkers versus domain experts in user studies.",
+    "prompt_hash": "ccd1f406f789",
+    "detector_model": "gemini:gemini-flash-latest",
+    "a_pid": "openalex:W4416191447",
+    "b_pid": "openalex:W4288414189",
+    "method": "Feature-Level Bias Identification And Sensemaking (FL-BIAS)",
+    "limitation": "The study was conducted with crowdworkers rather than judges or domain experts who would be actual users of algorithmic recidivism prediction tools."
   }
 }

@@ -4,7 +4,7 @@
  "submitted_on": "2026-11-30",
  "submitted_at": 1796062777.4171143,
  "projected_inr": 1.831095,
- "ledger_recorded": false,
+ "ledger_recorded": true,
  "input_source": {
   "openalex:W7130710801": "abstract",
   "openalex:W2077676995": "abstract"
@@ -3001,5 +3001,16 @@
    "updated_date": "2026-11-30T10:53:49.223530",
    "created_date": "2016-06-24T00:00:00"
   }
- ]
+ ],
+ "recorded_inr": 1.912176,
+ "outcome": {
+  "state": "BATCH_STATE_SUCCEEDED",
+  "collected_on": "2026-12-07",
+  "added": [
+   "openalex:W2077676995",
+   "openalex:W7130710801"
+  ],
+  "failed": [],
+  "scope_excluded": []
+ }
 }
