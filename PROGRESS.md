@@ -43,6 +43,14 @@ paid API call.
   Tests in `backend/tests/extraction/test_money.py`. Today: ceiling ₹1450,
   ledger ₹1337.10, remaining ₹112.90, pending ₹9.08, available ₹103.82, run
   budget ₹25.
+- **Weekly grow 2026-12-07 failed its gates** (Issue #23; site unchanged,
+  paid work on main, data on `grow/2026-12-07`): `test_validation_v1.py`'s
+  rerun read the live published paper pages, and the new backward-snowball
+  tier (2026-11-21) added an OLDER diet paper whose abstract has no cached
+  embedding. Fix: `data/validation/v1/frozen_inputs.json` pins the paper sets
+  the registered run reproduces from (main 77f6c8d), and v1 reads only
+  those. Result, protocol and tests unchanged; one test added. Passes on the
+  failed run's own tree; that branch is republished (zero spend) after merge.
 - README: the libraries table now lists all five (it listed three).
 - **Found, not changed**: research-map.com has no MX records, so the
   contact address on the site cannot receive mail; `/findings/` itself is a

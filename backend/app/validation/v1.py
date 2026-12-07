@@ -40,12 +40,56 @@ PUB = REPO_ROOT / "frontend" / "public" / "data"
 
 # ---- pool ------------------------------------------------------------------
 
-def _corpus(slug):
+FROZEN = DIR / "frozen_inputs.json"
+
+
+def _frozen_ids(slug: str, kind: str) -> set[str] | None:
+    """The paper set the registered run reproduces from (frozen_inputs.json),
+    or None before it was recorded. Weekly growth adds papers, older ones
+    too, so the live libraries are not the run's inputs."""
+    if not FROZEN.exists():
+        return None
+    return set(json.loads(FROZEN.read_text())["libraries"][slug][kind])
+
+
+def _live_corpus(slug):
     if slug == "llm-calibration":
         from backend.app.reasoning.corpus_view import load_reasoning_corpus
         return load_reasoning_corpus()
     from backend.app.reasoning.library_corpus import load_library_corpus
     return load_library_corpus(slug)
+
+
+def _subset(rc, keep: set[str]):
+    """The corpus restricted to the papers in `keep` (order preserved)."""
+    from dataclasses import replace
+    if set(rc.papers) <= keep:
+        return rc
+    cidx = [i for i, c in enumerate(rc.claim_ids) if rc.claim_paper.get(c) in keep]
+    fw = [(f, m) for f, m in rc._loaded.future_work() if m.paper_id in keep]
+    fw_keep = {f.id for f, _m in fw}
+    fidx = [i for i, f in enumerate(rc.fw_ids) if f in fw_keep]
+    return replace(
+        rc,
+        papers={pid: p for pid, p in rc.papers.items() if pid in keep},
+        own_limitations=[(l, p) for l, p in rc.own_limitations if p in keep],
+        future_work=fw,
+        addressals=[a for a in rc.addressals if a.from_paper_id in keep and a.to_paper_id in keep],
+        contradictions=[c for c in rc.contradictions
+                        if rc.claim_paper.get(c.from_claim_id) in keep and rc.claim_paper.get(c.to_claim_id) in keep],
+        citation_edges={(a, b) for a, b in rc.citation_edges if a in keep and b in keep},
+        claim_ids=[rc.claim_ids[i] for i in cidx],
+        claim_vectors=rc.claim_vectors[cidx],
+        paper_vectors={p: v for p, v in rc.paper_vectors.items() if p in keep},
+        fw_ids=[rc.fw_ids[i] for i in fidx],
+        fw_vectors=rc.fw_vectors[fidx] if len(fidx) else rc.fw_vectors[:0],
+    )
+
+
+def _corpus(slug):
+    rc = _live_corpus(slug)
+    keep = _frozen_ids(slug, "corpus_papers")
+    return rc if keep is None else _subset(rc, keep)
 
 
 def pool() -> tuple[list[dict], dict]:
@@ -238,7 +282,10 @@ def _library_abstracts(slug):
     out = {}
     # sorted: the seeded draws index into this order, and directory listing
     # order differs between platforms and between checkouts
+    keep = _frozen_ids(slug, "published_papers")
     for f in sorted((d / "paper").glob("*.json")):
+        if keep is not None and f.stem not in keep:
+            continue                    # added after the registered run
         j = json.loads(f.read_text())
         if j.get("abstract") and j.get("year"):
             out[f.stem] = (int(j["year"]), _trunc(j["abstract"]))

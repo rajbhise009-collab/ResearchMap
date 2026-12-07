@@ -93,3 +93,23 @@ def test_site_never_claims_validated_unless_supported():
             if not (negated or conditional or quoted):
                 bad.append((f.relative_to(out).as_posix(), text[max(0, m.start() - 60):m.end() + 20]))
     assert not bad, bad[:5]
+
+
+def test_weekly_growth_never_changes_the_registered_inputs(tmp_path, monkeypatch):
+    """Weekly growth publishes new paper pages (older ones too, since the
+    backward snowball of 2026-11-21; weekly grow 2026-12-07 failed here).
+    The rerun reads only the frozen paper sets, so an added page is ignored."""
+    import shutil
+    frozen = json.loads(v1.FROZEN.read_text())["libraries"]
+    assert set(frozen) == set(v1.LIBS)
+    for s in v1.LIBS:
+        assert set(v1._library_abstracts(s)) <= set(frozen[s]["published_papers"])
+        assert set(v1._corpus(s).papers) <= set(frozen[s]["corpus_papers"])
+    pub = tmp_path / "data"
+    shutil.copytree(v1.PUB / "library" / "diet-and-mortality" / "paper", pub / "library" / "diet-and-mortality" / "paper")
+    (pub / "library" / "diet-and-mortality" / "paper" / "W1.json").write_text(
+        json.dumps({"abstract": "An older paper added by a later weekly run.", "year": 1990}))
+    monkeypatch.setattr(v1, "PUB", pub)
+    assert "W1" not in v1._library_abstracts("diet-and-mortality")
+    monkeypatch.setattr(v1, "FROZEN", tmp_path / "absent.json")       # before the freeze: everything is read
+    assert "W1" in v1._library_abstracts("diet-and-mortality")
