@@ -1,51 +1,29 @@
 {
- "batch_id": "481v85ij2a2bfygof0bi19yzcjrmw3a1smes",
+ "batch_id": "av57frs9qwa5s88h2kc0o7aadt8r8x0verz2",
  "slug": "nudge-effectiveness",
- "submitted_on": "2026-11-30",
- "submitted_at": 1796062777.4171143,
- "projected_inr": 1.831095,
+ "submitted_on": "2026-12-07",
+ "submitted_at": 1796666044.9437234,
+ "projected_inr": 0.915705,
  "ledger_recorded": false,
  "input_source": {
-  "openalex:W7130710801": "abstract",
-  "openalex:W2077676995": "abstract"
+  "openalex:W2134235713": "abstract"
  },
  "entries": [
   {
-   "wid": "W7130710801",
-   "openalex_id": "https://openalex.org/W7130710801",
-   "title": "Reminders and government funding increase pneumococcal vaccination in medically at-risk adults: Results from a feasibility trial in Australian general practice",
-   "year": 2026,
-   "doi": "https://doi.org/10.1016/j.vaccine.2026.129380",
-   "venue": "Vaccine",
-   "field": "social sciences",
-   "cited_by_count": 0,
-   "abstract": "BACKGROUND AND OBJECTIVES: Pneumococcal vaccination is recommended for medically at-risk Australian adults under 70 years, but up-to-date coverage has historically been suboptimal. We aimed to determine whether short message service (SMS) and/or printed reminders automatically sent to patients prior to their general practitioner (GP) appointment would increase vaccination coverage in this population. METHODS: We conducted a controlled, non-randomised feasibility study in Australian general practice. In intervention practices, we installed software integrated into GP clinical software which detected patient eligibility and automatically sent a message to the patient on booking and one hour prior to their appointment, as well as triggering a printout on arrival to the waiting room, reminding them to discuss pneumococcal vaccination with their GP. Controls received usual care. Clustered analyses adjusted for sociodemographic differences among practices were performed using logistic regression. RESULTS: 15,957 eligible patients attended 16 intervention practices (received reminders = 6620; 'internal control' = 9337). 6682 eligible patients attended 8 control practices. Patient characteristics were similar in both arms. After the intervention, intervention group coverage was higher than control practices (4.1% vs 0.9%; ORadj 4.84 [95% CI 2.77;8.46]; number necessary to treat = 31). Receiving an SMS 1 h prior to an appointment was associated with the highest uptake (ORadj 7.22 (95% CI 4.20, 12.40, number necessary to treat = 20). Combining a 1h prior reminder with a funded vaccine tripled uptake, reaching coverage of 11.1% (p = 0.039). DISCUSSION: SMS reminders, delivered prior to a booked GP appointment, are a low-burden, low-cost intervention for improving immunisation uptake in primary care.",
+   "wid": "W2134235713",
+   "openalex_id": "https://openalex.org/W2134235713",
+   "title": "Heuristics and Biases in Retirement Savings Behavior",
+   "year": 2007,
+   "doi": "https://doi.org/10.1257/jep.21.3.81",
+   "venue": "The Journal of Economic Perspectives",
+   "field": "economics, econometrics and finance",
+   "cited_by_count": 1216,
+   "abstract": "Standard economic theories of saving implicitly assume that households have the cognitive ability to solve the relevant optimization problem and the willpower to execute the optimal plan. Both of the implicit assumptions are suspect. Even among economists, few spend much time calculating a personal optimal savings rate. Instead, most people cope by adopting simple heuristics, or rules of thumb. In this paper, we investigate both the heuristics and the biases that emerge in the area of retirement savings. We examine the decisions employees make about whether to join a savings plan, how much to contribute, and how to invest. Saving for retirement is a difficult problem, and most employees have little training upon which to draw in making the relevant decisions. Perhaps as a result, investors are relatively passive. They are slow to join advantageous plans; they make infrequent changes; and they adopt naive diversification strategies. In short, they need all the help they can get. We discuss the possible role of interventions aiming to improve retirement decision making. Fortunately, many effective ways to help participants are also the least costly interventions: namely, small changes in plan design, sensible default options, and opportunities to increase savings rates and rebalance portfolios automatically.",
    "label": "on-domain",
-   "rationale": "strong term in title: 'reminders' + pair anywhere: 'uptake'; core scope: title: 'Reminders' + 'vaccinat'",
+   "rationale": "same-sentence pair: 'default option' + 'savings'; core scope: same sentence: 'default option' + 'saving'",
    "domain_centrality": "core",
    "added_by": "weekly-grow",
-   "added_on": "2026-11-30",
-   "found_via": "snowball",
-   "found_via_detail": "cites papers in this library",
-   "input_source": "abstract_only",
-   "fulltext_source": null,
-   "abstract_only": true
-  },
-  {
-   "wid": "W2077676995",
-   "openalex_id": "https://openalex.org/W2077676995",
-   "title": "Normative Social Influence is Underdetected",
-   "year": 2008,
-   "doi": "https://doi.org/10.1177/0146167208316691",
-   "venue": "Personality and Social Psychology Bulletin",
-   "field": "environmental science",
-   "cited_by_count": 2321,
-   "abstract": "The present research investigated the persuasive impact and detectability of normative social influence. The first study surveyed 810 Californians about energy conservation and found that descriptive normative beliefs were more predictive of behavior than were other relevant beliefs, even though respondents rated such norms as least important in their conservation decisions. Study 2, a field experiment, showed that normative social influence produced the greatest change in behavior compared to information highlighting other reasons to conserve, even though respondents rated the normative information as least motivating. Results show that normative messages can be a powerful lever of persuasion but that their influence is underdetected.",
-   "label": "on-domain",
-   "rationale": "same-sentence pair: 'descriptive norm' + 'decisions'; core scope: same sentence: 'descriptive norm' + 'behavio'",
-   "domain_centrality": "core",
-   "added_by": "weekly-grow",
-   "added_on": "2026-11-30",
+   "added_on": "2026-12-07",
    "found_via": "snowball-forward",
    "found_via_detail": "cites papers in this library (any year)",
    "input_source": "abstract_only",
@@ -55,1809 +33,56 @@
  ],
  "records": [
   {
-   "id": "https://openalex.org/W7130710801",
-   "doi": "https://doi.org/10.1016/j.vaccine.2026.129380",
-   "title": "Reminders and government funding increase pneumococcal vaccination in medically at-risk adults: Results from a feasibility trial in Australian general practice",
-   "display_name": "Reminders and government funding increase pneumococcal vaccination in medically at-risk adults: Results from a feasibility trial in Australian general practice",
+   "id": "https://openalex.org/W2134235713",
+   "doi": "https://doi.org/10.1257/jep.21.3.81",
+   "title": "Heuristics and Biases in Retirement Savings Behavior",
+   "display_name": "Heuristics and Biases in Retirement Savings Behavior",
    "alternate_titles": [],
-   "publication_year": 2026,
-   "publication_date": "2026-11-27",
+   "publication_year": 2007,
+   "publication_date": "2007-07-01",
+   "publication_date_precision": "day",
    "ids": {
-    "openalex": "https://openalex.org/W7130710801",
-    "doi": "https://doi.org/10.1016/j.vaccine.2026.129380",
-    "pmid": "https://pubmed.ncbi.nlm.nih.gov/43103223"
+    "openalex": "https://openalex.org/W2134235713",
+    "doi": "https://doi.org/10.1257/jep.21.3.81",
+    "mag": "2134235713"
    },
    "language": "en",
    "primary_location": {
-    "id": "doi:10.1016/j.vaccine.2026.129380",
-    "doi": "https://doi.org/10.1016/j.vaccine.2026.129380",
-    "is_oa": true,
-    "landing_page_url": "https://doi.org/10.1016/j.vaccine.2026.129380",
-    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0264410X26011898/pdf",
-    "source": {
-     "id": "https://openalex.org/S27359860",
-     "display_name": "Vaccine",
-     "issn_l": "0264-410X",
-     "issn": [
-      "0264-410X",
-      "1873-2518"
-     ],
-     "is_oa": false,
-     "is_in_doaj": false,
-     "is_core": true,
-     "listed_in": [
-      "anvur-class-a",
-      "anvur-scientific",
-      "cwts-core",
-      "dongbi-d",
-      "doyens",
-      "jufo-1",
-      "ki-jl-1",
-      "medline",
-      "norway-1",
-      "poland-200",
-      "russia-white-list-2",
-      "vabb-shw"
-     ],
-     "host_organization": "https://openalex.org/P4310320990",
-     "host_organization_name": "Elsevier BV",
-     "host_organization_lineage": [
-      "https://openalex.org/P4310320990"
-     ],
-     "host_organization_lineage_names": [
-      "Elsevier BV"
-     ],
-     "type": "journal"
-    },
-    "license": "cc-by",
-    "license_id": "https://openalex.org/licenses/cc-by",
-    "version": "publishedVersion",
-    "is_accepted": true,
-    "is_published": true,
-    "raw_source_name": "Vaccine",
-    "raw_type": "journal-article"
-   },
-   "parent_works": [],
-   "lineage": [
-    "https://openalex.org/W7130710801"
-   ],
-   "child_works_count": 0,
-   "pull_notice_works": [],
-   "type": "article",
-   "is_traditional": true,
-   "indexed_in": [
-    "crossref",
-    "pubmed"
-   ],
-   "open_access": {
-    "is_oa": true,
-    "oa_status": "hybrid",
-    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0264410X26011898/pdf",
-    "any_repository_has_fulltext": true
-   },
-   "authorships": [
-    {
-     "author_position": "first",
-     "author": {
-      "id": "https://openalex.org/A5103046973",
-      "display_name": "Jessie Edwards",
-      "type": null,
-      "orcid": "https://orcid.org/0009-0005-5708-4721",
-      "observed_orcids": [
-       "https://orcid.org/0009-0005-5708-4721"
-      ]
-     },
-     "acted_on_behalf_of": [],
-     "institutions": [
-      {
-       "id": "https://openalex.org/I4405259444",
-       "display_name": "Adelaide University",
-       "ror": "https://ror.org/028g18b61",
-       "country_code": "AU",
-       "type": "education",
-       "lineage": [
-        "https://openalex.org/I4405259444"
-       ]
-      },
-      {
-       "id": "https://openalex.org/I5681781",
-       "display_name": "The University of Adelaide",
-       "ror": "https://ror.org/00892tw58",
-       "country_code": "AU",
-       "type": "education",
-       "lineage": [
-        "https://openalex.org/I4405259444",
-        "https://openalex.org/I5681781"
-       ]
-      }
-     ],
-     "countries": [
-      "AU"
-     ],
-     "is_corresponding": true,
-     "contributor_roles": [
-      {
-       "id": "https://openalex.org/contributor-roles/data-curation",
-       "display_name": "Data curation"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/investigation",
-       "display_name": "Investigation"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/project-administration",
-       "display_name": "Project administration"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/writing-original-draft",
-       "display_name": "Writing \u2013 original draft"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/writing-review-editing",
-       "display_name": "Writing \u2013 review & editing"
-      }
-     ],
-     "raw_author_name": "Jessie Edwards",
-     "raw_affiliation_strings": [
-      "Discipline of General Practice, School of Medicine, College of Health, Adelaide University, Adelaide, Australia. Electronic address: jessie.edwards@adelaide.edu.au"
-     ],
-     "raw_orcid": null,
-     "affiliations": [
-      {
-       "raw_affiliation_string": "Discipline of General Practice, School of Medicine, College of Health, Adelaide University, Adelaide, Australia. Electronic address: jessie.edwards@adelaide.edu.au",
-       "institution_ids": [
-        "https://openalex.org/I4405259444",
-        "https://openalex.org/I5681781"
-       ]
-      }
-     ]
-    },
-    {
-     "author_position": "middle",
-     "author": {
-      "id": "https://openalex.org/A5030328002",
-      "display_name": "Oliver R Frank",
-      "type": null,
-      "orcid": "https://orcid.org/0000-0001-9028-1835",
-      "observed_orcids": [
-       "https://orcid.org/0000-0001-9028-1835"
-      ]
-     },
-     "acted_on_behalf_of": [],
-     "institutions": [
-      {
-       "id": "https://openalex.org/I4405259444",
-       "display_name": "Adelaide University",
-       "ror": "https://ror.org/028g18b61",
-       "country_code": "AU",
-       "type": "education",
-       "lineage": [
-        "https://openalex.org/I4405259444"
-       ]
-      },
-      {
-       "id": "https://openalex.org/I5681781",
-       "display_name": "The University of Adelaide",
-       "ror": "https://ror.org/00892tw58",
-       "country_code": "AU",
-       "type": "education",
-       "lineage": [
-        "https://openalex.org/I4405259444",
-        "https://openalex.org/I5681781"
-       ]
-      }
-     ],
-     "countries": [
-      "AU"
-     ],
-     "is_corresponding": false,
-     "contributor_roles": [
-      {
-       "id": "https://openalex.org/contributor-roles/funding-acquisition",
-       "display_name": "Funding acquisition"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/investigation",
-       "display_name": "Investigation"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/methodology",
-       "display_name": "Methodology"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/writing-review-editing",
-       "display_name": "Writing \u2013 review & editing"
-      }
-     ],
-     "raw_author_name": "Oliver Frank",
-     "raw_affiliation_strings": [
-      "Discipline of General Practice, School of Medicine, College of Health, Adelaide University, Adelaide, Australia"
-     ],
-     "raw_orcid": null,
-     "affiliations": [
-      {
-       "raw_affiliation_string": "Discipline of General Practice, School of Medicine, College of Health, Adelaide University, Adelaide, Australia",
-       "institution_ids": [
-        "https://openalex.org/I4405259444",
-        "https://openalex.org/I5681781"
-       ]
-      }
-     ]
-    },
-    {
-     "author_position": "middle",
-     "author": {
-      "id": "https://openalex.org/A5001063729",
-      "display_name": "Elizabeth A Hoon",
-      "type": null,
-      "orcid": "https://orcid.org/0000-0002-7077-7902",
-      "observed_orcids": [
-       "https://orcid.org/0000-0002-7077-7902",
-       "https://orcid.org/0009-0006-4212-5882"
-      ]
-     },
-     "acted_on_behalf_of": [],
-     "institutions": [
-      {
-       "id": "https://openalex.org/I4405259444",
-       "display_name": "Adelaide University",
-       "ror": "https://ror.org/028g18b61",
-       "country_code": "AU",
-       "type": "education",
-       "lineage": [
-        "https://openalex.org/I4405259444"
-       ]
-      },
-      {
-       "id": "https://openalex.org/I5681781",
-       "display_name": "The University of Adelaide",
-       "ror": "https://ror.org/00892tw58",
-       "country_code": "AU",
-       "type": "education",
-       "lineage": [
-        "https://openalex.org/I4405259444",
-        "https://openalex.org/I5681781"
-       ]
-      }
-     ],
-     "countries": [
-      "AU"
-     ],
-     "is_corresponding": false,
-     "contributor_roles": [
-      {
-       "id": "https://openalex.org/contributor-roles/conceptualization",
-       "display_name": "Conceptualization"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/funding-acquisition",
-       "display_name": "Funding acquisition"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/methodology",
-       "display_name": "Methodology"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/writing-review-editing",
-       "display_name": "Writing \u2013 review & editing"
-      }
-     ],
-     "raw_author_name": "Elizabeth Hoon",
-     "raw_affiliation_strings": [
-      "Discipline of General Practice, School of Medicine, College of Health, Adelaide University, Adelaide, Australia; Adelaide University Rural Health, College of Health, Adelaide University, Adelaide, Australia"
-     ],
-     "raw_orcid": null,
-     "affiliations": [
-      {
-       "raw_affiliation_string": "Discipline of General Practice, School of Medicine, College of Health, Adelaide University, Adelaide, Australia; Adelaide University Rural Health, College of Health, Adelaide University, Adelaide, Australia",
-       "institution_ids": [
-        "https://openalex.org/I4405259444",
-        "https://openalex.org/I5681781"
-       ]
-      }
-     ]
-    },
-    {
-     "author_position": "middle",
-     "author": {
-      "id": "https://openalex.org/A5043192835",
-      "display_name": "Carla Bernardo",
-      "type": null,
-      "orcid": "https://orcid.org/0000-0001-6998-6419",
-      "observed_orcids": [
-       "https://orcid.org/0000-0001-6998-6419"
-      ]
-     },
-     "acted_on_behalf_of": [],
-     "institutions": [
-      {
-       "id": "https://openalex.org/I4405259444",
-       "display_name": "Adelaide University",
-       "ror": "https://ror.org/028g18b61",
-       "country_code": "AU",
-       "type": "education",
-       "lineage": [
-        "https://openalex.org/I4405259444"
-       ]
-      },
-      {
-       "id": "https://openalex.org/I5681781",
-       "display_name": "The University of Adelaide",
-       "ror": "https://ror.org/00892tw58",
-       "country_code": "AU",
-       "type": "education",
-       "lineage": [
-        "https://openalex.org/I4405259444",
-        "https://openalex.org/I5681781"
-       ]
-      }
-     ],
-     "countries": [
-      "AU"
-     ],
-     "is_corresponding": false,
-     "contributor_roles": [
-      {
-       "id": "https://openalex.org/contributor-roles/conceptualization",
-       "display_name": "Conceptualization"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/funding-acquisition",
-       "display_name": "Funding acquisition"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/methodology",
-       "display_name": "Methodology"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/writing-review-editing",
-       "display_name": "Writing \u2013 review & editing"
-      }
-     ],
-     "raw_author_name": "Carla de Oliveira Bernardo",
-     "raw_affiliation_strings": [
-      "Discipline of General Practice, School of Medicine, College of Health, Adelaide University, Adelaide, Australia"
-     ],
-     "raw_orcid": null,
-     "affiliations": [
-      {
-       "raw_affiliation_string": "Discipline of General Practice, School of Medicine, College of Health, Adelaide University, Adelaide, Australia",
-       "institution_ids": [
-        "https://openalex.org/I4405259444",
-        "https://openalex.org/I5681781"
-       ]
-      }
-     ]
-    },
-    {
-     "author_position": "middle",
-     "author": {
-      "id": "https://openalex.org/A5018890933",
-      "display_name": "Anton Knieriemen",
-      "type": null,
-      "orcid": null,
-      "observed_orcids": []
-     },
-     "acted_on_behalf_of": [],
-     "institutions": [],
-     "countries": [],
-     "is_corresponding": false,
-     "contributor_roles": [
-      {
-       "id": "https://openalex.org/contributor-roles/investigation",
-       "display_name": "Investigation"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/software",
-       "display_name": "Software"
-      }
-     ],
-     "raw_author_name": "Anton Knieriemen",
-     "raw_affiliation_strings": [
-      "Doctors Control Panel, Melbourne, Australia"
-     ],
-     "raw_orcid": null,
-     "affiliations": [
-      {
-       "raw_affiliation_string": "Doctors Control Panel, Melbourne, Australia",
-       "institution_ids": []
-      }
-     ]
-    },
-    {
-     "author_position": "middle",
-     "author": {
-      "id": "https://openalex.org/A5033818609",
-      "display_name": "Nigel P Stocks",
-      "type": null,
-      "orcid": "https://orcid.org/0000-0002-9018-0361",
-      "observed_orcids": [
-       "https://orcid.org/0000-0002-9018-0361"
-      ]
-     },
-     "acted_on_behalf_of": [],
-     "institutions": [
-      {
-       "id": "https://openalex.org/I4405259444",
-       "display_name": "Adelaide University",
-       "ror": "https://ror.org/028g18b61",
-       "country_code": "AU",
-       "type": "education",
-       "lineage": [
-        "https://openalex.org/I4405259444"
-       ]
-      },
-      {
-       "id": "https://openalex.org/I5681781",
-       "display_name": "The University of Adelaide",
-       "ror": "https://ror.org/00892tw58",
-       "country_code": "AU",
-       "type": "education",
-       "lineage": [
-        "https://openalex.org/I4405259444",
-        "https://openalex.org/I5681781"
-       ]
-      }
-     ],
-     "countries": [
-      "AU"
-     ],
-     "is_corresponding": false,
-     "contributor_roles": [
-      {
-       "id": "https://openalex.org/contributor-roles/conceptualization",
-       "display_name": "Conceptualization"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/funding-acquisition",
-       "display_name": "Funding acquisition"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/methodology",
-       "display_name": "Methodology"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/writing-review-editing",
-       "display_name": "Writing \u2013 review & editing"
-      }
-     ],
-     "raw_author_name": "Nigel Stocks",
-     "raw_affiliation_strings": [
-      "Discipline of General Practice, School of Medicine, College of Health, Adelaide University, Adelaide, Australia"
-     ],
-     "raw_orcid": null,
-     "affiliations": [
-      {
-       "raw_affiliation_string": "Discipline of General Practice, School of Medicine, College of Health, Adelaide University, Adelaide, Australia",
-       "institution_ids": [
-        "https://openalex.org/I4405259444",
-        "https://openalex.org/I5681781"
-       ]
-      }
-     ]
-    },
-    {
-     "author_position": "last",
-     "author": {
-      "id": "https://openalex.org/A5067906839",
-      "display_name": "David Alejandro Gonz\u00e1lez\u2010Chica",
-      "type": null,
-      "orcid": "https://orcid.org/0000-0002-7153-2878",
-      "observed_orcids": [
-       "https://orcid.org/0000-0002-7153-2878"
-      ]
-     },
-     "acted_on_behalf_of": [],
-     "institutions": [
-      {
-       "id": "https://openalex.org/I4405259444",
-       "display_name": "Adelaide University",
-       "ror": "https://ror.org/028g18b61",
-       "country_code": "AU",
-       "type": "education",
-       "lineage": [
-        "https://openalex.org/I4405259444"
-       ]
-      },
-      {
-       "id": "https://openalex.org/I5681781",
-       "display_name": "The University of Adelaide",
-       "ror": "https://ror.org/00892tw58",
-       "country_code": "AU",
-       "type": "education",
-       "lineage": [
-        "https://openalex.org/I4405259444",
-        "https://openalex.org/I5681781"
-       ]
-      }
-     ],
-     "countries": [
-      "AU"
-     ],
-     "is_corresponding": false,
-     "contributor_roles": [
-      {
-       "id": "https://openalex.org/contributor-roles/conceptualization",
-       "display_name": "Conceptualization"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/formal-analysis",
-       "display_name": "Formal analysis"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/funding-acquisition",
-       "display_name": "Funding acquisition"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/methodology",
-       "display_name": "Methodology"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/project-administration",
-       "display_name": "Project administration"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/visualization",
-       "display_name": "Visualization"
-      },
-      {
-       "id": "https://openalex.org/contributor-roles/writing-review-editing",
-       "display_name": "Writing \u2013 review & editing"
-      }
-     ],
-     "raw_author_name": "David Gonzalez-Chica",
-     "raw_affiliation_strings": [
-      "Discipline of General Practice, School of Medicine, College of Health, Adelaide University, Adelaide, Australia; Adelaide University Rural Health, College of Health, Adelaide University, Adelaide, Australia"
-     ],
-     "raw_orcid": null,
-     "affiliations": [
-      {
-       "raw_affiliation_string": "Discipline of General Practice, School of Medicine, College of Health, Adelaide University, Adelaide, Australia; Adelaide University Rural Health, College of Health, Adelaide University, Adelaide, Australia",
-       "institution_ids": [
-        "https://openalex.org/I4405259444",
-        "https://openalex.org/I5681781"
-       ]
-      }
-     ]
-    }
-   ],
-   "institutions": [],
-   "countries_distinct_count": 1,
-   "institutions_distinct_count": 2,
-   "corresponding_author_ids": [
-    "https://openalex.org/A5103046973"
-   ],
-   "corresponding_institution_ids": [
-    "https://openalex.org/I4405259444",
-    "https://openalex.org/I5681781"
-   ],
-   "apc_list": {
-    "value": 3620,
-    "currency": "USD",
-    "value_usd": 3620
-   },
-   "apc_paid": {
-    "value": 3620,
-    "currency": "USD",
-    "value_usd": 3620
-   },
-   "fwci": 0.0,
-   "is_authors_truncated": false,
-   "has_fulltext": true,
-   "cited_by_count": 0,
-   "reviewed_by_count": 0,
-   "citation_normalized_percentile": {
-    "value": 0.0,
-    "is_in_top_1_percent": false,
-    "is_in_top_10_percent": false
-   },
-   "cited_by_percentile_year": null,
-   "biblio": {
-    "volume": "97",
-    "issue": null,
-    "first_page": "129380",
-    "last_page": "129380"
-   },
-   "is_retracted": false,
-   "is_pulled": false,
-   "is_paratext": false,
-   "is_xpac": false,
-   "primary_topic": {
-    "id": "https://openalex.org/T10833",
-    "display_name": "Vaccine Coverage and Hesitancy",
-    "score": 0.8730000257492065,
-    "subfield": {
-     "id": "https://openalex.org/subfields/3306",
-     "display_name": "Health"
-    },
-    "field": {
-     "id": "https://openalex.org/fields/33",
-     "display_name": "Social Sciences"
-    },
-    "domain": {
-     "id": "https://openalex.org/domains/2",
-     "display_name": "Social Sciences"
-    }
-   },
-   "topics": [
-    {
-     "id": "https://openalex.org/T10833",
-     "display_name": "Vaccine Coverage and Hesitancy",
-     "score": 0.8730000257492065,
-     "subfield": {
-      "id": "https://openalex.org/subfields/3306",
-      "display_name": "Health"
-     },
-     "field": {
-      "id": "https://openalex.org/fields/33",
-      "display_name": "Social Sciences"
-     },
-     "domain": {
-      "id": "https://openalex.org/domains/2",
-      "display_name": "Social Sciences"
-     }
-    },
-    {
-     "id": "https://openalex.org/T10654",
-     "display_name": "Pneumonia and Respiratory Infections",
-     "score": 0.0471000000834465,
-     "subfield": {
-      "id": "https://openalex.org/subfields/2713",
-      "display_name": "Epidemiology"
-     },
-     "field": {
-      "id": "https://openalex.org/fields/27",
-      "display_name": "Medicine"
-     },
-     "domain": {
-      "id": "https://openalex.org/domains/4",
-      "display_name": "Health Sciences"
-     }
-    },
-    {
-     "id": "https://openalex.org/T12664",
-     "display_name": "Clinical practice guidelines implementation",
-     "score": 0.005499999970197678,
-     "subfield": {
-      "id": "https://openalex.org/subfields/2739",
-      "display_name": "Public Health, Environmental and Occupational Health"
-     },
-     "field": {
-      "id": "https://openalex.org/fields/27",
-      "display_name": "Medicine"
-     },
-     "domain": {
-      "id": "https://openalex.org/domains/4",
-      "display_name": "Health Sciences"
-     }
-    }
-   ],
-   "keywords": [
-    {
-     "id": "https://openalex.org/keywords/pneumococcal-vaccination",
-     "display_name": "pneumococcal vaccination",
-     "score": 0.9990000128746033
-    },
-    {
-     "id": "https://openalex.org/keywords/text-message-reminders",
-     "display_name": "SMS reminders",
-     "score": 0.7490000128746033
-    },
-    {
-     "id": "https://openalex.org/keywords/vaccine-uptake",
-     "display_name": "vaccine uptake",
-     "score": 0.5059999823570251
-    },
-    {
-     "id": "https://openalex.org/keywords/vaccination-coverage",
-     "display_name": "vaccination coverage",
-     "score": 0.7490000128746033
-    },
-    {
-     "id": "https://openalex.org/keywords/public-funding",
-     "display_name": "government funding",
-     "score": 0.4819999933242798
-    },
-    {
-     "id": "https://openalex.org/keywords/general-practice",
-     "display_name": "general practice",
-     "score": 0.824999988079071
-    },
-    {
-     "id": "https://openalex.org/keywords/primary-care",
-     "display_name": "primary care",
-     "score": 0.6510000228881836
-    }
-   ],
-   "concepts": [
-    {
-     "id": "https://openalex.org/C71924100",
-     "wikidata": "https://www.wikidata.org/wiki/Q11190",
-     "display_name": "Medicine",
-     "level": 0,
-     "score": 0.8998000025749207
-    },
-    {
-     "id": "https://openalex.org/C22070199",
-     "wikidata": "https://www.wikidata.org/wiki/Q192995",
-     "display_name": "Vaccination",
-     "level": 2,
-     "score": 0.6934999823570251
-    },
-    {
-     "id": "https://openalex.org/C2910282157",
-     "wikidata": "https://www.wikidata.org/wiki/Q14538008",
-     "display_name": "Pneumococcal vaccination",
-     "level": 4,
-     "score": 0.6258999705314636
-    },
-    {
-     "id": "https://openalex.org/C2780665704",
-     "wikidata": "https://www.wikidata.org/wiki/Q959298",
-     "display_name": "Intervention (counseling)",
-     "level": 2,
-     "score": 0.609000027179718
-    },
-    {
-     "id": "https://openalex.org/C512399662",
-     "wikidata": "https://www.wikidata.org/wiki/Q3505712",
-     "display_name": "Family medicine",
-     "level": 1,
-     "score": 0.4966999888420105
-    },
-    {
-     "id": "https://openalex.org/C2778137410",
-     "wikidata": "https://www.wikidata.org/wiki/Q2732820",
-     "display_name": "Government (linguistics)",
-     "level": 2,
-     "score": 0.49300000071525574
-    },
-    {
-     "id": "https://openalex.org/C2781318095",
-     "wikidata": "https://www.wikidata.org/wiki/Q33127638",
-     "display_name": "General practice",
-     "level": 2,
-     "score": 0.4708999991416931
-    },
-    {
-     "id": "https://openalex.org/C2779301066",
-     "wikidata": "https://www.wikidata.org/wiki/Q14538008",
-     "display_name": "Pneumococcal vaccine",
-     "level": 4,
-     "score": 0.4569000005722046
-    },
-    {
-     "id": "https://openalex.org/C545542383",
-     "wikidata": "https://www.wikidata.org/wiki/Q2751242",
-     "display_name": "Medical emergency",
-     "level": 1,
-     "score": 0.39800000190734863
-    },
-    {
-     "id": "https://openalex.org/C2984752397",
-     "wikidata": "https://www.wikidata.org/wiki/Q3259956",
-     "display_name": "Primary care",
-     "level": 2,
-     "score": 0.3928000032901764
-    },
-    {
-     "id": "https://openalex.org/C187212893",
-     "wikidata": "https://www.wikidata.org/wiki/Q123028",
-     "display_name": "Pediatrics",
-     "level": 1,
-     "score": 0.3799999952316284
-    },
-    {
-     "id": "https://openalex.org/C151956035",
-     "wikidata": "https://www.wikidata.org/wiki/Q1132755",
-     "display_name": "Logistic regression",
-     "level": 2,
-     "score": 0.3612000048160553
-    },
-    {
-     "id": "https://openalex.org/C74558129",
-     "wikidata": "https://www.wikidata.org/wiki/Q43024",
-     "display_name": "Short Message Service",
-     "level": 2,
-     "score": 0.3456000089645386
-    },
-    {
-     "id": "https://openalex.org/C168563851",
-     "wikidata": "https://www.wikidata.org/wiki/Q1436668",
-     "display_name": "Randomized controlled trial",
-     "level": 2,
-     "score": 0.33469998836517334
-    },
-    {
-     "id": "https://openalex.org/C194828623",
-     "wikidata": "https://www.wikidata.org/wiki/Q2861470",
-     "display_name": "Emergency medicine",
-     "level": 1,
-     "score": 0.3188000023365021
-    },
-    {
-     "id": "https://openalex.org/C2983939019",
-     "wikidata": "https://www.wikidata.org/wiki/Q17166101",
-     "display_name": "Text message",
-     "level": 2,
-     "score": 0.29899999499320984
-    },
-    {
-     "id": "https://openalex.org/C535046627",
-     "wikidata": "https://www.wikidata.org/wiki/Q30612",
-     "display_name": "Clinical trial",
-     "level": 2,
-     "score": 0.289900004863739
-    },
-    {
-     "id": "https://openalex.org/C2780378061",
-     "wikidata": "https://www.wikidata.org/wiki/Q25351891",
-     "display_name": "Service (business)",
-     "level": 2,
-     "score": 0.28859999775886536
-    },
-    {
-     "id": "https://openalex.org/C2780877353",
-     "wikidata": "https://www.wikidata.org/wiki/Q2518253",
-     "display_name": "Health services research",
-     "level": 3,
-     "score": 0.2653999924659729
-    },
-    {
-     "id": "https://openalex.org/C166888038",
-     "wikidata": "https://www.wikidata.org/wiki/Q4118322",
-     "display_name": "Infection control",
-     "level": 2,
-     "score": 0.25540000200271606
-    },
-    {
-     "id": "https://openalex.org/C2779473830",
-     "wikidata": "https://www.wikidata.org/wiki/Q1540899",
-     "display_name": "MEDLINE",
-     "level": 2,
-     "score": 0.25189998745918274
-    }
-   ],
-   "mesh": [],
-   "locations_count": 3,
-   "locations": [
-    {
-     "id": "doi:10.1016/j.vaccine.2026.129380",
-     "doi": "https://doi.org/10.1016/j.vaccine.2026.129380",
-     "is_oa": true,
-     "landing_page_url": "https://doi.org/10.1016/j.vaccine.2026.129380",
-     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0264410X26011898/pdf",
-     "source": {
-      "id": "https://openalex.org/S27359860",
-      "display_name": "Vaccine",
-      "issn_l": "0264-410X",
-      "issn": [
-       "0264-410X",
-       "1873-2518"
-      ],
-      "is_oa": false,
-      "is_in_doaj": false,
-      "is_core": true,
-      "listed_in": [
-       "anvur-class-a",
-       "anvur-scientific",
-       "cwts-core",
-       "dongbi-d",
-       "doyens",
-       "jufo-1",
-       "ki-jl-1",
-       "medline",
-       "norway-1",
-       "poland-200",
-       "russia-white-list-2",
-       "vabb-shw"
-      ],
-      "host_organization": "https://openalex.org/P4310320990",
-      "host_organization_name": "Elsevier BV",
-      "host_organization_lineage": [
-       "https://openalex.org/P4310320990"
-      ],
-      "host_organization_lineage_names": [
-       "Elsevier BV"
-      ],
-      "type": "journal"
-     },
-     "license": "cc-by",
-     "license_id": "https://openalex.org/licenses/cc-by",
-     "version": "publishedVersion",
-     "is_accepted": true,
-     "is_published": true,
-     "raw_source_name": "Vaccine",
-     "raw_type": "journal-article"
-    },
-    {
-     "id": "doi:10.2139/ssrn.6193144",
-     "doi": "https://doi.org/10.2139/ssrn.6193144",
-     "is_oa": true,
-     "landing_page_url": "https://doi.org/10.2139/ssrn.6193144",
-     "pdf_url": null,
-     "source": {
-      "id": "https://openalex.org/S4210172589",
-      "display_name": "SSRN Electronic Journal",
-      "issn_l": "1556-5068",
-      "issn": [
-       "1556-5068"
-      ],
-      "is_oa": true,
-      "is_in_doaj": false,
-      "is_core": false,
-      "listed_in": [],
-      "host_organization": "https://openalex.org/I1318003438",
-      "host_organization_name": "RELX Group (Netherlands)",
-      "host_organization_lineage": [
-       "https://openalex.org/I1318003438"
-      ],
-      "host_organization_lineage_names": [],
-      "type": "repository"
-     },
-     "license": null,
-     "license_id": null,
-     "version": "submittedVersion",
-     "is_accepted": false,
-     "is_published": false,
-     "raw_source_name": null,
-     "raw_type": "posted-content"
-    },
-    {
-     "id": "pmid:43103223",
-     "doi": null,
-     "is_oa": false,
-     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/43103223",
-     "pdf_url": null,
-     "source": {
-      "id": "https://openalex.org/S4306525036",
-      "display_name": "PubMed",
-      "issn_l": null,
-      "issn": null,
-      "is_oa": false,
-      "is_in_doaj": false,
-      "is_core": false,
-      "listed_in": [],
-      "host_organization": "https://openalex.org/I1299303238",
-      "host_organization_name": "National Institutes of Health",
-      "host_organization_lineage": [
-       "https://openalex.org/I1299303238"
-      ],
-      "host_organization_lineage_names": [],
-      "type": "repository"
-     },
-     "license": null,
-     "license_id": null,
-     "version": "publishedVersion",
-     "is_accepted": true,
-     "is_published": true,
-     "raw_source_name": "Vaccine",
-     "raw_type": "Journal Article"
-    }
-   ],
-   "best_oa_location": {
-    "id": "doi:10.1016/j.vaccine.2026.129380",
-    "doi": "https://doi.org/10.1016/j.vaccine.2026.129380",
-    "is_oa": true,
-    "landing_page_url": "https://doi.org/10.1016/j.vaccine.2026.129380",
-    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0264410X26011898/pdf",
-    "source": {
-     "id": "https://openalex.org/S27359860",
-     "display_name": "Vaccine",
-     "issn_l": "0264-410X",
-     "issn": [
-      "0264-410X",
-      "1873-2518"
-     ],
-     "is_oa": false,
-     "is_in_doaj": false,
-     "is_core": true,
-     "listed_in": [
-      "anvur-class-a",
-      "anvur-scientific",
-      "cwts-core",
-      "dongbi-d",
-      "doyens",
-      "jufo-1",
-      "ki-jl-1",
-      "medline",
-      "norway-1",
-      "poland-200",
-      "russia-white-list-2",
-      "vabb-shw"
-     ],
-     "host_organization": "https://openalex.org/P4310320990",
-     "host_organization_name": "Elsevier BV",
-     "host_organization_lineage": [
-      "https://openalex.org/P4310320990"
-     ],
-     "host_organization_lineage_names": [
-      "Elsevier BV"
-     ],
-     "type": "journal"
-    },
-    "license": "cc-by",
-    "license_id": "https://openalex.org/licenses/cc-by",
-    "version": "publishedVersion",
-    "is_accepted": true,
-    "is_published": true,
-    "raw_source_name": "Vaccine",
-    "raw_type": "journal-article"
-   },
-   "sustainable_development_goals": [
-    {
-     "score": 1.0,
-     "display_name": "Good health and well-being",
-     "id": "https://metadata.un.org/sdg/3"
-    }
-   ],
-   "study_designs": [
-    {
-     "display_name": "Clinical Trial",
-     "id": "https://openalex.org/study-designs/clinical-trial"
-    }
-   ],
-   "awards": [],
-   "funders": [
-    {
-     "id": "https://openalex.org/F4320307765",
-     "display_name": "Pfizer",
-     "ror": "https://ror.org/01xdqrp08"
-    },
-    {
-     "id": "https://openalex.org/F4320320595",
-     "display_name": "Royal Australian College of General Practitioners",
-     "ror": "https://ror.org/03c6kd554"
-    },
-    {
-     "id": "https://openalex.org/F4320327393",
-     "display_name": "RACGP Foundation",
-     "ror": null
-    },
-    {
-     "id": "https://openalex.org/F4320332718",
-     "display_name": "Pfizer Foundation",
-     "ror": "https://ror.org/01xdqrp08"
-    }
-   ],
-   "has_content": {
-    "pdf": true,
-    "grobid_xml": true
-   },
-   "content_urls": {
-    "pdf": "https://content.openalex.org/works/W7130710801.pdf",
-    "grobid_xml": "https://content.openalex.org/works/W7130710801.grobid-xml"
-   },
-   "referenced_works_count": 40,
-   "referenced_works": [
-    "https://openalex.org/W976492487",
-    "https://openalex.org/W1239307861",
-    "https://openalex.org/W2527614013",
-    "https://openalex.org/W2769065949",
-    "https://openalex.org/W2776969336",
-    "https://openalex.org/W2791639660",
-    "https://openalex.org/W2801450705",
-    "https://openalex.org/W2936524780",
-    "https://openalex.org/W2973212173",
-    "https://openalex.org/W2981616850",
-    "https://openalex.org/W2991252058",
-    "https://openalex.org/W3009149921",
-    "https://openalex.org/W3012802109",
-    "https://openalex.org/W3014916018",
-    "https://openalex.org/W3038661701",
-    "https://openalex.org/W3117968433",
-    "https://openalex.org/W3150219695",
-    "https://openalex.org/W3159261082",
-    "https://openalex.org/W3190969019",
-    "https://openalex.org/W4206927286",
-    "https://openalex.org/W4210318806",
-    "https://openalex.org/W4210512007",
-    "https://openalex.org/W4211044753",
-    "https://openalex.org/W4280591647",
-    "https://openalex.org/W4284705387",
-    "https://openalex.org/W4306248079",
-    "https://openalex.org/W4322772161",
-    "https://openalex.org/W4383710831",
-    "https://openalex.org/W4385220116",
-    "https://openalex.org/W4385926515",
-    "https://openalex.org/W4393257976",
-    "https://openalex.org/W4394015627",
-    "https://openalex.org/W4396562003",
-    "https://openalex.org/W4398780362",
-    "https://openalex.org/W4403002470",
-    "https://openalex.org/W4403427313",
-    "https://openalex.org/W4405641879",
-    "https://openalex.org/W4407799734",
-    "https://openalex.org/W4409615574",
-    "https://openalex.org/W4411222373"
-   ],
-   "related_works": [
-    "https://openalex.org/W4396562003",
-    "https://openalex.org/W976492487",
-    "https://openalex.org/W129819258",
-    "https://openalex.org/W1532268868",
-    "https://openalex.org/W1239307861",
-    "https://openalex.org/W4406413732",
-    "https://openalex.org/W2040538902",
-    "https://openalex.org/W2981616850",
-    "https://openalex.org/W4313476187",
-    "https://openalex.org/W7161545204"
-   ],
-   "abstract_inverted_index": {
-    "BACKGROUND": [
-     0
-    ],
-    "AND": [
-     1
-    ],
-    "OBJECTIVES:": [
-     2
-    ],
-    "Pneumococcal": [
-     3
-    ],
-    "vaccination": [
-     4,
-     47,
-     113
-    ],
-    "is": [
-     5
-    ],
-    "recommended": [
-     6
-    ],
-    "for": [
-     7,
-     124,
-     249
-    ],
-    "medically": [
-     8
-    ],
-    "at-risk": [
-     9
-    ],
-    "Australian": [
-     10,
-     61
-    ],
-    "adults": [
-     11
-    ],
-    "under": [
-     12
-    ],
-    "70": [
-     13
-    ],
-    "years,": [
-     14
-    ],
-    "but": [
-     15
-    ],
-    "up-to-date": [
-     16
-    ],
-    "coverage": [
-     17,
-     48,
-     169,
-     228
-    ],
-    "has": [
-     18
-    ],
-    "historically": [
-     19
-    ],
-    "been": [
-     20
-    ],
-    "suboptimal.": [
-     21
-    ],
-    "We": [
-     22,
-     53
-    ],
-    "aimed": [
-     23
-    ],
-    "to": [
-     24,
-     36,
-     39,
-     84,
-     93,
-     104,
-     110,
-     185,
-     195,
-     212,
-     239
-    ],
-    "determine": [
-     25
-    ],
-    "whether": [
-     26
-    ],
-    "short": [
-     27
-    ],
-    "message": [
-     28,
-     83
-    ],
-    "service": [
-     29
-    ],
-    "(SMS)": [
-     30
-    ],
-    "and/or": [
-     31
-    ],
-    "printed": [
-     32
-    ],
-    "reminders": [
-     33,
-     143
-    ],
-    "automatically": [
-     34,
-     80
-    ],
-    "sent": [
-     35,
-     81
-    ],
-    "patients": [
-     37,
-     137,
-     152
-    ],
-    "prior": [
-     38,
-     92,
-     194,
-     219,
-     238
-    ],
-    "their": [
-     40,
-     94,
-     115
-    ],
-    "general": [
-     41,
-     62
-    ],
-    "practitioner": [
-     42
-    ],
-    "(GP)": [
-     43
-    ],
-    "appointment": [
-     44,
-     197
-    ],
-    "would": [
-     45
-    ],
-    "increase": [
-     46
-    ],
-    "in": [
-     49,
-     60,
-     161,
-     253
-    ],
-    "this": [
-     50
-    ],
-    "population.": [
-     51
-    ],
-    "METHODS:": [
-     52
-    ],
-    "conducted": [
-     54
-    ],
-    "a": [
-     55,
-     82,
-     100,
-     217,
-     222,
-     240,
-     245
-    ],
-    "controlled,": [
-     56
-    ],
-    "non-randomised": [
-     57
-    ],
-    "feasibility": [
-     58
-    ],
-    "study": [
-     59
-    ],
-    "practice.": [
-     63
-    ],
-    "In": [
-     64
-    ],
-    "intervention": [
-     65,
-     140,
-     167,
-     248
-    ],
-    "practices,": [
-     66
-    ],
-    "we": [
-     67
-    ],
-    "installed": [
-     68
-    ],
-    "software": [
-     69,
-     74
-    ],
-    "integrated": [
-     70
-    ],
-    "into": [
-     71
-    ],
-    "GP": [
-     72,
-     242
-    ],
-    "clinical": [
-     73
-    ],
-    "which": [
-     75
-    ],
-    "detected": [
-     76
-    ],
-    "patient": [
-     77,
-     86
-    ],
-    "eligibility": [
-     78
-    ],
-    "and": [
-     79,
-     89
-    ],
-    "the": [
-     85,
-     105,
-     165,
-     201
-    ],
-    "on": [
-     87,
-     102
-    ],
-    "booking": [
-     88
-    ],
-    "one": [
-     90
-    ],
-    "hour": [
-     91
-    ],
-    "appointment,": [
-     95,
-     243
-    ],
-    "as": [
-     96,
-     98
-    ],
-    "well": [
-     97
-    ],
-    "triggering": [
-     99
-    ],
-    "printout": [
-     101
-    ],
-    "arrival": [
-     103
-    ],
-    "waiting": [
-     106
-    ],
-    "room,": [
-     107
-    ],
-    "reminding": [
-     108
-    ],
-    "them": [
-     109
-    ],
-    "discuss": [
-     111
-    ],
-    "pneumococcal": [
-     112
-    ],
-    "with": [
-     114,
-     200,
-     221
-    ],
-    "GP.": [
-     116
-    ],
-    "Controls": [
-     117
-    ],
-    "received": [
-     118
-    ],
-    "usual": [
-     119
-    ],
-    "care.": [
-     120,
-     255
-    ],
-    "Clustered": [
-     121
-    ],
-    "analyses": [
-     122
-    ],
-    "adjusted": [
-     123
-    ],
-    "sociodemographic": [
-     125
-    ],
-    "differences": [
-     126
-    ],
-    "among": [
-     127
-    ],
-    "practices": [
-     128,
-     141,
-     174
-    ],
-    "were": [
-     129,
-     159
-    ],
-    "performed": [
-     130
-    ],
-    "using": [
-     131
-    ],
-    "logistic": [
-     132
-    ],
-    "regression.": [
-     133
-    ],
-    "RESULTS:": [
-     134
-    ],
-    "15,957": [
-     135
-    ],
-    "eligible": [
-     136,
-     151
-    ],
-    "attended": [
-     138,
-     153
-    ],
-    "16": [
-     139
-    ],
-    "(received": [
-     142
-    ],
-    "=": [
-     144,
-     148,
-     187,
-     214,
-     232
-    ],
-    "6620;": [
-     145
-    ],
-    "'internal": [
-     146
-    ],
-    "control'": [
-     147
-    ],
-    "9337).": [
-     149
-    ],
-    "6682": [
-     150
-    ],
-    "8": [
-     154
-    ],
-    "control": [
-     155,
-     173
-    ],
-    "practices.": [
-     156
-    ],
-    "Patient": [
-     157
-    ],
-    "characteristics": [
-     158
-    ],
-    "similar": [
-     160
-    ],
-    "both": [
-     162
-    ],
-    "arms.": [
-     163
-    ],
-    "After": [
-     164
-    ],
-    "intervention,": [
-     166
-    ],
-    "group": [
-     168
-    ],
-    "was": [
-     170,
-     198
-    ],
-    "higher": [
-     171
-    ],
-    "than": [
-     172
-    ],
-    "(4.1%": [
-     175
-    ],
-    "vs": [
-     176
-    ],
-    "0.9%;": [
-     177
-    ],
-    "ORadj": [
-     178
-    ],
-    "4.84": [
-     179
-    ],
-    "[95%": [
-     180
-    ],
-    "CI": [
-     181,
-     207
-    ],
-    "2.77;8.46];": [
-     182
-    ],
-    "number": [
-     183,
-     210
-    ],
-    "necessary": [
-     184,
-     211
-    ],
-    "treat": [
-     186,
-     213
-    ],
-    "31).": [
-     188
-    ],
-    "Receiving": [
-     189
-    ],
-    "an": [
-     190,
-     196
-    ],
-    "SMS": [
-     191,
-     235
-    ],
-    "1": [
-     192
-    ],
-    "h": [
-     193
-    ],
-    "associated": [
-     199
-    ],
-    "highest": [
-     202
-    ],
-    "uptake": [
-     203,
-     252
-    ],
-    "(ORadj": [
-     204
-    ],
-    "7.22": [
-     205
-    ],
-    "(95%": [
-     206
-    ],
-    "4.20,": [
-     208
-    ],
-    "12.40,": [
-     209
-    ],
-    "20).": [
-     215
-    ],
-    "Combining": [
-     216
-    ],
-    "1h": [
-     218
-    ],
-    "reminder": [
-     220
-    ],
-    "funded": [
-     223
-    ],
-    "vaccine": [
-     224
-    ],
-    "tripled": [
-     225
-    ],
-    "uptake,": [
-     226
-    ],
-    "reaching": [
-     227
-    ],
-    "of": [
-     229
-    ],
-    "11.1%": [
-     230
-    ],
-    "(p": [
-     231
-    ],
-    "0.039).": [
-     233
-    ],
-    "DISCUSSION:": [
-     234
-    ],
-    "reminders,": [
-     236
-    ],
-    "delivered": [
-     237
-    ],
-    "booked": [
-     241
-    ],
-    "are": [
-     244
-    ],
-    "low-burden,": [
-     246
-    ],
-    "low-cost": [
-     247
-    ],
-    "improving": [
-     250
-    ],
-    "immunisation": [
-     251
-    ],
-    "primary": [
-     254
-    ]
-   },
-   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7130710801",
-   "counts_by_year": [],
-   "updated_date": "2026-11-30T10:53:49.223530",
-   "created_date": "2026-02-21T00:00:00"
-  },
-  {
-   "id": "https://openalex.org/W2077676995",
-   "doi": "https://doi.org/10.1177/0146167208316691",
-   "title": "Normative Social Influence is Underdetected",
-   "display_name": "Normative Social Influence is Underdetected",
-   "alternate_titles": [],
-   "publication_year": 2008,
-   "publication_date": "2008-05-09",
-   "ids": {
-    "openalex": "https://openalex.org/W2077676995",
-    "doi": "https://doi.org/10.1177/0146167208316691",
-    "mag": "2077676995",
-    "pmid": "https://pubmed.ncbi.nlm.nih.gov/18550863"
-   },
-   "language": "en",
-   "primary_location": {
-    "id": "doi:10.1177/0146167208316691",
-    "doi": "https://doi.org/10.1177/0146167208316691",
+    "id": "doi:10.1257/jep.21.3.81",
+    "doi": "https://doi.org/10.1257/jep.21.3.81",
     "is_oa": false,
-    "landing_page_url": "https://doi.org/10.1177/0146167208316691",
+    "landing_page_url": "https://doi.org/10.1257/jep.21.3.81",
     "pdf_url": null,
     "source": {
-     "id": "https://openalex.org/S187348256",
-     "display_name": "Personality and Social Psychology Bulletin",
-     "issn_l": "0146-1672",
+     "id": "https://openalex.org/S72880728",
+     "display_name": "The Journal of Economic Perspectives",
+     "issn_l": "0895-3309",
      "issn": [
-      "0146-1672",
-      "1552-7433"
+      "0895-3309",
+      "1944-7965"
      ],
      "is_oa": false,
      "is_in_doaj": false,
      "is_core": true,
+     "is_suspected_hijacked": false,
      "listed_in": [
       "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
       "cwts-core",
-      "dongbi-b",
-      "erih-plus",
-      "jufo-3",
-      "ki-jl-2",
-      "medline",
-      "norway-2",
-      "poland-140",
+      "jufo-2",
+      "norway-1",
+      "poland-200",
       "russia-white-list-1",
       "vabb-shw"
      ],
-     "host_organization": "https://openalex.org/P4310320017",
-     "host_organization_name": "SAGE Publishing",
+     "host_organization": "https://openalex.org/P4310315912",
+     "host_organization_name": "American Economic Association",
      "host_organization_lineage": [
-      "https://openalex.org/P4310320017"
+      "https://openalex.org/P4310315912"
      ],
      "host_organization_lineage_names": [
-      "SAGE Publishing"
+      "American Economic Association"
      ],
      "type": "journal"
     },
@@ -1866,92 +91,46 @@
     "version": "publishedVersion",
     "is_accepted": true,
     "is_published": true,
-    "raw_source_name": "Personality and Social Psychology Bulletin",
+    "raw_source_name": "Journal of Economic Perspectives",
     "raw_type": "journal-article"
    },
    "parent_works": [],
    "lineage": [
-    "https://openalex.org/W2077676995"
+    "https://openalex.org/W2134235713"
    ],
    "child_works_count": 0,
    "pull_notice_works": [],
    "type": "article",
    "is_traditional": true,
    "indexed_in": [
-    "crossref",
-    "pubmed"
+    "crossref"
    ],
    "open_access": {
-    "is_oa": true,
-    "oa_status": "green",
-    "oa_url": "http://scholarworks.calstate.edu/downloads/nk322d90d",
-    "any_repository_has_fulltext": true
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
    },
    "authorships": [
     {
      "author_position": "first",
      "author": {
-      "id": "https://openalex.org/A5084001798",
-      "display_name": "Jessica M. Nolan",
+      "id": "https://openalex.org/A5016428843",
+      "display_name": "Shlomo Benartzi",
       "type": null,
-      "orcid": "https://orcid.org/0000-0001-9801-2365",
-      "observed_orcids": [
-       "https://orcid.org/0000-0001-9801-2365"
-      ]
+      "orcid": null,
+      "observed_orcids": []
      },
      "acted_on_behalf_of": [],
      "institutions": [
       {
-       "id": "https://openalex.org/I78715868",
-       "display_name": "University of Arkansas at Fayetteville",
-       "ror": "https://ror.org/05jbt9m15",
+       "id": "https://openalex.org/I161318765",
+       "display_name": "University of California, Los Angeles",
+       "ror": "https://ror.org/046rm7j60",
        "country_code": "US",
        "type": "education",
        "lineage": [
-        "https://openalex.org/I78715868"
-       ]
-      }
-     ],
-     "countries": [
-      "US"
-     ],
-     "is_corresponding": true,
-     "contributor_roles": [],
-     "raw_author_name": "Jessica M. Nolan",
-     "raw_affiliation_strings": [
-      "University of Arkansas,"
-     ],
-     "raw_orcid": null,
-     "affiliations": [
-      {
-       "raw_affiliation_string": "University of Arkansas,",
-       "institution_ids": [
-        "https://openalex.org/I78715868"
-       ]
-      }
-     ]
-    },
-    {
-     "author_position": "middle",
-     "author": {
-      "id": "https://openalex.org/A5072136501",
-      "display_name": "P. Wesley Schultz",
-      "type": null,
-      "orcid": "https://orcid.org/0000-0003-4098-924X",
-      "observed_orcids": [
-       "https://orcid.org/0000-0003-4098-924X"
-      ]
-     },
-     "acted_on_behalf_of": [],
-     "institutions": [
-      {
-       "id": "https://openalex.org/I226560621",
-       "display_name": "California State University, San Marcos",
-       "ror": "https://ror.org/01j8e0j24",
-       "country_code": "US",
-       "type": "education",
-       "lineage": [
-        "https://openalex.org/I226560621"
+        "https://openalex.org/I161318765"
        ]
       }
      ],
@@ -1960,76 +139,50 @@
      ],
      "is_corresponding": false,
      "contributor_roles": [],
-     "raw_author_name": "P. Wesley Schultz",
+     "raw_author_name": "Shlomo Benartzi",
      "raw_affiliation_strings": [
-      "California State University, San Marcos"
+      "Professor and Co-Chair of the Behavioral Decision-Making Group, Anderson School of Management, University of California, Los Angeles, California",
+      "University of California at Los Angeles**"
      ],
      "raw_orcid": null,
      "affiliations": [
       {
-       "raw_affiliation_string": "California State University, San Marcos",
+       "raw_affiliation_string": "Professor and Co-Chair of the Behavioral Decision-Making Group, Anderson School of Management, University of California, Los Angeles, California",
        "institution_ids": [
-        "https://openalex.org/I226560621"
+        "https://openalex.org/I161318765"
+       ]
+      },
+      {
+       "raw_affiliation_string": "University of California at Los Angeles**",
+       "institution_ids": [
+        "https://openalex.org/I161318765"
        ]
       }
      ]
     },
     {
-     "author_position": "middle",
+     "author_position": "last",
      "author": {
-      "id": "https://openalex.org/A5069221076",
-      "display_name": "Robert B. Cialdini",
+      "id": "https://openalex.org/A5081252843",
+      "display_name": "Richard H. Thaler",
       "type": null,
-      "orcid": "https://orcid.org/0000-0003-0588-0951",
+      "orcid": "https://orcid.org/0000-0001-7550-2855",
       "observed_orcids": [
-       "https://orcid.org/0000-0003-0588-0951"
+       "https://orcid.org/0000-0001-7550-2855"
       ]
      },
      "acted_on_behalf_of": [],
      "institutions": [
       {
-       "id": "https://openalex.org/I55732556",
-       "display_name": "Arizona State University",
-       "ror": "https://ror.org/03efmqc40",
+       "id": "https://openalex.org/I1321305853",
+       "display_name": "National Bureau of Economic Research",
+       "ror": "https://ror.org/04grmx538",
        "country_code": "US",
-       "type": "education",
+       "type": "nonprofit",
        "lineage": [
-        "https://openalex.org/I55732556"
+        "https://openalex.org/I1321305853"
        ]
-      }
-     ],
-     "countries": [
-      "US"
-     ],
-     "is_corresponding": false,
-     "contributor_roles": [],
-     "raw_author_name": "Robert B. Cialdini",
-     "raw_affiliation_strings": [
-      "Arizona State University"
-     ],
-     "raw_orcid": null,
-     "affiliations": [
-      {
-       "raw_affiliation_string": "Arizona State University",
-       "institution_ids": [
-        "https://openalex.org/I55732556"
-       ]
-      }
-     ]
-    },
-    {
-     "author_position": "middle",
-     "author": {
-      "id": "https://openalex.org/A5021352253",
-      "display_name": "Noah J. Goldstein",
-      "type": null,
-      "orcid": "https://orcid.org/0009-0006-1505-4097",
-      "observed_orcids": [
-       "https://orcid.org/0009-0006-1505-4097"
-      ]
-     },
-     "acted_on_behalf_of": [],
-     "institutions": [
+      },
       {
        "id": "https://openalex.org/I40347166",
        "display_name": "University of Chicago",
@@ -2046,64 +199,30 @@
      ],
      "is_corresponding": false,
      "contributor_roles": [],
-     "raw_author_name": "Noah J. Goldstein",
+     "raw_author_name": "Richard H Thaler",
      "raw_affiliation_strings": [
-      "University of Chicago"
+      "Ralph and Dorothy Keller Distinguished Service Professor of Behavioral Science and Economics, and Director of the Center for Decision Research, Graduate School of Business, University of Chicago, Chicago, Illinois",
+      "National Bureau of Economic Research (NBER)",
+      "University of Chicago - Booth School of Business"
      ],
      "raw_orcid": null,
      "affiliations": [
       {
-       "raw_affiliation_string": "University of Chicago",
+       "raw_affiliation_string": "Ralph and Dorothy Keller Distinguished Service Professor of Behavioral Science and Economics, and Director of the Center for Decision Research, Graduate School of Business, University of Chicago, Chicago, Illinois",
        "institution_ids": [
         "https://openalex.org/I40347166"
        ]
-      }
-     ]
-    },
-    {
-     "author_position": "last",
-     "author": {
-      "id": "https://openalex.org/A5075136901",
-      "display_name": "Vladas Griskevicius",
-      "type": null,
-      "orcid": null,
-      "observed_orcids": []
-     },
-     "acted_on_behalf_of": [],
-     "institutions": [
+      },
       {
-       "id": "https://openalex.org/I130238516",
-       "display_name": "University of Minnesota",
-       "ror": "https://ror.org/017zqws13",
-       "country_code": "US",
-       "type": "education",
-       "lineage": [
-        "https://openalex.org/I130238516"
-       ]
-      }
-     ],
-     "countries": [
-      "US"
-     ],
-     "is_corresponding": false,
-     "contributor_roles": [],
-     "raw_author_name": "Vladas Griskevicius",
-     "raw_affiliation_strings": [
-      "University of Minnesota",
-      "Griskevicius, Vladas: University of Minnesota, MN, US"
-     ],
-     "raw_orcid": null,
-     "affiliations": [
-      {
-       "raw_affiliation_string": "University of Minnesota",
+       "raw_affiliation_string": "National Bureau of Economic Research (NBER)",
        "institution_ids": [
-        "https://openalex.org/I130238516"
+        "https://openalex.org/I1321305853"
        ]
       },
       {
-       "raw_affiliation_string": "Griskevicius, Vladas: University of Minnesota, MN, US",
+       "raw_affiliation_string": "University of Chicago - Booth School of Business",
        "institution_ids": [
-        "https://openalex.org/I130238516"
+        "https://openalex.org/I40347166"
        ]
       }
      ]
@@ -2111,26 +230,18 @@
    ],
    "institutions": [],
    "countries_distinct_count": 1,
-   "institutions_distinct_count": 5,
-   "corresponding_author_ids": [
-    "https://openalex.org/A5084001798"
-   ],
-   "corresponding_institution_ids": [
-    "https://openalex.org/I78715868"
-   ],
-   "apc_list": {
-    "value": 3900,
-    "currency": "USD",
-    "value_usd": 3900
-   },
+   "institutions_distinct_count": 3,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
    "apc_paid": null,
-   "fwci": 110.8157,
+   "fwci": 49.0754,
    "is_authors_truncated": false,
-   "has_fulltext": true,
-   "cited_by_count": 2321,
+   "has_fulltext": false,
+   "cited_by_count": 1216,
    "reviewed_by_count": 0,
    "citation_normalized_percentile": {
-    "value": 0.99967629,
+    "value": 0.99825889,
     "is_in_top_1_percent": true,
     "is_in_top_10_percent": true
    },
@@ -2139,61 +250,44 @@
     "max": 100
    },
    "biblio": {
-    "volume": "34",
-    "issue": "7",
-    "first_page": "913",
-    "last_page": "923"
+    "volume": "21",
+    "issue": "3",
+    "first_page": "81",
+    "last_page": "104"
    },
    "is_retracted": false,
    "is_pulled": false,
    "is_paratext": false,
    "is_xpac": false,
    "primary_topic": {
-    "id": "https://openalex.org/T10898",
-    "display_name": "Pro-Environmental Behavior and Attitudes",
-    "score": 0.576200008392334,
+    "id": "https://openalex.org/T10517",
+    "display_name": "Financial Literacy, Pension, Retirement Analysis",
+    "score": 0.9624000191688538,
     "subfield": {
-     "id": "https://openalex.org/subfields/2308",
-     "display_name": "Management, Monitoring, Policy and Law"
+     "id": "https://openalex.org/subfields/2003",
+     "display_name": "Finance"
     },
     "field": {
-     "id": "https://openalex.org/fields/23",
-     "display_name": "Environmental Science"
+     "id": "https://openalex.org/fields/20",
+     "display_name": "Economics, Econometrics and Finance"
     },
     "domain": {
-     "id": "https://openalex.org/domains/3",
-     "display_name": "Physical Sciences"
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
     }
    },
    "topics": [
     {
-     "id": "https://openalex.org/T10898",
-     "display_name": "Pro-Environmental Behavior and Attitudes",
-     "score": 0.576200008392334,
+     "id": "https://openalex.org/T10517",
+     "display_name": "Financial Literacy, Pension, Retirement Analysis",
+     "score": 0.9624000191688538,
      "subfield": {
-      "id": "https://openalex.org/subfields/2308",
-      "display_name": "Management, Monitoring, Policy and Law"
+      "id": "https://openalex.org/subfields/2003",
+      "display_name": "Finance"
      },
      "field": {
-      "id": "https://openalex.org/fields/23",
-      "display_name": "Environmental Science"
-     },
-     "domain": {
-      "id": "https://openalex.org/domains/3",
-      "display_name": "Physical Sciences"
-     }
-    },
-    {
-     "id": "https://openalex.org/T13841",
-     "display_name": "Psychology of Social Influence",
-     "score": 0.3537999987602234,
-     "subfield": {
-      "id": "https://openalex.org/subfields/3207",
-      "display_name": "Social Psychology"
-     },
-     "field": {
-      "id": "https://openalex.org/fields/32",
-      "display_name": "Psychology"
+      "id": "https://openalex.org/fields/20",
+      "display_name": "Economics, Econometrics and Finance"
      },
      "domain": {
       "id": "https://openalex.org/domains/2",
@@ -2201,16 +295,33 @@
      }
     },
     {
-     "id": "https://openalex.org/T11542",
-     "display_name": "Behavioral Health and Interventions",
-     "score": 0.04309999942779541,
+     "id": "https://openalex.org/T10315",
+     "display_name": "Decision-Making and Behavioral Economics",
+     "score": 0.037300001829862595,
      "subfield": {
-      "id": "https://openalex.org/subfields/3202",
-      "display_name": "Applied Psychology"
+      "id": "https://openalex.org/subfields/1800",
+      "display_name": "General Decision Sciences"
      },
      "field": {
-      "id": "https://openalex.org/fields/32",
-      "display_name": "Psychology"
+      "id": "https://openalex.org/fields/18",
+      "display_name": "Decision Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10047",
+     "display_name": "Financial Markets and Investment Strategies",
+     "score": 0.0,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2003",
+      "display_name": "Finance"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/20",
+      "display_name": "Economics, Econometrics and Finance"
      },
      "domain": {
       "id": "https://openalex.org/domains/2",
@@ -2220,259 +331,242 @@
    ],
    "keywords": [
     {
-     "id": "https://openalex.org/keywords/normative-influence",
-     "display_name": "normative influence",
-     "score": 1.0
+     "id": "https://openalex.org/keywords/retirement-savings",
+     "display_name": "retirement savings",
+     "score": 0.9190000295639038
     },
     {
-     "id": "https://openalex.org/keywords/descriptive-norms",
-     "display_name": "descriptive norms",
-     "score": 0.8180000185966492
+     "id": "https://openalex.org/keywords/heuristics",
+     "display_name": "heuristics",
+     "score": 0.8059999942779541
     },
     {
-     "id": "https://openalex.org/keywords/persuasiveness",
-     "display_name": "persuasiveness",
-     "score": 0.7279999852180481
+     "id": "https://openalex.org/keywords/cognitive-bias",
+     "display_name": "cognitive biases",
+     "score": 0.9729999899864197
     },
     {
-     "id": "https://openalex.org/keywords/energy-conservation",
-     "display_name": "energy conservation",
-     "score": 0.8019999861717224
+     "id": "https://openalex.org/keywords/household-saving-behavior",
+     "display_name": "household saving behavior",
+     "score": 0.5770000219345093
     },
     {
-     "id": "https://openalex.org/keywords/normative-beliefs",
-     "display_name": "normative beliefs",
-     "score": 0.5220000147819519
+     "id": "https://openalex.org/keywords/automatic-enrollment",
+     "display_name": "automatic enrollment",
+     "score": 0.6069999933242798
     },
     {
-     "id": "https://openalex.org/keywords/persuasion",
-     "display_name": "persuasion",
-     "score": 0.47099998593330383
+     "id": "https://openalex.org/keywords/default-options",
+     "display_name": "default options",
+     "score": 0.9399999976158142
     },
     {
-     "id": "https://openalex.org/keywords/behavior-change",
-     "display_name": "behavior change",
-     "score": 0.5929999947547913
+     "id": "https://openalex.org/keywords/plan-design",
+     "display_name": "plan design",
+     "score": 0.5249999761581421
+    },
+    {
+     "id": "https://openalex.org/keywords/saving-rate",
+     "display_name": "savings rate",
+     "score": 0.43799999356269836
+    },
+    {
+     "id": "https://openalex.org/keywords/portfolio-rebalancing",
+     "display_name": "portfolio rebalancing",
+     "score": 0.9549999833106995
+    },
+    {
+     "id": "https://openalex.org/keywords/naive-diversification",
+     "display_name": "naive diversification",
+     "score": 0.847000002861023
+    },
+    {
+     "id": "https://openalex.org/keywords/behavioral-interventions",
+     "display_name": "behavioral interventions",
+     "score": 0.6959999799728394
     }
    ],
    "concepts": [
     {
-     "id": "https://openalex.org/C44725695",
-     "wikidata": "https://www.wikidata.org/wiki/Q288156",
-     "display_name": "Normative",
+     "id": "https://openalex.org/C127705205",
+     "wikidata": "https://www.wikidata.org/wiki/Q5748245",
+     "display_name": "Heuristics",
      "level": 2,
-     "score": 0.9554044008255005
+     "score": 0.7295635938644409
     },
     {
-     "id": "https://openalex.org/C2781310500",
-     "wikidata": "https://www.wikidata.org/wiki/Q1231428",
-     "display_name": "Persuasion",
+     "id": "https://openalex.org/C2780598303",
+     "wikidata": "https://www.wikidata.org/wiki/Q65921492",
+     "display_name": "Flexibility (engineering)",
      "level": 2,
-     "score": 0.9232489466667175
+     "score": 0.7205689549446106
     },
     {
-     "id": "https://openalex.org/C19891933",
-     "wikidata": "https://www.wikidata.org/wiki/Q9370542",
-     "display_name": "Normative social influence",
-     "level": 3,
-     "score": 0.8794152736663818
+     "id": "https://openalex.org/C180916674",
+     "wikidata": "https://www.wikidata.org/wiki/Q3711935",
+     "display_name": "Diversification (marketing strategy)",
+     "level": 2,
+     "score": 0.6663731932640076
+    },
+    {
+     "id": "https://openalex.org/C2776031354",
+     "wikidata": "https://www.wikidata.org/wiki/Q5104029",
+     "display_name": "Choice architecture",
+     "level": 2,
+     "score": 0.6136376857757568
+    },
+    {
+     "id": "https://openalex.org/C2776505523",
+     "wikidata": "https://www.wikidata.org/wiki/Q4785468",
+     "display_name": "Plan (archaeology)",
+     "level": 2,
+     "score": 0.5013537406921387
+    },
+    {
+     "id": "https://openalex.org/C2778002999",
+     "wikidata": "https://www.wikidata.org/wiki/Q7316838",
+     "display_name": "Retirement planning",
+     "level": 2,
+     "score": 0.42288631200790405
+    },
+    {
+     "id": "https://openalex.org/C27415008",
+     "wikidata": "https://www.wikidata.org/wiki/Q7256382",
+     "display_name": "Psychological intervention",
+     "level": 2,
+     "score": 0.41975319385528564
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.38448891043663025
+    },
+    {
+     "id": "https://openalex.org/C144133560",
+     "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+     "display_name": "Business",
+     "level": 0,
+     "score": 0.3839126229286194
+    },
+    {
+     "id": "https://openalex.org/C162118730",
+     "wikidata": "https://www.wikidata.org/wiki/Q1128453",
+     "display_name": "Actuarial science",
+     "level": 1,
+     "score": 0.37689343094825745
+    },
+    {
+     "id": "https://openalex.org/C112930515",
+     "wikidata": "https://www.wikidata.org/wiki/Q4389547",
+     "display_name": "Risk analysis (engineering)",
+     "level": 1,
+     "score": 0.33988261222839355
+    },
+    {
+     "id": "https://openalex.org/C162324750",
+     "wikidata": "https://www.wikidata.org/wiki/Q8134",
+     "display_name": "Economics",
+     "level": 0,
+     "score": 0.2959541082382202
+    },
+    {
+     "id": "https://openalex.org/C162853370",
+     "wikidata": "https://www.wikidata.org/wiki/Q39809",
+     "display_name": "Marketing",
+     "level": 1,
+     "score": 0.2856850028038025
+    },
+    {
+     "id": "https://openalex.org/C175444787",
+     "wikidata": "https://www.wikidata.org/wiki/Q39072",
+     "display_name": "Microeconomics",
+     "level": 1,
+     "score": 0.25486719608306885
     },
     {
      "id": "https://openalex.org/C15744967",
      "wikidata": "https://www.wikidata.org/wiki/Q9418",
      "display_name": "Psychology",
      "level": 0,
-     "score": 0.7955875396728516
+     "score": 0.09525761008262634
     },
     {
-     "id": "https://openalex.org/C77805123",
-     "wikidata": "https://www.wikidata.org/wiki/Q161272",
-     "display_name": "Social psychology",
+     "id": "https://openalex.org/C166957645",
+     "wikidata": "https://www.wikidata.org/wiki/Q23498",
+     "display_name": "Archaeology",
      "level": 1,
-     "score": 0.7378403544425964
+     "score": 0.0
     },
     {
-     "id": "https://openalex.org/C179077568",
-     "wikidata": "https://www.wikidata.org/wiki/Q12336254",
-     "display_name": "Social norms approach",
-     "level": 3,
-     "score": 0.5052910447120667
+     "id": "https://openalex.org/C118552586",
+     "wikidata": "https://www.wikidata.org/wiki/Q7867",
+     "display_name": "Psychiatry",
+     "level": 1,
+     "score": 0.0
     },
     {
-     "id": "https://openalex.org/C131158328",
-     "wikidata": "https://www.wikidata.org/wiki/Q1307337",
-     "display_name": "Social influence",
-     "level": 2,
-     "score": 0.4975619614124298
-    },
-    {
-     "id": "https://openalex.org/C17744445",
-     "wikidata": "https://www.wikidata.org/wiki/Q36442",
-     "display_name": "Political science",
+     "id": "https://openalex.org/C95457728",
+     "wikidata": "https://www.wikidata.org/wiki/Q309",
+     "display_name": "History",
      "level": 0,
-     "score": 0.10114195942878723
+     "score": 0.0
     },
     {
-     "id": "https://openalex.org/C199539241",
-     "wikidata": "https://www.wikidata.org/wiki/Q7748",
-     "display_name": "Law",
+     "id": "https://openalex.org/C187736073",
+     "wikidata": "https://www.wikidata.org/wiki/Q2920921",
+     "display_name": "Management",
+     "level": 1,
+     "score": 0.0
+    },
+    {
+     "id": "https://openalex.org/C111919701",
+     "wikidata": "https://www.wikidata.org/wiki/Q9135",
+     "display_name": "Operating system",
      "level": 1,
      "score": 0.0
     }
    ],
-   "mesh": [
-    {
-     "descriptor_ui": "D000328",
-     "descriptor_name": "Adult",
-     "qualifier_ui": null,
-     "qualifier_name": null,
-     "is_major_topic": false
-    },
-    {
-     "descriptor_ui": "D001288",
-     "descriptor_name": "Attention",
-     "qualifier_ui": null,
-     "qualifier_name": null,
-     "is_major_topic": true
-    },
-    {
-     "descriptor_ui": "D002140",
-     "descriptor_name": "California",
-     "qualifier_ui": null,
-     "qualifier_name": null,
-     "is_major_topic": false
-    },
-    {
-     "descriptor_ui": "D003247",
-     "descriptor_name": "Conservation of Natural Resources",
-     "qualifier_ui": null,
-     "qualifier_name": null,
-     "is_major_topic": false
-    },
-    {
-     "descriptor_ui": "D003469",
-     "descriptor_name": "Culture",
-     "qualifier_ui": null,
-     "qualifier_name": null,
-     "is_major_topic": false
-    },
-    {
-     "descriptor_ui": "D003625",
-     "descriptor_name": "Data Collection",
-     "qualifier_ui": null,
-     "qualifier_name": null,
-     "is_major_topic": false
-    },
-    {
-     "descriptor_ui": "D003657",
-     "descriptor_name": "Decision Making",
-     "qualifier_ui": null,
-     "qualifier_name": null,
-     "is_major_topic": false
-    },
-    {
-     "descriptor_ui": "D005260",
-     "descriptor_name": "Female",
-     "qualifier_ui": null,
-     "qualifier_name": null,
-     "is_major_topic": false
-    },
-    {
-     "descriptor_ui": "D006801",
-     "descriptor_name": "Humans",
-     "qualifier_ui": null,
-     "qualifier_name": null,
-     "is_major_topic": false
-    },
-    {
-     "descriptor_ui": "D007722",
-     "descriptor_name": "Health Knowledge, Attitudes, Practice",
-     "qualifier_ui": null,
-     "qualifier_name": null,
-     "is_major_topic": false
-    },
-    {
-     "descriptor_ui": "D008297",
-     "descriptor_name": "Male",
-     "qualifier_ui": null,
-     "qualifier_name": null,
-     "is_major_topic": false
-    },
-    {
-     "descriptor_ui": "D008875",
-     "descriptor_name": "Middle Aged",
-     "qualifier_ui": null,
-     "qualifier_name": null,
-     "is_major_topic": false
-    },
-    {
-     "descriptor_ui": "D009042",
-     "descriptor_name": "Motivation",
-     "qualifier_ui": null,
-     "qualifier_name": null,
-     "is_major_topic": false
-    },
-    {
-     "descriptor_ui": "D010565",
-     "descriptor_name": "Persuasive Communication",
-     "qualifier_ui": null,
-     "qualifier_name": null,
-     "is_major_topic": true
-    },
-    {
-     "descriptor_ui": "D012925",
-     "descriptor_name": "Social Conformity",
-     "qualifier_ui": null,
-     "qualifier_name": null,
-     "is_major_topic": true
-    },
-    {
-     "descriptor_ui": "D012933",
-     "descriptor_name": "Social Identification",
-     "qualifier_ui": null,
-     "qualifier_name": null,
-     "is_major_topic": false
-    }
-   ],
-   "locations_count": 4,
+   "mesh": [],
+   "locations_count": 5,
    "locations": [
     {
-     "id": "doi:10.1177/0146167208316691",
-     "doi": "https://doi.org/10.1177/0146167208316691",
+     "id": "doi:10.1257/jep.21.3.81",
+     "doi": "https://doi.org/10.1257/jep.21.3.81",
      "is_oa": false,
-     "landing_page_url": "https://doi.org/10.1177/0146167208316691",
+     "landing_page_url": "https://doi.org/10.1257/jep.21.3.81",
      "pdf_url": null,
      "source": {
-      "id": "https://openalex.org/S187348256",
-      "display_name": "Personality and Social Psychology Bulletin",
-      "issn_l": "0146-1672",
+      "id": "https://openalex.org/S72880728",
+      "display_name": "The Journal of Economic Perspectives",
+      "issn_l": "0895-3309",
       "issn": [
-       "0146-1672",
-       "1552-7433"
+       "0895-3309",
+       "1944-7965"
       ],
       "is_oa": false,
       "is_in_doaj": false,
       "is_core": true,
+      "is_suspected_hijacked": false,
       "listed_in": [
        "abdc-a-star",
+       "anvur-class-a",
+       "anvur-scientific",
        "cwts-core",
-       "dongbi-b",
-       "erih-plus",
-       "jufo-3",
-       "ki-jl-2",
-       "medline",
-       "norway-2",
-       "poland-140",
+       "jufo-2",
+       "norway-1",
+       "poland-200",
        "russia-white-list-1",
        "vabb-shw"
       ],
-      "host_organization": "https://openalex.org/P4310320017",
-      "host_organization_name": "SAGE Publishing",
+      "host_organization": "https://openalex.org/P4310315912",
+      "host_organization_name": "American Economic Association",
       "host_organization_lineage": [
-       "https://openalex.org/P4310320017"
+       "https://openalex.org/P4310315912"
       ],
       "host_organization_lineage_names": [
-       "SAGE Publishing"
+       "American Economic Association"
       ],
       "type": "journal"
      },
@@ -2481,59 +575,29 @@
      "version": "publishedVersion",
      "is_accepted": true,
      "is_published": true,
-     "raw_source_name": "Personality and Social Psychology Bulletin",
+     "raw_source_name": "Journal of Economic Perspectives",
      "raw_type": "journal-article"
     },
     {
-     "id": "pmid:18550863",
+     "id": "pmh:oai:RePEc:aea:jecper:v:21:y:2007:i:3:p:81-104",
      "doi": null,
      "is_oa": false,
-     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/18550863",
+     "landing_page_url": "http://www.aeaweb.org/articles.php?doi=10.1257/jep.21.3.81",
      "pdf_url": null,
      "source": {
-      "id": "https://openalex.org/S4306525036",
-      "display_name": "PubMed",
+      "id": "https://openalex.org/S4306401271",
+      "display_name": "RePEc: Research Papers in Economics",
       "issn_l": null,
       "issn": null,
       "is_oa": false,
       "is_in_doaj": false,
       "is_core": false,
+      "is_suspected_hijacked": false,
       "listed_in": [],
-      "host_organization": "https://openalex.org/I1299303238",
-      "host_organization_name": "National Institutes of Health",
+      "host_organization": "https://openalex.org/I77793887",
+      "host_organization_name": "Federal Reserve Bank of St. Louis",
       "host_organization_lineage": [
-       "https://openalex.org/I1299303238"
-      ],
-      "host_organization_lineage_names": [],
-      "type": "repository"
-     },
-     "license": null,
-     "license_id": null,
-     "version": "publishedVersion",
-     "is_accepted": true,
-     "is_published": true,
-     "raw_source_name": "Personality & social psychology bulletin",
-     "raw_type": "Journal Article"
-    },
-    {
-     "id": "pmh:oai:dspace.calstate.edu:10211.3/199465",
-     "doi": null,
-     "is_oa": true,
-     "landing_page_url": "http://hdl.handle.net/10211.3/199465",
-     "pdf_url": "http://scholarworks.calstate.edu/downloads/nk322d90d",
-     "source": {
-      "id": "https://openalex.org/S4306400189",
-      "display_name": "John Spoor Broome Library Institutional Repository (California State University)",
-      "issn_l": null,
-      "issn": null,
-      "is_oa": false,
-      "is_in_doaj": false,
-      "is_core": false,
-      "listed_in": [],
-      "host_organization": "https://openalex.org/I142934699",
-      "host_organization_name": "California State University, Fullerton",
-      "host_organization_lineage": [
-       "https://openalex.org/I142934699"
+       "https://openalex.org/I77793887"
       ],
       "host_organization_lineage_names": [],
       "type": "repository"
@@ -2543,462 +607,653 @@
      "version": "submittedVersion",
      "is_accepted": false,
      "is_published": false,
-     "raw_source_name": "",
-     "raw_type": "Article"
+     "raw_source_name": null,
+     "raw_type": "article"
     },
     {
-     "id": "pmh:oai:scholarworks.calstate.edu:10211.3/199465",
+     "id": "pmh:oai:CiteSeerX.psu:10.1.1.121.8114",
      "doi": null,
      "is_oa": false,
-     "landing_page_url": "http://hdl.handle.net/10211.3/199465",
+     "landing_page_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.121.8114",
      "pdf_url": null,
-     "source": {
-      "id": "https://openalex.org/S4306402638",
-      "display_name": "CSUN ScholarWorks (California State University, Northridge)",
-      "issn_l": null,
-      "issn": null,
-      "is_oa": false,
-      "is_in_doaj": false,
-      "is_core": false,
-      "listed_in": [],
-      "host_organization": "https://openalex.org/I157638225",
-      "host_organization_name": "California State University, Northridge",
-      "host_organization_lineage": [
-       "https://openalex.org/I157638225"
-      ],
-      "host_organization_lineage_names": [],
-      "type": "repository"
-     },
+     "source": null,
      "license": null,
      "license_id": null,
      "version": "submittedVersion",
      "is_accepted": false,
      "is_published": false,
-     "raw_source_name": "",
-     "raw_type": "Article"
+     "raw_source_name": "http://www.reish.com/publications/pdf/heuristics.pdf",
+     "raw_type": "text"
+    },
+    {
+     "id": "pmh:oai:CiteSeerX.psu:10.1.1.145.9543",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.145.9543",
+     "pdf_url": null,
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "http://www.anderson.ucla.edu/documents/areas/fac/accounting/heuristics_biases.pdf",
+     "raw_type": "text"
+    },
+    {
+     "id": "pmh:oai:CiteSeerX.psu:10.1.1.644.7990",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.644.7990",
+     "pdf_url": null,
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "http://faculty.chicagobooth.edu/richard.thaler/research/pdf/Heuristics and Biases in Retirement Savings Behavior.pdf",
+     "raw_type": "text"
     }
    ],
-   "best_oa_location": {
-    "id": "pmh:oai:dspace.calstate.edu:10211.3/199465",
-    "doi": null,
-    "is_oa": true,
-    "landing_page_url": "http://hdl.handle.net/10211.3/199465",
-    "pdf_url": "http://scholarworks.calstate.edu/downloads/nk322d90d",
-    "source": {
-     "id": "https://openalex.org/S4306400189",
-     "display_name": "John Spoor Broome Library Institutional Repository (California State University)",
-     "issn_l": null,
-     "issn": null,
-     "is_oa": false,
-     "is_in_doaj": false,
-     "is_core": false,
-     "listed_in": [],
-     "host_organization": "https://openalex.org/I142934699",
-     "host_organization_name": "California State University, Fullerton",
-     "host_organization_lineage": [
-      "https://openalex.org/I142934699"
-     ],
-     "host_organization_lineage_names": [],
-     "type": "repository"
-    },
-    "license": null,
-    "license_id": null,
-    "version": "submittedVersion",
-    "is_accepted": false,
-    "is_published": false,
-    "raw_source_name": "",
-    "raw_type": "Article"
-   },
+   "best_oa_location": null,
    "sustainable_development_goals": [],
    "study_designs": [],
    "awards": [],
-   "funders": [
-    {
-     "id": "https://openalex.org/F4320306076",
-     "display_name": "National Science Foundation",
-     "ror": "https://ror.org/021nxhr62"
-    }
-   ],
+   "funders": [],
    "has_content": {
-    "pdf": true,
-    "grobid_xml": true
+    "pdf": false,
+    "grobid_xml": false
    },
-   "content_urls": {
-    "pdf": "https://content.openalex.org/works/W2077676995.pdf",
-    "grobid_xml": "https://content.openalex.org/works/W2077676995.grobid-xml"
-   },
-   "referenced_works_count": 42,
+   "content_urls": null,
+   "referenced_works_count": 23,
    "referenced_works": [
-    "https://openalex.org/W571690529",
-    "https://openalex.org/W1575493748",
-    "https://openalex.org/W1798928164",
-    "https://openalex.org/W1987989023",
-    "https://openalex.org/W2008037924",
-    "https://openalex.org/W2015990656",
-    "https://openalex.org/W2026003563",
-    "https://openalex.org/W2032719376",
-    "https://openalex.org/W2035370986",
-    "https://openalex.org/W2041963608",
-    "https://openalex.org/W2048921396",
-    "https://openalex.org/W2053084080",
-    "https://openalex.org/W2056026309",
-    "https://openalex.org/W2059891561",
-    "https://openalex.org/W2063597719",
-    "https://openalex.org/W2066174725",
-    "https://openalex.org/W2069159497",
-    "https://openalex.org/W2075395993",
-    "https://openalex.org/W2087554220",
-    "https://openalex.org/W2091100244",
-    "https://openalex.org/W2096563449",
-    "https://openalex.org/W2098676269",
-    "https://openalex.org/W2099063295",
-    "https://openalex.org/W2113019196",
-    "https://openalex.org/W2116710087",
-    "https://openalex.org/W2125806375",
-    "https://openalex.org/W2130950828",
-    "https://openalex.org/W2143135888",
-    "https://openalex.org/W2147126411",
-    "https://openalex.org/W2147478345",
-    "https://openalex.org/W2153702712",
-    "https://openalex.org/W2163256700",
-    "https://openalex.org/W2171590428",
-    "https://openalex.org/W2182329008",
-    "https://openalex.org/W2502088893",
-    "https://openalex.org/W2797361355",
-    "https://openalex.org/W2993990903",
-    "https://openalex.org/W3043253514",
-    "https://openalex.org/W3121276201",
-    "https://openalex.org/W4243324027",
-    "https://openalex.org/W4249924107",
-    "https://openalex.org/W4298185589"
+    "https://openalex.org/W1551003015",
+    "https://openalex.org/W1977145788",
+    "https://openalex.org/W1993841658",
+    "https://openalex.org/W2015968276",
+    "https://openalex.org/W2016730140",
+    "https://openalex.org/W2041946752",
+    "https://openalex.org/W2081717017",
+    "https://openalex.org/W2103053251",
+    "https://openalex.org/W2115576090",
+    "https://openalex.org/W2123785891",
+    "https://openalex.org/W2125313549",
+    "https://openalex.org/W2135839350",
+    "https://openalex.org/W2135899575",
+    "https://openalex.org/W2156545174",
+    "https://openalex.org/W2997960800",
+    "https://openalex.org/W3011865677",
+    "https://openalex.org/W3093851237",
+    "https://openalex.org/W3122152812",
+    "https://openalex.org/W3123340585",
+    "https://openalex.org/W3124550172",
+    "https://openalex.org/W3126065285",
+    "https://openalex.org/W4233461763",
+    "https://openalex.org/W4235197618"
    ],
    "related_works": [
-    "https://openalex.org/W2600909381",
-    "https://openalex.org/W7072021202",
-    "https://openalex.org/W7095891988",
-    "https://openalex.org/W6992828997",
-    "https://openalex.org/W2025353478",
-    "https://openalex.org/W2147478345",
-    "https://openalex.org/W7098966382",
-    "https://openalex.org/W4214812127",
-    "https://openalex.org/W4299677854",
-    "https://openalex.org/W2980194108"
+    "https://openalex.org/W2801903511",
+    "https://openalex.org/W2014335792",
+    "https://openalex.org/W3023633440",
+    "https://openalex.org/W1577980553",
+    "https://openalex.org/W2201950604",
+    "https://openalex.org/W2254313430",
+    "https://openalex.org/W2728117686",
+    "https://openalex.org/W2916605894",
+    "https://openalex.org/W2911561441"
    ],
    "abstract_inverted_index": {
-    "The": [
-     0,
-     13
+    "Standard": [
+     0
     ],
-    "present": [
+    "economic": [
      1
     ],
-    "research": [
+    "theories": [
      2
     ],
-    "investigated": [
-     3
+    "of": [
+     3,
+     28,
+     57,
+     75,
+     161
     ],
-    "the": [
-     4,
-     62,
-     79
+    "saving": [
+     4
     ],
-    "persuasive": [
+    "implicitly": [
      5
     ],
-    "impact": [
+    "assume": [
      6
     ],
-    "and": [
-     7,
-     22
-    ],
-    "detectability": [
-     8
-    ],
-    "of": [
-     9,
-     31,
-     95
-    ],
-    "normative": [
-     10,
-     26,
-     58,
-     80,
-     88
-    ],
-    "social": [
-     11,
-     59
-    ],
-    "influence.": [
-     12
-    ],
-    "first": [
-     14
-    ],
-    "study": [
-     15
-    ],
-    "surveyed": [
-     16
-    ],
-    "810": [
-     17
-    ],
-    "Californians": [
-     18
-    ],
-    "about": [
-     19
-    ],
-    "energy": [
-     20
-    ],
-    "conservation": [
-     21,
-     49
-    ],
-    "found": [
-     23
-    ],
     "that": [
-     24,
-     57,
-     87,
-     98
-    ],
-    "descriptive": [
-     25
-    ],
-    "beliefs": [
-     27
-    ],
-    "were": [
-     28,
-     34
-    ],
-    "more": [
-     29
-    ],
-    "predictive": [
-     30
-    ],
-    "behavior": [
-     32,
-     66
-    ],
-    "than": [
-     33
-    ],
-    "other": [
-     35,
-     71
-    ],
-    "relevant": [
-     36
-    ],
-    "beliefs,": [
-     37
-    ],
-    "even": [
-     38,
-     75
-    ],
-    "though": [
-     39,
-     76
-    ],
-    "respondents": [
-     40,
-     77
-    ],
-    "rated": [
-     41,
-     78
-    ],
-    "such": [
-     42
-    ],
-    "norms": [
-     43
-    ],
-    "as": [
-     44,
-     82
-    ],
-    "least": [
-     45,
-     83
-    ],
-    "important": [
-     46
-    ],
-    "in": [
-     47,
-     65
-    ],
-    "their": [
-     48,
-     99
-    ],
-    "decisions.": [
-     50
-    ],
-    "Study": [
-     51
-    ],
-    "2,": [
-     52
-    ],
-    "a": [
-     53,
-     92
-    ],
-    "field": [
-     54
-    ],
-    "experiment,": [
-     55
-    ],
-    "showed": [
-     56
-    ],
-    "influence": [
-     60,
-     100
-    ],
-    "produced": [
-     61
-    ],
-    "greatest": [
-     63
-    ],
-    "change": [
-     64
-    ],
-    "compared": [
-     67
-    ],
-    "to": [
-     68,
-     73
-    ],
-    "information": [
-     69,
-     81
-    ],
-    "highlighting": [
+     7,
      70
     ],
-    "reasons": [
-     72
+    "households": [
+     8
     ],
-    "conserve,": [
+    "have": [
+     9,
+     109
+    ],
+    "the": [
+     10,
+     15,
+     20,
+     24,
+     29,
+     65,
+     68,
+     73,
+     80,
+     118,
+     151,
+     158,
+     178
+    ],
+    "cognitive": [
+     11
+    ],
+    "ability": [
+     12
+    ],
+    "to": [
+     13,
+     22,
+     86,
+     93,
+     97,
+     114,
+     132,
+     164,
+     173,
+     193
+    ],
+    "solve": [
+     14
+    ],
+    "relevant": [
+     16,
+     119
+    ],
+    "optimization": [
+     17
+    ],
+    "problem": [
+     18
+    ],
+    "and": [
+     19,
+     67,
+     95,
+     106,
+     140,
+     191,
+     197
+    ],
+    "willpower": [
+     21
+    ],
+    "execute": [
+     23
+    ],
+    "optimal": [
+     25,
+     44
+    ],
+    "plan.": [
+     26
+    ],
+    "Both": [
+     27
+    ],
+    "implicit": [
+     30
+    ],
+    "assumptions": [
+     31
+    ],
+    "are": [
+     32,
+     126,
+     130,
+     176
+    ],
+    "suspect.": [
+     33
+    ],
+    "Even": [
+     34
+    ],
+    "among": [
+     35
+    ],
+    "economists,": [
+     36
+    ],
+    "few": [
+     37
+    ],
+    "spend": [
+     38
+    ],
+    "much": [
+     39,
+     92
+    ],
+    "time": [
+     40
+    ],
+    "calculating": [
+     41
+    ],
+    "a": [
+     42,
+     88,
+     103,
+     123
+    ],
+    "personal": [
+     43
+    ],
+    "savings": [
+     45,
+     89,
+     195
+    ],
+    "rate.": [
+     46
+    ],
+    "Instead,": [
+     47
+    ],
+    "most": [
+     48,
+     107
+    ],
+    "people": [
+     49
+    ],
+    "cope": [
+     50
+    ],
+    "by": [
+     51
+    ],
+    "adopting": [
+     52
+    ],
+    "simple": [
+     53
+    ],
+    "heuristics,": [
+     54
+    ],
+    "or": [
+     55
+    ],
+    "rules": [
+     56
+    ],
+    "thumb.": [
+     58
+    ],
+    "In": [
+     59,
+     146
+    ],
+    "this": [
+     60
+    ],
+    "paper,": [
+     61
+    ],
+    "we": [
+     62
+    ],
+    "investigate": [
+     63
+    ],
+    "both": [
+     64
+    ],
+    "heuristics": [
+     66
+    ],
+    "biases": [
+     69
+    ],
+    "emerge": [
+     71
+    ],
+    "in": [
+     72,
+     116,
+     185
+    ],
+    "area": [
      74
     ],
-    "motivating.": [
+    "retirement": [
+     76,
+     101,
+     166
+    ],
+    "savings.": [
+     77
+    ],
+    "We": [
+     78,
+     156
+    ],
+    "examine": [
+     79
+    ],
+    "decisions": [
+     81
+    ],
+    "employees": [
+     82,
+     108
+    ],
+    "make": [
+     83,
+     137
+    ],
+    "about": [
      84
     ],
-    "Results": [
+    "whether": [
      85
     ],
-    "show": [
-     86
+    "join": [
+     87,
+     133
     ],
-    "messages": [
-     89
-    ],
-    "can": [
+    "plan,": [
      90
     ],
-    "be": [
-     91
-    ],
-    "powerful": [
-     93
-    ],
-    "lever": [
-     94
-    ],
-    "persuasion": [
+    "how": [
+     91,
      96
     ],
-    "but": [
-     97
+    "contribute,": [
+     94
+    ],
+    "invest.": [
+     98
+    ],
+    "Saving": [
+     99
+    ],
+    "for": [
+     100
     ],
     "is": [
-     101
-    ],
-    "underdetected.": [
      102
+    ],
+    "difficult": [
+     104
+    ],
+    "problem,": [
+     105
+    ],
+    "little": [
+     110
+    ],
+    "training": [
+     111
+    ],
+    "upon": [
+     112
+    ],
+    "which": [
+     113
+    ],
+    "draw": [
+     115
+    ],
+    "making": [
+     117
+    ],
+    "decisions.": [
+     120
+    ],
+    "Perhaps": [
+     121
+    ],
+    "as": [
+     122
+    ],
+    "result,": [
+     124
+    ],
+    "investors": [
+     125
+    ],
+    "relatively": [
+     127
+    ],
+    "passive.": [
+     128
+    ],
+    "They": [
+     129
+    ],
+    "slow": [
+     131
+    ],
+    "advantageous": [
+     134
+    ],
+    "plans;": [
+     135
+    ],
+    "they": [
+     136,
+     141,
+     148,
+     153
+    ],
+    "infrequent": [
+     138
+    ],
+    "changes;": [
+     139
+    ],
+    "adopt": [
+     142
+    ],
+    "naive": [
+     143
+    ],
+    "diversification": [
+     144
+    ],
+    "strategies.": [
+     145
+    ],
+    "short,": [
+     147
+    ],
+    "need": [
+     149
+    ],
+    "all": [
+     150
+    ],
+    "help": [
+     152,
+     174
+    ],
+    "can": [
+     154
+    ],
+    "get.": [
+     155
+    ],
+    "discuss": [
+     157
+    ],
+    "possible": [
+     159
+    ],
+    "role": [
+     160
+    ],
+    "interventions": [
+     162
+    ],
+    "aiming": [
+     163
+    ],
+    "improve": [
+     165
+    ],
+    "decision": [
+     167
+    ],
+    "making.": [
+     168
+    ],
+    "Fortunately,": [
+     169
+    ],
+    "many": [
+     170
+    ],
+    "effective": [
+     171
+    ],
+    "ways": [
+     172
+    ],
+    "participants": [
+     175
+    ],
+    "also": [
+     177
+    ],
+    "least": [
+     179
+    ],
+    "costly": [
+     180
+    ],
+    "interventions:": [
+     181
+    ],
+    "namely,": [
+     182
+    ],
+    "small": [
+     183
+    ],
+    "changes": [
+     184
+    ],
+    "plan": [
+     186
+    ],
+    "design,": [
+     187
+    ],
+    "sensible": [
+     188
+    ],
+    "default": [
+     189
+    ],
+    "options,": [
+     190
+    ],
+    "opportunities": [
+     192
+    ],
+    "increase": [
+     194
+    ],
+    "rates": [
+     196
+    ],
+    "rebalance": [
+     198
+    ],
+    "portfolios": [
+     199
+    ],
+    "automatically.": [
+     200
     ]
    },
-   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2077676995",
+   "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2134235713",
    "counts_by_year": [
     {
      "year": 2026,
-     "cited_by_count": 125
+     "cited_by_count": 73
     },
     {
      "year": 2025,
-     "cited_by_count": 171
+     "cited_by_count": 76
     },
     {
      "year": 2024,
-     "cited_by_count": 150
+     "cited_by_count": 70
     },
     {
      "year": 2023,
-     "cited_by_count": 175
+     "cited_by_count": 79
     },
     {
      "year": 2022,
-     "cited_by_count": 135
+     "cited_by_count": 67
     },
     {
      "year": 2021,
-     "cited_by_count": 160
+     "cited_by_count": 81
     },
     {
      "year": 2020,
-     "cited_by_count": 150
+     "cited_by_count": 69
     },
     {
      "year": 2019,
-     "cited_by_count": 169
+     "cited_by_count": 71
     },
     {
      "year": 2018,
-     "cited_by_count": 158
+     "cited_by_count": 83
     },
     {
      "year": 2017,
-     "cited_by_count": 151
+     "cited_by_count": 55
     },
     {
      "year": 2016,
-     "cited_by_count": 153
+     "cited_by_count": 80
     },
     {
      "year": 2015,
-     "cited_by_count": 167
+     "cited_by_count": 79
     },
     {
      "year": 2014,
-     "cited_by_count": 136
+     "cited_by_count": 70
     },
     {
      "year": 2013,
-     "cited_by_count": 101
+     "cited_by_count": 55
     },
     {
      "year": 2012,
-     "cited_by_count": 84
+     "cited_by_count": 49
     }
    ],
-   "updated_date": "2026-11-30T10:53:49.223530",
+   "updated_date": "2026-12-07T08:38:52.554165",
    "created_date": "2016-06-24T00:00:00"
   }
  ]

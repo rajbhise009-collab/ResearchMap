@@ -1,0 +1,169 @@
+{
+  "paper_id": "openalex:W7159630036",
+  "claims": [
+    {
+      "id": "openalex:W7159630036:c1",
+      "paper_id": "openalex:W7159630036",
+      "text": "FairMind computes closed-form causal fairness effects from observational data under the standard fairness model assumptions.",
+      "type": "method",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7159630036:c2",
+      "paper_id": "openalex:W7159630036",
+      "text": "When mediators are conditionally independent given treatment and confounders in a linear structural causal model, the indirect effect decomposition across mediators is invariant to topological ordering.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7159630036:c3",
+      "paper_id": "openalex:W7159630036",
+      "text": "Total causal effect decomposes additively across adjacent pairs of ordered categories for ordinal protected features.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7159630036:c4",
+      "paper_id": "openalex:W7159630036",
+      "text": "FairMind paired with an LLM required 5,673 tokens on the Student-Mat dataset, compared to 15,150 tokens consumed by a pure-LLM approach on raw data.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7159630036:c5",
+      "paper_id": "openalex:W7159630036",
+      "text": "Direct LLM reporting from raw data produced inaccurate total effect calculations and incorrect mediator contributions on the Student-Mat dataset.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7159630036:c6",
+      "paper_id": "openalex:W7159630036",
+      "text": "Directly processing raw tabular datasets of thousands of instances or more via LLM prompts proved computationally infeasible.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7159630036:e1",
+      "claim_id": "openalex:W7159630036:c1",
+      "description": "The authors state that given a dataset and variable roles, FairMind implements closed-form computation of causal effects based on the standard fairness model identification formulae.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W7159630036:e2",
+      "claim_id": "openalex:W7159630036:c2",
+      "description": "Theorem 1 and its algebraic proof show that under mediator conditional independence given X and Z in linear SCMs, each mediator's contribution reduces strictly to an expression independent of topological ordering.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W7159630036:e3",
+      "claim_id": "openalex:W7159630036:c3",
+      "description": "Equation (19) establishes the stepwise telescoping decomposition of total effect TEx0,xn-1(y) into the sum of TExk,xk+1(y) across ordered states of X.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7159630036:e4",
+      "claim_id": "openalex:W7159630036:c4",
+      "description": "In Section 5, experimental token usage for the 395-instance Student-Mat dataset shows our approach required 5,673 tokens, while the pure-LLM approach required 15,150 tokens.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W7159630036:e5",
+      "claim_id": "openalex:W7159630036:c5",
+      "description": "Figure 5 and Section 5 highlight discrepancies where pure LLM stated mediator study time contributes negligibly/negatively and calculated incorrect TE, whereas FairMind computed DE=0.1119 and positive IE=0.0492.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7159630036:e6",
+      "claim_id": "openalex:W7159630036:c6",
+      "description": "Section 5 notes that while a 395-instance dataset could be processed, applying the pure-LLM approach to larger datasets (thousands of instances or more) proved infeasible.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7159630036:m1",
+      "paper_id": "openalex:W7159630036",
+      "name": "FairMind Causal Fairness Pipeline",
+      "description": "A causal fairness analysis framework that fits a Bayesian network under standard fairness model assumptions, computes closed-form effect decompositions, and prompts an LLM with structured JSON to generate plain-text and LaTeX reports.",
+      "datasets": [
+        "UCI Adult Census",
+        "Student-Mat"
+      ],
+      "conditions": [
+        "Standard Fairness Model (SFM) graph assumptions",
+        "Laplace smoothing with pseudo-count alpha = 1",
+        "Bayesian network inference via pgmpy",
+        "gpt-05-mini reporting model with high reasoning effort",
+        "Dual-prompt architecture with Markdown system prompt and JSON user input"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7159630036:l1",
+      "paper_id": "openalex:W7159630036",
+      "text": "Most AutoML frameworks do not account for potential fairness issues in training data or model predictions.",
+      "normalized_category": "automl-fairness-omission",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7159630036:l2",
+      "paper_id": "openalex:W7159630036",
+      "text": "The framework requires users to manually specify the target variable, protected feature, mediators, and confounders.",
+      "normalized_category": "manual-graph-specification",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7159630036:l3",
+      "paper_id": "openalex:W7159630036",
+      "text": "Averaging pairwise effects across non-binary protected feature sets can result in sign cancellations that mask disparities.",
+      "normalized_category": "sign-cancellation-aggregation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7159630036:l4",
+      "paper_id": "openalex:W7159630036",
+      "text": "The spurious effect decomposition across multiple confounders is order-dependent because conditioning is performed sequentially on progressively larger subsets.",
+      "normalized_category": "order-dependence-confounders",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7159630036:l5",
+      "paper_id": "openalex:W7159630036",
+      "text": "Providing raw tabular datasets directly to an LLM poses privacy risks when sensitive fairness attributes are involved.",
+      "normalized_category": "llm-privacy-risks",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7159630036:f1",
+      "paper_id": "openalex:W7159630036",
+      "text": "Incorporate causal structural learning algorithms to automatically distinguish between mediators and confounders and prune irrelevant features.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7159630036:f2",
+      "paper_id": "openalex:W7159630036",
+      "text": "Improve the LLM reporting module using automated prompt optimisation techniques.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7159630036:f3",
+      "paper_id": "openalex:W7159630036",
+      "text": "Relax standard fairness model assumptions to handle partially identifiable queries and develop automated fairness mitigation methods.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-07T17:20:20.420202Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

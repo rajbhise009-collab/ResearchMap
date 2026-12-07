@@ -1,5 +1,5 @@
 {
-  "n": 104,
+  "n": 117,
   "items": [
     {
       "from_claim_id": "openalex:W2788235370:c3",
@@ -1040,6 +1040,136 @@
       "b_paper_id": "openalex:W7221031988",
       "b_text": "Social media use has a very small linear association with depression outcomes in young people (pooled r = .08, 95% CI [0.04, 0.11]).",
       "explanation": "The claims evaluate different constructs, with one examining a specific negative online experience (relational information pollution) and the other evaluating overall social media use."
+    },
+    {
+      "from_claim_id": "openalex:W7134956781:c9",
+      "to_claim_id": "openalex:W7221031988:c4",
+      "similarity": 0.8302567601203918,
+      "a_paper_id": "openalex:W7134956781",
+      "a_text": "Social media usage duration positively predicts depression scores.",
+      "b_paper_id": "openalex:W7221031988",
+      "b_text": "Duration of follow-up does not moderate the effect of social media use on depression outcomes.",
+      "explanation": "Claim A addresses the duration of social media usage, whereas Claim B addresses the duration of study follow-up as a potential moderator."
+    },
+    {
+      "from_claim_id": "openalex:W7134956781:c10",
+      "to_claim_id": "openalex:W7221031988:c5",
+      "similarity": 0.8265472650527954,
+      "a_paper_id": "openalex:W7134956781",
+      "a_text": "Purpose of social media use does not significantly predict depression scores.",
+      "b_paper_id": "openalex:W7221031988",
+      "b_text": "Mean age of sample does not moderate the effect of social media use on depression outcomes.",
+      "explanation": "Claim A addresses whether the specific purpose of social media use predicts depression, whereas Claim B investigates whether sample mean age moderates the link between social media use and depression."
+    },
+    {
+      "from_claim_id": "openalex:W2957614298:c2",
+      "to_claim_id": "openalex:W7134956781:c10",
+      "similarity": 0.824732780456543,
+      "a_paper_id": "openalex:W2957614298",
+      "a_text": "Increased social media use is associated with higher depressive symptoms across individuals.",
+      "b_paper_id": "openalex:W7134956781",
+      "b_text": "Purpose of social media use does not significantly predict depression scores.",
+      "explanation": "One claim addresses the overall amount of social media use while the other addresses the specific purpose of use, representing distinct constructs that neither support nor contradict each other."
+    },
+    {
+      "from_claim_id": "openalex:W7134956781:c1",
+      "to_claim_id": "openalex:W7223188562:c5",
+      "similarity": 0.8217642903327942,
+      "a_paper_id": "openalex:W7134956781",
+      "a_text": "Social media usage duration positively predicts FoMO levels among Instagram users.",
+      "b_paper_id": "openalex:W7223188562",
+      "b_text": "Psychological strain associated with FoMO leads to compulsive social media use.",
+      "explanation": "The claims examine different directional relationships and distinct constructs, with one focusing on usage duration predicting FoMO and the other on FoMO-related strain leading to compulsive use."
+    },
+    {
+      "from_claim_id": "openalex:W7134956781:c2",
+      "to_claim_id": "openalex:W7225455603:c6",
+      "similarity": 0.819575309753418,
+      "a_paper_id": "openalex:W7134956781",
+      "a_text": "Upward social comparison positively predicts FoMO levels.",
+      "b_paper_id": "openalex:W7225455603",
+      "b_text": "Constant access to idealized images of peers stimulates upward social comparison.",
+      "explanation": "While both claims involve upward social comparison, one examines its causes while the other examines its effects on FoMO, neither directly supporting nor contradicting each other."
+    },
+    {
+      "from_claim_id": "openalex:W7134956781:c10",
+      "to_claim_id": "openalex:W7221031988:c4",
+      "similarity": 0.8186577558517456,
+      "a_paper_id": "openalex:W7134956781",
+      "a_text": "Purpose of social media use does not significantly predict depression scores.",
+      "b_paper_id": "openalex:W7221031988",
+      "b_text": "Duration of follow-up does not moderate the effect of social media use on depression outcomes.",
+      "explanation": "Claim A addresses whether the specific purpose of social media use predicts depression scores, while Claim B examines whether study follow-up duration moderates the overall effect of social media use on depression."
+    },
+    {
+      "from_claim_id": "openalex:W7134956781:c2",
+      "to_claim_id": "openalex:W7222007007:c2",
+      "similarity": 0.8174483776092529,
+      "a_paper_id": "openalex:W7134956781",
+      "a_text": "Upward social comparison positively predicts FoMO levels.",
+      "b_paper_id": "openalex:W7222007007",
+      "b_text": "Upward social comparison mediates the relationship between social media use and appearance anxiety.",
+      "explanation": "The claims examine different outcomes of upward social comparison\u2014FoMO versus appearance anxiety\u2014and therefore neither support nor contradict each other."
+    },
+    {
+      "from_claim_id": "openalex:W2531561814:c5",
+      "to_claim_id": "openalex:W7134956781:c10",
+      "similarity": 0.8143942952156067,
+      "a_paper_id": "openalex:W2531561814",
+      "a_text": "Depression is negatively correlated with Facebook social support satisfaction, positive social comparison, number of Facebook friends, and perceived Facebook social connectedness.",
+      "b_paper_id": "openalex:W7134956781",
+      "b_text": "Purpose of social media use does not significantly predict depression scores.",
+      "explanation": "The claims evaluate different constructs of social media engagement, with one focusing on social connectedness and comparison while the other assesses the purpose of use."
+    },
+    {
+      "from_claim_id": "openalex:W7134956781:c2",
+      "to_claim_id": "openalex:W7223188562:c5",
+      "similarity": 0.8135455846786499,
+      "a_paper_id": "openalex:W7134956781",
+      "a_text": "Upward social comparison positively predicts FoMO levels.",
+      "b_paper_id": "openalex:W7223188562",
+      "b_text": "Psychological strain associated with FoMO leads to compulsive social media use.",
+      "explanation": "The claims examine different relationships involving FoMO, with one focusing on its antecedent (upward social comparison) and the other on its outcome (compulsive social media use)."
+    },
+    {
+      "from_claim_id": "openalex:W7134956781:c9",
+      "to_claim_id": "openalex:W7221031988:c5",
+      "similarity": 0.8127650022506714,
+      "a_paper_id": "openalex:W7134956781",
+      "a_text": "Social media usage duration positively predicts depression scores.",
+      "b_paper_id": "openalex:W7221031988",
+      "b_text": "Mean age of sample does not moderate the effect of social media use on depression outcomes.",
+      "explanation": "Claim A identifies a direct positive association between social media duration and depression, whereas Claim B addresses whether sample age acts as a moderator of social media's effect on depression."
+    },
+    {
+      "from_claim_id": "openalex:W7134956781:c2",
+      "to_claim_id": "openalex:W7222007007:c4",
+      "similarity": 0.8027363419532776,
+      "a_paper_id": "openalex:W7134956781",
+      "a_text": "Upward social comparison positively predicts FoMO levels.",
+      "b_paper_id": "openalex:W7222007007",
+      "b_text": "Upward social comparison and envy form a significant chain mediating pathway between social media use and appearance anxiety.",
+      "explanation": "While both claims involve upward social comparison, they examine its relationship with completely different psychological outcomes (FoMO versus a chain mediation to appearance anxiety) without directly reinforcing or contradicting each other."
+    },
+    {
+      "from_claim_id": "openalex:W7134956781:c6",
+      "to_claim_id": "openalex:W7225455603:c6",
+      "similarity": 0.8026653528213501,
+      "a_paper_id": "openalex:W7134956781",
+      "a_text": "Upward social comparison positively predicts depression scores.",
+      "b_paper_id": "openalex:W7225455603",
+      "b_text": "Constant access to idealized images of peers stimulates upward social comparison.",
+      "explanation": "The claims examine distinct relationships within the broader topic, with one linking upward social comparison to depression and the other linking idealized peer images to upward social comparison."
+    },
+    {
+      "from_claim_id": "openalex:W2513928994:c4",
+      "to_claim_id": "openalex:W7134956781:c12",
+      "similarity": 0.8014850616455078,
+      "a_paper_id": "openalex:W2513928994",
+      "a_text": "Depressed individuals are less likely to apply Instagram filters to their posted photographs than healthy individuals.",
+      "b_paper_id": "openalex:W7134956781",
+      "b_text": "Individuals using Instagram for more than 8 hours per day have significantly higher depression scores than users in lower duration categories.",
+      "explanation": "The claims address different aspects of Instagram engagement in relation to depression, focusing on photo filter usage versus total time spent on the platform."
     }
   ]
 }

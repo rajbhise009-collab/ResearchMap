@@ -1,5 +1,5 @@
 {
-  "n": 14,
+  "n": 16,
   "items": [
     {
       "from_claim_id": "openalex:W2576088228:c2",
@@ -140,6 +140,26 @@
       "b_paper_id": "openalex:W7220978122",
       "b_text": "Purchases of products classified as healthy during the visual condition did not differ significantly from the control condition.",
       "explanation": "The claims evaluate entirely different experimental comparisons (nudge versus nudge plus disclosure, compared to a visual nudge versus control), representing distinct interventions rather than a shared finding."
+    },
+    {
+      "from_claim_id": "openalex:W2077676995:c3",
+      "to_claim_id": "openalex:W2147478345:c2",
+      "similarity": 0.8057708740234375,
+      "a_paper_id": "openalex:W2077676995",
+      "a_text": "Normative social influence produced the greatest change in energy conservation behavior compared to information highlighting other reasons to conserve.",
+      "b_paper_id": "openalex:W2147478345",
+      "b_text": "A descriptive normative message detailing average neighborhood usage produces an undesirable boomerang effect in households with low baseline energy consumption.",
+      "explanation": "While both claims examine normative messaging in energy conservation, Claim A addresses its overall comparative effectiveness against other appeals, whereas Claim B identifies a specific subgroup boomerang effect, making them compatible but distinct findings."
+    },
+    {
+      "from_claim_id": "openalex:W2077676995:c4",
+      "to_claim_id": "openalex:W2147478345:c2",
+      "similarity": 0.8008641004562378,
+      "a_paper_id": "openalex:W2077676995",
+      "a_text": "Field experiment respondents rated normative information as least motivating among reasons to conserve.",
+      "b_paper_id": "openalex:W2147478345",
+      "b_text": "A descriptive normative message detailing average neighborhood usage produces an undesirable boomerang effect in households with low baseline energy consumption.",
+      "explanation": "Claim A addresses self-reported perceptions of how motivating normative information is, while Claim B addresses the actual behavioral outcome (a boomerang effect) of descriptive normative feedback on low-consumption households."
     }
   ]
 }

@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W2152436391",
+  "claims": [
+    {
+      "id": "openalex:W2152436391:c1",
+      "paper_id": "openalex:W2152436391",
+      "text": "A higher degree of adherence to the Mediterranean diet is associated with a reduction in total mortality.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152436391:c2",
+      "paper_id": "openalex:W2152436391",
+      "text": "Greater adherence to the Mediterranean diet is inversely associated with death due to coronary heart disease.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152436391:c3",
+      "paper_id": "openalex:W2152436391",
+      "text": "Greater adherence to the Mediterranean diet is inversely associated with death due to cancer.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152436391:c4",
+      "paper_id": "openalex:W2152436391",
+      "text": "Associations between individual food groups contributing to the Mediterranean-diet score and total mortality are generally not significant.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2152436391:e1",
+      "claim_id": "openalex:W2152436391:c1",
+      "description": "Adjusted hazard ratio for death associated with a two-point increment in the Mediterranean-diet score was 0.75 (95 percent confidence interval, 0.64 to 0.87) during a median of 44 months of follow-up.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2152436391:e2",
+      "claim_id": "openalex:W2152436391:c2",
+      "description": "Adjusted hazard ratio for death due to coronary heart disease associated with greater adherence was 0.67 (95 percent confidence interval, 0.47 to 0.94).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2152436391:e3",
+      "claim_id": "openalex:W2152436391:c3",
+      "description": "Adjusted hazard ratio for death due to cancer associated with greater adherence was 0.76 (95 percent confidence interval, 0.59 to 0.98).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2152436391:e4",
+      "claim_id": "openalex:W2152436391:c4",
+      "description": "In the prospective cohort analysis, associations between individual food groups contributing to the Mediterranean-diet score and total mortality were generally not statistically significant.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2152436391:m1",
+      "paper_id": "openalex:W2152436391",
+      "name": "10-point Mediterranean-diet scale with proportional-hazards regression",
+      "description": "A 10-point scale (ranging from 0 to 9) measuring adherence to the traditional Mediterranean diet applied to validated food-frequency questionnaire data and analyzed with proportional-hazards regression.",
+      "datasets": [
+        "Population-based prospective cohort of 22,043 Greek adults"
+      ],
+      "conditions": [
+        "Adjusted for age, sex, body-mass index, physical-activity level, and other potential confounders",
+        "Median follow-up of 44 months"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2152436391:l1",
+      "paper_id": "openalex:W2152436391",
+      "text": "Relevant data regarding the effect of adherence to a Mediterranean diet on longevity are limited.",
+      "normalized_category": "limited-prior-data",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-07T17:20:20.103112Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

@@ -1,5 +1,5 @@
 {
-  "n": 145,
+  "n": 154,
   "items": [
     {
       "from_claim_id": "openalex:W2549950368:c1",
@@ -1450,6 +1450,96 @@
       "b_paper_id": "openalex:W7162303005",
       "b_text": "Intense online communication with virtual friends was associated with poorer mental well-being among 15-year-olds (b = -0.61, 95% CI: -1.14, -0.08).",
       "explanation": "Both claims find that higher levels of online or electronic communication among adolescents are linked to lower psychological or mental well-being."
+    },
+    {
+      "from_claim_id": "openalex:W2908500884:c9",
+      "to_claim_id": "openalex:W7134956781:c9",
+      "similarity": 0.858409583568573,
+      "a_paper_id": "openalex:W2908500884",
+      "a_text": "Social media use of 5 or more hours daily retains an independent 11% higher depressive symptom score after adjusting for mediating factors.",
+      "b_paper_id": "openalex:W7134956781",
+      "b_text": "Social media usage duration positively predicts depression scores.",
+      "explanation": "Both claims independently find that longer durations of social media use are associated with increased depressive symptoms."
+    },
+    {
+      "from_claim_id": "openalex:W2908500884:c9",
+      "to_claim_id": "openalex:W7134956781:c12",
+      "similarity": 0.8466137647628784,
+      "a_paper_id": "openalex:W2908500884",
+      "a_text": "Social media use of 5 or more hours daily retains an independent 11% higher depressive symptom score after adjusting for mediating factors.",
+      "b_paper_id": "openalex:W7134956781",
+      "b_text": "Individuals using Instagram for more than 8 hours per day have significantly higher depression scores than users in lower duration categories.",
+      "explanation": "Both claims independently find that high levels of daily social media use are associated with significantly higher depression or depressive symptom scores."
+    },
+    {
+      "from_claim_id": "openalex:W2957614298:c2",
+      "to_claim_id": "openalex:W7134956781:c9",
+      "similarity": 0.8442036509513855,
+      "a_paper_id": "openalex:W2957614298",
+      "a_text": "Increased social media use is associated with higher depressive symptoms across individuals.",
+      "b_paper_id": "openalex:W7134956781",
+      "b_text": "Social media usage duration positively predicts depression scores.",
+      "explanation": "Both claims assert a positive association between greater social media use or duration and higher levels of depression."
+    },
+    {
+      "from_claim_id": "openalex:W2957614298:c4",
+      "to_claim_id": "openalex:W7134956781:c9",
+      "similarity": 0.8376396894454956,
+      "a_paper_id": "openalex:W2957614298",
+      "a_text": "Within-person annual increases in social media use are associated with concurrent increases in depressive symptoms.",
+      "b_paper_id": "openalex:W7134956781",
+      "b_text": "Social media usage duration positively predicts depression scores.",
+      "explanation": "Both claims independently find a positive association between the extent of social media use and depressive symptoms."
+    },
+    {
+      "from_claim_id": "openalex:W2908500884:c4",
+      "to_claim_id": "openalex:W7134956781:c12",
+      "similarity": 0.8348917961120605,
+      "a_paper_id": "openalex:W2908500884",
+      "a_text": "Girls spending 5 or more hours daily on social media show a 50% increase in depressive symptom scores compared to those using social media for 1 to <3 hours.",
+      "b_paper_id": "openalex:W7134956781",
+      "b_text": "Individuals using Instagram for more than 8 hours per day have significantly higher depression scores than users in lower duration categories.",
+      "explanation": "Both claims independently find that high amounts of daily social media use are associated with significantly higher depression scores compared to lower levels of use."
+    },
+    {
+      "from_claim_id": "openalex:W2031193130:c1",
+      "to_claim_id": "openalex:W7134956781:c9",
+      "similarity": 0.8233646154403687,
+      "a_paper_id": "openalex:W2031193130",
+      "a_text": "Prolonged use of social networking sites may be related to signs and symptoms of depression.",
+      "b_paper_id": "openalex:W7134956781",
+      "b_text": "Social media usage duration positively predicts depression scores.",
+      "explanation": "Both claims assert a positive association between the duration of social media use and depressive symptoms."
+    },
+    {
+      "from_claim_id": "openalex:W7134956781:c9",
+      "to_claim_id": "openalex:W7223247033:c8",
+      "similarity": 0.8205495476722717,
+      "a_paper_id": "openalex:W7134956781",
+      "a_text": "Social media usage duration positively predicts depression scores.",
+      "b_paper_id": "openalex:W7223247033",
+      "b_text": "Sleep duration was negatively correlated with the synthetic depression label (r = -.191, p < .001), while daily social media use was positively correlated with it (r = .175, p < .001).",
+      "explanation": "Both claims find a positive relationship between the duration of social media use and measures of depression."
+    },
+    {
+      "from_claim_id": "openalex:W2751422871:c3",
+      "to_claim_id": "openalex:W7134956781:c7",
+      "similarity": 0.8145391345024109,
+      "a_paper_id": "openalex:W2751422871",
+      "a_text": "Adolescent anxiety and depressive symptoms are highest among adolescents with both a relatively high number of parent-reported social media accounts and relatively high FoMO.",
+      "b_paper_id": "openalex:W7134956781",
+      "b_text": "FoMO positively predicts depression scores.",
+      "explanation": "Both claims indicate a positive association between fear of missing out (FoMO) and depressive symptoms."
+    },
+    {
+      "from_claim_id": "openalex:W2751422871:c3",
+      "to_claim_id": "openalex:W7134956781:c3",
+      "similarity": 0.8054917454719543,
+      "a_paper_id": "openalex:W2751422871",
+      "a_text": "Adolescent anxiety and depressive symptoms are highest among adolescents with both a relatively high number of parent-reported social media accounts and relatively high FoMO.",
+      "b_paper_id": "openalex:W7134956781",
+      "b_text": "Depression scores positively predict FoMO levels.",
+      "explanation": "Both claims mutually reinforce each other by identifying a positive association between depressive symptoms and fear of missing out (FoMO)."
     }
   ]
 }

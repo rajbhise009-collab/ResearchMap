@@ -1,0 +1,131 @@
+{
+  "paper_id": "openalex:W7238865382",
+  "claims": [
+    {
+      "id": "openalex:W7238865382:c1",
+      "paper_id": "openalex:W7238865382",
+      "text": "Algorithmic decision-making challenges the effective protection of equality and non-discrimination under European law.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238865382:c2",
+      "paper_id": "openalex:W7238865382",
+      "text": "Algorithmic fairness is a broader normative concept than discrimination in the legal sense.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238865382:c3",
+      "paper_id": "openalex:W7238865382",
+      "text": "Existing legal protections against algorithmic unfairness feature gaps across substantive legal protection, difficulties in accessing information and proving discrimination, and shortcomings in supervision and enforcement.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238865382:c4",
+      "paper_id": "openalex:W7238865382",
+      "text": "Deficiencies in existing equality frameworks do not justify recognizing a self-standing fundamental right to algorithmic fairness in EU law.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238865382:c5",
+      "paper_id": "openalex:W7238865382",
+      "text": "Recognizing a fundamental right to algorithmic fairness would not overcome the limitations arising from the Charter of Fundamental Rights' field of application.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238865382:c6",
+      "paper_id": "openalex:W7238865382",
+      "text": "Recognizing a fundamental right to algorithmic fairness would not resolve practical obstacles to enforcing existing guarantees.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238865382:c7",
+      "paper_id": "openalex:W7238865382",
+      "text": "Targeted legislative measures, stronger procedural safeguards, and more effective enforcement offer a more appropriate response to algorithmic unfairness than establishing a new fundamental right.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7238865382:e1",
+      "claim_id": "openalex:W7238865382:c1",
+      "description": "The authors state that algorithmic decision-making challenges the effective protection of equality and non-discrimination under European law.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7238865382:e2",
+      "claim_id": "openalex:W7238865382:c2",
+      "description": "The analysis distinguishes algorithmic fairness as a broader normative concept from discrimination in the legal sense, examining dimensions including unjustified algorithmic differentiation, statistical generalisation, unequal accuracy, and representational harms.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7238865382:e3",
+      "claim_id": "openalex:W7238865382:c3",
+      "description": "The doctrinal analysis identifies three specific categories of protection gaps: limitations in substantive legal protection, difficulties in accessing information and proving discrimination, and shortcomings in supervision and enforcement.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7238865382:e4",
+      "claim_id": "openalex:W7238865382:c4",
+      "description": "The study argues that identified deficiencies do not necessarily justify recognising a new fundamental right to algorithmic fairness.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7238865382:e5",
+      "claim_id": "openalex:W7238865382:c5",
+      "description": "The article finds that recognizing such a right would not overcome the limitations arising from the Charter's field of application.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7238865382:e6",
+      "claim_id": "openalex:W7238865382:c6",
+      "description": "The paper finds that creating a new right would fail to resolve practical obstacles to enforcing existing legal guarantees.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7238865382:e7",
+      "claim_id": "openalex:W7238865382:c7",
+      "description": "The article concludes that targeted legislative measures, stronger procedural safeguards, and more effective enforcement currently offer a more appropriate response to algorithmic unfairness.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7238865382:m1",
+      "paper_id": "openalex:W7238865382",
+      "name": "Doctrinal legal analysis",
+      "description": "Analyses existing European and international guarantees, relevant case law, and the regulatory framework established by the AI Act.",
+      "datasets": [],
+      "conditions": [
+        "European and international legal guarantees",
+        "Relevant case law",
+        "EU AI Act regulatory framework"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7238865382:l1",
+      "paper_id": "openalex:W7238865382",
+      "text": "Current legal frameworks exhibit limitations in substantive legal protection, difficulties in accessing information and proving discrimination, and shortcomings in supervision and enforcement regarding algorithmic systems.",
+      "normalized_category": "existing-legal-framework-limitations",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-07T17:20:20.420707Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W7130710801",
+  "claims": [
+    {
+      "id": "openalex:W7130710801:c1",
+      "paper_id": "openalex:W7130710801",
+      "text": "Automated appointment reminders increased pneumococcal vaccination coverage in medically at-risk adults compared to usual care (4.1% vs 0.9%, adjusted OR 4.84, 95% CI 2.77-8.46, NNT = 31).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7130710801:c2",
+      "paper_id": "openalex:W7130710801",
+      "text": "Receiving an SMS reminder 1 hour prior to a GP appointment was associated with the highest pneumococcal vaccine uptake (adjusted OR 7.22, 95% CI 4.20-12.40, NNT = 20).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7130710801:c3",
+      "paper_id": "openalex:W7130710801",
+      "text": "Combining a 1-hour pre-appointment reminder with a funded vaccine tripled pneumococcal vaccine uptake, reaching 11.1% coverage (p = 0.039).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7130710801:e1",
+      "claim_id": "openalex:W7130710801:c1",
+      "description": "After the intervention, intervention group coverage was higher than control practices (4.1% vs 0.9%; ORadj 4.84 [95% CI 2.77;8.46]; number necessary to treat = 31).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7130710801:e2",
+      "claim_id": "openalex:W7130710801:c2",
+      "description": "Receiving an SMS 1 h prior to an appointment was associated with the highest uptake (ORadj 7.22 (95% CI 4.20, 12.40, number necessary to treat = 20).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7130710801:e3",
+      "claim_id": "openalex:W7130710801:c3",
+      "description": "Combining a 1h prior reminder with a funded vaccine tripled uptake, reaching coverage of 11.1% (p = 0.039).",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7130710801:m1",
+      "paper_id": "openalex:W7130710801",
+      "name": "Controlled non-randomised feasibility study with clinical software integration",
+      "description": "Installed software into GP clinical systems to detect patient eligibility and deliver automated booking and 1-hour pre-appointment SMS alerts alongside waiting-room printouts, evaluated via clustered logistic regression.",
+      "datasets": [
+        "Australian general practice clinical records"
+      ],
+      "conditions": [
+        "medically at-risk adults under 70 years",
+        "intervention practices with automated reminders vs control practices receiving usual care"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7130710801:l1",
+      "paper_id": "openalex:W7130710801",
+      "text": "The evaluation used a non-randomised trial design.",
+      "normalized_category": "non-randomized-design",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7130710801:l2",
+      "paper_id": "openalex:W7130710801",
+      "text": "Up-to-date pneumococcal vaccination coverage in medically at-risk Australian adults under 70 years has historically been suboptimal.",
+      "normalized_category": "suboptimal-baseline-coverage",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-07T17:20:20.759396Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}
