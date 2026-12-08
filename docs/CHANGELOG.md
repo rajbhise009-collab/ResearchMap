@@ -2,6 +2,20 @@
 
 One entry per weekly growth run (newest first).
 
+## 2026-12-08 (republished grow/2026-12-07)
+
+- diet-and-mortality: results shown 15 -> 15 (+0 new, -0 no longer shown); 0 flagged disagreements (not yet checked)
+- ml-fairness: results shown 71 -> 70 (+0 new, -1 no longer shown); 0 flagged disagreements (not yet checked); 3 set-aside item(s) dropped (never shown)
+-   - no longer shown: opp-ml-fairness-orphan-openalex-w2892038960-f3 — open question answered: the later paper W7159630036 was judged to address it (addressed); an open question a later paper addresses is no longer open (docs/opportunity-criteria.md)
+-   - dropped (was set_aside, never shown): opp-ml-fairness-hole-w7225077727-w4402747641 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+-   - dropped (was set_aside, never shown): opp-ml-fairness-hole-w3101206394-w3167179910 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+-   - dropped (was set_aside, never shown): opp-ml-fairness-hole-w2809878087-w3167179910 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+- nudge-effectiveness: results shown 10 -> 10 (+0 new, -0 no longer shown); 0 flagged disagreements (not yet checked); 1 set-aside item(s) dropped (never shown)
+-   - dropped (was set_aside, never shown): opp-nudge-effectiveness-hole-w1971422590-w3125531654 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+- social-media-teen-mental-health: results shown 33 -> 35 (+2 new, -0 no longer shown); 0 flagged disagreements (not yet checked); 2 set-aside item(s) dropped (never shown)
+-   - dropped (was set_aside, never shown): opp-social-media-teen-mental-health-hole-w2289545039-w2609940642 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+-   - dropped (was set_aside, never shown): opp-social-media-teen-mental-health-hole-w2030386269-w2289545039 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+
 ## 2026-11-30
 
 - diet-and-mortality: 2 papers added

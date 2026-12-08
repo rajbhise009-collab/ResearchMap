@@ -149,6 +149,11 @@ def _growth(slug: str) -> dict:
     return {"grows": True, "added": len(added), "last_added": max(added) if added else None}
 
 
+def _retired_results(d) -> int:
+    ch = d / "changes.json"
+    return sum(1 for c in _j(ch).get("items", []) if c.get("kind") == "result") if ch.exists() else 0
+
+
 def build() -> dict:
     manifest = _j(PUB / "libraries.json")
     builds = _builds()
@@ -171,6 +176,10 @@ def build() -> dict:
             "gap_cards": visible,
             "results": results,
             "results_total": total,
+            # results ever listed: shown now + retired (their pages stay live
+            # with a dated status line; backend/app/api/retirement.py). The
+            # claims guard counts these, so normal growth cannot trip it.
+            "results_including_retired": total + _retired_results(d),
             "set_aside_total": aside,
             "growth": _growth(lib["slug"]),
             "check_line": _check_line(dc),

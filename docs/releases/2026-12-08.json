@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-08",
+ "parent_commit": "9ec0b692023d0da6693b75bf5ef163bf4beef33b",
+ "libraries": {
+  "llm-calibration": {
+   "papers": 113,
+   "results": 66,
+   "set_aside": 10,
+   "flagged_not_checked": 0,
+   "opportunities_sha256": "7f21e33111392ad66f50d9c30db00a5660a9d29dfd1bc696f52798beeb05b809"
+  },
+  "diet-and-mortality": {
+   "papers": 108,
+   "results": 15,
+   "set_aside": 5,
+   "flagged_not_checked": 0,
+   "opportunities_sha256": "0a567cba47de8a2e028c5da57c5f80f154e06432da010721f40edce375208e69"
+  },
+  "ml-fairness": {
+   "papers": 123,
+   "results": 70,
+   "set_aside": 11,
+   "flagged_not_checked": 0,
+   "opportunities_sha256": "adedf257ebd891a88cd88a78602bd68f50f300a7e86be0c657fef1da69f7a1ea"
+  },
+  "nudge-effectiveness": {
+   "papers": 49,
+   "results": 10,
+   "set_aside": 0,
+   "flagged_not_checked": 0,
+   "opportunities_sha256": "97544d2b46c23e7f98b83f4c5b11aae9e7e53df8619dd4de5907597e50625298"
+  },
+  "social-media-teen-mental-health": {
+   "papers": 117,
+   "results": 35,
+   "set_aside": 7,
+   "flagged_not_checked": 3,
+   "opportunities_sha256": "17e788ef9ed198b31ce721c04355aab54b362ee5c1845577b0499a111f799bfa"
+  }
+ },
+ "ledger_inr": 1354.065,
+ "ledger_cap_inr": 1450.0,
+ "gates": [
+  {
+   "gate": "typecheck",
+   "ok": true
+  },
+  {
+   "gate": "production build (+ consistency before and after)",
+   "ok": true
+  },
+  {
+   "gate": "full tests",
+   "ok": true
+  },
+  {
+   "gate": "docs check",
+   "ok": true
+  },
+  {
+   "gate": "consistency script",
+   "ok": true
+  },
+  {
+   "gate": "banned-phrase tests",
+   "ok": true
+  },
+  {
+   "gate": "search regression suite",
+   "ok": true
+  },
+  {
+   "gate": "hardening tests (Part 3)",
+   "ok": true
+  },
+  {
+   "gate": "browser hunt (Part 3)",
+   "ok": true
+  },
+  {
+   "gate": "smoke checks on the build",
+   "ok": true
+  },
+  {
+   "gate": "application claims + frozen URLs (built site)",
+   "ok": true
+  }
+ ],
+ "results_changed": {
+  "llm-calibration": {
+   "shown_before": 66,
+   "shown_after": 66,
+   "removed_shown": [],
+   "removed_not_shown": [],
+   "verdict_changed": []
+  },
+  "diet-and-mortality": {
+   "shown_before": 15,
+   "shown_after": 15,
+   "removed_shown": [],
+   "removed_not_shown": [],
+   "verdict_changed": []
+  },
+  "ml-fairness": {
+   "shown_before": 71,
+   "shown_after": 70,
+   "removed_shown": [
+    {
+     "id": "opp-ml-fairness-orphan-openalex-w2892038960-f3",
+     "headline": "Utilizing causal effect estimations between A, T, and Y to establish bias auditing techniques for historical datasets.",
+     "reason": "open question answered: the later paper W7159630036 was judged to address it (addressed); an open question a later paper addresses is no longer open (docs/opportunity-criteria.md)"
+    }
+   ],
+   "removed_not_shown": [
+    {
+     "id": "opp-ml-fairness-hole-w7225077727-w4402747641",
+     "headline": "\u201cFairSEP\u201d might solve a problem reported by \u201cFairness and Bias in Algorithmic Hiring: A Multidisciplinary Survey\u201d",
+     "was": "set_aside",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    },
+    {
+     "id": "opp-ml-fairness-hole-w3101206394-w3167179910",
+     "headline": "\u201cTaxonomic Conceptual Synthesis\u201d might solve a problem reported by \u201cA scoping review on the use of machine learning in research on social determinants of health: Trends and research\u2026\u201d",
+     "was": "set_aside",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    },
+    {
+     "id": "opp-ml-fairness-hole-w2809878087-w3167179910",
+     "headline": "\u201cUnifying Case Study Demonstration\u201d might solve a problem reported by \u201cA scoping review on the use of machine learning in research on social determinants of health: Trends and research\u2026\u201d",
+     "was": "set_aside",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    }
+   ],
+   "verdict_changed": []
+  },
+  "nudge-effectiveness": {
+   "shown_before": 10,
+   "shown_after": 10,
+   "removed_shown": [],
+   "removed_not_shown": [
+    {
+     "id": "opp-nudge-effectiveness-hole-w1971422590-w3125531654",
+     "headline": "\u201cIterative configurative scoping review using text mining\u201d might solve a problem reported by \u201cBeyond Nudges : Tools of a Choice Architecture\u201d",
+     "was": "set_aside",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    }
+   ],
+   "verdict_changed": []
+  },
+  "social-media-teen-mental-health": {
+   "shown_before": 33,
+   "shown_after": 35,
+   "removed_shown": [],
+   "removed_not_shown": [
+    {
+     "id": "opp-social-media-teen-mental-health-hole-w2289545039-w2609940642",
+     "headline": "\u201cLiterature Review and Recommendation Framework Synthesis\u201d might solve a problem reported by \u201cCan smartphone mental health interventions reduce symptoms of anxiety? A meta-analysis of randomized controlled trials\u201d",
+     "was": "set_aside",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    },
+    {
+     "id": "opp-social-media-teen-mental-health-hole-w2030386269-w2289545039",
+     "headline": "\u201cCognitive Therapy for Anxiety Disorders\u201d might solve a problem reported by \u201cMental Health Smartphone Apps: Review and Evidence-Based Recommendations for Future Developments\u201d",
+     "was": "set_aside",
+     "reason": "method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate"
+    }
+   ],
+   "verdict_changed": []
+  }
+ }
+}

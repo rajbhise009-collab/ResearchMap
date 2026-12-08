@@ -1,40 +1,40 @@
 {
-  "papers": 121,
-  "full_text": 61,
-  "abstract_only": 60,
-  "n_extractions": 121,
-  "extraction_coverage_note": "Claims read from 121 of 121 papers.",
+  "papers": 123,
+  "full_text": 62,
+  "abstract_only": 61,
+  "n_extractions": 123,
+  "extraction_coverage_note": "Claims read from 123 of 123 papers.",
   "zero_finding_note": "Zero here means none were found among the papers read. It does not mean none exist.",
   "disagreement_check_note": "The disagreement check compared every pair of closely similar claims from different papers.",
   "audit_doubts": [
     "123 of this library's classifier verdicts are for pairs outside the ones we report: 113 were made with a looser matching setting than the library's documented one (similarity below 0.80; iteration 3 ran at 0.72 with up to 4 matches per claim), and 10 no longer rank among each claim's top 2 matches. None of them is a disagreement, and none is counted."
   ],
   "disagreement_check": {
-    "shortlist_pairs": 94,
-    "classified_pairs": 94,
+    "shortlist_pairs": 95,
+    "classified_pairs": 95,
     "unclassified_pairs": 0,
     "papers_with_pending_pairs": 0,
     "complete": true,
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "shortlist_settings": {
       "threshold": 0.8,
       "max_per_claim": 2
     },
-    "papers_covered": 121
+    "papers_covered": 123
   },
   "extraction_coverage_share": 1.0,
   "assertion_strength": {
-    "total_claims": 614,
+    "total_claims": 627,
     "distribution": {
-      "firm": 607,
+      "firm": 620,
       "hedged": 7
     },
-    "firm_share": 0.988599348534202,
-    "hedged_share": 0.011400651465798045
+    "firm_share": 0.988835725677831,
+    "hedged_share": 0.011164274322169059
   },
   "gap_type_counts": {
-    "n_papers": 121,
-    "n_limitations": 290,
+    "n_papers": 123,
+    "n_limitations": 296,
     "limitation_categories": {
       "accuracy-fairness-tradeoff": 3,
       "algorithmic-bias": 3,
@@ -313,9 +313,15 @@
       "statistical-power-loss": 1,
       "theoretical-guarantee-slack": 1,
       "lack-of-theoretical-guarantees": 1,
-      "hyperparameter-tuning": 1
+      "hyperparameter-tuning": 1,
+      "automl-fairness-omission": 1,
+      "manual-graph-specification": 1,
+      "sign-cancellation-aggregation": 1,
+      "order-dependence-confounders": 1,
+      "llm-privacy-risks": 1,
+      "existing-legal-framework-limitations": 1
     },
-    "n_future_work_items": 185
+    "n_future_work_items": 188
   },
   "n_confirmed_contradictions": 0,
   "raw_flagged_contradictions": 0,
@@ -330,14 +336,14 @@
   "scorer_yields": {
     "unresolved_contradictions": 0,
     "persistent_limitations": 1,
-    "orphaned_future_work": 70,
-    "structural_holes": 4,
+    "orphaned_future_work": 69,
+    "structural_holes": 11,
     "structural_holes_substantive": 0
   },
   "scorers_skipped": {},
-  "core": 121,
+  "core": 123,
   "peripheral": 0,
   "manifest_hash": null,
   "relationships": 0,
-  "note": "Multi-domain library \u2014 claims extracted from 121 of 121 papers. Scorers run: disagreement check (hand-audited), persistent limitations, orphaned future work, structural holes."
+  "note": "Multi-domain library \u2014 claims extracted from 123 of 123 papers. Scorers run: disagreement check (hand-audited), persistent limitations, orphaned future work, structural holes."
 }
