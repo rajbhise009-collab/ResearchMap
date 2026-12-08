@@ -90,3 +90,32 @@ def test_form_holds_no_system_verdicts(drawn, tmp_path):
 def test_sample_never_overwrites(tmp_path):
     (tmp_path / "x").write_text("drawn")
     assert sm.main(["--out", str(tmp_path)]) == 2
+
+
+def test_gate_2a_on_the_expert_majority():
+    items = {}
+    # 10 status items: 8 'addressed' (system agrees with majority), 2 'not_addressed'
+    for i in range(8):
+        items[f"s{i}"] = {"type": "status", "system": "addressed", "system_option": "addresses it"}
+    for i in range(8, 10):
+        items[f"s{i}"] = {"type": "status", "system": "not_addressed", "system_option": "does not address it"}
+    for i in range(10):
+        items[f"d{i}"] = {"type": "disagreement", "system": "contradicts", "system_option": "the claims conflict"}
+    key = {"items": items}
+    r = {x: {} for x in ("E1", "E2", "E3")}
+    for i in range(8):
+        for x in r:
+            r[x][f"s{i}"] = "addresses it"
+    for x in r:                                   # one 'no evidence' item judged addressed by 2 of 3
+        r[x]["s8"] = "addresses it" if x != "E3" else "does not address it"
+        r[x]["s9"] = "does not address it"
+    for i in range(10):
+        for x in r:
+            r[x][f"d{i}"] = "the claims conflict" if i < 7 else "they do not conflict"
+    g = ag.gate_2a(key, r)
+    assert g["G1_status_matches_majority"]["share"] == 0.9 and g["G1_status_matches_majority"]["pass"]
+    assert g["G2_no_evidence_but_addressed"]["share"] == 0.5 and g["G2_no_evidence_but_addressed"]["pass"] is False
+    assert g["G3_flagged_disagreements_genuine"]["share"] == 0.7 and g["G3_flagged_disagreements_genuine"]["pass"]
+    assert g["gate_2a"] == "fail" and g["raters"] == 3
+    assert ag.majority({"A": {"x": "a"}, "B": {"x": "b"}}) == {"x": None}       # a tie is no majority
+    assert ag.gate_2a(key, {"E1": r["E1"]})["gate_2a"] == "inconclusive"          # one rater is not a panel

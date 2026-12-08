@@ -35,7 +35,7 @@ reported with that prevalence; it is not reweighted.
 
 ## Raters and blinding
 
-- `<TO FILL: number of raters (at least 2)>` raters, `<TO FILL: who (background), how recruited>`.
+- `<TO FILL: number of raters (at least 3)>` raters, `<TO FILL: who (background), how recruited>`.
 - Raters get `form.html` only: items shuffled, opaque ids, no system verdict, no library
   name. They judge only from what is shown and may answer "can't tell".
 - Raters work independently; no discussion until all ratings are in.
@@ -51,18 +51,28 @@ reported with that prevalence; it is not reweighted.
 
 ## Gate 2a: decision rules
 
-The thresholds come from the owner's plan, which was not available when this draft was
-written. They must be filled in before registration:
+Thresholds set by the owner on 2026-12-08. All three are computed on the **expert majority**
+label per item: the answer more than half of the raters chose. Items with no majority, or
+whose majority is "can't tell", are left out and their number is reported.
 
-| measure | passes Gate 2a if | fails if |
+| rule | measure | passes if |
 |---|---|---|
-| status: kappa, rater vs system (lower 95% bound) | `<TO FILL: Gate 2a threshold>` | `<TO FILL>` |
-| disagreement: kappa, rater vs system (lower 95% bound) | `<TO FILL: Gate 2a threshold>` | `<TO FILL>` |
-| open questions: share rated real (lower 95% bound) | `<TO FILL: Gate 2a threshold>` | `<TO FILL>` |
-| raters vs each other: kappa (floor below which the task itself is unreliable) | `<TO FILL>` | `<TO FILL>` |
+| G1 | status verdicts that match the expert majority, of all status items | **80% or more** |
+| G2 | "no direct evidence found" verdicts (system: not addressed) that the expert majority judges already addressed | **20% or less** |
+| G3 | flagged disagreements (system: contradicts) that the expert majority judges genuine (the claims conflict) | **70% or more** |
 
-If rater-vs-rater agreement is below its floor, the result is **inconclusive**, not a
-fail: the task is too ambiguous to score the system on.
+- Each is reported as a point estimate with its seeded bootstrap 95% interval; the rule is
+  judged on the point estimate. For G2, items the majority judges *partly* addressed are
+  reported alongside and do not count towards the 20%.
+- Percent agreement and Cohen's kappa (rater vs system, rater vs rater) are always
+  reported, per type and overall.
+- **Gate 2a passes** if G1, G2 and G3 all pass; **fails** if any fails; is **inconclusive**
+  if fewer than two raters finish or any rule has no usable items.
+- Sample-size caveat, stated in advance: G3 rests on the 12 "contradicts" pairs that exist
+  (2026-12-08), so its interval will be wide.
+
+Still to fill before registration: `<TO FILL: number of raters (at least 3, so a majority
+exists), who, how recruited>` in "Raters and blinding" above.
 
 ## What will be published
 
