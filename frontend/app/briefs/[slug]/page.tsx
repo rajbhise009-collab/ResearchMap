@@ -43,7 +43,7 @@ export default function BriefPage({ params }: { params: { slug: string } }) {
       {b.not_advice_note && (
         <p className="not-advice" role="note"><strong>Note:</strong> {b.not_advice_note}</p>
       )}
-      <p className="not-advice" role="note"><strong>{b.accuracy.split(".")[0]}.</strong>{" "}
+      <p className="not-advice" role="note"><strong>{`${b.accuracy.split(".")[0]}.`}</strong>{" "}
         {b.accuracy.split(".").slice(1).join(".").trim()}</p>
       {SECTIONS.map(([k, title]) => {
         const rs = b.results.filter((r) => r.kind_id === k);
