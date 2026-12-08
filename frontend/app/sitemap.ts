@@ -23,6 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...statics.map((p) => ({ url: absUrl(p) })),
     { url: absUrl("/briefs/") },
+    { url: absUrl("/matrix/") },
     ...getBriefs().map((b) => ({ url: absUrl(`/briefs/${b.slug}/`) })),
     ...getFindings().map((f) => ({ url: absUrl(`/findings/${f.slug}/`) })),
     ...allOpportunitySlugsAcrossLibraries().map((s) => ({

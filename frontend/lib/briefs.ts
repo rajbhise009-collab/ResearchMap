@@ -21,3 +21,11 @@ export function getBriefs(): BriefSummary[] {
 export function getBrief(slug: string): Brief {
   return JSON.parse(fs.readFileSync(path.join(DIR, `${slug}.json`), "utf8"));
 }
+
+/** The brief's library matrix (public/data/.../matrix.json), read at build time. */
+export function getLibraryMatrix(library: string): unknown {
+  const libs = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public", "data", "libraries.json"), "utf8")).libraries;
+  const lib = libs.find((l: { slug: string }) => l.slug === library);
+  const rel = lib.snapshot_path === "/data" ? "" : lib.snapshot_path.replace(/^\/data\//, "");
+  return JSON.parse(fs.readFileSync(path.join(process.cwd(), "public", "data", rel, "matrix.json"), "utf8"));
+}
