@@ -93,8 +93,18 @@ def annotate(pub=None, rec: dict | None = None) -> dict:
     Unflagged records carry neither key (never a 'not retracted')."""
     pub = pub or PUB
     rec = rec if rec is not None else load()
-    n_p = n_r = 0
+    tot = {"papers_flagged": 0, "results_flagged": 0}
     for d in _lib_dirs(pub):
+        for k, v in annotate_dir(d, rec).items():
+            tot[k] += v
+    return tot
+
+
+def annotate_dir(d, rec: dict | None = None) -> dict:
+    """The same, for ONE library's snapshot directory (the exporter's)."""
+    rec = rec if rec is not None else load()
+    n_p = n_r = 0
+    if d.exists():
         for f in sorted((d / "paper").glob("*.json")):
             j = json.loads(f.read_text())
             fl = flag_for(f.stem, rec)

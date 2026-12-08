@@ -443,7 +443,7 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
     # Retraction flags (data/retractions.json, OpenAlex is_retracted): on the
     # flagged papers and every result built on them; nothing on the others.
     from backend.app.corpus import retractions
-    retractions.annotate(out_root)
+    retractions.annotate_dir(lib_dir)
     # per-library builder wrote `wid` and a sorted-list `terms`, which
     # Quick Search silently matched zero hits against. Build the real
     # shape by reusing `search_index.build_index` over the opportunity
