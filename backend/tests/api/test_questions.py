@@ -46,7 +46,9 @@ def test_every_listed_question_disagreement_and_limitation_has_a_record_and_a_li
         assert r["qid"] == Q.qid(a) and r["state"]["listed"] is True
         assert by_result[f"/gap/{s['slug']}/"] == r["qid"]
         doc = json.loads((PUB / "questions" / f"{r['qid']}.json").read_text())
-        assert doc["history"] and doc["history"][0]["event"] == "first listed" and doc["history"][0]["date"]
+        own = [e for e in doc["history"] if e.get("source") not in ("Crossref", "OpenAlex")]
+        # the record's own history starts with "first listed" (a paper's earlier correction may precede it)
+        assert own and own[0]["event"] == "first listed" and own[0]["date"]
         assert all(e["paper_ids"] is not None for e in doc["history"])
 
 

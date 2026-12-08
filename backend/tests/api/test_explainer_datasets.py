@@ -29,6 +29,14 @@ def test_labels_follow_the_rules():
     assert E.label(a, _f(population="x adults", result_direction="negative"))[0] == "not enough information"
     assert E.label(None, a)[0] == "not enough information"
     assert all(E.label(a, b)[0] in E.LABELS for b in (a, None))
+    # a bare head count is not a population: not compared, so too little is left to compare
+    thin = _f(population="3,998,626 individuals", design="randomized controlled trial",
+              outcome_definition="death from any cause", result_direction="negative")
+    lab, why = E.label(a, thin)                          # population not comparable: 2 fields left, needs 3
+    assert lab == "not enough information" and "described by both" in why
+    head_count = _f(**{**BASE, "population": "3,998,626 individuals"}, result_direction="negative")
+    assert E.label(a, head_count)[0] == "likely genuine contradiction"   # not "differs in population"
+    assert E.label(a, _f(**{k: v for k, v in BASE.items()}))[1].startswith("a study does not report the direction")
 
 
 def test_explainer_never_changes_the_audit_verdict_and_every_value_has_its_sentence(tmp_path, monkeypatch):

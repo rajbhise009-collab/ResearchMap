@@ -118,8 +118,8 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
               <tbody>{explainer.rows.map((row) => (
                 <tr key={row.field}><th scope="row">{row.field}{row.compared ? "" : " (shown, not compared)"}</th>
                   {[row.a, row.b].map((c, k) => (
-                    <td key={k}>{show(c.value)}{c.source_sentence && c.source_sentence !== "not reported"
-                      && <span className="src">“{c.source_sentence}”</span>}</td>))}
+                    <td key={k}><span data-from-paper="">{show(c.value)}</span>{c.source_sentence && c.source_sentence !== "not reported"
+                      && <span className="src" data-from-paper="">“{c.source_sentence}”</span>}</td>))}
                 </tr>
               ))}</tbody>
             </table>
@@ -150,10 +150,17 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
           <dl className="kv">
             {prov.items.map((it) => (
               <div key={it.id} style={{ display: "contents" }}>
-                <dt>{it.id.replace(/^result:[^/]+\//, "result ").replace(/^claim:openalex:/, "claim ")}</dt>
-                <dd>{[it.made_by, it.input_source && `read from ${it.input_source}`, it.model && it.model !== "unknown" && `model ${it.model}`,
-                      it.prompt_version && it.prompt_version !== "not applicable" && `prompt ${it.prompt_version}`,
-                      it.audit, `version ${it.version}`].filter(Boolean).join(" · ")}</dd>
+                <dt>{it.id.startsWith("result:") ? "This result"
+                     : `A claim from paper ${(it.paper_id || "").replace(/^openalex:/, "")}`}</dt>
+                <dd>{[
+                  (it.made_by || "").startsWith("code") ? "made by deterministic code"
+                    : it.made_by ? "extracted by a language model" : null,
+                  it.input_source && it.input_source !== "unknown" ? `read from the ${it.input_source}` : null,
+                  it.model && it.model !== "unknown" && !it.model.startsWith("none") ? `model ${it.model.replace(/^gemini:/, "")}` : null,
+                  it.prompt_version && !["unknown", "not applicable"].includes(it.prompt_version) ? `prompt version ${it.prompt_version}` : null,
+                  it.audit === "human-audited" ? "checked by a person" : "not checked by a person",
+                  `record version ${it.version}`,
+                ].filter(Boolean).join(" · ")}</dd>
               </div>
             ))}
           </dl>

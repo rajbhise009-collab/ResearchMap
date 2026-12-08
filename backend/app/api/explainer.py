@@ -10,8 +10,10 @@ sentence, and one label made by code:
 
 The label never changes the owner's audit verdict; it is shown beside it.
 Rules (deterministic):
-  1. Fewer than COMPARABLE_MIN of the compared fields reported by BOTH
-     studies, or no result direction for either: not enough information.
+  1. Fewer than COMPARABLE_MIN of the compared fields described by BOTH
+     studies (a text value needs at least 2 descriptive words; a bare head
+     count is not a population), or a result direction missing: not
+     enough information.
   2. The first field that differs, in the order population, design,
      outcome definition, measurement, follow-up: "differs in <field>".
      Design differs when the two design categories differ; a text field
@@ -44,8 +46,16 @@ _STOP = {"the", "a", "an", "of", "in", "and", "or", "with", "for", "to", "at", "
          "were", "was", "is", "are", "aged", "years", "year"}
 
 
-def _words(s: str) -> set[str]:
-    return {w for w in re.findall(r"[a-z0-9]+", str(s).lower()) if w not in _STOP}
+def _words(s: str, keep_numbers: bool = True) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9]+", str(s).lower())
+            if w not in _STOP and (keep_numbers or not w.isdigit())}
+
+
+def _informative(field: str, v) -> bool:
+    """A population with fewer than 2 descriptive words (a bare head count,
+    "3,998,626 individuals") cannot be compared. Other fields: as given
+    (numbers are the content of a follow-up)."""
+    return field != "population" or len(_words(v, keep_numbers=False)) >= 2
 
 
 def _same(field: str, a, b) -> bool:
@@ -63,10 +73,13 @@ def label(fa: dict | None, fb: dict | None) -> tuple[str, str]:
         return f and (f.get(k) or {}).get("status") == "reported"
     if not fa or not fb:
         return "not enough information", "study-design fields not extracted for both studies"
-    both = [k for k in COMPARED if rep(fa, k) and rep(fb, k)]
-    if len(both) < COMPARABLE_MIN or not (rep(fa, "result_direction") and rep(fb, "result_direction")):
-        return "not enough information", (f"only {len(both)} of {len(COMPARED)} compared fields reported by both "
-                                          f"(need {COMPARABLE_MIN}) or a result direction missing")
+    both = [k for k in COMPARED if rep(fa, k) and rep(fb, k)
+            and _informative(k, fa[k]["value"]) and _informative(k, fb[k]["value"])]
+    if len(both) < COMPARABLE_MIN:
+        return "not enough information", (f"only {len(both)} of {len(COMPARED)} compared fields are described by "
+                                          f"both studies (needs {COMPARABLE_MIN})")
+    if not (rep(fa, "result_direction") and rep(fb, "result_direction")):
+        return "not enough information", "a study does not report the direction of its main result"
     for k in COMPARED:
         if k in both and not _same(k, fa[k]["value"], fb[k]["value"]):
             return f"differs in {k.replace('_', ' ').replace('follow up', 'follow-up')}", f"{k} differs"
