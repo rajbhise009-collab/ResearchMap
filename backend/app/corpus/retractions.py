@@ -66,8 +66,14 @@ def resolve_missing(client, rec: dict, owners: dict[str, list[str]]) -> dict:
     """The ids OpenAlex's list filter did not return, looked up one by one
     (the single-work endpoint follows OpenAlex's merge redirects, free):
     merged into another id (and that id's retraction flag), or a real gap."""
-    out = {"merged": {}, "real_gaps": []}
+    from backend.app.ingestion import openalex_merges
+    out = {"merged": {}, "merge_rejected": {}, "real_gaps": []}
     for w in rec.get("not_found_in_openalex", []):
+        if openalex_merges.is_rejected(w):      # owner decision: keep ours, never follow (no call)
+            out["merge_rejected"][w] = {"libraries": owners.get(w, []),
+                                        "note": "OpenAlex redirects this id to a different work; "
+                                                "our metadata is kept (data/openalex/rejected_merges.json)"}
+            continue
         try:
             p = client._request(path=f"/works/{w}", params={"select": "id,is_retracted,title"},
                                 endpoint_label="works.get")
@@ -76,6 +82,8 @@ def resolve_missing(client, rec: dict, owners: dict[str, list[str]]) -> dict:
             out["real_gaps"].append({"wid": w, "libraries": owners.get(w, []), "why": type(e).__name__})
             continue
         new = (body.get("id") or "").rsplit("/", 1)[-1]
+        if new and not openalex_merges.follow(w, new):
+            continue
         if not new:
             out["real_gaps"].append({"wid": w, "libraries": owners.get(w, []), "why": "no record"})
             continue
@@ -92,7 +100,8 @@ def flag_for(wid: str, rec: dict | None = None) -> dict | None:
     """The flag to show on a paper's page, or None (never a 'not retracted')."""
     rec = rec if rec is not None else load()
     w = wid.rsplit(":", 1)[-1].upper()
-    merged = (rec.get("resolved") or {}).get("merged", {}).get(w)
+    from backend.app.ingestion import openalex_merges
+    merged = None if openalex_merges.is_rejected(w) else (rec.get("resolved") or {}).get("merged", {}).get(w)
     if w in rec.get("retracted", {}) or (merged and merged.get("is_retracted")):
         return {"source": "OpenAlex", "checked_on": rec.get("checked_on")}
     return None
@@ -172,6 +181,8 @@ def main(argv: list[str] | None = None) -> int:
             rec["resolved"] = resolve_missing(c, rec, owners)
         RECORD.write_text(json.dumps(rec, indent=1, ensure_ascii=False) + "\n")
         r = rec["resolved"]
+        for w in r.get("merge_rejected", {}):
+            print(f"  {w}: merge redirect NOT followed (owner decision); our metadata kept")
         print(f"{len(r['merged'])} merged into another OpenAlex id "
               f"({sum(m['is_retracted'] for m in r['merged'].values())} of those retracted); "
               f"{len(r['real_gaps'])} real gaps")

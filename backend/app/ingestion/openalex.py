@@ -221,6 +221,9 @@ class OpenAlexClient(LitSource):
         record = payload.get("body") or {}
         if not record or not record.get("id"):
             return None
+        from backend.app.ingestion import openalex_merges
+        if not openalex_merges.follow(native, record["id"]):
+            return None     # a merge redirect we refuse (a different work): keep our own record
         return from_openalex(record)
 
     def close(self) -> None:

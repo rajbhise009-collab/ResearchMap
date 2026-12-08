@@ -83,14 +83,6 @@
     "title": "Algorithmic Fairness: Choices, Assumptions, and Definitions",
     "is_retracted": false
    },
-   "W2963808661": {
-    "into": "W2773523653",
-    "libraries": [
-     "ml-fairness"
-    ],
-    "title": "Fairness in Machine Learning: Lessons from Political Philosophy",
-    "is_retracted": false
-   },
    "W3121878117": {
     "into": "W1933689484",
     "libraries": [
@@ -121,14 +113,6 @@
      "ml-fairness"
     ],
     "title": "Algorithmic fairness datasets: the story so far",
-    "is_retracted": false
-   },
-   "W4308902180": {
-    "into": "W3215698779",
-    "libraries": [
-     "ml-fairness"
-    ],
-    "title": "A General Language Assistant as a Laboratory for Alignment",
     "is_retracted": false
    },
    "W4322717046": {
@@ -250,6 +234,20 @@
     ],
     "title": "Prompting the Unknown: Understanding Response Uncertainty in Large Language Models",
     "is_retracted": false
+   }
+  },
+  "merge_rejected": {
+   "W2963808661": {
+    "libraries": [
+     "ml-fairness"
+    ],
+    "note": "OpenAlex redirects this id to a different work; our metadata is kept (data/openalex/rejected_merges.json)"
+   },
+   "W4308902180": {
+    "libraries": [
+     "ml-fairness"
+    ],
+    "note": "OpenAlex redirects this id to a different work; our metadata is kept (data/openalex/rejected_merges.json)"
    }
   },
   "real_gaps": []

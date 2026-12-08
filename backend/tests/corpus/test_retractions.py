@@ -101,4 +101,6 @@ def test_missing_ids_are_resolved_through_redirects():
 
 def test_the_committed_resolution():
     r = rx.load()["resolved"]
-    assert len(r["merged"]) + len(r["real_gaps"]) == len(rx.load()["not_found_in_openalex"])
+    # every id not found is accounted for: merged, a merge we refuse to follow, or a real gap
+    assert (len(r["merged"]) + len(r.get("merge_rejected", {})) + len(r["real_gaps"])
+            == len(rx.load()["not_found_in_openalex"]))

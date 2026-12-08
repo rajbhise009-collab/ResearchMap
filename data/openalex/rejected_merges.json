@@ -1,0 +1,19 @@
+{
+ "note": "OpenAlex merge redirects we do not follow: the id now redirects to a different work. Our original metadata is kept and the redirect target is ignored (backend/app/ingestion/openalex_merges.py). Owner decision 2026-12-08.",
+ "rejected": {
+  "W2963808661": {
+   "redirects_to": "W2773523653",
+   "ours": "Scaling of End-To-End Governance Risk Assessments for AI Systems (Practitioner Track)",
+   "openalex_now": "Fairness in Machine Learning: Lessons from Political Philosophy",
+   "library": "ml-fairness",
+   "decided_on": "2026-12-08"
+  },
+  "W4308902180": {
+   "redirects_to": "W3215698779",
+   "ours": "ACGS-2: A Production-Ready Constitutional AI Governance System",
+   "openalex_now": "A General Language Assistant as a Laboratory for Alignment",
+   "library": "ml-fairness",
+   "decided_on": "2026-12-08"
+  }
+ }
+}
