@@ -1,0 +1,85 @@
+{
+ "schema_version": "study-design-v1",
+ "paper_id": "openalex:W2520937487",
+ "input_source": "abstract",
+ "model": "gemini:gemini-3.6-flash",
+ "prompt_hash": "05cfa3e46af6",
+ "fields": {
+  "population": {
+   "value": "participants aged 40–69 recruited between 2006 and 2010 in England, Wales and Scotland",
+   "source_sentence": "Background UK Biobank (UKB) is a population-based cohort study of half a million participants aged 40–69 recruited between 2006 and 2010 in England, Wales and Scotland.",
+   "status": "reported",
+   "note": null
+  },
+  "design": {
+   "value": "cohort",
+   "source_sentence": "Background UK Biobank (UKB) is a population-based cohort study of half a million participants aged 40–69 recruited between 2006 and 2010 in England, Wales and Scotland.",
+   "status": "reported",
+   "note": null
+  },
+  "sample_size": {
+   "value": 503310,
+   "source_sentence": "The response rate for age, sex and socioeconomic status was compared between 503,310 UKB participants and 8,761,869 UKB invitees.",
+   "status": "reported",
+   "note": null
+  },
+  "follow_up": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "exposure_or_intervention": {
+   "value": "participation in UK Biobank",
+   "source_sentence": "In order to investigate the representativeness of UKB, the distribution of a range of sociodemographic, physical, lifestyle and health-related characteristics was compared between UKB participants and (a) UKB invitees (i.e. all those invited to join UKB including those who did not participate) and (b) findings from nationally representative surveys.",
+   "status": "reported",
+   "note": null
+  },
+  "outcome_definition": {
+   "value": "representativeness on a range of sociodemographic, physical, lifestyle and health-related characteristics",
+   "source_sentence": "In order to investigate the representativeness of UKB, the distribution of a range of sociodemographic, physical, lifestyle and health-related characteristics was compared between UKB participants and (a) UKB invitees (i.e. all those invited to join UKB including those who did not participate) and (b) findings from nationally representative surveys.",
+   "status": "reported",
+   "note": null
+  },
+  "measurement": {
+   "value": "comparison with nationally representative data sources including the UK Census, Health Survey for England, and Office for National Statistics",
+   "source_sentence": "Other characteristics of the cohort were compared with nationally representative data sources, including the UK Census (for data on ethnicity), the Health Survey for England (for data on body mass index, smoking, alcohol consumption and prevalence of self-reported health outcomes) and the Office for National Statistics (for data on national cancer incidence and mortality rates).",
+   "status": "reported",
+   "note": null
+  },
+  "datasets": {
+   "value": [
+    "UK Biobank",
+    "UK Census",
+    "Health Survey for England"
+   ],
+   "source_sentence": "Other characteristics of the cohort were compared with nationally representative data sources, including the UK Census (for data on ethnicity), the Health Survey for England (for data on body mass index, smoking, alcohol consumption and prevalence of self-reported health outcomes) and the Office for National Statistics (for data on national cancer incidence and mortality rates).",
+   "status": "reported",
+   "note": null
+  },
+  "result_direction": {
+   "value": "negative",
+   "source_sentence": "Conclusion UKB is not representative of the general population on a variety of sociodemographic, physical, lifestyle and health-related characteristics, with evidence of a ‘healthy volunteer’ selection bias.",
+   "status": "reported",
+   "note": null
+  },
+  "data_availability": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "code_availability": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "preregistration": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  }
+ }
+}
