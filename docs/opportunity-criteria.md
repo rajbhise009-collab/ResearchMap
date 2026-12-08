@@ -88,6 +88,22 @@ opportunity is **non-trivial** if at least one of the following holds:
    opportunity; the two conventional citation-graph clusters need to
    be visible before the reasoning engine can call it non-trivial.
 
+   **Stability (owner-approved 2026-12-08; `stable_holes.py`).** In a
+   growing library a method-transfer lead is found through the paper
+   clusters, then kept on its own pair-level evidence, not on whether
+   re-clustering produces it again. It stays while all of these hold:
+   both papers are in the library; a method claim of A is within the
+   similarity threshold of a claim of B; B reports an own-work
+   limitation; A's method is absent from B's nearest papers; A and B do
+   not cite each other and share at most `REASON_WEAK_BRIDGE_MAX_EDGES`
+   citation links; neither is among the other's nearest papers. Clusters
+   are warm-started from the previous run, and k changes only when
+   sqrt(n) moves a whole unit. **A new lead is a hidden candidate until it
+   still holds in the next run that adds papers; only then is it listed,
+   shown and sent to the confirmation step.** A listed lead that stops
+   holding is retired with the failed condition as its reason
+   (`docs/findings/method-transfer-stability.md`).
+
 ## What makes an opportunity actionable
 
 An opportunity that is valid AND non-trivial can still be a bad

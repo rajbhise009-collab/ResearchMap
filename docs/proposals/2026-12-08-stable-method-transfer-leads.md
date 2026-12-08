@@ -1,7 +1,14 @@
 # Proposal: keep method-transfer leads stable across weekly runs
 
-Status: **proposed, not built.** Owner decision 2026-12-08: report the churn; if more than a third
-of new leads vanish within a week without evidence, propose a fix (do not build it).
+Status: **approved and built (2026-12-08)**, with one added rule: a new lead is shown only after it
+appears in two consecutive runs (until then it is a hidden "candidate"). Measured result:
+`docs/findings/method-transfer-stability.md`. Note: the "leads" totals in the first table below
+include the LLM-calibration library's 12 unchanged leads; the findings page counts the four
+growing libraries only. One change from this proposal: the "weakly linked" test is pair-level (no
+direct citation, at most 2 shared citation links), because citation counts between whole
+neighbourhoods rejected nearly every lead in the replay. New leads are still discovered through
+clusters, from the warm-started clusters and a fresh clustering together, because warm-starting
+alone found no new leads at all.
 
 ## What the last six weekly runs show
 
