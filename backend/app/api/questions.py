@@ -317,7 +317,9 @@ def update(*, d: Path | None = None, today: str | None = None, backfill_from_git
                                          "reassigned or deleted.", "records": dict(sorted(reg["records"].items()))},
                                 indent=1, ensure_ascii=False) + "\n")
     write_snapshot(reg, hist)
-    return {"records": len(reg["records"]), "appended_events": len(appended), "events": len(hist)}
+    prov = write_provenance(reg)
+    return {"records": len(reg["records"]), "appended_events": len(appended), "events": len(hist),
+            "provenance_files": prov}
 
 
 def _related(reg: dict) -> dict[str, list[dict]]:
@@ -393,6 +395,38 @@ def write_snapshot(reg: dict, hist: list[dict]) -> None:
     # by result slug, so a result page can link to its record
     (qd / "by-result.json").write_text(json.dumps({d["result_path"]: d["qid"] for d in index if d["result_path"]},
                                                   ensure_ascii=False))
+
+
+def write_provenance(reg: dict) -> int:
+    """Per record, the provenance ledger's latest version for its result and
+    for the claims on its evidence trail (data/provenance/ledger.jsonl, when
+    present), for the record page's "How we know" panel."""
+    led = REPO_ROOT / "data" / "provenance" / "ledger.jsonl"
+    if not led.exists():
+        return 0
+    latest: dict[str, dict] = {}
+    for line in led.read_text().splitlines():
+        if line.strip():
+            r = json.loads(line)
+            if r["id"] not in latest or r["version"] > latest[r["id"]]["version"]:
+                latest[r["id"]] = r
+    keep = ("id", "version", "made_by", "paper_id", "doi", "input_source", "model", "prompt_version",
+            "extracted_at", "audit", "audit_verdict", "source_sentence", "recorded_at")
+    out_dir = PUB / "questions" / "provenance"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    n = 0
+    for r in reg["records"].values():
+        s = r.get("state")
+        if not s:
+            continue
+        res = latest.get(f"result:{s['library']}/{s['slug']}")
+        items = [res] if res else []
+        claims = (res or {}).get("claim_ids") or []
+        items += [latest[f"claim:{c}"] for c in claims if f"claim:{c}" in latest]
+        (out_dir / f"{r['qid']}.json").write_text(json.dumps(
+            {"items": [{k: it.get(k) for k in keep if it.get(k) is not None} for it in items]}, ensure_ascii=False))
+        n += 1
+    return n
 
 
 def main(argv: list[str] | None = None) -> int:

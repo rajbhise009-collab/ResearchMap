@@ -60,3 +60,18 @@ def test_history_is_append_only_unique_and_related_links_are_proposals():
         d = json.loads(f.read_text())
         assert "never merged" in d["related_note"]
         assert all(x["qid"] != d["qid"] and x["why"] for x in d["related_proposals"])
+
+
+def test_how_we_know_comes_from_the_provenance_ledger():
+    import pytest
+    led = Q.REPO_ROOT / "data" / "provenance" / "ledger.jsonl"
+    if not led.exists():
+        pytest.skip("no provenance ledger on this branch")
+    pdir = PUB / "questions" / "provenance"
+    idx = json.loads((PUB / "questions" / "index.json").read_text())["items"]
+    for r in idx:
+        if r["status"] != "listed":
+            continue
+        doc = json.loads((pdir / f"{r['qid']}.json").read_text())
+        assert doc["items"] and doc["items"][0]["id"].startswith("result:"), r["qid"]
+        assert all(it["version"] >= 1 for it in doc["items"])
