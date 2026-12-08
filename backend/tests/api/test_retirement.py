@@ -143,3 +143,11 @@ def test_retired_pages_are_built_with_their_status_line_and_stay_in_the_sitemap(
                   "October", "November", "December"]
         assert f"Status changed on {int(d)} {months[int(m) - 1]} {y}: {it['status']}" in text, path
         assert path in mapped, path
+
+
+def test_an_empty_registry_is_never_written(tmp_path):
+    reg = {"results": {}, "papers": {}}
+    assert rt.save("lib-z", reg, tmp_path) is False and not rt.registry_path("lib-z", tmp_path).exists()
+    reg["results"]["x"] = {"date": "2026-12-07", "status": "set aside", "reason": "r", "record": {}}
+    assert rt.save("lib-z", reg, tmp_path) is True
+    assert rt.save("lib-z", reg, tmp_path) is False                     # unchanged: not rewritten
