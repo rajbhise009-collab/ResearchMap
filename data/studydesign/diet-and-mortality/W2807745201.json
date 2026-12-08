@@ -1,0 +1,83 @@
+{
+ "schema_version": "study-design-v1",
+ "paper_id": "openalex:W2807745201",
+ "input_source": "abstract",
+ "model": "gemini:gemini-3.6-flash",
+ "prompt_hash": "05cfa3e46af6",
+ "fields": {
+  "population": {
+   "value": "participants aged 37-73 years",
+   "source_sentence": "493 737 participants aged 37-73 years were included in the study, of whom 16 538 (3%) were considered frail, 185 360 (38%) pre-frail, and 291 839 (59%) not frail.",
+   "status": "reported",
+   "note": null
+  },
+  "design": {
+   "value": "cohort",
+   "source_sentence": "The outcome was all-cause mortality, which was measured at a median of 7 years follow-up.",
+   "status": "reported",
+   "note": null
+  },
+  "sample_size": {
+   "value": 493737,
+   "source_sentence": "493 737 participants aged 37-73 years were included in the study, of whom 16 538 (3%) were considered frail, 185 360 (38%) pre-frail, and 291 839 (59%) not frail.",
+   "status": "reported",
+   "note": null
+  },
+  "follow_up": {
+   "value": "median of 7 years",
+   "source_sentence": "The outcome was all-cause mortality, which was measured at a median of 7 years follow-up.",
+   "status": "reported",
+   "note": null
+  },
+  "exposure_or_intervention": {
+   "value": "frailty and pre-frailty",
+   "source_sentence": "Frailty phenotype was based on five criteria (weight loss, exhaustion, grip strength, low physical activity, slow walking pace).",
+   "status": "reported",
+   "note": null
+  },
+  "outcome_definition": {
+   "value": "all-cause mortality",
+   "source_sentence": "The outcome was all-cause mortality, which was measured at a median of 7 years follow-up.",
+   "status": "reported",
+   "note": null
+  },
+  "measurement": {
+   "value": "five criteria (weight loss, exhaustion, grip strength, low physical activity, slow walking pace)",
+   "source_sentence": "Frailty phenotype was based on five criteria (weight loss, exhaustion, grip strength, low physical activity, slow walking pace).",
+   "status": "reported",
+   "note": null
+  },
+  "datasets": {
+   "value": [
+    "UK Biobank"
+   ],
+   "source_sentence": "Data were sourced from the UK Biobank.",
+   "status": "reported",
+   "note": null
+  },
+  "result_direction": {
+   "value": "positive",
+   "source_sentence": "Pre-frailty and frailty were significantly associated with mortality for all age strata in men and women (except in women aged 37-45 years) after adjustment for confounders.",
+   "status": "reported",
+   "note": null
+  },
+  "data_availability": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "code_availability": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "preregistration": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  }
+ }
+}

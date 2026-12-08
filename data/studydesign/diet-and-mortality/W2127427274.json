@@ -1,0 +1,81 @@
+{
+ "schema_version": "study-design-v1",
+ "paper_id": "openalex:W2127427274",
+ "input_source": "abstract",
+ "model": "gemini:gemini-3.6-flash",
+ "prompt_hash": "05cfa3e46af6",
+ "fields": {
+  "population": {
+   "value": "302,430 people without initial vascular disease, mostly in Europe and North America",
+   "source_sentence": "Individual records were supplied on 302,430 people without initial vascular disease from 68 long-term prospective studies, mostly in Europe and North America.",
+   "status": "reported",
+   "note": null
+  },
+  "design": {
+   "value": "meta-analysis",
+   "source_sentence": "Within-study regression analyses were adjusted for within-person variation and combined using meta-analysis.",
+   "status": "reported",
+   "note": null
+  },
+  "sample_size": {
+   "value": 302430,
+   "source_sentence": "Individual records were supplied on 302,430 people without initial vascular disease from 68 long-term prospective studies, mostly in Europe and North America.",
+   "status": "reported",
+   "note": null
+  },
+  "follow_up": {
+   "value": "2.79 million person-years",
+   "source_sentence": "During 2.79 million person-years of follow-up, there were 8857 nonfatal myocardial infarctions, 3928 coronary heart disease [CHD] deaths, 2534 ischemic strokes, 513 hemorrhagic strokes, and 2536 unclassified strokes.",
+   "status": "reported",
+   "note": null
+  },
+  "exposure_or_intervention": {
+   "value": "major lipids and apolipoproteins",
+   "source_sentence": "OBJECTIVE: To assess major lipids and apolipoproteins in vascular risk.",
+   "status": "reported",
+   "note": null
+  },
+  "outcome_definition": {
+   "value": "nonfatal myocardial infarctions, coronary heart disease deaths, ischemic strokes, hemorrhagic strokes, and unclassified strokes",
+   "source_sentence": "During 2.79 million person-years of follow-up, there were 8857 nonfatal myocardial infarctions, 3928 coronary heart disease [CHD] deaths, 2534 ischemic strokes, 513 hemorrhagic strokes, and 2536 unclassified strokes.",
+   "status": "reported",
+   "note": null
+  },
+  "measurement": {
+   "value": "hazard ratios calculated for 1-SD higher values of lipids and apolipoproteins",
+   "source_sentence": "MAIN OUTCOME MEASURES: Hazard ratios (HRs), adjusted for several conventional factors, were calculated for 1-SD higher values: 0.52 log(e) triglyceride, 15 mg/dL high-density lipoprotein cholesterol (HDL-C), 43 mg/dL non-HDL-C, 29 mg/dL apolipoprotein AI, 29 mg/dL apolipoprotein B, and 33 mg/dL directly measured low-density lipoprotein cholesterol (LDL-C).",
+   "status": "reported",
+   "note": null
+  },
+  "datasets": {
+   "value": [],
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "result_direction": {
+   "value": "mixed",
+   "source_sentence": "Adjusted HRs for CHD were 0.99 (95% CI, 0.94-1.05) with triglyceride, 0.78 (95% CI, 0.74-0.82) with HDL-C, and 1.50 (95% CI, 1.39-1.61) with non-HDL-C.",
+   "status": "reported",
+   "note": null
+  },
+  "data_availability": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "code_availability": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "preregistration": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  }
+ }
+}
