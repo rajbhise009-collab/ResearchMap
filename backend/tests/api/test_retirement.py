@@ -151,3 +151,16 @@ def test_an_empty_registry_is_never_written(tmp_path):
     reg["results"]["x"] = {"date": "2026-12-07", "status": "set aside", "reason": "r", "record": {}}
     assert rt.save("lib-z", reg, tmp_path) is True
     assert rt.save("lib-z", reg, tmp_path) is False                     # unchanged: not rewritten
+
+
+def test_site_facts_count_retired_results_for_the_claims_guard():
+    """results_including_retired = listed results + retired ones (whose pages
+    stay live): the total a 'N+ results' claim is checked against."""
+    facts = json.loads((PUB / "site-facts.json").read_text())["libraries"]
+    libs = {l["slug"]: l for l in json.loads((PUB / "libraries.json").read_text())["libraries"]}
+    for f in facts:
+        lib = libs[f["slug"]]
+        d = PUB if lib["snapshot_path"] == "/data" else PUB / lib["snapshot_path"].removeprefix("/data/")
+        ch = d / "changes.json"
+        retired = sum(1 for c in json.loads(ch.read_text())["items"] if c["kind"] == "result") if ch.exists() else 0
+        assert f["results_including_retired"] == f["results_total"] + retired, f["slug"]
