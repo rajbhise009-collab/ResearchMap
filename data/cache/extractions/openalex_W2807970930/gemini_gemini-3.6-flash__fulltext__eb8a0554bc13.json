@@ -1,0 +1,146 @@
+{
+  "paper_id": "openalex:W2807970930",
+  "claims": [
+    {
+      "id": "openalex:W2807970930:c1",
+      "paper_id": "openalex:W2807970930",
+      "text": "Assignment to a Mediterranean diet supplemented with extra-virgin olive oil resulted in an adjusted hazard ratio of 0.69 (95% CI, 0.53 to 0.91) for major cardiovascular events compared to a control diet.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2807970930:c2",
+      "paper_id": "openalex:W2807970930",
+      "text": "Assignment to a Mediterranean diet supplemented with mixed nuts resulted in an adjusted hazard ratio of 0.72 (95% CI, 0.54 to 0.95) for major cardiovascular events compared to a control diet.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2807970930:c3",
+      "paper_id": "openalex:W2807970930",
+      "text": "Assignment to a Mediterranean diet supplemented with extra-virgin olive oil reduced stroke risk with an adjusted hazard ratio of 0.65 (95% CI, 0.44 to 0.95) compared to the control diet.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2807970930:c4",
+      "paper_id": "openalex:W2807970930",
+      "text": "Assignment to a Mediterranean diet supplemented with mixed nuts reduced stroke risk with an adjusted hazard ratio of 0.54 (95% CI, 0.35 to 0.82) compared to the control diet.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2807970930:c5",
+      "paper_id": "openalex:W2807970930",
+      "text": "In per-protocol adherence-adjusted analysis, combined Mediterranean diet interventions yielded a hazard ratio of 0.42 (95% CI, 0.24 to 0.63) for major cardiovascular events compared to control.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2807970930:e1",
+      "claim_id": "openalex:W2807970930:c1",
+      "description": "In the intention-to-treat analysis adjusting for baseline characteristics and propensity scores, 96 events occurred among 2543 participants assigned to EVOO (3.8%) vs 109 events among 2450 control participants (4.4%), yielding an adjusted HR of 0.69 (95% CI, 0.53 to 0.91).",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W2807970930:e2",
+      "claim_id": "openalex:W2807970930:c2",
+      "description": "In the intention-to-treat analysis adjusting for baseline characteristics and propensity scores, 83 events occurred among 2454 participants assigned to nuts (3.4%) vs 109 in control (4.4%), yielding an adjusted HR of 0.72 (95% CI, 0.54 to 0.95).",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W2807970930:e3",
+      "claim_id": "openalex:W2807970930:c3",
+      "description": "For the secondary end point of stroke, 49 events occurred in the EVOO group (incidence rate 4.1 per 1000 person-yr) vs 58 events in control (5.9 per 1000 person-yr), resulting in an adjusted HR of 0.65 (95% CI, 0.44 to 0.95).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2807970930:e4",
+      "claim_id": "openalex:W2807970930:c4",
+      "description": "For stroke, 32 events occurred in the nut group (incidence rate 3.1 per 1000 person-yr) vs 58 in control (5.9 per 1000 person-yr), yielding an adjusted HR of 0.54 (95% CI, 0.35 to 0.82).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2807970930:e5",
+      "claim_id": "openalex:W2807970930:c5",
+      "description": "The adherence-adjusted per-protocol analysis estimated a hazard ratio of 0.42 (95% CI, 0.24 to 0.63) for the primary end point when comparing adherence to the Mediterranean diet vs the low-fat control diet.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2807970930:m1",
+      "paper_id": "openalex:W2807970930",
+      "name": "PREDIMED Multicenter Trial Reanalysis",
+      "description": "Multivariable Cox proportional-hazards models stratified by site, sex, and education, incorporating propensity scores based on 30 baseline variables and robust standard errors to account for intracluster correlations and non-randomized protocol deviations.",
+      "datasets": [
+        "PREDIMED trial cohort (7,447 participants)"
+      ],
+      "conditions": [
+        "Mediterranean diet + extra-virgin olive oil",
+        "Mediterranean diet + mixed nuts",
+        "Control diet (reduced fat advice)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2807970930:l1",
+      "paper_id": "openalex:W2807970930",
+      "text": "Protocol deviations occurred during trial execution, including enrollment of unrandomized household members, assignment by clinic cluster at Site D, and inconsistent use of randomization tables at Site B.",
+      "normalized_category": "protocol-deviations",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2807970930:l2",
+      "paper_id": "openalex:W2807970930",
+      "text": "Participants were exclusively high-risk individuals in Spain, limiting generalizability to persons at lower cardiovascular risk or in non-Mediterranean populations.",
+      "normalized_category": "population-generalizability",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2807970930:l3",
+      "paper_id": "openalex:W2807970930",
+      "text": "Cardiovascular event rates were lower than anticipated, reducing statistical power to evaluate individual secondary components of the primary composite end point.",
+      "normalized_category": "statistical-power",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2807970930:l4",
+      "paper_id": "openalex:W2807970930",
+      "text": "Differential retention and study discontinuation occurred across groups, with higher follow-up duration in the olive oil arm than in the control and nut arms.",
+      "normalized_category": "attrition-bias",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2807970930:l5",
+      "paper_id": "openalex:W2807970930",
+      "text": "A 2017 analysis identified that baseline variable distributions in the original PREDIMED trial differed significantly from what expected randomization would produce.",
+      "normalized_category": "randomization-anomaly",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2807970930:f1",
+      "paper_id": "openalex:W2807970930",
+      "text": "Investigating whether Mediterranean diet benefits extend to individuals at lower baseline risk for cardiovascular disease.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2807970930:f2",
+      "paper_id": "openalex:W2807970930",
+      "text": "Determining the transferability and efficacy of Mediterranean diet interventions in non-Mediterranean countries.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-08T13:58:57.228573Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}
