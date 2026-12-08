@@ -61,15 +61,24 @@ def load(slug: str, root: Path | None = None) -> dict:
     return {"results": {}, "papers": {}}
 
 
-def save(slug: str, reg: dict, root: Path | None = None) -> None:
+def save(slug: str, reg: dict, root: Path | None = None) -> bool:
+    """Write the registry only when it holds something or already exists,
+    and only when it changed (an export into a scratch folder, e.g. a test,
+    leaves the repo's data untouched). Returns True if written."""
     p = registry_path(slug, root)
-    p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(json.dumps({
+    if not p.exists() and not (reg["results"] or reg["papers"]):
+        return False
+    text = json.dumps({
         "note": "Results and papers that left this library. Their pages stay live with a dated status "
                 "line (backend/app/api/retirement.py). Written by the export; never edit by hand.",
         "results": dict(sorted(reg["results"].items())),
         "papers": dict(sorted(reg["papers"].items())),
-    }, indent=1, ensure_ascii=False) + "\n")
+    }, indent=1, ensure_ascii=False) + "\n"
+    if p.exists() and p.read_text() == text:
+        return False
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(text)
+    return True
 
 
 # ---- the reasons (same rules as the weekly Issue: tools/grow/run_weekly.py) --
