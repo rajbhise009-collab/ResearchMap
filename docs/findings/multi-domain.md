@@ -19,7 +19,7 @@ FX: 1 USD = ₹84.
 | library | slug | papers | core | peripheral | full text | claims extracted |
 |:--|:--|--:|--:|--:|--:|--:|
 | LLM calibration | `llm-calibration` | 113 | 100 | 13 | 67 (59%) | 113 of 113 |
-| Diet & mortality | `diet-and-mortality` | 108 | 75 | 33 | 17 (16%) | 108 of 108 |
+| Diet & mortality | `diet-and-mortality` | 109 | 76 | 33 | 18 (17%) | 109 of 109 |
 | ML fairness | `ml-fairness` | 123 | 123 | 0 | 62 (50%) | 123 of 123 |
 | Nudges | `nudge-effectiveness` | 49 | 42 | 7 | 14 (29%) | 49 of 49 |
 | Social media & teens | `social-media-teen-mental-health` | 117 | 85 | 32 | 28 (24%) | 116 of 117 |
@@ -36,7 +36,7 @@ coverage.
 | library (shortlist settings) | shortlisted pairs | classified | flagged by classifier | hand-audited genuine | artifact | duplicate |
 |:--|--:|--:|--:|--:|--:|--:|
 | LLM calibration (frozen 2026-07; threshold 0.78, cap 10) | 437 | 437 | 2 | 0 | — | — |
-| Diet & mortality (threshold 0.80, cap 2) | 164 | 164 | 10 | 5 | 2 | 3 |
+| Diet & mortality (threshold 0.80, cap 2) | 171 | 171 | 10 | 5 | 2 | 3 |
 | ML fairness (threshold 0.80, cap 2) | 95 | 95 | 0 | 0 | — | — |
 | Nudges (threshold 0.80, cap 2) | 27 | 27 | 0 | 0 | — | — |
 | Social media & teens (threshold 0.80, cap 2) | 253 | 253 | 9 | 2 | 3 | 1 |
@@ -275,7 +275,7 @@ killed mid-loop; the ledger entries in `data/spend_ledger.json` under
 | library | full text | abstract only | full-text share |
 |:--|--:|--:|--:|
 | LLM calibration | 67 | 46 | 59% |
-| Diet & mortality | 17 | 91 | 16% |
+| Diet & mortality | 18 | 91 | 17% |
 | ML fairness | 62 | 61 | 50% |
 | Nudges | 14 | 35 | 29% |
 | Social media & teens | 28 | 89 | 24% |
@@ -292,7 +292,7 @@ Gap-type raw counts from the extractions:
 <!-- gen:gap-types -->
 | library | papers extracted | limitations | future-work items |
 |:--|--:|--:|--:|
-| Diet & mortality | 108 (17 full text) | 152 | 61 |
+| Diet & mortality | 109 (18 full text) | 157 | 63 |
 | ML fairness | 123 (62 full text) | 296 | 188 |
 | Nudges | 49 (14 full text) | 90 | 57 |
 | Social media & teens | 116 (28 full text) | 176 | 122 |
@@ -324,16 +324,16 @@ edited.
 | `extract_fairness_batch` | 28 | $0.8660 | ₹72.75 |
 | `extract_nudges_batch` | 42 | $0.5980 | ₹50.24 |
 | `extract_social-media_batch` | 100 | $1.5277 | ₹128.32 |
-| `fw_match_diet-and-mortality` | 37 | $0.0657 | ₹5.52 |
+| `fw_match_diet-and-mortality` | 39 | $0.0683 | ₹5.73 |
 | `fw_match_ml-fairness` | 311 | $0.4881 | ₹41.00 |
 | `fw_match_nudge-effectiveness` | 57 | $0.0716 | ₹6.02 |
 | `fw_match_social-media-teen-mental-health` | 206 | $0.3487 | ₹29.29 |
-| `grow_contradiction_diet-and-mortality` | 12 | $0.0234 | ₹1.96 |
+| `grow_contradiction_diet-and-mortality` | 19 | $0.0470 | ₹3.95 |
 | `grow_contradiction_ml-fairness` | 4 | $0.0133 | ₹1.12 |
 | `grow_contradiction_nudge-effectiveness` | 8 | $0.0242 | ₹2.03 |
 | `grow_contradiction_social-media-teen-mental-health` | 101 | $0.2874 | ₹24.14 |
-| `grow_embed` | 61 | $0.0515 | ₹4.33 |
-| `grow_extract_diet-and-mortality_batch` | 11 | $0.1322 | ₹11.11 |
+| `grow_embed` | 63 | $0.0521 | ₹4.38 |
+| `grow_extract_diet-and-mortality_batch` | 12 | $0.1688 | ₹14.18 |
 | `grow_extract_ml-fairness_batch` | 25 | $0.5204 | ₹43.71 |
 | `grow_extract_nudge-effectiveness_batch` | 7 | $0.1188 | ₹9.98 |
 | `grow_extract_social-media-teen-mental-health_batch` | 19 | $0.3225 | ₹27.09 |
@@ -343,9 +343,9 @@ edited.
 | `hole_confirm_social-media-teen-mental-health` | 2 | $0.0037 | ₹0.31 |
 | `unknown` | 200 | $0.0060 | ₹0.50 |
 | `validation_v1_embed` | 5 | $0.1351 | ₹11.35 |
-| **total (ledger, after corrections)** | 2345 | **$16.1198** | **₹1,354.07** |
+| **total (ledger, after corrections)** | 2357 | **$16.1831** | **₹1,359.38** |
 | ceiling (config/money.json: account total − safety buffer) |  |  | ₹1,450.00 |
-| remaining (money rule) |  |  | ₹95.93 |
+| remaining (money rule) |  |  | ₹90.62 |
 <!-- /gen:spend -->
 
 The project budgets against this ledger, which records more spend than
@@ -376,7 +376,7 @@ translation as LLM calibration (`backend/app/api/library_cards.py`,
 | library | disagreements kept after checking | recurring limitations | method-transfer leads | unfollowed questions | set aside after checking | total results |
 |:--|--:|--:|--:|--:|--:|--:|
 | LLM calibration | 0 | 1 | 2 | 63 | 10 | 66 |
-| Diet & mortality | 5 | 2 | 0 | 8 | 5 | 15 |
+| Diet & mortality | 5 | 2 | 0 | 9 | 5 | 16 |
 | ML fairness | 0 | 1 | 0 | 69 | 11 | 70 |
 | Nudges | 0 | 2 | 0 | 8 | 0 | 10 |
 | Social media & teens | 2 | 5 | 0 | 28 | 7 | 35 |

@@ -16,7 +16,7 @@ and produced zero".
 | library | papers | claims read | disagreement check | confirmed contradictions | persistent limitations | orphaned future work | structural holes |
 |:--|--:|--:|:--|--:|--:|:--|:--|
 | llm-calibration | 113 | 113 (100%) | 437 / 437 pairs | 0 (of 2 flagged) | 1 | 63 | 12 (2 substantive) |
-| diet-and-mortality | 108 | 108 (100%) | 164 / 164 pairs | 5 (of 10 flagged) | 2 | 8 | 0 (0 substantive) |
+| diet-and-mortality | 109 | 109 (100%) | 171 / 171 pairs | 5 (of 10 flagged) | 2 | 9 | 0 (0 substantive) |
 | ml-fairness | 123 | 123 (100%) | 95 / 95 pairs | 0 | 1 | 69 | 11 (0 substantive) |
 | nudge-effectiveness | 49 | 49 (100%) | 27 / 27 pairs | 0 | 2 | 8 | 0 (0 substantive) |
 | social-media-teen-mental-health | 117 | 116 (99%) | 253 / 253 pairs | 2 (of 9 flagged) | 5 | 28 | 0 (0 substantive) |

@@ -15,6 +15,9 @@ One entry per weekly growth run (newest first).
 - social-media-teen-mental-health: results shown 33 -> 35 (+2 new, -0 no longer shown); 0 flagged disagreements (not yet checked); 2 set-aside item(s) dropped (never shown)
 -   - dropped (was set_aside, never shown): opp-social-media-teen-mental-health-hole-w2289545039-w2609940642 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
 -   - dropped (was set_aside, never shown): opp-social-media-teen-mental-health-hole-w2030386269-w2289545039 — method-transfer candidates are recomputed every run from the library's paper clusters; with the library's current papers this pair is no longer a candidate
+- correction (2026-12-08): the six method-transfer items above were set aside, not dropped: each keeps its
+  page with a status line ("Status changed on 8 December 2026: set aside"), and the open question no
+  longer shown keeps its page too ("now addressed"). Retire, never remove (CLAUDE.md).
 
 ## 2026-11-30
 

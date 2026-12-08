@@ -544,6 +544,11 @@ def diff_items(before, after) -> dict:
     return out
 
 
+# A result that leaves a library is retired, never removed: its page stays
+# live with a dated status line (backend/app/api/retirement.py, CLAUDE.md).
+KEPT = "page kept with a status line"
+
+
 def diff_lines(diff: dict) -> list[str]:
     """Changelog/Issue lines: shown counts before -> after, and every item
     that left with its reason."""
@@ -554,12 +559,12 @@ def diff_lines(diff: dict) -> list[str]:
         L.append(f"{slug}: results shown {d['shown_before']} -> {d['shown_after']} "
                  f"(+{len(d['new_results'])} new, -{len(d['removed_shown'])} no longer shown); "
                  f"{len(d['new_flagged'])} flagged disagreements (not yet checked)"
-                 + (f"; {len(d['removed_not_shown'])} set-aside item(s) dropped (never shown)"
+                 + (f"; {len(d['removed_not_shown'])} set aside, {KEPT}"
                     if d["removed_not_shown"] else ""))
         for r in d["removed_shown"]:
-            L.append(f"  - no longer shown: {r['id']} — {r['reason']}")
+            L.append(f"  - no longer shown, {KEPT}: {r['id']} — {r['reason']}")
         for r in d["removed_not_shown"]:
-            L.append(f"  - dropped (was {r['was']}, never shown): {r['id']} — {r['reason']}")
+            L.append(f"  - set aside, {KEPT} (was {r['was']}): {r['id']} — {r['reason']}")
     return L
 
 
@@ -631,10 +636,11 @@ def issue_body(date, status, *, p1, p2, diff, spent, ledger, budget, gate_res, b
                 L.append(f"- {slug}: results shown {d['shown_before']} → {d['shown_after']}: "
                          f"{len(d['new_results'])} new, {len(d['removed_shown'])} no longer shown; "
                          f"{len(d['new_set_aside'])} new set aside; "
-                         f"{len(d['removed_not_shown'])} set-aside item(s) dropped (never shown)")
+                         f"{len(d['removed_not_shown'])} set aside, {KEPT}")
                 L += [f"  - new: {h}" for h in d["new_results"][:20]]
-                L += [f"  - no longer shown: {r['headline']} (`{r['id']}`) — {r['reason']}" for r in d["removed_shown"]]
-                L += [f"  - dropped, never shown: `{r['id']}` — {r['reason']}" for r in d["removed_not_shown"]]
+                L += [f"  - no longer shown, {KEPT}: {r['headline']} (`{r['id']}`) — {r['reason']}"
+                      for r in d["removed_shown"]]
+                L += [f"  - set aside, {KEPT}: `{r['id']}` — {r['reason']}" for r in d["removed_not_shown"]]
         if unexplained(diff):
             L += ["", "**Results left without a recorded reason (needs your look):** "
                   + ", ".join(f"`{x}`" for x in unexplained(diff))]

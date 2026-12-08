@@ -375,7 +375,18 @@ def test_every_removed_result_has_a_reason_and_counts_add_up(monkeypatch, tmp_pa
     assert "clusters" in x["removed_not_shown"][0]["reason"]
     lines = "\n".join(rw.diff_lines({"lib": x}))
     assert "results shown 2 -> 2 (+1 new, -1 no longer shown)" in lines
-    assert "never shown" in lines and rw.unexplained({"lib": x}) == []
+    # retired, never removed: every item that left keeps its page with a status line
+    assert "1 set aside, page kept with a status line" in lines
+    assert "  - set aside, page kept with a status line (was set_aside): opp-lib-hole-w4-w5" in lines
+    assert "  - no longer shown, page kept with a status line: opp-lib-orphan-openalex-w1-f1" in lines
+    assert "dropped" not in lines and "never shown" not in lines
+    assert rw.unexplained({"lib": x}) == []
+    body = rw.issue_body("2026-10-12", "published", p1=[], p2=[], diff={"lib": x}, spent=0.0, ledger=(0.0, 0.0),
+                         budget=rw_budget(), gate_res=None)
+    new_on_site = body.split("## New on the site")[1].split("##")[0]
+    assert "1 set aside, page kept with a status line" in new_on_site
+    assert "set aside, page kept with a status line: `opp-lib-hole-w4-w5`" in new_on_site
+    assert "dropped" not in new_on_site and "never shown" not in new_on_site
 
 
 def test_a_result_leaving_without_a_recorded_reason_is_flagged(monkeypatch, tmp_path):
