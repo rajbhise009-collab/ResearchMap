@@ -1,4 +1,4 @@
-// Client-side exports: BibTeX + CSV.
+// Client-side exports: BibTeX, RIS + CSV.
 //
 // - BibTeX cite keys are stable, collision-safe (paper id fallback for
 //   any name/year collision), and never emit "undefined"/"null".
@@ -127,6 +127,41 @@ export function paperToBibtex(p: PaperLike, key: string): string {
 export function papersToBibtex(papers: PaperLike[]): string {
   const keys = dedupeCiteKeys(papers);
   return papers.map((p, i) => paperToBibtex(p, keys[i])).join("\n\n");
+}
+
+// ---- RIS --------------------------------------------------------------
+// RIS (Zotero, EndNote, Mendeley, Papers): one "TAG  - value" line per
+// field, CRLF line endings, each record closed by "ER  - ". A value never
+// spans lines (newlines become spaces); empty / "undefined" / "null"
+// values are left out, never written.
+
+function risLine(tag: string, value: string | number | null | undefined): string | null {
+  if (value == null) return null;
+  const v = String(value).replace(/[\r\n]+/g, " ").trim();
+  if (!v || v === "undefined" || v === "null" || v === "NaN") return null;
+  return `${tag}  - ${v}`;
+}
+
+export function paperToRis(p: PaperLike): string {
+  const authors = (p.authors || []).filter((a) => a && a !== "undefined" && a !== "null");
+  const rawDoi = bareDoi(p.doi);
+  const doi = rawDoi && rawDoi !== "null" && rawDoi !== "undefined" ? rawDoi : null;
+  const lines = [
+    `TY  - ${p.venue ? "JOUR" : "GEN"}`,
+    risLine("TI", p.title || null),
+    ...authors.map((a) => risLine("AU", a)),
+    risLine("PY", Number.isFinite(p.year as number) ? String(p.year) : null),
+    risLine("JO", p.venue || null),
+    risLine("DO", doi),
+    risLine("UR", doi ? `https://doi.org/${doi}` : null),
+    risLine("ID", p.wid || (p.paper_id || "").split(":").pop() || null),
+    "ER  - ",
+  ].filter((x): x is string => x !== null);
+  return lines.join("\r\n");
+}
+
+export function papersToRis(papers: PaperLike[]): string {
+  return papers.map(paperToRis).join("\r\n\r\n") + "\r\n";
 }
 
 // ---- CSV --------------------------------------------------------------

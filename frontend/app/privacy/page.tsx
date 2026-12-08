@@ -28,7 +28,7 @@ export default function Privacy() {
         <li><strong>Searches.</strong> What you type in the search box is matched against an
           index that is downloaded to your browser. The search text is not sent to any
           server.</li>
-        <li><strong>Downloads.</strong> BibTeX and CSV files are generated in your browser.</li>
+        <li><strong>Downloads.</strong> BibTeX, RIS and CSV files are generated in your browser.</li>
         <li><strong>Your library choice.</strong> The library you picked is remembered in your
           browser&apos;s local storage so the next visit opens it. It never leaves your
           device, and the site works the same if storage is blocked.</li>

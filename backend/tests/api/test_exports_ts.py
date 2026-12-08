@@ -25,7 +25,7 @@ pytestmark = pytest.mark.skipif(
 HARNESS = r"""
 const {
   escapeLatex, citeKey, dedupeCiteKeys, paperToBibtex, papersToBibtex,
-  csvCell, toCsv,
+  csvCell, toCsv, papersToRis,
 } = require("./exports.js");
 
 const NASTY = [
@@ -60,6 +60,7 @@ const escaped = escapeLatex("100 % & { } _ $x^2$ ~foo #hash \\bar");
 process.stdout.write(JSON.stringify({
   bib, csv, keys, escaped,
   singleBib: paperToBibtex(NASTY[0], "sample2024"),
+  ris: papersToRis(NASTY),
 }));
 """
 
@@ -147,3 +148,18 @@ def test_csv_line_ending_is_rfc4180(harness_out):
     csv_text = harness_out["csv"]
     # RFC 4180 says CRLF between records.
     assert "\r\n" in csv_text
+
+
+def test_ris_records_are_well_formed_and_never_leak_undefined(harness_out):
+    ris = harness_out["ris"]
+    assert "undefined" not in ris and "null" not in ris and "NaN" not in ris
+    assert "\n" not in ris.replace("\r\n", "")                    # CRLF line endings only
+    recs = [r for r in ris.split("ER  - ") if r.strip()]
+    assert len(recs) == 4 and ris.count("TY  - ") == 4
+    first = recs[0].splitlines()
+    assert first[0] == "TY  - JOUR"
+    assert "AU  - Éloïse Müller" in first and "AU  - Zoë O'Neill" in first
+    assert "PY  - 2024" in first and "DO  - 10.1234/abcd" in first and "UR  - https://doi.org/10.1234/abcd" in first
+    assert "TI  - 50 %: the LaTeX & Bib_TeX ~test — colon: math $x^2$" in first     # RIS needs no escaping
+    assert recs[2].strip().splitlines()[0] == "TY  - GEN"          # no venue
+    assert all(ln[2:6] == "  - " for r in recs for ln in r.strip().splitlines())
