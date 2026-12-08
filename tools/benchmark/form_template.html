@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ResearchMap benchmark: rating form</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 46rem; margin: 1.5rem auto; padding: 0 1rem; color: #1a1a1a; }
+  .item { border: 1px solid #bbb; border-radius: 6px; padding: 0.8rem 1rem; margin: 1rem 0; }
+  .item h2 { font-size: 1rem; margin: 0 0 0.4rem; }
+  .q { font-weight: 600; }
+  blockquote { margin: 0.4rem 0; padding-left: 0.8rem; border-left: 3px solid #999; }
+  fieldset { border: 0; padding: 0; margin: 0.5rem 0 0; }
+  label { display: block; padding: 0.2rem 0; }
+  .bar { position: sticky; top: 0; background: #fff; padding: 0.5rem 0; border-bottom: 1px solid #ddd; }
+  button { font: inherit; padding: 0.4rem 0.8rem; }
+  .muted { color: #555; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Rating form</h1>
+<p>Thank you for rating. You will see {{N}} short items. For each, read what is shown and choose the answer
+that fits best. Judge only from what is shown; do not look anything up. "Can't tell" is a good answer
+when the text does not let you decide. Nothing here tells you what any system thought.</p>
+<p class="muted">Your answers stay in this browser until you download them. Nothing is sent anywhere.</p>
+<div class="bar">
+  <label>Your rater code (given to you): <input id="rater" autocomplete="off" required></label>
+  <span id="progress" aria-live="polite"></span>
+  <button type="button" id="dl">Download my ratings (CSV)</button>
+</div>
+<div id="items"></div>
+</main>
+<script>
+const ITEMS = /*ITEMS*/[];
+const KEY = "rm-bench-" + ITEMS.length + "-" + (ITEMS[0] ? ITEMS[0].id : "");
+const saved = JSON.parse(localStorage.getItem(KEY) || "{}");
+const root = document.getElementById("items");
+function esc(s) { const d = document.createElement("div"); d.textContent = s == null ? "" : String(s); return d.innerHTML; }
+const SHOW = {
+  status: (it) => `<p>Earlier paper: <em>${esc(it.earlier_paper)}</em></p><p>Its open question:</p><blockquote>${esc(it.question)}</blockquote>
+    <p>Later paper: <em>${esc(it.later_paper)}</em></p><blockquote>${esc(it.later_abstract || "(no abstract)")}</blockquote>`,
+  disagreement: (it) => `<p>Claim A:</p><blockquote>${esc(it.claim_a)}</blockquote><p>Claim B:</p><blockquote>${esc(it.claim_b)}</blockquote>`,
+  open_question: (it) => `<p>From the paper <em>${esc(it.paper)}</em>:</p><blockquote>${esc(it.question)}</blockquote>`,
+};
+ITEMS.forEach((it, n) => {
+  const div = document.createElement("section");
+  div.className = "item";
+  div.innerHTML = `<h2>Item ${n + 1} of ${ITEMS.length}</h2>${SHOW[it.type](it)}
+    <fieldset><legend class="q">${esc(it.question)}</legend>
+    ${it.options.map((o) => `<label><input type="radio" name="${it.id}" value="${esc(o)}" ${saved[it.id] === o ? "checked" : ""}> ${esc(o)}</label>`).join("")}
+    </fieldset>`;
+  root.appendChild(div);
+});
+function progress() {
+  document.getElementById("progress").textContent = `${Object.keys(saved).length} of ${ITEMS.length} answered`;
+}
+root.addEventListener("change", (e) => {
+  if (e.target.type === "radio") { saved[e.target.name] = e.target.value; localStorage.setItem(KEY, JSON.stringify(saved)); progress(); }
+});
+document.getElementById("dl").addEventListener("click", () => {
+  const rater = document.getElementById("rater").value.trim();
+  if (!rater) { alert("Please enter your rater code first."); return; }
+  const q = (s) => '"' + String(s).replace(/"/g, '""') + '"';
+  const rows = ["rater,item_id,rating"].concat(ITEMS.filter((it) => saved[it.id]).map((it) => [q(rater), it.id, q(saved[it.id])].join(",")));
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([rows.join("\n") + "\n"], { type: "text/csv" }));
+  a.download = `ratings-${rater}.csv`;
+  a.click();
+});
+progress();
+</script>
+</body>
+</html>
