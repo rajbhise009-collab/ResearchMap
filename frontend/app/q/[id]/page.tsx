@@ -47,7 +47,8 @@ function readOptional<T>(rel: string): T | null {
   const f = path.join(process.cwd(), "public", "data", rel);
   return fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")) as T) : null;
 }
-const show = (v: unknown) => (Array.isArray(v) ? (v.length ? v.join(", ") : "none named") : String(v));
+const show = (v: unknown) => (Array.isArray(v) ? (v.length ? v.join(", ") : "none named")
+  : typeof v === "number" ? v.toLocaleString("en") : String(v));
 
 export default function QuestionRecordPage({ params }: { params: { id: string } }) {
   const r = getRecord(params.id);
@@ -90,7 +91,9 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
             <li key={i}>
               <time dateTime={e.date ?? undefined}>{longDate(e.date)}</time>
               <span className="ev">{e.event[0].toUpperCase() + e.event.slice(1)}.</span>{" "}
-              {e.detail.replace(r.library, lib.name)}
+              {e.detail.replace(r.library, lib.name)
+                .replace(/ as open question\./, " as an open question.")
+                .replace(/ as (disagreement|limitation)\./, " as a $1.")}
               {e.paper_ids.length > 0 && (
                 <div className="papers">Papers: {e.paper_ids.map((w, j) => (
                   <span key={w}>{j ? ", " : ""}<Link href={`/paper/${w}/`}>{w}</Link></span>))}</div>
