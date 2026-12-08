@@ -7,11 +7,13 @@ import Link from "next/link";
 import type { GapDoc, PaperDoc } from "../../lib/types";
 import { Strength, Caveats, Tag } from "./plain";
 import { DevKV } from "./DevMode";
+import { useRecordFor } from "../../lib/recordMap";
 
 export function GapResult({ gap, readMore }: { gap: GapDoc; readMore: string }) {
   const c = gap.consumer;
   const weak = c.strength === "Unverified lead";
   const href = `/gap/${gap.slug}/`;
+  const qid = useRecordFor(href);
   return (
     <article className={weak ? "result is-weak" : "result"}>
       <div className="result-head">
@@ -46,6 +48,9 @@ export function GapResult({ gap, readMore }: { gap: GapDoc; readMore: string }) 
         <span>
           {c.paper_count} {c.paper_count === 1 ? "paper" : "papers"} behind this
         </span>
+        {qid && (
+          <Link href={`/q/${qid}/`} className="small">Question record {qid}: its history</Link>
+        )}
       </div>
 
       <DevKV title="Raw values" data={gap.dev} />
