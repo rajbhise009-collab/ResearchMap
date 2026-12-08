@@ -25,7 +25,8 @@ build. Scenarios:
      (recorded resolved on publish); one whose data conflicts with main holds
      new spending until the owner records it resolved (branches never deleted)
   9  pause (config/growth.json) then resume
- 10  daily health: site down -> Issue opened; site up -> Issue closed. No test
+ 10  daily health: site down -> Issue opened (and the application-claims
+     Issue); site up -> both closed. No test
      browser (infrastructure) with the site up: the live check runs, no
      Issue, a retry marker; on the retry: ONE infrastructure Issue, never
      the site Issue; site down without a browser is still a site failure
@@ -86,8 +87,10 @@ which exits 1 unless <rev>'s tree, marker left out, is the tested tree.
 from __future__ import annotations
 
 import json
+import re
 import os
 import shutil
+import socket
 import subprocess
 import sys
 import tempfile
@@ -200,6 +203,14 @@ def setup():
         git("-c", "user.name=e2e", "-c", "user.email=e2e@example.invalid", "commit", "-q", "-m",
             "e2e: start the mock world with no real pending batches")
         git("push", "-q", "origin", "HEAD:main")
+    # Nor does it inherit the REAL run history (data/grow/runs.json): a real
+    # run's label (e.g. 2026-12-07) would otherwise turn a mock run on that
+    # date into "<date>-2" (labels are unique), and the scenarios address
+    # their Issues by date. Scenario 19 builds its own same-day labels.
+    rp = WORK / "data" / "grow" / "runs.json"
+    if rp.exists() and json.loads(rp.read_text()).get("runs"):
+        rp.write_text(json.dumps({**json.loads(rp.read_text()), "runs": []}, indent=1) + "\n")
+        commit_push("e2e: start the mock world with no real run history", ["data/grow/runs.json"])
     # The mock world builds several queued libraries in one month; the real
     # pace limit (1 a month, ₹15 weekly reserve) is pinned by
     # backend/tests/grow/test_queued_pace.py.
@@ -275,7 +286,19 @@ def write_marker(results, tested_commit: str):
     }, indent=1) + "\n")
 
 
+def port_free(port: int) -> bool:
+    """True if nothing listens on 127.0.0.1:port. A server left over from an
+    earlier run would otherwise answer the live checks with an old build."""
+    with socket.socket() as s:
+        return s.connect_ex(("127.0.0.1", port)) != 0
+
+
 def main() -> int:
+    if not port_free(int(PORT)):
+        print(f"port {PORT} is already in use (a server left over from an earlier run?); "
+              f"the live checks would test that server, not this run's build. Stop it first: "
+              f"lsof -nP -iTCP:{PORT} -sTCP:LISTEN")
+        return 2
     tested = git("rev-parse", "HEAD", cwd=ROOT)      # what setup() clones; fixed before anything runs
     setup()
     srv = subprocess.Popen([PY, "tools/qa/serve.py", PORT], cwd=WORK,
@@ -775,11 +798,21 @@ def main() -> int:
         r = subprocess.run([PY, "tools/grow/health.py"], cwd=WORK, capture_output=True, text=True, env=e)
         hp = ISSUES / "Daily-health-check-failing.json"
         check(10, r.returncode == 1 and json.loads(hp.read_text())["state"] == "open", "site down -> Issue opened")
+        ap = ISSUES / "Application-claims-check-failing.json"
+        claims_cmd = [PY, "tools/claims/guard.py", "check", "--sitemap", "--issue"]      # daily-health.yml, job claims
+        r = subprocess.run(claims_cmd, cwd=WORK, capture_output=True, text=True, env=e)
+        check(10, r.returncode == 1 and ap.exists() and json.loads(ap.read_text())["state"] == "open"
+              and "application" in json.loads(ap.read_text())["labels"],
+              "site down -> the ONE application-claims Issue opened too (label application)", r.stdout[-600:])
         sync_main()
         sh(["npm", "run", "build"], cwd=WORK / "frontend", env={**os.environ, "NEXT_PUBLIC_SITE_URL": SITE})
         r = subprocess.run([PY, "tools/grow/health.py"], cwd=WORK, capture_output=True, text=True, env=env("x"))
         check(10, r.returncode == 0 and json.loads(hp.read_text())["state"] == "closed", "site up -> Issue closed",
               r.stdout[-600:])
+        r = subprocess.run(claims_cmd, cwd=WORK, capture_output=True, text=True, env=env("x"))
+        check(10, r.returncode == 0 and json.loads(ap.read_text())["state"] == "closed" and re.search(r"(\d+)/\1 hold", r.stdout)
+              and re.search(r"(\d+)/\1 resolve", r.stdout),
+              "site up -> every application claim and frozen URL holds; that Issue closed", r.stdout[-900:])
         ip = ISSUES / "Daily-health--could-not-install-test-browser.json"
         gho = OUT / "health-github-output"
         gho.write_text("")

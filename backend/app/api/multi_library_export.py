@@ -175,12 +175,7 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
     # per-paper detail: paper/{wid}.json with full extraction embedded
     paper_dir = lib_dir / "paper"
     paper_dir.mkdir(exist_ok=True)
-    # Papers no longer in the library (e.g. merged away) must not keep a
-    # stale public page.
     _keep = {f"{e['wid']}.json" for e in entries}
-    for _old in paper_dir.glob("*.json"):
-        if _old.name not in _keep:
-            _old.unlink()
     for e in entries:
         pid = f"openalex:{e['wid']}"
         ext = ext_by_pid.get(pid)
@@ -435,12 +430,16 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
     # search-index.json — same shape as the LLM-cal library uses. The
     # frontend's `search()` reads `doc.terms` as a {token→weight} dict
     # and reads `doc.type`/`ref`/`title`/`kind`/`strength`; the earlier
-    # A result that no longer exists (e.g. a method-transfer lead that new
-    # papers dissolved) must not keep a stale public page.
+    # Retire, never remove (backend/app/api/retirement.py): a paper or a
+    # result that left the library keeps its page, with a dated status line,
+    # outside every list and count; changes.json is its "Changed since" list.
+    from backend.app.api import retirement
     _keep_opp = {f"{o['slug']}.json" for o in opportunity_summaries}
-    for _old in opp_dir.glob("*.json"):
-        if _old.name not in _keep_opp:
-            _old.unlink()
+    _reg = retirement.load(slug)
+    retirement.retire_dir(slug, paper_dir, _keep, "paper", reg=_reg)
+    retirement.retire_dir(slug, opp_dir, _keep_opp, "result", reg=_reg, library_papers=len(entries))
+    retirement.save(slug, _reg)
+    (lib_dir / "changes.json").write_text(json.dumps(retirement.changes(slug, _reg)))
     # per-library builder wrote `wid` and a sorted-list `terms`, which
     # Quick Search silently matched zero hits against. Build the real
     # shape by reusing `search_index.build_index` over the opportunity

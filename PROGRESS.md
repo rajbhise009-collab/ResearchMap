@@ -1,5 +1,81 @@
 # PROGRESS
 
+## Outside review: claims guard, frozen copy, brief money category (branch `application-guard`) — 2026-12-07
+
+research-map.com is under outside review until about 31 May 2027: nothing a
+reviewer could check may break, disappear or become untrue. ₹0 spent; no
+paid API call.
+
+- **Claims guard** (`tools/claims/guard.py`, stdlib only). The owner's
+  private list (`~/ResearchMap-private/application-claims.md`, claim | URL |
+  expected) is reduced by `guard.py sync` to `config/application-claims.json`:
+  URL and expected text only, never the claims' wording. Expectations: text,
+  element, `count >= N` / `total >= N` over a `{n}` pattern, or `json <path>`
+  on a .json URL. Counts may grow, never shrink or vanish. Pre-filled with
+  16 claims; all 16 hold on the live site today (504 papers across 5
+  libraries, 195 results, validation "not validated"/"INCONCLUSIVE").
+- **Frozen URLs**: `backend/tests/fixtures/sitemap-2026-12.txt`, the live
+  sitemap on 7 Dec (749 URLs); each must give 200, or one redirect to the
+  canonical host. All 749 resolve today.
+- **Where it runs**: daily health (its own job `claims`, live site, ONE Issue
+  "Application claims check failing", label `application`, closed on a
+  pass); weekly grow (publish gate "application claims + frozen URLs (built
+  site)": `guard.py check-build` on `frontend/out`, no server or browser;
+  a failure updates the same Issue, never closes it); and
+  `backend/tests/api/test_frozen_urls.py` (no skip on the runner). Offline
+  e2e scenario 10 now also opens and closes the application Issue.
+- **CLAUDE.md**: "Add, never remove" until 2027-05-31 (no URL, page,
+  library, finding or claim removed or moved; no pricing, ads, paid sign-ups
+  or company wording).
+- **Frozen copy**: tag `application-snapshot-2026-12` (main `45a10f0`);
+  branch `snapshot/2026-12` adds one commit: no workflows, never indexed
+  (`IS_PRODUCTION` false, `X-Robots-Tag: noindex`), canonical links to
+  www.research-map.com, a one-line "frozen copy" note. Built and checked
+  locally (504 paper pages). Deploy to v1.research-map.com is the owner's
+  Vercel/DNS step (docs/archive.md).
+- **Archive**: Save Page Now captures and the PDFs in
+  `~/ResearchMap-private/evidence/2026-12/`; capture URLs in `docs/archive.md`.
+- **Money**: a separate `brief` spend category. `config/money.json`
+  `brief_cap_inr` 250 (the only change there). A brief spends only inside
+  `money.brief_budget(id)`: tagged `category: brief` in the ledger, refused
+  past its own cap or the ceiling; growth's per-run cap does not apply to a
+  brief and vice versa; brief spend outside `brief_budget()` is refused.
+  Tests in `backend/tests/extraction/test_money.py`. Today: ceiling ₹1450,
+  ledger ₹1337.10, remaining ₹112.90, pending ₹9.08, available ₹103.82, run
+  budget ₹25.
+- **Weekly grow 2026-12-07 failed its gates** (Issue #23; site unchanged,
+  paid work on main, data on `grow/2026-12-07`): `test_validation_v1.py`'s
+  rerun read the live published paper pages, and the new backward-snowball
+  tier (2026-11-21) added an OLDER diet paper whose abstract has no cached
+  embedding. Fix: `data/validation/v1/frozen_inputs.json` pins the paper sets
+  the registered run reproduces from (main 77f6c8d), and v1 reads only
+  those. Result, protocol and tests unchanged; one test added. Passes on the
+  failed run's own tree; that branch is republished (zero spend) after merge.
+- **The guard then blocked this week's growth** (gates_only on the runner):
+  regenerating with this week's papers removed 7 live gap pages
+  (method-transfer leads recomputed: 3 ML fairness, 1 nudges, 2 social
+  media; one ML-fairness open question answered). Owner decision: keep the
+  guard, change how growth retires results.
+- **Retire, never remove** (`backend/app/api/retirement.py`): a result or
+  paper that leaves keeps its page with "Status changed on <date>: <status>",
+  the reason and links to the papers behind it; it leaves the lists, counts
+  and search; it stays in the sitemap and the library page's "Changed since"
+  list (`changes.json`). Statuses come from the recorded data (addressals,
+  merges, owner removals, the recompute rule), never an LLM. The record,
+  `data/domains/<slug>/reasoning/retired.json`, dates each item once. The
+  consistency script now requires sitemap = listed + retired, and no retired
+  item listed or searchable. Retired cards' library-size caveat follows the
+  library's current size. The guard's Issue lists the claims that no longer
+  hold (cNN = row NN of the private list).
+- Proven on this week's real data in a throwaway worktree: regenerate ->
+  exactly the 7 pages retired, build passes, consistency OK, the guard
+  passes (16/16 claims, 749/749 URLs), full suite 1123 passed.
+- README: the libraries table now lists all five (it listed three).
+- **Found, not changed**: research-map.com has no MX records, so the
+  contact address on the site cannot receive mail; `/findings/` itself is a
+  404 (only `/findings/<slug>/` pages exist); /method/ says the code is "in the public source", true only
+  while the repository stays public.
+
 ## Growth per run: target, cost cap, wider search, batch|sync, run any time (branch `grow-per-run`) — 2026-11-21
 
 Goal: about 55 good papers per run, and manual runs that can start at any time without breaking anything. ₹0 spent building it. The live dry run used about 180 OpenAlex filter calls (owner-approved, at most 600) and no Gemini call.

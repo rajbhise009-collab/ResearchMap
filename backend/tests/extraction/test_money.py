@@ -99,3 +99,121 @@ def test_run_cap_is_enforced_at_call_time(tmp_path, monkeypatch):
         led.check_headroom(prompt_tokens_est=10_000_000, output_tokens_est=1_000_000, batch=False, stage="t")
     monkeypatch.delenv("RUN_CAP_LEDGER_INR")
     assert SpendLedger(lp).snapshot()["cap_inr"] == pytest.approx(990.0)    # scheduled runs: money rule only
+
+
+# ---- separate caps: brief runs vs weekly growth (config/money.json brief_cap_inr)
+
+def _setup(tmp_path, monkeypatch, *, spent: float, account: float = 1000, buffer: float = 50, **kw):
+    mp, _c = _cfg(tmp_path, account_total_inr=account, safety_buffer_inr=buffer, **kw)
+    lp = _ledger(tmp_path, [{"ts": 1.0, "cost_inr": spent, "cost_usd": spent / 84, "stage": "x"}])
+    monkeypatch.setenv("MONEY_CONFIG_PATH", str(mp))
+    monkeypatch.setenv("SPEND_LEDGER_PATH", str(lp))
+    monkeypatch.setattr(SpendLedger, "_instance", SpendLedger(lp))
+    return SpendLedger._instance
+
+
+def _spend(led: SpendLedger, inr: float, stage: str = "t") -> None:
+    """Check, then record a call costing about `inr` (input tokens only)."""
+    from backend.app.extraction.spend_ledger import compute_cost
+    per_m = compute_cost(in_tokens=1_000_000, out_tokens=0, batch=False) * 84
+    toks = int(inr / per_m * 1_000_000)
+    led.check_headroom(prompt_tokens_est=toks, output_tokens_est=0, batch=False, stage=stage)
+    led.record(stage=stage, model="m", batch=False, prompt_tokens=toks, candidates_tokens=0, thoughts_tokens=0)
+
+
+def _cum(led) -> float:
+    return led._read().cumulative_inr
+
+
+def test_brief_cap_defaults_to_250_and_is_read_from_money_json(tmp_path, monkeypatch):
+    _setup(tmp_path, monkeypatch, spent=0)
+    assert money.brief_cap_inr() == 250.0
+    _setup(tmp_path, monkeypatch, spent=0, brief_cap_inr=120)
+    assert money.brief_cap_inr() == 120.0
+    import pathlib
+    real = json.loads((pathlib.Path(money._REPO_ROOT) / "config" / "money.json").read_text())
+    assert real["brief_cap_inr"] == 250
+
+
+def test_a_brief_cannot_exceed_its_cap(tmp_path, monkeypatch):
+    led = _setup(tmp_path, monkeypatch, spent=100, brief_cap_inr=250)
+    with money.brief_budget("b1") as b:
+        assert b["cap_inr"] == 250.0
+        for _ in range(4):
+            _spend(led, 60)                                      # 240 of 250
+        with pytest.raises(SpendCapExceededError):
+            _spend(led, 20)                                      # would be 260
+        _spend(led, 9)                                           # 249: still inside
+    assert _cum(led) - 100 == pytest.approx(249, abs=0.5)
+    assert _cum(led) - 100 <= 250
+
+
+def test_a_brief_cannot_exceed_the_ceiling(tmp_path, monkeypatch):
+    led = _setup(tmp_path, monkeypatch, spent=900, account=1000, buffer=50)    # 50 left, cap 250
+    with money.brief_budget("b2"):
+        _spend(led, 45)
+        with pytest.raises(SpendCapExceededError):
+            _spend(led, 10)
+    assert _cum(led) <= 950 + 1e-6
+
+
+def test_a_manual_brief_cap_can_only_lower_it(tmp_path, monkeypatch):
+    led = _setup(tmp_path, monkeypatch, spent=0)
+    with money.brief_budget("b3", cap_inr=40) as b:
+        assert b["cap_inr"] == 40.0
+        with pytest.raises(SpendCapExceededError):
+            _spend(led, 41)
+    with money.brief_budget("b4", cap_inr=10_000) as b:
+        assert b["cap_inr"] == 250.0
+
+
+def test_brief_spend_outside_brief_budget_is_refused(tmp_path, monkeypatch):
+    led = _setup(tmp_path, monkeypatch, spent=0)
+    monkeypatch.setenv("SPEND_CATEGORY", "brief")                # no brief_budget(): no cap set
+    with pytest.raises(SpendCapExceededError):
+        _spend(led, 1)
+    monkeypatch.setenv("SPEND_CATEGORY", "nonsense")
+    with pytest.raises(ValueError):
+        money.category()
+
+
+def test_growth_keeps_its_own_cap_and_the_brief_cap_does_not_apply(tmp_path, monkeypatch):
+    """A weekly run's per-run cap (RUN_CAP_LEDGER_INR) caps growth; a brief
+    inside it is capped by its own cap instead, and growth's cap is back
+    afterwards. Neither can pass the ceiling."""
+    led = _setup(tmp_path, monkeypatch, spent=100)
+    monkeypatch.setenv("RUN_CAP_LEDGER_INR", str(100 + 25))       # growth: ₹25 this run
+    _spend(led, 20)
+    with pytest.raises(SpendCapExceededError):
+        _spend(led, 10)                                          # growth past its ₹25
+    with money.brief_budget("b5"):
+        _spend(led, 200)                                         # a brief: not limited to growth's ₹25
+        with pytest.raises(SpendCapExceededError):
+            _spend(led, 60)                                      # but limited to its own ₹250
+    import os
+    assert os.environ["RUN_CAP_LEDGER_INR"] == "125" and "SPEND_CATEGORY" not in os.environ
+    with pytest.raises(SpendCapExceededError):
+        _spend(led, 1)                                           # growth cap restored
+
+
+def test_growth_cannot_exceed_the_ceiling_without_a_run_cap(tmp_path, monkeypatch):
+    led = _setup(tmp_path, monkeypatch, spent=940, account=1000, buffer=50)
+    _spend(led, 9)
+    with pytest.raises(SpendCapExceededError):
+        _spend(led, 2)
+    assert _cum(led) <= 950 + 1e-6
+
+
+def test_brief_entries_are_tagged_and_totalled_separately(tmp_path, monkeypatch):
+    led = _setup(tmp_path, monkeypatch, spent=10)
+    with money.brief_budget("brief-2027-01"):
+        _spend(led, 5)
+    _spend(led, 3)
+    ents = led._read().entries
+    assert ents[1]["category"] == "brief" and ents[1]["brief_id"] == "brief-2027-01"
+    assert "category" not in ents[2]                             # growth entries keep their shape
+    by = money.spent_by_category(ents)
+    assert by["brief"] == pytest.approx(5, abs=0.1) and by["growth"] == pytest.approx(13, abs=0.1)
+    with pytest.raises(ValueError):
+        with money.brief_budget(" "):
+            pass

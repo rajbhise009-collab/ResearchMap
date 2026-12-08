@@ -4,6 +4,7 @@ import { DevKV } from "../components/DevMode";
 import { useLibraryData } from "../components/useLibraryData";
 import type { Stats, LanguagePack, SiteFactsLibrary } from "../../lib/types";
 import { LoadingCards } from "../components/States";
+import { longDate } from "../components/StatusChange";
 
 interface OpportunitiesFile {
   total: number;
@@ -17,6 +18,13 @@ const SCORER_KIND: Record<string, string> = {
   orphaned_future_work: "unfollowed_future_work",
 };
 interface FindingsFile { items: Array<{ slug: string; title: string }>; }
+// changes.json (backend/app/api/retirement.py): results and papers that
+// left this library. Their pages stay live; they are listed here.
+interface ChangesFile {
+  since: string;
+  items: Array<{ kind: "result" | "paper"; slug?: string; wid?: string; headline: string;
+                 date: string; status: string; reason: string }>;
+}
 
 export default function LibraryPageClient({ lang, facts }: {
   lang: LanguagePack; facts: SiteFactsLibrary[];
@@ -24,6 +32,8 @@ export default function LibraryPageClient({ lang, facts }: {
   const statsRes = useLibraryData<Stats>("stats.json");
   const oppsRes = useLibraryData<OpportunitiesFile>("opportunities.json");
   const findingsRes = useLibraryData<FindingsFile>("findings.json");
+  const changesRes = useLibraryData<ChangesFile>("changes.json");
+  const changes = changesRes.state === "ready" ? changesRes.data : null;
 
   const stats = statsRes.state === "ready" ? statsRes.data : null;
   const opps = oppsRes.state === "ready" ? oppsRes.data.items : [];
@@ -123,6 +133,24 @@ export default function LibraryPageClient({ lang, facts }: {
           );
         })}
       </section>
+
+      {changes && changes.items.length > 0 && (
+        <section className="block changed-since">
+          <h2>Changed since {longDate(changes.since)}</h2>
+          <p className="small">
+            Results and papers that left this library&apos;s lists. Each keeps its page, which says
+            what changed, when and why.
+          </p>
+          <ul className="small">
+            {changes.items.map((c) => (
+              <li key={c.slug || c.wid}>
+                <Link href={c.kind === "result" ? `/gap/${c.slug}/` : `/paper/${c.wid}/`}>{c.headline}</Link>
+                {" — "}{longDate(c.date)}: {c.status}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section className="block">
         <h2>{lang.ui.findings_heading}</h2>

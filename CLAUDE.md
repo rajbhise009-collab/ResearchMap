@@ -41,6 +41,36 @@ scoring path is a violation of this rule.
 3. When evidence is thin, produce fewer and weaker opportunities and say
    so explicitly. Confident-looking noise is a failure, not a feature.
 
+## Add, never remove — research-map.com until 2027-05-31
+
+research-map.com is under outside review; reviewers may visit until about
+31 May 2027. Until **2027-05-31**:
+
+- **No URL, page, library, finding or claim on research-map.com may be
+  removed or moved.** Pages may be improved and new ones added. Counts may
+  grow, never shrink below what a claim states.
+- **Retire, never remove.** A result or paper that leaves a library
+  (addressed, partly addressed, set aside, merged, removed by an owner
+  decision) keeps its URL live with a dated status line ("Status changed on
+  <date>: <status>"), the reason and links to the papers that caused it. It
+  leaves the result lists, counts and search, and stays in the sitemap and
+  the library's "Changed since" list (`backend/app/api/retirement.py`,
+  `data/domains/<slug>/reasoning/retired.json`). Status change is the only
+  path; deleting a page stays blocked by the guard.
+- **No pricing, ads, paid sign-ups or company wording** on the site.
+- Enforced by `tools/claims/guard.py`: every claim in
+  `config/application-claims.json` (URL + expected text only; the claims'
+  wording stays in the owner's private list) and every URL in
+  `backend/tests/fixtures/sitemap-2026-12.txt` (200, or one redirect to the
+  canonical host). It runs in daily health (live site), as a weekly-grow
+  publish gate (the build), and as `backend/tests/api/test_frozen_urls.py`.
+  Never delete a line of the frozen sitemap or weaken these checks; a claim
+  that must change is changed by the owner in the private list, then
+  `python tools/claims/guard.py sync`.
+- The frozen copy is tag `application-snapshot-2026-12` (branch
+  `snapshot/2026-12`, served at v1.research-map.com). Never move or delete
+  the tag or that branch.
+
 ## Locked stack
 
 - Python 3.11+

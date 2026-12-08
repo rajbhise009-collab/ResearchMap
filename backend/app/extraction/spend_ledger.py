@@ -168,7 +168,7 @@ class SpendLedger:
         # The money rule (config/money.json) replaces the stored cap for the
         # real ledger, or for any ledger when MONEY_CONFIG_PATH is set (tests).
         if (self.path.resolve() == LEDGER_PATH.resolve() or os.environ.get("MONEY_CONFIG_PATH")
-                or os.environ.get("RUN_CAP_LEDGER_INR")):
+                or os.environ.get("RUN_CAP_LEDGER_INR") or os.environ.get("SPEND_CATEGORY")):
             from backend.app.extraction import money
             cap = money.effective_cap_inr(state.cumulative_inr, state.entries)
             if cap is not None:
@@ -248,7 +248,8 @@ class SpendLedger:
             cost_usd=cost_usd,
             cost_inr=cost_usd * FX_USD_TO_INR,
         )
-        state.entries.append(asdict(entry))
+        from backend.app.extraction import money
+        state.entries.append({**asdict(entry), **money.entry_tags()})
         self._write(state)
         return entry
 
@@ -278,6 +279,8 @@ class SpendLedger:
             "kind": "embedding", "n_texts": int(n_texts),
             "tokens_estimated": True, "rate_basis": "upper_bound_unverified",
         }
+        from backend.app.extraction import money
+        entry.update(money.entry_tags())
         state.entries.append(entry)
         self._write(state)
         return entry

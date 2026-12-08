@@ -6,6 +6,7 @@ import {
 } from "../../../lib/data";
 import { pageMeta, clip } from "../../../lib/meta";
 import GapDetailClient from "./GapDetailClient";
+import StatusChange, { type StatusChangeRecord } from "../../components/StatusChange";
 
 export function generateStaticParams() {
   return allOpportunitySlugsAcrossLibraries().map((slug) => ({ slug }));
@@ -16,6 +17,7 @@ interface GapRecord {
   supporting_papers?: unknown[];
   a_paper_id?: string;
   evidence_trail?: Array<{ kind: string; paper_id?: string | null; text?: string | null }>;
+  status_change?: StatusChangeRecord;
 }
 
 /** For a headline shared by several cards: the title of the paper whose
@@ -49,6 +51,13 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 }
 
 export default function GapDetail({ params }: { params: { slug: string } }) {
-  return <GapDetailClient slug={params.slug} lang={getLanguage()}
-                          owners={ownersOf("opportunity", params.slug)} />;
+  const lib = primaryOwner("opportunity", params.slug);
+  const change = lib ? readFromLibrary<GapRecord>(lib, `opportunity/${params.slug}.json`).status_change : undefined;
+  return (
+    <>
+      {change && <StatusChange change={change} what="result" />}
+      <GapDetailClient slug={params.slug} lang={getLanguage()}
+                       owners={ownersOf("opportunity", params.slug)} />
+    </>
+  );
 }

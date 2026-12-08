@@ -40,6 +40,10 @@ const findings = read(path.join(DATA, "findings.json")).items;
 const md = (findings.find((f) => f.slug === "multi-domain") || {}).markdown || "";
 const allGapSlugs = new Set();
 const allPaperWids = new Set();
+// Retired results and papers (changes.json, backend/app/api/retirement.py):
+// their pages stay live and in the sitemap, but never in a list or count.
+const retiredGaps = new Set();
+const retiredPapers = new Set();
 
 for (const lib of manifest.libraries) {
   const s = lib.slug;
@@ -52,6 +56,23 @@ for (const lib of manifest.libraries) {
   const stats = read(path.join(dir, "stats.json"));
   const papers = read(path.join(dir, "papers.json"));
   const idx = read(path.join(dir, "search-index.json"));
+  const chPath = path.join(dir, "changes.json");
+  if (fs.existsSync(chPath)) {
+    for (const c of read(chPath).items) {
+      const id = c.kind === "result" ? c.slug : c.wid;
+      const file = path.join(dir, c.kind === "result" ? "opportunity" : "paper", `${id}.json`);
+      if (!fs.existsSync(file)) { fail(`${s}: retired ${c.kind} ${id} has no page file`); continue; }
+      if (!read(file).status_change) fail(`${s}: retired ${c.kind} ${id} has no status line`);
+      if (c.kind === "result") {
+        retiredGaps.add(id);
+        if (items.some((it) => it.slug === id)) fail(`${s}: retired result ${id} is still listed`);
+        if (idx.docs.some((d) => d.ref === id)) fail(`${s}: retired result ${id} is still in search`);
+      } else {
+        retiredPapers.add(id);
+        if (papers.items.some((p) => p.wid === id)) fail(`${s}: retired paper ${id} is still listed`);
+      }
+    }
+  }
 
   // results: facts total == visible cards == search-index result docs
   if (f.results_total !== visible.length) fail(`${s}: facts results ${f.results_total} != visible cards ${visible.length}`);
@@ -120,9 +141,12 @@ if (built) {
     const gaps = new Set([...sm.matchAll(/\/gap\/([^/<]+)\/<\/loc>/g)].map((m) => m[1]));
     const pap = new Set([...sm.matchAll(/\/paper\/([^/<]+)\/<\/loc>/g)].map((m) => m[1]));
     for (const g of allGapSlugs) if (!gaps.has(g)) fail(`built: sitemap missing gap ${g}`);
-    for (const g of gaps) if (!allGapSlugs.has(g)) fail(`built: sitemap has unknown gap ${g}`);
+    for (const g of retiredGaps) if (!gaps.has(g)) fail(`built: sitemap missing retired gap ${g}`);
+    for (const g of gaps) if (!allGapSlugs.has(g) && !retiredGaps.has(g)) fail(`built: sitemap has unknown gap ${g}`);
     for (const w of allPaperWids) if (!pap.has(w)) fail(`built: sitemap missing paper ${w}`);
-    if (pap.size !== allPaperWids.size) fail(`built: sitemap papers ${pap.size} != ${allPaperWids.size}`);
+    for (const w of retiredPapers) if (!pap.has(w)) fail(`built: sitemap missing retired paper ${w}`);
+    const listedOrRetired = new Set([...allPaperWids, ...retiredPapers]);
+    if (pap.size !== listedOrRetired.size) fail(`built: sitemap papers ${pap.size} != ${listedOrRetired.size} (listed + retired)`);
   }
   const unescape = (t) => t.replace(/&amp;/g, "&").replace(/&#x27;/g, "'").replace(/&quot;/g, '"')
     .replace(/&lt;/g, "<").replace(/&gt;/g, ">");
