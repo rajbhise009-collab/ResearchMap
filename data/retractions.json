@@ -1,0 +1,257 @@
+{
+ "note": "Papers OpenAlex marks is_retracted=true. Only flags are kept: an absent flag is not evidence that a paper stands (OpenAlex's flag can lag), so the site never says 'not retracted'.",
+ "source": "OpenAlex works is_retracted (filter ids.openalex, select id,is_retracted)",
+ "checked_on": "2026-12-08",
+ "n_checked": 504,
+ "n_found": 502,
+ "calls": 11,
+ "retracted": {
+  "W2166000498": {
+   "libraries": [
+    "diet-and-mortality"
+   ],
+   "title": "RETRACTED: Primary Prevention of Cardiovascular Disease with a Mediterranean Diet"
+  }
+ },
+ "not_found_in_openalex": [
+  "W1518252434",
+  "W1819662813",
+  "W2105794235",
+  "W2753845591",
+  "W2900885930",
+  "W2963808661",
+  "W3121878117",
+  "W3125531654",
+  "W3214671430",
+  "W4296186062",
+  "W4308902180",
+  "W4322717046",
+  "W4353007635",
+  "W4386561859",
+  "W4386564359",
+  "W4387635169",
+  "W4388787841",
+  "W4390528749",
+  "W4391901281",
+  "W4399026321",
+  "W4399423107",
+  "W4400222628",
+  "W4401477103",
+  "W4402508807",
+  "W4405714852",
+  "W4406072399"
+ ],
+ "resolved": {
+  "merged": {
+   "W1518252434": {
+    "into": "W650709205",
+    "libraries": [
+     "social-media-teen-mental-health"
+    ],
+    "title": "Why zebras don't get ulcers",
+    "is_retracted": false
+   },
+   "W1819662813": {
+    "into": "W3123374861",
+    "libraries": [
+     "ml-fairness"
+    ],
+    "title": "Big Data's Disparate Impact",
+    "is_retracted": false
+   },
+   "W2105794235": {
+    "into": "W1564142827",
+    "libraries": [
+     "nudge-effectiveness"
+    ],
+    "title": "Nudging Guideline-Concordant Antibiotic Prescribing: A Randomized Clinical Trial",
+    "is_retracted": false
+   },
+   "W2753845591": {
+    "into": "W2952517774",
+    "libraries": [
+     "ml-fairness"
+    ],
+    "title": "Counterfactual Fairness",
+    "is_retracted": false
+   },
+   "W2900885930": {
+    "into": "W3101206394",
+    "libraries": [
+     "ml-fairness"
+    ],
+    "title": "Algorithmic Fairness: Choices, Assumptions, and Definitions",
+    "is_retracted": false
+   },
+   "W2963808661": {
+    "into": "W2773523653",
+    "libraries": [
+     "ml-fairness"
+    ],
+    "title": "Fairness in Machine Learning: Lessons from Political Philosophy",
+    "is_retracted": false
+   },
+   "W3121878117": {
+    "into": "W1933689484",
+    "libraries": [
+     "nudge-effectiveness"
+    ],
+    "title": "Do Defaults Save Lives?",
+    "is_retracted": false
+   },
+   "W3125531654": {
+    "into": "W1967039550",
+    "libraries": [
+     "nudge-effectiveness"
+    ],
+    "title": "Beyond nudges: Tools of a choice architecture",
+    "is_retracted": false
+   },
+   "W3214671430": {
+    "into": "W3203485920",
+    "libraries": [
+     "llm-calibration"
+    ],
+    "title": "On the Importance of Gradients for Detecting Distributional Shifts in the Wild",
+    "is_retracted": false
+   },
+   "W4296186062": {
+    "into": "W4226193919",
+    "libraries": [
+     "ml-fairness"
+    ],
+    "title": "Algorithmic fairness datasets: the story so far",
+    "is_retracted": false
+   },
+   "W4308902180": {
+    "into": "W3215698779",
+    "libraries": [
+     "ml-fairness"
+    ],
+    "title": "A General Language Assistant as a Laboratory for Alignment",
+    "is_retracted": false
+   },
+   "W4322717046": {
+    "into": "W4389523793",
+    "libraries": [
+     "llm-calibration"
+    ],
+    "title": "Navigating the Grey Area: How Expressions of Uncertainty and Overconfidence Affect Language Models",
+    "is_retracted": false
+   },
+   "W4353007635": {
+    "into": "W4389523675",
+    "libraries": [
+     "llm-calibration"
+    ],
+    "title": "Context-faithful Prompting for Large Language Models",
+    "is_retracted": false
+   },
+   "W4386561859": {
+    "into": "W4404781779",
+    "libraries": [
+     "llm-calibration"
+    ],
+    "title": "Zero-Resource Hallucination Prevention for Large Language Models",
+    "is_retracted": false
+   },
+   "W4386564359": {
+    "into": "W2962922665",
+    "libraries": [
+     "ml-fairness"
+    ],
+    "title": "Inherent Trade-Offs in the Fair Determination of Risk Scores",
+    "is_retracted": false
+   },
+   "W4387635169": {
+    "into": "W4389519987",
+    "libraries": [
+     "llm-calibration"
+    ],
+    "title": "Exploring Large Language Models for Multi-Modal Out-of-Distribution Detection",
+    "is_retracted": false
+   },
+   "W4388787841": {
+    "into": "W4401042338",
+    "libraries": [
+     "llm-calibration"
+    ],
+    "title": "R-Tuning: Instructing Large Language Models to Say ‘I Don’t Know’",
+    "is_retracted": false
+   },
+   "W4390528749": {
+    "into": "W4402671555",
+    "libraries": [
+     "llm-calibration"
+    ],
+    "title": "RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models",
+    "is_retracted": false
+   },
+   "W4391901281": {
+    "into": "W4401043565",
+    "libraries": [
+     "llm-calibration"
+    ],
+    "title": "Uncertainty Quantification for In-Context Learning of Large Language Models",
+    "is_retracted": false
+   },
+   "W4399026321": {
+    "into": "W4415800481",
+    "libraries": [
+     "llm-calibration"
+    ],
+    "title": "Semantic Density: Uncertainty Quantification for Large Language Models through Confidence Measurement in Semantic Space",
+    "is_retracted": false
+   },
+   "W4399423107": {
+    "into": "W4403362497",
+    "libraries": [
+     "llm-calibration"
+    ],
+    "title": "Large language model uncertainty proxies: discrimination and calibration for medical diagnosis and treatment",
+    "is_retracted": false
+   },
+   "W4400222628": {
+    "into": "W4404691742",
+    "libraries": [
+     "llm-calibration"
+    ],
+    "title": "Uncertainty quantification in large language models through convex hull analysis",
+    "is_retracted": false
+   },
+   "W4401477103": {
+    "into": "W4406859636",
+    "libraries": [
+     "llm-calibration"
+    ],
+    "title": "Scalable information extraction from free text electronic health records using large language models",
+    "is_retracted": false
+   },
+   "W4402508807": {
+    "into": "W4410343193",
+    "libraries": [
+     "llm-calibration"
+    ],
+    "title": "A framework to assess clinical safety and hallucination rates of LLMs for medical text summarisation",
+    "is_retracted": false
+   },
+   "W4405714852": {
+    "into": "W4409767075",
+    "libraries": [
+     "llm-calibration"
+    ],
+    "title": "To Rely or Not to Rely? Evaluating Interventions for Appropriate Reliance on Large Language Models",
+    "is_retracted": false
+   },
+   "W4406072399": {
+    "into": "W7166847177",
+    "libraries": [
+     "llm-calibration"
+    ],
+    "title": "Prompting the Unknown: Understanding Response Uncertainty in Large Language Models",
+    "is_retracted": false
+   }
+  },
+  "real_gaps": []
+ }
+}
