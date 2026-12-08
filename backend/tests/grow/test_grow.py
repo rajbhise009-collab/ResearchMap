@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import datetime as dt
 import importlib.util
+import json
 import re
 from pathlib import Path
 
@@ -501,3 +502,18 @@ def test_no_git_writes_inside_pytest():
                      (rw.publish_branch, ("2026-10-12", "m")), (rw._reset_rest, ())):
         with pytest.raises(RuntimeError, match="refusing to write to git inside pytest"):
             fn(*args)
+
+
+def test_a_method_transfer_lead_that_left_has_its_evidence_reason_in_the_issue(monkeypatch, tmp_path):
+    """Stable leads (stable_holes.py): a listed lead leaves only when its own
+    pair-level evidence fails; the weekly Issue gives that reason."""
+    rw = _load_run_weekly()
+    monkeypatch.setattr(rw, "ROOT", tmp_path)
+    d = tmp_path / "data" / "domains" / "lib" / "reasoning"
+    d.mkdir(parents=True)
+    (d / "method_transfer_leads.json").write_text(json.dumps({"left": {"opp:hole:W4->W5": {
+        "run": 2, "date": "2026-12-15", "reason": "W4 and W5 now cite each other directly",
+        "cause_paper_ids": ["W4", "W5"]}}}))
+    r = rw.removal_reason("lib", "opp-lib-hole-w4-w5")
+    assert "pair-level evidence no longer holds" in r and "cite each other directly" in r
+    assert r != rw.UNEXPLAINED
