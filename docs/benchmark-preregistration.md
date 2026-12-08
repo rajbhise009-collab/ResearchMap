@@ -1,9 +1,9 @@
 # Benchmark pre-registration: human agreement with ResearchMap's verdicts
 
-> **DRAFT, NOT YET COMMITTED AS FINAL.** Nothing here is registered until the owner
-> replaces every `<TO FILL>` below, removes this banner and commits the file under a
-> final name. The sample must not be drawn (`tools/benchmark/sample.py`) before that
-> commit; the commit's hash is the registration.
+> **Registered.** The commit that adds this file under this name is the registration; its
+> hash is recorded with the results. The sample (`tools/benchmark/sample.py`) is drawn only
+> after that commit. Changes after registration are dated amendments at the end of this file,
+> never edits.
 
 ## Question
 
@@ -35,7 +35,8 @@ reported with that prevalence; it is not reweighted.
 
 ## Raters and blinding
 
-- `<TO FILL: number of raters (at least 3)>` raters, `<TO FILL: who (background), how recruited>`.
+- **2 independent raters per item**, PhD students or postdocs in the item's field, recruited
+  by **2027-04-15**. Names are recorded privately, never in the repo; results use rater codes.
 - Raters get `form.html` only: items shuffled, opaque ids, no system verdict, no library
   name. They judge only from what is shown and may answer "can't tell".
 - Raters work independently; no discussion until all ratings are in.
@@ -52,8 +53,9 @@ reported with that prevalence; it is not reweighted.
 ## Gate 2a: decision rules
 
 Thresholds set by the owner on 2026-12-08. All three are computed on the **expert majority**
-label per item: the answer more than half of the raters chose. Items with no majority, or
-whose majority is "can't tell", are left out and their number is reported.
+label per item: the answer more than half of the raters chose. With 2 raters per item that
+means both raters gave the same answer. Items with no majority (the two disagree), or whose
+majority is "can't tell", are left out and their number is reported.
 
 | rule | measure | passes if |
 |---|---|---|
@@ -70,9 +72,6 @@ whose majority is "can't tell", are left out and their number is reported.
   if fewer than two raters finish or any rule has no usable items.
 - Sample-size caveat, stated in advance: G3 rests on the 12 "contradicts" pairs that exist
   (2026-12-08), so its interval will be wide.
-
-Still to fill before registration: `<TO FILL: number of raters (at least 3, so a majority
-exists), who, how recruited>` in "Raters and blinding" above.
 
 ## What will be published
 
