@@ -1,4 +1,6 @@
 import "../../components/pages.css";
+import "../../components/launch.css";
+import PrintButton from "../../components/PrintButton";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getBrief, getBriefs, getLibraryMatrix } from "../../../lib/briefs";
@@ -33,12 +35,13 @@ export default function BriefPage({ params }: { params: { slug: string } }) {
   return (
     <article className="doc">
       <div className="hero">
-        <div className="eyebrow"><Link href="/briefs/">Briefs</Link> · Sample brief · {b.library_name}</div>
+        <div className="eyebrow"><Link href="/briefs/">Briefs</Link> · Proposal check (sample) · {b.library_name}</div>
         <h1>{b.question}</h1>
         <p className="lede">
           Drawn from the {b.library_name} library ({b.library_papers} papers). It only knows the papers in
           that library.
         </p>
+        <p><PrintButton label="Print or save this brief as PDF" /></p>
       </div>
       {b.not_advice_note && (
         <p className="not-advice" role="note"><strong>Note:</strong> {b.not_advice_note}</p>

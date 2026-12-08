@@ -1,49 +1,61 @@
 import "../components/pages.css";
+import "../components/launch.css";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getBriefs } from "../../lib/briefs";
 import { pageMeta } from "../../lib/meta";
+import { site } from "../../lib/site";
 
 export const metadata: Metadata = pageMeta({
-  title: "Briefs",
-  description: "Short reading lists on one question, drawn from one library's results. Accuracy not yet measured.",
+  title: "Briefs: a proposal check",
+  description: "Before you commit to a research question: what one library already shows about it, where studies "
+    + "disagree, and which questions are still open. Two samples. Accuracy not yet measured.",
   path: "/briefs/",
 });
 
 export default function BriefsPage() {
   const briefs = getBriefs();
+  const form = (site.briefRequestUrl || "").trim();
   return (
     <article className="doc">
       <div className="hero">
         <div className="eyebrow">Briefs</div>
-        <h1>A short brief on one question</h1>
+        <h1>A proposal check, before you commit</h1>
         <p className="lede">
-          A brief takes one question and pulls together what one library already shows about it: the
-          disagreements, the open questions, the problems several teams ran into, and the papers behind them.
+          You have a research question in mind. A brief pulls together what one library already shows about it:
+          where studies disagree, which questions are still open, the problems several teams ran into, and the
+          papers behind each. It is a check to run before writing a proposal, not a literature review.
         </p>
       </div>
       <p className="not-advice" role="note">
         <strong>Accuracy not yet measured.</strong> Nobody has yet checked how often a brief misses or misreads
-        something. Treat a brief as a reading list to check against the papers, not a review.
+        something. Use it as a reading list to check against the papers. <Link href="/accuracy/">What has been measured</Link>.
       </p>
-      <section className="block">
-        <h2>Sample briefs</h2>
-        <ul>
+      <section className="block" aria-labelledby="samples">
+        <h2 id="samples">Two sample briefs</h2>
+        <div className="ways-in">
           {briefs.map((b) => (
-            <li key={b.slug}>
-              <Link href={`/briefs/${b.slug}/`}>{b.question}</Link>{" "}
-              <span className="small muted">({b.library_name}: {b.n_results} results, {b.n_papers} papers)</span>
-            </li>
+            <Link key={b.slug} href={`/briefs/${b.slug}/`}>
+              <strong>{b.question}</strong>
+              <span>{b.library_name}: {b.n_results} results, {b.n_papers} papers</span>
+            </Link>
           ))}
-        </ul>
+        </div>
       </section>
-      <section className="block">
-        <h2>Asking for a brief</h2>
-        <p>Free briefs are currently by invitation.</p>
+      <section className="block" aria-labelledby="ask">
+        <h2 id="ask">Asking for a brief</h2>
+        {form ? (
+          <p><a className="cta" href={form}>Ask for a free brief</a></p>
+        ) : (
+          <p><strong>Free briefs are currently by invitation.</strong> To ask, write to{" "}
+            <a href="mailto:contact@research-map.com">contact@research-map.com</a> with your question and the subject it
+            belongs to.</p>
+        )}
         <h3>Privacy</h3>
         <p className="small">
-          Nothing on this page collects anything. If a way to ask for a brief opens later, this note will say
-          exactly what it asks for, who can see your answers and when they are deleted.
+          Nothing on this page collects anything. An email you send is read by the project&apos;s author only and is
+          not shared. If a request form opens later, this note will say exactly what it asks for, who can see your
+          answers and when they are deleted.
         </p>
       </section>
     </article>
