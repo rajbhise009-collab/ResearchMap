@@ -511,6 +511,10 @@ def removal_reason(slug: str, item_slug: str) -> str:
             return f"no longer meets the open-question rule: open {ev['age']} years, minimum 2"
         return UNEXPLAINED
     if re.search(r"-hole-w\d+-w\d+$", item_slug):
+        from backend.app.reasoning import stable_holes
+        left = stable_holes.left_reason(slug, item_slug, domains=ROOT / "data" / "domains")
+        if left:
+            return f"method-transfer lead: its pair-level evidence no longer holds ({left['reason']})"
         return ("method-transfer candidates are recomputed every run from the library's paper clusters; "
                 "with the library's current papers this pair is no longer a candidate")
     return UNEXPLAINED
