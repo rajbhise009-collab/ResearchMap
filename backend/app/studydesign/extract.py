@@ -37,7 +37,8 @@ DIRECTIONS = ("positive", "null", "negative", "mixed")
 FIELDS = ("population", "design", "sample_size", "follow_up", "exposure_or_intervention", "outcome_definition",
           "measurement", "datasets", "result_direction", "data_availability", "code_availability",
           "preregistration")
-OUT_TOKENS = 900
+OUT_TOKENS = 3800        # measured 2026-12-09 (diet pair papers, batch): 629 answer + 3,079 thinking
+                         # tokens per paper, billed as output; 900 (answer only) underestimated 2.1x
 
 
 class FieldValue(BaseModel):
