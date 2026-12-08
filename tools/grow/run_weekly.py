@@ -267,6 +267,7 @@ def regenerate() -> None:
     sh([PY, "-m", "backend.app.corpus.doc_numbers"])
     sh([PY, "-m", "backend.app.api.multi_library_export"])       # findings.json picks up the docs
     sh([PY, "-m", "backend.app.api.questions"])                   # question records: ids + dated history
+    sh([PY, "-m", "backend.app.api.accuracy"])                    # /accuracy figures, from data only
     # Share images only when what they show changed (PNG bytes churn otherwise).
     facts = {l["slug"]: l for l in json.loads((DATA / "site-facts.json").read_text())["libraries"]}
     mp = FE / "public" / "og" / "manifest.json"
