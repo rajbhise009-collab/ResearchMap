@@ -83,7 +83,8 @@ export default function LibraryPageClient({ lang, facts }: {
           </p>
           {fact?.built && <p className="small muted">Library built {fact.built}.</p>}
           <p className="small">
-            <Link href={`/papers/${suffix}`}>Browse the papers →</Link>
+            <Link href={`/papers/${suffix}`}>Browse the papers →</Link>{" "}
+            · <Link href={`/matrix/${suffix}`}>See the evidence matrix →</Link>
           </p>
         </section>
       )}

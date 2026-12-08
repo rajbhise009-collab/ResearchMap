@@ -1,7 +1,8 @@
 import "../../components/pages.css";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { getBrief, getBriefs } from "../../../lib/briefs";
+import { getBrief, getBriefs, getLibraryMatrix } from "../../../lib/briefs";
+import EvidenceMatrix, { restrict, type MatrixData } from "../../components/EvidenceMatrix";
 import { pageMeta, clip } from "../../../lib/meta";
 
 export function generateStaticParams() {
@@ -61,6 +62,11 @@ export default function BriefPage({ params }: { params: { slug: string } }) {
           </section>
         );
       })}
+      <section className="block">
+        <h2>Evidence matrix</h2>
+        <EvidenceMatrix m={restrict(getLibraryMatrix(b.library) as MatrixData, b.results.map((r) => r.slug))}
+                        caption="Papers against this brief's findings" libQuery={lib} />
+      </section>
       <section className="block">
         <h2>The papers behind these results</h2>
         <ul className="small">

@@ -526,7 +526,9 @@ def main() -> int:
     from backend.app.api import site_facts
     site_facts.build()
     print("→ site-facts.json written")
-    from backend.app.api import briefs
+    from backend.app.api import briefs, matrix
+    for slug_, n_p, n_f, n_c in matrix.write_all(out_root):
+        print(f"→ {slug_} matrix: {n_p} papers x {n_f} findings, {n_c} cells")
     if out_root == DEFAULT_ROOT.resolve():
         for b in briefs.write():
             print(f"→ brief {b['slug']}: {len(b['results'])} results, {len(b['papers'])} papers")
