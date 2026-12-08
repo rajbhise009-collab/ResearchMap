@@ -99,7 +99,9 @@ def current(pub: Path | None = None, cache: Path | None = None) -> dict[str, dic
             human = o.get("gap_type") == "disagreement" and verdict in AUDITED
             out[f"result:{slug}/{o.get('slug') or f.stem}"] = {
                 "kind": "result", "library": slug, "text": (o.get("consumer") or {}).get("headline") or o.get("title"),
-                "paper_ids": sorted({t["paper_id"] for t in trail if t.get("paper_id")}),
+                "paper_ids": sorted({t["paper_id"] for t in trail if t.get("paper_id")}
+                                    | {x for x in [o.get("a_paper_id"), o.get("b_paper_id"),
+                                                   *(o.get("supporting_paper_ids") or [])] if x}),
                 "claim_ids": sorted({t["id"] for t in trail if t.get("kind") in ("claim", "limitation", "future_work")}),
                 "made_by": f"code ({o.get('scorer') or o.get('gap_type') or UNKNOWN})",
                 "model": "none: made by deterministic code", "prompt_version": "not applicable",

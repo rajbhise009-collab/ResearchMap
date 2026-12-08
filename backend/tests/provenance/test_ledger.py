@@ -18,6 +18,7 @@ def _world(tmp_path):
         "claims": [{"id": "openalex:W1:c1", "paper_id": "openalex:W1", "text": "A finding."}]}))
     (pub / "opportunity" / "opp-x.json").write_text(json.dumps({
         "slug": "opp-x", "gap_type": "disagreement", "scorer": "contradictions",
+        "a_paper_id": "openalex:W1", "b_paper_id": "openalex:W2",
         "consumer": {"headline": "Two studies disagree", "verdict": "genuine"},
         "evidence_trail": [{"kind": "claim", "id": "openalex:W1:c1", "paper_id": "openalex:W1"}]}))
     (pub / "opportunity" / "opp-gone.json").write_text(json.dumps({"slug": "opp-gone", "status_change": {"date": "2026-12-08", "status": "set aside"}}))
@@ -39,7 +40,7 @@ def test_backfill_records_provenance_and_says_unknown_where_nothing_was_recorded
     assert c["source_sentence"] == "unknown" and c["evidence_note"] == "The model's note."
     res = r["result:lib/opp-x"]
     assert res["audit"] == "human-audited" and res["audit_verdict"] == "genuine"
-    assert res["model"].startswith("none") and res["paper_ids"] == ["openalex:W1"]
+    assert res["model"].startswith("none") and res["paper_ids"] == ["openalex:W1", "openalex:W2"]
     assert "result:lib/opp-gone" not in r                     # a retired page keeps its last version only
 
 
