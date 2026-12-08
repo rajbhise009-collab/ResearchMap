@@ -202,6 +202,14 @@ def setup():
         git("-c", "user.name=e2e", "-c", "user.email=e2e@example.invalid", "commit", "-q", "-m",
             "e2e: start the mock world with no real pending batches")
         git("push", "-q", "origin", "HEAD:main")
+    # Nor does it inherit the REAL run history (data/grow/runs.json): a real
+    # run's label (e.g. 2026-12-07) would otherwise turn a mock run on that
+    # date into "<date>-2" (labels are unique), and the scenarios address
+    # their Issues by date. Scenario 19 builds its own same-day labels.
+    rp = WORK / "data" / "grow" / "runs.json"
+    if rp.exists() and json.loads(rp.read_text()).get("runs"):
+        rp.write_text(json.dumps({**json.loads(rp.read_text()), "runs": []}, indent=1) + "\n")
+        commit_push("e2e: start the mock world with no real run history", ["data/grow/runs.json"])
     # The mock world builds several queued libraries in one month; the real
     # pace limit (1 a month, ₹15 weekly reserve) is pinned by
     # backend/tests/grow/test_queued_pace.py.
