@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 interface Item { qid: string; kind: string; library: string; title: string; first_seen: string | null;
                  statusKey: string; events: number }
@@ -15,6 +15,11 @@ export default function QuestionsClient({ items, libs, statuses }: {
   const [status, setStatus] = useState("");
   const [q, setQ] = useState("");
   const libName = useMemo(() => new Map(libs.map((l) => [l.slug, l.name])), [libs]);
+  // ?lib=<slug> (from a library page) preselects that library
+  useEffect(() => {
+    const l = new URLSearchParams(window.location.search).get("lib");
+    if (l && libs.some((x) => x.slug === l)) setLib(l);
+  }, [libs]);
   const shown = items.filter((i) => (!lib || i.library === lib) && (!kind || i.kind === kind)
     && (!status || i.statusKey === status) && (!q || i.title.toLowerCase().includes(q.toLowerCase())));
   const counts = shown.reduce<Record<string, number>>((m, i) => ({ ...m, [i.statusKey]: (m[i.statusKey] || 0) + 1 }), {});

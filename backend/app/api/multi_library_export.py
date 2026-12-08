@@ -88,6 +88,12 @@ def write_llm_calibration_snapshot(out_root: Path) -> dict:
     # 2. Per-library copy
     lib_dir = out_root / "library" / "llm-calibration"
     llm_cal_export.export(lib_dir)
+    # Its "Changed since" list too (the library page asks every library for
+    # one; this library does not grow, so it is normally empty).
+    from backend.app.api import retirement
+    ch = json.dumps(retirement.changes("llm-calibration", retirement.load("llm-calibration")))
+    for d in (out_root, lib_dir):
+        (d / "changes.json").write_text(ch)
     return {"slug": "llm-calibration", "root_and_library_dir": True}
 
 

@@ -79,12 +79,24 @@ def test_site_never_claims_validated_unless_supported():
     out = Path(__file__).resolve().parents[3] / "frontend" / "out"
     if verdict == "supported" or not out.exists():
         pytest.skip("supported, or no build")
+    # Question-record titles quote the papers (e.g. "validated measures"):
+    # exactly those strings are removed before scanning; everything else on
+    # the page is still checked.
+    qi = out.parent / "public" / "data" / "questions" / "index.json"
+    titles = sorted({i["title"] for i in json.loads(qi.read_text())["items"]} if qi.exists() else set(),
+                    key=len, reverse=True)
     bad = []
     for f in out.rglob("*.html"):
         rel = f.relative_to(out).as_posix()
         if rel.startswith(("gap/", "paper/")):
             continue        # researchers' own words (e.g. "validated measures"), not claims about this tool
-        text = re.sub(r"<[^>]+>", " ", f.read_text())
+        text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", f.read_text()))
+        for t in titles:
+            i = t.lower().find("validated")
+            if i >= 0:              # the title up to its "validated", full or clipped, in any of its forms
+                head = re.sub(r"\s+", " ", t[:i + len("validated")])
+                for form in (head, head.replace("&", "&amp;"), head.replace("'", "&#x27;")):
+                    text = text.replace(form, " ")
         for m in re.finditer(r"(?i)\bvalidated\b", text):
             before = text[max(0, m.start() - 40):m.start()].lower()
             negated = re.search(r"\b(not|n't|never|no)\b[\w\s-]{0,25}$", before)

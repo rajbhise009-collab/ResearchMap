@@ -18,6 +18,12 @@ const SCORER_KIND: Record<string, string> = {
   orphaned_future_work: "unfollowed_future_work",
 };
 interface FindingsFile { items: Array<{ slug: string; title: string }>; }
+interface DatasetsFile { distinct_datasets: number; shared_datasets: number;
+                         datasets: Array<{ name: string; papers: string[] }> }
+const PLURAL: Record<string, string> = {
+  unfollowed_future_work: "unfollowed questions", unaddressed_limitation: "problems several teams hit",
+  method_transfer: "methods that might transfer", disagreement: "disagreements between papers",
+};
 // changes.json (backend/app/api/retirement.py): results and papers that
 // left this library. Their pages stay live; they are listed here.
 interface ChangesFile {
@@ -34,6 +40,8 @@ export default function LibraryPageClient({ lang, facts }: {
   const findingsRes = useLibraryData<FindingsFile>("findings.json");
   const changesRes = useLibraryData<ChangesFile>("changes.json");
   const changes = changesRes.state === "ready" ? changesRes.data : null;
+  const datasetsRes = useLibraryData<DatasetsFile>("datasets.json");
+  const datasets = datasetsRes.state === "ready" ? datasetsRes.data : null;
 
   const stats = statsRes.state === "ready" ? statsRes.data : null;
   const opps = oppsRes.state === "ready" ? oppsRes.data.items : [];
@@ -75,16 +83,27 @@ export default function LibraryPageClient({ lang, facts }: {
       {stats && (
         <section className="block">
           <h2>What it holds</h2>
-          <p>{stats.papers} papers on {library?.blurb ?? "this subject"}.</p>
+          <p>It holds {stats.papers} papers. {library?.blurb ?? ""}</p>
           <p>
             We could read {stats.full_text} of them in full. For the other{" "}
-            {stats.abstract_only} we only had the summary — and that matters
-            more than it sounds: {lang.abstract_only.text.toLowerCase()}
+            {stats.abstract_only} we had only the abstract, which says far less about what went
+            wrong in a study, so we know less about those papers than about the ones read in full.
           </p>
+          {datasets && datasets.distinct_datasets > 0 && (
+            <p>
+              {stats.papers} papers, {datasets.distinct_datasets} distinct datasets or cohorts named
+              {datasets.shared_datasets > 0 ? `; ${datasets.shared_datasets} of them used by more than one paper` : ""}.
+              {datasets.datasets.filter((d) => d.papers.length > 1).length > 0 && (
+                <span className="small"> Shared: {datasets.datasets.filter((d) => d.papers.length > 1).slice(0, 6)
+                  .map((d) => `${d.name} (${d.papers.length} papers)`).join("; ")}.</span>
+              )}
+            </p>
+          )}
           {fact?.built && <p className="small muted">Library built {fact.built}.</p>}
           <p className="small">
             <Link href={`/papers/${suffix}`}>Browse the papers →</Link>{" "}
-            · <Link href={`/matrix/${suffix}`}>See the evidence matrix →</Link>
+            · <Link href={`/matrix/${suffix}`}>See the evidence matrix →</Link>{" "}
+            · <Link href={`/questions/${suffix}`}>Its question records, with history →</Link>
           </p>
         </section>
       )}
@@ -117,7 +136,7 @@ export default function LibraryPageClient({ lang, facts }: {
                   fontFamily: "var(--font-sans)",
                   fontSize: "var(--step-1)",
                 }}>{r && r.count === null ? "—" : n}</strong>
-                <span>{k.name.toLowerCase()}</span>
+                <span>{(PLURAL[k.id] ?? k.name.toLowerCase())}</span>
               </div>
               <p style={{ margin: 0 }}>{k.long}</p>
               {r?.note && (
