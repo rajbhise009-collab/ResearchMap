@@ -266,6 +266,7 @@ def regenerate() -> None:
     sh([PY, "-m", "backend.app.api.multi_library_export"])
     sh([PY, "-m", "backend.app.corpus.doc_numbers"])
     sh([PY, "-m", "backend.app.api.multi_library_export"])       # findings.json picks up the docs
+    sh([PY, "-m", "backend.app.provenance.ledger"])               # append-only provenance (what changed)
     sh([PY, "-m", "backend.app.api.questions"])                   # question records: ids + dated history
     sh([PY, "-m", "backend.app.api.accuracy"])                    # /accuracy figures, from data only
     sh([PY, "-m", "backend.app.api.datasets"])                    # shared-data counts per library
@@ -281,6 +282,26 @@ def regenerate() -> None:
         say(f"share images: stale but not regenerated ({INFRA_BROWSER}); the browser gates fail this run")
     elif stale:
         sh([PY, "tools/og/make_og_images.py"])
+
+
+def corrections_step() -> str:
+    """Crossref update notices for every paper (free, no key; polite: one
+    request at a time). Never blocks the run: a failure is reported and the
+    next run tries again. Mock runs use a stub (no network)."""
+    from backend.app.corpus import corrections
+    try:
+        if os.environ.get("GROW_MOCK") == "1":
+            class _Stub:
+                def notices(self, dois):
+                    return []
+            client = _Stub()
+        else:
+            client = corrections.HttpCrossref()
+        st = corrections.check(client)
+        return (f"corrections check: {st['papers_with_doi']} DOIs, {st['new_events']} new event(s), "
+                f"{st['events_total']} on record {st['by_type']}" + (f"; errors: {st['errors'][:3]}" if st["errors"] else ""))
+    except Exception as e:  # noqa: BLE001
+        return f"corrections check failed ({type(e).__name__}); the next run tries again"
 
 
 def _serve(fn):
@@ -1064,6 +1085,7 @@ def main() -> int:
                            "detail": "new library published" if r.get("status") == "built" else None})
         if builds:
             checkpoint(date, "queued library steps")
+        say(corrections_step())
         regenerate()
         # Phase 2: new candidates for every growing library: the run's target
         # split by fair rotation, a widening search per library, then the

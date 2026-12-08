@@ -1,0 +1,86 @@
+{
+ "schema_version": "study-design-v1",
+ "paper_id": "openalex:W2122520859",
+ "input_source": "fulltext",
+ "model": "gemini:gemini-3.6-flash",
+ "prompt_hash": "05cfa3e46af6",
+ "fields": {
+  "population": {
+   "value": "1.4 million individuals across an average of 123 cohorts",
+   "source_sentence": "Across all risk factors, an average of 123 cohorts provided data on 1.4 million individuals and 52,000 CVD events.",
+   "status": "reported",
+   "note": null
+  },
+  "design": {
+   "value": "meta-analysis",
+   "source_sentence": "We pooled all data to estimate relative risks (RRs) for each risk factor and examined effect modification by age or other factors, using random effects models.",
+   "status": "reported",
+   "note": null
+  },
+  "sample_size": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "follow_up": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "exposure_or_intervention": {
+   "value": "systolic blood pressure (SBP), total cholesterol (TC), fasting plasma glucose (FPG), and body mass index (BMI)",
+   "source_sentence": "We compared and pooled RRs for the effects of key metabolic risk factors: SBP, TC, FPG, and adiposity measured by BMI, from major global pooling projects.",
+   "status": "reported",
+   "note": null
+  },
+  "outcome_definition": {
+   "value": "ischemic heart disease, ischemic stroke, hemorrhagic stroke, hypertensive heart disease, aortic aneurysm, rheumatic heart disease, inflammatory heart disease, and diabetes",
+   "source_sentence": "The disease outcomes included in this analysis were: ischemic heart disease (IHD) (ICD-10 codes I20–I25), ischemic stroke (I63, I65–I67, I69.3), hemorrhagic stroke (I60-62, I69.0-2), hypertensive heart disease (HHD) (I11–I13), aortic aneurysm (I71), rheumatic heart disease (RHD) (I01, I02.0, I05–I09), inflammatory heart disease (I33, I42), and diabetes (E10–E14).",
+   "status": "reported",
+   "note": null
+  },
+  "measurement": {
+   "value": "usual distribution adjusted for regression dilution bias using repeated measurements for SBP, TC, and FPG",
+   "source_sentence": "When possible, we used RRs for SBP, TC and FPG that were adjusted for regression dilution bias using repeated exposure measurements.",
+   "status": "reported",
+   "note": null
+  },
+  "datasets": {
+   "value": [
+    "Asia Pacific Cohort Studies Collaboration",
+    "Diabetes Epidemiology: Collaborative analysis of Diagnostic criteria in Europe",
+    "Emerging Risk Factor Collaboration",
+    "Prospective Studies Collaboration"
+   ],
+   "source_sentence": "The sources used were the Asia Pacific Cohort Studies Collaboration (APCSC), the Diabetes Epidemiology: Collaborative analysis of Diagnostic criteria in Europe (DECODE), the Emerging Risk Factor Collaboration (ERFC) and the Prospective Studies Collaboration (PSC) [9–13,16–22,27–29].",
+   "status": "reported",
+   "note": null
+  },
+  "result_direction": {
+   "value": "positive",
+   "source_sentence": "Each metabolic risk factor was robustly related to CVD.",
+   "status": "reported",
+   "note": null
+  },
+  "data_availability": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "code_availability": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "preregistration": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "schema_version": "study-design-v1",
+ "paper_id": "openalex:W2946931470",
+ "input_source": "fulltext",
+ "model": "gemini:gemini-3.6-flash",
+ "prompt_hash": "05cfa3e46af6",
+ "fields": {
+  "population": {
+   "value": "participants aged 18 years or older with access to the internet recruited from the general population",
+   "source_sentence": "Briefly, participants aged 18 years or older with access to the internet have been continuously recruited among the general population since May 2009 using multimedia campaigns.",
+   "status": "reported",
+   "note": null
+  },
+  "design": {
+   "value": "cohort",
+   "source_sentence": "The NutriNet-Santé study is an ongoing web based cohort launched in 2009 in France with the objective of studying the associations between nutrition and health as well as the determinants of dietary behaviours and nutritional status.",
+   "status": "reported",
+   "note": null
+  },
+  "sample_size": {
+   "value": 105159,
+   "source_sentence": "A total of 105 159 participants (21 912 (20.8%) men and 83 247 (79.2%) women) were included in the present study.",
+   "status": "reported",
+   "note": null
+  },
+  "follow_up": {
+   "value": "median follow-up time 5.2 years (interquartile range 2.6-7.3 years)",
+   "source_sentence": "During follow-up (518 208 person years, median follow-up time 5.2 years, interquartile range 2.6-7.3 years), 1409 first incident CVD events occurred, including 106 myocardial infarctions, 485 angioplasties, 74 acute coronary syndromes, 155 strokes, and 674 transient ischaemic events.",
+   "status": "reported",
+   "note": null
+  },
+  "exposure_or_intervention": {
+   "value": "proportion (%) of ultra-processed foods in the total weight of food and beverages consumed",
+   "source_sentence": "For each participant, we calculated the proportion (%) of ultra-processed foods in the total weight of food and beverages consumed (g/day).",
+   "status": "reported",
+   "note": null
+  },
+  "outcome_definition": {
+   "value": "first incident cases of stroke, transient ischaemic attack, myocardial infarction, acute coronary syndrome, and angioplasty",
+   "source_sentence": "The present study focused on first incident cases of stroke (I64), transient ischaemic attack (G45.8 and G45.9), myocardial infarction (I21), acute coronary syndrome (I20.0 and I21.4), and angioplasty (Z95.8) occurring between inclusion and January 2018.",
+   "status": "reported",
+   "note": null
+  },
+  "measurement": {
+   "value": "web-based 24-hour dietary records completed at baseline and every six months",
+   "source_sentence": "Participants were also invited to complete a series of three non-consecutive validated web based 24 hour dietary records at baseline and every six months (to vary the season of completion), randomly assigned over a two week period (two weekdays and one weekend day).",
+   "status": "reported",
+   "note": null
+  },
+  "datasets": {
+   "value": [
+    "NutriNet-Santé"
+   ],
+   "source_sentence": "The NutriNet-Santé study is an ongoing web based cohort launched in 2009 in France with the objective of studying the associations between nutrition and health as well as the determinants of dietary behaviours and nutritional status.",
+   "status": "reported",
+   "note": null
+  },
+  "result_direction": {
+   "value": "positive",
+   "source_sentence": "In model 1 (adjusted for age (timescale), sex, BMI, physical activity level, smoking status, number of 24 hour dietary records, alcohol intake, energy intake, family history of CVD, and educational level), during a median follow-up of 5.2 years, intake of ultra-processed food was associated with increased risks of overall CVD (hazard ratio for an absolute increment of 10 in the percentage of ultra-processed foods in the diet 1.12 (95% confidence interval 1.05 to 1.20); P<0.001, 518 208 person years).",
+   "status": "reported",
+   "note": null
+  },
+  "data_availability": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "code_availability": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "preregistration": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  }
+ }
+}

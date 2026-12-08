@@ -1,5 +1,38 @@
 # PROGRESS
 
+## Provenance ledger and corrections monitor (branch `backend-provenance`) — 2026-12-08
+
+Launch sprint tasks 2, 3 and 8 (schema only), backend only (no visible change). ₹0 spent.
+
+- **Provenance ledger** (`backend/app/provenance/ledger.py`,
+  `data/provenance/ledger.jsonl`): append-only, one record per displayed
+  claim (2,692) and result (230): paper id and DOI, abstract or full text,
+  model and prompt version (from the extraction cache file), extraction
+  time, made by (language model extraction / deterministic code), machine or
+  human-audited (16 disagreements carry the owner's audit verdict).
+  Corrections are new versions that name the version they supersede. The
+  extractor never recorded verbatim source sentences, so `source_sentence`
+  is "unknown" everywhere; the model's own evidence note is kept separately
+  and never presented as a quote. Synced in every rebuild; a test fails if
+  the committed snapshot and the ledger disagree.
+- **Corrections monitor** (`backend/app/corpus/corrections.py`): Crossref
+  `filter=updates:<doi>` for all 500 papers with a DOI, 20 per request
+  (25 requests, about 40 s), polite and keyless. First check: **11 dated
+  events**: 6 corrections, 3 errata, 1 new version, 1 retraction (the 2013
+  PREDIMED paper, matching OpenAlex). No expressions of concern. Runs in
+  every weekly run before the rebuild; never blocks it.
+- **Study-design extraction, schema v1** (`backend/app/studydesign/`):
+  behind LLMClient; per paper: population, design, sample size, follow-up,
+  exposure or intervention, outcome definition, measurement, datasets or
+  cohorts, result direction (positive / null / negative / mixed), data, code
+  and preregistration availability. Each field keeps one verbatim source
+  sentence or says "not reported"; code checks every quote against the paper
+  text and the allowed values, and rejects what fails. Mocks and tests only;
+  nothing paid. Free dry run (batch, from cached full text where held): diet
+  disagreement-pair papers ₹7.58 (padded ₹11.38); whole diet library ₹91.43;
+  ml-fairness ₹159.96, nudge ₹34.68, social media ₹70.21. Waiting on money
+  (₹90.62 left under the rule, ₹150 kept for weekly growth).
+
 ## Stable method-transfer leads (branch `stable-leads`) — 2026-12-08
 
 Owner-approved. ₹0 spent; no paid API call.

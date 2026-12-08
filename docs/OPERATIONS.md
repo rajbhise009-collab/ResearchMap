@@ -127,7 +127,20 @@ It uses OpenAlex filter calls (credits) and no Gemini call.
      has looked at it.
 4. **Finish a library being built**, if one was started last week. It gets
    the same checks, and its disagreements are flagged, not counted.
-5. **Rebuild** site data, docs numbers and (when needed) share images.
+5. **Corrections check** (free, no key): Crossref update notices
+   (corrections, retractions, expressions of concern, errata) for every
+   paper's DOI, 20 DOIs per request, one request at a time. New ones are
+   appended to `data/corrections/events.jsonl` as dated events, never
+   rewritten; `data/corrections/state.json` records the last check. A failed
+   check never blocks the run (`python -m backend.app.corpus.corrections`).
+6. **Rebuild** site data, docs numbers and (when needed) share images. The
+   rebuild also syncs the **provenance ledger**
+   (`data/provenance/ledger.jsonl`): one append-only record per displayed
+   claim and result, with source paper and DOI, abstract or full text,
+   model and prompt version, timestamp, and machine or human-audited. A
+   change is appended as a new version naming the one it supersedes; a
+   field nobody recorded says "unknown" (`python -m
+   backend.app.provenance.ledger`, `--check`).
 6. **Submit** (batch) or **extract** (sync) this run's papers. Each growing
    library gets a share of the target. It searches for its share plus a
    spare (`candidate_spare_per_library`), widening tier by tier until it has
