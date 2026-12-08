@@ -16,8 +16,10 @@ import { useLibraries, useCurrentLibrary, LibrarySwitcher } from "./LibrarySwitc
 import type { SiteFactsLibrary } from "../../lib/types";
 import LibrarySummary from "./LibrarySummary";
 
-export default function LibraryScopedHero({ tagline, qualifier, facts, children }: {
+export default function LibraryScopedHero({ tagline, qualifier, facts, children, promise }: {
   tagline: string;
+  /** the home page's one-line promise; when given it is the h1 and the tagline follows it */
+  promise?: string;
   qualifier?: string;
   facts: SiteFactsLibrary[];
   children?: ReactNode;
@@ -38,7 +40,8 @@ export default function LibraryScopedHero({ tagline, qualifier, facts, children 
     <div className="hero-grid">
       <div className="hero">
         <div className="eyebrow eyebrow-line">{eyebrow}</div>
-        <h1>{tagline}</h1>
+        {promise ? <><h1 className="promise">{promise}</h1><p className="hero-tagline">{tagline}</p></>
+                 : <h1>{tagline}</h1>}
         {qualifier && <p className="hero-qualifier">{qualifier}</p>}
 
         {children}

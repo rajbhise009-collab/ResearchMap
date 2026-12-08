@@ -62,7 +62,8 @@ def library(d: Path) -> dict:
             if k in SEARCH_SOURCES:
                 sources[k].add(wid)
                 continue
-            if re.match(r"^\d", n) or len(n.split()) > 8:      # a description of a sample, not a name
+            if re.match(r"^\d", n) or len(n.split()) > 8 or not re.search(r"[A-Z]", n):
+                # a description of a sample ("large cohort studies"), not a name: names carry a capital
                 described.add(wid)
                 continue
             g = groups[k]

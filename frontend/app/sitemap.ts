@@ -9,6 +9,7 @@ import {
 } from "../lib/data";
 import { absUrl } from "../lib/site";
 import { getBriefs } from "../lib/briefs";
+import { getRecords } from "../lib/records";
 
 export const dynamic = "force-static";
 
@@ -23,6 +24,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...statics.map((p) => ({ url: absUrl(p) })),
     { url: absUrl("/briefs/") },
+    { url: absUrl("/questions/") },
+    { url: absUrl("/accuracy/") },
+    ...getRecords().map((r) => ({ url: absUrl(`/q/${r.qid}/`) })),
     { url: absUrl("/matrix/") },
     ...getBriefs().map((b) => ({ url: absUrl(`/briefs/${b.slug}/`) })),
     ...getFindings().map((f) => ({ url: absUrl(`/findings/${f.slug}/`) })),

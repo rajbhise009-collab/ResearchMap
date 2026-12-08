@@ -1,0 +1,152 @@
+import "../components/pages.css";
+import "../components/launch.css";
+import Link from "next/link";
+import type { Metadata } from "next";
+import { getAccuracy, longDate } from "../../lib/records";
+import { pageMeta } from "../../lib/meta";
+
+export const metadata: Metadata = pageMeta({
+  title: "Accuracy",
+  description: "Every figure ResearchMap has measured about itself, read from its data: validation, audits, "
+    + "lead stability, coverage, and what is not yet measured. Not yet validated.",
+  path: "/accuracy/",
+});
+
+const pct = (x: number | null | undefined) => (x == null ? "not measured" : `${Math.round(x * 100)}%`);
+
+/** AUC dot plot with 95% intervals; 0.5 is chance. Text table below carries the same numbers. */
+function AucPlot({ rows }: { rows: Array<{ ranking: string; auc: number; ci: [number, number] | null }> }) {
+  const W = 560, L = 170, R = 20, rowH = 34, H = rows.length * rowH + 36;
+  const x = (v: number) => L + ((v - 0.3) / 0.5) * (W - L - R);      // axis 0.3 .. 0.8
+  return (
+    <svg className="auc-plot" viewBox={`0 0 ${W} ${H}`} role="img"
+         aria-label="Area under the curve for each ranking, with 95% intervals; 0.5 is chance. Same numbers as the table below.">
+      <line x1={x(0.5)} x2={x(0.5)} y1={8} y2={H - 26} className="auc-chance" />
+      <text x={x(0.5)} y={H - 10} className="auc-axis" textAnchor="middle">0.5 = chance</text>
+      {[0.3, 0.4, 0.6, 0.7, 0.8].map((t) => (
+        <text key={t} x={x(t)} y={H - 10} className="auc-axis" textAnchor="middle">{t.toFixed(1)}</text>
+      ))}
+      {rows.map((r, i) => {
+        const y = 22 + i * rowH;
+        return (
+          <g key={r.ranking}>
+            <text x={0} y={y + 4} className="auc-label">{r.ranking}</text>
+            {r.ci && <line x1={x(r.ci[0])} x2={x(r.ci[1])} y1={y} y2={y} className="auc-ci" />}
+            <circle cx={x(r.auc)} cy={y} r={5} className="auc-dot" />
+          </g>
+        );
+      })}
+    </svg>
+  );
+}
+
+export default function AccuracyPage() {
+  const a = getAccuracy();
+  const v = a.validation_v1;
+  const au = a.disagreement_audit;
+  const mt = a.method_transfer_confirmations;
+  return (
+    <article className="doc accuracy">
+      <div className="hero">
+        <div className="eyebrow">Accuracy</div>
+        <h1>How accurate is ResearchMap?</h1>
+        <p className="status-banner" role="note"><strong>{a.status_line}</strong> Every figure on this page is
+          read from the site&apos;s own data files. Nothing here is an estimate unless it says so.</p>
+      </div>
+
+      <section className="block" aria-labelledby="v1">
+        <h2 id="v1">The pre-registered test (validation v1)</h2>
+        <p><strong>Result: {v.verdict}.</strong> {v.plain}</p>
+        <p className="small muted">{v.n} open questions were tested, {v.addressed} of them later addressed. The test needed about {v.n_required} to
+          tell a useful ranking from chance; with {v.n}, its power was {pct(v.power)}. Protocol fixed in commit <code>{v.protocol_commit}</code>{" "}
+          before the test ran. <Link href={v.links.result}>The full result</Link> · <Link href={v.links.protocol}>the protocol</Link>.</p>
+        <AucPlot rows={v.rows.filter((r) => r.auc != null)} />
+        <table className="data-table">
+          <caption>How well each ranking picked the questions a later paper took up (area under the curve; 0.5 is chance)</caption>
+          <thead><tr><th scope="col">Ranking</th><th scope="col">AUC</th><th scope="col">95% interval</th></tr></thead>
+          <tbody>{v.rows.map((r) => (
+            <tr key={r.ranking}><th scope="row">{r.ranking}</th><td>{r.auc?.toFixed(3)}</td>
+              <td>{r.ci ? `${r.ci[0].toFixed(3)} to ${r.ci[1].toFixed(3)}` : "not computed"}</td></tr>
+          ))}</tbody>
+        </table>
+      </section>
+
+      <section className="block" aria-labelledby="bench">
+        <h2 id="bench">Independent experts: the registered benchmark</h2>
+        <p><strong>Status: {a.benchmark.status}.</strong> {a.benchmark.raters}. The plan, including what counts as a
+          pass, was registered before any item is drawn: <a href={`https://github.com/rajbhise009-collab/ResearchMap/blob/${a.benchmark.registration_commit}/${a.benchmark.document}`}>
+          the pre-registration</a>, commit <code>{a.benchmark.registration_commit.slice(0, 12)}</code>.</p>
+        <table className="data-table">
+          <caption>What the benchmark will test</caption>
+          <thead><tr><th scope="col">Rule</th><th scope="col">Measure</th><th scope="col">Passes if</th></tr></thead>
+          <tbody>{a.benchmark.rules.map((r) => (
+            <tr key={r.rule}><th scope="row">{r.rule}</th><td>{r.measure}</td><td>{r.passes_if}</td></tr>
+          ))}</tbody>
+        </table>
+      </section>
+
+      <section className="block" aria-labelledby="audits">
+        <h2 id="audits">Hand checks so far</h2>
+        <p><strong>Disagreements.</strong> Of {au.audited} disagreements the code flagged and the builder checked
+          by hand, {au.by_verdict.genuine ?? 0} were real conflicts ({pct(au.genuine_share)}). The others were
+          set aside: {au.by_verdict.artifact ?? 0} compared different measures, {au.by_verdict.duplicate ?? 0} restated the same finding.
+          {au.not_expert_review ? " These are the builder's own checks against the abstracts, not expert review." : ""}</p>
+        <p><strong>Method-transfer leads.</strong> A language model read {mt.checked} leads the code proposed:
+          {" "}{mt.by_verdict.substantive ?? 0} looked worth a look ({pct(mt.worth_a_look_share)}), {mt.by_verdict.not_addressing ?? 0} did not.
+          The similarity shortlist alone is a weak signal, which is why every lead is checked before it is shown.</p>
+        {a.measurements.map((m) => (
+          <div key={m.id}>
+            <p><strong>{m.what}</strong> Measured {longDate(m.measured_on)} on {m.method} (source: <code>{m.source}</code>).</p>
+            <table className="data-table">
+              <caption>Precision: of the matches made, the share that were right. Recall: of the right matches, the share found.</caption>
+              <thead><tr><th scope="col">Matcher</th><th scope="col">Precision</th><th scope="col">Recall</th><th scope="col">F1</th></tr></thead>
+              <tbody>{m.rows.map((r) => (
+                <tr key={r.matcher}><th scope="row">{r.matcher}{r.matcher === m.used_on_site ? " (used on the site)" : ""}</th>
+                  <td>{r.precision.toFixed(2)}</td><td>{r.recall.toFixed(2)}</td><td>{r.f1.toFixed(2)}</td></tr>
+              ))}</tbody>
+            </table>
+          </div>
+        ))}
+      </section>
+
+      {a.lead_churn && (
+        <section className="block" aria-labelledby="churn">
+          <h2 id="churn">Method-transfer leads: week-to-week stability</h2>
+          <p>Replayed over the last six weekly runs, before and after the method change of 8 December 2026
+            (<Link href="/findings/method-transfer-stability/">the finding</Link>).</p>
+          <table className="data-table">
+            <thead><tr><th scope="col"></th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+            <tbody>{Object.keys(a.lead_churn.before).map((k) => (
+              <tr key={k}><th scope="row">{k}</th><td>{a.lead_churn!.before[k]}</td><td>{a.lead_churn!.after[k]}</td></tr>
+            ))}</tbody>
+          </table>
+        </section>
+      )}
+
+      <section className="block" aria-labelledby="coverage">
+        <h2 id="coverage">What was read</h2>
+        <table className="data-table">
+          <caption>Papers per library, and how much of each was read</caption>
+          <thead><tr><th scope="col">Library</th><th scope="col">Papers</th><th scope="col">Full text</th><th scope="col">Abstract only</th></tr></thead>
+          <tbody>{a.coverage.libraries.map((l) => (
+            <tr key={l.library}><th scope="row">{l.name}</th><td>{l.papers}</td><td>{l.full_text}</td><td>{l.abstract_only}</td></tr>
+          ))}
+            <tr className="total"><th scope="row">All libraries</th><td>{a.coverage.total.papers}</td>
+              <td>{a.coverage.total.full_text}</td><td>{a.coverage.total.abstract_only}</td></tr></tbody>
+        </table>
+        <p className="small">Retractions: {a.paper_flags.retracted_openalex} paper flagged as retracted by OpenAlex
+          (checked {longDate(a.paper_flags.retraction_checked_on)}).
+          {a.paper_flags.crossref_events ? ` Crossref lists ${a.paper_flags.crossref_events} correction or update notices for papers in the libraries.` : ""}</p>
+      </section>
+
+      <section className="block" aria-labelledby="unmeasured">
+        <h2 id="unmeasured">Not yet measured</h2>
+        <ul>{a.not_yet_measured.map((x) => <li key={x}>{x}</li>)}</ul>
+      </section>
+      <section className="block" aria-labelledby="limits">
+        <h2 id="limits">Known limitations</h2>
+        <ul>{a.known_limitations.map((x) => <li key={x}>{x}</li>)}</ul>
+      </section>
+    </article>
+  );
+}
