@@ -1,5 +1,33 @@
 # PROGRESS
 
+## Stable method-transfer leads (branch `stable-leads`) — 2026-12-08
+
+Owner-approved. ₹0 spent; no paid API call.
+
+- **Why:** over the last six weekly runs 12 of 24 new method-transfer leads
+  vanished within a week and none of 17 lasted two weeks; every removal was
+  "clusters recomputed", never about the papers.
+- **What:** `backend/app/reasoning/stable_holes.py` and a per-library
+  registry (`data/domains/<slug>/reasoning/method_transfer_leads.json`).
+  Clusters warm-start from the previous run (labels matched by overlap, k
+  with hysteresis); new leads are found from the warm and a fresh clustering;
+  a lead is then kept on its own pair-level evidence and leaves only when a
+  named condition fails (retired page and weekly Issue give that reason). A
+  new lead is a hidden candidate until it holds in the next run that adds
+  papers; only listed leads are exported and confirmed. The registry
+  advances only when the set of embedded papers changes (rebuilds and tests
+  never advance it). Seeded from today's published leads: the site's
+  method-transfer results are unchanged.
+- **Measured (offline replay of the six runs, growing libraries):** gone
+  within a week 12/24 before, 0/8 after; still there two weeks later 0/17
+  before, 2/2 after. Only one lead was shown as worth a look in the window,
+  too recent to judge at two weeks. Written up in plain words on
+  `/findings/method-transfer-stability/`; policy in
+  `docs/opportunity-criteria.md` criterion 4 and `docs/OPERATIONS.md`.
+- **Next run:** 3 of ml-fairness's 11 listed leads fail the new evidence test
+  (direct citation; nearest papers; 3 shared links) and will be retired with
+  that reason, pages kept.
+
 ## Outside review: claims guard, frozen copy, brief money category (branch `application-guard`) — 2026-12-07
 
 research-map.com is under outside review until about 31 May 2027: nothing a

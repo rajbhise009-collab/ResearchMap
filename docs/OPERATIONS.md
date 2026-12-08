@@ -412,8 +412,11 @@ The rules are:
 
 - **Open question answered:** a later paper was judged to address it
   (`fw_addressals.jsonl`).
-- **Method-transfer candidates recomputed:** each run rebuilds them from the
-  paper clusters.
+- **Method-transfer lead's evidence no longer holds:** since 2026-12-08 a listed
+  lead leaves only when a pair-level condition fails (`stable_holes.py`, recorded
+  under `left` in `data/domains/<slug>/reasoning/method_transfer_leads.json`); the
+  reason names the condition. Older entries say the candidates were recomputed
+  from the paper clusters. New leads are hidden candidates for one run first.
 
 Counts separate results that were shown from set-aside items that were never
 shown. A removal that no rule explains is listed as **UNEXPLAINED**, and the

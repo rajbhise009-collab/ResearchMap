@@ -170,6 +170,11 @@ def result_status(slug: str, item_slug: str, root: Path | None = None) -> dict:
             return {"status": SET_ASIDE, "cause_paper_ids": [m.group(2).upper()],
                     "reason": f"It no longer meets the open-question rule: open {ev.get('age')} years, minimum 2."}
     elif re.search(r"-hole-w\d+-w\d+$", item_slug):
+        from backend.app.reasoning import stable_holes
+        left = stable_holes.left_reason(slug, item_slug, domains=(root or REPO_ROOT) / "data" / "domains")
+        if left:
+            return {"status": SET_ASIDE, "cause_paper_ids": left.get("cause_paper_ids") or wids,
+                    "reason": f"The evidence for this method-transfer lead no longer holds: {left['reason']}."}
         return {"status": SET_ASIDE, "cause_paper_ids": wids,
                 "reason": "Method-transfer leads are recomputed from the library's paper clusters whenever "
                           "papers are added. With the library's current papers, this pair is no longer a lead."}

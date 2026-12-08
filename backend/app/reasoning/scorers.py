@@ -364,6 +364,16 @@ def score_structural_holes(corpus: ReasoningCorpus,
     mat = np.stack([corpus.paper_vectors[p] for p in pids])
     labels = _kmeans(mat, ncl)
     cluster = {p: int(labels[i]) for i, p in enumerate(pids)}
+    out = holes_for_clusters(corpus, cluster)
+    out.sort(key=lambda o: o.score, reverse=True)
+    return out[:top] if top else out
+
+
+def holes_for_clusters(corpus: ReasoningCorpus, cluster: dict[str, int]) -> list[Opportunity]:
+    """The structural-hole leads for a given paper -> cluster assignment
+    (unsorted). score_structural_holes clusters from scratch; the stable
+    method-transfer registry (stable_holes.py) passes warm-started clusters."""
+    s = get_settings()
     members: dict[int, set] = defaultdict(set)
     for p, c in cluster.items():
         members[c].add(p)
@@ -394,8 +404,9 @@ def score_structural_holes(corpus: ReasoningCorpus,
     thr = s.reason_method_addresses_threshold
     out: list[Opportunity] = []
     seen: set = set()
-    for A in range(ncl):
-        for B in range(ncl):
+    labels_in_order = sorted(set(cluster.values()))
+    for A in labels_in_order:
+        for B in labels_in_order:
             if A == B or cross[(A, B)] > s.reason_weak_bridge_max_edges:
                 continue
             b_lim_papers = [p for p in members[B] if p in lims_by_paper and p in paper_claims]
@@ -450,8 +461,7 @@ def score_structural_holes(corpus: ReasoningCorpus,
                         confidence=_clamp01(0.15 + 0.3 * (sim - thr) / max(1e-6, 1 - thr)),
                         evidence_trail=[a_pid, b_pid, b_lim.id],
                     ))
-    out.sort(key=lambda o: o.score, reverse=True)
-    return out[:top] if top else out
+    return out
 
 
 # --- 5. Disjoint bridging (Swanson ABC) — GATED OFF --------------------

@@ -69,14 +69,16 @@ def scorer_cards(slug: str) -> tuple[list[dict], dict, dict[str, str]]:
     """(cards ready for the snapshot, yields per scorer, skipped scorers)."""
     from backend.app.ranking.assemble import build_evidence_cards
     from backend.app.reasoning.library_corpus import load_library_corpus
-    from backend.app.reasoning.run_library_scorers import confirmations_path, n_clusters_for
+    from backend.app.reasoning import stable_holes
+    from backend.app.reasoning.run_library_scorers import confirmations_path
 
     run, skipped = scorer_plan(slug)
     rc = load_library_corpus(slug)
     cards = build_evidence_cards(
         rc, scorers=run, confirmations_path=confirmations_path(slug),
-        scorer_kwargs={"structural_holes": {"n_clusters": n_clusters_for(len(rc.papers)),
-                                            "top": 15}})
+        # method-transfer leads: the library's stable registry, listed leads only
+        # (a new lead is a hidden candidate until it holds in a second run)
+        scorer_fns={"structural_holes": lambda corpus, **_kw: stable_holes.listed_opportunities(slug, corpus)})
     out = []
     for c in cards:
         # A method-transfer lead is shown only after the confirmation step
