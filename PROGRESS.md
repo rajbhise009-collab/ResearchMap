@@ -1,5 +1,27 @@
 # PROGRESS
 
+## Provenance ledger and corrections monitor (branch `backend-provenance`) — 2026-12-08
+
+Launch sprint tasks 2 and 3, backend only (no visible change). ₹0 spent.
+
+- **Provenance ledger** (`backend/app/provenance/ledger.py`,
+  `data/provenance/ledger.jsonl`): append-only, one record per displayed
+  claim (2,692) and result (230): paper id and DOI, abstract or full text,
+  model and prompt version (from the extraction cache file), extraction
+  time, made by (language model extraction / deterministic code), machine or
+  human-audited (16 disagreements carry the owner's audit verdict).
+  Corrections are new versions that name the version they supersede. The
+  extractor never recorded verbatim source sentences, so `source_sentence`
+  is "unknown" everywhere; the model's own evidence note is kept separately
+  and never presented as a quote. Synced in every rebuild; a test fails if
+  the committed snapshot and the ledger disagree.
+- **Corrections monitor** (`backend/app/corpus/corrections.py`): Crossref
+  `filter=updates:<doi>` for all 500 papers with a DOI, 20 per request
+  (25 requests, about 40 s), polite and keyless. First check: **11 dated
+  events**: 6 corrections, 3 errata, 1 new version, 1 retraction (the 2013
+  PREDIMED paper, matching OpenAlex). No expressions of concern. Runs in
+  every weekly run before the rebuild; never blocks it.
+
 ## Outside review: claims guard, frozen copy, brief money category (branch `application-guard`) — 2026-12-07
 
 research-map.com is under outside review until about 31 May 2027: nothing a
