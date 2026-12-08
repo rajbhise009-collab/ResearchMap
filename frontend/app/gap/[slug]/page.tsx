@@ -7,6 +7,7 @@ import {
 import { pageMeta, clip } from "../../../lib/meta";
 import GapDetailClient from "./GapDetailClient";
 import StatusChange, { type StatusChangeRecord } from "../../components/StatusChange";
+import { ResultRetractionFlag, type ResultRetraction } from "../../components/RetractionFlag";
 
 export function generateStaticParams() {
   return allOpportunitySlugsAcrossLibraries().map((slug) => ({ slug }));
@@ -18,6 +19,7 @@ interface GapRecord {
   a_paper_id?: string;
   evidence_trail?: Array<{ kind: string; paper_id?: string | null; text?: string | null }>;
   status_change?: StatusChangeRecord;
+  retraction_flag?: ResultRetraction;
 }
 
 /** For a headline shared by several cards: the title of the paper whose
@@ -52,9 +54,12 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 
 export default function GapDetail({ params }: { params: { slug: string } }) {
   const lib = primaryOwner("opportunity", params.slug);
-  const change = lib ? readFromLibrary<GapRecord>(lib, `opportunity/${params.slug}.json`).status_change : undefined;
+  const rec = lib ? readFromLibrary<GapRecord>(lib, `opportunity/${params.slug}.json`) : undefined;
+  const change = rec?.status_change;
+  const retraction = rec?.retraction_flag;
   return (
     <>
+      {retraction && <ResultRetractionFlag flag={retraction} />}
       {change && <StatusChange change={change} what="result" />}
       <GapDetailClient slug={params.slug} lang={getLanguage()}
                        owners={ownersOf("opportunity", params.slug)} />
