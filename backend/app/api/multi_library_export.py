@@ -440,6 +440,10 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
     retirement.retire_dir(slug, opp_dir, _keep_opp, "result", reg=_reg, library_papers=len(entries))
     retirement.save(slug, _reg)
     (lib_dir / "changes.json").write_text(json.dumps(retirement.changes(slug, _reg)))
+    # Retraction flags (data/retractions.json, OpenAlex is_retracted): on the
+    # flagged papers and every result built on them; nothing on the others.
+    from backend.app.corpus import retractions
+    retractions.annotate_dir(lib_dir)
     # per-library builder wrote `wid` and a sorted-list `terms`, which
     # Quick Search silently matched zero hits against. Build the real
     # shape by reusing `search_index.build_index` over the opportunity
