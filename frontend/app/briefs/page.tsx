@@ -2,7 +2,6 @@ import "../components/pages.css";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getBriefs } from "../../lib/briefs";
-import { site } from "../../lib/site";
 import { pageMeta } from "../../lib/meta";
 
 export const metadata: Metadata = pageMeta({
@@ -10,11 +9,6 @@ export const metadata: Metadata = pageMeta({
   description: "Short reading lists on one question, drawn from one library's results. Accuracy not yet measured.",
   path: "/briefs/",
 });
-
-/** The request form's address (site.config.json briefRequestUrl). Until a
- *  real https address is set, the button is shown but not a link. */
-const FORM = site.briefRequestUrl || "<FORM URL>";
-const FORM_LIVE = /^https:\/\//.test(FORM);
 
 export default function BriefsPage() {
   const briefs = getBriefs();
@@ -44,21 +38,12 @@ export default function BriefsPage() {
         </ul>
       </section>
       <section className="block">
-        <h2>Ask for a brief</h2>
-        <p>Have a question one of the libraries might help with? Ask for a brief on it.</p>
-        {FORM_LIVE ? (
-          <p><a className="btn" href={FORM} rel="noopener">Request a free brief</a></p>
-        ) : (
-          <p>
-            <button type="button" className="btn" disabled aria-describedby="form-soon">Request a free brief</button>{" "}
-            <span id="form-soon" className="small muted">The request form is not open yet.</span>
-          </p>
-        )}
+        <h2>Asking for a brief</h2>
+        <p>Free briefs are currently by invitation.</p>
         <h3>Privacy</h3>
         <p className="small">
-          Nothing on this page collects anything. The request form is a separate page; when it opens, this note
-          will say exactly what it asks for, who can see your answers and when they are deleted. Your question is
-          used only to make your brief.
+          Nothing on this page collects anything. If a way to ask for a brief opens later, this note will say
+          exactly what it asks for, who can see your answers and when they are deleted.
         </p>
       </section>
     </article>

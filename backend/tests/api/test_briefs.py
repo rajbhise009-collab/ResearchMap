@@ -49,12 +49,12 @@ def test_committed_briefs_match_the_generator(tmp_path):
 @pytest.mark.skipif(not OUT.exists(), reason="needs a built static export (npm run build)")
 def test_briefs_pages_are_honest_and_collect_nothing():
     t = _text(OUT / "briefs" / "index.html")
-    assert "Accuracy not yet measured." in t and "Request a free brief" in t and "Privacy" in t
+    assert "Accuracy not yet measured." in t and "Privacy" in t
+    assert "Free briefs are currently by invitation." in t
     assert "Nothing on this page collects anything." in t
-    assert "<form" not in (OUT / "briefs" / "index.html").read_text().lower()
-    cfg = json.loads((REPO / "frontend" / "site.config.json").read_text())
-    if not cfg.get("briefRequestUrl", "").startswith("https://"):
-        assert "The request form is not open yet." in t
+    html = (OUT / "briefs" / "index.html").read_text().lower()
+    main = html.split('<main id="main"', 1)[1].split("</main>", 1)[0]          # the page, not the site header
+    assert "<form" not in main and "<button" not in main and "request a free brief" not in html   # no request button yet
     for slug in ("red-meat-and-health", "social-media-and-teen-depression"):
         bt = _text(OUT / "briefs" / slug / "index.html")
         assert "Accuracy not yet measured." in bt and "No language model was used" in bt
