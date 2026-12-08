@@ -1,0 +1,88 @@
+import "../../components/pages.css";
+import Link from "next/link";
+import type { Metadata } from "next";
+import { getBrief, getBriefs } from "../../../lib/briefs";
+import { pageMeta, clip } from "../../../lib/meta";
+
+export function generateStaticParams() {
+  return getBriefs().map((b) => ({ slug: b.slug }));
+}
+
+export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
+  const b = getBrief(params.slug);
+  return pageMeta({
+    title: clip(b.question, 90),
+    description: clip(`A sample brief from the ${b.library_name} library: ${b.results.length} results and ` +
+      `${b.papers.length} papers. Accuracy not yet measured.`, 158),
+    path: `/briefs/${b.slug}/`,
+    librarySlug: b.library,
+  });
+}
+
+const SECTIONS: Array<[string, string]> = [
+  ["disagreement", "Where papers disagree"],
+  ["unfollowed_future_work", "Questions no later paper in the library took up"],
+  ["unaddressed_limitation", "Problems several teams ran into"],
+  ["method_transfer", "Methods that might transfer"],
+];
+
+export default function BriefPage({ params }: { params: { slug: string } }) {
+  const b = getBrief(params.slug);
+  const lib = `?lib=${encodeURIComponent(b.library)}`;
+  return (
+    <article className="doc">
+      <div className="hero">
+        <div className="eyebrow"><Link href="/briefs/">Briefs</Link> · Sample brief · {b.library_name}</div>
+        <h1>{b.question}</h1>
+        <p className="lede">
+          Drawn from the {b.library_name} library ({b.library_papers} papers). It only knows the papers in
+          that library.
+        </p>
+      </div>
+      {b.not_advice_note && (
+        <p className="not-advice" role="note"><strong>Note:</strong> {b.not_advice_note}</p>
+      )}
+      <p className="not-advice" role="note"><strong>{`${b.accuracy.split(".")[0]}.`}</strong>{" "}
+        {b.accuracy.split(".").slice(1).join(".").trim()}</p>
+      {SECTIONS.map(([k, title]) => {
+        const rs = b.results.filter((r) => r.kind_id === k);
+        if (!rs.length) return null;
+        return (
+          <section className="block" key={k}>
+            <h2>{title}</h2>
+            <ul>
+              {rs.map((r) => (
+                <li key={r.slug}>
+                  <Link href={`/gap/${r.slug}/${lib}`}>{r.headline}</Link>
+                  {r.papers.length > 0 && <span className="small muted"> ({r.papers.length} paper{r.papers.length === 1 ? "" : "s"})</span>}
+                </li>
+              ))}
+            </ul>
+          </section>
+        );
+      })}
+      <section className="block">
+        <h2>The papers behind these results</h2>
+        <ul className="small">
+          {b.papers.map((p) => (
+            <li key={p.wid}>
+              <Link href={`/paper/${p.wid}/`}>{p.title || p.wid}</Link>
+              {p.year ? ` (${p.year})` : ""} · read from the {p.read_from}
+            </li>
+          ))}
+        </ul>
+        {b.other_matching_papers > 0 && (
+          <p className="small muted">
+            {b.other_matching_papers} more paper{b.other_matching_papers === 1 ? "" : "s"} in the library{" "}
+            {b.other_matching_papers === 1 ? "has" : "have"} a title on this topic but no listed result.{" "}
+            <Link href={`/papers/${lib}`}>Browse the papers</Link>.
+          </p>
+        )}
+      </section>
+      <section className="block">
+        <h2>How this brief was made</h2>
+        <p className="small">{b.method}</p>
+      </section>
+    </article>
+  );
+}

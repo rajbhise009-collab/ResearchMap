@@ -526,6 +526,10 @@ def main() -> int:
     from backend.app.api import site_facts
     site_facts.build()
     print("→ site-facts.json written")
+    from backend.app.api import briefs
+    if out_root == DEFAULT_ROOT.resolve():
+        for b in briefs.write():
+            print(f"→ brief {b['slug']}: {len(b['results'])} results, {len(b['papers'])} papers")
     return 0
 
 
