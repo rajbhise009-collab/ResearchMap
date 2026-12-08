@@ -2,7 +2,7 @@ import "../../components/pages.css";   // styles for every page except home (fir
 import "../../components/launch.css";
 import type { Metadata } from "next";
 import {
-  allOpportunitySlugsAcrossLibraries, duplicateGapHeadlines, getLanguage, ownersOf,
+  allOpportunitySlugsAcrossLibraries, clippedTitleCollisions, duplicateGapHeadlines, getLanguage, ownersOf,
   primaryOwner, readFromLibrary,
 } from "../../../lib/data";
 import { pageMeta, clip } from "../../../lib/meta";
@@ -42,7 +42,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const tail = lib.not_advice_note
     ? "Research-literature analysis, not dietary or medical advice."
     : "A starting point to check against the papers, not a verdict.";
-  const head = duplicateGapHeadlines().has(o.consumer.headline)
+  const head = duplicateGapHeadlines().has(o.consumer.headline) || clippedTitleCollisions(clip).has(o.consumer.headline)
     ? `${clip(o.consumer.headline, 70)} (problem in: ${distinguisher(o, params.slug)})`
     : clip(o.consumer.headline, 90);
   return pageMeta({

@@ -56,6 +56,22 @@ def pages() -> list[tuple[str, str]]:
         out.append(("paper-retracted", f"/paper/{retracted[0]}/"))
     fnd = json.loads((DATA / "findings.json").read_text())["items"]
     out.append(("finding", f"/findings/{fnd[0]['slug']}/"))
+    out += [("questions", "/questions/"), ("accuracy", "/accuracy/"), ("briefs", "/briefs/"), ("matrix", "/matrix/")]
+    qi = DATA / "questions" / "index.json"
+    if qi.exists():
+        recs = json.loads(qi.read_text())["items"]
+        for kind in ("open question", "disagreement", "limitation"):
+            r = next((x for x in recs if x["kind"] == kind and x["status"] == "listed"), None)
+            if r:
+                out.append((f"record-{kind.replace(' ', '-')}", f"/q/{r['qid']}/"))
+        gone = next((x for x in recs if x["status"] != "listed"), None)
+        if gone:
+            out.append(("record-no-longer-listed", f"/q/{gone['qid']}/"))
+    bi = DATA / "briefs" / "index.json"
+    if bi.exists():
+        b = json.loads(bi.read_text())["items"]
+        if b:
+            out.append(("brief", f"/briefs/{b[0]['slug']}/"))
     return out
 
 
@@ -109,6 +125,7 @@ def main(argv: list[str] | None = None) -> int:
                         f = {"load_s": load_s, "console_errors": errs[:5]}
                         if vw == "1440" and scheme == "light":
                             f.update(pg.evaluate(FACTS_JS))
+                        if vw == "1440":
                             if axe:
                                 pg.add_script_tag(content=axe)
                                 res = pg.evaluate("async () => (await axe.run(document, {resultTypes: ['violations']})).violations"

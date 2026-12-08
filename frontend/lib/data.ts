@@ -191,3 +191,23 @@ export function duplicateGapHeadlines(): Set<string> {
   _dupHeadlines = new Set([...count.entries()].filter(([, n]) => n > 1).map(([h]) => h));
   return _dupHeadlines;
 }
+
+/** Gap headlines whose 90-character page title collides with another's once
+ *  clipped (two long headlines that differ only near the end). Their titles
+ *  get the same distinguishing suffix as identical headlines. */
+let _clipDup: Set<string> | null = null;
+export function clippedTitleCollisions(clipFn: (s: string, n: number) => string): Set<string> {
+  if (_clipDup) return _clipDup;
+  const byClip = new Map<string, Set<string>>();
+  for (const lib of getLibraries().libraries) {
+    const items = readFromLibrary<{ items: Array<{ consumer: { headline: string } }> }>(
+      lib, "opportunities.json").items;
+    for (const it of items) {
+      const c = clipFn(it.consumer.headline, 90);
+      if (!byClip.has(c)) byClip.set(c, new Set());
+      byClip.get(c)!.add(it.consumer.headline);
+    }
+  }
+  _clipDup = new Set([...byClip.values()].filter((hs) => hs.size > 1).flatMap((hs) => [...hs]));
+  return _clipDup;
+}
