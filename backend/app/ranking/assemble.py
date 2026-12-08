@@ -100,10 +100,13 @@ def _caveats(scorer, opp, supporting, confirm_status, n_papers) -> list[Caveat]:
 def build_evidence_cards(corpus: ReasoningCorpus | None = None, *,
                          scorers: list[str] | None = None,
                          confirmations_path=None,
-                         scorer_kwargs: dict[str, dict] | None = None) -> list[EvidenceCard]:
+                         scorer_kwargs: dict[str, dict] | None = None,
+                         scorer_fns: dict | None = None) -> list[EvidenceCard]:
     """Defaults reproduce LLM calibration exactly. A multi-domain library
     passes its own corpus, the scorers it ran, its confirmations file and
-    per-scorer arguments (e.g. structural-hole k scaled with N)."""
+    per-scorer arguments (e.g. structural-hole k scaled with N), or a
+    replacement function for a scorer (scorer_fns: a growing library's
+    method-transfer leads come from its stable registry, stable_holes.py)."""
     corpus = corpus or load_reasoning_corpus()
     L = _lookups(corpus)
     n_papers = len(corpus.papers)
@@ -115,6 +118,7 @@ def build_evidence_cards(corpus: ReasoningCorpus | None = None, *,
     for name, fn in S.SCORERS.items():
         if scorers is not None and name not in scorers:
             continue
+        fn = (scorer_fns or {}).get(name, fn)       # e.g. the stable method-transfer registry
         for o in fn(corpus, **kwargs.get(name, {})):
             tagged.append((name, o))
     tagged.sort(key=lambda t: -(t[1].score * t[1].confidence))

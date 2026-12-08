@@ -67,8 +67,11 @@ def _state(slug: str, stage: str) -> Path:
 # ---- confirm -------------------------------------------------------------
 
 def hole_leads(slug: str, rc=None) -> list[dict]:
+    from backend.app.reasoning import stable_holes
     rc = rc or load_library_corpus(slug)
-    opps = S.score_structural_holes(rc, n_clusters=n_clusters_for(len(rc.papers)), top=None)
+    # the listed leads of the stable registry (candidates are not confirmed:
+    # they are not shown until they hold in a second run)
+    opps = stable_holes.listed_opportunities(slug, rc)
     lim_by_id = {l.id: l for l, _p in rc.own_limitations}
     rows = []
     for o in opps[:MAX_CONFIRM]:
