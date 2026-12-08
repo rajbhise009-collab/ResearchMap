@@ -82,3 +82,23 @@ def test_built_site_flags_and_never_says_not_retracted():
         assert "Retracted." in re.sub(r"<[^>]+>", " ", page.read_text()), w
     for f in list(OUT.rglob("index.html"))[:2000]:
         assert "not retracted" not in f.read_text().lower(), f
+
+
+def test_missing_ids_are_resolved_through_redirects():
+    class C:
+        def _request(self, *, path, params, endpoint_label):
+            w = path.rsplit("/", 1)[-1]
+            if w == "W404":
+                raise RuntimeError("404")
+            return {"body": {"id": f"https://openalex.org/N{w}", "title": "t", "is_retracted": w == "WR"}}
+    rec = {"not_found_in_openalex": ["W1", "WR", "W404"], "retracted": {}, "checked_on": "2026-12-08"}
+    r = rx.resolve_missing(C(), rec, {"W1": ["a"]})
+    assert r["merged"]["W1"] == {"into": "NW1", "libraries": ["a"], "title": "t", "is_retracted": False}
+    assert r["real_gaps"] == [{"wid": "W404", "libraries": [], "why": "RuntimeError"}]
+    rec["resolved"] = r
+    assert rx.flag_for("WR", rec) and not rx.flag_for("W1", rec)        # a merged id whose target is retracted
+
+
+def test_the_committed_resolution():
+    r = rx.load()["resolved"]
+    assert len(r["merged"]) + len(r["real_gaps"]) == len(rx.load()["not_found_in_openalex"])

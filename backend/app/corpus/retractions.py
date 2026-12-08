@@ -62,6 +62,28 @@ def check(client, papers: dict[str, list[str]], today: str | None = None) -> dic
     }
 
 
+def resolve_missing(client, rec: dict, owners: dict[str, list[str]]) -> dict:
+    """The ids OpenAlex's list filter did not return, looked up one by one
+    (the single-work endpoint follows OpenAlex's merge redirects, free):
+    merged into another id (and that id's retraction flag), or a real gap."""
+    out = {"merged": {}, "real_gaps": []}
+    for w in rec.get("not_found_in_openalex", []):
+        try:
+            p = client._request(path=f"/works/{w}", params={"select": "id,is_retracted,title"},
+                                endpoint_label="works.get")
+            body = p.get("body") or {}
+        except Exception as e:  # noqa: BLE001  (a 404 or error: a real gap, with its reason)
+            out["real_gaps"].append({"wid": w, "libraries": owners.get(w, []), "why": type(e).__name__})
+            continue
+        new = (body.get("id") or "").rsplit("/", 1)[-1]
+        if not new:
+            out["real_gaps"].append({"wid": w, "libraries": owners.get(w, []), "why": "no record"})
+            continue
+        out["merged"][w] = {"into": new, "libraries": owners.get(w, []), "title": body.get("title"),
+                            "is_retracted": body.get("is_retracted") is True}
+    return out
+
+
 def load() -> dict:
     return json.loads(RECORD.read_text()) if RECORD.exists() else {"retracted": {}, "checked_on": None}
 
@@ -69,7 +91,9 @@ def load() -> dict:
 def flag_for(wid: str, rec: dict | None = None) -> dict | None:
     """The flag to show on a paper's page, or None (never a 'not retracted')."""
     rec = rec if rec is not None else load()
-    if wid.rsplit(":", 1)[-1].upper() in rec.get("retracted", {}):
+    w = wid.rsplit(":", 1)[-1].upper()
+    merged = (rec.get("resolved") or {}).get("merged", {}).get(w)
+    if w in rec.get("retracted", {}) or (merged and merged.get("is_retracted")):
         return {"source": "OpenAlex", "checked_on": rec.get("checked_on")}
     return None
 
@@ -132,9 +156,29 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--report", action="store_true")
     ap.add_argument("--annotate", action="store_true", help="write flags onto the published snapshot only")
+    ap.add_argument("--resolve", action="store_true", help="look up the not-found ids one by one (free)")
     a = ap.parse_args(argv)
     if a.annotate:
         print(annotate())
+        return 0
+    if a.resolve:
+        from backend.app.ingestion.openalex import OpenAlexClient
+        rec = load()
+        owners: dict[str, list[str]] = {}
+        for slug, wids in library_papers().items():
+            for w in wids:
+                owners.setdefault(w, []).append(slug)
+        with OpenAlexClient() as c:
+            rec["resolved"] = resolve_missing(c, rec, owners)
+        RECORD.write_text(json.dumps(rec, indent=1, ensure_ascii=False) + "\n")
+        r = rec["resolved"]
+        print(f"{len(r['merged'])} merged into another OpenAlex id "
+              f"({sum(m['is_retracted'] for m in r['merged'].values())} of those retracted); "
+              f"{len(r['real_gaps'])} real gaps")
+        for w, m in r["merged"].items():
+            print(f"  {w} -> {m['into']}  {', '.join(m['libraries'])}  {m['title']}")
+        for g in r["real_gaps"]:
+            print(f"  GAP {g['wid']}  {', '.join(g['libraries'])}  ({g['why']})")
         return 0
     if not a.report:
         from backend.app.ingestion.openalex import OpenAlexClient
