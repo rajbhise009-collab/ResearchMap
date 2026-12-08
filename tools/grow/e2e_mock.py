@@ -90,6 +90,7 @@ import json
 import re
 import os
 import shutil
+import socket
 import subprocess
 import sys
 import tempfile
@@ -285,7 +286,19 @@ def write_marker(results, tested_commit: str):
     }, indent=1) + "\n")
 
 
+def port_free(port: int) -> bool:
+    """True if nothing listens on 127.0.0.1:port. A server left over from an
+    earlier run would otherwise answer the live checks with an old build."""
+    with socket.socket() as s:
+        return s.connect_ex(("127.0.0.1", port)) != 0
+
+
 def main() -> int:
+    if not port_free(int(PORT)):
+        print(f"port {PORT} is already in use (a server left over from an earlier run?); "
+              f"the live checks would test that server, not this run's build. Stop it first: "
+              f"lsof -nP -iTCP:{PORT} -sTCP:LISTEN")
+        return 2
     tested = git("rev-parse", "HEAD", cwd=ROOT)      # what setup() clones; fixed before anything runs
     setup()
     srv = subprocess.Popen([PY, "tools/qa/serve.py", PORT], cwd=WORK,
