@@ -1,0 +1,214 @@
+{
+ "status_line": "Not yet validated.",
+ "validation_v1": {
+  "verdict": "inconclusive",
+  "plain": "Not yet validated. The pre-registered test was inconclusive: too few open questions to tell a useful ranking from chance, and on the numbers it has, the engine did not do better than ranking by citation count.",
+  "n": 88,
+  "addressed": 15,
+  "n_required": 209,
+  "power": 0.446,
+  "rows": [
+   {
+    "ranking": "ResearchMap's ranking",
+    "auc": 0.574,
+    "ci": [
+     0.429,
+     0.713
+    ]
+   },
+   {
+    "ranking": "by citation count",
+    "auc": 0.601,
+    "ci": [
+     0.438,
+     0.76
+    ]
+   },
+   {
+    "ranking": "by recency",
+    "auc": 0.474,
+    "ci": null
+   },
+   {
+    "ranking": "chance",
+    "auc": 0.5,
+    "ci": null
+   }
+  ],
+  "protocol_commit": "1bcdb4b",
+  "links": {
+   "result": "/findings/validation-v1/",
+   "protocol": "/findings/validation-protocol-v1/"
+  }
+ },
+ "benchmark": {
+  "status": "registered; not yet run",
+  "document": "docs/benchmark-preregistration.md",
+  "registration_commit": "726ed9938c6fe113519230a0073e192bf2840d7a",
+  "raters": "2 independent raters per item, PhD students or postdocs in the item's field, recruited by 2027-04-15",
+  "rules": [
+   {
+    "rule": "G1",
+    "measure": "status verdicts matching the raters' majority",
+    "passes_if": "80% or more"
+   },
+   {
+    "rule": "G2",
+    "measure": "'not addressed' verdicts the raters judge already addressed",
+    "passes_if": "20% or less"
+   },
+   {
+    "rule": "G3",
+    "measure": "flagged disagreements the raters judge genuine",
+    "passes_if": "70% or more"
+   }
+  ]
+ },
+ "lead_churn": {
+  "runs": [
+   "2026-11-02",
+   "2026-11-09",
+   "2026-11-16",
+   "2026-11-23",
+   "2026-11-30",
+   "2026-12-08"
+  ],
+  "before": {
+   "new leads gone within a week": "12 of 24",
+   "new leads still there two weeks later": "0 of 17",
+   "shown leads still there two weeks later": "0 of 2",
+   "leads listed at the last run": "11"
+  },
+  "after": {
+   "new leads gone within a week": "0 of 8",
+   "new leads still there two weeks later": "2 of 2",
+   "shown leads still there two weeks later": "0 of 0",
+   "leads listed at the last run": "10"
+  },
+  "measured_on": "2026-12-09",
+  "method": "offline replay of the weekly runs (tools/qa/replay_method_transfer.py), four growing libraries"
+ },
+ "disagreement_audit": {
+  "audited": 16,
+  "by_verdict": {
+   "genuine": 7,
+   "artifact": 5,
+   "duplicate": 4
+  },
+  "by_library": {
+   "diet-and-mortality": {
+    "genuine": 5,
+    "artifact": 2,
+    "duplicate": 3
+   },
+   "social-media-teen-mental-health": {
+    "artifact": 3,
+    "duplicate": 1,
+    "genuine": 2
+   }
+  },
+  "genuine_share": 0.438,
+  "basis": "builder's hand review against the source abstracts (venue, method, population, dose, outcome)",
+  "not_expert_review": true
+ },
+ "method_transfer_confirmations": {
+  "checked": 42,
+  "by_verdict": {
+   "not_addressing": 40,
+   "substantive": 2
+  },
+  "worth_a_look_share": 0.048
+ },
+ "measurements": [
+  {
+   "id": "fw-matcher-2026-07",
+   "what": "Open-question matcher: does a later paper address an earlier paper's open question?",
+   "method": "40 hand-labelled items in the threshold-sensitive band, labelled by the builder (not expert review)",
+   "measured_on": "2026-07-30",
+   "source": "docs/relationship-layer.md",
+   "rows": [
+    {
+     "matcher": "embedding similarity alone (cosine >= 0.74)",
+     "precision": 0.41,
+     "recall": 0.7,
+     "f1": 0.52
+    },
+    {
+     "matcher": "similarity shortlist, then a language model reads each pair (addressed or partly)",
+     "precision": 0.64,
+     "recall": 0.9,
+     "f1": 0.75
+    }
+   ],
+   "used_on_site": "similarity shortlist, then a language model reads each pair (addressed or partly)"
+  }
+ ],
+ "coverage": {
+  "libraries": [
+   {
+    "library": "llm-calibration",
+    "name": "LLM calibration",
+    "papers": 113,
+    "full_text": 67,
+    "abstract_only": 46
+   },
+   {
+    "library": "diet-and-mortality",
+    "name": "Diet & mortality",
+    "papers": 109,
+    "full_text": 18,
+    "abstract_only": 91
+   },
+   {
+    "library": "ml-fairness",
+    "name": "ML fairness",
+    "papers": 123,
+    "full_text": 62,
+    "abstract_only": 61
+   },
+   {
+    "library": "nudge-effectiveness",
+    "name": "Nudges",
+    "papers": 49,
+    "full_text": 14,
+    "abstract_only": 35
+   },
+   {
+    "library": "social-media-teen-mental-health",
+    "name": "Social media & teens",
+    "papers": 117,
+    "full_text": 28,
+    "abstract_only": 89
+   }
+  ],
+  "total": {
+   "papers": 511,
+   "full_text": 189,
+   "abstract_only": 322
+  }
+ },
+ "paper_flags": {
+  "retracted_openalex": 1,
+  "retraction_checked_on": "2026-12-08",
+  "crossref_events": 11,
+  "crossref_by_type": {
+   "new version": 1,
+   "erratum": 3,
+   "correction": 6,
+   "retraction": 1
+  }
+ },
+ "not_yet_measured": [
+  "Whether each extracted claim says what its paper says: no sample of claims has been checked against the papers by an independent reader.",
+  "Agreement of independent experts with the site's verdicts: the benchmark is registered but not yet run.",
+  "How many real open questions the site misses (recall).",
+  "Study-design fields (population, design, sample size and others): defined, not yet extracted.",
+  "The accuracy of briefs: none has been checked by an expert."
+ ],
+ "known_limitations": [
+  "Libraries are small (tens to about a hundred papers each), so a paper outside a library can answer a question the site still lists as open.",
+  "Many papers were read from the abstract only; abstracts state fewer limitations and open questions than full text.",
+  "A language model reads the papers. It can misread, and its own confidence is never used to rank anything.",
+  "Disagreements are audited by the builder, not by experts in the field."
+ ]
+}

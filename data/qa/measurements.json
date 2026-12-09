@@ -1,0 +1,17 @@
+{
+ "note": "Measured figures recorded in the docs, transcribed here so /accuracy reads data, not prose. Each names its source and when it was measured. Never edited after the fact: a new measurement is a new entry.",
+ "measurements": [
+  {
+   "id": "fw-matcher-2026-07",
+   "what": "Open-question matcher: does a later paper address an earlier paper's open question?",
+   "method": "40 hand-labelled items in the threshold-sensitive band, labelled by the builder (not expert review)",
+   "measured_on": "2026-07-30",
+   "source": "docs/relationship-layer.md",
+   "rows": [
+    {"matcher": "embedding similarity alone (cosine >= 0.74)", "precision": 0.41, "recall": 0.70, "f1": 0.52},
+    {"matcher": "similarity shortlist, then a language model reads each pair (addressed or partly)", "precision": 0.64, "recall": 0.90, "f1": 0.75}
+   ],
+   "used_on_site": "similarity shortlist, then a language model reads each pair (addressed or partly)"
+  }
+ ]
+}

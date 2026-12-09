@@ -1,0 +1,24 @@
+{
+ "before": {
+  "new leads gone within a week": "12 of 24",
+  "new leads still there two weeks later": "0 of 17",
+  "shown leads still there two weeks later": "0 of 2",
+  "leads listed at the last run": "11"
+ },
+ "runs": [
+  "2026-11-02",
+  "2026-11-09",
+  "2026-11-16",
+  "2026-11-23",
+  "2026-11-30",
+  "2026-12-08"
+ ],
+ "after": {
+  "new leads gone within a week": "0 of 8",
+  "new leads still there two weeks later": "2 of 2",
+  "shown leads still there two weeks later": "0 of 0",
+  "leads listed at the last run": "10"
+ },
+ "measured_on": "2026-12-09",
+ "method": "offline replay of the weekly runs (tools/qa/replay_method_transfer.py), four growing libraries"
+}

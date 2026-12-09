@@ -4,6 +4,7 @@ method) vs the stable registry (backend/app/reasoning/stable_holes.py).
 Free: no API call, no LLM; confirmations are read from the recorded files.
 
   python tools/qa/replay_method_transfer.py            # prints the before/after churn tables
+  python tools/qa/replay_method_transfer.py --json     # also writes data/qa/method_transfer_replay.json (/accuracy)
 
 Builds a scratch copy of this checkout's code, and for each weekly grow
 commit below unpacks that commit's data/ into it, then steps the registry
@@ -28,7 +29,8 @@ def main() -> int:
     out = tmp / "results.json"
     py = sys.executable
     subprocess.run([py, "-c", REPLAY, str(tree), str(out), str(ROOT)], check=True)
-    subprocess.run([py, "-c", ANALYSE, str(out)], check=True)
+    summary = [str(ROOT / "data" / "qa" / "method_transfer_replay.json")] if "--json" in sys.argv else []
+    subprocess.run([py, "-c", ANALYSE, str(out), *summary], check=True)
     import shutil
     shutil.rmtree(tmp, ignore_errors=True)
     return 0
@@ -132,8 +134,17 @@ for r in R["new"]:
     v = vis_new(r)
     new.append({"date": r["date"], "v": v, "shown": (lambda v: (lambda s: v[s]["verdict"] == "substantive"))(v),
                 "await": sum(1 for x in v.values() if x["verdict"] is None), "cand": len(cand_new(r))})
+SUMMARY = {}
 for name, snaps in (("OLD (published)", old), ("NEW (replayed)", new)):
     rows, surv = table(snaps, name)
+    _j = [x for x in surv if x[4] is not None]; _1 = [x for x in surv if x[3] is not None]
+    SUMMARY["before" if name.startswith("OLD") else "after"] = {
+        "new leads gone within a week": f"{sum(x[1]-x[3] for x in _1)} of {sum(x[1] for x in _1)}",
+        "new leads still there two weeks later": f"{sum(x[4] for x in _j)} of {sum(x[1] for x in _j)}",
+        "shown leads still there two weeks later": f"{sum(x[5] for x in _j)} of {sum(x[2] for x in _j)}",
+        "leads listed at the last run": str(len(snaps[-1]["v"])),
+    }
+    SUMMARY.setdefault("runs", [s["date"] for s in snaps[1:]])
     print(f"\n{name}\nrun | listed | shown | set aside | awaiting confirm | candidates | new listed | left")
     for x in rows: print(" | ".join(map(str, x)))
     print("cohort | new listed | of which shown | alive 1 wk later | alive 2 wks later | shown alive 2 wks")
@@ -149,6 +160,12 @@ for name, snaps in (("OLD", old), ("NEW", new)):
         for k in s["v"]:
             if s["shown"](k): life.setdefault(k, []).append(i)
     print(name, "distinct leads ever shown:", len(life))
+import sys as _sys
+if len(_sys.argv) > 2:
+    import datetime as _dt
+    SUMMARY.update(measured_on=_dt.date.today().isoformat(),
+                   method="offline replay of the weekly runs (tools/qa/replay_method_transfer.py), four growing libraries")
+    open(_sys.argv[2], "w").write(json.dumps(SUMMARY, indent=1) + "\n")
 '''
 
 

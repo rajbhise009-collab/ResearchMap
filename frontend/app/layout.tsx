@@ -1,4 +1,5 @@
 import "./globals.css";
+import "./components/launch.css";
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { site, SITE_URL, IS_PRODUCTION, NON_AFFILIATION } from "../lib/site";
@@ -41,7 +42,8 @@ export const viewport: Viewport = {
 };
 
 const TRUST_LINKS: Array<[string, string]> = [
-  ["/about/", "About"], ["/method/", "Method"], ["/privacy/", "Privacy"],
+  ["/about/", "About"], ["/method/", "Method"], ["/accuracy/", "Accuracy"], ["/gaps/", "What we found"],
+  ["/papers/", "Papers"], ["/privacy/", "Privacy"],
   ["/terms/", "Terms"], ["/contact/", "Contact · report a problem"],
 ];
 // Next's metadata.icons doesn't apply basePath — it emits the raw URL as
@@ -106,6 +108,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <header className="masthead" role="banner">
               <div className="masthead-in">
                 <a className="wordmark" href="/">{site.siteName}</a>
+                <a className="preview-badge" href="/accuracy/" title="Not yet validated: see what has and has not been measured">
+                  Research preview</a>
                 <Nav />
                 <span className="grow" />
                 <PaletteHint />

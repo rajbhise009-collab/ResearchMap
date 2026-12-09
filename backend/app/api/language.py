@@ -556,7 +556,7 @@ def consumer_paper(paper: dict[str, Any]) -> dict[str, Any]:
 # --------------------------------------------------------------------------
 
 SEARCH = {
-    "placeholder": "What do you want to know?",
+    "placeholder": "Type a research question to check",
     "hint": "Try: why do language models sound confident when they're wrong?",
     "searching": "Looking through the library…",
     "in_domain": {

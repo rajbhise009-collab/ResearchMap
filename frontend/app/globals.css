@@ -1301,11 +1301,12 @@ html[data-nav] main#main > * { animation: enter var(--dur) var(--ease) both; }
   .masthead-in { padding: 0 var(--s-2) 0 var(--s-4); gap: var(--s-3); flex-wrap: nowrap; }
   .wordmark { font-size: var(--step-0); flex-shrink: 0; }
   .masthead .grow { display: none; }
+  /* The nav takes its own row and wraps: every section visible, none hidden
+     behind a scroll (design audit 2026-12, problem 3). */
+  .masthead-in { flex-wrap: wrap; row-gap: 0; }
   .masthead nav {
-    flex: 1; min-width: 0; gap: var(--s-4);
-    font-size: 13px; white-space: nowrap;
-    overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
-    mask-image: linear-gradient(to right, #000 calc(100% - 16px), transparent);
+    order: 3; flex: 1 0 100%; min-width: 0; gap: 0 var(--s-4); flex-wrap: wrap;
+    font-size: 13.5px; white-space: nowrap; padding-bottom: 4px;
   }
   .masthead nav::-webkit-scrollbar { display: none; }
   .masthead nav a { flex-shrink: 0; }

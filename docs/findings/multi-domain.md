@@ -341,11 +341,12 @@ edited.
 | `hole_confirm_ml-fairness` | 39 | $0.0530 | ₹4.45 |
 | `hole_confirm_nudge-effectiveness` | 1 | $0.0011 | ₹0.09 |
 | `hole_confirm_social-media-teen-mental-health` | 2 | $0.0037 | ₹0.31 |
+| `studydesign_diet-and-mortality` | 89 | $2.1682 | ₹182.13 |
 | `unknown` | 200 | $0.0060 | ₹0.50 |
 | `validation_v1_embed` | 5 | $0.1351 | ₹11.35 |
-| **total (ledger, after corrections)** | 2357 | **$16.1831** | **₹1,359.38** |
+| **total (ledger, after corrections)** | 2446 | **$18.3514** | **₹1,541.52** |
 | ceiling (config/money.json: account total − safety buffer) |  |  | ₹1,450.00 |
-| remaining (money rule) |  |  | ₹90.62 |
+| remaining (money rule) |  |  | ₹257.87 |
 <!-- /gen:spend -->
 
 The project budgets against this ledger, which records more spend than

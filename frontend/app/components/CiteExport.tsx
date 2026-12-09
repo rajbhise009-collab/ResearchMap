@@ -2,7 +2,7 @@
 // Cite / export controls for a gap or paper page. Client-side only —
 // works on the static export without a backend.
 //
-// - "Copy BibTeX" / "Download .bib" for the paper(s) behind this page.
+// - "Copy BibTeX" / "Download .bib" / "Download .ris" for the paper(s) behind this page.
 // - "Download .csv" for a gap's evidence (paper metadata + short
 //   extracted claim/limitation/future-work text + verdict).
 // - "How to cite this page" line — ResearchMap analysis-tool citation
@@ -10,7 +10,7 @@
 
 import { useEffect, useState } from "react";
 import {
-  PaperLike, papersToBibtex, paperToBibtex, citeKey, dedupeCiteKeys,
+  PaperLike, papersToBibtex, paperToBibtex, papersToRis, citeKey, dedupeCiteKeys,
   toCsv, downloadText,
 } from "../../lib/exports";
 import { absUrl, site } from "../../lib/site";
@@ -60,6 +60,14 @@ export function BibtexButtons({ papers, filename }: {
         onClick={() => downloadText(filename, "application/x-bibtex", bib)}
       >
         Download .bib
+      </button>
+      <button
+        type="button"
+        className="cite-btn"
+        onClick={() => downloadText(filename.replace(/\.bib$/, "") + ".ris",
+                                    "application/x-research-info-systems", papersToRis(papers))}
+      >
+        Download .ris
       </button>
       <span className="small muted" role="status" aria-live="polite">
         {copied === "blocked" ? "Your browser blocked copying. Use “Download .bib” instead." : ""}

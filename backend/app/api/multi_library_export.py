@@ -88,6 +88,12 @@ def write_llm_calibration_snapshot(out_root: Path) -> dict:
     # 2. Per-library copy
     lib_dir = out_root / "library" / "llm-calibration"
     llm_cal_export.export(lib_dir)
+    # Its "Changed since" list too (the library page asks every library for
+    # one; this library does not grow, so it is normally empty).
+    from backend.app.api import retirement
+    ch = json.dumps(retirement.changes("llm-calibration", retirement.load("llm-calibration")))
+    for d in (out_root, lib_dir):
+        (d / "changes.json").write_text(ch)
     return {"slug": "llm-calibration", "root_and_library_dir": True}
 
 
@@ -526,6 +532,12 @@ def main() -> int:
     from backend.app.api import site_facts
     site_facts.build()
     print("→ site-facts.json written")
+    from backend.app.api import briefs, matrix
+    for slug_, n_p, n_f, n_c in matrix.write_all(out_root):
+        print(f"→ {slug_} matrix: {n_p} papers x {n_f} findings, {n_c} cells")
+    if out_root == DEFAULT_ROOT.resolve():
+        for b in briefs.write():
+            print(f"→ brief {b['slug']}: {len(b['results'])} results, {len(b['papers'])} papers")
     return 0
 
 
