@@ -28,6 +28,7 @@ function visible(file) {
 }
 const norm = (s) => ent(String(s || "")).replace(/\s+/g, " ").trim();
 const snippet = (s, n = 50) => norm(s).slice(0, n);
+// as the pages show it (lib/plainIds.ts): internal ids become plain paper ids
 const plain = (s) => String(s || "").replace(/\bopenalex:(W\d+)(?::[a-z]\d+)?/gi, "$1");
 
 function test(type, url, file, mustContain) {
@@ -79,14 +80,14 @@ for (const l of libs) {
     seenP.add(wid);
     const p = read(path.join(d, "paper", f));
     test("paper", `/paper/${wid}/`, path.join(OUT, "paper", wid, "index.html"),
-         [p.title, p.consumer?.claims_label, p.claims?.[0]?.text]);
+         [plain(p.title), p.consumer?.claims_label, plain(p.claims?.[0]?.text)]);
   }
   for (const f of fs.existsSync(path.join(d, "opportunity")) ? fs.readdirSync(path.join(d, "opportunity")) : []) {
     const slug = f.replace(/\.json$/, "");
     if (seenG.has(slug)) continue;
     seenG.add(slug);
     const o = read(path.join(d, "opportunity", f));
-    test("result", `/gap/${slug}/`, path.join(OUT, "gap", slug, "index.html"), [o.consumer?.headline]);
+    test("result", `/gap/${slug}/`, path.join(OUT, "gap", slug, "index.html"), [plain(o.consumer?.headline)]);
   }
 }
 
