@@ -16,6 +16,7 @@ import type { LanguagePack } from "../../../lib/types";
 import { doiUrl } from "../../../lib/doi";
 import { LoadingCards, LoadError } from "../../components/States";
 import CopyLink from "../../components/CopyLink";
+import { plain } from "../../../lib/plainIds";
 
 const wid = (pid: string) => (pid || "").split(":").pop() as string;
 
@@ -167,7 +168,7 @@ export default function GapDetailClient({ slug, lang, owners, initial }: {
             <span className="small muted">{res.library.short_name}</span>
           </div>
           <h1 className={c.headline_is_quoted ? "quoted" : undefined}>
-            {c.headline_is_quoted ? `“${c.headline}”` : c.headline}
+            {c.headline_is_quoted ? `“${plain(c.headline)}”` : plain(c.headline)}
           </h1>
           {c.kind_short && <p className="subtitle">{c.kind_short}.</p>}
           <p className="small"><CopyLink path={`/gap/${slug}/`} /></p>
@@ -220,7 +221,7 @@ export default function GapDetailClient({ slug, lang, owners, initial }: {
             <div className="paper-line" key={p.paper_id}>
               <span className="t">
                 <Link href={`/paper/${wid(p.paper_id)}/${librarySuffix}`}>
-                  {p.title ?? p.paper_id}
+                  {p.title ?? wid(p.paper_id)}
                 </Link>
               </span>
               {p.abstract_only && (
@@ -243,7 +244,7 @@ export default function GapDetailClient({ slug, lang, owners, initial }: {
                     <span>{KIND_WORD[e.kind] ?? "From a paper"}</span>
                     {w && <Link href={`/paper/${w}/${librarySuffix}`}>see the paper →</Link>}
                   </div>
-                  <blockquote>{e.text}</blockquote>
+                  <blockquote data-from-paper="">{plain(e.text)}</blockquote>
                 </div>
               );
             })}
@@ -319,7 +320,7 @@ export default function GapDetailClient({ slug, lang, owners, initial }: {
                   <Link href={`/paper/${wid(o.a_paper_id)}/${librarySuffix}`}>see the paper →</Link>
                 )}
               </div>
-              <blockquote>{o.a_text}</blockquote>
+              <blockquote data-from-paper="">{plain(o.a_text)}</blockquote>
             </div>
             <div className="evidence-item">
               <div className="src">
@@ -328,7 +329,7 @@ export default function GapDetailClient({ slug, lang, owners, initial }: {
                   <Link href={`/paper/${wid(o.b_paper_id)}/${librarySuffix}`}>see the paper →</Link>
                 )}
               </div>
-              <blockquote>{o.b_text}</blockquote>
+              <blockquote data-from-paper="">{plain(o.b_text)}</blockquote>
             </div>
           </section>
         )}

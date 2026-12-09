@@ -105,8 +105,4 @@ export function longDate(iso: string | null | undefined): string {
   return d ? `${d} ${months[m - 1]} ${y}` : `${months[m - 1]} ${y}`;
 }
 
-/** Text from the data as a reader should see it: an internal paper id
- *  ("openalex:W123", "openalex:W123:f1") becomes the plain paper id ("W123"). */
-export function plain(text: string | null | undefined): string {
-  return (text || "").replace(/\bopenalex:(W\d+)(?::[a-z]\d+)?/gi, "$1");
-}
+export { plain } from "./plainIds";

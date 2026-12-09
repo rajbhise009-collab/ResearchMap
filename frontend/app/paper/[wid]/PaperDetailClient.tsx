@@ -6,6 +6,7 @@
 
 import Link from "next/link";
 import { Tag, Caveat } from "../../components/plain";
+import { plain } from "../../../lib/plainIds";
 import { DevKV, DevJSON } from "../../components/DevMode";
 import GapSidebar from "../../gap/[slug]/GapSidebar";
 import { useLibraryData, LibrarySwitchNotice, type InitialLibraryData } from "../../components/useLibraryData";
@@ -95,7 +96,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
         {p.abstract && (
           <section id="summary" className="block">
             <h2>Summary</h2>
-            <p data-from-paper="">{p.abstract}</p>
+            <p data-from-paper="">{plain(p.abstract)}</p>
           </section>
         )}
 
@@ -103,7 +104,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
           <h2>{c.claims_label}</h2>
           {p.claims.length ? (
             <ul className="quote-list">
-              {p.claims.map((x) => <li key={x.id}><span data-from-paper="">{x.text}</span></li>)}
+              {p.claims.map((x) => <li key={x.id}><span data-from-paper="">{plain(x.text)}</span></li>)}
             </ul>
           ) : <p className="muted">{c.no_claims}</p>}
         </section>
@@ -112,7 +113,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
           <h2>{c.limitations_label}</h2>
           {ownLimits.length ? (
             <ul className="quote-list">
-              {ownLimits.map((x) => <li key={x.id}><span data-from-paper="">{x.text}</span></li>)}
+              {ownLimits.map((x) => <li key={x.id}><span data-from-paper="">{plain(x.text)}</span></li>)}
             </ul>
           ) : <p className="muted">{c.no_limitations}</p>}
           {priorLimits.length > 0 && (
@@ -121,7 +122,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
                 And what they said didn&apos;t work in earlier research
               </p>
               <ul className="quote-list">
-                {priorLimits.map((x) => <li key={x.id}><span data-from-paper="">{x.text}</span></li>)}
+                {priorLimits.map((x) => <li key={x.id}><span data-from-paper="">{plain(x.text)}</span></li>)}
               </ul>
             </>
           )}
@@ -131,7 +132,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
           <h2>{c.future_work_label}</h2>
           {p.future_work.length ? (
             <ul className="quote-list">
-              {p.future_work.map((x) => <li key={x.id}><span data-from-paper="">{x.text}</span></li>)}
+              {p.future_work.map((x) => <li key={x.id}><span data-from-paper="">{plain(x.text)}</span></li>)}
             </ul>
           ) : <p className="muted">{c.no_future_work}</p>}
         </section>
@@ -160,7 +161,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
                   <div className="paper-line" key={`c-${x.paper_id}`}>
                     <span className="t">
                       <Link href={`/paper/${wid(x.paper_id)}/${librarySuffix}`}>
-                        {x.title ?? x.paper_id}
+                        {x.title ?? wid(x.paper_id)}
                       </Link>
                     </span>
                   </div>
@@ -176,7 +177,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
                   <div className="paper-line" key={`b-${x.paper_id}`}>
                     <span className="t">
                       <Link href={`/paper/${wid(x.paper_id)}/${librarySuffix}`}>
-                        {x.title ?? x.paper_id}
+                        {x.title ?? wid(x.paper_id)}
                       </Link>
                     </span>
                   </div>
