@@ -55,6 +55,10 @@ validation test (tag `llm-cal-baseline-v1`).
   a brief, and a brief's cap does not apply to growth. A call tagged brief
   outside `brief_budget()` is refused. `python -m backend.app.extraction.money`
   prints `brief_cap_inr` and the spend by category.
+  **Measured cost (2026-12-09, two test briefs, batch, kept private):** ₹57.13
+  for 37 papers and ₹25.42 for 23 papers, about ₹1.40 a paper (model fees
+  only; thinking tokens are most of the output). A 40-paper brief costs about
+  ₹55-60. The figures are on /accuracy, computed from the ledger.
 - **Target:** `target_papers_per_run` (default 55) across all growing
   libraries, split by fair rotation in proportion to `library_weights`
   (owner decision 2026-12-09: diet, social media and nudges 3 each,

@@ -106,14 +106,59 @@ def paper_flags() -> dict:
             "crossref_events": len(ev), "crossref_by_type": dict(Counter(e["update_type"] for e in ev))}
 
 
-NOT_MEASURED = [
-    "Whether each extracted claim says what its paper says: no sample of claims has been checked against the "
-    "papers by an independent reader.",
-    "Agreement of independent experts with the site's verdicts: the benchmark is registered but not yet run.",
-    "How many real open questions the site misses (recall).",
-    "Study-design fields (population, design, sample size and others): defined, not yet extracted.",
-    "The accuracy of briefs: none has been checked by an expert.",
-]
+def brief_costs() -> list[dict]:
+    """True cost of each brief made so far, from the spend ledger (entries
+    tagged category brief, by brief id) and its recorded projection
+    (data/spend_projections.jsonl). Model fees only; INR."""
+    import datetime as dt
+    led = _j(REPO_ROOT / "data" / "spend_ledger.json") or {}
+    by: dict[str, list[dict]] = {}
+    for e in led.get("entries", []):
+        if e.get("category") == "brief" and e.get("brief_id"):
+            by.setdefault(e["brief_id"], []).append(e)
+    proj: dict[str, dict] = {}
+    pp = REPO_ROOT / "data" / "spend_projections.jsonl"
+    for line in (pp.read_text().splitlines() if pp.exists() else []):
+        if line.strip():
+            r = json.loads(line)
+            if str(r.get("stage", "")).startswith("brief_extract_"):
+                proj[r["stage"].removeprefix("brief_extract_")] = r
+    out = []
+    for bid, es in sorted(by.items(), key=lambda kv: min(e["ts"] for e in kv[1])):
+        spent = sum(float(e["cost_inr"]) for e in es)
+        pr = proj.get(bid) or {}
+        out.append({"brief": bid, "made_on": dt.datetime.fromtimestamp(min(e["ts"] for e in es), dt.timezone(
+                        dt.timedelta(hours=5, minutes=30))).date().isoformat(),
+                    "papers_read": len(es), "projected_inr": pr.get("projected_inr"),
+                    "padded_inr": pr.get("padded_inr"), "actual_inr": round(spent, 2),
+                    "per_paper_inr": round(spent / len(es), 2),
+                    "mode": "batch" if all(e.get("batch") for e in es) else "mixed"})
+    return out
+
+
+def studydesign_coverage() -> dict:
+    root = REPO_ROOT / "data" / "studydesign"
+    libs = {d.name: len(list(d.glob("W*.json"))) for d in sorted(root.iterdir()) if d.is_dir()} if root.exists() else {}
+    return {k: v for k, v in libs.items() if v}
+
+
+def not_measured() -> list[str]:
+    sd = studydesign_coverage()
+    sd_line = (f"Whether the study-design fields (population, design, sample size and others) are right: extracted for "
+               f"{sum(sd.values())} papers in {len(sd)} libraries, each quote checked by code against the paper text, "
+               "but no sample has been checked by an independent reader."
+               if sd else "Study-design fields (population, design, sample size and others): defined, not yet extracted.")
+    return [
+        "Whether each extracted claim says what its paper says: no sample of claims has been checked against the "
+        "papers by an independent reader.",
+        "Agreement of independent experts with the site's verdicts: the benchmark is registered but not yet run.",
+        "How many real open questions the site misses (recall).",
+        sd_line,
+        "The accuracy of briefs: none has been checked by an expert.",
+    ]
+
+
+NOT_MEASURED = not_measured()
 
 LIMITATIONS = [
     "Libraries are small (tens to about a hundred papers each), so a paper outside a library can answer a "
@@ -131,7 +176,8 @@ def build() -> dict:
             "method_transfer_confirmations": method_transfer_confirmations(),
             "measurements": (_j(QA / "measurements.json") or {}).get("measurements", []),
             "coverage": coverage(), "paper_flags": paper_flags(),
-            "not_yet_measured": NOT_MEASURED, "known_limitations": LIMITATIONS}
+            "brief_costs": brief_costs(),
+            "not_yet_measured": not_measured(), "known_limitations": LIMITATIONS}
 
 
 def main() -> int:

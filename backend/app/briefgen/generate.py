@@ -48,9 +48,10 @@ from backend.app.extraction.spend_ledger import FX_USD_TO_INR
 
 N_PAPERS = 40          # mini-library size read per brief
 PAD = 1.5
-# Billed output per abstract extraction, thinking included: mean of 166
-# batch abstract extractions in data/spend_ledger.json (2026-12-09: 2,509).
-OUT_TOKENS_LIVE = 2600
+# Billed output per brief paper, thinking included, measured on the first two
+# live test briefs (2026-12-09: 60 papers, mean 3,790; the older abstract
+# extractions averaged 2,509, which under-projected those briefs by 15-35%).
+OUT_TOKENS_LIVE = 3800
 STOP = set("""a an the and or of in on for to with by from at as is are be been was were this that these those
 what does do how why which who whom whose when where there their its into than also can could may might
 should would will about over under between among within across effect effects role impact research

@@ -189,7 +189,7 @@ def test_a_live_brief_over_its_cap_is_refused_before_anything_is_submitted(tmp_p
 
 
 def test_projections_include_thinking_tokens():
-    assert bg.OUT_TOKENS_LIVE >= 2500                     # measured mean billed output 2,509 (thinking included)
+    assert bg.OUT_TOKENS_LIVE >= 3790                     # measured on the first live briefs, thinking included
     p = bg.live_projection({"openalex:W1": "x" * 4000})
     from backend.app.extraction.pricing import cost
     assert p == pytest.approx(cost(1000, bg.OUT_TOKENS_LIVE, batch=True) * 84, rel=0.2)

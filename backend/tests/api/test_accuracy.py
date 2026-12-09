@@ -24,3 +24,20 @@ def test_figures_match_their_sources():
     assert d["benchmark"]["status"].endswith("not yet run")
     assert all(m["source"] and m["measured_on"] for m in d["measurements"])
     assert any("benchmark" in x for x in d["not_yet_measured"])
+
+
+def test_brief_costs_come_from_the_ledger_entries_tagged_brief(tmp_path, monkeypatch):
+    led = {"entries": [
+        {"ts": 1796800000.0, "cost_inr": 1.5, "category": "brief", "brief_id": "b1", "batch": True},
+        {"ts": 1796800001.0, "cost_inr": 2.5, "category": "brief", "brief_id": "b1", "batch": True},
+        {"ts": 1796800002.0, "cost_inr": 9.0, "stage": "grow_extract_x"},                 # growth: not a brief
+        {"ts": 1796800003.0, "cost_inr": 3.0, "category": "brief", "brief_id": "b2", "batch": True}]}
+    (tmp_path / "data").mkdir()
+    (tmp_path / "data" / "spend_ledger.json").write_text(json.dumps(led))
+    (tmp_path / "data" / "spend_projections.jsonl").write_text(
+        json.dumps({"stage": "brief_extract_b1", "projected_inr": 5.0, "padded_inr": 7.5}) + "\n")
+    monkeypatch.setattr(A, "REPO_ROOT", tmp_path)
+    got = A.brief_costs()
+    assert [b["brief"] for b in got] == ["b1", "b2"]
+    assert got[0]["papers_read"] == 2 and got[0]["actual_inr"] == 4.0 and got[0]["per_paper_inr"] == 2.0
+    assert got[0]["projected_inr"] == 5.0 and got[1]["projected_inr"] is None and got[0]["mode"] == "batch"

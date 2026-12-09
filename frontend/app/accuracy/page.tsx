@@ -140,6 +140,24 @@ export default function AccuracyPage() {
           {a.paper_flags.crossref_events ? ` Crossref lists ${a.paper_flags.crossref_events} correction or update notices for papers in the libraries.` : ""}</p>
       </section>
 
+      {a.brief_costs && a.brief_costs.length > 0 && (
+        <section className="block" aria-labelledby="brief-cost">
+          <h2 id="brief-cost">What a test brief costs to make</h2>
+          <p>Test briefs made to measure their cost, kept private and not checked by an expert. Model fees only,
+            from the spend ledger; the projection is what the code expected before anything ran.</p>
+          <table className="data-table">
+            <caption>Test briefs: papers read, projected and actual model fees (₹)</caption>
+            <thead><tr><th scope="col">Brief</th><th scope="col">Made</th><th scope="col">Papers read</th>
+              <th scope="col">Projected</th><th scope="col">Actual</th><th scope="col">Per paper</th></tr></thead>
+            <tbody>{a.brief_costs.map((b) => (
+              <tr key={b.brief}><th scope="row">{b.brief}</th><td>{longDate(b.made_on)}</td><td>{b.papers_read}</td>
+                <td>{b.projected_inr == null ? "not recorded" : `₹${b.projected_inr.toFixed(2)}`}</td>
+                <td>₹{b.actual_inr.toFixed(2)}</td><td>₹{b.per_paper_inr.toFixed(2)}</td></tr>
+            ))}</tbody>
+          </table>
+        </section>
+      )}
+
       <section className="block" aria-labelledby="unmeasured">
         <h2 id="unmeasured">Not yet measured</h2>
         <ul>{a.not_yet_measured.map((x) => <li key={x}>{x}</li>)}</ul>

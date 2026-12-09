@@ -88,6 +88,8 @@ export interface Accuracy {
               total: { papers: number; full_text: number; abstract_only: number } };
   paper_flags: { retracted_openalex: number; retraction_checked_on: string; crossref_events: number;
                  crossref_by_type: Record<string, number> };
+  brief_costs?: Array<{ brief: string; made_on: string; papers_read: number; projected_inr: number | null;
+                         padded_inr: number | null; actual_inr: number; per_paper_inr: number; mode: string }>;
   not_yet_measured: string[];
   known_limitations: string[];
 }
