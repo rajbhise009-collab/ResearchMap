@@ -19,10 +19,10 @@ FX: 1 USD = ₹84.
 | library | slug | papers | core | peripheral | full text | claims extracted |
 |:--|:--|--:|--:|--:|--:|--:|
 | LLM calibration | `llm-calibration` | 113 | 100 | 13 | 67 (59%) | 113 of 113 |
-| Diet & mortality | `diet-and-mortality` | 109 | 76 | 33 | 18 (17%) | 109 of 109 |
-| ML fairness | `ml-fairness` | 123 | 123 | 0 | 62 (50%) | 123 of 123 |
-| Nudges | `nudge-effectiveness` | 50 | 43 | 7 | 14 (28%) | 50 of 50 |
-| Social media & teens | `social-media-teen-mental-health` | 117 | 85 | 32 | 28 (24%) | 116 of 117 |
+| Diet & mortality | `diet-and-mortality` | 112 | 79 | 33 | 20 (18%) | 112 of 112 |
+| ML fairness | `ml-fairness` | 124 | 124 | 0 | 63 (51%) | 124 of 124 |
+| Nudges | `nudge-effectiveness` | 52 | 45 | 7 | 14 (27%) | 52 of 52 |
+| Social media & teens | `social-media-teen-mental-health` | 120 | 88 | 32 | 29 (24%) | 119 of 120 |
 <!-- /gen:corpus -->
 
 Diet & mortality was completed in iteration 3 (synchronous API). ML
@@ -36,10 +36,10 @@ coverage.
 | library (shortlist settings) | shortlisted pairs | classified | flagged by classifier | hand-audited genuine | artifact | duplicate |
 |:--|--:|--:|--:|--:|--:|--:|
 | LLM calibration (frozen 2026-07; threshold 0.78, cap 10) | 437 | 437 | 2 | 0 | — | — |
-| Diet & mortality (threshold 0.80, cap 2) | 171 | 171 | 10 | 5 | 2 | 3 |
-| ML fairness (threshold 0.80, cap 2) | 95 | 95 | 0 | 0 | — | — |
+| Diet & mortality (threshold 0.80, cap 2) | 181 | 181 | 10 | 5 | 2 | 3 |
+| ML fairness (threshold 0.80, cap 2) | 102 | 102 | 0 | 0 | — | — |
 | Nudges (threshold 0.80, cap 2) | 28 | 28 | 0 | 0 | — | — |
-| Social media & teens (threshold 0.80, cap 2) | 253 | 253 | 9 | 2 | 3 | 1 |
+| Social media & teens (threshold 0.80, cap 2) | 268 | 268 | 11 | 2 | 3 | 1 |
 <!-- /gen:yield -->
 
 Only shortlisted pairs are ever checked: a pair of claims reaches the
@@ -140,8 +140,8 @@ part of the honest contradiction count, not optional polish.
 ### ML fairness — what was measured
 
 <!-- gen:mlf-facts -->
-- Claims extracted from 123 of 123 papers.
-- 95 of 95 shortlisted pairs classified; 0 flagged as contradictions.
+- Claims extracted from 124 of 124 papers.
+- 102 of 102 shortlisted pairs classified; 0 flagged as contradictions.
 <!-- /gen:mlf-facts -->
 - Pairs touching the impossibility-result papers, rebuilt from the cached
   claim embeddings at the library's shortlist settings:
@@ -150,9 +150,9 @@ part of the honest contradiction count, not optional polish.
 | paper | shortlisted pairs | classified | flagged |
 |:--|--:|--:|--:|
 | Inherent Trade-Offs in the Fair Determination of Risk Scores (2016) (`W4386564359`) | 12 | 12 | 0 |
-| Fair Prediction with Disparate Impact: A Study of Bias in Recidivism Prediction Instruments (2017) (`W2543774860`) | 1 | 1 | 0 |
+| Fair Prediction with Disparate Impact: A Study of Bias in Recidivism Prediction Instruments (2017) (`W2543774860`) | 7 | 7 | 0 |
 | On the (im)possibility of fairness (2016) (`W2524301210`) | 0 | 0 | 0 |
-| Fairness in Criminal Justice Risk Assessments: The State of the Art (2018) (`W2599025709`) | 10 | 10 | 0 |
+| Fairness in Criminal Justice Risk Assessments: The State of the Art (2018) (`W2599025709`) | 11 | 11 | 0 |
 | Algorithmic Decision Making and the Cost of Fairness (2017) (`W2584805976`) | 0 | 0 | 0 |
 | The cost of fairness in binary classification (2018) (`W2790025105`) | 0 | 0 | 0 |
 | Inherent Trade-Offs in Algorithmic Fairness (2018) (`W2808105152`) | 2 | 2 | 0 |
@@ -275,10 +275,10 @@ killed mid-loop; the ledger entries in `data/spend_ledger.json` under
 | library | full text | abstract only | full-text share |
 |:--|--:|--:|--:|
 | LLM calibration | 67 | 46 | 59% |
-| Diet & mortality | 18 | 91 | 17% |
-| ML fairness | 62 | 61 | 50% |
-| Nudges | 14 | 36 | 28% |
-| Social media & teens | 28 | 89 | 24% |
+| Diet & mortality | 20 | 92 | 18% |
+| ML fairness | 63 | 61 | 51% |
+| Nudges | 14 | 38 | 27% |
+| Social media & teens | 29 | 91 | 24% |
 <!-- /gen:fulltext -->
 
 Diet's full-text share is the lowest of the three. Biomedical journals are
@@ -292,10 +292,10 @@ Gap-type raw counts from the extractions:
 <!-- gen:gap-types -->
 | library | papers extracted | limitations | future-work items |
 |:--|--:|--:|--:|
-| Diet & mortality | 109 (18 full text) | 157 | 63 |
-| ML fairness | 123 (62 full text) | 296 | 188 |
-| Nudges | 50 (14 full text) | 91 | 57 |
-| Social media & teens | 116 (28 full text) | 176 | 122 |
+| Diet & mortality | 112 (20 full text) | 171 | 68 |
+| ML fairness | 124 (63 full text) | 300 | 190 |
+| Nudges | 52 (14 full text) | 93 | 57 |
+| Social media & teens | 119 (29 full text) | 185 | 124 |
 <!-- /gen:gap-types -->
 
 ## 6. Spend
@@ -326,19 +326,19 @@ edited.
 | `extract_fairness_batch` | 28 | $0.8660 | ₹72.75 |
 | `extract_nudges_batch` | 42 | $0.5980 | ₹50.24 |
 | `extract_social-media_batch` | 100 | $1.5277 | ₹128.32 |
-| `fw_match_diet-and-mortality` | 39 | $0.0683 | ₹5.73 |
-| `fw_match_ml-fairness` | 311 | $0.4881 | ₹41.00 |
-| `fw_match_nudge-effectiveness` | 57 | $0.0716 | ₹6.02 |
+| `fw_match_diet-and-mortality` | 43 | $0.0739 | ₹6.21 |
+| `fw_match_ml-fairness` | 314 | $0.4937 | ₹41.47 |
+| `fw_match_nudge-effectiveness` | 59 | $0.0738 | ₹6.20 |
 | `fw_match_social-media-teen-mental-health` | 206 | $0.3487 | ₹29.29 |
-| `grow_contradiction_diet-and-mortality` | 19 | $0.0470 | ₹3.95 |
-| `grow_contradiction_ml-fairness` | 4 | $0.0133 | ₹1.12 |
+| `grow_contradiction_diet-and-mortality` | 32 | $0.0875 | ₹7.35 |
+| `grow_contradiction_ml-fairness` | 11 | $0.0343 | ₹2.88 |
 | `grow_contradiction_nudge-effectiveness` | 9 | $0.0262 | ₹2.20 |
-| `grow_contradiction_social-media-teen-mental-health` | 101 | $0.2874 | ₹24.14 |
-| `grow_embed` | 64 | $0.0524 | ₹4.40 |
-| `grow_extract_diet-and-mortality_batch` | 12 | $0.1688 | ₹14.18 |
-| `grow_extract_ml-fairness_batch` | 25 | $0.5204 | ₹43.71 |
-| `grow_extract_nudge-effectiveness_batch` | 8 | $0.1282 | ₹10.77 |
-| `grow_extract_social-media-teen-mental-health_batch` | 19 | $0.3225 | ₹27.09 |
+| `grow_contradiction_social-media-teen-mental-health` | 119 | $0.3368 | ₹28.29 |
+| `grow_embed` | 71 | $0.0567 | ₹4.76 |
+| `grow_extract_diet-and-mortality_batch` | 15 | $0.2249 | ₹18.89 |
+| `grow_extract_ml-fairness_batch` | 26 | $0.5545 | ₹46.58 |
+| `grow_extract_nudge-effectiveness_batch` | 10 | $0.1498 | ₹12.58 |
+| `grow_extract_social-media-teen-mental-health_batch` | 22 | $0.3641 | ₹30.58 |
 | `hedge_diet-and-mortality` | 200 | $0.3444 | ₹28.93 |
 | `hole_confirm_ml-fairness` | 39 | $0.0530 | ₹4.45 |
 | `hole_confirm_nudge-effectiveness` | 1 | $0.0011 | ₹0.09 |
@@ -348,9 +348,9 @@ edited.
 | `studydesign_social-media-teen-mental-health` | 98 | $1.4684 | ₹123.34 |
 | `unknown` | 200 | $0.0060 | ₹0.50 |
 | `validation_v1_embed` | 5 | $0.1351 | ₹11.35 |
-| **total (ledger, after corrections)** | 2653 | **$21.5508** | **₹1,810.27** |
+| **total (ledger, after corrections)** | 2716 | **$21.8328** | **₹1,833.96** |
 | ceiling (config/money.json: account total − safety buffer) |  |  | ₹1,950.00 |
-| remaining (money rule) |  |  | ₹481.25 |
+| remaining (money rule) |  |  | ₹457.56 |
 <!-- /gen:spend -->
 
 The project budgets against this ledger, which records more spend than
@@ -382,9 +382,9 @@ translation as LLM calibration (`backend/app/api/library_cards.py`,
 |:--|--:|--:|--:|--:|--:|--:|
 | LLM calibration | 0 | 1 | 2 | 63 | 10 | 66 |
 | Diet & mortality | 5 | 2 | 0 | 9 | 5 | 16 |
-| ML fairness | 0 | 1 | 0 | 69 | 11 | 70 |
+| ML fairness | 0 | 1 | 0 | 71 | 8 | 72 |
 | Nudges | 0 | 2 | 0 | 8 | 0 | 10 |
-| Social media & teens | 2 | 5 | 0 | 28 | 7 | 35 |
+| Social media & teens | 2 | 6 | 0 | 29 | 9 | 37 |
 <!-- /gen:scorer-yields -->
 
 - **Persistent limitations** — free, code only, same minimum of 3

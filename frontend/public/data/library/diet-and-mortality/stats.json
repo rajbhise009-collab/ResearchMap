@@ -1,9 +1,9 @@
 {
-  "papers": 109,
-  "full_text": 18,
-  "abstract_only": 91,
-  "n_extractions": 109,
-  "extraction_coverage_note": "Claims read from 109 of 109 papers.",
+  "papers": 112,
+  "full_text": 20,
+  "abstract_only": 92,
+  "n_extractions": 112,
+  "extraction_coverage_note": "Claims read from 112 of 112 papers.",
   "zero_finding_note": null,
   "disagreement_check_note": "The disagreement check compared every pair of closely similar claims from different papers.",
   "audit_doubts": [
@@ -11,42 +11,46 @@
     "We doubt our own \"disagreement\" verdict on red meat / type 2 diabetes: one paper is about unprocessed red meat and the other about red meat in general, which may not be the same exposure. The verdict is unchanged; the pair has been added to a packet for expert review (not yet sent)."
   ],
   "disagreement_check": {
-    "shortlist_pairs": 171,
-    "classified_pairs": 171,
+    "shortlist_pairs": 181,
+    "classified_pairs": 181,
     "unclassified_pairs": 0,
     "papers_with_pending_pairs": 0,
     "complete": true,
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "shortlist_settings": {
       "threshold": 0.8,
       "max_per_claim": 2
     },
-    "papers_covered": 109
+    "papers_covered": 112
   },
   "extraction_coverage_share": 1.0,
   "assertion_strength": {
-    "total_claims": 618,
+    "total_claims": 634,
     "distribution": {
-      "firm": 610,
+      "firm": 626,
       "hedged": 8
     },
-    "firm_share": 0.9870550161812298,
-    "hedged_share": 0.012944983818770227
+    "firm_share": 0.9873817034700315,
+    "hedged_share": 0.012618296529968454
   },
   "gap_type_counts": {
-    "n_papers": 109,
-    "n_limitations": 157,
+    "n_papers": 112,
+    "n_limitations": 171,
     "limitation_categories": {
-      "small-sample-size": 5,
-      "residual-confounding": 3,
+      "small-sample-size": 7,
+      "residual-confounding": 5,
       "selection-bias": 3,
+      "measurement-error": 3,
       "sparse-prior-literature": 2,
-      "measurement-error": 2,
+      "unstudied-population": 2,
+      "exposure-misclassification": 2,
+      "self-report-bias": 2,
       "measurement-bias": 2,
       "low-evidence-quality": 2,
       "statistical-power": 2,
       "sample-size": 2,
       "population-generalizability": 2,
+      "measurement-limitation": 2,
       "consensus-based-guidance": 1,
       "unproven-long-term-efficacy": 1,
       "diagnostic-tool-limitation": 1,
@@ -63,7 +67,6 @@
       "statistical-heterogeneity": 1,
       "unclear-mechanisms": 1,
       "inconsistent-literature": 1,
-      "unstudied-population": 1,
       "subgroup-non-significance": 1,
       "inconsistent-prior-literature": 1,
       "limited-number-of-studies": 1,
@@ -83,10 +86,8 @@
       "dichotomous-dietary-categorization": 1,
       "lack-of-plant-food-differentiation": 1,
       "non-causal-design": 1,
-      "exposure-misclassification": 1,
       "limited-statistical-power": 1,
       "short-follow-up-duration": 1,
-      "self-report-bias": 1,
       "observational-confounding": 1,
       "cohort-inconsistency": 1,
       "methodological-flaws-in-prior-work": 1,
@@ -140,7 +141,6 @@
       "limited-generalizability": 1,
       "imprecise-threshold-estimation": 1,
       "lack-of-prior-risk-factor-recognition": 1,
-      "measurement-limitation": 1,
       "species-homology-limitation": 1,
       "tissue-sampling-limitation": 1,
       "therapeutic-translation-limitation": 1,
@@ -178,9 +178,14 @@
       "limited-prior-data": 1,
       "protocol-deviations": 1,
       "attrition-bias": 1,
-      "randomization-anomaly": 1
+      "randomization-anomaly": 1,
+      "methodological-scope": 1,
+      "imprecise-estimates": 1,
+      "missing-data": 1,
+      "reference-group-bias": 1,
+      "outcome-definition": 1
     },
-    "n_future_work_items": 63
+    "n_future_work_items": 68
   },
   "n_confirmed_contradictions": 5,
   "raw_flagged_contradictions": 10,
@@ -200,9 +205,9 @@
     "structural_holes_substantive": 0
   },
   "scorers_skipped": {},
-  "core": 76,
+  "core": 79,
   "peripheral": 33,
   "manifest_hash": null,
   "relationships": 10,
-  "note": "Multi-domain library \u2014 claims extracted from 109 of 109 papers. Scorers run: disagreement check (hand-audited), persistent limitations, orphaned future work, structural holes."
+  "note": "Multi-domain library \u2014 claims extracted from 112 of 112 papers. Scorers run: disagreement check (hand-audited), persistent limitations, orphaned future work, structural holes."
 }
