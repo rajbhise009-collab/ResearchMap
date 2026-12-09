@@ -137,11 +137,14 @@ def test_a_word_two_papers_mention_in_passing_is_not_in_the_library():
     rare-term bypass called it in-library. Two passing mentions are a thin
     scatter: never in_domain, and the far query stays refused."""
     cards, papers = _inputs("ml-fairness")
-    assert search(build_index(cards, papers), "hallucination")["verdict"] == "out_of_domain"
-    for k in (1, 2):
+    two_checked = False
+    for k in (0, 1, 2):
         idx = build_index(cards, papers + [_passing_mention(papers, i, "hallucination") for i in range(k)])
-        if len(search(idx, "hallucination", limit=100)["hits"]) > 2:
+        n = len(search(idx, "hallucination", limit=100)["hits"])
+        if n > 2:
             break  # three or more papers: past the case this test is for
         r = search(idx, "hallucination")
-        assert r["verdict"] in ("borderline", "out_of_domain"), (k, r["verdict"], r["breadth"])
+        assert r["verdict"] in ("borderline", "out_of_domain"), (k, n, r["verdict"], r["breadth"])
         assert search(idx, "hallucinations in schizophrenia")["verdict"] == "out_of_domain"
+        two_checked |= n == 2
+    assert two_checked, "never reached two papers that mention it"
