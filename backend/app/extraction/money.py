@@ -4,7 +4,8 @@
   remaining = ceiling - ledger cumulative                     (console unknown)
             = ceiling - console_spent_inr
                       - ledger spend recorded after console_spent_date
-                                                              (console known)
+                        (or after console_spent_at, the reading's exact
+                         time, when set)                      (console known)
 
 The ledger may overstate the console (projections round up), so measuring
 on the ledger is the conservative choice. `effective_cap_inr` turns the rule
@@ -53,10 +54,17 @@ def ceiling_inr(cfg: dict) -> float:
     return float(cfg["account_total_inr"]) - float(cfg["safety_buffer_inr"])
 
 
-def _spend_after(entries: list[dict], date: str) -> float:
-    """Ledger spend recorded after the end of `date` (India time)."""
-    end = dt.datetime.combine(dt.date.fromisoformat(date) + dt.timedelta(days=1),
-                              dt.time(), tzinfo=IST).timestamp()
+def _spend_after(entries: list[dict], date: str, at: str | None = None) -> float:
+    """Ledger spend recorded after the console reading: after `at` (an ISO
+    date-time; India time when it has no zone) when given, otherwise after
+    the end of `date` (India time). A reading taken mid-day needs `at`, or
+    spend later that same day would not be counted."""
+    if at:
+        t = dt.datetime.fromisoformat(at)
+        end = (t if t.tzinfo else t.replace(tzinfo=IST)).timestamp()
+    else:
+        end = dt.datetime.combine(dt.date.fromisoformat(date) + dt.timedelta(days=1),
+                                  dt.time(), tzinfo=IST).timestamp()
     return sum(float(e.get("cost_inr", 0.0)) for e in entries if float(e.get("ts", 0)) >= end)
 
 
@@ -67,7 +75,7 @@ def remaining_inr(cfg: dict, cumulative_inr: float, entries: list[dict]) -> floa
         if not cfg.get("console_spent_date"):
             raise ValueError("config/money.json: console_spent_inr needs console_spent_date (YYYY-MM-DD)")
         rem = (ceiling_inr(cfg) - float(cfg["console_spent_inr"])
-               - _spend_after(entries, cfg["console_spent_date"]))
+               - _spend_after(entries, cfg["console_spent_date"], cfg.get("console_spent_at")))
     return max(0.0, rem)
 
 

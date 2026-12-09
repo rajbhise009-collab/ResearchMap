@@ -164,6 +164,43 @@ export function papersToRis(papers: PaperLike[]): string {
   return papers.map(paperToRis).join("\r\n\r\n") + "\r\n";
 }
 
+// ---- Markdown -----------------------------------------------------------
+
+/** Markdown characters that would change how a title renders. */
+export function escapeMarkdown(s: string): string {
+  return s.replace(/[\\`*_{}\[\]<>#|]/g, (c) => `\\${c}`);
+}
+
+function clean(v: unknown): string | null {
+  if (v == null) return null;
+  const s = String(v).replace(/[\r\n]+/g, " ").trim();
+  return !s || s === "undefined" || s === "null" || s === "NaN" ? null : s;
+}
+
+/** One reference per line, as a Markdown list item:
+ *  "- Authors (year). *Title*. Venue. https://doi.org/…" — missing fields are
+ *  left out, never written as "undefined". `heading` and `url` (the page the
+ *  list came from) are optional. */
+export function papersToMarkdown(papers: PaperLike[], heading?: string, url?: string): string {
+  const lines: string[] = [];
+  if (heading) lines.push(`## ${escapeMarkdown(heading)}`, "");
+  for (const p of papers) {
+    const authors = (p.authors || []).map(clean).filter((a): a is string => !!a);
+    const who = authors.length > 3 ? `${authors[0]} et al.` : authors.join(", ");
+    const year = Number.isFinite(p.year as number) ? String(p.year) : null;
+    const rawDoi = clean(bareDoi(p.doi));
+    const title = clean(p.title) || clean(p.wid) || clean((p.paper_id || "").split(":").pop()) || "Untitled";
+    const parts = [
+      [who && escapeMarkdown(who), year && `(${year})`].filter(Boolean).join(" "),
+      `*${escapeMarkdown(title)}*`,
+      clean(p.venue) ? escapeMarkdown(clean(p.venue) as string) : "",
+    ].filter(Boolean);
+    lines.push(`- ${parts.join(". ")}.${rawDoi ? ` https://doi.org/${rawDoi}` : ""}`);
+  }
+  if (url) lines.push("", `Source: ${url}`);
+  return lines.join("\n") + "\n";
+}
+
 // ---- CSV --------------------------------------------------------------
 
 export function csvCell(v: unknown): string {

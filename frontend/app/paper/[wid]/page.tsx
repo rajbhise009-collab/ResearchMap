@@ -7,6 +7,7 @@ import { pageMeta, clip } from "../../../lib/meta";
 import PaperDetailClient from "./PaperDetailClient";
 import StatusChange, { type StatusChangeRecord } from "../../components/StatusChange";
 import { PaperRetractionFlag, type PaperRetraction } from "../../components/RetractionFlag";
+import type { PaperDetail as PaperDetailData } from "../../../lib/types";
 
 export function generateStaticParams() {
   return allPaperWidsAcrossLibraries().map((wid) => ({ wid }));
@@ -50,7 +51,8 @@ export default function PaperDetail({ params }: { params: { wid: string } }) {
       {retraction && <PaperRetractionFlag flag={retraction} />}
       {change && <StatusChange change={change} what="paper" />}
       <PaperDetailClient wid={params.wid} lang={getLanguage()}
-                         owners={ownersOf("paper", params.wid)} />
+                         owners={ownersOf("paper", params.wid)}
+                         initial={lib ? { data: rec as unknown as PaperDetailData, library: lib } : null} />
     </>
   );
 }

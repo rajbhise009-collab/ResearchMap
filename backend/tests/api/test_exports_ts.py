@@ -25,7 +25,7 @@ pytestmark = pytest.mark.skipif(
 HARNESS = r"""
 const {
   escapeLatex, citeKey, dedupeCiteKeys, paperToBibtex, papersToBibtex,
-  csvCell, toCsv, papersToRis,
+  csvCell, toCsv, papersToRis, papersToMarkdown,
 } = require("./exports.js");
 
 const NASTY = [
@@ -61,6 +61,7 @@ process.stdout.write(JSON.stringify({
   bib, csv, keys, escaped,
   singleBib: paperToBibtex(NASTY[0], "sample2024"),
   ris: papersToRis(NASTY),
+  md: papersToMarkdown(NASTY, "Papers behind Q123", "https://example.org/q/Q123/"),
 }));
 """
 
@@ -163,3 +164,18 @@ def test_ris_records_are_well_formed_and_never_leak_undefined(harness_out):
     assert "TI  - 50 %: the LaTeX & Bib_TeX ~test — colon: math $x^2$" in first     # RIS needs no escaping
     assert recs[2].strip().splitlines()[0] == "TY  - GEN"          # no venue
     assert all(ln[2:6] == "  - " for r in recs for ln in r.strip().splitlines())
+
+
+def test_markdown_list_is_one_item_per_paper_and_never_leaks_undefined(harness_out):
+    md = harness_out["md"]
+    assert "undefined" not in md and "null" not in md and "NaN" not in md
+    lines = md.splitlines()
+    assert lines[0] == "## Papers behind Q123"
+    items = [ln for ln in lines if ln.startswith("- ")]
+    assert len(items) == 4
+    first = items[0]
+    assert first.startswith("- Éloïse Müller, Zoë O'Neill (2024). ")
+    assert "https://doi.org/10.1234/abcd" in first and "JMLR" in first
+    assert r"Bib\_TeX" in first                                      # markdown characters escaped
+    assert items[2] == "- *W3*."                                     # only the id is known
+    assert lines[-1] == "Source: https://example.org/q/Q123/"

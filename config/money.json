@@ -1,8 +1,9 @@
 {
-  "account_total_inr": 1500,
+  "account_total_inr": 2000,
   "safety_buffer_inr": 50,
-  "console_spent_inr": 1010,
-  "console_spent_date": "2026-12-08",
+  "console_spent_inr": 1200,
+  "console_spent_date": "2026-12-09",
+  "console_spent_at": "2026-12-09T14:00:00+05:30",
   "brief_cap_inr": 250,
-  "note": "The only spending limit. Ceiling = account_total_inr - safety_buffer_inr, measured on data/spend_ledger.json. If console_spent_inr is set (with console_spent_date, YYYY-MM-DD), remaining = ceiling - console_spent_inr - ledger spend recorded after that date. How much one run may do is config/growth.json (target_papers_per_run, per_run_cost_cap_inr). See backend/app/extraction/money.py and docs/OPERATIONS.md."
+  "note": "The only spending limit. Ceiling = account_total_inr - safety_buffer_inr, measured on data/spend_ledger.json. If console_spent_inr is set (with console_spent_date, YYYY-MM-DD), remaining = ceiling - console_spent_inr - ledger spend recorded after that date (after console_spent_at, the reading's exact time, when it is set). How much one run may do is config/growth.json (target_papers_per_run, per_run_cost_cap_inr). See backend/app/extraction/money.py and docs/OPERATIONS.md."
 }

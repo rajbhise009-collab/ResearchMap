@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { getBriefs } from "../../lib/briefs";
 import { pageMeta } from "../../lib/meta";
 import { site } from "../../lib/site";
+import RequestLink from "../components/RequestLink";
 
 export const metadata: Metadata = pageMeta({
   title: "Briefs: a proposal check",
@@ -51,6 +52,7 @@ export default function BriefsPage() {
             <a href="mailto:contact@research-map.com">contact@research-map.com</a> with your question and the subject it
             belongs to.</p>
         )}
+        <RequestLink context="briefs page" />
         <h3>Privacy</h3>
         <p className="small">
           Nothing on this page collects anything. An email you send is read by the project&apos;s author only and is

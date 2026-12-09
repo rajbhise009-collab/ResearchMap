@@ -44,11 +44,19 @@ function currentSlug(manifest: LibrariesManifest | null): string | null {
  * callers render a "not in this library" fallback instead of silently
  * showing default-library content.
  */
-export function useLibraryData<T>(relPath: string, owners?: string[]): LibraryDataState<T> {
-  const [s, setS] = useState<LibraryDataState<T>>({
-    state: "loading", data: null, library: null,
-  });
+/** Data read at build time, so the static HTML carries the full content
+ *  (no "Loading" state, readable without JavaScript). `fixed`: the page
+ *  belongs to this one library (e.g. /library/<slug>/), so the reader's
+ *  chosen library never replaces it. */
+export interface InitialLibraryData<T> { data: T; library: LibraryManifest; fixed?: boolean }
+
+export function useLibraryData<T>(relPath: string, owners?: string[],
+                                  initial?: InitialLibraryData<T> | null): LibraryDataState<T> {
+  const [s, setS] = useState<LibraryDataState<T>>(initial
+    ? { state: "ready", data: initial.data, library: initial.library }
+    : { state: "loading", data: null, library: null });
   useEffect(() => {
+    if (initial?.fixed) return;
     let live = true;
     (async () => {
       const manifest = await loadManifest();
@@ -60,6 +68,11 @@ export function useLibraryData<T>(relPath: string, owners?: string[]): LibraryDa
         const r = resolveOwner(manifest, owners);
         slug = r.slug;
         autoSwitched = r.autoSwitched;
+      }
+      if (initial && slug === initial.library.slug) {
+        // The build already rendered this library's data: keep it.
+        if (autoSwitched && live) setS({ state: "ready", data: initial.data, library: initial.library, autoSwitched });
+        return;
       }
       const library = (manifest?.libraries || []).find((l) => l.slug === slug)
                         || manifest?.libraries?.[0];

@@ -10,7 +10,7 @@
 
 import { useEffect, useState } from "react";
 import {
-  PaperLike, papersToBibtex, paperToBibtex, papersToRis, citeKey, dedupeCiteKeys,
+  PaperLike, papersToBibtex, paperToBibtex, papersToRis, papersToMarkdown, citeKey, dedupeCiteKeys,
   toCsv, downloadText,
 } from "../../lib/exports";
 import { absUrl, site } from "../../lib/site";
@@ -35,10 +35,13 @@ interface EvidenceRow {
   verdict?: string;
 }
 
-export function BibtexButtons({ papers, filename }: {
+export function BibtexButtons({ papers, filename, heading }: {
   papers: PaperLike[]; filename: string;
+  /** heading for "Copy as Markdown" (e.g. the page's title) */
+  heading?: string;
 }) {
   const [copied, setCopied] = useState<"ok" | "blocked" | null>(null);
+  const [mdCopied, setMdCopied] = useState<"ok" | "blocked" | null>(null);
   if (papers.length === 0) return null;
   const bib = papersToBibtex(papers);
   return (
@@ -69,8 +72,20 @@ export function BibtexButtons({ papers, filename }: {
       >
         Download .ris
       </button>
+      <button
+        type="button"
+        className="cite-btn"
+        onClick={async () => {
+          const ok = await copy(papersToMarkdown(papers, heading, canonicalPageUrl() || undefined));
+          setMdCopied(ok ? "ok" : "blocked");
+          setTimeout(() => setMdCopied(null), 2400);
+        }}
+      >
+        {mdCopied === "ok" ? "Copied ✓" : "Copy as Markdown"}
+      </button>
       <span className="small muted" role="status" aria-live="polite">
-        {copied === "blocked" ? "Your browser blocked copying. Use “Download .bib” instead." : ""}
+        {copied === "blocked" ? "Your browser blocked copying. Use “Download .bib” instead."
+          : mdCopied === "blocked" ? "Your browser blocked copying. Use “Download .ris” instead." : ""}
       </span>
     </div>
   );
@@ -177,7 +192,7 @@ export function GapExport({
         as CSV. Files are generated in your browser — no server round-trip.
       </p>
       <div className="cite-row">
-        <BibtexButtons papers={bibPapers} filename={`${gapSlug}.bib`} />
+        <BibtexButtons papers={bibPapers} filename={`${gapSlug}.bib`} heading={`Papers behind ${gapSlug}`} />
         <CsvDownload headers={csvHeaders} rows={csvRows}
                      filename={`${gapSlug}-evidence.csv`} />
       </div>

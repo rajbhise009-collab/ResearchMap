@@ -217,3 +217,20 @@ def test_brief_entries_are_tagged_and_totalled_separately(tmp_path, monkeypatch)
     with pytest.raises(ValueError):
         with money.brief_budget(" "):
             pass
+
+
+def test_console_reading_time_counts_spend_later_that_day(tmp_path, monkeypatch):
+    """A reading taken mid-day (console_spent_at) counts the ledger spend
+    recorded after that moment, the same day included; without it only
+    spend after the end of console_spent_date counts."""
+    import datetime as dt
+    ist = money.IST
+    before = dt.datetime(2026, 12, 9, 10, 0, tzinfo=ist).timestamp()
+    after = dt.datetime(2026, 12, 9, 15, 0, tzinfo=ist).timestamp()
+    entries = [{"ts": before, "cost_inr": 5.0}, {"ts": after, "cost_inr": 7.0}]
+    _p, c = _cfg(tmp_path, console_spent_inr=20, console_spent_date="2026-12-09")
+    assert money.remaining_inr(c, 12.0, entries) == 70.0                      # 90 - 20, today ignored
+    c2 = {**c, "console_spent_at": "2026-12-09T14:30:00+05:30"}
+    assert money.remaining_inr(c2, 12.0, entries) == 63.0                     # the 15:00 spend counts
+    c3 = {**c, "console_spent_at": "2026-12-09T14:30:00"}                     # no zone = India time
+    assert money.remaining_inr(c3, 12.0, entries) == 63.0

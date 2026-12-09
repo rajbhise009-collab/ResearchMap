@@ -22,18 +22,27 @@ export function Strength({ label, meaning, showMeaning = false }: {
   );
 }
 
-/** Caveats are never a footnote and never collapsed — if a result is weak,
- *  the reason sits directly under it at full size. */
+/** A caveat as a compact label right under the result; tap (or Enter) opens
+ *  the full reason. A native <details>: works without JavaScript and the text
+ *  is in the page for search and screen readers. Owner decision 2026-12-09
+ *  (previously always open). Health notes, the distress message, "Research
+ *  preview" and "Not yet validated" are not caveats and stay fully visible. */
+export function Caveat({ label, children, className = "", style }: {
+  label: string; children: React.ReactNode; className?: string; style?: React.CSSProperties;
+}) {
+  return (
+    <details className={`caveat caveat-compact ${className}`.trim()} style={style}>
+      <summary><span className="cav-label">{label}</span></summary>
+      <div className="cav-text">{children}</div>
+    </details>
+  );
+}
+
 export function Caveats({ items }: { items: PlainCaveat[] }) {
   if (!items?.length) return null;
   return (
     <>
-      {items.map((c) => (
-        <div className="caveat" key={c.code}>
-          <span className="cav-label">{c.label}</span>
-          {c.text}
-        </div>
-      ))}
+      {items.map((c) => <Caveat key={c.code} label={c.label}>{c.text}</Caveat>)}
     </>
   );
 }

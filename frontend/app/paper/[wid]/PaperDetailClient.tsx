@@ -5,10 +5,10 @@
 // may contain this wid.
 
 import Link from "next/link";
-import { Tag } from "../../components/plain";
+import { Tag, Caveat } from "../../components/plain";
 import { DevKV, DevJSON } from "../../components/DevMode";
 import GapSidebar from "../../gap/[slug]/GapSidebar";
-import { useLibraryData, LibrarySwitchNotice } from "../../components/useLibraryData";
+import { useLibraryData, LibrarySwitchNotice, type InitialLibraryData } from "../../components/useLibraryData";
 import NotFoundBody from "../../components/NotFoundBody";
 import { site } from "../../../lib/site";
 import { PaperExport } from "../../components/CiteExport";
@@ -18,12 +18,13 @@ import { LoadingCards, LoadError } from "../../components/States";
 
 const wid = (pid: string) => pid.split(":").pop() as string;
 
-export default function PaperDetailClient({ wid: routeWid, lang, owners }: {
+export default function PaperDetailClient({ wid: routeWid, lang, owners, initial }: {
   wid: string;
   lang: LanguagePack;
   owners: string[];
+  initial?: InitialLibraryData<PaperDetail> | null;
 }) {
-  const res = useLibraryData<PaperDetail>(`paper/${routeWid}.json`, owners);
+  const res = useLibraryData<PaperDetail>(`paper/${routeWid}.json`, owners, initial);
 
   if (res.state === "loading") {
     return <LoadingCards label="Loading the paper…" detail />;
@@ -88,10 +89,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners }: {
         </header>
 
         {p.abstract_only && (
-          <div className="caveat">
-            <span className="cav-label">{c.fidelity.label}</span>
-            {c.fidelity.text}
-          </div>
+          <Caveat label={c.fidelity.label}>{c.fidelity.text}</Caveat>
         )}
 
         {p.abstract && (

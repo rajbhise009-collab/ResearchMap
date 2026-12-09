@@ -268,6 +268,7 @@ def regenerate() -> None:
     sh([PY, "-m", "backend.app.api.multi_library_export"])       # findings.json picks up the docs
     sh([PY, "-m", "backend.app.provenance.ledger"])               # append-only provenance (what changed)
     sh([PY, "-m", "backend.app.api.questions"])                   # question records: ids + dated history
+    sh([PY, "-m", "backend.app.api.highlights"])                  # home highlight cards (rotated per run)
     sh([PY, "-m", "backend.app.api.accuracy"])                    # /accuracy figures, from data only
     sh([PY, "-m", "backend.app.api.datasets"])                    # shared-data counts per library
     sh([PY, "-m", "backend.app.api.explainer"])                   # disagreement explainers (code-made labels)
@@ -282,6 +283,11 @@ def regenerate() -> None:
         say(f"share images: stale but not regenerated ({INFRA_BROWSER}); the browser gates fail this run")
     elif stale:
         sh([PY, "tools/og/make_og_images.py"])
+    # one share image per question record; only out-of-date ones are re-rendered
+    if browser_ok():
+        sh([PY, "tools/og/make_record_images.py"])
+    else:
+        say(f"record share images: not regenerated ({INFRA_BROWSER}); the browser gates fail this run")
 
 
 def corrections_step() -> str:
@@ -1496,14 +1502,15 @@ def plan_phase2(cl, budget, *, ref: dt.date, target: int, mode: str, settings, a
     papers = {s_: len(json.loads((ROOT / "data/domains" / s_ / "prelabelled.json").read_text())["entries"])
               for s_ in slugs}
     order0 = core.fair_order(slugs, "extraction", papers=papers)
-    shares = gplan.split_target(target, order0)
+    shares = gplan.split_target(target, order0, settings.library_weights)
     oa = core.CallBudget(cl.openalex, settings.openalex_max_calls_per_run)
     prepared = {s_: core.prepare(s_, cl, ref=ref, errors=errs, need=gplan.candidate_need(shares[s_], settings), oa=oa)
                 for s_ in order0}
     order = core.fair_order(list(prepared), "extraction", papers=papers,
                             candidates={s_: len(prepared[s_]["items"]) for s_ in prepared})
     say("allocation order (fair): " + ", ".join(order))
-    picked = core.allocate(prepared, budget, papers, order, target=target, mode=mode)
+    picked = core.allocate(prepared, budget, papers, order, target=target, mode=mode,
+                           weights=settings.library_weights)
     key, other = ("inr_sync", "inr") if mode == "sync" else ("inr", "inr_sync")
     planned = sum(len(v) for v in picked.values())
     proj = sum(it[key] for v in picked.values() for it in v)
@@ -1639,7 +1646,8 @@ def dry_run() -> int:
 
     def full(m: str) -> list[dict]:
         prep = copy.deepcopy(prepared)
-        picked = core.allocate(prep, core.Budget(1e9), papers, order, target=target, mode=m)
+        picked = core.allocate(prep, core.Budget(1e9), papers, order, target=target, mode=m,
+                               weights=settings.library_weights)
         return [it for v in picked.values() for it in v]
 
     ratio = followon_ratio()
@@ -1680,7 +1688,7 @@ def dry_run() -> int:
         prep = copy.deepcopy(prepared)
         eff = max(0.0, st["available_inr"] - backlog * 2.0) * 1.5 / (1.5 + 2.0 * ratio * (0.5 if m == "sync" else 1.0))
         most = sum(len(v) for v in core.allocate(prep, core.Budget(eff), papers, order, target=target,
-                                                  mode=m).values())
+                                                  mode=m, weights=settings.library_weights).values())
         print(f"| {m} | {len(its)} | {nft} | {x:.2f} | {x * 1.5:.2f} | {fo:.2f} | {tot:.2f} | ~{mins:.0f} min | "
               f"{verdict} | {most} |")
     print(f"\nfollow-on estimate: the current backlog within the per-run caps (₹{backlog:.2f}) + {ratio:.2f} x "

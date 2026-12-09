@@ -2,6 +2,12 @@
 
   target_papers_per_run   papers one run aims to add, all libraries together
                           (default 55), split by fair rotation (split_target)
+                          in proportion to library_weights
+  library_weights         {slug: weight} (whole numbers 1-10; a library not
+                          listed weighs 1). Weighting only changes how many of
+                          a run's papers each growing library gets; the scope
+                          rule and which libraries grow (frozen ones never) are
+                          unchanged
   per_run_cost_cap_inr    the most one run may COMMIT to new paid work, in
                           padded projection terms (extraction x1.5,
                           classification x2); collecting batches an earlier
@@ -43,6 +49,7 @@ DEFAULTS = {
     "candidate_spare_per_library": 0.5,
     "queued_reserve_runs": 4,
     "min_growth_reserve_per_run_inr": 15.0,
+    "library_weights": {},
 }
 
 
@@ -58,6 +65,10 @@ class Settings:
     candidate_spare_per_library: float
     queued_reserve_runs: int
     min_growth_reserve_per_run_inr: float
+    library_weights: dict = None  # type: ignore[assignment]  # {slug: int}; missing = 1
+
+    def weight(self, slug: str) -> int:
+        return int((self.library_weights or {}).get(slug, 1))
 
 
 def config_path() -> Path:
@@ -82,6 +93,7 @@ def load(path: Path | None = None) -> Settings:
         candidate_spare_per_library=float(v["candidate_spare_per_library"]),
         queued_reserve_runs=int(v["queued_reserve_runs"]),
         min_growth_reserve_per_run_inr=float(v["min_growth_reserve_per_run_inr"]),
+        library_weights=dict(v["library_weights"] or {}),
     )
     bad = [k for k, ok in (
         ("target_papers_per_run", 0 <= s.target_papers_per_run <= 500),
@@ -94,6 +106,8 @@ def load(path: Path | None = None) -> Settings:
         ("candidate_spare_per_library", 0 <= s.candidate_spare_per_library <= 3),
         ("queued_reserve_runs", s.queued_reserve_runs >= 0),
         ("min_growth_reserve_per_run_inr", s.min_growth_reserve_per_run_inr >= 0),
+        ("library_weights", all(isinstance(w, int) and not isinstance(w, bool) and 1 <= w <= 10
+                                for w in s.library_weights.values())),
     ) if not ok]
     if bad:
         raise ValueError(f"{p}: invalid value(s) for {', '.join(bad)}")
@@ -110,15 +124,25 @@ def run_budget_inr(settings: Settings, available_inr: float, manual_cap_inr: flo
     return round(max(0.0, min(b, available_inr)), 2)
 
 
-def split_target(target: int, order: list[str]) -> dict[str, int]:
-    """Fair split of the run's target across libraries: an equal share each,
-    the remainder going one each to the libraries first in the fair order
-    (served longest ago). A library that runs out of candidates frees its
-    share for the others at allocation time (allocate: round-robin)."""
+def split_target(target: int, order: list[str], weights: dict[str, int] | None = None) -> dict[str, int]:
+    """Fair split of the run's target across libraries, in proportion to
+    their weights (equal without weights): each gets the whole part of its
+    proportional share, and the papers left over go one each to the largest
+    remainders, ties to the libraries first in the fair order (served
+    longest ago). A library that runs out of candidates frees its share for
+    the others at allocation time (allocate: round-robin)."""
     if not order:
         return {}
-    base, extra = divmod(max(0, target), len(order))
-    return {s: base + (1 if i < extra else 0) for i, s in enumerate(order)}
+    target = max(0, target)
+    w = {s: int((weights or {}).get(s, 1)) for s in order}
+    total = sum(w.values())
+    exact = {s: target * w[s] / total for s in order}
+    out = {s: int(exact[s]) for s in order}
+    left = target - sum(out.values())
+    by_rem = sorted(order, key=lambda s: (-(exact[s] - out[s]), order.index(s)))
+    for s in by_rem[:left]:
+        out[s] += 1
+    return out
 
 
 def candidate_need(share: int, settings: Settings) -> int:

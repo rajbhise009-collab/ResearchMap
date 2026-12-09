@@ -35,6 +35,7 @@ def pages() -> list[tuple[str, str]]:
     libs = json.loads((DATA / "libraries.json").read_text())["libraries"]
     grow = next(l for l in libs if l["snapshot_path"] != "/data")
     out.append(("library-scoped", f"/library/?lib={grow['slug']}"))
+    out.append(("library-page", f"/library/{grow['slug']}/"))
     seen: set[str] = set()
     for l in libs:
         d = DATA if l["snapshot_path"] == "/data" else DATA / l["snapshot_path"].removeprefix("/data/")

@@ -6,7 +6,7 @@ import {
   primaryOwner, readFromLibrary,
 } from "../../../lib/data";
 import { pageMeta, clip } from "../../../lib/meta";
-import GapDetailClient from "./GapDetailClient";
+import GapDetailClient, { type OpportunityLike } from "./GapDetailClient";
 import StatusChange, { type StatusChangeRecord } from "../../components/StatusChange";
 import { ResultRetractionFlag, type ResultRetraction } from "../../components/RetractionFlag";
 import { recordForResult, getRecord, longDate } from "../../../lib/records";
@@ -72,7 +72,8 @@ export default function GapDetail({ params }: { params: { slug: string } }) {
       {retraction && <ResultRetractionFlag flag={retraction} />}
       {change && <StatusChange change={change} what="result" />}
       <GapDetailClient slug={params.slug} lang={getLanguage()}
-                       owners={ownersOf("opportunity", params.slug)} />
+                       owners={ownersOf("opportunity", params.slug)}
+                       initial={lib ? { data: rec as unknown as OpportunityLike, library: lib } : null} />
     </>
   );
 }

@@ -8,8 +8,10 @@ export function ogImageFor(librarySlug?: string | null): string {
   return absUrl(`/og/${librarySlug || "default"}.png`);
 }
 
-export function pageMeta({ title, description, path, librarySlug, fullTitle = false }: {
+export function pageMeta({ title, description, path, librarySlug, fullTitle = false, image: imagePath }: {
   title: string;
+  /** a page's own share image (site path), e.g. a question record's */
+  image?: string;
   description: string;
   path: string;
   librarySlug?: string | null;
@@ -18,7 +20,7 @@ export function pageMeta({ title, description, path, librarySlug, fullTitle = fa
 }): Metadata {
   const t = fullTitle ? title : `${title} — ${site.siteName}`;
   const url = absUrl(path);
-  const image = ogImageFor(librarySlug);
+  const image = imagePath ? absUrl(imagePath) : ogImageFor(librarySlug);
   return {
     title: { absolute: t },
     description,

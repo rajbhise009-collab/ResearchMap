@@ -1,0 +1,28 @@
+// "Request a library or brief": a plain mailto: link (works without
+// JavaScript) to the contact address, with a prefilled subject and body.
+import { site } from "../../lib/site";
+
+export function requestMailto(context?: string): string {
+  const subject = "Request: a library or a brief";
+  const body = [
+    "Topic (the research area or library you would like):",
+    "",
+    "Your role (for example student, researcher, journalist):",
+    "",
+    "Your question:",
+    "",
+    ...(context ? ["", `(Sent from the ${context} on research-map.com)`] : []),
+  ].join("\n");
+  return `mailto:${site.contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
+export default function RequestLink({ context, label = "Request a library or brief" }: {
+  context?: string; label?: string;
+}) {
+  return (
+    <p className="request-link-wrap">
+      <a className="request-link" href={requestMailto(context)}>{label}</a>
+      <span className="small muted"> Opens your email app, addressed to {site.contactEmail}.</span>
+    </p>
+  );
+}
