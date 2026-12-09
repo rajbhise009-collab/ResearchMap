@@ -2,6 +2,24 @@
 
 One entry per weekly growth run (newest first).
 
+## 2026-12-09-2
+
+- diet-and-mortality: 3 papers added
+- ml-fairness: 1 papers added
+- nudge-effectiveness: 2 papers added
+- social-media-teen-mental-health: 3 papers added
+- new library ego-depletion: skipped this week: its free dry run failed (₹0 spent)
+- new library growth-mindset: skipped this week: its free dry run failed (₹0 spent)
+- diet-and-mortality: results shown 16 -> 16 (+0 new, -0 no longer shown); 0 flagged disagreements (not yet checked)
+- ml-fairness: results shown 70 -> 72 (+2 new, -0 no longer shown); 0 flagged disagreements (not yet checked); 3 set aside, page kept with a status line
+-   - set aside, page kept with a status line (was set_aside): opp-ml-fairness-hole-w4386977123-w2524301210 — method-transfer lead: its pair-level evidence no longer holds (W4386977123 and W2524301210 are now among each other's nearest papers: the same area, not a transfer)
+-   - set aside, page kept with a status line (was set_aside): opp-ml-fairness-hole-w2963174898-w2788416960 — method-transfer lead: its pair-level evidence no longer holds (W2963174898 and W2788416960 now cite each other directly)
+-   - set aside, page kept with a status line (was set_aside): opp-ml-fairness-hole-w2963174898-w2784397426 — method-transfer lead: its pair-level evidence no longer holds (W2963174898 and W2784397426 are now linked through 3 papers they both cite or are both cited by (at most 2 allowed))
+- nudge-effectiveness: results shown 10 -> 10 (+1 new, -1 no longer shown); 0 flagged disagreements (not yet checked)
+-   - no longer shown, page kept with a status line: opp-nudge-effectiveness-orphan-openalex-w1497087006-f2 — open question answered: the later paper W4414038932 was judged to address it (addressed); an open question a later paper addresses is no longer open (docs/opportunity-criteria.md)
+- social-media-teen-mental-health: results shown 35 -> 37 (+2 new, -0 no longer shown); 2 flagged disagreements (not yet checked)
+- spend recorded ₹23.69; remaining ₹457.56
+
 ## 2026-12-09
 
 - diet-and-mortality: 0 papers added
