@@ -10,6 +10,7 @@ import {
 import { absUrl } from "../lib/site";
 import { getBriefs } from "../lib/briefs";
 import { getRecords } from "../lib/records";
+import { librarySlugs } from "../lib/libraryBundle";
 
 export const dynamic = "force-static";
 
@@ -23,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
                    "/privacy/", "/terms/", "/contact/"];
   return [
     ...statics.map((p) => ({ url: absUrl(p) })),
+    ...librarySlugs().map((s) => ({ url: absUrl(`/library/${s}/`), lastModified: when(s) })),
     { url: absUrl("/briefs/") },
     { url: absUrl("/questions/") },
     { url: absUrl("/accuracy/") },

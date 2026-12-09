@@ -53,7 +53,7 @@ ADVICE = [r"\byou should\b", r"\bwe recommend\b", r"\bwe advise\b", r"\byou (?:c
           r"\b(?:eat|avoid|limit|reduce|cut down on|stop|start) (?:eating|drinking|red meat|alcohol|screen)",
           r"\bparents should\b", r"\bgive your child\b", r"\bis (?:safe|healthy|good for you)\b",
           r"\btake (?:this|a dose)\b", r"\btreat(?:s|ment for) (?:your|you)\b"]
-CLAIMS = [r"\b\d[\d,]* (?:users|researchers use|customers|subscribers)\b", r"\btrusted by\b", r"\bused by\b",
+CLAIMS = [r"\b\d[\d,]* (?:users|researchers use|customers|subscribers)\b", r"\btrusted by\b", r"\bused by\b(?! more than one paper)",
           r"\b\d{2,3} ?% accura", r"\baccuracy of \d", r"\bhighly accurate\b", r"\bvalidated tool\b"]
 
 

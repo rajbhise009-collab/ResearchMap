@@ -11,6 +11,7 @@ import { absUrl } from "../../../lib/site";
 import StatusLine from "../../components/StatusLine";
 import { BibtexButtons } from "../../components/CiteExport";
 import PrintButton from "../../components/PrintButton";
+import CopyLink from "../../components/CopyLink";
 import { evidenceFor } from "../../../lib/evidence";
 
 export function generateStaticParams() {
@@ -29,7 +30,7 @@ export function generateMetadata({ params }: { params: { id: string } }): Metada
     title: `${clip(plain(r.title), 80)} (${r.qid})`,
     description: clip(`${KIND_LABEL[r.kind] ?? r.kind} in the ${lib?.name ?? r.library} library: status, dated history `
       + "and the papers behind it. A starting point to check against the papers, not a verdict.", 158),
-    path: `/q/${r.qid}/`, librarySlug: r.library,
+    path: `/q/${r.qid}/`, librarySlug: r.library, image: `/og/q/${r.qid}.jpg`,
   });
 }
 
@@ -81,6 +82,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
         <span>First seen {longDate(r.first_seen)}</span>
         {last && <span>Last change {longDate(last.date)}: {last.event}</span>}
         <span>{r.paper_ids.length} paper{r.paper_ids.length === 1 ? "" : "s"}</span>
+        <span><CopyLink path={`/q/${r.qid}/`} /></span>
       </div>
       {r.result_path
         ? <p><Link href={r.result_path}>See the full evidence on the result page →</Link></p>
@@ -214,7 +216,8 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
       <section className="block" aria-labelledby="cite">
         <h2 id="cite">Cite or export</h2>
         <BibtexButtons papers={rows.map((p) => ({ wid: p.wid, paper_id: `openalex:${p.wid}`, title: p.title, year: p.year,
-                                                  doi: p.doi, venue: p.venue ?? null }))} filename={`${r.qid}.bib`} />
+                                                  doi: p.doi, venue: p.venue ?? null }))} filename={`${r.qid}.bib`}
+                       heading={`Papers behind question record ${r.qid}: ${plain(r.title)}`} />
         <PrintButton />
         <p className="small">Cite this page: ResearchMap. “{plain(r.title)}”. Question record {r.qid}. {url}. A research preview;
           not validated.</p>

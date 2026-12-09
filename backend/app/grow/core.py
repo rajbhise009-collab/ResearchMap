@@ -608,8 +608,9 @@ def followon_owed(r: dict) -> list[str]:
 
 def allocate(prepared: dict[str, dict], budget: Budget, papers: dict[str, int],
              order: list[str] | None = None, *, target: int | None = None,
-             mode: str = "batch") -> dict[str, list[dict]]:
-    """Round-robin across libraries, one paper per library per round, until
+             mode: str = "batch", weights: dict[str, int] | None = None) -> dict[str, list[dict]]:
+    """Round-robin across libraries, `weight` papers per library per round
+    (one without weights; config/growth.json library_weights), until
     the run's target is reached or its budget (padded x1.5) is spent. A
     library that ran out of candidates simply drops out of later rounds, so
     the others fill its share. Library order each round: the fair order
@@ -620,23 +621,25 @@ def allocate(prepared: dict[str, dict], budget: Budget, papers: dict[str, int],
     order = [s for s in (order or []) if s in prepared] or \
         sorted(prepared, key=lambda s: (-len(prepared[s]["items"]), papers.get(s, 0), s))
     picked: dict[str, list[dict]] = {s: [] for s in prepared}
+    w = {s: max(1, int((weights or {}).get(s, 1))) for s in prepared}
     total, n = 0.0, 0
-    for rnd in range(max((len(p["items"]) for p in prepared.values()), default=0)):
-        for s in order:
-            items = prepared[s]["items"]
-            if rnd >= len(items):
-                continue
-            it = items[rnd]
-            cost = it.get(key, it["inr"] * (SYNC_COST_FACTOR if mode == "sync" else 1.0))
-            d = prepared[s]["dropped"]
-            if target is not None and n >= target:
-                d["beyond the run's target"] = d.get("beyond the run's target", 0) + 1
-            elif budget.fits((total + cost) * EXTRACTION_MULT):
-                picked[s].append(it)
-                total += cost
-                n += 1
-            else:
-                d["over this run's budget"] = d.get("over this run's budget", 0) + 1
+    rounds = max((-(-len(p["items"]) // w[s]) for s, p in prepared.items()), default=0)
+    slots = [(s, rnd * w[s] + j) for rnd in range(rounds) for s in order for j in range(w[s])]
+    for s, i in slots:
+        items = prepared[s]["items"]
+        if i >= len(items):
+            continue
+        it = items[i]
+        cost = it.get(key, it["inr"] * (SYNC_COST_FACTOR if mode == "sync" else 1.0))
+        d = prepared[s]["dropped"]
+        if target is not None and n >= target:
+            d["beyond the run's target"] = d.get("beyond the run's target", 0) + 1
+        elif budget.fits((total + cost) * EXTRACTION_MULT):
+            picked[s].append(it)
+            total += cost
+            n += 1
+        else:
+            d["over this run's budget"] = d.get("over this run's budget", 0) + 1
     return picked
 
 

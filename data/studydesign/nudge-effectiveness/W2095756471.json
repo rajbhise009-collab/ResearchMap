@@ -1,0 +1,81 @@
+{
+ "schema_version": "study-design-v1",
+ "paper_id": "openalex:W2095756471",
+ "input_source": "fulltext",
+ "model": "gemini:gemini-3.6-flash",
+ "prompt_hash": "05cfa3e46af6",
+ "fields": {
+  "population": {
+   "value": "working poor and lower middle class individuals",
+   "source_sentence": "For these products, the three banks each targeted the working poor and lower middle class.",
+   "status": "reported",
+   "note": null
+  },
+  "design": {
+   "value": "randomized controlled trial",
+   "source_sentence": "We find support for these predictions in three field experiments that randomly assign reminders to new savings account holders.",
+   "status": "reported",
+   "note": null
+  },
+  "sample_size": {
+   "value": 14167,
+   "source_sentence": "N 14167 14167 14167 14167",
+   "status": "reported",
+   "note": null
+  },
+  "follow_up": {
+   "value": "from 3 months to 2 years depending on the goal term",
+   "source_sentence": "Gihandom allows a client to set her own savings goal amount (US$50 or above) and goal term (from three months to two years).",
+   "status": "reported",
+   "note": null
+  },
+  "exposure_or_intervention": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": "the quoted sentence was not found in the paper text"
+  },
+  "outcome_definition": {
+   "value": "log of 1 plus total amount saved by the end of the commitment period, and an indicator for reaching the savings goal",
+   "source_sentence": "We measure Y, savings by client i, two diﬀerent ways: the log of (1+the total amount saved in the bank account by the end of the commitment period), 19 or an indicator for whether the client saved her targeted amount by the end of commitment period.",
+   "status": "reported",
+   "note": null
+  },
+  "measurement": {
+   "value": "bank savings account balance records",
+   "source_sentence": "We measure Y, savings by client i, two diﬀerent ways: the log of (1+the total amount saved in the bank account by the end of the commitment period), 19 or an indicator for whether the client saved her targeted amount by the end of commitment period.",
+   "status": "reported",
+   "note": null
+  },
+  "datasets": {
+   "value": [],
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "result_direction": {
+   "value": "positive",
+   "source_sentence": "Reminders increased the likelihood of reaching a savings goal by 3% and the total amount saved in the reminding bank by 6%.",
+   "status": "reported",
+   "note": null
+  },
+  "data_availability": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "code_availability": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "preregistration": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  }
+ }
+}

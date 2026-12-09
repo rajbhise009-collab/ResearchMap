@@ -2,6 +2,8 @@
 import Link from "next/link";
 import { DevKV } from "../components/DevMode";
 import { useLibraryData } from "../components/useLibraryData";
+import type { LibraryBundle } from "../../lib/libraryBundle";
+import RequestLink from "../components/RequestLink";
 import type { Stats, LanguagePack, SiteFactsLibrary } from "../../lib/types";
 import { LoadingCards } from "../components/States";
 import { longDate } from "../components/StatusChange";
@@ -32,15 +34,21 @@ interface ChangesFile {
                  date: string; status: string; reason: string }>;
 }
 
-export default function LibraryPageClient({ lang, facts }: {
+export default function LibraryPageClient({ lang, facts, initial, fixed = false }: {
   lang: LanguagePack; facts: SiteFactsLibrary[];
+  /** this library's data, read at build time (full content in the static HTML) */
+  initial?: LibraryBundle;
+  /** /library/<slug>/: always this library, whatever the reader chose elsewhere */
+  fixed?: boolean;
 }) {
-  const statsRes = useLibraryData<Stats>("stats.json");
-  const oppsRes = useLibraryData<OpportunitiesFile>("opportunities.json");
-  const findingsRes = useLibraryData<FindingsFile>("findings.json");
-  const changesRes = useLibraryData<ChangesFile>("changes.json");
+  const init = <T,>(data: T | null | undefined) =>
+    initial ? { data: data as T, library: initial.library, fixed } : null;
+  const statsRes = useLibraryData<Stats>("stats.json", undefined, init(initial?.stats));
+  const oppsRes = useLibraryData<OpportunitiesFile>("opportunities.json", undefined, init(initial?.opps));
+  const findingsRes = useLibraryData<FindingsFile>("findings.json", undefined, init(initial?.findings));
+  const changesRes = useLibraryData<ChangesFile>("changes.json", undefined, init(initial?.changes));
   const changes = changesRes.state === "ready" ? changesRes.data : null;
-  const datasetsRes = useLibraryData<DatasetsFile>("datasets.json");
+  const datasetsRes = useLibraryData<DatasetsFile>("datasets.json", undefined, init(initial?.datasets));
   const datasets = datasetsRes.state === "ready" ? datasetsRes.data : null;
 
   const stats = statsRes.state === "ready" ? statsRes.data : null;
@@ -100,6 +108,11 @@ export default function LibraryPageClient({ lang, facts }: {
             </p>
           )}
           {fact?.built && <p className="small muted">Library built {fact.built}.</p>}
+          {!fixed && library && (
+            <p className="small">
+              <Link href={`/library/${library.slug}/`}>This library&apos;s own page (a link that always opens it) →</Link>
+            </p>
+          )}
           <p className="small">
             <Link href={`/papers/${suffix}`}>Browse the papers →</Link>{" "}
             · <Link href={`/matrix/${suffix}`}>See the evidence matrix →</Link>{" "}
@@ -197,6 +210,12 @@ export default function LibraryPageClient({ lang, facts }: {
         </details>
       </section>
 
+      <section className="block">
+        <h2>Ask for a library or a brief</h2>
+        <p className="small">Name a topic or a question, and we will reply by email.</p>
+        <RequestLink context={library ? `library page: ${library.name}` : "library page"} />
+      </section>
+
       {stats && (
         <>
           <DevKV title={lang.dev.corpus_heading} data={{
@@ -210,7 +229,7 @@ export default function LibraryPageClient({ lang, facts }: {
             manifest_hash: stats.manifest_hash ?? "null",
             note: stats.note,
           }} />
-          <DevKV title="Per-scorer yields" data={stats.scorer_yields} />
+          {stats.scorer_yields && <DevKV title="Per-scorer yields" data={stats.scorer_yields} />}
         </>
       )}
     </>

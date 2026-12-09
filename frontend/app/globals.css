@@ -924,7 +924,8 @@ html[data-nav] main#main > * { animation: enter var(--dur) var(--ease) both; }
 }
 
 /* ==========================================================================
-   8. Caveats — never a footnote, never a tooltip
+   8. Caveats — never a footnote, never a tooltip: a compact label right under
+      the result that opens on tap (<details>, works without JavaScript)
    ========================================================================== */
 
 .caveat {

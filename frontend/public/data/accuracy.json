@@ -198,11 +198,33 @@
    "retraction": 1
   }
  },
+ "brief_costs": [
+  {
+   "brief": "test-2026-12-09-social-media",
+   "made_on": "2026-12-09",
+   "papers_read": 37,
+   "projected_inr": 42.2504,
+   "padded_inr": 63.3756,
+   "actual_inr": 57.13,
+   "per_paper_inr": 1.54,
+   "mode": "batch"
+  },
+  {
+   "brief": "test-2026-12-09-defaults",
+   "made_on": "2026-12-09",
+   "papers_read": 23,
+   "projected_inr": 22.1349,
+   "padded_inr": 33.2024,
+   "actual_inr": 25.42,
+   "per_paper_inr": 1.11,
+   "mode": "batch"
+  }
+ ],
  "not_yet_measured": [
   "Whether each extracted claim says what its paper says: no sample of claims has been checked against the papers by an independent reader.",
   "Agreement of independent experts with the site's verdicts: the benchmark is registered but not yet run.",
   "How many real open questions the site misses (recall).",
-  "Study-design fields (population, design, sample size and others): defined, not yet extracted.",
+  "Whether the study-design fields (population, design, sample size and others) are right: extracted for 233 papers in 3 libraries, each quote checked by code against the paper text, but no sample has been checked by an independent reader.",
   "The accuracy of briefs: none has been checked by an expert."
  ],
  "known_limitations": [

@@ -6,6 +6,8 @@ import { site } from "../../../lib/site";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { getFindings, getFinding, getLanguage } from "../../../lib/data";
+import { Caveat } from "../../components/plain";
+import CopyLink from "../../components/CopyLink";
 import DocLayout from "../../components/DocLayout";
 
 export function generateStaticParams() {
@@ -27,12 +29,10 @@ export default function FindingPage({ params }: { params: { slug: string } }) {
   return (
     <DocLayout>
       <Link href="/library/" className="crumb">← The library</Link>
+      <p className="small"><CopyLink path={`/findings/${params.slug}/`} /></p>
       {/* These reports are raw working notes and read like it. Saying so is
           more honest than paraphrasing them into something they are not. */}
-      <div className="caveat" style={{ marginBottom: "2rem" }}>
-        <span className="cav-label">A technical note</span>
-        {lang.ui.findings_are_technical}
-      </div>
+      <Caveat label="A technical note" style={{ marginBottom: "2rem" }}>{lang.ui.findings_are_technical}</Caveat>
       <article className="md">
         <ReactMarkdown remarkPlugins={[remarkGfm]}>{f.markdown}</ReactMarkdown>
       </article>

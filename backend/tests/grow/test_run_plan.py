@@ -432,3 +432,37 @@ def test_followon_estimate_ignores_library_builds(monkeypatch, tmp_path):
     assert rw.followon_ratio(runs=1) == pytest.approx(0.1)
     (tmp_path / "data" / "spend_ledger.json").write_text(json.dumps({"entries": []}))
     assert rw.followon_ratio() == 0.5
+
+
+def test_weighted_split_favours_heavier_libraries_and_sums_to_target():
+    w = {"diet": 3, "social": 3, "nudge": 3, "fair": 1}
+    order = ["fair", "diet", "social", "nudge"]
+    sh = plan.split_target(55, order, w)
+    assert sum(sh.values()) == 55
+    assert sh["fair"] == 5 or sh["fair"] == 6                          # about a tenth
+    assert min(sh["diet"], sh["social"], sh["nudge"]) >= 16
+    assert plan.split_target(55, order, None) == plan.split_target(55, order)   # no weights = equal
+    assert plan.split_target(10, ["a", "new"], {"a": 3}) == {"a": 8, "new": 2}  # unlisted weighs 1
+
+
+def test_weighted_allocation_takes_weight_papers_per_round():
+    prep = {s: {"items": [{"inr": 0.1, "inr_sync": 0.2, "id": f"{s}{i}"} for i in range(30)], "dropped": {}}
+            for s in ("a", "b")}
+    picked = core.allocate(prep, core.Budget(1e9), {}, ["b", "a"], target=8, weights={"a": 3})
+    assert len(picked["a"]) == 6 and len(picked["b"]) == 2
+    prep["a"]["items"] = prep["a"]["items"][:2]                         # a runs out: b fills the target
+    prep["a"]["dropped"] = {}
+    picked = core.allocate(prep, core.Budget(1e9), {}, ["b", "a"], target=8, weights={"a": 3})
+    assert len(picked["a"]) == 2 and len(picked["b"]) == 6
+
+
+def test_weights_are_validated(tmp_path):
+    import json as _j
+    import pytest as _pt
+    for bad in ({"a": 0}, {"a": 11}, {"a": 1.5}, {"a": True}):
+        p = tmp_path / "g.json"
+        p.write_text(_j.dumps({"library_weights": bad}))
+        with _pt.raises(ValueError):
+            plan.load(p)
+    assert plan.load(plan.GROWTH_CFG).weight("ml-fairness") == 1
+    assert plan.load(plan.GROWTH_CFG).weight("diet-and-mortality") == 3

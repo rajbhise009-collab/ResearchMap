@@ -1,0 +1,81 @@
+{
+ "schema_version": "study-design-v1",
+ "paper_id": "openalex:W2402700",
+ "input_source": "fulltext",
+ "model": "gemini:gemini-3.6-flash",
+ "prompt_hash": "05cfa3e46af6",
+ "fields": {
+  "population": {
+   "value": "Twitter users who report being diagnosed with clinical depression",
+   "source_sentence": "We first employ crowdsourcing to compile a set of Twitter users who report being diagnosed with clinical depression, based on a standard psychometric instrument.",
+   "status": "reported",
+   "note": null
+  },
+  "design": {
+   "value": "case-control",
+   "source_sentence": "Two classes of users were constructed in this manner: an MDD positive class of 171 users scoring high for depression; and negative class of 305 users: ones with little or no signs of the condition.",
+   "status": "reported",
+   "note": null
+  },
+  "sample_size": {
+   "value": 476,
+   "source_sentence": "In our final dataset of 476 users, we used the responses to the CES-D questionnaires as our primary depression level estimation tool.",
+   "status": "reported",
+   "note": null
+  },
+  "follow_up": {
+   "value": "1 year",
+   "source_sentence": "Depending on the depression onset date of each of the users in the positive class, we collected all of their Twitter posts in the past one year, dating back from the reported depression onset.",
+   "status": "reported",
+   "note": null
+  },
+  "exposure_or_intervention": {
+   "value": "behavioral attributes measured from social media postings over the year preceding depression onset",
+   "source_sentence": "Through their social media postings over a year preceding the onset of depression, we measure behavioral attributes relating to social engagement, emotion, language and linguistic styles, ego network, and mentions of antidepressant medications.",
+   "status": "reported",
+   "note": null
+  },
+  "outcome_definition": {
+   "value": "depression levels measured using the CES-D questionnaire",
+   "source_sentence": "We used the CES-D (Center for Epidemiologic Studies Depression Scale) 2 questionnaire as the primary tool to determine the depression levels of the crowdworkers.",
+   "status": "reported",
+   "note": null
+  },
+  "measurement": {
+   "value": "Twitter feed data collection and extraction of behavioral features",
+   "source_sentence": "For behavioral exploration and prediction, we collected data from the Twitter feeds of all users.",
+   "status": "reported",
+   "note": null
+  },
+  "datasets": {
+   "value": [],
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "result_direction": {
+   "value": "positive",
+   "source_sentence": "Our models show promise in predicting outcomes with an accuracy of 70% and precision of 0.74.",
+   "status": "reported",
+   "note": null
+  },
+  "data_availability": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "code_availability": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "preregistration": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  }
+ }
+}

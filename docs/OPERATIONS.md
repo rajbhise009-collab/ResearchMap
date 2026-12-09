@@ -35,7 +35,8 @@ validation test (tag `llm-cal-baseline-v1`).
   - while `console_spent_inr` is empty: ceiling − the ledger total
     (`data/spend_ledger.json`). The ledger rounds projections up, so this is
     conservative;
-  - once you fill in `console_spent_inr` and `console_spent_date`: ceiling −
+  - once you fill in `console_spent_inr` and `console_spent_date` (and, for a
+    reading taken mid-day, `console_spent_at` with the time): ceiling −
     console_spent_inr − ledger spend recorded after that date.
 - **Enforcement:** at call time, before every paid call, in every path
   (local, batch, Actions). A call that would cross it is refused.
@@ -54,8 +55,15 @@ validation test (tag `llm-cal-baseline-v1`).
   a brief, and a brief's cap does not apply to growth. A call tagged brief
   outside `brief_budget()` is refused. `python -m backend.app.extraction.money`
   prints `brief_cap_inr` and the spend by category.
+  **Measured cost (2026-12-09, two test briefs, batch, kept private):** ₹57.13
+  for 37 papers and ₹25.42 for 23 papers, about ₹1.40 a paper (model fees
+  only; thinking tokens are most of the output). A 40-paper brief costs about
+  ₹55-60. The figures are on /accuracy, computed from the ledger.
 - **Target:** `target_papers_per_run` (default 55) across all growing
-  libraries, split by fair rotation. A run that cannot afford its target, or
+  libraries, split by fair rotation in proportion to `library_weights`
+  (owner decision 2026-12-09: diet, social media and nudges 3 each,
+  ml-fairness 1; unlisted libraries 1; llm-calibration stays frozen; the
+  scope rule is unchanged). A run that cannot afford its target, or
   whose libraries run out of in-scope candidates, adds fewer papers. Its
   Issue says why ("Fewer papers than the target").
 - **Queued library:** built only when its extraction projection ×1.5 plus

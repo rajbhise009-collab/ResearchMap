@@ -1,0 +1,83 @@
+{
+ "schema_version": "study-design-v1",
+ "paper_id": "openalex:W3190969019",
+ "input_source": "fulltext",
+ "model": "gemini:gemini-3.6-flash",
+ "prompt_hash": "05cfa3e46af6",
+ "fields": {
+  "population": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": "the quoted sentence was not found in the paper text"
+  },
+  "design": {
+   "value": "randomized controlled trial",
+   "source_sentence": "We present two sequential randomized controlled trials (RCTs) that tackle this challenge with behavioral science insights.",
+   "status": "reported",
+   "note": null
+  },
+  "sample_size": {
+   "value": 113229,
+   "source_sentence": "Our early analysis includes 113,229 patients who were enrolled in the first RCT no later than February 23, 2021, excluding those who were below 18 years old, had scheduled the first-dose appointment at UCLA Health before 3pm PST on the first reminder date, or had obtained the first dose before their first reminder date according to their latest CAIR record (obtained on March 26, 2021).",
+   "status": "reported",
+   "note": null
+  },
+  "follow_up": {
+   "value": "4 weeks",
+   "source_sentence": "Our secondary outcome measure was whether patients got the first dose at UCLA Health within four weeks of the first reminder date.",
+   "status": "reported",
+   "note": null
+  },
+  "exposure_or_intervention": {
+   "value": "text message reminder encouraging patients to schedule a vaccination appointment",
+   "source_sentence": "We randomly assigned patients at a 4:1 ratio to either the Text Message Arm, where patients received a text message at 3pm PST on the first reminder date encouraging them to schedule a vaccination appointment, or a Holdout arm with no text message.",
+   "status": "reported",
+   "note": null
+  },
+  "outcome_definition": {
+   "value": "scheduling a first-dose COVID-19 vaccination appointment at UCLA Health within six days",
+   "source_sentence": "Our primary outcome measure was whether patients scheduled the first-dose appointment at UCLA Health within six days (from 3pm PST on the first reminder date to 11:59pm PST on the fifth ensuing day).",
+   "status": "reported",
+   "note": null
+  },
+  "measurement": {
+   "value": "not reported",
+   "source_sentence": "not reported",
+   "status": "not reported",
+   "note": null
+  },
+  "datasets": {
+   "value": [
+    "California Immunization Registry (CAIR)"
+   ],
+   "source_sentence": "On the first weekday following the initial invitation (hereafter, the first reminder date), patients were enrolled in the first RCT if they (1) had a mobile phone number or SMS capable phone number at UCLA Health and (2) had not scheduled a (first dose) COVID-19 vaccination appointment at UCLA Health or obtained the first dose anywhere as recorded by the California Immunization Registry (CAIR) as of the day before the first reminder date.",
+   "status": "reported",
+   "note": null
+  },
+  "result_direction": {
+   "value": "positive",
+   "source_sentence": "In the first RCT, text messages designed to make vaccination salient and easy to schedule boost appointment and vaccination rates by 86% and 26%, respectively.",
+   "status": "reported",
+   "note": null
+  },
+  "data_availability": {
+   "value": "online experiments and survey data available on OSF; RCT data provided by UCLA Health contains protected health information",
+   "source_sentence": "Data about our online experiments and survey are available at: https://osf.io/qn8hr/?view_only=cf7b2bc590054aee8c4a2bae99ef20c5.",
+   "status": "reported",
+   "note": null
+  },
+  "code_availability": {
+   "value": "available on OSF",
+   "source_sentence": "The code to replicate the analyses and figures in the manuscript and Supplementary Information is available at: https://osf.io/qn8hr/?view_only=cf7b2bc590054aee8c4a2bae99ef20c5.",
+   "status": "reported",
+   "note": null
+  },
+  "preregistration": {
+   "value": "registered at ClinicalTrials.gov (NCT04800965 and NCT04801524)",
+   "source_sentence": "We conducted two RCTs with UCLA Health (clinicaltrials.gov numbers: NCT04800965 and NCT04801524).",
+   "status": "reported",
+   "note": null
+  }
+ }
+}

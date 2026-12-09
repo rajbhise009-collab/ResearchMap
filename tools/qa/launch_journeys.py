@@ -8,7 +8,11 @@ Serves frontend/out on :8818 when no BASE is given. Checks: every page loads
 error; the nav and the research-preview label; question filters; search (a
 real question, an out-of-library refusal, a distress message with no
 results); BibTeX and RIS downloads on a question record; the brief's print
-button; visible keyboard focus. Example pages come from the shipped JSON.
+button; visible keyboard focus. Without JavaScript: a library, a question
+record, a paper and a result page show their full content (no loading
+state). Home: highlight cards, library pills, the request link (mailto);
+compact caveats open on tap; copy-link and "Copy as Markdown" present.
+Example pages come from the shipped JSON.
 """
 from __future__ import annotations
 
@@ -33,6 +37,7 @@ def rec(ok: bool, label: str, detail: str = "") -> None:
 
 def pages() -> list[tuple[str, str]]:
     out = [("home", "/"), ("libraries", "/library/"), ("library diet", "/library/?lib=diet-and-mortality"),
+           ("library page nudges", "/library/nudge-effectiveness/"),
            ("questions", "/questions/"), ("accuracy", "/accuracy/"), ("briefs", "/briefs/"), ("matrix", "/matrix/"),
            ("method", "/method/"), ("about", "/about/"), ("gaps", "/gaps/"), ("papers", "/papers/")]
     recs = json.loads((DATA / "questions" / "index.json").read_text())["items"]
@@ -120,6 +125,29 @@ def run(base: str, engines: list[str]) -> None:
                     except Exception as e:  # noqa: BLE001
                         rec(False, f"{tag} record export .{ext} downloads", type(e).__name__)
                 rec(pg.get_by_role("button", name="Print or save as PDF").count() == 1, f"{tag} record has print / PDF")
+                rec(pg.get_by_role("button", name="Copy as Markdown").count() == 1, f"{tag} record has Copy as Markdown")
+                rec(pg.locator("a.copy-link").count() >= 1, f"{tag} record has a copy-link control")
+                # home: highlight cards, library pills, request link
+                pg.goto(base + "/", wait_until="networkidle")
+                n_cards = pg.locator(".highlight-card").count()
+                rec(3 <= n_cards <= 4, f"{tag} home: 3-4 highlight cards", str(n_cards))
+                rec(pg.locator(".lib-pill").count() == len(json.loads((DATA / "libraries.json").read_text())["libraries"]),
+                    f"{tag} home: one pill per library")
+                href = pg.locator("a.request-link").first.get_attribute("href") or ""
+                rec(href.startswith("mailto:contact@research-map.com?subject=") and "body=" in href,
+                    f"{tag} home: request link opens a prefilled email")
+                # compact caveat opens on tap; the health note stays visible
+                ao = next((w for w in (json.loads((DATA / "library" / "diet-and-mortality" / "papers.json").read_text())["items"])
+                           if w.get("abstract_only")), None)
+                if ao:
+                    pg.goto(base + f"/paper/{ao['wid']}/", wait_until="networkidle")
+                    cav = pg.locator("details.caveat-compact").first
+                    closed = cav.get_attribute("open") is None
+                    cav.locator("summary").click()
+                    pg.wait_for_timeout(200)
+                    rec(closed and cav.get_attribute("open") is not None and cav.locator(".cav-text").is_visible(),
+                        f"{tag} caveat: compact label opens on tap")
+                    rec(pg.locator(".not-advice").first.is_visible(), f"{tag} caveat: health note stays visible")
                 if dev == "desktop":
                     pg.goto(base + "/", wait_until="networkidle")
                     focus_ok = True
@@ -133,6 +161,20 @@ def run(base: str, engines: list[str]) -> None:
                             focus_ok = False
                     rec(focus_ok, f"{tag} keyboard focus is visible on the first tab stops")
                 ctx.close()
+                # without JavaScript: full content, no loading state
+                njs = browser.new_context(**opts, java_script_enabled=False)
+                pg = njs.new_page()
+                recs = json.loads((DATA / "questions" / "index.json").read_text())["items"]
+                r0 = next(x for x in recs if x["status"] == "listed" and x["result_path"])
+                wid = json.loads((DATA / "library" / "diet-and-mortality" / "papers.json").read_text())["items"][0]["wid"]
+                for kind, path in (("library", "/library/diet-and-mortality/"), ("question record", f"/q/{r0['qid']}/"),
+                                   ("paper", f"/paper/{wid}/"), ("result", r0["result_path"])):
+                    pg.goto(base + path, wait_until="load")
+                    body = pg.locator("main").first.inner_text() if pg.locator("main").count() else pg.inner_text("body")
+                    h1 = pg.locator("h1").first.inner_text().strip() if pg.locator("h1").count() else ""
+                    rec(bool(h1) and "Loading" not in body and len(body) > 400,
+                        f"{tag} no JavaScript: {kind} page shows its full content", f"h1 {h1[:40]!r}, {len(body)} chars")
+                njs.close()
             browser.close()
 
 

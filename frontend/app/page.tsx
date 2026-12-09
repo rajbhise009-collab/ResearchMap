@@ -7,6 +7,17 @@ import LibraryScopedHero from "./components/LibraryScopedHero";
 import StatusLine from "./components/StatusLine";
 import { pageMeta } from "../lib/meta";
 import { site } from "../lib/site";
+import RequestLink from "./components/RequestLink";
+import fs from "fs";
+import path from "path";
+
+interface Highlight { slot: string; label: string; qid: string; kind: "open question" | "disagreement" | "limitation"; library: string; title: string;
+                      verdict: string | null; status: "listed" | "no longer listed"; first_seen: string | null; events: number }
+/** Cards picked by code in rotation (backend/app/api/highlights.py), a new draw each weekly run. */
+function highlights(): Highlight[] {
+  const f = path.join(process.cwd(), "public", "data", "highlights.json");
+  return fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")).items as Highlight[]) : [];
+}
 
 const PROMISE = "Is this research question still open, where do studies disagree, and why?";
 
@@ -36,6 +47,8 @@ export default function Landing() {
   const papers = facts.reduce((n, f) => n + f.papers, 0);
   const updated = facts.map((f) => f.built).filter(Boolean).sort().slice(-1)[0];
   const exLib = ex ? libs.find((l) => l.slug === ex.library) : null;
+  const cards = highlights().filter((h) => h.qid !== ex?.qid).slice(0, 4);
+  const libOf = (slug: string) => libs.find((l) => l.slug === slug);
   return (
     <>
       <LibraryScopedHero promise={PROMISE} tagline={lang.ui.tagline} qualifier={lang.ui.headline_qualifier} facts={facts}>
@@ -65,6 +78,40 @@ export default function Landing() {
           </div>
         )}
 
+        <nav className="lib-pills" aria-label="The libraries">
+          {libs.map((l) => {
+            const f = facts.find((x) => x.slug === l.slug);
+            return (
+              <Link key={l.slug} href={`/library/${l.slug}/`} className="lib-pill">
+                {l.short_name || l.name} <span className="tnum">{(f?.papers ?? l.n_papers).toLocaleString("en")}</span>
+                <span className="sr-only"> papers</span>
+              </Link>
+            );
+          })}
+        </nav>
+
+        {cards.length > 0 && (
+          <section className="highlights" aria-labelledby="highlights-h">
+            <h2 id="highlights-h" className="section-eyebrow">From the libraries this week</h2>
+            <p className="small muted">Picked by code in rotation from the question records, a new set each weekly
+              update. Not a ranking.</p>
+            <ul className="highlight-cards">
+              {cards.map((c) => {
+                const l = libOf(c.library);
+                return (
+                  <li key={c.qid} className="highlight-card">
+                    <div className="eyebrow">{c.label} · {l?.short_name || l?.name}</div>
+                    <h3><Link href={`/q/${c.qid}/`}>{plain(c.title)}</Link></h3>
+                    <StatusLine status={statusOf(c)} />
+                    {l?.not_advice_note && <p className="hl-note small">{l.not_advice_note.split(/(?<=\.)\s/)[0]}</p>}
+                    <p className="small muted">First seen {longDate(c.first_seen)} · record {c.qid}</p>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        )}
+
         <nav className="ways-in" aria-label="Three ways in">
           <a href="#ask-input"><strong>Search a question</strong><span>Type your question; we show what the library holds on it, or say plainly that it holds nothing.</span></a>
           <Link href="/library/"><strong>Browse the libraries</strong><span>{libs.length} subjects, what each holds, and what changed.</span></Link>
@@ -72,6 +119,8 @@ export default function Landing() {
             ? <Link href={`/briefs/${brief.slug}/`}><strong>See a sample brief</strong><span>A proposal check on one question: {brief.question}</span></Link>
             : <Link href="/briefs/"><strong>See a sample brief</strong><span>A proposal check on one question.</span></Link>}
         </nav>
+
+        <RequestLink context="home page" />
       </section>
     </>
   );

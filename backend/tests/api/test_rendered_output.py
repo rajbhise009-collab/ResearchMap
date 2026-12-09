@@ -33,6 +33,10 @@ def visible_text(html: str) -> str:
     values developer mode reveals, so it is excluded here."""
     s = re.sub(r"<script.*?</script>", " ", html, flags=re.S | re.I)
     s = re.sub(r"<style.*?</style>", " ", s, flags=re.S | re.I)
+    # A paper's own words (marked data-from-paper: its title, abstract,
+    # claims, limitations, methods) are its terminology, not our copy: a paper
+    # may well say "trust score". Our own text around them is still checked.
+    s = re.sub(r'<(span|blockquote|p|q)\b[^>]*\bdata-from-paper=""[^>]*>.*?</\1>', " ", s, flags=re.S)
     s = re.sub(r"<[^>]+>", " ", s)
     # Entities must be decoded or "What&#x27;s uncertain" would never match
     # the copy it was rendered from.
@@ -217,3 +221,11 @@ def test_landing_page_leads_with_a_question_not_a_dashboard(pages):
     assert "manifest" not in home.lower()
     assert "per-scorer" not in home.lower()
     assert "yield" not in home.lower()
+
+
+def test_visible_text_skips_only_text_marked_as_the_papers_own():
+    html = ('<p>Our scorer said so.</p><p data-from-paper="">The paper reports a trust score.</p>'
+            '<li><span data-from-paper="">A manifest variable.</span></li><span>raw manifest</span>')
+    t = visible_text(html).lower()
+    assert "scorer" in t and "raw manifest" in t                   # our copy is still checked
+    assert "trust score" not in t and "manifest variable" not in t

@@ -3,6 +3,7 @@ import "../../components/launch.css";
 import PrintButton from "../../components/PrintButton";
 import { recordForResult } from "../../../lib/records";
 import Link from "next/link";
+import CopyLink from "../../components/CopyLink";
 import type { Metadata } from "next";
 import { getBrief, getBriefs, getLibraryMatrix } from "../../../lib/briefs";
 import EvidenceMatrix, { restrict, type MatrixData } from "../../components/EvidenceMatrix";
@@ -66,6 +67,7 @@ export default function BriefPage({ params }: { params: { slug: string } }) {
                   {recordForResult(r.slug) && (
                     <span className="small"> · <Link href={`/q/${recordForResult(r.slug)}/`}>the claims and sentences behind it</Link></span>
                   )}
+                  <span className="small"> · <CopyLink path={`/gap/${r.slug}/`} /></span>
                 </li>
               ))}
             </ul>

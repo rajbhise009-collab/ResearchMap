@@ -5,10 +5,11 @@
 // may contain this wid.
 
 import Link from "next/link";
-import { Tag } from "../../components/plain";
+import { Tag, Caveat } from "../../components/plain";
+import { plain } from "../../../lib/plainIds";
 import { DevKV, DevJSON } from "../../components/DevMode";
 import GapSidebar from "../../gap/[slug]/GapSidebar";
-import { useLibraryData, LibrarySwitchNotice } from "../../components/useLibraryData";
+import { useLibraryData, LibrarySwitchNotice, type InitialLibraryData } from "../../components/useLibraryData";
 import NotFoundBody from "../../components/NotFoundBody";
 import { site } from "../../../lib/site";
 import { PaperExport } from "../../components/CiteExport";
@@ -18,12 +19,13 @@ import { LoadingCards, LoadError } from "../../components/States";
 
 const wid = (pid: string) => pid.split(":").pop() as string;
 
-export default function PaperDetailClient({ wid: routeWid, lang, owners }: {
+export default function PaperDetailClient({ wid: routeWid, lang, owners, initial }: {
   wid: string;
   lang: LanguagePack;
   owners: string[];
+  initial?: InitialLibraryData<PaperDetail> | null;
 }) {
-  const res = useLibraryData<PaperDetail>(`paper/${routeWid}.json`, owners);
+  const res = useLibraryData<PaperDetail>(`paper/${routeWid}.json`, owners, initial);
 
   if (res.state === "loading") {
     return <LoadingCards label="Loading the paper…" detail />;
@@ -77,7 +79,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners }: {
             <span className="sep" aria-hidden>·</span>
             <span className="small muted">{res.library.short_name}</span>
           </div>
-          <h1>{p.title}</h1>
+          <h1><span data-from-paper="">{p.title}</span></h1>
           {p.doi && (
             <p className="subtitle">
               <a href={doiUrl(p.doi) ?? undefined} target="_blank" rel="noopener noreferrer">
@@ -88,16 +90,13 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners }: {
         </header>
 
         {p.abstract_only && (
-          <div className="caveat">
-            <span className="cav-label">{c.fidelity.label}</span>
-            {c.fidelity.text}
-          </div>
+          <Caveat label={c.fidelity.label}>{c.fidelity.text}</Caveat>
         )}
 
         {p.abstract && (
           <section id="summary" className="block">
             <h2>Summary</h2>
-            <p>{p.abstract}</p>
+            <p data-from-paper="">{plain(p.abstract)}</p>
           </section>
         )}
 
@@ -105,7 +104,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners }: {
           <h2>{c.claims_label}</h2>
           {p.claims.length ? (
             <ul className="quote-list">
-              {p.claims.map((x) => <li key={x.id}>{x.text}</li>)}
+              {p.claims.map((x) => <li key={x.id}><span data-from-paper="">{plain(x.text)}</span></li>)}
             </ul>
           ) : <p className="muted">{c.no_claims}</p>}
         </section>
@@ -114,7 +113,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners }: {
           <h2>{c.limitations_label}</h2>
           {ownLimits.length ? (
             <ul className="quote-list">
-              {ownLimits.map((x) => <li key={x.id}>{x.text}</li>)}
+              {ownLimits.map((x) => <li key={x.id}><span data-from-paper="">{plain(x.text)}</span></li>)}
             </ul>
           ) : <p className="muted">{c.no_limitations}</p>}
           {priorLimits.length > 0 && (
@@ -123,7 +122,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners }: {
                 And what they said didn&apos;t work in earlier research
               </p>
               <ul className="quote-list">
-                {priorLimits.map((x) => <li key={x.id}>{x.text}</li>)}
+                {priorLimits.map((x) => <li key={x.id}><span data-from-paper="">{plain(x.text)}</span></li>)}
               </ul>
             </>
           )}
@@ -133,7 +132,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners }: {
           <h2>{c.future_work_label}</h2>
           {p.future_work.length ? (
             <ul className="quote-list">
-              {p.future_work.map((x) => <li key={x.id}>{x.text}</li>)}
+              {p.future_work.map((x) => <li key={x.id}><span data-from-paper="">{plain(x.text)}</span></li>)}
             </ul>
           ) : <p className="muted">{c.no_future_work}</p>}
         </section>
@@ -144,8 +143,8 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners }: {
             <ul className="quote-list">
               {p.methodologies.map((m) => (
                 <li key={m.id}>
-                  <strong>{m.name}</strong>
-                  {m.description && <><br />{m.description}</>}
+                  <span data-from-paper=""><strong>{m.name}</strong>
+                  {m.description && <><br />{m.description}</>}</span>
                 </li>
               ))}
             </ul>
@@ -162,7 +161,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners }: {
                   <div className="paper-line" key={`c-${x.paper_id}`}>
                     <span className="t">
                       <Link href={`/paper/${wid(x.paper_id)}/${librarySuffix}`}>
-                        {x.title ?? x.paper_id}
+                        {x.title ?? wid(x.paper_id)}
                       </Link>
                     </span>
                   </div>
@@ -178,7 +177,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners }: {
                   <div className="paper-line" key={`b-${x.paper_id}`}>
                     <span className="t">
                       <Link href={`/paper/${wid(x.paper_id)}/${librarySuffix}`}>
-                        {x.title ?? x.paper_id}
+                        {x.title ?? wid(x.paper_id)}
                       </Link>
                     </span>
                   </div>

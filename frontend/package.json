@@ -5,7 +5,7 @@
   "scripts": {
     "snapshot": "python3 -m backend.app.api.export",
     "dev": "next dev",
-    "build": "node scripts/consistency.mjs && next build && node scripts/consistency.mjs --built",
+    "build": "node scripts/consistency.mjs && next build && node scripts/consistency.mjs --built && node scripts/nojs-check.mjs",
     "start": "next start",
     "export": "next build",
     "typecheck": "tsc --noEmit",
