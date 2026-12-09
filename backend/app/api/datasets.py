@@ -1,6 +1,8 @@
 """Shared-data counts: "N papers, M distinct datasets" per library, with the
 papers per dataset, from the dataset or cohort names the extraction recorded
-(methodologies[].datasets; later also study-design-v1 `datasets`).
+(methodologies[].datasets) and, where the study-design pass ran, the names
+in study-design v1 `datasets` (status "reported": the model quoted the
+sentence and code checked the quote against the paper text).
 
   python -m backend.app.api.datasets    # writes frontend/public/data/library/<slug>/datasets.json
 
@@ -22,6 +24,7 @@ from pathlib import Path
 from backend.app.config import REPO_ROOT
 
 PUB = REPO_ROOT / "frontend" / "public" / "data"
+STUDYDESIGN = REPO_ROOT / "data" / "studydesign"
 SEARCH_SOURCES = {"pubmed", "medline", "embase", "scopus", "web of science", "psycinfo", "cinahl", "google scholar",
                   "cochrane library", "cochrane central register of controlled trials", "central", "eric",
                   "ieee xplore", "acm digital library", "arxiv", "dblp", "semantic scholar", "openalex",
@@ -44,7 +47,20 @@ def _libs() -> list[tuple[str, Path]]:
             for l in libs]
 
 
-def library(d: Path) -> dict:
+def studydesign_names(slug: str | None, wid: str, root: Path | None = None) -> set[str]:
+    """Dataset names from the paper's study-design record, if it has one."""
+    if not slug:
+        return set()
+    f = (root or STUDYDESIGN) / slug / f"{wid}.json"
+    if not f.exists():
+        return set()
+    ds = (json.loads(f.read_text()).get("fields") or {}).get("datasets") or {}
+    if ds.get("status") != "reported":
+        return set()
+    return {x.strip() for x in ds.get("value") or [] if isinstance(x, str) and x.strip()}
+
+
+def library(d: Path, slug: str | None = None, sd_root: Path | None = None) -> dict:
     groups: dict[str, dict] = defaultdict(lambda: {"variants": defaultdict(int), "papers": set()})
     sources: dict[str, set] = defaultdict(set)
     described: set = set()
@@ -54,6 +70,7 @@ def library(d: Path) -> dict:
         papers += 1
         wid = p.get("wid") or f.stem
         names = {x.strip() for m in p.get("methodologies") or [] for x in m.get("datasets") or [] if x and x.strip()}
+        names |= studydesign_names(slug, wid, sd_root)
         got = False
         for n in names:
             k = key(n)
@@ -80,14 +97,15 @@ def library(d: Path) -> dict:
             "shared_datasets": sum(1 for r in rows if len(r["papers"]) > 1), "datasets": rows,
             "search_sources": [{"name": k, "papers": sorted(v)} for k, v in sorted(sources.items())],
             "papers_describing_an_unnamed_sample": len(described),
-            "note": "Dataset and cohort names as the extraction recorded them, grouped by spelling only. "
+            "note": "Dataset and cohort names as the extraction recorded them (and, where it ran, the "
+                    "study-design pass), grouped by spelling only. "
                     "Literature databases used to find papers are listed separately, and descriptions of a "
                     "sample (not a name) are left out; neither is counted."}
 
 
 def main() -> int:
     for slug, d in _libs():
-        out = library(d)
+        out = library(d, slug)
         (d / "datasets.json").write_text(json.dumps(out, ensure_ascii=False))
         print(f"{slug}: {out['papers']} papers, {out['distinct_datasets']} distinct datasets "
               f"({out['shared_datasets']} used by more than one paper)")

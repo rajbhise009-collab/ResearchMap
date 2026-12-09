@@ -63,6 +63,20 @@ def test_dataset_names_group_by_spelling_only_and_search_sources_are_not_counted
     assert D.key("PubMed") in D.SEARCH_SOURCES
     for slug, d in D._libs():
         got = json.loads((d / "datasets.json").read_text())
-        assert got == json.loads(json.dumps(D.library(d))), slug        # current
+        assert got == json.loads(json.dumps(D.library(d, slug))), slug  # current
         assert got["distinct_datasets"] == len(got["datasets"])
         assert not any(r["key"] in D.SEARCH_SOURCES for r in got["datasets"])
+
+
+def test_study_design_dataset_names_count_only_when_reported(tmp_path):
+    lib = tmp_path / "lib"
+    (lib / "paper").mkdir(parents=True)
+    sd = tmp_path / "sd" / "x"
+    sd.mkdir(parents=True)
+    for wid, meth in (("W1", ["UK Biobank"]), ("W2", []), ("W3", [])):
+        (lib / "paper" / f"{wid}.json").write_text(json.dumps({"wid": wid, "methodologies": [{"datasets": meth}]}))
+    (sd / "W2.json").write_text(json.dumps({"fields": {"datasets": {"status": "reported", "value": ["UK Biobank (UKB)"]}}}))
+    (sd / "W3.json").write_text(json.dumps({"fields": {"datasets": {"status": "not reported", "value": ["UK Biobank"]}}}))
+    got = D.library(lib, "x", sd_root=tmp_path / "sd")
+    assert got["shared_datasets"] == 1 and got["datasets"][0]["papers"] == ["W1", "W2"]   # W3 not reported: not counted
+    assert D.library(lib)["shared_datasets"] == 0                                         # without study designs
