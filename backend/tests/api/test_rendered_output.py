@@ -231,14 +231,16 @@ def test_visible_text_skips_only_text_marked_as_the_papers_own():
     assert "trust score" not in t and "manifest variable" not in t
 
 
-def test_every_page_title_in_the_build_is_unique():
-    """Two pages must never share a <title> (search results, tabs and shares
-    would be indistinguishable). Weekly run 2026-12-09-2 built two unlisted
-    ML fairness results whose clipped titles matched: the collision check
-    only looked at listed results. It now covers every built result page."""
+def test_every_result_page_title_in_the_build_is_unique():
+    """Two result pages must never share a <title> (search results, tabs and
+    shares would be indistinguishable). Weekly run 2026-12-09-2 built two
+    unlisted ML fairness results whose clipped titles matched: the collision
+    check only looked at listed results. It now covers every built result
+    page. (Paper pages carry the paper's own title; the QA journey checks
+    every page's title on the real build.)"""
     seen: dict[str, str] = {}
     dups = []
-    for f in sorted(OUT.rglob("index.html")):
+    for f in sorted((OUT / "gap").rglob("index.html")):
         m = re.search(r"<title>(.*?)</title>", f.read_text(errors="ignore"), re.S)
         if not m:
             continue
