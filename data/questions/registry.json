@@ -209,6 +209,22 @@
     "listed": true
    }
   },
+  "dis:social-media-teen-mental-health:openalex:W1994045792|openalex:W2028677680|8daa73be1aea": {
+   "qid": "QF4KGCRN",
+   "first_seen": "2026-12-09",
+   "state": {
+    "library": "social-media-teen-mental-health",
+    "kind": "disagreement",
+    "slug": "opp-contra-social-media-teen-mental-health-10-openalex-w1994045792-openalex-w2028677680",
+    "title": "Two papers disagree on the finding. (No hand-audit recorded for this pair)",
+    "papers": [
+     "W1994045792",
+     "W2028677680"
+    ],
+    "verdict": "unaudited",
+    "listed": true
+   }
+  },
   "dis:social-media-teen-mental-health:openalex:W1994045792|openalex:W2944221730|f4b68a7f923e": {
    "qid": "Q6NKNJQK",
    "first_seen": "2026-10-09",
@@ -222,6 +238,22 @@
      "W2944221730"
     ],
     "verdict": "artifact",
+    "listed": true
+   }
+  },
+  "dis:social-media-teen-mental-health:openalex:W2028677680|openalex:W2549950368|bf3cdf5323fd": {
+   "qid": "QQ6JOZVV",
+   "first_seen": "2026-12-09",
+   "state": {
+    "library": "social-media-teen-mental-health",
+    "kind": "disagreement",
+    "slug": "opp-contra-social-media-teen-mental-health-11-openalex-w2028677680-openalex-w2549950368",
+    "title": "Two papers disagree on the finding. (No hand-audit recorded for this pair)",
+    "papers": [
+     "W2028677680",
+     "W2549950368"
+    ],
+    "verdict": "unaudited",
     "listed": true
    }
   },
@@ -321,7 +353,7 @@
      "W7220978122"
     ],
     "verdict": null,
-    "listed": true
+    "listed": false
    }
   },
   "fw:openalex:W1683496648:f1": {
@@ -435,7 +467,8 @@
     "papers": [
      "W2064137374",
      "W2109129984",
-     "W2787107952"
+     "W2787107952",
+     "W7242642669"
     ],
     "verdict": null,
     "listed": true
@@ -653,6 +686,21 @@
     "kind": "open question",
     "slug": "opp-social-media-teen-mental-health-orphan-openalex-w2121693378-f2",
     "title": "Develop and apply standardized, validated measures to assess help-seeking behavior, intentions, and client satisfaction in e-mental health evaluations.",
+    "papers": [
+     "W2121693378"
+    ],
+    "verdict": null,
+    "listed": true
+   }
+  },
+  "fw:openalex:W2121693378:f3": {
+   "qid": "Q4WRS7UT",
+   "first_seen": "2026-12-09",
+   "state": {
+    "library": "social-media-teen-mental-health",
+    "kind": "open question",
+    "slug": "opp-social-media-teen-mental-health-orphan-openalex-w2121693378-f3",
+    "title": "Design and evaluate specifically tailored online mental health services for young men to improve their engagement and help-seeking rates.",
     "papers": [
      "W2121693378"
     ],
@@ -1947,6 +1995,21 @@
     "listed": true
    }
   },
+  "fw:openalex:W3136620301:f2": {
+   "qid": "QDBZZGVO",
+   "first_seen": "2026-12-09",
+   "state": {
+    "library": "ml-fairness",
+    "kind": "open question",
+    "slug": "opp-ml-fairness-orphan-openalex-w3136620301-f2",
+    "title": "Develop and validate multi-dimensional measurement scales specifically designed for measuring fairness perceptions of ADM systems.",
+    "papers": [
+     "W3136620301"
+    ],
+    "verdict": null,
+    "listed": true
+   }
+  },
   "fw:openalex:W3159960173:f1": {
    "qid": "QBLOFN43",
    "first_seen": "2026-10-09",
@@ -1972,6 +2035,22 @@
     "title": "Expand research using machine learning for algorithmic fairness and estimation of heterogeneous treatment effects in social epidemiology.",
     "papers": [
      "W3167179910"
+    ],
+    "verdict": null,
+    "listed": true
+   }
+  },
+  "fw:openalex:W3182583425:f1": {
+   "qid": "QKAGZNJ4",
+   "first_seen": "2026-12-09",
+   "state": {
+    "library": "nudge-effectiveness",
+    "kind": "open question",
+    "slug": "opp-nudge-effectiveness-orphan-openalex-w3182583425-f1",
+    "title": "Investigate to what extent the preservation of effectiveness under transparent disclosure applies to nudges other than default options.",
+    "papers": [
+     "W3182583425",
+     "W7235835293"
     ],
     "verdict": null,
     "listed": true
@@ -2164,6 +2243,7 @@
     "title": "Investigate how manipulating the amount and form of explanations provided by whitebox AI systems enhances or diminishes informational and interactional justice perceptions.",
     "papers": [
      "W4210708600",
+     "W7212261352",
      "W7221350550"
     ],
     "verdict": null,
@@ -2462,6 +2542,21 @@
      "W4386712902",
      "W7221350550",
      "W7238865382"
+    ],
+    "verdict": null,
+    "listed": true
+   }
+  },
+  "fw:openalex:W4289438483:f2": {
+   "qid": "QP432QQG",
+   "first_seen": "2026-12-09",
+   "state": {
+    "library": "ml-fairness",
+    "kind": "open question",
+    "slug": "opp-ml-fairness-orphan-openalex-w4289438483-f2",
+    "title": "Extend the variety of types of explanations offered and create guidance for practitioners on when specific explanation types are most appropriate.",
+    "papers": [
+     "W2974817986"
     ],
     "verdict": null,
     "listed": true
@@ -3564,11 +3659,13 @@
     "library": "diet-and-mortality",
     "kind": "limitation",
     "slug": "opp-diet-and-mortality-persist-residual-confounding",
-    "title": "3 separate teams ran into the same wall: residual confounding",
+    "title": "5 separate teams ran into the same wall: residual confounding",
     "papers": [
      "W2122520859",
      "W2946931470",
-     "W4392600894"
+     "W4392600894",
+     "W7242473034",
+     "W7242642669"
     ],
     "verdict": null,
     "listed": true
@@ -3581,12 +3678,14 @@
     "library": "diet-and-mortality",
     "kind": "limitation",
     "slug": "opp-diet-and-mortality-persist-small-sample-size",
-    "title": "4 separate teams ran into the same wall: tested on too few examples",
+    "title": "6 separate teams ran into the same wall: tested on too few examples",
     "papers": [
      "W2127264189",
      "W2315875886",
      "W2323151514",
-     "W2589088833"
+     "W2589088833",
+     "W7242473034",
+     "W7242642669"
     ],
     "verdict": null,
     "listed": true
@@ -3677,6 +3776,23 @@
      "W7134956781",
      "W7222007007",
      "W7223247033"
+    ],
+    "verdict": null,
+    "listed": true
+   }
+  },
+  "lim:social-media-teen-mental-health:sample-representativeness": {
+   "qid": "Q34AUNEW",
+   "first_seen": "2026-12-09",
+   "state": {
+    "library": "social-media-teen-mental-health",
+    "kind": "limitation",
+    "slug": "opp-social-media-teen-mental-health-persist-sample-representativeness",
+    "title": "3 separate teams ran into the same wall: sample representativeness",
+    "papers": [
+     "W2623779865",
+     "W2625284073",
+     "W3023645215"
     ],
     "verdict": null,
     "listed": true
