@@ -21,7 +21,7 @@ FX: 1 USD = ₹84.
 | LLM calibration | `llm-calibration` | 113 | 100 | 13 | 67 (59%) | 113 of 113 |
 | Diet & mortality | `diet-and-mortality` | 109 | 76 | 33 | 18 (17%) | 109 of 109 |
 | ML fairness | `ml-fairness` | 123 | 123 | 0 | 62 (50%) | 123 of 123 |
-| Nudges | `nudge-effectiveness` | 49 | 42 | 7 | 14 (29%) | 49 of 49 |
+| Nudges | `nudge-effectiveness` | 50 | 43 | 7 | 14 (28%) | 50 of 50 |
 | Social media & teens | `social-media-teen-mental-health` | 117 | 85 | 32 | 28 (24%) | 116 of 117 |
 <!-- /gen:corpus -->
 
@@ -38,7 +38,7 @@ coverage.
 | LLM calibration (frozen 2026-07; threshold 0.78, cap 10) | 437 | 437 | 2 | 0 | — | — |
 | Diet & mortality (threshold 0.80, cap 2) | 171 | 171 | 10 | 5 | 2 | 3 |
 | ML fairness (threshold 0.80, cap 2) | 95 | 95 | 0 | 0 | — | — |
-| Nudges (threshold 0.80, cap 2) | 27 | 27 | 0 | 0 | — | — |
+| Nudges (threshold 0.80, cap 2) | 28 | 28 | 0 | 0 | — | — |
 | Social media & teens (threshold 0.80, cap 2) | 253 | 253 | 9 | 2 | 3 | 1 |
 <!-- /gen:yield -->
 
@@ -277,7 +277,7 @@ killed mid-loop; the ledger entries in `data/spend_ledger.json` under
 | LLM calibration | 67 | 46 | 59% |
 | Diet & mortality | 18 | 91 | 17% |
 | ML fairness | 62 | 61 | 50% |
-| Nudges | 14 | 35 | 29% |
+| Nudges | 14 | 36 | 28% |
 | Social media & teens | 28 | 89 | 24% |
 <!-- /gen:fulltext -->
 
@@ -294,7 +294,7 @@ Gap-type raw counts from the extractions:
 |:--|--:|--:|--:|
 | Diet & mortality | 109 (18 full text) | 157 | 63 |
 | ML fairness | 123 (62 full text) | 296 | 188 |
-| Nudges | 49 (14 full text) | 90 | 57 |
+| Nudges | 50 (14 full text) | 91 | 57 |
 | Social media & teens | 116 (28 full text) | 176 | 122 |
 <!-- /gen:gap-types -->
 
@@ -310,6 +310,8 @@ edited.
 <!-- gen:spend -->
 | stage | entries | USD | INR |
 |:--|--:|--:|--:|
+| `brief_extract_test-2026-12-09-defaults` | 23 | $0.3027 | ₹25.42 |
+| `brief_extract_test-2026-12-09-social-media` | 37 | $0.6801 | ₹57.13 |
 | `contradiction_diet-and-mortality` | 267 | $0.8849 | ₹74.33 |
 | `contradiction_ml-fairness` | 218 | $0.6878 | ₹57.77 |
 | `contradiction_nudge-effectiveness` | 19 | $0.0269 | ₹2.26 |
@@ -330,23 +332,25 @@ edited.
 | `fw_match_social-media-teen-mental-health` | 206 | $0.3487 | ₹29.29 |
 | `grow_contradiction_diet-and-mortality` | 19 | $0.0470 | ₹3.95 |
 | `grow_contradiction_ml-fairness` | 4 | $0.0133 | ₹1.12 |
-| `grow_contradiction_nudge-effectiveness` | 8 | $0.0242 | ₹2.03 |
+| `grow_contradiction_nudge-effectiveness` | 9 | $0.0262 | ₹2.20 |
 | `grow_contradiction_social-media-teen-mental-health` | 101 | $0.2874 | ₹24.14 |
-| `grow_embed` | 63 | $0.0521 | ₹4.38 |
+| `grow_embed` | 64 | $0.0524 | ₹4.40 |
 | `grow_extract_diet-and-mortality_batch` | 12 | $0.1688 | ₹14.18 |
 | `grow_extract_ml-fairness_batch` | 25 | $0.5204 | ₹43.71 |
-| `grow_extract_nudge-effectiveness_batch` | 7 | $0.1188 | ₹9.98 |
+| `grow_extract_nudge-effectiveness_batch` | 8 | $0.1282 | ₹10.77 |
 | `grow_extract_social-media-teen-mental-health_batch` | 19 | $0.3225 | ₹27.09 |
 | `hedge_diet-and-mortality` | 200 | $0.3444 | ₹28.93 |
 | `hole_confirm_ml-fairness` | 39 | $0.0530 | ₹4.45 |
 | `hole_confirm_nudge-effectiveness` | 1 | $0.0011 | ₹0.09 |
 | `hole_confirm_social-media-teen-mental-health` | 2 | $0.0037 | ₹0.31 |
 | `studydesign_diet-and-mortality` | 89 | $2.1682 | ₹182.13 |
+| `studydesign_nudge-effectiveness` | 46 | $0.7367 | ₹61.88 |
+| `studydesign_social-media-teen-mental-health` | 98 | $1.4684 | ₹123.34 |
 | `unknown` | 200 | $0.0060 | ₹0.50 |
 | `validation_v1_embed` | 5 | $0.1351 | ₹11.35 |
-| **total (ledger, after corrections)** | 2446 | **$18.3514** | **₹1,541.52** |
-| ceiling (config/money.json: account total − safety buffer) |  |  | ₹1,450.00 |
-| remaining (money rule) |  |  | ₹257.87 |
+| **total (ledger, after corrections)** | 2653 | **$21.5508** | **₹1,810.27** |
+| ceiling (config/money.json: account total − safety buffer) |  |  | ₹1,950.00 |
+| remaining (money rule) |  |  | ₹481.25 |
 <!-- /gen:spend -->
 
 The project budgets against this ledger, which records more spend than

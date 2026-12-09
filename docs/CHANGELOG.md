@@ -2,6 +2,19 @@
 
 One entry per weekly growth run (newest first).
 
+## 2026-12-09
+
+- diet-and-mortality: 0 papers added
+- ml-fairness: 0 papers added
+- nudge-effectiveness: 1 papers added
+- social-media-teen-mental-health: 0 papers added
+- new library ego-depletion: waiting for money
+- diet-and-mortality: results shown 16 -> 16 (+0 new, -0 no longer shown); 0 flagged disagreements (not yet checked)
+- ml-fairness: results shown 70 -> 70 (+0 new, -0 no longer shown); 0 flagged disagreements (not yet checked)
+- nudge-effectiveness: results shown 10 -> 10 (+0 new, -0 no longer shown); 0 flagged disagreements (not yet checked)
+- social-media-teen-mental-health: results shown 35 -> 35 (+0 new, -0 no longer shown); 0 flagged disagreements (not yet checked)
+- spend recorded ₹0.98; remaining ₹481.25
+
 ## 2026-12-08 (republished grow/2026-12-07)
 
 - diet-and-mortality: results shown 15 -> 15 (+0 new, -0 no longer shown); 0 flagged disagreements (not yet checked)
