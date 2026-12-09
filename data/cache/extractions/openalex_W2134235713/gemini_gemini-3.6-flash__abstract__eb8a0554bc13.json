@@ -1,0 +1,103 @@
+{
+  "paper_id": "openalex:W2134235713",
+  "claims": [
+    {
+      "id": "openalex:W2134235713:c1",
+      "paper_id": "openalex:W2134235713",
+      "text": "Most people cope with retirement saving decisions by adopting simple heuristics or rules of thumb rather than calculating an optimal savings rate.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134235713:c2",
+      "paper_id": "openalex:W2134235713",
+      "text": "Retirement plan participants are slow to join advantageous plans.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134235713:c3",
+      "paper_id": "openalex:W2134235713",
+      "text": "Retirement plan participants make infrequent changes to their savings plans.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134235713:c4",
+      "paper_id": "openalex:W2134235713",
+      "text": "Retirement plan participants adopt naive diversification strategies when investing.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134235713:c5",
+      "paper_id": "openalex:W2134235713",
+      "text": "Small changes in plan design, sensible default options, and opportunities to automatically increase savings rates and rebalance portfolios serve as low-cost interventions to aid participant decision-making.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2134235713:e1",
+      "claim_id": "openalex:W2134235713:c1",
+      "description": "Even among economists, few spend much time calculating a personal optimal savings rate. Instead, most people cope by adopting simple heuristics, or rules of thumb.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2134235713:e2",
+      "claim_id": "openalex:W2134235713:c2",
+      "description": "Investors are relatively passive and slow to join advantageous plans.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2134235713:e3",
+      "claim_id": "openalex:W2134235713:c3",
+      "description": "Investors are relatively passive and make infrequent changes.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2134235713:e4",
+      "claim_id": "openalex:W2134235713:c4",
+      "description": "Investors adopt naive diversification strategies when making investment decisions.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2134235713:e5",
+      "claim_id": "openalex:W2134235713:c5",
+      "description": "Many effective ways to help participants are also the least costly interventions: namely, small changes in plan design, sensible default options, and opportunities to increase savings rates and rebalance portfolios automatically.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2134235713:m1",
+      "paper_id": "openalex:W2134235713",
+      "name": "Behavioral economic analysis of retirement savings decisions",
+      "description": "Investigation of the heuristics, biases, and decision-making processes of employees regarding retirement plan participation, contribution levels, and investment choices.",
+      "datasets": [],
+      "conditions": [
+        "employee retirement plan participation decisions",
+        "contribution rate determinations",
+        "asset allocation choices"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2134235713:l1",
+      "paper_id": "openalex:W2134235713",
+      "text": "Standard economic theories of saving implicitly assume that households possess the cognitive ability to solve dynamic optimization problems and the willpower to execute optimal plans, both of which are unrealistic assumptions.",
+      "normalized_category": "unrealistic-theoretical-assumptions",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-09T14:53:57.839864Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

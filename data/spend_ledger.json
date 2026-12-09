@@ -1,9 +1,9 @@
 {
-  "cap_inr": 1828.861317,
-  "cap_usd": 21.772158535714286,
+  "cap_inr": 1835.2001,
+  "cap_usd": 21.84762023809524,
   "fx_usd_to_inr": 84.0,
-  "cumulative_usd": 21.5391,
-  "cumulative_inr": 1809.2844,
+  "cumulative_usd": 21.5508135,
+  "cumulative_inr": 1810.268334,
   "entries": [
     {
       "ts": 1790650958.237036,
@@ -32427,6 +32427,46 @@
       "cost_inr": 1.133118,
       "category": "brief",
       "brief_id": "test-2026-12-09-defaults"
+    },
+    {
+      "ts": 1796828037.827351,
+      "stage": "grow_extract_nudge-effectiveness_batch",
+      "model": "gemini-3.6-flash",
+      "batch": true,
+      "prompt_tokens": 1595,
+      "candidates_tokens": 1262,
+      "thoughts_tokens": 921,
+      "billed_output_tokens": 2183,
+      "cost_usd": 0.0093825,
+      "cost_inr": 0.78813
+    },
+    {
+      "ts": 1796828039.778738,
+      "stage": "grow_embed",
+      "model": "gemini-embedding-001",
+      "batch": false,
+      "prompt_tokens": 189,
+      "candidates_tokens": 0,
+      "thoughts_tokens": 0,
+      "billed_output_tokens": 0,
+      "cost_usd": 0.0002835,
+      "cost_inr": 0.023814000000000002,
+      "kind": "embedding",
+      "n_texts": 5,
+      "tokens_estimated": true,
+      "rate_basis": "upper_bound_unverified"
+    },
+    {
+      "ts": 1796828043.009845,
+      "stage": "grow_contradiction_nudge-effectiveness",
+      "model": "gemini-flash-latest",
+      "batch": false,
+      "prompt_tokens": 220,
+      "candidates_tokens": 35,
+      "thoughts_tokens": 194,
+      "billed_output_tokens": 229,
+      "cost_usd": 0.0020475,
+      "cost_inr": 0.17198999999999998
     }
   ]
 }
