@@ -48,7 +48,12 @@ def test_rotation_key_is_the_latest_run(tmp_path):
 
 
 def test_published_file_matches_the_data():
-    out = H.build()
-    assert out["items"] and all(c["status"] == "listed" for c in out["items"])
+    """The published cards are exactly the draw for the rotation they record,
+    from the current question records. (A weekly run records its label before
+    its own preflight tests and regenerates the cards later in the run, so the
+    rotation may be one run behind here; the cards must still match the data.)"""
     pub = json.loads((H.PUB / "highlights.json").read_text())
-    assert pub == out, "frontend/public/data/highlights.json is stale: python -m backend.app.api.highlights"
+    recs = json.loads((H.PUB / "questions" / "index.json").read_text())["items"]
+    assert pub["items"] and all(c["status"] == "listed" for c in pub["items"])
+    assert pub["items"] == H.pick(recs, pub["rotation"]), \
+        "frontend/public/data/highlights.json is stale: python -m backend.app.api.highlights"
