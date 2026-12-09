@@ -2,7 +2,7 @@ import "../components/pages.css";
 import "../components/launch.css";
 import type { Metadata } from "next";
 import { getLibraries } from "../../lib/data";
-import { getRecords, statusOf, STATUS } from "../../lib/records";
+import { getRecords, plain, statusOf, STATUS } from "../../lib/records";
 import { pageMeta } from "../../lib/meta";
 import QuestionsClient from "./QuestionsClient";
 
@@ -15,7 +15,7 @@ export const metadata: Metadata = pageMeta({
 
 export default function QuestionsPage() {
   const libs = getLibraries().libraries.map((l) => ({ slug: l.slug, name: l.short_name || l.name }));
-  const items = getRecords().map((r) => ({ ...r, statusKey: statusOf(r) }));
+  const items = getRecords().map((r) => ({ ...r, title: plain(r.title), statusKey: statusOf(r) }));
   return (
     <article className="doc">
       <div className="hero">

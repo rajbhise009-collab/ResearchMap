@@ -5,7 +5,7 @@ import path from "path";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getLibraries, readFromLibrary } from "../../../lib/data";
-import { getRecord, getRecords, longDate, statusOf } from "../../../lib/records";
+import { getRecord, getRecords, longDate, plain, statusOf } from "../../../lib/records";
 import { pageMeta, clip } from "../../../lib/meta";
 import { absUrl } from "../../../lib/site";
 import StatusLine from "../../components/StatusLine";
@@ -26,7 +26,7 @@ export function generateMetadata({ params }: { params: { id: string } }): Metada
   const r = getRecord(params.id);
   const lib = getLibraries().libraries.find((l) => l.slug === r.library);
   return pageMeta({
-    title: `${clip(r.title, 80)} (${r.qid})`,
+    title: `${clip(plain(r.title), 80)} (${r.qid})`,
     description: clip(`${KIND_LABEL[r.kind] ?? r.kind} in the ${lib?.name ?? r.library} library: status, dated history `
       + "and the papers behind it. A starting point to check against the papers, not a verdict.", 158),
     path: `/q/${r.qid}/`, librarySlug: r.library,
@@ -74,7 +74,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
       <p className="record-link"><Link href="/questions/">← All question records</Link></p>
       {lib.not_advice_note && <p className="not-advice" role="note"><strong>Note:</strong> {lib.not_advice_note}</p>}
       <div className="eyebrow">{KIND_LABEL[r.kind] ?? r.kind} · {lib.short_name || lib.name}</div>
-      <h1>{r.title}</h1>
+      <h1>{plain(r.title)}</h1>
       <StatusLine status={status} explain />
       <div className="record-meta">
         <span>Record <strong>{r.qid}</strong></span>
@@ -97,7 +97,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
               <li key={i}>
                 <span className="small muted">{e.label} · <Link href={`/paper/${e.wid}/`}>{e.title || e.wid}</Link>
                   {" "}· read from {e.read_from}</span>
-                <blockquote data-from-paper="">{e.text}</blockquote>
+                <blockquote data-from-paper="">{plain(e.text)}</blockquote>
                 {e.closest
                   ? <p className="small"><span className="muted">Closest sentence in the abstract:</span>{" "}
                       <span data-from-paper="">“{e.closest}”</span></p>
@@ -116,7 +116,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
             <li key={i}>
               <time dateTime={e.date ?? undefined}>{longDate(e.date)}</time>
               <span className="ev">{e.event[0].toUpperCase() + e.event.slice(1)}.</span>{" "}
-              {e.detail.replace(r.library, lib.name)
+              {plain(e.detail).replace(r.library, lib.name)
                 .replace(/ as open question\./, " as an open question.")
                 .replace(/ as (disagreement|limitation)\./, " as a $1.")}
               {e.paper_ids.length > 0 && (
@@ -206,7 +206,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
           <h2 id="related">Possibly related</h2>
           <p className="proposal-note">{r.related_note}</p>
           <ul>{related.map((p) => (
-            <li key={p.qid}><Link href={`/q/${p.qid}/`}>{p.rec!.title}</Link> <span className="small muted">({p.why})</span></li>
+            <li key={p.qid}><Link href={`/q/${p.qid}/`}>{plain(p.rec!.title)}</Link> <span className="small muted">({p.why})</span></li>
           ))}</ul>
         </section>
       )}
@@ -216,7 +216,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
         <BibtexButtons papers={rows.map((p) => ({ wid: p.wid, paper_id: `openalex:${p.wid}`, title: p.title, year: p.year,
                                                   doi: p.doi, venue: p.venue ?? null }))} filename={`${r.qid}.bib`} />
         <PrintButton />
-        <p className="small">Cite this page: ResearchMap. “{r.title}”. Question record {r.qid}. {url}. A research preview;
+        <p className="small">Cite this page: ResearchMap. “{plain(r.title)}”. Question record {r.qid}. {url}. A research preview;
           not validated.</p>
       </section>
     </article>

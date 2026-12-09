@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { getLanguage, getSiteFacts, getLibraries } from "../lib/data";
 import { getBriefs } from "../lib/briefs";
-import { getRecords, getRecord, statusOf, longDate } from "../lib/records";
+import { getRecords, getRecord, plain, statusOf, longDate } from "../lib/records";
 import Ask from "./components/Ask";
 import LibraryScopedHero from "./components/LibraryScopedHero";
 import StatusLine from "./components/StatusLine";
@@ -58,7 +58,7 @@ export default function Landing() {
         {ex && (
           <div className="example-q">
             <div className="eyebrow">An example question · {exLib?.short_name || exLib?.name}</div>
-            <h2><Link href={`/q/${ex.qid}/`}>{ex.title}</Link></h2>
+            <h2><Link href={`/q/${ex.qid}/`}>{plain(ex.title)}</Link></h2>
             <StatusLine status={statusOf(ex, ex.history)} explain />
             <p className="small">First seen {longDate(ex.first_seen)} · {ex.history.length} dated event{ex.history.length === 1 ? "" : "s"}
               {" "}· {ex.paper_ids.length} papers. <Link href={`/q/${ex.qid}/`}>See its history and evidence →</Link></p>
