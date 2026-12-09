@@ -119,3 +119,32 @@ def test_generated_phrases_and_refusals_hold_after_growth(slug):
     v = [search(idx, q)["verdict"] for q in queries(slug)]
     assert v.count("in_domain") >= 0.8 * len(v), list(zip(queries(slug), v))
     assert all(search(idx, q)["verdict"] == "out_of_domain" for q in REFUSE)
+
+
+def _passing_mention(papers, i, word):
+    """A copy of a library paper with one sentence that mentions `word` in
+    passing: the paper stays on the library's topic."""
+    q = copy.deepcopy(papers[i])
+    q["wid"] = f"W98{i:06d}"
+    q["paper_id"] = f"openalex:{q['wid']}"
+    q["abstract"] = (q.get("abstract") or "") + f" Generative tools also raise the risk of {word}."
+    return q
+
+
+def test_a_word_two_papers_mention_in_passing_is_not_in_the_library():
+    """Weekly run 2026-12-09-2: two new ML fairness papers (AI in courts,
+    healthcare foundation models) each mentioned 'hallucination' once, and the
+    rare-term bypass called it in-library. Two passing mentions are a thin
+    scatter: never in_domain, and the far query stays refused."""
+    cards, papers = _inputs("ml-fairness")
+    two_checked = False
+    for k in (0, 1, 2):
+        idx = build_index(cards, papers + [_passing_mention(papers, i, "hallucination") for i in range(k)])
+        n = len(search(idx, "hallucination", limit=100)["hits"])
+        if n > 2:
+            break  # three or more papers: past the case this test is for
+        r = search(idx, "hallucination")
+        assert r["verdict"] in ("borderline", "out_of_domain"), (k, n, r["verdict"], r["breadth"])
+        assert search(idx, "hallucinations in schizophrenia")["verdict"] == "out_of_domain"
+        two_checked |= n == 2
+    assert two_checked, "never reached two papers that mention it"

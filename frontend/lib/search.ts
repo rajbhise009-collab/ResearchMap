@@ -21,6 +21,8 @@ const RESCUE_BEST = 0.2;
 // EHR paper via the "medical" term and nothing else — breadth catches that
 // where coverage and best do not.
 const RESCUE_BREADTH = 0.24;
+// The specific-term bypass needs its term in this many papers (search_index.py).
+const SPECIFIC_MIN_DOCS = 3;
 const BREADTH_IN_DOMAIN = 0.18;
 
 const SUFFIXES: [string, string][] = [
@@ -256,15 +258,24 @@ export function search(index: SearchIndex, query: string, limit = 20,
   // "COMPAS", "semantic entropy") lands in-domain even when breadth is
   // tiny — rare technical terms don't need the breadth gate.
   const HIGH_IDF = maxIdf * 0.55;
+  // A rare word only a couple of papers mention in passing is not a body of
+  // work: the bypass needs the term in at least SPECIFIC_MIN_DOCS papers
+  // (mirrors search_index.py); below that the query reads as borderline.
   let specificHit = false;
   if (coverage >= 0.95 && best > 0 && breadth > 0) {
+    let matched = false;
+    let specificDocs = hits.length;
     for (const t of qvec.keys()) {
       // rare enough for the bypass OR below the breadth gate's share (the
       // union closes the gap between the two; mirrors search_index.py)
       const share = idf[t] !== undefined && nDocs
         ? Math.max(0, (nDocs + 1) / Math.exp(idf[t]) - 0.5) / nDocs : 1;
-      if ((idf[t] ?? 0) >= HIGH_IDF || share <= inBr) { specificHit = true; break; }
+      if ((idf[t] ?? 0) >= HIGH_IDF || share <= inBr) {
+        matched = true;
+        if (idf[t] !== undefined) specificDocs = Math.max(specificDocs, share * nDocs);
+      }
     }
+    specificHit = matched && specificDocs >= SPECIFIC_MIN_DOCS - 1e-9;
   }
 
   let verdict: SearchResult["verdict"];

@@ -256,10 +256,10 @@ starting table, not a prediction claim.
 | library | predictor score | predictor label | raw flagged | audited genuine | claims-read coverage | pairs checked | confounds |
 |:--|--:|:--|--:|--:|:--|:--|:--|
 | llm-calibration | 0.818 | high | 2 | 0 | 113 / 113 (100%) | 437 / 437 | own shortlist settings (0.78, cap 10); both flags set aside as regime conflation |
-| diet-and-mortality | 0.44 | moderate | 10 | 5 | 109 / 109 (100%) | 171 / 171 | hand audit is the builder's, not expert review |
-| ml-fairness | 0.667 | high | 0 | 0 | 123 / 123 (100%) | 95 / 95 | zero not explained (see multi-domain.md §2, hypotheses untested) |
-| nudge-effectiveness | 0.504 | moderate | 0 | 0 | 50 / 50 (100%) | 28 / 28 | built 2026-10 or later; one hand audit by the builder, not experts |
-| social-media-teen-mental-health | 0.833 | high | 9 | 2 | 116 / 117 (99%) | 253 / 253 | 22% full text; the rubric does not enforce the adolescent population (blind audit 87% in/out, 67% exact); builder's audit, not experts |
+| diet-and-mortality | 0.44 | moderate | 10 | 5 | 112 / 112 (100%) | 181 / 181 | hand audit is the builder's, not expert review |
+| ml-fairness | 0.667 | high | 0 | 0 | 124 / 124 (100%) | 102 / 102 | zero not explained (see multi-domain.md §2, hypotheses untested) |
+| nudge-effectiveness | 0.504 | moderate | 0 | 0 | 52 / 52 (100%) | 28 / 28 | built 2026-10 or later; one hand audit by the builder, not experts |
+| social-media-teen-mental-health | 0.833 | high | 11 | 2 | 119 / 120 (99%) | 268 / 268 | 22% full text; the rubric does not enforce the adolescent population (blind audit 87% in/out, 67% exact); builder's audit, not experts |
 <!-- /gen:measured -->
 
 Two of three predictions miss, now without coverage confounding:
@@ -282,9 +282,9 @@ embeddings and verdict files):
 | paper | shortlisted pairs | classified | flagged |
 |:--|--:|--:|--:|
 | Inherent Trade-Offs in the Fair Determination of Risk Scores (2016) (`W4386564359`) | 12 | 12 | 0 |
-| Fair Prediction with Disparate Impact: A Study of Bias in Recidivism Prediction Instruments (2017) (`W2543774860`) | 1 | 1 | 0 |
+| Fair Prediction with Disparate Impact: A Study of Bias in Recidivism Prediction Instruments (2017) (`W2543774860`) | 7 | 7 | 0 |
 | On the (im)possibility of fairness (2016) (`W2524301210`) | 0 | 0 | 0 |
-| Fairness in Criminal Justice Risk Assessments: The State of the Art (2018) (`W2599025709`) | 10 | 10 | 0 |
+| Fairness in Criminal Justice Risk Assessments: The State of the Art (2018) (`W2599025709`) | 11 | 11 | 0 |
 | Algorithmic Decision Making and the Cost of Fairness (2017) (`W2584805976`) | 0 | 0 | 0 |
 | The cost of fairness in binary classification (2018) (`W2790025105`) | 0 | 0 | 0 |
 | Inherent Trade-Offs in Algorithmic Fairness (2018) (`W2808105152`) | 2 | 2 | 0 |
