@@ -94,7 +94,8 @@ def test_site_never_claims_validated_unless_supported():
         # their quoted sentences) is the paper's wording, not a claim about this tool
         raw = f.read_text()
         quoted_from_papers = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", q)).strip(" “”")
-                              for q in re.findall(r'<span (?:class="src" )?data-from-paper="">(.*?)</span>', raw, flags=re.S)]
+                              for _tag, q in re.findall(r'<(span|blockquote)(?: class="src")? data-from-paper="">(.*?)</\1>',
+                                                        raw, flags=re.S)]
         text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", raw))
         for q in sorted({q for q in quoted_from_papers if len(q) > 12}, key=len, reverse=True):
             for form in (q, q.replace("&", "&amp;"), json.dumps(q)[1:-1]):   # as shown, and in the page's data

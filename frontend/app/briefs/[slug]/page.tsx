@@ -1,6 +1,7 @@
 import "../../components/pages.css";
 import "../../components/launch.css";
 import PrintButton from "../../components/PrintButton";
+import { recordForResult } from "../../../lib/records";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getBrief, getBriefs, getLibraryMatrix } from "../../../lib/briefs";
@@ -58,7 +59,13 @@ export default function BriefPage({ params }: { params: { slug: string } }) {
               {rs.map((r) => (
                 <li key={r.slug}>
                   <Link href={`/gap/${r.slug}/${lib}`}>{r.headline}</Link>
-                  {r.papers.length > 0 && <span className="small muted"> ({r.papers.length} paper{r.papers.length === 1 ? "" : "s"})</span>}
+                  {r.papers.length > 0 && (
+                    <span className="small"> · papers: {r.papers.map((w, j) => (
+                      <span key={w}>{j ? ", " : ""}<Link href={`/paper/${w}/`}>{w}</Link></span>))}</span>
+                  )}
+                  {recordForResult(r.slug) && (
+                    <span className="small"> · <Link href={`/q/${recordForResult(r.slug)}/`}>the claims and sentences behind it</Link></span>
+                  )}
                 </li>
               ))}
             </ul>

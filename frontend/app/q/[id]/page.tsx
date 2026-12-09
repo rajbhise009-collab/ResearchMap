@@ -11,6 +11,7 @@ import { absUrl } from "../../../lib/site";
 import StatusLine from "../../components/StatusLine";
 import { BibtexButtons } from "../../components/CiteExport";
 import PrintButton from "../../components/PrintButton";
+import { evidenceFor } from "../../../lib/evidence";
 
 export function generateStaticParams() {
   return getRecords().map((r) => ({ id: r.qid }));
@@ -67,6 +68,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
   const related = r.related_proposals.map((p) => ({ ...p, rec: getRecords().find((x) => x.qid === p.qid) }))
     .filter((p) => p.rec);
   const url = absUrl(`/q/${r.qid}/`);
+  const evidence = r.result_slug ? evidenceFor(lib, r.result_slug) : [];
   return (
     <article className="doc record">
       <p className="record-link"><Link href="/questions/">← All question records</Link></p>
@@ -83,6 +85,29 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
       {r.result_path
         ? <p><Link href={r.result_path}>See the full evidence on the result page →</Link></p>
         : <p className="small muted">This result left the library before result pages were kept (7 December 2026); this record keeps its history.</p>}
+
+      {evidence.length > 0 && (
+        <section className="block" aria-labelledby="evidence">
+          <h2 id="evidence">The evidence</h2>
+          <p className="small muted">Each line is what the paper says, as the extraction recorded it (a close
+            restatement, not a verbatim quote), with a link to the paper. Under it, the closest sentence in the
+            paper&apos;s abstract, found by code from shared words, so you can check the wording yourself.</p>
+          <ul className="evidence-list">
+            {evidence.map((e, i) => (
+              <li key={i}>
+                <span className="small muted">{e.label} · <Link href={`/paper/${e.wid}/`}>{e.title || e.wid}</Link>
+                  {" "}· read from {e.read_from}</span>
+                <blockquote data-from-paper="">{e.text}</blockquote>
+                {e.closest
+                  ? <p className="small"><span className="muted">Closest sentence in the abstract:</span>{" "}
+                      <span data-from-paper="">“{e.closest}”</span></p>
+                  : <p className="small muted">No close sentence in the abstract{e.read_from === "the full text"
+                      ? "; it was read from the full text, so check the paper itself" : ""}.</p>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section className="block" aria-labelledby="history">
         <h2 id="history">History</h2>

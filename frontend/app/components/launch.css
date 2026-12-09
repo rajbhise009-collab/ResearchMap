@@ -129,3 +129,8 @@ details.panel > summary:focus-visible { box-shadow: var(--focus); outline: none;
 
 .hero-tagline { font-family: var(--font-serif); font-size: var(--step-1); color: var(--ink-soft); margin: 0 0 8px; }
 .home-more { max-width: var(--measure-wide, 1168px); margin: 0 auto; }
+
+.evidence-list { list-style: none; padding: 0; margin: 12px 0; }
+.evidence-list li { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.evidence-list blockquote { margin: 6px 0; padding-left: 12px; border-left: 3px solid var(--rule-strong);
+                            font-family: var(--font-serif); }
