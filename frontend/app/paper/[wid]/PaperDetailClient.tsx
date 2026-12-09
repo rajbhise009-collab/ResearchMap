@@ -78,7 +78,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
             <span className="sep" aria-hidden>·</span>
             <span className="small muted">{res.library.short_name}</span>
           </div>
-          <h1>{p.title}</h1>
+          <h1><span data-from-paper="">{p.title}</span></h1>
           {p.doi && (
             <p className="subtitle">
               <a href={doiUrl(p.doi) ?? undefined} target="_blank" rel="noopener noreferrer">
@@ -95,7 +95,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
         {p.abstract && (
           <section id="summary" className="block">
             <h2>Summary</h2>
-            <p>{p.abstract}</p>
+            <p data-from-paper="">{p.abstract}</p>
           </section>
         )}
 
@@ -103,7 +103,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
           <h2>{c.claims_label}</h2>
           {p.claims.length ? (
             <ul className="quote-list">
-              {p.claims.map((x) => <li key={x.id}>{x.text}</li>)}
+              {p.claims.map((x) => <li key={x.id}><span data-from-paper="">{x.text}</span></li>)}
             </ul>
           ) : <p className="muted">{c.no_claims}</p>}
         </section>
@@ -112,7 +112,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
           <h2>{c.limitations_label}</h2>
           {ownLimits.length ? (
             <ul className="quote-list">
-              {ownLimits.map((x) => <li key={x.id}>{x.text}</li>)}
+              {ownLimits.map((x) => <li key={x.id}><span data-from-paper="">{x.text}</span></li>)}
             </ul>
           ) : <p className="muted">{c.no_limitations}</p>}
           {priorLimits.length > 0 && (
@@ -121,7 +121,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
                 And what they said didn&apos;t work in earlier research
               </p>
               <ul className="quote-list">
-                {priorLimits.map((x) => <li key={x.id}>{x.text}</li>)}
+                {priorLimits.map((x) => <li key={x.id}><span data-from-paper="">{x.text}</span></li>)}
               </ul>
             </>
           )}
@@ -131,7 +131,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
           <h2>{c.future_work_label}</h2>
           {p.future_work.length ? (
             <ul className="quote-list">
-              {p.future_work.map((x) => <li key={x.id}>{x.text}</li>)}
+              {p.future_work.map((x) => <li key={x.id}><span data-from-paper="">{x.text}</span></li>)}
             </ul>
           ) : <p className="muted">{c.no_future_work}</p>}
         </section>
@@ -142,8 +142,8 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
             <ul className="quote-list">
               {p.methodologies.map((m) => (
                 <li key={m.id}>
-                  <strong>{m.name}</strong>
-                  {m.description && <><br />{m.description}</>}
+                  <span data-from-paper=""><strong>{m.name}</strong>
+                  {m.description && <><br />{m.description}</>}</span>
                 </li>
               ))}
             </ul>

@@ -229,7 +229,7 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false 
             manifest_hash: stats.manifest_hash ?? "null",
             note: stats.note,
           }} />
-          <DevKV title="Per-scorer yields" data={stats.scorer_yields} />
+          {stats.scorer_yields && <DevKV title="Per-scorer yields" data={stats.scorer_yields} />}
         </>
       )}
     </>

@@ -22,12 +22,18 @@ function maybe<T>(lib: LibraryManifest, rel: string): T | null {
   return fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")) as T) : null;
 }
 
+function pickStats(st: Stats): Stats {
+  const { papers, full_text, abstract_only, audit_doubts, core, peripheral, relationships } = st as Stats & Record<string, unknown>;
+  return { papers, full_text, abstract_only, audit_doubts, core, peripheral, relationships } as unknown as Stats;
+}
+
 export function libraryBundle(lib: LibraryManifest): LibraryBundle {
   const opps = readFromLibrary<LibraryBundle["opps"]>(lib, "opportunities.json");
   const ds = maybe<NonNullable<LibraryBundle["datasets"]>>(lib, "datasets.json");
   return {
     library: lib,
-    stats: readFromLibrary<Stats>(lib, "stats.json"),
+    // only the fields the page shows (the developer-mode extras stay in stats.json)
+    stats: pickStats(readFromLibrary<Stats>(lib, "stats.json")),
     // only what the page shows: each result's kind (counts by kind)
     opps: { total: opps.total, items: opps.items.map((o) => ({ slug: o.slug, consumer: { kind_id: o.consumer.kind_id } })) },
     findings: { items: (maybe<LibraryBundle["findings"]>(lib, "findings.json")?.items || [])
