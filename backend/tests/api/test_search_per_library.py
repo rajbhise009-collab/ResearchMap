@@ -96,7 +96,10 @@ ML_FAIRNESS = [
     ("equal opportunity",                     ("in_domain", "borderline")),
     ("alcohol",                               "out_of_domain"),
     ("red meat",                              "out_of_domain"),
-    ("hallucination",                         "out_of_domain"),
+    # Never in_domain. Since weekly run 2026-12-09-2 two ML fairness papers
+    # mention hallucination in passing, so "a thin scatter" (borderline) is
+    # the true answer; test_search_growth pins the two-paper case.
+    ("hallucination",                         ("out_of_domain", "borderline")),
     ("melanoma treatment",                    "out_of_domain"),
     ("treatment options for early stage melanoma", "out_of_domain"),
     ("camera calibration for stereo vision",  "out_of_domain"),

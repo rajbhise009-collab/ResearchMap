@@ -175,6 +175,8 @@ def tokenize(text: str) -> list[str]:
 # usually noise; 3 has worked across all 3 current libraries as the
 # "a real phrase, not a coincidental two-word adjacency" boundary.
 PHRASE_MIN_DOC_FREQ = 3
+# The specific-term bypass in search() needs its term in this many papers.
+SPECIFIC_MIN_DOCS = PHRASE_MIN_DOC_FREQ
 
 
 def expand_query(tokens: Iterable[str], raw_words: Iterable[str]) -> list[str]:
@@ -596,8 +598,16 @@ def search(index: dict[str, Any], query: str, limit: int = 20,
     # term above the gate's share still goes through the full gate.
     matched_specifically = [t for t in qvec
                             if idf.get(t, 0.0) >= HIGH_IDF or (t in idf and _share(t) <= in_br)]
+    # ...but a rare word that only a couple of papers mention in passing is
+    # not a body of work (2026-12-09: two ml-fairness papers on AI in courts
+    # and on foundation models each mentioned "hallucination" once, and the
+    # bypass called it in-library). The bypass needs the term in at least
+    # SPECIFIC_MIN_DOCS papers, the same floor phrases need to be indexed;
+    # below it the query reads as borderline (a thin scatter), never in_domain.
+    specific_docs = max([len(hits)] + [_share(t) * n for t in matched_specifically])
     specific_hit = (coverage >= 0.95 and best > 0
-                    and matched_specifically and breadth > 0)
+                    and matched_specifically and breadth > 0
+                    and specific_docs >= SPECIFIC_MIN_DOCS - 1e-9)
 
     if coverage >= in_cov and best >= in_best and gate_breadth >= in_br:
         verdict = "in_domain"
