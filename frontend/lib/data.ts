@@ -177,17 +177,35 @@ export function getSiteFacts(): SiteFacts {
   return read<SiteFacts>("site-facts.json");
 }
 
+/** The headline of every result page the build makes, listed or not (a
+ *  retired or not-yet-checked result keeps its page, so its title must not
+ *  collide either: weekly run 2026-12-09-2 built two unlisted ML fairness
+ *  results whose clipped titles matched). */
+let _builtHeadlines: string[] | null = null;
+function builtGapHeadlines(): string[] {
+  if (_builtHeadlines) return _builtHeadlines;
+  const out: string[] = [];
+  for (const lib of getLibraries().libraries) {
+    const relBase = lib.snapshot_path === "/data" ? "" : lib.snapshot_path.replace(/^\/data\//, "");
+    const oppDir = path.join(DATA, relBase, "opportunity");
+    let files: string[] = [];
+    try { files = fs.readdirSync(oppDir).filter((f) => f.endsWith(".json")).sort(); } catch { continue; }
+    for (const f of files) {
+      const h = JSON.parse(fs.readFileSync(path.join(oppDir, f), "utf8"))?.consumer?.headline;
+      if (typeof h === "string") out.push(h);
+    }
+  }
+  _builtHeadlines = out;
+  return out;
+}
+
 /** Gap headlines that appear on more than one card (across all libraries).
  *  Their page titles get a distinguishing suffix so every title is unique. */
 let _dupHeadlines: Set<string> | null = null;
 export function duplicateGapHeadlines(): Set<string> {
   if (_dupHeadlines) return _dupHeadlines;
   const count = new Map<string, number>();
-  for (const lib of getLibraries().libraries) {
-    const items = readFromLibrary<{ items: Array<{ consumer: { headline: string } }> }>(
-      lib, "opportunities.json").items;
-    for (const it of items) count.set(it.consumer.headline, (count.get(it.consumer.headline) || 0) + 1);
-  }
+  for (const h of builtGapHeadlines()) count.set(h, (count.get(h) || 0) + 1);
   _dupHeadlines = new Set([...count.entries()].filter(([, n]) => n > 1).map(([h]) => h));
   return _dupHeadlines;
 }
@@ -199,14 +217,10 @@ let _clipDup: Set<string> | null = null;
 export function clippedTitleCollisions(clipFn: (s: string, n: number) => string): Set<string> {
   if (_clipDup) return _clipDup;
   const byClip = new Map<string, Set<string>>();
-  for (const lib of getLibraries().libraries) {
-    const items = readFromLibrary<{ items: Array<{ consumer: { headline: string } }> }>(
-      lib, "opportunities.json").items;
-    for (const it of items) {
-      const c = clipFn(it.consumer.headline, 90);
-      if (!byClip.has(c)) byClip.set(c, new Set());
-      byClip.get(c)!.add(it.consumer.headline);
-    }
+  for (const h of builtGapHeadlines()) {
+    const c = clipFn(h, 90);
+    if (!byClip.has(c)) byClip.set(c, new Set());
+    byClip.get(c)!.add(h);
   }
   _clipDup = new Set([...byClip.values()].filter((hs) => hs.size > 1).flatMap((hs) => [...hs]));
   return _clipDup;

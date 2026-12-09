@@ -229,3 +229,21 @@ def test_visible_text_skips_only_text_marked_as_the_papers_own():
     t = visible_text(html).lower()
     assert "scorer" in t and "raw manifest" in t                   # our copy is still checked
     assert "trust score" not in t and "manifest variable" not in t
+
+
+def test_every_page_title_in_the_build_is_unique():
+    """Two pages must never share a <title> (search results, tabs and shares
+    would be indistinguishable). Weekly run 2026-12-09-2 built two unlisted
+    ML fairness results whose clipped titles matched: the collision check
+    only looked at listed results. It now covers every built result page."""
+    seen: dict[str, str] = {}
+    dups = []
+    for f in sorted(OUT.rglob("index.html")):
+        m = re.search(r"<title>(.*?)</title>", f.read_text(errors="ignore"), re.S)
+        if not m:
+            continue
+        rel = str(f.parent.relative_to(OUT))
+        if m.group(1) in seen:
+            dups.append((m.group(1)[:80], rel, seen[m.group(1)]))
+        seen.setdefault(m.group(1), rel)
+    assert not dups, dups[:5]
