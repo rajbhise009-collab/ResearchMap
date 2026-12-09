@@ -1,0 +1,168 @@
+{
+  "paper_id": "openalex:W7242642669",
+  "claims": [
+    {
+      "id": "openalex:W7242642669:c1",
+      "paper_id": "openalex:W7242642669",
+      "text": "Among females, low alcohol drinkers with risky single-occasion drinking (RSOD) had an increased risk of stroke mortality compared to never drinkers.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242642669:c2",
+      "paper_id": "openalex:W7242642669",
+      "text": "Among females, heavy drinkers had increased risks of cardiovascular disease, stroke, and coronary heart disease mortality compared to never drinkers.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242642669:c3",
+      "paper_id": "openalex:W7242642669",
+      "text": "Among females, low drinkers without RSOD had a reduced risk of cardiovascular disease mortality compared to never drinkers.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242642669:c4",
+      "paper_id": "openalex:W7242642669",
+      "text": "Among males, heavy alcohol drinking was associated with elevated risks of cardiovascular disease and stroke mortality compared to never drinkers.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242642669:c5",
+      "paper_id": "openalex:W7242642669",
+      "text": "Among males, low drinkers with RSOD showed no statistically significant increase in risk of cardiovascular disease or stroke mortality compared to never drinkers.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7242642669:e1",
+      "claim_id": "openalex:W7242642669:c1",
+      "description": "In females, low drinkers with RSOD exhibited a multivariable subdistribution hazard ratio (sHR) of 2.76 (95% CI, 1.02–7.51; p = 0.05) and multivariable HR of 2.82 (95% CI, 1.05–7.56; p = 0.04) for stroke mortality.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7242642669:e2",
+      "claim_id": "openalex:W7242642669:c2",
+      "description": "In females, heavy drinkers had multivariable sHRs of 1.88 (95% CI, 1.23–2.87) for CVD mortality, 2.24 (95% CI, 1.22–4.14) for stroke mortality, and 2.90 (95% CI, 1.28–6.55) for CHD mortality.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7242642669:e3",
+      "claim_id": "openalex:W7242642669:c3",
+      "description": "In females, low drinkers without RSOD showed a multivariable HR of 0.73 (95% CI, 0.61–0.88) and multivariable sHR of 0.73 (95% CI, 0.61–0.88) for CVD mortality.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7242642669:e4",
+      "claim_id": "openalex:W7242642669:c4",
+      "description": "In males, heavy drinkers showed multivariable sHRs of 1.36 (95% CI, 1.17–1.58) for CVD mortality and 1.76 (95% CI, 1.41–2.19) for stroke mortality.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W7242642669:e5",
+      "claim_id": "openalex:W7242642669:c5",
+      "description": "In males, low drinkers with RSOD had a multivariable HR of 1.06 (95% CI, 0.65–1.75) for CVD and 1.10 (95% CI, 0.49–2.48) for stroke; corresponding sHRs were 1.10 (95% CI, 0.67–1.82) and 1.14 (95% CI, 0.51–2.55).",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7242642669:m1",
+      "paper_id": "openalex:W7242642669",
+      "name": "Prospective cohort survival analysis with competing risks",
+      "description": "Evaluated sex-specific hazard ratios and Fine-Gray subdistribution hazard ratios for CVD, stroke, and CHD mortality across alcohol intake categories combining average intake and RSOD (≥60 g ethanol/occasion for males, ≥40 g for females).",
+      "datasets": [
+        "Japan Collaborative Cohort Study (JACC Study)"
+      ],
+      "conditions": [
+        "Participants aged 40–79 years without baseline history of CVD or cancer",
+        "Median follow-up of 18.6 years in males and 19.2 years in females",
+        "Cox proportional hazards and Fine-Gray subdistribution hazard models adjusting for age, area, BMI, smoking, fish intake, working status, stress, and education",
+        "Competing risk of non-CVD mortality accounted for"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7242642669:l1",
+      "paper_id": "openalex:W7242642669",
+      "text": "Previous studies on alcohol and CVD often relied solely on average intake, obscuring differences in drinking patterns like episodic heavy drinking.",
+      "normalized_category": "exposure-misclassification",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7242642669:l2",
+      "paper_id": "openalex:W7242642669",
+      "text": "Previous studies frequently combined never and former drinkers into a single reference group, introducing bias from sick quitters.",
+      "normalized_category": "reference-group-bias",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7242642669:l3",
+      "paper_id": "openalex:W7242642669",
+      "text": "Participants' alcohol consumption patterns may have changed during follow-up, which could lead to nondifferential or differential exposure misclassification.",
+      "normalized_category": "exposure-misclassification",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242642669:l4",
+      "paper_id": "openalex:W7242642669",
+      "text": "Drinking status assessed using weekly frequency failed to capture individuals who consumed alcohol less frequently than once per week.",
+      "normalized_category": "measurement-limitation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242642669:l5",
+      "paper_id": "openalex:W7242642669",
+      "text": "The questionnaire may not have adequately captured weekly variation in drinking behaviour, potentially misclassifying weekday low drinkers who engaged in weekend RSOD as moderate non-RSOD drinkers.",
+      "normalized_category": "measurement-limitation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242642669:l6",
+      "paper_id": "openalex:W7242642669",
+      "text": "The number of CVD deaths within certain drinking categories was small, especially for stroke deaths among low drinkers with RSOD in females, resulting in wide confidence intervals.",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242642669:l7",
+      "paper_id": "openalex:W7242642669",
+      "text": "Residual confounding may remain due to unmeasured psychiatric conditions such as depression, bipolar disorder, anxiety disorders, alcohol use disorder, and psychiatric medication use.",
+      "normalized_category": "residual-confounding",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242642669:l8",
+      "paper_id": "openalex:W7242642669",
+      "text": "The study evaluated CVD mortality rather than incident CVD, so associations may reflect disease severity, healthcare access, and treatment in addition to disease occurrence.",
+      "normalized_category": "outcome-definition",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7242642669:f1",
+      "paper_id": "openalex:W7242642669",
+      "text": "Incorporate more detailed assessment methods capable of capturing temporal and weekly variation in drinking patterns.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7242642669:f2",
+      "paper_id": "openalex:W7242642669",
+      "text": "Replicate the observed association between low drinking with RSOD and stroke mortality in larger cohorts to substantiate hypothesis-generating findings.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-09T15:54:06.967763Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

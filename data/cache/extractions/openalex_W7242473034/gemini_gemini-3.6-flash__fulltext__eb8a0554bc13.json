@@ -1,0 +1,236 @@
+{
+  "paper_id": "openalex:W7242473034",
+  "claims": [
+    {
+      "id": "openalex:W7242473034:c1",
+      "paper_id": "openalex:W7242473034",
+      "text": "Higher Oxidative Balance Score (OBS) is associated with lower cardiovascular mortality in stroke survivors.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242473034:c2",
+      "paper_id": "openalex:W7242473034",
+      "text": "Age modifies the association between OBS and cardiovascular mortality in stroke survivors, with a stronger protective association in individuals aged under 65 years.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242473034:c3",
+      "paper_id": "openalex:W7242473034",
+      "text": "Higher OBS is not significantly associated with stroke-specific mortality in stroke survivors.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242473034:c4",
+      "paper_id": "openalex:W7242473034",
+      "text": "Each 1-point increase in carotenoid-rich dietary pattern score is associated with a 10% lower risk of cardiovascular mortality in stroke survivors.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242473034:c5",
+      "paper_id": "openalex:W7242473034",
+      "text": "The association between carotenoid-rich dietary pattern score and cardiovascular mortality does not differ significantly by age.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242473034:c6",
+      "paper_id": "openalex:W7242473034",
+      "text": "Dietary intake of beta-carotene, alpha-carotene, and lutein+zeaxanthin are individually associated with lower cardiovascular mortality in stroke survivors.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242473034:c7",
+      "paper_id": "openalex:W7242473034",
+      "text": "Dietary beta-cryptoxanthin and lycopene are not statistically significantly associated with cardiovascular mortality in stroke survivors.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242473034:c8",
+      "paper_id": "openalex:W7242473034",
+      "text": "The association between OBS and cardiovascular mortality in stroke survivors is not significantly modified by sex, diabetes, or hypertension.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7242473034:e1",
+      "claim_id": "openalex:W7242473034:c1",
+      "description": "In Model 3 (fully adjusted), higher OBS was associated with lower cardiovascular mortality (Q4 vs Q1: HR 0.60, 95% CI 0.36–0.99, P = 0.045; P for trend = 0.045).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7242473034:e2",
+      "claim_id": "openalex:W7242473034:c2",
+      "description": "Age was a significant effect modifier (P for interaction = 0.002): Q4 vs Q1 HR was 0.10 (95% CI 0.02–0.38) in participants aged < 65 years versus 0.78 (95% CI 0.46–1.30) in those aged >= 65 years.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7242473034:e3",
+      "claim_id": "openalex:W7242473034:c3",
+      "description": "For stroke-specific mortality, the direction of association was consistent but did not reach statistical significance (Q4 vs Q1: HR 0.54, 95% CI 0.17–1.69, P = 0.292).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242473034:e4",
+      "claim_id": "openalex:W7242473034:c4",
+      "description": "Each 1-point increase in carotenoid score was associated with a 10% lower risk of cardiovascular mortality (HR 0.90, 95% CI 0.85–0.96; P = 0.0006).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7242473034:e5",
+      "claim_id": "openalex:W7242473034:c5",
+      "description": "The association between carotenoid score and cardiovascular mortality did not differ significantly by age (P for interaction = 0.216).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7242473034:e6",
+      "claim_id": "openalex:W7242473034:c6",
+      "description": "Three carotenoid components were significantly associated with lower cardiovascular mortality per tertile increase: beta-carotene (HR 0.70, 95% CI 0.59–0.83, P = 0.00006), alpha-carotene (HR 0.75, 95% CI 0.62–0.92, P = 0.005), and lutein+zeaxanthin (HR 0.76, 95% CI 0.63–0.93, P = 0.008).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7242473034:e7",
+      "claim_id": "openalex:W7242473034:c7",
+      "description": "Beta-Cryptoxanthin (HR 0.91, 95% CI 0.75–1.11, P = 0.364) and lycopene (HR 0.84, 95% CI 0.63–1.12, P = 0.241) did not reach statistical significance.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7242473034:e8",
+      "claim_id": "openalex:W7242473034:c8",
+      "description": "No significant interactions were observed for sex, diabetes, or hypertension (all P for interaction > 0.05).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7242473034:m1",
+      "paper_id": "openalex:W7242473034",
+      "name": "Weighted Cox Proportional Hazards Modeling",
+      "description": "Multivariable-adjusted Cox regression accounting for NHANES complex survey weights to evaluate associations with cardiovascular mortality.",
+      "datasets": [
+        "NHANES 2003–2018",
+        "National Death Index (NDI) through 2019"
+      ],
+      "conditions": [
+        "Adults aged >= 20 years with self-reported stroke history",
+        "Adjusted for age, sex, race/ethnicity, PIR, education, BMI, total cholesterol, HDL cholesterol, diabetes, and hypertension"
+      ]
+    },
+    {
+      "id": "openalex:W7242473034:m2",
+      "paper_id": "openalex:W7242473034",
+      "name": "Oxidative Balance Score (OBS) and Carotenoid-Rich Dietary Pattern Score Calculation",
+      "description": "Calculation of a 19-component composite score from dietary recall, BMI, and serum cotinine, alongside a 5-component carotenoid score based on sex-specific tertiles.",
+      "datasets": [
+        "NHANES 2003–2018"
+      ],
+      "conditions": [
+        "17 dietary components derived from the first 24-hour dietary recall",
+        "Alcohol and physical activity excluded due to >70% missing data"
+      ]
+    },
+    {
+      "id": "openalex:W7242473034:m3",
+      "paper_id": "openalex:W7242473034",
+      "name": "Fine-Gray Competing Risk and Multiple Imputation Sensitivity Analyses",
+      "description": "Sensitivity analysis using Fine-Gray proportional subdistribution hazards modeling for competing risk of non-cardiovascular death and MICE (m=5) for missing covariates.",
+      "datasets": [
+        "NHANES 2003–2018",
+        "National Death Index (NDI) through 2019"
+      ],
+      "conditions": [
+        "Non-cardiovascular death treated as competing event",
+        "Multiple imputation by chained equations (m=5) pooled via Rubin's Rules",
+        "Exclusion of deaths occurring within the first 2 years of follow-up"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7242473034:l1",
+      "paper_id": "openalex:W7242473034",
+      "text": "Stroke diagnosis relied on self-report, which may introduce misclassification.",
+      "normalized_category": "self-report-bias",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242473034:l2",
+      "paper_id": "openalex:W7242473034",
+      "text": "OBS and carotenoid scores were based on a single 24-hour dietary recall, which may not capture long-term dietary patterns.",
+      "normalized_category": "measurement-error",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242473034:l3",
+      "paper_id": "openalex:W7242473034",
+      "text": "The number of stroke-specific deaths (48 cases) was insufficient to detect modest associations, limiting statistical power for this secondary outcome.",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242473034:l4",
+      "paper_id": "openalex:W7242473034",
+      "text": "Residual confounding cannot be excluded due to the observational study design.",
+      "normalized_category": "residual-confounding",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242473034:l5",
+      "paper_id": "openalex:W7242473034",
+      "text": "The age-dependent association of OBS was based on a limited number of events in the < 65 years subgroup resulting in wide confidence intervals in exploratory analyses.",
+      "normalized_category": "imprecise-estimates",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242473034:l6",
+      "paper_id": "openalex:W7242473034",
+      "text": "Alcohol and physical activity were excluded from OBS calculation because alcohol frequency variables were missing in over 70% of participants across pooled cycles.",
+      "normalized_category": "missing-data",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242473034:l7",
+      "paper_id": "openalex:W7242473034",
+      "text": "Most prior studies focused on single carotenoids or serum concentrations, leaving the specific contribution of carotenoid-rich dietary patterns uncharacterised in stroke survivors.",
+      "normalized_category": "unstudied-population",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7242473034:f1",
+      "paper_id": "openalex:W7242473034",
+      "text": "Conduct validation in independent stroke cohorts with repeated dietary assessments.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7242473034:f2",
+      "paper_id": "openalex:W7242473034",
+      "text": "Perform prospective studies with larger numbers of stroke-specific mortality events to confirm findings.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7242473034:f3",
+      "paper_id": "openalex:W7242473034",
+      "text": "Evaluate whether dietary modification of OBS can improve long-term outcomes after stroke.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-09T15:54:06.967229Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

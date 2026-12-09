@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W2043057028",
+  "claims": [
+    {
+      "id": "openalex:W2043057028:c1",
+      "paper_id": "openalex:W2043057028",
+      "text": "Dietary pattern analysis examines the effects of overall diet rather than individual nutrients or foods.",
+      "type": "method",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2043057028:c2",
+      "paper_id": "openalex:W2043057028",
+      "text": "Dietary patterns derived from factor analysis or cluster analysis predict disease risk or mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2043057028:c3",
+      "paper_id": "openalex:W2043057028",
+      "text": "Dietary quality indices can be used to evaluate whether adherence to a specific dietary pattern or dietary guidelines lowers disease risk.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2043057028:e1",
+      "claim_id": "openalex:W2043057028:c1",
+      "description": "Instead of looking at individual nutrients or foods, pattern analysis examines the effects of overall diet.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2043057028:e2",
+      "claim_id": "openalex:W2043057028:c2",
+      "description": "Several studies have suggested that dietary patterns derived from factor or cluster analysis predict disease risk or mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2043057028:e3",
+      "claim_id": "openalex:W2043057028:c3",
+      "description": "There is growing interest in using dietary quality indices to evaluate whether adherence to a certain dietary pattern (e.g. Mediterranean pattern) or current dietary guidelines lowers the risk of disease.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2043057028:m1",
+      "paper_id": "openalex:W2043057028",
+      "name": "Dietary pattern analysis via factor or cluster analysis",
+      "description": "Empirical quantitative statistical methods used to derive overall dietary patterns from food consumption data.",
+      "datasets": [],
+      "conditions": [
+        "examination of chronic disease risk and mortality"
+      ]
+    },
+    {
+      "id": "openalex:W2043057028:m2",
+      "paper_id": "openalex:W2043057028",
+      "name": "Dietary quality indices",
+      "description": "Index-based approach to evaluate adherence to predefined dietary patterns or nutritional guidelines.",
+      "datasets": [],
+      "conditions": [
+        "assessment of adherence to patterns such as the Mediterranean diet or dietary guidelines"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2043057028:l1",
+      "paper_id": "openalex:W2043057028",
+      "text": "Analyses focusing solely on individual nutrients or foods fail to capture the broader picture and combined effects of overall diet.",
+      "normalized_category": "methodological-scope",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-09T15:54:06.966669Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

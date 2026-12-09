@@ -1,5 +1,5 @@
 {
-  "n": 81,
+  "n": 87,
   "items": [
     {
       "from_claim_id": "openalex:W2097246321:c1",
@@ -810,6 +810,66 @@
       "b_paper_id": "openalex:W7238865382",
       "b_text": "Algorithmic fairness is a broader normative concept than discrimination in the legal sense.",
       "explanation": "Both claims mutually reinforce the view that algorithmic fairness is an expansive normative concept encompassing a wide variety of egalitarian considerations beyond narrow legal definitions of discrimination."
+    },
+    {
+      "from_claim_id": "openalex:W2543774860:c4",
+      "to_claim_id": "openalex:W7212261352:c3",
+      "similarity": 0.9112232327461243,
+      "a_paper_id": "openalex:W2543774860",
+      "a_text": "In the Broward County dataset, the COMPAS false negative rate is 28% for Black defendants compared to 48% for White defendants.",
+      "b_paper_id": "openalex:W7212261352",
+      "b_text": "The false-negative rate of the COMPAS recidivism instrument was 47.7% for white defendants compared to 28.0% for Black defendants.",
+      "explanation": "Both claims report the same finding that the COMPAS false negative rate is approximately 28% for Black defendants and 48% for White defendants."
+    },
+    {
+      "from_claim_id": "openalex:W2543774860:c3",
+      "to_claim_id": "openalex:W7212261352:c2",
+      "similarity": 0.9055337905883789,
+      "a_paper_id": "openalex:W2543774860",
+      "a_text": "In the Broward County dataset, the COMPAS false positive rate is 45% for Black defendants compared to 23% for White defendants.",
+      "b_paper_id": "openalex:W7212261352",
+      "b_text": "The false-positive rate of the COMPAS recidivism instrument was 44.9% for Black defendants compared to 23.5% for white defendants.",
+      "explanation": "Both claims report virtually identical false positive rates for the COMPAS algorithm across Black and White defendants, differing only by rounding."
+    },
+    {
+      "from_claim_id": "openalex:W2543774860:c3",
+      "to_claim_id": "openalex:W7212261352:c3",
+      "similarity": 0.8702524900436401,
+      "a_paper_id": "openalex:W2543774860",
+      "a_text": "In the Broward County dataset, the COMPAS false positive rate is 45% for Black defendants compared to 23% for White defendants.",
+      "b_paper_id": "openalex:W7212261352",
+      "b_text": "The false-negative rate of the COMPAS recidivism instrument was 47.7% for white defendants compared to 28.0% for Black defendants.",
+      "explanation": "Both claims mutually reinforce each other by documenting complementary racial disparities in COMPAS error rates, showing higher false positive rates for Black defendants and higher false negative rates for white defendants."
+    },
+    {
+      "from_claim_id": "openalex:W2543774860:c4",
+      "to_claim_id": "openalex:W7212261352:c2",
+      "similarity": 0.8699538707733154,
+      "a_paper_id": "openalex:W2543774860",
+      "a_text": "In the Broward County dataset, the COMPAS false negative rate is 28% for Black defendants compared to 48% for White defendants.",
+      "b_paper_id": "openalex:W7212261352",
+      "b_text": "The false-positive rate of the COMPAS recidivism instrument was 44.9% for Black defendants compared to 23.5% for white defendants.",
+      "explanation": "Both claims mutually reinforce the finding of racial disparities in the COMPAS tool by demonstrating complementary asymmetrical error rates, where Black defendants face higher false positive rates and White defendants face higher false negative rates."
+    },
+    {
+      "from_claim_id": "openalex:W2543774860:c5",
+      "to_claim_id": "openalex:W7212261352:c2",
+      "similarity": 0.8399511575698853,
+      "a_paper_id": "openalex:W2543774860",
+      "a_text": "Racial differences in false positive rates for COMPAS persist across prior criminal record count subgroups among defendants charged with misdemeanor offenses.",
+      "b_paper_id": "openalex:W7212261352",
+      "b_text": "The false-positive rate of the COMPAS recidivism instrument was 44.9% for Black defendants compared to 23.5% for white defendants.",
+      "explanation": "Both claims assert that there are significant racial disparities in the false positive rates of the COMPAS recidivism tool, with Claim A reinforcing Claim B by showing the disparity persists even when controlling for prior records."
+    },
+    {
+      "from_claim_id": "openalex:W2599025709:c4",
+      "to_claim_id": "openalex:W7212261352:c3",
+      "similarity": 0.8078209161758423,
+      "a_paper_id": "openalex:W2599025709",
+      "a_text": "In an empirical arraignment dataset tuned for equal conditional use accuracy (.93 for Blacks, .94 for Whites), the false negative rate for White offenders was .93 compared to .49 for Black offenders.",
+      "b_paper_id": "openalex:W7212261352",
+      "b_text": "The false-negative rate of the COMPAS recidivism instrument was 47.7% for white defendants compared to 28.0% for Black defendants.",
+      "explanation": "Both claims independently demonstrate that criminal risk assessment tools produce substantially higher false-negative rates for white defendants compared to Black defendants."
     }
   ]
 }

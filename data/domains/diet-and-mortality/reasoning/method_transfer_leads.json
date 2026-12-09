@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "gen": "e13bc54fe86ae177",
- "run": 1,
- "updated_on": "2026-12-08",
+ "gen": "ea67ca7411270269",
+ "run": 2,
+ "updated_on": "2026-12-09",
  "k": 10,
  "clusters": {
   "0": [
@@ -36,17 +36,18 @@
    "openalex:W2807745201"
   ],
   "3": [
+   "openalex:W2043057028",
    "openalex:W2152436391",
    "openalex:W2492799977",
    "openalex:W2593977293",
    "openalex:W2734661169",
-   "openalex:W2807970930",
    "openalex:W2885382674",
    "openalex:W3035463546",
    "openalex:W3194401096",
    "openalex:W7221647136",
    "openalex:W7223185041",
-   "openalex:W7237130765"
+   "openalex:W7237130765",
+   "openalex:W7242473034"
   ],
   "4": [
    "openalex:W1970605722",
@@ -62,7 +63,8 @@
    "openalex:W2787107952",
    "openalex:W3020869775",
    "openalex:W7221781168",
-   "openalex:W7225329489"
+   "openalex:W7225329489",
+   "openalex:W7242642669"
   ],
   "5": [
    "openalex:W2033941910",
@@ -103,6 +105,7 @@
    "openalex:W2166000498",
    "openalex:W2323151514",
    "openalex:W2774826291",
+   "openalex:W2807970930",
    "openalex:W2917793655"
   ],
   "9": [
@@ -114,6 +117,21 @@
    "openalex:W3080685158"
   ]
  },
- "leads": {},
- "left": {}
+ "leads": {
+  "opp:hole:W2043057028->W2789317488": {
+   "a": "openalex:W2043057028",
+   "b": "openalex:W2789317488",
+   "status": "candidate",
+   "first_run": 2,
+   "listed_run": null,
+   "runs": 1,
+   "score": 0.6516
+  }
+ },
+ "left": {},
+ "last_step": {
+  "new_candidates": 1,
+  "candidates_dropped": 0,
+  "listed_left": []
+ }
 }

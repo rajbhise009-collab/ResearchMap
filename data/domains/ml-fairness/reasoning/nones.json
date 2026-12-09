@@ -1,5 +1,5 @@
 {
-  "n": 137,
+  "n": 138,
   "items": [
     {
       "from_claim_id": "openalex:W2786122898:c6",
@@ -1370,6 +1370,16 @@
       "b_paper_id": "openalex:W7220848436",
       "b_text": "Fairness impossibility theorems are a limiting case of constitutive discrimination relative to a design class that holds population partitions and base rates fixed.",
       "explanation": "While both claims discuss algorithmic fairness impossibility theorems and base rates, Claim A asserts a mathematical limitation whereas Claim B offers a broader conceptual interpretation of those theorems."
+    },
+    {
+      "from_claim_id": "openalex:W2543774860:c5",
+      "to_claim_id": "openalex:W7212261352:c3",
+      "similarity": 0.8292675614356995,
+      "a_paper_id": "openalex:W2543774860",
+      "a_text": "Racial differences in false positive rates for COMPAS persist across prior criminal record count subgroups among defendants charged with misdemeanor offenses.",
+      "b_paper_id": "openalex:W7212261352",
+      "b_text": "The false-negative rate of the COMPAS recidivism instrument was 47.7% for white defendants compared to 28.0% for Black defendants.",
+      "explanation": "Claim A addresses racial differences in false positive rates conditioned on prior criminal record count among misdemeanor defendants, whereas Claim B reports overall false negative rates by race, representing distinct error metrics and analytical subsets."
     }
   ]
 }

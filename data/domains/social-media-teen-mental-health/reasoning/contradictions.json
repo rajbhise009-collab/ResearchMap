@@ -1,5 +1,5 @@
 {
-  "n": 9,
+  "n": 11,
   "items": [
     {
       "from_claim_id": "openalex:W2896921383:c2",
@@ -90,6 +90,26 @@
       "b_paper_id": "openalex:W7223188562",
       "b_text": "Social media engagement is associated with higher levels of anxiety.",
       "explanation": "Claim A finds a non-linear, U-shaped relationship where moderate use is linked to lower anxiety than low use, directly conflicting with Claim B's assertion of a general association between social media engagement and higher anxiety."
+    },
+    {
+      "from_claim_id": "openalex:W1994045792:c2",
+      "to_claim_id": "openalex:W2028677680:c1",
+      "similarity": 0.8348827362060547,
+      "a_paper_id": "openalex:W1994045792",
+      "a_text": "Facebook use over a two-week period predicts declines in overall life satisfaction over time.",
+      "b_paper_id": "openalex:W2028677680",
+      "b_text": "Intensity of Facebook use is positively related to college students' life satisfaction.",
+      "explanation": "The claims report opposing relationships between Facebook use and life satisfaction, with one finding it predicts declines and the other finding a positive association."
+    },
+    {
+      "from_claim_id": "openalex:W2028677680:c1",
+      "to_claim_id": "openalex:W2549950368:c2",
+      "similarity": 0.8345794677734375,
+      "a_paper_id": "openalex:W2028677680",
+      "a_text": "Intensity of Facebook use is positively related to college students' life satisfaction.",
+      "b_paper_id": "openalex:W2549950368",
+      "b_text": "Taking a break from Facebook increases life satisfaction.",
+      "explanation": "Claim A finds that higher Facebook use is associated with greater life satisfaction, whereas Claim B indicates that abstaining from Facebook increases life satisfaction."
     }
   ]
 }

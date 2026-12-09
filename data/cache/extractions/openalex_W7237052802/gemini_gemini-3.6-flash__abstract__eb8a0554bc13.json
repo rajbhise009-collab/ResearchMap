@@ -1,0 +1,161 @@
+{
+  "paper_id": "openalex:W7237052802",
+  "claims": [
+    {
+      "id": "openalex:W7237052802:c1",
+      "paper_id": "openalex:W7237052802",
+      "text": "A stated 70% chance of growth increased target action choices by 36.5 percentage points.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7237052802:c2",
+      "paper_id": "openalex:W7237052802",
+      "text": "Adding a third decoy forecast to a two-forecast control set increased target action choices by 29.4 percentage points relative to that set.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7237052802:c3",
+      "paper_id": "openalex:W7237052802",
+      "text": "An upward price spike increased target action choices by 25.4 percentage points.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7237052802:c4",
+      "paper_id": "openalex:W7237052802",
+      "text": "Red highlighting of losses increased target action choices by 23.8 percentage points.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7237052802:c5",
+      "paper_id": "openalex:W7237052802",
+      "text": "Tested manipulations including social proof and anchoring had no significant effect on financial decisions in dynamic time-series charts.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7237052802:c6",
+      "paper_id": "openalex:W7237052802",
+      "text": "Numeric and verbal cues in paired nudges primarily pushed buying actions.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7237052802:c7",
+      "paper_id": "openalex:W7237052802",
+      "text": "Red cues in paired nudges primarily pushed selling actions.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7237052802:c8",
+      "paper_id": "openalex:W7237052802",
+      "text": "A biased AI assistant roughly doubled the odds of participants taking the target action.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7237052802:c9",
+      "paper_id": "openalex:W7237052802",
+      "text": "Neutral and debiasing AI assistants had no detectable effect on participant financial decisions.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7237052802:e1",
+      "claim_id": "openalex:W7237052802:c1",
+      "description": "In the online experiment, a stated 70% chance of growth had the largest effect (+36.5 percentage points) in shifting choices toward target actions.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W7237052802:e2",
+      "claim_id": "openalex:W7237052802:c2",
+      "description": "Adding a third, decoy forecast to the two-forecast control set shifted choices toward target actions by +29.4 pp relative to that set.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W7237052802:e3",
+      "claim_id": "openalex:W7237052802:c3",
+      "description": "An upward price spike manipulation resulted in a +25.4 percentage point shift toward the target action.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W7237052802:e4",
+      "claim_id": "openalex:W7237052802:c4",
+      "description": "Red highlighting of losses shifted choices toward the target action by +23.8 percentage points.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W7237052802:e5",
+      "claim_id": "openalex:W7237052802:c5",
+      "description": "Manipulations other than the four significant ones, including social proof and anchoring, had no significant effect on shifting choices.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7237052802:e6",
+      "claim_id": "openalex:W7237052802:c6",
+      "description": "Paired nudges worked differently by direction, where numeric and verbal cues mainly pushed buying.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7237052802:e7",
+      "claim_id": "openalex:W7237052802:c7",
+      "description": "Paired nudges worked differently by direction, where the red cue pushed selling.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7237052802:e8",
+      "claim_id": "openalex:W7237052802:c8",
+      "description": "A biased assistant roughly doubled the odds of the target action in the experiment.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7237052802:e9",
+      "claim_id": "openalex:W7237052802:c9",
+      "description": "Neutral and debiasing assistants had no detectable effect on shifting choices toward or away from target actions.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7237052802:m1",
+      "paper_id": "openalex:W7237052802",
+      "name": "Online financial decision-making experiment with AI assistants",
+      "description": "252 participants managed a two-currency portfolio by making buy, hold, or sell decisions on dynamic time-series charts across ten nudge manipulations and four AI assistant conditions.",
+      "datasets": [],
+      "conditions": [
+        "no assistant",
+        "neutral assistant",
+        "biased assistant",
+        "debiasing assistant",
+        "dynamic time-series charts"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7237052802:l1",
+      "paper_id": "openalex:W7237052802",
+      "text": "Most evidence for digital nudges comes from simple choice sets rather than information-dense interfaces.",
+      "normalized_category": "ecological-validity",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-09T15:54:08.055633Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

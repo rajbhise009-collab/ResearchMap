@@ -1,5 +1,5 @@
 {
-  "n": 101,
+  "n": 105,
   "items": [
     {
       "from_claim_id": "openalex:W2109401990:c4",
@@ -1010,6 +1010,46 @@
       "b_paper_id": "openalex:W2807970930",
       "b_text": "In per-protocol adherence-adjusted analysis, combined Mediterranean diet interventions yielded a hazard ratio of 0.42 (95% CI, 0.24 to 0.63) for major cardiovascular events compared to control.",
       "explanation": "Both claims demonstrate that Mediterranean diet interventions significantly reduce the incidence of major cardiovascular events compared to a control diet."
+    },
+    {
+      "from_claim_id": "openalex:W2335592377:c4",
+      "to_claim_id": "openalex:W7242642669:c3",
+      "similarity": 0.834898054599762,
+      "a_paper_id": "openalex:W2335592377",
+      "a_text": "Cardiovascular disease death rates were 30 to 40 percent lower among women reporting at least one drink daily compared with nondrinkers.",
+      "b_paper_id": "openalex:W7242642669",
+      "b_text": "Among females, low drinkers without RSOD had a reduced risk of cardiovascular disease mortality compared to never drinkers.",
+      "explanation": "Both claims find that women who consume alcohol at lower levels have a reduced risk of cardiovascular disease mortality compared to non-drinkers."
+    },
+    {
+      "from_claim_id": "openalex:W2109129984:c6",
+      "to_claim_id": "openalex:W7242642669:c1",
+      "similarity": 0.8185012340545654,
+      "a_paper_id": "openalex:W2109129984",
+      "a_text": "Heavy alcohol consumption (>60 g/day) is associated with an increased risk of incident stroke compared with abstainers (RR 1.62, 95% CI 1.32 to 1.98).",
+      "b_paper_id": "openalex:W7242642669",
+      "b_text": "Among females, low alcohol drinkers with risky single-occasion drinking (RSOD) had an increased risk of stroke mortality compared to never drinkers.",
+      "explanation": "Both claims independently demonstrate that heavy drinking patterns, whether chronic high intake or episodic binge drinking, are associated with an increased risk of adverse stroke outcomes compared to non-drinking."
+    },
+    {
+      "from_claim_id": "openalex:W2109129984:c1",
+      "to_claim_id": "openalex:W7242642669:c3",
+      "similarity": 0.8143812417984009,
+      "a_paper_id": "openalex:W2109129984",
+      "a_text": "Alcohol consumption is associated with a lower risk of cardiovascular disease mortality compared with non-drinking (pooled adjusted RR 0.75, 95% CI 0.70 to 0.80).",
+      "b_paper_id": "openalex:W7242642669",
+      "b_text": "Among females, low drinkers without RSOD had a reduced risk of cardiovascular disease mortality compared to never drinkers.",
+      "explanation": "Both claims find that alcohol consumption (specifically low drinking without heavy episodic drinking) is associated with a lower risk of cardiovascular disease mortality compared with non-drinking."
+    },
+    {
+      "from_claim_id": "openalex:W2335592377:c6",
+      "to_claim_id": "openalex:W7242642669:c4",
+      "similarity": 0.8121860027313232,
+      "a_paper_id": "openalex:W2335592377",
+      "a_text": "All-cause mortality increased with heavier drinking, particularly among adults under age 60 with lower risk of cardiovascular disease.",
+      "b_paper_id": "openalex:W7242642669",
+      "b_text": "Among males, heavy alcohol drinking was associated with elevated risks of cardiovascular disease and stroke mortality compared to never drinkers.",
+      "explanation": "Both claims mutually reinforce each other by finding that heavy alcohol consumption is associated with increased mortality risks."
     }
   ]
 }

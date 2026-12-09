@@ -1,0 +1,244 @@
+{
+  "paper_id": "openalex:W7212261352",
+  "claims": [
+    {
+      "id": "openalex:W7212261352:c1",
+      "paper_id": "openalex:W7212261352",
+      "text": "The number of jurisdictions with documented AI deployment in adjudicative or pre-adjudicative functions increased from 11 in 2015 to 68 in 2024.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7212261352:c2",
+      "paper_id": "openalex:W7212261352",
+      "text": "The false-positive rate of the COMPAS recidivism instrument was 44.9% for Black defendants compared to 23.5% for white defendants.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7212261352:c3",
+      "paper_id": "openalex:W7212261352",
+      "text": "The false-negative rate of the COMPAS recidivism instrument was 47.7% for white defendants compared to 28.0% for Black defendants.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7212261352:c4",
+      "paper_id": "openalex:W7212261352",
+      "text": "Across legal tasks, general-purpose LLMs exhibited a mean hallucination rate of 24.7%.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7212261352:c5",
+      "paper_id": "openalex:W7212261352",
+      "text": "Retrieval-augmented legal research products exhibited a mean hallucination rate of 17.3% across legal tasks.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7212261352:c6",
+      "paper_id": "openalex:W7212261352",
+      "text": "Specialised fine-tuned models exhibited a mean hallucination rate of 12.4% across legal tasks.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7212261352:c7",
+      "paper_id": "openalex:W7212261352",
+      "text": "Citation generation exhibited the highest hallucination rates among legal tasks, reaching 39.0% for general-purpose LLMs and 27.0% for RAG legal products.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7212261352:c8",
+      "paper_id": "openalex:W7212261352",
+      "text": "While 67% of surveyed legal professionals reported that generative AI accelerated routine drafting, only 28% expressed confidence that algorithmic decision-support outputs were fair.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7212261352:c9",
+      "paper_id": "openalex:W7212261352",
+      "text": "Among litigants experiencing automated triage decisions, 71% considered the process efficient, but only 34% considered it fair and 22% felt they had a meaningful opportunity to contest the outcome.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7212261352:c10",
+      "paper_id": "openalex:W7212261352",
+      "text": "None of the five examined jurisdictions (European Union, United States, United Kingdom, Australia, and China) provides a standalone cause of action for procedural-justice injury resulting from algorithmic adjudication.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7212261352:c11",
+      "paper_id": "openalex:W7212261352",
+      "text": "Only the European Union and China among the five jurisdictions studied impose mandatory ex-ante assessment or filing controls prior to adjudicative AI deployment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7212261352:c12",
+      "paper_id": "openalex:W7212261352",
+      "text": "Governance of algorithmic adjudication requires a three-tiered structure comprising a codifiable duty of explanation, pre-deployment legal-impact assessments, and independent procedural-justice audit standards.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7212261352:e1",
+      "claim_id": "openalex:W7212261352:c1",
+      "description": "Table 1 aggregates CEPEJ Cyberjustice and World Justice Project records showing growth from 11 jurisdictions in 2015 to 68 jurisdictions in 2024 with documented adjudicative AI systems.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W7212261352:e2",
+      "claim_id": "openalex:W7212261352:c2",
+      "description": "Recomputation from the ProPublica COMPAS replication dataset (n = 11,757) demonstrates a 44.9% false-positive rate for Black defendants versus 23.5% for white defendants.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W7212261352:e3",
+      "claim_id": "openalex:W7212261352:c3",
+      "description": "Recomputation from the ProPublica COMPAS replication dataset (n = 11,757) reports a 47.7% false-negative rate for white defendants compared to 28.0% for Black defendants.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W7212261352:e4",
+      "claim_id": "openalex:W7212261352:c4",
+      "description": "Synthesis of the Stanford RegLab dataset (n = 200,000 prompts) shows an average cross-task hallucination rate of 24.7% for general-purpose LLMs across five evaluated legal tasks.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W7212261352:e5",
+      "claim_id": "openalex:W7212261352:c5",
+      "description": "Stanford RegLab dataset analysis across five legal tasks shows a cross-task average hallucination rate of 17.3% for retrieval-augmented legal research tools.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W7212261352:e6",
+      "claim_id": "openalex:W7212261352:c6",
+      "description": "Evaluation of legal task prompt results indicates specialised fine-tuned LLMs average a 12.4% hallucination rate across five task categories.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W7212261352:e7",
+      "claim_id": "openalex:W7212261352:c7",
+      "description": "Table 3 documents citation generation hallucination rates of 39.0% for general-purpose LLMs, 27.0% for RAG products, and 21.0% for specialised fine-tuned models.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W7212261352:e8",
+      "claim_id": "openalex:W7212261352:c8",
+      "description": "Thomson Reuters 2024 survey of 2,205 legal professionals found 67% agreeing that generative AI accelerated routine drafting, contrasted with 28% expressing confidence in the fairness of algorithmic decision support.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7212261352:e9",
+      "claim_id": "openalex:W7212261352:c9",
+      "description": "A 2023 survey across eight European jurisdictions (n = 4,612 litigants) showed 71% of respondents finding automated triage efficient, while 34% deemed it fair and 22% felt they could meaningfully contest it.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7212261352:e10",
+      "claim_id": "openalex:W7212261352:c10",
+      "description": "Comparative doctrinal analysis of 47 instruments across the EU, US, UK, Australia, and China revealed complaints are routed through general administrative, privacy, or tort law rather than standalone procedural-justice actions.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7212261352:e11",
+      "claim_id": "openalex:W7212261352:c11",
+      "description": "Review of regulatory frameworks shows conformity assessment under the EU AI Act and mandatory algorithm filing in China, compared to ex-post administrative and common-law review mechanisms in the US, UK, and Australia.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7212261352:e12",
+      "claim_id": "openalex:W7212261352:c12",
+      "description": "Comparative synthesis grounds the proposed architecture in technical necessity (LLM hallucination, statistical bias), procedural-justice theory, and comparative analysis of existing legal frameworks.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7212261352:m1",
+      "paper_id": "openalex:W7212261352",
+      "name": "Doctrinal-comparative legal analysis and descriptive empirical synthesis",
+      "description": "Integrates doctrinal review of 47 legal instruments across five jurisdictions with a structured literature review of 142 articles and descriptive statistical analysis of seven public datasets.",
+      "datasets": [
+        "ProPublica COMPAS replication dataset",
+        "United States Sentencing Commission Federal Sentencing Statistics 2015–2023",
+        "Council of Europe CEPEJ Cyberjustice Database 2022–2024",
+        "Stanford RegLab dataset on LLM legal hallucination rates",
+        "World Justice Project Rule of Law Index 2015–2024",
+        "Thomson Reuters Future of professionals survey 2024",
+        "Australian Federal Court Online Filing Statistics 2018–2024"
+      ],
+      "conditions": [
+        "Jurisdictions: United States, European Union, United Kingdom, Australia, People's Republic of China",
+        "Legal instruments: 13 statutes, 16 regulations or guidelines, 18 judicial decisions (2015–2025)",
+        "Literature review period: 1995 to March 2025 (142 peer-reviewed/editorially reviewed English articles)",
+        "Descriptive statistical triangulation without pooled inferential modeling"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7212261352:l1",
+      "paper_id": "openalex:W7212261352",
+      "text": "The doctrinal sample is not comprehensive, underrepresenting lower-court decisions and subordinate guidance documents.",
+      "normalized_category": "sample-coverage-bias",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7212261352:l2",
+      "paper_id": "openalex:W7212261352",
+      "text": "The public datasets analysed rely on different definitional conventions for concepts like 'AI system' or 'hallucination', precluding combined point estimates or direct pooling.",
+      "normalized_category": "measurement-heterogeneity",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7212261352:l3",
+      "paper_id": "openalex:W7212261352",
+      "text": "The comparative jurisdictional scope does not extend to Latin American, African, and Middle Eastern jurisdictions.",
+      "normalized_category": "geographic-scope-limitation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7212261352:l4",
+      "paper_id": "openalex:W7212261352",
+      "text": "The study synthesises existing legal materials, literature, and published data rather than generating new primary empirical measurements or statistical inferences.",
+      "normalized_category": "secondary-data-synthesis",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7212261352:f1",
+      "paper_id": "openalex:W7212261352",
+      "text": "Broaden comparative legal studies of algorithmic adjudication to include jurisdictions across Latin America, Africa, and the Middle East.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7212261352:f2",
+      "paper_id": "openalex:W7212261352",
+      "text": "Shift empirical evaluations of algorithmic adjudication from cross-sectional accuracy and disparate impact measures to longitudinal analysis of compliance and acceptance over time.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-09T15:54:07.471772Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

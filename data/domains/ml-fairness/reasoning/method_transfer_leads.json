@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "gen": "8b88677cd37bc67e",
- "run": 1,
- "updated_on": "2026-12-08",
+ "gen": "31028b9964673a7b",
+ "run": 2,
+ "updated_on": "2026-12-09",
  "k": 11,
  "clusters": {
   "0": [
@@ -17,6 +17,7 @@
    "openalex:W4210708600",
    "openalex:W4288414189",
    "openalex:W4400663373",
+   "openalex:W7212261352",
    "openalex:W7221166090",
    "openalex:W7222568097"
   ],
@@ -143,71 +144,14 @@
   ]
  },
  "leads": {
-  "opp:hole:W2162670686->W4386977123": {
-   "a": "openalex:W2162670686",
-   "b": "openalex:W4386977123",
+  "opp:hole:W1979769549->W2784397426": {
+   "a": "openalex:W1979769549",
+   "b": "openalex:W2784397426",
    "status": "listed",
    "first_run": 1,
    "listed_run": 1,
-   "runs": 2,
-   "score": 0.7275,
-   "seeded": true,
-   "pair_evidence_holds": true
-  },
-  "opp:hole:W4386977123->W2524301210": {
-   "a": "openalex:W4386977123",
-   "b": "openalex:W2524301210",
-   "status": "listed",
-   "first_run": 1,
-   "listed_run": 1,
-   "runs": 2,
-   "score": 0.6968,
-   "seeded": true,
-   "pair_evidence_holds": false
-  },
-  "opp:hole:W2808105152->W4386977123": {
-   "a": "openalex:W2808105152",
-   "b": "openalex:W4386977123",
-   "status": "listed",
-   "first_run": 1,
-   "listed_run": 1,
-   "runs": 2,
-   "score": 0.6887,
-   "seeded": true,
-   "pair_evidence_holds": true
-  },
-  "opp:hole:W4416191447->W4386977123": {
-   "a": "openalex:W4416191447",
-   "b": "openalex:W4386977123",
-   "status": "listed",
-   "first_run": 1,
-   "listed_run": 1,
-   "runs": 2,
-   "score": 0.6836,
-   "seeded": true,
-   "pair_evidence_holds": true
-  },
-  "opp:hole:W2963174898->W4220718380": {
-   "a": "openalex:W2963174898",
-   "b": "openalex:W4220718380",
-   "status": "listed",
-   "first_run": 1,
-   "listed_run": 1,
-   "runs": 2,
-   "score": 0.6835,
-   "seeded": true,
-   "pair_evidence_holds": true
-  },
-  "opp:hole:W2963174898->W4386977123": {
-   "a": "openalex:W2963174898",
-   "b": "openalex:W4386977123",
-   "status": "listed",
-   "first_run": 1,
-   "listed_run": 1,
-   "runs": 2,
-   "score": 0.6827,
-   "seeded": true,
-   "pair_evidence_holds": true
+   "runs": 3,
+   "score": 0.6251
   },
   "opp:hole:W2157928966->W2784397426": {
    "a": "openalex:W2157928966",
@@ -215,43 +159,71 @@
    "status": "listed",
    "first_run": 1,
    "listed_run": 1,
-   "runs": 2,
-   "score": 0.6289,
-   "seeded": true,
-   "pair_evidence_holds": true
+   "runs": 3,
+   "score": 0.6623
   },
-  "opp:hole:W1979769549->W2784397426": {
-   "a": "openalex:W1979769549",
-   "b": "openalex:W2784397426",
+  "opp:hole:W2162670686->W4386977123": {
+   "a": "openalex:W2162670686",
+   "b": "openalex:W4386977123",
    "status": "listed",
    "first_run": 1,
    "listed_run": 1,
-   "runs": 2,
-   "score": 0.6251,
-   "seeded": true,
-   "pair_evidence_holds": true
+   "runs": 3,
+   "score": 0.6275
   },
-  "opp:hole:W2963174898->W2788416960": {
+  "opp:hole:W2750585749->W2963174898": {
+   "a": "openalex:W2750585749",
+   "b": "openalex:W2963174898",
+   "status": "candidate",
+   "first_run": 2,
+   "listed_run": null,
+   "runs": 1,
+   "score": 0.6853
+  },
+  "opp:hole:W2750585749->W4416338790": {
+   "a": "openalex:W2750585749",
+   "b": "openalex:W4416338790",
+   "status": "candidate",
+   "first_run": 2,
+   "listed_run": null,
+   "runs": 1,
+   "score": 0.6839
+  },
+  "opp:hole:W2808105152->W4386977123": {
+   "a": "openalex:W2808105152",
+   "b": "openalex:W4386977123",
+   "status": "listed",
+   "first_run": 1,
+   "listed_run": 1,
+   "runs": 3,
+   "score": 0.6221
+  },
+  "opp:hole:W2963174898->W2750585749": {
    "a": "openalex:W2963174898",
-   "b": "openalex:W2788416960",
-   "status": "listed",
-   "first_run": 1,
-   "listed_run": 1,
-   "runs": 2,
-   "score": 0.5881,
-   "seeded": true,
-   "pair_evidence_holds": false
+   "b": "openalex:W2750585749",
+   "status": "candidate",
+   "first_run": 2,
+   "listed_run": null,
+   "runs": 1,
+   "score": 0.6853
   },
-  "opp:hole:W2963174898->W2784397426": {
+  "opp:hole:W2963174898->W4220718380": {
    "a": "openalex:W2963174898",
-   "b": "openalex:W2784397426",
+   "b": "openalex:W4220718380",
    "status": "listed",
    "first_run": 1,
    "listed_run": 1,
-   "runs": 2,
-   "score": 0.5847,
-   "seeded": true,
-   "pair_evidence_holds": false
+   "runs": 3,
+   "score": 0.6168
+  },
+  "opp:hole:W2963174898->W4386977123": {
+   "a": "openalex:W2963174898",
+   "b": "openalex:W4386977123",
+   "status": "listed",
+   "first_run": 1,
+   "listed_run": 1,
+   "runs": 3,
+   "score": 0.616
   },
   "opp:hole:W4416191447->W4288414189": {
    "a": "openalex:W4416191447",
@@ -259,11 +231,58 @@
    "status": "listed",
    "first_run": 1,
    "listed_run": 1,
-   "runs": 2,
-   "score": 0.583,
-   "seeded": true,
-   "pair_evidence_holds": true
+   "runs": 3,
+   "score": 0.683
+  },
+  "opp:hole:W4416191447->W4386977123": {
+   "a": "openalex:W4416191447",
+   "b": "openalex:W4386977123",
+   "status": "listed",
+   "first_run": 1,
+   "listed_run": 1,
+   "runs": 3,
+   "score": 0.6836
   }
  },
- "left": {}
+ "left": {
+  "opp:hole:W2963174898->W2784397426": {
+   "run": 2,
+   "date": "2026-12-09",
+   "reason": "W2963174898 and W2784397426 are now linked through 3 papers they both cite or are both cited by (at most 2 allowed)",
+   "cause_paper_ids": [
+    "W2963174898",
+    "W2784397426",
+    "W2788416960",
+    "W2974817986",
+    "W4296186062"
+   ]
+  },
+  "opp:hole:W2963174898->W2788416960": {
+   "run": 2,
+   "date": "2026-12-09",
+   "reason": "W2963174898 and W2788416960 now cite each other directly",
+   "cause_paper_ids": [
+    "W2963174898",
+    "W2788416960"
+   ]
+  },
+  "opp:hole:W4386977123->W2524301210": {
+   "run": 2,
+   "date": "2026-12-09",
+   "reason": "W4386977123 and W2524301210 are now among each other's nearest papers: the same area, not a transfer",
+   "cause_paper_ids": [
+    "W4386977123",
+    "W2524301210"
+   ]
+  }
+ },
+ "last_step": {
+  "new_candidates": 3,
+  "candidates_dropped": 0,
+  "listed_left": [
+   "opp:hole:W2963174898->W2784397426",
+   "opp:hole:W2963174898->W2788416960",
+   "opp:hole:W4386977123->W2524301210"
+  ]
+ }
 }

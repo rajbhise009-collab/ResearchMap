@@ -1,5 +1,5 @@
 {
-  "n": 117,
+  "n": 123,
   "items": [
     {
       "from_claim_id": "openalex:W2788235370:c3",
@@ -1170,6 +1170,66 @@
       "b_paper_id": "openalex:W7134956781",
       "b_text": "Individuals using Instagram for more than 8 hours per day have significantly higher depression scores than users in lower duration categories.",
       "explanation": "The claims address different aspects of Instagram engagement in relation to depression, focusing on photo filter usage versus total time spent on the platform."
+    },
+    {
+      "from_claim_id": "openalex:W2908500884:c1",
+      "to_claim_id": "openalex:W2924664363:c3",
+      "similarity": 0.8273701667785645,
+      "a_paper_id": "openalex:W2908500884",
+      "a_text": "The magnitude of association between social media use and depressive symptoms is larger for adolescent girls than for boys.",
+      "b_paper_id": "openalex:W2924664363",
+      "b_text": "Sleep disruption and insomnia mediate the relationship between social media addiction or investment and depressive symptoms in adolescents.",
+      "explanation": "Claim A addresses gender differences in the association between social media use and depressive symptoms, while Claim B identifies sleep disruption as a mediating mechanism, making their findings distinct and non-overlapping."
+    },
+    {
+      "from_claim_id": "openalex:W2924664363:c2",
+      "to_claim_id": "openalex:W7220393051:c3",
+      "similarity": 0.8267441987991333,
+      "a_paper_id": "openalex:W2924664363",
+      "a_text": "Studies investigating the association between time spent on social media and mental health problems produced opposing and inconsistent evidence.",
+      "b_paper_id": "openalex:W7220393051",
+      "b_text": "Evidence linking social media screen time to anxiety was weaker and less consistent across studies compared to evidence linking it to depression.",
+      "explanation": "Claim A characterizes the overall literature on social media use and mental health as having inconsistent evidence, whereas Claim B specifically contrasts the consistency and strength of evidence between anxiety and depression."
+    },
+    {
+      "from_claim_id": "openalex:W2566585401:c4",
+      "to_claim_id": "openalex:W2924664363:c4",
+      "similarity": 0.8188775777816772,
+      "a_paper_id": "openalex:W2566585401",
+      "a_text": "For adolescent girls, feeling depressed triggers higher social networking site involvement.",
+      "b_paper_id": "openalex:W2924664363",
+      "b_text": "Rumination mediates the positive association between social networking sites addiction and adolescent depression.",
+      "explanation": "While both claims explore the link between social media and depression, Claim A examines depression as a predictor of social networking involvement, whereas Claim B focuses on social networking addiction predicting depression via rumination."
+    },
+    {
+      "from_claim_id": "openalex:W2609940642:c4",
+      "to_claim_id": "openalex:W2623779865:c3",
+      "similarity": 0.8115330934524536,
+      "a_paper_id": "openalex:W2609940642",
+      "a_text": "Smartphone interventions produce significantly greater reductions in anxiety compared to active control conditions.",
+      "b_paper_id": "openalex:W2623779865",
+      "b_text": "Participants in both the conversational agent group and the information-only control group significantly reduced anxiety symptoms over the study period in a completers analysis.",
+      "explanation": "Claim A asserts that smartphone interventions outperform active controls for anxiety, whereas Claim B simply reports that both intervention and control groups experienced significant within-group reductions without reporting a between-group comparison."
+    },
+    {
+      "from_claim_id": "openalex:W2609940642:c3",
+      "to_claim_id": "openalex:W2623779865:c3",
+      "similarity": 0.8063732385635376,
+      "a_paper_id": "openalex:W2609940642",
+      "a_text": "Smartphone interventions produce significantly greater reductions in anxiety compared to waitlist or inactive control conditions.",
+      "b_paper_id": "openalex:W2623779865",
+      "b_text": "Participants in both the conversational agent group and the information-only control group significantly reduced anxiety symptoms over the study period in a completers analysis.",
+      "explanation": "Claim A addresses the efficacy of smartphone interventions compared to inactive controls, whereas Claim B observes pre-post reductions within both an active conversational agent group and an information-only control group without directly confirming or refuting between-group superiority."
+    },
+    {
+      "from_claim_id": "openalex:W2609940642:c1",
+      "to_claim_id": "openalex:W2623779865:c3",
+      "similarity": 0.8034257888793945,
+      "a_paper_id": "openalex:W2609940642",
+      "a_text": "Psychological interventions delivered via smartphone result in significantly greater reductions in total anxiety scores compared to control conditions.",
+      "b_paper_id": "openalex:W2623779865",
+      "b_text": "Participants in both the conversational agent group and the information-only control group significantly reduced anxiety symptoms over the study period in a completers analysis.",
+      "explanation": "Claim A finds smartphone interventions to be superior to control conditions, whereas Claim B observes within-group anxiety reductions across both the intervention and control groups without establishing a differential between-group effect."
     }
   ]
 }

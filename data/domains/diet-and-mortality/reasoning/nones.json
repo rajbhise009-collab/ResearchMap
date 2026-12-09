@@ -1,5 +1,5 @@
 {
-  "n": 63,
+  "n": 72,
   "items": [
     {
       "from_claim_id": "openalex:W2109129984:c7",
@@ -630,6 +630,96 @@
       "b_paper_id": "openalex:W7221781168",
       "b_text": "Moderate wine consumption, particularly alongside meals, has been associated with lower cardiovascular mortality.",
       "explanation": "The claims evaluate different specific exposures and outcomes\u2014overall alcohol consumption and myocardial infarction risk versus moderate wine consumption and cardiovascular mortality\u2014and differ on whether meal timing modifies the protective association without directly contradicting."
+    },
+    {
+      "from_claim_id": "openalex:W2335592377:c4",
+      "to_claim_id": "openalex:W7242642669:c2",
+      "similarity": 0.8431442975997925,
+      "a_paper_id": "openalex:W2335592377",
+      "a_text": "Cardiovascular disease death rates were 30 to 40 percent lower among women reporting at least one drink daily compared with nondrinkers.",
+      "b_paper_id": "openalex:W7242642669",
+      "b_text": "Among females, heavy drinkers had increased risks of cardiovascular disease, stroke, and coronary heart disease mortality compared to never drinkers.",
+      "explanation": "The claims evaluate different levels of alcohol consumption (at least one drink daily versus heavy drinking), which can have distinct effects on cardiovascular disease mortality."
+    },
+    {
+      "from_claim_id": "openalex:W2064137374:c4",
+      "to_claim_id": "openalex:W7242642669:c1",
+      "similarity": 0.8416061401367188,
+      "a_paper_id": "openalex:W2064137374",
+      "a_text": "For women, the relative risk of alcohol consumption on stroke differs significantly when comparing mortality endpoints to morbidity endpoints.",
+      "b_paper_id": "openalex:W7242642669",
+      "b_text": "Among females, low alcohol drinkers with risky single-occasion drinking (RSOD) had an increased risk of stroke mortality compared to never drinkers.",
+      "explanation": "Claim A addresses differences between stroke mortality and morbidity endpoints in women, while Claim B focuses specifically on the risk of stroke mortality among female low drinkers engaging in risky single-occasion drinking."
+    },
+    {
+      "from_claim_id": "openalex:W2128917543:c3",
+      "to_claim_id": "openalex:W7242642669:c2",
+      "similarity": 0.8306534886360168,
+      "a_paper_id": "openalex:W2128917543",
+      "a_text": "Women who were moderate to occasionally heavy alcohol users had a 34-46% lower risk of death from coronary heart disease compared with light users.",
+      "b_paper_id": "openalex:W7242642669",
+      "b_text": "Among females, heavy drinkers had increased risks of cardiovascular disease, stroke, and coronary heart disease mortality compared to never drinkers.",
+      "explanation": "The claims evaluate different consumption categories and reference groups, with one examining moderate to occasionally heavy drinkers versus light drinkers and the other examining heavy drinkers versus never drinkers."
+    },
+    {
+      "from_claim_id": "openalex:W2335592377:c3",
+      "to_claim_id": "openalex:W7242642669:c4",
+      "similarity": 0.8264307975769043,
+      "a_paper_id": "openalex:W2335592377",
+      "a_text": "Cardiovascular disease death rates were 30 to 40 percent lower among men reporting at least one drink daily compared with nondrinkers.",
+      "b_paper_id": "openalex:W7242642669",
+      "b_text": "Among males, heavy alcohol drinking was associated with elevated risks of cardiovascular disease and stroke mortality compared to never drinkers.",
+      "explanation": "The claims assess different levels of alcohol intake, as having at least one drink daily can encompass moderate consumption that lowers cardiovascular mortality, while heavy drinking specifically increases risk."
+    },
+    {
+      "from_claim_id": "openalex:W2109129984:c1",
+      "to_claim_id": "openalex:W7242642669:c4",
+      "similarity": 0.8178936243057251,
+      "a_paper_id": "openalex:W2109129984",
+      "a_text": "Alcohol consumption is associated with a lower risk of cardiovascular disease mortality compared with non-drinking (pooled adjusted RR 0.75, 95% CI 0.70 to 0.80).",
+      "b_paper_id": "openalex:W7242642669",
+      "b_text": "Among males, heavy alcohol drinking was associated with elevated risks of cardiovascular disease and stroke mortality compared to never drinkers.",
+      "explanation": "The claims evaluate different levels of alcohol exposure, with one addressing general alcohol consumption and the other specifically focusing on heavy drinking."
+    },
+    {
+      "from_claim_id": "openalex:W2335592377:c6",
+      "to_claim_id": "openalex:W7242642669:c2",
+      "similarity": 0.8144729137420654,
+      "a_paper_id": "openalex:W2335592377",
+      "a_text": "All-cause mortality increased with heavier drinking, particularly among adults under age 60 with lower risk of cardiovascular disease.",
+      "b_paper_id": "openalex:W7242642669",
+      "b_text": "Among females, heavy drinkers had increased risks of cardiovascular disease, stroke, and coronary heart disease mortality compared to never drinkers.",
+      "explanation": "While both claims link heavy drinking to elevated mortality risks, Claim A focuses on all-cause mortality among individuals with low cardiovascular risk, whereas Claim B focuses on cardiovascular-specific mortality in females."
+    },
+    {
+      "from_claim_id": "openalex:W2128917543:c4",
+      "to_claim_id": "openalex:W7242642669:c3",
+      "similarity": 0.813989520072937,
+      "a_paper_id": "openalex:W2128917543",
+      "a_text": "The inverse association between alcohol consumption and cardiovascular disease mortality is only present among individuals who had no chronic disease at enrollment.",
+      "b_paper_id": "openalex:W7242642669",
+      "b_text": "Among females, low drinkers without RSOD had a reduced risk of cardiovascular disease mortality compared to never drinkers.",
+      "explanation": "Claim A identifies baseline chronic disease as an effect modifier for alcohol's inverse association with cardiovascular disease mortality, whereas Claim B reports reduced risk for a specific drinking pattern among females without addressing chronic disease status."
+    },
+    {
+      "from_claim_id": "openalex:W2335592377:c3",
+      "to_claim_id": "openalex:W7242642669:c5",
+      "similarity": 0.8088032007217407,
+      "a_paper_id": "openalex:W2335592377",
+      "a_text": "Cardiovascular disease death rates were 30 to 40 percent lower among men reporting at least one drink daily compared with nondrinkers.",
+      "b_paper_id": "openalex:W7242642669",
+      "b_text": "Among males, low drinkers with RSOD showed no statistically significant increase in risk of cardiovascular disease or stroke mortality compared to never drinkers.",
+      "explanation": "The claims examine different drinking patterns (at least one daily drink versus low drinking with rapid/regular episodic drinking) and report distinct outcomes regarding cardiovascular mortality risk."
+    },
+    {
+      "from_claim_id": "openalex:W2128917543:c2",
+      "to_claim_id": "openalex:W7242642669:c5",
+      "similarity": 0.8042057156562805,
+      "a_paper_id": "openalex:W2128917543",
+      "a_text": "Men who consumed less than 5 drinks per day throughout their lifetime had a 24% lower cardiovascular disease mortality compared with lifetime light users.",
+      "b_paper_id": "openalex:W7242642669",
+      "b_text": "Among males, low drinkers with RSOD showed no statistically significant increase in risk of cardiovascular disease or stroke mortality compared to never drinkers.",
+      "explanation": "The claims evaluate different drinking patterns (men consuming under five drinks per day throughout life versus low drinkers with rapid episodic drinking) against different baseline reference groups."
     }
   ]
 }

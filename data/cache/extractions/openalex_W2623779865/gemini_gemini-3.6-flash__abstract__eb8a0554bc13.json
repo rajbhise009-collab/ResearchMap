@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W2623779865",
+  "claims": [
+    {
+      "id": "openalex:W2623779865:c1",
+      "paper_id": "openalex:W2623779865",
+      "text": "Participants in the Woebot group engaged with the conversational agent an average of 12.14 times over the 2-week study period.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2623779865:c2",
+      "paper_id": "openalex:W2623779865",
+      "text": "Participants using the Woebot conversational agent significantly reduced depression symptoms over the study period compared to an information-only control group.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2623779865:c3",
+      "paper_id": "openalex:W2623779865",
+      "text": "Participants in both the conversational agent group and the information-only control group significantly reduced anxiety symptoms over the study period in a completers analysis.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2623779865:c4",
+      "paper_id": "openalex:W2623779865",
+      "text": "Process factors were more influential on participants' acceptability of the conversational agent program than content factors mirroring traditional therapy.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2623779865:e1",
+      "claim_id": "openalex:W2623779865:c1",
+      "description": "Participants in the Woebot group engaged with the conversational agent an average of 12.14 (SD 2.23) times over the study period.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W2623779865:e2",
+      "claim_id": "openalex:W2623779865:c2",
+      "description": "Intent-to-treat univariate analysis of covariance revealed a significant group difference on depression such that those in the Woebot group significantly reduced their symptoms of depression over the study period as measured by the PHQ-9 (F=6.47; P=.01) while those in the information control group did not.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W2623779865:e3",
+      "claim_id": "openalex:W2623779865:c3",
+      "description": "In an analysis of completers, participants in both groups significantly reduced anxiety as measured by the GAD-7 (F1,54= 9.24; P=.004).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2623779865:e4",
+      "claim_id": "openalex:W2623779865:c4",
+      "description": "Participants' comments suggest that process factors were more influential on their acceptability of the program than content factors mirroring traditional therapy.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2623779865:m1",
+      "paper_id": "openalex:W2623779865",
+      "name": "Randomized controlled trial of automated conversational agent vs. information control",
+      "description": "An unblinded randomized controlled trial comparing 2 weeks of CBT self-help delivered via a conversational agent (Woebot) against an information-only control ebook among young adults with depression and anxiety symptoms.",
+      "datasets": [
+        "Patient Health Questionnaire (PHQ-9)",
+        "Generalized Anxiety Disorder 7-item scale (GAD-7)",
+        "Positive and Negative Affect Scale (PANAS)"
+      ],
+      "conditions": [
+        "Woebot conversational agent intervention (up to 20 sessions over 2 weeks)",
+        "Information-only control (NIMH ebook 'Depression in College Students')"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2623779865:l1",
+      "paper_id": "openalex:W2623779865",
+      "text": "Web-based cognitive-behavioral therapeutic apps are characterized by poor adherence.",
+      "normalized_category": "poor-adherence",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2623779865:l2",
+      "paper_id": "openalex:W2623779865",
+      "text": "The evaluation was conducted as an unblinded trial with a sample composed predominantly of non-Hispanic (93%) and Caucasian (79%) participants recruited from a single university community social media site.",
+      "normalized_category": "sample-representativeness",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2623779865:l3",
+      "paper_id": "openalex:W2623779865",
+      "text": "The study experienced a 17% attrition rate by T2 (83% completed follow-up data collection).",
+      "normalized_category": "study-attrition",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-09T15:54:08.579984Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}
