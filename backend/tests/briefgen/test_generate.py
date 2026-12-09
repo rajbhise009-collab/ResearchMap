@@ -112,9 +112,87 @@ def test_dry_run_projects_cost_against_the_cap_without_any_llm():
     assert bg.projected(0)["inr"] == 0
 
 
-def test_live_runs_are_refused_on_this_branch():
-    with pytest.raises(NotImplementedError):
-        bg.main(["--question", "x"])
+def test_nothing_is_spent_without_an_explicit_paid_run():
+    """Owner decision 2026-12-09 enabled live (test) briefs. Spending still
+    needs --pay with --id, --out and an explicit --cap; anything else spends
+    nothing."""
+    for argv in (["--question", "x"],
+                 ["--question", "x", "--pay"],
+                 ["--question", "x", "--pay", "--id", "b1", "--out", "/tmp/x"],          # no explicit cap
+                 ["--question", "x", "--pay", "--id", "b1", "--cap", "50"],              # no output folder
+                 ["--question", "x", "--pay", "--dry-run", "--id", "b1", "--out", "/tmp/x", "--cap", "5"]):
+        with pytest.raises(SystemExit):
+            bg.main(argv)
+
+
+class FakeBatch:
+    """A stand-in for GeminiBatchClient: answers with CannedLLM's extraction
+    and usage figures (a TEST FIXTURE, never published)."""
+    def __init__(self):
+        self.submitted = []
+
+    def submit(self, prompts, *, display_name):
+        self.submitted.append(dict(prompts))
+        return "batches/fake-1"
+
+    def wait(self, bid, *, poll_interval_s, timeout_s):
+        class J:
+            done, succeeded, state = True, True, "JOB_STATE_SUCCEEDED"
+        return J()
+
+    def results_with_usage(self, job):
+        llm = CannedLLM()
+        return {pid: (llm.generate(pr), {"promptTokenCount": 1000, "candidatesTokenCount": 500,
+                                         "thoughtsTokenCount": 2000})
+                for pid, pr in self.submitted[-1].items()}
+
+
+def _money(tmp_path, monkeypatch, brief_cap=250):
+    from backend.app.extraction.spend_ledger import SpendLedger
+    mp = tmp_path / "money.json"
+    mp.write_text(json.dumps({"account_total_inr": 1000, "safety_buffer_inr": 50, "console_spent_inr": None,
+                              "console_spent_date": None, "brief_cap_inr": brief_cap}))
+    lp = tmp_path / "ledger.json"
+    lp.write_text(json.dumps({"cap_inr": 5000, "cap_usd": 5000 / 84, "fx_usd_to_inr": 84.0,
+                              "cumulative_usd": 0.0, "cumulative_inr": 0.0, "entries": []}))
+    monkeypatch.setenv("MONEY_CONFIG_PATH", str(mp))
+    monkeypatch.setenv("SPEND_LEDGER_PATH", str(lp))
+    monkeypatch.setenv("SPEND_PROJECTIONS_PATH", str(tmp_path / "proj.jsonl"))
+    monkeypatch.setattr(SpendLedger, "_instance", SpendLedger(lp))
+    return lp
+
+
+def test_a_live_brief_is_one_batch_billed_once_as_brief_spend_with_its_true_cost(tmp_path, monkeypatch):
+    lp = _money(tmp_path, monkeypatch)
+    recs = [_rec("W1", "Fasting and mortality", "fasting mortality cohort"),
+            _rec("W2", "Fasting trial and mortality", "fasting mortality trial", year=2023)]
+    fb = FakeBatch()
+    r = bg.live("fasting and mortality?", "t1", 50.0, tmp_path / "out", FakeOA(recs), fb, model="gemini-test")
+    assert r["status"] == "made" and r["extracted"] == 2 and not r["failed"]
+    assert len(fb.submitted) == 1 and r["ledger_category"] == "brief"
+    entries = json.loads(lp.read_text())["entries"]
+    assert len(entries) == 2 and all(e.get("category") == "brief" and e.get("brief_id") == "t1" for e in entries)
+    assert all(e["thoughts_tokens"] == 2000 for e in entries)                     # thinking is billed
+    b = json.loads((tmp_path / "out" / "brief.json").read_text())
+    assert b["cost"]["recorded_inr"] == pytest.approx(sum(e["cost_inr"] for e in entries), abs=1e-3)
+    assert b["cost"]["mode"] == "batch" and b["cost"]["papers_extracted"] == 2
+    assert not (tmp_path / "out" / "_batch_state.json").exists()
+    assert "SPEND_CATEGORY" not in __import__("os").environ                     # budget closed afterwards
+
+
+def test_a_live_brief_over_its_cap_is_refused_before_anything_is_submitted(tmp_path, monkeypatch):
+    _money(tmp_path, monkeypatch)
+    fb = FakeBatch()
+    r = bg.live("fasting and mortality?", "t2", 0.01, tmp_path / "out",
+                FakeOA([_rec("W1", "Fasting and mortality", "fasting mortality")]), fb, model="gemini-test")
+    assert r["status"].startswith("refused") and fb.submitted == []
+
+
+def test_projections_include_thinking_tokens():
+    assert bg.OUT_TOKENS_LIVE >= 2500                     # measured mean billed output 2,509 (thinking included)
+    p = bg.live_projection({"openalex:W1": "x" * 4000})
+    from backend.app.extraction.pricing import cost
+    assert p == pytest.approx(cost(1000, bg.OUT_TOKENS_LIVE, batch=True) * 84, rel=0.2)
 
 
 def test_the_workflow_is_dry_run_only_with_a_cap():

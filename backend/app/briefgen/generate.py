@@ -17,10 +17,20 @@ Pipeline (each step behind the project's interfaces):
 4. **Render**: a self-contained web page, a PDF of it, and BibTeX from the
    OpenAlex metadata (no LLM).
 
-Spend: a live run would go through `money.brief_budget(<id>, cap)` (the
-"brief" category, `brief_cap_inr`). ON THIS BRANCH THE LIVE RUN IS NOT
-ENABLED: only the dry run (free OpenAlex calls, projected cost) and mocked
-tests run. Mock output is never published: it would be invented content.
+Spend: a live run (owner decision 2026-12-09: test briefs, kept private)
+goes through `money.brief_budget(<id>, cap)` (the "brief" category,
+`brief_cap_inr`), batch mode only, and needs --pay, --id and --out:
+
+  python -m backend.app.briefgen.generate --question "..." --dry-run [--cap 250]
+  python -m backend.app.briefgen.generate --question "..." --id <brief-id> --out DIR --cap 120 --pay
+
+The projection includes the model's thinking tokens (billed as output):
+OUT_TOKENS_LIVE, measured on this project's abstract extractions. A run is
+refused if its padded projection exceeds the cap; every paid call is refused
+past the brief's cap (money rule). The batch is submitted once (state in
+DIR/_batch_state.json, resumed, never re-paid) and billed once, at
+collection; the brief records its true cost. Mock output is never
+published: it would be invented content.
 """
 from __future__ import annotations
 
@@ -38,6 +48,9 @@ from backend.app.extraction.spend_ledger import FX_USD_TO_INR
 
 N_PAPERS = 40          # mini-library size read per brief
 PAD = 1.5
+# Billed output per abstract extraction, thinking included: mean of 166
+# batch abstract extractions in data/spend_ledger.json (2026-12-09: 2,509).
+OUT_TOKENS_LIVE = 2600
 STOP = set("""a an the and or of in on for to with by from at as is are be been was were this that these those
 what does do how why which who whom whose when where there their its into than also can could may might
 should would will about over under between among within across effect effects role impact research
@@ -193,12 +206,13 @@ def _prompt_tokens() -> int:
 
 def projected(n_papers: int, *, batch: bool = False) -> dict:
     """Per paper: one extraction (the extraction prompt + a ~1,500-char
-    abstract in; ~900 tokens of JSON out). Padded x1.5."""
+    abstract in; OUT_TOKENS_LIVE out, the model's thinking included).
+    Padded x1.5."""
     try:
         tmpl = _prompt_tokens()
     except Exception:  # noqa: BLE001  (prompt layout differs: a fixed, generous estimate)
         tmpl = 1500
-    usd = compute_cost(in_tokens=tmpl + 375 + 60, out_tokens=900, batch=batch) * n_papers * PAD
+    usd = compute_cost(in_tokens=tmpl + 375 + 60, out_tokens=OUT_TOKENS_LIVE, batch=batch) * n_papers * PAD
     return {"papers": n_papers, "usd": round(usd, 4), "inr": round(usd * FX_USD_TO_INR, 2),
             "mode": "batch" if batch else "interactive", "padded": PAD}
 
@@ -215,17 +229,121 @@ def dry_run(question: str, oa, cap_inr: float) -> dict:
             "fits_cap": {"interactive": inter["inr"] <= cap_inr, "batch": bat["inr"] <= cap_inr}}
 
 
+# ---- live run (paid, batch) -----------------------------------------------------
+
+def live_prompts(records: list[dict]):
+    """Papers (from the OpenAlex records) and their abstract-extraction prompts."""
+    from backend.app.corpus.run_batch_corpus import _make_renderer
+    from backend.app.ingestion.normalizer import from_openalex
+    papers = [from_openalex(r) for r in records]
+    ren = _make_renderer("abstract")
+    return papers, {p.id: ren._render(p) for p in papers}
+
+
+def live_projection(prompts: dict[str, str]) -> float:
+    from backend.app.extraction.rate_limiter import estimate_tokens
+    tin = sum(estimate_tokens(x) for x in prompts.values())
+    return compute_cost(in_tokens=tin, out_tokens=OUT_TOKENS_LIVE * len(prompts), batch=True) * FX_USD_TO_INR
+
+
+def live(question: str, brief_id: str, cap_inr: float, out: Path, oa, batch_client, *,
+         model: str, wait_s: float = 6 * 3600) -> dict:
+    """Scope (free) -> one extraction batch (paid, inside brief_budget) ->
+    assemble (code) -> outputs. Returns the run record, true cost included."""
+    import os
+    import time
+
+    from backend.app.corpus.run_batch_corpus import V11, _validate_and_cache
+    from backend.app.extraction import money
+    from backend.app.extraction.batch_client import record_batch_usage
+    from backend.app.extraction.cache import ExtractionCache
+    from backend.app.extraction.spend_gate import preflight
+    from backend.app.extraction.spend_ledger import SpendLedger
+    out.mkdir(parents=True, exist_ok=True)
+    sp = out / "_batch_state.json"
+    if sp.exists():
+        st = json.loads(sp.read_text())
+        sc = Scoped(st["records"], st["terms"], st["seen"])
+    else:
+        sc = scope(question, oa)
+    papers, prompts = live_prompts(sc.records)
+    proj = live_projection(prompts)
+    res = {"brief_id": brief_id, "question": question, "papers": len(papers), "projected_inr": round(proj, 2),
+           "padded_inr": round(proj * PAD, 2), "cap_inr": cap_inr}
+    if not papers:
+        return {**res, "status": "nothing in scope: no brief made, nothing spent"}
+    if not sp.exists() and proj * PAD > cap_inr:
+        return {**res, "status": f"refused: padded projection ₹{proj * PAD:.2f} exceeds the cap ₹{cap_inr:.2f}"}
+    stage = f"brief_extract_{brief_id}"
+    with money.brief_budget(brief_id, cap_inr) as bud:
+        if not sp.exists():
+            preflight(stage=stage, projected_inr=proj, n_calls=len(prompts), multiplier=PAD)
+            bid = batch_client.submit(prompts, display_name=f"researchmap-brief-{brief_id}")
+            st = {"batch_id": bid, "records": sc.records, "terms": sc.terms, "seen": sc.seen,
+                  "projected_inr": proj, "ledger_recorded": False, "submitted_at": time.time()}
+            sp.write_text(json.dumps(st))
+        job = batch_client.wait(st["batch_id"], poll_interval_s=30, timeout_s=wait_s)
+        if not job.done:
+            return {**res, "status": f"pending: batch still {job.state} (state kept; rerun to collect)"}
+        if not job.succeeded:
+            sp.unlink()
+            return {**res, "status": f"failed: batch ended {job.state}"}
+        with_usage = batch_client.results_with_usage(job)
+        if not st.get("ledger_recorded"):
+            st["recorded_inr"] = record_batch_usage(with_usage, stage=stage, model=model)
+            st["ledger_recorded"] = True
+            sp.write_text(json.dumps(st))
+        res["ledger_category"] = os.environ.get("SPEND_CATEGORY")
+        res["brief_cap_inr"] = bud["cap_inr"]
+    cache = ExtractionCache(out / "cache")
+    by_id = {p.id: p for p in papers}
+    mid = f"gemini:{model}"
+    ok, failed = [], []
+    for pid, (text, _u) in sorted(with_usage.items()):
+        if pid not in by_id:
+            failed.append([pid, "unknown-paper"])
+            continue
+        r = _validate_and_cache(by_id[pid], text, src="abstract", model=mid, cache=cache)
+        (ok.append(pid) if r == "ok" else failed.append([pid, r]))
+    kept = [p for p in papers if p.id in ok]
+    exts = [cache.get(p.id, mid, "abstract", V11.hash) for p in kept]
+    brief = assemble(question, kept, exts, terms=sc.terms, seen=sc.seen)
+    brief["cost"] = {"projected_inr": round(proj, 2), "padded_inr": round(proj * PAD, 2),
+                     "recorded_inr": round(st["recorded_inr"], 4), "papers_extracted": len(kept),
+                     "papers_failed": len(failed), "mode": "batch",
+                     "per_paper_inr": round(st["recorded_inr"] / max(1, len(with_usage)), 4)}
+    files = write_outputs(brief, out)
+    sp.unlink()
+    return {**res, "status": "made", "recorded_inr": round(st["recorded_inr"], 4), "extracted": len(kept),
+            "failed": failed, "outputs": files,
+            "ledger_after_inr": round(SpendLedger.load().snapshot()["cumulative_inr"], 4)}
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--question", required=True)
     ap.add_argument("--cap", type=float, default=None, help="spend cap for this brief, INR (never above brief_cap_inr)")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--pay", action="store_true", help="live run: paid, batch, inside the brief's budget")
+    ap.add_argument("--id", default=None, help="brief id (live run)")
+    ap.add_argument("--out", default=None, help="output folder (live run)")
     a = ap.parse_args(argv)
     from backend.app.extraction import money
     cap = money.brief_cap_inr() if a.cap is None else min(a.cap, money.brief_cap_inr())
-    if not a.dry_run:
-        raise NotImplementedError("Live brief runs are not enabled on this branch (mocks and dry run only). "
-                                  "Enabling them is an owner decision: it spends money under the brief cap.")
+    if not a.dry_run and not a.pay:
+        raise SystemExit("Say --dry-run (free) or --pay (a live, paid brief; needs --id, --out and --cap).")
+    if a.pay:
+        if a.dry_run or not a.id or not a.out or a.cap is None:
+            raise SystemExit("--pay needs --id, --out and an explicit --cap, and not --dry-run")
+        from backend.app.config import get_settings
+        from backend.app.extraction.batch_client import GeminiBatchClient
+        from backend.app.ingestion.openalex import OpenAlexClient
+        model = get_settings().gemini_model
+        with OpenAlexClient() as oa:
+            r = live(a.question, a.id, cap, Path(a.out).expanduser(), oa, GeminiBatchClient(model_name=model),
+                     model=model)
+        print(json.dumps(r, indent=1, ensure_ascii=False))
+        return 0
     from backend.app.ingestion.openalex import OpenAlexClient
     with OpenAlexClient() as oa:
         r = dry_run(a.question, oa, cap)
