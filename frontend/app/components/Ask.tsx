@@ -25,6 +25,7 @@ import { storageGet, typingInField, LIBRARY_KEY } from "../../lib/storage";
 import { cleanQuery, echoQuery, MAX_QUERY } from "../../lib/query";
 import { examplesFor, tryHintFor } from "../../lib/examples";
 import { handOffQuery, takeHandedOffQuery, HANDOFF_EVENT } from "../../lib/handoff";
+import { takeLinkQuery } from "../../lib/shareLink";
 import { peekForBack, justTraversed } from "../../lib/searchState";
 import { getLibraries, takeEarlyQuery, takeIndexPrefetch } from "../../lib/prefetch";
 
@@ -203,6 +204,10 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
   useEffect(() => {
     const take = () => { const h = takeHandedOffQuery(); if (h.trim()) setQ(h); };
     take();
+    // An opened "Copy link to this search" link (#q=…, lib/shareLink.ts): the search is restored here, in the
+    // browser, and q is removed from the address bar at once. Submitted like an Enter so the results show.
+    const linked = takeLinkQuery();
+    if (linked.trim()) { setQ(linked); setPending(linked); }
     // Back or Forward to this page: bring the search back (this tab only; never from the address bar)
     if (justTraversed()) { const r = peekForBack(); if (r?.q.trim()) setQ(r.q); }
     window.addEventListener(HANDOFF_EVENT, take);
