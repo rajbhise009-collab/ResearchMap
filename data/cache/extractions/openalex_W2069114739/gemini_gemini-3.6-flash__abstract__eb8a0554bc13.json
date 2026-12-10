@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W2069114739",
+  "claims": [
+    {
+      "id": "openalex:W2069114739:c1",
+      "paper_id": "openalex:W2069114739",
+      "text": "Younger participants (<25 years) are susceptible to self-regulation depletion effects.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2069114739:c2",
+      "paper_id": "openalex:W2069114739",
+      "text": "Older participants (40-65 years) do not exhibit self-regulation depletion effects.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2069114739:c3",
+      "paper_id": "openalex:W2069114739",
+      "text": "Self-regulation depletion has developmental boundary conditions rather than representing a general feature of human cognition.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2069114739:e1",
+      "claim_id": "openalex:W2069114739:c1",
+      "description": "Younger participants (<25 years) showed performance decrements on an autobiographical memory outcome task following a Stroop color task depletion induction.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2069114739:e2",
+      "claim_id": "openalex:W2069114739:c2",
+      "description": "No support for depletion effects on an autobiographical memory task was found in an older group (40-65 years) following a Stroop color task depletion induction.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2069114739:e3",
+      "claim_id": "openalex:W2069114739:c3",
+      "description": "Depletion effects were observed in younger participants (<25 years) but were absent in an older sample (40-65 years).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2069114739:m1",
+      "paper_id": "openalex:W2069114739",
+      "name": "Stroop-induction autobiographical memory depletion paradigm",
+      "description": "Evaluation of self-regulation depletion across age cohorts using the Stroop color task as an induction mechanism and an autobiographical memory task as the outcome measure.",
+      "datasets": [],
+      "conditions": [
+        "younger participants (<25 years)",
+        "older participants (40-65 years)",
+        "Stroop color task induction",
+        "autobiographical memory outcome task"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2069114739:l1",
+      "paper_id": "openalex:W2069114739",
+      "text": "Most prior self-regulation depletion studies have exclusively used young student samples.",
+      "normalized_category": "sample-demographics-bias",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-10T11:03:34.806667Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

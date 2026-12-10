@@ -1,0 +1,189 @@
+{
+  "paper_id": "openalex:W2499154041",
+  "claims": [
+    {
+      "id": "openalex:W2499154041:c1",
+      "paper_id": "openalex:W2499154041",
+      "text": "The multi-lab meta-analysis revealed a small ego-depletion effect on reaction time variability (RTV) on incongruent trials of the MSIT with a 95% confidence interval encompassing zero (d = 0.020, 95% CI [-0.089, 0.130]).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2499154041:c2",
+      "paper_id": "openalex:W2499154041",
+      "text": "The multi-lab meta-analysis revealed a small effect of depletion condition on overall reaction time (RT) on the MSIT with a 95% confidence interval encompassing zero (d = -0.031, 95% CI [-0.115, 0.053]).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2499154041:c3",
+      "paper_id": "openalex:W2499154041",
+      "text": "Significant heterogeneity was observed across laboratories for both RTV (I2 = 39.651%, p = .025) and RT (I2 = 68.374%, p < .001) on the MSIT.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2499154041:c4",
+      "paper_id": "openalex:W2499154041",
+      "text": "Subgroup moderator analysis by native language resolved effect size heterogeneity for RTV across English-speaking and non-English-speaking laboratories.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2499154041:c5",
+      "paper_id": "openalex:W2499154041",
+      "text": "The regulation version of the letter 'e' task resulted in significantly lower accuracy compared to the control version (d = -1.814, 95% CI [-1.963, -1.665]).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2499154041:c6",
+      "paper_id": "openalex:W2499154041",
+      "text": "Participants in the regulation condition reported significantly higher self-reported effort (d = 0.779), difficulty (d = 1.919), and frustration (d = 0.815) compared to controls.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2499154041:c7",
+      "paper_id": "openalex:W2499154041",
+      "text": "Depletion condition had a small effect on self-reported fatigue with confidence intervals encompassing zero (d = 0.090, 95% CI [-0.018, 0.197]).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2499154041:e1",
+      "claim_id": "openalex:W2499154041:c1",
+      "description": "Averaged sample-weighted effect sizes for the mean RTV (d = 0.020, 95% confidence interval: -0.089 to 0.130) were small and confidence intervals included the value of zero.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W2499154041:e2",
+      "claim_id": "openalex:W2499154041:c2",
+      "description": "Averaged sample-weighted effect sizes for the RT variable was d = -0.031 with 95% confidence interval [-0.115, 0.053] encompassing zero.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W2499154041:e3",
+      "claim_id": "openalex:W2499154041:c3",
+      "description": "We also found substantial heterogeneity in the effect sizes for mean RTV (I2 = 39.651%, Q23 = 38.111, p = .025) and RT (I2 = 68.374%, Q23 = 72.724, p < .001).",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W2499154041:e4",
+      "claim_id": "openalex:W2499154041:c4",
+      "description": "The moderator analysis served to produce homogenous cases in both the English speaking (I2 = 43.64%, p = .052) and non-English speaking (I2 = 34.817%, p = .112) labs for mean RTV.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2499154041:e5",
+      "claim_id": "openalex:W2499154041:c5",
+      "description": "Table 2 and text report meta-analytic effect for Letter 'e' accuracy as d = -1.814, 95% CI [-1.963, -1.665].",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W2499154041:e6",
+      "claim_id": "openalex:W2499154041:c6",
+      "description": "We found large effects for depletion condition on scores on effort (d = 0.779, 95% CI: 0.630 to 0.929), difficulty (d = 1.919, 95% CI: 1.714 to 2.123), and frustration (d = 0.815, 95% CI: 0.665 to 0.966).",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W2499154041:e7",
+      "claim_id": "openalex:W2499154041:c7",
+      "description": "Self-reported fatigue had a substantially smaller effect with confidence intervals that included zero (d = 0.090, 95% confidence interval: -0.018 to 0.197).",
+      "strength": 0.95
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2499154041:m1",
+      "paper_id": "openalex:W2499154041",
+      "name": "Preregistered multi-lab dual-task replication paradigm",
+      "description": "A standardized dual-task protocol administered across 24 laboratories where participants first completed a computer-administered letter 'e' task (regulation vs control) followed by the Multi-Source Interference Task (MSIT).",
+      "datasets": [
+        "Data collected across 24 independent laboratories from 10 countries (OSF: https://osf.io/jymhe/)"
+      ],
+      "conditions": [
+        "Depletion condition (regulation letter 'e' task)",
+        "Control condition (non-regulation letter 'e' task)",
+        "English-speaking laboratory",
+        "Non-English-speaking laboratory"
+      ]
+    },
+    {
+      "id": "openalex:W2499154041:m2",
+      "paper_id": "openalex:W2499154041",
+      "name": "Random-effects meta-analysis",
+      "description": "Random-effects meta-analysis weighting each lab's standardized mean difference (Cohen's d) by sample size, assessing heterogeneity via Cochran's Q and I2.",
+      "datasets": [
+        "Summary data from 24 replication laboratories"
+      ],
+      "conditions": [
+        "Overall sample",
+        "English-speaking labs subgroup",
+        "Non-English speaking labs subgroup"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2499154041:l1",
+      "paper_id": "openalex:W2499154041",
+      "text": "The regulation version of the letter 'e' task did not include an initial habit-forming period where individuals familiarize themselves with the non-regulation version before receiving regulation rules.",
+      "normalized_category": "task-design-divergence",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2499154041:l2",
+      "paper_id": "openalex:W2499154041",
+      "text": "The initial letter 'e' task duration of approximately 7.5 to 8 minutes may not have been of sufficient duration to fully deplete individuals' self-control resources.",
+      "normalized_category": "insufficient-manipulation-dose",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2499154041:l3",
+      "paper_id": "openalex:W2499154041",
+      "text": "The replication examined two impulse-control tasks within a single domain, which does not provide definitive evidence regarding ego depletion across multiple distinct self-control domains.",
+      "normalized_category": "domain-generality-scope",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2499154041:l4",
+      "paper_id": "openalex:W2499154041",
+      "text": "Prior published studies and meta-analyses on ego depletion were affected by substantial small-study bias and underpowered samples, inflating original effect size estimates.",
+      "normalized_category": "publication-bias",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2499154041:l5",
+      "paper_id": "openalex:W2499154041",
+      "text": "The current replication protocol cannot directly speak to or verify the underlying psychological or physiological mechanisms of the ego-depletion effect.",
+      "normalized_category": "unaddressed-mechanism",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2499154041:f1",
+      "paper_id": "openalex:W2499154041",
+      "text": "Conduct coordinated multi-lab replication efforts adopting multiple tasks from different domains to assess ego-depletion across diverse self-control domains.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2499154041:f2",
+      "paper_id": "openalex:W2499154041",
+      "text": "Conduct research programmes that explore potential moderators of depletion effect sizes across studies and investigate mechanistic explanations unifying ego-depletion with mental fatigue and vigilance literatures.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-10T11:03:34.797822Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

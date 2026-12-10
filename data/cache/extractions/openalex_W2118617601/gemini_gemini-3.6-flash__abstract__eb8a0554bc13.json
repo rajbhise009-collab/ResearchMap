@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2118617601",
+  "claims": [
+    {
+      "id": "openalex:W2118617601:c1",
+      "paper_id": "openalex:W2118617601",
+      "text": "Higher sensitivity to prejudice among Black college students is correlated with lower self-reported self-control.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2118617601:c2",
+      "paper_id": "openalex:W2118617601",
+      "text": "Experimental activation of stigma causes impaired attentional self-regulation in stigmatized participants.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2118617601:c3",
+      "paper_id": "openalex:W2118617601",
+      "text": "Experimental activation of stigma causes impaired physical self-regulation in stigmatized participants.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2118617601:c4",
+      "paper_id": "openalex:W2118617601",
+      "text": "Coping with stigma requires self-regulation.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2118617601:c5",
+      "paper_id": "openalex:W2118617601",
+      "text": "Coping with stigma can weaken the ability to control and regulate behaviors in domains unrelated to the stigma.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2118617601:e1",
+      "claim_id": "openalex:W2118617601:c1",
+      "description": "Study 1 uncovered a correlation between stigma sensitivity and self-regulation; the more Black college students were sensitive to prejudice, the less self-control they reported having.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2118617601:e2",
+      "claim_id": "openalex:W2118617601:c2",
+      "description": "When their stigma was activated, stigmatized participants (Black students and females) showed impaired self-control in attentional self-regulation.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2118617601:e3",
+      "claim_id": "openalex:W2118617601:c3",
+      "description": "When their stigma was activated, stigmatized participants (Black students and females) showed impaired self-control in physical self-regulation.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2118617601:e4",
+      "claim_id": "openalex:W2118617601:c4",
+      "description": "Coping with stigma requires self-regulation, and self-regulation is a limited-capacity resource.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2118617601:e5",
+      "claim_id": "openalex:W2118617601:c5",
+      "description": "Results indicate that stigma is ego depleting and coping with it can weaken the ability to control and regulate one's behaviors in domains unrelated to the stigma.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2118617601:m1",
+      "paper_id": "openalex:W2118617601",
+      "name": "Correlational assessment of stigma sensitivity and self-control",
+      "description": "Measured prejudice sensitivity and self-reported self-control among Black college students to identify correlations.",
+      "datasets": [
+        "Black college students"
+      ],
+      "conditions": [
+        "Stigma sensitivity assessment",
+        "Self-reported self-control measurement"
+      ]
+    },
+    {
+      "id": "openalex:W2118617601:m2",
+      "paper_id": "openalex:W2118617601",
+      "name": "Experimental stigma activation paradigm",
+      "description": "Experimentally manipulated stigma consciousness among stigmatized groups to test its causal impact on subsequent self-regulation tasks.",
+      "datasets": [
+        "Black college students",
+        "Female students"
+      ],
+      "conditions": [
+        "Stigma activated",
+        "Attentional self-regulation task",
+        "Physical self-regulation task"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-10T11:03:34.801155Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W1980393047",
+  "claims": [
+    {
+      "id": "openalex:W1980393047:c1",
+      "paper_id": "openalex:W1980393047",
+      "text": "Relative to low initial self-regulatory exertion, high initial exertion can lead to poorer subsequent self-regulation.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1980393047:c2",
+      "paper_id": "openalex:W1980393047",
+      "text": "Relative to low initial self-regulatory exertion, high initial exertion can lead to better subsequent self-regulation.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1980393047:c3",
+      "paper_id": "openalex:W1980393047",
+      "text": "The resource depletion effect may be only part of the overall pattern of self-regulatory behavior over time.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1980393047:e1",
+      "claim_id": "openalex:W1980393047:c1",
+      "description": "Three studies with 2- and 3-task designs indicated that, relative to low initial exertion, high exertion can lead to poorer subsequent self-regulation.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W1980393047:e2",
+      "claim_id": "openalex:W1980393047:c2",
+      "description": "Three studies with 2- and 3-task designs indicated that, relative to low initial exertion, high exertion can lead to better subsequent self-regulation.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W1980393047:e3",
+      "claim_id": "openalex:W1980393047:c3",
+      "description": "Results showing both decrement and improvement consistent with an adaptation view of self-regulation suggest depletion is only part of self-regulatory behavior over time.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1980393047:m1",
+      "paper_id": "openalex:W1980393047",
+      "name": "Sequential multi-task experimental paradigm",
+      "description": "Three laboratory studies using 2- and 3-task sequential designs comparing low versus high initial self-regulatory exertion on subsequent self-regulation.",
+      "datasets": [],
+      "conditions": [
+        "low initial self-regulatory exertion",
+        "high initial self-regulatory exertion",
+        "2-task design",
+        "3-task design"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1980393047:l1",
+      "paper_id": "openalex:W1980393047",
+      "text": "The majority of prior self-regulatory depletion research has relied on a single paradigm in which only two tasks are performed in succession.",
+      "normalized_category": "paradigm-generality",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-10T11:03:34.805693Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

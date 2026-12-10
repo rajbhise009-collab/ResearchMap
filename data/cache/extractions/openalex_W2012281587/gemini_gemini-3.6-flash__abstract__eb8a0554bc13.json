@@ -1,0 +1,61 @@
+{
+  "paper_id": "openalex:W2012281587",
+  "claims": [
+    {
+      "id": "openalex:W2012281587:c1",
+      "paper_id": "openalex:W2012281587",
+      "text": "Acts of self-control deplete a resource required for subsequent self-control tasks.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2012281587:c2",
+      "paper_id": "openalex:W2012281587",
+      "text": "Self-affirmation facilitates self-control when self-control resources have been depleted.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2012281587:c3",
+      "paper_id": "openalex:W2012281587",
+      "text": "Self-affirmation improves self-control by promoting higher levels versus lower levels of mental construal.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2012281587:e1",
+      "claim_id": "openalex:W2012281587:c2",
+      "description": "Experiments 1 and 2 found beneficial effects of self-affirmation on self-control in a depleted state.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2012281587:e2",
+      "claim_id": "openalex:W2012281587:c3",
+      "description": "Experiments 3 and 4 suggested that self-affirmation improves self-control by promoting higher levels (vs. lower levels) of mental construal.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2012281587:m1",
+      "paper_id": "openalex:W2012281587",
+      "name": "Self-affirmation psychological intervention",
+      "description": "Affirming core values to counteract resource depletion across four experimental tasks measuring self-control performance and mental construal levels.",
+      "datasets": [],
+      "conditions": [
+        "depleted state",
+        "self-affirmation",
+        "mental construal level manipulation/measurement"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-10T11:03:34.800544Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

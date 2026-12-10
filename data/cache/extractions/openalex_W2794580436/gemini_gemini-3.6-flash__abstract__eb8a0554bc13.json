@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W2794580436",
+  "claims": [
+    {
+      "id": "openalex:W2794580436:c1",
+      "paper_id": "openalex:W2794580436",
+      "text": "Despite several hundred published studies, the available evidence regarding the ego depletion effect is inconclusive.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2794580436:c2",
+      "paper_id": "openalex:W2794580436",
+      "text": "Additional empirical work is needed to make a compelling case for either side of the ego depletion debate.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2794580436:c3",
+      "paper_id": "openalex:W2794580436",
+      "text": "Additional theoretical work is needed to make a compelling case for either side of the ego depletion debate.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2794580436:e1",
+      "claim_id": "openalex:W2794580436:c1",
+      "description": "The authors analyze arguments for and against ego depletion and conclude that despite several hundred published studies, the available evidence is inconclusive.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2794580436:e2",
+      "claim_id": "openalex:W2794580436:c2",
+      "description": "The authors state that both additional empirical and theoretical works are needed to make a compelling case for either side of the debate.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2794580436:e3",
+      "claim_id": "openalex:W2794580436:c3",
+      "description": "The authors state that both additional empirical and theoretical works are needed to make a compelling case for either side of the debate.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2794580436:m1",
+      "paper_id": "openalex:W2794580436",
+      "name": "Argument analysis",
+      "description": "Evaluated whether arguments against ego depletion can convince proponents and whether defensive arguments can convince skeptics.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2794580436:l1",
+      "paper_id": "openalex:W2794580436",
+      "text": "Evidence for ego depletion may be the result of publication bias and p-hacking, with the true effect being indistinguishable from zero.",
+      "normalized_category": "publication-bias",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2794580436:f1",
+      "paper_id": "openalex:W2794580436",
+      "text": "Conduct additional empirical work to provide decisive evidence regarding the existence of the ego depletion effect.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2794580436:f2",
+      "paper_id": "openalex:W2794580436",
+      "text": "Develop additional theoretical work to make a compelling case for either side of the ego depletion debate.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-10T11:03:34.801012Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

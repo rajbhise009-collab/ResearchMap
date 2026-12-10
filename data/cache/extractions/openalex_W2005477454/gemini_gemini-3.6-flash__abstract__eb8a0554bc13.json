@@ -1,0 +1,89 @@
+{
+  "paper_id": "openalex:W2005477454",
+  "claims": [
+    {
+      "id": "openalex:W2005477454:c1",
+      "paper_id": "openalex:W2005477454",
+      "text": "Individuals who suppressed their thoughts consumed more alcohol than those who did arithmetic.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2005477454:c2",
+      "paper_id": "openalex:W2005477454",
+      "text": "Individuals who suppressed their thoughts achieved a higher blood alcohol content than those who did arithmetic.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2005477454:c3",
+      "paper_id": "openalex:W2005477454",
+      "text": "The thought-suppression and arithmetic groups did not differ in mood, arousal, or frustration.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2005477454:c4",
+      "paper_id": "openalex:W2005477454",
+      "text": "Individuals higher in trait temptation to drink consumed more alcohol after suppressing their thoughts relative to those lower in trait temptation.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2005477454:c5",
+      "paper_id": "openalex:W2005477454",
+      "text": "Alcohol intake may be a function of temptation to drink and self-control strength.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2005477454:e1",
+      "claim_id": "openalex:W2005477454:c1",
+      "description": "Participants who suppressed their thoughts consumed more beer during a taste test than participants who performed arithmetic.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2005477454:e2",
+      "claim_id": "openalex:W2005477454:c2",
+      "description": "Participants in the thought-suppression condition reached a higher blood alcohol content than those in the arithmetic condition.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2005477454:e3",
+      "claim_id": "openalex:W2005477454:c3",
+      "description": "Self-reported mood, arousal, and frustration did not show significant differences between experimental groups.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2005477454:e4",
+      "claim_id": "openalex:W2005477454:c4",
+      "description": "Higher trait temptation to drink was associated with increased alcohol consumption following the thought-suppression task compared to lower trait temptation.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2005477454:m1",
+      "paper_id": "openalex:W2005477454",
+      "name": "Ego depletion alcohol restraint experiment",
+      "description": "Male social drinkers engaged in either thought suppression or an arithmetic task before sampling beer with the expectation of an upcoming driving test.",
+      "datasets": [],
+      "conditions": [
+        "thought suppression",
+        "arithmetic control",
+        "expected driving test restraint motivation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-10T11:03:34.803047Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

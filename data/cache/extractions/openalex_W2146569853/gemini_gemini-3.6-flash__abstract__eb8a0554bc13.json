@@ -1,0 +1,94 @@
+{
+  "paper_id": "openalex:W2146569853",
+  "claims": [
+    {
+      "id": "openalex:W2146569853:c1",
+      "paper_id": "openalex:W2146569853",
+      "text": "Acts of self-control reduce blood glucose levels.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2146569853:c2",
+      "paper_id": "openalex:W2146569853",
+      "text": "Low levels of blood glucose after an initial self-control task predict poor performance on a subsequent self-control task.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2146569853:c3",
+      "paper_id": "openalex:W2146569853",
+      "text": "Initial acts of self-control impair performance on subsequent self-control tasks.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2146569853:c4",
+      "paper_id": "openalex:W2146569853",
+      "text": "Consuming a glucose drink eliminates the impairments in subsequent self-control tasks caused by initial self-control exertion.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2146569853:c5",
+      "paper_id": "openalex:W2146569853",
+      "text": "Self-control relies on glucose as a limited energy source.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2146569853:e1",
+      "claim_id": "openalex:W2146569853:c1",
+      "description": "Laboratory tests of self-control (the Stroop task, thought suppression, emotion regulation, attention control) and social behaviors showed that acts of self-control reduced blood glucose levels.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2146569853:e2",
+      "claim_id": "openalex:W2146569853:c2",
+      "description": "Laboratory tests showed that low levels of blood glucose after an initial self-control task predicted poor performance on a subsequent self-control task.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2146569853:e3",
+      "claim_id": "openalex:W2146569853:c3",
+      "description": "Laboratory tests showed that initial acts of self-control impaired performance on subsequent self-control tasks.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2146569853:e4",
+      "claim_id": "openalex:W2146569853:c4",
+      "description": "Laboratory tests showed that consuming a glucose drink eliminated performance impairments on subsequent self-control tasks following initial self-control acts.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2146569853:m1",
+      "paper_id": "openalex:W2146569853",
+      "name": "Sequential self-control experimental paradigm with blood glucose measurement and intervention",
+      "description": "Assessing performance across sequential self-control and social behavior tasks while measuring blood glucose levels and administering a glucose drink intervention.",
+      "datasets": [],
+      "conditions": [
+        "Stroop task",
+        "thought suppression",
+        "emotion regulation",
+        "attention control",
+        "helping behavior",
+        "coping with thoughts of death",
+        "stifling prejudice during an interracial interaction",
+        "glucose drink consumption"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-10T11:03:34.807439Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W2002314058",
+  "claims": [
+    {
+      "id": "openalex:W2002314058:c1",
+      "paper_id": "openalex:W2002314058",
+      "text": "Participants who perform a depleting initial self-regulatory task exhibit less persistence on a contiguous second task compared to those performing a less arduous initial task.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2002314058:c2",
+      "paper_id": "openalex:W2002314058",
+      "text": "Depleted individuals prematurely suspend performance because they focus on resources devoted to a task rather than monitoring performance against standards.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2002314058:c3",
+      "paper_id": "openalex:W2002314058",
+      "text": "Encouraging individuals to monitor their performance against a standard eliminates the regulatory depletion effect.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2002314058:c4",
+      "paper_id": "openalex:W2002314058",
+      "text": "An individual proclivity to engage in performance monitoring against standards eliminates the regulatory depletion effect.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2002314058:e1",
+      "claim_id": "openalex:W2002314058:c3",
+      "description": "Demonstrated across Studies 1, 2, and 4 where the regulatory depletion effect was eliminated when participants were encouraged to monitor performance against a standard.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2002314058:e2",
+      "claim_id": "openalex:W2002314058:c4",
+      "description": "Demonstrated across Studies 3 and 4 where participants possessing a proclivity to engage in performance monitoring did not show the regulatory depletion effect.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2002314058:m1",
+      "paper_id": "openalex:W2002314058",
+      "name": "Sequential self-regulatory depletion and monitoring paradigm",
+      "description": "An experimental framework testing task persistence across consecutive self-regulatory tasks under varying conditions of performance monitoring encouragement and individual monitoring proclivity across four studies.",
+      "datasets": [],
+      "conditions": [
+        "depleting initial self-regulatory task",
+        "less arduous initial self-regulatory task",
+        "encouraged standard-monitoring condition",
+        "measured proclivity for standard monitoring"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-10T11:03:34.806229Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

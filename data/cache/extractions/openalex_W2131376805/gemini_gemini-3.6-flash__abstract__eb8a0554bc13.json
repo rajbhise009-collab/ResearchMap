@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W2131376805",
+  "claims": [
+    {
+      "id": "openalex:W2131376805:c1",
+      "paper_id": "openalex:W2131376805",
+      "text": "Participants who resisted the urge to eat tempting food later reacted more aggressively to an insult than participants allowed to eat freely.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2131376805:c2",
+      "paper_id": "openalex:W2131376805",
+      "text": "Participants who engaged in self-regulation by concentrating on a boring film and stifling physical and facial movements subsequently responded more aggressively than controls.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2131376805:c3",
+      "paper_id": "openalex:W2131376805",
+      "text": "The increased aggressive responses following self-regulation were not driven by differential moods.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2131376805:c4",
+      "paper_id": "openalex:W2131376805",
+      "text": "A single act of self-regulation unrelated to aggression is sufficient to enhance subsequent aggressive responses toward an experimenter.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2131376805:e1",
+      "claim_id": "openalex:W2131376805:c1",
+      "description": "In Experiment 1, participants who had to resist the urge to eat tempting food later reacted more aggressively to an insult than other participants who were allowed to eat as much as they wanted.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2131376805:e2",
+      "claim_id": "openalex:W2131376805:c2",
+      "description": "In Experiments 2 and 3, some participants had to self-regulate by making themselves concentrate on a boring film and stifling their physical and facial movements, and afterward they, too, responded more aggressively than controls.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2131376805:e3",
+      "claim_id": "openalex:W2131376805:c3",
+      "description": "Experiment 3 showed that the results were not due to differential moods.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2131376805:e4",
+      "claim_id": "openalex:W2131376805:c4",
+      "description": "Experiment 3 showed that one act of self-regulation (unrelated to aggression) was sufficient to enhance subsequent aggressive responses toward the experimenter.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2131376805:m1",
+      "paper_id": "openalex:W2131376805",
+      "name": "Food Temptation Self-Regulation Task",
+      "description": "Participants are required to resist eating tempting food prior to experiencing an insult and having their aggressive response measured.",
+      "datasets": [],
+      "conditions": [
+        "resisting tempting food",
+        "eating as much as wanted"
+      ]
+    },
+    {
+      "id": "openalex:W2131376805:m2",
+      "paper_id": "openalex:W2131376805",
+      "name": "Attention and Movement Suppression Paradigm",
+      "description": "Participants exercise self-regulation by forcing concentration on a boring film while stifling physical and facial movements, followed by an aggression assessment.",
+      "datasets": [],
+      "conditions": [
+        "concentrating on boring film and stifling movements",
+        "control condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-10T11:03:34.803596Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}
