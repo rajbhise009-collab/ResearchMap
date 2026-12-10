@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-10-2",
+ "parent_commit": "b91168442e99449bddfb606a7637d0e253945922",
+ "libraries": {
+  "llm-calibration": {
+   "papers": 113,
+   "results": 66,
+   "set_aside": 10,
+   "flagged_not_checked": 0,
+   "opportunities_sha256": "7f21e33111392ad66f50d9c30db00a5660a9d29dfd1bc696f52798beeb05b809"
+  },
+  "diet-and-mortality": {
+   "papers": 112,
+   "results": 16,
+   "set_aside": 5,
+   "flagged_not_checked": 0,
+   "opportunities_sha256": "fc39934954f6b02b29c637585d30bb4c40344dd4dc9db8f4b9b9bd611c7b0afa"
+  },
+  "ml-fairness": {
+   "papers": 124,
+   "results": 72,
+   "set_aside": 8,
+   "flagged_not_checked": 0,
+   "opportunities_sha256": "28355ffba848c14c560c0b4d90a5beeeb11489ecae395717deb4bbf8c8074a16"
+  },
+  "nudge-effectiveness": {
+   "papers": 52,
+   "results": 10,
+   "set_aside": 0,
+   "flagged_not_checked": 0,
+   "opportunities_sha256": "320340f467c23e841061cd658a3c71b2ccfca6afa6b63da5558452725bbde087"
+  },
+  "social-media-teen-mental-health": {
+   "papers": 120,
+   "results": 35,
+   "set_aside": 9,
+   "flagged_not_checked": 5,
+   "opportunities_sha256": "071eda6dddad32bced0827606948af205a532391021b7c6883f05cb5d3abddf9"
+  },
+  "ego-depletion": {
+   "papers": 68,
+   "results": 2,
+   "set_aside": 23,
+   "flagged_not_checked": 23,
+   "opportunities_sha256": "7910e886045fbd7774580a6e1e365849b4ca815f6dc8859e970c8741957cdc95"
+  }
+ },
+ "ledger_inr": 1988.5905,
+ "ledger_cap_inr": 1987.763447,
+ "gates": [
+  {
+   "gate": "typecheck",
+   "ok": true
+  },
+  {
+   "gate": "production build (+ consistency before and after)",
+   "ok": true
+  },
+  {
+   "gate": "full tests",
+   "ok": false
+  },
+  {
+   "gate": "docs check",
+   "ok": true
+  },
+  {
+   "gate": "consistency script",
+   "ok": true
+  },
+  {
+   "gate": "banned-phrase tests",
+   "ok": true
+  },
+  {
+   "gate": "search regression suite",
+   "ok": true
+  },
+  {
+   "gate": "hardening tests (Part 3)",
+   "ok": true
+  },
+  {
+   "gate": "browser hunt (Part 3)",
+   "ok": true
+  },
+  {
+   "gate": "smoke checks on the build",
+   "ok": true
+  },
+  {
+   "gate": "application claims + frozen URLs (built site)",
+   "ok": true
+  }
+ ],
+ "results_changed": {
+  "llm-calibration": {
+   "shown_before": 66,
+   "shown_after": 66,
+   "removed_shown": [],
+   "removed_not_shown": [],
+   "verdict_changed": []
+  },
+  "diet-and-mortality": {
+   "shown_before": 16,
+   "shown_after": 16,
+   "removed_shown": [],
+   "removed_not_shown": [],
+   "verdict_changed": []
+  },
+  "ml-fairness": {
+   "shown_before": 72,
+   "shown_after": 72,
+   "removed_shown": [],
+   "removed_not_shown": [],
+   "verdict_changed": []
+  },
+  "nudge-effectiveness": {
+   "shown_before": 10,
+   "shown_after": 10,
+   "removed_shown": [],
+   "removed_not_shown": [],
+   "verdict_changed": []
+  },
+  "social-media-teen-mental-health": {
+   "shown_before": 35,
+   "shown_after": 35,
+   "removed_shown": [],
+   "removed_not_shown": [],
+   "verdict_changed": []
+  },
+  "ego-depletion": {
+   "shown_before": 0,
+   "shown_after": 2,
+   "removed_shown": [],
+   "removed_not_shown": [],
+   "verdict_changed": []
+  }
+ }
+}
