@@ -1,0 +1,52 @@
+{
+  "paper_id": "openalex:W1989768409",
+  "claims": [
+    {
+      "id": "openalex:W1989768409:c1",
+      "paper_id": "openalex:W1989768409",
+      "text": "The depletion effect is thought to result from a lack of necessary psychological or physical resources.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989768409:c2",
+      "paper_id": "openalex:W1989768409",
+      "text": "Statistical evaluation and adjustment for publication bias calls into question whether the depletion effect is a genuine phenomenon.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1989768409:e1",
+      "claim_id": "openalex:W1989768409:c1",
+      "description": "The depletion effect, a decreased capacity for self-control following previous acts of self-control, is thought to result from a lack of necessary psychological/physical resources (i.e., 'ego depletion').",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1989768409:e2",
+      "claim_id": "openalex:W1989768409:c2",
+      "description": "based on statistical techniques that evaluate and adjust for publication bias, we question whether depletion is a real phenomenon in need of explanation.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1989768409:m1",
+      "paper_id": "openalex:W1989768409",
+      "name": "Publication bias statistical adjustment",
+      "description": "Statistical techniques used to evaluate and adjust for publication bias in self-control depletion research.",
+      "datasets": [],
+      "conditions": [
+        "evaluating publication bias",
+        "adjusting for publication bias"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-10T11:03:34.806106Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

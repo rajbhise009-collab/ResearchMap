@@ -1,0 +1,122 @@
+{
+  "paper_id": "openalex:W1967859970",
+  "claims": [
+    {
+      "id": "openalex:W1967859970:c1",
+      "paper_id": "openalex:W1967859970",
+      "text": "Good self-control attenuated the effect of depletion on task persistence.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1967859970:c2",
+      "paper_id": "openalex:W1967859970",
+      "text": "Poor control exerted a main effect on task persistence.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1967859970:c3",
+      "paper_id": "openalex:W1967859970",
+      "text": "There were no significant interactions between poor control and self-control depletion.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1967859970:c4",
+      "paper_id": "openalex:W1967859970",
+      "text": "The association between depletion and task persistence was partially mediated by decreases in blood glucose.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1967859970:c5",
+      "paper_id": "openalex:W1967859970",
+      "text": "Task persistence in the experimental condition was correlated with several risk behaviors.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1967859970:c6",
+      "paper_id": "openalex:W1967859970",
+      "text": "Task persistence in the control condition was not correlated with several risk behaviors.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1967859970:c7",
+      "paper_id": "openalex:W1967859970",
+      "text": "Differential effects of good and poor control support a two-mode model of self-control.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1967859970:e1",
+      "claim_id": "openalex:W1967859970:c1",
+      "description": "Good self-control attenuated the effect of depletion on task persistence.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W1967859970:e2",
+      "claim_id": "openalex:W1967859970:c2",
+      "description": "Poor control exerted a main effect.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W1967859970:e3",
+      "claim_id": "openalex:W1967859970:c3",
+      "description": "There were no significant interactions between poor control and self-control depletion.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W1967859970:e4",
+      "claim_id": "openalex:W1967859970:c4",
+      "description": "The association between depletion and task persistence was partially mediated by decreases in blood glucose.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W1967859970:e5",
+      "claim_id": "openalex:W1967859970:c5",
+      "description": "Task persistence in the experimental condition was correlated with several risk behaviors.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W1967859970:e6",
+      "claim_id": "openalex:W1967859970:c6",
+      "description": "Task persistence was not correlated with risk behaviors in the control condition.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W1967859970:e7",
+      "claim_id": "openalex:W1967859970:c7",
+      "description": "The differential effects of good and poor control support a two-mode model of self-control.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1967859970:m1",
+      "paper_id": "openalex:W1967859970",
+      "name": "Depletion and task persistence laboratory experiment",
+      "description": "Experimental study measuring the effects of self-control depletion, baseline good and poor self-control, and blood glucose changes on task persistence.",
+      "datasets": [],
+      "conditions": [
+        "experimental condition (self-control depletion)",
+        "control condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-10T11:03:34.805160Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

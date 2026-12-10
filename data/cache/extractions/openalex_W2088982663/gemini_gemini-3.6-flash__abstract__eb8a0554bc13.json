@@ -1,0 +1,147 @@
+{
+  "paper_id": "openalex:W2088982663",
+  "claims": [
+    {
+      "id": "openalex:W2088982663:c1",
+      "paper_id": "openalex:W2088982663",
+      "text": "Depleted self-regulatory energy reduces willingness to help others.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088982663:c2",
+      "paper_id": "openalex:W2088982663",
+      "text": "Breaking a habit reduces subsequent reported willingness to help in hypothetical scenarios relative to following a habit.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088982663:c3",
+      "paper_id": "openalex:W2088982663",
+      "text": "Controlling attention while watching a video reduces subsequent volunteering efforts to help a victim of a recent tragedy relative to watching normally.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088982663:c4",
+      "paper_id": "openalex:W2088982663",
+      "text": "Consuming a glucose drink counteracts the reduction in volunteering efforts caused by attentional control.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088982663:c5",
+      "paper_id": "openalex:W2088982663",
+      "text": "Depleted self-regulatory energy reduces helping toward strangers.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088982663:c6",
+      "paper_id": "openalex:W2088982663",
+      "text": "Depleted self-regulatory energy does not reduce helping toward family members.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088982663:c7",
+      "paper_id": "openalex:W2088982663",
+      "text": "Helping requires self-regulatory energy to manage motivational conflicts between selfish impulses and prosocial motivations.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2088982663:e1",
+      "claim_id": "openalex:W2088982663:c1",
+      "description": "In three studies, depleted self-regulatory energy consistently reduced participants' willingness to help others.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2088982663:e2",
+      "claim_id": "openalex:W2088982663:c2",
+      "description": "In Studies 1 and 3, participants who broke a habit, relative to those who followed a habit, reported reduced willingness to help in hypothetical scenarios such as donating food or money.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2088982663:e3",
+      "claim_id": "openalex:W2088982663:c3",
+      "description": "In Study 2, controlling attention while watching a video reduced volunteering efforts to help a victim of a recent tragedy compared to watching the video normally.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2088982663:e4",
+      "claim_id": "openalex:W2088982663:c4",
+      "description": "In Study 2, drinking a glucose drink undid the negative effect of attentional control on volunteering efforts.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2088982663:e5",
+      "claim_id": "openalex:W2088982663:c5",
+      "description": "In Study 3, depleted energy reduced helping behavior directed toward strangers.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2088982663:e6",
+      "claim_id": "openalex:W2088982663:c6",
+      "description": "In Study 3, depleted energy did not reduce helping behavior directed toward family members.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2088982663:e7",
+      "claim_id": "openalex:W2088982663:c7",
+      "description": "Depleted energy reduced helping while increased metabolic energy (glucose) restored it, supporting the model that managing conflict between selfish and prosocial motivations is metabolically expensive.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2088982663:m1",
+      "paper_id": "openalex:W2088982663",
+      "name": "Habit-breaking depletion and hypothetical helping scenario assessment",
+      "description": "Participants were depleted via a habit-breaking task and subsequently assessed for willingness to help in hypothetical scenarios involving food or money donations.",
+      "datasets": [],
+      "conditions": [
+        "breaking a habit",
+        "following a habit",
+        "hypothetical donation scenarios"
+      ]
+    },
+    {
+      "id": "openalex:W2088982663:m2",
+      "paper_id": "openalex:W2088982663",
+      "name": "Attention-control video task and glucose replenishment paradigm",
+      "description": "Participants controlled their attention during a video task or watched normally, with some receiving a glucose drink, followed by measurement of actual volunteering efforts for a tragedy victim.",
+      "datasets": [],
+      "conditions": [
+        "controlling attention during video",
+        "watching video normally",
+        "glucose drink administration"
+      ]
+    },
+    {
+      "id": "openalex:W2088982663:m3",
+      "paper_id": "openalex:W2088982663",
+      "name": "Genetic relatedness helping manipulation under depletion",
+      "description": "Evaluated willingness to provide help as a function of self-regulatory depletion and the target's genetic relatedness.",
+      "datasets": [],
+      "conditions": [
+        "helping strangers",
+        "helping family members",
+        "depleted self-regulatory energy"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-10T11:03:34.801663Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

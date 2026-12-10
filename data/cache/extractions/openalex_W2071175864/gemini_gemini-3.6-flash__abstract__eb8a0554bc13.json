@@ -1,0 +1,71 @@
+{
+  "paper_id": "openalex:W2071175864",
+  "claims": [
+    {
+      "id": "openalex:W2071175864:c1",
+      "paper_id": "openalex:W2071175864",
+      "text": "Individuals who perceive themselves as less depleted are more successful at subsequent self-regulation than those who perceive themselves as more depleted.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2071175864:c2",
+      "paper_id": "openalex:W2071175864",
+      "text": "The effect of perceived depletion on subsequent self-regulation success occurs at both high and low levels of actual depletion.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2071175864:c3",
+      "paper_id": "openalex:W2071175864",
+      "text": "Perceived regulatory depletion impacts subsequent task performance independently of an individual's actual state of depletion.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2071175864:e1",
+      "claim_id": "openalex:W2071175864:c1",
+      "description": "Across Experiments 1-4, participants who perceived themselves as less depleted showed superior persistence at problem solving, better attention regulation, and differential responses to persuasive messages.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2071175864:e2",
+      "claim_id": "openalex:W2071175864:c2",
+      "description": "Participants exhibited higher self-regulatory success when perceiving lower depletion, regardless of whether they initially completed a depleting or nondepleting task.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2071175864:e3",
+      "claim_id": "openalex:W2071175864:c3",
+      "description": "Manipulating situational attributions via feedback altered perceived depletion and subsequent performance across multiple self-regulatory tasks independently of actual depletion levels.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2071175864:m1",
+      "paper_id": "openalex:W2071175864",
+      "name": "Attribution feedback manipulation of perceived depletion",
+      "description": "Participants completed an initial depleting or nondepleting task, received feedback providing or omitting situational attributions for their internal state, and were evaluated on subsequent self-regulation tasks.",
+      "datasets": [],
+      "conditions": [
+        "depleting initial task",
+        "nondepleting initial task",
+        "feedback providing situational attribution",
+        "feedback not providing situational attribution",
+        "problem-solving task",
+        "attention-regulation task",
+        "persuasive message task"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-10T11:03:34.803453Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

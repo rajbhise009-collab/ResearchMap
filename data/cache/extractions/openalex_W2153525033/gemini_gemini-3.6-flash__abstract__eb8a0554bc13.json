@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W2153525033",
+  "claims": [
+    {
+      "id": "openalex:W2153525033:c1",
+      "paper_id": "openalex:W2153525033",
+      "text": "Exerting self-control during an initial task leads to decrements in self-control on a subsequent task.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153525033:c2",
+      "paper_id": "openalex:W2153525033",
+      "text": "Decrements in subsequent self-control following initial self-control exertion are not due to changes in affective state.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153525033:c3",
+      "paper_id": "openalex:W2153525033",
+      "text": "Decrements in subsequent task performance occur only when self-control was required in the initial task.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153525033:c4",
+      "paper_id": "openalex:W2153525033",
+      "text": "Effortful self-regulation depletes self-regulatory resources, impairing subsequent volitional control.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2153525033:e1",
+      "claim_id": "openalex:W2153525033:c1",
+      "description": "Across three studies manipulating self-regulatory demand, participants who exerted self-control in an initial task showed decrements in self-control on a subsequent task.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2153525033:e2",
+      "claim_id": "openalex:W2153525033:c2",
+      "description": "Statistical evaluation showed that the observed reductions in subsequent self-regulation were not attributable to changes in participants' affective states.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2153525033:e3",
+      "claim_id": "openalex:W2153525033:c3",
+      "description": "Decrements on the subsequent self-regulation task occurred exclusively in conditions where self-control was demanded in the first task.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2153525033:e4",
+      "claim_id": "openalex:W2153525033:c4",
+      "description": "Consistent cross-domain impairments following food temptation and emotional expression control support the model of a depleted limited self-regulatory resource.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2153525033:m1",
+      "paper_id": "openalex:W2153525033",
+      "name": "Sequential self-regulation paradigm",
+      "description": "Participants are subjected to an initial task varying in self-regulatory demand followed by an assessment of self-regulatory ability on a subsequent task.",
+      "datasets": [],
+      "conditions": [
+        "exposure to good-tasting snack foods",
+        "controlling emotional expressions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-10T11:03:34.807810Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

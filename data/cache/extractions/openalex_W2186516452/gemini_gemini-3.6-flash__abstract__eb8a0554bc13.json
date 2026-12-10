@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2186516452",
+  "claims": [
+    {
+      "id": "openalex:W2186516452:c1",
+      "paper_id": "openalex:W2186516452",
+      "text": "There is very little empirical evidence that the ego depletion effect is a real phenomenon when assessed using standard laboratory methods.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2186516452:c2",
+      "paper_id": "openalex:W2186516452",
+      "text": "Empirical results challenge the model that self-control functions as if it relies on a limited psychological or physical resource.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2186516452:e1",
+      "claim_id": "openalex:W2186516452:c1",
+      "description": "A series of focused meta-analytic tests found very little evidence that the depletion effect is a real phenomenon when assessed with frequently used laboratory methods.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2186516452:e2",
+      "claim_id": "openalex:W2186516452:c2",
+      "description": "Meta-analytic re-evaluations addressing limitations of prior appraisals strongly challenge the limited-resource model of self-control.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2186516452:m1",
+      "paper_id": "openalex:W2186516452",
+      "name": "Focused meta-analytic testing",
+      "description": "A series of meta-analytic tests re-evaluating the empirical literature on self-control depletion while addressing limitations in prior evidence appraisals.",
+      "datasets": [
+        "Experiments testing depletion via standard laboratory self-control paradigms"
+      ],
+      "conditions": [
+        "Sequential self-control task paradigms commonly used in laboratory research"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2186516452:l1",
+      "paper_id": "openalex:W2186516452",
+      "text": "Prior appraisals of the empirical evidence for the depletion effect suffered from methodological limitations.",
+      "normalized_category": "prior-appraisal-limitations",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2186516452:l2",
+      "paper_id": "openalex:W2186516452",
+      "text": "The findings are explicitly constrained to assessments made with the methods most frequently used in the laboratory.",
+      "normalized_category": "methodological-scope-constraint",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-10T11:03:34.800683Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

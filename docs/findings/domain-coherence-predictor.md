@@ -260,6 +260,7 @@ starting table, not a prediction claim.
 | ml-fairness | 0.667 | high | 0 | 0 | 124 / 124 (100%) | 102 / 102 | zero not explained (see multi-domain.md §2, hypotheses untested) |
 | nudge-effectiveness | 0.504 | moderate | 0 | 0 | 52 / 52 (100%) | 28 / 28 | built 2026-10 or later; one hand audit by the builder, not experts |
 | social-media-teen-mental-health | 0.833 | high | 11 | 2 | 119 / 120 (99%) | 268 / 268 | 22% full text; the rubric does not enforce the adolescent population (blind audit 87% in/out, 67% exact); builder's audit, not experts |
+| ego-depletion | 0.5 | moderate | 23 | 0 | 68 / 68 (100%) | 289 / 289 | built 2026-10 or later; one hand audit by the builder, not experts |
 <!-- /gen:measured -->
 
 Two of three predictions miss, now without coverage confounding:

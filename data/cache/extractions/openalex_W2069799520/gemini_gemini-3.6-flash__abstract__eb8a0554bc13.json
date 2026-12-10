@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W2069799520",
+  "claims": [
+    {
+      "id": "openalex:W2069799520:c1",
+      "paper_id": "openalex:W2069799520",
+      "text": "Increasing the self-regulatory demands of an interracial interaction leads to greater Stroop interference compared with control.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2069799520:c2",
+      "paper_id": "openalex:W2069799520",
+      "text": "Reducing the self-regulatory demands of an interracial interaction leads to less Stroop interference.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2069799520:c3",
+      "paper_id": "openalex:W2069799520",
+      "text": "Manipulating self-regulatory demands does not affect Stroop performance following same-race interactions.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2069799520:c4",
+      "paper_id": "openalex:W2069799520",
+      "text": "Resource depletion is the mechanism underlying the impairment of executive cognitive functioning following interracial dyadic interactions.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2069799520:e1",
+      "claim_id": "openalex:W2069799520:c1",
+      "description": "In Study 1, increasing the self-regulatory demands of an interracial interaction led to greater Stroop interference compared with control.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2069799520:e2",
+      "claim_id": "openalex:W2069799520:c2",
+      "description": "In Studies 2 and 3, reducing self-regulatory demands during interracial contact led to less Stroop interference.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2069799520:e3",
+      "claim_id": "openalex:W2069799520:c3",
+      "description": "Experimental manipulation of self-regulatory demands did not alter subsequent Stroop task performance when participants engaged in same-race interactions.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2069799520:e4",
+      "claim_id": "openalex:W2069799520:c4",
+      "description": "Across three studies, modulating self-regulatory demands selectively altered post-interaction executive function for interracial but not same-race contact.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2069799520:m1",
+      "paper_id": "openalex:W2069799520",
+      "name": "Dyadic interaction and Stroop color-naming paradigm",
+      "description": "White participants engage in either an interracial or same-race interaction under manipulated levels of self-regulatory demand, followed by an ostensibly unrelated Stroop color-naming test to assess executive inhibitory control.",
+      "datasets": [],
+      "conditions": [
+        "interracial interaction",
+        "same-race interaction",
+        "increased self-regulatory demands",
+        "decreased self-regulatory demands",
+        "control"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-10T11:03:34.802249Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

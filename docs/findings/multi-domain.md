@@ -23,6 +23,7 @@ FX: 1 USD = ₹84.
 | ML fairness | `ml-fairness` | 124 | 124 | 0 | 63 (51%) | 124 of 124 |
 | Nudges | `nudge-effectiveness` | 52 | 45 | 7 | 14 (27%) | 52 of 52 |
 | Social media & teens | `social-media-teen-mental-health` | 120 | 88 | 32 | 29 (24%) | 119 of 120 |
+| Ego depletion | `ego-depletion` | 68 | 60 | 8 | 4 (6%) | 68 of 68 |
 <!-- /gen:corpus -->
 
 Diet & mortality was completed in iteration 3 (synchronous API). ML
@@ -40,6 +41,7 @@ coverage.
 | ML fairness (threshold 0.80, cap 2) | 102 | 102 | 0 | 0 | — | — |
 | Nudges (threshold 0.80, cap 2) | 28 | 28 | 0 | 0 | — | — |
 | Social media & teens (threshold 0.80, cap 2) | 268 | 268 | 11 | 2 | 3 | 1 |
+| Ego depletion (threshold 0.80, cap 2) | 289 | 289 | 23 | 0 | — | — |
 <!-- /gen:yield -->
 
 Only shortlisted pairs are ever checked: a pair of claims reaches the
@@ -208,6 +210,7 @@ reputational grounds that meta-analyses in this field famously disagree.
 | ML fairness | 0.667 (high) | 0 |
 | Nudges | 0.504 (moderate) | 0 |
 | Social media & teens | 0.833 (high) | 2 |
+| Ego depletion | 0.5 (moderate) | 0 |
 <!-- /gen:predictor -->
 
 On these three libraries the predictor's ordering does not match the
@@ -279,6 +282,7 @@ killed mid-loop; the ledger entries in `data/spend_ledger.json` under
 | ML fairness | 63 | 61 | 51% |
 | Nudges | 14 | 38 | 27% |
 | Social media & teens | 29 | 91 | 24% |
+| Ego depletion | 4 | 64 | 6% |
 <!-- /gen:fulltext -->
 
 Diet's full-text share is the lowest of the three. Biomedical journals are
@@ -296,6 +300,7 @@ Gap-type raw counts from the extractions:
 | ML fairness | 124 (63 full text) | 300 | 190 |
 | Nudges | 52 (14 full text) | 93 | 57 |
 | Social media & teens | 119 (29 full text) | 185 | 124 |
+| Ego depletion | 68 (4 full text) | 33 | 20 |
 <!-- /gen:gap-types -->
 
 ## 6. Spend
@@ -313,6 +318,7 @@ edited.
 | `brief_extract_test-2026-12-09-defaults` | 23 | $0.3027 | ₹25.42 |
 | `brief_extract_test-2026-12-09-social-media` | 37 | $0.6801 | ₹57.13 |
 | `contradiction_diet-and-mortality` | 267 | $0.8849 | ₹74.33 |
+| `contradiction_ego-depletion` | 289 | $0.3997 | ₹33.57 |
 | `contradiction_ml-fairness` | 218 | $0.6878 | ₹57.77 |
 | `contradiction_nudge-effectiveness` | 19 | $0.0269 | ₹2.26 |
 | `contradiction_social-media-teen-mental-health` | 179 | $0.3005 | ₹25.24 |
@@ -322,11 +328,13 @@ edited.
 | `embed_fw_social-media-teen-mental-health` | 1 | $0.0060 | ₹0.50 |
 | `embed_social-media-teen-mental-health` | 5 | $0.0244 | ₹2.05 |
 | `extract_diet` | 101 | $4.6220 | ₹388.25 |
+| `extract_ego_batch` | 68 | $0.6897 | ₹57.93 |
 | `extract_fairness` | 75 | $3.5563 | ₹298.73 |
 | `extract_fairness_batch` | 28 | $0.8660 | ₹72.75 |
 | `extract_nudges_batch` | 42 | $0.5980 | ₹50.24 |
 | `extract_social-media_batch` | 100 | $1.5277 | ₹128.32 |
 | `fw_match_diet-and-mortality` | 43 | $0.0739 | ₹6.21 |
+| `fw_match_ego-depletion` | 30 | $0.0404 | ₹3.40 |
 | `fw_match_ml-fairness` | 314 | $0.4937 | ₹41.47 |
 | `fw_match_nudge-effectiveness` | 59 | $0.0738 | ₹6.20 |
 | `fw_match_social-media-teen-mental-health` | 221 | $0.3706 | ₹31.13 |
@@ -334,7 +342,7 @@ edited.
 | `grow_contradiction_ml-fairness` | 11 | $0.0343 | ₹2.88 |
 | `grow_contradiction_nudge-effectiveness` | 9 | $0.0262 | ₹2.20 |
 | `grow_contradiction_social-media-teen-mental-health` | 119 | $0.3368 | ₹28.29 |
-| `grow_embed` | 71 | $0.0567 | ₹4.76 |
+| `grow_embed` | 76 | $0.0756 | ₹6.35 |
 | `grow_extract_diet-and-mortality_batch` | 15 | $0.2249 | ₹18.89 |
 | `grow_extract_ml-fairness_batch` | 26 | $0.5545 | ₹46.58 |
 | `grow_extract_nudge-effectiveness_batch` | 10 | $0.1498 | ₹12.58 |
@@ -349,9 +357,9 @@ edited.
 | `studydesign_social-media-teen-mental-health` | 98 | $1.4684 | ₹123.34 |
 | `unknown` | 200 | $0.0060 | ₹0.50 |
 | `validation_v1_embed` | 5 | $0.1351 | ₹11.35 |
-| **total (ledger, after corrections)** | 2732 | **$22.5250** | **₹1,892.10** |
+| **total (ledger, after corrections)** | 3124 | **$23.6737** | **₹1,988.59** |
 | ceiling (config/money.json: account total − safety buffer) |  |  | ₹1,950.00 |
-| remaining (money rule) |  |  | ₹399.42 |
+| remaining (money rule) |  |  | ₹302.93 |
 <!-- /gen:spend -->
 
 The project budgets against this ledger, which records more spend than
@@ -386,6 +394,7 @@ translation as LLM calibration (`backend/app/api/library_cards.py`,
 | ML fairness | 0 | 1 | 0 | 71 | 8 | 72 |
 | Nudges | 0 | 2 | 0 | 8 | 0 | 10 |
 | Social media & teens | 2 | 6 | 0 | 27 | 9 | 35 |
+| Ego depletion | 0 | 0 | 0 | 2 | 23 | 2 |
 <!-- /gen:scorer-yields -->
 
 - **Persistent limitations** — free, code only, same minimum of 3

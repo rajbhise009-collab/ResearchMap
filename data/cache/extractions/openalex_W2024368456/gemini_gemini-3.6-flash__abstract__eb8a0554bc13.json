@@ -1,0 +1,102 @@
+{
+  "paper_id": "openalex:W2024368456",
+  "claims": [
+    {
+      "id": "openalex:W2024368456:c1",
+      "paper_id": "openalex:W2024368456",
+      "text": "Accommodation refers to the willingness, when a partner has engaged in a potentially destructive behavior, to inhibit impulses toward destructive responding.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2024368456:c2",
+      "paper_id": "openalex:W2024368456",
+      "text": "Accommodation refers to the willingness, when a partner has engaged in a potentially destructive behavior, to respond constructively instead of destructively.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2024368456:c3",
+      "paper_id": "openalex:W2024368456",
+      "text": "Dispositional self-control is positively associated with accommodative tendencies in response to a romantic partner's potentially destructive behavior.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2024368456:c4",
+      "paper_id": "openalex:W2024368456",
+      "text": "In-the-moment self-regulatory strength depletion decreases the likelihood that an individual will accommodate.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2024368456:c5",
+      "paper_id": "openalex:W2024368456",
+      "text": "Self-control exerts a significant effect on accommodation even after accounting for commitment to the relationship.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2024368456:e1",
+      "claim_id": "openalex:W2024368456:c3",
+      "description": "Dispositional self-control was positively associated with accommodative tendencies across a pilot study and three additional investigations.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2024368456:e2",
+      "claim_id": "openalex:W2024368456:c4",
+      "description": "Study 1 (a retrospective study) and Study 2 (a laboratory experiment) revealed that in-the-moment self-regulatory strength depletion decreased the likelihood of accommodation.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2024368456:e3",
+      "claim_id": "openalex:W2024368456:c5",
+      "description": "Study 3 demonstrated that self-control had a significant effect on accommodation when relationship commitment was included in the model.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2024368456:m1",
+      "paper_id": "openalex:W2024368456",
+      "name": "Retrospective study of self-regulatory depletion",
+      "description": "Examined retrospective reports to assess the relationship between in-the-moment self-regulatory strength depletion and accommodative behavior.",
+      "datasets": [],
+      "conditions": [
+        "self-regulatory strength depletion"
+      ]
+    },
+    {
+      "id": "openalex:W2024368456:m2",
+      "paper_id": "openalex:W2024368456",
+      "name": "Laboratory depletion experiment",
+      "description": "Experimentally manipulated self-regulatory strength depletion in a laboratory setting to measure its causal effect on accommodation.",
+      "datasets": [],
+      "conditions": [
+        "in-the-moment self-regulatory strength depletion",
+        "laboratory conditions"
+      ]
+    },
+    {
+      "id": "openalex:W2024368456:m3",
+      "paper_id": "openalex:W2024368456",
+      "name": "Interdependence regression modeling",
+      "description": "Evaluated the effect of self-control on accommodation while statistically controlling for relationship commitment.",
+      "datasets": [],
+      "conditions": [
+        "controlled for commitment to the relationship"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-10T11:03:34.800846Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}
