@@ -62,4 +62,5 @@ library is left for the rule to merge.
 | ML fairness | 100 | 99 | 95 | 91 | 82 | 78 | 0 | 0 |
 | Nudges | 52 | 52 | 28 | 28 | unchanged | unchanged | 0 | 0 |
 | Social media & teens | 120 | 120 | 268 | 268 | unchanged | unchanged | 11 | 11 |
+| Ego depletion | 68 | 68 | 289 | 289 | unchanged | unchanged | 23 | 23 |
 <!-- /gen:v2-counts -->
