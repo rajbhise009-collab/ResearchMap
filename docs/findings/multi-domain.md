@@ -329,7 +329,7 @@ edited.
 | `fw_match_diet-and-mortality` | 43 | $0.0739 | ₹6.21 |
 | `fw_match_ml-fairness` | 314 | $0.4937 | ₹41.47 |
 | `fw_match_nudge-effectiveness` | 59 | $0.0738 | ₹6.20 |
-| `fw_match_social-media-teen-mental-health` | 206 | $0.3487 | ₹29.29 |
+| `fw_match_social-media-teen-mental-health` | 221 | $0.3706 | ₹31.13 |
 | `grow_contradiction_diet-and-mortality` | 32 | $0.0875 | ₹7.35 |
 | `grow_contradiction_ml-fairness` | 11 | $0.0343 | ₹2.88 |
 | `grow_contradiction_nudge-effectiveness` | 9 | $0.0262 | ₹2.20 |
@@ -344,13 +344,14 @@ edited.
 | `hole_confirm_nudge-effectiveness` | 1 | $0.0011 | ₹0.09 |
 | `hole_confirm_social-media-teen-mental-health` | 2 | $0.0037 | ₹0.31 |
 | `studydesign_diet-and-mortality` | 89 | $2.1682 | ₹182.13 |
+| `studydesign_ego-depletion` | 1 | $0.6702 | ₹56.29 |
 | `studydesign_nudge-effectiveness` | 46 | $0.7367 | ₹61.88 |
 | `studydesign_social-media-teen-mental-health` | 98 | $1.4684 | ₹123.34 |
 | `unknown` | 200 | $0.0060 | ₹0.50 |
 | `validation_v1_embed` | 5 | $0.1351 | ₹11.35 |
-| **total (ledger, after corrections)** | 2716 | **$21.8328** | **₹1,833.96** |
+| **total (ledger, after corrections)** | 2732 | **$22.5250** | **₹1,892.10** |
 | ceiling (config/money.json: account total − safety buffer) |  |  | ₹1,950.00 |
-| remaining (money rule) |  |  | ₹457.56 |
+| remaining (money rule) |  |  | ₹399.42 |
 <!-- /gen:spend -->
 
 The project budgets against this ledger, which records more spend than
@@ -384,7 +385,7 @@ translation as LLM calibration (`backend/app/api/library_cards.py`,
 | Diet & mortality | 5 | 2 | 0 | 9 | 5 | 16 |
 | ML fairness | 0 | 1 | 0 | 71 | 8 | 72 |
 | Nudges | 0 | 2 | 0 | 8 | 0 | 10 |
-| Social media & teens | 2 | 6 | 0 | 29 | 9 | 37 |
+| Social media & teens | 2 | 6 | 0 | 27 | 9 | 35 |
 <!-- /gen:scorer-yields -->
 
 - **Persistent limitations** — free, code only, same minimum of 3

@@ -2,6 +2,21 @@
 
 One entry per weekly growth run (newest first).
 
+## 2026-12-10
+
+- diet-and-mortality: 0 papers added
+- ml-fairness: 0 papers added
+- nudge-effectiveness: 0 papers added
+- social-media-teen-mental-health: 0 papers added
+- new library ego-depletion: building (extraction submitted)
+- diet-and-mortality: results shown 16 -> 16 (+0 new, -0 no longer shown); 0 flagged disagreements (not yet checked)
+- ml-fairness: results shown 72 -> 72 (+0 new, -0 no longer shown); 0 flagged disagreements (not yet checked)
+- nudge-effectiveness: results shown 10 -> 10 (+0 new, -0 no longer shown); 0 flagged disagreements (not yet checked)
+- social-media-teen-mental-health: results shown 37 -> 35 (+0 new, -2 no longer shown); 0 flagged disagreements (not yet checked)
+-   - no longer shown, page kept with a status line: opp-social-media-teen-mental-health-orphan-openalex-w2126370723-f1 — open question answered: the later paper W2924664363 was judged to address it (addressed); an open question a later paper addresses is no longer open (docs/opportunity-criteria.md)
+-   - no longer shown, page kept with a status line: opp-social-media-teen-mental-health-orphan-openalex-w2415849311-f1 — open question answered: the later paper W2924664363 was judged to address it (partial); an open question a later paper addresses is no longer open (docs/opportunity-criteria.md)
+- spend recorded ₹1.84; remaining ₹455.71
+
 ## 2026-12-09-2
 
 - diet-and-mortality: 3 papers added

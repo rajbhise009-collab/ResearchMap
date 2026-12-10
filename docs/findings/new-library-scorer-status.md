@@ -19,7 +19,7 @@ and produced zero".
 | diet-and-mortality | 112 | 112 (100%) | 181 / 181 pairs | 5 (of 10 flagged) | 2 | 9 | 0 (0 substantive) |
 | ml-fairness | 124 | 124 (100%) | 102 / 102 pairs | 0 | 1 | 71 | 8 (0 substantive) |
 | nudge-effectiveness | 52 | 52 (100%) | 28 / 28 pairs | 0 | 2 | 8 | 0 (0 substantive) |
-| social-media-teen-mental-health | 120 | 119 (99%) | 268 / 268 pairs | 2 (of 11 flagged) | 6 | 29 | 0 (0 substantive) |
+| social-media-teen-mental-health | 120 | 119 (99%) | 268 / 268 pairs | 2 (of 11 flagged) | 6 | 27 | 0 (0 substantive) |
 <!-- /gen:scorer-status -->
 
 "Pairs" are shortlisted claim pairs. Diet and ML-fairness: cosine
