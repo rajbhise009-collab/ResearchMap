@@ -4,7 +4,7 @@
   "abstract_only": 64,
   "n_extractions": 68,
   "extraction_coverage_note": "Claims read from 68 of 68 papers.",
-  "zero_finding_note": "Zero here means none were found among the papers read. It does not mean none exist.",
+  "zero_finding_note": null,
   "disagreement_check_note": "The disagreement check compared every pair of closely similar claims from different papers.",
   "audit_doubts": [],
   "disagreement_check": {
@@ -68,18 +68,18 @@
     },
     "n_future_work_items": 20
   },
-  "n_confirmed_contradictions": 0,
+  "n_confirmed_contradictions": 7,
   "raw_flagged_contradictions": 23,
   "contradiction_audit": {
     "raw_flagged": 23,
-    "genuine": 0,
-    "artifact": 0,
-    "duplicate": 0,
-    "unaudited": 23,
-    "confirmed": 0
+    "genuine": 7,
+    "artifact": 11,
+    "duplicate": 5,
+    "unaudited": 0,
+    "confirmed": 7
   },
   "scorer_yields": {
-    "unresolved_contradictions": 0,
+    "unresolved_contradictions": 7,
     "persistent_limitations": 0,
     "orphaned_future_work": 2,
     "structural_holes": 0,

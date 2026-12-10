@@ -20,7 +20,7 @@ and produced zero".
 | ml-fairness | 124 | 124 (100%) | 102 / 102 pairs | 0 | 1 | 71 | 8 (0 substantive) |
 | nudge-effectiveness | 52 | 52 (100%) | 28 / 28 pairs | 0 | 2 | 8 | 0 (0 substantive) |
 | social-media-teen-mental-health | 120 | 119 (99%) | 268 / 268 pairs | 2 (of 11 flagged) | 6 | 27 | 0 (0 substantive) |
-| ego-depletion | 68 | 68 (100%) | 289 / 289 pairs | 0 (of 23 flagged) | 0 | 2 | 0 (0 substantive) |
+| ego-depletion | 68 | 68 (100%) | 289 / 289 pairs | 7 (of 23 flagged) | 0 | 2 | 0 (0 substantive) |
 <!-- /gen:scorer-status -->
 
 "Pairs" are shortlisted claim pairs. Diet and ML-fairness: cosine

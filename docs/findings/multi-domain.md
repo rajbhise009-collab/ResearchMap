@@ -41,7 +41,7 @@ coverage.
 | ML fairness (threshold 0.80, cap 2) | 102 | 102 | 0 | 0 | — | — |
 | Nudges (threshold 0.80, cap 2) | 28 | 28 | 0 | 0 | — | — |
 | Social media & teens (threshold 0.80, cap 2) | 268 | 268 | 11 | 2 | 3 | 1 |
-| Ego depletion (threshold 0.80, cap 2) | 289 | 289 | 23 | 0 | — | — |
+| Ego depletion (threshold 0.80, cap 2) | 289 | 289 | 23 | 7 | 11 | 5 |
 <!-- /gen:yield -->
 
 Only shortlisted pairs are ever checked: a pair of claims reaches the
@@ -210,7 +210,7 @@ reputational grounds that meta-analyses in this field famously disagree.
 | ML fairness | 0.667 (high) | 0 |
 | Nudges | 0.504 (moderate) | 0 |
 | Social media & teens | 0.833 (high) | 2 |
-| Ego depletion | 0.5 (moderate) | 0 |
+| Ego depletion | 0.5 (moderate) | 7 |
 <!-- /gen:predictor -->
 
 On these three libraries the predictor's ordering does not match the
@@ -394,7 +394,7 @@ translation as LLM calibration (`backend/app/api/library_cards.py`,
 | ML fairness | 0 | 1 | 0 | 71 | 8 | 72 |
 | Nudges | 0 | 2 | 0 | 8 | 0 | 10 |
 | Social media & teens | 2 | 6 | 0 | 27 | 9 | 35 |
-| Ego depletion | 0 | 0 | 0 | 2 | 23 | 2 |
+| Ego depletion | 7 | 0 | 0 | 2 | 16 | 9 |
 <!-- /gen:scorer-yields -->
 
 - **Persistent limitations** — free, code only, same minimum of 3

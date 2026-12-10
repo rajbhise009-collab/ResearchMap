@@ -89,11 +89,11 @@
   "method": "offline replay of the weekly runs (tools/qa/replay_method_transfer.py), four growing libraries"
  },
  "disagreement_audit": {
-  "audited": 16,
+  "audited": 39,
   "by_verdict": {
-   "genuine": 7,
-   "artifact": 5,
-   "duplicate": 4
+   "genuine": 14,
+   "artifact": 16,
+   "duplicate": 9
   },
   "by_library": {
    "diet-and-mortality": {
@@ -105,9 +105,14 @@
     "artifact": 3,
     "duplicate": 1,
     "genuine": 2
+   },
+   "ego-depletion": {
+    "genuine": 7,
+    "artifact": 11,
+    "duplicate": 5
    }
   },
-  "genuine_share": 0.438,
+  "genuine_share": 0.359,
   "basis": "builder's hand review against the source abstracts (venue, method, population, dose, outcome)",
   "not_expert_review": true
  },
@@ -231,7 +236,7 @@
   "Whether each extracted claim says what its paper says: no sample of claims has been checked against the papers by an independent reader.",
   "Agreement of independent experts with the site's verdicts: the benchmark is registered but not yet run.",
   "How many real open questions the site misses (recall).",
-  "Whether the study-design fields (population, design, sample size and others) are right: extracted for 233 papers in 3 libraries, each quote checked by code against the paper text, but no sample has been checked by an independent reader.",
+  "Whether the study-design fields (population, design, sample size and others) are right: extracted for 290 papers in 4 libraries, each quote checked by code against the paper text, but no sample has been checked by an independent reader.",
   "The accuracy of briefs: none has been checked by an expert."
  ],
  "known_limitations": [
