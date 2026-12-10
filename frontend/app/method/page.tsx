@@ -24,7 +24,7 @@ export default function Method() {
         structured notes, and answers narrow questions about one thing at a time: whether one
         pair of claims disagrees, whether a later paper took up an earlier paper&apos;s open
         question, whether a possible method-transfer lead is substantive. Everything that counts,
-        ranks or decides what to show is ordinary code that anyone can read in the public source.
+        ranks or decides what to show is ordinary code: fixed rules, written down and described on this page.
         This is a research preview and it has not been validated: see{" "}
         <Link href="/accuracy/">what has and has not been measured</Link>.
       </p>
@@ -285,8 +285,7 @@ export default function Method() {
       <p className="small muted">
         The detailed working notes are on the <Link href="/library/">library page</Link>, and
         what has been measured, and what has not, is on the <Link href="/accuracy/">accuracy page</Link>.
-        Numbers on this page are generated from the project&apos;s data files by a script in the
-        source code.
+        Numbers on this page are generated from the project&apos;s data files by a script.
       </p>
     </article></DocLayout>
   );

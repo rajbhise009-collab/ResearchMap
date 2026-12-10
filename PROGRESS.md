@@ -26,9 +26,9 @@ preview, not validated, and nothing here should be described as complete.
   (tables generated from the audit file). Study-design extraction ran on part
   of this library (57 papers), ledger entry `studydesign_ego-depletion`.
 - **Study-design extraction, paid, batch, owner-approved.** Diet: the 10
-  papers in disagreement pairs first (recorded ₹16.00 against a ₹15 cap: the
-  projection missed thinking tokens, now measured and built into the
-  projection), then the other 79. Nudges 46 papers (₹61.88), social media 98
+  papers in disagreement pairs first (recorded ₹16.00 against a ₹15 cap, so
+  ₹1.00 over: the projection missed thinking tokens, now measured and built
+  into the projection; commit `54b2688`, ledger entries `studydesign_diet-and-mortality`), then the other 79. Nudges 46 papers (₹61.88), social media 98
   (₹123.34), ego depletion (₹56.29). 290 papers in 4 libraries; every quote
   checked by code against the paper text; none independently read.
 - **Question records (registry v1).** A stable id and page for every open
@@ -84,9 +84,19 @@ preview, not validated, and nothing here should be described as complete.
 `2026-12-09` added papers to the four growing libraries. Runs
 `2026-12-09-2` and `2026-12-10-2` ended with "publish gates failed": nothing
 was published by them (bookkeeping commits only), which is the gate working as
-designed. The `2026-12-10-2` failure was a search-phrase test (ego depletion
-had 10 generated phrases, the test wants 15); fixed in `0a4d862` by topping
+designed. The release record `docs/releases/2026-12-10-2.json` shows the "full
+tests" gate failed; commit `0a4d862` names the failing test as
+`test_every_library_gets_at_least_15_generated_in_domain_queries` (ego
+depletion had 10 generated phrases, the test wants 15) and fixes it by topping
 small libraries up with same-title word pairs, other libraries unchanged.
+
+### Built dates on the method table (2026-12-11)
+
+`backend/app/api/site_facts.py` took the library's built date from the
+disagreement check's `reasoning/coverage.json` for two hard-coded libraries
+only, so ego depletion, nudges and social media showed "not measured". It now
+reads every library in the manifest that has that record (same wording, same
+source file); `data/library_builds.json` and `site-facts.json` regenerated.
 
 ### Still owed
 
@@ -245,8 +255,11 @@ paid API call.
 - README: the libraries table now lists all five (it listed three).
 - **Found, not changed**: research-map.com has no MX records, so the
   contact address on the site cannot receive mail; `/findings/` itself is a
-  404 (only `/findings/<slug>/` pages exist); /method/ says the code is "in the public source", true only
-  while the repository stays public.
+  404 (only `/findings/<slug>/` pages exist); /method/ and /about/ said the code was "in the public source" /
+  "published with the source code" although the repository is not public
+  (`frontend/site.config.json`, `repoIsPublic: false`); reworded on 2026-12-11
+  to say only that the rules are ordinary code described on those pages (the
+  claimed /method/ sentence is unchanged).
 
 ## Growth per run: target, cost cap, wider search, batch|sync, run any time (branch `grow-per-run`) — 2026-11-21
 
