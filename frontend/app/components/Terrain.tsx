@@ -1,0 +1,105 @@
+import type { CSSProperties } from "react";
+import type { TerrainData, TerrainMark } from "../../lib/terrain";
+
+/** Zigzag between two points: the fault line of a disagreement (deterministic, no randomness). */
+function fault(a: number[], b: number[]): string {
+  const dx = b[0] - a[0], dy = b[1] - a[1], len = Math.hypot(dx, dy) || 1;
+  const nx = -dy / len, ny = dx / len;
+  const steps = Math.max(4, Math.min(14, Math.round(len / 14)));
+  const pts = [`M${a[0]} ${a[1]}`];
+  for (let i = 1; i < steps; i++) {
+    const t = i / steps, s = i % 2 ? 5 : -5;
+    pts.push(`L${(a[0] + dx * t + nx * s).toFixed(1)} ${(a[1] + dy * t + ny * s).toFixed(1)}`);
+  }
+  pts.push(`L${b[0]} ${b[1]}`);
+  return pts.join("");
+}
+
+const WORD: Record<TerrainMark["kind"], string> = {
+  open: "Open question", disagreement: "Disagreement", limit: "Recurring limit", bridge: "Method that might transfer",
+};
+
+function Mark({ m, featured }: { m: TerrainMark; featured: boolean }) {
+  const [a, b] = [m.pts[0], m.pts[1]];
+  const label = `${m.kind === "disagreement" && m.status === "set-aside" ? "Disagreement, set aside" : WORD[m.kind]}: ${m.title}`;
+  let glyph;
+  if (m.kind === "open") {
+    glyph = (
+      <g className={featured ? "flag featured" : "flag"} transform={`translate(${a[0]} ${a[1]})`}>
+        <circle r={featured ? 7 : 5} fill="var(--flag)" stroke="var(--mark-edge)" strokeWidth="1.6" />
+        {featured && <circle className="ping" r="7" fill="none" stroke="var(--flag)" strokeWidth="2" />}
+      </g>
+    );
+  } else if (m.kind === "limit") {
+    glyph = <path d="M0 -6.5 6.5 5 -6.5 5Z" transform={`translate(${a[0]} ${a[1]})`} fill="var(--ridge)" stroke="var(--mark-edge)" strokeWidth="1.5" strokeLinejoin="round" />;
+  } else if (m.kind === "disagreement" && b) {
+    const real = m.status === "real";
+    glyph = (
+      <g>
+        <path d={fault(a, b)} fill="none" stroke={real ? "var(--fault)" : "var(--muted)"} strokeWidth={real ? 2.4 : 1.4}
+              strokeDasharray={real ? undefined : "3 3"} strokeLinejoin="round" />
+        {[a, b].map((p, i) => (
+          <path key={i} d="M0 -6.5 6.5 0 0 6.5 -6.5 0Z" transform={`translate(${p[0]} ${p[1]})`}
+                fill={real ? "var(--fault)" : "var(--paper)"} stroke={real ? "var(--mark-edge)" : "var(--ink)"}
+                strokeWidth="1.5" strokeLinejoin="round" />
+        ))}
+      </g>
+    );
+  } else if (m.kind === "bridge" && b) {
+    const mx = (a[0] + b[0]) / 2, my = Math.min(a[1], b[1]) - 26;
+    glyph = (
+      <g>
+        <path d={`M${a[0]} ${a[1]}Q${mx} ${my} ${b[0]} ${b[1]}`} fill="none" stroke="var(--bridge)" strokeWidth="2" strokeDasharray="5 4" />
+        {[a, b].map((p, i) => <circle key={i} cx={p[0]} cy={p[1]} r="4.5" fill="var(--bridge)" stroke="var(--mark-edge)" strokeWidth="1.5" />)}
+      </g>
+    );
+  } else {
+    glyph = <circle cx={a[0]} cy={a[1]} r="4" fill="var(--ink)" />;
+  }
+  return <a href={m.href} aria-label={label} className={`mark mark-${m.kind}`}><title>{label}</title>{glyph}</a>;
+}
+
+/** The map: contours, one dot per paper, region labels, and every mark as a real link.
+ *  Server-rendered SVG (no JavaScript needed to read it). `crop` frames the papers (library pages);
+ *  the home page uses the whole field, which leans right so the headline sits on open ground. */
+export default function Terrain({ data, featured, animate = false, crop = false, theme = "field", marks = true, labels = true, hits, thin = false }: {
+  data: TerrainData; featured?: string; animate?: boolean; crop?: boolean; theme?: "field" | "chart";
+  marks?: boolean; labels?: boolean; hits?: string[];
+  /** a lighter drawing for small tiles: every third contour level */
+  thin?: boolean;
+}) {
+  const [x0, y0, x1, y1] = crop ? data.bbox : [0, 0, data.W, data.H];
+  const shown = hits ? data.marks.filter((m) => hits.includes(m.id)) : data.marks;
+  return (
+    <svg className={`terrain terrain-${theme}${animate ? " animate" : ""}`} viewBox={`${x0} ${y0} ${x1 - x0} ${y1 - y0}`}
+         preserveAspectRatio="xMidYMid meet" role="img"
+         aria-label={`Map of ${data.n} papers. Nearby papers describe similar work.`}>
+      <g className="contours" fill="none">
+        {data.contours.filter((c) => !thin || c.level % 3 === 1).map((c, i) => (
+          <path key={i} d={c.d} pathLength={1} className="draw"
+                style={{ "--lv": c.level, animationDelay: `${c.level * 0.05}s`, strokeOpacity: 0.16 + 0.07 * c.level,
+                         strokeWidth: 0.7 + 0.12 * c.level } as CSSProperties} />
+        ))}
+      </g>
+      <g className="papers" aria-hidden="true">{data.papers.map(([w, x, y]) => <circle key={w} cx={x} cy={y} r={1.7} />)}</g>
+      {labels && <g className="regions" aria-hidden="true">{data.regions.map((r) => <text key={r.label} x={r.x} y={r.y - 18}>{r.label}</text>)}</g>}
+      {hits && hits.length > 0 && (
+        <g className="rings" aria-hidden="true">
+          {shown.map((m) => <circle key={m.id} cx={m.pts[0][0]} cy={m.pts[0][1]} r="26" />)}
+        </g>
+      )}
+      {marks && <g className="marks">{shown.map((m) => <Mark key={m.id} m={m} featured={m.id === featured} />)}</g>}
+    </svg>
+  );
+}
+
+/** The same marks as a plain list, for screen readers and phones. */
+export function MarkList({ data, limit = 12 }: { data: TerrainData; limit?: number }) {
+  return (
+    <ul className="mark-list">
+      {data.marks.slice(0, limit).map((m) => (
+        <li key={m.id}><a href={m.href}><span className="sr-only">{WORD[m.kind]}: </span>{m.title}</a></li>
+      ))}
+    </ul>
+  );
+}

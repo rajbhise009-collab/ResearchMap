@@ -1,0 +1,35 @@
+// Watch a question, with no account. Browser-only: the list lives in this browser's localStorage and
+// nothing is sent anywhere. A question's dated history (public/data/questions/<qid>.json) is compared
+// with the day it was first watched, so "what changed" needs no server.
+import { asset } from "./basePath";
+
+export const WATCH_KEY = "rm.watch.v1";
+export const WATCH_EVENT = "researchmap:watch";
+export type Watched = Record<string, { since: string }>;   // qid -> date first watched
+
+export function readWatched(): Watched {
+  try { return JSON.parse(localStorage.getItem(WATCH_KEY) ?? "{}"); } catch { return {}; }
+}
+export function isWatched(qid: string): boolean { return !!readWatched()[qid]; }
+export function toggleWatch(qid: string): boolean {
+  const w = readWatched();
+  if (w[qid]) delete w[qid]; else w[qid] = { since: new Date().toISOString().slice(0, 10) };
+  try { localStorage.setItem(WATCH_KEY, JSON.stringify(w)); } catch { /* private mode: lasts for this page only */ }
+  window.dispatchEvent(new Event(WATCH_EVENT));
+  return !!w[qid];
+}
+
+export interface Change { qid: string; title: string; events: Array<{ date: string; event: string; detail: string }> }
+/** Watched questions with history events dated after the day they were first watched. */
+export async function changesSince(): Promise<{ watching: Array<{ qid: string; title: string }>; changed: Change[] }> {
+  const w = readWatched();
+  const rows = await Promise.all(Object.entries(w).map(async ([qid, { since }]) => {
+    try {
+      const q = await fetch(asset(`/data/questions/${qid}.json`)).then((r) => (r.ok ? r.json() : null));
+      if (!q) return null;
+      return { qid, title: String(q.title), events: (q.history || []).filter((e: { date: string | null }) => e.date && e.date > since) };
+    } catch { return null; }
+  }));
+  const ok = rows.filter((r): r is NonNullable<typeof r> => !!r);
+  return { watching: ok.map((r) => ({ qid: r.qid, title: r.title })), changed: ok.filter((r) => r.events.length) };
+}

@@ -3,6 +3,7 @@
 // vocabulary every page uses. Build time only.
 import fs from "fs";
 import path from "path";
+import type { GlyphShape } from "../app/components/Glyph";
 
 const DATA = path.join(process.cwd(), "public", "data");
 function readJson<T>(rel: string, fallback: T): T {
@@ -38,16 +39,17 @@ export function recordForResult(slug: string): string | null {
 // A word first, a shape second, never colour alone (the colour only tints
 // the shape). Used by every template.
 
-export type StatusKey = "open" | "partly" | "addressed" | "real" | "set-aside" | "unchecked" | "gone";
-export const STATUS: Record<StatusKey, { word: string; glyph: string; explain: string }> = {
-  open: { word: "Open", glyph: "○", explain: "No paper in this library has taken it up yet." },
-  partly: { word: "Partly addressed", glyph: "◐", explain: "A later paper took up part of it." },
-  addressed: { word: "Addressed", glyph: "●", explain: "A later paper in this library was judged to address it." },
-  real: { word: "Disagreement: real", glyph: "◆", explain: "Checked by hand against the papers: the claims conflict." },
-  "set-aside": { word: "Disagreement: set aside", glyph: "◇",
+export type StatusKey = "open" | "partly" | "addressed" | "real" | "set-aside" | "unchecked" | "limit" | "gone";
+export const STATUS: Record<StatusKey, { word: string; shape: GlyphShape; explain: string }> = {
+  open: { word: "Open", shape: "circle", explain: "No paper in this library has taken it up yet." },
+  partly: { word: "Partly addressed", shape: "half", explain: "A later paper took up part of it." },
+  addressed: { word: "Addressed", shape: "dot", explain: "A later paper in this library was judged to address it." },
+  real: { word: "Disagreement: real", shape: "diamond", explain: "Checked by hand against the papers: the claims conflict." },
+  "set-aside": { word: "Disagreement: set aside", shape: "diamond-open",
                  explain: "Checked by hand: the papers measure different things, or one restates the other." },
-  unchecked: { word: "Not yet checked", glyph: "△", explain: "Flagged by code; nobody has checked it by hand yet." },
-  gone: { word: "No longer listed", glyph: "–", explain: "It left the library's results; its history stays here." },
+  unchecked: { word: "Not yet checked", shape: "circle-dash", explain: "Flagged by code; nobody has checked it by hand yet." },
+  limit: { word: "Recurring limit", shape: "triangle", explain: "Several independent teams report the same wall." },
+  gone: { word: "No longer listed", shape: "dash", explain: "It left the library's results; its history stays here." },
 };
 
 export function statusOf(r: Pick<RecordSummary, "kind" | "status" | "verdict">, history?: HistoryEvent[]): StatusKey {
@@ -63,6 +65,7 @@ export function statusOf(r: Pick<RecordSummary, "kind" | "status" | "verdict">, 
     if (r.verdict === "artifact" || r.verdict === "duplicate") return "set-aside";
     return "unchecked";
   }
+  if (r.kind === "limitation") return "limit";
   return "open";
 }
 

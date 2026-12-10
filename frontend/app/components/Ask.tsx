@@ -39,7 +39,9 @@ const BANNER_PAUSE_MS = 700;
 // Under 3 chars we show nothing (no results, no banner).
 const MIN_TYPEAHEAD_CHARS = 3;
 
-export default function Ask({ lang, gaps, papers }: {
+export default function Ask({ lang, gaps, papers, hero = false }: {
+  /** The home page's hero: a "Check it" button, a "Try" row, and no "What you'll find" block (the page shows what the map marks). */
+  hero?: boolean;
   lang: LanguagePack;
   gaps: GapDoc[];
   papers: PaperDoc[];
@@ -354,7 +356,7 @@ export default function Ask({ lang, gaps, papers }: {
             spellCheck="false"
           />
           <button className="ask-btn" type="submit" disabled={indexError}>
-            {asking || pending ? "…" : "Ask"}
+            {asking || pending ? "…" : hero ? "Check it" : "Ask"}
           </button>
         </label>
 
@@ -377,7 +379,7 @@ export default function Ask({ lang, gaps, papers }: {
 
         {!indexError && (
           <div className="examples">
-            {examples.length > 0 && <span className="label">Examples</span>}
+            {examples.length > 0 && <span className="label">{hero ? "Try" : "Examples"}</span>}
             {examples.map((ex) => (
               <button key={ex} type="button" className="example-chip"
                 onClick={() => { setQ(ex); run(ex); }} disabled={indexError}>
@@ -563,7 +565,7 @@ export default function Ask({ lang, gaps, papers }: {
           it: the examples and the hint keep their space). The library's own
           details and safety note are in the library card; results repeat
           the note at their top. */}
-      <section className="hero-intro" aria-labelledby="what-youll-find"
+      {!hero && <section className="hero-intro" aria-labelledby="what-youll-find"
                hidden={!!result || distressed}>
         <h2 id="what-youll-find" className="intro-h">What you&rsquo;ll find</h2>
         <ul className="kinds-list">
@@ -575,7 +577,7 @@ export default function Ask({ lang, gaps, papers }: {
           ))}
         </ul>
         <p className="lede">{lang.ui.what_it_does}</p>
-      </section>
+      </section>}
     </>
   );
 }

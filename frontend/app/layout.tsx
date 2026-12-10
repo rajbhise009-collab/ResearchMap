@@ -1,5 +1,6 @@
 import "./globals.css";
 import "./components/launch.css";
+import "./survey.css";
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { site, SITE_URL, IS_PRODUCTION, NON_AFFILIATION } from "../lib/site";
@@ -11,6 +12,9 @@ import PaletteLoader from "./components/PaletteLoader";
 import { PaletteHint } from "./components/PaletteHint";
 import OptionalAnalytics from "./components/OptionalAnalytics";
 import FooterScope from "./components/FooterScope";
+import ThemeSwitch from "./components/ThemeSwitch";
+import { archivo, stix } from "./fonts";
+import { THEME_BOOT } from "../lib/theme";
 
 const lang = getLanguage();
 
@@ -36,8 +40,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f7f5ef" },
-    { media: "(prefers-color-scheme: dark)", color: "#0f0f0b" },
+    { media: "(prefers-color-scheme: light)", color: "#EDF1EE" },
+    { media: "(prefers-color-scheme: dark)", color: "#0D2738" },
   ],
 };
 
@@ -57,11 +61,6 @@ const BASE = (
   ""
 ).replace(/\/$/, "");
 
-// Small script that runs before paint: if the URL says ?theme=light|dark,
-// stamp it on <html> so the CSS palette matches. Kept inline so there's
-// no FOUC on first paint. Zero effect otherwise.
-const themeScript = `try{var t=new URLSearchParams(location.search).get('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}`;
-
 // A library note's support sentence ("If you or a young person you know is
 // struggling, talk to …") is shown on its own line with real weight. The text
 // is split at sentence boundaries only: every word stays as written.
@@ -76,12 +75,13 @@ function splitSupport(note: string): { rest: string; support: string } {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${archivo.variable} ${stix.variable}`}>
       <head>
         <link rel="icon" type="image/svg+xml" href={`${BASE}/favicon.svg`} />
         <link rel="icon" type="image/png" sizes="32x32" href={`${BASE}/favicon-32.png`} />
         <link rel="apple-touch-icon" sizes="180x180" href={`${BASE}/apple-touch-icon.png`} />
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        {/* Before paint: the saved theme (or ?theme=) is stamped on <html>, so the page never flashes. */}
+        <script dangerouslySetInnerHTML={{ __html: THEME_BOOT }} />
         {/* Starts the library manifest (and on the home page the search
             index) before the app's own code; see lib/prefetch.ts. */}
         <script src={`${BASE}/prefetch.js`} async />
@@ -113,6 +113,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <Nav />
                 <span className="grow" />
                 <PaletteHint />
+                <ThemeSwitch />
               </div>
             </header>
 
