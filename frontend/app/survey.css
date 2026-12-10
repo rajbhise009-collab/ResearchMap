@@ -471,3 +471,10 @@ section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; letter-spac
 .what-it-does::before { content: ""; display: block; max-width: 44rem; }
 .ask-box input { min-width: 0; text-overflow: ellipsis; }
 @media (max-width: 480px) { .ask-box input { font-size: 0.9375rem; } .ask-btn, .ask-box button[type="submit"] { padding: 0 14px; } }
+
+/* keyboard focus for the radio and checkbox switchers (the inputs are visually hidden) */
+#k-dis:focus-visible ~ .kind-list label[for="k-dis"], #k-open:focus-visible ~ .kind-list label[for="k-open"],
+#k-lim:focus-visible ~ .kind-list label[for="k-lim"], #k-met:focus-visible ~ .kind-list label[for="k-met"] { box-shadow: var(--focus); }
+#tg-open:focus-visible ~ .lmap-toolbar label[for="tg-open"], #tg-dis:focus-visible ~ .lmap-toolbar label[for="tg-dis"],
+#tg-limit:focus-visible ~ .lmap-toolbar label[for="tg-limit"], #tg-bridge:focus-visible ~ .lmap-toolbar label[for="tg-bridge"] { box-shadow: var(--focus); }
+.hero-pill:focus-visible, .res-pill:focus-visible, .theme-switch:focus-visible { box-shadow: var(--focus); outline: none; }
