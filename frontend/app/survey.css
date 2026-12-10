@@ -578,3 +578,7 @@ select, .lib-switcher select, .filters select { height: 44px; min-height: 44px; 
 .foot-links a { padding: 0 8px; }
 details.caveat-compact > summary, .caveat summary { min-height: 44px; display: flex; align-items: center; }
 .res-map a, .record-link a, .crumb, a.go-back { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* the library card fills in after the library list loads: hold its height so nothing below it moves */
+.hero-field .lib-card { min-height: 172px; }
+@media (min-width: 901px) { .hero-field .lib-card { min-height: 150px; } }
