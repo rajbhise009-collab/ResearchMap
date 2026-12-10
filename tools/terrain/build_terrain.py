@@ -89,6 +89,14 @@ def first_layout(texts: dict[str, str]) -> dict[str, list[float]]:
     from sklearn.manifold import TSNE
     wids = sorted(texts)
     _, X = _vectorize([texts[w] for w in wids])
+    if len(wids) < 6 or X.shape[1] < 4:
+        # too little to learn a layout from (a brand-new or tiny library): a fixed ring by paper id, replaced
+        # by nothing later (positions are never recomputed), so it is only ever used for the first few papers
+        out = {}
+        for i, w in enumerate(wids):
+            ang = 2 * math.pi * i / max(len(wids), 1)
+            out[w] = [round(W * 0.72 + 120 * math.cos(ang), 1), round(H * 0.5 + 120 * math.sin(ang), 1)]
+        return out
     k = max(2, min(40, X.shape[0] - 1, X.shape[1] - 1))
     Z = TruncatedSVD(n_components=k, random_state=SEED).fit_transform(X)
     perp = max(2.0, min(14.0, (len(wids) - 1) / 3))
@@ -306,6 +314,9 @@ def main(argv: list[str]) -> int:
     POS_DIR.mkdir(parents=True, exist_ok=True)
     stale = []
     for lib in libs:
+        if not (_library_dir(lib) / "papers.json").exists() or not library_texts(lib):
+            print(f"terrain {lib['slug']}: no papers yet, nothing to draw")
+            continue
         site, keep = build_library(lib)
         for path, doc in ((OUT_DIR / f"{lib['slug']}.json", site), (POS_DIR / f"{lib['slug']}.json", keep),
                           (OUT_DIR / f"{lib['slug']}.svg", None)):
