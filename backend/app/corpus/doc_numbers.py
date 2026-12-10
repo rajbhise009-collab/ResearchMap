@@ -111,6 +111,41 @@ def diet_audit() -> str:
     return _table(["pair", "verdict", "topic", "papers", "reason"], ["r", "l", "l", "l", "l"], rows)
 
 
+def _audit(slug: str) -> dict:
+    return _j(DATA / "domains" / slug / "reasoning" / "contradiction_audit.json")
+
+
+def ego_audit_summary() -> str:
+    """One sentence of counts for the ego-depletion hand-audit finding."""
+    a = _audit("ego-depletion")
+    n = len(a["verdicts"])
+    c = {v: sum(1 for x in a["verdicts"] if x["verdict"] == v) for v in ("genuine", "artifact", "duplicate")}
+    return (f"Audit dated {a['date']}: {n} flagged pairs, of which {c['genuine']} genuine, "
+            f"{c['artifact']} artifact and {c['duplicate']} duplicate.")
+
+
+def ego_audit() -> str:
+    a = _audit("ego-depletion")
+    rows = [[i, v["verdict"], v["topic"], f"`{v['a_paper_id'].split(':')[-1]}` vs `{v['b_paper_id'].split(':')[-1]}`",
+             v["reason"].replace("|", "/")]
+            for i, v in enumerate(a["verdicts"], 1)]
+    return _table(["pair", "verdict", "topic", "papers", "reason"], ["r", "l", "l", "l", "l"], rows)
+
+
+def ego_explainer_labels() -> str:
+    """Explainer label (made by code) against the hand verdict, ego-depletion pairs only."""
+    from collections import Counter
+    pub = REPO_ROOT / "frontend" / "public" / "data" / "explainers"
+    c: Counter = Counter()
+    for p in sorted(pub.glob("opp-contra-ego-depletion-*.json")):
+        e = _j(p)
+        c[(e["label"], e["audit_verdict"])] += 1
+    labels = sorted({k[0] for k in c})
+    rows = [[f"`{lab}`"] + [c[(lab, v)] for v in ("genuine", "artifact", "duplicate")] for lab in labels]
+    return _table(["explainer label (made by code)", "hand verdict: genuine", "artifact", "duplicate"],
+                  ["l", "r", "r", "r"], rows)
+
+
 def _fairness_shortlist():
     from backend.app.corpus import multi_domain_reason as R
 
@@ -389,6 +424,8 @@ BLOCKS = {
                         "mlf-facts": mlf_facts, "audit-doubts": audit_doubts,
                         "scorer-yields": scorer_yields,
                         "fulltext": fulltext, "gap-types": gap_types, "spend": spend},
+    "ego-depletion-hand-audit.md": {"ego-summary": ego_audit_summary, "ego-audit": ego_audit,
+                                    "ego-labels": ego_explainer_labels},
     "ledger-unknown-entries.md": {"unknown": unknown_entries, "spend": spend},
     "domain-coherence-predictor.md": {"impossibility": impossibility, "measured": measured},
     "new-library-scorer-status.md": {"scorer-status": scorer_status},

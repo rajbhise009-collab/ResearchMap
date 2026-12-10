@@ -274,3 +274,16 @@ pile of discoveries.
 - `docs/relationship-layer.md` — two-stage matching, thresholds pinned by hand-labelling.
 - `docs/reasoning-engine.md` — the five deterministic scorers, weights, and the LLM boundary.
 - `docs/opportunity-criteria.md` — the validity/non-triviality/actionability spec and named failure modes.
+
+### Later notes in `docs/findings/` (added 2026-12-11)
+
+This report is dated 2026-07 and describes the first library only. Notes
+written since, all published under `/findings/`:
+
+- `docs/findings/multi-domain.md` — the libraries compared: corpus stats, disagreement yield, full-text coverage, spend (tables generated from data files).
+- `docs/findings/ego-depletion-hand-audit.md` — the builder's hand audit of the ego-depletion library's flagged disagreements (not expert review), with the disagreement explainer's labels.
+- `docs/findings/domain-selection-2026-10-09.md` — how the later libraries were chosen.
+- `docs/findings/domain-coherence-predictor.md` — a metadata-only predictor of whether a field is contested: a hypothesis with suggestive evidence, not a validated model.
+- `docs/findings/duplicate-check.md` and `docs/findings/duplicate-check-v2.md` — the same paper counted twice, and the title-similarity pass (v2).
+- `docs/findings/method-transfer-stability.md` — keeping method-transfer leads steady from week to week.
+- `docs/findings/validation-protocol-v1.md`, `docs/findings/validation-pilot-2026-10.md` and `docs/findings/validation-v1.md` — the pre-registered time-split test, its free pilot, and its inconclusive result. The project is not validated.
