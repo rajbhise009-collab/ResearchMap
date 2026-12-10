@@ -105,13 +105,7 @@ html[data-searching] .hero-field { background: transparent; }
 }
 .ping { display: none; }
 .terrain.animate .ping { display: block; }
-@media (prefers-reduced-motion: reduce) { .terrain /* the fault line draws as the face-off scrolls into view where the browser supports it */
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .fault .trace { animation: trace 1s linear both; animation-timeline: view(); animation-range: entry 20% cover 45%; }
-  }
-}
-.ping { display: none; } }
+@media (prefers-reduced-motion: reduce) { .terrain.animate .ping, .terrain .ping { display: none; } }
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
 .hero-terrain { view-transition-name: terrain; }
 ::view-transition-old(terrain), ::view-transition-new(terrain) { animation-duration: 400ms; }

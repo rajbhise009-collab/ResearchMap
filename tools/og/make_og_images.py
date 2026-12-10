@@ -147,7 +147,7 @@ def main() -> int:
         "Results come only from the papers in the selected library. A starting point, not a verdict.",
         terrain=next(iter(TER.values()), None) if TER else None, url="research-map.com")))
     svg = (FE / "public" / "favicon.svg").read_text()
-    icons = [(FE / "public" / "apple-touch-icon.png", 180),
+    icons = [(FE / "public" / "favicon-32.png", 32), (FE / "public" / "apple-touch-icon.png", 180),
              (FE / "public" / "icon-192.png", 192), (FE / "public" / "icon-512.png", 512)]
     with sync_playwright() as p:
         br = p.chromium.launch(channel="chrome", headless=True)
