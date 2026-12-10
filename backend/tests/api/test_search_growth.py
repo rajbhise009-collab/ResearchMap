@@ -131,20 +131,18 @@ def _passing_mention(papers, i, word):
     return q
 
 
-def test_a_word_two_papers_mention_in_passing_is_not_in_the_library():
-    """Weekly run 2026-12-09-2: two new ML fairness papers (AI in courts,
-    healthcare foundation models) each mentioned 'hallucination' once, and the
-    rare-term bypass called it in-library. Two passing mentions are a thin
-    scatter: never in_domain, and the far query stays refused."""
+@pytest.mark.parametrize("k,want", [(1, "out_of_domain"), (2, "borderline"), (3, "in_domain")])
+def test_the_rare_term_bypass_needs_three_papers(k, want):
+    """Weekly run 2026-12-09-2: two ML fairness papers each mentioned
+    'hallucination' once and the rare-term bypass called it in-library. The
+    bypass now needs its term in SPECIFIC_MIN_DOCS (3) papers. A made-up word
+    pins the boundary exactly: in one paper it is not in the vocabulary
+    (refused), in two it is a thin scatter (borderline), in three the bypass
+    applies (in_domain)."""
+    from backend.app.api.search_index import SPECIFIC_MIN_DOCS
+    assert SPECIFIC_MIN_DOCS == 3
     cards, papers = _inputs("ml-fairness")
-    two_checked = False
-    for k in (0, 1, 2):
-        idx = build_index(cards, papers + [_passing_mention(papers, i, "hallucination") for i in range(k)])
-        n = len(search(idx, "hallucination", limit=100)["hits"])
-        if n > 2:
-            break  # three or more papers: past the case this test is for
-        r = search(idx, "hallucination")
-        assert r["verdict"] in ("borderline", "out_of_domain"), (k, n, r["verdict"], r["breadth"])
-        assert search(idx, "hallucinations in schizophrenia")["verdict"] == "out_of_domain"
-        two_checked |= n == 2
-    assert two_checked, "never reached two papers that mention it"
+    idx = build_index(cards, papers + [_passing_mention(papers, i, "zorblaxine") for i in range(k)])
+    r = search(idx, "zorblaxine", limit=100)
+    assert len(r["hits"]) == (k if k > 1 else 0), (k, len(r["hits"]))
+    assert r["verdict"] == want, (k, r["verdict"], r["coverage"], r["best"], r["breadth"])

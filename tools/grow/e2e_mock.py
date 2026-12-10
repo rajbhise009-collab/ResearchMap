@@ -682,6 +682,9 @@ def main() -> int:
         sync_main()
         pend0 = sorted(str(p.relative_to(WORK)) for p in (WORK / "data/domains").glob("*/grow/pending.json"))
         check(19, r.returncode == 0 and pend0, "scheduled run submits batches", r.stdout[-300:])
+        pending_ids = lambda: {json.loads(p_.read_text())["batch_id"]
+                               for p_ in (WORK / "data/domains").glob("*/grow/pending.json")}
+        ids0 = pending_ids()                                 # the batches this scheduled run submitted
         led0, jobs0 = ledger_inr(), len(list(MOCKST.glob("*.json")))
         r = run_weekly(d, **manual, GROW_MOCK_FAIL="batch_pending")    # batches still running at Google
         sync_main()
@@ -700,7 +703,9 @@ def main() -> int:
             h = json.loads(hp_.read_text())
             if h.get("batch_id"):
                 hist.setdefault(h["batch_id"], []).append(str(hp_))
-        check(19, r.returncode == 0 and all(not (WORK / p).exists() or p not in pend0 for p in pend1)
+        # The batches pending before this run are gone (collected). A library may have submitted a NEW batch
+        # since, so the same pending.json path can exist again: compare batch ids, not paths.
+        check(19, r.returncode == 0 and not (ids0 & pending_ids())
               and all(len(v) == 1 for v in hist.values()),
               "right after another run: each pending batch collected exactly once (one history record each)",
               {k: v for k, v in hist.items() if len(v) > 1})

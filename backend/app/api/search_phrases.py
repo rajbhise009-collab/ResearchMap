@@ -56,18 +56,34 @@ def _distinct_pairs(idx: dict, others: list[dict], titles: list[str]) -> list[st
     score = {t: here[t] - max((o.get(t, 0.0) for o in other_shares), default=0.0)
              for t in here if here[t] <= MAX_SHARE}
     pair_score: dict[str, float] = {}
+    spread_score: dict[str, float] = {}   # two distinctive words of one title that are not next to each other
     for title in titles:
         words = [w for w in re.findall(r"[a-z][a-z-]+", title.lower()) if w not in STOPWORDS and len(w) > 3]
-        for a, b in zip(words, words[1:]):
-            sa, sb = score.get(_stem(a), -1), score.get(_stem(b), -1)
-            if sa > 0 and sb > 0:
-                pair_score[f"{a} {b}"] = max(pair_score.get(f"{a} {b}", 0), sa + sb)
-    return [p for p, _s in sorted(pair_score.items(), key=lambda x: (-x[1], x[0]))]
+        for i, a in enumerate(words):
+            for j in range(i + 1, len(words)):
+                b = words[j]
+                sa, sb = score.get(_stem(a), -1), score.get(_stem(b), -1)
+                if sa > 0 and sb > 0:
+                    target = pair_score if j == i + 1 else spread_score
+                    target[f"{a} {b}"] = max(target.get(f"{a} {b}", 0), sa + sb)
+    rank = lambda d: [p for p, _s in sorted(d.items(), key=lambda x: (-x[1], x[0]))]
+    # Next-to-each-other phrases first, exactly as before. A small library has
+    # few of them, so its list is topped up with same-title word pairs; every
+    # one is still checked by the search tests (never refused, mostly in_domain).
+    seen = {frozenset(p.split()) for p in pair_score}
+    extra = []
+    for p in rank(spread_score):
+        key = frozenset(p.split())
+        if key not in seen:          # "glucose willpower" and "willpower glucose" are one search
+            seen.add(key)
+            extra.append(p)
+    return rank(pair_score) + extra
 
 
 def queries_for(idx: dict, others: list[dict]) -> list[str]:
     """The 15 most distinctive two-word phrases from this index's document
-    titles (papers and results alike)."""
+    titles (papers and results alike): neighbouring words first, then, only
+    if a small library has fewer than 15, two distinctive words of one title."""
     return _distinct_pairs(idx, others, [d["title"] for d in idx["docs"]])[:15]
 
 
