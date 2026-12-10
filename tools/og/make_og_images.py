@@ -145,7 +145,7 @@ def main() -> int:
         "Find research questions nobody has answered yet.",
         [", ".join(l["name"] for l in facts)],
         "Results come only from the papers in the selected library. A starting point, not a verdict.",
-        terrain=next(iter(TER.values()), None) if TER else None, url="research-map.com")))
+        url="research-map.com")))   # no terrain backdrop: the default card lists every library name and must stay under the size limit as libraries are added
     svg = (FE / "public" / "favicon.svg").read_text()
     icons = [(FE / "public" / "favicon-32.png", 32), (FE / "public" / "apple-touch-icon.png", 180),
              (FE / "public" / "icon-192.png", 192), (FE / "public" / "icon-512.png", 512)]
