@@ -1,5 +1,116 @@
 # PROGRESS
 
+## Launch week, ego depletion, Survey: docs sync (branch `docs-sync`) — 2026-12-11
+
+Covers 2026-12-09 to 2026-12-11. Docs only in this branch (PROGRESS, the
+method page text, the findings docs); the work described below is already on
+`main` unless it says `ui-polish-2`. Numbers are read from the data files or
+from generated blocks (`python -m backend.app.corpus.doc_numbers`), not typed.
+
+**Phase 6 (validation) is still outstanding.** The one pre-registered
+time-split test (`/findings/validation-v1/`) was inconclusive: too few open
+questions to tell a useful ranking from chance. The site is a research
+preview, not validated, and nothing here should be described as complete.
+
+### Built since the last entry
+
+- **Ego depletion, the sixth library (2026-12-10).** Built by the weekly
+  workflow's queued-library step (extraction batch submitted in run
+  `2026-12-10`, finished in `2026-12-10-2`). The shortlist compared claim
+  pairs and flagged a set of disagreements; the project builder hand-audited
+  every flagged pair against the two abstracts (audit file
+  `data/domains/ego-depletion/reasoning/contradiction_audit.json`): 7
+  genuine, 11 artifact, 5 duplicate. **This is not expert review:** the file
+  itself records it as the builder's read made in the build session with an
+  AI assistant. Written up in `docs/findings/ego-depletion-hand-audit.md`
+  (tables generated from the audit file). Study-design extraction ran on part
+  of this library (57 papers), ledger entry `studydesign_ego-depletion`.
+- **Study-design extraction, paid, batch, owner-approved.** Diet: the 10
+  papers in disagreement pairs first (recorded ₹16.00 against a ₹15 cap: the
+  projection missed thinking tokens, now measured and built into the
+  projection), then the other 79. Nudges 46 papers (₹61.88), social media 98
+  (₹123.34), ego depletion (₹56.29). 290 papers in 4 libraries; every quote
+  checked by code against the paper text; none independently read.
+- **Question records (registry v1).** A stable id and page for every open
+  question, disagreement and recurring limit, with an append-only dated
+  history, a "How we know" block read from the provenance ledger, and
+  "possibly related" proposals that are never merged. 250 records at the time
+  of writing (`frontend/public/data/questions/index.json`), 14 of them no
+  longer listed and kept live. Share images, copy-link, Markdown export.
+- **Disagreement explainer.** Each audited pair shown field by field with the
+  sentence behind each value, plus one label made by code (rules in
+  `backend/app/api/explainer.py`); the label never changes the hand verdict.
+  Most labels are "not enough information" because most papers were read from
+  the abstract only.
+- **Shared data.** Per-library counts of papers naming a dataset and datasets
+  named by more than one paper (`backend/app/api/datasets.py`), grouped by
+  spelling only, literature databases excluded.
+- **/accuracy.** One page that reads every figure from data
+  (`backend/app/api/accuracy.py`): validation v1, the registered benchmark
+  (registered, not run), method-transfer lead churn, the builder's
+  disagreement audits (pooled: 39 audited, 14 genuine), measurements, paper
+  flags (Crossref events, one retraction), brief costs, and a list of what is
+  not yet measured.
+- **Other launch pieces.** Question-first search with an honest not-in-scope
+  state, home highlights rotated by the weekly run (not a ranking), static
+  pages that work without JavaScript, nav and research-preview label,
+  `/questions`, a briefs page with two live test briefs (batch, ₹57.13 and
+  ₹25.42), unique titles for clipped headlines, a rare-term search bypass that
+  needs the term in at least 3 papers, and stricter search tests. Launch
+  journeys QA (Chromium and WebKit, desktop and iPhone 13): 131 pass, 0 fail.
+  Full growth end-to-end run: 109 checks, 0 failed.
+- **Survey (branch `ui-polish-2`, ships in the batch before this one; spec
+  and interaction audit are on that branch, not on `main` yet).** A redesign
+  of the whole site: a terrain map per library, drawn from the papers' own
+  wording with positions written once and never recomputed (a later paper is
+  placed beside its most similar neighbours, so the map does not reshuffle);
+  light and dark themes; one Status vocabulary on every page (Open, Partly
+  addressed, Addressed, Disagreement: real, Set aside, Not yet checked,
+  Recurring limit, No longer listed); Watch a question, kept in the browser
+  with no account; and a command palette (Cmd or Ctrl K, or "/"). No
+  reasoning or ranking is drawn from the map.
+- **Docs in this branch.** Method page text now describes the current
+  pipeline (study-design reading, explainer labels, question records,
+  retirement, the maps, Watch, palette, shared data) and links `/accuracy/`;
+  its "Not yet validated" limit was reworded because the page also reports
+  the inconclusive test. The sentence the claims guard checks is unchanged.
+  New finding `ego-depletion-hand-audit`; `multi-domain` retitled (slug
+  unchanged) and its regenerated tables now include ego depletion; the
+  "pointers to detail" list in `RESEARCHMAP-FINDINGS.md` now lists every
+  published finding.
+
+### Weekly runs this window
+
+`2026-12-09` added papers to the four growing libraries. Runs
+`2026-12-09-2` and `2026-12-10-2` ended with "publish gates failed": nothing
+was published by them (bookkeeping commits only), which is the gate working as
+designed. The `2026-12-10-2` failure was a search-phrase test (ego depletion
+had 10 generated phrases, the test wants 15); fixed in `0a4d862` by topping
+small libraries up with same-title word pairs, other libraries unchanged.
+
+### Still owed
+
+- **Phase 6 validation.** Not built beyond the inconclusive pilot (88
+  questions, 15 taken up; 209 would be needed). The registered benchmark
+  with independent raters (G1 to G3 in `docs/benchmark-preregistration.md`)
+  has not been run; raters are to be recruited by 2027-04-15.
+- **No expert has seen any disagreement verdict.** The diet blind packets
+  are prepared and not sent. All audits (diet, social media, ego depletion)
+  are the builder's.
+- **Extracted claims and study-design fields have not been checked by an
+  independent reader.** Code checks that quotes exist in the paper, which
+  does not show the field is right.
+- **Ego depletion is read thinly** (4 of 68 papers from full text), so many
+  explainer pairs say "not enough information". Its `built` date is not in
+  `site-facts.json` (the method page table shows "not measured"); the
+  generator should record 2026-12-10.
+- **Growth mindset** is queued and waiting on the pace rule.
+- **Money:** see the generated spend table in
+  `docs/findings/multi-domain.md` (remaining under the money rule at the
+  last regeneration, with a safety buffer kept for the weekly run).
+- Until 2027-05-31 nothing on research-map.com may be removed or moved; a
+  result that leaves is retired with a dated status line.
+
 ## Provenance ledger and corrections monitor (branch `backend-provenance`) — 2026-12-08
 
 Launch sprint tasks 2, 3 and 8 (schema only), backend only (no visible change). ₹0 spent.

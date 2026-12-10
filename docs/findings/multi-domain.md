@@ -1,4 +1,4 @@
-# Multi-domain expansion — 3-library results
+# Multi-domain expansion — results across the libraries
 
 **First written 2026-09-29; numbers regenerated 2026-10-04.** Wave 2 of
 ResearchMap. Built two additional libraries alongside the frozen
@@ -10,6 +10,12 @@ distribution, and full-text coverage across all three.
 Every table in this document is generated from data files by
 `python -m backend.app.corpus.doc_numbers` (sources listed in that
 script). Prose between the tables is hand-written.
+
+**Update 2026-12-11.** The tables below are regenerated for every library
+built so far, now including ego depletion (built 2026-12-10). Its hand audit
+of the flagged disagreements has its own note, `ego-depletion-hand-audit.md`
+(a builder's audit, not expert review). The title said "3-library" when the
+note was first written and no longer does; the slug is unchanged.
 
 FX: 1 USD = ₹84.
 
@@ -43,6 +49,10 @@ coverage.
 | Social media & teens (threshold 0.80, cap 2) | 268 | 268 | 11 | 2 | 3 | 1 |
 | Ego depletion (threshold 0.80, cap 2) | 289 | 289 | 23 | 7 | 11 | 5 |
 <!-- /gen:yield -->
+
+The hand-audited columns are the project builder's own reading against the
+papers' abstracts, not expert review. The ego-depletion audit is written up
+in `ego-depletion-hand-audit.md`.
 
 Only shortlisted pairs are ever checked: a pair of claims reaches the
 classifier only if their embeddings are at least as similar as the
