@@ -20,6 +20,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from make_og_images import FE, ROOT, card, tokens  # noqa: E402
+TERRAIN = FE / "public" / "data" / "terrain"
 
 OUT = FE / "public" / "og" / "q"
 DATA = FE / "public" / "data"
@@ -38,18 +39,44 @@ def clip(s: str, n: int) -> str:
     return s if len(s) <= n else s[:n - 1].rsplit(" ", 1)[0] + "…"
 
 
-def what(r: dict, libs: dict) -> dict:
+def _later(lib: dict, r: dict) -> int | None:
+    """How many later papers came close to an open question (read from its result card)."""
+    sp = lib.get("snapshot_path", "/data")
+    d = DATA if sp == "/data" else DATA / sp.removeprefix("/data/")
+    try:
+        rec = json.loads((DATA / "questions" / f"{r['qid']}.json").read_text())
+        card_ = json.loads((d / "opportunity" / f"{rec['result_slug']}.json").read_text())
+        n = (card_.get("component_scores") or {}).get("near_later")
+        return int(n) if n is not None else None
+    except Exception:
+        return None
+
+
+def what(r: dict, libs: dict, terrains: dict) -> dict:
     lib = libs.get(r["library"], {})
-    status = ("No longer listed" if r["status"] != "listed"
-              else STATUS.get(r.get("verdict") or "", "listed") if r["kind"] == "disagreement" else "Listed")
-    return {"qid": r["qid"], "eyebrow": f"Question record {r['qid']} · {lib.get('short_name') or lib.get('name') or r['library']}",
-            "title": clip(plain(r["title"]), 120),
-            "lines": [f"{KIND.get(r['kind'], r['kind'])} · {status[0].upper() + status[1:]}",
-                      f"First seen {r.get('first_seen') or 'unknown'} · {r.get('events', 0)} dated "
-                      f"event{'' if r.get('events', 0) == 1 else 's'} in its history"],
-            # the library's own note, first sentence (e.g. "not dietary or medical advice")
+    name = lib.get("short_name") or lib.get("name") or r["library"]
+    if r["status"] != "listed":
+        st = ("gone", "No longer listed")
+    elif r["kind"] == "disagreement":
+        st = {"genuine": ("real", "Disagreement: real"), "artifact": ("set-aside", "Disagreement: set aside"),
+              "duplicate": ("set-aside", "Disagreement: set aside")}.get(r.get("verdict") or "", ("unchecked", "Not yet checked"))
+    elif r["kind"] == "limitation":
+        st = ("limit", "Recurring limit")
+    else:
+        st = ("open", "Open")
+    tr = terrains.get(r["library"])
+    mark = next((m for m in (tr or {}).get("marks", []) if m["id"] == r["qid"]), None)
+    later = _later(lib, r) if r["kind"] == "open question" else None
+    lines = [f"First seen {r.get('first_seen') or 'unknown'} · {r.get('events', 0)} dated event{'' if r.get('events', 0) == 1 else 's'}"]
+    if r["kind"] == "open question":
+        lines.insert(0, (f"{later} later papers came close; none followed it up." if later is not None
+                         else "No later paper in the library followed it up."))
+    scope = f"Within the {name} library's {lib.get('n_papers', '')} papers".replace("  ", " ")
+    return {"qid": r["qid"], "eyebrow": f"{KIND.get(r['kind'], r['kind'])} · {scope}", "status": st,
+            "title": clip(plain(r["title"]), 140), "lines": lines, "kind": {"open question": "open", "disagreement": "disagreement", "limitation": "limit"}[r["kind"]],
+            "lit": (mark or {}).get("pts"), "n": (tr or {}).get("n"),
             "note": (re.split(r"(?<=\.)\s", lib["not_advice_note"])[0] if lib.get("not_advice_note")
-                     else "Drawn from the papers in this library. A starting point, not a verdict.")}
+                     else "Open means no later paper in this library followed it up, not that no one has.")}
 
 
 def main(argv: list[str]) -> int:
@@ -58,24 +85,26 @@ def main(argv: list[str]) -> int:
     site = json.loads((FE / "site.config.json").read_text())["siteName"]
     libs = {l["slug"]: l for l in json.loads((DATA / "libraries.json").read_text())["libraries"]}
     recs = json.loads((DATA / "questions" / "index.json").read_text())["items"]
+    terrains = {p.stem: json.loads(p.read_text()) for p in TERRAIN.glob("*.json")}
     OUT.mkdir(parents=True, exist_ok=True)
     mp = OUT / "manifest.json"
     old = json.loads(mp.read_text()) if mp.exists() and "--all" not in argv else {}
     new, jobs = {}, []
     for r in recs:
-        w = what(r, libs)
-        h = hashlib.sha1(json.dumps([w, t, site], sort_keys=True).encode()).hexdigest()[:16]
+        w = what(r, libs, terrains)
+        h = hashlib.sha1(json.dumps([w, t, site, "survey-1"], sort_keys=True).encode()).hexdigest()[:16]
         new[r["qid"]] = h
         if old.get(r["qid"]) != h or not (OUT / f"{r['qid']}.jpg").exists():
-            jobs.append((OUT / f"{r['qid']}.jpg", card(t, site, w["eyebrow"], w["title"], w["lines"], w["note"])))
+            jobs.append((OUT / f"{r['qid']}.jpg", card(t, site, w["eyebrow"], w["title"], w["lines"], w["note"],
+                                                       terrain=terrains.get(r["library"]), lit=w["lit"], kind=w["kind"],
+                                                       status=w["status"], url=f"research-map.com/q/{r['qid']}/")))
     if jobs:
         with sync_playwright() as p:
             br = p.chromium.launch(channel="chrome", headless=True)
             pg = br.new_page(viewport={"width": 1200, "height": 630}, device_scale_factor=1)
             for path, doc in jobs:
-                # titles run long: a smaller title size than the library cards
-                pg.set_content(doc.replace("font:600 66px/1.08", "font:600 52px/1.12"))
-                pg.wait_for_timeout(60)
+                pg.set_content(doc)
+                pg.wait_for_timeout(80)
                 pg.screenshot(path=str(path), type="jpeg", quality=82)
             br.close()
     mp.write_text(json.dumps(dict(sorted(new.items())), indent=1) + "\n")

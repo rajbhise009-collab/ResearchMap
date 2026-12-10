@@ -7,6 +7,7 @@ import RequestLink from "../components/RequestLink";
 import type { Stats, LanguagePack, SiteFactsLibrary } from "../../lib/types";
 import { LoadingCards } from "../components/States";
 import { longDate } from "../components/StatusChange";
+import type { ReactNode } from "react";
 
 interface OpportunitiesFile {
   total: number;
@@ -34,7 +35,9 @@ interface ChangesFile {
                  date: string; status: string; reason: string }>;
 }
 
-export default function LibraryPageClient({ lang, facts, initial, fixed = false }: {
+export default function LibraryPageClient({ lang, facts, initial, fixed = false, map }: {
+  /** the library's full-size map (server-rendered), shown right after the heading */
+  map?: ReactNode;
   lang: LanguagePack; facts: SiteFactsLibrary[];
   /** this library's data, read at build time (full content in the static HTML) */
   initial?: LibraryBundle;
@@ -87,6 +90,8 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false 
           </p>
         )}
       </div>
+
+      {map}
 
       {stats && (
         <section className="block">

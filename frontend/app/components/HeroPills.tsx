@@ -4,7 +4,8 @@
 // others are fetched when a pill is pressed. Nothing about the visitor is sent.
 import { useEffect, useRef, useState } from "react";
 import { createPortal, flushSync } from "react-dom";
-import Terrain from "./Terrain";
+import dynamic from "next/dynamic";
+const Terrain = dynamic(() => import("./Terrain"), { ssr: false });
 import type { TerrainData } from "../../lib/terrain";
 import { asset } from "../../lib/basePath";
 import { storageSet, LIBRARY_KEY } from "../../lib/storage";

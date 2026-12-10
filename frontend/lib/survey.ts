@@ -113,9 +113,10 @@ export function specimens(): Specimen[] {
 
 export interface WeekEvent { date: string; qid: string; title: string; status: "open" | "partly" | "addressed" | "limit" | "real" | "gone";
                             label: string; line: string; library: string }
-export function latestEvents(n = 4): WeekEvent[] {
+export function latestEvents(n = 4, library?: string): WeekEvent[] {
   const evs: WeekEvent[] = [];
   for (const r of getRecords()) {
+    if (library && r.library !== library) continue;
     const rec = getRecord(r.qid);
     for (const e of rec.history) {
       if (!e.date) continue;

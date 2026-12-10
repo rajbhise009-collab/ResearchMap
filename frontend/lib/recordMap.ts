@@ -23,3 +23,14 @@ export function useRecordFor(resultPath: string): string | null {
   }, [resultPath]);
   return qid;
 }
+
+/** The whole result-path -> question-record-id map (loaded once, shared). */
+export function useRecordMap(): Record<string, string> {
+  const [m, setM] = useState<Record<string, string>>({});
+  useEffect(() => {
+    let live = true;
+    load().then((x) => { if (live) setM(x); });
+    return () => { live = false; };
+  }, []);
+  return m;
+}

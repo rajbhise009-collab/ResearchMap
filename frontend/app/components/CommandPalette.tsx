@@ -21,6 +21,8 @@ import { cleanQuery, MAX_QUERY } from "../../lib/query";
 import { tryHintFor } from "../../lib/examples";
 import { handOffQuery } from "../../lib/handoff";
 import { getLibraries } from "../../lib/prefetch";
+import { setTheme } from "../../lib/theme";
+import { requestMailto } from "./RequestLink";
 import "./palette.css";
 
 const DEBOUNCE_MS = 90;
@@ -196,7 +198,7 @@ function CommandPalette({ lang, gaps, papers }: {
   const suffix = activeSlug ? `?lib=${encodeURIComponent(activeSlug)}` : "";
 
   type Item = { href: string; title: string; kind: string; strength?: string };
-  const items: Item[] = useMemo(() => {
+  const hitItems: Item[] = useMemo(() => {
     if (!result || result.verdict === "empty") return [];
     // "typing" verdict always shows hits — the trailing word is still
     // being spelled out. OOD with hits also shows them (short OOD-
@@ -214,7 +216,7 @@ function CommandPalette({ lang, gaps, papers }: {
         out.push({
           href: `/gap/${h.ref}/${suffix}`,
           title: g?.consumer.headline_is_quoted
-            ? `“${g.consumer.headline}”`
+            ? g.consumer.headline
             : (g?.consumer.headline ?? h.title),
           kind: g?.consumer.kind ?? (h.kind || "A result"),
           strength: g?.consumer.strength ?? (h.strength || "Unverified lead"),
@@ -234,6 +236,21 @@ function CommandPalette({ lang, gaps, papers }: {
     return [...top.filter((x) => x.kind !== "Paper"), ...top.filter((x) => x.kind === "Paper")];
   }, [result, gapBySlug, paperByWid, suffix]);
 
+  // Actions: the theme switch, the libraries and the request link. Shown on an empty query and when what is typed matches.
+  const actionItems: Item[] = useMemo(() => {
+    const all: Item[] = [
+      { href: "#action:light", title: "Light theme (survey paper)", kind: "Action" },
+      { href: "#action:dark", title: "Dark theme (map room)", kind: "Action" },
+      { href: "#action:system", title: "Match my system setting", kind: "Action" },
+      { href: "/library/", title: "Browse the libraries", kind: "Action" },
+      { href: requestMailto("quick search", q.trim() || undefined), title: "Ask for a field", kind: "Action" },
+    ];
+    const t = q.trim().toLowerCase();
+    if (!t) return all;
+    return all.filter((a) => a.title.toLowerCase().includes(t) || (t.length >= 3 && /theme|dark|light|system|library|libraries|field|request/.test(a.title.toLowerCase() + " " + t) && a.title.toLowerCase().split(/\W+/).some((w) => w.length >= 3 && (w.startsWith(t) || t.startsWith(w)))));
+  }, [q]);
+  const items: Item[] = useMemo(() => [...hitItems, ...actionItems], [hitItems, actionItems]);
+
   // Keep the selected row in view while moving with the arrow keys.
   useEffect(() => {
     document.getElementById(`cmdk-opt-${selected}`)?.scrollIntoView({ block: "nearest" });
@@ -241,6 +258,8 @@ function CommandPalette({ lang, gaps, papers }: {
 
   const go = useCallback((href: string) => {
     setOpen(false);
+    if (href.startsWith("#action:")) { setTheme(href.slice(8) as "light" | "dark" | "system"); return; }
+    if (href.startsWith("mailto:")) { window.location.href = href; return; }
     router.push(href);
   }, [router]);
 
@@ -305,8 +324,9 @@ function CommandPalette({ lang, gaps, papers }: {
             <div className="cmdk-empty" role="presentation">{lang.search.searching}</div>
           )}
           {[
-            { label: "Gaps", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind !== "Paper") },
+            { label: "Gaps", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind !== "Paper" && x.it.kind !== "Action") },
             { label: "Papers", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind === "Paper") },
+            { label: "Actions", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind === "Action") },
           ].filter((g) => g.rows.length > 0).map((g) => (
             <div key={g.label} role="group" aria-labelledby={`cmdk-g-${g.label}`}>
               <div className="cmdk-group" id={`cmdk-g-${g.label}`} role="presentation">{g.label}</div>
@@ -354,6 +374,7 @@ function CommandPalette({ lang, gaps, papers }: {
           <span><kbd>↑</kbd><kbd>↓</kbd> move</span>
           <span><kbd>↵</kbd> open</span>
           <span><kbd>esc</kbd> close</span>
+          <span className="cmdk-priv">Runs in your browser. Nothing is sent.</span>
         </div>
       </div>
     </div>

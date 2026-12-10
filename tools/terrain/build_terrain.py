@@ -274,6 +274,28 @@ def build_library(lib: dict) -> tuple[dict, dict]:
     return site, keep
 
 
+def tile_svg(site: dict) -> str:
+    """A small static picture of the map for library tiles (an <img>, so it adds nothing to a page's HTML).
+    Colours work on both grounds: contour blue, mid-tone dots, marks with their own outlines."""
+    x0, y0, x1, y1 = site["bbox"]
+    paths = "".join(f'<path d="{c["d"]}"/>' for c in site["contours"] if c["level"] % 3 == 1)
+    dots = "".join(f"M{x} {y}h.1" for _, x, y in site["papers"])
+    marks = ""
+    for m in site["marks"]:
+        for i, (px, py) in enumerate(m["pts"][:2]):
+            if m["kind"] == "open":
+                marks += f'<circle cx="{px}" cy="{py}" r="5" fill="#FFD23F" stroke="#0F2C3F" stroke-width="1.6"/>'
+            elif m["kind"] == "disagreement":
+                marks += f'<path d="M{px} {py - 6}l6 6-6 6-6-6z" fill="#F2643D" stroke="#0F2C3F" stroke-width="1.5"/>'
+            elif m["kind"] == "limit":
+                marks += f'<path d="M{px} {py - 6}l6.5 11h-13z" fill="#C9B8FF" stroke="#0F2C3F" stroke-width="1.5"/>'
+            else:
+                marks += f'<circle cx="{px}" cy="{py}" r="4" fill="#3CC6B4" stroke="#0F2C3F" stroke-width="1.5"/>'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x0} {y0} {x1 - x0} {y1 - y0}" preserveAspectRatio="xMidYMid slice">'
+            f'<g fill="none" stroke="#8FB3C7" stroke-opacity=".55" stroke-width="1">{paths}</g>'
+            f'<path d="{dots}" stroke="#6F8FA3" stroke-width="3.4" stroke-linecap="round" fill="none"/>{marks}</svg>\n')
+
+
 def main(argv: list[str]) -> int:
     check = "--check" in argv
     libs = json.loads((PUBLIC / "libraries.json").read_text())["libraries"]
@@ -282,8 +304,9 @@ def main(argv: list[str]) -> int:
     stale = []
     for lib in libs:
         site, keep = build_library(lib)
-        for path, doc in ((OUT_DIR / f"{lib['slug']}.json", site), (POS_DIR / f"{lib['slug']}.json", keep)):
-            text = json.dumps(doc, separators=(",", ":"), ensure_ascii=False) + "\n"
+        for path, doc in ((OUT_DIR / f"{lib['slug']}.json", site), (POS_DIR / f"{lib['slug']}.json", keep),
+                          (OUT_DIR / f"{lib['slug']}.svg", None)):
+            text = tile_svg(site) if doc is None else json.dumps(doc, separators=(",", ":"), ensure_ascii=False) + "\n"
             if check:
                 if not path.exists() or path.read_text() != text:
                     stale.append(str(path.relative_to(ROOT)))

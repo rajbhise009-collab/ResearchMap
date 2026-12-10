@@ -17,7 +17,10 @@ import { matchingLibraries, type OtherLib } from "../../lib/otherLibraries";
 import { search } from "../../lib/search";
 import { useDev, DevKV, DevJSON } from "./DevMode";
 import { asset } from "../../lib/basePath";
-import { GapResult, PaperResult } from "./ResultCard";
+import { PaperResult } from "./ResultCard";
+import dynamic from "next/dynamic";
+const SearchResults = dynamic(() => import("./SearchResults"), { ssr: false, loading: () => <ResultsSkeleton /> });
+import { requestMailto } from "./RequestLink";
 import { storageGet, typingInField, LIBRARY_KEY } from "../../lib/storage";
 import { cleanQuery, echoQuery, MAX_QUERY } from "../../lib/query";
 import { examplesFor, tryHintFor } from "../../lib/examples";
@@ -508,12 +511,10 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
                 {gapHits.length > 0 ? (
                   <section style={{ marginTop: "var(--s-6)" }} key={runKey}
                            className={runKey ? "results-enter" : undefined}>
-                    <p className="section-eyebrow" role="heading" aria-level={2}>Gaps we found</p>
-                    <div className="results-list">
-                      {gapHits.map((g) => (
-                        <GapResult key={g.slug} gap={g} readMore={lang.ui.read_more} />
-                      ))}
-                    </div>
+                    <p className="section-eyebrow sr-only" role="heading" aria-level={2}>Gaps we found</p>
+                    <SearchResults gaps={gapHits} libSlug={activeLib?.slug ?? null}
+                                   libName={activeLib?.name || "this library"}
+                                   query={committed} readMore={lang.ui.read_more} />
                   </section>
                 ) : (
                   /* ZERO-GAP HONESTY: the library has papers matching
@@ -717,9 +718,21 @@ function OutOfDomain({ lang, query, activeLibrary }: {
 
   return (
     <div style={{ marginTop: "var(--s-7)" }}>
-      <div className="empty">
-        <h3>{S.label}</h3>
-        <p>{S.note.replace("{covers}", covers)}</p>
+      {/* Not on the map yet: an out-of-scope search ends in a request, not a dead end. Nothing is guessed,
+          and weak matches from unrelated libraries are never shown. */}
+      <div className="empty not-on-map">
+        <div className="nom-copy">
+          <h3 className="nom-h"><bdi>{echoQuery(query)}</bdi> isn&rsquo;t on the map yet</h3>
+          <p>{S.note.replace("{covers}", covers)} Nothing is guessed: when no paper in a library matches, ResearchMap says so.</p>
+          <a className="btn btn-primary" href={requestMailto("search results", query)}>Ask for this field</a>
+          <p className="small muted">Opens an email draft with your topic filled in. Your search itself was never sent.</p>
+        </div>
+        <div className="nom-map" role="img" aria-label="A blank map, unsurveyed">
+          <svg viewBox="0 0 400 260" aria-hidden="true"><g fill="none" stroke="var(--contour)" strokeOpacity=".35" strokeWidth="1.2" strokeDasharray="4 5">
+            <path d="M40 150C60 90 130 60 200 80S340 90 360 150 300 220 200 215 30 210 40 150Z" /><path d="M95 150c15-40 60-52 105-40s100 20 110 50-45 40-110 38-120-8-105-48Z" />
+            <path d="M150 150c10-18 38-22 60-14s40 12 32 28-34 16-62 14-40-14-30-28Z" /></g></svg>
+          <span>unsurveyed</span>
+        </div>
       </div>
 
       <section className="block">

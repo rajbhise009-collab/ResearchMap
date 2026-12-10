@@ -61,6 +61,9 @@ const BASE = (
   ""
 ).replace(/\/$/, "");
 
+// Runs before paint: stamps the saved theme (or ?theme=) on <html>. A static string (lib/theme.ts), never user input.
+const themeScript = THEME_BOOT;
+
 // A library note's support sentence ("If you or a young person you know is
 // struggling, talk to …") is shown on its own line with real weight. The text
 // is split at sentence boundaries only: every word stays as written.
@@ -81,7 +84,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="icon" type="image/png" sizes="32x32" href={`${BASE}/favicon-32.png`} />
         <link rel="apple-touch-icon" sizes="180x180" href={`${BASE}/apple-touch-icon.png`} />
         {/* Before paint: the saved theme (or ?theme=) is stamped on <html>, so the page never flashes. */}
-        <script dangerouslySetInnerHTML={{ __html: THEME_BOOT }} />
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         {/* Starts the library manifest (and on the home page the search
             index) before the app's own code; see lib/prefetch.ts. */}
         <script src={`${BASE}/prefetch.js`} async />

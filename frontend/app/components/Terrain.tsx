@@ -72,7 +72,7 @@ export default function Terrain({ data, featured, animate = false, crop = false,
   const shown = hits ? data.marks.filter((m) => hits.includes(m.id)) : data.marks;
   return (
     <svg className={`terrain terrain-${theme}${animate ? " animate" : ""}`} viewBox={`${x0} ${y0} ${x1 - x0} ${y1 - y0}`}
-         preserveAspectRatio="xMidYMid meet" role="img"
+         preserveAspectRatio="xMidYMid meet" role={marks && shown.length > 0 ? "group" : "img"}
          aria-label={`Map of ${data.n} papers. Nearby papers describe similar work.`}>
       <g className="contours" fill="none">
         {data.contours.filter((c) => !thin || c.level % 3 === 1).map((c, i) => (
@@ -81,7 +81,7 @@ export default function Terrain({ data, featured, animate = false, crop = false,
                          strokeWidth: 0.7 + 0.12 * c.level } as CSSProperties} />
         ))}
       </g>
-      <g className="papers" aria-hidden="true">{data.papers.map(([w, x, y]) => <circle key={w} cx={x} cy={y} r={1.7} />)}</g>
+      <g className="papers" aria-hidden="true"><path d={data.papers.map(([, x, y]) => `M${x} ${y}h.1`).join("")} /></g>
       {labels && <g className="regions" aria-hidden="true">{data.regions.map((r) => <text key={r.label} x={r.x} y={r.y - 18}>{r.label}</text>)}</g>}
       {hits && hits.length > 0 && (
         <g className="rings" aria-hidden="true">

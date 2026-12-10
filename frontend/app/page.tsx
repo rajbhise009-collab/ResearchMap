@@ -98,7 +98,7 @@ export default function Landing() {
       {/* ---- 2. what the map marks ---- */}
       <section className="sec marks-sec" aria-labelledby="marks-h">
         <h2 id="marks-h" className="sec-h">What the map marks</h2>
-        <p className="sec-lead">Each mark comes from sentences in real papers. Open one to read them.</p>
+        <p className="sec-lead">{lang.ui.what_it_does} Each mark comes from sentences in real papers; open one to read them.</p>
         <div className="kinds">
           <input type="radio" name="kind" id="k-dis" className="kind-radio" defaultChecked={!!spec} disabled={!spec} />
           <input type="radio" name="kind" id="k-open" className="kind-radio" defaultChecked={!spec} disabled={!feat} />
@@ -212,7 +212,7 @@ export default function Landing() {
             <p>{zero ? <>In the {zero.library} library the disagreement check came back empty, so the map shows none.</> : "When a check finds nothing, the map shows nothing."}</p>
           </div>
         </div>
-        <p className="proofs-link"><Link href="/accuracy/">See what has and hasn&rsquo;t been measured</Link>
+        <p className="proofs-link"><strong>Not yet validated.</strong> <Link href="/accuracy/">See what has and hasn&rsquo;t been measured</Link>.
           {fup && <span className="muted"> When the follow-up check says a later paper takes up a question, a hand check agreed in about {fup.pct} of 100 cases{fup.n ? ` (${fup.n} pairs, labelled by ${fup.by})` : ""}.</span>}</p>
       </section>
 
@@ -243,7 +243,7 @@ export default function Landing() {
             const tr = getTerrain(t.slug);
             return (
               <Link key={t.slug} href={`/library/${t.slug}/`} className="tile">
-                <span className="tile-map">{tr && <Terrain data={tr} crop theme="chart" labels={false} thin />}</span>
+                <span className="tile-map">{tr && <img src={`/data/terrain/${t.slug}.svg`} alt="" width={400} height={170} loading="lazy" decoding="async" />}</span>
                 <span className="tile-body">
                   <strong>{t.name}</strong>
                   <span className="muted">{plural(t.papers, "paper")}</span>
