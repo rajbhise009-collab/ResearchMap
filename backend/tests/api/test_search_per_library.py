@@ -96,10 +96,19 @@ ML_FAIRNESS = [
     ("equal opportunity",                     ("in_domain", "borderline")),
     ("alcohol",                               "out_of_domain"),
     ("red meat",                              "out_of_domain"),
-    # Never in_domain. Since weekly run 2026-12-09-2 two ML fairness papers
-    # mention hallucination in passing, so "a thin scatter" (borderline) is
-    # the true answer; test_search_growth pins the two-paper case.
-    ("hallucination",                         ("out_of_domain", "borderline")),
+    # Borderline, exactly: since weekly run 2026-12-09-2 two ML fairness papers
+    # (AI in courts, healthcare foundation models) mention hallucination in
+    # passing. Every word is understood but only two papers use it, below the
+    # rare-term bypass's floor of 3 papers (SPECIFIC_MIN_DOCS), so the library
+    # holds a thin scatter on it: borderline, not in_domain and not refused.
+    ("hallucination",                         "borderline"),
+    # In the library through the rare-term bypass, with the term genuinely in
+    # 3+ papers: recidivism in 6 (Dressel & Farid; Chouldechova; ...),
+    # redlining in exactly 3 (Pedreschi et al.; Kamiran & Calders; Veale &
+    # Binns), the floor itself. Both fall short of the breadth gate, so they
+    # pass only because the bypass still works at >= 3 papers.
+    ("recidivism",                            "in_domain"),
+    ("redlining",                             "in_domain"),
     ("melanoma treatment",                    "out_of_domain"),
     ("treatment options for early stage melanoma", "out_of_domain"),
     ("camera calibration for stereo vision",  "out_of_domain"),
