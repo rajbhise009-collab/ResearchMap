@@ -70,7 +70,9 @@ def test_a_paper_that_leaves_the_library_keeps_its_place():
 
 
 def test_the_committed_terrain_matches_the_data():
-    """Fails when the data changed and the terrain was not rebuilt (run: python -m tools.terrain.build_terrain)."""
+    """Fails when the data changed and the terrain was not rebuilt (run: python -m tools.terrain.build_terrain).
+    Positions, papers and marks are compared exactly; contour lines and region labels are redrawn on every run and
+    differ in the last decimals between platforms, so they are not (see _same in tools/terrain/build_terrain.py)."""
     assert bt.main(["--check"]) == 0
 
 
@@ -90,3 +92,14 @@ def test_each_terrain_file_is_small_and_has_no_pipeline_keys():
                 [walk(v) for v in o]
         walk(d)
         assert not {k for k in keys if any(t in k.lower() for t in ("cost", "inr", "prompt", "ledger", "api_key", "model"))}, f.name
+
+
+def test_the_currency_check_catches_a_stale_paper_but_not_float_drift_in_the_contours():
+    p = bt.OUT_DIR / "nudge-effectiveness.json"
+    d = json.loads(p.read_text())
+    stale = {**d, "papers": d["papers"][:-1], "n": d["n"] - 1}
+    assert not bt._same(p, json.dumps(stale), stale)                      # a missing paper is stale
+    marks = {**d, "marks": d["marks"][:-1]}
+    assert not bt._same(p, json.dumps(marks), marks)                      # a missing mark is stale
+    drift = {**d, "contours": [{**d["contours"][0], "d": "M0 0"}] + d["contours"][1:]}
+    assert bt._same(p, json.dumps(drift), drift)                          # redrawn lines differ in the last decimals
