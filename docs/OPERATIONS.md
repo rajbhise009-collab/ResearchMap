@@ -219,6 +219,18 @@ It uses OpenAlex filter calls (credits) and no Gemini call.
 | Missing or invalid secret | Stops before doing anything. | Add or replace the secret. |
 | Live site fails after publishing | Reports it; nothing is auto-reverted. | Roll back (below). |
 
+## The terrain maps (Survey)
+
+Each library is drawn as a terrain map (`tools/terrain/build_terrain.py`, run by every weekly publish after the
+question records are regenerated; no API call, no spend). Every paper's place is written once to
+`data/terrain/<library>.json` and **never recomputed**: a paper added later is placed beside its most similar existing
+papers, and papers that leave a library keep their place. So the map does not reshuffle week to week
+(`backend/tests/terrain/test_terrain_stability.py`: five new papers move no existing paper). Do not delete or
+hand-edit those files; to redraw a library from scratch, say so in a commit and delete its file on purpose. The
+site reads `frontend/public/data/terrain/<library>.json` (and a small `.svg` for tiles); both are committed, so the
+frontend build never needs Python. Needs scipy, scikit-learn and scikit-image (`requirements.txt`; build-time only,
+never imported by the site or the daily health check). The design spec: `docs/design/survey-spec.md`.
+
 ## What each Issue means
 
 | Issue | Status line | What to do |

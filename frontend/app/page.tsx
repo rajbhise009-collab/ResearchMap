@@ -113,7 +113,7 @@ export default function Landing() {
       {/* ---- 2. what the map marks ---- */}
       <section className="sec marks-sec" aria-labelledby="marks-h">
         <h2 id="marks-h" className="sec-h">What the map marks</h2>
-        <p className="sec-lead">{lang.ui.what_it_does} Each mark comes from sentences in real papers; open one to read them.</p>
+        <p className="sec-lead">Each mark comes from sentences in real papers. Open one to read them.</p>
         <div className="kinds">
           <input type="radio" name="kind" id="k-dis" className="kind-radio" defaultChecked={!!spec} disabled={!spec} />
           <input type="radio" name="kind" id="k-open" className="kind-radio" defaultChecked={!spec} disabled={!feat} />
@@ -193,6 +193,8 @@ export default function Landing() {
           </div>
         </div>
       </section>
+
+      <p className="what-it-does">{lang.ui.what_it_does}</p>
 
       {cards.length > 0 && (
         <section className="sec sec-tight" aria-labelledby="picked-h">
