@@ -1,9 +1,9 @@
 {
-  "cap_inr": 1858.95898,
-  "cap_usd": 22.13046404761905,
+  "cap_inr": 2291.515752,
+  "cap_usd": 27.279949428571427,
   "fx_usd_to_inr": 84.0,
-  "cumulative_usd": 21.8547855,
-  "cumulative_inr": 1835.801982,
+  "cumulative_usd": 22.52495175,
+  "cumulative_inr": 1892.095947,
   "entries": [
     {
       "ts": 1790650958.237036,
@@ -33431,6 +33431,27 @@
       "billed_output_tokens": 432,
       "cost_usd": 0.00184575,
       "cost_inr": 0.155043
+    },
+    {
+      "ts": 1796831299.115818,
+      "stage": "studydesign_ego-depletion",
+      "model": "gemini-3.6-flash",
+      "batch": true,
+      "prompt_tokens": 121450,
+      "candidates_tokens": 26134,
+      "thoughts_tokens": 128287,
+      "billed_output_tokens": 154421,
+      "cost_usd": 0.67016625,
+      "cost_inr": 56.293965,
+      "carried_from": {
+        "branch": "ego-dec09",
+        "commit": "a1fb7861fe8336fef4e48ae814f0703baf91be40",
+        "entries": 57,
+        "first_ts": 1796831298.451833,
+        "last_ts": 1796831299.115818,
+        "recorded_at": 1796866549.3690188,
+        "note": "study-design pass on ego depletion (57 papers, batch), billed 2026-12-09; the 57 per-call entries are on branch ego-dec09 at this commit; carried to main as one entry so the ledger stays append-only"
+      }
     }
   ]
 }

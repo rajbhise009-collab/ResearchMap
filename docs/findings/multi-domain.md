@@ -344,13 +344,14 @@ edited.
 | `hole_confirm_nudge-effectiveness` | 1 | $0.0011 | ₹0.09 |
 | `hole_confirm_social-media-teen-mental-health` | 2 | $0.0037 | ₹0.31 |
 | `studydesign_diet-and-mortality` | 89 | $2.1682 | ₹182.13 |
+| `studydesign_ego-depletion` | 1 | $0.6702 | ₹56.29 |
 | `studydesign_nudge-effectiveness` | 46 | $0.7367 | ₹61.88 |
 | `studydesign_social-media-teen-mental-health` | 98 | $1.4684 | ₹123.34 |
 | `unknown` | 200 | $0.0060 | ₹0.50 |
 | `validation_v1_embed` | 5 | $0.1351 | ₹11.35 |
-| **total (ledger, after corrections)** | 2731 | **$21.8548** | **₹1,835.80** |
+| **total (ledger, after corrections)** | 2732 | **$22.5250** | **₹1,892.10** |
 | ceiling (config/money.json: account total − safety buffer) |  |  | ₹1,950.00 |
-| remaining (money rule) |  |  | ₹455.71 |
+| remaining (money rule) |  |  | ₹399.42 |
 <!-- /gen:spend -->
 
 The project budgets against this ledger, which records more spend than
