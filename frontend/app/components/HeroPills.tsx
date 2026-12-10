@@ -30,6 +30,9 @@ export default function HeroPills({ libs, active }: { libs: Array<{ slug: string
     const swap = () => {
       setSlug(next); setData(next === active ? null : d);
       storageSet(LIBRARY_KEY, next);
+      try {                                               // the library is in the address: a copied link shows what you see
+        const u = new URL(location.href); u.searchParams.set("lib", next); history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+      } catch { /* sandboxed */ }
       window.dispatchEvent(new CustomEvent(LIBRARY_EVENT, { detail: { slug: next } }));
     };
     const doc = document as Document & { startViewTransition?: (cb: () => void) => unknown };

@@ -13,6 +13,10 @@ import { PaletteHint } from "./components/PaletteHint";
 import OptionalAnalytics from "./components/OptionalAnalytics";
 import FooterScope from "./components/FooterScope";
 import ThemeSwitch from "./components/ThemeSwitch";
+import Toaster from "./components/Toaster";
+import Crumbs from "./components/Crumbs";
+import NextSteps from "./components/NextSteps";
+import ClientNav from "./components/ClientNav";
 import { archivo, stix } from "./fonts";
 import { THEME_BOOT } from "../lib/theme";
 
@@ -120,10 +124,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </div>
             </header>
 
+            <Crumbs />
             <main id="main">
               <DevBanner note={lang.dev.on_note} />
               {children}
             </main>
+            <NextSteps />
 
             <footer className="foot" role="contentinfo">
               <div className="foot-wrap">
@@ -188,6 +194,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </div>
             </footer>
             <OptionalAnalytics />
+            <Toaster />
+            <ClientNav />
           </DevModeProvider>
         </div>
       </body>

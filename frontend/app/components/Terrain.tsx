@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import type { TerrainData, TerrainMark } from "../../lib/terrain";
+import { Glyph } from "./Glyph";
 
 /** Zigzag between two points: the fault line of a disagreement (deterministic, no randomness). */
 function fault(a: number[], b: number[]): string {
@@ -56,7 +57,7 @@ function Mark({ m, featured }: { m: TerrainMark; featured: boolean }) {
   } else {
     glyph = <circle cx={a[0]} cy={a[1]} r="4" fill="var(--ink)" />;
   }
-  return <a href={m.href} aria-label={label} className={`mark mark-${m.kind}`}><title>{label}</title>{glyph}</a>;
+  return <a href={m.href} aria-label={label} className={`mark mark-${m.kind}`} data-mark={m.id}><title>{label}</title>{glyph}</a>;
 }
 
 /** The map: contours, one dot per paper, region labels, and every mark as a real link.
@@ -93,12 +94,16 @@ export default function Terrain({ data, featured, animate = false, crop = false,
   );
 }
 
-/** The same marks as a plain list, for screen readers and phones. */
+/** The same marks as a plain list, for screen readers, phones and keyboards. Each row is linked to its mark on the map
+ *  (hover and focus highlight both; see MapExplorer). */
 export function MarkList({ data, limit = 12 }: { data: TerrainData; limit?: number }) {
+  const shape: Record<TerrainMark["kind"], "circle" | "diamond" | "triangle" | "bridge"> = { open: "circle", disagreement: "diamond", limit: "triangle", bridge: "bridge" };
   return (
     <ul className="mark-list">
       {data.marks.slice(0, limit).map((m) => (
-        <li key={m.id}><a href={m.href}><span className="sr-only">{WORD[m.kind]}: </span>{m.title}</a></li>
+        <li key={m.id} data-mark={m.id}>
+          <a href={m.href} data-mark={m.id}><Glyph shape={shape[m.kind]} /><span><span className="sr-only">{WORD[m.kind]}: </span>{m.title}</span></a>
+        </li>
       ))}
     </ul>
   );

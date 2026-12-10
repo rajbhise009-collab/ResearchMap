@@ -11,11 +11,9 @@ import { absUrl } from "../../../lib/site";
 import StatusLine from "../../components/StatusLine";
 import { BibtexButtons } from "../../components/CiteExport";
 import { evidenceFor } from "../../../lib/evidence";
-import { paperInfo, readCard, followUpCheck, plural } from "../../../lib/survey";
+import { paperInfo, readCard, followUpCheck, plural, latestEvents } from "../../../lib/survey";
 import { Glyph } from "../../components/Glyph";
 import RecordActions from "../../components/RecordActions";
-import PrintButton from "../../components/PrintButton";
-import CopyLink from "../../components/CopyLink";
 import { getTerrain } from "../../../lib/terrainServer";
 import Terrain from "../../components/Terrain";
 
@@ -90,6 +88,8 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
   const dateOf = (d?: string | null) => longDate(d ?? null);
   const checked = r.history.find((e) => /hand|checked|audit/i.test(e.event + " " + e.detail));
   const bibPapers = rows.map((p) => ({ wid: p.wid, paper_id: `openalex:${p.wid}`, title: p.title, year: p.year, doi: p.doi, venue: p.venue ?? null }));
+  const moreFromLib = getRecords().filter((x) => x.library === r.library && x.kind === r.kind && x.status === "listed" && x.qid !== r.qid)
+    .sort((a, b) => b.events - a.events || a.qid.localeCompare(b.qid)).slice(0, 3);
   const kindWord = isDis ? "Disagreements" : isOpen ? "Open questions" : "Recurring limits";
   return (
     <article className="rec">
@@ -325,11 +325,23 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
             <h2 id="cite">Cite this page</h2>
             <BibtexButtons papers={bibPapers} filename={`${r.qid}.bib`}
                            heading={`Papers behind question record ${r.qid}: ${plain(r.title)}`} />
-            <p className="cite-extra"><CopyLink path={`/q/${r.qid}/`} /> <PrintButton /></p>
             <p className="small">ResearchMap. “{plain(r.title)}”. Question record {r.qid}. {url}. A research preview; not validated.</p>
           </section>
         </aside>
       </div>
+      <section className="keep-exploring" aria-labelledby="keep-h">
+        <h2 id="keep-h">Keep exploring</h2>
+        <div className="keep-grid">
+          <Link className="keep-card" href={`/library/${lib.slug}/#mark=${r.qid}`}><strong>See it on the {lib.short_name || lib.name} map</strong>
+            <span>Back to the library map, with this mark highlighted.</span></Link>
+          <Link className="keep-card" href={`/?lib=${lib.slug}`}><strong>Search this library</strong><span>Check your own question against {lib.n_papers} papers.</span></Link>
+          <Link className="keep-card" href={`/questions/?lib=${lib.slug}`}><strong>Every question in this library</strong><span>With its status and dated history.</span></Link>
+        </div>
+        {moreFromLib.length > 0 && (
+          <ul className="more-from">{moreFromLib.map((x) => (
+            <li key={x.qid}><StatusLine status={statusOf(x)} /><br /><Link className="lit" href={`/q/${x.qid}/`}>{plain(x.title)}</Link></li>))}</ul>
+        )}
+      </section>
     </article>
   );
 }

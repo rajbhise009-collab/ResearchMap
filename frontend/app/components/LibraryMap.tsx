@@ -4,7 +4,7 @@ import { getTerrain } from "../../lib/terrainServer";
 import { latestEvents, libraryTiles, plural } from "../../lib/survey";
 import { longDate } from "../../lib/records";
 import Terrain, { MarkList } from "./Terrain";
-import MapZoom from "./MapZoom";
+import MapExplorer from "./MapExplorer";
 import { Glyph } from "./Glyph";
 
 /** The library page's full-size map: pills, toggles per kind (counts on each), zoom, a tooltip, what was read,
@@ -53,11 +53,10 @@ export default function LibraryMap({ slug }: { slug: string }) {
                   <label key={t.id} htmlFor={`tg-${t.id}`} className="tg-label"><Glyph shape={t.shape} /> {t.label} <span className="tnum">{t.n}</span></label>
                 ))}
               </div>
-              <div className="lmap-canvas">
-                <MapZoom><Terrain data={terrain} crop theme="chart" labels /></MapZoom>
-                <p className="lmap-caption">Each dot is one of {terrain.n} papers. {terrain.caption}</p>
-              </div>
-              <details className="lmap-list"><summary>The marks as a list</summary><MarkList data={terrain} limit={40} /></details>
+              <MapExplorer list={<MarkList data={terrain} limit={60} />}>
+                <Terrain data={terrain} crop theme="chart" labels />
+              </MapExplorer>
+              <p className="lmap-caption">Each dot is one of {terrain.n} papers. {terrain.caption}</p>
             </>
           ) : (
             <p className="muted">This library&rsquo;s map is drawn on the next weekly update. Until then its marks are listed below.</p>

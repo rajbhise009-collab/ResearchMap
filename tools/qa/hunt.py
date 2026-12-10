@@ -308,7 +308,7 @@ def races(br):
     pg.goto(BASE + gap)
     settle(pg)
     pg.locator("summary:has-text('How to cite')").first.click()
-    pg.get_by_role("button", name="Copy link").first.click()
+    pg.get_by_role("button", name="Share").first.click()
     pg.wait_for_timeout(400)
     rec(S, "blocked copying" in body(pg) and not ev["errors"],
         "clipboard permission denied → plain message, no error", str(ev["errors"][:1]))

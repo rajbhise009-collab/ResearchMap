@@ -124,9 +124,9 @@ def run(base: str, engines: list[str]) -> None:
                         rec(dl.value.suggested_filename.endswith(f".{ext}"), f"{tag} record export .{ext} downloads")
                     except Exception as e:  # noqa: BLE001
                         rec(False, f"{tag} record export .{ext} downloads", type(e).__name__)
-                rec(pg.get_by_role("button", name="Print or save as PDF").count() == 1, f"{tag} record has print / PDF")
+                rec(pg.get_by_role("button", name="Print as a brief").count() == 1, f"{tag} record has print / PDF (Print as a brief)")
                 rec(pg.get_by_role("button", name="Copy as Markdown").count() == 1, f"{tag} record has Copy as Markdown")
-                rec(pg.locator("a.copy-link").count() >= 1, f"{tag} record has a copy-link control")
+                rec(pg.get_by_role("button", name="Share").count() >= 1, f"{tag} record has a share (copy-link) control")
                 # home: highlight cards, library pills, request link
                 pg.goto(base + "/", wait_until="networkidle")
                 n_cards = pg.locator(".highlight-card").count()

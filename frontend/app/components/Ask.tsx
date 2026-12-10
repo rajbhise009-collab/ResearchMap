@@ -25,6 +25,7 @@ import { storageGet, typingInField, LIBRARY_KEY } from "../../lib/storage";
 import { cleanQuery, echoQuery, MAX_QUERY } from "../../lib/query";
 import { examplesFor, tryHintFor } from "../../lib/examples";
 import { handOffQuery, takeHandedOffQuery, HANDOFF_EVENT } from "../../lib/handoff";
+import { peekForBack, justTraversed } from "../../lib/searchState";
 import { getLibraries, takeEarlyQuery, takeIndexPrefetch } from "../../lib/prefetch";
 
 // The out-of-scope panel lists this many other libraries before folding the
@@ -202,6 +203,8 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
   useEffect(() => {
     const take = () => { const h = takeHandedOffQuery(); if (h.trim()) setQ(h); };
     take();
+    // Back or Forward to this page: bring the search back (this tab only; never from the address bar)
+    if (justTraversed()) { const r = peekForBack(); if (r?.q.trim()) setQ(r.q); }
     window.addEventListener(HANDOFF_EVENT, take);
     return () => window.removeEventListener(HANDOFF_EVENT, take);
   }, []);

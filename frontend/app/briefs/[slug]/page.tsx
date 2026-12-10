@@ -43,7 +43,7 @@ export default function BriefPage({ params }: { params: { slug: string } }) {
           Drawn from the {b.library_name} library ({b.library_papers} papers). It only knows the papers in
           that library.
         </p>
-        <p><PrintButton label="Print or save this brief as PDF" /></p>
+        <p><PrintButton label="Print as a brief" /></p>
       </div>
       {b.not_advice_note && (
         <p className="not-advice" role="note"><strong>Note:</strong> {b.not_advice_note}</p>

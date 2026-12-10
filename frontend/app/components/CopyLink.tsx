@@ -4,8 +4,9 @@
 // when JavaScript runs.
 import { useState } from "react";
 import { absUrl } from "../../lib/site";
+import { toast } from "../../lib/toast";
 
-export default function CopyLink({ path, label = "Copy link" }: { path: string; label?: string }) {
+export default function CopyLink({ path, label = "Share" }: { path: string; label?: string }) {
   const [msg, setMsg] = useState("");
   const url = absUrl(path);
   return (
@@ -15,6 +16,7 @@ export default function CopyLink({ path, label = "Copy link" }: { path: string; 
         className="cite-btn copy-link"
         onClick={async (e) => {
           e.preventDefault();
+          toast("Link copied");
           let ok = false;
           try { if (navigator.clipboard) { await navigator.clipboard.writeText(url); ok = true; } } catch { /* blocked */ }
           setMsg(ok ? "Link copied." : `Copy this link: ${url}`);

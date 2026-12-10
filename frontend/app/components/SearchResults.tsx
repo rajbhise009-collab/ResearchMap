@@ -7,6 +7,8 @@ import type { GapDoc } from "../../lib/types";
 import type { TerrainData } from "../../lib/terrain";
 import { asset } from "../../lib/basePath";
 import { useRecordMap } from "../../lib/recordMap";
+import { useHashParam } from "../../lib/urlstate";
+import { saveForBack, peekForBack, justTraversed, clearForBack } from "../../lib/searchState";
 import { Glyph, type GlyphShape } from "./Glyph";
 import { Caveats } from "./plain";
 import Terrain from "./Terrain";
@@ -40,7 +42,9 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
   gaps: GapDoc[]; libSlug: string | null; libName: string; query: string; readMore: string;
 }) {
   const recMap = useRecordMap();
-  const [filter, setFilter] = useState<"all" | Group>("all");
+  const [fParam, setFParam] = useHashParam("f");
+  const filter: "all" | Group = (["disagree", "open", "limit", "method", "aside"] as string[]).includes(fParam ?? "") ? (fParam as Group) : "all";
+  const setFilter = (id: "all" | Group) => setFParam(id === "all" ? null : id, { push: true });
   const [hover, setHover] = useState<string | undefined>();
   const [terrain, setTerrain] = useState<TerrainData | null>(null);
   useEffect(() => {
@@ -50,6 +54,16 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
     fetch(asset(`/data/terrain/${libSlug}.json`)).then((r) => (r.ok ? r.json() : null)).then((d) => { if (live) setTerrain(d); }).catch(() => {});
     return () => { live = false; };
   }, [libSlug]);
+
+  // Back to this page: put the scroll where it was once the results are here
+  useEffect(() => {
+    if (!justTraversed()) return;
+    const r = peekForBack();
+    if (!r) return;
+    let n = 0;
+    const go = () => { window.scrollTo(0, r.y); if (++n < 6) setTimeout(go, 150); else clearForBack(); };
+    requestAnimationFrame(go);
+  }, []);
 
   const terms = useMemo(() => Array.from(new Set(query.toLowerCase().match(/[a-z0-9][a-z0-9-]{2,}/g) ?? []))
     .filter((t) => !["the", "and", "for", "with", "are", "what", "how", "why", "does", "that", "this", "from"].includes(t)), [query]);
@@ -65,7 +79,7 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
   const hits = rows.map((r) => r.id);
 
   return (
-    <div className="res-grid">
+    <div className="res-grid" onClickCapture={(e) => { if ((e.target as Element).closest("a[href]")) saveForBack(query, libSlug); }}>
       <div className="res-main">
         <h2 className="res-h">What {libName} holds on <span className="lit">‘{query}’</span></h2>
         <div className="res-pills" role="group" aria-label="Filter results">
@@ -85,7 +99,7 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
                 {items.map(({ g, id }) => {
                   const c = g.consumer, href = `/gap/${g.slug}/`;
                   return (
-                    <article key={g.slug} className="result res" onMouseEnter={() => setHover(id)} onMouseLeave={() => setHover(undefined)}
+                    <article key={g.slug} data-mark={id} className={`result res${hover === id ? " is-hover" : ""}`} onMouseEnter={() => setHover(id)} onMouseLeave={() => setHover(undefined)}
                         onFocus={() => setHover(id)} onBlur={() => setHover(undefined)}>
                       <div className="res-row">
                         <h4 className={LITERATURE.has(grp.id) ? "lit res-title" : "res-title"}>
@@ -108,7 +122,12 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
         })}
       </div>
       {terrain && (
-        <aside className="res-map" aria-label="Where the matches sit on the map">
+        <aside className="res-map" aria-label="Where the matches sit on the map"
+               onMouseOver={(e) => { const m = (e.target as Element).closest("a.mark"); setHover(m?.getAttribute("data-mark") ?? undefined); }}
+               onMouseLeave={() => setHover(undefined)}
+               onFocus={(e) => { const m = (e.target as Element).closest("a.mark"); const id = m?.getAttribute("data-mark"); if (id) { setHover(id);
+                 const a = document.querySelector(`article[data-mark="${CSS.escape(id)}"]`) as HTMLElement | null;
+                 if (a) { const b = a.getBoundingClientRect(); if (b.bottom < 0 || b.top > innerHeight) window.scrollBy({ top: b.top - innerHeight / 3, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); } } }}>
           <Terrain data={terrain} crop theme="chart" labels thin hits={hits} featured={hover} />
           <p className="small muted">Rings show where the matches sit. {terrain.caption}</p>
           {libSlug && <Link className="small" href={`/library/${libSlug}/`}>Open the map</Link>}

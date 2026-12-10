@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { currentTheme, toggleTheme } from "../../lib/theme";
+import { toast } from "../../lib/toast";
 
 /** The manual light/dark switch in the nav. Pressed = dark. */
 export default function ThemeSwitch() {
@@ -14,7 +15,7 @@ export default function ThemeSwitch() {
     return () => { window.removeEventListener("researchmap:theme", sync); mq.removeEventListener("change", sync); };
   }, []);
   return (
-    <button type="button" className="theme-switch" aria-pressed={dark} onClick={toggleTheme}
+    <button type="button" className="theme-switch" aria-pressed={dark} onClick={() => { toggleTheme(); toast(currentTheme() === "dark" ? "Dark theme (map room)" : "Light theme (survey paper)", "info"); }}
             aria-label={dark ? "Dark theme on. Switch to light" : "Light theme on. Switch to dark"}
             title={dark ? "Switch to the light theme" : "Switch to the dark theme"}>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9"

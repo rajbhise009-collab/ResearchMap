@@ -22,6 +22,7 @@ import { tryHintFor } from "../../lib/examples";
 import { handOffQuery } from "../../lib/handoff";
 import { getLibraries } from "../../lib/prefetch";
 import { setTheme } from "../../lib/theme";
+import { toast } from "../../lib/toast";
 import { requestMailto } from "./RequestLink";
 import "./palette.css";
 
@@ -163,10 +164,18 @@ function CommandPalette({ lang, gaps, papers }: {
     return () => window.removeEventListener("researchmap:open-palette", openHandler);
   }, []);
 
-  // Focus the input the moment the palette opens.
+  // Focus the input the moment the palette opens; when it closes, focus goes back to whatever opened it.
+  const opener = useRef<Element | null>(null);
   useEffect(() => {
-    if (open) requestAnimationFrame(() => inputRef.current?.focus());
-    else { setQ(""); setResult(null); setSelected(0); }
+    if (open) {
+      opener.current = document.activeElement;
+      requestAnimationFrame(() => inputRef.current?.focus());
+    } else {
+      setQ(""); setResult(null); setSelected(0);
+      const el = opener.current as HTMLElement | null;
+      if (el && el !== document.body && document.contains(el)) requestAnimationFrame(() => el.focus());
+      opener.current = null;
+    }
   }, [open]);
 
   // Debounced search-as-you-type. The retrieval uses prefix matching
@@ -258,7 +267,12 @@ function CommandPalette({ lang, gaps, papers }: {
 
   const go = useCallback((href: string) => {
     setOpen(false);
-    if (href.startsWith("#action:")) { setTheme(href.slice(8) as "light" | "dark" | "system"); return; }
+    if (href.startsWith("#action:")) {
+      const choice = href.slice(8) as "light" | "dark" | "system";
+      setTheme(choice);
+      toast(choice === "light" ? "Light theme (survey paper)" : choice === "dark" ? "Dark theme (map room)" : "Matching your system setting", "info");
+      return;
+    }
     if (href.startsWith("mailto:")) { window.location.href = href; return; }
     router.push(href);
   }, [router]);
