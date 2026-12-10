@@ -70,7 +70,7 @@ export default function GapsClient({ gaps, lang, aside, after }: {
             <h2 className="empty-h">{lang.no_disagreements.headline}</h2>
             <p>{lang.no_disagreements.body}</p>
             <p className="small">
-              <Link href="/library/">{lang.no_disagreements.link_label} →</Link>
+              <Link href="/library/">{lang.no_disagreements.link_label}</Link>
             </p>
           </div>
         ) : (

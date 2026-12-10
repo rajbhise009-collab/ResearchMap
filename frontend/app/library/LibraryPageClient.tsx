@@ -35,9 +35,11 @@ interface ChangesFile {
                  date: string; status: string; reason: string }>;
 }
 
-export default function LibraryPageClient({ lang, facts, initial, fixed = false, map }: {
+export default function LibraryPageClient({ lang, facts, initial, fixed = false, map, heroless = false }: {
   /** the library's full-size map (server-rendered), shown right after the heading */
   map?: ReactNode;
+  /** the page renders its own heading, map and note above (the map page) */
+  heroless?: boolean;
   lang: LanguagePack; facts: SiteFactsLibrary[];
   /** this library's data, read at build time (full content in the static HTML) */
   initial?: LibraryBundle;
@@ -75,6 +77,7 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
 
   return (
     <>
+      {!heroless && (
       <div className="hero" style={{ marginBottom: "var(--s-7)" }}>
         <div className="eyebrow">The library · Composition and findings</div>
         <h1 style={{ fontSize: "clamp(1.9rem, 3.6vw, 2.6rem)" }}>
@@ -90,6 +93,7 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
           </p>
         )}
       </div>
+      )}
 
       {map}
 
@@ -115,13 +119,13 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
           {fact?.built && <p className="small muted">Library built {fact.built}.</p>}
           {!fixed && library && (
             <p className="small">
-              <Link href={`/library/${library.slug}/`}>This library&apos;s own page (a link that always opens it) →</Link>
+              <Link href={`/library/${library.slug}/`}>This library&apos;s own page (a link that always opens it)</Link>
             </p>
           )}
           <p className="small">
-            <Link href={`/papers/${suffix}`}>Browse the papers →</Link>{" "}
-            · <Link href={`/matrix/${suffix}`}>See the evidence matrix →</Link>{" "}
-            · <Link href={`/questions/${suffix}`}>Its question records, with history →</Link>
+            <Link href={`/papers/${suffix}`}>Browse the papers</Link>{" "}
+            · <Link href={`/matrix/${suffix}`}>See the evidence matrix</Link>{" "}
+            · <Link href={`/questions/${suffix}`}>Its question records, with history</Link>
           </p>
         </section>
       )}
@@ -139,7 +143,7 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
                 {findings.length > 0 && (
                   <p className="small">
                     <Link href={`/findings/${findings[0].slug}/`}>
-                      {lang.no_disagreements.link_label} →
+                      {lang.no_disagreements.link_label}
                     </Link>
                   </p>
                 )}
@@ -164,7 +168,7 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
               )}
               {n > 0 && (
                 <p className="small" style={{ marginTop: "var(--s-3)" }}>
-                  <Link href={`/gaps/${suffix}`}>See them →</Link>
+                  <Link href={`/gaps/${suffix}`}>See them</Link>
                 </p>
               )}
             </div>

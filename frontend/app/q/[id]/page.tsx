@@ -10,12 +10,12 @@ import { pageMeta, clip } from "../../../lib/meta";
 import { absUrl } from "../../../lib/site";
 import StatusLine from "../../components/StatusLine";
 import { BibtexButtons } from "../../components/CiteExport";
-import PrintButton from "../../components/PrintButton";
-import CopyLink from "../../components/CopyLink";
 import { evidenceFor } from "../../../lib/evidence";
 import { paperInfo, readCard, followUpCheck, plural } from "../../../lib/survey";
 import { Glyph } from "../../components/Glyph";
 import RecordActions from "../../components/RecordActions";
+import PrintButton from "../../components/PrintButton";
+import CopyLink from "../../components/CopyLink";
 import { getTerrain } from "../../../lib/terrainServer";
 import Terrain from "../../components/Terrain";
 
@@ -325,6 +325,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
             <h2 id="cite">Cite this page</h2>
             <BibtexButtons papers={bibPapers} filename={`${r.qid}.bib`}
                            heading={`Papers behind question record ${r.qid}: ${plain(r.title)}`} />
+            <p className="cite-extra"><CopyLink path={`/q/${r.qid}/`} /> <PrintButton /></p>
             <p className="small">ResearchMap. “{plain(r.title)}”. Question record {r.qid}. {url}. A research preview; not validated.</p>
           </section>
         </aside>

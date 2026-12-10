@@ -32,10 +32,17 @@ export default function LibraryMap({ slug }: { slug: string }) {
           </Link>
         ))}
       </nav>
-      <div className="lmap-actions">
-        <Link className="btn" href={`/papers/?lib=${slug}`}>Papers as .bib</Link>
-        <Link className="btn btn-dark" href={`/questions/?lib=${slug}`}>List every question</Link>
+      <div className="lmap-head">
+        <div>
+          <h1 className="lmap-title">{lib.name}</h1>
+          <p className="lead">{lib.blurb || `What is in the ${lib.short_name || lib.name} library, what we could read of it, and what the tool found.`}</p>
+        </div>
+        <div className="lmap-actions">
+          <Link className="btn" href={`/papers/?lib=${slug}`}>Papers as .bib</Link>
+          <Link className="btn btn-dark" href={`/questions/?lib=${slug}`}>List every question</Link>
+        </div>
       </div>
+      {lib.not_advice_note && <p className="not-advice" role="note"><strong>Note:</strong> {lib.not_advice_note}</p>}
       <div className="lmap-grid">
         <div className="lmap-main">
           {terrain ? (

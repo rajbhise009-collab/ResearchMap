@@ -1561,7 +1561,7 @@ main#main { min-height: 100vh; }
 .lit-lg { font-size: 1.4375rem; }
 
 /* A dark island in either theme (home hero, share-card previews): the map room. */
-.field {
+html:not([data-searching]) .field {
   --paper: #0D2738; --raise-1: #12324A; --raise-2: #173D58; --ink: #EEF4F2; --ink-strong: #FFFFFF;
   --ink-soft: #C9DAE2; --muted: #B4C9D4; --faint: #9DB4C1; --rule: #25455A; --rule-strong: #4A6B80;
   --accent: #FFD23F; --accent-ink: #0F2C3F; --fault-text: #FF9F82; --mark-edge: #0D2738;

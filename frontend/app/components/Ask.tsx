@@ -335,6 +335,14 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
     && result.verdict !== "out_of_domain"
     && result.verdict !== "empty";
   const isTyping = result?.verdict === "typing" || !!result?.typing;
+  // Warm the results view as soon as the search index is here, so search still answers if the connection drops.
+  useEffect(() => { if (index) void import("./SearchResults"); }, [index]);
+  // The home page's map room gives way to the results on paper (survey.css, html[data-searching]).
+  const searching = hero && !!result && result.verdict !== "empty" && !isTyping;
+  useEffect(() => {
+    document.documentElement.toggleAttribute("data-searching", searching);
+    return () => document.documentElement.removeAttribute("data-searching");
+  }, [searching]);
   // Personal distress: no research results, no "build a library" offer,
   // one calm message instead (lib/safety.ts). Checked on what is being typed
   // as well as what was submitted, so nothing flashes first.
@@ -448,7 +456,7 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
                 <strong>{otherLibHits.name}</strong> library.{" "}
                 <a href={`?lib=${encodeURIComponent(otherLibHits.slug)}`}
                    onClick={() => handOffQuery(committed)}>
-                  Switch and ask there →
+                  Switch and ask there
                 </a>
               </div>
             )}
@@ -722,8 +730,10 @@ function OutOfDomain({ lang, query, activeLibrary }: {
           and weak matches from unrelated libraries are never shown. */}
       <div className="empty not-on-map">
         <div className="nom-copy">
+          <p className="nom-kicker">{S.label}</p>
           <h3 className="nom-h"><bdi>{echoQuery(query)}</bdi> isn&rsquo;t on the map yet</h3>
-          <p>{S.note.replace("{covers}", covers)} Nothing is guessed: when no paper in a library matches, ResearchMap says so.</p>
+          <p>No paper in {activeLibrary ? `the ${activeLibrary.name} library` : "this library"} matches it, so nothing is guessed.
+            Weak matches from unrelated libraries are never shown.</p>
           <a className="btn btn-primary" href={requestMailto("search results", query)}>Ask for this field</a>
           <p className="small muted">Opens an email draft with your topic filled in. Your search itself was never sent.</p>
         </div>
@@ -761,7 +771,7 @@ function OutOfDomain({ lang, query, activeLibrary }: {
                 )}
                 {" "}
                 <a href={`?lib=${encodeURIComponent(lib.slug)}`} onClick={() => handOffQuery(query)}>
-                  switch and ask there →
+                  switch and ask there
                 </a>
               </li>
             ))}
@@ -774,7 +784,7 @@ function OutOfDomain({ lang, query, activeLibrary }: {
                   <li key={lib.slug}>
                     <strong>{lib.name}</strong>{" "}
                     <a href={`?lib=${encodeURIComponent(lib.slug)}`} onClick={() => handOffQuery(query)}>
-                      switch and ask there →
+                      switch and ask there
                     </a>
                   </li>
                 ))}
@@ -794,7 +804,7 @@ function OutOfDomain({ lang, query, activeLibrary }: {
       )}
       {blocked ? null : !showBuild ? (
         <button className="cta" onClick={() => setShowBuild(true)}>
-          {S.build_cta} <span aria-hidden>→</span>
+          {S.build_cta}
         </button>
       ) : (
         <div className="panel">

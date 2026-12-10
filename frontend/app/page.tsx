@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getLanguage, getSiteFacts, getLibraries } from "../lib/data";
-import { plain, longDate } from "../lib/records";
+import { plain, longDate, getRecords } from "../lib/records";
 import { getTerrain } from "../lib/terrainServer";
 import {
   featuredOpen, specimens, limitSpecimen, methodSpecimen, kindCounts, followUpCheck, latestEvents, libraryTiles,
@@ -9,11 +9,16 @@ import {
 import Ask from "./components/Ask";
 import Terrain from "./components/Terrain";
 import HeroPills from "./components/HeroPills";
-import WatchBar from "./components/WatchBar";
+import LibraryCard from "./components/LibraryCard";
+import dynamic from "next/dynamic";
+// below the fold: loaded after the first paint so it never counts against the home page's first JavaScript
+const WatchBar = dynamic(() => import("./components/WatchBar"), { ssr: false });
 import { Glyph } from "./components/Glyph";
 import { pageMeta } from "../lib/meta";
 import { site } from "../lib/site";
 import { requestMailto } from "./components/RequestLink";
+import fs from "fs";
+import path from "path";
 
 export const metadata = pageMeta({
   title: `${site.siteName} — ${getLanguage().ui.tagline}`,
@@ -21,6 +26,13 @@ export const metadata = pageMeta({
   description: `${site.siteName} reads one subject's research papers and lists questions they leave open, recurring limits and apparent disagreements, each linked to the papers behind it. A starting point, not a verdict.`,
   path: "/",
 });
+
+interface Highlight { slot: string; label: string; qid: string; kind: string; library: string; title: string; first_seen: string | null }
+/** Cards picked by code in rotation (backend/app/api/highlights.py), a new draw each weekly run. */
+function readHighlights(): Highlight[] {
+  const f = path.join(process.cwd(), "public", "data", "highlights.json");
+  return fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")).items as Highlight[]) : [];
+}
 
 const dateShort = (iso: string | null) => (iso ? longDate(iso).replace(/^(\d+) (\w{3})\w* (\d{4})$/, "$1 $2 $3") : "");
 
@@ -46,6 +58,7 @@ export default function Landing() {
   const mark = feat && terrain?.marks.find((m) => m.id === feat.record.qid);
   const where = mark ? { x: (mark.pts[0][0] / (terrain?.W ?? 1000)) * 100, y: (mark.pts[0][1] / (terrain?.H ?? 620)) * 100 } : null;
   const hl = feat?.source && feat.record.title ? highlightedSentence(plain(feat.record.title), feat.source.abstract) : null;
+  const cards = readHighlights().filter((h) => h.qid !== feat?.record.qid && h.qid !== spec?.qid).slice(0, 4);
   const sampleProof = hl ?? (spec ? highlightedSentence(spec.a.claim, spec.a.paper.abstract) : null);
 
   return (
@@ -57,6 +70,7 @@ export default function Landing() {
           <p className="lead hero-lead">ResearchMap reads a field&rsquo;s papers and marks what is open, disputed or stuck,
             each traced to the sentences behind it.</p>
           <Ask lang={lang} gaps={[]} papers={[]} hero />
+          <LibraryCard facts={facts} />
           <p className="hero-scope">
             <span className="live-dot" aria-hidden="true" />
             <span><strong>{papers.toLocaleString("en")}</strong> papers in {libs.length} fields</span>
@@ -64,6 +78,7 @@ export default function Landing() {
           </p>
           <p className="hero-tagline">Find research questions nobody has answered yet.{" "}
             <span>Open means no later paper in the library followed it up.</span></p>
+          {spec && <p className="hero-example">Or open a checked example: <Link href={`/q/${spec.qid}/`}>{spec.title}</Link></p>}
           <HeroPills libs={tiles.map((t) => ({ slug: t.slug, short: t.short, papers: t.papers }))} active={heroSlug} />
         </div>
         <div className="hero-map" aria-label="A map of one library's papers">
@@ -179,6 +194,22 @@ export default function Landing() {
         </div>
       </section>
 
+      {cards.length > 0 && (
+        <section className="sec sec-tight" aria-labelledby="picked-h">
+          <h2 id="picked-h" className="sec-h sec-h-sm">From the libraries this week</h2>
+          <p className="sec-lead">Picked by code in rotation from the question records, a new set each weekly update. Not a ranking.</p>
+          <ul className="picked">
+            {cards.map((c) => (
+              <li key={c.qid} className="highlight-card">
+                <p className="small muted">{c.label} · {libs.find((l) => l.slug === c.library)?.short_name}</p>
+                <p className={c.kind === "disagreement" ? "picked-t" : "lit picked-t"}><Link href={`/q/${c.qid}/`}>{plain(c.title)}</Link></p>
+                <p className="small muted">First seen {longDate(c.first_seen)} · record {c.qid}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       {/* ---- 3. built to be checked ---- */}
       <section className="sec" aria-labelledby="checked-h">
         <h2 id="checked-h" className="sec-h">Built to be checked</h2>
@@ -238,6 +269,9 @@ export default function Landing() {
       <section className="sec" aria-labelledby="fields-h">
         <h2 id="fields-h" className="sec-h">{plural(libs.length, "field")} mapped so far</h2>
         <p className="sec-lead">Each map is drawn from that library&rsquo;s own papers.</p>
+        <p className="trust-line"><strong>{libs.length}</strong> libraries <span aria-hidden="true">·</span> <strong>{papers.toLocaleString("en")}</strong> papers read
+          <span aria-hidden="true"> ·</span> <strong>{getRecords().length}</strong> questions tracked, each with a dated history
+          {updated && <> <span aria-hidden="true">·</span> last updated <strong>{longDate(updated)}</strong></>}</p>
         <div className="tiles">
           {tiles.map((t) => {
             const tr = getTerrain(t.slug);
@@ -260,7 +294,7 @@ export default function Landing() {
           <div className="tile tile-ask">
             <strong>Your field isn&rsquo;t here yet?</strong>
             <p>Requests decide which field gets mapped next. Tell us the topic and what you&rsquo;re trying to find out.</p>
-            <a className="btn btn-dark" href={requestMailto("home page")}>Ask for a field</a>
+            <a className="btn btn-dark request-link" href={requestMailto("home page")}>Ask for a field</a>
           </div>
         </div>
       </section>

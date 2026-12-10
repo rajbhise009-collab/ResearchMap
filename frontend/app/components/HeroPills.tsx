@@ -40,7 +40,7 @@ export default function HeroPills({ libs, active }: { libs: Array<{ slug: string
     <>
       <div className="hero-pills" role="group" aria-label="Show a library's map">
         {libs.map((l) => (
-          <button key={l.slug} type="button" className="hero-pill" aria-pressed={l.slug === slug} onClick={() => show(l.slug)}>
+          <button key={l.slug} type="button" className="hero-pill lib-pill" aria-pressed={l.slug === slug} onClick={() => show(l.slug)}>
             {l.short} <span className="tnum">{l.papers}</span>
           </button>
         ))}

@@ -81,11 +81,11 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
           return (
             <section key={grp.id} className={`res-group${grp.id === "aside" ? " is-aside" : ""}`} aria-label={grp.label}>
               <h3 className="res-group-h">{grp.label}</h3>
-              <ul className="res-list">
+              <div className="results-list res-list">
                 {items.map(({ g, id }) => {
                   const c = g.consumer, href = `/gap/${g.slug}/`;
                   return (
-                    <li key={g.slug} className="res" onMouseEnter={() => setHover(id)} onMouseLeave={() => setHover(undefined)}
+                    <article key={g.slug} className="result res" onMouseEnter={() => setHover(id)} onMouseLeave={() => setHover(undefined)}
                         onFocus={() => setHover(id)} onBlur={() => setHover(undefined)}>
                       <div className="res-row">
                         <h4 className={LITERATURE.has(grp.id) ? "lit res-title" : "res-title"}>
@@ -99,10 +99,10 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
                         {recMap[href] && <> · <Link href={`/q/${recMap[href]}/`}>Question record {recMap[href]}</Link></>}</p>
                       <Caveats items={c.caveats} />
                       <p className="small res-why">{c.why} <Link href={href}>{readMore}</Link></p>
-                    </li>
+                    </article>
                   );
                 })}
-              </ul>
+              </div>
             </section>
           );
         })}

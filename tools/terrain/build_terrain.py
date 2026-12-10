@@ -224,6 +224,9 @@ def marks(lib_slug: str, pos: dict[str, list[float]]) -> list[dict]:
             pts = pts[:1] if kind == "open" else pts[:3]
         out.append({"id": r["qid"], "kind": kind, "status": status, "href": f"/q/{r['qid']}/",
                     "title": " ".join(r["title"].split())[:140], "pts": [[round(x), round(y)] for x, y in pts]})
+    # the strongest evidence first: confirmed disagreements, then the rest (stable order within each kind)
+    rank = {"disagreement": 0, "open": 2, "limit": 3, "bridge": 4}
+    out.sort(key=lambda m: (rank[m["kind"]] + (0 if m["status"] == "real" else 1 if m["kind"] == "disagreement" else 0), m["id"]))
     return out
 
 

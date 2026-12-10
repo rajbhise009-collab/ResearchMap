@@ -28,9 +28,12 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 export default function OneLibraryPage({ params }: { params: { slug: string } }) {
   const lib = libraryBySlug(params.slug)!;
   return (
-    <DocLayout>
-      <LibraryPageClient lang={getLanguage()} facts={getSiteFacts().libraries}
-                         initial={libraryBundle(lib)} fixed map={<LibraryMap slug={lib.slug} />} />
-    </DocLayout>
+    <>
+      <div className="lib-wide"><LibraryMap slug={lib.slug} /></div>
+      <DocLayout>
+        <LibraryPageClient lang={getLanguage()} facts={getSiteFacts().libraries}
+                           initial={libraryBundle(lib)} fixed heroless />
+      </DocLayout>
+    </>
   );
 }

@@ -365,7 +365,7 @@ function CommandPalette({ lang, gaps, papers }: {
               Press Enter to see the full honest-refusal panel.{" "}
               <a href={`/${suffix}`}
                  onClick={(e) => { e.preventDefault(); handOffQuery(q, { samePage: true }); go(`/${suffix}`); }}>
-                See what this library covers →
+                See what this library covers
               </a>
             </div>
           )}
