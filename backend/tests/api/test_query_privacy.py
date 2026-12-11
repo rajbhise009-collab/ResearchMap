@@ -77,6 +77,29 @@ def test_dev_openalex_note_is_in_the_developer_branch_only():
     assert consumer < dev_branch < at < body, "note must open the developer branch, above the panel body"
 
 
+def test_share_link_checks_flag_a_query_in_the_address_bar_or_a_request():
+    """The opt-in "Copy link to this search" checks must actually bite: a query anywhere but the copied
+    text (URL, hash, title, history URL, request, Referer, console, an unlisted sessionStorage key) fails."""
+    qp = _load()
+    q = qp.SHARE_QUERY
+    clean = {"url": "http://x/?lib=a", "hash": "#f=open", "search": "?lib=a", "title": "ResearchMap",
+             "session": [], "local": [], "hist": ["/?lib=a#f=open"], "copied": []}
+    assert qp._state_leaks(clean, q) == []
+    for k, v in (("url", "http://x/?lib=a#q=demographic%20parity"), ("hash", "#q=demographic%20parity"),
+                 ("title", "demographic parity"), ("hist", ["/?lib=a#q=demographic+parity"]),
+                 ("session", [("rm.other", '{"q": "demographic parity"}')]),
+                 ("local", [("k", "demographic parity")])):
+        assert qp._state_leaks({**clean, k: v}, q), k
+    ok = {"url": "http://x/", "referer": "http://x/", "body": "", "offsite": False}
+    assert qp._request_leaks([ok], [], q) == []
+    assert qp._request_leaks([{**ok, "url": "http://x/?q=demographic%20parity"}], [], q)
+    assert qp._request_leaks([{**ok, "referer": "http://x/#q=demographic parity"}], [], q)
+    assert qp._request_leaks([{**ok, "url": "http://x/_vercel/insights/view", "body": "demographic parity"}], [], q)
+    assert qp._request_leaks([ok], ["searched demographic parity"], q)
+    # the only sanctioned keys may exist (empty) but never hold the text elsewhere
+    assert "rm.handoff.query" in qp.ALLOWED_SESSION_KEYS and "rm.search.restore" in qp.ALLOWED_SESSION_KEYS
+
+
 def test_search_text_never_leaves_the_browser():
     if not OUT.exists():
         pytest.skip("no production build (frontend/out); run `npm run build` first")
@@ -102,7 +125,8 @@ def test_search_text_never_leaves_the_browser():
             if "Executable doesn't exist" in str(e):
                 pytest.skip("Playwright's Chromium is not installed")
             raise
-        assert len(results) >= 14, results
+        assert len(results) >= 17, results
+        assert sum(r["scenario"].startswith("share link:") for r in results) == 3, results
         bad = qp.failures(results)
         assert not bad, "\n".join(bad)
     finally:

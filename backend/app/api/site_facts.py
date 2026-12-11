@@ -8,8 +8,8 @@ Free; reads files only. Anything not measured is written as null and the
 site prints "not measured".
 
 "Built" = the date the library's current results were produced:
-  - diet-and-mortality, ml-fairness: `date` in reasoning/coverage.json (the
-    disagreement check's last run over the final corpus);
+  - every other library with a record: `date` in its reasoning/coverage.json
+    (the disagreement check's last run over the final corpus);
   - llm-calibration: the file date of data/reasoning/opportunities.jsonl
     (its frozen gap list). That source is gitignored, so the value is kept
     in data/library_builds.json and reused when the source is absent.
@@ -39,7 +39,7 @@ def _lib_dir(snapshot_path: str) -> Path:
     return PUB if snapshot_path == "/data" else PUB / snapshot_path.removeprefix("/data/")
 
 
-def _builds() -> dict:
+def _builds(slugs: list[str]) -> dict:
     known = _j(BUILDS) if BUILDS.exists() else {}
     opp = DATA / "reasoning" / "opportunities.jsonl"
     # LLM calibration is frozen: its recorded date stands. A file's mtime is
@@ -48,9 +48,9 @@ def _builds() -> dict:
         known["llm-calibration"] = {
             "date": datetime.fromtimestamp(opp.stat().st_mtime).date().isoformat(),
             "basis": "file date of the library's frozen gap list (data/reasoning/opportunities.jsonl)"}
-    for slug in ("diet-and-mortality", "ml-fairness"):
+    for slug in slugs:
         cov = DATA / "domains" / slug / "reasoning" / "coverage.json"
-        if cov.exists():
+        if slug != "llm-calibration" and cov.exists():
             known[slug] = {"date": _j(cov)["date"],
                            "basis": "last run of the disagreement check over the final corpus"}
     BUILDS.write_text(json.dumps(known, indent=2) + "\n")
@@ -156,7 +156,7 @@ def _retired_results(d) -> int:
 
 def build() -> dict:
     manifest = _j(PUB / "libraries.json")
-    builds = _builds()
+    builds = _builds([lib["slug"] for lib in manifest["libraries"]])
     libs = []
     for lib in manifest["libraries"]:
         d = _lib_dir(lib["snapshot_path"])

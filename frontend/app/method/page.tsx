@@ -7,7 +7,7 @@ import DocLayout from "../components/DocLayout";
 
 export const metadata = pageMeta({
   title: "Method",
-  description: `How ${site.siteName} reads papers, what was checked by hand and by whom, and the known limits of each library.`,
+  description: `How ${site.siteName} reads papers, how questions, disagreements and maps are made, what was checked by hand and by whom, and the known limits of each library.`,
   path: "/method/",
 });
 
@@ -15,14 +15,18 @@ const nm = (v: number | null | undefined) => (v === null || v === undefined ? "n
 
 export default function Method() {
   const facts = getSiteFacts();
+  const v = getValidation();
   return (
     <DocLayout><article className="trust">
       <h1>Method</h1>
       <p className="lede">
         The rule behind the whole project: a language model only turns paper text into
-        structured notes, and (for possible disagreements) answers one narrow question about
-        one pair of claims at a time. Everything that counts, ranks or decides what to show is
-        ordinary code that anyone can read in the public source.
+        structured notes, and answers narrow questions about one thing at a time: whether one
+        pair of claims disagrees, whether a later paper took up an earlier paper&apos;s open
+        question, whether a possible method-transfer lead is substantive. Everything that counts,
+        ranks or decides what to show is ordinary code: fixed rules, written down and described on this page.
+        This is a research preview and it has not been validated: see{" "}
+        <Link href="/accuracy/">what has and has not been measured</Link>.
       </p>
 
       <h2>The pipeline</h2>
@@ -33,16 +37,74 @@ export default function Method() {
           dropped.</li>
         <li><strong>Read.</strong> A Google Gemini model reads each paper — the full text where
           an open-access copy could be found, otherwise the abstract — and records its claims,
-          stated limits, methods and suggested next steps.</li>
+          stated limits, methods and suggested next steps. For the libraries where a second
+          reading has been run, it also records the study&apos;s design (population, design,
+          sample size, follow-up, exposure, outcome, measurement, datasets and result
+          direction), each with one sentence quoted from the paper. Code checks every quote
+          against the paper&apos;s text and rejects what does not match; a field the paper does
+          not state is recorded as &ldquo;not reported&rdquo;.</li>
         <li><strong>Compare.</strong> Code looks for questions a paper raised that no later
-          paper in the library took up, and for limits that recur. For disagreements, code
-          picks out pairs of claims whose wording is very similar; only those pairs are
-          ever checked, and the model is asked about each pair on its own.</li>
+          paper in the library took up, and for limits that recur. A later paper counts as
+          having taken a question up only when similar wording shortlists it and the model,
+          reading that one pair, says so. For disagreements, code picks out pairs of claims
+          whose wording is very similar; only those pairs are ever checked, and the model is
+          asked about each pair on its own. Code also looks for pairs of topic groups that
+          share no method; the strongest become method-transfer leads, held back until they
+          hold in a later run, and kept afterwards until a named condition stops holding.</li>
         <li><strong>Order.</strong> Code ranks results by fixed rules. The model&apos;s own
           confidence is never used in a score.</li>
         <li><strong>Check.</strong> Flagged disagreements are checked by hand (below). Doubts
-          about our own checks are published, not hidden.</li>
+          about our own checks are published, not hidden. Beside each checked disagreement the
+          page sets the two studies side by side, field by field, with the sentence behind
+          every value, and code adds one label (for example &ldquo;differs in
+          population&rdquo; or &ldquo;not enough information&rdquo;). The label never changes
+          the hand verdict. Each week the papers are also checked against Crossref and OpenAlex
+          for corrections and retractions. A retracted paper is flagged on its page, and a
+          correction or retraction appears in the history of each question that rests on it.</li>
+        <li><strong>Record.</strong> Every open question, disagreement and recurring limit
+          gets a question record: a page with a stable identifier that is never reassigned,
+          the papers behind it, how we know it, and a dated history that is only ever added
+          to (first listed, evidence changed, checked by hand, status changed). Code may
+          suggest that two records are &ldquo;possibly related&rdquo;, from shared papers or
+          similar wording; records are never merged automatically. Question records are listed
+          at <Link href="/questions/">/questions/</Link>.</li>
       </ol>
+
+      <h2>What happens when something leaves a library</h2>
+      <p>
+        Nothing is deleted. A question that a later paper has addressed, a lead whose evidence no
+        longer holds, a disagreement set aside after checking, or a paper that was merged or
+        removed keeps its page at the same address. The page opens with a dated status line
+        (&ldquo;Status changed on &hellip;&rdquo;), the reason, and links to the papers that
+        caused the change. It leaves the result lists, the counts and search, and appears in the
+        library&apos;s &ldquo;Changed since&rdquo; list.
+      </p>
+
+      <h2>How the pages are drawn</h2>
+      <ul>
+        <li><strong>Maps.</strong> Each library is drawn as a terrain map of its papers, placed
+          by how close the papers&apos; own wording is. A paper&apos;s place is written once and
+          never recomputed: a paper added later is placed beside its most similar neighbours, and
+          a paper that leaves keeps its place, so the map does not reshuffle from week to week.
+          The map is a drawing to help you look around. Nothing on the site is counted or ranked
+          from it, and distance on it is not evidence.</li>
+        <li><strong>One set of status words.</strong> Every page uses the same labels: Open,
+          Partly addressed, Addressed, Disagreement: real, Set aside, Not yet checked, Recurring
+          limit, and No longer listed. &ldquo;Disagreement: real&rdquo; means checked by hand and
+          kept, with the caveats below.</li>
+        <li><strong>Watching a question.</strong> The Watch button keeps your list in this
+          browser only. Nothing is sent to us, there is no account, and clearing the
+          browser&apos;s site data clears the list.</li>
+        <li><strong>Search and the command palette.</strong> The palette (Cmd or Ctrl K, or
+          &ldquo;/&rdquo;) searches questions, papers and libraries. A query outside every
+          library says so, instead of showing the nearest thing.</li>
+        <li><strong>Shared data.</strong> Each library page counts how many papers name a dataset
+          or cohort and how many of those are named by more than one paper. Names are grouped by
+          spelling only, and literature databases used to find papers are left out, so two names
+          for one dataset count as two.</li>
+        <li><strong>Light and dark.</strong> The site follows your device&apos;s theme and has a
+          switch; the content is the same in both.</li>
+      </ul>
 
       <h2>What each library contains</h2>
       <table>
@@ -145,8 +207,11 @@ export default function Method() {
       </table>
       <p className="small">
         All hand checks so far were done by the person who built the project, not by
-        independent experts. A blind review packet for the diet disagreements has been prepared
-        for outside experts but has not been sent.
+        independent experts; the ego-depletion check was made in a build session with an AI
+        assistant, as its audit file records. A blind review packet for the diet disagreements
+        has been prepared for outside experts but has not been sent. A larger check with two
+        independent raters per item is registered with its pass marks written down, and has not
+        been run: see <Link href="/accuracy/">/accuracy/</Link>.
       </p>
       {facts.libraries.some((l) => l.audit_doubts.length) && (
         <>
@@ -161,7 +226,6 @@ export default function Method() {
 
       <h2>Has this been tested?</h2>
       {(() => {
-        const v = getValidation();
         if (!v) return <p>Not yet. No test of whether the results anticipate later research has been run.</p>;
         return (
           <>
@@ -207,13 +271,21 @@ export default function Method() {
         <li><strong>The model can misread.</strong> Notes are extracted by a language model and
           can drop a condition or overstate a finding. Each result links to the paper so you
           can check.</li>
-        <li><strong>Not yet validated.</strong> Whether the listed questions predict later
-          research has not been tested.</li>
+        <li><strong>Not validated.</strong> {v
+          ? "The one pre-registered test of whether the listed questions anticipate later research was inconclusive (above), so this is a research preview, not a validated tool."
+          : "Whether the listed questions predict later research has not been tested."}</li>
+        <li><strong>Not independently checked.</strong> No independent reader has compared a
+          sample of extracted claims, or of the study-design fields, with the papers they came
+          from. Code checks that each quote appears in the paper, which does not show that the
+          field is right.</li>
+        <li><strong>Question records are as stable as their source.</strong> A record&apos;s
+          identifier is fixed by what it is about, but an item the weekly run no longer lists
+          is shown as no longer listed, with the reason, not hidden.</li>
       </ul>
       <p className="small muted">
-        The detailed working notes are on the <Link href="/library/">library page</Link>.
-        Numbers on this page are generated from the project&apos;s data files by a script in the
-        source code.
+        The detailed working notes are on the <Link href="/library/">library page</Link>, and
+        what has been measured, and what has not, is on the <Link href="/accuracy/">accuracy page</Link>.
+        Numbers on this page are generated from the project&apos;s data files by a script.
       </p>
     </article></DocLayout>
   );

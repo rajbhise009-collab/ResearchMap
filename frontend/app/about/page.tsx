@@ -49,7 +49,7 @@ export default function About() {
         <li>Plain code compares those notes across papers to find unfollowed questions and
           recurring limits. For possible disagreements, code picks pairs of similar claims and
           a language model is asked, one pair at a time, whether the two conflict.</li>
-        <li>Code orders the results by fixed rules that are published with the source code,
+        <li>Code orders the results by fixed rules written as ordinary code,
           and every result keeps a trail back to the papers.</li>
         <li>We check results by hand where we can and write down what we found — including
           the verdicts we now doubt. See <Link href="/method/">Method</Link>.</li>
