@@ -1,4 +1,5 @@
 "use client";
+import { KINDS, KIND_ORDER, KIND_OF_LANG } from "../../lib/kinds";
 import { useState, type ReactNode } from "react";
 import Link from "next/link";
 import type { GapDoc, LanguagePack } from "../../lib/types";
@@ -22,7 +23,8 @@ export default function GapsClient({ gaps, lang, aside, after }: {
       (strength === "all" || g.consumer.strength === strength)
   );
 
-  const kinds = Object.values(lang.kinds);
+  const kinds = KIND_ORDER.map((key) => ({ id: Object.keys(KIND_OF_LANG).find((i) => KIND_OF_LANG[i] === key) ?? key,
+    name: KINDS[key].many, long: KINDS[key].blurb }));
   const strengths = Object.keys(lang.strength_meaning)
     .sort((a, b) => lang.strength_order[a] - lang.strength_order[b]);
 
