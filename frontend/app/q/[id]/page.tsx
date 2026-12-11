@@ -12,7 +12,8 @@ import StatusLine from "../../components/StatusLine";
 import { BibtexButtons } from "../../components/CiteExport";
 import { evidenceFor } from "../../../lib/evidence";
 import { paperInfo, readCard, followUpCheck, plural, latestEvents } from "../../../lib/survey";
-import { Glyph } from "../../components/Glyph";
+import FaceOff from "../../components/FaceOff";
+import EvidenceTrail from "../../components/EvidenceTrail";
 import RecordActions from "../../components/RecordActions";
 import { getTerrain } from "../../../lib/terrainServer";
 import Terrain from "../../components/Terrain";
@@ -127,26 +128,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
             ? <p className="small"><Link href={r.result_path}>See the full evidence on the result page</Link></p>
             : <p className="small muted">This result left the library before result pages were kept (7 December 2026); this record keeps its history.</p>}
 
-          {A && B && (
-            <section className="face-panel" aria-label="The two claims">
-              <div className="face">
-                {[{ s: A, n: "A" }, { s: B, n: "B" }].map(({ s, n }) => (
-                  <div className="face-side" key={n}>
-                    <p className="face-head"><span>Paper {n}</span><span className="chip">{s.p.year}</span>
-                      <span className="chip chip-fid">{s.p.fullText ? "Full text read" : "Summary only"}</span></p>
-                    <p className="small muted">Claim, as extracted</p>
-                    <p className="lit lit-md" data-from-paper="">{s.t}</p>
-                    <p className="lit face-paper"><Link href={`/paper/${s.p.wid}/`}>{s.p.title}</Link></p>
-                    <p className="small muted">{[s.p.venue, s.p.year].filter(Boolean).join(", ")}{s.p.doi ? ` · ${s.p.doi.replace(/^https?:\/\/doi\.org\//, "doi:")}` : ""}</p>
-                  </div>
-                ))}
-                <svg className="fault" viewBox="0 0 26 300" preserveAspectRatio="none" aria-hidden="true">
-                  <path className="trace" pathLength={1} fill="none" stroke="var(--fault)" strokeWidth={2.2}
-                    d="M13 0 L13 50 L6 62 L20 76 L6 90 L20 104 L6 118 L20 132 L6 146 L20 160 L6 174 L20 188 L6 202 L13 214 L13 300" />
-                </svg>
-              </div>
-            </section>
-          )}
+          {A && B && <FaceOff a={{ paper: A.p, text: A.t }} b={{ paper: B.p, text: B.t }} />}
 
           {isOpen && (
             <section className="followup" aria-labelledby="fu-h">
@@ -203,23 +185,10 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
           {evidence.length > 0 && (
             <section className="block" aria-labelledby="evidence">
               <h2 id="evidence">The evidence</h2>
-              <p className="small muted">Each line is what the paper says, as the extraction recorded it (a close
-                restatement, not a verbatim quote), with a link to the paper. Under it, the closest sentence in the
-                paper&apos;s abstract, found by code from shared words, so you can check the wording yourself.</p>
-              <ul className="evidence-list">
-                {evidence.map((e, i) => (
-                  <li key={i}>
-                    <span className="small muted">{e.label} · <Link href={`/paper/${e.wid}/`}>{e.title || e.wid}</Link>
-                      {" "}· read from {e.read_from}</span>
-                    <blockquote className="lit lit-md" data-from-paper="">{plain(e.text)}</blockquote>
-                    {e.closest
-                      ? <p className="small"><span className="muted">Closest sentence in the abstract:</span>{" "}
-                          <span data-from-paper="">“{e.closest}”</span></p>
-                      : <p className="small muted">No close sentence in the abstract{e.read_from === "the full text"
-                          ? "; it was read from the full text, so check the paper itself" : ""}.</p>}
-                  </li>
-                ))}
-              </ul>
+              <p className="small muted">Each claim is shown as the extraction recorded it, a close restatement of the paper&apos;s
+                words, not a verbatim quote. Beneath it are the paper it comes from and the closest sentence in that paper&apos;s
+                abstract, found by code from shared words (marked), so you can check the wording yourself.</p>
+              <EvidenceTrail lib={lib} items={evidence} />
             </section>
           )}
 

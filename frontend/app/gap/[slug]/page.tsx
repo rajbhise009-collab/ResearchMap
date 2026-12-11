@@ -9,7 +9,13 @@ import { pageMeta, clip } from "../../../lib/meta";
 import GapDetailClient, { type OpportunityLike } from "./GapDetailClient";
 import StatusChange, { type StatusChangeRecord } from "../../components/StatusChange";
 import { ResultRetractionFlag, type ResultRetraction } from "../../components/RetractionFlag";
-import { recordForResult, getRecord, longDate } from "../../../lib/records";
+import { recordForResult, getRecord, longDate, plain, statusOf } from "../../../lib/records";
+import Link from "next/link";
+import StatusLine from "../../components/StatusLine";
+import FaceOff from "../../components/FaceOff";
+import EvidenceTrail from "../../components/EvidenceTrail";
+import { evidenceFor } from "../../../lib/evidence";
+import { paperInfo } from "../../../lib/survey";
 
 export function generateStaticParams() {
   return allOpportunitySlugsAcrossLibraries().map((slug) => ({ slug }));
@@ -18,7 +24,7 @@ export function generateStaticParams() {
 interface GapRecord {
   consumer: { headline: string; kind: string; paper_count?: number };
   supporting_papers?: unknown[];
-  a_paper_id?: string;
+  a_paper_id?: string; b_paper_id?: string; a_text?: string; b_text?: string;
   evidence_trail?: Array<{ kind: string; paper_id?: string | null; text?: string | null }>;
   status_change?: StatusChangeRecord;
   retraction_flag?: ResultRetraction;
@@ -61,19 +67,28 @@ export default function GapDetail({ params }: { params: { slug: string } }) {
   const retraction = rec?.retraction_flag;
   const qid = recordForResult(params.slug);
   const qrec = qid ? getRecord(qid) : null;
+  const widOf = (pid: string) => pid.replace(/^openalex:/, "").split(":")[0];
+  // The two claims face to face and the evidence trail per claim need the paper files, so they are made here, on the server.
+  const face = lib && rec?.a_paper_id && rec.b_paper_id && rec.a_text && rec.b_text
+    ? <FaceOff a={{ paper: paperInfo(lib, widOf(rec.a_paper_id)), text: plain(rec.a_text) }}
+               b={{ paper: paperInfo(lib, widOf(rec.b_paper_id)), text: plain(rec.b_text) }} /> : null;
+  const items = lib && !face ? evidenceFor(lib, params.slug) : [];
+  const trail = lib && items.length ? <EvidenceTrail lib={lib} items={items} /> : null;
   return (
     <>
       {qrec && (
-        <p className="record-link">
-          <a href={`/q/${qrec.qid}/`}>Question record {qrec.qid}</a>: first seen {longDate(qrec.first_seen)},{" "}
-          {qrec.history.length} dated event{qrec.history.length === 1 ? "" : "s"} in its history.
+        <p className="record-link rec-strip">
+          <StatusLine status={statusOf(qrec, qrec.history)} />{" "}
+          <span><Link href={`/q/${qrec.qid}/`}>Question record {qrec.qid}</Link>: first seen {longDate(qrec.first_seen)},{" "}
+            {qrec.history.length} dated event{qrec.history.length === 1 ? "" : "s"} in its history.</span>
         </p>
       )}
       {retraction && <ResultRetractionFlag flag={retraction} />}
       {change && <StatusChange change={change} what="result" />}
       <GapDetailClient slug={params.slug} lang={getLanguage()}
                        owners={ownersOf("opportunity", params.slug)}
-                       initial={lib ? { data: rec as unknown as OpportunityLike, library: lib } : null} />
+                       initial={lib ? { data: rec as unknown as OpportunityLike, library: lib } : null}
+                       face={face} trail={trail} trailCount={items.length} serverLib={lib?.slug} />
     </>
   );
 }
