@@ -495,7 +495,7 @@ section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; letter-spac
 #k-lim:focus-visible ~ .kind-list label[for="k-lim"], #k-met:focus-visible ~ .kind-list label[for="k-met"] { box-shadow: var(--focus); }
 #tg-unchecked:focus-visible ~ .lmap-toolbar label[for="tg-unchecked"], #tg-open:focus-visible ~ .lmap-toolbar label[for="tg-open"], #tg-dis:focus-visible ~ .lmap-toolbar label[for="tg-dis"],
 #tg-limit:focus-visible ~ .lmap-toolbar label[for="tg-limit"], #tg-bridge:focus-visible ~ .lmap-toolbar label[for="tg-bridge"] { box-shadow: var(--focus); }
-.hero-pill:focus-visible, .res-pill:focus-visible, .theme-switch:focus-visible { box-shadow: var(--focus); outline: none; }
+.hero-pill:focus-visible, .res-pill:focus-visible, .theme-switch:focus-visible, .menu-btn:focus-visible { box-shadow: var(--focus); outline: none; }
 
 /* ---- interaction polish ---- */
 /* affordance: everything clickable shows it; nothing else does */
@@ -503,14 +503,14 @@ a[href], button, summary, select, label[for], [role="button"], [role="option"], 
 button:disabled, [aria-disabled="true"] { cursor: not-allowed; }
 .ask-box, .ask-box label { cursor: text; }
 a[href]:hover, button:hover:not(:disabled) { transition: background-color .15s var(--ease), border-color .15s var(--ease), color .15s var(--ease), transform .15s var(--ease); }
-.btn:active, .hero-pill:active, .res-pill:active, .tg-label:active, .example-chip:active, .cite-btn:active, .theme-switch:active, .kbd-hint:active { transform: translateY(1px) scale(.985); }
+.btn:active, .hero-pill:active, .res-pill:active, .tg-label:active, .example-chip:active, .cite-btn:active, .theme-switch:active, .menu-btn:active, .kbd-hint:active { transform: translateY(1px) scale(.985); }
 a[href]:active:not(.btn) { opacity: .8; }
 .hero-pill:hover:not([aria-pressed="true"]), .res-pill:hover:not([aria-pressed="true"]), .hero-pill-link:hover { background: var(--accent-soft); color: var(--ink-strong); border-color: var(--ink-soft); }
 .tg-label:hover { border-color: var(--ink); background: var(--accent-soft); }
 a.tile:hover, .highlight-card:hover { box-shadow: var(--shadow-2); transform: translateY(-1px); transition: box-shadow .15s var(--ease), transform .15s var(--ease); }
 .highlight-card { position: relative; }
 /* tap targets: 44 px and up for anything pressed */
-.btn, .hero-pill, .res-pill, .hero-pill-link, .tg-label, .cite-btn, .theme-switch, .kbd-hint, .example-chip, .ask-btn, .mapzoom-ctl button, .masthead nav a,
+.btn, .hero-pill, .res-pill, .hero-pill-link, .tg-label, .cite-btn, .theme-switch, .menu-btn, .kbd-hint, .example-chip, .ask-btn, .mapzoom-ctl button, .masthead nav a,
 .foot-links a, .crumbs a, .doc-toc a, select, .lib-switcher select { min-height: 44px; }
 .theme-switch { width: 44px; height: 44px; }
 .masthead nav a, .foot-links a, .crumbs a { display: inline-flex; align-items: center; }
@@ -736,7 +736,8 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
 }
 
 /* ---- phone header: brand, quick search, theme and menu on one row; the badge on a slim second row; the sections open as a list ---- */
-.menu-btn { display: none; }
+.menu-btn { display: none; width: 44px; height: 44px; flex-shrink: 0; border-radius: 12px; border: 1px solid var(--rule-strong); color: var(--ink); background: var(--raise-1); cursor: pointer; }
+.menu-btn:hover { border-color: var(--ink); }
 @media (max-width: 620px) {
   html[data-js] .masthead-in { flex-wrap: wrap; row-gap: 0; gap: 8px; padding: 8px 8px 0 16px; }
   html[data-js] .wordmark { order: 1; }
