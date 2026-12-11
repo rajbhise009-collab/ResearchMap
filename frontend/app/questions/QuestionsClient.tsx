@@ -5,6 +5,7 @@ import StatusLine from "../components/StatusLine";
 import { shortDate } from "../components/StatusChange";
 import { Glyph } from "../components/Glyph";
 import { STATUS, type StatusKey } from "../../lib/status";
+import { Select, TextInput } from "../components/Controls";
 
 interface Item { qid: string; kind: string; library: string; title: string; title_full?: string; first_seen: string | null;
                  statusKey: string; events: number }
@@ -30,17 +31,17 @@ export default function QuestionsClient({ items, libs, statuses }: {
   return (
     <>
       <form className="filters" role="search" onSubmit={(e) => e.preventDefault()}>
-        <label>Search the titles<input type="search" value={q} onChange={(e) => setQ(e.target.value)}
+        <label>Search the titles<TextInput type="search" value={q} onChange={(e) => setQ(e.target.value)}
                                          placeholder="e.g. red meat" /></label>
-        <label>Library<select value={lib} onChange={(e) => setLib(e.target.value)}>
+        <label>Library<Select value={lib} onChange={(e) => setLib(e.target.value)}>
           <option value="">All libraries</option>
-          {libs.map((l) => <option key={l.slug} value={l.slug}>{l.name}</option>)}</select></label>
-        <label>Kind<select value={kind} onChange={(e) => setKind(e.target.value)}>
+          {libs.map((l) => <option key={l.slug} value={l.slug}>{l.name}</option>)}</Select></label>
+        <label>Kind<Select value={kind} onChange={(e) => setKind(e.target.value)}>
           <option value="">All kinds</option><option value="open question">Open questions</option>
-          <option value="disagreement">Disagreements</option><option value="limitation">Recurring limits</option></select></label>
-        <label>Status<select value={status} onChange={(e) => setStatus(e.target.value)}>
+          <option value="disagreement">Disagreements</option><option value="limitation">Recurring limits</option></Select></label>
+        <label>Status<Select value={status} onChange={(e) => setStatus(e.target.value)}>
           <option value="">Any status</option>
-          {Object.entries(statuses).map(([k, w]) => <option key={k} value={k}>{w}</option>)}</select></label>
+          {Object.entries(statuses).map(([k, w]) => <option key={k} value={k}>{w}</option>)}</Select></label>
       </form>
       <p className="counts" aria-live="polite">
         <strong>{shown.length} of {items.length} records</strong>

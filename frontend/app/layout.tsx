@@ -1,6 +1,7 @@
 import "./globals.css";
 import "./components/launch.css";
 import "./survey.css";
+import "./components/controls.css";   // the one place controls are styled (after the rest, so nothing restyles a control)
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { site, SITE_URL, IS_PRODUCTION, NON_AFFILIATION } from "../lib/site";

@@ -32,7 +32,7 @@ export default function LibrarySummary({ fact }: { fact: SiteFactsLibrary }) {
           That is not the same as none existing.
         </p>
       )}
-      <button type="button" className="lib-summary-toggle" aria-expanded={open}
+      <button type="button" className="text-btn lib-summary-toggle" aria-expanded={open}
               aria-controls={panel} onClick={() => setOpen((v) => !v)}>
         How this library was built <span aria-hidden>{open ? "▴" : "▾"}</span>
       </button>

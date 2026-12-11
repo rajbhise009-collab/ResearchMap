@@ -1,19 +1,7 @@
 /* Survey: the redesign layer. Loaded after globals.css and launch.css, so it can restyle what they define.
  * Tokens (both themes) are in globals.css; marks never carry text and never appear without a shape and a word. */
 
-/* ---- buttons: yellow is the one primary action per view, dark is secondary ---- */
-.btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 18px;
-  border-radius: var(--radius); border: 1px solid var(--rule-strong); background: var(--raise-1); color: var(--ink);
-  font-family: var(--font-ui); font-weight: 600; font-size: 0.9375rem; text-decoration: none; cursor: pointer;
-}
-.btn:hover { border-color: var(--ink); text-decoration: none; }
-.btn-primary, .btn[aria-pressed="false"].btn-primary { background: var(--primary); border-color: var(--primary); color: var(--primary-ink); }
-.btn-primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); }
-.btn-primary[aria-pressed="true"] { background: var(--primary); box-shadow: inset 0 0 0 2px var(--primary-ink); }
-.btn-dark { background: var(--ink); border-color: var(--ink); color: var(--paper); }
-.btn-dark:hover { background: var(--ink-soft); border-color: var(--ink-soft); color: var(--paper); }
-.btn-quiet { background: transparent; }
+/* ---- buttons, pills, fields: components/controls.css. Yellow is the one primary action per view, dark is secondary. ---- */
 .chip { display: inline-block; padding: 1px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--ink-soft);
         font-size: 0.8125rem; font-weight: 600; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -31,14 +19,13 @@
 .masthead nav a { font-weight: 500; text-decoration: none; color: var(--ink-soft); }
 .masthead nav a.on { color: var(--ink-strong); font-weight: 650; }
 .masthead nav a:hover { color: var(--ink-strong); }
-.kbd-hint { border: 1px solid var(--rule-strong); background: var(--raise-1); border-radius: 12px; min-height: 40px; padding: 0 12px; color: var(--ink); }
 /* on the home page the nav sits over the map room */
-html:not([data-searching]) body:has(.hero-field) .masthead { background: #0D2738; border-bottom-color: transparent; --ink: #EEF4F2; --ink-strong: #fff; --ink-soft: #C9DAE2;
-  --muted: #B4C9D4; --rule-strong: #4A6B80; --raise-1: #12324A; --accent: #FFD23F; --paper: #0D2738; }
+html:not([data-searching]) body:has(.hero-field) .masthead { background: var(--room); border-bottom-color: transparent; --ink: var(--room-ink); --ink-strong: var(--room-ink-strong); --ink-soft: var(--room-ink-soft);
+  --muted: var(--room-muted); --rule-strong: var(--room-rule-strong); --rule-ui: var(--room-rule-ui); --raise-1: var(--room-raise); --accent: var(--room-accent); --paper: var(--room); }
 
 /* ---- the hero: a map room ---- */
 .home { overflow-x: clip; }
-.hero-field { position: relative; background: #0D2738; color: var(--ink); isolation: isolate; }
+.hero-field { position: relative; background: var(--room); color: var(--ink); isolation: isolate; }
 html[data-searching] .hero-field { background: transparent; }
 .hero-field .hero-copy { position: relative; z-index: 2; max-width: 1280px; margin: 0 auto; padding: 64px var(--gutter) 48px;
   display: flex; flex-direction: column; min-height: 700px; }
@@ -53,16 +40,11 @@ html[data-searching] .hero-field { background: transparent; }
 .hero-scope strong { color: var(--ink-strong); }
 .hero-tagline { order: 5; margin: 10px 0 0; color: var(--ink-soft); font-size: 0.9375rem; }
 .hero-tagline span { color: var(--muted); }
-.live-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--bridge); box-shadow: 0 0 0 3px color-mix(in oklab, var(--bridge) 30%, transparent); }
+.live-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--live); box-shadow: 0 0 0 3px color-mix(in oklab, var(--live) 30%, transparent); }
 .hero-pills-cap { order: 6; margin: auto 0 8px; padding-top: 32px; color: var(--muted); font-size: 0.9375rem; }
 .hero-pills-cap strong { color: var(--ink-strong); font-weight: 600; }
 .hero-pills { order: 6; margin-top: 0; padding-top: 40px; display: flex; flex-wrap: wrap; gap: 4px; max-width: 46rem;
-  border: 1px solid var(--rule); border-radius: 999px; padding: 4px; background: color-mix(in oklab, #0D2738 70%, transparent); align-self: flex-start; }
-.hero-pill { min-height: 40px; padding: 0 16px; border-radius: 999px; color: var(--ink-soft); font-weight: 500; font-size: 0.9375rem; }
-.hero-pill .tnum { color: var(--muted); margin-left: 4px; }
-.hero-pill[aria-pressed="true"] { background: #EEF4F2; color: #0F2C3F; font-weight: 650; }
-.hero-pill[aria-pressed="true"] .tnum { color: #3A5A6D; }
-.hero-pill:hover { color: var(--ink-strong); }
+  border: 1px solid var(--rule); border-radius: 999px; padding: 4px; background: color-mix(in oklab, var(--room) 70%, transparent); align-self: flex-start; }
 
 .hero-map { position: absolute; inset: 0 0 auto 0; z-index: 1; height: 100%; max-height: 920px; pointer-events: none; }
 .hero-map > * { pointer-events: auto; }
@@ -80,7 +62,7 @@ html[data-searching] .hero-field { background: transparent; }
 .terrain .contours path { stroke: var(--contour); }
 .terrain-chart .contours path { stroke: var(--contour); }
 .terrain .papers path { fill: none; stroke: var(--muted); stroke-width: 3.4; stroke-linecap: round; stroke-opacity: 0.8; }
-.terrain-field .papers path { stroke: #8FB3C7; stroke-opacity: 0.9; }
+.terrain-field .papers path { stroke: var(--room-contour); stroke-opacity: 0.9; }
 .terrain .regions text { font-family: var(--font-lit); font-style: italic; font-size: 17px; fill: var(--ink-soft); opacity: 0.95; text-anchor: middle; }
 .terrain .mark { cursor: pointer; }
 .terrain .mark:focus-visible { outline: none; }
@@ -130,23 +112,11 @@ html[data-searching] .hero-field { background: transparent; }
 .callout-note { margin: 10px 0 0; font-size: 0.8125rem; color: var(--muted); }
 
 /* ---- the search box in the hero ---- */
-.ask-box { background: #FBFCFA; color: #0F2C3F; border-radius: 12px; border: 0; box-shadow: var(--shadow-3); min-height: 56px; }
-.ask-box { --muted: #4D6676; --ink: #0F2C3F; --faint: #5A7282; }
-.ask-box input { font-family: var(--font-ui); font-size: 1.0625rem; color: #0F2C3F; background: transparent; }
-.ask-box input::placeholder { color: #5A7282; opacity: 1; }
-.ask-box .ask-icon { color: #4D6676; }
 main:has(> .home) { max-width: none; padding: 0; }
 /* The record draws its own 1280 px container and gutter: main adds none, so its text starts where the header's does. */
 main:has(> .rec) { max-width: none; padding-left: 0; padding-right: 0; }
-.ask-btn, .ask-box button[type="submit"] {
-  background: var(--primary); color: var(--primary-ink); border: 0; border-radius: 8px; min-height: 40px; padding: 0 18px; font-family: var(--font-ui);
-  font-weight: 650; font-size: 0.9375rem; }
-.ask-btn:hover { background: var(--primary-hover); }
 .ask-hint { color: var(--muted); font-size: 0.875rem; }
 .ask[data-ready] .ask-hint { display: none; }
-.example-chip { border: 1px solid var(--rule-strong); border-radius: 999px; padding: 7px 14px; min-height: 36px; background: transparent; color: var(--ink-soft);
-                font-family: var(--font-ui); font-size: 0.9375rem; }
-.example-chip:hover { border-color: var(--ink); color: var(--ink-strong); }
 .examples .label { color: var(--muted); }
 
 /* searching: the map room gives way to the results on paper */
@@ -348,8 +318,6 @@ html[data-searching] .hero-map { display: none; }
 .evidence-list blockquote, .record-list .rl-title, .quoted, .verdict-line .query { font-family: var(--font-lit); }
 .evidence-list blockquote { border-left: 0; padding-left: 0; font-style: normal; }
 .cite-actions { flex-wrap: wrap; }
-.cite-btn { border: 1px solid var(--rule-strong); border-radius: 8px; padding: 8px 14px; background: var(--raise-1); color: var(--ink); font-weight: 600; font-size: 0.875rem; }
-.cite-btn:hover { border-color: var(--ink); }
 
 /* ---- search results ---- */
 .ask-results { max-width: none; }
@@ -358,10 +326,6 @@ html[data-searching] .hero-map { display: none; }
 .res-h { font-size: 1.5rem; font-stretch: 108%; margin: 0 0 16px; }
 .res-h .lit { font-weight: 400; font-stretch: 100%; }
 .res-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
-.res-pill { min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--rule-strong); color: var(--ink-soft); font-weight: 500; }
-.res-pill .tnum { margin-left: 4px; color: var(--muted); }
-.res-pill[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
-.res-pill[aria-pressed="true"] .tnum { color: var(--paper); }
 .res-group { margin-top: 36px; }
 .res-group-h { font-size: 0.9375rem; font-weight: 600; font-stretch: 100%; color: var(--muted); margin: 0 0 6px; letter-spacing: 0; }
 .res-group.is-aside { opacity: 0.78; }
@@ -395,16 +359,12 @@ html[data-searching] .hero-map { display: none; }
 /* ---- the library map ---- */
 .lmap { margin: 0 0 56px; }
 .lmap-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
-.hero-pill-link { min-height: 40px; display: inline-flex; align-items: center; padding: 0 16px; border-radius: 999px; border: 1px solid var(--rule-strong);
-  color: var(--ink-soft); text-decoration: none; font-weight: 500; font-size: 0.9375rem; }
-.hero-pill-link[aria-current="page"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 .lmap-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 24px; }
 .lmap-grid { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); gap: 24px; align-items: start; }
 .lmap-main { position: relative; min-width: 0; }
 .tg { position: absolute; opacity: 0; pointer-events: none; }
 .lmap-zero { margin: 0 0 12px; padding: 8px 12px; border: 1px dashed var(--rule-strong); border-radius: 8px; background: transparent; color: var(--muted); }
 .lmap-toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
-.tg-label { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border: 1px solid var(--rule-strong); border-radius: 999px; background: var(--raise-1); cursor: pointer; font-weight: 500; font-size: 0.9375rem; }
 .tg:not(:checked) + .tg-label, .tg:not(:checked) ~ .lmap-toolbar .tg-label { }
 .lmap-main:has(#tg-open:not(:checked)) .mark-open, .lmap-main:has(#tg-dis:not(:checked)) .mark-disagreement,
 .lmap-main:has(#tg-unchecked:not(:checked)) .mark-unchecked,
@@ -418,7 +378,6 @@ html[data-searching] .hero-map { display: none; }
 .mapzoom-view { overflow: auto; border-radius: 12px; background: var(--paper); max-height: 70vh; }
 .mapzoom-inner { transform-origin: 0 0; transition: transform .2s var(--ease); }
 .mapzoom-ctl { position: absolute; top: 8px; right: 8px; z-index: 5; display: grid; gap: 4px; }
-.mapzoom-ctl button { width: 40px; height: 40px; border-radius: 8px; border: 1px solid var(--rule-strong); background: var(--raise-1); font-size: 1.25rem; font-weight: 600; }
 .maptip { position: absolute; z-index: 6; transform: translateX(-50%); width: 17rem; max-width: 80%; padding: 14px 16px; background: var(--raise-2); color: var(--ink);
   border: 1px solid var(--rule-strong); border-radius: 12px; box-shadow: var(--shadow-3); font-size: 0.875rem; }
 .maptip p { margin: 0 0 8px; }
@@ -468,8 +427,6 @@ section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; letter-spac
 .nom-kicker { margin: 0 0 8px; font-weight: 600; color: var(--muted); font-size: 0.9375rem; }
 .res.result { border: 0; background: transparent; box-shadow: none; }
 .res.result:hover, .res.result:focus-within { background: var(--raise-1); box-shadow: var(--shadow-1); }
-.request-link.btn { border-color: var(--ink); color: var(--paper); font-size: 0.9375rem; padding: 0 18px; }
-.request-link.btn:hover { background: var(--ink-soft); color: var(--paper); }
 .cite-extra { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
 
 .sec-tight { padding-top: 72px; }
@@ -482,40 +439,29 @@ section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; letter-spac
 .hero-field .lib-card { order: 4; margin-top: 18px; padding: 0; background: transparent; border: 0; box-shadow: none; max-width: 36rem; color: var(--ink-soft); font-size: 0.9375rem; }
 .lib-card dl { margin: 0; display: flex; gap: 8px; } .lib-card dt { color: var(--muted); } .lib-card dd { margin: 0; font-weight: 650; color: var(--ink-strong); }
 .lib-card .not-advice { background: var(--note-bg); color: var(--note-ink); border: 0; border-radius: 8px; padding: 10px 14px; margin: 10px 0 0; }
-.lib-card .lib-summary-toggle { color: var(--accent); }
 @media (max-width: 900px) { .picked { grid-template-columns: minmax(0, 1fr); } }
 
 .what-it-does { max-width: 1280px; margin: 40px auto 0; padding: 0 var(--gutter); color: var(--muted); font-size: 0.9375rem; line-height: 1.5; }
 .what-it-does::before { content: ""; display: block; max-width: 44rem; }
-.ask-box input { min-width: 0; text-overflow: ellipsis; }
-@media (max-width: 480px) { .ask-box input { font-size: 1rem; } .ask-btn, .ask-box button[type="submit"] { padding: 0 14px; } }
+@media (max-width: 480px) { .ask-btn { padding: 0 14px; } }
 
 /* keyboard focus for the radio and checkbox switchers (the inputs are visually hidden) */
 #k-dis:focus-visible ~ .kind-list label[for="k-dis"], #k-open:focus-visible ~ .kind-list label[for="k-open"],
 #k-lim:focus-visible ~ .kind-list label[for="k-lim"], #k-met:focus-visible ~ .kind-list label[for="k-met"] { box-shadow: var(--focus); }
 #tg-unchecked:focus-visible ~ .lmap-toolbar label[for="tg-unchecked"], #tg-open:focus-visible ~ .lmap-toolbar label[for="tg-open"], #tg-dis:focus-visible ~ .lmap-toolbar label[for="tg-dis"],
 #tg-limit:focus-visible ~ .lmap-toolbar label[for="tg-limit"], #tg-bridge:focus-visible ~ .lmap-toolbar label[for="tg-bridge"] { box-shadow: var(--focus); }
-.hero-pill:focus-visible, .res-pill:focus-visible, .theme-switch:focus-visible, .menu-btn:focus-visible { box-shadow: var(--focus); outline: none; }
 
 /* ---- interaction polish ---- */
 /* affordance: everything clickable shows it; nothing else does */
-a[href], button, summary, select, label[for], [role="button"], [role="option"], .kind-list label, .tg-label { cursor: pointer; }
+a[href], button, summary, label[for], [role="button"], [role="option"], .kind-list label { cursor: pointer; }
 button:disabled, [aria-disabled="true"] { cursor: not-allowed; }
-.ask-box, .ask-box label { cursor: text; }
 a[href]:hover, button:hover:not(:disabled) { transition: background-color .15s var(--ease), border-color .15s var(--ease), color .15s var(--ease), transform .15s var(--ease); }
-.btn:active, .hero-pill:active, .res-pill:active, .tg-label:active, .example-chip:active, .cite-btn:active, .theme-switch:active, .menu-btn:active, .kbd-hint:active { transform: translateY(1px) scale(.985); }
 a[href]:active:not(.btn) { opacity: .8; }
-.hero-pill:hover:not([aria-pressed="true"]), .res-pill:hover:not([aria-pressed="true"]), .hero-pill-link:hover { background: var(--accent-soft); color: var(--ink-strong); border-color: var(--ink-soft); }
-.tg-label:hover { border-color: var(--ink); background: var(--accent-soft); }
 a.tile:hover, .highlight-card:hover { box-shadow: var(--shadow-2); transform: translateY(-1px); transition: box-shadow .15s var(--ease), transform .15s var(--ease); }
 .highlight-card { position: relative; }
 /* tap targets: 44 px and up for anything pressed */
-.btn, .hero-pill, .res-pill, .hero-pill-link, .tg-label, .cite-btn, .theme-switch, .menu-btn, .kbd-hint, .example-chip, .ask-btn, .mapzoom-ctl button, .masthead nav a,
-.foot-links a, .crumbs a, .doc-toc a, select, .lib-switcher select { min-height: 44px; }
-.theme-switch { width: 44px; height: 44px; }
+.masthead nav a, .foot-links a, .crumbs a, .doc-toc a { min-height: 44px; }
 .masthead nav a, .foot-links a, .crumbs a { display: inline-flex; align-items: center; }
-.mapzoom-ctl button { width: 44px; }
-.example-chip { padding-top: 0; padding-bottom: 0; display: inline-flex; align-items: center; }
 .callout-link, .next-steps a, .proofs-link a { display: inline-flex; align-items: center; min-height: 44px; }
 summary { min-height: 44px; display: flex; align-items: center; }
 .foot-sources-list a, .foot-legal a, .related-list a, .readnext li a, .paper-list a { padding: 8px 0; }
@@ -525,7 +471,7 @@ svg a.mark:focus-visible { box-shadow: none; }
 /* toasts */
 .toaster { position: fixed; z-index: 400; left: 50%; bottom: 24px; transform: translateX(-50%); display: grid; gap: 8px; justify-items: center; pointer-events: none; width: min(92vw, 28rem); }
 .toast { margin: 0; padding: 12px 18px; border-radius: 10px; background: var(--ink); color: var(--paper); font-size: 0.9375rem; font-weight: 600; box-shadow: var(--shadow-3); animation: toast-in .15s var(--ease) both; }
-.toast-warn { background: var(--fault-text); color: #fff; }
+.toast-warn { background: var(--warn); color: var(--warn-ink); }
 @keyframes toast-in { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
 @media (max-width: 900px) { .toaster { bottom: 88px; } }
 @media (prefers-reduced-motion: reduce) { .toast { animation: none; } }
@@ -560,7 +506,7 @@ html:not([data-vt])::view-transition-old(root), html:not([data-vt])::view-transi
 .mapx-list li.is-hover, .mapx-list li.is-selected { background: var(--accent-soft); }
 .mapx-list li.is-selected { box-shadow: inset 3px 0 0 var(--ink); }
 svg .mark.is-hover circle, svg .mark.is-hover path, svg .mark.is-selected circle, svg .mark.is-selected path { stroke: var(--ink-strong); stroke-width: 3; }
-svg .mark.is-selected { filter: drop-shadow(0 0 5px color-mix(in oklab, var(--flag) 85%, transparent)); }
+svg .mark.is-selected { filter: drop-shadow(0 0 5px color-mix(in oklab, var(--mark-glow) 85%, transparent)); }
 svg .mark.is-hover { filter: drop-shadow(0 0 3px color-mix(in oklab, var(--ink) 40%, transparent)); }
 .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 300; padding: 18px var(--gutter) calc(18px + env(safe-area-inset-bottom)); background: var(--raise-2); color: var(--ink);
   border-top: 1px solid var(--rule-strong); border-radius: 18px 18px 0 0; box-shadow: 0 -12px 32px rgba(0,0,0,.18); animation: sheet-in .2s var(--ease) both; }
@@ -581,8 +527,6 @@ svg .mark.is-hover { filter: drop-shadow(0 0 3px color-mix(in oklab, var(--ink) 
 
 /* 44 px in both directions for anything pressed */
 .masthead nav a, .foot-links a, .crumbs a { min-width: 44px; justify-content: center; }
-select, .lib-switcher select, .filters select { height: 44px; min-height: 44px; }
-.ask-box input, .cmdk-input { min-height: 44px; }
 
 /* the last small targets */
 .skip { min-height: 44px; display: inline-flex; align-items: center; }
@@ -599,7 +543,6 @@ details.caveat-compact > summary, .caveat summary { min-height: 44px; display: f
 @media (min-width: 901px) { .hero-field .lib-card { min-height: 150px; } }
 
 /* the search box keeps its light sheet while focused (the older focus style darkened it: dark text on dark in the dark theme) */
-.ask:focus-within .ask-box, .ask-box:focus-within { background: #FBFCFA; color: #0F2C3F; }
 .res-share { margin: -8px 0 20px; }
 
 /* the "not on the map yet" state on phones: one column, a smaller headline, a full-width button */
@@ -673,8 +616,6 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
 .title-full { margin: 4px 0 12px; max-width: 70ch; }
 
 /* ---- mobile pass (tools/qa/mobile_checks.py) ---- */
-/* iOS zooms the page when a field under 16 px is focused: the filter selects and the questions filter inherited 13.76 px */
-@media (max-width: 900px) { html .filters select, html .filters input { font-size: 16px; } }
 /* A sticky two-row header was 241 px, 36% of an iPhone SE screen, and 57% at 200% text: on phones and in landscape it scrolls away
    with the page (the em unit grows with the visitor's text-size setting, so it also applies at large text). The action bar is
    bounded for the same reason. */
@@ -689,8 +630,6 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
    was squeezed to 20 px wide in landscape (844x390) when the header row was full */
 @media (hover: none) { .kbd-hint-text, .kbd-hint kbd { display: none; } .kbd-hint { width: 44px; height: 44px; padding: 0; justify-content: center; } }
 .theme-switch, .kbd-hint { flex-shrink: 0; }
-/* the library select on the home page inherited 13.76 px; running text on phones is 16 px (the intro lines, section ledes, the lists) */
-@media (max-width: 900px) { html .lib-switcher select { font-size: 16px; } }
 @media (max-width: 900px) {
   html .block-lede, html .hero-tagline, html .hero-example, html .what-it-does, html .trust-line, html .timeline, html .changed-list, html .mark-list { font-size: 1rem; }
 }
@@ -716,18 +655,16 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
 
 /* A keyboard shortcut means nothing on a touch screen. */
 @media (hover: none) { .kbd-only { display: none; } }
-@media (max-width: 900px) { .filters input { min-height: 44px; } .evidence-item .src a { display: inline-flex; align-items: center; min-height: 44px; } }
+@media (max-width: 900px) { .evidence-item .src a { display: inline-flex; align-items: center; min-height: 44px; } }
 
 /* Phones: the library select never runs past the screen; a long placeholder fits the box. */
-.lib-switcher select { max-width: 100%; }
-@media (max-width: 620px) { .lib-switcher { display: flex; max-width: 100%; } .lib-switcher select { flex: 1 1 0; min-width: 0; } .ask-box input::placeholder { font-size: 0.9rem; } }
+@media (max-width: 620px) { .lib-switcher { display: flex; max-width: 100%; } .lib-switcher .ctl-select { flex: 1 1 0; min-width: 0; } .ctl-search-sheet .ctl-bare::placeholder { font-size: 0.9rem; } }
 
 /* Tablet widths: the header fits on one row (the quick-search button keeps only its icon; its label and keys return from 1181 px). */
 @media (min-width: 621px) and (max-width: 1180px) {
   .masthead-in { gap: var(--s-4); }
   .masthead nav { gap: var(--s-4); }
   .kbd-hint-text, .kbd-hint kbd { display: none; }
-  .kbd-hint { width: 44px; height: 44px; padding: 0; justify-content: center; }
 }
 @media (min-width: 621px) and (max-width: 900px) {
   /* narrower than a tablet row: the nav takes its own row under the wordmark, as on a phone */
@@ -736,8 +673,6 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
 }
 
 /* ---- phone header: brand, quick search, theme and menu on one row; the badge on a slim second row; the sections open as a list ---- */
-.menu-btn { display: none; width: 44px; height: 44px; flex-shrink: 0; border-radius: 12px; border: 1px solid var(--rule-strong); color: var(--ink); background: var(--raise-1); cursor: pointer; }
-.menu-btn:hover { border-color: var(--ink); }
 @media (max-width: 620px) {
   html[data-js] .masthead-in { flex-wrap: wrap; row-gap: 0; gap: 8px; padding: 8px 8px 0 16px; }
   html[data-js] .wordmark { order: 1; }
@@ -761,5 +696,4 @@ html[data-js] .masthead nav a:focus-visible { box-shadow: var(--focus); }
   .lmap-pills .hero-pill-link { flex: 0 0 auto; scroll-snap-align: start; white-space: nowrap; min-height: 44px; }
   .lmap-pills .hero-pill-link[aria-current="page"] { order: -1; }
 }
-/* Selects are 16 px everywhere, as the inputs are. */
-html select, html .filters select, html .lib-switcher select { font-size: 1rem; }
+/* Selects and text boxes are 16 px everywhere: components/controls.css. */

@@ -15,6 +15,7 @@ import { getLibraries } from "../../lib/prefetch";
 import type { LibrariesManifest, LibraryManifest } from "../../lib/types";
 import { storageGet, storageSet, LIBRARY_KEY } from "../../lib/storage";
 import { LIBRARY_EVENT, heroLibrary } from "../../lib/activeLibrary";
+import { Select } from "./Controls";
 
 const LS_KEY = LIBRARY_KEY;
 
@@ -83,7 +84,7 @@ export function LibrarySwitcher() {
   return (
     <label className="lib-switcher">
       <span className="lib-switcher-label">Library:</span>
-      <select
+      <Select
         value={current?.slug ?? libraries.default_slug}
         onChange={onChange}
         aria-label="Select which library to browse"
@@ -91,7 +92,7 @@ export function LibrarySwitcher() {
         {libraries.libraries.map((l) => (
           <option key={l.slug} value={l.slug}>{l.name}</option>
         ))}
-      </select>
+      </Select>
     </label>
   );
 }

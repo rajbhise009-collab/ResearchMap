@@ -1,0 +1,133 @@
+/* Controls: the ONE place that styles a select, text box, search box, filter pill, button or icon button.
+ *
+ * Pages and other stylesheets place a control (margin, width, flex, order, visibility); they never give it a
+ * fill, border, radius, height, font or focus style. Those come from here, through the --ctl-* tokens in
+ * globals.css, so a palette change is a token change and every control follows.
+ *
+ * Fields    .ctl-select  .ctl-input  .ctl-search (+ .ctl-bare input inside it)   -> components/Controls.tsx
+ * Buttons   .btn (.btn-primary .btn-dark .btn-quiet)  .cta  .cite-btn  .ask-btn  .text-btn
+ * Pills     .hero-pill  .res-pill  .hero-pill-link  .tg-label  .lib-pill  .example-chip  (selected: aria-pressed / aria-current)
+ * Icons     .theme-switch  .menu-btn  .kbd-hint  .mapzoom-ctl button
+ *
+ * Rules every control keeps: 44 px target, 16 px text in fields, a visible keyboard focus ring (:focus-visible, never
+ * removed), a hover state, a disabled state that still reads, no heavy outlines. The ring is --focus (two-tone, 3:1 or
+ * better on every surface it sits on). */
+
+/* ---- shared: size, type, motion, focus ------------------------------------------------------------------------- */
+.ctl-select, .ctl-input, .ctl-search,
+.btn, .cta, .cite-btn, .ask-btn, .text-btn, .cmdk-close,
+.hero-pill, .res-pill, .hero-pill-link, .tg-label, .lib-pill, .example-chip,
+.theme-switch, .menu-btn, .kbd-hint, .mapzoom-ctl button {
+  box-sizing: border-box; min-height: var(--ctl-h); font-family: var(--font-ui); color: var(--ink);
+  transition: background-color .15s var(--ease), border-color .15s var(--ease), color .15s var(--ease), box-shadow .15s var(--ease), transform .15s var(--ease);
+}
+.ctl-select:focus-visible, .ctl-input:focus-visible,
+.btn:focus-visible, .cta:focus-visible, .cite-btn:focus-visible, .ask-btn:focus-visible, .text-btn:focus-visible, .cmdk-close:focus-visible,
+.hero-pill:focus-visible, .res-pill:focus-visible, .hero-pill-link:focus-visible, .lib-pill:focus-visible, .example-chip:focus-visible,
+.theme-switch:focus-visible, .menu-btn:focus-visible, .kbd-hint:focus-visible, .mapzoom-ctl button:focus-visible {
+  outline: none; box-shadow: var(--focus);
+}
+.ctl-select:focus-visible, .ctl-input:focus-visible { border-color: var(--ctl-border-focus); }
+
+/* ---- fields: select and text box. Same surface as the page: a soft fill and a hairline, no heavy outline ------- */
+.ctl-select, .ctl-input {
+  display: block; width: 100%; max-width: 100%; height: var(--ctl-h); padding: 0 14px; font-size: 1rem; line-height: 1.25;
+  background-color: var(--ctl-fill); border: 1px solid var(--ctl-border); border-radius: var(--ctl-radius);
+}
+.ctl-select:hover, .ctl-input:hover { border-color: var(--ctl-border-hover); background-color: var(--ctl-fill-hover); }
+.ctl-input::placeholder { color: var(--faint); opacity: 1; }
+.ctl-input[type="search"] { -webkit-appearance: none; appearance: none; }
+.ctl-input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }
+.ctl-select {
+  -webkit-appearance: none; appearance: none; cursor: pointer; padding-right: 38px; text-overflow: ellipsis;
+  background-image: linear-gradient(45deg, transparent 50%, var(--ctl-chevron) 50%), linear-gradient(135deg, var(--ctl-chevron) 50%, transparent 50%);
+  background-position: calc(100% - 20px) 55%, calc(100% - 14px) 55%; background-size: 6px 6px, 6px 6px; background-repeat: no-repeat;
+}
+.ctl-select option { color: var(--ink); background: var(--raise-2); }
+.ctl-select:disabled, .ctl-input:disabled { cursor: not-allowed; opacity: .6; }
+
+/* ---- search box: a field that holds an input and, on the home page, its button -------------------------------- */
+.ctl-search {
+  display: flex; align-items: center; gap: 0; padding: 0 6px 0 16px; cursor: text;
+  background-color: var(--ctl-fill); border: 1px solid var(--ctl-border); border-radius: var(--ctl-radius);
+}
+.ctl-search:hover { border-color: var(--ctl-border-hover); }
+.ctl-search:focus-within { border-color: var(--ctl-border-focus); box-shadow: var(--focus); background-color: var(--ctl-fill-hover); }
+.ctl-bare {
+  flex: 1 1 auto; min-width: 0; min-height: calc(var(--ctl-h) - 2px); border: 0; outline: none; box-shadow: none; background: transparent;
+  color: inherit; font: inherit; font-size: 1rem; padding: 0; text-overflow: ellipsis;
+}
+.ctl-bare::placeholder { color: var(--faint); opacity: 1; }
+.ctl-bare:focus-visible { outline: none; box-shadow: none; }   /* the box carries the ring, so there is exactly one */
+/* sheet variant: the home page's query box, a light sheet that stands in the map room and on paper */
+.ctl-search-sheet {
+  --muted: var(--query-muted); --ink: var(--query-ink); --faint: var(--query-faint);
+  min-height: 56px; padding: 6px 6px 6px 18px; border: 0; border-radius: 12px; box-shadow: var(--shadow-3);
+  background-color: var(--query-bg); color: var(--query-ink);
+}
+.ctl-search-sheet:hover { background-color: var(--query-bg); }
+.ctl-search-sheet:focus-within { background-color: var(--query-bg); color: var(--query-ink); box-shadow: var(--focus), var(--shadow-3); }
+.ctl-search-sheet .ctl-bare { font-size: 1.0625rem; color: var(--query-ink); }
+.ctl-search-sheet .ctl-bare::placeholder { color: var(--query-faint); }
+/* flat variant: the palette's search row sits on a dialog, so its focus is a bar under the row, not a ring around a box */
+.ctl-search-flat { border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; background: transparent; box-shadow: none; min-height: 56px; }
+.ctl-search-flat:hover { border-color: var(--rule); }
+.ctl-search-flat:focus-within { box-shadow: inset 0 -3px 0 var(--accent); border-color: var(--rule); background: transparent; }
+
+.ctl-search-flat .ctl-bare { font-size: 1.125rem; }
+
+/* ---- buttons ----------------------------------------------------------------------------------------------------- */
+.btn, .cta, .cite-btn, .ask-btn, .text-btn, .cmdk-close {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 0 18px; cursor: pointer;
+  background-color: var(--ctl-fill); border: 1px solid var(--ctl-border); border-radius: var(--ctl-radius);
+  font-weight: 600; font-size: 0.9375rem; line-height: 1.2; text-decoration: none;
+}
+.btn:hover, .cta:hover, .cite-btn:hover { border-color: var(--ctl-border-hover); background-color: var(--ctl-fill-hover); text-decoration: none; color: var(--ink); }
+.btn:active, .cta:active, .cite-btn:active, .ask-btn:active { transform: translateY(1px) scale(.985); }
+.btn-primary, .ask-btn { background-color: var(--primary); border-color: var(--primary); color: var(--primary-ink); }
+.btn-primary:hover, .ask-btn:hover { background-color: var(--primary-hover); border-color: var(--primary-hover); color: var(--primary-ink); }
+.btn-primary[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--primary-ink); }
+.btn-primary[aria-pressed="true"]:focus-visible { box-shadow: var(--focus), inset 0 0 0 2px var(--primary-ink); }
+.btn-dark { background-color: var(--ink); border-color: var(--ink); color: var(--paper); }
+.btn-dark:hover { background-color: var(--ink-soft); border-color: var(--ink-soft); color: var(--paper); }
+.btn-quiet { background-color: transparent; }
+.cta { margin-top: var(--s-5); }
+.cite-btn { padding: 0 14px; font-size: 0.875rem; }
+/* a button that reads as a link */
+.text-btn { background: transparent; border-color: transparent; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; padding: 0 6px; font-weight: 500; }
+.text-btn:hover { background: transparent; color: var(--accent-hover); }
+.cmdk-close { background: transparent; border-color: transparent; color: var(--muted); font-weight: 500; font-size: var(--step--1); padding: 0 var(--s-3); }
+.cmdk-close:hover { color: var(--ink); background-color: var(--accent-soft); }
+.ask-btn { flex-shrink: 0; padding: 0 18px; border-radius: calc(var(--ctl-radius) - 2px); font-weight: 650; }
+button:disabled, .btn[aria-disabled="true"] { cursor: not-allowed; }
+.ask-btn:disabled, .ask-btn:disabled:hover { background-color: color-mix(in oklab, var(--primary) 35%, var(--ctl-fill)); border-color: transparent; color: var(--muted); }
+
+/* ---- pills: filters, toggles, quick picks. Selected = filled; the state is also in aria-pressed / aria-current, never colour alone ---- */
+.hero-pill, .res-pill, .hero-pill-link, .tg-label, .lib-pill, .example-chip {
+  display: inline-flex; align-items: center; gap: 8px; padding: 0 16px; cursor: pointer; font-size: 0.9375rem; font-weight: 500; line-height: 1.2;
+  background-color: transparent; border: 1px solid var(--ctl-border); border-radius: 999px; color: var(--ink-soft); text-decoration: none;
+}
+.tg-label { background-color: var(--ctl-fill); color: var(--ink); }
+.hero-pill:hover:not([aria-pressed="true"]), .res-pill:hover:not([aria-pressed="true"]), .hero-pill-link:hover:not([aria-current="page"]),
+.lib-pill:hover:not([aria-pressed="true"]), .example-chip:hover, .tg-label:hover { background-color: var(--ctl-fill-hover); border-color: var(--ctl-border-hover); color: var(--ink-strong); }
+.res-pill[aria-pressed="true"], .hero-pill-link[aria-current="page"], .lib-pill[aria-pressed="true"] { background-color: var(--ctl-on); border-color: var(--ctl-on); color: var(--ctl-on-ink); font-weight: 650; }
+.res-pill .tnum, .hero-pill .tnum, .lib-pill .tnum { margin-left: 4px; color: var(--muted); }
+.res-pill[aria-pressed="true"] .tnum { color: var(--ctl-on-ink); }
+.hero-pill[aria-pressed="true"] { background-color: var(--room-pill-on); border-color: var(--room-pill-on); color: var(--room-pill-on-ink); font-weight: 650; }
+.hero-pill[aria-pressed="true"] .tnum { color: var(--room-pill-on-muted); }
+.hero-pill { border-color: transparent; }
+.example-chip { text-align: left; }
+.tg-label:active, .res-pill:active, .hero-pill:active, .example-chip:active { transform: translateY(1px) scale(.985); }
+
+/* ---- icon buttons --------------------------------------------------------------------------------------------- */
+.theme-switch, .menu-btn, .kbd-hint, .mapzoom-ctl button {
+  align-items: center; justify-content: center; gap: 6px; cursor: pointer;
+  background-color: var(--ctl-fill); border: 1px solid var(--ctl-border); border-radius: var(--ctl-radius);
+}
+.theme-switch, .kbd-hint, .mapzoom-ctl button { display: inline-flex; }   /* .menu-btn is shown by the header rules (phones only) */
+.theme-switch, .menu-btn, .mapzoom-ctl button { width: var(--ctl-h); height: var(--ctl-h); padding: 0; }
+.mapzoom-ctl button { font-size: 1.25rem; font-weight: 600; }
+.kbd-hint { padding: 0 12px; font-size: 0.8125rem; color: var(--ink); }
+.theme-switch:hover, .menu-btn:hover, .kbd-hint:hover, .mapzoom-ctl button:hover { border-color: var(--ctl-border-hover); background-color: var(--ctl-fill-hover); color: var(--ink-strong); }
+.kbd-hint kbd { font-family: var(--font-ui); font-size: 0.6875rem; padding: 2px 6px; border-radius: 4px; background: var(--paper); border: 1px solid var(--ctl-border); color: var(--muted); line-height: 1; }
+.theme-switch:active, .menu-btn:active, .kbd-hint:active { transform: translateY(1px) scale(.985); }

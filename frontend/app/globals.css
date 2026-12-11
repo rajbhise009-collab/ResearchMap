@@ -29,7 +29,8 @@
   --muted: #4D6676;         /* meta */
   --faint: #5A7282;         /* placeholders, disabled (4.5:1 on the page) */
   --rule: #D3DCD9;          /* hairline dividers */
-  --rule-strong: #A9BABD;   /* stronger dividers, control borders */
+  --rule-strong: #A9BABD;   /* stronger dividers */
+  --rule-ui: #A9BABD;       /* the hairline round a control (3:1 where a theme asks for it) */
 
   --accent: #0F2C3F;        /* the one interactive colour in light: ink */
   --accent-ink: #FFFFFF;
@@ -59,6 +60,39 @@
   --contour: #8FB3C7;
   --mark-edge: #0F2C3F;
   --hit: #FFE58A;           /* the highlighter marker */
+  /* Not marks: a mark colour means one kind of mark and nothing else, so these other jobs have tokens of their own
+     (the values start equal to the colours they borrowed; a palette is free to move them). */
+  --live: #3CC6B4;          /* the "live" dot */
+  --warn: #A93514;          /* a warning toast */
+  --warn-ink: #FFFFFF;
+  --mark-glow: #FFD23F;     /* the halo round the selected mark */
+
+  /* The map room: a dark island in both themes (the home hero, the footer, share cards).
+     Its values are tokens so a palette change is a change here and in the blocks above, nothing else. */
+  --room: #0D2738;
+  --room-deep: #0A2030;       /* the gap in the focus ring inside the footer */
+  --room-raise: #12324A;
+  --room-raise-2: #173D58;
+  --room-ink: #EEF4F2;
+  --room-ink-strong: #FFFFFF;
+  --room-ink-soft: #C9DAE2;
+  --room-muted: #B4C9D4;
+  --room-faint: #9DB4C1;
+  --room-rule: #25455A;
+  --room-rule-strong: #4A6B80;
+  --room-rule-ui: #4A6B80;
+  --room-accent: #FFD23F;
+  --room-accent-ink: #0F2C3F;
+  --room-fault-text: #FF9F82;
+  --room-contour: #8FB3C7;
+  --room-pill-on: #EEF4F2;      /* the selected pill inside the room */
+  --room-pill-on-ink: #0F2C3F;
+  --room-pill-on-muted: #3A5A6D;
+  /* The query box is a light sheet inside the room (and on paper). */
+  --query-bg: #FBFCFA;
+  --query-ink: #0F2C3F;
+  --query-muted: #4D6676;
+  --query-faint: #5A7282;
 
   /* Aliases: older rules used these names without a definition, so their
      colours silently fell back. They now resolve inside the palette. */
@@ -136,6 +170,21 @@
   --dur-slow: 250ms;
   --ease: cubic-bezier(0.2, 0, 0, 1);
 }
+/* Controls: every select, text box, search box, pill and button reads these (components/controls.css).
+   Derived from the palette; custom properties resolve where they are declared, so every place that re-maps the
+   palette (the map-room islands, the home header) re-derives them here. */
+:root, .field, .foot, .masthead {
+  --ctl-h: 44px;                                            /* the touch target; fields are 16 px text */
+  --ctl-radius: var(--radius);
+  --ctl-fill: var(--raise-1);                               /* fill of a resting control */
+  --ctl-fill-hover: var(--raise-2);
+  --ctl-border: var(--rule-ui);                             /* hairline */
+  --ctl-border-hover: var(--ink-soft);
+  --ctl-border-focus: var(--ink-soft);
+  --ctl-chevron: var(--muted);
+  --ctl-on: var(--ink);                                     /* selected pill: fill, text */
+  --ctl-on-ink: var(--paper);
+}
 @media (min-width: 1100px) { :root { --gutter: 3rem; } }
 
 /* Theme selection. The visitor's system setting is the default; an explicit
@@ -156,6 +205,7 @@
     --faint: #88A2B0;
     --rule: #25455A;
     --rule-strong: #4A6B80;
+    --rule-ui: #4A6B80;
 
     --accent: #FFD23F;
     --accent-ink: #0F2C3F;
@@ -175,6 +225,8 @@
     --band: #0A2030;
 
     --fault-text: #FF9F82;
+    --warn: #FF9F82;
+    --warn-ink: #0D2738;
     --mark-edge: #0D2738;
     --hit: #5A4D0E;
 
@@ -200,6 +252,7 @@
   --faint: #88A2B0;
   --rule: #25455A;
   --rule-strong: #4A6B80;
+  --rule-ui: #4A6B80;
 
   --accent: #FFD23F;
   --accent-ink: #0F2C3F;
@@ -219,6 +272,8 @@
   --band: #0A2030;
 
   --fault-text: #FF9F82;
+  --warn: #FF9F82;
+  --warn-ink: #0D2738;
   --mark-edge: #0D2738;
   --hit: #5A4D0E;
 
@@ -397,32 +452,7 @@ summary:focus-visible, pre:focus-visible, select:focus-visible,
 .grow { flex: 1; }
 
 /* The Cmd-K hint sits in the masthead as an affordance, not decoration. */
-.kbd-hint {
-  display: inline-flex; align-items: center; gap: 6px;
-  padding: 6px 10px 6px 12px;
-  border: 1px solid var(--rule-strong);
-  border-radius: 999px;
-  background: var(--raise-1);
-  color: var(--muted);
-  font-family: var(--font-sans);
-  font-size: var(--step--2);
-  cursor: pointer;
-  transition: border-color var(--dur) var(--ease),
-              background var(--dur) var(--ease),
-              color var(--dur) var(--ease);
-}
-.kbd-hint:hover { color: var(--ink); border-color: var(--ink-strong); }
 .kbd-hint-icon { flex-shrink: 0; }
-.kbd-hint kbd {
-  font-family: var(--font-sans);
-  font-size: 11px;
-  padding: 2px 6px;
-  border-radius: 4px;
-  background: var(--paper);
-  border: 1px solid var(--rule-strong);
-  color: var(--muted);
-  line-height: 1;
-}
 
 main {
   flex: 1;
@@ -435,9 +465,9 @@ main.reading { max-width: calc(var(--measure) + var(--s-6) * 2); }
 
 .foot {
   /* the footer is a map-room island in both themes */
-  --paper: #0D2738; --raise-1: #12324A; --ink: #EEF4F2; --ink-strong: #FFFFFF; --ink-soft: #C9DAE2;
-  --muted: #B4C9D4; --faint: #9DB4C1; --rule: #25455A; --rule-strong: #4A6B80;
-  --accent: #FFD23F; --accent-ink: #0F2C3F; --focus: 0 0 0 2px #0A2030, 0 0 0 4px #FFD23F;
+  --paper: var(--room); --raise-1: var(--room-raise); --ink: var(--room-ink); --ink-strong: var(--room-ink-strong); --ink-soft: var(--room-ink-soft);
+  --muted: var(--room-muted); --faint: var(--room-faint); --rule: var(--room-rule); --rule-strong: var(--room-rule-strong); --rule-ui: var(--room-rule-ui);
+  --accent: var(--room-accent); --accent-ink: var(--room-accent-ink); --focus: 0 0 0 2px var(--room-deep), 0 0 0 4px var(--room-accent);
   border-top: 1px solid var(--rule);
   background: var(--band);
   font-family: var(--font-sans);
@@ -466,8 +496,8 @@ main.reading { max-width: calc(var(--measure) + var(--s-6) * 2); }
 @media (max-width: 900px) { .foot-cols { grid-template-columns: minmax(0, 1fr); gap: var(--s-5); } }
 
 /* Library switcher — used inside the hero card's kicker and the
-   masthead. Plain <select> with a subtle label so it doesn't try to be
-   a bespoke dropdown widget. */
+   masthead. A plain select (components/Controls.tsx) with a subtle label,
+   so it doesn't try to be a bespoke dropdown widget. */
 .lib-switcher {
   display: inline-flex;
   align-items: baseline;
@@ -475,20 +505,7 @@ main.reading { max-width: calc(var(--measure) + var(--s-6) * 2); }
   font-size: var(--step--1);
   color: var(--muted);
 }
-.lib-switcher select {
-  font: inherit;
-  color: var(--fg);
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  border-radius: 6px;
-  padding: 4px 8px;
-  cursor: pointer;
-}
-.lib-switcher select:hover { border-color: var(--rule-strong); }
-.lib-switcher select:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
-}
+.lib-switcher .ctl-select { width: auto; max-width: 100%; }
 .lib-switcher-label { letter-spacing: 0.06em; font-size: var(--step--2); }
 
 /* Diet's not-medical-advice safety note. Rendered inside the hero, in
@@ -697,63 +714,11 @@ main.reading { max-width: calc(var(--measure) + var(--s-6) * 2); }
 .ask {
   margin-top: var(--s-6);
 }
-.ask-box {
-  display: flex; align-items: center;
-  padding: 6px 6px 6px 18px;
-  background: var(--raise-1);
-  border: 1px solid var(--rule-strong);
-  border-radius: 999px;
-  box-shadow: var(--shadow-2);
-  transition: border-color var(--dur) var(--ease),
-              box-shadow var(--dur) var(--ease),
-              background var(--dur) var(--ease);
-}
-.ask-box:hover { border-color: var(--ink-soft); }
-.ask-box:focus-within {
-  border-color: var(--accent);
-  box-shadow: var(--focus), var(--shadow-2);
-  background: var(--raise-2);
-}
 .ask-icon { color: var(--muted); flex-shrink: 0; margin-right: var(--s-3); }
-.ask-box input {
-  flex: 1; min-width: 0;
-  border: 0; outline: none; background: transparent; color: var(--ink);
-  font-family: var(--font-serif);
-  font-size: var(--step-2);
-  padding: 14px 0;
-  letter-spacing: -0.005em;
-}
-.ask-box input::placeholder { color: var(--muted); opacity: 1; }
 /* The rounded box carries the focus ring; no second square ring inside it. */
-.ask-box input:focus-visible { box-shadow: none; }
 /* Once something shows below the box, the starter examples step aside (the
    empty state offers them again), so results start right under the box. */
 .ask:has(+ .ask-results > *) .examples { display: none; }
-.ask-btn {
-  flex-shrink: 0;
-  height: 44px;
-  min-width: 44px;
-  padding: 0 20px;
-  border-radius: 999px;
-  background: var(--accent);
-  color: var(--accent-ink);
-  font-family: var(--font-sans);
-  font-size: var(--step--1);
-  font-weight: 500;
-  letter-spacing: 0.01em;
-  transition: background var(--dur) var(--ease),
-              transform var(--dur-fast) var(--ease);
-}
-.ask-btn:hover { background: var(--accent-hover); }
-.ask-btn:active { transform: scale(0.98); }
-.ask-btn:disabled {
-  background: color-mix(in oklab, var(--accent) 20%, transparent);
-  color: color-mix(in oklab, var(--accent-ink) 50%, var(--muted));
-  cursor: default;
-}
-.ask-btn:disabled:hover {
-  background: color-mix(in oklab, var(--accent) 20%, transparent);
-}
 
 .ask-hint {
   font-family: var(--font-sans);
@@ -791,23 +756,6 @@ main.reading { max-width: calc(var(--measure) + var(--s-6) * 2); }
   margin-right: 4px;
   align-self: center;
 }
-.example-chip {
-  font-family: var(--font-sans);
-  font-size: var(--step--1);
-  color: var(--ink-soft);
-  background: transparent;
-  border: 1px solid var(--rule-strong);
-  border-radius: 999px;
-  padding: 6px 14px;
-  transition: border-color var(--dur) var(--ease),
-              color var(--dur) var(--ease),
-              background var(--dur) var(--ease);
-}
-.example-chip:hover { color: var(--ink-strong); border-color: var(--ink-strong); background: var(--raise-1); }
-.example-chip:active, .cta:active, .text-btn:active { transform: scale(0.98); }
-.example-chip { border-radius: 18px; text-align: left; line-height: 1.3; }
-.example-chip { transition: border-color var(--dur) var(--ease), color var(--dur) var(--ease),
-                            background var(--dur) var(--ease), transform var(--dur-fast) var(--ease); }
 
 /* ==========================================================================
    6. Results
@@ -1038,23 +986,6 @@ html[data-nav] main#main > * { animation: enter var(--dur) var(--ease) both; }
 .estimate .row .k { color: var(--muted); }
 .estimate .row .v { color: var(--ink); }
 
-.cta {
-  font-family: var(--font-sans);
-  font-size: var(--step--1);
-  font-weight: 500;
-  border: 1px solid var(--ink-strong);
-  color: var(--ink-strong);
-  background: transparent;
-  padding: 10px 20px;
-  border-radius: 999px;
-  cursor: pointer;
-  display: inline-flex; align-items: center; gap: 8px;
-  transition: background var(--dur) var(--ease), color var(--dur) var(--ease),
-              transform var(--dur-fast) var(--ease);
-  margin-top: var(--s-5);
-}
-.cta:hover { background: var(--ink-strong); color: var(--paper); }
-.cta:active { transform: scale(0.98); }
 
 .not-yet {
   font-family: var(--font-sans);
@@ -1120,10 +1051,6 @@ html[data-nav] main#main > * { animation: enter var(--dur) var(--ease) both; }
 .empty-help { margin-top: var(--s-6); }
 .empty-covers { font-family: var(--font-sans); font-size: var(--step--1); color: var(--ink-soft); }
 .examples.in-empty { padding-left: 0; margin-top: var(--s-4); }
-.text-btn {
-  color: var(--accent); text-decoration: underline; text-underline-offset: 3px;
-  font-family: var(--font-sans); min-height: 44px;
-}
 
 /* 10. Detail pages: app/components/pages.css (not needed by the home page). */
 
@@ -1157,25 +1084,6 @@ html[data-nav] main#main > * { animation: enter var(--dur) var(--ease) both; }
   margin-bottom: var(--s-4);
 }
 .filters label { display: flex; gap: var(--s-2); align-items: center; }
-.filters select {
-  font-family: var(--font-sans);
-  font-size: var(--step--1);
-  color: var(--ink);
-  background: transparent;
-  border: 0;
-  border-bottom: 1px solid var(--rule-strong);
-  padding: 4px 24px 4px 2px;
-  cursor: pointer;
-  appearance: none;
-  -webkit-appearance: none;
-  background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%),
-                    linear-gradient(135deg, var(--muted) 50%, transparent 50%);
-  background-position: right 6px top 55%, right 2px top 55%;
-  background-size: 5px 5px, 5px 5px;
-  background-repeat: no-repeat;
-}
-.filters select:hover { border-bottom-color: var(--ink); }
-.filters select:focus-visible { border-bottom-color: var(--accent); box-shadow: none; }
 .filters .count { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
 
 /* 12. Command palette: app/components/palette.css (loaded with the palette). */
@@ -1195,19 +1103,7 @@ html[data-nav] main#main > * { animation: enter var(--dur) var(--ease) both; }
   margin-bottom: var(--s-6);
   display: flex; gap: var(--s-4); align-items: center; flex-wrap: wrap;
 }
-.dev-banner .dev-off {
-  font-family: var(--font-sans);
-  font-size: var(--step--1);
-  color: var(--accent);
-  background: transparent;
-  border: 1px solid var(--accent);
-  border-radius: var(--radius-sm);
-  padding: 4px 10px;
-  cursor: pointer;
-  margin-left: auto;
-  transition: background var(--dur) var(--ease), color var(--dur) var(--ease);
-}
-.dev-banner .dev-off:hover { background: var(--accent); color: var(--accent-ink); }
+.dev-banner .dev-off { margin-left: auto; }
 
 .dev {
   font-family: var(--font-mono);
@@ -1270,19 +1166,6 @@ html[data-nav] main#main > * { animation: enter var(--dur) var(--ease) both; }
 .cite-block { margin-top: var(--s-8); border-top: 1px dashed var(--rule); padding-top: var(--s-6); }
 .cite-row { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-4); }
 .cite-actions { display: inline-flex; gap: var(--s-3); }
-.cite-btn {
-  font-family: var(--font-sans);
-  font-size: var(--step--1);
-  min-height: 44px;
-  padding: 6px 14px;
-  background: var(--surface);
-  color: var(--fg);
-  border: 1px solid var(--rule-strong);
-  border-radius: 6px;
-  cursor: pointer;
-}
-.cite-btn:hover { border-color: var(--accent); color: var(--accent); }
-.cite-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .bib-preview {
   background: var(--surface-raise-1, #faf3e6);
   border: 1px solid var(--rule);
@@ -1357,7 +1240,6 @@ html[data-nav] main#main > * { animation: enter var(--dur) var(--ease) both; }
   }
   .masthead nav::-webkit-scrollbar { display: none; }
   .masthead nav a { flex-shrink: 0; }
-  .kbd-hint { width: 44px; height: 44px; padding: 0; justify-content: center; flex-shrink: 0; }
   .kbd-hint-text, .kbd-hint kbd { display: none; }
 
   .hero .eyebrow { font-size: 12.5px; margin-bottom: var(--s-2); }
@@ -1365,15 +1247,11 @@ html[data-nav] main#main > * { animation: enter var(--dur) var(--ease) both; }
   .hero-qualifier { font-size: 15px; }
   .hero .lede, .lede { font-size: var(--step-0); }
   .hero .ask { margin-top: var(--s-4); }
-  .ask-box { padding-left: var(--s-4); padding-right: 4px; }
   /* 16px: the smallest size iOS does not zoom on focus */
-  .ask-box input { font-size: var(--step-0); padding: 10px 0; }
-  .ask-btn { padding: 0 16px; height: 44px; min-width: 52px; }
   /* Not needed on a phone: the keyboard hint (no keyboard; its "Try:" is
      the first example anyway) and the "Examples" label (the chips say it). */
   .ask-hint, .examples .label { display: none; }
   .examples { margin-top: var(--s-3); padding-left: 0; gap: var(--s-2); }
-  .example-chip { font-size: 14px; padding: 0 12px; min-height: 44px; display: inline-flex; align-items: center; }
 
   .panel { padding: var(--s-5) var(--s-4); }
   .about-card { padding: var(--s-4); }
@@ -1417,8 +1295,8 @@ html[data-nav] main#main > * { animation: enter var(--dur) var(--ease) both; }
 
 /* Touch screens: every control at least 44px tall (WCAG 2.5.5). */
 @media (pointer: coarse) {
-  .example-chip, .cta, .text-btn, .read-more, .wordmark, .masthead nav a,
-  .foot-links a, .crumb, .lib-switcher select, .filters select {
+  .read-more, .wordmark, .masthead nav a,
+  .foot-links a, .crumb {
     min-height: 44px; display: inline-flex; align-items: center;
   }
   .masthead nav a, .foot-links a { min-width: 44px; justify-content: center; }
@@ -1485,19 +1363,7 @@ main#main { min-height: 100vh; }
   color: var(--ink-strong);
 }
 .lib-summary-zero { margin: var(--s-2) 0 0; color: var(--ink-soft); }
-.lib-summary-toggle {
-  margin-top: var(--s-3);
-  padding: var(--s-2) 0;
-  min-height: 44px;            /* touch target */
-  background: none;
-  border: 0;
-  color: var(--accent);
-  font-family: var(--font-sans);
-  font-size: var(--step--1);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  cursor: pointer;
-}
+.lib-summary-toggle { margin-top: var(--s-3); }
 .lib-summary-panel ul {
   margin: var(--s-2) 0 0;
   padding-left: 1.1em;
@@ -1563,20 +1429,14 @@ main#main { min-height: 100vh; }
 
 /* A dark island in either theme (home hero, share-card previews): the map room. */
 html:not([data-searching]) .field {
-  --paper: #0D2738; --raise-1: #12324A; --raise-2: #173D58; --ink: #EEF4F2; --ink-strong: #FFFFFF;
-  --ink-soft: #C9DAE2; --muted: #B4C9D4; --faint: #9DB4C1; --rule: #25455A; --rule-strong: #4A6B80;
-  --accent: #FFD23F; --accent-ink: #0F2C3F; --fault-text: #FF9F82; --mark-edge: #0D2738;
-  --focus: 0 0 0 2px #0D2738, 0 0 0 4px #FFD23F;
+  --paper: var(--room); --raise-1: var(--room-raise); --raise-2: var(--room-raise-2); --ink: var(--room-ink); --ink-strong: var(--room-ink-strong);
+  --ink-soft: var(--room-ink-soft); --muted: var(--room-muted); --faint: var(--room-faint); --rule: var(--room-rule); --rule-strong: var(--room-rule-strong); --rule-ui: var(--room-rule-ui);
+  --accent: var(--room-accent); --accent-ink: var(--room-accent-ink); --fault-text: var(--room-fault-text); --mark-edge: var(--room);
+  --focus: 0 0 0 2px var(--room), 0 0 0 4px var(--room-accent);
   background: var(--paper); color: var(--ink);
 }
 
 /* The theme switch sits beside the quick-search chip in the masthead. */
-.theme-switch {
-  display: inline-flex; align-items: center; justify-content: center;
-  width: 40px; height: 40px; border-radius: 12px; border: 1px solid var(--rule-strong);
-  color: var(--ink); background: var(--raise-1);
-}
-.theme-switch:hover { border-color: var(--ink); }
 
 /* The highlighter: search matches and the extracted part of a source sentence. */
 mark.hit { background: linear-gradient(transparent 58%, var(--hit) 58%); color: inherit; }

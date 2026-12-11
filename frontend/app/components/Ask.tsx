@@ -380,10 +380,11 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
     <>
       <form className="ask" onSubmit={onSubmit} role="search"
             data-ready={index ? "" : undefined}>
-        <label className="ask-box" htmlFor="ask-input">
+        <label className="ask-box ctl-search ctl-search-sheet" htmlFor="ask-input">
           <SearchIcon className="ask-icon" />
           <input
             id="ask-input"
+            className="ctl-bare"
             ref={inputRef}
             value={q}
             onChange={(e) => setQ(cleanQuery(e.target.value))}

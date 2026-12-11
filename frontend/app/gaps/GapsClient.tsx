@@ -4,6 +4,7 @@ import { useState, type ReactNode } from "react";
 import Link from "next/link";
 import type { GapDoc, LanguagePack } from "../../lib/types";
 import { GapResult } from "../components/ResultCard";
+import { Select } from "../components/Controls";
 
 // The list sits in the reading column; the library summary and the filters
 // sit in the aside (sticky on wide screens, above the list on phones).
@@ -39,21 +40,21 @@ export default function GapsClient({ gaps, lang, aside, after }: {
       <div className="filters">
         <label>
           kind
-          <select value={kind} onChange={(e) => setKind(e.target.value)}>
+          <Select value={kind} onChange={(e) => setKind(e.target.value)}>
             <option value="all">everything</option>
             {kinds.map((k) => (
               <option key={k.id} value={k.id}>{k.name}</option>
             ))}
-          </select>
+          </Select>
         </label>
         <label>
           how sure
-          <select value={strength} onChange={(e) => setStrength(e.target.value)}>
+          <Select value={strength} onChange={(e) => setStrength(e.target.value)}>
             <option value="all">any</option>
             {strengths.map((s) => (
               <option key={s} value={s}>{s}</option>
             ))}
-          </select>
+          </Select>
         </label>
         <span className="count">{shown.length} of {gaps.length}</span>
       </div>
