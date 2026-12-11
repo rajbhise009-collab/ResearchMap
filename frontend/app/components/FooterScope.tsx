@@ -22,7 +22,7 @@ export default function FooterScope({ prefix, suffix, libs }: {
 }) {
   const manifest = useLibraries();
   const chosen = useCurrentLibrary(manifest);
-  const onPage = (usePathname() || "").match(/^\/library\/([^/]+)\//)?.[1];
+  const onPage = (usePathname() || "").toLowerCase().match(/^\/library\/([^/]+)\//)?.[1];
   const pageLib = onPage ? libs.find((l) => l.slug === onPage) : undefined;
   const current = pageLib ?? chosen;
   if (!current) {

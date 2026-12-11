@@ -17,7 +17,9 @@ export interface FooterLibItem { slug: string; name: string; n_papers: number; r
 const COMPACT = new Set(["/about", "/method", "/accuracy", "/privacy", "/terms", "/contact"]);
 
 export default function FooterLibs({ label, intro, items }: { label: string; intro: string; items: FooterLibItem[] }) {
-  const path = (usePathname() || "/").replace(/\/+$/, "") || "/";
+  // Lower-cased: some hosts and local servers answer /About/ with the About page, and the browser then has a different
+  // address from the one the page was built for.
+  const path = (usePathname() || "/").toLowerCase().replace(/\/+$/, "") || "/";
   if (COMPACT.has(path)) {
     return (
       <section className="foot-col foot-sources">
