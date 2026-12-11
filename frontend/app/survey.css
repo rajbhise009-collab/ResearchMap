@@ -692,3 +692,7 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
 .plot-scroll:focus-visible { box-shadow: var(--focus); }
 
 @media (max-width: 380px) { .terrain .regions text { font-size: 27px; } }
+
+/* footer, pages that show no library results: one compact line of library names */
+.foot-libs-compact { display: flex; flex-wrap: wrap; gap: 0 var(--s-5); }
+.foot-libs-compact a { display: inline-flex; align-items: center; min-height: 44px; padding: 0; }
