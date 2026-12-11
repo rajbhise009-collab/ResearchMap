@@ -1,30 +1,33 @@
 "use client";
 // Footer "Currently shown: N papers on <library>. Not a comprehensive …"
-// Follows the active library (via ?lib= or localStorage).
 //
-// The prefix/suffix strings come from the language pack so copy still
-// lives in one place; only the dynamic middle (n_papers + name) is
-// computed here from the live library manifest.
+// What the static HTML says is always true, so nothing flashes the wrong library:
+//  - on a library's own page: THAT library's count and name (known from the address at build time);
+//  - everywhere else: the whole collection ("N papers in M libraries"), because which library is shown there
+//    (a ?lib= or a remembered choice) is only known in the browser.
+// After hydration, away from a library page, the line follows the active library (?lib= or the remembered choice).
+//
+// The prefix/suffix strings come from the language pack; the numbers come from the library list the layout passes
+// in (read from the data files at build time).
 
 import { usePathname } from "next/navigation";
 import { useLibraries, useCurrentLibrary } from "./LibrarySwitcher";
 
-export default function FooterScope({ prefix, suffix, fallback }: {
+export interface FooterLib { slug: string; name: string; n_papers: number }
+
+export default function FooterScope({ prefix, suffix, libs }: {
   prefix: string;
   suffix: string;
-  fallback: string;
+  libs: FooterLib[];
 }) {
-  const libraries = useLibraries();
-  const chosen = useCurrentLibrary(libraries);
-  // On a library's own page the footer is about THAT library, whatever was chosen elsewhere.
+  const manifest = useLibraries();
+  const chosen = useCurrentLibrary(manifest);
   const onPage = (usePathname() || "").match(/^\/library\/([^/]+)\//)?.[1];
-  const current = (onPage && libraries?.libraries.find((l) => l.slug === onPage)) || chosen;
+  const pageLib = onPage ? libs.find((l) => l.slug === onPage) : undefined;
+  const current = pageLib ?? chosen;
   if (!current) {
-    // Pre-hydration or missing manifest → render the server-side fallback
-    // (the hardcoded 113-paper LLM-cal string) so there's no layout jump.
-    return <>{fallback}</>;
+    const total = libs.reduce((n, l) => n + l.n_papers, 0);
+    return <>{`${prefix}: ${total.toLocaleString("en")} papers in ${libs.length} libraries. ${suffix}`}</>;
   }
-  const n = current.n_papers;
-  const name = current.name;
-  return <>{`${prefix}: ${n} papers on ${name.toLowerCase()}. ${suffix}`}</>;
+  return <>{`${prefix}: ${current.n_papers} papers on ${current.name.toLowerCase()}. ${suffix}`}</>;
 }
