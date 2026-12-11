@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getLanguage, getSiteFacts, getLibraries } from "../lib/data";
-import { plain, longDate, getRecords } from "../lib/records";
+import { plain, longDate, getRecords, STATUS } from "../lib/records";
 import { getTerrain } from "../lib/terrainServer";
 import {
   featuredOpen, specimens, limitSpecimen, methodSpecimen, kindCounts, followUpCheck, latestEvents, libraryTiles,
@@ -27,7 +27,7 @@ export const metadata = pageMeta({
   path: "/",
 });
 
-interface Highlight { slot: string; label: string; qid: string; kind: string; library: string; title: string; first_seen: string | null }
+interface Highlight { slot: string; label: string; qid: string; kind: string; library: string; title: string; title_full?: string; first_seen: string | null }
 /** Cards picked by code in rotation (backend/app/api/highlights.py), a new draw each weekly run. */
 function readHighlights(): Highlight[] {
   const f = path.join(process.cwd(), "public", "data", "highlights.json");
@@ -88,6 +88,7 @@ export default function Landing() {
           <ul className="legend" aria-label="Map key">
             <li><Glyph shape="circle" /> Open question</li>
             <li><Glyph shape="diamond" /> Disagreement</li>
+            <li><Glyph shape={STATUS.unchecked.shape} /> {STATUS.unchecked.word}</li>
             <li><Glyph shape="triangle" /> Recurring limit</li>
             <li><Glyph shape="bridge" /> Might transfer</li>
             <li className="legend-note">Each dot is a paper. Nearby papers say similar things.</li>
@@ -204,7 +205,7 @@ export default function Landing() {
             {cards.map((c) => (
               <li key={c.qid} className="highlight-card">
                 <p className="small muted">{c.label} · {libs.find((l) => l.slug === c.library)?.short_name}</p>
-                <p className={c.kind === "open question" ? "lit picked-t" : "picked-t"}><Link href={`/q/${c.qid}/`}>{plain(c.title)}</Link></p>
+                <p className={c.kind === "open question" ? "lit picked-t" : "picked-t"}><Link href={`/q/${c.qid}/`} title={c.title_full}>{plain(c.title)}</Link></p>
                 <p className="small muted">First seen {longDate(c.first_seen)} · record {c.qid}</p>
               </li>
             ))}
@@ -288,9 +289,8 @@ export default function Landing() {
           {events.map((e) => (
             <li key={e.qid + e.date + e.line}>
               <time dateTime={e.date}>{dateShort(e.date)}</time>
-              <p className="status"><Glyph shape={e.status === "open" ? "circle" : e.status === "partly" ? "half" : e.status === "addressed" ? "dot"
-                : e.status === "limit" ? "triangle" : e.status === "real" ? "diamond" : "dash"} /> {e.label}</p>
-              <p className="lit"><Link href={`/q/${e.qid}/`}>{e.title}</Link></p>
+              <p className="status"><Glyph shape={STATUS[e.status].shape} /> {e.label}</p>
+              <p className="lit"><Link href={`/q/${e.qid}/`} title={e.titleFull}>{e.title}</Link></p>
               <p className="small muted">{e.line}</p>
             </li>
           ))}

@@ -5,7 +5,7 @@ import StatusLine from "../components/StatusLine";
 import { Glyph } from "../components/Glyph";
 import { STATUS, type StatusKey } from "../../lib/status";
 
-interface Item { qid: string; kind: string; library: string; title: string; first_seen: string | null;
+interface Item { qid: string; kind: string; library: string; title: string; title_full?: string; first_seen: string | null;
                  statusKey: string; events: number }
 // The kind as a visitor names it (the spec's vocabulary); only open questions are the papers' own words.
 const KIND: Record<string, string> = { "open question": "Open question", disagreement: "Disagreement", limitation: "Recurring limit" };
@@ -54,7 +54,7 @@ export default function QuestionsClient({ items, libs, statuses }: {
               <span className="rl-meta"><StatusLine status={i.statusKey as StatusKey} />
                 {" · "}{KIND[i.kind] ?? i.kind} · {libName.get(i.library) ?? i.library}</span>
               {i.kind === "open question" && <span className="rl-meta">Future-work item, as extracted</span>}
-              <Link className={i.kind === "open question" ? "rl-title" : "rl-title rl-ours"} href={`/q/${i.qid}/`}>{i.title}</Link>
+              <Link className={i.kind === "open question" ? "rl-title" : "rl-title rl-ours"} href={`/q/${i.qid}/`} title={i.title_full}>{i.title}</Link>
               <span className="rl-meta">Record {i.qid} · first seen {i.first_seen ?? "unknown"} · {i.events} event{i.events === 1 ? "" : "s"}</span>
             </li>
           ))}

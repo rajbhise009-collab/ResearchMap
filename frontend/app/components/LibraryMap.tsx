@@ -2,7 +2,7 @@ import Link from "next/link";
 import { getLibraries, getSiteFacts } from "../../lib/data";
 import { getTerrain } from "../../lib/terrainServer";
 import { latestEvents, libraryTiles, plural } from "../../lib/survey";
-import { longDate } from "../../lib/records";
+import { getRecords, longDate, statusOf, STATUS } from "../../lib/records";
 import Terrain, { MarkList } from "./Terrain";
 import MapExplorer from "./MapExplorer";
 import { Glyph } from "./Glyph";
@@ -17,9 +17,12 @@ export default function LibraryMap({ slug }: { slug: string }) {
   const fact = getSiteFacts().libraries.find((f) => f.slug === slug);
   if (!lib || !tile) return null;
   const events = latestEvents(3, slug);
+  // flagged by code, nobody has checked them by hand: their own toggle and count, never folded into the real ones
+  const unchecked = getRecords().filter((r) => r.library === slug && r.status === "listed" && statusOf(r) === "unchecked").length;
   const toggles = [
     { id: "open", n: tile.open, label: "Open", shape: "circle" as const },
     { id: "dis", n: tile.real, label: "Disagreements", shape: "diamond" as const },
+    { id: "unchecked", n: unchecked, label: STATUS.unchecked.word, shape: STATUS.unchecked.shape },
     { id: "limit", n: tile.limits, label: "Recurring", shape: "triangle" as const },
     { id: "bridge", n: tile.methods, label: "Might transfer", shape: "bridge" as const },
   ].filter((t) => t.n > 0);
@@ -73,6 +76,7 @@ export default function LibraryMap({ slug }: { slug: string }) {
             <h2>Marks in this library</h2>
             <ul className="mark-counts">
               <li><span className="status"><Glyph shape="diamond" /> Disagreement: real</span><span className="tnum">{tile.real}</span></li>
+              {unchecked > 0 && <li><span className="status"><Glyph shape={STATUS.unchecked.shape} /> {STATUS.unchecked.word}</span><span className="tnum">{unchecked}</span></li>}
               <li><span className="status"><Glyph shape="circle" /> Open question</span><span className="tnum">{tile.open}</span></li>
               <li><span className="status"><Glyph shape="triangle" /> Recurring limit</span><span className="tnum">{tile.limits}</span></li>
               <li><span className="status"><Glyph shape="bridge" /> Method that might transfer</span><span className="tnum">{tile.methods}</span></li>
@@ -84,7 +88,7 @@ export default function LibraryMap({ slug }: { slug: string }) {
               <ol className="changed-list">
                 {events.map((e) => (
                   <li key={e.qid + e.date + e.line}><time dateTime={e.date}>{longDate(e.date)}</time>
-                    <Link href={`/q/${e.qid}/`}>{e.label}: {e.title}</Link></li>
+                    <Link href={`/q/${e.qid}/`} title={e.titleFull}>{e.label}: {e.title}</Link></li>
                 ))}
               </ol>
             </div>

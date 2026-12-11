@@ -58,7 +58,7 @@ interface OpportunityLike {
   schema_version?: string;
   relationship_ids?: string[];
   consumer: {
-    headline: string; headline_is_quoted?: boolean;
+    headline: string; headline_full?: string; headline_is_quoted?: boolean;
     kind: string; kind_id?: string; kind_short?: string; kind_long?: string;
     strength: string; strength_meaning?: string; why: string;
     caveats?: Array<{ code: string; label?: string; text?: string }>;
@@ -189,6 +189,7 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
           <h1 className={c.headline_is_quoted ? "quoted" : undefined}>
             {plain(c.headline)}
           </h1>
+          {c.headline_full && <p className="small muted title-full">Full title: {plain(c.headline_full)}</p>}
           {c.kind_short && <p className="subtitle">{c.kind_short}.</p>}
           <p className="small"><CopyLink path={`/gap/${slug}/`} /></p>
           {c.verdict_label && (

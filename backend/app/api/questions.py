@@ -76,6 +76,12 @@ def anchor_of(lib: str, card: dict) -> str | None:
     return None
 
 
+def _full_title(consumer: dict) -> dict:
+    """`title_full` (the whole title) only where the short one was cut."""
+    f = consumer.get("headline_full")
+    return {"title_full": f} if f and f != consumer.get("headline") else {}
+
+
 def _papers(card: dict) -> list[str]:
     ids = set(card.get("supporting_paper_ids") or [])
     ids |= {x for x in (card.get("a_paper_id"), card.get("b_paper_id")) if x}
@@ -108,6 +114,7 @@ def snapshot_state(read) -> dict[str, dict]:
                 continue
             out[a] = {"library": slug, "kind": KINDS[it["gap_type"]], "slug": it["slug"],
                       "title": (card.get("consumer") or it.get("consumer") or {}).get("headline") or card.get("title"),
+                      **_full_title(card.get("consumer") or it.get("consumer") or {}),
                       "papers": _papers(card), "verdict": _verdict(card) if it["gap_type"] == "disagreement" else None}
     return out
 
@@ -278,6 +285,7 @@ def update(*, d: Path | None = None, today: str | None = None, backfill_from_git
                 if a and a not in cur:
                     retired[a] = {"library": slug, "kind": KINDS[c["gap_type"]], "slug": f.stem,
                                   "title": (c.get("consumer") or {}).get("headline") or c.get("title"),
+                                  **_full_title(c.get("consumer") or {}),
                                   "papers": _papers(c), "verdict": _verdict(c), "listed": False}
     new_events: list[dict] = []
     if backfill_from_git and not hist:
@@ -380,6 +388,7 @@ def write_snapshot(reg: dict, hist: list[dict]) -> None:
         # results that left before pages were kept (2026-12-07) have no page; the record stands in
         has_page = bool(page and page.exists())
         doc = {"qid": r["qid"], "kind": s["kind"], "library": s["library"], "title": s["title"],
+               **({"title_full": s["title_full"]} if s.get("title_full") else {}),
                "result_slug": s["slug"], "result_path": f"/gap/{s['slug']}/" if has_page else None,
                "status": status,
                "verdict": s.get("verdict"), "first_seen": r.get("first_seen"), "paper_ids": s["papers"],
@@ -389,8 +398,8 @@ def write_snapshot(reg: dict, hist: list[dict]) -> None:
                "related_note": "Possibly related, proposed by code from shared papers or similar wording. "
                                "Records are never merged automatically."}
         (qd / f"{r['qid']}.json").write_text(json.dumps(doc, ensure_ascii=False))
-        index.append({k: doc[k] for k in ("qid", "kind", "library", "title", "status", "verdict", "first_seen",
-                                          "result_path")} | {"events": len(events)})
+        index.append({k: doc[k] for k in ("qid", "kind", "library", "title", "title_full", "status", "verdict",
+                                          "first_seen", "result_path") if k in doc} | {"events": len(events)})
     (qd / "index.json").write_text(json.dumps({"note": "Question records v1", "items": index}, ensure_ascii=False))
     # by result slug, so a result page can link to its record
     (qd / "by-result.json").write_text(json.dumps({d["result_path"]: d["qid"] for d in index if d["result_path"]},

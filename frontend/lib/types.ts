@@ -6,6 +6,8 @@ export interface PlainCaveat { code: string; label: string; text: string; }
 
 export interface ConsumerCard {
   headline: string;
+  /** the whole title, only where `headline` was cut at a word boundary (shown on hover and on the record page) */
+  headline_full?: string;
   headline_is_quoted: boolean;
   kind: string;
   kind_id: string;

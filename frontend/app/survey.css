@@ -394,7 +394,9 @@ html[data-searching] .hero-map { display: none; }
 .tg-label { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border: 1px solid var(--rule-strong); border-radius: 999px; background: var(--raise-1); cursor: pointer; font-weight: 500; font-size: 0.9375rem; }
 .tg:not(:checked) + .tg-label, .tg:not(:checked) ~ .lmap-toolbar .tg-label { }
 .lmap-main:has(#tg-open:not(:checked)) .mark-open, .lmap-main:has(#tg-dis:not(:checked)) .mark-disagreement,
+.lmap-main:has(#tg-unchecked:not(:checked)) .mark-unchecked,
 .lmap-main:has(#tg-limit:not(:checked)) .mark-limit, .lmap-main:has(#tg-bridge:not(:checked)) .mark-bridge { display: none; }
+.lmap-main:has(#tg-unchecked:not(:checked)) label[for="tg-unchecked"],
 .lmap-main:has(#tg-open:not(:checked)) label[for="tg-open"], .lmap-main:has(#tg-dis:not(:checked)) label[for="tg-dis"],
 .lmap-main:has(#tg-limit:not(:checked)) label[for="tg-limit"], .lmap-main:has(#tg-bridge:not(:checked)) label[for="tg-bridge"] { opacity: .55; text-decoration: line-through; }
 .tg:focus-visible ~ .lmap-toolbar { outline: none; }
@@ -473,12 +475,12 @@ section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; letter-spac
 .what-it-does { max-width: 1280px; margin: 40px auto 0; padding: 0 var(--gutter); color: var(--muted); font-size: 0.9375rem; line-height: 1.5; }
 .what-it-does::before { content: ""; display: block; max-width: 44rem; }
 .ask-box input { min-width: 0; text-overflow: ellipsis; }
-@media (max-width: 480px) { .ask-box input { font-size: 0.9375rem; } .ask-btn, .ask-box button[type="submit"] { padding: 0 14px; } }
+@media (max-width: 480px) { .ask-box input { font-size: 1rem; } .ask-btn, .ask-box button[type="submit"] { padding: 0 14px; } }
 
 /* keyboard focus for the radio and checkbox switchers (the inputs are visually hidden) */
 #k-dis:focus-visible ~ .kind-list label[for="k-dis"], #k-open:focus-visible ~ .kind-list label[for="k-open"],
 #k-lim:focus-visible ~ .kind-list label[for="k-lim"], #k-met:focus-visible ~ .kind-list label[for="k-met"] { box-shadow: var(--focus); }
-#tg-open:focus-visible ~ .lmap-toolbar label[for="tg-open"], #tg-dis:focus-visible ~ .lmap-toolbar label[for="tg-dis"],
+#tg-unchecked:focus-visible ~ .lmap-toolbar label[for="tg-unchecked"], #tg-open:focus-visible ~ .lmap-toolbar label[for="tg-open"], #tg-dis:focus-visible ~ .lmap-toolbar label[for="tg-dis"],
 #tg-limit:focus-visible ~ .lmap-toolbar label[for="tg-limit"], #tg-bridge:focus-visible ~ .lmap-toolbar label[for="tg-bridge"] { box-shadow: var(--focus); }
 .hero-pill:focus-visible, .res-pill:focus-visible, .theme-switch:focus-visible { box-shadow: var(--focus); outline: none; }
 
@@ -654,3 +656,38 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
 .trail .small { margin: 0; }
 .trail a { text-underline-offset: 3px; }
 @media (max-width: 900px) { .trail { padding: 4px 18px; } }
+.rec-title-full { margin: -12px 0 20px; max-width: 62ch; }
+.title-full { margin: 4px 0 12px; max-width: 70ch; }
+
+/* ---- mobile pass (tools/qa/mobile_checks.py) ---- */
+/* iOS zooms the page when a field under 16 px is focused: the filter selects and the questions filter inherited 13.76 px */
+@media (max-width: 900px) { html .filters select, html .filters input { font-size: 16px; } }
+/* A sticky two-row header was 241 px, 36% of an iPhone SE screen, and 57% at 200% text: on phones and in landscape it scrolls away
+   with the page (the em unit grows with the visitor's text-size setting, so it also applies at large text). The action bar is
+   bounded for the same reason. */
+@media (max-width: 620px), (max-height: 40em) { html .masthead { position: static; } }
+@media (max-width: 900px) { .rec-actions { max-height: 40vh; overflow-y: auto; } }
+@media (max-height: 40em) { html .rec-actions { position: static; } }
+/* the bars pinned to the bottom keep clear of the home indicator (non-zero only with viewport-fit=cover) */
+.toaster { bottom: calc(24px + env(safe-area-inset-bottom)); }
+@media (max-width: 900px) { .toaster { bottom: calc(88px + env(safe-area-inset-bottom)); } }
+@media (max-width: 900px) { .rec-actions { padding-bottom: calc(10px + env(safe-area-inset-bottom)); } }
+/* touch screens have no keyboard shortcut to advertise: the search button is the same 44 px icon as on phones; the theme switch
+   was squeezed to 20 px wide in landscape (844x390) when the header row was full */
+@media (hover: none) { .kbd-hint-text, .kbd-hint kbd { display: none; } .kbd-hint { width: 44px; height: 44px; padding: 0; justify-content: center; } }
+.theme-switch, .kbd-hint { flex-shrink: 0; }
+/* the library select on the home page inherited 13.76 px; running text on phones is 16 px (the intro lines, section ledes, the lists) */
+@media (max-width: 900px) { html .lib-switcher select { font-size: 16px; } }
+@media (max-width: 900px) {
+  html .block-lede, html .hero-tagline, html .hero-example, html .what-it-does, html .trust-line, html .timeline, html .changed-list, html .mark-list { font-size: 1rem; }
+}
+
+/* map and chart labels keep a readable size on a phone: the SVG scales its text down with the picture */
+@media (max-width: 600px) {
+  .terrain .regions text { font-size: 24px; }
+  .plot-scroll { overflow-x: auto; }
+  .plot-scroll .auc-plot { min-width: 560px; }
+}
+.plot-scroll:focus-visible { box-shadow: var(--focus); }
+
+@media (max-width: 380px) { .terrain .regions text { font-size: 27px; } }

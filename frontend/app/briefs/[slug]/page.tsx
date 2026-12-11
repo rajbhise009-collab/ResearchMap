@@ -68,7 +68,7 @@ export default function BriefPage({ params }: { params: { slug: string } }) {
                       : k === "method_transfer" ? <span className="status"><Glyph shape="bridge" /><span>Method that might transfer</span></span> : null}
                     {k === "unfollowed_future_work" && <span className="small muted"> Future-work item, as extracted</span>}
                   </p>
-                  <Link className={k === "unfollowed_future_work" ? "lit lit-md" : "brief-headline"} href={`/gap/${r.slug}/${lib}`}>{r.headline}</Link>
+                  <Link className={k === "unfollowed_future_work" ? "lit lit-md" : "brief-headline"} href={`/gap/${r.slug}/${lib}`} title={r.headline_full}>{r.headline}</Link>
                   {r.papers.length > 0 && (
                     <span className="small"> · papers: {r.papers.map((w, j) => (
                       <span key={w}>{j ? ", " : ""}<Link href={`/paper/${w}/`}>{w}</Link></span>))}</span>

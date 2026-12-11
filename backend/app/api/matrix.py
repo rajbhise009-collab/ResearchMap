@@ -80,7 +80,8 @@ def build(lib_dir: Path, slug: str) -> dict:
         if card.get("status_change"):
             continue
         c = card.get("consumer") or {}
-        findings.append({"slug": it["slug"], "headline": c.get("headline"), "kind_id": c.get("kind_id")})
+        findings.append({"slug": it["slug"], "headline": c.get("headline"), "kind_id": c.get("kind_id"),
+                         **({"headline_full": c["headline_full"]} if c.get("headline_full") else {})})
         for w, mark in cells_for(card, partials).items():
             if w in papers:
                 cells.append({"wid": w, "finding": it["slug"], "mark": mark})

@@ -30,7 +30,7 @@ export function GapResult({ gap, readMore }: { gap: GapDoc; readMore: string }) 
       </div>
 
       <h3>
-        <Link href={href} className={c.headline_is_quoted ? "quoted" : undefined}>
+        <Link href={href} className={c.headline_is_quoted ? "quoted" : undefined} title={c.headline_full}>
           {c.headline}
         </Link>
       </h3>

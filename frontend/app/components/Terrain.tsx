@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import type { TerrainData, TerrainMark } from "../../lib/terrain";
-import { Glyph } from "./Glyph";
+import { Glyph, type GlyphShape } from "./Glyph";
+import { STATUS, type StatusKey } from "../../lib/status";
 
 /** Zigzag between two points: the fault line of a disagreement (deterministic, no randomness). */
 function fault(a: number[], b: number[]): string {
@@ -20,9 +21,27 @@ const WORD: Record<TerrainMark["kind"], string> = {
   open: "Open question", disagreement: "Disagreement", limit: "Recurring limit", bridge: "Method that might transfer",
 };
 
+/** A disagreement is drawn and worded by its STATUS (lib/status.ts), never by its kind: real = filled diamond,
+ *  set aside = hollow diamond, not yet checked = dashed circle. Anything that is not known to be real or set aside
+ *  counts as not yet checked. */
+export function disagreementStatus(m: Pick<TerrainMark, "status">): "real" | "set-aside" | "unchecked" {
+  return m.status === "real" || m.status === "set-aside" ? m.status : "unchecked";
+}
+const DIS_WORD = { real: "Disagreement", "set-aside": "Disagreement, set aside", unchecked: "Disagreement, not yet checked" } as const;
+/** The words a mark is announced with: tooltip, aria-label and the plain list. */
+export function markWord(m: TerrainMark): string {
+  return m.kind === "disagreement" ? DIS_WORD[disagreementStatus(m)] : WORD[m.kind];
+}
+/** The shape of a mark in the plain list and the key: status decides for disagreements. */
+export function markShape(m: TerrainMark): GlyphShape {
+  if (m.kind === "disagreement") return STATUS[disagreementStatus(m) as StatusKey].shape;
+  return { open: "circle", limit: "triangle", bridge: "bridge", disagreement: "diamond" }[m.kind] as GlyphShape;
+}
+
 function Mark({ m, featured }: { m: TerrainMark; featured: boolean }) {
   const [a, b] = [m.pts[0], m.pts[1]];
-  const label = `${m.kind === "disagreement" && m.status === "set-aside" ? "Disagreement, set aside" : WORD[m.kind]}: ${m.title}`;
+  const label = `${markWord(m)}: ${m.title_full ?? m.title}`;
+  const dis = m.kind === "disagreement" ? disagreementStatus(m) : null;
   let glyph;
   if (m.kind === "open") {
     glyph = (
@@ -33,14 +52,25 @@ function Mark({ m, featured }: { m: TerrainMark; featured: boolean }) {
     );
   } else if (m.kind === "limit") {
     glyph = <path d="M0 -6.5 6.5 5 -6.5 5Z" transform={`translate(${a[0]} ${a[1]})`} fill="var(--ridge)" stroke="var(--mark-edge)" strokeWidth="1.5" strokeLinejoin="round" />;
-  } else if (m.kind === "disagreement" && b) {
-    const real = m.status === "real";
+  } else if (dis === "unchecked") {
+    const b2 = b ?? a;
+    // not yet checked by hand: two dashed circles joined by a dashed line (no fault zigzag)
     glyph = (
       <g>
-        <path d={fault(a, b)} fill="none" stroke={real ? "var(--fault)" : "var(--muted)"} strokeWidth={real ? 2.4 : 1.4}
+        <path d={`M${a[0]} ${a[1]}L${b2[0]} ${b2[1]}`} fill="none" stroke="var(--ink)" strokeWidth="1.6" strokeDasharray="3 3" data-shape="dash-line" />
+        {[a, b2].map((p, i) => (
+          <circle key={i} cx={p[0]} cy={p[1]} r="6.5" fill="var(--paper)" stroke="var(--ink)" strokeWidth="1.8" strokeDasharray="3 3" data-shape="circle-dash" />
+        ))}
+      </g>
+    );
+  } else if (dis) {
+    const real = dis === "real", b2 = b ?? a;
+    glyph = (
+      <g>
+        <path d={fault(a, b2)} fill="none" stroke={real ? "var(--fault)" : "var(--muted)"} strokeWidth={real ? 2.4 : 1.4}
               strokeDasharray={real ? undefined : "3 3"} strokeLinejoin="round" />
-        {[a, b].map((p, i) => (
-          <path key={i} d="M0 -6.5 6.5 0 0 6.5 -6.5 0Z" transform={`translate(${p[0]} ${p[1]})`}
+        {[a, b2].map((p, i) => (
+          <path key={i} d="M0 -6.5 6.5 0 0 6.5 -6.5 0Z" transform={`translate(${p[0]} ${p[1]})`} data-shape={real ? "diamond" : "diamond-open"}
                 fill={real ? "var(--fault)" : "var(--paper)"} stroke={real ? "var(--mark-edge)" : "var(--ink)"}
                 strokeWidth="1.5" strokeLinejoin="round" />
         ))}
@@ -57,7 +87,9 @@ function Mark({ m, featured }: { m: TerrainMark; featured: boolean }) {
   } else {
     glyph = <circle cx={a[0]} cy={a[1]} r="4" fill="var(--ink)" />;
   }
-  return <a href={m.href} aria-label={label} className={`mark mark-${m.kind}`} data-mark={m.id}><title>{label}</title>{glyph}</a>;
+  // a not-yet-checked disagreement has its own class so the map's "Not yet checked" toggle can hide it on its own
+  const cls = dis === "unchecked" ? "mark-unchecked" : `mark-${m.kind}`;
+  return <a href={m.href} aria-label={label} className={`mark ${cls}`} data-mark={m.id} data-status={dis ?? m.status}><title>{label}</title>{glyph}</a>;
 }
 
 /** The map: contours, one dot per paper, region labels, and every mark as a real link.
@@ -97,12 +129,11 @@ export default function Terrain({ data, featured, animate = false, crop = false,
 /** The same marks as a plain list, for screen readers, phones and keyboards. Each row is linked to its mark on the map
  *  (hover and focus highlight both; see MapExplorer). */
 export function MarkList({ data, limit = 12 }: { data: TerrainData; limit?: number }) {
-  const shape: Record<TerrainMark["kind"], "circle" | "diamond" | "triangle" | "bridge"> = { open: "circle", disagreement: "diamond", limit: "triangle", bridge: "bridge" };
   return (
     <ul className="mark-list">
       {data.marks.slice(0, limit).map((m) => (
         <li key={m.id} data-mark={m.id}>
-          <a href={m.href} data-mark={m.id}><Glyph shape={shape[m.kind]} /><span><span className="sr-only">{WORD[m.kind]}: </span>{m.title}</span></a>
+          <a href={m.href} data-mark={m.id}><Glyph shape={markShape(m)} /><span title={m.title_full}><span className="sr-only">{markWord(m)}: </span>{m.title}</span></a>
         </li>
       ))}
     </ul>

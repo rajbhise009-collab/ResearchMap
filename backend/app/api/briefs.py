@@ -73,7 +73,8 @@ def build(sample: dict) -> dict:
             continue
         pids = _paper_ids(card)
         results.append({"slug": it["slug"], "kind_id": c.get("kind_id"), "kind": c.get("kind"),
-                        "headline": c.get("headline"), "strength": c.get("strength"), "papers": pids})
+                        "headline": c.get("headline"), "strength": c.get("strength"), "papers": pids,
+                        **({"headline_full": c["headline_full"]} if c.get("headline_full") else {})})
         paper_ids += pids
     results.sort(key=lambda r: KIND_ORDER.index(r["kind_id"]) if r["kind_id"] in KIND_ORDER else 9)
     papers_all = {p["wid"]: p for p in json.loads((d / "papers.json").read_text())["items"]}

@@ -140,7 +140,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                       <FooterScope
                         prefix={lang.ui.footer_scope_prefix ?? "Currently shown"}
                         suffix={lang.ui.footer_scope_suffix ?? "Not a comprehensive research tool."}
-                        fallback={lang.ui.footer_scope}
+                        libs={lang.libraries_note.items.map((l) => ({ slug: l.slug, name: l.name, n_papers: l.n_papers }))}
                       />
                     </p>
                   </div>
