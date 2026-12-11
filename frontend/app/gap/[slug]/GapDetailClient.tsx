@@ -90,7 +90,7 @@ interface OpportunityLike {
 }
 
 export type { OpportunityLike };
-export default function GapDetailClient({ slug, lang, owners, initial, face, trail, trailCount, serverLib }: {
+export default function GapDetailClient({ slug, lang, owners, initial, face, trail, trailCount, serverLib, recordStatus }: {
   slug: string;
   lang: LanguagePack;
   owners: string[];
@@ -100,6 +100,8 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
   trail?: ReactNode;
   trailCount?: number;
   serverLib?: string;
+  /** The question record's status (built on the server from its history), which wins over the kind-and-verdict guess. */
+  recordStatus?: ReactNode;
 }) {
   const res = useLibraryData<OpportunityLike>(`opportunity/${slug}.json`, owners, initial);
 
@@ -174,9 +176,9 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
         )}
         <header className="detail-head">
           <div className="result-head">
-            {status ? <StatusLine status={status} />
+            {recordStatus ?? (status ? <StatusLine status={status} />
               : c.kind_id === "method_transfer" ? <span className="status"><Glyph shape="bridge" /><span>Method that might transfer</span></span>
-              : <span>{c.kind}</span>}
+              : <span>{c.kind}</span>)}
             {(status || c.kind_id === "method_transfer") && <span className="sr-only">{c.kind}</span>}
             <span className="sep" aria-hidden>·</span>
             <Strength label={c.strength} />

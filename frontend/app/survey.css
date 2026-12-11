@@ -619,7 +619,7 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
 .detail-head .subtitle a { color: var(--muted); }
 .result-head .status, .result-head { align-items: center; }
 /* the strip above a result page: its record, with the same status words as everywhere else */
-.rec-strip { max-width: 1280px; margin: 0 auto; padding: 8px var(--gutter) 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.rec-strip { margin: 0; padding: 0 0 4px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
 .rec-strip a { text-underline-offset: 3px; }
 /* the literature in STIX: claims, limits, future-work lines, abstracts, paper titles in lists */
 .quote-list li, .evidence-item blockquote { font-family: var(--font-lit); font-style: normal; font-size: 1.125rem; line-height: 1.45; color: var(--ink); }

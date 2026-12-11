@@ -78,9 +78,8 @@ export default function GapDetail({ params }: { params: { slug: string } }) {
     <>
       {qrec && (
         <p className="record-link rec-strip">
-          <StatusLine status={statusOf(qrec, qrec.history)} />{" "}
-          <span><Link href={`/q/${qrec.qid}/`}>Question record {qrec.qid}</Link>: first seen {longDate(qrec.first_seen)},{" "}
-            {qrec.history.length} dated event{qrec.history.length === 1 ? "" : "s"} in its history.</span>
+          <Link href={`/q/${qrec.qid}/`}>Question record {qrec.qid}</Link>: first seen {longDate(qrec.first_seen)},{" "}
+          {qrec.history.length} dated event{qrec.history.length === 1 ? "" : "s"} in its history.
         </p>
       )}
       {retraction && <ResultRetractionFlag flag={retraction} />}
@@ -88,6 +87,7 @@ export default function GapDetail({ params }: { params: { slug: string } }) {
       <GapDetailClient slug={params.slug} lang={getLanguage()}
                        owners={ownersOf("opportunity", params.slug)}
                        initial={lib ? { data: rec as unknown as OpportunityLike, library: lib } : null}
+                       recordStatus={qrec ? <StatusLine status={statusOf(qrec, qrec.history)} /> : null}
                        face={face} trail={trail} trailCount={items.length} serverLib={lib?.slug} />
     </>
   );
