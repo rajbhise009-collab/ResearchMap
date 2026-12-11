@@ -20,34 +20,34 @@
      Tokens keep their older names so every rule keeps working; the Survey
      names (--chart, --sheet, --prussian, --field, --contour, --flag,
      --fault, --ridge, --bridge) are aliases further down. */
-  --paper: #EDF1EE;         /* survey paper: the page */
-  --raise-1: #FBFCFA;       /* sheet: raised panels, cards, the query box */
+  --paper: #F6F8F9;         /* survey paper: the page */
+  --raise-1: #FFFFFF;       /* sheet: raised panels, cards, the query box */
   --raise-2: #FFFFFF;       /* highest surface (dialogs, popovers) */
-  --ink: #0F2C3F;           /* Prussian ink: body text */
-  --ink-strong: #0A2030;    /* headings */
-  --ink-soft: #2A4659;      /* secondary text */
-  --muted: #4D6676;         /* meta */
-  --faint: #5A7282;         /* placeholders, disabled (4.5:1 on the page) */
-  --rule: #D3DCD9;          /* hairline dividers */
-  --rule-strong: #A9BABD;   /* stronger dividers */
-  --rule-ui: #A9BABD;       /* the hairline round a control (3:1 where a theme asks for it) */
+  --ink: #0E1B25;           /* Prussian ink: body text */
+  --ink-strong: #050E15;    /* headings */
+  --ink-soft: #2B3C49;      /* secondary text */
+  --muted: #4C5E6B;         /* meta */
+  --faint: #59697A;         /* placeholders, disabled (4.5:1 on the page) */
+  --rule: #E0E6EA;          /* hairline dividers */
+  --rule-strong: #C3CDD4;   /* stronger dividers */
+  --rule-ui: #7A8A97;       /* the hairline round a control (3:1 where a theme asks for it) */
 
-  --accent: #0F2C3F;        /* the one interactive colour in light: ink */
+  --accent: #1B5C7C;        /* the one interactive colour in light: ink */
   --accent-ink: #FFFFFF;
-  --accent-soft: #DCE6E5;
-  --accent-hover: #0A2030;
+  --accent-soft: #E5EEF3;
+  --accent-hover: #124760;
 
   /* The single primary action on a view: flag yellow, Prussian label. */
-  --primary: #FFD23F;
-  --primary-ink: #0F2C3F;
-  --primary-hover: #F2C21D;
+  --primary: #1B5C7C;
+  --primary-ink: #FFFFFF;
+  --primary-hover: #124760;
 
-  --note: #5E4A06;          /* caveat text (7.8:1 on the note surface) */
-  --note-bg: #FFF4CC;       /* caveat surface */
-  --note-rule: #D8BE63;
-  --note-icon: #7D610A;
-  --note-ink: #5E4A06;
-  --surface-raise-1: #F4F7F5;
+  --note: #5C4509;          /* caveat text (7.8:1 on the note surface) */
+  --note-bg: #F9F1D6;       /* caveat surface */
+  --note-rule: #D1B966;
+  --note-icon: #8C6914;
+  --note-ink: #5C4509;
+  --surface-raise-1: #F0F4F6;
 
   /* Marks: each colour means exactly one kind of mark and never carries
      text. In the light theme every glyph gets an ink outline (--mark-edge)
@@ -57,42 +57,42 @@
   --fault-text: #A93514;    /* text version of the fault colour (5.7:1) */
   --ridge: #C9B8FF;
   --bridge: #3CC6B4;
-  --contour: #8FB3C7;
-  --mark-edge: #0F2C3F;
-  --hit: #FFE58A;           /* the highlighter marker */
+  --contour: #B4C4CF;
+  --mark-edge: #0E1B25;
+  --hit: #D6E6F0;           /* the highlighter marker */
   /* Not marks: a mark colour means one kind of mark and nothing else, so these other jobs have tokens of their own
      (the values start equal to the colours they borrowed; a palette is free to move them). */
-  --live: #3CC6B4;          /* the "live" dot */
-  --warn: #A93514;          /* a warning toast */
+  --live: #1B5C7C;          /* the "live" dot */
+  --warn: #6E4F12;          /* a warning toast */
   --warn-ink: #FFFFFF;
-  --mark-glow: #FFD23F;     /* the halo round the selected mark */
+  --mark-glow: #0E1B25;     /* the halo round the selected mark */
 
   /* The map room: a dark island in both themes (the home hero, the footer, share cards).
      Its values are tokens so a palette change is a change here and in the blocks above, nothing else. */
-  --room: #0D2738;
-  --room-deep: #0A2030;       /* the gap in the focus ring inside the footer */
-  --room-raise: #12324A;
-  --room-raise-2: #173D58;
-  --room-ink: #EEF4F2;
+  --room: #0B1620;
+  --room-deep: #070F16;       /* the gap in the focus ring inside the footer */
+  --room-raise: #122230;
+  --room-raise-2: #192E3F;
+  --room-ink: #E8EEF2;
   --room-ink-strong: #FFFFFF;
-  --room-ink-soft: #C9DAE2;
-  --room-muted: #B4C9D4;
-  --room-faint: #9DB4C1;
-  --room-rule: #25455A;
-  --room-rule-strong: #4A6B80;
-  --room-rule-ui: #4A6B80;
-  --room-accent: #FFD23F;
-  --room-accent-ink: #0F2C3F;
+  --room-ink-soft: #C0CDD6;
+  --room-muted: #A2B4C0;
+  --room-faint: #8DA1AF;
+  --room-rule: #213648;
+  --room-rule-strong: #3F5B73;
+  --room-rule-ui: #5F7F98;
+  --room-accent: #8CC3E0;
+  --room-accent-ink: #08141C;
   --room-fault-text: #FF9F82;
-  --room-contour: #8FB3C7;
-  --room-pill-on: #EEF4F2;      /* the selected pill inside the room */
-  --room-pill-on-ink: #0F2C3F;
-  --room-pill-on-muted: #3A5A6D;
+  --room-contour: #7C9CB3;
+  --room-pill-on: #E8EEF2;      /* the selected pill inside the room */
+  --room-pill-on-ink: #0E1B25;
+  --room-pill-on-muted: #3E5262;
   /* The query box is a light sheet inside the room (and on paper). */
-  --query-bg: #FBFCFA;
-  --query-ink: #0F2C3F;
-  --query-muted: #4D6676;
-  --query-faint: #5A7282;
+  --query-bg: #FFFFFF;
+  --query-ink: #0E1B25;
+  --query-muted: #4C5E6B;
+  --query-faint: #59697A;
 
   /* Aliases: older rules used these names without a definition, so their
      colours silently fell back. They now resolve inside the palette. */
@@ -101,12 +101,9 @@
   --bg-elev: var(--raise-1);
   --bg-sub: transparent;
 
-  --shadow-1: 0 1px 2px rgba(15, 44, 63, 0.05),
-              0 1px 3px rgba(15, 44, 63, 0.04);
-  --shadow-2: 0 2px 8px rgba(15, 44, 63, 0.07),
-              0 1px 3px rgba(15, 44, 63, 0.05);
-  --shadow-3: 0 12px 32px rgba(15, 44, 63, 0.10),
-              0 4px 12px rgba(15, 44, 63, 0.06);
+  --shadow-1: 0 1px 1px rgba(14, 27, 37, 0.04);
+  --shadow-2: 0 1px 3px rgba(14, 27, 37, 0.06), 0 1px 2px rgba(14, 27, 37, 0.04);
+  --shadow-3: 0 8px 24px rgba(14, 27, 37, 0.08), 0 2px 6px rgba(14, 27, 37, 0.05);
 
   /* Two-tone ring: a page-coloured gap, then the accent. Visible on every
      surface in both themes (the old 28% glow was hard to see on cards). */
@@ -159,10 +156,10 @@
   --wide: 80rem;             /* container: 1280 px, the same edge as the header, hero and sections */
   --gutter: 2rem;            /* page side padding (3rem from 1100 px up: content starts at 128 px on a 1440 px screen) */
   --col-gap: clamp(2.5rem, 5vw, 5rem);
-  --band: #0F2C3F;           /* footer band: Prussian */
-  --radius-sm: 4px;
-  --radius: 8px;
-  --radius-lg: 14px;
+  --band: #0E1B25;           /* footer band: Prussian */
+  --radius-sm: 3px;
+  --radius: 6px;
+  --radius-lg: 10px;
 
   /* --- Motion --------------------------------------------------------- */
   --dur-fast: 150ms;
@@ -175,7 +172,7 @@
    palette (the map-room islands, the home header) re-derives them here. */
 :root, .field, .foot, .masthead {
   --ctl-h: 44px;                                            /* the touch target; fields are 16 px text */
-  --ctl-radius: var(--radius);
+  --ctl-radius: 6px;
   --ctl-fill: var(--raise-1);                               /* fill of a resting control */
   --ctl-fill-hover: var(--raise-2);
   --ctl-border: var(--rule-ui);                             /* hairline */
@@ -195,96 +192,94 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) { color-scheme: dark; }
   :root:not([data-theme="light"]) {
-    --paper: #0D2738;         /* map room */
-    --raise-1: #12324A;
-    --raise-2: #173D58;
-    --ink: #EEF4F2;
+    --paper: #0B1218;         /* map room */
+    --raise-1: #111B23;
+    --raise-2: #17242E;
+    --ink: #E8EEF2;
     --ink-strong: #FFFFFF;
-    --ink-soft: #B4C9D4;
-    --muted: #9DB4C1;
-    --faint: #88A2B0;
-    --rule: #25455A;
-    --rule-strong: #4A6B80;
-    --rule-ui: #4A6B80;
+    --ink-soft: #BDCAD3;
+    --muted: #98A9B5;
+    --faint: #8798A5;
+    --rule: #1F2D38;
+    --rule-strong: #34475A;
+    --rule-ui: #5B7183;
 
-    --accent: #FFD23F;
-    --accent-ink: #0F2C3F;
-    --accent-soft: #16384F;
-    --accent-hover: #FFE17A;
+    --accent: #8CC3E0;
+    --accent-ink: #08141C;
+    --accent-soft: #152634;
+    --accent-hover: #A9D3EA;
 
-    --primary: #FFD23F;
-    --primary-ink: #0F2C3F;
-    --primary-hover: #FFE17A;
+    --primary: #8CC3E0;
+    --primary-ink: #08141C;
+    --primary-hover: #A9D3EA;
 
-    --note: #F1E2A6;
-    --note-bg: #2E2B14;
-    --note-rule: #5C5220;
-    --note-icon: #E0C25A;
-    --note-ink: #F1E2A6;
-    --surface-raise-1: #10304A;
-    --band: #0A2030;
+    --note: #E8DBA6;
+    --note-bg: #262312;
+    --note-rule: #554C20;
+    --note-icon: #D8C05C;
+    --note-ink: #E8DBA6;
+    --surface-raise-1: #0F1A22;
+    --band: #070D12;
 
     --fault-text: #FF9F82;
-    --warn: #FF9F82;
-    --warn-ink: #0D2738;
-    --mark-edge: #0D2738;
-    --hit: #5A4D0E;
+    --warn: #DDBE78;
+    --warn-ink: #1A1203;
+    --mark-edge: #0B1218;
+    --hit: #1D4258;
 
-    --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.35),
-                0 1px 3px rgba(0, 0, 0, 0.25);
-    --shadow-2: 0 3px 12px rgba(0, 0, 0, 0.4),
-                0 1px 3px rgba(0, 0, 0, 0.3);
-    --shadow-3: 0 16px 40px rgba(0, 0, 0, 0.55),
-                0 4px 12px rgba(0, 0, 0, 0.35);
+    --shadow-1: 0 1px 1px rgba(0, 0, 0, 0.30);
+    --shadow-2: 0 2px 6px rgba(0, 0, 0, 0.34), 0 1px 2px rgba(0, 0, 0, 0.26);
+    --shadow-3: 0 12px 32px rgba(0, 0, 0, 0.50), 0 3px 8px rgba(0, 0, 0, 0.30);
 
     --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent);
+    --live: #8CC3E0;
+    --mark-glow: #E8EEF2;
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --paper: #0D2738;         /* map room */
-  --raise-1: #12324A;
-  --raise-2: #173D58;
-  --ink: #EEF4F2;
+  --paper: #0B1218;         /* map room */
+  --raise-1: #111B23;
+  --raise-2: #17242E;
+  --ink: #E8EEF2;
   --ink-strong: #FFFFFF;
-  --ink-soft: #B4C9D4;
-  --muted: #9DB4C1;
-  --faint: #88A2B0;
-  --rule: #25455A;
-  --rule-strong: #4A6B80;
-  --rule-ui: #4A6B80;
+  --ink-soft: #BDCAD3;
+  --muted: #98A9B5;
+  --faint: #8798A5;
+  --rule: #1F2D38;
+  --rule-strong: #34475A;
+  --rule-ui: #5B7183;
 
-  --accent: #FFD23F;
-  --accent-ink: #0F2C3F;
-  --accent-soft: #16384F;
-  --accent-hover: #FFE17A;
+  --accent: #8CC3E0;
+  --accent-ink: #08141C;
+  --accent-soft: #152634;
+  --accent-hover: #A9D3EA;
 
-  --primary: #FFD23F;
-  --primary-ink: #0F2C3F;
-  --primary-hover: #FFE17A;
+  --primary: #8CC3E0;
+  --primary-ink: #08141C;
+  --primary-hover: #A9D3EA;
 
-  --note: #F1E2A6;
-  --note-bg: #2E2B14;
-  --note-rule: #5C5220;
-  --note-icon: #E0C25A;
-  --note-ink: #F1E2A6;
-  --surface-raise-1: #10304A;
-  --band: #0A2030;
+  --note: #E8DBA6;
+  --note-bg: #262312;
+  --note-rule: #554C20;
+  --note-icon: #D8C05C;
+  --note-ink: #E8DBA6;
+  --surface-raise-1: #0F1A22;
+  --band: #070D12;
 
   --fault-text: #FF9F82;
-  --warn: #FF9F82;
-  --warn-ink: #0D2738;
-  --mark-edge: #0D2738;
-  --hit: #5A4D0E;
+  --warn: #DDBE78;
+  --warn-ink: #1A1203;
+  --mark-edge: #0B1218;
+  --hit: #1D4258;
 
-  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.35),
-              0 1px 3px rgba(0, 0, 0, 0.25);
-  --shadow-2: 0 3px 12px rgba(0, 0, 0, 0.4),
-              0 1px 3px rgba(0, 0, 0, 0.3);
-  --shadow-3: 0 16px 40px rgba(0, 0, 0, 0.55),
-              0 4px 12px rgba(0, 0, 0, 0.35);
+  --shadow-1: 0 1px 1px rgba(0, 0, 0, 0.30);
+  --shadow-2: 0 2px 6px rgba(0, 0, 0, 0.34), 0 1px 2px rgba(0, 0, 0, 0.26);
+  --shadow-3: 0 12px 32px rgba(0, 0, 0, 0.50), 0 3px 8px rgba(0, 0, 0, 0.30);
 
   --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent);
+  --live: #8CC3E0;
+  --mark-glow: #E8EEF2;
 }
 /* Light-mode explicit override — matches the default palette above so
    readers who force `data-theme=light` from Chrome DevTools or from
