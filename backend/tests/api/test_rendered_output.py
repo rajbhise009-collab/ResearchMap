@@ -265,3 +265,11 @@ def test_the_footer_names_the_right_library_in_the_static_html():
         assert not any(f"{o['n_papers']} papers on {o['name'].lower()}." in text for o in others), l["slug"]
     about = visible_text((OUT / "about" / "index.html").read_text(errors="ignore"))
     assert f"{total:,} papers in {len(libs)} libraries." in about
+
+
+def test_footer_variant_is_never_chosen_by_a_not_found_address():
+    """The not-found page is prerendered once but shown at any address, so choosing the footer's compact or full
+    variant from the address gave different server and client HTML there (React error 418 on /gap/no-such-gap/)."""
+    src = (Path(__file__).resolve().parents[3] / "frontend/app/components/FooterLibs.tsx").read_text()
+    line = next(l for l in src.splitlines() if l.startswith("const COMPACT"))
+    assert "404" not in line and "not-found" not in line, line

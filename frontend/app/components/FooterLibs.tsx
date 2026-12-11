@@ -3,7 +3,7 @@
 //
 // Pages that show a library's results or papers carry every library's own note in full (the not-advice and care
 // notes sit in the footer as well as in the page). The pages that show none (About, Method, Accuracy, Privacy,
-// Terms, Contact, not-found) carry one compact line: each library's name and paper count, linking to its page.
+// Terms, Contact) carry one compact line: each library's name and paper count, linking to its page.
 // Decided from the address, which is known when the page is built, so the HTML never changes after load.
 
 import Link from "next/link";
@@ -11,7 +11,10 @@ import { usePathname } from "next/navigation";
 
 export interface FooterLibItem { slug: string; name: string; n_papers: number; rest: string; support: string }
 
-const COMPACT = new Set(["/about", "/method", "/accuracy", "/privacy", "/terms", "/contact", "/404", "/_not-found"]);
+// Only real, statically known routes: a not-found page is prerendered once but shown at any address, so the address the
+// browser has (/gap/no-such-gap) never equals the one it was built for, and choosing a variant from it would make the
+// server and client HTML differ (React error 418). Unknown addresses therefore get the full variant on both sides.
+const COMPACT = new Set(["/about", "/method", "/accuracy", "/privacy", "/terms", "/contact"]);
 
 export default function FooterLibs({ label, intro, items }: { label: string; intro: string; items: FooterLibItem[] }) {
   const path = (usePathname() || "/").replace(/\/+$/, "") || "/";
