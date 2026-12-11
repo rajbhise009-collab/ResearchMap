@@ -265,3 +265,4 @@ def test_the_footer_names_the_right_library_in_the_static_html():
         assert not any(f"{o['n_papers']} papers on {o['name'].lower()}." in text for o in others), l["slug"]
     about = visible_text((OUT / "about" / "index.html").read_text(errors="ignore"))
     assert f"{total:,} papers in {len(libs)} libraries." in about
+
