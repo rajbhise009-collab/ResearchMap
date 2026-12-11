@@ -84,6 +84,21 @@ def main(argv: list[str]) -> int:
                 gone = pg.evaluate("[document.documentElement.getAttribute('data-theme'), localStorage.getItem('rm.theme')]")
                 rec(gone == [None, None], "theme: 'Match my system setting' in the palette forgets the choice", str(gone))
                 c.close()
+            # the search box stays readable while focused, in both themes
+            for scheme in ("light", "dark"):
+                c = br.new_context(color_scheme=scheme)
+                pg = c.new_page()
+                pg.goto(base + "/?lib=diet-and-mortality")
+                pg.wait_for_timeout(700)
+                pg.fill("#ask-input", "quantum error correction")
+                pg.press("#ask-input", "Enter")
+                pg.wait_for_timeout(1500)
+                pg.locator("#ask-input").focus()
+                rgb = pg.evaluate("""() => { const i = document.querySelector('#ask-input'); const f = (s) => s.match(/\\d+/g).slice(0, 3).map(Number);
+                    return [f(getComputedStyle(i).color), f(getComputedStyle(i.closest('.ask-box')).backgroundColor)]; }""")
+                hx = lambda t: "#%02x%02x%02x" % tuple(t)  # noqa: E731
+                rec(ratio(hx(rgb[0]), hx(rgb[1])) >= 4.5, f"search box text is readable while focused ({scheme})", f"{rgb} {ratio(hx(rgb[0]), hx(rgb[1])):.1f}:1")
+                c.close()
             # 2 reduced motion ------------------------------------------------------------------------
             c = br.new_context(reduced_motion="reduce")
             pg = c.new_page()

@@ -582,3 +582,6 @@ details.caveat-compact > summary, .caveat summary { min-height: 44px; display: f
 /* the library card fills in after the library list loads: hold its height so nothing below it moves */
 .hero-field .lib-card { min-height: 172px; }
 @media (min-width: 901px) { .hero-field .lib-card { min-height: 150px; } }
+
+/* the search box keeps its light sheet while focused (the older focus style darkened it: dark text on dark in the dark theme) */
+.ask:focus-within .ask-box, .ask-box:focus-within { background: #FBFCFA; color: #0F2C3F; }
