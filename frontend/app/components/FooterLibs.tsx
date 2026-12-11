@@ -36,7 +36,7 @@ export default function FooterLibs({ label, intro, items }: { label: string; int
       <ul className="foot-sources-list foot-libs">
         {items.map((lib) => (
           <li key={lib.slug}>
-            <strong>{lib.name}</strong>{" "}
+            <strong><Link href={`/library/${lib.slug}/`}>{lib.name}</Link></strong>{" "}
             <span className="foot-sources-note">
               ({lib.n_papers} papers) — {lib.rest}
               {lib.support && <span className="foot-support">{lib.support}</span>}
