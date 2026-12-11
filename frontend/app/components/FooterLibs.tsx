@@ -11,11 +11,15 @@ import { usePathname } from "next/navigation";
 
 export interface FooterLibItem { slug: string; name: string; n_papers: number; rest: string; support: string }
 
-const COMPACT = new Set(["/about", "/method", "/accuracy", "/privacy", "/terms", "/contact", "/404", "/_not-found"]);
+// The routes that show a library's results or papers (and the home page). Every other address gets the compact line:
+// About, Method, Accuracy, Privacy, Terms, Contact and the 404 page. The 404 page is built as "/_not-found" but is
+// served at any unknown address, so the choice is "not one of these", never "is one of those": the server's HTML and
+// the browser's first render then always agree (a mismatch is a React hydration error in the console).
+const FULL = new Set(["", "library", "gaps", "gap", "papers", "paper", "q", "questions", "briefs", "findings", "matrix"]);
 
 export default function FooterLibs({ label, intro, items }: { label: string; intro: string; items: FooterLibItem[] }) {
-  const path = (usePathname() || "/").replace(/\/+$/, "") || "/";
-  if (COMPACT.has(path)) {
+  const first = (usePathname() || "/").split("/").filter(Boolean)[0] ?? "";
+  if (!FULL.has(first)) {
     return (
       <section className="foot-col foot-sources">
         <h2 className="foot-h">{label}</h2>

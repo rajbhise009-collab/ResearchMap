@@ -11,7 +11,7 @@ export default function NextSteps() {
   if (!mounted || path === "/" || path.startsWith("/q/") || path.startsWith("/404")) return null;
   const steps: Array<[string, string, string]> = [
     ["/", "Search a question", "Check whether your question is still open in a library."],
-    ["/library/", "Browse the libraries", "Each field drawn as a map of its papers."],
+    ["/library/", "Browse the libraries", "Each library drawn as a map of its papers."],
     ["/questions/", "Every question we track", "With its status and dated history."],
     ["/accuracy/", "What has been measured", "Every figure, starting with what is not yet validated."],
   ];
