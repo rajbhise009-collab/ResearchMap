@@ -75,8 +75,8 @@ details.panel > summary:focus-visible { box-shadow: var(--focus); outline: none;
 /* ---- lists of records ------------------------------------------------------ */
 .filters { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; margin: 16px 0;
            font-family: var(--font-sans); font-size: var(--step--1); }
-.filters label { display: grid; gap: 4px; color: var(--muted); }
-.filters .ctl-select, .filters .ctl-input { width: auto; min-width: 11rem; }
+.filters .ctl-select, .filters .ctl-input { width: auto; flex: 1 1 11rem; min-width: 0; max-width: 18rem; }
+@media (max-width: 620px) { .filters label { flex: 1 1 100%; } .filters .ctl-select, .filters .ctl-input { max-width: none; } }
 .record-list { list-style: none; padding: 0; margin: 0; }
 .record-list li { padding: 14px 0; border-bottom: 1px solid var(--rule); }
 .record-list .rl-title { font-family: var(--font-serif); font-size: var(--step-0); display: block; margin: 4px 0; }
