@@ -99,7 +99,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="noscript">
             <strong>This site needs JavaScript.</strong> Search, results and paper pages
             are loaded in your browser. Please turn JavaScript on, or use a browser that
-            supports it. Nothing is tracked or sent anywhere when you do.
+            supports it. Searches and exports stay in your browser. Only anonymous page
+            views are counted; there are no cookies or accounts.
           </div>
         </noscript>
         <div className="shell">
