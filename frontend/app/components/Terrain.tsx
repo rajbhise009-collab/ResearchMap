@@ -22,7 +22,7 @@ const WORD: Record<TerrainMark["kind"], string> = {
 
 function Mark({ m, featured }: { m: TerrainMark; featured: boolean }) {
   const [a, b] = [m.pts[0], m.pts[1]];
-  const label = `${m.kind === "disagreement" && m.status === "set-aside" ? "Disagreement, set aside" : WORD[m.kind]}: ${m.title}`;
+  const label = `${m.kind === "disagreement" && m.status === "set-aside" ? "Disagreement, set aside" : WORD[m.kind]}: ${m.title_full ?? m.title}`;
   let glyph;
   if (m.kind === "open") {
     glyph = (
@@ -102,7 +102,7 @@ export function MarkList({ data, limit = 12 }: { data: TerrainData; limit?: numb
     <ul className="mark-list">
       {data.marks.slice(0, limit).map((m) => (
         <li key={m.id} data-mark={m.id}>
-          <a href={m.href} data-mark={m.id}><Glyph shape={shape[m.kind]} /><span><span className="sr-only">{WORD[m.kind]}: </span>{m.title}</span></a>
+          <a href={m.href} data-mark={m.id}><Glyph shape={shape[m.kind]} /><span title={m.title_full}><span className="sr-only">{WORD[m.kind]}: </span>{m.title}</span></a>
         </li>
       ))}
     </ul>

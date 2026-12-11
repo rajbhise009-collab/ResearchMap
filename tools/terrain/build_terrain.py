@@ -212,6 +212,15 @@ KIND = {"open question": "open", "disagreement": "disagreement", "limitation": "
 STATUS = {"genuine": "real", "artifact": "set-aside", "duplicate": "set-aside"}
 
 
+def _title_fields(title: str, full: str | None = None) -> dict:
+    """A mark's title, cut at a word boundary (with an ellipsis) when longer
+    than 140 characters; `title_full` carries the whole title when cut."""
+    from backend.app.api.contradiction_titles import shorten_clause
+    whole = " ".join((full or title).split())
+    short = shorten_clause(" ".join(title.split()), 140)
+    return {"title": short, **({"title_full": whole} if whole != short else {})}
+
+
 def marks(lib_slug: str, pos: dict[str, list[float]]) -> list[dict]:
     """Every listed mark, at the papers that produced it."""
     out: list[dict] = []
@@ -231,7 +240,7 @@ def marks(lib_slug: str, pos: dict[str, list[float]]) -> list[dict]:
             status = "open" if kind == "open" else "limit"
             pts = pts[:1] if kind == "open" else pts[:3]
         out.append({"id": r["qid"], "kind": kind, "status": status, "href": f"/q/{r['qid']}/",
-                    "title": " ".join(r["title"].split())[:140], "pts": [[round(x), round(y)] for x, y in pts]})
+                    **_title_fields(r["title"], r.get("title_full")), "pts": [[round(x), round(y)] for x, y in pts]})
     # the strongest evidence first: confirmed disagreements, then the rest (stable order within each kind)
     rank = {"disagreement": 0, "open": 2, "limit": 3, "bridge": 4}
     out.sort(key=lambda m: (rank[m["kind"]] + (0 if m["status"] == "real" else 1 if m["kind"] == "disagreement" else 0), m["id"]))
@@ -254,7 +263,8 @@ def method_marks(lib: dict, pos: dict[str, list[float]]) -> list[dict]:
         pts = [pos[w] for w in wids if w in pos][:2]
         if len(pts) == 2:
             out.append({"id": it["slug"], "kind": "bridge", "status": "unchecked", "href": f"/gap/{it['slug']}/",
-                        "title": " ".join(((it.get("consumer") or {}).get("headline") or "A method that might transfer").split())[:140],
+                        **_title_fields((it.get("consumer") or {}).get("headline") or "A method that might transfer",
+                                        (it.get("consumer") or {}).get("headline_full")),
                         "pts": [[round(x), round(y)] for x, y in pts]})
     return out
 

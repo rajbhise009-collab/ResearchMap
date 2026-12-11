@@ -15,7 +15,7 @@ export interface HistoryEvent {
   date: string | null; event: string; detail: string; paper_ids: string[]; source?: string;
 }
 export interface RecordSummary {
-  qid: string; kind: "open question" | "disagreement" | "limitation"; library: string; title: string;
+  qid: string; kind: "open question" | "disagreement" | "limitation"; library: string; title: string; title_full?: string;
   status: "listed" | "no longer listed"; verdict: string | null; first_seen: string | null;
   result_path: string | null; events: number;
 }

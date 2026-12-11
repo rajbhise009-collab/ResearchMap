@@ -190,6 +190,66 @@ def make_set_aside_title(verdict: str, topic: str | None,
     return base
 
 
+# ----- cutting a long clause cleanly ---------------------------------------
+
+CLAUSE_LIMIT = 60
+_TRAIL = " \t,;:-\u2013\u2014("          # never left dangling at the cut
+
+
+def first_sentence(text: str | None) -> str:
+    """The first sentence of `text`. A sentence ends at a period followed by
+    white space or the end of the string, so a decimal ("d = 0.35") or an
+    abbreviation-free number never ends it."""
+    t = " ".join((text or "").split())
+    return re.split(r"\.(?=\s|$)", t, maxsplit=1)[0].strip()
+
+
+def _close_parens(s: str) -> str:
+    open_n = s.count("(") - s.count(")")
+    return s + ")" * open_n if open_n > 0 else s
+
+
+def shorten_clause(clause: str | None, limit: int = CLAUSE_LIMIT) -> str:
+    """Cut `clause` to about `limit` characters at a WORD boundary, with an
+    ellipsis. A clause that fits is returned unchanged. A cut never leaves
+    a dangling "(" or an unbalanced pair: parentheses opened before the cut
+    are closed after the ellipsis, so the result reads "(... deplete)" not
+    "(... deple"."""
+    t = " ".join((clause or "").split())
+    if not t:
+        return ""
+    if len(t) <= limit:
+        return t
+    head = t[:limit]
+    if not t[limit].isspace() and " " in head:
+        head = head.rsplit(" ", 1)[0]            # drop the half word
+    head = head.rstrip(_TRAIL)
+    return _close_parens(head + "\u2026")
+
+
+def dedupe_titles_both(items: list[tuple[str, str]],
+                       limit: int = CLAUSE_LIMIT) -> list[tuple[str, str]]:
+    """Like `dedupe_titles`, but returns (short, full) per item. `items` are
+    (title, full distinguisher clause). The short title carries the clause
+    cut at a word boundary (`shorten_clause`); the full title carries it
+    whole. Two short titles that would still match widen their clause until
+    they differ, so titles stay unique within a library."""
+    full = dedupe_titles([(t, first_sentence(d)) for t, d in items])
+    lim = [limit] * len(items)
+    while True:
+        short = dedupe_titles([(t, shorten_clause(first_sentence(d), lim[i]))
+                               for i, (t, d) in enumerate(items)])
+        seen: dict[str, list[int]] = {}
+        for i, s in enumerate(short):
+            seen.setdefault(s, []).append(i)
+        clash = [i for ids in seen.values() if len(ids) > 1 for i in ids
+                 if short[i] != full[i]]
+        if not clash:
+            return list(zip(short, full))
+        for i in clash:
+            lim[i] += 20
+
+
 def dedupe_titles(items: list[tuple[str, str]]) -> list[str]:
     """Resolve collisions. `items` is a list of (title, distinguisher)
     pairs; the distinguisher is a short clause from the audit `reason`

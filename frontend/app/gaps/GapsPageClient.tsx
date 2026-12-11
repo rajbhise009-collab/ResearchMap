@@ -86,7 +86,7 @@ export default function GapsPageClient({ lang, facts }: {
               {unchecked.map((o) => (
                 <div className="evidence-item" key={o.slug}>
                   <div className="src">
-                    <strong>{o.consumer.headline}</strong>
+                    <strong title={o.consumer.headline_full}>{o.consumer.headline}</strong>
                     <Link href={`/gap/${o.slug}/${suffix}`}>see the flagged pair</Link>
                   </div>
                   <p className="verdict-chip small sans" data-verdict="unaudited"
@@ -110,7 +110,7 @@ export default function GapsPageClient({ lang, facts }: {
               {setAside.map((o) => (
                 <div className="evidence-item" key={o.slug}>
                   <div className="src">
-                    <strong>{o.consumer.headline}</strong>
+                    <strong title={o.consumer.headline_full}>{o.consumer.headline}</strong>
                     <Link href={`/gap/${o.slug}/${suffix}`}>see the flagged pair</Link>
                   </div>
                   {o.consumer.verdict_label && (

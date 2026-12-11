@@ -247,6 +247,7 @@ def changes(slug: str, reg: dict) -> dict:
     for stem, r in reg["results"].items():
         c = r["record"].get("consumer") or {}
         items.append({"kind": "result", "slug": stem, "headline": c.get("headline") or stem,
+                      **({"headline_full": c["headline_full"]} if c.get("headline_full") else {}),
                       "result_kind": c.get("kind"), **status_block(r)})
     for wid, r in reg["papers"].items():
         items.append({"kind": "paper", "wid": wid, "headline": r["record"].get("title") or wid,

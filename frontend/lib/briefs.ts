@@ -10,7 +10,7 @@ export interface BriefSummary {
 export interface Brief {
   slug: string; question: string; library: string; library_name: string; library_papers: number;
   not_advice_note: string | null; method: string; accuracy: string; other_matching_papers: number;
-  results: Array<{ slug: string; kind_id: string; kind: string; headline: string; strength?: string; papers: string[] }>;
+  results: Array<{ slug: string; kind_id: string; kind: string; headline: string; headline_full?: string; strength?: string; papers: string[] }>;
   papers: Array<{ wid: string; title: string | null; year: number | null; read_from: string }>;
 }
 

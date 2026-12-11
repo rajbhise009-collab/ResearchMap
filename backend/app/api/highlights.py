@@ -64,7 +64,9 @@ def pick(records: list[dict], key: str) -> list[dict]:
         used_ids.add(r["qid"])
         used_libs.add(r["library"])
         out.append({"slot": slot, "label": label, "qid": r["qid"], "kind": r["kind"],
-                    "library": r["library"], "title": r["title"], "verdict": r.get("verdict"),
+                    "library": r["library"], "title": r["title"],
+                    **({"title_full": r["title_full"]} if r.get("title_full") else {}),
+                    "verdict": r.get("verdict"),
                     "status": r["status"], "first_seen": r.get("first_seen"), "events": r.get("events", 0)})
     return out
 

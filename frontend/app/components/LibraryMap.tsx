@@ -84,7 +84,7 @@ export default function LibraryMap({ slug }: { slug: string }) {
               <ol className="changed-list">
                 {events.map((e) => (
                   <li key={e.qid + e.date + e.line}><time dateTime={e.date}>{longDate(e.date)}</time>
-                    <Link href={`/q/${e.qid}/`}>{e.label}: {e.title}</Link></li>
+                    <Link href={`/q/${e.qid}/`} title={e.titleFull}>{e.label}: {e.title}</Link></li>
                 ))}
               </ol>
             </div>
