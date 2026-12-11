@@ -17,7 +17,7 @@ export function PaletteHint() {
         (window as Window & { __rmOpenPalette?: boolean }).__rmOpenPalette = true;
         window.dispatchEvent(new Event("researchmap:open-palette"));
       }}
-      aria-label="Quick search"
+      aria-label="Open command palette"
     >
       <svg className="kbd-hint-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
            stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" aria-hidden>
