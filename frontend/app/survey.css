@@ -594,3 +594,14 @@ details.caveat-compact > summary, .caveat summary { min-height: 44px; display: f
   .nom-copy .btn { width: 100%; }
   .nom-map { min-height: 140px; }
 }
+
+/* ---- the ledger under "Built to be checked": how a visitor can verify us, in plain rows ---- */
+.ledger { margin: 40px 0 0; border: 1px solid var(--rule); border-radius: 12px; background: var(--raise-1); overflow: hidden; }
+.ledger-row { display: grid; grid-template-columns: minmax(11rem, 16rem) minmax(0, 1fr); gap: 8px 32px; padding: 20px 24px; }
+.ledger-row + .ledger-row { border-top: 1px solid var(--rule); }
+.ledger dt { font-weight: 650; font-stretch: 106%; color: var(--ink-strong); }
+.ledger dd { margin: 0; max-width: 44rem; }
+.ledger dd p { margin: 0; color: var(--ink-soft); }
+.ledger-sources { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 8px 24px; font-size: 0.9375rem; }
+.ledger-sources a { font-weight: 650; }
+@media (max-width: 900px) { .ledger-row { grid-template-columns: minmax(0, 1fr); padding: 18px 20px; } }

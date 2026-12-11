@@ -245,8 +245,39 @@ export default function Landing() {
             <p>{zero ? <>In the {zero.library} library the disagreement check came back empty, so the map shows none.</> : "When a check finds nothing, the map shows nothing."}</p>
           </div>
         </div>
-        <p className="proofs-link"><strong>Not yet validated.</strong> <Link href="/accuracy/">See what has and hasn&rsquo;t been measured</Link>.
-          {fup && <span className="muted"> When the follow-up check says a later paper takes up a question, a hand check agreed in about {fup.pct} of 100 cases{fup.n ? ` (${fup.n} pairs, labelled by ${fup.by})` : ""}.</span>}</p>
+        <dl className="ledger" aria-label="How to check this site">
+          <div className="ledger-row">
+            <dt>Where the papers come from</dt>
+            <dd>
+              <p>{lang.attribution.intro}</p>
+              <ul className="ledger-sources">
+                {lang.attribution.items.map(([name, url, note]) => (
+                  <li key={name}><a href={url} target="_blank" rel="noopener noreferrer">{name}</a>
+                    <span className="muted">, {note}</span></li>
+                ))}
+              </ul>
+            </dd>
+          </div>
+          <div className="ledger-row">
+            <dt>Who decides</dt>
+            <dd><p>Language models only lift sentences out of papers. What counts as open, disputed or stuck is decided by
+              published code rules. <Link href="/method/">Read the method</Link>.</p></dd>
+          </div>
+          <div className="ledger-row">
+            <dt>Where each mark leads</dt>
+            <dd><p>Each mark opens a record: the claim as extracted, the paper it came from and, where code can find one, the
+              closest sentence in that paper&rsquo;s abstract.{" "}
+              {spec ? <Link href={`/q/${spec.qid}/#evidence`}>See the evidence on one record</Link> : null}</p></dd>
+          </div>
+          <div className="ledger-row">
+            <dt>How often the check is right</dt>
+            <dd><p>{fup
+              ? <>When the follow-up check says a later paper takes up a question, a hand check agreed in about {fup.pct} of 100
+                cases{fup.n ? ` (${fup.n} pairs, labelled by ${fup.by})` : ""}.</>
+              : "The follow-up check has not been measured."}{" "}
+              <strong>Not yet validated.</strong> <Link href="/accuracy/">See what has and hasn&rsquo;t been measured</Link>.</p></dd>
+          </div>
+        </dl>
       </section>
 
       {/* ---- 4. redrawn every week ---- */}
