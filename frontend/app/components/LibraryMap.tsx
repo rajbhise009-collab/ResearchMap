@@ -6,6 +6,7 @@ import { getRecords, longDate, statusOf, STATUS } from "../../lib/records";
 import Terrain, { MarkList } from "./Terrain";
 import MapExplorer from "./MapExplorer";
 import { Glyph } from "./Glyph";
+import { KINDS } from "../../lib/kinds";
 
 /** The library page's full-size map: pills, toggles per kind (counts on each), zoom, a tooltip, what was read,
  *  marks by kind and recent dated changes. Server-rendered; the marks are also a plain list below the map. */
@@ -20,16 +21,16 @@ export default function LibraryMap({ slug }: { slug: string }) {
   // flagged by code, nobody has checked them by hand: their own toggle and count, never folded into the real ones
   const unchecked = getRecords().filter((r) => r.library === slug && r.status === "listed" && statusOf(r) === "unchecked").length;
   const toggles = [
-    { id: "open", n: tile.open, label: "Open", shape: "circle" as const },
-    { id: "dis", n: tile.real, label: "Disagreements", shape: "diamond" as const },
+    { id: "open", n: tile.open, label: KINDS.open.many, shape: "circle" as const },
+    { id: "dis", n: tile.real, label: KINDS.real.many, shape: "diamond" as const },
     { id: "unchecked", n: unchecked, label: STATUS.unchecked.word, shape: STATUS.unchecked.shape },
-    { id: "limit", n: tile.limits, label: "Recurring", shape: "triangle" as const },
-    { id: "bridge", n: tile.methods, label: "Might transfer", shape: "bridge" as const },
+    { id: "limit", n: tile.limits, label: KINDS.limit.many, shape: "triangle" as const },
+    { id: "bridge", n: tile.methods, label: KINDS.method.many, shape: "bridge" as const },
   ].filter((t) => t.n > 0);
   // The disagreement check ran and listed none: say so next to the counts, in the data's own words (this library only).
   const dis = fact?.results.find((r) => r.type === "unresolved_contradictions");
   const zero = dis && dis.count === 0 && dis.note && (fact?.disagreement_check?.classified ?? 0) > 0 && unchecked === 0
-    ? <p className="lmap-zero small" role="note">Disagreements <span className="tnum">0</span>: {dis.note}.</p> : null;
+    ? <p className="lmap-zero small" role="note">{KINDS.real.many} <span className="tnum">0</span>: {dis.note}.</p> : null;
   return (
     <section className="lmap" aria-label={`The ${lib.name} map`}>
       <nav className="lmap-pills" aria-label="The libraries">
@@ -80,11 +81,11 @@ export default function LibraryMap({ slug }: { slug: string }) {
           <div className="rail-card">
             <h2>Marks in this library</h2>
             <ul className="mark-counts">
+              <li><span className="status"><Glyph shape="circle" /> {KINDS.open.one}</span><span className="tnum">{tile.open}</span></li>
               <li><span className="status"><Glyph shape="diamond" /> Disagreement: real</span><span className="tnum">{tile.real}</span></li>
               {unchecked > 0 && <li><span className="status"><Glyph shape={STATUS.unchecked.shape} /> {STATUS.unchecked.word}</span><span className="tnum">{unchecked}</span></li>}
-              <li><span className="status"><Glyph shape="circle" /> Open question</span><span className="tnum">{tile.open}</span></li>
-              <li><span className="status"><Glyph shape="triangle" /> Recurring limit</span><span className="tnum">{tile.limits}</span></li>
-              <li><span className="status"><Glyph shape="bridge" /> Method that might transfer</span><span className="tnum">{tile.methods}</span></li>
+              <li><span className="status"><Glyph shape="triangle" /> {KINDS.limit.one}</span><span className="tnum">{tile.limits}</span></li>
+              <li><span className="status"><Glyph shape="bridge" /> {KINDS.method.one}</span><span className="tnum">{tile.methods}</span></li>
             </ul>
           </div>
           {events.length > 0 && (

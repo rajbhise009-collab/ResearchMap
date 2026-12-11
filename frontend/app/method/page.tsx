@@ -4,6 +4,7 @@ import { getSiteFacts, getValidation } from "../../lib/data";
 import { pageMeta } from "../../lib/meta";
 import { site } from "../../lib/site";
 import DocLayout from "../components/DocLayout";
+import { shortDate } from "../components/StatusChange";
 
 export const metadata = pageMeta({
   title: "Method",
@@ -115,7 +116,7 @@ export default function Method() {
               <td>{l.name}</td><td>{l.papers}</td>
               <td>{l.claims_read === null ? "not measured" : `${l.claims_read} of ${l.papers}`}</td>
               <td>{l.full_text}</td><td>{l.abstract_only}</td>
-              <td>{l.built ?? "Date not recorded"}</td>
+              <td>{l.built ? shortDate(l.built) : "Date not recorded"}</td>
             </tr>
           ))}
         </tbody>

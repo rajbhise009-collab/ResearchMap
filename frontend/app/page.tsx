@@ -14,6 +14,7 @@ import dynamic from "next/dynamic";
 // below the fold: loaded after the first paint so it never counts against the home page's first JavaScript
 const WatchBar = dynamic(() => import("./components/WatchBar"), { ssr: false });
 import { Glyph } from "./components/Glyph";
+import { KINDS } from "../lib/kinds";
 import { pageMeta } from "../lib/meta";
 import { site } from "../lib/site";
 import { requestMailto } from "./components/RequestLink";
@@ -73,7 +74,7 @@ export default function Landing() {
           <LibraryCard facts={facts} />
           <p className="hero-scope">
             <span className="live-dot" aria-hidden="true" />
-            <span><strong>{papers.toLocaleString("en")}</strong> papers in {libs.length} fields</span>
+            <span><strong>{papers.toLocaleString("en")}</strong> papers in {libs.length} libraries</span>
             <span>Redrawn weekly, last on {longDate(lastRun)}</span>
           </p>
           <p className="hero-tagline">Find research questions nobody has answered yet.{" "}
@@ -86,11 +87,11 @@ export default function Landing() {
             {terrain && <Terrain data={terrain} featured={feat?.record.qid} animate theme="field" />}
           </div>
           <ul className="legend" aria-label="Map key">
-            <li><Glyph shape="circle" /> Open question</li>
-            <li><Glyph shape="diamond" /> Disagreement</li>
+            <li><Glyph shape="circle" /> {KINDS.open.one}</li>
+            <li><Glyph shape="diamond" /> {KINDS.real.one}</li>
             <li><Glyph shape={STATUS.unchecked.shape} /> {STATUS.unchecked.word}</li>
-            <li><Glyph shape="triangle" /> Recurring limit</li>
-            <li><Glyph shape="bridge" /> Might transfer</li>
+            <li><Glyph shape="triangle" /> {KINDS.limit.one}</li>
+            <li><Glyph shape="bridge" /> {KINDS.method.one}</li>
             <li className="legend-note">Each dot is a paper. Nearby papers say similar things.</li>
           </ul>
           {feat && where && (
@@ -122,14 +123,14 @@ export default function Landing() {
           <input type="radio" name="kind" id="k-met" className="kind-radio" disabled={!method} />
           <fieldset className="kind-list">
             <legend className="sr-only">Kind of mark</legend>
-            <label htmlFor="k-open"><Glyph shape="circle" size={18} /><span><strong>Open question</strong><em className="tnum">{counts.open}</em>
-              <small>A paper said it needed studying. Nothing later in the library followed it up.</small></span></label>
-            <label htmlFor="k-dis"><Glyph shape="diamond" size={18} /><span><strong>Disagreement</strong><em className="tnum">{counts.real}</em>
-              <small>Two papers&rsquo; findings conflict, and the conflict was checked by hand.</small></span></label>
-            <label htmlFor="k-lim"><Glyph shape="triangle" size={18} /><span><strong>Recurring limit</strong><em className="tnum">{counts.limits}</em>
-              <small>Several independent teams hit the same wall.</small></span></label>
-            <label htmlFor="k-met"><Glyph shape="bridge" size={18} /><span><strong>Method that might transfer</strong><em className="tnum">{counts.methods}</em>
-              <small>A method from one area looks related to a problem in another. Not yet verified.</small></span></label>
+            <label htmlFor="k-open"><Glyph shape="circle" size={18} /><span><strong>{KINDS.open.one}</strong><em className="tnum">{counts.open}</em>
+              <small>{KINDS.open.blurb}</small></span></label>
+            <label htmlFor="k-dis"><Glyph shape="diamond" size={18} /><span><strong>{KINDS.real.one}</strong><em className="tnum">{counts.real}</em>
+              <small>{KINDS.real.blurb}</small></span></label>
+            <label htmlFor="k-lim"><Glyph shape="triangle" size={18} /><span><strong>{KINDS.limit.one}</strong><em className="tnum">{counts.limits}</em>
+              <small>{KINDS.limit.blurb}</small></span></label>
+            <label htmlFor="k-met"><Glyph shape="bridge" size={18} /><span><strong>{KINDS.method.one}</strong><em className="tnum">{counts.methods}</em>
+              <small>{KINDS.method.blurb}</small></span></label>
           </fieldset>
           <div className="specimens">
             {spec && (
@@ -195,7 +196,7 @@ export default function Landing() {
         </div>
       </section>
 
-      <p className="what-it-does">{lang.ui.what_it_does}</p>
+      <p className="what-it-does">Each library holds the papers on one subject. ResearchMap marks the {KINDS.open.many.toLowerCase()}, {KINDS.real.many.toLowerCase()}, {KINDS.limit.many.toLowerCase()} and {KINDS.method.many.toLowerCase()} it finds in them, and only in them. A starting point for reading, not a verdict.</p>
 
       {cards.length > 0 && (
         <section className="sec sec-tight" aria-labelledby="picked-h">
@@ -204,7 +205,7 @@ export default function Landing() {
           <ul className="picked">
             {cards.map((c) => (
               <li key={c.qid} className="highlight-card">
-                <p className="small muted">{c.label} · {libs.find((l) => l.slug === c.library)?.name}</p>
+                <p className="small muted">{c.kind === "open question" ? KINDS.open.one : c.kind === "disagreement" ? KINDS.real.one : c.kind === "limitation" ? KINDS.limit.one : c.label} · {libs.find((l) => l.slug === c.library)?.name}</p>
                 <p className={c.kind === "open question" ? "lit picked-t" : "picked-t"}><Link href={`/q/${c.qid}/`} title={c.title_full}>{plain(c.title)}</Link></p>
                 <p className="small muted">First seen {longDate(c.first_seen)} · record {c.qid}</p>
               </li>
@@ -300,7 +301,7 @@ export default function Landing() {
 
       {/* ---- 5. fields mapped so far ---- */}
       <section className="sec" aria-labelledby="fields-h">
-        <h2 id="fields-h" className="sec-h">{plural(libs.length, "field")} mapped so far</h2>
+        <h2 id="fields-h" className="sec-h">{plural(libs.length, "library", "libraries")} mapped so far</h2>
         <p className="sec-lead">Each map is drawn from that library&rsquo;s own papers.</p>
         <p className="trust-line"><strong>{libs.length}</strong> libraries <span aria-hidden="true">·</span> <strong>{papers.toLocaleString("en")}</strong> papers read
           <span aria-hidden="true"> ·</span> <strong>{getRecords().length}</strong> questions tracked, each with a dated history
@@ -315,10 +316,10 @@ export default function Landing() {
                   <strong>{t.name}</strong>
                   <span className="muted">{plural(t.papers, "paper")}</span>
                   <span className="tile-counts">
-                    {t.real > 0 && <span><Glyph shape="diamond" /> {plural(t.real, "real disagreement")}</span>}
-                    <span><Glyph shape="circle" /> {t.open} open</span>
-                    {t.limits > 0 && <span><Glyph shape="triangle" /> {t.limits} recurring</span>}
-                    {t.methods > 0 && <span><Glyph shape="bridge" /> {t.methods} might transfer</span>}
+                    {t.real > 0 && <span><Glyph shape="diamond" /> {plural(t.real, "disagreement")}</span>}
+                    <span><Glyph shape="circle" /> {plural(t.open, "open question")}</span>
+                    {t.limits > 0 && <span><Glyph shape="triangle" /> {plural(t.limits, "recurring limit")}</span>}
+                    {t.methods > 0 && <span><Glyph shape="bridge" /> {plural(t.methods, "method")} that might transfer</span>}
                   </span>
                 </span>
               </Link>

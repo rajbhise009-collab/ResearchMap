@@ -18,10 +18,10 @@ import Terrain from "./Terrain";
 
 type Group = "disagree" | "open" | "limit" | "method" | "aside";
 const GROUPS: Array<{ id: Group; label: string; shape: GlyphShape; word: string }> = [
-  { id: "disagree", label: "Where papers disagree", shape: "diamond", word: "Disagreement" },
+  { id: "disagree", label: "Disagreements", shape: "diamond", word: "Disagreement" },
   { id: "open", label: "Open questions", shape: "circle", word: "Open" },
   { id: "limit", label: "Recurring limits", shape: "triangle", word: "Recurring limit" },
-  { id: "method", label: "Methods that might transfer", shape: "bridge", word: "Might transfer" },
+  { id: "method", label: "Methods that might transfer", shape: "bridge", word: "Method that might transfer" },
   { id: "aside", label: "Checked and set aside", shape: "diamond-open", word: "Set aside" },
 ];
 const groupOf = (g: GapDoc): Group => {

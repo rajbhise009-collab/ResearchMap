@@ -5,12 +5,15 @@
 // Numbers come from site-facts.json (backend/app/api/site_facts.py).
 import { useId, useState } from "react";
 import type { SiteFactsLibrary } from "../../lib/types";
+import { shortDate } from "./StatusChange";
+import { KINDS, KIND_OF_SCORER, KIND_ORDER, kindCount } from "../../lib/kinds";
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
 export default function LibrarySummary({ fact }: { fact: SiteFactsLibrary }) {
   const [open, setOpen] = useState(false);
   const panel = useId();
+  const zero = fact.results.some((r) => KIND_OF_SCORER[r.type] === "real" && r.count === 0);
   return (
     <div className="lib-summary">
       <p className="lib-summary-line">
@@ -22,6 +25,13 @@ export default function LibrarySummary({ fact }: { fact: SiteFactsLibrary }) {
           existing.
         </p>
       )}
+      {zero && (
+        <p className="lib-summary-zero small">
+          {KINDS.real.many}: none found{fact.disagreement_check?.classified
+            ? <> among the {fact.disagreement_check.classified.toLocaleString("en")} closely matched claim pairs checked</> : null}.
+          That is not the same as none existing.
+        </p>
+      )}
       <button type="button" className="lib-summary-toggle" aria-expanded={open}
               aria-controls={panel} onClick={() => setOpen((v) => !v)}>
         How this library was built <span aria-hidden>{open ? "▴" : "▾"}</span>
@@ -29,19 +39,23 @@ export default function LibrarySummary({ fact }: { fact: SiteFactsLibrary }) {
       <div id={panel} className="lib-summary-panel" hidden={!open}>
         <ul>
           <li>Read in full: {fact.full_text} of {fact.papers}.</li>
-          <li>Claims extracted from: {fact.claims_read ?? "not measured"} of {fact.papers}.</li>
-          {fact.results.map((r) => (
-            <li key={r.type}>
-              {r.count === null ? (
-                <>{r.label.charAt(0).toUpperCase() + r.label.slice(1)}: {r.note}.</>
-              ) : (
-                <>{r.count} {r.label}{r.note ? <> — {r.note}.</> : "."}</>
-              )}
-            </li>
-          ))}
+          <li>Claims extracted from: {fact.claims_read != null ? `${fact.claims_read} of ${fact.papers}` : "no count recorded"}.</li>
+          {KIND_ORDER.map((key) => {
+            const r = fact.results.find((x) => KIND_OF_SCORER[x.type] === key);
+            if (!r) return null;
+            return (
+              <li key={key}>
+                {r.count === null ? (
+                  <>{KINDS[key].many}: {r.note}.</>
+                ) : (
+                  <>{kindCount(r.count, key)}{r.note ? <> — {r.note}.</> : "."}</>
+                )}
+              </li>
+            );
+          })}
           {fact.check_line && <li>{fact.check_line}</li>}
           <li>{fact.not_run}</li>
-          <li>{fact.built ? `Library built ${fact.built}.` : "Date not recorded."}</li>
+          <li>{fact.built ? `Library built ${shortDate(fact.built)}.` : "Date not recorded."}</li>
         </ul>
       </div>
     </div>

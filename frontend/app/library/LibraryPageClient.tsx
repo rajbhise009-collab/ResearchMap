@@ -6,27 +6,17 @@ import type { LibraryBundle } from "../../lib/libraryBundle";
 import RequestLink from "../components/RequestLink";
 import type { Stats, LanguagePack, SiteFactsLibrary } from "../../lib/types";
 import { LoadingCards } from "../components/States";
-import { longDate } from "../components/StatusChange";
+import { longDate, shortDate } from "../components/StatusChange";
 import type { ReactNode } from "react";
+import { KINDS, KIND_ORDER, KIND_OF_LANG, KIND_OF_SCORER } from "../../lib/kinds";
 
 interface OpportunitiesFile {
   total: number;
   items: Array<{ slug: string; consumer: { kind_id: string } }>;
 }
-// Scorer type (site-facts.json) -> the reader-facing kind id (language pack).
-const SCORER_KIND: Record<string, string> = {
-  unresolved_contradictions: "disagreement",
-  persistent_limitations: "unaddressed_limitation",
-  structural_holes: "method_transfer",
-  orphaned_future_work: "unfollowed_future_work",
-};
 interface FindingsFile { items: Array<{ slug: string; title: string }>; }
 interface DatasetsFile { distinct_datasets: number; shared_datasets: number;
                          datasets: Array<{ name: string; papers: string[] }> }
-const PLURAL: Record<string, string> = {
-  unfollowed_future_work: "unfollowed questions", unaddressed_limitation: "problems several teams hit",
-  method_transfer: "methods that might transfer", disagreement: "disagreements between papers",
-};
 // changes.json (backend/app/api/retirement.py): results and papers that
 // left this library. Their pages stay live; they are listed here.
 interface ChangesFile {
@@ -69,7 +59,6 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
     byKind.set(o.consumer.kind_id,
                 (byKind.get(o.consumer.kind_id) || 0) + 1);
   }
-  const kinds = Object.values(lang.kinds);
 
   if (statsRes.state === "loading") {
     return <LoadingCards label="Loading library composition…" detail />;
@@ -116,7 +105,7 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
               )}
             </p>
           )}
-          {fact?.built && <p className="small muted">Library built {fact.built}.</p>}
+          {fact?.built && <p className="small muted">Library built {shortDate(fact.built)}.</p>}
           {!fixed && library && (
             <p className="small">
               <Link href={`/library/${library.slug}/`}>This library&apos;s own page (a link that always opens it)</Link>
@@ -131,13 +120,15 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
       )}
 
       <section className="block">
-        <h2>What the tool found</h2>
-        {kinds.map((k) => {
-          const r = fact?.results.find((x) => SCORER_KIND[x.type] === k.id);
-          const n = r?.count ?? (byKind.get(k.id) || 0);
-          if (r && r.count === 0 && k.id === "disagreement") {
+        <h2>What the map marks</h2>
+        {KIND_ORDER.map((key) => {
+          const k = KINDS[key];
+          const langId = Object.keys(KIND_OF_LANG).find((id) => KIND_OF_LANG[id] === key) ?? "";
+          const r = fact?.results.find((x) => KIND_OF_SCORER[x.type] === key);
+          const n = r?.count ?? (byKind.get(langId) || 0);
+          if (r && r.count === 0 && key === "real") {
             return (
-              <div className="empty" key={k.id}>
+              <div className="empty" key={key}>
                 <h3>{lang.no_disagreements.headline}</h3>
                 <p>{lang.no_disagreements.body}</p>
                 {findings.length > 0 && (
@@ -151,16 +142,16 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
             );
           }
           return (
-            <div className="evidence-item" key={k.id}>
+            <div className="evidence-item" key={key}>
               <div className="src">
                 <strong className="tnum" style={{
                   color: "var(--ink-strong)",
                   fontFamily: "var(--font-sans)",
                   fontSize: "var(--step-1)",
-                }}>{r && r.count === null ? "—" : n}</strong>
-                <span>{(PLURAL[k.id] ?? k.name.toLowerCase())}</span>
+                }}>{r && r.count === null ? "\u2014" : n}</strong>
+                <span>{k.many.toLowerCase()}</span>
               </div>
-              <p style={{ margin: 0 }}>{k.long}</p>
+              <p style={{ margin: 0 }}>{k.blurb}</p>
               {r?.note && (
                 <p className="small muted" style={{ marginTop: "var(--s-2)" }}>
                   {r.note.charAt(0).toUpperCase() + r.note.slice(1)}.

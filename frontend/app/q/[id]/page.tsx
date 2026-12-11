@@ -24,7 +24,7 @@ export function generateStaticParams() {
 
 const KIND_LABEL: Record<string, string> = {
   "open question": "An open question", disagreement: "A disagreement between papers",
-  limitation: "A problem several teams reported",
+  limitation: "A recurring limit",
 };
 
 export function generateMetadata({ params }: { params: { id: string } }): Metadata {

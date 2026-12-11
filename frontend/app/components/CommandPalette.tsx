@@ -7,6 +7,7 @@
 // One index, one search function, one gate — the palette can't disagree
 // with the landing page because they call the same code.
 
+import { KINDS, KIND_OF_LANG } from "../../lib/kinds";
 import {
   useCallback, useEffect, useMemo, useRef, useState,
 } from "react";
@@ -228,7 +229,7 @@ function CommandPalette({ lang, gaps, papers }: {
             ? g.consumer.headline
             : (g?.consumer.headline ?? h.title),
           full: g?.consumer.headline_full,
-          kind: g?.consumer.kind ?? (h.kind || "A result"),
+          kind: g?.consumer.kind_id && KIND_OF_LANG[g.consumer.kind_id] ? KINDS[KIND_OF_LANG[g.consumer.kind_id]].one : (g?.consumer.kind ?? (h.kind || "A result")),
           strength: g?.consumer.strength ?? (h.strength || "Unverified lead"),
         });
       } else {
@@ -339,7 +340,7 @@ function CommandPalette({ lang, gaps, papers }: {
             <div className="cmdk-empty" role="presentation">{lang.search.searching}</div>
           )}
           {[
-            { label: "Gaps", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind !== "Paper" && x.it.kind !== "Action") },
+            { label: "Questions", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind !== "Paper" && x.it.kind !== "Action") },
             { label: "Papers", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind === "Paper") },
             { label: "Actions", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind === "Action") },
           ].filter((g) => g.rows.length > 0).map((g) => (
