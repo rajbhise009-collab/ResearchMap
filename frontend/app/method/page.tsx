@@ -12,7 +12,7 @@ export const metadata = pageMeta({
   path: "/method/",
 });
 
-const nm = (v: number | null | undefined) => (v === null || v === undefined ? "not measured" : String(v));
+const nm = (v: number | null | undefined) => (v === null || v === undefined ? "no count recorded" : String(v));
 
 export default function Method() {
   const facts = getSiteFacts();
@@ -114,7 +114,7 @@ export default function Method() {
           {facts.libraries.map((l) => (
             <tr key={l.slug}>
               <td>{l.name}</td><td>{l.papers}</td>
-              <td>{l.claims_read === null ? "not measured" : `${l.claims_read} of ${l.papers}`}</td>
+              <td>{l.claims_read === null ? "no count recorded" : `${l.claims_read} of ${l.papers}`}</td>
               <td>{l.full_text}</td><td>{l.abstract_only}</td>
               <td>{l.built ? shortDate(l.built) : "Date not recorded"}</td>
             </tr>
@@ -196,11 +196,11 @@ export default function Method() {
             return (
               <tr key={l.slug}>
                 <td>{l.name}</td>
-                <td>{d ? `${d.classified} of ${d.shortlisted}` : "not measured"}</td>
+                <td>{d ? `${d.classified} of ${d.shortlisted}` : "no check recorded"}</td>
                 <td>{nm(d?.flagged)}</td>
                 <td>{nm(d?.confirmed)}</td>
                 <td>{nm(d?.set_aside)}</td>
-                <td>{d?.checked_how ?? (d && d.flagged === 0 ? "nothing was flagged" : "not measured")}</td>
+                <td>{d?.checked_how ?? (d && d.flagged === 0 ? "nothing was flagged" : "no note recorded")}</td>
               </tr>
             );
           })}

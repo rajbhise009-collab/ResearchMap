@@ -19,7 +19,7 @@ export default function QuestionsPage() {
   return (
     <article className="doc">
       <div className="hero">
-        <div className="eyebrow">Questions</div>
+        <div className="eyebrow">Question records</div>
         <h1>Every question we track</h1>
         <p className="lede">Each open question, disagreement and limitation the libraries have listed has a
           permanent record: its status in words, when it was first seen, and every change since, with the papers

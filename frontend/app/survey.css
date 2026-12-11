@@ -752,3 +752,15 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
   html[data-js] .masthead nav a.on { box-shadow: inset 3px 0 0 var(--ink); padding-left: 12px; }
 }
 html[data-js] .masthead nav a:focus-visible { box-shadow: var(--focus); }
+
+/* P3 polish */
+/* Phones: the library pills are one scrolling row (the current library first), not six stacked rows. */
+@media (max-width: 620px) {
+  .lmap-pills { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 6px; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
+  .lmap-pills .hero-pill-link { flex: 0 0 auto; scroll-snap-align: start; white-space: nowrap; min-height: 44px; }
+  .lmap-pills .hero-pill-link[aria-current="page"] { order: -1; }
+  /* the hero's map strip is a picture here: its 7 px marks are not tap targets (the listed marks and the featured card are) */
+  .hero-terrain a { pointer-events: none; }
+}
+/* Selects are 16 px everywhere, as the inputs are. */
+html select, html .filters select, html .lib-switcher select { font-size: 1rem; }

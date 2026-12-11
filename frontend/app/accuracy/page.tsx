@@ -14,7 +14,7 @@ export const metadata: Metadata = pageMeta({
 });
 
 const judge = (v: string) => (/^0 of 0$/.test(v) ? "none old enough to judge yet" : v);
-const pct = (x: number | null | undefined) => (x == null ? "not measured" : `${Math.round(x * 100)}%`);
+const pct = (x: number | null | undefined) => (x == null ? "no figure recorded" : `${Math.round(x * 100)}%`);
 
 /** AUC dot plot with 95% intervals; 0.5 is chance. Text table below carries the same numbers. */
 function AucPlot({ rows }: { rows: Array<{ ranking: string; auc: number; ci: [number, number] | null }> }) {

@@ -53,7 +53,7 @@ export default function GapsPageClient({ lang, facts }: {
   return (
     <>
       <div className="hero page-head">
-        <div className="eyebrow">The library · Everything we found</div>
+        <div className="eyebrow">The library</div>
         <h1>
           {lang.ui.all_opportunities}
         </h1>
