@@ -390,6 +390,7 @@ html[data-searching] .hero-map { display: none; }
 .lmap-grid { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); gap: 24px; align-items: start; }
 .lmap-main { position: relative; min-width: 0; }
 .tg { position: absolute; opacity: 0; pointer-events: none; }
+.lmap-zero { margin: 0 0 12px; padding: 8px 12px; border: 1px dashed var(--rule-strong); border-radius: 8px; background: transparent; color: var(--muted); }
 .lmap-toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
 .tg-label { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border: 1px solid var(--rule-strong); border-radius: 999px; background: var(--raise-1); cursor: pointer; font-weight: 500; font-size: 0.9375rem; }
 .tg:not(:checked) + .tg-label, .tg:not(:checked) ~ .lmap-toolbar .tg-label { }

@@ -26,6 +26,10 @@ export default function LibraryMap({ slug }: { slug: string }) {
     { id: "limit", n: tile.limits, label: "Recurring", shape: "triangle" as const },
     { id: "bridge", n: tile.methods, label: "Might transfer", shape: "bridge" as const },
   ].filter((t) => t.n > 0);
+  // The disagreement check ran and listed none: say so next to the counts, in the data's own words (this library only).
+  const dis = fact?.results.find((r) => r.type === "unresolved_contradictions");
+  const zero = dis && dis.count === 0 && dis.note && (fact?.disagreement_check?.classified ?? 0) > 0 && unchecked === 0
+    ? <p className="lmap-zero small" role="note">Disagreements <span className="tnum">0</span>: {dis.note}.</p> : null;
   return (
     <section className="lmap" aria-label={`The ${lib.name} map`}>
       <nav className="lmap-pills" aria-label="The libraries">
@@ -56,13 +60,14 @@ export default function LibraryMap({ slug }: { slug: string }) {
                   <label key={t.id} htmlFor={`tg-${t.id}`} className="tg-label"><Glyph shape={t.shape} /> {t.label} <span className="tnum">{t.n}</span></label>
                 ))}
               </div>
+              {zero}
               <MapExplorer list={<MarkList data={terrain} limit={60} />}>
                 <Terrain data={terrain} crop theme="chart" labels />
               </MapExplorer>
               <p className="lmap-caption">Each dot is one of {terrain.n} papers. {terrain.caption}</p>
             </>
           ) : (
-            <p className="muted">This library&rsquo;s map is drawn on the next weekly update. Until then its marks are listed below.</p>
+            <><p className="muted">This library&rsquo;s map is drawn on the next weekly update. Until then its marks are listed below.</p>{zero}</>
           )}
         </div>
         <aside className="lmap-side">
