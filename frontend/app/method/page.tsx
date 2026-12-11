@@ -272,7 +272,7 @@ export default function Method() {
           can drop a condition or overstate a finding. Each result links to the paper so you
           can check.</li>
         <li><strong>Not validated.</strong> {v
-          ? "The one pre-registered test of whether the listed questions anticipate later research was inconclusive (above), so this is a research preview, not a validated tool."
+          ? "The one pre-registered test of whether the listed questions anticipate later research was inconclusive (above), so this is a research preview that has not been validated."
           : "Whether the listed questions predict later research has not been tested."}</li>
         <li><strong>Not independently checked.</strong> No independent reader has compared a
           sample of extracted claims, or of the study-design fields, with the papers they came
