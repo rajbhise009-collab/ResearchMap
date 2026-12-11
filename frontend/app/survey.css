@@ -54,7 +54,9 @@ html[data-searching] .hero-field { background: transparent; }
 .hero-tagline { order: 5; margin: 10px 0 0; color: var(--ink-soft); font-size: 0.9375rem; }
 .hero-tagline span { color: var(--muted); }
 .live-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--bridge); box-shadow: 0 0 0 3px color-mix(in oklab, var(--bridge) 30%, transparent); }
-.hero-pills { order: 6; margin-top: auto; padding-top: 40px; display: flex; flex-wrap: wrap; gap: 4px; max-width: 46rem;
+.hero-pills-cap { order: 6; margin: auto 0 8px; padding-top: 32px; color: var(--muted); font-size: 0.9375rem; }
+.hero-pills-cap strong { color: var(--ink-strong); font-weight: 600; }
+.hero-pills { order: 6; margin-top: 0; padding-top: 40px; display: flex; flex-wrap: wrap; gap: 4px; max-width: 46rem;
   border: 1px solid var(--rule); border-radius: 999px; padding: 4px; background: color-mix(in oklab, #0D2738 70%, transparent); align-self: flex-start; }
 .hero-pill { min-height: 40px; padding: 0 16px; border-radius: 999px; color: var(--ink-soft); font-weight: 500; font-size: 0.9375rem; }
 .hero-pill .tnum { color: var(--muted); margin-left: 4px; }
@@ -149,7 +151,7 @@ main:has(> .rec) { max-width: none; padding-left: 0; padding-right: 0; }
 html[data-searching] .hero-field { background: var(--paper); color: var(--ink); }
 html[data-searching] .hero-field .hero-copy { min-height: 0; padding-top: 32px; }
 html[data-searching] .hero-h1, html[data-searching] .hero-lead, html[data-searching] .hero-scope, html[data-searching] .hero-tagline,
-html[data-searching] .hero-pills, html[data-searching] .hero-map { display: none; }
+html[data-searching] .hero-pills, html[data-searching] .hero-pills-cap, html[data-searching] .hero-map { display: none; }
 html[data-searching] .hero-copy > * { max-width: none; }
 
 /* ---- home sections ---- */
@@ -249,7 +251,8 @@ a.tile:hover { border-color: var(--ink-soft); text-decoration: none; }
   .legend { position: static; padding: 12px 0 0; justify-content: flex-start; max-width: none; }
   .legend-note { justify-content: flex-start; }
   .callout, .callout[data-side="left"] { position: static; width: auto; margin: 16px var(--gutter) 0; animation: none; }
-  .hero-pills { order: 9; margin-top: 28px; border-radius: 12px; }
+  .hero-pills-cap { order: 9; margin-top: 28px; margin-bottom: 8px; padding-top: 0; }
+  .hero-pills { order: 9; margin-top: 0; border-radius: 12px; }
   .sec { padding-top: 72px; }
   .sec:last-child { padding-bottom: 72px; }
   .kinds { grid-template-columns: minmax(0, 1fr); gap: 20px; }
@@ -703,3 +706,6 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
 /* 44 px tap targets whatever the pointer reports (the coarse-pointer rules in globals.css do not apply to a narrow desktop window). */
 .request-link { display: inline-flex; align-items: center; min-height: 44px; }
 @media (max-width: 900px) { .result-foot a { display: inline-flex; align-items: center; min-height: 44px; } }
+
+/* A keyboard shortcut means nothing on a touch screen. */
+@media (hover: none) { .kbd-only { display: none; } }

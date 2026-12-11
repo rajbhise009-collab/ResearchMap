@@ -83,7 +83,7 @@ export default function Landing() {
           <HeroPills libs={tiles.map((t) => ({ slug: t.slug, short: t.short, papers: t.papers }))} active={heroSlug} />
         </div>
         <div className="hero-map" aria-label="A map of one library's papers">
-          <div id="hero-terrain" className="hero-terrain">
+          <div id="hero-terrain" className="hero-terrain" data-lib={heroSlug}>
             {terrain && <Terrain data={terrain} featured={feat?.record.qid} animate theme="field" />}
           </div>
           <ul className="legend" aria-label="Map key">
@@ -196,7 +196,7 @@ export default function Landing() {
         </div>
       </section>
 
-      <p className="what-it-does">Each library holds the papers on one subject. ResearchMap marks the {KINDS.open.many.toLowerCase()}, {KINDS.real.many.toLowerCase()}, {KINDS.limit.many.toLowerCase()} and {KINDS.method.many.toLowerCase()} it finds in them, and only in them. A starting point for reading, not a verdict.</p>
+      <p className="what-it-does">{lang.ui.what_it_does}</p>
 
       {cards.length > 0 && (
         <section className="sec sec-tight" aria-labelledby="picked-h">

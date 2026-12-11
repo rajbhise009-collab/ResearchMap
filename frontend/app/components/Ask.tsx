@@ -22,8 +22,10 @@ import dynamic from "next/dynamic";
 const SearchResults = dynamic(() => import("./SearchResults"), { ssr: false, loading: () => <ResultsSkeleton /> });
 import { requestMailto } from "./RequestLink";
 import { storageGet, typingInField, LIBRARY_KEY } from "../../lib/storage";
+import { LIBRARY_EVENT, heroLibrary } from "../../lib/activeLibrary";
 import { cleanQuery, echoQuery, MAX_QUERY } from "../../lib/query";
 import { examplesFor, tryHintFor } from "../../lib/examples";
+import { SEARCH_LABEL, SEARCH_BUTTON, SEARCH_HOW } from "../../lib/searchCopy";
 import { handOffQuery, takeHandedOffQuery, HANDOFF_EVENT } from "../../lib/handoff";
 import { takeLinkQuery } from "../../lib/shareLink";
 import { peekForBack, justTraversed } from "../../lib/searchState";
@@ -83,6 +85,19 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
   const examples = examplesFor(activeLib?.slug);
   const tryHint = tryHintFor(activeLib?.slug);
 
+  // The home page's library pills (and any deep link) change the library after load: search the one that is shown.
+  const forced = useRef<string | null>(null);
+  const [libTick, setLibTick] = useState(0);
+  const searched = useRef<string | null>(null);
+  useEffect(() => {
+    const on = (e: Event) => {
+      const next = (e as CustomEvent<{ slug: string }>).detail?.slug;
+      if (next && next !== searched.current) { forced.current = next; setLibTick((t) => t + 1); }
+    };
+    window.addEventListener(LIBRARY_EVENT, on);
+    return () => window.removeEventListener(LIBRARY_EVENT, on);
+  }, []);
+
   // Preload the index so the first keystroke is already answered.
   // Reads the currently-selected library's search-index (via ?lib=…);
   // falls back to the root snapshot for the legacy single-library
@@ -100,11 +115,12 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
           allLibs = manifest.libraries || [];
           const requested = new URLSearchParams(window.location.search).get("lib");
           const remembered = storageGet(LIBRARY_KEY);
-          const slug = requested || remembered || manifest.default_slug;
+          const slug = forced.current || requested || remembered || heroLibrary() || manifest.default_slug;
           const lib = allLibs.find((l) => l.slug === slug) || allLibs[0];
           if (lib) {
             snapshotPath = lib.snapshot_path;
             activeSlug = lib.slug;
+            searched.current = lib.slug;
             if (live) {
               setActiveLib({ slug: lib.slug, name: lib.name,
                              blurb: (lib as any).blurb,
@@ -161,9 +177,10 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
           allLibs.filter((l) => l.slug !== activeSlug);
       }
     };
+    if (libTick > 0) { setIndex(null); setLiveGaps(null); setLivePapers(null); setIndexError(false); }
     loadAll();
     return () => { live = false; };
-  }, []);
+  }, [libTick]);
 
   // When the current library returns out_of_domain but another library's
   // index would say in_domain for the same query, surface a one-line
@@ -336,6 +353,9 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
     .slice(0, 8);
 
   const S = lang.search;
+  // The shortcut the masthead shows: Command K on a Mac, Ctrl K elsewhere (worked out after hydration, so the HTML never differs).
+  const [mac, setMac] = useState(true);
+  useEffect(() => { setMac(/Mac|iPhone|iPad|iPod/.test(navigator.userAgent)); }, []);
   // Results render for in-domain / borderline / typing. Only
   // out_of_domain and empty hide the results pane. The OOD panel
   // further gates on bannerAllowed so nothing flashes mid-typing.
@@ -370,12 +390,12 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
             maxLength={MAX_QUERY}
             dir="auto"
             placeholder={S.placeholder}
-            aria-label={S.placeholder}
+            aria-label={SEARCH_LABEL}
             autoComplete="off"
             spellCheck="false"
           />
           <button className="ask-btn" type="submit" disabled={indexError}>
-            {asking || pending ? "…" : hero ? "Check it" : "Ask"}
+            {asking || pending ? "…" : SEARCH_BUTTON}
           </button>
         </label>
 
@@ -392,7 +412,7 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
             {!index
               ? (<><span className="swatch" aria-hidden /> {S.searching}{" "}
                   You can start typing.</>)
-              : (<>Press <kbd className="inline-kbd">/</kbd> from anywhere to focus this.{tryHint ? ` ${tryHint}` : ""}</>)}
+              : (<>{SEARCH_HOW}{tryHint ? ` ${tryHint}` : ""}<span className="kbd-only"> Press <kbd className="inline-kbd">{mac ? "\u2318" : "Ctrl"}</kbd>{" "}<kbd className="inline-kbd">K</kbd> on any page to search.</span></>)}
           </p>
         )}
 

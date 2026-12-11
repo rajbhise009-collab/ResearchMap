@@ -8,8 +8,8 @@ import dynamic from "next/dynamic";
 const Terrain = dynamic(() => import("./Terrain"), { ssr: false });
 import type { TerrainData } from "../../lib/terrain";
 import { asset } from "../../lib/basePath";
-import { storageSet, LIBRARY_KEY } from "../../lib/storage";
-import { LIBRARY_EVENT } from "../../lib/activeLibrary";
+import { storageGet, storageSet, LIBRARY_KEY } from "../../lib/storage";
+import { LIBRARY_EVENT, libParam } from "../../lib/activeLibrary";
 
 export default function HeroPills({ libs, active }: { libs: Array<{ slug: string; short: string; papers: number }>; active: string }) {
   const [slug, setSlug] = useState(active);
@@ -19,7 +19,7 @@ export default function HeroPills({ libs, active }: { libs: Array<{ slug: string
   useEffect(() => { setHost(document.getElementById("hero-terrain")); }, []);
   useEffect(() => { host?.toggleAttribute("data-swapped", slug !== active); }, [slug, active, host]);
 
-  async function show(next: string) {
+  async function show(next: string, quiet = false) {
     if (next === slug) return;
     let d = cache.current.get(next) ?? null;
     if (!d && next !== active) {
@@ -36,12 +36,21 @@ export default function HeroPills({ libs, active }: { libs: Array<{ slug: string
       window.dispatchEvent(new CustomEvent(LIBRARY_EVENT, { detail: { slug: next } }));
     };
     const doc = document as Document & { startViewTransition?: (cb: () => void) => unknown };
-    if (doc.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches) doc.startViewTransition(() => flushSync(swap));
+    if (!quiet && doc.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches) doc.startViewTransition(() => flushSync(swap));
     else swap();
   }
+  // A visitor who already chose a library (?lib= or a remembered one) sees its map first, so the map, the search box and
+  // the library card all name the same library. Everyone else sees the featured map and searches that library.
+  useEffect(() => {
+    const chosen = libParam() || storageGet(LIBRARY_KEY);
+    if (chosen && chosen !== active && libs.some((l) => l.slug === chosen)) void show(chosen, true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  const name = libs.find((l) => l.slug === slug)?.short ?? "";
   return (
     <>
-      <div className="hero-pills" role="group" aria-label="Show a library's map">
+      <p className="hero-pills-cap" id="hero-pills-cap">Map and search: <strong>{name}</strong>. Choose another:</p>
+      <div className="hero-pills" role="group" aria-labelledby="hero-pills-cap">
         {libs.map((l) => (
           <button key={l.slug} type="button" className="hero-pill lib-pill" aria-pressed={l.slug === slug} onClick={() => show(l.slug)}>
             {l.short} <span className="tnum">{l.papers}</span>

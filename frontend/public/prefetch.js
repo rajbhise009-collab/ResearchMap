@@ -43,6 +43,7 @@
           if (!m) return null;
           var s = new URLSearchParams(location.search).get("lib");
           if (!s) { try { s = localStorage.getItem("researchmap.library"); } catch (e) {} }
+          if (!s) { var hl = d.getElementById("hero-terrain"); s = hl && hl.getAttribute("data-lib"); }   // the home page's map: the search follows it
           s = s || m.default_slug;
           var L = m.libraries || [], l = null;
           for (var k = 0; k < L.length; k++) if (L[k].slug === s) l = L[k];

@@ -14,7 +14,7 @@ import { useEffect, useMemo, useState, useCallback } from "react";
 import { getLibraries } from "../../lib/prefetch";
 import type { LibrariesManifest, LibraryManifest } from "../../lib/types";
 import { storageGet, storageSet, LIBRARY_KEY } from "../../lib/storage";
-import { LIBRARY_EVENT } from "../../lib/activeLibrary";
+import { LIBRARY_EVENT, heroLibrary } from "../../lib/activeLibrary";
 
 const LS_KEY = LIBRARY_KEY;
 
@@ -40,7 +40,7 @@ export function useCurrentLibrary(libraries: LibrariesManifest | null): LibraryM
     if (url) { setSlug(url); return; }
     const remembered = storageGet(LS_KEY);
     if (remembered) { setSlug(remembered); return; }
-    setSlug(libraries?.default_slug ?? null);
+    setSlug(heroLibrary() ?? libraries?.default_slug ?? null);
   }, [libraries]);
   // A deep link may switch library after load (lib/activeLibrary.ts).
   useEffect(() => {

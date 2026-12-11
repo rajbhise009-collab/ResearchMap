@@ -17,8 +17,15 @@ export function libParam(): string | null {
   catch { return null; }
 }
 
+/** The home page draws one library's map in the hero (#hero-terrain, data-lib). Until the visitor has chosen a
+ *  library (?lib= or a remembered one), the search follows that map, so the first screen shows one library. */
+export function heroLibrary(): string | null {
+  if (typeof document === "undefined") return null;
+  return document.getElementById("hero-terrain")?.getAttribute("data-lib") || null;
+}
+
 export function effectiveSlug(manifest: LibrariesManifest | null): string | null {
-  return libParam() || storageGet(LIBRARY_KEY) || manifest?.default_slug || null;
+  return libParam() || storageGet(LIBRARY_KEY) || heroLibrary() || manifest?.default_slug || null;
 }
 
 /** Pick the owner: ?lib if it owns the id, else the default library if it

@@ -8,6 +8,7 @@
 // with the landing page because they call the same code.
 
 import { KINDS, KIND_OF_LANG } from "../../lib/kinds";
+import { SEARCH_LABEL, SEARCH_PRIVACY } from "../../lib/searchCopy";
 import {
   useCallback, useEffect, useMemo, useRef, useState,
 } from "react";
@@ -317,7 +318,7 @@ function CommandPalette({ lang, gaps, papers }: {
             onChange={(e) => setQ(cleanQuery(e.target.value))}
             maxLength={MAX_QUERY}
             dir="auto"
-            aria-label={lang.search.placeholder}
+            aria-label={SEARCH_LABEL}
             role="combobox"
             aria-expanded={items.length > 0}
             aria-controls="cmdk-list"
@@ -390,7 +391,7 @@ function CommandPalette({ lang, gaps, papers }: {
           <span><kbd>↑</kbd><kbd>↓</kbd> move</span>
           <span><kbd>↵</kbd> open</span>
           <span><kbd>esc</kbd> close</span>
-          <span className="cmdk-priv">Runs in your browser. Nothing is sent.</span>
+          <span className="cmdk-priv">{SEARCH_PRIVACY}</span>
         </div>
       </div>
     </div>
