@@ -154,24 +154,33 @@ def test_a_question_of_only_stopwords_is_empty_not_out_of_domain(index):
 # Borderline: the edge, labelled as the edge.
 # --------------------------------------------------------------------------
 
-BORDERLINE = [
-    "image recognition accuracy",
-    "speech recognition errors",
-    "recommendation systems",
-    "autonomous driving perception",
-]
+# Each generic machine-learning question has exactly one expected verdict on
+# the LLM calibration library's own index (179 papers; gate: coverage >= 0.62,
+# best >= 0.0279, max(breadth, term_breadth) >= 0.09). The library's papers
+# are about language models, so these ML words are genuinely used across a
+# real share of them, and all four are in_domain. The old test accepted
+# borderline OR in_domain; today none is borderline, so the expectation is
+# the real answer, and a drift in either direction now fails.
+GENERIC_ML = {
+    # full gate: every word known, best 0.102, in about 56 papers (0.313)
+    "image recognition accuracy": "in_domain",
+    # full gate: best 0.132, in about 31 papers (0.173)
+    "speech recognition errors": "in_domain",
+    # full gate: best 0.152, in about 35 papers (0.196)
+    "recommendation systems": "in_domain",
+    # not the full gate (breadth 0.045, the words are in about 4 papers, under
+    # 0.09), but in_domain through the rare-term bypass: every word known,
+    # a matched term rare enough, and at least 3 papers (SPECIFIC_MIN_DOCS)
+    "autonomous driving perception": "in_domain",
+}
 
 
-@pytest.mark.parametrize("q", BORDERLINE)
-def test_generic_ml_questions_land_on_the_edge(index, q):
-    """Every word is understood and a few papers match, but the library
-    holds no body of work on it. This is "the edge of what we cover" —
-    acceptable as borderline OR as in_domain when the matched phrase
-    bigram (e.g. "image__recognition") lands as a specific-term hit.
-    What it must NEVER be is out_of_domain."""
+@pytest.mark.parametrize("q,expected", sorted(GENERIC_ML.items()))
+def test_generic_ml_questions_have_one_exact_verdict(index, q, expected):
+    """Exactly one verdict per question, never "either of two"."""
     r = S.search(index, q)
-    assert r["verdict"] in ("borderline", "in_domain"), (
-        q, r["coverage"], r["best"], r["breadth"])
+    assert r["verdict"] == expected, (
+        q, r["verdict"], r["coverage"], r["best"], r["breadth"])
 
 
 def test_breadth_is_what_separates_covered_from_incidental(index):

@@ -25,10 +25,40 @@ def test_every_library_gets_at_least_15_generated_in_domain_queries():
         assert len(queries(s)) >= 15, (s, queries(s))
 
 
+# Known borderline phrases, per library, each with the reason. Every other
+# generated phrase must be exactly in_domain. A phrase's verdict changing in
+# EITHER direction fails: a new borderline phrase is read and either fixed
+# or added here with its reason; a listed phrase that became in_domain must
+# leave this dict (test_known_borderline_phrases_are_exactly_borderline).
+# Phrases are searched directly, so a weekly rebuild that drops one from the
+# generated list does not hide a stale entry.
+KNOWN_BORDERLINE = {
+    "ego-depletion": {
+        # Both words are understood (coverage 1.0) and one paper scores high
+        # (best 0.379), but only 2 of the library's 77 documents match
+        # (breadth 0.026, under the 0.045 in_domain gate) and 2 is under the
+        # 3-paper floor of the rare-term bypass: a thin scatter, so
+        # borderline, not in_domain and not refused. The phrase comes from
+        # one paper's title, so it is exactly the case the gate is for.
+        "labor leisure": "borderline",
+    },
+}
+
+
+def _expected(slug, query):
+    return KNOWN_BORDERLINE.get(slug, {}).get(query, "in_domain")
+
+
 @pytest.mark.parametrize("slug,query", CASES)
-def test_generated_phrase_is_never_refused(slug, query):
+def test_generated_phrase_has_its_exact_verdict(slug, query):
     r = search(INDEX[slug], query)
-    assert r["verdict"] in ("in_domain", "borderline"), (slug, query, r["verdict"])
+    assert r["verdict"] == _expected(slug, query), (slug, query, r["verdict"])
+
+
+@pytest.mark.parametrize("slug,query,expected",
+                         [(s, q, v) for s, d in KNOWN_BORDERLINE.items() if s in INDEX for q, v in d.items()])
+def test_known_borderline_phrases_are_exactly_borderline(slug, query, expected):
+    assert search(INDEX[slug], query)["verdict"] == expected, (slug, query)
 
 
 @pytest.mark.parametrize("slug", list(INDEX))
