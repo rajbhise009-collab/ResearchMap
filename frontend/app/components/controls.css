@@ -131,3 +131,9 @@ button:disabled, .btn[aria-disabled="true"] { cursor: not-allowed; }
 .theme-switch:hover, .menu-btn:hover, .kbd-hint:hover, .mapzoom-ctl button:hover { border-color: var(--ctl-border-hover); background-color: var(--ctl-fill-hover); color: var(--ink-strong); }
 .kbd-hint kbd { font-family: var(--font-ui); font-size: 0.6875rem; padding: 2px 6px; border-radius: 4px; background: var(--paper); border: 1px solid var(--ctl-border); color: var(--muted); line-height: 1; }
 .theme-switch:active, .menu-btn:active, .kbd-hint:active { transform: translateY(1px) scale(.985); }
+
+/* The page-wide focus rules (globals.css, survey.css) round every focused element to 4-6 px; a control keeps its own shape while focused. */
+.ctl-select:focus-visible, .ctl-input:focus-visible, .btn:focus-visible, .cta:focus-visible, .cite-btn:focus-visible, .text-btn:focus-visible, .cmdk-close:focus-visible,
+.theme-switch:focus-visible, .menu-btn:focus-visible, .kbd-hint:focus-visible, .mapzoom-ctl button:focus-visible { border-radius: var(--ctl-radius); }
+.ask-btn:focus-visible { border-radius: calc(var(--ctl-radius) - 2px); }
+.hero-pill:focus-visible, .res-pill:focus-visible, .hero-pill-link:focus-visible, .lib-pill:focus-visible, .example-chip:focus-visible { border-radius: 999px; }
