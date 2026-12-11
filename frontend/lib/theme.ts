@@ -9,7 +9,13 @@ export type ThemeChoice = "light" | "dark" | "system";
 export const THEME_BOOT =
   `try{var q=new URLSearchParams(location.search).get('theme');` +
   `var t=(q==='light'||q==='dark')?q:localStorage.getItem('${THEME_KEY}');` +
-  `if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}`;
+  `if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}` +
+  // An opened "Copy link to this search" (#q=...): take q out of the address bar HERE, synchronously, before any
+  // script of the app can read it or record a history entry with it (the async prefetch.js and lib/shareLink.ts do
+  // the same; all three are idempotent). The text waits in window.__rmLinkQ for the app.
+  `try{if(/(^|[#&])q=/.test(location.hash)){var p=new URLSearchParams(location.hash.replace(/^#/,''));` +
+  `window.__rmLinkQ=p.get('q')||'';p.delete('q');var r=p.toString();` +
+  `history.replaceState(history.state,'',location.pathname+location.search+(r?'#'+r:''))}}catch(e){}`;
 
 export function systemTheme(): "light" | "dark" {
   return typeof matchMedia === "function" && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
