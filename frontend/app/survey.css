@@ -269,6 +269,11 @@ a.tile:hover { border-color: var(--ink-soft); text-decoration: none; }
   .week-log::before { display: none; }
   .specimens .specimen { padding: 22px; }
 }
+/* Tablet landscape: the map sits right of the copy, so the card is pinned to the map's top-right corner instead of its
+   flag (beside the flag it would cover the search box). */
+@media (min-width: 901px) and (max-width: 1199px) {
+  .callout, .callout[data-side="left"], .callout[data-v="up"] { left: auto; right: var(--gutter); top: 168px; margin: 0; translate: none; width: 20rem; }
+}
 html[data-searching] .hero-map { display: none; }
 
 /* ---- the question record ---- */
@@ -716,3 +721,16 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
 /* Phones: the library select never runs past the screen; a long placeholder fits the box. */
 .lib-switcher select { max-width: 100%; }
 @media (max-width: 620px) { .lib-switcher { display: flex; max-width: 100%; } .lib-switcher select { flex: 1 1 0; min-width: 0; } .ask-box input::placeholder { font-size: 0.9rem; } }
+
+/* Tablet widths: the header fits on one row (the quick-search button keeps only its icon; its label and keys return from 1181 px). */
+@media (min-width: 621px) and (max-width: 1180px) {
+  .masthead-in { gap: var(--s-4); }
+  .masthead nav { gap: var(--s-4); }
+  .kbd-hint-text, .kbd-hint kbd { display: none; }
+  .kbd-hint { width: 44px; height: 44px; padding: 0; justify-content: center; }
+}
+@media (min-width: 621px) and (max-width: 900px) {
+  /* narrower than a tablet row: the nav takes its own row under the wordmark, as on a phone */
+  .masthead-in { flex-wrap: wrap; row-gap: 0; }
+  .masthead nav { order: 3; flex: 1 0 100%; padding-bottom: 4px; }
+}
