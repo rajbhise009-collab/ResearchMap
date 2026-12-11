@@ -4,6 +4,7 @@ import { getLanguage, getSiteFacts } from "../../../lib/data";
 import LibraryPageClient from "../LibraryPageClient";
 import { pageMeta, clip } from "../../../lib/meta";
 import DocLayout from "../../components/DocLayout";
+import LibraryMap from "../../components/LibraryMap";
 import { libraryBundle, libraryBySlug, librarySlugs } from "../../../lib/libraryBundle";
 
 export function generateStaticParams() {
@@ -27,9 +28,12 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 export default function OneLibraryPage({ params }: { params: { slug: string } }) {
   const lib = libraryBySlug(params.slug)!;
   return (
-    <DocLayout>
-      <LibraryPageClient lang={getLanguage()} facts={getSiteFacts().libraries}
-                         initial={libraryBundle(lib)} fixed />
-    </DocLayout>
+    <>
+      <div className="lib-wide"><LibraryMap slug={lib.slug} /></div>
+      <DocLayout>
+        <LibraryPageClient lang={getLanguage()} facts={getSiteFacts().libraries}
+                           initial={libraryBundle(lib)} fixed heroless />
+      </DocLayout>
+    </>
   );
 }

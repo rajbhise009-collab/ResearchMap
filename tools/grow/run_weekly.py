@@ -268,6 +268,7 @@ def regenerate() -> None:
     sh([PY, "-m", "backend.app.api.multi_library_export"])       # findings.json picks up the docs
     sh([PY, "-m", "backend.app.provenance.ledger"])               # append-only provenance (what changed)
     sh([PY, "-m", "backend.app.api.questions"])                   # question records: ids + dated history
+    sh([PY, "-m", "tools.terrain.build_terrain"])                 # terrain maps: fixed positions, contours, marks (no API, no spend)
     sh([PY, "-m", "backend.app.api.highlights"])                  # home highlight cards (rotated per run)
     sh([PY, "-m", "backend.app.api.accuracy"])                    # /accuracy figures, from data only
     sh([PY, "-m", "backend.app.api.datasets"])                    # shared-data counts per library

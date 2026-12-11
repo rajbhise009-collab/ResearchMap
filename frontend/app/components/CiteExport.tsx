@@ -8,6 +8,7 @@
 // - "How to cite this page" line — ResearchMap analysis-tool citation
 //   with URL + access date, states the output has not been validated.
 
+import { toast } from "../../lib/toast";
 import { useEffect, useState } from "react";
 import {
   PaperLike, papersToBibtex, paperToBibtex, papersToRis, papersToMarkdown, citeKey, dedupeCiteKeys,
@@ -50,17 +51,18 @@ export function BibtexButtons({ papers, filename, heading }: {
         type="button"
         className="cite-btn"
         onClick={async () => {
+          toast("Copied BibTeX");
           const ok = await copy(bib);
           setCopied(ok ? "ok" : "blocked");
           setTimeout(() => setCopied(null), 2400);
         }}
       >
-        {copied === "ok" ? "Copied ✓" : "Copy BibTeX"}
+        {copied === "ok" ? "Copied BibTeX" : "Cite"}
       </button>
       <button
         type="button"
         className="cite-btn"
-        onClick={() => downloadText(filename, "application/x-bibtex", bib)}
+        onClick={() => { toast("Downloading the .bib file"); downloadText(filename, "application/x-bibtex", bib); }}
       >
         Download .bib
       </button>
@@ -76,12 +78,13 @@ export function BibtexButtons({ papers, filename, heading }: {
         type="button"
         className="cite-btn"
         onClick={async () => {
+          toast("Copied as Markdown");
           const ok = await copy(papersToMarkdown(papers, heading, canonicalPageUrl() || undefined));
           setMdCopied(ok ? "ok" : "blocked");
           setTimeout(() => setMdCopied(null), 2400);
         }}
       >
-        {mdCopied === "ok" ? "Copied ✓" : "Copy as Markdown"}
+        {mdCopied === "ok" ? "Copied Markdown" : "Copy as Markdown"}
       </button>
       <span className="small muted" role="status" aria-live="polite">
         {copied === "blocked" ? "Your browser blocked copying. Use “Download .bib” instead."
@@ -146,14 +149,14 @@ export function HowToCite({ pageName, note }: {
           className="cite-btn"
           onClick={async () => { flash((await copy(cite)) ? "Citation copied." : BLOCKED); }}
         >
-          Copy citation
+          Cite
         </button>{" "}
         <button
           type="button"
           className="cite-btn"
           onClick={async () => { flash((await copy(canonicalPageUrl())) ? "Link copied." : BLOCKED); }}
         >
-          Copy link
+          Share
         </button>
         <p className="small muted" role="status" aria-live="polite">{status}</p>
       </details>

@@ -167,8 +167,9 @@ export default function GapDetailClient({ slug, lang, owners, initial }: {
             <span className="sep" aria-hidden>·</span>
             <span className="small muted">{res.library.short_name}</span>
           </div>
+          {c.headline_is_quoted && <p className="small muted as-extracted">As extracted from the paper</p>}
           <h1 className={c.headline_is_quoted ? "quoted" : undefined}>
-            {c.headline_is_quoted ? `“${plain(c.headline)}”` : plain(c.headline)}
+            {plain(c.headline)}
           </h1>
           {c.kind_short && <p className="subtitle">{c.kind_short}.</p>}
           <p className="small"><CopyLink path={`/gap/${slug}/`} /></p>
@@ -242,7 +243,7 @@ export default function GapDetailClient({ slug, lang, owners, initial }: {
                 <div className="evidence-item" key={`${e.id}-${i}`}>
                   <div className="src">
                     <span>{KIND_WORD[e.kind] ?? "From a paper"}</span>
-                    {w && <Link href={`/paper/${w}/${librarySuffix}`}>see the paper →</Link>}
+                    {w && <Link href={`/paper/${w}/${librarySuffix}`}>see the paper</Link>}
                   </div>
                   <blockquote data-from-paper="">{plain(e.text)}</blockquote>
                 </div>
@@ -317,7 +318,7 @@ export default function GapDetailClient({ slug, lang, owners, initial }: {
               <div className="src">
                 <span>Paper A</span>
                 {o.a_paper_id && (
-                  <Link href={`/paper/${wid(o.a_paper_id)}/${librarySuffix}`}>see the paper →</Link>
+                  <Link href={`/paper/${wid(o.a_paper_id)}/${librarySuffix}`}>see the paper</Link>
                 )}
               </div>
               <blockquote data-from-paper="">{plain(o.a_text)}</blockquote>
@@ -326,7 +327,7 @@ export default function GapDetailClient({ slug, lang, owners, initial }: {
               <div className="src">
                 <span>Paper B</span>
                 {o.b_paper_id && (
-                  <Link href={`/paper/${wid(o.b_paper_id)}/${librarySuffix}`}>see the paper →</Link>
+                  <Link href={`/paper/${wid(o.b_paper_id)}/${librarySuffix}`}>see the paper</Link>
                 )}
               </div>
               <blockquote data-from-paper="">{plain(o.b_text)}</blockquote>

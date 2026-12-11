@@ -16,29 +16,49 @@
    ========================================================================== */
 
 :root {
-  /* --- Palette: warm off-white light, restrained warm-neutral dark ------ */
-  --paper: #f7f5ef;         /* the page */
-  --raise-1: #fdfcf7;       /* first surface (query box, cards, panels) */
-  --raise-2: #ffffff;       /* highest surface (modals, popovers) */
-  --ink: #17160e;           /* body text */
-  --ink-strong: #050400;    /* headings */
-  --ink-soft: #3b382e;      /* secondary text */
-  --muted: #6f6a5a;         /* meta */
-  --faint: #9a9482;         /* placeholders, disabled */
-  --rule: #e6e1d3;          /* hairline dividers */
-  --rule-strong: #d3ccb9;   /* stronger dividers */
+  /* --- Survey palette: Prussian ink on cool survey paper ----------------
+     Tokens keep their older names so every rule keeps working; the Survey
+     names (--chart, --sheet, --prussian, --field, --contour, --flag,
+     --fault, --ridge, --bridge) are aliases further down. */
+  --paper: #EDF1EE;         /* survey paper: the page */
+  --raise-1: #FBFCFA;       /* sheet: raised panels, cards, the query box */
+  --raise-2: #FFFFFF;       /* highest surface (dialogs, popovers) */
+  --ink: #0F2C3F;           /* Prussian ink: body text */
+  --ink-strong: #0A2030;    /* headings */
+  --ink-soft: #2A4659;      /* secondary text */
+  --muted: #4D6676;         /* meta */
+  --faint: #5A7282;         /* placeholders, disabled (4.5:1 on the page) */
+  --rule: #D3DCD9;          /* hairline dividers */
+  --rule-strong: #A9BABD;   /* stronger dividers, control borders */
 
-  --accent: #3d5a58;        /* the one interactive colour */
-  --accent-ink: #ffffff;
-  --accent-soft: #e7ecea;
-  --accent-hover: #2c4644;
+  --accent: #0F2C3F;        /* the one interactive colour in light: ink */
+  --accent-ink: #FFFFFF;
+  --accent-soft: #DCE6E5;
+  --accent-hover: #0A2030;
 
-  --note: #7a5a1e;          /* caveat text */
-  --note-bg: #fbf3dd;       /* caveat surface */
-  --note-rule: #d4b063;
-  --note-icon: #b0842e;
-  --note-ink: #7a5a17;        /* text on --note-bg (5.7:1) */
-  --surface-raise-1: #faf3e6;
+  /* The single primary action on a view: flag yellow, Prussian label. */
+  --primary: #FFD23F;
+  --primary-ink: #0F2C3F;
+  --primary-hover: #F2C21D;
+
+  --note: #5E4A06;          /* caveat text (7.8:1 on the note surface) */
+  --note-bg: #FFF4CC;       /* caveat surface */
+  --note-rule: #D8BE63;
+  --note-icon: #7D610A;
+  --note-ink: #5E4A06;
+  --surface-raise-1: #F4F7F5;
+
+  /* Marks: each colour means exactly one kind of mark and never carries
+     text. In the light theme every glyph gets an ink outline (--mark-edge)
+     because yellow, lilac and teal are under 3:1 on paper. */
+  --flag: #FFD23F;
+  --fault: #F2643D;
+  --fault-text: #A93514;    /* text version of the fault colour (5.7:1) */
+  --ridge: #C9B8FF;
+  --bridge: #3CC6B4;
+  --contour: #8FB3C7;
+  --mark-edge: #0F2C3F;
+  --hit: #FFE58A;           /* the highlighter marker */
 
   /* Aliases: older rules used these names without a definition, so their
      colours silently fell back. They now resolve inside the palette. */
@@ -47,24 +67,26 @@
   --bg-elev: var(--raise-1);
   --bg-sub: transparent;
 
-  --shadow-1: 0 1px 2px rgba(20, 18, 10, 0.04),
-              0 1px 3px rgba(20, 18, 10, 0.03);
-  --shadow-2: 0 2px 8px rgba(20, 18, 10, 0.06),
-              0 1px 3px rgba(20, 18, 10, 0.04);
-  --shadow-3: 0 12px 32px rgba(20, 18, 10, 0.08),
-              0 4px 12px rgba(20, 18, 10, 0.05);
+  --shadow-1: 0 1px 2px rgba(15, 44, 63, 0.05),
+              0 1px 3px rgba(15, 44, 63, 0.04);
+  --shadow-2: 0 2px 8px rgba(15, 44, 63, 0.07),
+              0 1px 3px rgba(15, 44, 63, 0.05);
+  --shadow-3: 0 12px 32px rgba(15, 44, 63, 0.10),
+              0 4px 12px rgba(15, 44, 63, 0.06);
 
   /* Two-tone ring: a page-coloured gap, then the accent. Visible on every
      surface in both themes (the old 28% glow was hard to see on cards). */
   --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent);
 
-  /* --- Type: local-only stacks, no network ---------------------------- */
-  /* Charter and Iowan Old Style are bundled with macOS. Palatino is the
-     legacy fallback. Everything else falls back to a serviceable serif. */
-  --font-serif: "Charter", "Iowan Old Style", "Palatino Linotype", Palatino,
-                Georgia, "Source Serif Pro", ui-serif, serif;
-  --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI",
-               ui-sans-serif, system-ui, "Helvetica Neue", Arial, sans-serif;
+  /* --- Type: two voices -------------------------------------------------
+     Archivo speaks for ResearchMap; STIX Two Text is reserved for what the
+     papers say (claims, paper titles, future-work items). Both are
+     self-hosted (app/fonts.ts); the fallbacks are local fonts only. */
+  --font-ui: var(--rm-archivo), -apple-system, BlinkMacSystemFont, "Segoe UI", ui-sans-serif, system-ui,
+             "Helvetica Neue", Arial, sans-serif;
+  --font-lit: var(--rm-stix), "STIX Two Text", "Iowan Old Style", Charter, Georgia, ui-serif, serif;
+  --font-serif: var(--font-ui);   /* older rules: body voice is now the interface face */
+  --font-sans: var(--font-ui);
   --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", "Menlo",
                "Consolas", monospace;
 
@@ -103,7 +125,7 @@
   --wide: 77rem;             /* container: the page uses the screen, not a strip */
   --gutter: 2rem;            /* page side padding */
   --col-gap: clamp(2.5rem, 5vw, 5rem);
-  --band: #efece2;           /* footer band */
+  --band: #0F2C3F;           /* footer band: Prussian */
   --radius-sm: 4px;
   --radius: 8px;
   --radius-lg: 14px;
@@ -115,35 +137,45 @@
   --ease: cubic-bezier(0.2, 0, 0, 1);
 }
 
-/* Palette selection: prefers-color-scheme sets the default; an explicit
-   data-theme attribute overrides it. Kept as one shared block so both
-   the media query and the manual override stay in sync. */
+/* Theme selection. The visitor's system setting is the default; an explicit
+   data-theme attribute (set before paint from the saved choice, see
+   lib/theme.ts and the inline script in layout.tsx) overrides it. The dark
+   values live in one block, repeated once for the media query and once for
+   the manual switch. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) { color-scheme: dark; }
   :root:not([data-theme="light"]) {
-    --paper: #0f0f0b;
-    --raise-1: #17170f;
-    --raise-2: #1f1e15;
-    --ink: #ebe7d8;
-    --ink-strong: #fbf8ec;
-    --ink-soft: #cdc8b6;
-    --muted: #948f7d;
-    --faint: #706b5d;
-    --rule: #2b2a20;
-    --rule-strong: #3b382c;
+    --paper: #0D2738;         /* map room */
+    --raise-1: #12324A;
+    --raise-2: #173D58;
+    --ink: #EEF4F2;
+    --ink-strong: #FFFFFF;
+    --ink-soft: #B4C9D4;
+    --muted: #9DB4C1;
+    --faint: #88A2B0;
+    --rule: #25455A;
+    --rule-strong: #4A6B80;
 
-    --accent: #9dc0be;
-    --accent-ink: #0e1615;
-    --accent-soft: #1c2626;
-    --accent-hover: #b4d1cf;
+    --accent: #FFD23F;
+    --accent-ink: #0F2C3F;
+    --accent-soft: #16384F;
+    --accent-hover: #FFE17A;
 
-    --note: #dcbb75;
-    --note-bg: #201a0d;
-    --note-rule: #4d3e1e;
-    --note-icon: #b58a3b;
-    --note-ink: #c99a45;
-    --surface-raise-1: #1a1913;
-    --band: #141410;
+    --primary: #FFD23F;
+    --primary-ink: #0F2C3F;
+    --primary-hover: #FFE17A;
+
+    --note: #F1E2A6;
+    --note-bg: #2E2B14;
+    --note-rule: #5C5220;
+    --note-icon: #E0C25A;
+    --note-ink: #F1E2A6;
+    --surface-raise-1: #10304A;
+    --band: #0A2030;
+
+    --fault-text: #FF9F82;
+    --mark-edge: #0D2738;
+    --hit: #5A4D0E;
 
     --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.35),
                 0 1px 3px rgba(0, 0, 0, 0.25);
@@ -157,30 +189,45 @@
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --paper: #0f0f0b;
-  --raise-1: #17170f;
-  --raise-2: #1f1e15;
-  --ink: #ebe7d8;
-  --ink-strong: #fbf8ec;
-  --ink-soft: #cdc8b6;
-  --muted: #948f7d;
-  --faint: #706b5d;
-  --rule: #2b2a20;
-  --rule-strong: #3b382c;
-  --accent: #9dc0be;
-  --accent-ink: #0e1615;
-  --accent-soft: #1c2626;
-  --accent-hover: #b4d1cf;
-  --note: #dcbb75;
-  --note-bg: #201a0d;
-  --note-rule: #4d3e1e;
-  --note-icon: #b58a3b;
-  --note-ink: #c99a45;
-  --surface-raise-1: #1a1913;
-  --band: #141410;
-  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.35), 0 1px 3px rgba(0, 0, 0, 0.25);
-  --shadow-2: 0 3px 12px rgba(0, 0, 0, 0.4), 0 1px 3px rgba(0, 0, 0, 0.3);
-  --shadow-3: 0 16px 40px rgba(0, 0, 0, 0.55), 0 4px 12px rgba(0, 0, 0, 0.35);
+  --paper: #0D2738;         /* map room */
+  --raise-1: #12324A;
+  --raise-2: #173D58;
+  --ink: #EEF4F2;
+  --ink-strong: #FFFFFF;
+  --ink-soft: #B4C9D4;
+  --muted: #9DB4C1;
+  --faint: #88A2B0;
+  --rule: #25455A;
+  --rule-strong: #4A6B80;
+
+  --accent: #FFD23F;
+  --accent-ink: #0F2C3F;
+  --accent-soft: #16384F;
+  --accent-hover: #FFE17A;
+
+  --primary: #FFD23F;
+  --primary-ink: #0F2C3F;
+  --primary-hover: #FFE17A;
+
+  --note: #F1E2A6;
+  --note-bg: #2E2B14;
+  --note-rule: #5C5220;
+  --note-icon: #E0C25A;
+  --note-ink: #F1E2A6;
+  --surface-raise-1: #10304A;
+  --band: #0A2030;
+
+  --fault-text: #FF9F82;
+  --mark-edge: #0D2738;
+  --hit: #5A4D0E;
+
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.35),
+              0 1px 3px rgba(0, 0, 0, 0.25);
+  --shadow-2: 0 3px 12px rgba(0, 0, 0, 0.4),
+              0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-3: 0 16px 40px rgba(0, 0, 0, 0.55),
+              0 4px 12px rgba(0, 0, 0, 0.35);
+
   --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent);
 }
 /* Light-mode explicit override — matches the default palette above so
@@ -207,12 +254,12 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--font-serif);
-  font-size: 1.0625rem;
-  line-height: var(--line-body);
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  font-feature-settings: "kern" 1, "liga" 1, "onum" 1;
+  font-feature-settings: "kern" 1, "liga" 1;
   text-rendering: optimizeLegibility;
   overflow-x: hidden;
 }
@@ -224,18 +271,20 @@ p, li, blockquote, h1, h2, h3, dd, .quote-list li { overflow-wrap: anywhere; }
 .tnum { font-variant-numeric: tabular-nums; }
 
 h1, h2, h3, h4 {
-  font-family: var(--font-serif);
-  font-weight: 500;
-  line-height: var(--line-tight);
-  letter-spacing: -0.014em;
+  font-family: var(--font-ui);
+  font-weight: 640;
+  font-stretch: 110%;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
   color: var(--ink-strong);
   margin: 0;
   text-wrap: balance;
 }
-h1 { font-size: var(--step-6); letter-spacing: -0.025em; font-weight: 500; }
-h2 { font-size: var(--step-4); letter-spacing: -0.018em; }
-h3 { font-size: var(--step-3); }
-h4 { font-size: var(--step-1); }
+/* page title 44-46 / 48; section heading; card heading */
+h1 { font-size: clamp(2rem, 1.2rem + 2.6vw, 2.875rem); line-height: 1.07; letter-spacing: -0.022em; font-weight: 650; font-stretch: 108%; }
+h2 { font-size: clamp(1.5rem, 1.1rem + 1.2vw, 1.875rem); letter-spacing: -0.018em; font-stretch: 112%; }
+h3 { font-size: var(--step-2); font-weight: 600; font-stretch: 104%; }
+h4 { font-size: var(--step-1); font-weight: 600; font-stretch: 102%; }
 
 p { margin: 0; text-wrap: pretty; }
 p + p { margin-top: var(--s-4); }
@@ -384,6 +433,10 @@ main {
 main.reading { max-width: calc(var(--measure) + var(--s-6) * 2); }
 
 .foot {
+  /* the footer is a map-room island in both themes */
+  --paper: #0D2738; --raise-1: #12324A; --ink: #EEF4F2; --ink-strong: #FFFFFF; --ink-soft: #C9DAE2;
+  --muted: #B4C9D4; --faint: #9DB4C1; --rule: #25455A; --rule-strong: #4A6B80;
+  --accent: #FFD23F; --accent-ink: #0F2C3F; --focus: 0 0 0 2px #0A2030, 0 0 0 4px #FFD23F;
   border-top: 1px solid var(--rule);
   background: var(--band);
   font-family: var(--font-sans);
@@ -435,7 +488,7 @@ main.reading { max-width: calc(var(--measure) + var(--s-6) * 2); }
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
-.lib-switcher-label { text-transform: uppercase; letter-spacing: 0.06em; font-size: var(--step--2); }
+.lib-switcher-label { letter-spacing: 0.06em; font-size: var(--step--2); }
 
 /* Diet's not-medical-advice safety note. Rendered inside the hero, in
    a paper-cream panel so a reader can't miss it. */
@@ -507,7 +560,7 @@ main.reading { max-width: calc(var(--measure) + var(--s-6) * 2); }
   font-family: var(--font-sans); font-size: var(--step--1);
   border-left: 1px solid var(--rule); padding-left: var(--s-4);
 }
-.doc-toc-h { color: var(--muted); font-size: var(--step--2); letter-spacing: 0.06em; text-transform: uppercase; margin: 0 0 var(--s-3); font-weight: 500; }
+.doc-toc-h { color: var(--muted); font-size: var(--step--2); letter-spacing: 0.06em; margin: 0 0 var(--s-3); font-weight: 500; }
 .doc-toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-2); }
 .doc-toc a { color: var(--muted); text-decoration: none; display: block; line-height: var(--line-snug); }
 .doc-toc a:hover { color: var(--ink); }
@@ -624,7 +677,6 @@ main.reading { max-width: calc(var(--measure) + var(--s-6) * 2); }
 .about-card .kicker {
   font-size: var(--step--2);
   letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--muted);
   margin-bottom: var(--s-3);
 }
@@ -735,7 +787,6 @@ main.reading { max-width: calc(var(--measure) + var(--s-6) * 2); }
   font-size: var(--step--2);
   color: var(--muted);
   letter-spacing: 0.06em;
-  text-transform: uppercase;
   margin-right: 4px;
   align-self: center;
 }
@@ -795,7 +846,6 @@ main.reading { max-width: calc(var(--measure) + var(--s-6) * 2); }
   font-size: var(--step--2);
   color: var(--muted);
   letter-spacing: 0.09em;
-  text-transform: uppercase;
   margin: 0 0 var(--s-4);
   font-weight: 500;
 }
@@ -901,7 +951,6 @@ html[data-nav] main#main > * { animation: enter var(--dur) var(--ease) both; }
   font-family: var(--font-sans);
   font-size: var(--step--2);
   letter-spacing: 0.08em;
-  text-transform: uppercase;
   font-weight: 500;
   white-space: nowrap;
 }
@@ -950,7 +999,6 @@ html[data-nav] main#main > * { animation: enter var(--dur) var(--ease) both; }
   font-size: var(--step--2);
   font-weight: 500;
   letter-spacing: 0.05em;
-  text-transform: uppercase;
   color: var(--note-ink);
   margin-bottom: var(--s-2);
 }
@@ -1082,7 +1130,6 @@ html[data-nav] main#main > * { animation: enter var(--dur) var(--ease) both; }
   font-family: var(--font-sans);
   font-size: var(--step--2);
   letter-spacing: 0.04em;
-  text-transform: uppercase;
   color: var(--muted);
   border: 1px solid var(--rule-strong);
   border-radius: var(--radius-sm);
@@ -1179,7 +1226,6 @@ html[data-nav] main#main > * { animation: enter var(--dur) var(--ease) both; }
   font-family: var(--font-sans);
   font-size: var(--step--2);
   letter-spacing: 0.09em;
-  text-transform: uppercase;
   color: var(--accent);
   margin: 0 0 var(--s-3);
   font-weight: 500;
@@ -1202,7 +1248,6 @@ html[data-nav] main#main > * { animation: enter var(--dur) var(--ease) both; }
   font-family: var(--font-sans);
   font-size: var(--step--2);
   letter-spacing: 0.09em;
-  text-transform: uppercase;
   color: var(--muted);
   margin-bottom: var(--s-4);
 }
@@ -1498,3 +1543,39 @@ main#main { min-height: 100vh; }
 .distress-note p { margin: 0 0 var(--s-3); }
 .distress-note p:last-child { margin-bottom: 0; }
 @media (forced-colors: active) { .distress-note { border: 1px solid CanvasText; } }
+
+
+/* ==========================================================================
+   Survey layer: the two voices, marks, the map room, the theme switch
+   ========================================================================== */
+
+/* STIX speaks for the papers: claims, paper titles, future-work items. */
+.lit, .claim-text, .qt-title {
+  font-family: var(--font-lit);
+  font-weight: 400;
+  font-stretch: 100%;
+  letter-spacing: 0;
+  line-height: 1.4;
+}
+.lit-md { font-size: 1.1875rem; }
+.lit-lg { font-size: 1.4375rem; }
+
+/* A dark island in either theme (home hero, share-card previews): the map room. */
+html:not([data-searching]) .field {
+  --paper: #0D2738; --raise-1: #12324A; --raise-2: #173D58; --ink: #EEF4F2; --ink-strong: #FFFFFF;
+  --ink-soft: #C9DAE2; --muted: #B4C9D4; --faint: #9DB4C1; --rule: #25455A; --rule-strong: #4A6B80;
+  --accent: #FFD23F; --accent-ink: #0F2C3F; --fault-text: #FF9F82; --mark-edge: #0D2738;
+  --focus: 0 0 0 2px #0D2738, 0 0 0 4px #FFD23F;
+  background: var(--paper); color: var(--ink);
+}
+
+/* The theme switch sits beside the quick-search chip in the masthead. */
+.theme-switch {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px; border-radius: 12px; border: 1px solid var(--rule-strong);
+  color: var(--ink); background: var(--raise-1);
+}
+.theme-switch:hover { border-color: var(--ink); }
+
+/* The highlighter: search matches and the extracted part of a source sentence. */
+mark.hit { background: linear-gradient(transparent 58%, var(--hit) 58%); color: inherit; }

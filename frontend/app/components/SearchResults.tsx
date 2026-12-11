@@ -1,0 +1,138 @@
+"use client";
+// The search results: grouped by kind of mark, set-aside items last and greyed, filter pills with counts,
+// matched words marked like a highlighter, and a sticky map that rings the region where the matches sit.
+import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
+import type { GapDoc } from "../../lib/types";
+import type { TerrainData } from "../../lib/terrain";
+import { asset } from "../../lib/basePath";
+import { useRecordMap } from "../../lib/recordMap";
+import { useHashParam } from "../../lib/urlstate";
+import { saveForBack, peekForBack, justTraversed, clearForBack } from "../../lib/searchState";
+import { Glyph, type GlyphShape } from "./Glyph";
+import { Caveats } from "./plain";
+import Terrain from "./Terrain";
+
+type Group = "disagree" | "open" | "limit" | "method" | "aside";
+const GROUPS: Array<{ id: Group; label: string; shape: GlyphShape; word: string }> = [
+  { id: "disagree", label: "Where papers disagree", shape: "diamond", word: "Disagreement" },
+  { id: "open", label: "Open questions", shape: "circle", word: "Open" },
+  { id: "limit", label: "Recurring limits", shape: "triangle", word: "Recurring limit" },
+  { id: "method", label: "Methods that might transfer", shape: "bridge", word: "Might transfer" },
+  { id: "aside", label: "Checked and set aside", shape: "diamond-open", word: "Set aside" },
+];
+const groupOf = (g: GapDoc): Group => {
+  const c = g.consumer, v = c.verdict;
+  if (v === "artifact" || v === "duplicate" || v === "set_aside") return "aside";
+  if (c.kind_id === "unfollowed_future_work") return "open";
+  if (c.kind_id === "unaddressed_limitation") return "limit";
+  if (c.kind_id === "method_transfer") return c.strength === "Unverified lead" ? "aside" : "method";
+  return "disagree";
+};
+const LITERATURE = new Set<Group>(["open", "limit"]);
+
+/** Wrap the words of the query that appear in `text` in the highlighter marker. */
+function Marked({ text, terms }: { text: string; terms: string[] }) {
+  if (!terms.length) return <>{text}</>;
+  const re = new RegExp(`(${terms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`, "ig");
+  return <>{text.split(re).map((p, i) => (i % 2 ? <mark key={i} className="hit">{p}</mark> : p))}</>;
+}
+
+export default function SearchResults({ gaps, libSlug, libName, query, readMore }: {
+  gaps: GapDoc[]; libSlug: string | null; libName: string; query: string; readMore: string;
+}) {
+  const recMap = useRecordMap();
+  const [fParam, setFParam] = useHashParam("f");
+  const filter: "all" | Group = (["disagree", "open", "limit", "method", "aside"] as string[]).includes(fParam ?? "") ? (fParam as Group) : "all";
+  const setFilter = (id: "all" | Group) => setFParam(id === "all" ? null : id, { push: true });
+  const [hover, setHover] = useState<string | undefined>();
+  const [terrain, setTerrain] = useState<TerrainData | null>(null);
+  useEffect(() => {
+    setTerrain(null);
+    if (!libSlug) return;
+    let live = true;
+    fetch(asset(`/data/terrain/${libSlug}.json`)).then((r) => (r.ok ? r.json() : null)).then((d) => { if (live) setTerrain(d); }).catch(() => {});
+    return () => { live = false; };
+  }, [libSlug]);
+
+  // Back to this page: put the scroll where it was once the results are here
+  useEffect(() => {
+    if (!justTraversed()) return;
+    const r = peekForBack();
+    if (!r) return;
+    let n = 0;
+    const go = () => { window.scrollTo(0, r.y); if (++n < 6) setTimeout(go, 150); else clearForBack(); };
+    requestAnimationFrame(go);
+  }, []);
+
+  const terms = useMemo(() => Array.from(new Set(query.toLowerCase().match(/[a-z0-9][a-z0-9-]{2,}/g) ?? []))
+    .filter((t) => !["the", "and", "for", "with", "are", "what", "how", "why", "does", "that", "this", "from"].includes(t)), [query]);
+  const rows = gaps.map((g) => ({ g, group: groupOf(g), id: recMap[`/gap/${g.slug}/`] ?? g.slug }));
+  const count = (id: Group) => rows.filter((r) => r.group === id).length;
+  const pills: Array<{ id: "all" | Group; label: string; n: number }> = [
+    { id: "all", label: "All", n: rows.length },
+    { id: "disagree", label: "Disagreements", n: count("disagree") },
+    { id: "open", label: "Open questions", n: count("open") },
+    { id: "aside", label: "Set aside", n: count("aside") },
+  ];
+  const shown = rows.filter((r) => filter === "all" || r.group === filter);
+  const hits = rows.map((r) => r.id);
+
+  return (
+    <div className="res-grid" onClickCapture={(e) => { if ((e.target as Element).closest("a[href]")) saveForBack(query, libSlug); }}>
+      <div className="res-main">
+        <h2 className="res-h">What {libName} holds on <span className="lit">‘{query}’</span></h2>
+        <div className="res-pills" role="group" aria-label="Filter results">
+          {pills.filter((p) => p.n > 0 || p.id === "all").map((p) => (
+            <button key={p.id} type="button" className="res-pill" aria-pressed={filter === p.id} onClick={() => setFilter(p.id)}>
+              {p.label} <span className="tnum">{p.n}</span>
+            </button>
+          ))}
+        </div>
+        {GROUPS.map((grp) => {
+          const items = shown.filter((r) => r.group === grp.id);
+          if (!items.length) return null;
+          return (
+            <section key={grp.id} className={`res-group${grp.id === "aside" ? " is-aside" : ""}`} aria-label={grp.label}>
+              <h3 className="res-group-h">{grp.label}</h3>
+              <div className="results-list res-list">
+                {items.map(({ g, id }) => {
+                  const c = g.consumer, href = `/gap/${g.slug}/`;
+                  return (
+                    <article key={g.slug} data-mark={id} className={`result res${hover === id ? " is-hover" : ""}`} onMouseEnter={() => setHover(id)} onMouseLeave={() => setHover(undefined)}
+                        onFocus={() => setHover(id)} onBlur={() => setHover(undefined)}>
+                      <div className="res-row">
+                        <h4 className={LITERATURE.has(grp.id) ? "lit res-title" : "res-title"}>
+                          <Link href={href}><Marked text={c.headline} terms={terms} /></Link>
+                        </h4>
+                        <span className="status res-status"><Glyph shape={grp.shape} />
+                          {grp.id === "disagree" && c.verdict === "genuine" ? "Real" : grp.id === "disagree" ? "Not yet checked" : grp.word}</span>
+                      </div>
+                      <p className="small muted">{c.paper_count} {c.paper_count === 1 ? "paper" : "papers"}
+                        {c.verdict_label ? ` · ${c.verdict_label}` : ""}{c.strength ? ` · ${c.strength}` : ""}
+                        {recMap[href] && <> · <Link href={`/q/${recMap[href]}/`}>Question record {recMap[href]}</Link></>}</p>
+                      <Caveats items={c.caveats} />
+                      <p className="small res-why">{c.why} <Link href={href}>{readMore}</Link></p>
+                    </article>
+                  );
+                })}
+              </div>
+            </section>
+          );
+        })}
+      </div>
+      {terrain && (
+        <aside className="res-map" aria-label="Where the matches sit on the map"
+               onMouseOver={(e) => { const m = (e.target as Element).closest("a.mark"); setHover(m?.getAttribute("data-mark") ?? undefined); }}
+               onMouseLeave={() => setHover(undefined)}
+               onFocus={(e) => { const m = (e.target as Element).closest("a.mark"); const id = m?.getAttribute("data-mark"); if (id) { setHover(id);
+                 const a = document.querySelector(`article[data-mark="${CSS.escape(id)}"]`) as HTMLElement | null;
+                 if (a) { const b = a.getBoundingClientRect(); if (b.bottom < 0 || b.top > innerHeight) window.scrollBy({ top: b.top - innerHeight / 3, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); } } }}>
+          <Terrain data={terrain} crop theme="chart" labels thin hits={hits} featured={hover} />
+          <p className="small muted">Rings show where the matches sit. {terrain.caption}</p>
+          {libSlug && <Link className="small" href={`/library/${libSlug}/`}>Open the map</Link>}
+        </aside>
+      )}
+    </div>
+  );
+}

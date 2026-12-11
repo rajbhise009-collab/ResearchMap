@@ -1,0 +1,97 @@
+import Link from "next/link";
+import { getLibraries, getSiteFacts } from "../../lib/data";
+import { getTerrain } from "../../lib/terrainServer";
+import { latestEvents, libraryTiles, plural } from "../../lib/survey";
+import { longDate } from "../../lib/records";
+import Terrain, { MarkList } from "./Terrain";
+import MapExplorer from "./MapExplorer";
+import { Glyph } from "./Glyph";
+
+/** The library page's full-size map: pills, toggles per kind (counts on each), zoom, a tooltip, what was read,
+ *  marks by kind and recent dated changes. Server-rendered; the marks are also a plain list below the map. */
+export default function LibraryMap({ slug }: { slug: string }) {
+  const libs = getLibraries().libraries;
+  const lib = libs.find((l) => l.slug === slug);
+  const terrain = getTerrain(slug);
+  const tile = libraryTiles().find((t) => t.slug === slug);
+  const fact = getSiteFacts().libraries.find((f) => f.slug === slug);
+  if (!lib || !tile) return null;
+  const events = latestEvents(3, slug);
+  const toggles = [
+    { id: "open", n: tile.open, label: "Open", shape: "circle" as const },
+    { id: "dis", n: tile.real, label: "Disagreements", shape: "diamond" as const },
+    { id: "limit", n: tile.limits, label: "Recurring", shape: "triangle" as const },
+    { id: "bridge", n: tile.methods, label: "Might transfer", shape: "bridge" as const },
+  ].filter((t) => t.n > 0);
+  return (
+    <section className="lmap" aria-label={`The ${lib.name} map`}>
+      <nav className="lmap-pills" aria-label="The libraries">
+        {libs.map((l) => (
+          <Link key={l.slug} href={`/library/${l.slug}/`} className="hero-pill-link" aria-current={l.slug === slug ? "page" : undefined}>
+            {l.short_name || l.name}
+          </Link>
+        ))}
+      </nav>
+      <div className="lmap-head">
+        <div>
+          <h1 className="lmap-title">{lib.name}</h1>
+          <p className="lead">{lib.blurb || `What is in the ${lib.short_name || lib.name} library, what we could read of it, and what the tool found.`}</p>
+        </div>
+        <div className="lmap-actions">
+          <Link className="btn" href={`/papers/?lib=${slug}`}>Papers as .bib</Link>
+          <Link className="btn btn-dark" href={`/questions/?lib=${slug}`}>List every question</Link>
+        </div>
+      </div>
+      {lib.not_advice_note && <p className="not-advice" role="note"><strong>Note:</strong> {lib.not_advice_note}</p>}
+      <div className="lmap-grid">
+        <div className="lmap-main">
+          {terrain ? (
+            <>
+              {toggles.map((t) => <input key={t.id} type="checkbox" id={`tg-${t.id}`} className="tg" defaultChecked />)}
+              <div className="lmap-toolbar" role="group" aria-label="Show or hide kinds of mark">
+                {toggles.map((t) => (
+                  <label key={t.id} htmlFor={`tg-${t.id}`} className="tg-label"><Glyph shape={t.shape} /> {t.label} <span className="tnum">{t.n}</span></label>
+                ))}
+              </div>
+              <MapExplorer list={<MarkList data={terrain} limit={60} />}>
+                <Terrain data={terrain} crop theme="chart" labels />
+              </MapExplorer>
+              <p className="lmap-caption">Each dot is one of {terrain.n} papers. {terrain.caption}</p>
+            </>
+          ) : (
+            <p className="muted">This library&rsquo;s map is drawn on the next weekly update. Until then its marks are listed below.</p>
+          )}
+        </div>
+        <aside className="lmap-side">
+          <div className="rail-card">
+            <h2>What was read</h2>
+            <p className="read-figs"><span><strong className="tnum">{tile.papers}</strong> papers</span>
+              {fact && <span><strong className="tnum">{fact.full_text}</strong> read in full text</span>}</p>
+            {fact && <p className="small muted">The other {fact.abstract_only} were read from abstracts only, which say less about each paper&rsquo;s limits.</p>}
+          </div>
+          <div className="rail-card">
+            <h2>Marks in this library</h2>
+            <ul className="mark-counts">
+              <li><span className="status"><Glyph shape="diamond" /> Disagreement: real</span><span className="tnum">{tile.real}</span></li>
+              <li><span className="status"><Glyph shape="circle" /> Open question</span><span className="tnum">{tile.open}</span></li>
+              <li><span className="status"><Glyph shape="triangle" /> Recurring limit</span><span className="tnum">{tile.limits}</span></li>
+              <li><span className="status"><Glyph shape="bridge" /> Method that might transfer</span><span className="tnum">{tile.methods}</span></li>
+            </ul>
+          </div>
+          {events.length > 0 && (
+            <div className="rail-card">
+              <h2>Changed recently</h2>
+              <ol className="changed-list">
+                {events.map((e) => (
+                  <li key={e.qid + e.date + e.line}><time dateTime={e.date}>{longDate(e.date)}</time>
+                    <Link href={`/q/${e.qid}/`}>{e.label}: {e.title}</Link></li>
+                ))}
+              </ol>
+            </div>
+          )}
+          <p className="small muted">{plural(tile.papers, "paper")} in {lib.name}.</p>
+        </aside>
+      </div>
+    </section>
+  );
+}

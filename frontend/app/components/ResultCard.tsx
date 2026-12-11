@@ -24,7 +24,7 @@ export function GapResult({ gap, readMore }: { gap: GapDoc; readMore: string }) 
 
       <h3>
         <Link href={href} className={c.headline_is_quoted ? "quoted" : undefined}>
-          {c.headline_is_quoted ? `“${c.headline}”` : c.headline}
+          {c.headline}
         </Link>
       </h3>
 
@@ -43,7 +43,7 @@ export function GapResult({ gap, readMore }: { gap: GapDoc; readMore: string }) 
 
       <div className="result-foot">
         <Link href={href} className="read-more">
-          {readMore} <span aria-hidden>→</span>
+          {readMore}
         </Link>
         <span>
           {c.paper_count} {c.paper_count === 1 ? "paper" : "papers"} behind this

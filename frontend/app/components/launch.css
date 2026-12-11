@@ -14,22 +14,17 @@
 
 /* ---- research preview label ------------------------------------------- */
 .preview-badge {
-  font-family: var(--font-sans); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase;
-  color: var(--ink-soft); border: 1px solid var(--rule-strong); border-radius: 999px;
+  font-family: var(--font-sans); font-size: 0.72rem; letter-spacing: 0.06em;  color: var(--ink-soft); border: 1px solid var(--rule-strong); border-radius: 999px;
   padding: 2px 8px; text-decoration: none; white-space: nowrap; line-height: 1.6;
 }
 .preview-badge:hover { color: var(--ink); border-color: var(--accent); text-decoration: none; }
 .preview-badge:focus-visible { box-shadow: var(--focus); outline: none; }
 
 /* ---- status line --------------------------------------------------------- */
-.status { display: inline-flex; align-items: baseline; gap: 0.4em; font-family: var(--font-sans);
-          font-size: var(--step--1); font-weight: 500; color: var(--ink); }
-.status .glyph { font-size: 1.05em; line-height: 1; }
-.status-open .glyph { color: var(--status-open); }
-.status-addressed .glyph, .status-partly .glyph { color: var(--status-addressed); }
-.status-real .glyph { color: var(--status-open); }
-.status-set-aside .glyph { color: var(--status-set-aside); }
-.status-unchecked .glyph, .status-gone .glyph { color: var(--status-unchecked); }
+.status { display: inline-flex; align-items: center; gap: 0.5em; font-family: var(--font-ui);
+          font-size: var(--step--1); font-weight: 600; color: var(--ink); }
+.status .glyph { flex: none; }
+.st-sub { font-weight: 400; color: var(--muted); }
 .status-explain { color: var(--muted); font-size: var(--step--1); margin: 4px 0 0; }
 
 .status-banner { background: var(--note-bg); border-left: 3px solid var(--note-rule); padding: 12px 16px;

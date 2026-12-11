@@ -17,11 +17,15 @@ import { matchingLibraries, type OtherLib } from "../../lib/otherLibraries";
 import { search } from "../../lib/search";
 import { useDev, DevKV, DevJSON } from "./DevMode";
 import { asset } from "../../lib/basePath";
-import { GapResult, PaperResult } from "./ResultCard";
+import { PaperResult } from "./ResultCard";
+import dynamic from "next/dynamic";
+const SearchResults = dynamic(() => import("./SearchResults"), { ssr: false, loading: () => <ResultsSkeleton /> });
+import { requestMailto } from "./RequestLink";
 import { storageGet, typingInField, LIBRARY_KEY } from "../../lib/storage";
 import { cleanQuery, echoQuery, MAX_QUERY } from "../../lib/query";
 import { examplesFor, tryHintFor } from "../../lib/examples";
 import { handOffQuery, takeHandedOffQuery, HANDOFF_EVENT } from "../../lib/handoff";
+import { peekForBack, justTraversed } from "../../lib/searchState";
 import { getLibraries, takeEarlyQuery, takeIndexPrefetch } from "../../lib/prefetch";
 
 // The out-of-scope panel lists this many other libraries before folding the
@@ -39,7 +43,9 @@ const BANNER_PAUSE_MS = 700;
 // Under 3 chars we show nothing (no results, no banner).
 const MIN_TYPEAHEAD_CHARS = 3;
 
-export default function Ask({ lang, gaps, papers }: {
+export default function Ask({ lang, gaps, papers, hero = false }: {
+  /** The home page's hero: a "Check it" button, a "Try" row, and no "What you'll find" block (the page shows what the map marks). */
+  hero?: boolean;
   lang: LanguagePack;
   gaps: GapDoc[];
   papers: PaperDoc[];
@@ -197,6 +203,8 @@ export default function Ask({ lang, gaps, papers }: {
   useEffect(() => {
     const take = () => { const h = takeHandedOffQuery(); if (h.trim()) setQ(h); };
     take();
+    // Back or Forward to this page: bring the search back (this tab only; never from the address bar)
+    if (justTraversed()) { const r = peekForBack(); if (r?.q.trim()) setQ(r.q); }
     window.addEventListener(HANDOFF_EVENT, take);
     return () => window.removeEventListener(HANDOFF_EVENT, take);
   }, []);
@@ -330,6 +338,14 @@ export default function Ask({ lang, gaps, papers }: {
     && result.verdict !== "out_of_domain"
     && result.verdict !== "empty";
   const isTyping = result?.verdict === "typing" || !!result?.typing;
+  // Warm the results view as soon as the search index is here, so search still answers if the connection drops.
+  useEffect(() => { if (index) void import("./SearchResults"); }, [index]);
+  // The home page's map room gives way to the results on paper (survey.css, html[data-searching]).
+  const searching = hero && !!result && result.verdict !== "empty" && !isTyping;
+  useEffect(() => {
+    document.documentElement.toggleAttribute("data-searching", searching);
+    return () => document.documentElement.removeAttribute("data-searching");
+  }, [searching]);
   // Personal distress: no research results, no "build a library" offer,
   // one calm message instead (lib/safety.ts). Checked on what is being typed
   // as well as what was submitted, so nothing flashes first.
@@ -354,7 +370,7 @@ export default function Ask({ lang, gaps, papers }: {
             spellCheck="false"
           />
           <button className="ask-btn" type="submit" disabled={indexError}>
-            {asking || pending ? "…" : "Ask"}
+            {asking || pending ? "…" : hero ? "Check it" : "Ask"}
           </button>
         </label>
 
@@ -377,7 +393,7 @@ export default function Ask({ lang, gaps, papers }: {
 
         {!indexError && (
           <div className="examples">
-            {examples.length > 0 && <span className="label">Examples</span>}
+            {examples.length > 0 && <span className="label">{hero ? "Try" : "Examples"}</span>}
             {examples.map((ex) => (
               <button key={ex} type="button" className="example-chip"
                 onClick={() => { setQ(ex); run(ex); }} disabled={indexError}>
@@ -443,7 +459,7 @@ export default function Ask({ lang, gaps, papers }: {
                 <strong>{otherLibHits.name}</strong> library.{" "}
                 <a href={`?lib=${encodeURIComponent(otherLibHits.slug)}`}
                    onClick={() => handOffQuery(committed)}>
-                  Switch and ask there →
+                  Switch and ask there
                 </a>
               </div>
             )}
@@ -506,12 +522,10 @@ export default function Ask({ lang, gaps, papers }: {
                 {gapHits.length > 0 ? (
                   <section style={{ marginTop: "var(--s-6)" }} key={runKey}
                            className={runKey ? "results-enter" : undefined}>
-                    <p className="section-eyebrow" role="heading" aria-level={2}>Gaps we found</p>
-                    <div className="results-list">
-                      {gapHits.map((g) => (
-                        <GapResult key={g.slug} gap={g} readMore={lang.ui.read_more} />
-                      ))}
-                    </div>
+                    <p className="section-eyebrow sr-only" role="heading" aria-level={2}>Gaps we found</p>
+                    <SearchResults gaps={gapHits} libSlug={activeLib?.slug ?? null}
+                                   libName={activeLib?.name || "this library"}
+                                   query={committed} readMore={lang.ui.read_more} />
                   </section>
                 ) : (
                   /* ZERO-GAP HONESTY: the library has papers matching
@@ -563,7 +577,7 @@ export default function Ask({ lang, gaps, papers }: {
           it: the examples and the hint keep their space). The library's own
           details and safety note are in the library card; results repeat
           the note at their top. */}
-      <section className="hero-intro" aria-labelledby="what-youll-find"
+      {!hero && <section className="hero-intro" aria-labelledby="what-youll-find"
                hidden={!!result || distressed}>
         <h2 id="what-youll-find" className="intro-h">What you&rsquo;ll find</h2>
         <ul className="kinds-list">
@@ -575,7 +589,7 @@ export default function Ask({ lang, gaps, papers }: {
           ))}
         </ul>
         <p className="lede">{lang.ui.what_it_does}</p>
-      </section>
+      </section>}
     </>
   );
 }
@@ -715,9 +729,23 @@ function OutOfDomain({ lang, query, activeLibrary }: {
 
   return (
     <div style={{ marginTop: "var(--s-7)" }}>
-      <div className="empty">
-        <h3>{S.label}</h3>
-        <p>{S.note.replace("{covers}", covers)}</p>
+      {/* Not on the map yet: an out-of-scope search ends in a request, not a dead end. Nothing is guessed,
+          and weak matches from unrelated libraries are never shown. */}
+      <div className="empty not-on-map">
+        <div className="nom-copy">
+          <p className="nom-kicker">{S.label}</p>
+          <h3 className="nom-h"><bdi>{echoQuery(query)}</bdi> isn&rsquo;t on the map yet</h3>
+          <p>No paper in {activeLibrary ? `the ${activeLibrary.name} library` : "this library"} matches it, so nothing is guessed.
+            Weak matches from unrelated libraries are never shown.</p>
+          <a className="btn btn-primary" href={requestMailto("search results", query)}>Ask for this field</a>
+          <p className="small muted">Opens an email draft with your topic filled in. Your search itself was never sent.</p>
+        </div>
+        <div className="nom-map" role="img" aria-label="A blank map, unsurveyed">
+          <svg viewBox="0 0 400 260" aria-hidden="true"><g fill="none" stroke="var(--contour)" strokeOpacity=".35" strokeWidth="1.2" strokeDasharray="4 5">
+            <path d="M40 150C60 90 130 60 200 80S340 90 360 150 300 220 200 215 30 210 40 150Z" /><path d="M95 150c15-40 60-52 105-40s100 20 110 50-45 40-110 38-120-8-105-48Z" />
+            <path d="M150 150c10-18 38-22 60-14s40 12 32 28-34 16-62 14-40-14-30-28Z" /></g></svg>
+          <span>unsurveyed</span>
+        </div>
       </div>
 
       <section className="block">
@@ -746,7 +774,7 @@ function OutOfDomain({ lang, query, activeLibrary }: {
                 )}
                 {" "}
                 <a href={`?lib=${encodeURIComponent(lib.slug)}`} onClick={() => handOffQuery(query)}>
-                  switch and ask there →
+                  switch and ask there
                 </a>
               </li>
             ))}
@@ -759,7 +787,7 @@ function OutOfDomain({ lang, query, activeLibrary }: {
                   <li key={lib.slug}>
                     <strong>{lib.name}</strong>{" "}
                     <a href={`?lib=${encodeURIComponent(lib.slug)}`} onClick={() => handOffQuery(query)}>
-                      switch and ask there →
+                      switch and ask there
                     </a>
                   </li>
                 ))}
@@ -779,7 +807,7 @@ function OutOfDomain({ lang, query, activeLibrary }: {
       )}
       {blocked ? null : !showBuild ? (
         <button className="cta" onClick={() => setShowBuild(true)}>
-          {S.build_cta} <span aria-hidden>→</span>
+          {S.build_cta}
         </button>
       ) : (
         <div className="panel">

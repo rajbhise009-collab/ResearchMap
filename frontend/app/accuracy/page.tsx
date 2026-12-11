@@ -48,15 +48,23 @@ export default function AccuracyPage() {
   const mt = a.method_transfer_confirmations;
   return (
     <article className="doc accuracy">
-      <div className="hero">
-        <div className="eyebrow">Accuracy</div>
-        <h1>How accurate is ResearchMap?</h1>
-        <p className="status-banner" role="note"><strong>{a.status_line}</strong> Every figure on this page is
-          read from the site&apos;s own data files. Nothing here is an estimate unless it says so.</p>
+      <div className="acc-hero">
+        <div>
+          <p className="eyebrow">How accurate is ResearchMap?</p>
+          <h1 className="acc-verdict">Not yet validated.</h1>
+          <p className="status-banner" role="note"><strong>{a.status_line}</strong> Every figure on this page is
+            read from the site&apos;s own data files. Nothing here is an estimate unless it says so.</p>
+        </div>
+        <dl className="stamp" aria-label="Four facts">
+          <div><dt>The pre-registered test</dt><dd>{v.verdict}</dd></div>
+          <div><dt>Open questions tested</dt><dd>{v.n}, of which {v.addressed} were later addressed</dd></div>
+          <div><dt>Disagreements checked by hand</dt><dd>{au.audited}, {au.by_verdict.genuine ?? 0} real{au.not_expert_review ? " (the builder's check, not expert review)" : ""}</dd></div>
+          <div><dt>Independent expert benchmark</dt><dd>{a.benchmark.status}</dd></div>
+        </dl>
       </div>
 
       <section className="block" aria-labelledby="v1">
-        <h2 id="v1">The pre-registered test (validation v1)</h2>
+        <h2 id="v1">Does the ranking beat a simple guess?<span className="h2-sub">The pre-registered test (validation v1)</span></h2>
         <p><strong>Result: {v.verdict}.</strong> {v.plain}</p>
         <p className="small muted">{v.n} open questions were tested, {v.addressed} of them later addressed. The test needed about {v.n_required} to
           tell a useful ranking from chance; with {v.n}, its power was {pct(v.power)}. Protocol fixed in commit <code>{v.protocol_commit}</code>{" "}
@@ -73,7 +81,7 @@ export default function AccuracyPage() {
       </section>
 
       <section className="block" aria-labelledby="bench">
-        <h2 id="bench">Independent experts: the registered benchmark</h2>
+        <h2 id="bench">Have outside experts checked it?<span className="h2-sub">Independent experts: the registered benchmark</span></h2>
         <p><strong>Status: {a.benchmark.status}.</strong> {a.benchmark.raters}. The plan, including what counts as a
           pass, was registered before any item is drawn: <a href={`https://github.com/rajbhise009-collab/ResearchMap/blob/${a.benchmark.registration_commit}/${a.benchmark.document}`}>
           the pre-registration</a>, commit <code>{a.benchmark.registration_commit.slice(0, 12)}</code>.</p>
@@ -87,7 +95,7 @@ export default function AccuracyPage() {
       </section>
 
       <section className="block" aria-labelledby="audits">
-        <h2 id="audits">Hand checks so far</h2>
+        <h2 id="audits">Are the disagreements real?<span className="h2-sub">Hand checks so far</span></h2>
         <p><strong>Disagreements.</strong> Of {au.audited} disagreements the code flagged and the builder checked
           by hand, {au.by_verdict.genuine ?? 0} were real conflicts ({pct(au.genuine_share)}). The others were
           set aside: {au.by_verdict.artifact ?? 0} compared different measures, {au.by_verdict.duplicate ?? 0} restated the same finding.
@@ -159,7 +167,7 @@ export default function AccuracyPage() {
       )}
 
       <section className="block" aria-labelledby="unmeasured">
-        <h2 id="unmeasured">Not yet measured</h2>
+        <h2 id="unmeasured">What has not been measured?<span className="h2-sub">Not yet measured</span></h2>
         <ul>{a.not_yet_measured.map((x) => <li key={x}>{x}</li>)}</ul>
       </section>
       <section className="block" aria-labelledby="limits">

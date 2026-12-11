@@ -87,7 +87,7 @@ export default function GapsPageClient({ lang, facts }: {
                 <div className="evidence-item" key={o.slug}>
                   <div className="src">
                     <strong>{o.consumer.headline}</strong>
-                    <Link href={`/gap/${o.slug}/${suffix}`}>see the flagged pair →</Link>
+                    <Link href={`/gap/${o.slug}/${suffix}`}>see the flagged pair</Link>
                   </div>
                   <p className="verdict-chip small sans" data-verdict="unaudited"
                      style={{ margin: "var(--s-2) 0 0" }}>
@@ -111,7 +111,7 @@ export default function GapsPageClient({ lang, facts }: {
                 <div className="evidence-item" key={o.slug}>
                   <div className="src">
                     <strong>{o.consumer.headline}</strong>
-                    <Link href={`/gap/${o.slug}/${suffix}`}>see the flagged pair →</Link>
+                    <Link href={`/gap/${o.slug}/${suffix}`}>see the flagged pair</Link>
                   </div>
                   {o.consumer.verdict_label && (
                     <p className="verdict-chip small sans"

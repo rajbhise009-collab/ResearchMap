@@ -2,10 +2,11 @@
 // JavaScript) to the contact address, with a prefilled subject and body.
 import { site } from "../../lib/site";
 
-export function requestMailto(context?: string): string {
-  const subject = "Request: a library or a brief";
+export function requestMailto(context?: string, topic?: string): string {
+  const subject = topic ? `Request: a field on "${topic}"` : "Request: a library or a brief";
   const body = [
     "Topic (the research area or library you would like):",
+    ...(topic ? [topic] : [""]),
     "",
     "Your role (for example student, researcher, journalist):",
     "",

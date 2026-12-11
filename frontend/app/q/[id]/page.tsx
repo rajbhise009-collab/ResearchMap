@@ -5,14 +5,17 @@ import path from "path";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getLibraries, readFromLibrary } from "../../../lib/data";
-import { getRecord, getRecords, longDate, plain, statusOf } from "../../../lib/records";
+import { getRecord, getRecords, longDate, plain, statusOf, STATUS } from "../../../lib/records";
 import { pageMeta, clip } from "../../../lib/meta";
 import { absUrl } from "../../../lib/site";
 import StatusLine from "../../components/StatusLine";
 import { BibtexButtons } from "../../components/CiteExport";
-import PrintButton from "../../components/PrintButton";
-import CopyLink from "../../components/CopyLink";
 import { evidenceFor } from "../../../lib/evidence";
+import { paperInfo, readCard, followUpCheck, plural, latestEvents } from "../../../lib/survey";
+import { Glyph } from "../../components/Glyph";
+import RecordActions from "../../components/RecordActions";
+import { getTerrain } from "../../../lib/terrainServer";
+import Terrain from "../../components/Terrain";
 
 export function generateStaticParams() {
   return getRecords().map((r) => ({ id: r.qid }));
@@ -70,157 +73,274 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
     .filter((p) => p.rec);
   const url = absUrl(`/q/${r.qid}/`);
   const evidence = r.result_slug ? evidenceFor(lib, r.result_slug) : [];
+  const card = r.result_slug ? readCard(lib, r.result_slug) : null;
+  const fup = followUpCheck();
+  const terrain = getTerrain(r.library);
+  const here = terrain?.marks.find((m) => m.id === r.qid);
+  const isDis = r.kind === "disagreement";
+  const isOpen = r.kind === "open question";
+  const widOf = (pid?: string) => (pid || "").replace(/^openalex:/, "").split(":")[0];
+  const A = isDis && card?.a_paper_id && card.a_text ? { p: paperInfo(lib, widOf(card.a_paper_id)), t: plain(card.a_text) } : null;
+  const B = isDis && card?.b_paper_id && card.b_text ? { p: paperInfo(lib, widOf(card.b_paper_id)), t: plain(card.b_text) } : null;
+  const src = isOpen && r.paper_ids[0] ? paperInfo(lib, r.paper_ids[0]) : null;
+  const later = card?.component_scores?.near_later ?? null;
+  const sinceYear = card?.supporting_papers?.[0]?.year ?? src?.year ?? null;
+  const dateOf = (d?: string | null) => longDate(d ?? null);
+  const checked = r.history.find((e) => /hand|checked|audit/i.test(e.event + " " + e.detail));
+  const bibPapers = rows.map((p) => ({ wid: p.wid, paper_id: `openalex:${p.wid}`, title: p.title, year: p.year, doi: p.doi, venue: p.venue ?? null }));
+  const moreFromLib = getRecords().filter((x) => x.library === r.library && x.kind === r.kind && x.status === "listed" && x.qid !== r.qid)
+    .sort((a, b) => b.events - a.events || a.qid.localeCompare(b.qid)).slice(0, 3);
+  const kindWord = isDis ? "Disagreements" : isOpen ? "Open questions" : "Recurring limits";
   return (
-    <article className="doc record">
-      <p className="record-link"><Link href="/questions/">← All question records</Link></p>
-      {lib.not_advice_note && <p className="not-advice" role="note"><strong>Note:</strong> {lib.not_advice_note}</p>}
-      <div className="eyebrow">{KIND_LABEL[r.kind] ?? r.kind} · {lib.short_name || lib.name}</div>
-      <h1>{plain(r.title)}</h1>
-      <StatusLine status={status} explain />
-      <div className="record-meta">
-        <span>Record <strong>{r.qid}</strong></span>
-        <span>First seen {longDate(r.first_seen)}</span>
-        {last && <span>Last change {longDate(last.date)}: {last.event}</span>}
-        <span>{r.paper_ids.length} paper{r.paper_ids.length === 1 ? "" : "s"}</span>
-        <span><CopyLink path={`/q/${r.qid}/`} /></span>
-      </div>
-      {r.result_path
-        ? <p><Link href={r.result_path}>See the full evidence on the result page →</Link></p>
-        : <p className="small muted">This result left the library before result pages were kept (7 December 2026); this record keeps its history.</p>}
+    <article className="rec">
+      <nav className="crumbs" aria-label="Breadcrumb">
+        <Link href={`/library/${lib.slug}/`}>{lib.short_name || lib.name}</Link><span aria-hidden="true">›</span>
+        <Link href="/questions/">{kindWord}</Link><span aria-hidden="true">›</span><span className="mono">{r.qid}</span>
+      </nav>
+      <div className="rec-grid">
+        <div className="rec-main">
+          <p className="rec-status">
+            <StatusLine status={status} />
+            <span className="muted">
+              {isDis && r.verdict && r.verdict !== "unaudited" ? ` checked by hand against the abstracts${checked?.date ? ` on ${dateOf(checked.date)}` : ""}`
+                : isOpen ? " no later paper here followed it up"
+                : status === "unchecked" ? " flagged by code; nobody has checked it by hand" : ""}
+            </span>
+          </p>
+          {isOpen
+            ? <><p className="small muted rec-kind">Future-work item, as extracted{sinceYear ? ` from a ${sinceYear} paper` : ""}</p>
+                <h1 className="rec-title lit-title">{plain(r.title)}</h1></>
+            : <h1 className="rec-title">{plain(r.title)}</h1>}
+          <p className="sr-only">{KIND_LABEL[r.kind] ?? r.kind} · {lib.short_name || lib.name}. {STATUS[status].explain}</p>
+          <dl className="facts">
+            {isOpen && sinceYear && <div><dt>Asked in</dt><dd>{sinceYear}</dd></div>}
+            <div><dt>First seen</dt><dd>{dateOf(r.first_seen)}</dd></div>
+            {last && <div><dt>Last change</dt><dd>{dateOf(last.date)}</dd></div>}
+            <div><dt>{isOpen ? "Papers in the library" : "Papers behind it"}</dt><dd>{isOpen ? lib.n_papers : r.paper_ids.length}</dd></div>
+            {isDis && card?.cites_both && <div><dt>Papers citing both</dt><dd>{card.cites_both.total.toLocaleString("en")}</dd></div>}
+            {isOpen && later != null && <><div><dt>Later papers that came close</dt><dd>{later}</dd></div><div><dt>Followed it up</dt><dd>0</dd></div></>}
+          </dl>
+          <p className="record-meta-line small muted">Record <strong>{r.qid}</strong> · {KIND_LABEL[r.kind] ?? r.kind} · {lib.short_name || lib.name}</p>
+          <RecordActions qid={r.qid} title={plain(r.title)} papers={bibPapers} />
+          {lib.not_advice_note && <p className="not-advice" role="note"><strong>Note:</strong> {lib.not_advice_note}</p>}
+          {r.result_path
+            ? <p className="small"><Link href={r.result_path}>See the full evidence on the result page</Link></p>
+            : <p className="small muted">This result left the library before result pages were kept (7 December 2026); this record keeps its history.</p>}
 
-      {evidence.length > 0 && (
-        <section className="block" aria-labelledby="evidence">
-          <h2 id="evidence">The evidence</h2>
-          <p className="small muted">Each line is what the paper says, as the extraction recorded it (a close
-            restatement, not a verbatim quote), with a link to the paper. Under it, the closest sentence in the
-            paper&apos;s abstract, found by code from shared words, so you can check the wording yourself.</p>
-          <ul className="evidence-list">
-            {evidence.map((e, i) => (
-              <li key={i}>
-                <span className="small muted">{e.label} · <Link href={`/paper/${e.wid}/`}>{e.title || e.wid}</Link>
-                  {" "}· read from {e.read_from}</span>
-                <blockquote data-from-paper="">{plain(e.text)}</blockquote>
-                {e.closest
-                  ? <p className="small"><span className="muted">Closest sentence in the abstract:</span>{" "}
-                      <span data-from-paper="">“{e.closest}”</span></p>
-                  : <p className="small muted">No close sentence in the abstract{e.read_from === "the full text"
-                      ? "; it was read from the full text, so check the paper itself" : ""}.</p>}
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
-      <section className="block" aria-labelledby="history">
-        <h2 id="history">History</h2>
-        <ol className="timeline">
-          {r.history.map((e, i) => (
-            <li key={i}>
-              <time dateTime={e.date ?? undefined}>{longDate(e.date)}</time>
-              <span className="ev">{e.event[0].toUpperCase() + e.event.slice(1)}.</span>{" "}
-              {plain(e.detail).replace(r.library, lib.name)
-                .replace(/ as open question\./, " as an open question.")
-                .replace(/ as (disagreement|limitation)\./, " as a $1.")}
-              {e.paper_ids.length > 0 && (
-                <div className="papers">Papers: {e.paper_ids.map((w, j) => (
-                  <span key={w}>{j ? ", " : ""}<Link href={`/paper/${w}/`}>{w}</Link></span>))}</div>
-              )}
-            </li>
-          ))}
-        </ol>
-      </section>
-
-      {explainer && (
-        <section className="block explainer" aria-labelledby="explain">
-          <h2 id="explain">How the two studies differ</h2>
-          <p><span className="explainer-label">Code-made label: {explainer.label}.</span>{" "}
-            <span className="small muted">Rule: {explainer.label_rule}.</span></p>
-          <p className="small">Hand audit: <strong>{explainer.audit_verdict ?? "not yet checked"}</strong>. {explainer.note}</p>
-          {explainer.rows.every((row) => row.a.value === "not extracted" && row.b.value === "not extracted") ? (
-            <p className="small">The two studies&apos; designs (population, design, follow-up, measurement, outcome) have not
-              been extracted yet; that step is waiting. Until then the code cannot compare them, so the label says
-              so instead of guessing.</p>
-          ) : (
-          <div className="table-scroll">
-            <table className="data-table">
-              <caption>Study design, field by field (each value with the sentence it came from)</caption>
-              <thead><tr><th scope="col">Field</th><th scope="col">First study</th><th scope="col">Second study</th></tr></thead>
-              <tbody>{explainer.rows.map((row) => (
-                <tr key={row.field}><th scope="row">{row.field}{row.compared ? "" : " (shown, not compared)"}</th>
-                  {[row.a, row.b].map((c, k) => (
-                    <td key={k}><span data-from-paper="">{show(c.value)}</span>{c.source_sentence && c.source_sentence !== "not reported"
-                      && <span className="src" data-from-paper="">“{c.source_sentence}”</span>}</td>))}
-                </tr>
-              ))}</tbody>
-            </table>
-          </div>
-          )}
-        </section>
-      )}
-
-      <section className="block" aria-labelledby="papers">
-        <h2 id="papers">The papers</h2>
-        <ul>
-          {rows.map((p) => (
-            <li key={p.wid}><Link href={`/paper/${p.wid}/`}>{p.title || p.wid}</Link>
-              {p.year ? ` (${p.year})` : ""}<span className="small muted"> · read from {p.input_source === "fulltext" ? "the full text" : "the abstract"}</span></li>
-          ))}
-        </ul>
-        {used.length > 0 && (
-          <p className="small">{r.paper_ids.length} paper{r.paper_ids.length === 1 ? "" : "s"}, {used.length} distinct
-            dataset{used.length === 1 ? "" : "s"} named: {used.map((d) => `${d.name} (${d.papers.length} paper${d.papers.length === 1 ? "" : "s"} in the library)`).join("; ")}.</p>
-        )}
-      </section>
-
-      <details className="panel">
-        <summary>How we know</summary>
-        <p className="small">Every displayed claim and result has an append-only provenance record. A later
-          correction is added as a new version; nothing is overwritten.</p>
-        {prov && prov.items.length > 0 ? (
-          <dl className="kv">
-            {prov.items.map((it) => (
-              <div key={it.id} style={{ display: "contents" }}>
-                <dt>{it.id.startsWith("result:") ? "This result"
-                     : `A claim from paper ${(it.paper_id || "").replace(/^openalex:/, "")}`}</dt>
-                <dd>{[
-                  (it.made_by || "").startsWith("code") ? "made by deterministic code"
-                    : it.made_by ? "extracted by a language model" : null,
-                  it.input_source && it.input_source !== "unknown" ? `read from the ${it.input_source}` : null,
-                  it.model && it.model !== "unknown" && !it.model.startsWith("none") ? `model ${it.model.replace(/^gemini:/, "")}` : null,
-                  it.prompt_version && !["unknown", "not applicable"].includes(it.prompt_version) ? `prompt version ${it.prompt_version}` : null,
-                  it.audit === "human-audited" ? "checked by a person" : "not checked by a person",
-                  `record version ${it.version}`,
-                ].filter(Boolean).join(" · ")}</dd>
+          {A && B && (
+            <section className="face-panel" aria-label="The two claims">
+              <div className="face">
+                {[{ s: A, n: "A" }, { s: B, n: "B" }].map(({ s, n }) => (
+                  <div className="face-side" key={n}>
+                    <p className="face-head"><span>Paper {n}</span><span className="chip">{s.p.year}</span>
+                      <span className="chip chip-fid">{s.p.fullText ? "Full text read" : "Summary only"}</span></p>
+                    <p className="small muted">Claim, as extracted</p>
+                    <p className="lit lit-md" data-from-paper="">{s.t}</p>
+                    <p className="lit face-paper"><Link href={`/paper/${s.p.wid}/`}>{s.p.title}</Link></p>
+                    <p className="small muted">{[s.p.venue, s.p.year].filter(Boolean).join(", ")}{s.p.doi ? ` · ${s.p.doi.replace(/^https?:\/\/doi\.org\//, "doi:")}` : ""}</p>
+                  </div>
+                ))}
+                <svg className="fault" viewBox="0 0 26 300" preserveAspectRatio="none" aria-hidden="true">
+                  <path className="trace" pathLength={1} fill="none" stroke="var(--fault)" strokeWidth={2.2}
+                    d="M13 0 L13 50 L6 62 L20 76 L6 90 L20 104 L6 118 L20 132 L6 146 L20 160 L6 174 L20 188 L6 202 L13 214 L13 300" />
+                </svg>
               </div>
-            ))}
-          </dl>
-        ) : (
-          <dl className="kv">
-            <dt>Made by</dt><dd>Deterministic code, from claims a language model extracted from the papers</dd>
-            <dt>Papers</dt><dd>{rows.map((p) => p.doi ? p.doi.replace(/^https?:\/\/doi\.org\//, "doi:") : p.wid).join("; ")}</dd>
-            <dt>Checked by a person</dt><dd>{r.kind === "disagreement" && r.verdict && r.verdict !== "unaudited" ? `yes (${r.verdict})` : "no"}</dd>
-          </dl>
+            </section>
+          )}
+
+          {isOpen && (
+            <section className="followup" aria-labelledby="fu-h">
+              <h2 id="fu-h">The follow-up check</h2>
+              {later != null ? (
+                <>
+                  <p className="dots" aria-hidden="true">{Array.from({ length: Math.min(later, 40) }, (_, i) => <i key={i} />)}</p>
+                  <p>{plural(later, "later paper")} in this library came close to the item. A language model read each pair and none of them was
+                    judged to take it up. Open here means no later paper in this library followed it up; it does not mean no one has.</p>
+                </>
+              ) : <p>No later paper in this library was judged to take it up. Open here means within this library, not in the world.</p>}
+              {fup && <p className="small muted">How reliable is the check? When it says a later paper takes up a question, a hand check agreed in about {fup.pct} of 100
+                cases{fup.n ? ` (${fup.n} pairs, labelled by ${fup.by})` : ""}. <Link href="/accuracy/">See how it was measured</Link>.</p>}
+            </section>
+          )}
+
+          {explainer && (
+            <section className="block explainer" aria-labelledby="explain">
+              <h2 id="explain">How the two studies differ</h2>
+              <p className="small muted">Read from each paper by code. Hover or focus a value to see the sentence it came from.</p>
+              {explainer.rows.every((row) => row.a.value === "not extracted" && row.b.value === "not extracted") ? (
+                <p className="small">The two studies&apos; designs (population, design, follow-up, measurement, outcome) have not
+                  been extracted yet; that step is waiting. Until then the code cannot compare them, so the label says
+                  so instead of guessing.</p>
+              ) : (
+              <div className="table-scroll">
+                <table className="data-table cmp">
+                  <caption className="sr-only">Study design, field by field (each value with the sentence it came from)</caption>
+                  <thead><tr><th scope="col">Compared</th><th scope="col">Paper A{A ? `, ${A.p.year}` : ""}</th><th scope="col">Paper B{B ? `, ${B.p.year}` : ""}</th></tr></thead>
+                  <tbody>{explainer.rows.map((row) => (
+                    <tr key={row.field}><th scope="row">{row.field}{row.compared ? "" : " (shown, not compared)"}</th>
+                      {[row.a, row.b].map((c, k) => (
+                        <td key={k} tabIndex={c.source_sentence && c.source_sentence !== "not reported" ? 0 : undefined}>
+                          <span data-from-paper="">{show(c.value)}</span>
+                          {c.source_sentence && c.source_sentence !== "not reported"
+                            && <span className="src" data-from-paper="">“{c.source_sentence}”</span>}</td>))}
+                    </tr>
+                  ))}</tbody>
+                </table>
+              </div>
+              )}
+              <div className="verdicts">
+                <div className="verdict"><p className="small muted">The hand check</p>
+                  <p><StatusLine status={status} /></p>
+                  <p className="small">{explainer.audit_verdict ? `Hand audit: ${explainer.audit_verdict}. ` : "Not yet checked by hand. "}{explainer.note}</p></div>
+                <div className="verdict"><p className="small muted">The code label</p>
+                  <p><strong>{explainer.label}</strong></p>
+                  <p className="small">Rule: {explainer.label_rule}.</p></div>
+              </div>
+              <p className="small muted">The two verdicts are never merged. The label says what the code could compare; the hand check says whether the claims truly conflict.</p>
+            </section>
+          )}
+
+          {evidence.length > 0 && (
+            <section className="block" aria-labelledby="evidence">
+              <h2 id="evidence">The evidence</h2>
+              <p className="small muted">Each line is what the paper says, as the extraction recorded it (a close
+                restatement, not a verbatim quote), with a link to the paper. Under it, the closest sentence in the
+                paper&apos;s abstract, found by code from shared words, so you can check the wording yourself.</p>
+              <ul className="evidence-list">
+                {evidence.map((e, i) => (
+                  <li key={i}>
+                    <span className="small muted">{e.label} · <Link href={`/paper/${e.wid}/`}>{e.title || e.wid}</Link>
+                      {" "}· read from {e.read_from}</span>
+                    <blockquote className="lit lit-md" data-from-paper="">{plain(e.text)}</blockquote>
+                    {e.closest
+                      ? <p className="small"><span className="muted">Closest sentence in the abstract:</span>{" "}
+                          <span data-from-paper="">“{e.closest}”</span></p>
+                      : <p className="small muted">No close sentence in the abstract{e.read_from === "the full text"
+                          ? "; it was read from the full text, so check the paper itself" : ""}.</p>}
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {isDis && card?.cites_both && card.cites_both.top.length > 0 && (
+            <section className="block" aria-labelledby="readnext">
+              <h2 id="readnext">Where to read next</h2>
+              <p className="small muted">The most-cited papers that cite both sides, from OpenAlex on {dateOf(card.cites_both.query_date)}. Citing both means discussing the
+                disagreement, not settling it.</p>
+              <ul className="readnext">
+                {card.cites_both.top.slice(0, 5).map((p) => (
+                  <li key={p.wid}><span className="lit">{p.title ?? p.wid}</span>
+                    <span className="small muted">{[p.venue, p.year].filter(Boolean).join(", ")}{p.cited_by_count != null ? ` · cited ${p.cited_by_count.toLocaleString("en")} times` : ""}</span></li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          <section className="block" aria-labelledby="papers">
+            <h2 id="papers">The papers</h2>
+            <ul className="paper-list">
+              {rows.map((p) => (
+                <li key={p.wid}><Link className="lit" href={`/paper/${p.wid}/`}>{p.title || p.wid}</Link>
+                  {p.year ? ` (${p.year})` : ""}<span className="small muted"> · read from {p.input_source === "fulltext" ? "the full text" : "the abstract"}</span></li>
+              ))}
+            </ul>
+            {used.length > 0 && (
+              <p className="small">{r.paper_ids.length} paper{r.paper_ids.length === 1 ? "" : "s"}, {used.length} distinct
+                dataset{used.length === 1 ? "" : "s"} named: {used.map((d) => `${d.name} (${d.papers.length} paper${d.papers.length === 1 ? "" : "s"} in the library)`).join("; ")}.</p>
+            )}
+          </section>
+        </div>
+
+        <aside className="rec-rail" aria-label="History, how we know, related questions and citation">
+          {terrain && here && (
+            <div className="rail-card rail-map">
+              <Terrain data={terrain} crop theme="chart" labels={false} thin hits={[r.qid]} featured={r.qid} />
+              <p className="small muted">Where it sits on the {lib.short_name || lib.name} map. {terrain.caption}</p>
+            </div>
+          )}
+          <section className="rail-card" aria-labelledby="history">
+            <h2 id="history">History</h2>
+            <ol className="timeline">
+              {r.history.map((e, i) => (
+                <li key={i}>
+                  <time dateTime={e.date ?? undefined}>{longDate(e.date)}</time>
+                  <span className="ev">{e.event[0].toUpperCase() + e.event.slice(1)}.</span>{" "}
+                  {plain(e.detail).replace(r.library, lib.name)
+                    .replace(/ as open question\./, " as an open question.")
+                    .replace(/ as (disagreement|limitation)\./, " as a $1.")}
+                  {e.paper_ids.length > 0 && (
+                    <div className="papers">Papers: {e.paper_ids.map((w, j) => (
+                      <span key={w}>{j ? ", " : ""}<Link href={`/paper/${w}/`}>{w}</Link></span>))}</div>
+                  )}
+                </li>
+              ))}
+              <li className="recheck"><time>Every week</time>Rechecked when new papers join the library. Changes appear here with a date.</li>
+            </ol>
+          </section>
+          <details className="rail-card panel" open>
+            <summary>How we know</summary>
+            <p className="small">Every displayed claim and result has an append-only provenance record. A later
+              correction is added as a new version; nothing is overwritten.</p>
+            {prov && prov.items.length > 0 ? (
+              <dl className="kv">
+                {prov.items.map((it) => (
+                  <div key={it.id} style={{ display: "contents" }}>
+                    <dt>{it.id.startsWith("result:") ? "This result"
+                         : `A claim from paper ${(it.paper_id || "").replace(/^openalex:/, "")}`}</dt>
+                    <dd>{[
+                      (it.made_by || "").startsWith("code") ? "made by deterministic code"
+                        : it.made_by ? "extracted by a language model" : null,
+                      it.input_source && it.input_source !== "unknown" ? `read from the ${it.input_source}` : null,
+                      it.model && it.model !== "unknown" && !it.model.startsWith("none") ? `model ${it.model.replace(/^gemini:/, "")}` : null,
+                      it.prompt_version && !["unknown", "not applicable"].includes(it.prompt_version) ? `prompt version ${it.prompt_version}` : null,
+                      it.audit === "human-audited" ? "checked by a person" : "not checked by a person",
+                      `record version ${it.version}`,
+                    ].filter(Boolean).join(" · ")}</dd>
+                  </div>
+                ))}
+              </dl>
+            ) : (
+              <dl className="kv">
+                <dt>Made by</dt><dd>Deterministic code, from claims a language model extracted from the papers</dd>
+                <dt>Papers</dt><dd>{rows.map((p) => p.doi ? p.doi.replace(/^https?:\/\/doi\.org\//, "doi:") : p.wid).join("; ")}</dd>
+                <dt>Checked by a person</dt><dd>{isDis && r.verdict && r.verdict !== "unaudited" ? `yes (${r.verdict})` : "no"}</dd>
+              </dl>
+            )}
+            {rows.some((p) => p.input_source !== "fulltext") && (
+              <p className="note-card small"><strong>Based partly on summaries.</strong> {rows.filter((p) => p.input_source !== "fulltext").length} of {rows.length} papers were read from the abstract only, which says less about each paper&apos;s limits.</p>
+            )}
+          </details>
+          {related.length > 0 && (
+            <section className="rail-card" aria-labelledby="related">
+              <h2 id="related">Possibly related</h2>
+              <p className="proposal-note small">{r.related_note}</p>
+              <ul className="related-list">{related.map((p) => (
+                <li key={p.qid}><StatusLine status={statusOf(p.rec!)} /><br /><Link className="lit" href={`/q/${p.qid}/`}>{plain(p.rec!.title)}</Link>
+                  <span className="small muted"> ({p.why})</span></li>
+              ))}</ul>
+            </section>
+          )}
+          <section className="rail-card" aria-labelledby="cite">
+            <h2 id="cite">Cite this page</h2>
+            <BibtexButtons papers={bibPapers} filename={`${r.qid}.bib`}
+                           heading={`Papers behind question record ${r.qid}: ${plain(r.title)}`} />
+            <p className="small">ResearchMap. “{plain(r.title)}”. Question record {r.qid}. {url}. A research preview; not validated.</p>
+          </section>
+        </aside>
+      </div>
+      <section className="keep-exploring" aria-labelledby="keep-h">
+        <h2 id="keep-h">Keep exploring</h2>
+        <div className="keep-grid">
+          <Link className="keep-card" href={`/library/${lib.slug}/#mark=${r.qid}`}><strong>See it on the {lib.short_name || lib.name} map</strong>
+            <span>Back to the library map, with this mark highlighted.</span></Link>
+          <Link className="keep-card" href={`/?lib=${lib.slug}`}><strong>Search this library</strong><span>Check your own question against {lib.n_papers} papers.</span></Link>
+          <Link className="keep-card" href={`/questions/?lib=${lib.slug}`}><strong>Every question in this library</strong><span>With its status and dated history.</span></Link>
+        </div>
+        {moreFromLib.length > 0 && (
+          <ul className="more-from">{moreFromLib.map((x) => (
+            <li key={x.qid}><StatusLine status={statusOf(x)} /><br /><Link className="lit" href={`/q/${x.qid}/`}>{plain(x.title)}</Link></li>))}</ul>
         )}
-      </details>
-
-      {related.length > 0 && (
-        <section className="block" aria-labelledby="related">
-          <h2 id="related">Possibly related</h2>
-          <p className="proposal-note">{r.related_note}</p>
-          <ul>{related.map((p) => (
-            <li key={p.qid}><Link href={`/q/${p.qid}/`}>{plain(p.rec!.title)}</Link> <span className="small muted">({p.why})</span></li>
-          ))}</ul>
-        </section>
-      )}
-
-      <section className="block" aria-labelledby="cite">
-        <h2 id="cite">Cite or export</h2>
-        <BibtexButtons papers={rows.map((p) => ({ wid: p.wid, paper_id: `openalex:${p.wid}`, title: p.title, year: p.year,
-                                                  doi: p.doi, venue: p.venue ?? null }))} filename={`${r.qid}.bib`}
-                       heading={`Papers behind question record ${r.qid}: ${plain(r.title)}`} />
-        <PrintButton />
-        <p className="small">Cite this page: ResearchMap. “{plain(r.title)}”. Question record {r.qid}. {url}. A research preview;
-          not validated.</p>
       </section>
     </article>
   );
