@@ -119,6 +119,8 @@ html[data-searching] .hero-field { background: transparent; }
 .callout { position: absolute; left: var(--cx); top: var(--cy); width: 21.5rem; margin: 18px 0 0 -26px; padding: 18px 20px;
   background: var(--raise-1); border: 1px solid var(--rule-strong); border-radius: 12px; box-shadow: var(--shadow-3); color: var(--ink); z-index: 3; }
 .callout[data-side="left"] { margin-left: calc(-21.5rem + 26px); }
+/* A flag low on the map: the card opens upward, so it stays on the first screen and the flag stays visible. */
+.callout[data-v="up"] { translate: 0 calc(-100% - 36px); }
 .callout-kind { display: flex; align-items: center; gap: 8px; font-weight: 650; margin: 0 0 10px; }
 .callout-q { margin: 0 0 10px; }
 .callout-meta { font-size: 0.875rem; color: var(--ink-soft); margin: 0 0 10px; }
@@ -250,7 +252,7 @@ a.tile:hover { border-color: var(--ink-soft); text-decoration: none; }
   .hero-terrain svg { position: absolute; right: -12%; top: 50%; transform: translateY(-50%); width: 185%; height: auto; }
   .legend { position: static; padding: 12px 0 0; justify-content: flex-start; max-width: none; }
   .legend-note { justify-content: flex-start; }
-  .callout, .callout[data-side="left"] { position: static; width: auto; margin: 16px var(--gutter) 0; animation: none; }
+  .callout, .callout[data-side="left"], .callout[data-v="up"] { position: static; width: auto; margin: 16px var(--gutter) 0; animation: none; translate: none; }
   .hero-pills-cap { order: 9; margin-top: 28px; margin-bottom: 8px; padding-top: 0; }
   .hero-pills { order: 9; margin-top: 0; border-radius: 12px; }
   .sec { padding-top: 72px; }
@@ -709,3 +711,8 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
 
 /* A keyboard shortcut means nothing on a touch screen. */
 @media (hover: none) { .kbd-only { display: none; } }
+@media (max-width: 900px) { .filters input { min-height: 44px; } .evidence-item .src a { display: inline-flex; align-items: center; min-height: 44px; } }
+
+/* Phones: the library select never runs past the screen; a long placeholder fits the box. */
+.lib-switcher select { max-width: 100%; }
+@media (max-width: 620px) { .lib-switcher { display: flex; max-width: 100%; } .lib-switcher select { flex: 1 1 0; min-width: 0; } .ask-box input::placeholder { font-size: 0.9rem; } }

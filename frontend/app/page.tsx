@@ -96,7 +96,7 @@ export default function Landing() {
           </ul>
           {feat && where && (
             <aside className="callout" style={{ "--cx": `${where.x}%`, "--cy": `${where.y}%` } as React.CSSProperties}
-                   data-side={where.x > 58 ? "left" : "right"} aria-label="The featured open question">
+                   data-side={where.x > 58 ? "left" : "right"} data-v={where.y > 52 ? "up" : "down"} aria-label="The featured open question">
               <p className="callout-kind"><Glyph shape="circle" />{feat.sinceYear ? `Open since ${feat.sinceYear}` : "Open question"}</p>
               <p className="lit lit-md callout-q">{plain(feat.record.title)}</p>
               <p className="callout-meta">Future-work item, as extracted{feat.sinceYear ? ` from a ${feat.sinceYear} paper` : ""}
