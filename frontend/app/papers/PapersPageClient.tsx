@@ -27,7 +27,7 @@ export default function PapersPageClient({ lang }: { lang: LanguagePack }) {
     <>
       <div className="hero page-head">
         <div className="eyebrow">The library · Every paper</div>
-        <h1 style={{ fontSize: "clamp(1.9rem, 3.6vw, 2.6rem)" }}>
+        <h1>
           {lang.ui.all_papers}
         </h1>
         <p className="lede">

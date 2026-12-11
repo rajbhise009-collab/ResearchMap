@@ -605,3 +605,52 @@ details.caveat-compact > summary, .caveat summary { min-height: 44px; display: f
 .ledger-sources { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 8px 24px; font-size: 0.9375rem; }
 .ledger-sources a { font-weight: 650; }
 @media (max-width: 900px) { .ledger-row { grid-template-columns: minmax(0, 1fr); padding: 18px 20px; } }
+
+/* ---- one product: the older templates (paper, result, brief, lists) follow the question record's standard ----
+ * Headings: a section heading reads as a heading on every page. pages.css set it as a small grey label and, loading
+ * after this file, won; the extra selector settles it. */
+main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-height: 1.2; letter-spacing: -0.01em; text-transform: none;
+  color: var(--ink-strong); font-weight: 650; font-stretch: 106%; }
+/* Page titles on paper and result pages match the record's: Archivo for ours, STIX for a paper's own words. */
+.detail-head h1 { font-size: clamp(2rem, 1.2rem + 2.6vw, 2.875rem); line-height: 1.08; font-weight: 650; font-stretch: 108%; letter-spacing: -0.022em; }
+.detail-head h1.lit-title, .detail-head h1.quoted { font-family: var(--font-lit); font-weight: 400; font-stretch: 100%; letter-spacing: -0.005em; line-height: 1.25;
+  font-size: clamp(1.625rem, 1.1rem + 1.6vw, 2.25rem); font-style: normal; }
+.detail-head .subtitle { font-size: 0.9375rem; margin: 0 0 12px; }
+.detail-head .subtitle a { color: var(--muted); }
+.result-head .status, .result-head { align-items: center; }
+/* the strip above a result page: its record, with the same status words as everywhere else */
+.rec-strip { max-width: 1280px; margin: 0 auto; padding: 8px var(--gutter) 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.rec-strip a { text-underline-offset: 3px; }
+/* the literature in STIX: claims, limits, future-work lines, abstracts, paper titles in lists */
+.quote-list li, .evidence-item blockquote { font-family: var(--font-lit); font-style: normal; font-size: 1.125rem; line-height: 1.45; color: var(--ink); }
+.evidence-item blockquote { border-left: 0; padding-left: 0; }
+.lit-abstract { font-size: 1.0625rem; line-height: 1.6; color: var(--ink-soft); max-width: 44rem; }
+.paper-line .t a, .readnext .lit { font-family: var(--font-lit); font-size: 1.0625rem; line-height: 1.4; }
+.as-extracted { margin: 0 0 10px; }
+.brief-results { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 0; max-width: 46rem; }
+.brief-results li { padding: 16px 0; border-top: 1px solid var(--rule); }
+.brief-results li:first-child { border-top: 0; padding-top: 0; }
+.brief-status { margin: 0 0 6px; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; font-size: 0.9375rem; }
+.brief-status:empty { display: none; }
+.brief-headline { font-weight: 600; font-size: 1.125rem; line-height: 1.35; }
+.record-list .rl-title.rl-ours { font-family: var(--font-ui); font-weight: 600; font-stretch: 104%; }
+.record-list .rl-meta { display: block; }
+.record-list li { padding: 18px 0; }
+.counts .status { margin-right: 16px; }
+.hero.page-head h1, .doc .hero h1 { font-size: clamp(2.25rem, 1.2rem + 3.4vw, 3.25rem); line-height: 1.05; font-stretch: 110%; font-weight: 650; letter-spacing: -0.022em; }
+
+/* the evidence trail: claim, paper, closest abstract sentence, one connected unit per claim */
+.trail-list { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 20px; }
+.trail { background: var(--raise-1); border: 1px solid var(--rule); border-radius: 12px; padding: 6px 24px; }
+.trail-step { position: relative; padding: 16px 0 16px 28px; }
+.trail-step::before { content: ""; position: absolute; left: 4px; top: 0; bottom: 0; border-left: 2px solid var(--rule-strong); }
+.trail-step:first-child::before { top: 27px; }
+.trail-step:last-child::before { bottom: auto; height: 27px; }
+.trail-step::after { content: ""; position: absolute; left: 0; top: 21px; width: 10px; height: 10px; border-radius: 50%; background: var(--raise-1); border: 2.5px solid var(--ink); box-sizing: border-box; }
+.trail-label { margin: 0 0 4px; font-size: 0.8125rem; font-weight: 600; color: var(--muted); }
+.trail-claim { margin: 0; }
+.trail-paper { margin: 0 0 2px; font-size: 1.0625rem; }
+.trail-sentence { margin: 0; font-size: 1.0625rem; line-height: 1.5; color: var(--ink-soft); }
+.trail .small { margin: 0; }
+.trail a { text-underline-offset: 3px; }
+@media (max-width: 900px) { .trail { padding: 4px 18px; } }

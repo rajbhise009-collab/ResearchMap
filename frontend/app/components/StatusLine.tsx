@@ -1,4 +1,4 @@
-import { STATUS, type StatusKey } from "../../lib/records";
+import { STATUS, type StatusKey } from "../../lib/status";
 import { Glyph } from "./Glyph";
 
 /** The one Status component: a glyph and a word on every page, never colour alone. */

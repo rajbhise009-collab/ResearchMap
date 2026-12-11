@@ -1,11 +1,14 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import StatusLine from "../components/StatusLine";
+import { Glyph } from "../components/Glyph";
+import { STATUS, type StatusKey } from "../../lib/status";
 
 interface Item { qid: string; kind: string; library: string; title: string; first_seen: string | null;
                  statusKey: string; events: number }
-const GLYPH: Record<string, string> = { open: "○", partly: "◐", addressed: "●", real: "◆", "set-aside": "◇",
-                                        unchecked: "△", gone: "–" };
+// The kind as a visitor names it (the spec's vocabulary); only open questions are the papers' own words.
+const KIND: Record<string, string> = { "open question": "Open question", disagreement: "Disagreement", limitation: "Recurring limit" };
 
 export default function QuestionsClient({ items, libs, statuses }: {
   items: Item[]; libs: Array<{ slug: string; name: string }>; statuses: Record<string, string>;
@@ -33,14 +36,14 @@ export default function QuestionsClient({ items, libs, statuses }: {
           {libs.map((l) => <option key={l.slug} value={l.slug}>{l.name}</option>)}</select></label>
         <label>Kind<select value={kind} onChange={(e) => setKind(e.target.value)}>
           <option value="">All kinds</option><option value="open question">Open questions</option>
-          <option value="disagreement">Disagreements</option><option value="limitation">Limitations</option></select></label>
+          <option value="disagreement">Disagreements</option><option value="limitation">Recurring limits</option></select></label>
         <label>Status<select value={status} onChange={(e) => setStatus(e.target.value)}>
           <option value="">Any status</option>
           {Object.entries(statuses).map(([k, w]) => <option key={k} value={k}>{w}</option>)}</select></label>
       </form>
       <p className="counts" aria-live="polite">
         <strong>{shown.length} of {items.length} records</strong>
-        {Object.entries(counts).map(([k, n]) => <span key={k}>{GLYPH[k]} {statuses[k]}: {n}</span>)}
+        {Object.entries(counts).map(([k, n]) => <span key={k} className="status"><Glyph shape={STATUS[k as StatusKey].shape} />{statuses[k]}: {n}</span>)}
       </p>
       {shown.length === 0 ? (
         <p className="empty-state">No record matches these filters. Clear the search or choose “All”.</p>
@@ -48,10 +51,10 @@ export default function QuestionsClient({ items, libs, statuses }: {
         <ul className="record-list">
           {shown.map((i) => (
             <li key={i.qid}>
-              <span className="rl-meta"><span className={`status status-${i.statusKey}`}>
-                <span className="glyph" aria-hidden="true">{GLYPH[i.statusKey]}</span>{statuses[i.statusKey]}</span>
-                {" · "}{i.kind} · {libName.get(i.library) ?? i.library}</span>
-              <Link className="rl-title" href={`/q/${i.qid}/`}>{i.title}</Link>
+              <span className="rl-meta"><StatusLine status={i.statusKey as StatusKey} />
+                {" · "}{KIND[i.kind] ?? i.kind} · {libName.get(i.library) ?? i.library}</span>
+              {i.kind === "open question" && <span className="rl-meta">Future-work item, as extracted</span>}
+              <Link className={i.kind === "open question" ? "rl-title" : "rl-title rl-ours"} href={`/q/${i.qid}/`}>{i.title}</Link>
               <span className="rl-meta">Record {i.qid} · first seen {i.first_seen ?? "unknown"} · {i.events} event{i.events === 1 ? "" : "s"}</span>
             </li>
           ))}

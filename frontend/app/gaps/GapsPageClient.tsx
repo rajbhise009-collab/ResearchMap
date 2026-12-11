@@ -53,7 +53,7 @@ export default function GapsPageClient({ lang, facts }: {
     <>
       <div className="hero page-head">
         <div className="eyebrow">The library · Everything we found</div>
-        <h1 style={{ fontSize: "clamp(1.9rem, 3.6vw, 2.6rem)" }}>
+        <h1>
           {lang.ui.all_opportunities}
         </h1>
         <p className="lede">

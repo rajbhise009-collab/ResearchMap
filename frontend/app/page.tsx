@@ -175,7 +175,7 @@ export default function Landing() {
                 <p className="sp-status"><span className="status"><Glyph shape="triangle" /> Recurring limit</span>
                   <span className="muted"> several teams report the same wall</span>
                   <span className="sp-tag">{limit.lib.short_name || limit.lib.name}</span></p>
-                <h3 className="sp-title lit lit-lg">{plain(limit.record.title)}</h3>
+                <h3 className="sp-title">{plain(limit.record.title)}</h3>
                 <div className="sp-foot"><p className="small">{plural(limit.record.paper_ids.length, "paper")} report it.</p>
                   <Link className="btn btn-dark" href={`/q/${limit.record.qid}/`}>Open the question</Link></div>
               </article>
@@ -204,7 +204,7 @@ export default function Landing() {
             {cards.map((c) => (
               <li key={c.qid} className="highlight-card">
                 <p className="small muted">{c.label} · {libs.find((l) => l.slug === c.library)?.short_name}</p>
-                <p className={c.kind === "disagreement" ? "picked-t" : "lit picked-t"}><Link href={`/q/${c.qid}/`}>{plain(c.title)}</Link></p>
+                <p className={c.kind === "open question" ? "lit picked-t" : "picked-t"}><Link href={`/q/${c.qid}/`}>{plain(c.title)}</Link></p>
                 <p className="small muted">First seen {longDate(c.first_seen)} · record {c.qid}</p>
               </li>
             ))}
