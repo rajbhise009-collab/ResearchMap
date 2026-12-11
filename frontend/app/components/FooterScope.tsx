@@ -6,6 +6,7 @@
 // lives in one place; only the dynamic middle (n_papers + name) is
 // computed here from the live library manifest.
 
+import { usePathname } from "next/navigation";
 import { useLibraries, useCurrentLibrary } from "./LibrarySwitcher";
 
 export default function FooterScope({ prefix, suffix, fallback }: {
@@ -14,7 +15,10 @@ export default function FooterScope({ prefix, suffix, fallback }: {
   fallback: string;
 }) {
   const libraries = useLibraries();
-  const current = useCurrentLibrary(libraries);
+  const chosen = useCurrentLibrary(libraries);
+  // On a library's own page the footer is about THAT library, whatever was chosen elsewhere.
+  const onPage = (usePathname() || "").match(/^\/library\/([^/]+)\//)?.[1];
+  const current = (onPage && libraries?.libraries.find((l) => l.slug === onPage)) || chosen;
   if (!current) {
     // Pre-hydration or missing manifest → render the server-side fallback
     // (the hardcoded 113-paper LLM-cal string) so there's no layout jump.

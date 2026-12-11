@@ -585,3 +585,12 @@ details.caveat-compact > summary, .caveat summary { min-height: 44px; display: f
 
 /* the search box keeps its light sheet while focused (the older focus style darkened it: dark text on dark in the dark theme) */
 .ask:focus-within .ask-box, .ask-box:focus-within { background: #FBFCFA; color: #0F2C3F; }
+.res-share { margin: -8px 0 20px; }
+
+/* the "not on the map yet" state on phones: one column, a smaller headline, a full-width button */
+@media (max-width: 600px) {
+  .empty.not-on-map { gap: 20px; padding: 0 0 16px; }
+  .nom-h { font-size: 1.5rem; }
+  .nom-copy .btn { width: 100%; }
+  .nom-map { min-height: 140px; }
+}

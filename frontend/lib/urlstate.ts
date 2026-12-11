@@ -16,6 +16,10 @@ export function hashGet(key: string): string | null { return hashParams().get(ke
 export function hashSet(key: string, value: string | null, { push = false }: { push?: boolean } = {}): void {
   const p = hashParams();
   if (value == null || value === "") p.delete(key); else p.set(key, value);
+  // The app never writes the search text into the address. A "#q=" can only be in the address for the moment between
+  // opening a copied link and the restore stripping it (lib/shareLink.ts); any URL this function builds drops it, so a
+  // filter click in that window cannot put it into a history entry.
+  p.delete("q");
   const s = p.toString();
   const url = location.pathname + location.search + (s ? "#" + s : "");
   try {

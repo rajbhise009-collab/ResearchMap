@@ -21,6 +21,16 @@ and the value reaches no request after the first navigation and no Referer
 header (every request is watched, from the first one). Both vercel.json
 files must send Referrer-Policy: strict-origin (referrer_policy_problems).
 
+Opt-in shareable searches (share_link_scenarios): the "Copy link to this search"
+button copies <origin>/?lib=<library>#q=<query>[&f=<filter>]. The query is only
+in the copied text (read back through the clipboard, and by intercepting
+writeText), never in a request URL, Referer, page URL, hash or title, and
+never in a console message or sessionStorage key other than the existing
+hand-off/restore keys. Opening such a link in a fresh context restores the
+search (results appear), sends no request whose URL (fragment excluded: a
+fragment is never sent) or Referer carries it, and leaves no q in the address
+bar nor in anything the app wrote to history. ?lib= and f stay.
+
 The developer-mode note about OpenAlex (DEV_OPENALEX_NOTE) must not appear
 outside developer mode: the public build is checked with and without ?dev=1
 (dev_note_visible; run it against an ENABLE_DEV=1 build to see it appear).
@@ -145,6 +155,181 @@ def dev_note_visible(br, base: str, path: str) -> dict:
             "after_click": DEV_OPENALEX_NOTE in after}
 
 
+# --- opt-in shareable searches ---------------------------------------------
+
+SHARE_QUERY = "demographic parity"
+ALLOWED_SESSION_KEYS = ("rm.handoff.query", "rm.search.restore")   # the existing hand-off / restore keys
+TOAST_TEXT = "Link copied. The search text is in the part after the # and is never sent to a server."
+# Records every URL the app writes to history, and every console message, in the page itself.
+SPY = """
+(() => {
+  window.__rmHist = [];
+  for (const k of ['pushState', 'replaceState']) {
+    const orig = history[k].bind(history);
+    history[k] = function (s, t, u) { try { window.__rmHist.push(String(u == null ? '' : u)); } catch (e) {} return orig(s, t, u); };
+  }
+  window.__rmCopied = [];
+  try {
+    const w = navigator.clipboard && navigator.clipboard.writeText;
+    if (w) navigator.clipboard.writeText = function (t) { window.__rmCopied.push(String(t)); return w.call(navigator.clipboard, t); };
+  } catch (e) {}
+})();
+"""
+PAGE_STATE = """() => {
+  const all = s => { try { return Object.entries(s); } catch (e) { return []; } };
+  return { url: location.href, hash: location.hash, search: location.search, title: document.title,
+           session: all(sessionStorage), local: all(localStorage), hist: window.__rmHist || [],
+           copied: window.__rmCopied || [] };
+}"""
+
+
+def _no_fragment(url: str) -> str:
+    return url.split("#", 1)[0]
+
+
+def _watch(ctx, base: str):
+    """Abort anything but `base`; record every request (URL without fragment, Referer, body)
+    and every console message."""
+    ctx.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+    seen, console = [], []
+    ctx.on("request", lambda r: seen.append({"url": _no_fragment(r.url), "referer": r.headers.get("referer", ""),
+                                              "body": r.post_data or "", "offsite": not r.url.startswith(base)}))
+    ctx.on("console", lambda m: console.append(m.text))
+    return seen, console
+
+
+def _request_leaks(seen, console, q) -> list[str]:
+    leaks = [f"request {r['url'][:100]}" for r in seen if _contains(r["url"], q)]
+    leaks += [f"Referer of {r['url'][:80]}" for r in seen if _contains(r["referer"], q)]
+    leaks += [f"request body to {r['url'][:80]}" for r in seen if _contains(r["body"], q)]
+    leaks += [f"analytics/off-site request {r['url'][:80]}" for r in seen
+              if (r["offsite"] or "/_vercel" in r["url"]) and (_contains(r["url"], q) or _contains(r["referer"], q)
+                                                               or _contains(r["body"], q))]
+    leaks += [f"console message {m[:80]}" for m in console if _contains(m, q)]
+    return leaks
+
+
+def _state_leaks(st, q, allow_session=True) -> list[str]:
+    leaks = []
+    for k in ("url", "hash", "search", "title"):
+        if _contains(st[k], q):
+            leaks.append(f"page {k} {st[k][:100]}")
+    leaks += [f"history.{'pushState/replaceState'} URL {u[:100]}" for u in st["hist"] if _contains(u, q)]
+    for store, items in (("sessionStorage", st["session"]), ("localStorage", st["local"])):
+        for key, val in items:
+            if allow_session and store == "sessionStorage" and key in ALLOWED_SESSION_KEYS and not val:
+                continue
+            if _contains(key, q) or (_contains(val, q) and not (store == "sessionStorage" and key in ALLOWED_SESSION_KEYS)):
+                leaks.append(f"{store}[{key}]")
+    return leaks
+
+
+def share_link_scenarios(br, base: str) -> list[dict]:
+    """The opt-in "Copy link to this search" flow, end to end (see the module docstring)."""
+    q, lib = SHARE_QUERY, "ml-fairness"
+    out = []
+
+    # (a) copying: nothing leaves the page, nothing lands in the address bar
+    ctx = br.new_context(viewport={"width": 1440, "height": 900})
+    try:
+        ctx.grant_permissions(["clipboard-read", "clipboard-write"], origin=base)
+    except Exception:
+        pass                                     # writeText interception still records the text
+    ctx.add_init_script(SPY)
+    seen, console = _watch(ctx, base)
+    pg = ctx.new_page()
+    pg.goto(f"{base}/?lib={lib}", wait_until="networkidle")
+    pg.wait_for_timeout(700)
+    _type_enter(pg, q)
+    pg.wait_for_selector(".res-share button", timeout=8000)
+    problems, links = [], []
+    for step in ("all results", "with a filter"):
+        if step == "with a filter":
+            pills = pg.locator(".res-pill")
+            pick = next((i for i in range(1, pills.count())), None)
+            if pick is None:
+                continue
+            pills.nth(pick).click(); pg.wait_for_timeout(500)
+        pg.locator(".res-share button", has_text="Copy link to this search").first.click()
+        pg.wait_for_timeout(700)
+        st = pg.evaluate(PAGE_STATE)
+        try:
+            clip = pg.evaluate("navigator.clipboard.readText()")
+        except Exception:
+            clip = None
+        text = clip or (st["copied"][-1] if st["copied"] else "")
+        links.append(text)
+        if text != (st["copied"][-1] if st["copied"] else text):
+            problems.append(f"copy ({step}): clipboard and writeText disagree")
+        head, sep, frag = text.partition("#")
+        if not (sep and head == f"{base}/?lib={lib}" and frag.startswith("q=")):
+            problems.append(f"copy ({step}): link is not <origin>/?lib=<lib>#q=...: {text[:120]!r}")
+        elif urllib.parse.parse_qs(frag).get("q") != [q]:
+            problems.append(f"copy ({step}): fragment does not decode to the query: {frag[:80]!r}")
+        if _contains(head, q):
+            problems.append(f"copy ({step}): the query is before the #")
+        if step == "with a filter" and "&f=" not in frag:
+            problems.append("copy (with a filter): the filter is not in the link")
+        shown = pg.locator("body").inner_text()
+        if TOAST_TEXT not in shown:
+            problems.append(f"copy ({step}): the toast text is not on the page")
+        problems += [f"copy ({step}): {l}" for l in _state_leaks(st, q)]
+    states = [pg.evaluate(PAGE_STATE)]
+    problems += [f"copy: {l}" for l in _request_leaks(seen, console, q)]
+    problems += [f"copy: {l}" for l in _state_leaks(states[0], q)]
+    n_a = len(seen)
+    ctx.close()
+    out.append({"scenario": "share link: copying puts nothing in a request, Referer, URL, hash or title",
+                "query": q, "requests": n_a, "insights_requests": 0, "leaks": [], "share_problems": sorted(set(problems)),
+                "expected_lib": None, "arrived": None, "left_in_session_storage": None,
+                "final_url": states[0]["url"].replace(base, ""), "link": links[0] if links else None})
+
+    # (b)(c)(d) opening a copied link in a fresh context restores the search and keeps q out of everything
+    for label, link in (("plain link", links[0] if links else ""), ("link with a filter", links[-1] if len(links) > 1 else "")):
+        if not link:
+            continue
+        ctx = br.new_context(viewport={"width": 1440, "height": 900})
+        ctx.add_init_script(SPY)
+        seen, console = _watch(ctx, base)
+        pg = ctx.new_page()
+        problems = []
+        pg.goto(link, wait_until="networkidle")
+        try:
+            pg.wait_for_selector(".res-grid", timeout=10000)
+        except Exception:
+            problems.append("the search was not restored: no results appeared")
+        pg.wait_for_timeout(900)
+        st = pg.evaluate(PAGE_STATE)
+        box = pg.locator("#ask-input")
+        if (box.input_value() if box.count() else None) != q:
+            problems.append("the search box does not hold the restored query")
+        if pg.locator("h2.res-h", has_text=q).count() == 0 and pg.locator(".res-h").count():
+            problems.append("the results heading does not show the restored query")
+        if f"lib={lib}" not in st["search"]:
+            problems.append(f"?lib= was lost ({st['search']!r})")
+        want_f = urllib.parse.parse_qs(link.partition("#")[2]).get("f")
+        got_f = urllib.parse.parse_qs(st["hash"].lstrip("#")).get("f")
+        if want_f != got_f:
+            problems.append(f"filter f not kept in the address bar (wanted {want_f}, got {got_f})")
+        problems += [f"restore: {l}" for l in _state_leaks(st, q)]
+        # keep going: leave through a result link, then look at everything again
+        if pg.locator(".res-title a").count():
+            pg.locator(".res-title a").first.click(); pg.wait_for_timeout(1500)
+        st2 = pg.evaluate(PAGE_STATE) if pg.evaluate("!!window.__rmHist") else st
+        problems += [f"after leaving: {l}" for l in _state_leaks(st2, q) if "sessionStorage[rm.search.restore]" not in l]
+        problems += [f"restore: {l}" for l in _request_leaks(seen, console, q)]
+        first = seen[0] if seen else {"url": ""}
+        if _no_fragment(link) != first["url"]:
+            problems.append(f"the first request was not the link without its fragment ({first['url'][:80]})")
+        out.append({"scenario": f"share link: opening a copied link restores the search ({label})", "query": q,
+                    "requests": len(seen), "insights_requests": sum("/_vercel/insights" in r["url"] for r in seen),
+                    "leaks": [], "share_problems": sorted(set(problems)), "expected_lib": None, "arrived": None,
+                    "left_in_session_storage": None, "final_url": st["url"].replace(base, "")})
+        ctx.close()
+
+    return out
+
+
 def run(base: str) -> list[dict]:
     from playwright.sync_api import sync_playwright
 
@@ -238,6 +423,7 @@ def run(base: str) -> list[dict]:
             results.append({"scenario": f"developer-mode note hidden ({path})", "query": "", "dev_note": d,
                             "requests": 0, "insights_requests": 0, "expected_lib": None, "arrived": None,
                             "left_in_session_storage": None, "final_url": path, "leaks": []})
+        results += share_link_scenarios(br, base)
         br.close()
     return results
 
@@ -249,6 +435,8 @@ def failures(results: list[dict]) -> list[str]:
             out.append(f"{r['scenario']}: query text left the page via {r['leaks'][:3]}")
         if r.get("left_in_session_storage"):
             out.append(f"{r['scenario']}: the hand-off was not cleared after it was read")
+        for problem in r.get("share_problems", []):
+            out.append(f"{r['scenario']}: {problem}")
         if r.get("legacy"):
             if r["box_value"] != "":
                 out.append(f"{r['scenario']}: the search box is not empty ({r['box_value']!r})")

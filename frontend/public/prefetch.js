@@ -4,6 +4,9 @@
 //  - On the home page, just after the first paint and at low priority, starts
 //    the active library's search-index.json (?lib=, then the remembered
 //    library, then the default; the key matches lib/storage.ts LIBRARY_KEY).
+//  - An opened "Copy link to this search" link (#q=... in the fragment, lib/shareLink.ts): takes q out of the
+//    address bar at once (history.replaceState; ?lib= and other fragment parameters stay) and keeps the text in
+//    memory for the app. A fragment is never sent anywhere; the address bar still must not keep the query.
 //  - Until the app takes over, stops the browser's own submit of the search
 //    form (it would reload the page and lose the text) and keeps the text in
 //    memory for the app to run.
@@ -11,6 +14,13 @@
 (function () {
   try {
     var w = window, d = document;
+    if (/(^|[#&])q=/.test(location.hash)) {
+      var hp = new URLSearchParams(location.hash.replace(/^#/, ""));
+      w.__rmLinkQ = hp.get("q") || "";
+      hp.delete("q");
+      var rest = hp.toString();
+      try { history.replaceState(history.state, "", location.pathname + location.search + (rest ? "#" + rest : "")); } catch (e) {}
+    }
     var me = d.currentScript && d.currentScript.src ? new URL(d.currentScript.src) : null;
     var B = me ? me.pathname.replace(/\/prefetch\.js$/, "") : "";
     d.addEventListener("submit", function (e) {

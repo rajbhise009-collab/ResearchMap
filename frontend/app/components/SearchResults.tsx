@@ -8,6 +8,8 @@ import type { TerrainData } from "../../lib/terrain";
 import { asset } from "../../lib/basePath";
 import { useRecordMap } from "../../lib/recordMap";
 import { useHashParam } from "../../lib/urlstate";
+import { toast } from "../../lib/toast";
+import { buildSearchLink } from "../../lib/shareLink";
 import { saveForBack, peekForBack, justTraversed, clearForBack } from "../../lib/searchState";
 import { Glyph, type GlyphShape } from "./Glyph";
 import { Caveats } from "./plain";
@@ -77,6 +79,14 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
   ];
   const shown = rows.filter((r) => filter === "all" || r.group === filter);
   const hits = rows.map((r) => r.id);
+  // Opt-in only: the text goes into the copied link after the #, never into the address bar (lib/shareLink.ts).
+  const copySearchLink = async () => {
+    const url = buildSearchLink(query, libSlug, filter === "all" ? null : filter);
+    toast("Link copied. The search text is in the part after the # and is never sent to a server.");
+    let ok = false;
+    try { await navigator.clipboard.writeText(url); ok = true; } catch { /* blocked */ }
+    if (!ok) toast("Your browser blocked copying, so no link was made.", "warn");
+  };
 
   return (
     <div className="res-grid" onClickCapture={(e) => { if ((e.target as Element).closest("a[href]")) saveForBack(query, libSlug); }}>
@@ -89,6 +99,7 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
             </button>
           ))}
         </div>
+        <p className="res-share"><button type="button" className="cite-btn" onClick={copySearchLink}>Copy link to this search</button></p>
         {GROUPS.map((grp) => {
           const items = shown.filter((r) => r.group === grp.id);
           if (!items.length) return null;
