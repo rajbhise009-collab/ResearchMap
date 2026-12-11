@@ -673,6 +673,7 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
 }
 
 /* ---- phone header: brand, quick search, theme and menu on one row; the badge on a slim second row; the sections open as a list ---- */
+.menu-btn { display: none; flex-shrink: 0; }   /* drawn on phones only, below */
 @media (max-width: 620px) {
   html[data-js] .masthead-in { flex-wrap: wrap; row-gap: 0; gap: 8px; padding: 8px 8px 0 16px; }
   html[data-js] .wordmark { order: 1; }

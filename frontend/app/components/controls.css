@@ -54,7 +54,7 @@
 .ctl-search:hover { border-color: var(--ctl-border-hover); }
 .ctl-search:focus-within { border-color: var(--ctl-border-focus); box-shadow: var(--focus); background-color: var(--ctl-fill-hover); }
 .ctl-bare {
-  flex: 1 1 auto; min-width: 0; min-height: calc(var(--ctl-h) - 2px); border: 0; outline: none; box-shadow: none; background: transparent;
+  flex: 1 1 auto; min-width: 0; min-height: var(--ctl-h); border: 0; outline: none; box-shadow: none; background: transparent;
   color: inherit; font: inherit; font-size: 1rem; padding: 0; text-overflow: ellipsis;
 }
 .ctl-bare::placeholder { color: var(--faint); opacity: 1; }
