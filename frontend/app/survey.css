@@ -734,3 +734,21 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
   .masthead-in { flex-wrap: wrap; row-gap: 0; }
   .masthead nav { order: 3; flex: 1 0 100%; padding-bottom: 4px; }
 }
+
+/* ---- phone header: brand, quick search, theme and menu on one row; the badge on a slim second row; the sections open as a list ---- */
+.menu-btn { display: none; }
+@media (max-width: 620px) {
+  html[data-js] .masthead-in { flex-wrap: wrap; row-gap: 0; gap: 8px; padding: 0 8px 0 16px; }
+  html[data-js] .wordmark { order: 1; }
+  html[data-js] .masthead .grow { display: block; order: 2; flex: 1 1 0; min-width: 0; }
+  html[data-js] .kbd-hint { order: 3; }
+  html[data-js] .theme-switch { order: 4; }
+  html[data-js] .menu-btn { display: inline-flex; align-items: center; justify-content: center; order: 5; }
+  html[data-js] .masthead-in::before { content: ""; order: 6; flex: 0 0 100%; height: 0; }
+  html[data-js] .preview-badge { order: 7; margin: 0 0 8px; }
+  html[data-js] .masthead nav { display: none; order: 8; }
+  html[data-js][data-menu="open"] .masthead nav { display: flex; flex-direction: column; flex: 1 0 100%; gap: 0; padding: 0 0 8px; border-top: 1px solid var(--rule); }
+  html[data-js] .masthead nav a { justify-content: flex-start; width: 100%; min-height: 44px; font-size: 1rem; padding: 0 4px; }
+  html[data-js] .masthead nav a.on { box-shadow: inset 3px 0 0 var(--ink); padding-left: 12px; }
+}
+html[data-js] .masthead nav a:focus-visible { box-shadow: var(--focus); }

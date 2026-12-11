@@ -31,7 +31,7 @@ export default function Nav() {
     document.documentElement.setAttribute("data-nav", "");
   }, [path]);
   return (
-    <nav aria-label="Main" ref={navRef}>
+    <nav id="site-nav" aria-label="Main" ref={navRef}>
       {LINKS.map(([href, label, also]) => {
         const on = path.startsWith(href) || also.some((a) => path.startsWith(a));
         return (

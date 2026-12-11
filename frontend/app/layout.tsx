@@ -14,6 +14,7 @@ import OptionalAnalytics from "./components/OptionalAnalytics";
 import FooterLibs from "./components/FooterLibs";
 import FooterScope from "./components/FooterScope";
 import ThemeSwitch from "./components/ThemeSwitch";
+import MenuButton from "./components/MenuButton";
 import Toaster from "./components/Toaster";
 import Crumbs from "./components/Crumbs";
 import NextSteps from "./components/NextSteps";
@@ -122,6 +123,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <span className="grow" />
                 <PaletteHint />
                 <ThemeSwitch />
+                <MenuButton />
               </div>
             </header>
 
