@@ -120,7 +120,7 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
       )}
 
       <section className="block">
-        <h2>What the map marks</h2>
+        <h2>What the tool found</h2>
         {KIND_ORDER.map((key) => {
           const k = KINDS[key];
           const langId = Object.keys(KIND_OF_LANG).find((id) => KIND_OF_LANG[id] === key) ?? "";
