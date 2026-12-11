@@ -33,9 +33,13 @@ export function pageMeta({ title, description, path, librarySlug, fullTitle = fa
   };
 }
 
-/** Clip to a search-snippet length on a word boundary. */
+/** Clip to a search-snippet length on a word boundary. A parenthesis opened
+ *  before the cut is closed after the ellipsis, so a clipped title never
+ *  ends with a dangling "(". */
 export function clip(s: string, n = 158): string {
   const t = s.replace(/\s+/g, " ").trim();
   if (t.length <= n) return t;
-  return t.slice(0, n - 1).replace(/\s+\S*$/, "") + "…";
+  const head = t.slice(0, n - 1).replace(/\s+\S*$/, "").replace(/[\s,;:(–—-]+$/, "");
+  const open = (head.match(/\(/g) || []).length - (head.match(/\)/g) || []).length;
+  return head + "…" + (open > 0 ? ")".repeat(open) : "");
 }

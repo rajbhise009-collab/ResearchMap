@@ -312,7 +312,7 @@ def corrections_step() -> str:
 
 
 def _serve(fn):
-    port = "8799"
+    port = os.environ.get("GROW_GATE_PORT", "8799")    # the build's local gate server; set it to run two runs side by side
     srv = subprocess.Popen([PY, "tools/qa/serve.py", port], cwd=ROOT,
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:

@@ -66,7 +66,7 @@ function CommandPalette({ lang, gaps, papers }: {
             if (live) {
               setActiveSnapshot(snapshotPath);
               setActiveSlug(lib.slug);
-              setActiveName(lib.short_name || lib.name || null);
+              setActiveName(lib.name || null);
             }
           }
         }
@@ -206,7 +206,7 @@ function CommandPalette({ lang, gaps, papers }: {
     [effectivePapers]);
   const suffix = activeSlug ? `?lib=${encodeURIComponent(activeSlug)}` : "";
 
-  type Item = { href: string; title: string; kind: string; strength?: string };
+  type Item = { href: string; title: string; full?: string; kind: string; strength?: string };
   const hitItems: Item[] = useMemo(() => {
     if (!result || result.verdict === "empty") return [];
     // "typing" verdict always shows hits — the trailing word is still
@@ -227,6 +227,7 @@ function CommandPalette({ lang, gaps, papers }: {
           title: g?.consumer.headline_is_quoted
             ? g.consumer.headline
             : (g?.consumer.headline ?? h.title),
+          full: g?.consumer.headline_full,
           kind: g?.consumer.kind ?? (h.kind || "A result"),
           strength: g?.consumer.strength ?? (h.strength || "Unverified lead"),
         });
@@ -354,7 +355,7 @@ function CommandPalette({ lang, gaps, papers }: {
                   onMouseEnter={() => setSelected(i)}
                   onClick={(e) => { e.preventDefault(); go(it.href); }}
                 >
-                  <div className="title">{it.title}</div>
+                  <div className="title" title={it.full}>{it.title}</div>
                   <div className="meta">
                     <span>{it.kind}</span>
                     {it.strength && (<><span aria-hidden>·</span><span>{it.strength}</span></>)}

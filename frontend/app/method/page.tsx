@@ -115,7 +115,7 @@ export default function Method() {
               <td>{l.name}</td><td>{l.papers}</td>
               <td>{l.claims_read === null ? "not measured" : `${l.claims_read} of ${l.papers}`}</td>
               <td>{l.full_text}</td><td>{l.abstract_only}</td>
-              <td>{l.built ?? "not measured"}</td>
+              <td>{l.built ?? "Date not recorded"}</td>
             </tr>
           ))}
         </tbody>
@@ -218,7 +218,7 @@ export default function Method() {
           <h2>Verdicts we now doubt</h2>
           <ul>
             {facts.libraries.flatMap((l) => l.audit_doubts.map((d, i) => (
-              <li key={`${l.slug}-${i}`}><strong>{l.short_name}:</strong> {d}</li>
+              <li key={`${l.slug}-${i}`}><strong>{l.name}:</strong> {d}</li>
             )))}
           </ul>
         </>
@@ -272,7 +272,7 @@ export default function Method() {
           can drop a condition or overstate a finding. Each result links to the paper so you
           can check.</li>
         <li><strong>Not validated.</strong> {v
-          ? "The one pre-registered test of whether the listed questions anticipate later research was inconclusive (above), so this is a research preview, not a validated tool."
+          ? "The one pre-registered test of whether the listed questions anticipate later research was inconclusive (above), so this is a research preview that has not been validated."
           : "Whether the listed questions predict later research has not been tested."}</li>
         <li><strong>Not independently checked.</strong> No independent reader has compared a
           sample of extracted claims, or of the study-design fields, with the papers they came

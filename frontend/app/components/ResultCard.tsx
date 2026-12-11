@@ -8,22 +8,29 @@ import type { GapDoc, PaperDoc } from "../../lib/types";
 import { Strength, Caveats, Tag } from "./plain";
 import { DevKV } from "./DevMode";
 import { useRecordFor } from "../../lib/recordMap";
+import StatusLine from "./StatusLine";
+import { Glyph } from "./Glyph";
+import { statusForResult } from "../../lib/status";
 
 export function GapResult({ gap, readMore }: { gap: GapDoc; readMore: string }) {
   const c = gap.consumer;
   const weak = c.strength === "Unverified lead";
   const href = `/gap/${gap.slug}/`;
   const qid = useRecordFor(href);
+  const status = statusForResult(c.kind_id, c.verdict);
   return (
     <article className={weak ? "result is-weak" : "result"}>
       <div className="result-head">
-        <span>{c.kind}</span>
+        {status ? <StatusLine status={status} />
+          : c.kind_id === "method_transfer" ? <span className="status"><Glyph shape="bridge" /><span>Method that might transfer</span></span>
+          : <span>{c.kind}</span>}
+        {(status || c.kind_id === "method_transfer") && <span className="sr-only">{c.kind}</span>}
         <span className="sep" aria-hidden>·</span>
         <Strength label={c.strength} />
       </div>
 
       <h3>
-        <Link href={href} className={c.headline_is_quoted ? "quoted" : undefined}>
+        <Link href={href} className={c.headline_is_quoted ? "quoted" : undefined} title={c.headline_full}>
           {c.headline}
         </Link>
       </h3>

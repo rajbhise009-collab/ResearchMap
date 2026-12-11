@@ -46,6 +46,11 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
   const librarySlug = res.library.slug;
   const librarySuffix = `?lib=${encodeURIComponent(librarySlug)}`;
 
+  const venue: string | null = (p as any).venue ?? null;
+  const asExtracted = (
+    <p className="small muted as-extracted">As extracted from the paper by a language model: close to its words, not verbatim.</p>
+  );
+
   const sections: [string, string][] = [
     ...(p.abstract ? [["summary", "Summary"] as [string, string]] : []),
     ["claims", c.claims_label],
@@ -60,7 +65,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
     <div className="detail-grid">
       <div>
         <Link href={`/papers/${librarySuffix}`} className="crumb">
-          <span aria-hidden>←</span> {lang.ui.all_papers}
+          {lang.ui.all_papers}
         </Link>
 
         {res.autoSwitched && <LibrarySwitchNotice library={res.library} />}
@@ -77,14 +82,17 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
               ? <Tag warn>{lang.abstract_only.label}</Tag>
               : <Tag>{lang.full_text.label}</Tag>}
             <span className="sep" aria-hidden>·</span>
-            <span className="small muted">{res.library.short_name}</span>
+            <span className="small muted">{res.library.name}</span>
           </div>
-          <h1><span data-from-paper="">{p.title}</span></h1>
-          {p.doi && (
+          <h1 className="lit-title"><span data-from-paper="">{p.title}</span></h1>
+          {(venue || p.doi) && (
             <p className="subtitle">
-              <a href={doiUrl(p.doi) ?? undefined} target="_blank" rel="noopener noreferrer">
-                doi.org/{bareDoi(p.doi)} ↗
-              </a>
+              {venue}{venue && p.doi ? " · " : ""}
+              {p.doi && (
+                <a href={doiUrl(p.doi) ?? undefined} target="_blank" rel="noopener noreferrer">
+                  doi:{bareDoi(p.doi)}
+                </a>
+              )}
             </p>
           )}
         </header>
@@ -96,12 +104,14 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
         {p.abstract && (
           <section id="summary" className="block">
             <h2>Summary</h2>
-            <p data-from-paper="">{plain(p.abstract)}</p>
+            <p className="small muted as-extracted">The paper&apos;s abstract, as the source supplies it.</p>
+            <p className="lit lit-abstract" data-from-paper="">{plain(p.abstract)}</p>
           </section>
         )}
 
         <section id="claims" className="block">
           <h2>{c.claims_label}</h2>
+          {asExtracted}
           {p.claims.length ? (
             <ul className="quote-list">
               {p.claims.map((x) => <li key={x.id}><span data-from-paper="">{plain(x.text)}</span></li>)}
@@ -111,6 +121,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
 
         <section id="limitations" className="block">
           <h2>{c.limitations_label}</h2>
+          {asExtracted}
           {ownLimits.length ? (
             <ul className="quote-list">
               {ownLimits.map((x) => <li key={x.id}><span data-from-paper="">{plain(x.text)}</span></li>)}
@@ -130,6 +141,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
 
         <section id="future" className="block">
           <h2>{c.future_work_label}</h2>
+          {asExtracted}
           {p.future_work.length ? (
             <ul className="quote-list">
               {p.future_work.map((x) => <li key={x.id}><span data-from-paper="">{plain(x.text)}</span></li>)}
@@ -139,6 +151,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
 
         <section id="methods" className="block">
           <h2>{c.methods_label}</h2>
+          {asExtracted}
           {p.methodologies.length ? (
             <ul className="quote-list">
               {p.methodologies.map((m) => (

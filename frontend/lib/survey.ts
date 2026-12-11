@@ -3,7 +3,7 @@
 import fs from "fs";
 import path from "path";
 import { getLibraries, getSiteFacts, readFromLibrary } from "./data";
-import { getRecords, getRecord, plain, type RecordSummary, type QuestionRecord } from "./records";
+import { getRecords, getRecord, plain, statusOf, type RecordSummary, type QuestionRecord } from "./records";
 import type { LibraryManifest } from "./types";
 
 const DATA = path.join(process.cwd(), "public", "data");
@@ -111,8 +111,8 @@ export function specimens(): Specimen[] {
 
 // ---- the weekly log ---------------------------------------------------------------------
 
-export interface WeekEvent { date: string; qid: string; title: string; status: "open" | "partly" | "addressed" | "limit" | "real" | "gone";
-                            label: string; line: string; library: string }
+export interface WeekEvent { date: string; qid: string; title: string; status: "open" | "partly" | "addressed" | "limit" | "real" | "set-aside" | "unchecked" | "gone";
+                            label: string; line: string; library: string; titleFull?: string }
 export function latestEvents(n = 4, library?: string): WeekEvent[] {
   const evs: WeekEvent[] = [];
   for (const r of getRecords()) {
@@ -127,8 +127,13 @@ export function latestEvents(n = 4, library?: string): WeekEvent[] {
         label = status === "addressed" ? "Addressed" : status === "partly" ? "Partly addressed" : "No longer listed";
       } else if (e.event.includes("evidence")) { status = "open"; label = "Evidence added"; }
       else if (rec.kind === "limitation") { status = "limit"; label = "Newly recurring"; }
-      else if (rec.kind === "disagreement") { status = "real"; label = e.event === "first listed" ? "Newly listed" : "Checked"; }
-      evs.push({ date: e.date, qid: rec.qid, title: plain(rec.title), status, label, line: plain(e.detail), library: rec.library });
+      else if (rec.kind === "disagreement") {
+        // status, not kind, decides the glyph: only a hand-checked real one is drawn as real
+        const st = statusOf(rec);
+        status = st === "real" || st === "set-aside" ? st : "unchecked";
+        label = status === "unchecked" ? "Flagged, not yet checked" : e.event === "first listed" ? "Newly listed" : "Checked";
+      }
+      evs.push({ date: e.date, qid: rec.qid, title: plain(rec.title), titleFull: rec.title_full ? plain(rec.title_full) : undefined, status, label, line: plain(e.detail), library: rec.library });
     }
   }
   return evs.sort((a, b) => b.date.localeCompare(a.date) || a.qid.localeCompare(b.qid)).slice(0, n);
@@ -149,7 +154,7 @@ export function libraryTiles(): Tile[] {
       methods = readFromLibrary<{ items: Array<{ gap_type: string; verdict: string | null }> }>(l, "opportunities.json")
         .items.filter((i) => i.gap_type === "method_transfer" && !i.verdict).length;
     } catch { /* none */ }
-    return { slug: l.slug, name: l.name, short: l.short_name || l.name, papers: f?.papers ?? l.n_papers,
+    return { slug: l.slug, name: l.name, short: l.name, papers: f?.papers ?? l.n_papers,
       open: mine.filter((r) => r.kind === "open question").length,
       real: mine.filter((r) => r.kind === "disagreement" && r.verdict === "genuine").length,
       limits: mine.filter((r) => r.kind === "limitation").length, methods, notAdvice: !!l.not_advice_note };

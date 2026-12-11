@@ -41,7 +41,7 @@ export default function LibrarySummary({ fact }: { fact: SiteFactsLibrary }) {
           ))}
           {fact.check_line && <li>{fact.check_line}</li>}
           <li>{fact.not_run}</li>
-          <li>Library built {fact.built ?? "(date not measured)"}.</li>
+          <li>{fact.built ? `Library built ${fact.built}.` : "Date not recorded."}</li>
         </ul>
       </div>
     </div>

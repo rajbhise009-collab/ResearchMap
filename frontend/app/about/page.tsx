@@ -64,7 +64,7 @@ export default function About() {
               <td><Link href={`/?lib=${encodeURIComponent(l.slug)}`}>{l.name}</Link></td>
               <td>{l.blurb}</td>
               <td>{l.papers}</td>
-              <td>{l.built ?? "not measured"}</td>
+              <td>{l.built ?? "Date not recorded"}</td>
             </tr>
           ))}
         </tbody>

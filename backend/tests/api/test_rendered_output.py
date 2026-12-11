@@ -249,3 +249,20 @@ def test_every_result_page_title_in_the_build_is_unique():
             dups.append((m.group(1)[:80], rel, seen[m.group(1)]))
         seen.setdefault(m.group(1), rel)
     assert not dups, dups[:5]
+
+
+def test_the_footer_names_the_right_library_in_the_static_html():
+    """No flash of the wrong library: on a library's own page the static footer says that library's paper count and
+    name; everywhere else it states the whole collection (which library is shown there is only known in the browser)."""
+    import json
+    libs = json.loads((REPO / "frontend" / "public" / "data" / "libraries.json").read_text())["libraries"]
+    total = sum(l["n_papers"] for l in libs)
+    for l in libs:
+        f = OUT / "library" / l["slug"] / "index.html"
+        text = visible_text(f.read_text(errors="ignore"))
+        assert f"{l['n_papers']} papers on {l['name'].lower()}." in text, (l["slug"], "footer not about this library")
+        others = [o for o in libs if o["slug"] != l["slug"]]
+        assert not any(f"{o['n_papers']} papers on {o['name'].lower()}." in text for o in others), l["slug"]
+    about = visible_text((OUT / "about" / "index.html").read_text(errors="ignore"))
+    assert f"{total:,} papers in {len(libs)} libraries." in about
+

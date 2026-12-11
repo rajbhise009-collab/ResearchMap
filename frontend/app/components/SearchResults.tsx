@@ -12,6 +12,7 @@ import { toast } from "../../lib/toast";
 import { buildSearchLink } from "../../lib/shareLink";
 import { saveForBack, peekForBack, justTraversed, clearForBack } from "../../lib/searchState";
 import { Glyph, type GlyphShape } from "./Glyph";
+import { STATUS } from "../../lib/status";
 import { Caveats } from "./plain";
 import Terrain from "./Terrain";
 
@@ -31,6 +32,13 @@ const groupOf = (g: GapDoc): Group => {
   if (c.kind_id === "method_transfer") return c.strength === "Unverified lead" ? "aside" : "method";
   return "disagree";
 };
+/** The glyph and word of one result row. Status decides for a disagreement, never the group it sits in: checked by
+ *  hand and real = filled diamond, anything else in the disagreement group = Not yet checked with the dashed circle. */
+function rowStatus(grp: { id: Group; shape: GlyphShape; word: string }, verdict: string | null | undefined): { shape: GlyphShape; word: string } {
+  if (grp.id !== "disagree") return { shape: grp.shape, word: grp.word };
+  if (verdict === "genuine") return { shape: STATUS.real.shape, word: "Real" };
+  return { shape: STATUS.unchecked.shape, word: STATUS.unchecked.word };
+}
 const LITERATURE = new Set<Group>(["open", "limit"]);
 
 /** Wrap the words of the query that appear in `text` in the highlighter marker. */
@@ -114,10 +122,10 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
                         onFocus={() => setHover(id)} onBlur={() => setHover(undefined)}>
                       <div className="res-row">
                         <h4 className={LITERATURE.has(grp.id) ? "lit res-title" : "res-title"}>
-                          <Link href={href}><Marked text={c.headline} terms={terms} /></Link>
+                          <Link href={href} title={c.headline_full}><Marked text={c.headline} terms={terms} /></Link>
                         </h4>
-                        <span className="status res-status"><Glyph shape={grp.shape} />
-                          {grp.id === "disagree" && c.verdict === "genuine" ? "Real" : grp.id === "disagree" ? "Not yet checked" : grp.word}</span>
+                        <span className="status res-status"><Glyph shape={rowStatus(grp, c.verdict).shape} />
+                          {rowStatus(grp, c.verdict).word}</span>
                       </div>
                       <p className="small muted">{c.paper_count} {c.paper_count === 1 ? "paper" : "papers"}
                         {c.verdict_label ? ` · ${c.verdict_label}` : ""}{c.strength ? ` · ${c.strength}` : ""}

@@ -33,7 +33,7 @@ export default function LibraryScopedHero({ tagline, qualifier, facts, children,
   // the library name never does.
   const eyebrow = libCount > 1
     ? <><span className="eb-lead">{libCount} research libraries · viewing&nbsp;</span>
-        <strong className="eb-name">{current?.short_name ?? "…"}</strong></>
+        <strong className="eb-name">{current?.name ?? "…"}</strong></>
     : <span className="eb-lead">One research library</span>;
 
   return (

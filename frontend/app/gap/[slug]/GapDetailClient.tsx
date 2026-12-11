@@ -5,6 +5,10 @@
 // silently rendering LLM-cal content.
 
 import Link from "next/link";
+import type { ReactNode } from "react";
+import StatusLine from "../../components/StatusLine";
+import { Glyph } from "../../components/Glyph";
+import { statusForResult } from "../../../lib/status";
 import { Strength, Caveats, Tag } from "../../components/plain";
 import { DevKV, DevJSON } from "../../components/DevMode";
 import GapSidebar from "./GapSidebar";
@@ -54,7 +58,7 @@ interface OpportunityLike {
   schema_version?: string;
   relationship_ids?: string[];
   consumer: {
-    headline: string; headline_is_quoted?: boolean;
+    headline: string; headline_full?: string; headline_is_quoted?: boolean;
     kind: string; kind_id?: string; kind_short?: string; kind_long?: string;
     strength: string; strength_meaning?: string; why: string;
     caveats?: Array<{ code: string; label?: string; text?: string }>;
@@ -86,11 +90,18 @@ interface OpportunityLike {
 }
 
 export type { OpportunityLike };
-export default function GapDetailClient({ slug, lang, owners, initial }: {
+export default function GapDetailClient({ slug, lang, owners, initial, face, trail, trailCount, serverLib, recordStatus }: {
   slug: string;
   lang: LanguagePack;
   owners: string[];
   initial?: InitialLibraryData<OpportunityLike> | null;
+  /** Built on the server (needs the paper files): the two claims face to face, and the evidence trail per claim. */
+  face?: ReactNode;
+  trail?: ReactNode;
+  trailCount?: number;
+  serverLib?: string;
+  /** The question record's status (built on the server from its history), which wins over the kind-and-verdict guess. */
+  recordStatus?: ReactNode;
 }) {
   const res = useLibraryData<OpportunityLike>(`opportunity/${slug}.json`, owners, initial);
 
@@ -129,20 +140,24 @@ export default function GapDetailClient({ slug, lang, owners, initial }: {
             ]
           : []);
   const contradictionPair = o.a_text && o.b_text;
+  const sameLib = !!serverLib && serverLib === res.library.slug;
+  const showFace = !!face && sameLib && !!contradictionPair;
+  const showTrail = !!trail && sameLib && trailCount === said.length;
+  const status = statusForResult(c.kind_id, c.verdict);
 
   // Some cards carry no kind_long of their own; the language pack's
   // description of that kind is the same text the gap list shows.
   const kindLong = c.kind_long || (c.kind_id ? lang.kinds[c.kind_id]?.long : "") || "";
 
   const sections: [string, string][] = [
+    ...(contradictionPair
+        ? [["disagreement", "The two claims"] as [string, string]] : []),
     ["why", "Why this came up"],
     ["how-sure", lang.ui.strength_explainer],
     ...((c.caveats && c.caveats.length)
         ? [["uncertain", lang.ui.uncertain_heading] as [string, string]] : []),
     ["papers", lang.ui.papers_behind],
     ...(said.length ? [["said", lang.ui.what_they_said] as [string, string]] : []),
-    ...(contradictionPair
-        ? [["disagreement", "The two claims"] as [string, string]] : []),
     ...(kindLong ? [["kind", "What kind of gap this is"] as [string, string]] : []),
   ];
 
@@ -150,7 +165,7 @@ export default function GapDetailClient({ slug, lang, owners, initial }: {
     <div className="detail-grid">
       <div>
         <Link href={`/gaps/${librarySuffix}`} className="crumb">
-          <span aria-hidden>←</span> {lang.ui.all_opportunities}
+          {lang.ui.all_opportunities}
         </Link>
 
         {res.autoSwitched && <LibrarySwitchNotice library={res.library} />}
@@ -161,16 +176,20 @@ export default function GapDetailClient({ slug, lang, owners, initial }: {
         )}
         <header className="detail-head">
           <div className="result-head">
-            <span>{c.kind}</span>
+            {recordStatus ?? (status ? <StatusLine status={status} />
+              : c.kind_id === "method_transfer" ? <span className="status"><Glyph shape="bridge" /><span>Method that might transfer</span></span>
+              : <span>{c.kind}</span>)}
+            {(status || c.kind_id === "method_transfer") && <span className="sr-only">{c.kind}</span>}
             <span className="sep" aria-hidden>·</span>
             <Strength label={c.strength} />
             <span className="sep" aria-hidden>·</span>
-            <span className="small muted">{res.library.short_name}</span>
+            <span className="small muted">{res.library.name}</span>
           </div>
           {c.headline_is_quoted && <p className="small muted as-extracted">As extracted from the paper</p>}
           <h1 className={c.headline_is_quoted ? "quoted" : undefined}>
             {plain(c.headline)}
           </h1>
+          {c.headline_full && <p className="small muted title-full">Full title: {plain(c.headline_full)}</p>}
           {c.kind_short && <p className="subtitle">{c.kind_short}.</p>}
           <p className="small"><CopyLink path={`/gap/${slug}/`} /></p>
           {c.verdict_label && (
@@ -194,6 +213,35 @@ export default function GapDetailClient({ slug, lang, owners, initial }: {
             </div>
           )}
         </header>
+
+        {contradictionPair && (
+          <section id="disagreement" className="block">
+            <h2>The two claims</h2>
+            <p className="block-lede">{o.explanation}</p>
+            {showFace ? face : (
+              <>
+                <div className="evidence-item">
+                  <div className="src">
+                    <span>Paper A</span>
+                    {o.a_paper_id && (
+                      <Link href={`/paper/${wid(o.a_paper_id)}/${librarySuffix}`}>see the paper</Link>
+                    )}
+                  </div>
+                  <blockquote data-from-paper="">{plain(o.a_text)}</blockquote>
+                </div>
+                <div className="evidence-item">
+                  <div className="src">
+                    <span>Paper B</span>
+                    {o.b_paper_id && (
+                      <Link href={`/paper/${wid(o.b_paper_id)}/${librarySuffix}`}>see the paper</Link>
+                    )}
+                  </div>
+                  <blockquote data-from-paper="">{plain(o.b_text)}</blockquote>
+                </div>
+              </>
+            )}
+          </section>
+        )}
 
         <section id="why" className="block">
           <h2>Why this came up</h2>
@@ -237,7 +285,7 @@ export default function GapDetailClient({ slug, lang, owners, initial }: {
           <section id="said" className="block">
             <h2>{lang.ui.what_they_said}</h2>
             <p className="block-lede">{lang.ui.evidence_intro}</p>
-            {said.map((e, i) => {
+            {showTrail ? trail : said.map((e, i) => {
               const w = e.paper_id ? wid(e.paper_id) : null;
               return (
                 <div className="evidence-item" key={`${e.id}-${i}`}>
@@ -307,31 +355,6 @@ export default function GapDetailClient({ slug, lang, owners, initial }: {
                 </div>
               ))
             )}
-          </section>
-        )}
-
-        {contradictionPair && (
-          <section id="disagreement" className="block">
-            <h2>The two claims</h2>
-            <p className="block-lede">{o.explanation}</p>
-            <div className="evidence-item">
-              <div className="src">
-                <span>Paper A</span>
-                {o.a_paper_id && (
-                  <Link href={`/paper/${wid(o.a_paper_id)}/${librarySuffix}`}>see the paper</Link>
-                )}
-              </div>
-              <blockquote data-from-paper="">{plain(o.a_text)}</blockquote>
-            </div>
-            <div className="evidence-item">
-              <div className="src">
-                <span>Paper B</span>
-                {o.b_paper_id && (
-                  <Link href={`/paper/${wid(o.b_paper_id)}/${librarySuffix}`}>see the paper</Link>
-                )}
-              </div>
-              <blockquote data-from-paper="">{plain(o.b_text)}</blockquote>
-            </div>
           </section>
         )}
 

@@ -67,8 +67,12 @@ ICON = (f"<svg width='44' height='44' viewBox='0 0 64 64'><rect width='64' heigh
         f"<circle cx='48.4' cy='17.4' r='4.6' fill='{FLAG}' stroke='#0D2738' stroke-width='1.6'/></svg>")
 
 
-def terrain_svg(tr: dict | None, lit: list[list[int]] | None = None, kind: str = "open") -> str:
-    """The library's terrain as a quiet backdrop with the record's own mark lit (a flag, two diamonds, a triangle)."""
+def terrain_svg(tr: dict | None, lit: list[list[int]] | None = None, kind: str = "open", status: str | None = None) -> str:
+    """The library's terrain as a quiet backdrop with the record's own mark lit (a flag, two disagreement marks, a
+    triangle). A disagreement is drawn by its status, never by its kind: real = filled diamonds joined by a solid
+    line, set aside = hollow diamonds, not yet checked = two dashed circles joined by a dashed line."""
+    if kind == "disagreement" and lit and status not in ("real", "set-aside", "unchecked"):
+        raise ValueError(f"a disagreement needs its status (real, set-aside or unchecked), got {status!r}")
     if not tr:
         return ""
     x0, y0, x1, y1 = tr["bbox"]
@@ -77,8 +81,15 @@ def terrain_svg(tr: dict | None, lit: list[list[int]] | None = None, kind: str =
     dots = "".join(f"<circle cx='{x}' cy='{y}' r='1.9' fill='{MUTED}' fill-opacity='.55'/>" for _, x, y in tr["papers"])
     mark = ""
     for i, (mx, my) in enumerate(lit or []):
-        if kind == "disagreement":
-            mark += f"<path d='M0 -7 7 0 0 7 -7 0Z' transform='translate({mx} {my})' fill='{FAULT}' stroke='{INK}' stroke-width='1.8'/>"
+        if kind == "disagreement" and status == "unchecked":
+            mark += (f"<circle cx='{mx}' cy='{my}' r='7' fill='{PAPER}' stroke='{INK}' stroke-width='1.8' stroke-dasharray='3 3' "
+                     "data-shape='circle-dash'/>")
+        elif kind == "disagreement" and status == "set-aside":
+            mark += (f"<path d='M0 -7 7 0 0 7 -7 0Z' transform='translate({mx} {my})' fill='{PAPER}' stroke='{INK}' stroke-width='1.8' "
+                     "data-shape='diamond-open'/>")
+        elif kind == "disagreement":
+            mark += (f"<path d='M0 -7 7 0 0 7 -7 0Z' transform='translate({mx} {my})' fill='{FAULT}' stroke='{INK}' stroke-width='1.8' "
+                     "data-shape='diamond'/>")
         elif kind == "limit":
             mark += f"<path d='M0 -8 8 6 -8 6Z' transform='translate({mx} {my})' fill='{RIDGE}' stroke='{INK}' stroke-width='1.8'/>"
         else:
@@ -86,7 +97,9 @@ def terrain_svg(tr: dict | None, lit: list[list[int]] | None = None, kind: str =
                      f"<circle cx='{mx}' cy='{my}' r='8' fill='{FLAG}' stroke='{INK}' stroke-width='2'/>")
     if kind == "disagreement" and len(lit or []) == 2:
         (ax, ay), (bx, by) = lit
-        mark = f"<path d='M{ax} {ay}L{bx} {by}' stroke='{FAULT}' stroke-width='3'/>" + mark
+        line = {"unchecked": f"stroke='{INK}' stroke-width='2' stroke-dasharray='5 5'",
+                "set-aside": f"stroke='{MUTED}' stroke-width='2'"}.get(status or "", f"stroke='{FAULT}' stroke-width='3'")
+        mark = f"<path d='M{ax} {ay}L{bx} {by}' fill='none' {line}/>" + mark
     return (f"<svg viewBox='{x0} {y0} {x1 - x0} {y1 - y0}' width='640' height='630' preserveAspectRatio='xMidYMid slice' "
             f"style='position:absolute;right:0;top:0'>{paths}{dots}{mark}</svg>")
 
@@ -116,7 +129,7 @@ def card(t: dict, site: str, eyebrow: str, title: str, lines: list[str], note: s
   .note{{font:400 20px/1.35 'RM Archivo',Arial,sans-serif;color:{MUTED};border-top:2px solid #D3DCD9;padding-top:12px}}
   .url{{position:absolute;right:64px;bottom:40px;z-index:3;font:600 22px 'RM Archivo',Arial,sans-serif;color:{INK};
         background:{PAPER};padding:4px 10px;border-radius:8px}}
-</style></head><body><div class="c">{terrain_svg(terrain, lit, kind)}<div class="txt"><div class="site">{ICON}<span>{e(site)}</span></div>
+</style></head><body><div class="c">{terrain_svg(terrain, lit, kind, status[0] if status else None)}<div class="txt"><div class="site">{ICON}<span>{e(site)}</span></div>
 <div class="eyebrow">{e(eyebrow)}</div>{st}<div class="title">{e(title)}</div>
 <div class="lines">{body}</div><div class="grow"></div>{foot}</div>{f"<div class='url'>{e(url)}</div>" if url else ""}</div></body></html>"""
 
@@ -132,7 +145,7 @@ def main() -> int:
         read = (f"claims read from {lib['claims_read']} of {lib['papers']}"
                 if lib["claims_read"] is not None else "claims read: not measured")
         lines = [f"{lib['papers']} papers · {read}",
-                 f"Library built {lib['built']}" if lib["built"] else "Build date: not measured"]
+                 f"Library built {lib['built']}" if lib["built"] else "Date not recorded"]
         note = ("Research-literature analysis. Not dietary or medical advice."
                 if lib["not_advice"] else
                 "Results come only from the papers in this library. A starting point, not a verdict.")

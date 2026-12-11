@@ -229,7 +229,7 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
     audit_counts = audit_summary(slug, contradictions)
 
     from backend.app.api.contradiction_titles import (
-        make_title, make_verdict_label, make_set_aside_title, dedupe_titles,
+        make_title, make_verdict_label, make_set_aside_title, dedupe_titles_both,
     )
 
     _verdict_strength = {
@@ -253,16 +253,18 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
             base = make_set_aside_title(verdict, topic, a_text, b_text)
         else:
             base = make_title(topic, a_text, b_text)
-        reason = (c["audit"].get("reason") or "").split(".")[0]
-        distinguisher = reason[:60].strip() if reason else ""
-        pre_titled.append((base, distinguisher))
-    resolved_titles = dedupe_titles(pre_titled)
+        # The whole first sentence of the reason; dedupe_titles_both cuts it
+        # at a word boundary for the short title and keeps it whole for
+        # `title_full` (shown on hover and on the record page).
+        pre_titled.append((base, c["audit"].get("reason") or ""))
+    resolved_pairs = dedupe_titles_both(pre_titled)
+    resolved_titles = [short for short, _ in resolved_pairs]
 
     opp_dir = lib_dir / "opportunity"
     opp_dir.mkdir(exist_ok=True)
     opportunity_summaries = []
-    for i, (c, headline) in enumerate(
-            zip(audited_contradictions, resolved_titles), 1):
+    for i, (c, (headline, headline_full)) in enumerate(
+            zip(audited_contradictions, resolved_pairs), 1):
         opp_slug = (f"opp-contra-{slug}-{i:02d}-"
                     f"{_slug(c['a_paper_id'])}-{_slug(c['b_paper_id'])}")[:120]
         verdict = c["audit"]["verdict"]
@@ -277,6 +279,8 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
             "scorer": "unresolved_contradictions",
             "caveats": raw_caveats,
             "title": headline,
+            # only when the short title was cut: the whole title
+            **({"title_full": headline_full} if headline_full != headline else {}),
             "similarity": c.get("similarity"),
             "explanation": c.get("explanation"),
             "a_paper_id": c.get("a_paper_id"), "b_paper_id": c.get("b_paper_id"),
@@ -299,6 +303,7 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
                             if cites_both_rec else None),
             "consumer": {
                 "headline": headline,
+                **({"headline_full": headline_full} if headline_full != headline else {}),
                 "kind": "A disagreement between papers",
                 "kind_id": "disagreement",
                 "strength": _verdict_strength.get(verdict, "Unverified lead"),

@@ -12,7 +12,8 @@ import StatusLine from "../../components/StatusLine";
 import { BibtexButtons } from "../../components/CiteExport";
 import { evidenceFor } from "../../../lib/evidence";
 import { paperInfo, readCard, followUpCheck, plural, latestEvents } from "../../../lib/survey";
-import { Glyph } from "../../components/Glyph";
+import FaceOff from "../../components/FaceOff";
+import EvidenceTrail from "../../components/EvidenceTrail";
 import RecordActions from "../../components/RecordActions";
 import { getTerrain } from "../../../lib/terrainServer";
 import Terrain from "../../components/Terrain";
@@ -94,7 +95,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
   return (
     <article className="rec">
       <nav className="crumbs" aria-label="Breadcrumb">
-        <Link href={`/library/${lib.slug}/`}>{lib.short_name || lib.name}</Link><span aria-hidden="true">›</span>
+        <Link href={`/library/${lib.slug}/`}>{lib.name}</Link><span aria-hidden="true">›</span>
         <Link href="/questions/">{kindWord}</Link><span aria-hidden="true">›</span><span className="mono">{r.qid}</span>
       </nav>
       <div className="rec-grid">
@@ -111,7 +112,8 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
             ? <><p className="small muted rec-kind">Future-work item, as extracted{sinceYear ? ` from a ${sinceYear} paper` : ""}</p>
                 <h1 className="rec-title lit-title">{plain(r.title)}</h1></>
             : <h1 className="rec-title">{plain(r.title)}</h1>}
-          <p className="sr-only">{KIND_LABEL[r.kind] ?? r.kind} · {lib.short_name || lib.name}. {STATUS[status].explain}</p>
+          {r.title_full && <p className="rec-title-full small muted">Full title: {plain(r.title_full)}</p>}
+          <p className="sr-only">{KIND_LABEL[r.kind] ?? r.kind} · {lib.name}. {STATUS[status].explain}</p>
           <dl className="facts">
             {isOpen && sinceYear && <div><dt>Asked in</dt><dd>{sinceYear}</dd></div>}
             <div><dt>First seen</dt><dd>{dateOf(r.first_seen)}</dd></div>
@@ -120,33 +122,14 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
             {isDis && card?.cites_both && <div><dt>Papers citing both</dt><dd>{card.cites_both.total.toLocaleString("en")}</dd></div>}
             {isOpen && later != null && <><div><dt>Later papers that came close</dt><dd>{later}</dd></div><div><dt>Followed it up</dt><dd>0</dd></div></>}
           </dl>
-          <p className="record-meta-line small muted">Record <strong>{r.qid}</strong> · {KIND_LABEL[r.kind] ?? r.kind} · {lib.short_name || lib.name}</p>
+          <p className="record-meta-line small muted">Record <strong>{r.qid}</strong> · {KIND_LABEL[r.kind] ?? r.kind} · {lib.name}</p>
           <RecordActions qid={r.qid} title={plain(r.title)} papers={bibPapers} />
           {lib.not_advice_note && <p className="not-advice" role="note"><strong>Note:</strong> {lib.not_advice_note}</p>}
           {r.result_path
             ? <p className="small"><Link href={r.result_path}>See the full evidence on the result page</Link></p>
             : <p className="small muted">This result left the library before result pages were kept (7 December 2026); this record keeps its history.</p>}
 
-          {A && B && (
-            <section className="face-panel" aria-label="The two claims">
-              <div className="face">
-                {[{ s: A, n: "A" }, { s: B, n: "B" }].map(({ s, n }) => (
-                  <div className="face-side" key={n}>
-                    <p className="face-head"><span>Paper {n}</span><span className="chip">{s.p.year}</span>
-                      <span className="chip chip-fid">{s.p.fullText ? "Full text read" : "Summary only"}</span></p>
-                    <p className="small muted">Claim, as extracted</p>
-                    <p className="lit lit-md" data-from-paper="">{s.t}</p>
-                    <p className="lit face-paper"><Link href={`/paper/${s.p.wid}/`}>{s.p.title}</Link></p>
-                    <p className="small muted">{[s.p.venue, s.p.year].filter(Boolean).join(", ")}{s.p.doi ? ` · ${s.p.doi.replace(/^https?:\/\/doi\.org\//, "doi:")}` : ""}</p>
-                  </div>
-                ))}
-                <svg className="fault" viewBox="0 0 26 300" preserveAspectRatio="none" aria-hidden="true">
-                  <path className="trace" pathLength={1} fill="none" stroke="var(--fault)" strokeWidth={2.2}
-                    d="M13 0 L13 50 L6 62 L20 76 L6 90 L20 104 L6 118 L20 132 L6 146 L20 160 L6 174 L20 188 L6 202 L13 214 L13 300" />
-                </svg>
-              </div>
-            </section>
-          )}
+          {A && B && <FaceOff a={{ paper: A.p, text: A.t }} b={{ paper: B.p, text: B.t }} />}
 
           {isOpen && (
             <section className="followup" aria-labelledby="fu-h">
@@ -203,23 +186,10 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
           {evidence.length > 0 && (
             <section className="block" aria-labelledby="evidence">
               <h2 id="evidence">The evidence</h2>
-              <p className="small muted">Each line is what the paper says, as the extraction recorded it (a close
-                restatement, not a verbatim quote), with a link to the paper. Under it, the closest sentence in the
-                paper&apos;s abstract, found by code from shared words, so you can check the wording yourself.</p>
-              <ul className="evidence-list">
-                {evidence.map((e, i) => (
-                  <li key={i}>
-                    <span className="small muted">{e.label} · <Link href={`/paper/${e.wid}/`}>{e.title || e.wid}</Link>
-                      {" "}· read from {e.read_from}</span>
-                    <blockquote className="lit lit-md" data-from-paper="">{plain(e.text)}</blockquote>
-                    {e.closest
-                      ? <p className="small"><span className="muted">Closest sentence in the abstract:</span>{" "}
-                          <span data-from-paper="">“{e.closest}”</span></p>
-                      : <p className="small muted">No close sentence in the abstract{e.read_from === "the full text"
-                          ? "; it was read from the full text, so check the paper itself" : ""}.</p>}
-                  </li>
-                ))}
-              </ul>
+              <p className="small muted">Each claim is shown as the extraction recorded it, a close restatement of the paper&apos;s
+                words, not a verbatim quote. Beneath it are the paper it comes from and the closest sentence in that paper&apos;s
+                abstract, found by code from shared words (marked), so you can check the wording yourself.</p>
+              <EvidenceTrail lib={lib} items={evidence} />
             </section>
           )}
 
@@ -256,7 +226,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
           {terrain && here && (
             <div className="rail-card rail-map">
               <Terrain data={terrain} crop theme="chart" labels={false} thin hits={[r.qid]} featured={r.qid} />
-              <p className="small muted">Where it sits on the {lib.short_name || lib.name} map. {terrain.caption}</p>
+              <p className="small muted">Where it sits on the {lib.name} map. {terrain.caption}</p>
             </div>
           )}
           <section className="rail-card" aria-labelledby="history">
@@ -316,7 +286,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
               <h2 id="related">Possibly related</h2>
               <p className="proposal-note small">{r.related_note}</p>
               <ul className="related-list">{related.map((p) => (
-                <li key={p.qid}><StatusLine status={statusOf(p.rec!)} /><br /><Link className="lit" href={`/q/${p.qid}/`}>{plain(p.rec!.title)}</Link>
+                <li key={p.qid}><StatusLine status={statusOf(p.rec!)} /><br /><Link className="lit" href={`/q/${p.qid}/`} title={p.rec!.title_full}>{plain(p.rec!.title)}</Link>
                   <span className="small muted"> ({p.why})</span></li>
               ))}</ul>
             </section>
@@ -332,14 +302,14 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
       <section className="keep-exploring" aria-labelledby="keep-h">
         <h2 id="keep-h">Keep exploring</h2>
         <div className="keep-grid">
-          <Link className="keep-card" href={`/library/${lib.slug}/#mark=${r.qid}`}><strong>See it on the {lib.short_name || lib.name} map</strong>
+          <Link className="keep-card" href={`/library/${lib.slug}/#mark=${r.qid}`}><strong>See it on the {lib.name} map</strong>
             <span>Back to the library map, with this mark highlighted.</span></Link>
           <Link className="keep-card" href={`/?lib=${lib.slug}`}><strong>Search this library</strong><span>Check your own question against {lib.n_papers} papers.</span></Link>
           <Link className="keep-card" href={`/questions/?lib=${lib.slug}`}><strong>Every question in this library</strong><span>With its status and dated history.</span></Link>
         </div>
         {moreFromLib.length > 0 && (
           <ul className="more-from">{moreFromLib.map((x) => (
-            <li key={x.qid}><StatusLine status={statusOf(x)} /><br /><Link className="lit" href={`/q/${x.qid}/`}>{plain(x.title)}</Link></li>))}</ul>
+            <li key={x.qid}><StatusLine status={statusOf(x)} /><br /><Link className="lit" href={`/q/${x.qid}/`} title={x.title_full}>{plain(x.title)}</Link></li>))}</ul>
         )}
       </section>
     </article>

@@ -22,7 +22,7 @@ export default function MatrixClient() {
         </p>
       </div>
       {lib?.not_advice_note && <p className="not-advice" role="note"><strong>Note:</strong> {lib.not_advice_note}</p>}
-      <EvidenceMatrix m={res.data} caption={`Papers against findings, ${lib?.short_name ?? "this library"}`} libQuery={q} headingLevel={2} />
+      <EvidenceMatrix m={res.data} caption={`Papers against findings, ${lib?.name ?? "this library"}`} libQuery={q} headingLevel={2} />
     </article>
   );
 }

@@ -31,7 +31,7 @@ const PLURAL: Record<string, string> = {
 // left this library. Their pages stay live; they are listed here.
 interface ChangesFile {
   since: string;
-  items: Array<{ kind: "result" | "paper"; slug?: string; wid?: string; headline: string;
+  items: Array<{ kind: "result" | "paper"; slug?: string; wid?: string; headline: string; headline_full?: string;
                  date: string; status: string; reason: string }>;
 }
 
@@ -84,7 +84,7 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
           {library?.name ?? "The library"}
         </h1>
         <p className="lede">
-          What is in the {library?.short_name ?? "this"} library, what we could
+          What is in the {library?.name ?? "this"} library, what we could
           read of it, and what the tool found when it looked.
         </p>
         {library?.not_advice_note && (
@@ -186,7 +186,7 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
           <ul className="small">
             {changes.items.map((c) => (
               <li key={c.slug || c.wid}>
-                <Link href={c.kind === "result" ? `/gap/${c.slug}/` : `/paper/${c.wid}/`}>{c.headline}</Link>
+                <Link href={c.kind === "result" ? `/gap/${c.slug}/` : `/paper/${c.wid}/`} title={c.headline_full}>{c.headline}</Link>
                 {" — "}{longDate(c.date)}: {c.status}
               </li>
             ))}

@@ -1,7 +1,9 @@
 import "../../components/pages.css";
 import "../../components/launch.css";
 import PrintButton from "../../components/PrintButton";
-import { recordForResult } from "../../../lib/records";
+import { recordForResult, getRecord, statusOf } from "../../../lib/records";
+import StatusLine from "../../components/StatusLine";
+import { Glyph } from "../../components/Glyph";
 import Link from "next/link";
 import CopyLink from "../../components/CopyLink";
 import type { Metadata } from "next";
@@ -56,10 +58,17 @@ export default function BriefPage({ params }: { params: { slug: string } }) {
         return (
           <section className="block" key={k}>
             <h2>{title}</h2>
-            <ul>
-              {rs.map((r) => (
+            <ul className="brief-results">
+              {rs.map((r) => {
+                const qid = recordForResult(r.slug);
+                return (
                 <li key={r.slug}>
-                  <Link href={`/gap/${r.slug}/${lib}`}>{r.headline}</Link>
+                  <p className="brief-status">
+                    {qid ? <StatusLine status={statusOf(getRecord(qid), getRecord(qid).history)} />
+                      : k === "method_transfer" ? <span className="status"><Glyph shape="bridge" /><span>Method that might transfer</span></span> : null}
+                    {k === "unfollowed_future_work" && <span className="small muted"> Future-work item, as extracted</span>}
+                  </p>
+                  <Link className={k === "unfollowed_future_work" ? "lit lit-md" : "brief-headline"} href={`/gap/${r.slug}/${lib}`} title={r.headline_full}>{r.headline}</Link>
                   {r.papers.length > 0 && (
                     <span className="small"> · papers: {r.papers.map((w, j) => (
                       <span key={w}>{j ? ", " : ""}<Link href={`/paper/${w}/`}>{w}</Link></span>))}</span>
@@ -69,7 +78,8 @@ export default function BriefPage({ params }: { params: { slug: string } }) {
                   )}
                   <span className="small"> · <CopyLink path={`/gap/${r.slug}/`} /></span>
                 </li>
-              ))}
+                );
+              })}
             </ul>
           </section>
         );

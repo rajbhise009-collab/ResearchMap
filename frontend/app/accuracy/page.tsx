@@ -4,6 +4,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getAccuracy, longDate } from "../../lib/records";
 import { pageMeta } from "../../lib/meta";
+import { getLibraries } from "../../lib/data";
 
 export const metadata: Metadata = pageMeta({
   title: "Accuracy",
@@ -43,6 +44,7 @@ function AucPlot({ rows }: { rows: Array<{ ranking: string; auc: number; ci: [nu
 
 export default function AccuracyPage() {
   const a = getAccuracy();
+  const fullName = new Map(getLibraries().libraries.map((l) => [l.slug, l.name]));   // one name per library, everywhere
   const v = a.validation_v1;
   const au = a.disagreement_audit;
   const mt = a.method_transfer_confirmations;
@@ -69,7 +71,7 @@ export default function AccuracyPage() {
         <p className="small muted">{v.n} open questions were tested, {v.addressed} of them later addressed. The test needed about {v.n_required} to
           tell a useful ranking from chance; with {v.n}, its power was {pct(v.power)}. Protocol fixed in commit <code>{v.protocol_commit}</code>{" "}
           before the test ran. <Link href={v.links.result}>The full result</Link> · <Link href={v.links.protocol}>the protocol</Link>.</p>
-        <AucPlot rows={v.rows.filter((r) => r.auc != null)} />
+        <div className="plot-scroll" tabIndex={0} role="region" aria-label="Ranking comparison chart (scrolls sideways on a phone)"><AucPlot rows={v.rows.filter((r) => r.auc != null)} /></div>
         <table className="data-table">
           <caption>How well each ranking picked the questions a later paper took up (area under the curve; 0.5 is chance)</caption>
           <thead><tr><th scope="col">Ranking</th><th scope="col">AUC</th><th scope="col">95% interval</th></tr></thead>
@@ -138,7 +140,7 @@ export default function AccuracyPage() {
           <caption>Papers per library, and how much of each was read</caption>
           <thead><tr><th scope="col">Library</th><th scope="col">Papers</th><th scope="col">Full text</th><th scope="col">Abstract only</th></tr></thead>
           <tbody>{a.coverage.libraries.map((l) => (
-            <tr key={l.library}><th scope="row">{l.name}</th><td>{l.papers}</td><td>{l.full_text}</td><td>{l.abstract_only}</td></tr>
+            <tr key={l.library}><th scope="row">{fullName.get(l.library) ?? l.name}</th><td>{l.papers}</td><td>{l.full_text}</td><td>{l.abstract_only}</td></tr>
           ))}
             <tr className="total"><th scope="row">All libraries</th><td>{a.coverage.total.papers}</td>
               <td>{a.coverage.total.full_text}</td><td>{a.coverage.total.abstract_only}</td></tr></tbody>

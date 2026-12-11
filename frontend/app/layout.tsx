@@ -11,6 +11,7 @@ import Nav from "./components/Nav";
 import PaletteLoader from "./components/PaletteLoader";
 import { PaletteHint } from "./components/PaletteHint";
 import OptionalAnalytics from "./components/OptionalAnalytics";
+import FooterLibs from "./components/FooterLibs";
 import FooterScope from "./components/FooterScope";
 import ThemeSwitch from "./components/ThemeSwitch";
 import Toaster from "./components/Toaster";
@@ -99,7 +100,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="noscript">
             <strong>This site needs JavaScript.</strong> Search, results and paper pages
             are loaded in your browser. Please turn JavaScript on, or use a browser that
-            supports it. Nothing is tracked or sent anywhere when you do.
+            supports it. Searches and exports stay in your browser. Only anonymous page
+            views are counted; there are no cookies or accounts.
           </div>
         </noscript>
         <div className="shell">
@@ -140,7 +142,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                       <FooterScope
                         prefix={lang.ui.footer_scope_prefix ?? "Currently shown"}
                         suffix={lang.ui.footer_scope_suffix ?? "Not a comprehensive research tool."}
-                        fallback={lang.ui.footer_scope}
+                        libs={lang.libraries_note.items.map((l) => ({ slug: l.slug, name: l.name, n_papers: l.n_papers }))}
                       />
                     </p>
                   </div>
@@ -151,23 +153,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   </nav>
                 </div>
                 <div className="foot-cols">
-                  <section className="foot-col foot-sources">
-                    <h2 className="foot-h">{lang.libraries_note.label}</h2>
-                    <p className="foot-sources-intro foot-libs-intro">{lang.libraries_note.intro}</p>
-                    <ul className="foot-sources-list foot-libs">
-                      {lang.libraries_note.items.map((lib) => (
-                        <li key={lib.slug}>
-                          <strong>{lib.name}</strong>{" "}
-                          <span className="foot-sources-note">
-                            ({lib.n_papers} papers) — {splitSupport(lib.note).rest}
-                            {splitSupport(lib.note).support && (
-                              <span className="foot-support">{splitSupport(lib.note).support}</span>
-                            )}
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
-                  </section>
+                  <FooterLibs label={lang.libraries_note.label} intro={lang.libraries_note.intro}
+                    items={lang.libraries_note.items.map((lib) => ({
+                      slug: lib.slug, name: lib.name, n_papers: lib.n_papers,
+                      rest: splitSupport(lib.note).rest, support: splitSupport(lib.note).support,
+                    }))} />
                   <section className="foot-col foot-sources">
                     <h2 className="foot-h">{lang.attribution.label}</h2>
                     <p className="foot-sources-intro">{lang.attribution.intro}</p>

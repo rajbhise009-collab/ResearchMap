@@ -6,6 +6,8 @@ export interface PlainCaveat { code: string; label: string; text: string; }
 
 export interface ConsumerCard {
   headline: string;
+  /** the whole title, only where `headline` was cut at a word boundary (shown on hover and on the record page) */
+  headline_full?: string;
   headline_is_quoted: boolean;
   kind: string;
   kind_id: string;
@@ -122,6 +124,7 @@ export interface PaperSummary {
   paper_id: string; wid: string; title: string | null; year: number | null;
   input_source: string; abstract_only: boolean; domain_centrality: string;
   provenance: string | null; doi: string | null;
+  venue?: string | null;   // present in the newer libraries' paper lists
 }
 export interface Claim { id: string; text: string; type: string; confidence: number; }
 export interface Limitation { id: string; text: string; normalized_category: string; source_scope: string; }

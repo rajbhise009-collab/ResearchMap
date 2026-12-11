@@ -33,9 +33,16 @@ INDEX_PATHS = {
     "ml-fairness":        DATA / "library" / "ml-fairness" / "search-index.json",
 }
 
-# Expected verdict is either a single string or a tuple of allowed
-# verdicts (borderline is acceptable where either in_domain or
-# borderline would be defensible for a specific technical term).
+# Every expectation is EXACTLY ONE verdict: the one the search gate gives on
+# the shipped index today, with the reason beside it. Nothing here accepts
+# two outcomes; if a verdict changes, the test must fail and the change be
+# read, not absorbed. The gate (backend/app/api/search_index.py): in_domain
+# needs coverage >= 0.62 AND best >= the library's in_domain_best AND
+# max(breadth, term_breadth) >= the library's in_domain_breadth; otherwise a
+# query whose words are all understood and rare enough (share of papers <=
+# the breadth threshold, or high idf) is still in_domain through the
+# rare-term bypass, but only with the term in >= 3 papers
+# (SPECIFIC_MIN_DOCS); fully understood but thinly spread is borderline.
 
 LLM_CAL = [
     ("hallucination",                         "in_domain"),
@@ -56,7 +63,10 @@ LLM_CAL = [
     ("calibration of medical imaging equipment", "out_of_domain"),
     ("hallucinations in schizophrenia",       "out_of_domain"),
     ("stock market prediction",               "out_of_domain"),
-    ("bias",                                  ("borderline", "in_domain")),
+    # in_domain through the full gate: every word known (coverage 1.0), best
+    # 0.108 >= 0.0279, and "bias" is in about 23 of 179 papers (gate breadth
+    # 0.129 >= 0.09). Bias in LLM outputs is a real body of work here.
+    ("bias",                                  "in_domain"),
 ]
 
 DIET = [
@@ -80,7 +90,11 @@ DIET = [
     ("calibration of medical imaging equipment", "out_of_domain"),
     ("hallucinations in schizophrenia",       "out_of_domain"),
     ("stock market prediction",               "out_of_domain"),
-    ("bias",                                  ("borderline", "in_domain", "out_of_domain")),
+    # in_domain through the full gate, not refused and not borderline: every
+    # word known (coverage 1.0), best 0.168 >= 0.0391, and "bias" is in about
+    # 24 of 128 papers (gate breadth 0.188 >= 0.045; selection and
+    # confounding bias are everywhere in nutrition epidemiology).
+    ("bias",                                  "in_domain"),
 ]
 
 ML_FAIRNESS = [
@@ -92,8 +106,13 @@ ML_FAIRNESS = [
     ("algorithmic bias",                      "in_domain"),
     ("fair classification",                   "in_domain"),
     ("fairness in machine learning",          "in_domain"),
-    ("discrimination in credit scoring",      ("in_domain", "borderline")),
-    ("equal opportunity",                     ("in_domain", "borderline")),
+    # in_domain through the full gate (cov 1.0, best 0.190 >= 0.0255): the
+    # three words together are in about 45 of 196 papers (gate breadth 0.230
+    # >= 0.09). Credit scoring is a standard fairness case study.
+    ("discrimination in credit scoring",      "in_domain"),
+    # in_domain through the full gate (cov 1.0, best 0.136): about 26 of 196
+    # papers (gate breadth 0.133 >= 0.09) discuss equality of opportunity.
+    ("equal opportunity",                     "in_domain"),
     ("alcohol",                               "out_of_domain"),
     ("red meat",                              "out_of_domain"),
     # Borderline, exactly: since weekly run 2026-12-09-2 two ML fairness papers
@@ -115,8 +134,18 @@ ML_FAIRNESS = [
     ("calibration of medical imaging equipment", "out_of_domain"),
     ("hallucinations in schizophrenia",       "out_of_domain"),
     ("stock market prediction",               "out_of_domain"),
-    ("calibration",                           ("in_domain", "borderline")),
-    ("bias",                                  ("borderline", "in_domain")),
+    # in_domain, and only just by the full gate: cov 1.0, best 0.119, but the
+    # word is in about 18 of 196 papers (gate breadth 0.0918 vs the 0.09
+    # threshold). This depends on the library growing weekly: once the share
+    # drops under 0.09 the rare-term bypass takes over and still answers
+    # in_domain while 3+ papers use it, so the verdict is stable across
+    # growth (test_search_growth.py pins it on a deterministic fixture).
+    # Calibration is a core fairness criterion (calibration within groups).
+    ("calibration",                           "in_domain"),
+    # in_domain through the full gate: "bias" is in about 82 of 196 papers
+    # (gate breadth 0.418 >= 0.09), cov 1.0, best 0.064 >= 0.0255. The
+    # central word of this library.
+    ("bias",                                  "in_domain"),
 ]
 
 ALL = {
@@ -145,8 +174,8 @@ pytestmark = pytest.mark.skipif(
 def test_search_verdict(slug: str, query: str, expected):
     idx = _load(slug)
     r = search(idx, query)
-    allowed = expected if isinstance(expected, tuple) else (expected,)
-    assert r["verdict"] in allowed, (
+    assert isinstance(expected, str), "exactly one verdict per query"
+    assert r["verdict"] == expected, (
         f"[{slug}] {query!r}: got {r['verdict']!r}, "
         f"wanted {expected!r}; cov={r['coverage']:.3f} "
         f"best={r['best']:.3f} breadth={r['breadth']:.3f}")

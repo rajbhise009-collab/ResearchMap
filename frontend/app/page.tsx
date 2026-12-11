@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getLanguage, getSiteFacts, getLibraries } from "../lib/data";
-import { plain, longDate, getRecords } from "../lib/records";
+import { plain, longDate, getRecords, STATUS } from "../lib/records";
 import { getTerrain } from "../lib/terrainServer";
 import {
   featuredOpen, specimens, limitSpecimen, methodSpecimen, kindCounts, followUpCheck, latestEvents, libraryTiles,
@@ -27,7 +27,7 @@ export const metadata = pageMeta({
   path: "/",
 });
 
-interface Highlight { slot: string; label: string; qid: string; kind: string; library: string; title: string; first_seen: string | null }
+interface Highlight { slot: string; label: string; qid: string; kind: string; library: string; title: string; title_full?: string; first_seen: string | null }
 /** Cards picked by code in rotation (backend/app/api/highlights.py), a new draw each weekly run. */
 function readHighlights(): Highlight[] {
   const f = path.join(process.cwd(), "public", "data", "highlights.json");
@@ -88,6 +88,7 @@ export default function Landing() {
           <ul className="legend" aria-label="Map key">
             <li><Glyph shape="circle" /> Open question</li>
             <li><Glyph shape="diamond" /> Disagreement</li>
+            <li><Glyph shape={STATUS.unchecked.shape} /> {STATUS.unchecked.word}</li>
             <li><Glyph shape="triangle" /> Recurring limit</li>
             <li><Glyph shape="bridge" /> Might transfer</li>
             <li className="legend-note">Each dot is a paper. Nearby papers say similar things.</li>
@@ -98,7 +99,7 @@ export default function Landing() {
               <p className="callout-kind"><Glyph shape="circle" />{feat.sinceYear ? `Open since ${feat.sinceYear}` : "Open question"}</p>
               <p className="lit lit-md callout-q">{plain(feat.record.title)}</p>
               <p className="callout-meta">Future-work item, as extracted{feat.sinceYear ? ` from a ${feat.sinceYear} paper` : ""}
-                {feat.source ? ` in ${feat.lib.short_name || feat.lib.name}` : ""}.
+                {feat.source ? ` in ${feat.lib.name}` : ""}.
                 {feat.later != null && <> {plural(feat.later, "later paper")} came close; none followed it up.</>}</p>
               {feat.later != null && feat.later > 0 && (
                 <p className="dots" aria-hidden="true">{Array.from({ length: Math.min(feat.later, 24) }, (_, i) => <i key={i} />)}</p>
@@ -135,7 +136,7 @@ export default function Landing() {
               <article className="specimen sp-dis" aria-label="A disagreement, as a specimen">
                 <p className="sp-status"><span className="status"><Glyph shape="diamond" /> Disagreement: real</span>
                   <span className="muted"> checked by hand against the abstracts</span>
-                  <span className="sp-tag">{spec.lib.short_name || spec.lib.name}</span></p>
+                  <span className="sp-tag">{spec.lib.name}</span></p>
                 <h3 className="sp-title">{spec.title}</h3>
                 <div className="face">
                   {[spec.a, spec.b].map((s, i) => (
@@ -163,7 +164,7 @@ export default function Landing() {
               <article className="specimen sp-open" aria-label="An open question, as a specimen">
                 <p className="sp-status"><span className="status"><Glyph shape="circle" /> Open</span>
                   <span className="muted"> no later paper here followed it up</span>
-                  <span className="sp-tag">{feat.lib.short_name || feat.lib.name}</span></p>
+                  <span className="sp-tag">{feat.lib.name}</span></p>
                 <p className="small muted">Future-work item, as extracted{feat.sinceYear ? ` from a ${feat.sinceYear} paper` : ""}</p>
                 <h3 className="sp-title lit lit-lg">{plain(feat.record.title)}</h3>
                 <div className="sp-foot"><p className="small">{feat.later != null && <>{plural(feat.later, "later paper")} came close; none followed it up.</>}</p>
@@ -174,8 +175,8 @@ export default function Landing() {
               <article className="specimen sp-lim" aria-label="A recurring limit, as a specimen">
                 <p className="sp-status"><span className="status"><Glyph shape="triangle" /> Recurring limit</span>
                   <span className="muted"> several teams report the same wall</span>
-                  <span className="sp-tag">{limit.lib.short_name || limit.lib.name}</span></p>
-                <h3 className="sp-title lit lit-lg">{plain(limit.record.title)}</h3>
+                  <span className="sp-tag">{limit.lib.name}</span></p>
+                <h3 className="sp-title">{plain(limit.record.title)}</h3>
                 <div className="sp-foot"><p className="small">{plural(limit.record.paper_ids.length, "paper")} report it.</p>
                   <Link className="btn btn-dark" href={`/q/${limit.record.qid}/`}>Open the question</Link></div>
               </article>
@@ -184,7 +185,7 @@ export default function Landing() {
               <article className="specimen sp-met" aria-label="A method that might transfer, as a specimen">
                 <p className="sp-status"><span className="status"><Glyph shape="bridge" /> Method that might transfer</span>
                   <span className="muted"> not yet verified</span>
-                  <span className="sp-tag">{method.lib.short_name || method.lib.name}</span></p>
+                  <span className="sp-tag">{method.lib.name}</span></p>
                 <h3 className="sp-title">{method.headline}</h3>
                 <div className="sp-foot"><p className="small">Proposed by code from similar wording. No one has checked it.</p>
                   <Link className="btn btn-dark" href={`/gap/${method.slug}/`}>Open the lead</Link></div>
@@ -203,8 +204,8 @@ export default function Landing() {
           <ul className="picked">
             {cards.map((c) => (
               <li key={c.qid} className="highlight-card">
-                <p className="small muted">{c.label} · {libs.find((l) => l.slug === c.library)?.short_name}</p>
-                <p className={c.kind === "disagreement" ? "picked-t" : "lit picked-t"}><Link href={`/q/${c.qid}/`}>{plain(c.title)}</Link></p>
+                <p className="small muted">{c.label} · {libs.find((l) => l.slug === c.library)?.name}</p>
+                <p className={c.kind === "open question" ? "lit picked-t" : "picked-t"}><Link href={`/q/${c.qid}/`} title={c.title_full}>{plain(c.title)}</Link></p>
                 <p className="small muted">First seen {longDate(c.first_seen)} · record {c.qid}</p>
               </li>
             ))}
@@ -245,8 +246,39 @@ export default function Landing() {
             <p>{zero ? <>In the {zero.library} library the disagreement check came back empty, so the map shows none.</> : "When a check finds nothing, the map shows nothing."}</p>
           </div>
         </div>
-        <p className="proofs-link"><strong>Not yet validated.</strong> <Link href="/accuracy/">See what has and hasn&rsquo;t been measured</Link>.
-          {fup && <span className="muted"> When the follow-up check says a later paper takes up a question, a hand check agreed in about {fup.pct} of 100 cases{fup.n ? ` (${fup.n} pairs, labelled by ${fup.by})` : ""}.</span>}</p>
+        <dl className="ledger" aria-label="How to check this site">
+          <div className="ledger-row">
+            <dt>Where the papers come from</dt>
+            <dd>
+              <p>{lang.attribution.intro}</p>
+              <ul className="ledger-sources">
+                {lang.attribution.items.map(([name, url, note]) => (
+                  <li key={name}><a href={url} target="_blank" rel="noopener noreferrer">{name}</a>
+                    <span className="muted">, {note}</span></li>
+                ))}
+              </ul>
+            </dd>
+          </div>
+          <div className="ledger-row">
+            <dt>Who decides</dt>
+            <dd><p>Language models only lift sentences out of papers. What counts as open, disputed or stuck is decided by
+              published code rules. <Link href="/method/">Read the method</Link>.</p></dd>
+          </div>
+          <div className="ledger-row">
+            <dt>Where each mark leads</dt>
+            <dd><p>Each mark opens a record: the claim as extracted, the paper it came from and, where code can find one, the
+              closest sentence in that paper&rsquo;s abstract.{" "}
+              {spec ? <Link href={`/q/${spec.qid}/#evidence`}>See the evidence on one record</Link> : null}</p></dd>
+          </div>
+          <div className="ledger-row">
+            <dt>How often the check is right</dt>
+            <dd><p>{fup
+              ? <>When the follow-up check says a later paper takes up a question, a hand check agreed in about {fup.pct} of 100
+                cases{fup.n ? ` (${fup.n} pairs, labelled by ${fup.by})` : ""}.</>
+              : "The follow-up check has not been measured."}{" "}
+              <strong>Not yet validated.</strong> <Link href="/accuracy/">See what has and hasn&rsquo;t been measured</Link>.</p></dd>
+          </div>
+        </dl>
       </section>
 
       {/* ---- 4. redrawn every week ---- */}
@@ -257,9 +289,8 @@ export default function Landing() {
           {events.map((e) => (
             <li key={e.qid + e.date + e.line}>
               <time dateTime={e.date}>{dateShort(e.date)}</time>
-              <p className="status"><Glyph shape={e.status === "open" ? "circle" : e.status === "partly" ? "half" : e.status === "addressed" ? "dot"
-                : e.status === "limit" ? "triangle" : e.status === "real" ? "diamond" : "dash"} /> {e.label}</p>
-              <p className="lit"><Link href={`/q/${e.qid}/`}>{e.title}</Link></p>
+              <p className="status"><Glyph shape={STATUS[e.status].shape} /> {e.label}</p>
+              <p className="lit"><Link href={`/q/${e.qid}/`} title={e.titleFull}>{e.title}</Link></p>
               <p className="small muted">{e.line}</p>
             </li>
           ))}
