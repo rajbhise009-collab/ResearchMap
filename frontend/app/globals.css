@@ -122,8 +122,8 @@
      serif) beside an aside, in a centred container. */
   --measure: 44rem;          /* reading text: about 70-75 characters */
   --aside: 24rem;
-  --wide: 77rem;             /* container: the page uses the screen, not a strip */
-  --gutter: 2rem;            /* page side padding */
+  --wide: 80rem;             /* container: 1280 px, the same edge as the header, hero and sections */
+  --gutter: 2rem;            /* page side padding (3rem from 1100 px up: content starts at 128 px on a 1440 px screen) */
   --col-gap: clamp(2.5rem, 5vw, 5rem);
   --band: #0F2C3F;           /* footer band: Prussian */
   --radius-sm: 4px;
@@ -131,11 +131,12 @@
   --radius-lg: 14px;
 
   /* --- Motion --------------------------------------------------------- */
-  --dur-fast: 120ms;
+  --dur-fast: 150ms;
   --dur: 180ms;
-  --dur-slow: 320ms;
+  --dur-slow: 250ms;
   --ease: cubic-bezier(0.2, 0, 0, 1);
 }
+@media (min-width: 1100px) { :root { --gutter: 3rem; } }
 
 /* Theme selection. The visitor's system setting is the default; an explicit
    data-theme attribute (set before paint from the saved choice, see
