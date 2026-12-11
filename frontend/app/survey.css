@@ -738,7 +738,7 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
 /* ---- phone header: brand, quick search, theme and menu on one row; the badge on a slim second row; the sections open as a list ---- */
 .menu-btn { display: none; }
 @media (max-width: 620px) {
-  html[data-js] .masthead-in { flex-wrap: wrap; row-gap: 0; gap: 8px; padding: 0 8px 0 16px; }
+  html[data-js] .masthead-in { flex-wrap: wrap; row-gap: 0; gap: 8px; padding: 8px 8px 0 16px; }
   html[data-js] .wordmark { order: 1; }
   html[data-js] .masthead .grow { display: block; order: 2; flex: 1 1 0; min-width: 0; }
   html[data-js] .kbd-hint { order: 3; }
@@ -756,7 +756,7 @@ html[data-js] .masthead nav a:focus-visible { box-shadow: var(--focus); }
 /* P3 polish */
 /* Phones: the library pills are one scrolling row (the current library first), not six stacked rows. */
 @media (max-width: 620px) {
-  .lmap-pills { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 6px; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
+  .lmap-pills { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: var(--gutter); padding-bottom: 6px; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
   .lmap-pills .hero-pill-link { flex: 0 0 auto; scroll-snap-align: start; white-space: nowrap; min-height: 44px; }
   .lmap-pills .hero-pill-link[aria-current="page"] { order: -1; }
   /* the hero's map strip is a picture here: its 7 px marks are not tap targets (the listed marks and the featured card are) */
