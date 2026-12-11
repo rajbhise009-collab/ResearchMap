@@ -394,7 +394,9 @@ html[data-searching] .hero-map { display: none; }
 .tg-label { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border: 1px solid var(--rule-strong); border-radius: 999px; background: var(--raise-1); cursor: pointer; font-weight: 500; font-size: 0.9375rem; }
 .tg:not(:checked) + .tg-label, .tg:not(:checked) ~ .lmap-toolbar .tg-label { }
 .lmap-main:has(#tg-open:not(:checked)) .mark-open, .lmap-main:has(#tg-dis:not(:checked)) .mark-disagreement,
+.lmap-main:has(#tg-unchecked:not(:checked)) .mark-unchecked,
 .lmap-main:has(#tg-limit:not(:checked)) .mark-limit, .lmap-main:has(#tg-bridge:not(:checked)) .mark-bridge { display: none; }
+.lmap-main:has(#tg-unchecked:not(:checked)) label[for="tg-unchecked"],
 .lmap-main:has(#tg-open:not(:checked)) label[for="tg-open"], .lmap-main:has(#tg-dis:not(:checked)) label[for="tg-dis"],
 .lmap-main:has(#tg-limit:not(:checked)) label[for="tg-limit"], .lmap-main:has(#tg-bridge:not(:checked)) label[for="tg-bridge"] { opacity: .55; text-decoration: line-through; }
 .tg:focus-visible ~ .lmap-toolbar { outline: none; }
@@ -478,7 +480,7 @@ section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; letter-spac
 /* keyboard focus for the radio and checkbox switchers (the inputs are visually hidden) */
 #k-dis:focus-visible ~ .kind-list label[for="k-dis"], #k-open:focus-visible ~ .kind-list label[for="k-open"],
 #k-lim:focus-visible ~ .kind-list label[for="k-lim"], #k-met:focus-visible ~ .kind-list label[for="k-met"] { box-shadow: var(--focus); }
-#tg-open:focus-visible ~ .lmap-toolbar label[for="tg-open"], #tg-dis:focus-visible ~ .lmap-toolbar label[for="tg-dis"],
+#tg-unchecked:focus-visible ~ .lmap-toolbar label[for="tg-unchecked"], #tg-open:focus-visible ~ .lmap-toolbar label[for="tg-open"], #tg-dis:focus-visible ~ .lmap-toolbar label[for="tg-dis"],
 #tg-limit:focus-visible ~ .lmap-toolbar label[for="tg-limit"], #tg-bridge:focus-visible ~ .lmap-toolbar label[for="tg-bridge"] { box-shadow: var(--focus); }
 .hero-pill:focus-visible, .res-pill:focus-visible, .theme-switch:focus-visible { box-shadow: var(--focus); outline: none; }
 

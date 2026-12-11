@@ -72,7 +72,7 @@ def what(r: dict, libs: dict, terrains: dict) -> dict:
         lines.insert(0, (f"{later} later papers came close; none followed it up." if later is not None
                          else "No later paper in the library followed it up."))
     scope = f"Within the {name} library's {lib.get('n_papers', '')} papers".replace("  ", " ")
-    return {"qid": r["qid"], "eyebrow": f"{KIND.get(r['kind'], r['kind'])} · {scope}", "status": st,
+    return {"qid": r["qid"], "mark_status": st[0] if r["kind"] == "disagreement" else None, "eyebrow": f"{KIND.get(r['kind'], r['kind'])} · {scope}", "status": st,
             "title": clip(plain(r["title"]), 140), "lines": lines, "kind": {"open question": "open", "disagreement": "disagreement", "limitation": "limit"}[r["kind"]],
             "lit": (mark or {}).get("pts"), "n": (tr or {}).get("n"),
             "note": (re.split(r"(?<=\.)\s", lib["not_advice_note"])[0] if lib.get("not_advice_note")

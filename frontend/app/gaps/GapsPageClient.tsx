@@ -6,6 +6,7 @@ import LibrarySummary from "../components/LibrarySummary";
 import GapsClient from "./GapsClient";
 import { DevKV } from "../components/DevMode";
 import { LoadingCards, LoadError } from "../components/States";
+import { Glyph } from "../components/Glyph";
 
 interface OpportunitiesFile {
   total: number;
@@ -89,9 +90,9 @@ export default function GapsPageClient({ lang, facts }: {
                     <strong title={o.consumer.headline_full}>{o.consumer.headline}</strong>
                     <Link href={`/gap/${o.slug}/${suffix}`}>see the flagged pair</Link>
                   </div>
-                  <p className="verdict-chip small sans" data-verdict="unaudited"
+                  <p className="verdict-chip small sans status" data-verdict="unaudited"
                      style={{ margin: "var(--s-2) 0 0" }}>
-                    Flagged by the system, not yet checked
+                    <Glyph shape="circle-dash" /> Flagged by the system, not yet checked
                   </p>
                 </div>
               ))}
