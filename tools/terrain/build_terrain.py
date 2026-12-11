@@ -307,6 +307,23 @@ def tile_svg(site: dict) -> str:
             f'<path d="{dots}" stroke="#6F8FA3" stroke-width="3.4" stroke-linecap="round" fill="none"/>{marks}</svg>\n')
 
 
+# What --check compares. The positions, the papers on the map and the marks are exact (they are what the data decides).
+# The contour lines and region labels are redrawn from those positions with floating-point maths (KDE, k-means,
+# TF-IDF) that differs in the last decimals between operating systems and library versions, so they are redrawn on
+# every weekly run and not compared byte for byte; the small tile picture is derived from the contours the same way.
+_EXACT = ("slug", "W", "H", "n", "bbox", "caption", "papers", "marks")
+
+
+def _same(path: Path, text: str, doc: dict | None) -> bool:
+    if doc is None:                       # the tile svg: present is enough (derived from the contours)
+        return True
+    old = json.loads(path.read_text())
+    new = json.loads(text)
+    if "papers" in old and isinstance(old["papers"], dict):          # the fixed positions file: exact
+        return old == new
+    return all(old.get(k) == new.get(k) for k in _EXACT)
+
+
 def main(argv: list[str]) -> int:
     check = "--check" in argv
     libs = json.loads((PUBLIC / "libraries.json").read_text())["libraries"]
@@ -322,7 +339,7 @@ def main(argv: list[str]) -> int:
                           (OUT_DIR / f"{lib['slug']}.svg", None)):
             text = tile_svg(site) if doc is None else json.dumps(doc, separators=(",", ":"), ensure_ascii=False) + "\n"
             if check:
-                if not path.exists() or path.read_text() != text:
+                if not path.exists() or not _same(path, text, doc):
                     stale.append(str(path.relative_to(ROOT)))
             else:
                 path.write_text(text)
