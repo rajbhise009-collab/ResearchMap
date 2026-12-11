@@ -84,7 +84,7 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
           {library?.name ?? "The library"}
         </h1>
         <p className="lede">
-          What is in the {library?.short_name ?? "this"} library, what we could
+          What is in the {library?.name ?? "this"} library, what we could
           read of it, and what the tool found when it looked.
         </p>
         {library?.not_advice_note && (

@@ -82,7 +82,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
               ? <Tag warn>{lang.abstract_only.label}</Tag>
               : <Tag>{lang.full_text.label}</Tag>}
             <span className="sep" aria-hidden>·</span>
-            <span className="small muted">{res.library.short_name}</span>
+            <span className="small muted">{res.library.name}</span>
           </div>
           <h1 className="lit-title"><span data-from-paper="">{p.title}</span></h1>
           {(venue || p.doi) && (

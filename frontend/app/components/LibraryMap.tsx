@@ -31,14 +31,14 @@ export default function LibraryMap({ slug }: { slug: string }) {
       <nav className="lmap-pills" aria-label="The libraries">
         {libs.map((l) => (
           <Link key={l.slug} href={`/library/${l.slug}/`} className="hero-pill-link" aria-current={l.slug === slug ? "page" : undefined}>
-            {l.short_name || l.name}
+            {l.name}
           </Link>
         ))}
       </nav>
       <div className="lmap-head">
         <div>
           <h1 className="lmap-title">{lib.name}</h1>
-          <p className="lead">{lib.blurb || `What is in the ${lib.short_name || lib.name} library, what we could read of it, and what the tool found.`}</p>
+          <p className="lead">{lib.blurb || `What is in the ${lib.name} library, what we could read of it, and what the tool found.`}</p>
         </div>
         <div className="lmap-actions">
           <Link className="btn" href={`/papers/?lib=${slug}`}>Papers as .bib</Link>

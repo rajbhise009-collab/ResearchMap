@@ -86,7 +86,7 @@ export function useLibraryData<T>(relPath: string, owners?: string[],
                             library: {
                               slug: "llm-calibration",
                               name: "Language-model reliability",
-                              short_name: "LLM calibration",
+                              short_name: "Language-model reliability",
                               blurb: "", n_papers: 113,
                               is_default: true, not_advice_note: null,
                               snapshot_path: "/data",

@@ -95,7 +95,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
   return (
     <article className="rec">
       <nav className="crumbs" aria-label="Breadcrumb">
-        <Link href={`/library/${lib.slug}/`}>{lib.short_name || lib.name}</Link><span aria-hidden="true">›</span>
+        <Link href={`/library/${lib.slug}/`}>{lib.name}</Link><span aria-hidden="true">›</span>
         <Link href="/questions/">{kindWord}</Link><span aria-hidden="true">›</span><span className="mono">{r.qid}</span>
       </nav>
       <div className="rec-grid">
@@ -113,7 +113,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
                 <h1 className="rec-title lit-title">{plain(r.title)}</h1></>
             : <h1 className="rec-title">{plain(r.title)}</h1>}
           {r.title_full && <p className="rec-title-full small muted">Full title: {plain(r.title_full)}</p>}
-          <p className="sr-only">{KIND_LABEL[r.kind] ?? r.kind} · {lib.short_name || lib.name}. {STATUS[status].explain}</p>
+          <p className="sr-only">{KIND_LABEL[r.kind] ?? r.kind} · {lib.name}. {STATUS[status].explain}</p>
           <dl className="facts">
             {isOpen && sinceYear && <div><dt>Asked in</dt><dd>{sinceYear}</dd></div>}
             <div><dt>First seen</dt><dd>{dateOf(r.first_seen)}</dd></div>
@@ -122,7 +122,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
             {isDis && card?.cites_both && <div><dt>Papers citing both</dt><dd>{card.cites_both.total.toLocaleString("en")}</dd></div>}
             {isOpen && later != null && <><div><dt>Later papers that came close</dt><dd>{later}</dd></div><div><dt>Followed it up</dt><dd>0</dd></div></>}
           </dl>
-          <p className="record-meta-line small muted">Record <strong>{r.qid}</strong> · {KIND_LABEL[r.kind] ?? r.kind} · {lib.short_name || lib.name}</p>
+          <p className="record-meta-line small muted">Record <strong>{r.qid}</strong> · {KIND_LABEL[r.kind] ?? r.kind} · {lib.name}</p>
           <RecordActions qid={r.qid} title={plain(r.title)} papers={bibPapers} />
           {lib.not_advice_note && <p className="not-advice" role="note"><strong>Note:</strong> {lib.not_advice_note}</p>}
           {r.result_path
@@ -226,7 +226,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
           {terrain && here && (
             <div className="rail-card rail-map">
               <Terrain data={terrain} crop theme="chart" labels={false} thin hits={[r.qid]} featured={r.qid} />
-              <p className="small muted">Where it sits on the {lib.short_name || lib.name} map. {terrain.caption}</p>
+              <p className="small muted">Where it sits on the {lib.name} map. {terrain.caption}</p>
             </div>
           )}
           <section className="rail-card" aria-labelledby="history">
@@ -302,7 +302,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
       <section className="keep-exploring" aria-labelledby="keep-h">
         <h2 id="keep-h">Keep exploring</h2>
         <div className="keep-grid">
-          <Link className="keep-card" href={`/library/${lib.slug}/#mark=${r.qid}`}><strong>See it on the {lib.short_name || lib.name} map</strong>
+          <Link className="keep-card" href={`/library/${lib.slug}/#mark=${r.qid}`}><strong>See it on the {lib.name} map</strong>
             <span>Back to the library map, with this mark highlighted.</span></Link>
           <Link className="keep-card" href={`/?lib=${lib.slug}`}><strong>Search this library</strong><span>Check your own question against {lib.n_papers} papers.</span></Link>
           <Link className="keep-card" href={`/questions/?lib=${lib.slug}`}><strong>Every question in this library</strong><span>With its status and dated history.</span></Link>

@@ -183,7 +183,7 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
             <span className="sep" aria-hidden>·</span>
             <Strength label={c.strength} />
             <span className="sep" aria-hidden>·</span>
-            <span className="small muted">{res.library.short_name}</span>
+            <span className="small muted">{res.library.name}</span>
           </div>
           {c.headline_is_quoted && <p className="small muted as-extracted">As extracted from the paper</p>}
           <h1 className={c.headline_is_quoted ? "quoted" : undefined}>

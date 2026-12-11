@@ -89,7 +89,7 @@ export function LibrarySwitcher() {
         aria-label="Select which library to browse"
       >
         {libraries.libraries.map((l) => (
-          <option key={l.slug} value={l.slug}>{l.short_name}</option>
+          <option key={l.slug} value={l.slug}>{l.name}</option>
         ))}
       </select>
     </label>
@@ -102,7 +102,7 @@ export function LibraryBadge() {
   if (!current || !libraries) return null;
   return (
     <span className="lib-badge" title={current.blurb}>
-      {current.short_name}
+      {current.name}
       <span className="lib-badge-count"> · {current.n_papers} papers</span>
     </span>
   );

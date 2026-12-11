@@ -54,7 +54,7 @@ def _later(lib: dict, r: dict) -> int | None:
 
 def what(r: dict, libs: dict, terrains: dict) -> dict:
     lib = libs.get(r["library"], {})
-    name = lib.get("short_name") or lib.get("name") or r["library"]
+    name = lib.get("name") or r["library"]
     if r["status"] != "listed":
         st = ("gone", "No longer listed")
     elif r["kind"] == "disagreement":

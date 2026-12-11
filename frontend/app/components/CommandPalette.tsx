@@ -66,7 +66,7 @@ function CommandPalette({ lang, gaps, papers }: {
             if (live) {
               setActiveSnapshot(snapshotPath);
               setActiveSlug(lib.slug);
-              setActiveName(lib.short_name || lib.name || null);
+              setActiveName(lib.name || null);
             }
           }
         }

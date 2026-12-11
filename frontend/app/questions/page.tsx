@@ -14,7 +14,7 @@ export const metadata: Metadata = pageMeta({
 });
 
 export default function QuestionsPage() {
-  const libs = getLibraries().libraries.map((l) => ({ slug: l.slug, name: l.short_name || l.name }));
+  const libs = getLibraries().libraries.map((l) => ({ slug: l.slug, name: l.name }));
   const items = getRecords().map((r) => ({ ...r, title: plain(r.title), title_full: r.title_full ? plain(r.title_full) : undefined, statusKey: statusOf(r) }));
   return (
     <article className="doc">

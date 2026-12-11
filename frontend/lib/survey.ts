@@ -154,7 +154,7 @@ export function libraryTiles(): Tile[] {
       methods = readFromLibrary<{ items: Array<{ gap_type: string; verdict: string | null }> }>(l, "opportunities.json")
         .items.filter((i) => i.gap_type === "method_transfer" && !i.verdict).length;
     } catch { /* none */ }
-    return { slug: l.slug, name: l.name, short: l.short_name || l.name, papers: f?.papers ?? l.n_papers,
+    return { slug: l.slug, name: l.name, short: l.name, papers: f?.papers ?? l.n_papers,
       open: mine.filter((r) => r.kind === "open question").length,
       real: mine.filter((r) => r.kind === "disagreement" && r.verdict === "genuine").length,
       limits: mine.filter((r) => r.kind === "limitation").length, methods, notAdvice: !!l.not_advice_note };

@@ -4,6 +4,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getAccuracy, longDate } from "../../lib/records";
 import { pageMeta } from "../../lib/meta";
+import { getLibraries } from "../../lib/data";
 
 export const metadata: Metadata = pageMeta({
   title: "Accuracy",
@@ -43,6 +44,7 @@ function AucPlot({ rows }: { rows: Array<{ ranking: string; auc: number; ci: [nu
 
 export default function AccuracyPage() {
   const a = getAccuracy();
+  const fullName = new Map(getLibraries().libraries.map((l) => [l.slug, l.name]));   // one name per library, everywhere
   const v = a.validation_v1;
   const au = a.disagreement_audit;
   const mt = a.method_transfer_confirmations;
@@ -138,7 +140,7 @@ export default function AccuracyPage() {
           <caption>Papers per library, and how much of each was read</caption>
           <thead><tr><th scope="col">Library</th><th scope="col">Papers</th><th scope="col">Full text</th><th scope="col">Abstract only</th></tr></thead>
           <tbody>{a.coverage.libraries.map((l) => (
-            <tr key={l.library}><th scope="row">{l.name}</th><td>{l.papers}</td><td>{l.full_text}</td><td>{l.abstract_only}</td></tr>
+            <tr key={l.library}><th scope="row">{fullName.get(l.library) ?? l.name}</th><td>{l.papers}</td><td>{l.full_text}</td><td>{l.abstract_only}</td></tr>
           ))}
             <tr className="total"><th scope="row">All libraries</th><td>{a.coverage.total.papers}</td>
               <td>{a.coverage.total.full_text}</td><td>{a.coverage.total.abstract_only}</td></tr></tbody>

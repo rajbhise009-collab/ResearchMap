@@ -115,7 +115,7 @@ export default function Method() {
               <td>{l.name}</td><td>{l.papers}</td>
               <td>{l.claims_read === null ? "not measured" : `${l.claims_read} of ${l.papers}`}</td>
               <td>{l.full_text}</td><td>{l.abstract_only}</td>
-              <td>{l.built ?? "not measured"}</td>
+              <td>{l.built ?? "Date not recorded"}</td>
             </tr>
           ))}
         </tbody>
@@ -218,7 +218,7 @@ export default function Method() {
           <h2>Verdicts we now doubt</h2>
           <ul>
             {facts.libraries.flatMap((l) => l.audit_doubts.map((d, i) => (
-              <li key={`${l.slug}-${i}`}><strong>{l.short_name}:</strong> {d}</li>
+              <li key={`${l.slug}-${i}`}><strong>{l.name}:</strong> {d}</li>
             )))}
           </ul>
         </>

@@ -139,7 +139,7 @@ def main(argv: list[str]) -> int:
                 leg = pg.locator(".legend li", has_text="Not yet checked")
                 rec(leg.count() == 1 and shapes(leg) == ["circle-dash"], tag + "home: the map key has 'Not yet checked' with the dashed circle")
                 short = next(l for l in json.loads((DATA / "libraries.json").read_text())["libraries"] if l["slug"] == lib)
-                pg.locator(".hero-pill", has_text=short.get("short_name") or short["name"]).first.click()
+                pg.locator(".hero-pill", has_text=short["name"]).first.click()
                 pg.wait_for_timeout(900)
                 hm = pg.locator(f"#hero-terrain a.mark[data-mark='{qid}']")
                 rec(hm.count() == 1 and set(shapes(hm)) == {"circle-dash"}, tag + "home: the hero map draws it as dashed circles", str(shapes(hm)))

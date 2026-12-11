@@ -145,7 +145,7 @@ def main() -> int:
         read = (f"claims read from {lib['claims_read']} of {lib['papers']}"
                 if lib["claims_read"] is not None else "claims read: not measured")
         lines = [f"{lib['papers']} papers · {read}",
-                 f"Library built {lib['built']}" if lib["built"] else "Build date: not measured"]
+                 f"Library built {lib['built']}" if lib["built"] else "Date not recorded"]
         note = ("Research-literature analysis. Not dietary or medical advice."
                 if lib["not_advice"] else
                 "Results come only from the papers in this library. A starting point, not a verdict.")
