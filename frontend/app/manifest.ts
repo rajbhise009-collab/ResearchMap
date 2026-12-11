@@ -11,8 +11,8 @@ export default function manifest(): MetadataRoute.Manifest {
     description: getLanguage().ui.what_it_does,
     start_url: "/",
     display: "standalone",
-    background_color: "#f7f5ef",
-    theme_color: "#f7f5ef",
+    background_color: "#F7F5EF",
+    theme_color: "#F7F5EF",
     icons: [
       { src: "/favicon.svg", type: "image/svg+xml", sizes: "any" },
       { src: "/icon-192.png", type: "image/png", sizes: "192x192" },
