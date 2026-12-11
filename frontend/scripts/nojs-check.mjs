@@ -91,7 +91,24 @@ for (const l of libs) {
   }
 }
 
-for (const t of ["library", "question record", "paper", "result"]) {
+// 5. /papers/: the default library's list, and every other library's list, are in the HTML
+for (const l of libs) {
+  const items = read(path.join(dirOf(l), "papers.json")).items;
+  const missing = [];
+  const t = visible(path.join(OUT, "papers", "index.html"));
+  counts["paper list"] = (counts["paper list"] || 0) + 1;
+  for (const it of items) if (it.title && !t.includes(snippet(plain(it.title)))) missing.push(it.title);
+  if (missing.length) errors.push(`paper list /papers/ (${l.slug}): ${missing.length} of ${items.length} papers missing, e.g. "${snippet(missing[0])}"`);
+  if (l.not_advice_note && !t.includes(snippet(l.not_advice_note)) && l.slug !== def.slug)
+    errors.push(`paper list /papers/ (${l.slug}): its note is missing`);
+}
+{
+  const raw = fs.readFileSync(path.join(OUT, "papers", "index.html"), "utf8");
+  if (/Loading the paper list/.test(raw.replace(/<script\b[\s\S]*?<\/script>/gi, " ")))
+    errors.push("paper list /papers/: still ships 'Loading the paper list'");
+}
+
+for (const t of ["library", "question record", "paper", "result", "paper list"]) {
   const n = counts[t] || 0;
   const bad = errors.filter((e) => e.startsWith(t + " ")).length;
   console.log(`[${bad ? "FAIL" : "PASS"}] no-JS ${t} pages: ${n - Math.min(n, bad)} of ${n} carry their full content`);

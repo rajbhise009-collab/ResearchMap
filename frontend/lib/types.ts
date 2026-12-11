@@ -124,6 +124,7 @@ export interface PaperSummary {
   paper_id: string; wid: string; title: string | null; year: number | null;
   input_source: string; abstract_only: boolean; domain_centrality: string;
   provenance: string | null; doi: string | null;
+  venue?: string | null;   // present in the newer libraries' paper lists
 }
 export interface Claim { id: string; text: string; type: string; confidence: number; }
 export interface Limitation { id: string; text: string; normalized_category: string; source_scope: string; }

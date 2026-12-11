@@ -1,16 +1,21 @@
 "use client";
 import Link from "next/link";
 import type { LanguagePack, PaperSummary } from "../../lib/types";
-import { Tag } from "../components/plain";
 import { DevKV } from "../components/DevMode";
-import { useLibraryData } from "../components/useLibraryData";
+import { useLibraryData, type InitialLibraryData } from "../components/useLibraryData";
+import { doiUrl, bareDoi } from "../../lib/doi";
 import { useState } from "react";
 import { LoadingCards, LoadError } from "../components/States";
 
-export default function PapersPageClient({ lang }: { lang: LanguagePack }) {
-  const res = useLibraryData<{ total: number; items: PaperSummary[] }>(
-    "papers.json"
-  );
+type PapersFile = { total: number; items: PaperSummary[] };
+
+// `initial`: the default library's list, read at build time, so the page is
+// complete without JavaScript. If the reader's library is another one, the
+// list is swapped for it after the page loads.
+export default function PapersPageClient({ lang, initial }: {
+  lang: LanguagePack; initial?: InitialLibraryData<PapersFile> | null;
+}) {
+  const res = useLibraryData<PapersFile>("papers.json", undefined, initial);
   const [source, setSource] = useState("all");
 
   const papers = res.state === "ready" ? res.data.items : [];
@@ -37,6 +42,9 @@ export default function PapersPageClient({ lang }: { lang: LanguagePack }) {
         </p>
       </div>
 
+      {res.state === "ready" && res.library.not_advice_note && (
+        <p className="not-advice" role="note"><strong>Note:</strong> {res.library.not_advice_note}</p>
+      )}
       {res.state === "loading" && <LoadingCards label="Loading the paper list…" count={4} />}
       {res.state === "error" && <LoadError what="the paper list" />}
       {res.state === "ready" && (
@@ -60,10 +68,14 @@ export default function PapersPageClient({ lang }: { lang: LanguagePack }) {
               <span className="t">
                 <Link href={`/paper/${p.wid}/${suffix}`}>{p.title}</Link>
               </span>
-              {p.abstract_only && (
-                <Tag warn title={lang.abstract_only.text}>{lang.abstract_only.label}</Tag>
-              )}
+              <span className="chip chip-fid" title={p.abstract_only ? lang.abstract_only.text : lang.full_text.text}>
+                {p.abstract_only ? "Summary only" : "Full text read"}</span>
               {p.year && <span className="y">{p.year}</span>}
+              {p.venue && <span className="y">{p.venue}</span>}
+              {doiUrl(p.doi) && (
+                <a className="y" href={doiUrl(p.doi) ?? undefined} target="_blank" rel="noopener noreferrer">
+                  doi:{bareDoi(p.doi)}</a>
+              )}
               <DevKV title="" data={p as any} />
             </div>
           ))}
