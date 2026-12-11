@@ -114,7 +114,7 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
                         onFocus={() => setHover(id)} onBlur={() => setHover(undefined)}>
                       <div className="res-row">
                         <h4 className={LITERATURE.has(grp.id) ? "lit res-title" : "res-title"}>
-                          <Link href={href}><Marked text={c.headline} terms={terms} /></Link>
+                          <Link href={href} title={c.headline_full}><Marked text={c.headline} terms={terms} /></Link>
                         </h4>
                         <span className="status res-status"><Glyph shape={grp.shape} />
                           {grp.id === "disagree" && c.verdict === "genuine" ? "Real" : grp.id === "disagree" ? "Not yet checked" : grp.word}</span>

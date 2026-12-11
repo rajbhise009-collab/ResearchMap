@@ -7,7 +7,7 @@ import Link from "next/link";
 export interface MatrixData {
   library: string;
   marks: Record<string, string>;
-  findings: Array<{ slug: string; headline: string; kind_id: string }>;
+  findings: Array<{ slug: string; headline: string; headline_full?: string; kind_id: string }>;
   papers: Array<{ wid: string; title: string | null; year: number | null }>;
   cells: Array<{ wid: string; finding: string; mark: string }>;
 }
@@ -38,7 +38,7 @@ export default function EvidenceMatrix({ m, caption, libQuery = "", headingLevel
             <tr>
               <th scope="col">Paper</th>
               {m.findings.map((f, i) => (
-                <th scope="col" key={f.slug}><abbr title={f.headline}>F{i + 1}</abbr></th>
+                <th scope="col" key={f.slug}><abbr title={f.headline_full ?? f.headline}>F{i + 1}</abbr></th>
               ))}
             </tr>
           </thead>
@@ -61,7 +61,7 @@ export default function EvidenceMatrix({ m, caption, libQuery = "", headingLevel
       <H className="small">Findings</H>
       <ol className="small matrix-findings">
         {m.findings.map((f) => (
-          <li key={f.slug}><Link href={`/gap/${f.slug}/${libQuery}`}>{f.headline}</Link></li>
+          <li key={f.slug}><Link href={`/gap/${f.slug}/${libQuery}`} title={f.headline_full}>{f.headline}</Link></li>
         ))}
       </ol>
       <H className="small">What the marks mean</H>

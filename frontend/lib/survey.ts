@@ -112,7 +112,7 @@ export function specimens(): Specimen[] {
 // ---- the weekly log ---------------------------------------------------------------------
 
 export interface WeekEvent { date: string; qid: string; title: string; status: "open" | "partly" | "addressed" | "limit" | "real" | "gone";
-                            label: string; line: string; library: string }
+                            label: string; line: string; library: string; titleFull?: string }
 export function latestEvents(n = 4, library?: string): WeekEvent[] {
   const evs: WeekEvent[] = [];
   for (const r of getRecords()) {
@@ -128,7 +128,7 @@ export function latestEvents(n = 4, library?: string): WeekEvent[] {
       } else if (e.event.includes("evidence")) { status = "open"; label = "Evidence added"; }
       else if (rec.kind === "limitation") { status = "limit"; label = "Newly recurring"; }
       else if (rec.kind === "disagreement") { status = "real"; label = e.event === "first listed" ? "Newly listed" : "Checked"; }
-      evs.push({ date: e.date, qid: rec.qid, title: plain(rec.title), status, label, line: plain(e.detail), library: rec.library });
+      evs.push({ date: e.date, qid: rec.qid, title: plain(rec.title), titleFull: rec.title_full ? plain(rec.title_full) : undefined, status, label, line: plain(e.detail), library: rec.library });
     }
   }
   return evs.sort((a, b) => b.date.localeCompare(a.date) || a.qid.localeCompare(b.qid)).slice(0, n);

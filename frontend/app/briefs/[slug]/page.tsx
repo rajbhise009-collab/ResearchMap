@@ -59,7 +59,7 @@ export default function BriefPage({ params }: { params: { slug: string } }) {
             <ul>
               {rs.map((r) => (
                 <li key={r.slug}>
-                  <Link href={`/gap/${r.slug}/${lib}`}>{r.headline}</Link>
+                  <Link href={`/gap/${r.slug}/${lib}`} title={r.headline_full}>{r.headline}</Link>
                   {r.papers.length > 0 && (
                     <span className="small"> · papers: {r.papers.map((w, j) => (
                       <span key={w}>{j ? ", " : ""}<Link href={`/paper/${w}/`}>{w}</Link></span>))}</span>

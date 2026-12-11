@@ -111,6 +111,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
             ? <><p className="small muted rec-kind">Future-work item, as extracted{sinceYear ? ` from a ${sinceYear} paper` : ""}</p>
                 <h1 className="rec-title lit-title">{plain(r.title)}</h1></>
             : <h1 className="rec-title">{plain(r.title)}</h1>}
+          {r.title_full && <p className="rec-title-full small muted">Full title: {plain(r.title_full)}</p>}
           <p className="sr-only">{KIND_LABEL[r.kind] ?? r.kind} · {lib.short_name || lib.name}. {STATUS[status].explain}</p>
           <dl className="facts">
             {isOpen && sinceYear && <div><dt>Asked in</dt><dd>{sinceYear}</dd></div>}
@@ -316,7 +317,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
               <h2 id="related">Possibly related</h2>
               <p className="proposal-note small">{r.related_note}</p>
               <ul className="related-list">{related.map((p) => (
-                <li key={p.qid}><StatusLine status={statusOf(p.rec!)} /><br /><Link className="lit" href={`/q/${p.qid}/`}>{plain(p.rec!.title)}</Link>
+                <li key={p.qid}><StatusLine status={statusOf(p.rec!)} /><br /><Link className="lit" href={`/q/${p.qid}/`} title={p.rec!.title_full}>{plain(p.rec!.title)}</Link>
                   <span className="small muted"> ({p.why})</span></li>
               ))}</ul>
             </section>
@@ -339,7 +340,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
         </div>
         {moreFromLib.length > 0 && (
           <ul className="more-from">{moreFromLib.map((x) => (
-            <li key={x.qid}><StatusLine status={statusOf(x)} /><br /><Link className="lit" href={`/q/${x.qid}/`}>{plain(x.title)}</Link></li>))}</ul>
+            <li key={x.qid}><StatusLine status={statusOf(x)} /><br /><Link className="lit" href={`/q/${x.qid}/`} title={x.title_full}>{plain(x.title)}</Link></li>))}</ul>
         )}
       </section>
     </article>

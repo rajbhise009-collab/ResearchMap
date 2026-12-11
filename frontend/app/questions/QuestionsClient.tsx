@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 
-interface Item { qid: string; kind: string; library: string; title: string; first_seen: string | null;
+interface Item { qid: string; kind: string; library: string; title: string; title_full?: string; first_seen: string | null;
                  statusKey: string; events: number }
 const GLYPH: Record<string, string> = { open: "○", partly: "◐", addressed: "●", real: "◆", "set-aside": "◇",
                                         unchecked: "△", gone: "–" };
@@ -51,7 +51,7 @@ export default function QuestionsClient({ items, libs, statuses }: {
               <span className="rl-meta"><span className={`status status-${i.statusKey}`}>
                 <span className="glyph" aria-hidden="true">{GLYPH[i.statusKey]}</span>{statuses[i.statusKey]}</span>
                 {" · "}{i.kind} · {libName.get(i.library) ?? i.library}</span>
-              <Link className="rl-title" href={`/q/${i.qid}/`}>{i.title}</Link>
+              <Link className="rl-title" href={`/q/${i.qid}/`} title={i.title_full}>{i.title}</Link>
               <span className="rl-meta">Record {i.qid} · first seen {i.first_seen ?? "unknown"} · {i.events} event{i.events === 1 ? "" : "s"}</span>
             </li>
           ))}
