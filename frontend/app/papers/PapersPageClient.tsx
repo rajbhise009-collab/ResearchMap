@@ -68,7 +68,7 @@ export default function PapersPageClient({ lang, initial }: {
               <span className="t">
                 <Link href={`/paper/${p.wid}/${suffix}`}>{p.title}</Link>
               </span>
-              <span className="chip chip-fid" title={p.abstract_only ? lang.abstract_only.text : lang.full_text.text}>
+              <span className="chip chip-fid">
                 {p.abstract_only ? "Summary only" : "Full text read"}</span>
               {p.year && <span className="y">{p.year}</span>}
               {p.venue && <span className="y">{p.venue}</span>}
