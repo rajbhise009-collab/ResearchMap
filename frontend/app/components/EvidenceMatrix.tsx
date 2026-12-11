@@ -38,7 +38,7 @@ export default function EvidenceMatrix({ m, caption, libQuery = "", headingLevel
             <tr>
               <th scope="col">Paper</th>
               {m.findings.map((f, i) => (
-                <th scope="col" key={f.slug}><abbr title={f.headline_full ?? f.headline}>F{i + 1}</abbr></th>
+                <th scope="col" key={f.slug}><a href={`#finding-${i + 1}`}>F{i + 1}</a></th>
               ))}
             </tr>
           </thead>
@@ -60,8 +60,8 @@ export default function EvidenceMatrix({ m, caption, libQuery = "", headingLevel
       </div>
       <H className="small">Findings</H>
       <ol className="small matrix-findings">
-        {m.findings.map((f) => (
-          <li key={f.slug}><Link href={`/gap/${f.slug}/${libQuery}`} title={f.headline_full}>{f.headline}</Link></li>
+        {m.findings.map((f, i) => (
+          <li key={f.slug} id={`finding-${i + 1}`}><Link href={`/gap/${f.slug}/${libQuery}`} title={f.headline_full}>{f.headline}</Link></li>
         ))}
       </ol>
       <H className="small">What the marks mean</H>

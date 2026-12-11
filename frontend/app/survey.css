@@ -621,3 +621,13 @@ details.caveat-compact > summary, .caveat summary { min-height: 44px; display: f
 @media (max-width: 900px) {
   html .block-lede, html .hero-tagline, html .hero-example, html .what-it-does, html .trust-line, html .timeline, html .changed-list, html .mark-list { font-size: 1rem; }
 }
+
+/* map and chart labels keep a readable size on a phone: the SVG scales its text down with the picture */
+@media (max-width: 600px) {
+  .terrain .regions text { font-size: 24px; }
+  .plot-scroll { overflow-x: auto; }
+  .plot-scroll .auc-plot { min-width: 560px; }
+}
+.plot-scroll:focus-visible { box-shadow: var(--focus); }
+
+@media (max-width: 380px) { .terrain .regions text { font-size: 27px; } }

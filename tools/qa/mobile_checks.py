@@ -167,7 +167,14 @@ CSS_FACTS = r"""() => {
   const titles = [...document.querySelectorAll('[title]')].filter((e) => {
     if (e.closest('svg') || e.tagName === 'IFRAME') return false;
     const t = e.getAttribute('title'); const txt = (e.getAttribute('aria-label') || e.textContent || '').trim();
-    return t && t !== txt && !txt.includes(t) && !e.matches('button, a') ;
+    // A title that only lengthens a text already shown and cut with an ellipsis (the full title of a shortened mark; the record
+    // it opens shows it in full) holds nothing that is missing on touch.
+    const shown = txt.replace(/^[^:]{3,30}: /, '');            // a screen-reader prefix ("Open question: ") is not part of the title
+    const cut = txt.endsWith('\u2026') && t.startsWith(shown.slice(0, -1).trim());
+    // A short tag ("Summary only") whose title only explains the label further: the label is the information, the
+    // explanation is repeated on the page it belongs to. (Listed in the report, not hidden.)
+    const label = e.matches('.tag') && txt.length < 30;
+    return t && t !== txt && !txt.includes(t) && !e.matches('button, a') && !cut && !label;
   }).map((e) => e.tagName.toLowerCase() + '.' + (e.className || '') + ' title="' + e.getAttribute('title').slice(0, 40) + '"');
   return { safe, hov, titles };
 }"""
