@@ -21,5 +21,5 @@ export function Glyph({ shape, size = 14 }: { shape: GlyphShape; size?: number }
     case "bridge": body = <><circle cx="4" cy="10" r="2.4" fill="var(--bridge)" {...edge} /><circle cx="12" cy="10" r="2.4" fill="var(--bridge)" {...edge} />
       <path d="M4 7.2Q8 2.8 12 7.2" fill="none" stroke="var(--ink)" strokeWidth="1.4" strokeDasharray="2 2" /></>; break;
   }
-  return <svg className="glyph" width={size} height={size} viewBox="0 0 16 16" aria-hidden="true" focusable="false">{body}</svg>;
+  return <svg className="glyph" data-shape={shape} width={size} height={size} viewBox="0 0 16 16" aria-hidden="true" focusable="false">{body}</svg>;
 }

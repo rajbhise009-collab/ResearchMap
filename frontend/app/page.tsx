@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getLanguage, getSiteFacts, getLibraries } from "../lib/data";
-import { plain, longDate, getRecords } from "../lib/records";
+import { plain, longDate, getRecords, STATUS } from "../lib/records";
 import { getTerrain } from "../lib/terrainServer";
 import {
   featuredOpen, specimens, limitSpecimen, methodSpecimen, kindCounts, followUpCheck, latestEvents, libraryTiles,
@@ -88,6 +88,7 @@ export default function Landing() {
           <ul className="legend" aria-label="Map key">
             <li><Glyph shape="circle" /> Open question</li>
             <li><Glyph shape="diamond" /> Disagreement</li>
+            <li><Glyph shape={STATUS.unchecked.shape} /> {STATUS.unchecked.word}</li>
             <li><Glyph shape="triangle" /> Recurring limit</li>
             <li><Glyph shape="bridge" /> Might transfer</li>
             <li className="legend-note">Each dot is a paper. Nearby papers say similar things.</li>
@@ -257,8 +258,7 @@ export default function Landing() {
           {events.map((e) => (
             <li key={e.qid + e.date + e.line}>
               <time dateTime={e.date}>{dateShort(e.date)}</time>
-              <p className="status"><Glyph shape={e.status === "open" ? "circle" : e.status === "partly" ? "half" : e.status === "addressed" ? "dot"
-                : e.status === "limit" ? "triangle" : e.status === "real" ? "diamond" : "dash"} /> {e.label}</p>
+              <p className="status"><Glyph shape={STATUS[e.status].shape} /> {e.label}</p>
               <p className="lit"><Link href={`/q/${e.qid}/`}>{e.title}</Link></p>
               <p className="small muted">{e.line}</p>
             </li>

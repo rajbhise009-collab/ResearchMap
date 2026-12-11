@@ -3,7 +3,7 @@
 import fs from "fs";
 import path from "path";
 import { getLibraries, getSiteFacts, readFromLibrary } from "./data";
-import { getRecords, getRecord, plain, type RecordSummary, type QuestionRecord } from "./records";
+import { getRecords, getRecord, plain, statusOf, type RecordSummary, type QuestionRecord } from "./records";
 import type { LibraryManifest } from "./types";
 
 const DATA = path.join(process.cwd(), "public", "data");
@@ -111,7 +111,7 @@ export function specimens(): Specimen[] {
 
 // ---- the weekly log ---------------------------------------------------------------------
 
-export interface WeekEvent { date: string; qid: string; title: string; status: "open" | "partly" | "addressed" | "limit" | "real" | "gone";
+export interface WeekEvent { date: string; qid: string; title: string; status: "open" | "partly" | "addressed" | "limit" | "real" | "set-aside" | "unchecked" | "gone";
                             label: string; line: string; library: string }
 export function latestEvents(n = 4, library?: string): WeekEvent[] {
   const evs: WeekEvent[] = [];
@@ -127,7 +127,12 @@ export function latestEvents(n = 4, library?: string): WeekEvent[] {
         label = status === "addressed" ? "Addressed" : status === "partly" ? "Partly addressed" : "No longer listed";
       } else if (e.event.includes("evidence")) { status = "open"; label = "Evidence added"; }
       else if (rec.kind === "limitation") { status = "limit"; label = "Newly recurring"; }
-      else if (rec.kind === "disagreement") { status = "real"; label = e.event === "first listed" ? "Newly listed" : "Checked"; }
+      else if (rec.kind === "disagreement") {
+        // status, not kind, decides the glyph: only a hand-checked real one is drawn as real
+        const st = statusOf(rec);
+        status = st === "real" || st === "set-aside" ? st : "unchecked";
+        label = status === "unchecked" ? "Flagged, not yet checked" : e.event === "first listed" ? "Newly listed" : "Checked";
+      }
       evs.push({ date: e.date, qid: rec.qid, title: plain(rec.title), status, label, line: plain(e.detail), library: rec.library });
     }
   }

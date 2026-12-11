@@ -1,14 +1,15 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import { Glyph, type GlyphShape } from "../components/Glyph";
 
 interface Item { qid: string; kind: string; library: string; title: string; first_seen: string | null;
                  statusKey: string; events: number }
-const GLYPH: Record<string, string> = { open: "○", partly: "◐", addressed: "●", real: "◆", "set-aside": "◇",
-                                        unchecked: "△", gone: "–" };
 
-export default function QuestionsClient({ items, libs, statuses }: {
+export default function QuestionsClient({ items, libs, statuses, shapes }: {
   items: Item[]; libs: Array<{ slug: string; name: string }>; statuses: Record<string, string>;
+  /** the glyph of each status, from the one vocabulary (lib/status.ts) */
+  shapes: Record<string, GlyphShape>;
 }) {
   const [lib, setLib] = useState("");
   const [kind, setKind] = useState("");
@@ -40,7 +41,7 @@ export default function QuestionsClient({ items, libs, statuses }: {
       </form>
       <p className="counts" aria-live="polite">
         <strong>{shown.length} of {items.length} records</strong>
-        {Object.entries(counts).map(([k, n]) => <span key={k}>{GLYPH[k]} {statuses[k]}: {n}</span>)}
+        {Object.entries(counts).map(([k, n]) => <span key={k}><Glyph shape={shapes[k]} /> {statuses[k]}: {n}</span>)}
       </p>
       {shown.length === 0 ? (
         <p className="empty-state">No record matches these filters. Clear the search or choose “All”.</p>
@@ -49,7 +50,7 @@ export default function QuestionsClient({ items, libs, statuses }: {
           {shown.map((i) => (
             <li key={i.qid}>
               <span className="rl-meta"><span className={`status status-${i.statusKey}`}>
-                <span className="glyph" aria-hidden="true">{GLYPH[i.statusKey]}</span>{statuses[i.statusKey]}</span>
+                <Glyph shape={shapes[i.statusKey]} />{statuses[i.statusKey]}</span>
                 {" · "}{i.kind} · {libName.get(i.library) ?? i.library}</span>
               <Link className="rl-title" href={`/q/${i.qid}/`}>{i.title}</Link>
               <span className="rl-meta">Record {i.qid} · first seen {i.first_seen ?? "unknown"} · {i.events} event{i.events === 1 ? "" : "s"}</span>

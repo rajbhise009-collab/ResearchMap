@@ -212,6 +212,12 @@ KIND = {"open question": "open", "disagreement": "disagreement", "limitation": "
 STATUS = {"genuine": "real", "artifact": "set-aside", "duplicate": "set-aside"}
 
 
+def mark_status(verdict: str | None) -> str:
+    """The status of a disagreement mark, from the hand audit alone. A pair nobody has checked by hand (verdict
+    "unaudited", missing or anything unknown) is "unchecked": never "set-aside" and never "real"."""
+    return STATUS.get(verdict or "", "unchecked")
+
+
 def marks(lib_slug: str, pos: dict[str, list[float]]) -> list[dict]:
     """Every listed mark, at the papers that produced it."""
     out: list[dict] = []
@@ -225,7 +231,7 @@ def marks(lib_slug: str, pos: dict[str, list[float]]) -> list[dict]:
             continue
         kind = KIND[r["kind"]]
         if kind == "disagreement":
-            status = STATUS.get(r["verdict"] or "", "unchecked")
+            status = mark_status(r["verdict"])
             pts = pts[:2]
         else:
             status = "open" if kind == "open" else "limit"
@@ -285,6 +291,20 @@ def build_library(lib: dict) -> tuple[dict, dict]:
     return site, keep
 
 
+def _tile_disagreement(status: str, px: float, py: float) -> str:
+    """One end of a disagreement on a library tile. The shape follows the status (frontend/lib/status.ts), never
+    the kind: real = filled diamond, set aside = hollow diamond, not yet checked = dashed circle. The two outline
+    shapes are filled with the paper colour so they read on both grounds."""
+    if status == "real":
+        return f'<path d="M{px} {py - 6}l6 6-6 6-6-6z" fill="#F2643D" stroke="#0F2C3F" stroke-width="1.5"/>'
+    if status == "set-aside":
+        return f'<path d="M{px} {py - 6}l6 6-6 6-6-6z" fill="#EDF1EE" stroke="#0F2C3F" stroke-width="1.5"/>'
+    if status == "unchecked":
+        return (f'<circle cx="{px}" cy="{py}" r="5.5" fill="#EDF1EE" stroke="#0F2C3F" stroke-width="1.6" '
+                'stroke-dasharray="2.4 2.4"/>')
+    raise ValueError(f"a disagreement mark has no tile shape for status {status!r}")
+
+
 def tile_svg(site: dict) -> str:
     """A small static picture of the map for library tiles (an <img>, so it adds nothing to a page's HTML).
     Colours work on both grounds: contour blue, mid-tone dots, marks with their own outlines."""
@@ -297,7 +317,7 @@ def tile_svg(site: dict) -> str:
             if m["kind"] == "open":
                 marks += f'<circle cx="{px}" cy="{py}" r="5" fill="#FFD23F" stroke="#0F2C3F" stroke-width="1.6"/>'
             elif m["kind"] == "disagreement":
-                marks += f'<path d="M{px} {py - 6}l6 6-6 6-6-6z" fill="#F2643D" stroke="#0F2C3F" stroke-width="1.5"/>'
+                marks += _tile_disagreement(m["status"], px, py)
             elif m["kind"] == "limit":
                 marks += f'<path d="M{px} {py - 6}l6.5 11h-13z" fill="#C9B8FF" stroke="#0F2C3F" stroke-width="1.5"/>'
             else:

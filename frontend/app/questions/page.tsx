@@ -26,7 +26,8 @@ export default function QuestionsPage() {
           behind each change.</p>
       </div>
       <QuestionsClient items={items} libs={libs}
-                       statuses={Object.fromEntries(Object.entries(STATUS).map(([k, v]) => [k, v.word]))} />
+                       statuses={Object.fromEntries(Object.entries(STATUS).map(([k, v]) => [k, v.word]))}
+                       shapes={Object.fromEntries(Object.entries(STATUS).map(([k, v]) => [k, v.shape]))} />
     </article>
   );
 }
