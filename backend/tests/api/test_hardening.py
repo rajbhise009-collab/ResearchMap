@@ -26,10 +26,16 @@ def _node(module: str, expr: str):
 
 # ---- raw HTML, links, runtime network ------------------------------------
 
-def test_only_the_static_theme_script_uses_raw_html():
+def test_only_the_static_theme_script_and_the_escaped_structured_data_use_raw_html():
     hits = [(p.name, l.strip()[:80]) for p in SRC for l in p.read_text().splitlines()
             if re.search(r"dangerouslySetInnerHTML|innerHTML\s*=|insertAdjacentHTML|document\.write", l)]
-    assert hits == [("layout.tsx", "<script dangerouslySetInnerHTML={{ __html: themeScript }} />")], hits
+    assert hits == [
+        ("layout.tsx", "<script dangerouslySetInnerHTML={{ __html: themeScript }} />"),
+        ("JsonLd.tsx", 'return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSO'),
+    ], hits
+    # The one added use is JSON built at build time from our own data, with "<" escaped so it cannot close the tag.
+    src = next(p for p in SRC if p.name == "JsonLd.tsx").read_text()
+    assert r'replace(/</g, "\\u003c")' in src and "application/ld+json" in src
 
 
 def test_every_new_tab_link_has_noopener():
