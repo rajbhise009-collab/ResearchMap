@@ -160,8 +160,10 @@ function CommandPalette({ lang, gaps, papers }: {
   useEffect(() => {
     const openHandler = () => setOpen(true);
     window.addEventListener("researchmap:open-palette", openHandler);
-    const w = window as Window & { __rmOpenPalette?: boolean };
+    const w = window as Window & { __rmOpenPalette?: boolean; __rmPaletteBuf?: string; __rmPaletteReady?: boolean };
     if (window.location.hash === "#palette" || w.__rmOpenPalette) setOpen(true);
+    if (w.__rmPaletteBuf) setQ(w.__rmPaletteBuf);       // what was typed while this code was loading
+    w.__rmPaletteBuf = ""; w.__rmPaletteReady = true;   // from here the palette's own input takes the keys
     w.__rmOpenPalette = false;
     return () => window.removeEventListener("researchmap:open-palette", openHandler);
   }, []);
