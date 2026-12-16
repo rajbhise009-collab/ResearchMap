@@ -66,13 +66,15 @@ LIST = """
     if (el.closest('[aria-hidden=true],[inert]')) continue;
     if (el.matches('[aria-pressed=true],[aria-selected=true],[aria-current=page]')) continue;   // already the selected one
     { const dt = el.closest('details:not([open])'); if (dt && !(el.tagName === 'SUMMARY' && el.parentElement === dt)) continue; }
-    const href = el.tagName === 'A' ? el.getAttribute('href') : null;
+    const isA = el.tagName.toUpperCase() === 'A';
+    const href = isA ? el.getAttribute('href') : null;
     if (href !== null && (!href.startsWith('/') || href.startsWith('//') || el.target === '_blank' || /\\.(json|csv|txt|pdf|xml)(\\?|$)/.test(href) || el.hasAttribute('download'))) continue;
+    if (href && !href.includes('#') && new URL(href, location.href).pathname === location.pathname) continue;   // a link to this very page does nothing, rightly
     const text = (el.getAttribute('aria-label') || el.textContent || el.getAttribute('placeholder') || el.value || '').trim().replace(/\\s+/g, ' ').slice(0, 60);
     const chrome = !!el.closest('header, footer, nav');
     const key = [el.tagName, el.type || '', text, href || ''].join('|');
     const n = [...seen].filter(k => k === key).length; seen.add(key);
-    const idx = [...document.querySelectorAll(%r)].filter(e => [e.tagName, e.type || '', (e.getAttribute('aria-label') || e.textContent || e.getAttribute('placeholder') || e.value || '').trim().replace(/\\s+/g, ' ').slice(0, 60), e.tagName === 'A' ? e.getAttribute('href') : ''].join('|') === key).indexOf(el);
+    const idx = [...document.querySelectorAll(%r)].filter(e => [e.tagName, e.type || '', (e.getAttribute('aria-label') || e.textContent || e.getAttribute('placeholder') || e.value || '').trim().replace(/\\s+/g, ' ').slice(0, 60), e.tagName.toUpperCase() === 'A' ? e.getAttribute('href') : ''].join('|') === key).indexOf(el);
     out.push({key, idx, tag: el.tagName.toLowerCase(), type: el.type || '', text, href, chrome, dup: n});
   }
   return out;
@@ -81,7 +83,7 @@ LIST = """
 
 FIND = """
 ([key, idx]) => {
-  const els = [...document.querySelectorAll(%r)].filter(e => [e.tagName, e.type || '', (e.getAttribute('aria-label') || e.textContent || e.getAttribute('placeholder') || e.value || '').trim().replace(/\\s+/g, ' ').slice(0, 60), e.tagName === 'A' ? e.getAttribute('href') : ''].join('|') === key);
+  const els = [...document.querySelectorAll(%r)].filter(e => [e.tagName, e.type || '', (e.getAttribute('aria-label') || e.textContent || e.getAttribute('placeholder') || e.value || '').trim().replace(/\\s+/g, ' ').slice(0, 60), e.tagName.toUpperCase() === 'A' ? e.getAttribute('href') : ''].join('|') === key);
   const el = els[idx] || els[0];
   if (!el) return null;
   el.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'});
@@ -136,6 +138,9 @@ class Run:
         if menu:
             self.open_menu()
         pos = page.evaluate(FIND, [spec["key"], spec["idx"]])
+        if pos and pos.get("covered"):
+            page.wait_for_timeout(500)     # a drawer or sheet that is still sliding away is not a dead click
+            pos = page.evaluate(FIND, [spec["key"], spec["idx"]])
         if not pos or not pos["visible"]:
             return None          # not on screen in this state of the page (an earlier click closed or changed it)
         n_ev = len(self.events)
