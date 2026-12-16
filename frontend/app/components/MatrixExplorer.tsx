@@ -4,7 +4,7 @@
 // phone the same data is a list of paper cards. Every mark is a shape and a word. Nothing here is a new judgement: the
 // marks are the library's own records, computed by code (backend/app/api/matrix.py).
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Glyph, type GlyphShape } from "./Glyph";
 import { Select, TextInput } from "./Controls";
 import type { MatrixData } from "./EvidenceMatrix";
@@ -18,6 +18,16 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
   const [mark, setMark] = useState("");
   const [sort, setSort] = useState<Sort>("most");
   const [open, setOpen] = useState<{ wid: string; finding: string } | null>(null);
+  // Only one of the two layouts is in the page: the paper cards on a phone, the full table from 701 px. (Both at once
+  // doubled the cells the browser had to build before the first paint.)
+  const [wide, setWide] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 701px)");
+    const sync = () => setWide(mq.matches);
+    sync();
+    mq.addEventListener("change", sync);
+    return () => mq.removeEventListener("change", sync);
+  }, []);
 
   const at = useMemo(() => new Map(m.cells.map((c) => [`${c.wid}|${c.finding}`, c.mark])), [m]);
   const perPaper = useMemo(() => {
@@ -76,7 +86,7 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
         <p className="small muted mx-count" aria-live="polite"><span className="tnum mono">{papers.length}</span> of <span className="tnum mono">{m.papers.length}</span> papers</p>
       </div>
 
-      <div className="matrix-scroll mx-wide" role="region" aria-label="Papers against findings (scrolls both ways)" tabIndex={0}>
+      {wide && <div className="matrix-scroll mx-wide" role="region" aria-label="Papers against findings (scrolls both ways)" tabIndex={0}>
         <table>
           <caption className="sr-only">Papers against findings</caption>
           <thead>
@@ -106,9 +116,9 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
             ))}
           </tbody>
         </table>
-      </div>
+      </div>}
 
-      <ul className="mx-cards" aria-label="Papers and their findings">
+      {!wide && <ul className="mx-cards" aria-label="Papers and their findings">
         {papers.map((p) => (
           <li key={p.wid}>
             <Link href={`/paper/${p.wid}/${libQuery}`}>{p.title || p.wid}</Link>
@@ -120,7 +130,7 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
             </ul>
           </li>
         ))}
-      </ul>
+      </ul>}
       {!papers.length && <p className="muted">No paper matches. Clear the search or the mark filter.</p>}
 
       {open && finding && paper && openMark && (
