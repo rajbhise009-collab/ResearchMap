@@ -150,3 +150,4 @@ html[data-rail="hidden"] .rec-grid { grid-template-columns: minmax(0, 1fr); }
 @media (max-width: 700px) { .mx .mx-wide { display: none; } .mx-cards { display: grid; } }
 .crumbs-slot { width: 100%; box-sizing: border-box; }
 .h1-lib { color: var(--ink-soft); }
+.mx .matrix-scroll { position: relative; }  /* the visually-hidden words inside cells are absolutely positioned: keep them inside the scroller */
