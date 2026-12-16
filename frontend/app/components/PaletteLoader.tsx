@@ -2,7 +2,8 @@
 // The command palette is loaded when it is first asked for (Cmd/Ctrl+K, "/", the Quick search
 // button, or a #palette address): nobody needs its code before then, so it stays out of every
 // page's first load. The first request sets a flag the palette reads when it mounts, so the
-// same keystroke or click still opens it.
+// same keystroke or click still opens it, and anything typed while the code is still arriving is kept (window
+// .__rmPaletteBuf) and handed to the palette's input when it mounts, so no first letter is lost.
 import dynamic from "next/dynamic";
 import { useEffect, useState } from "react";
 import type { ComponentProps } from "react";
@@ -19,8 +20,17 @@ export default function PaletteLoader(props: ComponentProps<typeof CommandPalett
   const [armed, setArmed] = useState(false);
   useEffect(() => {
     if (armed) return;
-    const w = window as Window & { __rmOpenPalette?: boolean };
-    const arm = () => { w.__rmOpenPalette = true; setArmed(true); };
+    const w = window as Window & { __rmOpenPalette?: boolean; __rmPaletteBuf?: string; __rmPaletteReady?: boolean };
+    const buffer = (e: KeyboardEvent) => {
+      if (w.__rmPaletteReady || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key.length === 1) { w.__rmPaletteBuf = (w.__rmPaletteBuf ?? "") + e.key; e.preventDefault(); }
+      else if (e.key === "Backspace") { w.__rmPaletteBuf = (w.__rmPaletteBuf ?? "").slice(0, -1); e.preventDefault(); }
+    };
+    const arm = () => {
+      w.__rmOpenPalette = true; w.__rmPaletteBuf = ""; w.__rmPaletteReady = false;
+      window.addEventListener("keydown", buffer, true);
+      setArmed(true);
+    };
     const onKey = (e: KeyboardEvent) => {
       if (typingInField()) return;
       if ((e.key === "k" || e.key === "K") && (e.metaKey || e.ctrlKey)) { e.preventDefault(); arm(); }
