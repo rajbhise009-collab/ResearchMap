@@ -1,0 +1,66 @@
+/* ResearchMap UI — shared type, status and layout rules for every template.
+   Colours are named tokens in globals.css (docs/design/system.md); nothing here has a hex value.
+   Status is always a shape plus a word (components/Glyph.tsx), never colour alone. */
+
+/* ---- type: one display face for headings, one body face, one mono face for IDs, DOIs, dates, counts ---- */
+:root {
+  --font-display: var(--rm-display), "Charter", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, ui-serif, serif;
+  --font-mono: var(--rm-mono), ui-monospace, "SF Mono", "Menlo", "Consolas", monospace;
+}
+.mono, .tnum, time, .qid { font-variant-numeric: tabular-nums; }
+.mono { font-family: var(--font-mono); font-size: 0.875em; letter-spacing: 0; }
+h1, h2, .display, .rec-title, .sec-h, .sp-title, section.block > h2, main section.block > h2 {
+  font-family: var(--font-display); font-weight: 400; font-stretch: 100%; letter-spacing: -0.01em; color: var(--ink-strong);
+}
+.chip { display: inline-block; padding: 1px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--ink-soft); font-size: 0.8125rem; font-weight: 600; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.muted { color: var(--muted); }
+.small { font-size: 0.875rem; }
+.lead { font-size: 1.1875rem; line-height: 1.5; color: var(--ink-soft); }
+.display { font-size: clamp(2.25rem, 1.4rem + 3vw, 3.5rem); line-height: 1.08; }
+.eyebrow { display: flex; align-items: center; gap: 8px; margin: 0 0 14px; font-size: 0.875rem; color: var(--muted); }
+.live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--live); flex: none; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 0; }
+
+/* ---- home ---- */
+.home-hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: var(--col-gap); align-items: start;
+  padding: 56px 0 32px; }
+.home-hero-copy { min-width: 0; }
+.hero-h1 { margin: 0 0 18px; max-width: 14em; }
+.hero-lead { max-width: 36em; margin: 0 0 24px; }
+.hero-scope { margin: 16px 0 0; }
+.home-preview { min-width: 0; }
+.preview-label { margin: 0 0 8px; text-transform: uppercase; letter-spacing: .06em; font-size: 0.75rem; }
+.home-preview .specimen { border: 1px solid var(--rule-strong); border-radius: var(--radius-lg); background: var(--raise-1); padding: 20px 22px; box-shadow: var(--shadow-2); }
+.home-preview .sp-title { font-size: 1.375rem; line-height: 1.25; margin: 10px 0 16px; }
+.steps { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.steps li { border-top: 1px solid var(--rule-strong); padding-top: 14px; }
+.steps h3 { font-size: 1.125rem; margin: 6px 0 6px; font-family: var(--font-display); font-weight: 500; }
+.steps p { margin: 0; color: var(--ink-soft); }
+.step-n { color: var(--muted); }
+.kind-cards { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.kind-cards li { display: grid; grid-template-columns: auto 1fr auto; column-gap: 10px; align-items: center; align-content: start;
+  background: var(--raise-1); border: 1px solid var(--rule); border-radius: var(--radius); padding: 16px; }
+.kind-cards em { font-style: normal; color: var(--muted); }
+.kind-cards small { grid-column: 1 / -1; margin-top: 8px; color: var(--ink-soft); font-size: 0.875rem; line-height: 1.45; }
+.final-cta { border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 32px; }
+@media (max-width: 1000px) {
+  .home-hero { grid-template-columns: minmax(0, 1fr); padding-top: 32px; }
+  .steps { grid-template-columns: minmax(0, 1fr); }
+  .kind-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) { .kind-cards { grid-template-columns: minmax(0, 1fr); } }
+/* while a search is showing, the results take the page */
+html[data-searching] .home-hero { grid-template-columns: minmax(0, 1fr); }
+html[data-searching] .home-preview, html[data-searching] .home > section:not(.home-hero) { display: none; }
+.watch-slot { min-height: 5.5rem; }
+.what-it-does { max-width: 46rem; margin: 24px 0 0; color: var(--ink-soft); }
+
+/* IDs, DOIs, dates and counts read in the mono face */
+.qid, .doi, .rec-id, time, .tnum, .mono { font-family: var(--font-mono); }
+.tnum, time { font-size: 0.92em; }
+/* the breadcrumb stays one line (the page title ellipsised), so filling the reserved slot never moves the page */
+.crumbs-global { flex-wrap: nowrap; min-width: 0; }
+.crumbs-global > * { flex: none; }
+.crumbs-global > [aria-current] { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.home .about-card.lib-card { min-height: 17.5rem; }  /* holds the card's height while its summary loads (no layout shift) */

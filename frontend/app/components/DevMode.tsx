@@ -55,7 +55,7 @@ export function DevBanner({ note }: { note: string }) {
   return (
     <div className="dev-banner" role="status">
       <span>{note}</span>
-      <button className="dev-off" onClick={() => setDev(false)}>
+      <button className="btn btn-quiet dev-off" onClick={() => setDev(false)}>
         Turn off
       </button>
     </div>

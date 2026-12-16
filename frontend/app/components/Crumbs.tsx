@@ -32,8 +32,8 @@ export default function Crumbs() {
   const leaf = seg.length > 1 || LEAF[seg[0]] ? (title || LEAF[seg[0]] || label) : null;
   return (
     <div className="crumbs-slot"><nav className="crumbs crumbs-global" aria-label="Breadcrumb">
-      <Link href="/">Home</Link><span aria-hidden="true">›</span>
-      {leaf && leaf !== label ? <><Link href={href}>{label}</Link><span aria-hidden="true">›</span><span aria-current="page">{leaf}</span></>
+      <Link prefetch={false} href="/">Home</Link><span aria-hidden="true">›</span>
+      {leaf && leaf !== label ? <><Link prefetch={false} href={href}>{label}</Link><span aria-hidden="true">›</span><span aria-current="page">{leaf}</span></>
                                : <span aria-current="page">{label}</span>}
     </nav></div>
   );

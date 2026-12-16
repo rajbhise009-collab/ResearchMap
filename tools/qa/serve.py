@@ -4,7 +4,10 @@ cleanUrls): /x -> 308 /x/, /x/ -> x/index.html, unknown -> 404.html with a
 
   .venv/bin/python tools/qa/serve.py [port]
 """
+import gzip
 import http.server
+import mimetypes
+import os
 import json
 import socketserver
 import sys
@@ -41,6 +44,20 @@ class H(http.server.SimpleHTTPRequestHandler):
             self.end_headers()
             return None
         if (fs.is_dir() and (fs / "index.html").exists()) or fs.is_file():
+            # RM_GZIP=1: compress text like Vercel does (Lighthouse gate only)
+            target = fs / "index.html" if fs.is_dir() else fs
+            ctype = mimetypes.guess_type(str(target))[0] or ""
+            if (os.environ.get("RM_GZIP") and "gzip" in self.headers.get("Accept-Encoding", "")
+                    and (ctype.startswith("text/") or ctype in ("application/javascript", "application/json",
+                                                               "image/svg+xml"))):
+                body = gzip.compress(target.read_bytes(), 6)
+                self.send_response(200)
+                self.send_header("Content-Type", ctype + ("; charset=utf-8" if ctype.startswith("text/") else ""))
+                self.send_header("Content-Encoding", "gzip")
+                self.send_header("Content-Length", str(len(body)))
+                self.end_headers()
+                self.wfile.write(body)
+                return None
             return super().send_head()
         body = (OUT / "404.html").read_bytes()
         self.send_response(404)

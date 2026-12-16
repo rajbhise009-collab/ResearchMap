@@ -33,7 +33,7 @@ def tokens() -> dict:
     return dict(re.findall(r"--([a-z-]+):\s*(#[0-9a-fA-F]{3,8})", root))
 
 
-FONTS = FE / "app" / "fonts"
+FONTS = Path(__file__).resolve().parent / 'fonts'   # share-card fonts (not shipped on the site)
 
 
 def _b64(p: Path) -> str:

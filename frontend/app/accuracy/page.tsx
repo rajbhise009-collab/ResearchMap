@@ -14,7 +14,7 @@ export const metadata: Metadata = pageMeta({
 });
 
 const judge = (v: string) => (/^0 of 0$/.test(v) ? "none old enough to judge yet" : v);
-const pct = (x: number | null | undefined) => (x == null ? "not measured" : `${Math.round(x * 100)}%`);
+const pct = (x: number | null | undefined) => (x == null ? "no figure recorded" : `${Math.round(x * 100)}%`);
 
 /** AUC dot plot with 95% intervals; 0.5 is chance. Text table below carries the same numbers. */
 function AucPlot({ rows }: { rows: Array<{ ranking: string; auc: number; ci: [number, number] | null }> }) {
@@ -126,7 +126,7 @@ export default function AccuracyPage() {
           <p>Replayed over the last six weekly runs, before and after the method change of 8 December 2026
             (<Link href="/findings/method-transfer-stability/">the finding</Link>).</p>
           <table className="data-table">
-            <thead><tr><th scope="col"></th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+            <thead><tr><th scope="col"><span className="sr-only">Measure</span></th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
             <tbody>{Object.keys(a.lead_churn.before).map((k) => (
               <tr key={k}><th scope="row">{k}</th><td>{judge(a.lead_churn!.before[k])}</td><td>{judge(a.lead_churn!.after[k])}</td></tr>
             ))}</tbody>

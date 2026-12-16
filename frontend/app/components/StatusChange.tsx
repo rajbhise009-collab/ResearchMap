@@ -20,6 +20,12 @@ export function longDate(iso: string): string {
   return m ? `${Number(m[3])} ${MONTHS[Number(m[2]) - 1]} ${m[1]}` : iso;
 }
 
+/** 2026-12-07 -> 7 Dec 2026 (tight UI: lists, tables, meta lines). */
+export function shortDate(iso: string | null | undefined): string {
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso ?? "");
+  return m ? `${Number(m[3])} ${MONTHS[Number(m[2]) - 1].slice(0, 3)} ${m[1]}` : (iso || "unknown date");
+}
+
 export function statusLine(s: StatusChangeRecord): string {
   return `Status changed on ${longDate(s.date)}: ${s.status}`;
 }

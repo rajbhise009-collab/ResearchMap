@@ -1,77 +1,4 @@
-/* Survey: the redesign layer. Loaded after globals.css and launch.css, so it can restyle what they define.
- * Tokens (both themes) are in globals.css; marks never carry text and never appear without a shape and a word. */
-
-/* ---- buttons: yellow is the one primary action per view, dark is secondary ---- */
-.btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 18px;
-  border-radius: var(--radius); border: 1px solid var(--rule-strong); background: var(--raise-1); color: var(--ink);
-  font-family: var(--font-ui); font-weight: 600; font-size: 0.9375rem; text-decoration: none; cursor: pointer;
-}
-.btn:hover { border-color: var(--ink); text-decoration: none; }
-.btn-primary, .btn[aria-pressed="false"].btn-primary { background: var(--primary); border-color: var(--primary); color: var(--primary-ink); }
-.btn-primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); }
-.btn-primary[aria-pressed="true"] { background: var(--primary); box-shadow: inset 0 0 0 2px var(--primary-ink); }
-.btn-dark { background: var(--ink); border-color: var(--ink); color: var(--paper); }
-.btn-dark:hover { background: var(--ink-soft); border-color: var(--ink-soft); color: var(--paper); }
-.btn-quiet { background: transparent; }
-.chip { display: inline-block; padding: 1px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--ink-soft);
-        font-size: 0.8125rem; font-weight: 600; }
-.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.muted { color: var(--muted); }
-.small { font-size: 0.875rem; }
-.lead { font-size: 1.1875rem; line-height: 1.47; color: var(--ink-soft); }
-.display { font-size: clamp(2.5rem, 1.5rem + 3.6vw, 4.25rem); line-height: 1.03; font-weight: 660; font-stretch: 116%; letter-spacing: -0.028em; }
-
-/* ---- masthead ---- */
-.masthead { background: color-mix(in oklab, var(--paper) 92%, transparent); }
-.masthead-in { gap: var(--s-5); padding: 10px var(--gutter); max-width: 1280px; }
-.wordmark { font-family: var(--font-ui); font-weight: 700; font-stretch: 108%; letter-spacing: -0.01em; font-size: 1.25rem;
-            display: inline-flex; align-items: center; gap: 10px; }
-.wordmark::before { content: ""; width: 28px; height: 28px; background: url("/icon.svg") center / contain no-repeat; }
-.masthead nav a { font-weight: 500; text-decoration: none; color: var(--ink-soft); }
-.masthead nav a.on { color: var(--ink-strong); font-weight: 650; }
-.masthead nav a:hover { color: var(--ink-strong); }
-.kbd-hint { border: 1px solid var(--rule-strong); background: var(--raise-1); border-radius: 12px; min-height: 40px; padding: 0 12px; color: var(--ink); }
-/* on the home page the nav sits over the map room */
-html:not([data-searching]) body:has(.hero-field) .masthead { background: #0D2738; border-bottom-color: transparent; --ink: #EEF4F2; --ink-strong: #fff; --ink-soft: #C9DAE2;
-  --muted: #B4C9D4; --rule-strong: #4A6B80; --raise-1: #12324A; --accent: #FFD23F; --paper: #0D2738; }
-
-/* ---- the hero: a map room ---- */
-.home { overflow-x: clip; }
-.hero-field { position: relative; background: #0D2738; color: var(--ink); isolation: isolate; }
-html[data-searching] .hero-field { background: transparent; }
-.hero-field .hero-copy { position: relative; z-index: 2; max-width: 1280px; margin: 0 auto; padding: 64px var(--gutter) 48px;
-  display: flex; flex-direction: column; min-height: 700px; }
-.hero-copy > * { max-width: 36rem; }
-/* the copy column spans the hero, so it must not swallow clicks meant for the map and the callout beneath it */
-.hero-copy { pointer-events: none; }
-.hero-copy > * { pointer-events: auto; }
-.hero-h1 { margin: 56px 0 24px; color: var(--ink-strong); }
-.hero-lead { margin: 0 0 32px; color: var(--ink-soft); max-width: 31rem; }
-.hero-copy .ask { order: 3; }
-.hero-scope { order: 4; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; margin: 28px 0 0; color: var(--muted); font-size: 0.9375rem; }
-.hero-scope strong { color: var(--ink-strong); }
-.hero-tagline { order: 5; margin: 10px 0 0; color: var(--ink-soft); font-size: 0.9375rem; }
-.hero-tagline span { color: var(--muted); }
-.live-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--bridge); box-shadow: 0 0 0 3px color-mix(in oklab, var(--bridge) 30%, transparent); }
-.hero-pills { order: 6; margin-top: auto; padding-top: 40px; display: flex; flex-wrap: wrap; gap: 4px; max-width: 46rem;
-  border: 1px solid var(--rule); border-radius: 999px; padding: 4px; background: color-mix(in oklab, #0D2738 70%, transparent); align-self: flex-start; }
-.hero-pill { min-height: 40px; padding: 0 16px; border-radius: 999px; color: var(--ink-soft); font-weight: 500; font-size: 0.9375rem; }
-.hero-pill .tnum { color: var(--muted); margin-left: 4px; }
-.hero-pill[aria-pressed="true"] { background: #EEF4F2; color: #0F2C3F; font-weight: 650; }
-.hero-pill[aria-pressed="true"] .tnum { color: #3A5A6D; }
-.hero-pill:hover { color: var(--ink-strong); }
-
-.hero-map { position: absolute; inset: 0 0 auto 0; z-index: 1; height: 100%; max-height: 920px; pointer-events: none; }
-.hero-map > * { pointer-events: auto; }
-.hero-terrain { position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: min(100%, 1440px); aspect-ratio: 1000 / 620; }
-.hero-terrain svg { width: 100%; height: 100%; display: block; }
-.hero-terrain[data-swapped] > svg:first-child { display: none; }
-.hero-terrain[data-swapped] ~ .callout { display: none; }
-.legend { position: absolute; right: max(var(--gutter), calc((100% - 1280px) / 2)); top: 20px; list-style: none; margin: 0; padding: 0;
-  display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 22px; font-size: 0.875rem; color: var(--ink-soft); max-width: 40rem; }
-.legend li { display: inline-flex; align-items: center; gap: 8px; }
-.legend-note { flex-basis: 100%; justify-content: flex-end; color: var(--muted); }
+/* Records, results, terrain view, library map, accuracy and shared page rules (the Survey masthead, hero, buttons and footer-island rules are not here; the pre-Survey look is in globals.css, launch.css, pages.css). */
 
 /* terrain styling (shared by hero, tiles, library page) */
 .terrain { width: 100%; height: auto; display: block; overflow: visible; }
@@ -108,48 +35,6 @@ html[data-searching] .hero-field { background: transparent; }
 }
 .ping { display: none; }
 .terrain.animate .ping { display: block; }
-@media (prefers-reduced-motion: reduce) { .terrain.animate .ping, .terrain .ping { display: none; } }
-/* (root transitions: see the continuity block at the end) */
-.hero-terrain { view-transition-name: terrain; }
-::view-transition-old(terrain), ::view-transition-new(terrain) { animation-duration: 400ms; }
-
-/* the callout: a floating panel pinned to the featured flag */
-.callout { position: absolute; left: var(--cx); top: var(--cy); width: 21.5rem; margin: 18px 0 0 -26px; padding: 18px 20px;
-  background: var(--raise-1); border: 1px solid var(--rule-strong); border-radius: 12px; box-shadow: var(--shadow-3); color: var(--ink); z-index: 3; }
-.callout[data-side="left"] { margin-left: calc(-21.5rem + 26px); }
-.callout-kind { display: flex; align-items: center; gap: 8px; font-weight: 650; margin: 0 0 10px; }
-.callout-q { margin: 0 0 10px; }
-.callout-meta { font-size: 0.875rem; color: var(--ink-soft); margin: 0 0 10px; }
-.dots { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 12px; }
-.dots i { width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--ink-soft); }
-.callout-link { font-weight: 650; color: var(--accent); }
-.callout-note { margin: 10px 0 0; font-size: 0.8125rem; color: var(--muted); }
-
-/* ---- the search box in the hero ---- */
-.ask-box { background: #FBFCFA; color: #0F2C3F; border-radius: 12px; border: 0; box-shadow: var(--shadow-3); min-height: 56px; }
-.ask-box { --muted: #4D6676; --ink: #0F2C3F; --faint: #5A7282; }
-.ask-box input { font-family: var(--font-ui); font-size: 1.0625rem; color: #0F2C3F; background: transparent; }
-.ask-box input::placeholder { color: #5A7282; opacity: 1; }
-.ask-box .ask-icon { color: #4D6676; }
-main:has(> .home) { max-width: none; padding: 0; }
-.ask-btn, .ask-box button[type="submit"] {
-  background: var(--primary); color: var(--primary-ink); border: 0; border-radius: 8px; min-height: 40px; padding: 0 18px; font-family: var(--font-ui);
-  font-weight: 650; font-size: 0.9375rem; }
-.ask-btn:hover { background: var(--primary-hover); }
-.ask-hint { color: var(--muted); font-size: 0.875rem; }
-.ask[data-ready] .ask-hint { display: none; }
-.example-chip { border: 1px solid var(--rule-strong); border-radius: 999px; padding: 7px 14px; min-height: 36px; background: transparent; color: var(--ink-soft);
-                font-family: var(--font-ui); font-size: 0.9375rem; }
-.example-chip:hover { border-color: var(--ink); color: var(--ink-strong); }
-.examples .label { color: var(--muted); }
-
-/* searching: the map room gives way to the results on paper */
-html[data-searching] .hero-field { background: var(--paper); color: var(--ink); }
-html[data-searching] .hero-field .hero-copy { min-height: 0; padding-top: 32px; }
-html[data-searching] .hero-h1, html[data-searching] .hero-lead, html[data-searching] .hero-scope, html[data-searching] .hero-tagline,
-html[data-searching] .hero-pills, html[data-searching] .hero-map { display: none; }
-html[data-searching] .hero-copy > * { max-width: none; }
-
 /* ---- home sections ---- */
 .sec { max-width: 1280px; margin: 0 auto; padding: 120px var(--gutter) 0; }
 .sec:last-child { padding-bottom: 120px; }
@@ -227,10 +112,6 @@ a.tile:hover { border-color: var(--ink-soft); text-decoration: none; }
 .tile-ask .btn { align-self: flex-start; }
 
 .mark-list { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 4px; font-size: 0.9375rem; }
-
-/* ---- footer: a map-room island in both themes ---- */
-.foot { font-family: var(--font-ui); }
-.foot a { text-decoration-color: color-mix(in oklab, currentColor 40%, transparent); }
 
 /* ---- phones ---- */
 @media (max-width: 900px) {
@@ -456,8 +337,8 @@ section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; letter-spac
 .nom-kicker { margin: 0 0 8px; font-weight: 600; color: var(--muted); font-size: 0.9375rem; }
 .res.result { border: 0; background: transparent; box-shadow: none; }
 .res.result:hover, .res.result:focus-within { background: var(--raise-1); box-shadow: var(--shadow-1); }
-.request-link.btn { border-color: var(--ink); color: var(--paper); font-size: 0.9375rem; padding: 0 18px; }
-.request-link.btn:hover { background: var(--ink-soft); color: var(--paper); }
+.request-link.btn { border-color: var(--accent); color: var(--accent); font-size: 0.9375rem; padding: 0 18px; }
+.request-link.btn:hover { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .cite-extra { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
 
 .sec-tight { padding-top: 72px; }

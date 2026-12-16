@@ -27,10 +27,10 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 }
 
 const SECTIONS: Array<[string, string]> = [
-  ["disagreement", "Where papers disagree"],
-  ["unfollowed_future_work", "Questions no later paper in the library took up"],
-  ["unaddressed_limitation", "Problems several teams ran into"],
-  ["method_transfer", "Methods that might transfer"],
+  ["disagreement", "Disagreements"],
+  ["unfollowed_future_work", "Open questions: no later paper in the library took them up"],
+  ["unaddressed_limitation", "Recurring limits: problems several teams ran into"],
+  ["method_transfer", "Methods that might transfer: not yet verified"],
 ];
 
 export default function BriefPage({ params }: { params: { slug: string } }) {

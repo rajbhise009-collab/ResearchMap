@@ -6,6 +6,7 @@ import { useLibraryData, type InitialLibraryData } from "../components/useLibrar
 import { doiUrl, bareDoi } from "../../lib/doi";
 import { useState } from "react";
 import { LoadingCards, LoadError } from "../components/States";
+import { Select } from "../components/Controls";
 
 type PapersFile = { total: number; items: PaperSummary[] };
 
@@ -53,11 +54,11 @@ export default function PapersPageClient({ lang, initial }: {
           <div className="filters">
             <label>
               what we had
-              <select value={source} onChange={(e) => setSource(e.target.value)}>
+              <Select value={source} onChange={(e) => setSource(e.target.value)}>
                 <option value="all">everything</option>
                 <option value="full">{lang.full_text.label}</option>
                 <option value="abstract">{lang.abstract_only.label}</option>
-              </select>
+              </Select>
             </label>
             <span className="count">{shown.length} of {papers.length}</span>
           </div>

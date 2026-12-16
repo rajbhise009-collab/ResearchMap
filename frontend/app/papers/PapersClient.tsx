@@ -4,6 +4,7 @@ import Link from "next/link";
 import type { PaperDoc, LanguagePack } from "../../lib/types";
 import { Tag } from "../components/plain";
 import { DevKV } from "../components/DevMode";
+import { Select } from "../components/Controls";
 
 export default function PapersClient({ papers, lang }: {
   papers: PaperDoc[];
@@ -19,11 +20,11 @@ export default function PapersClient({ papers, lang }: {
       <div className="filters">
         <label>
           what we had
-          <select value={source} onChange={(e) => setSource(e.target.value)}>
+          <Select value={source} onChange={(e) => setSource(e.target.value)}>
             <option value="all">everything</option>
             <option value="full">{lang.full_text.label}</option>
             <option value="abstract">{lang.abstract_only.label}</option>
-          </select>
+          </Select>
         </label>
         <span className="count">{shown.length} of {papers.length}</span>
       </div>

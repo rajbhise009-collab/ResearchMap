@@ -4,6 +4,7 @@ import { getSiteFacts } from "../../lib/data";
 import { pageMeta } from "../../lib/meta";
 import { site, NON_AFFILIATION } from "../../lib/site";
 import DocLayout from "../components/DocLayout";
+import { shortDate } from "../components/StatusChange";
 
 // The meta description (search snippet) carries the non-affiliation notice;
 // the Open Graph and Twitter descriptions are left as they were.
@@ -46,7 +47,7 @@ export default function About() {
           otherwise the abstract) and writes down, in a fixed format, what the paper claims,
           the limits it admits and what it says should be studied next. It does not rank or
           judge anything.</li>
-        <li>Plain code compares those notes across papers to find unfollowed questions and
+        <li>Plain code compares those notes across papers to find open questions and
           recurring limits. For possible disagreements, code picks pairs of similar claims and
           a language model is asked, one pair at a time, whether the two conflict.</li>
         <li>Code orders the results by fixed rules written as ordinary code,
@@ -64,7 +65,7 @@ export default function About() {
               <td><Link href={`/?lib=${encodeURIComponent(l.slug)}`}>{l.name}</Link></td>
               <td>{l.blurb}</td>
               <td>{l.papers}</td>
-              <td>{l.built ?? "Date not recorded"}</td>
+              <td>{l.built ? shortDate(l.built) : "Date not recorded"}</td>
             </tr>
           ))}
         </tbody>
