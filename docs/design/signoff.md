@@ -1,7 +1,10 @@
 # Frontend sign-off — 2026-12-16
 
-Base design: the pre-Survey look (`dbfaa8c`) with every later feature kept. Merged in batches; each batch passed the
-gate below on the exact tree before it was merged, and was live-checked after.
+Base design: the pre-Survey look (`dbfaa8c`) with every later feature kept. Merged in four pull requests (#50 batch 1
+and #51 batch 2 carry the changes; #52 is this document; the final one is a one-line matrix fix). Batch 1 and batch 2
+passed the gate before merging (batch 2's last commit, a palette keystroke fix, got only tests, smoke, privacy and
+click-through before merge). The final tree was then put through the whole gate below again; the numbers here are
+from that run. Each merge was live-checked after.
 
 ## Screen inventory (33 templates, each checked at 390 and 1440 px, light and dark)
 
@@ -26,7 +29,7 @@ listed) · Paper · Retracted paper · Finding · Accuracy · Briefs · Brief ·
 | Smoke | 41 of 41 |
 | Click-through (every button and link on each template once) | 1440: 172 buttons, 885 links, 0 failures; 390: 205 buttons, 883 links, 0 failures |
 | Live check after each merge | 14 of 14 |
-| Responsive layouts | 1440, 1024, 768, 390 |
+| Responsive widths | 390 and 1440: full audit, click-through, axe, Lighthouse (390). 1024 and 768: a lighter pass on 7 templates (home, library, papers, matrix, questions, paper, about): no horizontal overflow, desktop header without menu button, no console errors; home and matrix viewed. That pass found the matrix page 6000 px wide (hidden cell words escaping the scroller); fixed. axe and click-through were not run at 1024 or 768. |
 
 The audit lists four "issues": all are the 404 template, whose only finding is the browser logging its own 404 status.
 
@@ -36,26 +39,40 @@ The audit lists four "issues": all are the 404 template, whose only finding is t
 which is slower than Vercel; the like-for-like comparison is main built and served the same way ("main, local").
 Gate per template: not heavier and not slower than its baseline, JS ceiling 160 KB, CLS gate 0.1.
 
-| template | LCP live (s) | LCP main, local (s) | LCP now, local (s) | JS live (KB) | JS now (KB) | CLS live | CLS now |
-|---|---|---|---|---|---|---|---|
-| home | 3.93 | 3.30 | 2.71 | 155.1 | 142.5 | 0 | 0.067 |
-| library | 3.79 | 3.15 | 2.60 | 158.9 | 150.7 | 0 | 0 |
-| gaps | 3.33 | 3.92 | 3.16 | 167.8 | 147.2 | 0 | 0 |
-| papers | 2.39 | 3.31 | 2.86 | 163.8 | 144.0 | 0 | 0 |
-| about | 3.09 | 2.70 | 2.26 | 148.3 | 109.8 | 0 | 0 |
-| method | 2.91 | 2.85 | 2.40 | 148.5 | 110.4 | 0 | 0 |
-| library-page | 4.72 | 3.15 | 2.86 | 155.5 | 144.6 | 0 | 0 |
-| paper | 3.76 | 3.00 | 2.75 | 162.9 | 144.0 | 0 | 0.041 |
-| finding | 3.36 | 2.85 | 2.56 | 152.2 | 138.5 | 0 | 0.013 |
-| questions | 3.25 | 3.15 | 2.71 | 156.2 | 138.2 | 0 | 0 |
-| accuracy | 3.03 | 2.85 | 2.40 | 149.0 | 109.1 | 0 | 0 |
-| briefs | 3.24 | 2.70 | 2.25 | 151.2 | 111.4 | 0 | 0 |
-| matrix | 3.48 | 3.77 | 2.45 | 163.4 | 153.4 | 0 | 0.024 |
-| record (open question) | 3.31 | 3.00 | 2.71 | 158.4 | 148.1 | 0 | 0 |
-| record (disagreement) | 3.18 | 3.00 | 2.71 | 158.5 | 148.1 | 0 | 0 |
+| template | LCP live (s) | LCP main, local (s) | LCP now, local (s) | JS live (KB) | JS now (KB) | CLS live | CLS now | Perf now | A11y now |
+|---|---|---|---|---|---|---|---|---|---|
+| home | 3.93 | 3.30 | 2.71 | 155.1 | 142.6 | 0 | 0.067 | 95 | 100 |
+| library | 3.79 | 3.15 | 2.71 | 158.9 | 150.8 | 0 | 0 | 96 | 100 |
+| gaps | 3.33 | 3.92 | 3.16 | 167.8 | 147.4 | 0 | 0 | 93 | 100 |
+| papers | 2.39 | 3.31 | 2.91 | 163.8 | 144.1 | 0 | 0 | 93 | 100 |
+| about | 3.09 | 2.70 | 2.25 | 148.3 | 109.9 | 0 | 0 | 98 | 100 |
+| method | 2.91 | 2.85 | 2.40 | 148.5 | 110.5 | 0 | 0 | 97 | 100 |
+| library-page | 4.72 | 3.15 | 2.86 | 155.5 | 144.7 | 0 | 0 | 94 | 100 |
+| paper | 3.76 | 3.00 | 2.76 | 162.9 | 144.1 | 0 | 0.041 | 94 | 100 |
+| finding | 3.36 | 2.85 | 2.56 | 152.2 | 138.6 | 0 | 0.013 | 95 | 100 |
+| questions | 3.25 | 3.15 | 2.71 | 156.2 | 138.3 | 0 | 0 | 95 | 100 |
+| accuracy | 3.03 | 2.85 | 2.40 | 149.0 | 109.2 | 0 | 0 | 97 | 100 |
+| briefs | 3.24 | 2.70 | 2.25 | 151.2 | 111.5 | 0 | 0 | 98 | 100 |
+| matrix | 3.48 | 3.77 | 2.41 | 163.4 | 153.5 | 0 | 0.024 | 97 | 100 |
+| record (open question) | 3.31 | 3.00 | 2.71 | 158.4 | 148.2 | 0 | 0 | 95 | 100 |
+| record (disagreement) | 3.18 | 3.00 | 2.71 | 158.5 | 148.2 | 0 | 0 | 95 | 100 |
 
 Every template is lighter than live and faster than main served the same way; all are under the 160 KB ceiling and
-the 0.1 CLS gate. Accessibility 100 on all 15; performance 93–98.
+the 0.1 CLS gate. Accessibility 100 on all 15; performance 93–98. The table is from the final merged tree.
+
+## Not built yet (from the build list)
+
+- **Search and the papers list.** Search results (home box and Quick search) show groups of matches with status (shape
+  plus word), paper count, a one-line reason and a link, filter pills for the kind of match, a copy-link button and a
+  map of where matches sit; the search text is never in the URL. Not built: authors, source, excerpt and DOI on result
+  rows; filters and sort kept in the URL; sort and title search on `/papers/`, which has only a "what we had" filter
+  (full text or abstract only) held in the page, not the URL. Loading and error states exist on the papers list; a
+  no-results state was not re-checked here.
+- **Remaining-pages polish** beyond the templates changed in batches 1 and 2 (records, paper, matrix, home, header,
+  footer, shared components) was not done page by page.
+- **Titles.** The facts pass found the title "The library — ResearchMap" on more than one template, and
+  data-derived result-page and paper titles longer than 75 characters. Not fixed.
+- **Structured data (JSON-LD)**: see below.
 
 ## Known limitations (stated, not hidden)
 
@@ -67,8 +84,6 @@ the 0.1 CLS gate. Accessibility 100 on all 15; performance 93–98.
 - **Vercel preview deployments are behind login**, so they cannot be measured; all numbers are from a local server
   serving the built export. Local gzip is slower than Vercel's brotli, so absolute numbers are pessimistic;
   comparisons are like-for-like.
-- **Search results** show title, year, source, excerpt, DOI and full-text status where the data has them; author names
-  are not in the data for every paper, so they are not shown for those.
 - **Evidence matrix cells** show the study count per finding and the mark with its word. Full-text coverage per cell is
   not part of the matrix data yet, and the page says so.
 - **Structured data (JSON-LD)** is not shipped. It needs one inline `<script type="application/ld+json">`, and
