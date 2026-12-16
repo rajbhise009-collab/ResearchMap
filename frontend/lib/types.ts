@@ -254,6 +254,7 @@ export interface PaperDoc {
   abstract_only: boolean;
   domain_centrality: string;
   input_source: string;
+  doi?: string | null; venue?: string | null;   // where the library's paper list has them
   dev: Record<string, unknown>;
 }
 

@@ -18,7 +18,8 @@ export function pageMeta({ title, description, path, librarySlug, fullTitle = fa
   /** true when `title` already contains the site name */
   fullTitle?: boolean;
 }): Metadata {
-  const t = fullTitle ? title : `${title} — ${site.siteName}`;
+  // A search-result title is about 70 characters wide: clip the page's own words so the whole title fits.
+  const t = fullTitle ? clipTitle(title, 70) : `${clipTitle(title, 70 - site.siteName.length - 3)} — ${site.siteName}`;
   const url = absUrl(path);
   const image = imagePath ? absUrl(imagePath) : ogImageFor(librarySlug);
   return {
@@ -42,4 +43,13 @@ export function clip(s: string, n = 158): string {
   const head = t.slice(0, n - 1).replace(/\s+\S*$/, "").replace(/[\s,;:(–—-]+$/, "");
   const open = (head.match(/\(/g) || []).length - (head.match(/\)/g) || []).length;
   return head + "…" + (open > 0 ? ")".repeat(open) : "");
+}
+
+/** A title clipped to `n`: on a word boundary, unless that would leave fewer than 40 characters of the page's own
+ *  words (a long first word), in which case it is cut at the limit, so the title still begins with the headline. */
+export function clipTitle(s: string, n: number): string {
+  const t = clip(s, n);
+  const plain = s.replace(/\s+/g, " ").trim();
+  if (t.length >= Math.min(40, plain.length)) return t;
+  return plain.slice(0, n - 1).trimEnd() + "…";
 }

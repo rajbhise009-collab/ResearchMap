@@ -4,9 +4,9 @@ import type { LanguagePack, PaperSummary } from "../../lib/types";
 import { DevKV } from "../components/DevMode";
 import { useLibraryData, type InitialLibraryData } from "../components/useLibraryData";
 import { doiUrl, bareDoi } from "../../lib/doi";
-import { useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { LoadingCards, LoadError } from "../components/States";
-import { Select } from "../components/Controls";
+import { Select, TextInput } from "../components/Controls";
 
 type PapersFile = { total: number; items: PaperSummary[] };
 
@@ -17,13 +17,39 @@ export default function PapersPageClient({ lang, initial }: {
   lang: LanguagePack; initial?: InitialLibraryData<PapersFile> | null;
 }) {
   const res = useLibraryData<PapersFile>("papers.json", undefined, initial);
+  // What we had (src) and the order (sort) are kept in the address (?src=full&sort=year-new), so a copied link shows
+  // the same list. The words typed into "Find a title" are not: they stay in the page.
   const [source, setSource] = useState("all");
+  const [sort, setSort] = useState("listed");
+  const [find, setFind] = useState("");
+  const [limit, setLimit] = useState(Infinity);          // the page is complete without JavaScript; long lists are cut after load
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    const s = q.get("src"), o = q.get("sort");
+    if (s === "full" || s === "abstract") setSource(s);
+    if (o && ["title", "year-new", "year-old", "full-first"].includes(o)) setSort(o);
+    setLimit(60);
+  }, []);
+  const remember = (key: string, value: string, dflt: string) => {
+    try {
+      const u = new URL(window.location.href);
+      if (value === dflt) u.searchParams.delete(key); else u.searchParams.set(key, value);
+      window.history.replaceState(window.history.state, "", u.pathname + u.search + u.hash);
+    } catch { /* sandboxed */ }
+  };
 
   const papers = res.state === "ready" ? res.data.items : [];
-  const shown = papers.filter(
-    (p) => source === "all" ||
-      (source === "full" ? !p.abstract_only : p.abstract_only)
-  );
+  const shown = useMemo(() => {
+    const f = find.trim().toLowerCase();
+    const out = papers.filter((p) =>
+      (source === "all" || (source === "full" ? !p.abstract_only : p.abstract_only)) &&
+      (!f || (p.title ?? "").toLowerCase().includes(f)));
+    if (sort === "title") out.sort((a, b) => (a.title ?? "").localeCompare(b.title ?? ""));
+    else if (sort === "year-new") out.sort((a, b) => (b.year ?? 0) - (a.year ?? 0));
+    else if (sort === "year-old") out.sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999));
+    else if (sort === "full-first") out.sort((a, b) => Number(a.abstract_only) - Number(b.abstract_only));
+    return out;
+  }, [papers, source, sort, find]);
   const abstractOnly = papers.filter((p) => p.abstract_only).length;
   const libName = res.state === "ready" ? res.library.name : "this library";
   const librarySlug = res.state === "ready" ? res.library.slug : null;
@@ -54,17 +80,32 @@ export default function PapersPageClient({ lang, initial }: {
           <div className="filters">
             <label>
               what we had
-              <Select value={source} onChange={(e) => setSource(e.target.value)}>
+              <Select value={source} onChange={(e) => { setSource(e.target.value); remember("src", e.target.value, "all"); }}>
                 <option value="all">everything</option>
                 <option value="full">{lang.full_text.label}</option>
                 <option value="abstract">{lang.abstract_only.label}</option>
               </Select>
             </label>
+            <label>
+              sort
+              <Select value={sort} onChange={(e) => { setSort(e.target.value); remember("sort", e.target.value, "listed"); }}>
+                <option value="listed">as listed</option>
+                <option value="title">title, A to Z</option>
+                <option value="year-new">year, newest first</option>
+                <option value="year-old">year, oldest first</option>
+                <option value="full-first">full text first</option>
+              </Select>
+            </label>
+            <label>
+              find a title
+              <TextInput value={find} onChange={(e) => setFind(e.target.value)} placeholder="Words in a title" />
+            </label>
             <span className="count">{shown.length} of {papers.length}</span>
           </div>
           </aside>
           <div className="page-main">
-          {shown.map((p) => (
+          {shown.length === 0 && <p role="status" className="muted">No paper in this list matches. Clear the filter or the words above.</p>}
+          {shown.slice(0, limit).map((p) => (
             <div className="paper-line" key={p.wid}>
               <span className="t">
                 <Link href={`/paper/${p.wid}/${suffix}`}>{p.title}</Link>
@@ -80,6 +121,9 @@ export default function PapersPageClient({ lang, initial }: {
               <DevKV title="" data={p as any} />
             </div>
           ))}
+          {shown.length > limit && (
+            <p><button type="button" className="cta" onClick={() => setLimit((n) => n + 60)}>Show {Math.min(60, shown.length - limit)} more ({shown.length - limit} left)</button></p>
+          )}
           </div>
         </div>
       )}

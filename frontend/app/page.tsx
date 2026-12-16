@@ -65,7 +65,7 @@ export default function Landing() {
           <Ask lang={lang} gaps={[]} papers={[]} hero />
           <LibraryCard facts={facts} />
           <p className="cta-row">
-            <Link className="btn btn-primary" href="/library/">Explore the libraries</Link>
+            <Link className="btn btn-primary" href="/library/" prefetch>Explore the libraries</Link>
             <a className="btn btn-quiet" href="#how-it-works">See how it works</a>
           </p>
           <p className="hero-scope small muted">Redrawn weekly, last on {longDate(lastRun)}. Open means no later paper in the library followed it up.</p>

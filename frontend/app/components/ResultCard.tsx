@@ -3,6 +3,7 @@
 // headline says what it is, one paragraph says why it surfaced, the
 // caveats are always visible, and the evidence is one click away.
 
+import { doiUrl, bareDoi } from "../../lib/doi";
 import Link from "next/link";
 import type { GapDoc, PaperDoc } from "../../lib/types";
 import { Strength, Caveats, Tag } from "./plain";
@@ -76,10 +77,16 @@ export function PaperResult({ paper, fidelityLabel, fidelityNote }: {
       <div className="result-head">
         <span>Paper</span>
         {paper.year && (<><span className="sep" aria-hidden>·</span><span>{paper.year}</span></>)}
-        {paper.abstract_only && (
-          <Tag warn title={fidelityNote}>{fidelityLabel}</Tag>
-        )}
+        {paper.venue && (<><span className="sep" aria-hidden>·</span><span>{paper.venue}</span></>)}
+        {paper.abstract_only
+          ? <Tag warn title={fidelityNote}>{fidelityLabel}</Tag>
+          : <span className="chip chip-fid">Full text read</span>}
       </div>
+      {doiUrl(paper.doi) && (
+        <p className="small muted paper-doi">
+          <a href={doiUrl(paper.doi) ?? undefined} target="_blank" rel="noopener noreferrer">doi:{bareDoi(paper.doi)}</a>
+        </p>
+      )}
       <DevKV title="Raw values" data={paper.dev} />
     </article>
   );
