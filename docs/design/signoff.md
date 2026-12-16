@@ -1,7 +1,7 @@
 # Frontend sign-off — 2026-12-16
 
-Base design: the pre-Survey look (`dbfaa8c`) with every later feature kept. Merged in four pull requests (#50 batch 1
-and #51 batch 2 carry the changes; #52 is this document; the final one is a one-line matrix fix). Batch 1 and batch 2
+Base design: the pre-Survey look (`dbfaa8c`) with every later feature kept. Merged in four pull requests (batch 1; batch 2, #51;
+batch 3, #52, the first version of this document; batch 4, a one-line matrix fix plus this revision). Batch 1 and batch 2
 passed the gate before merging (batch 2's last commit, a palette keystroke fix, got only tests, smoke, privacy and
 click-through before merge). The final tree was then put through the whole gate below again; the numbers here are
 from that run. Each merge was live-checked after.
