@@ -1,23 +1,23 @@
-// The two voices, self-hosted (no request leaves for a third party): Archivo
-// (variable weight and width) speaks for ResearchMap, STIX Two Text speaks for
-// what the papers say. Latin subsets only; both licences are in ./fonts.
+// Two self-hosted faces (no request leaves for a third party), latin subsets, licences in ./fonts:
+//   Newsreader     headings (the page's voice)           not preloaded: a preload competes with the page's own JavaScript on a slow connection (papers LCP +0.35 s); it loads as soon as the CSS asks for it
+//   JetBrains Mono IDs, DOIs, dates, counts, provenance  not preloaded: it is small text, swapped in
+// The body face stays the system serif stack (--font-serif in globals.css). Choices: docs/decisions.md.
 import localFont from "next/font/local";
 
-export const archivo = localFont({
-  src: "./fonts/Archivo-latin-variable.woff2",
-  variable: "--rm-archivo",
+export const newsreader = localFont({
+  src: [{ path: "./fonts/Newsreader-latin-variable.woff2", weight: "200 800", style: "normal" }],
+  variable: "--rm-display",
   display: "swap",
-  weight: "100 900",
-  declarations: [{ prop: "font-stretch", value: "62% 125%" }],
-  fallback: ["system-ui", "sans-serif"],
+  preload: false,
+  fallback: ["Charter", "Iowan Old Style", "Georgia", "serif"],
+  adjustFontFallback: "Times New Roman",
 });
 
-export const stix = localFont({
-  src: [
-    { path: "./fonts/StixTwoText-latin-400.woff2", weight: "400", style: "normal" },
-    { path: "./fonts/StixTwoText-latin-400-italic.woff2", weight: "400", style: "italic" },
-  ],
-  variable: "--rm-stix",
+export const jetbrainsMono = localFont({
+  src: "./fonts/JetBrainsMono-latin-variable.woff2",
+  variable: "--rm-mono",
+  weight: "100 800",
   display: "swap",
-  fallback: ["Georgia", "serif"],
+  preload: false,
+  fallback: ["ui-monospace", "SF Mono", "Menlo", "Consolas", "monospace"],
 });

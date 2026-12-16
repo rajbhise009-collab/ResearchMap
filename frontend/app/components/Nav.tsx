@@ -31,11 +31,11 @@ export default function Nav() {
     document.documentElement.setAttribute("data-nav", "");
   }, [path]);
   return (
-    <nav aria-label="Main" ref={navRef}>
+    <nav id="site-nav" aria-label="Main" ref={navRef}>
       {LINKS.map(([href, label, also]) => {
         const on = path.startsWith(href) || also.some((a) => path.startsWith(a));
         return (
-        <Link key={href} href={href}
+        <Link prefetch={false} key={href} href={href}
           aria-current={path.startsWith(href) ? "page" : undefined}
           className={on ? "on" : undefined}
           // A mouse or touch click (detail > 0) gives up focus after it

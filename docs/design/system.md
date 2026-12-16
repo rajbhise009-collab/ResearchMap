@@ -1,0 +1,56 @@
+# ResearchMap design system (frontend rebuild, December 2026)
+
+The look is the pre-Survey design (commit `dbfaa8c`): warm paper, one deep-teal accent, serif headings, text first.
+Everything added since (question records, "Not yet checked", opt-in search links, share cards, "not on the map yet",
+command palette, browser-only Watch, footer library notes) is kept. The terrain map is an optional view
+(search results and library pages), not the home page.
+
+## Colour: named tokens only
+All colours are custom properties in `frontend/app/globals.css`. A component, page or sheet never holds a hex value.
+Re-theming (for example the plan's cobalt palette) is a change to those values only.
+
+| Token group | Names | Use |
+|---|---|---|
+| Surfaces | `--paper` `--raise-1` `--raise-2` `--band` | page, cards and the search sheet, dialogs, footer band |
+| Text | `--ink-strong` `--ink` `--ink-soft` `--muted` `--faint` | headings, body, secondary, meta, placeholder |
+| Lines | `--rule` `--rule-strong` `--rule-ui` | dividers, stronger dividers, the 3:1 hairline round a control |
+| Interactive | `--accent` `--accent-hover` `--accent-soft` `--accent-ink` (aliases `--primary*`) | links, primary buttons, focus ring |
+| Caveat | `--note` `--note-bg` `--note-rule` `--note-ink` | the caveat strip under a result |
+| Marks | `--flag` (open question) `--fault` / `--fault-text` (disagreement) `--ridge` (recurring limit) `--bridge` (method transfer) | glyph fills only |
+| Controls | `--ctl-*`, `--query-*` | derived from the above in `globals.css`, read by `components/controls.css` |
+
+Dark values live in one block, repeated for `prefers-color-scheme: dark` and for an explicit `data-theme="dark"`.
+
+## Status is a shape plus a word
+`components/Glyph.tsx` draws the shape (circle open question, diamond disagreement, dashed circle "Not yet checked",
+triangle recurring limit, two dots and an arc method that might transfer). The word always sits beside it
+(`lib/status.ts`). Colour only tints the shape. Nothing important is carried by colour alone.
+
+## Type
+| Role | Face | Where |
+|---|---|---|
+| Headings | Newsreader (self-hosted, variable) | `--font-display`: h1, h2, record titles, section headings |
+| Body | system serif stack (Charter / Iowan / Georgia) | `--font-serif` |
+| Interface | system sans stack | `--font-sans` / `--font-ui`: nav, buttons, labels |
+| IDs, DOIs, dates, counts | JetBrains Mono (self-hosted, variable) | `--font-mono`: `.mono`, `.qid`, `time`, `.tnum` |
+Scale: `--step--2` … `--step-6`, ratio 1.2. At most one font file is preloaded (Newsreader).
+
+## Components (one definition each)
+- Controls (`components/controls.css`, `Controls.tsx`): buttons `.btn` (`-primary`, `-dark`, `-quiet`), search field,
+  select, pills, chips. 44 px targets, 16 px field text, one focus ring (`--focus`).
+- Status (`Glyph`, `StatusLine`, `StatusChange`), caveat strip (`.caveat`), cards (`.specimen`, `.highlight-card`, `.tile`),
+  tables (`.cmp`, matrix), tabs and the map/list switch, dialog (command palette), toast (`Toaster`), skeletons and
+  empty/error states (`States.tsx`, `states.css`).
+- Shared page sheet: `components/ui.css` (type, home, steps, kind cards). Record, results, library map and accuracy
+  rules: `records.css`. Old per-page sheets: `launch.css`, `pages.css`, `palette.css`.
+
+## Performance and accessibility gate (restated 2026-12-16)
+Run by `tools/qa/lh_gate.py` (mobile, simulated slow 4G, text compressed like Vercel):
+
+| Metric | Gate | Target |
+|---|---|---|
+| Initial-load JS, gzipped | no heavier than the live baseline (5 % noise), ceiling 160 KB | 120 KB |
+| LCP, median of 3 | no slower than the live baseline (5 % noise) | 2.5 s |
+| CLS | below 0.1 | 0.05 |
+axe: zero violations on every template at 390 and 1440 px, light and dark (`tools/qa/design_audit.py`).
+Live baseline: `~/ResearchMap-private/signoff/lighthouse-live-baseline.json` (private, not in the repo).

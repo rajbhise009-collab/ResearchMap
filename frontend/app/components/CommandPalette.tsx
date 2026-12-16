@@ -7,6 +7,8 @@
 // One index, one search function, one gate — the palette can't disagree
 // with the landing page because they call the same code.
 
+import { KINDS, KIND_OF_LANG } from "../../lib/kinds";
+import { SEARCH_LABEL, SEARCH_PRIVACY } from "../../lib/searchCopy";
 import {
   useCallback, useEffect, useMemo, useRef, useState,
 } from "react";
@@ -228,7 +230,7 @@ function CommandPalette({ lang, gaps, papers }: {
             ? g.consumer.headline
             : (g?.consumer.headline ?? h.title),
           full: g?.consumer.headline_full,
-          kind: g?.consumer.kind ?? (h.kind || "A result"),
+          kind: g?.consumer.kind_id && KIND_OF_LANG[g.consumer.kind_id] ? KINDS[KIND_OF_LANG[g.consumer.kind_id]].one : (g?.consumer.kind ?? (h.kind || "A result")),
           strength: g?.consumer.strength ?? (h.strength || "Unverified lead"),
         });
       } else {
@@ -303,20 +305,20 @@ function CommandPalette({ lang, gaps, papers }: {
       onClick={(e) => { if (e.target === e.currentTarget) setOpen(false); }}
     >
       <div className="cmdk" onKeyDown={onKeyDown}>
-        <div className="cmdk-head">
+        <div className="cmdk-head ctl-search ctl-search-flat">
           <svg className="cmdk-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
                stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden>
             <circle cx="11" cy="11" r="7" /><line x1="16.4" y1="16.4" x2="21" y2="21" />
           </svg>
           <input
             ref={inputRef}
-            className="cmdk-input"
+            className="cmdk-input ctl-bare"
             placeholder={lang.search.placeholder}
             value={q}
             onChange={(e) => setQ(cleanQuery(e.target.value))}
             maxLength={MAX_QUERY}
             dir="auto"
-            aria-label={lang.search.placeholder}
+            aria-label={SEARCH_LABEL}
             role="combobox"
             aria-expanded={items.length > 0}
             aria-controls="cmdk-list"
@@ -339,7 +341,7 @@ function CommandPalette({ lang, gaps, papers }: {
             <div className="cmdk-empty" role="presentation">{lang.search.searching}</div>
           )}
           {[
-            { label: "Gaps", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind !== "Paper" && x.it.kind !== "Action") },
+            { label: "Questions", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind !== "Paper" && x.it.kind !== "Action") },
             { label: "Papers", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind === "Paper") },
             { label: "Actions", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind === "Action") },
           ].filter((g) => g.rows.length > 0).map((g) => (
@@ -389,7 +391,7 @@ function CommandPalette({ lang, gaps, papers }: {
           <span><kbd>↑</kbd><kbd>↓</kbd> move</span>
           <span><kbd>↵</kbd> open</span>
           <span><kbd>esc</kbd> close</span>
-          <span className="cmdk-priv">Runs in your browser. Nothing is sent.</span>
+          <span className="cmdk-priv">{SEARCH_PRIVACY}</span>
         </div>
       </div>
     </div>

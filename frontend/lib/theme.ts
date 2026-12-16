@@ -7,6 +7,7 @@ export type ThemeChoice = "light" | "dark" | "system";
 
 /** Inline script, runs in <head> before first paint. ?theme= still wins (QA and screenshots). */
 export const THEME_BOOT =
+  `document.documentElement.setAttribute('data-js','');` +
   `try{var q=new URLSearchParams(location.search).get('theme');` +
   `var t=(q==='light'||q==='dark')?q:localStorage.getItem('${THEME_KEY}');` +
   `if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}` +

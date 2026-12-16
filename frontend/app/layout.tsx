@@ -1,6 +1,8 @@
 import "./globals.css";
 import "./components/launch.css";
-import "./survey.css";
+import "./records.css";
+import "./components/ui.css";
+import "./components/controls.css";   // the one place controls are styled (after the rest, so nothing restyles a control)
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { site, SITE_URL, IS_PRODUCTION, NON_AFFILIATION } from "../lib/site";
@@ -13,13 +15,13 @@ import { PaletteHint } from "./components/PaletteHint";
 import OptionalAnalytics from "./components/OptionalAnalytics";
 import FooterLibs from "./components/FooterLibs";
 import FooterScope from "./components/FooterScope";
-import ThemeSwitch from "./components/ThemeSwitch";
+import MenuButton from "./components/MenuButton";
 import Toaster from "./components/Toaster";
 import Crumbs from "./components/Crumbs";
 import NextSteps from "./components/NextSteps";
 import ClientNav from "./components/ClientNav";
-import { archivo, stix } from "./fonts";
 import { THEME_BOOT } from "../lib/theme";
+import { newsreader, jetbrainsMono } from "./fonts";
 
 const lang = getLanguage();
 
@@ -45,8 +47,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#EDF1EE" },
-    { media: "(prefers-color-scheme: dark)", color: "#0D2738" },
+    { media: "(prefers-color-scheme: light)", color: "#F7F5EF" },
+    { media: "(prefers-color-scheme: dark)", color: "#0F0F0B" },
   ],
 };
 
@@ -83,7 +85,7 @@ function splitSupport(note: string): { rest: string; support: string } {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${archivo.variable} ${stix.variable}`}>
+    <html lang="en" className={`${newsreader.variable} ${jetbrainsMono.variable}`}>
       <head>
         <link rel="icon" type="image/svg+xml" href={`${BASE}/favicon.svg`} />
         <link rel="icon" type="image/png" sizes="32x32" href={`${BASE}/favicon-32.png`} />
@@ -98,10 +100,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#main" className="skip">Skip to content</a>
         <noscript>
           <div className="noscript">
-            <strong>This site needs JavaScript.</strong> Search, results and paper pages
-            are loaded in your browser. Please turn JavaScript on, or use a browser that
-            supports it. Searches and exports stay in your browser. Only anonymous page
-            views are counted; there are no cookies or accounts.
+            <strong>This site needs JavaScript for search.</strong> Libraries, question records and paper
+            pages read without it. Searches and exports stay in your browser. Only anonymous page
+            views are counted; there are no cookies or accounts. <a href="/privacy/">Privacy</a>.
           </div>
         </noscript>
         <div className="shell">
@@ -122,7 +123,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <Nav />
                 <span className="grow" />
                 <PaletteHint />
-                <ThemeSwitch />
+                <MenuButton />
               </div>
             </header>
 
@@ -148,7 +149,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   </div>
                   <nav className="foot-links" aria-label="About this site">
                     {TRUST_LINKS.map(([href, label]) => (
-                      <Link key={href} href={href}>{label}</Link>
+                      <Link prefetch={false} key={href} href={href}>{label}</Link>
                     ))}
                   </nav>
                 </div>
@@ -178,7 +179,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <p className="foot-legal">
                   &copy; {site.copyrightYear} {site.copyrightOwner}. Code and original text: all rights
                   reserved. Paper metadata and abstracts belong to their sources.{" "}
-                  <Link href="/terms/">Terms</Link>
+                  <Link prefetch={false} href="/terms/">Terms</Link>
                 </p>
                 <p className="foot-disclaimer">{NON_AFFILIATION}</p>
               </div>

@@ -27,7 +27,7 @@ export default function FooterLibs({ label, intro, items }: { label: string; int
         <ul className="foot-sources-list foot-libs-compact">
           {items.map((lib) => (
             <li key={lib.slug}>
-              <Link href={`/library/${lib.slug}/`}>{lib.name}</Link> <span className="foot-sources-note">({lib.n_papers} papers)</span>
+              <Link prefetch={false} href={`/library/${lib.slug}/`}>{lib.name}</Link> <span className="foot-sources-note">({lib.n_papers} papers)</span>
             </li>
           ))}
         </ul>
@@ -41,7 +41,7 @@ export default function FooterLibs({ label, intro, items }: { label: string; int
       <ul className="foot-sources-list foot-libs">
         {items.map((lib) => (
           <li key={lib.slug}>
-            <strong><Link href={`/library/${lib.slug}/`}>{lib.name}</Link></strong>{" "}
+            <strong><Link prefetch={false} href={`/library/${lib.slug}/`}>{lib.name}</Link></strong>{" "}
             <span className="foot-sources-note">
               ({lib.n_papers} papers) — {lib.rest}
               {lib.support && <span className="foot-support">{lib.support}</span>}

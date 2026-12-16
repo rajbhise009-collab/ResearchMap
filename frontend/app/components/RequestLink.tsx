@@ -22,7 +22,7 @@ export default function RequestLink({ context, label = "Request a library or bri
 }) {
   return (
     <p className="request-link-wrap">
-      <a className="request-link" href={requestMailto(context)}>{label}</a>
+      <a className="btn request-link" href={requestMailto(context)}>{label}</a>
       <span className="small muted"> Opens your email app, addressed to {site.contactEmail}.</span>
     </p>
   );
