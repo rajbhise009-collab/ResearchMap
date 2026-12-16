@@ -151,3 +151,15 @@ html[data-rail="hidden"] .rec-grid { grid-template-columns: minmax(0, 1fr); }
 .crumbs-slot { width: 100%; box-sizing: border-box; }
 .h1-lib { color: var(--ink-soft); }
 .mx .matrix-scroll { position: relative; }  /* the visually-hidden words inside cells are absolutely positioned: keep them inside the scroller */
+
+/* ---- instant feedback ---- */
+a:active, button:active, summary:active, [role="tab"]:active, select:active { opacity: .72; transition: none; }
+button:active:not(.menu-btn), .btn:active, .cta:active { transform: scale(.98); }
+html[data-nav="pending"] { cursor: progress; }
+html[data-nav="pending"]::before {   /* a progress bar at the top, visible on the first frame after the click */
+  content: ""; position: fixed; left: 0; top: 0; height: 3px; width: 100%; z-index: 3000;
+  background: var(--accent, #2f5d56); transform-origin: left; animation: nav-bar 8s cubic-bezier(.1, .7, .2, 1) forwards;
+}
+html[data-nav="pending"] main { opacity: .6; transition: opacity .12s ease; }
+@keyframes nav-bar { from { transform: scaleX(.04); } to { transform: scaleX(.94); } }
+@media (prefers-reduced-motion: reduce) { html[data-nav="pending"]::before { animation: none; transform: scaleX(.5); } }

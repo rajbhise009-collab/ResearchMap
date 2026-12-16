@@ -3,7 +3,7 @@
 // (a 400 ms view transition, skipped under reduced motion). The first map is server-rendered; the
 // others are fetched when a pill is pressed. Nothing about the visitor is sent.
 import { useEffect, useRef, useState } from "react";
-import { createPortal, flushSync } from "react-dom";
+import { createPortal } from "react-dom";
 import dynamic from "next/dynamic";
 const Terrain = dynamic(() => import("./Terrain"), { ssr: false });
 import type { TerrainData } from "../../lib/terrain";
@@ -35,9 +35,7 @@ export default function HeroPills({ libs, active }: { libs: Array<{ slug: string
       } catch { /* sandboxed */ }
       window.dispatchEvent(new CustomEvent(LIBRARY_EVENT, { detail: { slug: next } }));
     };
-    const doc = document as Document & { startViewTransition?: (cb: () => void) => unknown };
-    if (doc.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches) doc.startViewTransition(() => flushSync(swap));
-    else swap();
+    swap();
   }
   return (
     <>

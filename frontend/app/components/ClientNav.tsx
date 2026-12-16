@@ -1,37 +1,52 @@
 "use client";
-// A short cross-fade (about 200 ms) between pages, with the View Transitions API where the browser has it and the
-// visitor has not asked for reduced motion. Anything else (new tab, modified click, download, other origin, the
-// palette's own rows) is left to the browser. Adds no request: it only wraps the navigation Next already makes.
+// Instant feedback for navigation. A click on an internal link marks the page as "going somewhere" at once
+// (html[data-nav="pending"]: a progress bar at the top and the main area dims), and Next makes the navigation as usual.
+// There is deliberately no page transition: View Transitions hold the screen on the old page until the new one is
+// ready and, in practice, left every click waiting several seconds (and some clicks looking dead).
 import { useEffect } from "react";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { hashSet } from "../../lib/urlstate";
 
 export default function ClientNav() {
   const router = useRouter();
+  const pathname = usePathname();
+
+  // The new page has arrived: stop showing "pending".
+  useEffect(() => { delete document.documentElement.dataset.nav; }, [pathname]);
+
   useEffect(() => {
-    const reduce = matchMedia("(prefers-reduced-motion: reduce)");
-    /** Navigate with a short cross-fade; false when the browser or the visitor says no (the caller falls back). */
-    const go = (href: string): boolean => {
-      const doc = document as Document & { startViewTransition?: (cb: () => Promise<void>) => { finished: Promise<unknown> } };
-      if (!doc.startViewTransition || reduce.matches) return false;
+    const root = document.documentElement;
+    let timer = 0;
+    // Marks the page as going somewhere. If Next has not got there after 8 s (a script or page-data file that will not
+    // load: an old tab after a deploy, a dropped connection), go to the page the plain way: every page is static HTML.
+    const pending = (href: string) => {
+      const w = window as Window & { __rmNavTarget?: string };
+      w.__rmNavTarget = href;
+      root.dataset.nav = "pending";
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        if (root.dataset.nav === "pending" && w.__rmNavTarget === href) location.assign(href);
+        else delete root.dataset.nav;
+      }, 8000);
+    };
+    // Fetch a page's data a moment before the click: on hover (mouse) or on the first touch.
+    const warmed = new Set<string>();
+    const warm = (e: Event) => {
+      const a = (e.target as Element | null)?.closest?.("a[href]");
+      const raw = a?.getAttribute("href") || "";
+      if (!a || !raw.startsWith("/") || raw.startsWith("//") || a.getAttribute("target") || warmed.has(raw)) return;
+      const u = new URL(raw, location.href);
+      if (u.pathname === location.pathname) return;
+      warmed.add(raw);
+      try { router.prefetch(u.pathname + u.search); } catch { /* prefetch is only a hint */ }
+    };
+    // The map lists call this to navigate; it only navigates (no transition).
+    (window as Window & { __rmGo?: (h: string) => boolean }).__rmGo = (href: string) => {
       const u = new URL(href, location.href);
-      const root = document.documentElement;
-      root.dataset.vt = "nav";
-      const t = doc.startViewTransition(() => new Promise<void>((resolve) => {
-        router.push(u.pathname + u.search + u.hash);
-        const t0 = performance.now();
-        const tick = () => {
-          const dt = performance.now() - t0;
-          if (location.pathname === u.pathname && dt > 40) requestAnimationFrame(() => requestAnimationFrame(() => resolve()));
-          else if (dt > 1200) resolve();
-          else requestAnimationFrame(tick);
-        };
-        tick();
-      }));
-      t.finished.finally(() => { delete root.dataset.vt; });
+      pending(u.pathname + u.search + u.hash);
+      router.push(u.pathname + u.search + u.hash);
       return true;
     };
-    (window as Window & { __rmGo?: (h: string) => boolean }).__rmGo = go;
     const onClick = (e: MouseEvent) => {
       if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       const a = (e.target as Element).closest("a[href]");
@@ -43,12 +58,21 @@ export default function ClientNav() {
       // a list row of a map: remember the selection in the address first, so Back finds it highlighted
       const mk = a.getAttribute("data-mark");
       if (mk && document.querySelector(".mapx")) { if (a.closest("svg")) return; hashSet("mark", mk); }
-      if (go(u.pathname + u.search + u.hash)) { e.preventDefault(); e.stopPropagation(); }
+      pending(u.pathname + u.search + u.hash);
     };
     const pop = () => { (window as Window & { __rmPopAt?: number }).__rmPopAt = Date.now(); };
     window.addEventListener("popstate", pop, true);
     document.addEventListener("click", onClick, true);
-    return () => { delete (window as Window & { __rmGo?: unknown }).__rmGo; document.removeEventListener("click", onClick, true); window.removeEventListener("popstate", pop, true); };
+    document.addEventListener("pointerover", warm, true);
+    document.addEventListener("touchstart", warm, { capture: true, passive: true });
+    return () => {
+      document.removeEventListener("pointerover", warm, true);
+      document.removeEventListener("touchstart", warm, true);
+      window.clearTimeout(timer);
+      delete (window as Window & { __rmGo?: unknown }).__rmGo;
+      document.removeEventListener("click", onClick, true);
+      window.removeEventListener("popstate", pop, true);
+    };
   }, [router]);
   return null;
 }

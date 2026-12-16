@@ -36,10 +36,20 @@ export default function PaletteLoader(props: ComponentProps<typeof CommandPalett
       if ((e.key === "k" || e.key === "K") && (e.metaKey || e.ctrlKey)) { e.preventDefault(); arm(); }
       else if (e.key === "/" && !document.getElementById("ask-input")) { e.preventDefault(); arm(); }
     };
+    // Start fetching the palette's code when the pointer reaches the Quick search button (or a finger touches it), so
+    // the click that follows opens it without a wait.
+    const warm = (e: Event) => { if ((e.target as Element | null)?.closest?.(".kbd-hint")) void import("./CommandPalette"); };
+    document.addEventListener("pointerover", warm, true);
+    document.addEventListener("focusin", warm, true);
+    document.addEventListener("touchstart", warm, { capture: true, passive: true });
     window.addEventListener("keydown", onKey);
     window.addEventListener("researchmap:open-palette", arm);
     if (window.location.hash === "#palette") arm();
-    return () => { window.removeEventListener("keydown", onKey); window.removeEventListener("researchmap:open-palette", arm); };
+    return () => {
+      document.removeEventListener("pointerover", warm, true); document.removeEventListener("focusin", warm, true);
+      document.removeEventListener("touchstart", warm, true);
+      window.removeEventListener("keydown", onKey); window.removeEventListener("researchmap:open-palette", arm);
+    };
   }, [armed]);
   return armed ? <CommandPalette {...props} /> : null;
 }
