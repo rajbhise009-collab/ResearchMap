@@ -1,7 +1,8 @@
 "use client";
 import Link from "next/link";
 import { useLibraryData } from "../components/useLibraryData";
-import EvidenceMatrix, { type MatrixData } from "../components/EvidenceMatrix";
+import type { MatrixData } from "../components/EvidenceMatrix";
+import MatrixExplorer from "../components/MatrixExplorer";
 import { LoadingCards } from "../components/States";
 
 export default function MatrixClient() {
@@ -22,7 +23,7 @@ export default function MatrixClient() {
         </p>
       </div>
       {lib?.not_advice_note && <p className="not-advice" role="note"><strong>Note:</strong> {lib.not_advice_note}</p>}
-      <EvidenceMatrix m={res.data} caption={`Papers against findings, ${lib?.name ?? "this library"}`} libQuery={q} headingLevel={2} />
+      <MatrixExplorer m={res.data} libQuery={q} />
     </article>
   );
 }

@@ -16,6 +16,7 @@ import { PaperExport } from "../../components/CiteExport";
 import type { PaperDetail, LanguagePack } from "../../../lib/types";
 import { bareDoi, doiUrl } from "../../../lib/doi";
 import { LoadingCards, LoadError } from "../../components/States";
+import ReportedPanel from "../../components/ReportedPanel";
 
 const wid = (pid: string) => pid.split(":").pop() as string;
 
@@ -52,6 +53,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
   );
 
   const sections: [string, string][] = [
+    ["reported", "What this paper reports"],
     ...(p.abstract ? [["summary", "Summary"] as [string, string]] : []),
     ["claims", c.claims_label],
     ["limitations", c.limitations_label],
@@ -100,6 +102,8 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
         {p.abstract_only && (
           <Caveat label={c.fidelity.label}>{c.fidelity.text}</Caveat>
         )}
+
+        <ReportedPanel p={p} />
 
         {p.abstract && (
           <section id="summary" className="block">

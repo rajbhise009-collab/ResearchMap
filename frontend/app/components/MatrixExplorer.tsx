@@ -1,0 +1,149 @@
+"use client";
+// The evidence matrix as a working table: search the papers, filter by the kind of mark, sort, and open any cell to see
+// exactly which paper and which finding it joins. The header row and the paper column stay in view while it scrolls; on a
+// phone the same data is a list of paper cards. Every mark is a shape and a word. Nothing here is a new judgement: the
+// marks are the library's own records, computed by code (backend/app/api/matrix.py).
+import Link from "next/link";
+import { useMemo, useState } from "react";
+import { Glyph, type GlyphShape } from "./Glyph";
+import { Select, TextInput } from "./Controls";
+import type { MatrixData } from "./EvidenceMatrix";
+
+const WORD: Record<string, string> = { supports: "Supports", conflicts: "Conflicts", "partly addresses": "Partly addresses" };
+const SHAPE: Record<string, GlyphShape> = { supports: "dot", conflicts: "diamond", "partly addresses": "half" };
+type Sort = "title" | "year-new" | "year-old" | "most";
+
+export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; libQuery?: string }) {
+  const [q, setQ] = useState("");
+  const [mark, setMark] = useState("");
+  const [sort, setSort] = useState<Sort>("most");
+  const [open, setOpen] = useState<{ wid: string; finding: string } | null>(null);
+
+  const at = useMemo(() => new Map(m.cells.map((c) => [`${c.wid}|${c.finding}`, c.mark])), [m]);
+  const perPaper = useMemo(() => {
+    const n = new Map<string, number>();
+    m.cells.forEach((c) => n.set(c.wid, (n.get(c.wid) ?? 0) + 1));
+    return n;
+  }, [m]);
+  const perFinding = useMemo(() => {
+    const n = new Map<string, Record<string, number>>();
+    m.cells.forEach((c) => { const r = n.get(c.finding) ?? {}; r[c.mark] = (r[c.mark] ?? 0) + 1; n.set(c.finding, r); });
+    return n;
+  }, [m]);
+  const papers = useMemo(() => {
+    const needle = q.trim().toLowerCase();
+    const withMark = mark ? new Set(m.cells.filter((c) => c.mark === mark).map((c) => c.wid)) : null;
+    const list = m.papers.filter((p) => (!needle || (p.title ?? p.wid).toLowerCase().includes(needle)) && (!withMark || withMark.has(p.wid)));
+    const by = {
+      title: (a: typeof list[0], b: typeof list[0]) => (a.title ?? a.wid).localeCompare(b.title ?? b.wid),
+      "year-new": (a: typeof list[0], b: typeof list[0]) => (b.year ?? 0) - (a.year ?? 0),
+      "year-old": (a: typeof list[0], b: typeof list[0]) => (a.year ?? 9999) - (b.year ?? 9999),
+      most: (a: typeof list[0], b: typeof list[0]) => (perPaper.get(b.wid) ?? 0) - (perPaper.get(a.wid) ?? 0),
+    }[sort];
+    return [...list].sort(by);
+  }, [m, q, mark, sort, perPaper]);
+
+  const finding = open ? m.findings.find((f) => f.slug === open.finding) : null;
+  const paper = open ? m.papers.find((p) => p.wid === open.wid) : null;
+  const openMark = open ? at.get(`${open.wid}|${open.finding}`) : null;
+
+  const cell = (wid: string, slug: string) => {
+    const k = at.get(`${wid}|${slug}`);
+    if (!k) return <span className="muted"><span className="sr-only">No link</span><span aria-hidden="true">–</span></span>;
+    const on = open?.wid === wid && open?.finding === slug;
+    return (
+      <button type="button" className="mx-cell" aria-pressed={on} onClick={() => setOpen(on ? null : { wid, finding: slug })}>
+        <Glyph shape={SHAPE[k] ?? "dot"} /> {WORD[k] ?? k}
+      </button>
+    );
+  };
+
+  return (
+    <div className="matrix mx">
+      <div className="mx-controls" role="search" aria-label="Filter the matrix">
+        <label className="mx-field"><span className="small muted">Search papers</span>
+          <TextInput type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Words in a title" /></label>
+        <label className="mx-field"><span className="small muted">Mark</span>
+          <Select value={mark} onChange={(e) => setMark(e.target.value)}>
+            <option value="">All marks</option>
+            {Object.keys(m.marks).map((k) => <option key={k} value={k}>{WORD[k] ?? k}</option>)}
+          </Select></label>
+        <label className="mx-field"><span className="small muted">Sort by</span>
+          <Select value={sort} onChange={(e) => setSort(e.target.value as Sort)}>
+            <option value="most">Most findings first</option><option value="title">Title</option>
+            <option value="year-new">Year, newest first</option><option value="year-old">Year, oldest first</option>
+          </Select></label>
+        <p className="small muted mx-count" aria-live="polite"><span className="tnum mono">{papers.length}</span> of <span className="tnum mono">{m.papers.length}</span> papers</p>
+      </div>
+
+      <div className="matrix-scroll mx-wide" role="region" aria-label="Papers against findings (scrolls both ways)" tabIndex={0}>
+        <table>
+          <caption className="sr-only">Papers against findings</caption>
+          <thead>
+            <tr>
+              <th scope="col">Paper</th>
+              {m.findings.map((f, i) => {
+                const c = perFinding.get(f.slug) ?? {};
+                const n = Object.values(c).reduce((a, b) => a + b, 0);
+                return (
+                  <th scope="col" key={f.slug}>
+                    <a href={`#finding-${i + 1}`}>F{i + 1}</a>
+                    <span className="mx-n small muted tnum mono">{n} {n === 1 ? "study" : "studies"}</span>
+                  </th>
+                );
+              })}
+            </tr>
+          </thead>
+          <tbody>
+            {papers.map((p) => (
+              <tr key={p.wid}>
+                <th scope="row">
+                  <Link href={`/paper/${p.wid}/${libQuery}`}>{p.title || p.wid}</Link>
+                  {p.year ? <span className="muted"> (<span className="tnum mono">{p.year}</span>)</span> : null}
+                </th>
+                {m.findings.map((f) => <td key={f.slug}>{cell(p.wid, f.slug)}</td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <ul className="mx-cards" aria-label="Papers and their findings">
+        {papers.map((p) => (
+          <li key={p.wid}>
+            <Link href={`/paper/${p.wid}/${libQuery}`}>{p.title || p.wid}</Link>
+            {p.year ? <span className="muted"> (<span className="tnum mono">{p.year}</span>)</span> : null}
+            <ul>
+              {m.findings.filter((f) => at.has(`${p.wid}|${f.slug}`)).map((f) => (
+                <li key={f.slug}>{cell(p.wid, f.slug)} <span className="small">F{m.findings.indexOf(f) + 1}</span></li>
+              ))}
+            </ul>
+          </li>
+        ))}
+      </ul>
+      {!papers.length && <p className="muted">No paper matches. Clear the search or the mark filter.</p>}
+
+      {open && finding && paper && openMark && (
+        <aside className="mx-detail" aria-label="The selected cell">
+          <p className="status"><Glyph shape={SHAPE[openMark] ?? "dot"} /> {WORD[openMark] ?? openMark}</p>
+          <p><Link href={`/paper/${paper.wid}/${libQuery}`}>{paper.title || paper.wid}</Link>{paper.year ? <> (<span className="tnum mono">{paper.year}</span>)</> : null}</p>
+          <p className="small muted">{m.marks[openMark]}</p>
+          <p>Finding: <Link href={`/gap/${finding.slug}/${libQuery}`} title={finding.headline_full}>{finding.headline}</Link></p>
+          <button type="button" className="btn btn-quiet" onClick={() => setOpen(null)}>Close</button>
+        </aside>
+      )}
+
+      <h2 className="small">Findings</h2>
+      <ol className="small matrix-findings">
+        {m.findings.map((f, i) => (
+          <li key={f.slug} id={`finding-${i + 1}`}><Link href={`/gap/${f.slug}/${libQuery}`} title={f.headline_full}>{f.headline}</Link></li>
+        ))}
+      </ol>
+      <h2 className="small">What the marks mean</h2>
+      <ul className="small">
+        {Object.entries(m.marks).map(([k, v]) => <li key={k}><strong>{WORD[k] ?? k}</strong>: {v}</li>)}
+      </ul>
+      <p className="small muted">Marks are computed by code from the library&rsquo;s own records. A disagreement was checked by hand only where its record says so. Full-text coverage per cell is not part of this data yet.</p>
+    </div>
+  );
+}
