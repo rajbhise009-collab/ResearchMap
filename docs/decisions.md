@@ -18,3 +18,5 @@
 - **Analytics.** Page views only (Vercel Web Analytics, Hobby plan). Custom CTA and first-search events are not
   available on this plan, so they are skipped.
 - **Cobalt-palette preview** (plan palette and semantic colours) deferred by the owner.
+- **Structured data deferred.** JSON-LD needs raw HTML in one component; the hardening test (backend) allows only the
+  theme script, and the frontend-only CI check forbids backend edits. Left for the owner; see `docs/design/signoff.md`.

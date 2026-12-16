@@ -71,6 +71,10 @@ the 0.1 CLS gate. Accessibility 100 on all 15; performance 93–98.
   are not in the data for every paper, so they are not shown for those.
 - **Evidence matrix cells** show the study count per finding and the mark with its word. Full-text coverage per cell is
   not part of the matrix data yet, and the page says so.
+- **Structured data (JSON-LD)** is not shipped. It needs one inline `<script type="application/ld+json">`, and
+  `backend/tests/api/test_hardening.py` allows only the theme script as raw HTML; changing that guard is a backend
+  change, outside this frontend-only series. Titles, descriptions, canonicals, OG tags and the sitemap are in place.
+  Ready to add once the owner allows that one test line (an escaped-JSON component was built and passed everything else).
 - **Analytics** is page views only (Hobby plan); CTA and first-search events were skipped by design.
 - **Share cards** (`/og/…`) are still generated in the Survey-era style; the pages around them are the new look.
 - **Cobalt-palette preview** was skipped at the owner's request; the old palette ships, all colours are named tokens
