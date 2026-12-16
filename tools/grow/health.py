@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import os
 import subprocess
+import tempfile
 import sys
 from pathlib import Path
 
@@ -53,6 +54,13 @@ def main() -> int:
     checks = [("live check", [sys.executable, "tools/live-check.py", SITE, "--vercel-host", vercel_host()])]
     if browser_ok:
         checks.append(("smoke checks", [sys.executable, "tools/qa/smoke.py", SITE, "--quick"]))
+        # Clicks and timing on the live site (docs/perf/production-audit.md): every nav link, tab, filter and button on
+        # the main pages answers within the targets (no dead click, no console error, no script-chunk 404, no input
+        # over 200 ms, navigation under 1 s on desktop and 2.5 s on a throttled phone), and an old tab recovers.
+        out = tempfile.mkdtemp(prefix="prod-clicks-")
+        for profile, cap in (("desktop", "8"), ("phone", "5")):
+            checks.append((f"click and timing ({profile})", [sys.executable, "tools/qa/prod_clicks.py", "--base", SITE,
+                            "--profile", profile, "--cap", cap, "--gate", "--out", f"{out}/{profile}.json"]))
     res = [(name, *run(cmd)) for name, cmd in checks]
     for name, ok, out in res:
         print(f"{'PASS' if ok else 'FAIL'}: {name}\n{out[-3000:]}\n", flush=True)
