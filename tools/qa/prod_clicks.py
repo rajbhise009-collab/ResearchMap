@@ -441,6 +441,12 @@ def main():
     def log(m):
         logf.write(m + "\n"); logf.flush()
     rows, stale, events = run_pages(a.base, a.profile, cap, only, log)
+    if a.base.startswith("http://127.0.0.1") or a.base.startswith("http://localhost"):
+        # the local QA server has no Vercel analytics script: its 404 is not a finding about the site
+        for r in rows:
+            r["events"] = [e for e in r.get("events", []) if "_vercel/insights" not in e[2] and "_vercel/insights" not in e[1]
+                           and not (e[0] == "console" and "Refused to execute script" in e[1])]
+        events = [e for e in events if "_vercel/insights" not in e[2]]
     summ = summarize(rows)
     json.dump({"profile": a.profile, "base": a.base, "rows": rows, "stale": stale, "summary": summ, "all_events": events}, open(a.out, "w"), indent=1)
     print(json.dumps({k: v for k, v in summ.items() if k in ("clicks", "dead", "needs_two", "errors", "chunk404", "median_ready_ms", "max_inp_ms")}))

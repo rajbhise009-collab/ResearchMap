@@ -50,6 +50,6 @@ export function clip(s: string, n = 158): string {
 export function clipTitle(s: string, n: number): string {
   const t = clip(s, n);
   const plain = s.replace(/\s+/g, " ").trim();
-  if (t.length >= Math.min(40, plain.length)) return t;
+  if (t.replace(/…\)*$/, "").length >= Math.min(40, plain.length)) return t;
   return plain.slice(0, n - 1).trimEnd() + "…";
 }

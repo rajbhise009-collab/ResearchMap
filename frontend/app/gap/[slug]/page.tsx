@@ -5,7 +5,8 @@ import {
   allOpportunitySlugsAcrossLibraries, clippedTitleCollisions, duplicateGapHeadlines, getLanguage, ownersOf,
   primaryOwner, readFromLibrary,
 } from "../../../lib/data";
-import { pageMeta, clip } from "../../../lib/meta";
+import { createHash } from "node:crypto";
+import { pageMeta, clip, clipTitle } from "../../../lib/meta";
 import GapDetailClient, { type OpportunityLike } from "./GapDetailClient";
 import StatusChange, { type StatusChangeRecord } from "../../components/StatusChange";
 import { ResultRetractionFlag, type ResultRetraction } from "../../components/RetractionFlag";
@@ -30,13 +31,10 @@ interface GapRecord {
   retraction_flag?: ResultRetraction;
 }
 
-/** For a headline shared by several cards: the title of the paper whose
- *  reported problem this card is about (from the card's own evidence trail). */
-function distinguisher(o: GapRecord, slug: string): string {
-  const trail = o.evidence_trail || [];
-  const lim = trail.find((e) => e.kind === "limitation" || e.kind === "future_work");
-  const paper = lim && trail.find((e) => e.kind === "paper" && e.paper_id === lim.paper_id);
-  return paper?.text ? clip(paper.text, 60) : slug;
+/** For a headline shared by several cards: a short tag that tells them apart in a tab or a search result, since a
+ *  whole title is at most 70 characters: the card's question-record id, or a 6-character hash of its address. */
+function distinguisher(slug: string): string {
+  return recordForResult(slug) ?? createHash("sha1").update(slug).digest("hex").slice(0, 6);
 }
 
 // Built from data at build time: the owning library's own record.
@@ -48,9 +46,11 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const tail = lib.not_advice_note
     ? "Research-literature analysis, not dietary or medical advice."
     : "A starting point to check against the papers, not a verdict.";
-  const head = duplicateGapHeadlines().has(o.consumer.headline) || clippedTitleCollisions(clip).has(o.consumer.headline)
-    ? `${clip(o.consumer.headline, 70)} (problem in: ${distinguisher(o, params.slug)})`
-    : clip(o.consumer.headline, 90);
+  // The whole title is kept within 70 characters: " — ResearchMap" is 14, so the page's own words get 56. Cards that
+  // would read the same get a short tag at the end.
+  const head = duplicateGapHeadlines().has(o.consumer.headline) || clippedTitleCollisions(clipTitle).has(o.consumer.headline)
+    ? `${clipTitle(o.consumer.headline, 47)} ${distinguisher(params.slug)}`
+    : o.consumer.headline;
   return pageMeta({
     title: head,
     // The advice/verdict tail is never clipped; only the body is.
