@@ -8,7 +8,7 @@ Exit 0 when the branch is not a frontend branch or every changed path is allowed
 import subprocess
 import sys
 
-ALLOWED = ("frontend/", "docs/design/", "tools/qa/", "tools/og/", "tools/ci/frontend_paths.py")
+ALLOWED = ("frontend/", "docs/design/", "docs/perf/", "tools/qa/", "tools/og/", "tools/ci/frontend_paths.py")
 ALLOWED_FILES = {"docs/decisions.md", ".github/workflows/ci.yml"}
 
 
