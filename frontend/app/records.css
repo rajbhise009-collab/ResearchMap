@@ -413,11 +413,6 @@ body:has(.home) .crumbs-slot, body:has(.rec) .crumbs-slot, body:has(.notfound) .
 .next-steps li a:hover { border-color: var(--ink-soft); box-shadow: var(--shadow-1); }
 .next-steps li span { color: var(--muted); font-size: 0.875rem; }
 /* page-to-page continuity */
-html[data-vt="nav"]::view-transition-old(root) { animation: vt-out .16s ease both; }
-html[data-vt="nav"]::view-transition-new(root) { animation: vt-in .22s ease both; }
-@keyframes vt-out { to { opacity: 0 } }
-@keyframes vt-in { from { opacity: 0 } }
-html:not([data-vt])::view-transition-old(root), html:not([data-vt])::view-transition-new(root) { animation: none; }
 
 /* ---- map and list as one control ---- */
 .mapx { display: grid; gap: 16px; }

@@ -20,6 +20,7 @@ import Toaster from "./components/Toaster";
 import Crumbs from "./components/Crumbs";
 import NextSteps from "./components/NextSteps";
 import ClientNav from "./components/ClientNav";
+import ChunkGuard from "./components/ChunkGuard";
 import { THEME_BOOT } from "../lib/theme";
 import { newsreader, jetbrainsMono } from "./fonts";
 
@@ -187,6 +188,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <OptionalAnalytics />
             <Toaster />
             <ClientNav />
+            <ChunkGuard />
           </DevModeProvider>
         </div>
       </body>

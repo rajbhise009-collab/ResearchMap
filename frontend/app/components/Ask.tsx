@@ -54,6 +54,7 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
   papers: PaperDoc[];
 }) {
   const [q, setQ] = useState("");
+  const [emptyHint, setEmptyHint] = useState(false);   // "Check it" pressed with nothing typed
   const [committed, setCommitted] = useState("");
   const [index, setIndex] = useState<SearchIndex | null>(null);
   const [indexError, setIndexError] = useState(false);
@@ -306,7 +307,7 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
 
   const onSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    if (!q.trim()) { inputRef.current?.focus(); return; }   // empty: just focus the box
+    if (!q.trim()) { inputRef.current?.focus(); setEmptyHint(true); window.setTimeout(() => setEmptyHint(false), 2500); return; }   // empty: focus the box and say so
     run(q);
   };
 
@@ -400,6 +401,7 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
           </button>
         </label>
 
+        {emptyHint && <p className="small muted ask-empty" role="status">Type a question, then press Check it.</p>}
         {indexError ? (
           <div className="load-error ask-error" role="alert">
             <p><strong>Search couldn&rsquo;t load this library.</strong> The connection may have
