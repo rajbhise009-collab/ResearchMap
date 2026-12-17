@@ -221,8 +221,8 @@ export default function Landing() {
           <div className="ledger-row">
             <dt>How often the check is right</dt>
             <dd><p>{fup
-              ? <>When the follow-up check says a later paper takes up a question, a hand check agreed in about {fup.pct} of 100
-                cases{fup.n ? ` (${fup.n} pairs, labelled by ${fup.by})` : ""}.</>
+              ? <>When the follow-up check says a later paper takes up a question, a check of labelled pairs agreed in about {fup.pct} of 100
+                cases{fup.n ? ` (${fup.n} pairs, labelled ${fup.by})` : ""}.</>
               : "The follow-up check has not been measured."}{" "}
               <strong>Not yet validated.</strong> <Link href="/accuracy/">See what has and hasn&rsquo;t been measured</Link>.</p></dd>
           </div>

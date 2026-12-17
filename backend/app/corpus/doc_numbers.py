@@ -133,7 +133,7 @@ def ego_audit() -> str:
 
 
 def ego_explainer_labels() -> str:
-    """Explainer label (made by code) against the hand verdict, ego-depletion pairs only."""
+    """Explainer label (made by code) against the AI audit verdict, ego-depletion pairs only."""
     from collections import Counter
     pub = REPO_ROOT / "frontend" / "public" / "data" / "explainers"
     c: Counter = Counter()
@@ -142,7 +142,7 @@ def ego_explainer_labels() -> str:
         c[(e["label"], e["audit_verdict"])] += 1
     labels = sorted({k[0] for k in c})
     rows = [[f"`{lab}`"] + [c[(lab, v)] for v in ("genuine", "artifact", "duplicate")] for lab in labels]
-    return _table(["explainer label (made by code)", "hand verdict: genuine", "artifact", "duplicate"],
+    return _table(["explainer label (made by code)", "AI audit verdict: genuine", "artifact", "duplicate"],
                   ["l", "r", "r", "r"], rows)
 
 
@@ -272,7 +272,7 @@ def duplicates() -> str:
     rows = [[LIB_NAMES[l["slug"]], l["n_papers"], l["four_pass_replay"]["n_after"],
              len(l["candidates_for_hand_review"])] for l in d["libraries"]]
     return _table(["library", "papers", "after replaying the 4-pass dedup",
-                   "candidates for hand review"], ["l", "r", "r", "r"], rows)
+                   "candidates for one-by-one review"], ["l", "r", "r", "r"], rows)
 
 
 def _check(slug: str) -> tuple[int, int, int, int]:

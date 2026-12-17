@@ -1,4 +1,4 @@
-# Ego depletion: the builder's hand audit of the flagged disagreements (2026-12-10)
+# Ego depletion: the AI audit of the flagged disagreements, made during the build (2026-12-10)
 
 **Written 2026-12-11. Research preview; not validated.** This note records
 how the ego-depletion library's flagged disagreements were checked, what
@@ -97,7 +97,7 @@ Where the two studies do not both describe enough of the compared fields,
 the label is "not enough information" rather than a guess.
 
 <!-- gen:ego-labels -->
-| explainer label (made by code) | hand verdict: genuine | artifact | duplicate |
+| explainer label (made by code) | AI audit verdict: genuine | artifact | duplicate |
 |:--|--:|--:|--:|
 | `differs in measurement` | 1 | 0 | 0 |
 | `differs in outcome definition` | 0 | 1 | 0 |

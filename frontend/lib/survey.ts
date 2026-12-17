@@ -62,9 +62,9 @@ export function followUpCheck(): FollowUp | null {
   const m = a?.measurements?.[0];
   const row = m?.rows.find((r) => r.matcher === m.used_on_site);
   if (!m || !row) return null;
-  const n = /^(\d+) hand-labelled/.exec(m.method)?.[1];
+  const n = /^(\d+) /.exec(m.method)?.[1];
   return { precision: row.precision, pct: Math.round(row.precision * 100), n: n ? Number(n) : null,
-           by: /builder/.test(m.method) ? "the builder, not experts" : "hand", measuredOn: m.measured_on };
+           by: "in a build session; no person is recorded as the labeller, and it is not expert review", measuredOn: m.measured_on };
 }
 
 // ---- the featured open question (drawn by code each week; not a ranking) -----------------

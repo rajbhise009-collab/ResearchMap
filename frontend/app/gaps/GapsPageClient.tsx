@@ -103,9 +103,9 @@ export default function GapsPageClient({ lang, facts }: {
             <section className="block set-aside">
               <h2>Set aside after checking ({setAside.length})</h2>
               <p className="block-lede">
-                These came up but were set aside after a check: disagreements by
-                hand against the papers, method-transfer leads by a language-model
-                check. They are not counted as results, and they stay visible so
+                These came up but were set aside after a check: disagreements by an
+                AI audit against the papers during the build, method-transfer leads by
+                a language-model check. They are not counted as results, and they stay visible so
                 nothing is silently dropped.
               </p>
               {setAside.map((o) => (

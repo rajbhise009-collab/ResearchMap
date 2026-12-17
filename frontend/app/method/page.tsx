@@ -59,7 +59,7 @@ export default function Method() {
           page sets the two studies side by side, field by field, with the sentence behind
           every value, and code adds one label (for example &ldquo;differs in
           population&rdquo; or &ldquo;not enough information&rdquo;). The label never changes
-          the hand verdict. Each week the papers are also checked against Crossref and OpenAlex
+          the audit verdict. Each week the papers are also checked against Crossref and OpenAlex
           for corrections and retractions. A retracted paper is flagged on its page, and a
           correction or retraction appears in the history of each question that rests on it.</li>
         <li><strong>Record.</strong> Every open question, disagreement and recurring limit
@@ -136,8 +136,8 @@ export default function Method() {
       </p>
       <ul>
         <li>A newly found disagreement is shown as &ldquo;Flagged by the system, not yet
-          checked&rdquo; and is not counted anywhere on this site until it has been checked by
-          hand.</li>
+          checked&rdquo; and is not counted anywhere on this site until it has been audited
+          against the papers (so far always by AI, during the build).</li>
         <li>A method-transfer lead is shown only after the language-model check has looked at
           it.</li>
         <li>Spending on the language model is capped per week and in total, in code, before any
@@ -215,9 +215,9 @@ export default function Method() {
       </table>
       </div>
       <p className="small">
-        All hand checks so far were done by the person who built the project, not by
-        independent experts; the ego-depletion check was made in a build session with an AI
-        assistant, as its audit file records. A blind review packet for the diet disagreements
+        Every audit so far was done by AI (Claude) in a build session, not by a person and not
+        by independent experts: the audit files and the commits that added them say so, and no
+        audit record names a human auditor. A blind review packet for the diet disagreements
         has been prepared for outside experts but has not been sent. A larger check with two
         independent raters per item is registered with its pass marks written down, and has not
         been run: see <Link href="/accuracy/">/accuracy/</Link>.

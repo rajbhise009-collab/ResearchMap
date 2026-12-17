@@ -12,9 +12,9 @@ Every table in this document is generated from data files by
 script). Prose between the tables is hand-written.
 
 **Update 2026-12-11.** The tables below are regenerated for every library
-built so far, now including ego depletion (built 2026-12-10). Its hand audit
+built so far, now including ego depletion (built 2026-12-10). Its audit
 of the flagged disagreements has its own note, `ego-depletion-hand-audit.md`
-(a builder's audit, not expert review). The title said "3-library" when the
+(an AI audit in the build session, not a person's and not expert review). The title said "3-library" when the
 note was first written and no longer does; the slug is unchanged.
 
 FX: 1 USD = ₹84.

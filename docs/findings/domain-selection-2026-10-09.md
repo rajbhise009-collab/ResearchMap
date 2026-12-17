@@ -98,7 +98,7 @@ The failures share one cause. The shared rubric code keeps a paper as borderline
 
 **Money.** Social media & teens was built in full: extraction ₹128.32, claim embeddings ₹2.05, disagreement check ₹25.24, plus the future-work matcher and lead confirmation. That left too little of the run's ₹320 for all of Nudges: its extraction alone projects ₹181 with the ×1.5 padding. Following the rule "build the first library completely before starting the second", Nudges stays **queued**, prepared down to its full text. The weekly workflow builds it as soon as the money rule says it is affordable.
 
-**Social media & teens, disagreement check.** 179 closely similar claim pairs were compared, and 6 were flagged. Hand-checked against the abstracts: 2 genuine, 3 artifact, 1 duplicate. The two genuine pairs:
+**Social media & teens, disagreement check.** 179 closely similar claim pairs were compared, and 6 were flagged. Audited against the abstracts by AI during the build (no person reviewed them; corrected 2026-12-17): 2 genuine, 3 artifact, 1 duplicate. The two genuine pairs:
 
 - whether smartphone-era screen use meaningfully lowered adolescents' well-being (Twenge et al. 2018 vs Odgers & Jensen 2020);
 - whether the rise in depression across birth cohorts is real or an artifact of recall (1989 cohort studies vs Costello et al. 2006).
