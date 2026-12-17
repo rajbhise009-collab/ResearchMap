@@ -431,7 +431,7 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
         "relationships": len(contradictions),
         "note": (f"Multi-domain library — claims extracted from {n_extracted} "
                  f"of {len(entries)} papers. Scorers run: disagreement check "
-                 "(hand-audited), " + ", ".join(
+                 "(audited by AI during the build), " + ", ".join(
                      k.replace("_", " ") for k, v in extra_yields.items()
                      if k != "structural_holes_substantive")
                  + (". Skipped: " + ", ".join(k.replace("_", " ") for k in skipped_scorers)

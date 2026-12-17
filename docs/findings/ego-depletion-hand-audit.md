@@ -15,7 +15,8 @@ resource, and the replication dispute that followed) was built on
 other library ran on it. For disagreements, code shortlisted pairs of claims from
 different papers whose wording is very similar (the shortlist settings
 are in the yield table in `multi-domain.md`), and a language model was asked about each pair on its own. Pairs
-it labelled as contradicting were then read by hand.
+it labelled as contradicting were then read one by one against the two abstracts, by AI (Claude, in the build
+session; correction of 2026-12-17: this said "by hand", but no person read them).
 
 <!-- gen:ego-summary -->
 Audit dated 2026-12-10: 23 flagged pairs, of which 7 genuine, 11 artifact and 5 duplicate.

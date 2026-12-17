@@ -167,7 +167,7 @@ def make_verdict_label(verdict: str) -> str | None:
     """Plain-wording label chip for the per-pair verdict. Returns None
     for libraries with no audit data (so no label renders at all)."""
     if verdict == "genuine":
-        return "Checked by hand against the abstracts: a real disagreement"
+        return "Audited by AI against the abstracts during the build: a real disagreement"
     if verdict == "artifact":
         return "Set aside: the two papers measure different things"
     if verdict == "duplicate":

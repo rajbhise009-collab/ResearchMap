@@ -6,7 +6,7 @@ and nothing is set by hand here.
 
   Machine-generated      Made by a language model or by code from papers. No check recorded. (the default)
   Machine-checked        A machine check is recorded for it in the data (see MACHINE_CHECKS below).
-  Researcher-reviewed    A person read it against the papers and recorded the outcome (the hand audits).
+  Researcher-reviewed    A named person, not an AI, read it against the papers and recorded the outcome (none yet).
   Independently validated  Checked by someone outside the project, or by the retrospective time-split test (Phase 6).
                          Nothing has this label yet: Phase 6 has not been run and no outside review is recorded.
 

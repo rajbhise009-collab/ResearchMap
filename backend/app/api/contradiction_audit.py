@@ -16,7 +16,7 @@ from pathlib import Path
 from backend.app.config import REPO_ROOT
 
 _UNAUDITED_DEFAULT = {"verdict": "unaudited",
-                       "reason": "No hand-audit recorded for this pair.",
+                       "reason": "No audit recorded for this pair.",
                        "basis": None}
 
 

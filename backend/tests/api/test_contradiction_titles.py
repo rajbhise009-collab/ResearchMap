@@ -61,7 +61,7 @@ def test_fallback_generic_still_safe_without_verdict_words():
 
 def test_verdict_label_distinct_from_title():
     assert make_verdict_label("genuine") == (
-        "Checked by hand against the abstracts: a real disagreement")
+        "Audited by AI against the abstracts during the build: a real disagreement")
     assert make_verdict_label("artifact") == (
         "Set aside: the two papers measure different things")
     assert make_verdict_label("duplicate") == (

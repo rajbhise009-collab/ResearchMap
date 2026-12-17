@@ -40,7 +40,7 @@ coverage.
 ## 2. Contradiction yield
 
 <!-- gen:yield -->
-| library (shortlist settings) | shortlisted pairs | classified | flagged by classifier | hand-audited genuine | artifact | duplicate |
+| library (shortlist settings) | shortlisted pairs | classified | flagged by classifier | AI-audited genuine | artifact | duplicate |
 |:--|--:|--:|--:|--:|--:|--:|
 | LLM calibration (frozen 2026-07; threshold 0.78, cap 10) | 437 | 437 | 2 | 0 | — | — |
 | Diet & mortality (threshold 0.80, cap 2) | 181 | 181 | 10 | 5 | 2 | 3 |
@@ -213,7 +213,7 @@ Diet-and-mortality was picked despite its moderate contested score, on the
 reputational grounds that meta-analyses in this field famously disagree.
 
 <!-- gen:predictor -->
-| library | predictor contested score | hand-audited confirmed contradictions |
+| library | predictor contested score | AI-audited confirmed contradictions |
 |:--|--:|--:|
 | LLM calibration | 0.818 (high) | 0 |
 | Diet & mortality | 0.44 (moderate) | 5 |
