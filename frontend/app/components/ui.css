@@ -163,3 +163,13 @@ html[data-nav="pending"]::before {   /* a progress bar at the top, visible on th
 html[data-nav="pending"] main { opacity: .6; transition: opacity .12s ease; }
 @keyframes nav-bar { from { transform: scaleX(.04); } to { transform: scaleX(.94); } }
 @media (prefers-reduced-motion: reduce) { html[data-nav="pending"]::before { animation: none; transform: scaleX(.5); } }
+
+.res-tools { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: end; margin: 6px 0 14px; }
+.res-sort { display: grid; gap: 4px; font-size: .875rem; color: var(--muted); min-width: 12rem; }
+.res-tools .res-share { margin: 0; }
+.page-aside .filters label { display: grid; gap: 4px; }
+
+/* a table that may be wider than the screen scrolls inside a focusable region (keyboard users can scroll it) */
+.table-scroll { overflow-x: auto; max-width: 100%; }
+.table-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.table-scroll > table, .md .table-scroll > table, .trust .table-scroll > table { display: table !important; overflow: visible !important; }

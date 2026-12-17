@@ -15,6 +15,7 @@ import { Glyph, type GlyphShape } from "./Glyph";
 import { STATUS } from "../../lib/status";
 import { Caveats } from "./plain";
 import Terrain from "./Terrain";
+import { Select } from "./Controls";
 
 type Group = "disagree" | "open" | "limit" | "method" | "aside";
 const GROUPS: Array<{ id: Group; label: string; shape: GlyphShape; word: string }> = [
@@ -53,6 +54,8 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
 }) {
   const recMap = useRecordMap();
   const [fParam, setFParam] = useHashParam("f");
+  const [sortParam, setSortParam] = useHashParam("sort");    // kept in the address after the #, like the filter; never the search text
+  const sort: "best" | "papers" | "title" = sortParam === "papers" || sortParam === "title" ? sortParam : "best";
   const filter: "all" | Group = (["disagree", "open", "limit", "method", "aside"] as string[]).includes(fParam ?? "") ? (fParam as Group) : "all";
   const setFilter = (id: "all" | Group) => setFParam(id === "all" ? null : id, { push: true });
   const [hover, setHover] = useState<string | undefined>();
@@ -85,7 +88,10 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
     { id: "open", label: "Open questions", n: count("open") },
     { id: "aside", label: "Set aside", n: count("aside") },
   ];
-  const shown = rows.filter((r) => filter === "all" || r.group === filter);
+  const filtered = rows.filter((r) => filter === "all" || r.group === filter);
+  const shown = sort === "best" ? filtered : [...filtered].sort((a, b) => sort === "papers"
+    ? (b.g.consumer.paper_count - a.g.consumer.paper_count) || a.g.consumer.headline.localeCompare(b.g.consumer.headline)
+    : a.g.consumer.headline.localeCompare(b.g.consumer.headline));
   const hits = rows.map((r) => r.id);
   // Opt-in only: the text goes into the copied link after the #, never into the address bar (lib/shareLink.ts).
   const copySearchLink = async () => {
@@ -107,7 +113,16 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
             </button>
           ))}
         </div>
-        <p className="res-share"><button type="button" className="cite-btn" onClick={copySearchLink}>Copy link to this search</button></p>
+        <div className="res-tools">
+          <label className="res-sort">Sort within each group
+            <Select value={sort} onChange={(e) => setSortParam(e.target.value === "best" ? null : e.target.value)}>
+              <option value="best">Best match first</option>
+              <option value="papers">Most papers first</option>
+              <option value="title">Title, A to Z</option>
+            </Select>
+          </label>
+          <span className="res-share"><button type="button" className="cite-btn" onClick={copySearchLink}>Copy link to this search</button></span>
+        </div>
         {GROUPS.map((grp) => {
           const items = shown.filter((r) => r.group === grp.id);
           if (!items.length) return null;

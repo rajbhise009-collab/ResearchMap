@@ -163,7 +163,7 @@ function CommandPalette({ lang, gaps, papers }: {
     const w = window as Window & { __rmOpenPalette?: boolean; __rmPaletteBuf?: string; __rmPaletteReady?: boolean };
     if (window.location.hash === "#palette" || w.__rmOpenPalette) setOpen(true);
     if (w.__rmPaletteBuf) setQ(w.__rmPaletteBuf);       // what was typed while this code was loading
-    w.__rmPaletteBuf = ""; w.__rmPaletteReady = true;   // from here the palette's own input takes the keys
+    w.__rmPaletteBuf = "";   // (keys keep being buffered until the input has focus: see the focus effect below)
     w.__rmOpenPalette = false;
     return () => window.removeEventListener("researchmap:open-palette", openHandler);
   }, []);
@@ -173,7 +173,14 @@ function CommandPalette({ lang, gaps, papers }: {
   useEffect(() => {
     if (open) {
       opener.current = document.activeElement;
-      requestAnimationFrame(() => inputRef.current?.focus());
+      requestAnimationFrame(() => {
+        inputRef.current?.focus();
+        // Anything typed between the palette mounting and the input getting focus was buffered by PaletteLoader: take it
+        // now, then the input owns the keys.
+        const w = window as Window & { __rmPaletteBuf?: string; __rmPaletteReady?: boolean };
+        if (w.__rmPaletteBuf) { const extra = w.__rmPaletteBuf; w.__rmPaletteBuf = ""; setQ((p) => p + extra); }
+        w.__rmPaletteReady = true;
+      });
     } else {
       setQ(""); setResult(null); setSelected(0);
       const el = opener.current as HTMLElement | null;

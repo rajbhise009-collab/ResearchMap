@@ -24,7 +24,8 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "frontend" / "public" / "data"
 AXE_JS = ROOT / "tools" / "qa" / "node_modules" / "axe-core" / "axe.min.js"
-VIEWPORTS = {"390": (390, 844), "1440": (1440, 900)}
+ALL_VIEWPORTS = {"390": (390, 844), "768": (768, 1024), "1024": (1024, 768), "1440": (1440, 900)}
+VIEWPORTS = {"390": (390, 844), "1440": (1440, 900)}   # the default pair; --widths 390,768,1024,1440 for all four
 
 
 def pages() -> list[tuple[str, str]]:
@@ -92,7 +93,9 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(Path.home() / "ResearchMap-private" / "design-audit" / dt.date.today().isoformat()))
     ap.add_argument("--port", default="8812")
+    ap.add_argument("--widths", default="390,1440", help="comma list from 390,768,1024,1440")
     a = ap.parse_args(argv)
+    viewports = {w: ALL_VIEWPORTS[w] for w in a.widths.split(",")}
     out = Path(a.out)
     (out / "shots").mkdir(parents=True, exist_ok=True)
     srv = subprocess.Popen([sys.executable, "tools/qa/serve.py", a.port], cwd=ROOT,
@@ -106,7 +109,7 @@ def main(argv: list[str] | None = None) -> int:
             br = pw.chromium.launch()
             for name, path in pages():
                 facts[name] = {"path": path, "shots": {}}
-                for vw, size in VIEWPORTS.items():
+                for vw, size in viewports.items():
                     for scheme in ("light", "dark"):
                         ctx = br.new_context(viewport={"width": size[0], "height": size[1]}, color_scheme=scheme,
                                              device_scale_factor=1)
@@ -126,13 +129,12 @@ def main(argv: list[str] | None = None) -> int:
                         f = {"load_s": load_s, "console_errors": errs[:5]}
                         if vw == "1440" and scheme == "light":
                             f.update(pg.evaluate(FACTS_JS))
-                        if vw == "1440":
-                            if axe:
-                                pg.add_script_tag(content=axe)
-                                res = pg.evaluate("async () => (await axe.run(document, {resultTypes: ['violations']})).violations"
-                                                  ".map(v => ({id: v.id, impact: v.impact, n: v.nodes.length, help: v.help}))")
-                                f["axe"] = res
-                        if vw == "390" and scheme == "light":
+                        if axe:                      # every width and both themes (it used to run at 1440 only)
+                            pg.add_script_tag(content=axe)
+                            res = pg.evaluate("async () => (await axe.run(document, {resultTypes: ['violations']})).violations"
+                                              ".map(v => ({id: v.id, impact: v.impact, n: v.nodes.length, help: v.help}))")
+                            f["axe"] = res
+                        if scheme == "light":
                             f["overflow_x"] = pg.evaluate("() => document.documentElement.scrollWidth > window.innerWidth")
                             f["first_screen_text_mobile"] = pg.evaluate("() => document.body.innerText.slice(0, 300)")
                         facts[name]["shots"][f"{vw}-{scheme}"] = f

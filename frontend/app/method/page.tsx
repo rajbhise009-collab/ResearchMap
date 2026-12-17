@@ -108,6 +108,7 @@ export default function Method() {
       </ul>
 
       <h2>What each library contains</h2>
+      <div className="table-scroll" role="region" aria-label="Table 1 of 5 (scrolls sideways on a narrow screen)" tabIndex={0}>
       <table>
         <thead><tr><th>Library</th><th>Papers</th><th>Claims read from</th><th>Full text</th><th>Abstract only</th><th>Built</th></tr></thead>
         <tbody>
@@ -121,6 +122,7 @@ export default function Method() {
           ))}
         </tbody>
       </table>
+      </div>
 
       <h2>How the libraries grow</h2>
       <p>
@@ -141,6 +143,7 @@ export default function Method() {
         <li>Spending on the language model is capped per week and in total, in code, before any
           call is made.</li>
       </ul>
+      <div className="table-scroll" role="region" aria-label="Table 2 of 5 (scrolls sideways on a narrow screen)" tabIndex={0}>
       <table>
         <thead><tr><th>Library</th><th>Papers added by weekly runs</th><th>Last added</th></tr></thead>
         <tbody>
@@ -152,6 +155,7 @@ export default function Method() {
           ))}
         </tbody>
       </table>
+      </div>
       <p className="small">
         {facts.libraries.filter((l) => !l.growth.grows).map((l) => l.name).join(" and ")} does
         not grow: it is kept fixed so that a planned test (whether its results pointed to research
@@ -159,6 +163,7 @@ export default function Method() {
       </p>
 
       <h2>What was found in each library</h2>
+      <div className="table-scroll" role="region" aria-label="Table 3 of 5 (scrolls sideways on a narrow screen)" tabIndex={0}>
       <table>
         <thead><tr><th>Library</th><th>Results</th><th>By type</th></tr></thead>
         <tbody>
@@ -179,6 +184,7 @@ export default function Method() {
           ))}
         </tbody>
       </table>
+      </div>
       <p className="small">
         Every library goes through the same four checks with the same thresholds. For the
         method-transfer check, the number of topic groups grows with the size of the library,
@@ -188,6 +194,7 @@ export default function Method() {
       </p>
 
       <h2>What was checked by hand, and by whom</h2>
+      <div className="table-scroll" role="region" aria-label="Table 4 of 5 (scrolls sideways on a narrow screen)" tabIndex={0}>
       <table>
         <thead><tr><th>Library</th><th>Similar claim pairs checked</th><th>Flagged as disagreeing</th><th>Kept after checking</th><th>Set aside</th><th>How</th></tr></thead>
         <tbody>
@@ -206,6 +213,7 @@ export default function Method() {
           })}
         </tbody>
       </table>
+      </div>
       <p className="small">
         All hand checks so far were done by the person who built the project, not by
         independent experts; the ego-depletion check was made in a build session with an AI
@@ -238,6 +246,7 @@ export default function Method() {
               tested and {v.addressed} were taken up; a test able to tell a useful ranking from
               chance would need at least {v.n_required}.
             </p>
+            <div className="table-scroll" role="region" aria-label="Table 5 of 5 (scrolls sideways on a narrow screen)" tabIndex={0}>
             <table>
               <thead><tr><th>Ranking</th><th>How well it picked the questions later taken up (0.5 = chance)</th></tr></thead>
               <tbody>
@@ -247,6 +256,7 @@ export default function Method() {
                 <tr><td>Random order</td><td>{v.random_auc}</td></tr>
               </tbody>
             </table>
+            </div>
             <p className="small">
               &ldquo;Taken up&rdquo; is a proxy: a citing paper whose summary is close in meaning to
               the question. Citing is not the same as answering. Full report:{" "}
