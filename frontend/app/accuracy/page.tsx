@@ -187,7 +187,7 @@ export default function AccuracyPage() {
           </table>
         </div>
         <p><strong>No item is Independently validated yet,</strong> so that label has no row above. It means: checked by someone outside
-          the project, or by the retrospective time-split test (Phase 6, not yet run). Neither has happened (no outside review is recorded). Machine-checked means a check is recorded in the data: so far only the
+          the project, or by the retrospective time-split test (not yet run). Neither has happened (no outside review is recorded). Machine-checked means a check is recorded in the data: so far only the
           open questions, which the matcher compared with later papers in the same library. Researcher-reviewed means the project
           builder&apos;s hand audit of a disagreement, not an expert review.</p>
         {lab.pending > 0 && <p className="small muted">{lab.pending} machine-only item{lab.pending === 1 ? " is" : "s are"} queued for a
