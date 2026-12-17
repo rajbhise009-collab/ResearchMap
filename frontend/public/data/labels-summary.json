@@ -1,8 +1,8 @@
 {
  "counts": {
   "disagreement": {
-   "Machine-generated": 5,
-   "Researcher-reviewed": 39
+   "Machine-checked": 39,
+   "Machine-generated": 5
   },
   "finding": {
    "Machine-generated": 3094
@@ -20,9 +20,9 @@
  },
  "definitions": {
   "Independently validated": "Checked by someone outside the project, or by the retrospective time-split test. No item has this label yet: that test has not been run.",
-  "Machine-checked": "A machine check is recorded for it: code compared it against other papers in the library. Still no person has read it.",
+  "Machine-checked": "A machine check is recorded for it: code compared it against other papers in the library, or an AI audited it against the papers' abstracts during the build. No person is recorded as having read it.",
   "Machine-generated": "Made by a language model reading the papers, or by code from what it read. No check of it is recorded.",
-  "Researcher-reviewed": "A person read it against the source papers and recorded the outcome. The project builder did this for internal QA; it is not an outside expert review."
+  "Researcher-reviewed": "A named person, not an AI, read it against the source papers and recorded the outcome. An audit only counts when its record names a human auditor. No item has this label yet."
  },
  "names": [
   "Machine-generated",
@@ -31,6 +31,6 @@
   "Independently validated"
  ],
  "pending": 5,
- "pending_note": "Queued for a hand audit; not yet read by a person.",
+ "pending_note": "Queued for a person to audit; not yet read by a person.",
  "validated": 0
 }

@@ -62,7 +62,7 @@ export default function AccuracyPage() {
         <dl className="stamp" aria-label="Four facts">
           <div><dt>The pre-registered test</dt><dd>{v.verdict}</dd></div>
           <div><dt>Open questions tested</dt><dd>{v.n}, of which {v.addressed} were later addressed</dd></div>
-          <div><dt>Disagreements checked by hand</dt><dd>{au.audited}, {au.by_verdict.genuine ?? 0} real{au.not_expert_review ? " (the builder's check, not expert review)" : ""}</dd></div>
+          <div><dt>Disagreements audited by AI during the build</dt><dd>{au.audited}, {au.by_verdict.genuine ?? 0} real (Claude, in build sessions; no person has reviewed them)</dd></div>
           <div><dt>Independent expert benchmark</dt><dd>{a.benchmark.status}</dd></div>
         </dl>
       </div>
@@ -99,11 +99,11 @@ export default function AccuracyPage() {
       </section>
 
       <section className="block" aria-labelledby="audits">
-        <h2 id="audits">Are the disagreements real?<span className="h2-sub">Hand checks so far</span></h2>
-        <p><strong>Disagreements.</strong> Of {au.audited} disagreements the code flagged and the builder checked
-          by hand, {au.by_verdict.genuine ?? 0} were real conflicts ({pct(au.genuine_share)}). The others were
+        <h2 id="audits">Are the disagreements real?<span className="h2-sub">Audits so far, all by AI</span></h2>
+        <p><strong>Disagreements.</strong> Of {au.audited} disagreements the code flagged and an AI
+          audited during the build, {au.by_verdict.genuine ?? 0} were real conflicts ({pct(au.genuine_share)}). The others were
           set aside: {au.by_verdict.artifact ?? 0} compared different measures, {au.by_verdict.duplicate ?? 0} restated the same finding.
-          {au.not_expert_review ? " These are the builder's own checks against the abstracts, not expert review." : ""}</p>
+          {" "}These audits were done by Claude in build sessions, against the abstracts. No person and no expert has reviewed them, so none is labelled Researcher-reviewed.</p>
         <p><strong>Method-transfer leads.</strong> A language model read {mt.checked} leads the code proposed:
           {" "}{mt.by_verdict.substantive ?? 0} looked worth a look ({pct(mt.worth_a_look_share)}), {mt.by_verdict.not_addressing ?? 0} did not.
           The similarity shortlist alone is a weak signal, which is why every lead is checked before it is shown.</p>
@@ -187,11 +187,12 @@ export default function AccuracyPage() {
           </table>
         </div>
         <p><strong>No item is Independently validated yet,</strong> so that label has no row above. It means: checked by someone outside
-          the project, or by the retrospective time-split test (not yet run). Neither has happened (no outside review is recorded). Machine-checked means a check is recorded in the data: so far only the
-          open questions, which the matcher compared with later papers in the same library. Researcher-reviewed means the project
-          builder&apos;s hand audit of a disagreement, not an expert review.</p>
+          the project, or by the retrospective time-split test (not yet run). Neither has happened (no outside review is recorded). Machine-checked means a check is recorded in the data: the
+          open questions the matcher compared with later papers in the same library, and the disagreements an AI audited during
+          the build. <strong>No item is Researcher-reviewed yet</strong>: that label needs an audit whose record names a human
+          auditor, and none does.</p>
         {lab.pending > 0 && <p className="small muted">{lab.pending} machine-only item{lab.pending === 1 ? " is" : "s are"} queued for a
-          hand audit and shown as &ldquo;Pending review&rdquo; with the date it was queued; the label stays Machine-generated until
+          person to audit and shown as &ldquo;Pending review&rdquo; with the date it was queued; the label stays as it is until
           a person reads it.</p>}
       </section>
 

@@ -63,7 +63,7 @@ export default function GapsPageClient({ lang, facts }: {
           )}
         </p>
         {res.state === "ready" && res.data.audit && (
-          <DevKV title="Raw counts (classifier flags vs hand audit)"
+          <DevKV title="Raw counts (classifier flags vs audit)"
                  data={res.data.audit} />
         )}
       </div>

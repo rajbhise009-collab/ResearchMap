@@ -52,8 +52,9 @@ export default function About() {
           a language model is asked, one pair at a time, whether the two conflict.</li>
         <li>Code orders the results by fixed rules written as ordinary code,
           and every result keeps a trail back to the papers.</li>
-        <li>We check results by hand where we can and write down what we found — including
-          the verdicts we now doubt. See <Link href="/method/">Method</Link>.</li>
+        <li>We check results where we can and write down what we found — including
+          the verdicts we now doubt. So far the checks were made by code and by an AI during the build; no person has
+          reviewed them yet. See <Link href="/method/">Method</Link>.</li>
       </ol>
 
       <h2>The libraries</h2>

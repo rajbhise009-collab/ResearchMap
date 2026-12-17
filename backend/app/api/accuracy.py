@@ -166,7 +166,7 @@ LIMITATIONS = [
     "Many papers were read from the abstract only; abstracts state fewer limitations and open questions than "
     "full text.",
     "A language model reads the papers. It can misread, and its own confidence is never used to rank anything.",
-    "Disagreements are audited by the builder, not by experts in the field.",
+    "Disagreements were audited by AI during the build (Claude, in a build session), not by a person or an expert in the field.",
 ]
 
 
