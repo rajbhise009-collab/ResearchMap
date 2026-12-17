@@ -8,7 +8,7 @@ const LINKS: Array<[string, string, string[]]> = [
   // [href, label, other routes that belong to this section]
   ["/library/", "Libraries", ["/gaps/", "/papers/", "/paper/", "/matrix/"]],
   ["/questions/", "Questions", ["/q/", "/gap/"]],
-  ["/briefs/", "Briefs", []],
+  ["/briefs/", "Proposal check", []],
   ["/accuracy/", "Accuracy", ["/findings/"]],
   ["/method/", "Method", []],
   ["/about/", "About", []],
