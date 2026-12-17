@@ -81,5 +81,5 @@ which pull request builds it; this file is updated as each one merges.
 ## Count
 
 46 items. On production before batch 1, after re-checking: 23 live (one more, item 7, live without its
-odometer). Once batches 1 to 3 are merged: 42 live, 1 partly (item 12, which needs a backend change), 0 missing, and 3
-not built with the reason in the row (items 2, 24, 46), plus the 7 items in "Not built, with the reason".
+odometer). Once batches 1 to 3 are merged: 43 live (item 2, the home map, came back on 2026-12-17), 1 partly (item 12, which
+needs a backend change), 0 missing, and 2 not built with the reason in the row (items 24, 46), plus the 7 items in "Not built, with the reason".
