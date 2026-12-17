@@ -186,16 +186,17 @@ def test_weekly_grow_installs_chromium_only_and_still_runs_on_a_failed_install()
 
 # ---- tools/grow/health.py ----------------------------------------------------
 
-def _health(monkeypatch, tmp_path, *, live_ok=True, smoke_ok=True):
+def _health(monkeypatch, tmp_path, *, live_ok=True, smoke_ok=True, clicks_ok=True):
     monkeypatch.setenv("GROW_ISSUE_DIR", str(tmp_path / "issues"))
     monkeypatch.setenv("GITHUB_OUTPUT", str(tmp_path / "out"))
     h = _load(REPO / "tools" / "grow" / "health.py", "health")
     ran = []
 
     def run(cmd):
-        name = "smoke" if "smoke.py" in " ".join(cmd) else "live"
+        joined = " ".join(cmd)
+        name = "smoke" if "smoke.py" in joined else "clicks" if "prod_clicks.py" in joined else "live"
         ran.append(name)
-        return (live_ok if name == "live" else smoke_ok), f"{name} output"
+        return (live_ok if name == "live" else smoke_ok if name == "smoke" else clicks_ok), f"{name} output"
     monkeypatch.setattr(h, "run", run)
     return h, ran
 
@@ -237,7 +238,7 @@ def test_no_browser_again_on_the_retry_opens_an_infrastructure_issue_not_a_site_
     monkeypatch.setenv("HEALTH_BROWSER_OK", "true")
     monkeypatch.delenv("HEALTH_RETRY")
     h, ran = _health(monkeypatch, tmp_path)
-    assert h.main() == 0 and ran == ["live", "smoke"]
+    assert h.main() == 0 and ran == ["live", "smoke", "clicks", "clicks"]
     assert _issue(tmp_path, h.INFRA_TITLE)["state"] == "closed"
 
 
@@ -255,8 +256,16 @@ def test_site_down_without_a_browser_is_still_a_site_failure(monkeypatch, tmp_pa
 def test_smoke_failure_with_a_working_browser_is_a_site_failure(monkeypatch, tmp_path):
     monkeypatch.setenv("HEALTH_BROWSER_OK", "true")
     h, ran = _health(monkeypatch, tmp_path, smoke_ok=False)
-    assert h.main() == 1 and ran == ["live", "smoke"]
+    assert h.main() == 1 and ran == ["live", "smoke", "clicks", "clicks"]
     assert _issue(tmp_path, h.TITLE)["body"].startswith("**site check failed**")
+
+
+def test_a_click_and_timing_failure_with_a_working_browser_is_a_site_failure(monkeypatch, tmp_path):
+    monkeypatch.setenv("HEALTH_BROWSER_OK", "true")
+    h, ran = _health(monkeypatch, tmp_path, clicks_ok=False)
+    assert h.main() == 1 and ran == ["live", "smoke", "clicks", "clicks"]
+    body = _issue(tmp_path, h.TITLE)["body"]
+    assert body.startswith("**site check failed**") and "click and timing (desktop)" in body and "click and timing (phone)" in body
 
 
 # ---- tools/grow/run_weekly.py ------------------------------------------------
