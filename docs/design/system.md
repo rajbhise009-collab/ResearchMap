@@ -74,7 +74,7 @@ Live baseline: `~/ResearchMap-private/signoff/lighthouse-live-baseline.json` (pr
   `cubic-bezier(0.22, 1, 0.36, 1)`); staggers 55 ms apart. Springs (`--m-spring`) only for the press squash and
   the glide.
 - **Exception (2026-12-17, after the owner found 180 to 260 ms hurried):** large surfaces take 420 to 640 ms — the
-  page entry (420 ms, from 0.55 opacity, never from blank), the theme wipe (560 ms), the home map cross-fade and the
+  page entry (420 ms, a 10 px rise from 0.92 opacity, never a dim), the theme wipe (560 ms), the home map cross-fade and the
   library change (480 ms), a matrix cell growing into its detail (480 ms), the odometer roll (about 640 ms) and the
   section-heading mask reveal (640 ms). The owner may veto this; the values live in `motion.css` and the components
   named in the table below.
