@@ -16,9 +16,6 @@ const LINKS: Array<[string, string, string[]]> = [
 
 export default function Nav() {
   const path = usePathname() || "/";
-  // After the first in-app page change, pages fade in (globals.css
-  // html[data-nav]); the first load never animates.
-  const first = useRef(true);
   const navRef = useRef<HTMLElement>(null);
   useEffect(() => {
     // Phones: the nav wraps to its own row (nothing hidden); if a very narrow
@@ -28,8 +25,6 @@ export default function Nav() {
     if (nav && on && nav.scrollWidth > nav.clientWidth) {
       nav.scrollLeft = on.offsetLeft - (nav.clientWidth - on.offsetWidth) / 2;
     }
-    if (first.current) { first.current = false; return; }
-    document.documentElement.setAttribute("data-nav", "");
   }, [path]);
   return (
     <nav id="site-nav" aria-label="Main" ref={navRef}>
