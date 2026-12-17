@@ -177,17 +177,17 @@ export default function AccuracyPage() {
           not how likely it is to be right.</p>
         <div className="table-scroll" role="region" aria-label="Verification labels: what each means and how many items have it" tabIndex={0}>
           <table className="data-table">
-            <caption className="sr-only">The four labels, what each means, and how many items carry it, by kind</caption>
+            <caption className="sr-only">The labels that at least one item carries, what each means, and how many items carry it, by kind</caption>
             <thead><tr><th scope="col">Label</th><th scope="col">What it means</th>
               {kinds.map((k) => <th scope="col" key={k}>{k}s</th>)}</tr></thead>
-            <tbody>{lab.names.map((n) => (
+            <tbody>{lab.names.filter((n) => kinds.some((k) => (lab.counts[k]?.[n] ?? 0) > 0)).map((n) => (
               <tr key={n}><th scope="row">{n}</th><td>{lab.definitions[n]}</td>
                 {kinds.map((k) => <td key={k}>{lab.counts[k]?.[n] ?? 0}</td>)}</tr>
             ))}</tbody>
           </table>
         </div>
-        <p><strong>No item is Independently validated yet.</strong> That label needs the retrospective time-split test (not yet run) or
-          review by someone outside the project (none recorded). Machine-checked means a check is recorded in the data: so far only the
+        <p><strong>No item is Independently validated yet,</strong> so that label has no row above. It means: checked by someone outside
+          the project, or by the retrospective time-split test (Phase 6, not yet run). Neither has happened (no outside review is recorded). Machine-checked means a check is recorded in the data: so far only the
           open questions, which the matcher compared with later papers in the same library. Researcher-reviewed means the project
           builder&apos;s hand audit of a disagreement, not an expert review.</p>
         {lab.pending > 0 && <p className="small muted">{lab.pending} machine-only item{lab.pending === 1 ? " is" : "s are"} queued for a

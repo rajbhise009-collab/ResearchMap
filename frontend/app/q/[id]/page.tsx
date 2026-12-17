@@ -145,7 +145,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
               {r.status === "no longer listed" && last && <div><dt>Left the results</dt><dd>{last.detail}</dd></div>}
             </dl>
             <p className="small muted">The label says how far the record has been checked; the dated history on the right lists every
-              change to it. Nothing here has been independently validated: that needs the retrospective test, which has not been run.</p>
+              change to it. This record is not independently validated yet: that needs the retrospective test, which has not been run.</p>
           </section>
 
           {A && B && <FaceOff a={{ paper: A.p, text: A.t }} b={{ paper: B.p, text: B.t }} />}
