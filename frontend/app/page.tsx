@@ -11,7 +11,8 @@ import LibraryCard from "./components/LibraryCard";
 import WatchLazy from "./components/WatchLazy";
 import { Glyph } from "./components/Glyph";
 import { pageMeta } from "../lib/meta";
-import { site } from "../lib/site";
+import { site, SITE_URL } from "../lib/site";
+import JsonLd from "./components/JsonLd";
 import { requestMailto } from "./components/RequestLink";
 import fs from "fs";
 import path from "path";
@@ -55,6 +56,8 @@ export default function Landing() {
 
   return (
     <div className="home">
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: site.siteName, url: `${SITE_URL}/`,
+        description: "Find research questions nobody has answered yet: open questions, apparent disagreements and recurring limits across the papers of one subject, each traced to its source." }} />
       {/* ---- 1. hero: the promise, the search, and a real question record as the product preview ---- */}
       <section className="home-hero" aria-labelledby="home-h1">
         <div className="home-hero-copy">

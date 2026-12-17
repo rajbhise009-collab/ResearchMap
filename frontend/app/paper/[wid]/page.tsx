@@ -5,6 +5,8 @@ import {
 } from "../../../lib/data";
 import { pageMeta, clip } from "../../../lib/meta";
 import PaperDetailClient from "./PaperDetailClient";
+import JsonLd from "../../components/JsonLd";
+import { SITE_URL } from "../../../lib/site";
 import StatusChange, { type StatusChangeRecord } from "../../components/StatusChange";
 import { PaperRetractionFlag, type PaperRetraction } from "../../components/RetractionFlag";
 import type { PaperDetail as PaperDetailData } from "../../../lib/types";
@@ -46,8 +48,18 @@ export default function PaperDetail({ params }: { params: { wid: string } }) {
   const rec = lib ? readFromLibrary<PaperRecord>(lib, `paper/${params.wid}.json`) : undefined;
   const change = rec?.status_change;
   const retraction = rec?.retraction;
+  const doi = (rec as { doi?: string | null } | undefined)?.doi;
   return (
     <>
+      {rec?.title && (
+        <JsonLd data={{
+          "@context": "https://schema.org", "@type": "ScholarlyArticle", name: rec.title,
+          ...(rec.year ? { datePublished: String(rec.year) } : {}),
+          ...(doi ? { identifier: `https://doi.org/${doi.replace(/^https?:\/\/(dx\.)?doi\.org\//, "")}` } : {}),
+          ...(rec.venue ? { isPartOf: { "@type": "Periodical", name: rec.venue } } : {}),
+          url: `${SITE_URL}/paper/${params.wid}/`,
+        }} />
+      )}
       {retraction && <PaperRetractionFlag flag={retraction} />}
       {change && <StatusChange change={change} what="paper" />}
       <PaperDetailClient wid={params.wid} lang={getLanguage()}
