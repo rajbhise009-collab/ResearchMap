@@ -1,0 +1,85 @@
+# Plan versus live
+
+Sources: `~/ResearchMap-private/design/` (frontend-master-plan.txt, lead-developer-mandate.txt, ResearchMap_design_spec.pdf,
+ResearchMap_redesign.pdf) and `docs/design/` (survey-spec.md, audit-2026-12.md, interaction-audit.md, signoff.md, system.md).
+Checked against the code on `main` (`b5832f4`, 2026-12-17) and production, then re-checked item by item before batch 3
+(the first draft had marked six live items as partly live or missing; they are corrected below). Base look: the pre-Survey design, as the owner
+asked; Survey items are built inside it.
+
+Status: **live** (on production), **partly** (some of it live; what is missing is named), **missing** (to build), **not
+built** (breaks a standing rule or needs something that does not exist; the reason is given). The "Batch" column says
+which pull request builds it; this file is updated as each one merges.
+
+## Screens and views
+
+| # | Item (source) | Status | What is there / what is missing | Batch |
+|---|---|---|---|---|
+| 1 | Home: headline, one sentence, search box, topic chips, scope line (spec p.11) | live | Pre-Survey headline kept (claims list) | |
+| 2 | Home: live terrain map with a featured question and callout, library pills that swap it (spec p.11) | not built | The owner chose the pre-Survey home on 2026-12-16 (`docs/decisions.md`): the hero shows a real question record, not the map. The map is on every library page (item 17) | |
+| 3 | Home: what the map marks, four kinds with counts, one specimen (spec p.11) | live | | |
+| 4 | Home: built to be checked, three proofs (spec p.11) | live | | |
+| 5 | Home: the map is redrawn every week, latest events, Watch bar (spec p.11) | live | | |
+| 6 | Home: fields mapped so far as tiles, plus a request tile (spec p.11) | live | "Ask for a field" is a button under the tiles | |
+| 7 | Home: headline counts (papers, open questions, disagreements, libraries) | live | Counts roll in once with the odometer (item 45) | 1 |
+| 8 | Search results: scope line naming the library searched and the others' match counts (spec p.18) | live | "Searched only the X library. Also in Y (n results)", counted in the browser from each library's own index; a link switches library in place and runs the same words | 3 |
+| 9 | Search results: filter pills with counts, grouped by kind, set-aside last, not-advice note (spec p.18) | live | | |
+| 10 | Search results: matched words marked with the highlighter (spec p.18, p.34) | live | | |
+| 11 | Search results: sticky map beside results, ringing the region of the matches; hover pulses a mark (spec p.18) | live | | |
+| 12 | Search results: authors and an excerpt per paper row (master plan screen 4) | partly | Year, venue, DOI and full-text tag shown. Authors and excerpts are not in the search index; adding them changes the backend export, so it waits for a backend batch (with its full e2e) | |
+| 13 | Not on the map yet: query in the headline, why nothing is guessed, Ask for this field, unsurveyed terrain (spec p.19) | live | | |
+| 14 | Question record, disagreement: crumbs, status line, facts strip, Watch / Cite / Share / Print as a brief, face-off with the fault line, explainer table, two verdicts, read next, history, how we know, possibly related, BibTeX and RIS (spec p.20) | live | | |
+| 15 | Explainer table: hovering a cell shows the sentence it came from (spec p.20) | live | Hover or focus a value | |
+| 16 | Question record, open question on a phone: facts grid, follow-up dots, caveats, bottom bar with Watch / Cite / Share (spec p.22) | live | The actions stick to the bottom of the screen under 900 px | |
+| 17 | Library map: pills, blurb, .bib, list every question, not-advice note, map with per-kind toggles and counts, zoom, what was read, marks by kind, recent changes (spec p.25) | live | | |
+| 18 | Library switch: the page cross-fades into the next library (spec p.9, p.34) | live | A client navigation (no reload) plus a 240 ms cross-fade; not a View Transition (those are for the theme toggle only) | 1 |
+| 19 | Accuracy: "Not yet validated." headline, stamp card, ranking dot plot with 95% intervals, audit stacked bar, benchmark rules G1 to G3, not-yet-measured list (spec p.26) | live | | |
+| 20 | Command palette, ⌘K / Ctrl K / "/" (spec p.27) | live | | |
+| 21 | Share card per question (spec p.28) | live | | |
+| 22 | Watch a question with no account; home says which watched questions changed (spec p.33) | live | | |
+| 23 | Saved research: the watch list as its own screen, with search, sort and remove (master plan screen 9) | live | `/saved/`: each question with the day saved and its changes since; search, sort, Unwatch, hold to clear all; what this browser keeps, hold to clear everything | 2, 3 |
+| 24 | Settings: theme, motion, clearing what the browser keeps (master plan screen 11) | not built | The owner ruled out a settings screen on 2026-12-16 (`docs/decisions.md`: no accounts, no settings). The theme switch is in the masthead; motion follows the device's Reduce motion; clearing what the browser keeps is on `/saved/` | |
+| 25 | Evidence matrix: sticky headers, filters, counts, full-text indicator, status labels, drill-down, tooltips (master plan screen 6) | live | | |
+| 26 | Evidence matrix: search within the matrix (master plan screen 6) | live | Search papers, filter by mark and label, sort | |
+| 27 | Paper detail: title, authors, publication, abstract, DOI, study design, population, outcomes, findings, full-text availability, source passages, reported / not reported / not verified (master plan screen 7) | live | | |
+| 28 | Disagreement comparison: effect sizes side by side with sentences (master plan screen 8) | live | Shown only once a paid extraction has produced data; none yet | |
+| 29 | Methodology and provenance (master plan screen 10) | live | /method/, /accuracy/ | |
+| 30 | Loading, empty and error states (master plan 5) | live | Skeletons shaped like the list or detail that follows, which fades in where they stood (item 34) | 2 |
+| 31 | Verification labels with explanations and filters (mandate 4G) | live | After the honesty fix, no item is Researcher-reviewed | |
+
+## Interactions (owner's list, 2026-12-17)
+
+| # | Interaction | Status | Where it goes | Batch |
+|---|---|---|---|---|
+| 32 | Toggle squash on press | live | Buttons, pills, toggles, theme and menu buttons compress on press and settle with a spring | 1 |
+| 33 | Tap pill glide: the active indicator slides | live | Search result filters; the theme pills on `/saved/` follow the same rule. Library pills are links to other pages, so nothing slides between pages | 1 |
+| 34 | Skeleton handoff: layout-matched skeletons that cross-fade into content | live | Every page that loads a library file: what replaces the skeleton fades in where it stood | 2 |
+| 35 | Button to progress to done; never a dead button | live | Copy buttons cross-fade to a check, then back; Watch shows Watching at once; hold buttons fill while held | 1 |
+| 36 | Search expand from the icon; results stagger in; full width on a phone | live | The palette grows out of the Quick search button; palette and search rows rise in 25 ms apart; on a phone the palette fills the screen | 2 |
+| 37 | Expand the same element into its detail (shared element, same object only) | live | A matrix cell expands into its detail (same object). The libraries index card into its map would be a page change, and View Transitions on navigation are ruled out, so that one is not built | 3 |
+| 38 | Icon cross-fade with a short blur | live | Menu and close, sun and moon, copy and copied | 1 |
+| 39 | Rubber band past the edge | live | Touch overscroll on the library pills, kind cards, matrix, wide tables and the map's pan view | 2 |
+| 40 | Origin-aware menus | live | The phone menu grows from its button. The library switcher and label filters are the browser's own select menus, which already open from the control | 1 |
+| 41 | Mask reveal for section entrances | live | Home section headings below the fold; the library map legend | 2 |
+| 42 | Stage the focus: blur behind dialogs, the palette and detail sheets | live | The palette blurs and dims what is behind it. There are no other modal dialogs; the matrix detail is an in-page panel, not a modal | 1 |
+| 43 | Hold to confirm, only for clearing user data | live | `/saved/` only: clear all saved questions; clear everything this browser keeps | 2 |
+| 44 | Dark mode wipe: circular reveal from the toggle (the only View Transition on the site) | live | The masthead theme switch (back in the masthead; it was dropped in the rebuild). The only View Transition on the site | 1 |
+| 45 | Number odometer for headline counts | live | Home: papers, fields, open questions, disagreements. Library pages: papers, open questions, disagreements | 1 |
+| 46 | Swipe between tabs on a phone, if it does not fight scrolling | not built | There are no tabbed views to swipe between (the library page uses toggles and links, not tabs) |  |
+
+## Not built, with the reason
+
+| Item (source) | Reason |
+|---|---|
+| Public nav "Pricing", "Sign in", "Get Started"; sign-up flows; billing (master plan 3, screen 1; mandate 16) | No pricing, ads, paid sign-ups or company wording until 31 May 2027 (CLAUDE.md) |
+| Accounts, user account screens, notifications by email, onboarding behind an account (mandate 4, 14, 15) | No accounts by design: Watch and history stay in the browser, nothing is sent |
+| Dashboard with KPI cards and "recent workspaces" (master plan screen 3) | No accounts, so nothing to resume beyond the watch list (item 23 covers it); KPI cards for their own sake are ruled out by the plan itself |
+| Three-zone shell with a permanent left sidebar (master plan 3) | The site's choices fit in one top bar (6 sections) plus the palette; a sidebar would repeat them. The right contextual rail exists on records and result pages. The plan allows a different composition where it is better |
+| Conflict engine, Finding Camps, new extraction pipelines (master plan 11) | Out of scope for the frontend milestone; effect sizes are built but run only on the owner's dispatch |
+| Ordering navigation by real use from Vercel Analytics (owner's principle 3) | The analytics dashboard needs the owner's login; no usage data is readable from here. Order kept until the owner shares the top pages |
+| "Swipe actions" (owner's list) | Skipped on purpose (owner) |
+
+## Count
+
+46 items. On production before batch 1, after re-checking: 23 live (one more, item 7, live without its
+odometer). Once batches 1 to 3 are merged: 42 live, 1 partly (item 12, which needs a backend change), 0 missing, and 3
+not built with the reason in the row (items 2, 24, 46), plus the 7 items in "Not built, with the reason".

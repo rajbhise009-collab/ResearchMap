@@ -54,3 +54,43 @@ Run by `tools/qa/lh_gate.py` (mobile, simulated slow 4G, text compressed like Ve
 | CLS | below 0.1 | 0.05 |
 axe: zero violations on every template at 390 and 1440 px, light and dark (`tools/qa/design_audit.py`).
 Live baseline: `~/ResearchMap-private/signoff/lighthouse-live-baseline.json` (private, not in the repo).
+
+## Principles (recorded 2026-12-17)
+- **Frequency of use.** Order navigation and actions by how often they are used. The order is meant to come from
+  Vercel Web Analytics, which needs the owner's login and has not been read yet. Until it is, the order follows the
+  reading path: search, libraries, a record, its papers.
+- **Fitts.** Every touch target is at least 44 × 44 px (`controls.css`). On a phone, a record's primary actions
+  (Watch, Share, Cite) sit at the bottom, within thumb reach.
+- **Hick.** Show 5 to 7 choices in a group and put the rest behind "More". Today: six sections in the masthead (one
+  "Menu" on a phone); search filters show only kinds with results; the "not in this library" panel shows three other libraries and folds the rest
+  into "All N other libraries".
+- **Doherty.** Feedback within 100 ms of a press (the squash, the pressed state, the toast). Content within 400 ms,
+  or a skeleton the same shape as the content, or a progress state on the control. A control never looks dead.
+
+## Motion (recorded 2026-12-17; `components/motion.css`)
+- Animate only `transform`, `opacity` and `filter`. Never animate layout properties.
+- 120 to 280 ms, ease-out (`--m-out`). Springs (`--m-spring`) only for the press squash and the pill glide.
+- `prefers-reduced-motion: reduce` turns every movement off. A plain cross-fade may remain.
+- CSS and the Web Animations API come first. A library must be 5 KB gzipped or less, and no page's JavaScript may
+  grow past its baseline or the 160 KB ceiling. CLS stays below 0.1.
+- The View Transitions API is used only for the theme toggle (the circular wipe from the switch), never for
+  navigation.
+- Where each motion is used:
+
+| Motion | Where | Component |
+|---|---|---|
+| Toggle squash | buttons, pills, switches (press) | `motion.css` |
+| Pill glide | search result filters | `Glide.tsx` |
+| Icon blur cross-fade | menu and close, sun and moon, copy and copied | `.swap`, `CopyState.tsx` |
+| Origin-aware menu | phone menu grows from the menu button | `motion.css` |
+| Stage the focus | blur behind the command palette (the only modal) | `palette.css`, `.stage-backdrop` for any later dialog |
+| Dark mode wipe | theme switch only (View Transition) | `ThemeSwitch.tsx` |
+| Number odometer | headline counts on home and library pages only | `Odometer.tsx` |
+| Button to done | copy buttons show a check, then return | `CopyState.tsx` |
+| Library cross-fade | library switch and the search scope line (a client navigation, no reload) | `LibrarySwitcher.tsx`, `ScopeLine.tsx` |
+| Skeleton handoff | what replaces a loading skeleton fades in where it stood | `States.tsx` |
+| Search expand and stagger | the palette grows from the Quick search button; result rows rise in 25 ms apart | `PaletteHint.tsx`, `motion.css` |
+| Expand the same element | a matrix cell grows into its detail panel (same object only) | `MatrixExplorer.tsx` |
+| Rubber band | touch overscroll on horizontal strips, the matrix and the map's pan view | `RubberBand.tsx` |
+| Mask reveal | home section headings below the fold; the library map legend (only these) | `MaskReveal.tsx`, `motion.css` |
+| Hold to confirm | only for clearing what this browser keeps, on `/saved/` | `HoldButton.tsx` |
