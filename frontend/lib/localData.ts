@@ -1,4 +1,4 @@
-// Everything this site keeps in this browser, in one list, so the Settings page can show it and clear it. Nothing
+// Everything this site keeps in this browser, in one list, so the Saved page can show it and clear it. Nothing
 // here is ever sent anywhere (see /privacy/). Each entry: the storage key, what it is, and how to read it for a person.
 import { LIBRARY_KEY } from "./storage";
 import { WATCH_KEY, WATCH_EVENT } from "./watch";

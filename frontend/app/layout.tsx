@@ -61,7 +61,7 @@ const TRUST_LINKS: Array<[string, string]> = [
   ["/about/", "About"], ["/method/", "Method"], ["/accuracy/", "Accuracy"], ["/gaps/", "What we found"],
   ["/papers/", "Papers"], ["/privacy/", "Privacy"],
   ["/terms/", "Terms"], ["/contact/", "Contact · report a problem"],
-  ["/saved/", "Saved"], ["/settings/", "Settings"],
+  ["/saved/", "Saved"],
 ];
 // Next's metadata.icons doesn't apply basePath — it emits the raw URL as
 // given. For a subpath deploy that would 404. Compose the correct URL

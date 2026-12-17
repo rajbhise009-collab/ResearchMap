@@ -1,12 +1,14 @@
 "use client";
 // The Saved screen: every watched question with the day it was saved and its changes since then (lib/watch.ts reads
-// each question's public dated history), an Unwatch per row, and a hold-to-confirm "clear all". Until the list is
+// each question's public dated history), an Unwatch per row, and a hold-to-confirm "clear all"; then everything else
+// this browser keeps for the site, with a hold-to-confirm "clear everything". There is no settings screen and no
+// account (docs/decisions.md, 2026-12-16): this page is the one place to see and clear what is kept. Until the list is
 // read, a skeleton the same shape as the rows holds the space.
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { asset } from "../../lib/basePath";
 import { readWatched, toggleWatch, WATCH_EVENT } from "../../lib/watch";
-import { clearSaved } from "../../lib/localData";
+import { clearSaved, clearEverything, keptInThisBrowser, type Kept } from "../../lib/localData";
 import HoldButton from "../components/HoldButton";
 import Handoff from "../components/Handoff";
 
@@ -27,6 +29,34 @@ async function load(): Promise<Row[]> {
 }
 
 export default function SavedClient() {
+  return <><SavedList /><KeptHere /></>;
+}
+
+function KeptHere() {
+  const [kept, setKept] = useState<Kept[] | null>(null);
+  useEffect(() => {
+    const sync = () => setKept(keptInThisBrowser());
+    sync();
+    for (const ev of ["researchmap:theme", WATCH_EVENT, "researchmap:library"]) window.addEventListener(ev, sync);
+    return () => { for (const ev of ["researchmap:theme", WATCH_EVENT, "researchmap:library"]) window.removeEventListener(ev, sync); };
+  }, []);
+  return (
+    <>
+      <h2 id="kept-h">What this browser keeps</h2>
+      <p className="small muted">Kept in this browser only and never sent. Searches are never kept; see <Link href="/privacy/">Privacy</Link>.</p>
+      {kept === null ? <p className="muted" aria-busy="true">Reading…</p> : (
+        <ul className="kept-list">
+          {kept.map((k) => <li key={k.key}><strong>{k.what}</strong>: {k.value ?? <span className="muted">nothing kept</span>}</li>)}
+        </ul>
+      )}
+      <HoldButton label="Hold to clear everything" doneLabel="Cleared from this browser"
+                  disabled={!!kept && kept.every((k) => k.value === null)}
+                  onConfirm={() => { clearEverything(); setKept(keptInThisBrowser()); }} />
+    </>
+  );
+}
+
+function SavedList() {
   const [rows, setRows] = useState<Row[] | null>(null);
   useEffect(() => {
     let live = true;
