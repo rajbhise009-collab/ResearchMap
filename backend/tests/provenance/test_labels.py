@@ -54,7 +54,10 @@ def test_nothing_is_independently_validated(tmp_path):
     pub, dom = _world(tmp_path)
     snap = L.snapshot(pub, dom, {})
     assert all(x["name"] != L.VALIDATED for x in snap["lib"]["items"].values())
-    assert L.write(pub, dom, {})["counts"] and json.loads((pub / "labels-summary.json").read_text())["validated"] == 0
+    assert L.write(pub, dom, {})["counts"]
+    idx = json.loads((pub / "labels-index.json").read_text())
+    assert idx["names"][3] == L.VALIDATED and all(v[0] != 3 for v in idx["items"].values())
+    assert len(idx["definitions"]) == 4 and json.loads((pub / "labels-summary.json").read_text())["validated"] == 0
 
 
 def test_findings_are_machine_generated_and_counted(tmp_path):

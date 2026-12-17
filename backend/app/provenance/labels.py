@@ -197,6 +197,13 @@ def write(pub: Path | None = None, domains: Path | None = None, queue: dict | No
             for name, n in c.items():
                 total.setdefault(kind, {})[name] = total.setdefault(kind, {}).get(name, 0) + n
         pending += sum(1 for x in L["items"].values() if x.get("pending_since"))
+    # One small file the pages read to badge and filter results by slug (slugs are unique across libraries):
+    # slug -> [label index into names, date the label was set or null, date queued for review or null]
+    idx = {opp: [NAMES.index(x["name"]), x.get("since"), x.get("pending_since")]
+           for L in snap.values() for opp, x in L["items"].items()}
+    (pub / "labels-index.json").write_text(json.dumps({"names": list(NAMES), "definitions": [DEFINITIONS[n] for n in NAMES], "pending_note": PENDING_NOTE,
+                    "items": dict(sorted(idx.items()))},
+                                                       ensure_ascii=False, separators=(",", ":")) + "\n")
     (pub / "labels-summary.json").write_text(json.dumps(
         {"names": list(NAMES), "definitions": DEFINITIONS, "pending_note": PENDING_NOTE, "counts": total,
          "pending": pending, "validated": 0}, ensure_ascii=False, sort_keys=True, indent=1) + "\n")
