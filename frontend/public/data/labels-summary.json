@@ -1,0 +1,36 @@
+{
+ "counts": {
+  "disagreement": {
+   "Machine-generated": 5,
+   "Researcher-reviewed": 39
+  },
+  "finding": {
+   "Machine-generated": 3094
+  },
+  "lead": {
+   "Machine-generated": 20
+  },
+  "limitation": {
+   "Machine-generated": 12
+  },
+  "open question": {
+   "Machine-checked": 117,
+   "Machine-generated": 63
+  }
+ },
+ "definitions": {
+  "Independently validated": "Checked by someone outside the project, or by the retrospective time-split test. No item has this label yet: that test has not been run.",
+  "Machine-checked": "A machine check is recorded for it: code compared it against other papers in the library. Still no person has read it.",
+  "Machine-generated": "Made by a language model reading the papers, or by code from what it read. No check of it is recorded.",
+  "Researcher-reviewed": "A person read it against the source papers and recorded the outcome. The project builder did this for internal QA; it is not an outside expert review."
+ },
+ "names": [
+  "Machine-generated",
+  "Machine-checked",
+  "Researcher-reviewed",
+  "Independently validated"
+ ],
+ "pending": 5,
+ "pending_note": "Queued for a hand audit; not yet read by a person.",
+ "validated": 0
+}
