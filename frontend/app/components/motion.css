@@ -31,12 +31,6 @@
   transition-timing-function: var(--m-spring), var(--m-out), var(--m-out), var(--m-out), var(--m-out);
 }
 :is(.btn, .res-pill, .hero-pill, .lib-pill, .hero-pill-link, .tg-label, .theme-switch, .menu-btn, .example-chip,
-    .cite-btn, .kbd-hint, .lbl-btn):hover:not(:disabled) { border-color: var(--accent); }
-:is(.btn-quiet, .res-pill, .hero-pill, .lib-pill, .hero-pill-link, .tg-label, .theme-switch, .menu-btn, .example-chip,
-    .cite-btn, .kbd-hint, .lbl-btn):hover:not(:disabled):not([aria-pressed="true"]):not([aria-current="page"]) {
-  background-color: var(--m-react); color: var(--ink-strong);
-}
-:is(.btn, .res-pill, .hero-pill, .lib-pill, .hero-pill-link, .tg-label, .theme-switch, .menu-btn, .example-chip,
     .cite-btn, .kbd-hint, .lbl-btn, .mx-cell):active:not(:disabled) {
   transform: scale(0.965);
   transition-duration: var(--m-press);
@@ -48,7 +42,16 @@
 }
 /* links in running text and the masthead: the accent, eased */
 .masthead nav a, .foot-links a, .crumbs a { transition: color var(--m-base) var(--m-out), box-shadow var(--m-base) var(--m-out); }
-.masthead nav a:hover { color: var(--accent); }
+/* hover only where there is a real pointer (a tap on a phone must not leave a control stuck in its hover look) */
+@media (hover: hover) {
+  .masthead nav a:hover { color: var(--accent); }
+:is(.btn, .res-pill, .hero-pill, .lib-pill, .hero-pill-link, .tg-label, .theme-switch, .menu-btn, .example-chip,
+      .cite-btn, .kbd-hint, .lbl-btn):hover:not(:disabled) { border-color: var(--accent); }
+  :is(.btn-quiet, .res-pill, .hero-pill, .lib-pill, .hero-pill-link, .tg-label, .theme-switch, .menu-btn, .example-chip,
+      .cite-btn, .kbd-hint, .lbl-btn):hover:not(:disabled):not([aria-pressed="true"]):not([aria-current="page"]) {
+    background-color: var(--m-react); color: var(--ink-strong);
+  }
+}
 
 /* ---- Tap pill glide: one indicator slides between the options of a group (Glide.tsx) ---- */
 .glide-host { position: relative; isolation: isolate; }
@@ -130,8 +133,11 @@ html[data-menu="open"] #site-nav { transform-origin: top right; animation: m-gro
 :is(.res-list > .result, .stagger > *, .tiles-rise > *):nth-child(n+7), .cmdk-item:nth-child(n+8) { animation-delay: calc(6 * var(--m-stagger)); }
 /* a result row reacts to the pointer: a hairline of accent on its edge and a slight lift */
 .res-list > .result { transition: transform var(--m-base) var(--m-out), box-shadow var(--m-base) var(--m-out); }
-.res-list > .result:hover, .res-list > .result.is-hover { transform: translateY(-2px);
-  box-shadow: inset 3px 0 0 var(--accent), 0 6px 18px color-mix(in oklab, var(--ink-strong) 8%, transparent); }
+.res-list > .result.is-hover { box-shadow: inset 3px 0 0 var(--accent); }
+@media (hover: hover) {
+  .res-list > .result:hover { transform: translateY(-2px);
+    box-shadow: inset 3px 0 0 var(--accent), 0 6px 18px color-mix(in oklab, var(--ink-strong) 8%, transparent); }
+}
 
 /* ---- Mask reveal (home section headings and the map legend only) ---- */
 .mask-in { display: block; overflow: hidden; padding-bottom: 0.12em; margin-bottom: -0.12em; }
@@ -158,7 +164,7 @@ html[data-menu="open"] #site-nav { transform-origin: top right; animation: m-gro
 .saved-row { display: flex; align-items: center; justify-content: space-between; gap: var(--s-4);
   padding: var(--s-4) var(--s-3); margin: 0 calc(-1 * var(--s-3)); border-bottom: 1px solid var(--rule);
   border-radius: var(--radius, 8px); transition: background-color var(--m-base) var(--m-out); }
-.saved-row:hover { background: var(--m-react); }
+@media (hover: hover) { .saved-row:hover { background: var(--m-react); } }
 .saved-main { min-width: 0; }
 .saved-main a { font-weight: 600; }
 .saved-main p { margin: var(--s-1) 0 0; }
@@ -187,7 +193,7 @@ html[data-menu="open"] #site-nav { transform-origin: top right; animation: m-gro
   .handoff, .res-list > .result, .cmdk-item, .stagger > *, .tiles-rise > *, .lmap-toolbar .tg-label, .home-map .legend li,
   .loading-state .skel-block::after, .skel-row .skel-line::after { animation: none; }
   .loading-state { animation: none; }
-  .res-list > .result:hover, .res-list > .result.is-hover { transform: none; }
+  .res-list > .result:hover { transform: none; }
   .mask-in > span { transition: none; }
   .mask-in[data-pending] > span { transform: none; }
 }
