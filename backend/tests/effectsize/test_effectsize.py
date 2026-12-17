@@ -141,3 +141,4 @@ def test_publish_writes_a_file_only_where_something_was_extracted_and_never_pool
     assert P.write(pub, data) == 1
     out = json.loads((pub / "effects" / "opp-x.json").read_text())
     assert set(out) == {"a", "b"} and out["b"] is None and out["a"]["fields"]["effect_value"]["value"] == 0.82
+    assert "prompt_hash" not in out["a"]                                              # pipeline bookkeeping never published

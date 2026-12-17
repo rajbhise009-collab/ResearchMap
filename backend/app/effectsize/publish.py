@@ -24,6 +24,11 @@ def _libs(pub: Path) -> list[tuple[str, Path]]:
             for l in libs]
 
 
+def _public(rec: dict) -> dict:
+    """What a visitor may see: the pipeline's own bookkeeping (prompt hash) stays out of the published file."""
+    return {k: v for k, v in rec.items() if k not in ("prompt_hash",)}
+
+
 def write(pub: Path | None = None, data: Path | None = None) -> int:
     pub, data = pub or PUB, data or E.OUT
     n = 0
@@ -42,7 +47,7 @@ def write(pub: Path | None = None, data: Path | None = None) -> int:
             for s in ("a", "b"):
                 pid, txt = c.get(f"{s}_paper_id"), c.get(f"{s}_text")
                 rec = ext / f"{pid.rsplit(':', 1)[-1]}-{E.claim_key(pid, txt)}.json" if pid and txt else None
-                side[s] = json.loads(rec.read_text()) if rec and rec.exists() else None
+                side[s] = _public(json.loads(rec.read_text())) if rec and rec.exists() else None
             if side["a"] or side["b"]:
                 out.mkdir(exist_ok=True)
                 (out / f"{c.get('slug') or f.stem}.json").write_text(json.dumps(side, ensure_ascii=False))
