@@ -2,7 +2,8 @@ import "./globals.css";
 import "./components/launch.css";
 import "./records.css";
 import "./components/ui.css";
-import "./components/controls.css";   // the one place controls are styled (after the rest, so nothing restyles a control)
+import "./components/controls.css";
+import "./components/motion.css";    // motion tokens and the few purposeful animations (docs/design/system.md)   // the one place controls are styled (after the rest, so nothing restyles a control)
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { site, SITE_URL, IS_PRODUCTION, NON_AFFILIATION } from "../lib/site";
@@ -16,6 +17,7 @@ import OptionalAnalytics from "./components/OptionalAnalytics";
 import FooterLibs from "./components/FooterLibs";
 import FooterScope from "./components/FooterScope";
 import MenuButton from "./components/MenuButton";
+import ThemeSwitch from "./components/ThemeSwitch";
 import Toaster from "./components/Toaster";
 import Crumbs from "./components/Crumbs";
 import NextSteps from "./components/NextSteps";
@@ -124,6 +126,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <Nav />
                 <span className="grow" />
                 <PaletteHint />
+                <ThemeSwitch />
                 <MenuButton />
               </div>
             </header>

@@ -74,10 +74,17 @@ export function LibrarySwitcher() {
   const onChange = useCallback((e: React.ChangeEvent<HTMLSelectElement>) => {
     const s = e.target.value;
     storageSet(LS_KEY, s);
-    // Hard reload so server-rendered content re-hydrates with the new
-    // library's data (client-side data-fetch handles the sections that
-    // are already client components).
-    window.location.href = libraryUrl(s);
+    // A client navigation, not a reload (a reload cost up to 7 s on a cold edge): the address changes in place, and
+    // every client section that reads the library (useLibraryData, the search, this switcher) hears the event and
+    // reads the new library's data. The static HTML is the same for every ?lib=, so nothing server-made goes stale.
+    window.history.pushState(window.history.state, "", libraryUrl(s));
+    window.dispatchEvent(new CustomEvent(LIBRARY_EVENT, { detail: { slug: s } }));
+    // a short cross-fade of the page body marks the change (opacity and a 2 px blur; none under reduced motion)
+    const main = document.querySelector("main");
+    if (main && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      main.animate([{ opacity: 0.4, filter: "blur(2px)" }, { opacity: 1, filter: "blur(0)" }],
+                   { duration: 240, easing: "cubic-bezier(0.2, 0, 0, 1)" });
+    }
   }, []);
 
   if (!libraries || libraries.libraries.length < 2) return null;

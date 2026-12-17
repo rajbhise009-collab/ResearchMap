@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Odometer from "./components/Odometer";
 import { getLanguage, getSiteFacts, getLibraries } from "../lib/data";
 import { plain, longDate, getRecords, STATUS } from "../lib/records";
 import {
@@ -61,7 +62,7 @@ export default function Landing() {
       {/* ---- 1. hero: the promise, the search, and a real question record as the product preview ---- */}
       <section className="home-hero" aria-labelledby="home-h1">
         <div className="home-hero-copy">
-          <p className="eyebrow"><span className="live-dot" aria-hidden="true" />{papers.toLocaleString("en")} papers read in {libs.length} fields</p>
+          <p className="eyebrow"><span className="live-dot" aria-hidden="true" /><span><Odometer value={papers} /> papers read in <Odometer value={libs.length} /> fields</span></p>
           <h1 id="home-h1" className="display hero-h1">Find research questions nobody has answered yet.</h1>
           <p className="lead hero-lead">Map the evidence, see where findings conflict, find what&rsquo;s still unknown.
             Every claim is traceable to its source paper.</p>
@@ -133,9 +134,9 @@ export default function Landing() {
         <h2 id="marks-h" className="sec-h">What it finds today</h2>
         <p className="sec-lead">Four kinds of result. Each comes from sentences in real papers, and each says in words what it is.</p>
         <ul className="kind-cards">
-          <li><Glyph shape="circle" size={18} /><strong>Open question</strong><em className="tnum mono">{counts.open}</em>
+          <li><Glyph shape="circle" size={18} /><strong>Open question</strong><em className="tnum mono"><Odometer value={counts.open} /></em>
             <small>A paper said it needed studying. Nothing later in the library followed it up.</small></li>
-          <li><Glyph shape="diamond" size={18} /><strong>Disagreement</strong><em className="tnum mono">{counts.real}</em>
+          <li><Glyph shape="diamond" size={18} /><strong>Disagreement</strong><em className="tnum mono"><Odometer value={counts.real} /></em>
             <small>Two papers&rsquo; findings conflict, and the conflict was checked by hand.</small></li>
           <li><Glyph shape="triangle" size={18} /><strong>Recurring limit</strong><em className="tnum mono">{counts.limits}</em>
             <small>Several independent teams hit the same wall.</small></li>

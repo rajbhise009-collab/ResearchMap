@@ -1,0 +1,88 @@
+/* Motion: subtle, purposeful, and only transform, opacity and filter. 120 to 280 ms ease-out; a spring only for the
+   squash and the glide. Under prefers-reduced-motion everything is instant (or a plain cross-fade). See
+   docs/design/system.md, "Motion". */
+:root {
+  --m-fast: 120ms;
+  --m-base: 180ms;
+  --m-slow: 260ms;
+  --m-out: cubic-bezier(0.2, 0, 0, 1);          /* ease-out */
+  --m-spring: cubic-bezier(0.34, 1.4, 0.64, 1);  /* a small overshoot, then settle */
+}
+
+/* Toggle squash: controls compress slightly on press, then settle with a spring. */
+.btn, .res-pill, .hero-pill, .lib-pill, .hero-pill-link, .tg-label, .theme-switch, .menu-btn, .example-chip,
+.cite-btn, .kbd-hint, .lbl-btn {
+  transition-property: transform, background-color, border-color, color, box-shadow;
+  transition-duration: var(--m-slow), var(--m-base), var(--m-base), var(--m-base), var(--m-base);
+  transition-timing-function: var(--m-spring), var(--m-out), var(--m-out), var(--m-out), var(--m-out);
+}
+.btn:active, .res-pill:active, .hero-pill:active, .lib-pill:active, .hero-pill-link:active, .tg-label:active,
+.theme-switch:active, .menu-btn:active, .example-chip:active, .cite-btn:active, .kbd-hint:active, .lbl-btn:active {
+  transform: scale(0.96);
+  transition-duration: var(--m-fast);
+  transition-timing-function: var(--m-out);
+}
+
+/* Tap pill glide: one indicator slides between the options of a group (Glide.tsx sets its transform). The pressed
+   option's own fill is turned off while the indicator is there, so the fill moves instead of jumping. */
+.glide-host { position: relative; isolation: isolate; }
+.glide {
+  position: absolute; left: 0; top: 0; z-index: -1; pointer-events: none;
+  border-radius: 999px; background: var(--ctl-on); opacity: 0;
+  transform-origin: 0 0;
+}
+.glide[data-ready] { opacity: 1; }
+.glide[data-moving] { transition: transform var(--m-slow) var(--m-spring); }
+.hero-pills .glide { background: var(--room-pill-on); }
+.glide-host[data-glide] > [aria-pressed="true"], .glide-host[data-glide] > [aria-current="page"] {
+  background-color: transparent !important; border-color: transparent !important;
+}
+
+/* Icon cross-fade with a short blur (menu and close, sun and moon, copy and copied). */
+.swap { position: relative; display: inline-grid; place-items: center; }
+.swap > * { grid-area: 1 / 1; transition: opacity var(--m-base) var(--m-out), filter var(--m-base) var(--m-out),
+  transform var(--m-base) var(--m-out); }
+.swap > [data-off] { opacity: 0; filter: blur(3px); transform: scale(0.7) rotate(-30deg); }
+
+/* Origin-aware menus: a menu grows from the control that opened it. */
+@keyframes m-grow { from { opacity: 0; transform: scale(0.94); } to { opacity: 1; transform: none; } }
+html[data-menu="open"] #site-nav { transform-origin: top right; animation: m-grow var(--m-base) var(--m-out); }
+.pop-origin { transform-origin: var(--pop-x, 0) var(--pop-y, 0); animation: m-grow var(--m-base) var(--m-out); }
+
+/* Stage the focus: what is behind a dialog, the palette or a sheet fades and blurs. */
+@keyframes m-fade { from { opacity: 0; } to { opacity: 1; } }
+.stage-backdrop { animation: m-fade var(--m-base) var(--m-out); }   /* the palette has its own (palette.css .cmdk-scrim) */
+.stage-backdrop { position: fixed; inset: 0; background: rgb(13 39 56 / 0.28); backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px); z-index: 90; }
+
+/* Button to progress to done: a working button never looks dead. */
+.btn-state, .cite-btn { display: inline-flex; align-items: center; gap: 6px; }
+.btn-state .spin { width: 14px; height: 14px; border-radius: 50%; border: 2px solid currentColor;
+  border-right-color: transparent; animation: m-spin 700ms linear infinite; }
+@keyframes m-spin { to { transform: rotate(1turn); } }
+[aria-busy="true"] { cursor: progress; }
+
+/* Number odometer (headline counts only): Odometer.tsx animates each digit column's transform. */
+.odo { font-variant-numeric: tabular-nums; }
+/* inline-blocks (not flex items or blocks), so the page's text has no breaks between the digits; clip-path clips the
+   rolling column without moving the digit off the text baseline (overflow: hidden would) */
+.odo-d { display: inline-block; line-height: 1.2; clip-path: inset(0 -0.1em); }
+.odo-col { display: inline-block; position: relative; }
+.odo-col::before { content: attr(data-seq); content: attr(data-seq) / ""; position: absolute;   /* the "/ \"\"" part: not read aloud */
+  left: 0; bottom: 100%; white-space: pre; }
+
+/* Dark mode wipe: the only View Transition on the site (theme toggle; never navigation). ThemeSwitch.tsx draws the
+   circle; here the default cross-fade is switched off so the circle is the whole effect. */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+
+@media (prefers-reduced-motion: reduce) {
+  .btn, .res-pill, .hero-pill, .lib-pill, .hero-pill-link, .tg-label, .theme-switch, .menu-btn, .example-chip,
+  .cite-btn, .kbd-hint, .lbl-btn { transition-duration: 0s !important; }
+  .btn:active, .res-pill:active, .hero-pill:active, .lib-pill:active, .hero-pill-link:active, .tg-label:active,
+  .theme-switch:active, .menu-btn:active, .example-chip:active, .cite-btn:active, .kbd-hint:active, .lbl-btn:active { transform: none; }
+  .glide[data-moving] { transition: none; }
+  .swap > * { transition: opacity var(--m-fast) linear; }
+  .swap > [data-off] { filter: none; transform: none; }
+  html[data-menu="open"] #site-nav, .pop-origin, .stage-backdrop { animation: none; }
+  .btn-state .spin { animation-duration: 2s; }
+}

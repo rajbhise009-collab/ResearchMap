@@ -1,6 +1,7 @@
 "use client";
 // The search results: grouped by kind of mark, set-aside items last and greyed, filter pills with counts,
 // matched words marked like a highlighter, and a sticky map that rings the region where the matches sit.
+import Glide from "./Glide";
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import type { GapDoc } from "../../lib/types";
@@ -113,6 +114,7 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
       <div className="res-main">
         <h2 className="res-h">What {libName} holds on <span className="lit">‘{query}’</span></h2>
         <div className="res-pills" role="group" aria-label="Filter results">
+          <Glide />
           {pills.filter((p) => p.n > 0 || p.id === "all").map((p) => (
             <button key={p.id} type="button" className="res-pill" aria-pressed={filter === p.id} onClick={() => setFilter(p.id)}>
               {p.label} <span className="tnum">{p.n}</span>

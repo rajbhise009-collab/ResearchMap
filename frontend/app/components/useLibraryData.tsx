@@ -10,7 +10,7 @@ import { useEffect, useState } from "react";
 import { asset } from "../../lib/basePath";
 import type { LibrariesManifest, LibraryManifest } from "../../lib/types";
 import { storageGet, LIBRARY_KEY } from "../../lib/storage";
-import { resolveOwner } from "../../lib/activeLibrary";
+import { resolveOwner, LIBRARY_EVENT } from "../../lib/activeLibrary";
 
 const LS_KEY = LIBRARY_KEY;
 
@@ -55,6 +55,14 @@ export function useLibraryData<T>(relPath: string, owners?: string[],
   const [s, setS] = useState<LibraryDataState<T>>(initial
     ? { state: "ready", data: initial.data, library: initial.library }
     : { state: "loading", data: null, library: null });
+  // The library switcher changes ?lib= without reloading the page and announces it; read the data again then.
+  const [rev, setRev] = useState(0);
+  useEffect(() => {
+    if (initial?.fixed) return;
+    const on = () => setRev((r) => r + 1);
+    window.addEventListener(LIBRARY_EVENT, on);
+    return () => window.removeEventListener(LIBRARY_EVENT, on);
+  }, [initial?.fixed]);
   useEffect(() => {
     if (initial?.fixed) return;
     let live = true;
@@ -113,7 +121,7 @@ export function useLibraryData<T>(relPath: string, owners?: string[],
       }
     })();
     return () => { live = false; };
-  }, [relPath, owners ? owners.join(",") : ""]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [relPath, owners ? owners.join(",") : "", rev]); // eslint-disable-line react-hooks/exhaustive-deps
   return s;
 }
 
