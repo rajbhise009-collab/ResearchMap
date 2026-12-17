@@ -16,6 +16,8 @@ import { STATUS } from "../../lib/status";
 import { Caveats } from "./plain";
 import Terrain from "./Terrain";
 import { Select } from "./Controls";
+import { LabelBadge } from "./LabelBadge";
+import { useLabels, labelOf, labelKey } from "../../lib/labels";
 
 type Group = "disagree" | "open" | "limit" | "method" | "aside";
 const GROUPS: Array<{ id: Group; label: string; shape: GlyphShape; word: string }> = [
@@ -54,6 +56,9 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
 }) {
   const recMap = useRecordMap();
   const [fParam, setFParam] = useHashParam("f");
+  const lx = useLabels();
+  const [labelParam, setLabelParam] = useHashParam("label");   // verification label, kept in the address after the #
+  const label = lx.names.some((n) => labelKey(n) === labelParam) ? (labelParam as string) : "all";
   const [sortParam, setSortParam] = useHashParam("sort");    // kept in the address after the #, like the filter; never the search text
   const sort: "best" | "papers" | "title" = sortParam === "papers" || sortParam === "title" ? sortParam : "best";
   const filter: "all" | Group = (["disagree", "open", "limit", "method", "aside"] as string[]).includes(fParam ?? "") ? (fParam as Group) : "all";
@@ -88,7 +93,8 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
     { id: "open", label: "Open questions", n: count("open") },
     { id: "aside", label: "Set aside", n: count("aside") },
   ];
-  const filtered = rows.filter((r) => filter === "all" || r.group === filter);
+  const filtered = rows.filter((r) => (filter === "all" || r.group === filter)
+    && (label === "all" || labelKey(labelOf(lx, r.g.slug).name) === label));
   const shown = sort === "best" ? filtered : [...filtered].sort((a, b) => sort === "papers"
     ? (b.g.consumer.paper_count - a.g.consumer.paper_count) || a.g.consumer.headline.localeCompare(b.g.consumer.headline)
     : a.g.consumer.headline.localeCompare(b.g.consumer.headline));
@@ -121,6 +127,12 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
               <option value="title">Title, A to Z</option>
             </Select>
           </label>
+          <label className="res-sort">Checked how far
+            <Select value={label} onChange={(e) => setLabelParam(e.target.value === "all" ? null : e.target.value)}>
+              <option value="all">Any label</option>
+              {lx.names.map((n) => <option key={n} value={labelKey(n)}>{n}</option>)}
+            </Select>
+          </label>
           <span className="res-share"><button type="button" className="cite-btn" onClick={copySearchLink}>Copy link to this search</button></span>
         </div>
         {GROUPS.map((grp) => {
@@ -145,6 +157,7 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
                       <p className="small muted">{c.paper_count} {c.paper_count === 1 ? "paper" : "papers"}
                         {c.verdict_label ? ` · ${c.verdict_label}` : ""}{c.strength ? ` · ${c.strength}` : ""}
                         {recMap[href] && <> · <Link href={`/q/${recMap[href]}/`}>Question record {recMap[href]}</Link></>}</p>
+                      <p className="small"><LabelBadge slug={g.slug} /></p>
                       <Caveats items={c.caveats} />
                       <p className="small res-why">{c.why} <Link href={href}>{readMore}</Link></p>
                     </article>

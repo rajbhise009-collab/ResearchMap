@@ -12,6 +12,7 @@ import { useRecordFor } from "../../lib/recordMap";
 import StatusLine from "./StatusLine";
 import { Glyph } from "./Glyph";
 import { statusForResult } from "../../lib/status";
+import { LabelBadge } from "./LabelBadge";
 
 export function GapResult({ gap, readMore }: { gap: GapDoc; readMore: string }) {
   const c = gap.consumer;
@@ -28,6 +29,8 @@ export function GapResult({ gap, readMore }: { gap: GapDoc; readMore: string }) 
         {(status || c.kind_id === "method_transfer") && <span className="sr-only">{c.kind}</span>}
         <span className="sep" aria-hidden>·</span>
         <Strength label={c.strength} />
+        <span className="sep" aria-hidden>·</span>
+        <LabelBadge slug={gap.slug} />
       </div>
 
       <h3>

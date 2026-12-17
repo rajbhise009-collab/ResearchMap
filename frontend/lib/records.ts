@@ -20,7 +20,17 @@ export interface RecordSummary {
 }
 export interface QuestionRecord extends Omit<RecordSummary, "events"> {
   result_slug: string; paper_ids: string[]; history: HistoryEvent[];
+  label?: { name: string; why: string; since?: string; pending_since?: string };
   related_proposals: Array<{ qid: string; why: string }>; related_note: string;
+}
+
+export interface LabelsSummary {
+  names: string[]; definitions: Record<string, string>; pending_note: string; pending: number; validated: number;
+  counts: Record<string, Record<string, number>>;
+}
+export function getLabelsSummary(): LabelsSummary {
+  return readJson<LabelsSummary>("labels-summary.json", { names: [], definitions: {}, pending_note: "", pending: 0,
+                                                          validated: 0, counts: {} });
 }
 
 export function getRecords(): RecordSummary[] {

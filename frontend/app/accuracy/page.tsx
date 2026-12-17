@@ -2,7 +2,7 @@ import "../components/pages.css";
 import "../components/launch.css";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { getAccuracy, longDate } from "../../lib/records";
+import { getAccuracy, getLabelsSummary, longDate } from "../../lib/records";
 import { pageMeta } from "../../lib/meta";
 import { getLibraries } from "../../lib/data";
 
@@ -44,6 +44,8 @@ function AucPlot({ rows }: { rows: Array<{ ranking: string; auc: number; ci: [nu
 
 export default function AccuracyPage() {
   const a = getAccuracy();
+  const lab = getLabelsSummary();
+  const kinds = ["finding", "disagreement", "limitation", "open question", "lead"];
   const fullName = new Map(getLibraries().libraries.map((l) => [l.slug, l.name]));   // one name per library, everywhere
   const v = a.validation_v1;
   const au = a.disagreement_audit;
@@ -167,6 +169,31 @@ export default function AccuracyPage() {
           </table>
         </section>
       )}
+
+      <section className="block" aria-labelledby="labels">
+        <h2 id="labels">How far has each item been checked?<span className="h2-sub">The four verification labels</span></h2>
+        <p>Every disagreement, limitation, open question and lead, and every extracted finding, carries one label. Labels are set by
+          code from records that exist; a person does not choose them one by one. A label says how far an item has been checked,
+          not how likely it is to be right.</p>
+        <div className="table-scroll" role="region" aria-label="Verification labels: what each means and how many items have it" tabIndex={0}>
+          <table className="data-table">
+            <caption className="sr-only">The four labels, what each means, and how many items carry it, by kind</caption>
+            <thead><tr><th scope="col">Label</th><th scope="col">What it means</th>
+              {kinds.map((k) => <th scope="col" key={k}>{k}s</th>)}</tr></thead>
+            <tbody>{lab.names.map((n) => (
+              <tr key={n}><th scope="row">{n}</th><td>{lab.definitions[n]}</td>
+                {kinds.map((k) => <td key={k}>{lab.counts[k]?.[n] ?? 0}</td>)}</tr>
+            ))}</tbody>
+          </table>
+        </div>
+        <p><strong>No item is Independently validated yet.</strong> That label needs the retrospective time-split test (not yet run) or
+          review by someone outside the project (none recorded). Machine-checked means a check is recorded in the data: so far only the
+          open questions, which the matcher compared with later papers in the same library. Researcher-reviewed means the project
+          builder&apos;s hand audit of a disagreement, not an expert review.</p>
+        {lab.pending > 0 && <p className="small muted">{lab.pending} machine-only item{lab.pending === 1 ? " is" : "s are"} queued for a
+          hand audit and shown as &ldquo;Pending review&rdquo; with the date it was queued; the label stays Machine-generated until
+          a person reads it.</p>}
+      </section>
 
       <section className="block" aria-labelledby="unmeasured">
         <h2 id="unmeasured">What has not been measured?<span className="h2-sub">Not yet measured</span></h2>
