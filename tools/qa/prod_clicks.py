@@ -458,6 +458,15 @@ def main():
         stuck = [s for s in stale if not str(s["outcome"]).startswith("reached")]
         fail = summ["dead"] or summ["errors"] or summ["chunk404"] or bad or stuck or summ["max_inp_ms"] > 200
         if fail:
+            for page, label in summ["dead_list"]:
+                print("  dead click: %s: %s" % (page, label))
+            for r in bad:
+                print("  slow navigation (%d ms): %s: %s" % (r["ready_ms"], r["page"], r["label"]))
+            for r in rows:
+                for e in r.get("events", [])[:2]:
+                    print("  %s: %s: %s %s" % (r.get("page"), r.get("label"), e[0], str(e[1])[:100]))
+            for st in stuck:
+                print("  stale tab: %s -> %s: %s" % (st["variant"], st["to"], st["outcome"]))
             print("GATE FAIL: dead=%d errors=%d chunk404=%d slow_nav=%d stale_stuck=%d max_inp=%d" % (summ["dead"], summ["errors"], summ["chunk404"], len(bad), len(stuck), summ["max_inp_ms"]))
             sys.exit(1)
         print("GATE OK")

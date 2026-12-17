@@ -80,7 +80,16 @@ def inject(br):
         type_q(pg, q)
         val = pg.input_value("#ask-input")
         echo = pg.locator(".verdict-line .query").first.inner_text() if pg.locator(".verdict-line .query").count() else ""
-        injected = pg.evaluate("document.querySelectorAll('main img[src=\"x\"], main script:not([src])').length")
+        # The one inline script allowed in <main> is the site's own structured data (JSON-LD, owner-approved): it must be
+        # data only, so it has to parse as JSON and carry no raw "<" (the page escapes it). Anything else counts.
+        injected = pg.evaluate("""() => {
+            const bad = [...document.querySelectorAll('main script:not([src])')].filter((s) => {
+              if (s.type !== 'application/ld+json') return true;
+              try { JSON.parse(s.textContent); } catch { return true; }
+              return s.textContent.includes('<');
+            }).length;
+            return bad + document.querySelectorAll('main img[src="x"]').length;
+        }""")
         ok = (not ev["dialogs"] and not ev["errors"] and len(val) <= 200 and len(echo) <= 84
               and pg.title() == title0 and injected == 0 and "‮" not in val and "\u0000" not in val)
         rec(S, ok, f"query {q[:28]!r}{'…' if len(q) > 28 else ''} → escaped, capped, no script",
