@@ -1,5 +1,11 @@
 # Decisions log
 
+## 2026-12-17 — home map back
+- **The home page shows a library's map again** (a section under the hero: the map with its featured open question,
+  the key, and library pills that redraw it). The owner asked for it on 2026-12-17 after seeing the preview, which
+  updates the 2026-12-16 choice of the pre-Survey home on this one point. Everything else in the 2026-12-16 entry
+  stands; the settings screen stays out (it is built on `17ea7e0` and can come back on request).
+
 ## 2026-12-16 — frontend rebuild
 - **Base look is the pre-Survey design (`dbfaa8c`)**, not the Survey redesign and not the `blend-*` variants. The
   Survey stylesheet is split: its masthead, hero, button and footer-island rules are gone; its record, results, map and

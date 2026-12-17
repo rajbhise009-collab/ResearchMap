@@ -15,7 +15,7 @@ which pull request builds it; this file is updated as each one merges.
 | # | Item (source) | Status | What is there / what is missing | Batch |
 |---|---|---|---|---|
 | 1 | Home: headline, one sentence, search box, topic chips, scope line (spec p.11) | live | Pre-Survey headline kept (claims list) | |
-| 2 | Home: live terrain map with a featured question and callout, library pills that swap it (spec p.11) | not built | The owner chose the pre-Survey home on 2026-12-16 (`docs/decisions.md`): the hero shows a real question record, not the map. The map is on every library page (item 17) | |
+| 2 | Home: live terrain map with a featured question and callout, library pills that swap it (spec p.11) | live | Restored 2026-12-17 at the owner's request (`docs/decisions.md`): a home section under the hero; the pills glide and the map cross-fades; the side card follows the chosen library | 3 |
 | 3 | Home: what the map marks, four kinds with counts, one specimen (spec p.11) | live | | |
 | 4 | Home: built to be checked, three proofs (spec p.11) | live | | |
 | 5 | Home: the map is redrawn every week, latest events, Watch bar (spec p.11) | live | | |

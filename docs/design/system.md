@@ -69,7 +69,19 @@ Live baseline: `~/ResearchMap-private/signoff/lighthouse-live-baseline.json` (pr
 
 ## Motion (recorded 2026-12-17; `components/motion.css`)
 - Animate only `transform`, `opacity` and `filter`. Never animate layout properties.
-- 120 to 280 ms, ease-out (`--m-out`). Springs (`--m-spring`) only for the press squash and the pill glide.
+- One timing system: the older `--dur`, `--dur-slow` and `--ease` tokens are aliases of the `--m-*` tokens.
+- Press feedback 140 ms. Controls and small elements 280 ms with a soft ease-out (`--m-out`,
+  `cubic-bezier(0.22, 1, 0.36, 1)`); staggers 55 ms apart. Springs (`--m-spring`) only for the press squash and
+  the glide.
+- **Exception (2026-12-17, after the owner found 180 to 260 ms hurried):** large surfaces take 420 to 640 ms — the
+  page entry (420 ms, from 0.55 opacity, never from blank), the theme wipe (560 ms), the home map cross-fade and the
+  library change (480 ms), a matrix cell growing into its detail (480 ms), the odometer roll (about 640 ms) and the
+  section-heading mask reveal (640 ms). The owner may veto this; the values live in `motion.css` and the components
+  named in the table below.
+- Every reaction uses the theme's tokens (`--accent`, `--accent-soft`, `--ctl-on`, `--ink-strong`), so light and dark
+  match. A press no longer greys a control out; it squashes and washes in the accent.
+- Navigation: nothing dims. The top progress bar appears only if a page takes longer than 150 ms, and a skeleton only
+  after 300 ms.
 - `prefers-reduced-motion: reduce` turns every movement off. A plain cross-fade may remain.
 - CSS and the Web Animations API come first. A library must be 5 KB gzipped or less, and no page's JavaScript may
   grow past its baseline or the 160 KB ceiling. CLS stays below 0.1.
