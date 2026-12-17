@@ -60,9 +60,24 @@ export default function ClientNav() {
       if (mk && document.querySelector(".mapx")) { if (a.closest("svg")) return; hashSet("mark", mk); }
       pending(u.pathname + u.search + u.hash);
     };
+    // A plain <a> (the header badge, links written in server pages) would load the page from scratch: fonts, scripts and
+    // all. Next's own <Link> has already handled its click by the time this runs (it calls preventDefault), so what is
+    // still unhandled here is a plain anchor to one of our pages: take it through the router instead.
+    const onClickAfter = (e: MouseEvent) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const a = (e.target as Element).closest("a[href]");
+      if (!a || a.getAttribute("target") || a.hasAttribute("download") || a.closest(".cmdk-scrim, [data-no-vt]")) return;
+      const raw = a.getAttribute("href") || "";
+      if (!raw.startsWith("/") || raw.startsWith("//")) return;
+      const u = new URL(raw, location.href);
+      if (!u.pathname.endsWith("/") || u.pathname.startsWith("/_next/") || (u.pathname === location.pathname && u.search === location.search)) return;
+      e.preventDefault();
+      router.push(u.pathname + u.search + u.hash);
+    };
     const pop = () => { (window as Window & { __rmPopAt?: number }).__rmPopAt = Date.now(); };
     window.addEventListener("popstate", pop, true);
     document.addEventListener("click", onClick, true);
+    document.addEventListener("click", onClickAfter, false);
     document.addEventListener("pointerover", warm, true);
     document.addEventListener("touchstart", warm, { capture: true, passive: true });
     return () => {
@@ -71,6 +86,7 @@ export default function ClientNav() {
       window.clearTimeout(timer);
       delete (window as Window & { __rmGo?: unknown }).__rmGo;
       document.removeEventListener("click", onClick, true);
+      document.removeEventListener("click", onClickAfter, false);
       window.removeEventListener("popstate", pop, true);
     };
   }, [router]);
