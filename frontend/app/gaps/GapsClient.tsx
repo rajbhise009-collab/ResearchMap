@@ -5,6 +5,8 @@ import Link from "next/link";
 import type { GapDoc, LanguagePack } from "../../lib/types";
 import { GapResult } from "../components/ResultCard";
 import { Select } from "../components/Controls";
+import { useLabels, labelOf, labelKey } from "../../lib/labels";
+import { useHashParam } from "../../lib/urlstate";
 
 // The list sits in the reading column; the library summary and the filters
 // sit in the aside (sticky on wide screens, above the list on phones).
@@ -17,11 +19,16 @@ export default function GapsClient({ gaps, lang, aside, after }: {
 }) {
   const [kind, setKind] = useState("all");
   const [strength, setStrength] = useState("all");
+  // the label filter lives in the address (#label=machine-checked), like every other shareable state
+  const lx = useLabels();
+  const [labelParam, setLabelParam] = useHashParam("label");
+  const label = lx.names.some((n) => labelKey(n) === labelParam) ? (labelParam as string) : "all";
 
   const shown = gaps.filter(
     (g) =>
       (kind === "all" || g.consumer.kind_id === kind) &&
-      (strength === "all" || g.consumer.strength === strength)
+      (strength === "all" || g.consumer.strength === strength) &&
+      (label === "all" || labelKey(labelOf(lx, g.slug).name) === label)
   );
 
   const kinds = KIND_ORDER.map((key) => ({ id: Object.keys(KIND_OF_LANG).find((i) => KIND_OF_LANG[i] === key) ?? key,
@@ -56,6 +63,13 @@ export default function GapsClient({ gaps, lang, aside, after }: {
             ))}
           </Select>
         </label>
+        <label>
+          checked how far
+          <Select value={label} onChange={(e) => setLabelParam(e.target.value === "all" ? null : e.target.value)}>
+            <option value="all">any label</option>
+            {lx.names.map((n) => <option key={n} value={labelKey(n)}>{n}</option>)}
+          </Select>
+        </label>
         <span className="count">{shown.length} of {gaps.length}</span>
       </div>
       </aside>
@@ -82,7 +96,7 @@ export default function GapsClient({ gaps, lang, aside, after }: {
             <p>Widen them and everything comes back.</p>
             <p className="small">
               <button type="button" className="text-btn"
-                      onClick={() => { setKind("all"); setStrength("all"); }}>
+                      onClick={() => { setKind("all"); setStrength("all"); setLabelParam(null); }}>
                 Show everything
               </button>
             </p>

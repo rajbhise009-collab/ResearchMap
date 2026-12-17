@@ -16,6 +16,7 @@ import FaceOff from "../../components/FaceOff";
 import EvidenceTrail from "../../components/EvidenceTrail";
 import RecordActions from "../../components/RecordActions";
 import RailToggle from "../../components/RailToggle";
+import { LabelBadgeView } from "../../components/LabelBadge";
 import { getTerrain } from "../../../lib/terrainServer";
 import Terrain from "../../components/Terrain";
 
@@ -130,6 +131,22 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
           {r.result_path
             ? <p className="small"><Link href={r.result_path}>See the full evidence on the result page</Link></p>
             : <p className="small muted">This result left the library before result pages were kept (7 December 2026); this record keeps its history.</p>}
+
+          <section className="block why-status" aria-labelledby="why-status">
+            <h2 id="why-status">Why this status</h2>
+            <dl>
+              <div><dt>Status</dt><dd>{STATUS[status].word}: {STATUS[status].explain}</dd></div>
+              {r.label && <div><dt>Label</dt><dd>
+                <LabelBadgeView name={r.label.name} definition={r.label.why} since={r.label.since ?? null}
+                                pending={r.label.pending_since ?? null} pendingNote="Queued for a hand audit; not yet read by a person." />
+              </dd></div>}
+              {isDis && r.verdict && r.verdict !== "unaudited" && explainer?.note &&
+                <div><dt>Hand audit</dt><dd>{r.verdict}. {explainer.note}</dd></div>}
+              {r.status === "no longer listed" && last && <div><dt>Left the results</dt><dd>{last.detail}</dd></div>}
+            </dl>
+            <p className="small muted">The label says how far the record has been checked; the dated history on the right lists every
+              change to it. This record is not independently validated yet: that needs the retrospective test, which has not been run.</p>
+          </section>
 
           {A && B && <FaceOff a={{ paper: A.p, text: A.t }} b={{ paper: B.p, text: B.t }} />}
 

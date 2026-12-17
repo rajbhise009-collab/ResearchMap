@@ -14,6 +14,8 @@ import { recordForResult, getRecord, longDate, plain, statusOf } from "../../../
 import Link from "next/link";
 import StatusLine from "../../components/StatusLine";
 import FaceOff from "../../components/FaceOff";
+import EffectSizes from "../../components/EffectSizes";
+import { readEffects } from "../../../lib/effects";
 import EvidenceTrail from "../../components/EvidenceTrail";
 import { evidenceFor } from "../../../lib/evidence";
 import { paperInfo } from "../../../lib/survey";
@@ -69,9 +71,11 @@ export default function GapDetail({ params }: { params: { slug: string } }) {
   const qrec = qid ? getRecord(qid) : null;
   const widOf = (pid: string) => pid.replace(/^openalex:/, "").split(":")[0];
   // The two claims face to face and the evidence trail per claim need the paper files, so they are made here, on the server.
+  const effects = lib ? readEffects(lib, params.slug) : null;
   const face = lib && rec?.a_paper_id && rec.b_paper_id && rec.a_text && rec.b_text
-    ? <FaceOff a={{ paper: paperInfo(lib, widOf(rec.a_paper_id)), text: plain(rec.a_text) }}
-               b={{ paper: paperInfo(lib, widOf(rec.b_paper_id)), text: plain(rec.b_text) }} /> : null;
+    ? <><FaceOff a={{ paper: paperInfo(lib, widOf(rec.a_paper_id)), text: plain(rec.a_text) }}
+               b={{ paper: paperInfo(lib, widOf(rec.b_paper_id)), text: plain(rec.b_text) }} />
+        {effects && <EffectSizes pair={effects} />}</> : null;
   const items = lib && !face ? evidenceFor(lib, params.slug) : [];
   const trail = lib && items.length ? <EvidenceTrail lib={lib} items={items} /> : null;
   return (

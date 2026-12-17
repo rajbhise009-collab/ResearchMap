@@ -13,10 +13,20 @@ const WORD: Record<string, string> = { supports: "Supports", conflicts: "Conflic
 const SHAPE: Record<string, GlyphShape> = { supports: "dot", conflicts: "diamond", "partly addresses": "half" };
 type Sort = "title" | "year-new" | "year-old" | "most";
 
+import { LabelBadge } from "./LabelBadge";
+import { useLabels, labelOf, labelKey } from "../../lib/labels";
+import { useHashParam } from "../../lib/urlstate";
+
 export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; libQuery?: string }) {
   const [q, setQ] = useState("");
   const [mark, setMark] = useState("");
   const [sort, setSort] = useState<Sort>("most");
+  // Verification label: keeps only the findings (columns) that carry it, and the papers that touch them. In the address.
+  const lx = useLabels();
+  const [labelParam, setLabelParam] = useHashParam("label");
+  const label = lx.names.some((n) => labelKey(n) === labelParam) ? (labelParam as string) : "all";
+  const findings = useMemo(() => label === "all" ? m.findings
+    : m.findings.filter((f) => labelKey(labelOf(lx, f.slug).name) === label), [m, lx, label]);
   const [open, setOpen] = useState<{ wid: string; finding: string } | null>(null);
   // Only one of the two layouts is in the page: the paper cards on a phone, the full table from 701 px. (Both at once
   // doubled the cells the browser had to build before the first paint.)
@@ -42,8 +52,12 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
   }, [m]);
   const papers = useMemo(() => {
     const needle = q.trim().toLowerCase();
-    const withMark = mark ? new Set(m.cells.filter((c) => c.mark === mark).map((c) => c.wid)) : null;
-    const list = m.papers.filter((p) => (!needle || (p.title ?? p.wid).toLowerCase().includes(needle)) && (!withMark || withMark.has(p.wid)));
+    const shownF = new Set(findings.map((f) => f.slug));
+    const cells = m.cells.filter((c) => shownF.has(c.finding));
+    const withMark = mark ? new Set(cells.filter((c) => c.mark === mark).map((c) => c.wid)) : null;
+    const withLabel = label !== "all" ? new Set(cells.map((c) => c.wid)) : null;
+    const list = m.papers.filter((p) => (!needle || (p.title ?? p.wid).toLowerCase().includes(needle)) && (!withMark || withMark.has(p.wid))
+      && (!withLabel || withLabel.has(p.wid)));
     const by = {
       title: (a: typeof list[0], b: typeof list[0]) => (a.title ?? a.wid).localeCompare(b.title ?? b.wid),
       "year-new": (a: typeof list[0], b: typeof list[0]) => (b.year ?? 0) - (a.year ?? 0),
@@ -51,7 +65,7 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
       most: (a: typeof list[0], b: typeof list[0]) => (perPaper.get(b.wid) ?? 0) - (perPaper.get(a.wid) ?? 0),
     }[sort];
     return [...list].sort(by);
-  }, [m, q, mark, sort, perPaper]);
+  }, [m, q, mark, sort, perPaper, findings, label]);
 
   const finding = open ? m.findings.find((f) => f.slug === open.finding) : null;
   const paper = open ? m.papers.find((p) => p.wid === open.wid) : null;
@@ -78,6 +92,11 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
             <option value="">All marks</option>
             {Object.keys(m.marks).map((k) => <option key={k} value={k}>{WORD[k] ?? k}</option>)}
           </Select></label>
+        <label className="mx-field"><span className="small muted">Checked how far</span>
+          <Select value={label} onChange={(e) => setLabelParam(e.target.value === "all" ? null : e.target.value)}>
+            <option value="all">Any label</option>
+            {lx.names.map((n) => <option key={n} value={labelKey(n)}>{n}</option>)}
+          </Select></label>
         <label className="mx-field"><span className="small muted">Sort by</span>
           <Select value={sort} onChange={(e) => setSort(e.target.value as Sort)}>
             <option value="most">Most findings first</option><option value="title">Title</option>
@@ -92,7 +111,8 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
           <thead>
             <tr>
               <th scope="col">Paper</th>
-              {m.findings.map((f, i) => {
+              {findings.map((f) => {
+                const i = m.findings.indexOf(f);
                 const c = perFinding.get(f.slug) ?? {};
                 const n = Object.values(c).reduce((a, b) => a + b, 0);
                 return (
@@ -111,7 +131,7 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
                   <Link href={`/paper/${p.wid}/${libQuery}`}>{p.title || p.wid}</Link>
                   {p.year ? <span className="muted"> (<span className="tnum mono">{p.year}</span>)</span> : null}
                 </th>
-                {m.findings.map((f) => <td key={f.slug}>{cell(p.wid, f.slug)}</td>)}
+                {findings.map((f) => <td key={f.slug}>{cell(p.wid, f.slug)}</td>)}
               </tr>
             ))}
           </tbody>
@@ -124,7 +144,7 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
             <Link href={`/paper/${p.wid}/${libQuery}`}>{p.title || p.wid}</Link>
             {p.year ? <span className="muted"> (<span className="tnum mono">{p.year}</span>)</span> : null}
             <ul>
-              {m.findings.filter((f) => at.has(`${p.wid}|${f.slug}`)).map((f) => (
+              {findings.filter((f) => at.has(`${p.wid}|${f.slug}`)).map((f) => (
                 <li key={f.slug}>{cell(p.wid, f.slug)} <span className="small">F{m.findings.indexOf(f) + 1}</span></li>
               ))}
             </ul>
@@ -139,15 +159,17 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
           <p><Link href={`/paper/${paper.wid}/${libQuery}`}>{paper.title || paper.wid}</Link>{paper.year ? <> (<span className="tnum mono">{paper.year}</span>)</> : null}</p>
           <p className="small muted">{m.marks[openMark]}</p>
           <p>Finding: <Link href={`/gap/${finding.slug}/${libQuery}`} title={finding.headline_full}>{finding.headline}</Link></p>
+          <p><LabelBadge slug={finding.slug} /></p>
           <button type="button" className="btn btn-quiet" onClick={() => setOpen(null)}>Close</button>
         </aside>
       )}
 
       <h2 className="small">Findings</h2>
       <ol className="small matrix-findings">
-        {m.findings.map((f, i) => (
-          <li key={f.slug} id={`finding-${i + 1}`}><Link href={`/gap/${f.slug}/${libQuery}`} title={f.headline_full}>{f.headline}</Link></li>
-        ))}
+        {findings.map((f) => { const i = m.findings.indexOf(f); return (
+          <li key={f.slug} id={`finding-${i + 1}`} value={i + 1}><Link href={`/gap/${f.slug}/${libQuery}`} title={f.headline_full}>{f.headline}</Link>{" "}
+            <LabelBadge slug={f.slug} /></li>
+        ); })}
       </ol>
       <h2 className="small">What the marks mean</h2>
       <ul className="small">

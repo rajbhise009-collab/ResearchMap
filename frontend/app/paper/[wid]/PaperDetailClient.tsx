@@ -6,6 +6,7 @@
 
 import Link from "next/link";
 import { Tag, Caveat } from "../../components/plain";
+import { LabelBadge } from "../../components/LabelBadge";
 import { plain } from "../../../lib/plainIds";
 import { DevKV, DevJSON } from "../../components/DevMode";
 import GapSidebar from "../../gap/[slug]/GapSidebar";
@@ -115,6 +116,8 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
 
         <section id="claims" className="block">
           <h2>{c.claims_label}</h2>
+          {p.claims.length > 0 && <p className="small"><LabelBadge slug="" /> <span className="muted">Every finding listed here was
+            read from the paper by a language model; none has been checked against it by a person.</span></p>}
           {asExtracted}
           {p.claims.length ? (
             <ul className="quote-list">

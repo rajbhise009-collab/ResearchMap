@@ -1,0 +1,12 @@
+/* Effect sizes: same colours and type as the rest of the site; shapes, not colour, tell the two papers apart */
+.effect-sizes .es-table td, .effect-sizes .es-table th { vertical-align: top; }
+.effect-sizes .es-val { text-decoration: underline; text-underline-offset: 2px; }
+.effect-sizes .es-nv { color: var(--note-ink); font-size: .8125rem; }
+.effect-sizes .es-sentences { padding-left: 1.1rem; display: grid; gap: .4rem; }
+.effect-sizes .es-sentences q { quotes: "\201C" "\201D"; }
+.es-chart { margin: 1rem 0; max-width: 36rem; }
+.es-chart svg { width: 100%; height: auto; }
+.es-chart .es-null { stroke: var(--muted); stroke-dasharray: 3 3; }
+.es-chart .es-ci { stroke: var(--ink-soft); stroke-width: 2; }
+.es-chart .es-dot { fill: var(--ink); }
+.es-chart .es-axis { fill: var(--muted); font: .75rem var(--font-sans); }
