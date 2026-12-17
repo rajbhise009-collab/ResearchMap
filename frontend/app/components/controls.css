@@ -137,3 +137,20 @@ button:disabled, .btn[aria-disabled="true"] { cursor: not-allowed; }
 .theme-switch:focus-visible, .menu-btn:focus-visible, .kbd-hint:focus-visible, .mapzoom-ctl button:focus-visible { border-radius: var(--ctl-radius); }
 .ask-btn:focus-visible { border-radius: calc(var(--ctl-radius) - 2px); }
 .hero-pill:focus-visible, .res-pill:focus-visible, .hero-pill-link:focus-visible, .lib-pill:focus-visible, .example-chip:focus-visible { border-radius: 999px; }
+
+/* ---- MenuSelect: a select whose list grows from its button (origin-aware), in the theme's colours ---- */
+.menu-select { position: relative; display: inline-block; }
+.menu-select-btn { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; text-align: left; }
+.menu-select-chev { flex-shrink: 0; transition: transform var(--m-base) var(--m-out); color: var(--muted); }
+.menu-select[data-open] .menu-select-chev { transform: rotate(180deg); color: var(--accent); }
+.menu-select[data-open] .menu-select-btn { border-color: var(--accent); }
+.menu-select-list { position: absolute; left: 0; top: calc(100% + 6px); z-index: 120; min-width: max(100%, 18rem);
+  max-height: 22rem; overflow: auto; margin: 0; padding: 6px; list-style: none; outline: none;
+  background: var(--raise-2); border: 1px solid var(--rule-strong); border-radius: 12px; box-shadow: var(--shadow-3, 0 12px 32px rgba(0,0,0,.14)); }
+.menu-select-list[data-up] { top: auto; bottom: calc(100% + 6px); }
+.menu-select-list li { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 12px 6px 8px;
+  border-radius: 8px; cursor: pointer; color: var(--ink); transition: background-color var(--m-press) var(--m-out); }
+.menu-select-list li[data-active] { background: color-mix(in oklab, var(--accent) 14%, transparent); color: var(--ink-strong); }
+.menu-select-list li[aria-selected="true"] { font-weight: 600; }
+.menu-select-check { width: 1em; color: var(--accent); }
+.lib-switcher { align-items: center; }

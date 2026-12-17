@@ -1,5 +1,8 @@
 import Link from "next/link";
 import Odometer from "./components/Odometer";
+import Terrain from "./components/Terrain";
+import HomeMapPills from "./components/HomeMapPills";
+import { getTerrain } from "../lib/terrainServer";
 import { getLanguage, getSiteFacts, getLibraries } from "../lib/data";
 import { plain, longDate, getRecords, STATUS } from "../lib/records";
 import {
@@ -41,6 +44,8 @@ export default function Landing() {
   const tiles = libraryTiles();
   const counts = kindCounts();
   const feat = featuredOpen();
+  const mapSlug = feat?.lib.slug ?? tiles[0]?.slug;
+  const terrain = mapSlug ? getTerrain(mapSlug) : null;
   const papers = facts.reduce((n, f) => n + f.papers, 0);
   const updated = facts.map((f) => f.built).filter(Boolean).sort().slice(-1)[0];
   const lastRun = latestEvents(1)[0]?.date ?? updated;
@@ -115,6 +120,42 @@ export default function Landing() {
           </aside>
         ) : null}
       </section>
+
+      {/* ---- 1b. the map: one library drawn as a map of its papers; pills redraw it ---- */}
+      {terrain && mapSlug && (
+        <section className="sec home-map" aria-labelledby="map-h">
+          <h2 id="map-h" className="sec-h"><span className="mask-in"><span>See a field as a map</span></span></h2>
+          <p className="sec-lead">Each dot is a paper; papers that say similar things sit close together. The marks show
+            what is still open, where findings disagree, and where teams keep hitting the same limit.</p>
+          <div className="home-map-frame">
+            <div className="home-map-canvas">
+              <div id="home-terrain" className="home-terrain">
+                <Terrain data={terrain} featured={feat?.record.qid} animate theme="chart" crop />
+              </div>
+              <ul className="legend" aria-label="Map key">
+                <li><Glyph shape="circle" /> Open question</li>
+                <li><Glyph shape="diamond" /> Disagreement</li>
+                <li><Glyph shape={STATUS.unchecked.shape} /> {STATUS.unchecked.word}</li>
+                <li><Glyph shape="triangle" /> Recurring limit</li>
+                <li><Glyph shape="bridge" /> Might transfer</li>
+              </ul>
+            </div>
+            <div className="home-map-aside">
+              <HomeMapPills active={mapSlug}
+                libs={tiles.map((t) => ({ slug: t.slug, name: t.name, short: t.short, papers: t.papers, open: t.open, real: t.real, limits: t.limits }))} />
+              {feat && (
+                <aside className="map-callout" aria-label="The featured open question">
+                  <p className="callout-kind small"><Glyph shape="circle" /> {feat.sinceYear ? `Open since ${feat.sinceYear}` : "Open question"}, pinned on the map</p>
+                  <p className="lit callout-q">{plain(feat.record.title)}</p>
+                  <p className="small muted">{feat.later != null ? `${plural(feat.later, "later paper")} came close; none followed it up. ` : ""}
+                    Picked by code each week from the open questions; not a ranking.</p>
+                  <Link className="callout-link" href={`/q/${feat.record.qid}/`}>See the evidence</Link>
+                </aside>
+              )}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* ---- 2. how it works ---- */}
       <section className="sec" id="how-it-works" aria-labelledby="how-h">

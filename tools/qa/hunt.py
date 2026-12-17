@@ -286,7 +286,8 @@ def races(br):
     pg.fill("#ask-input", "alcohol")
     for slug in ("ml-fairness", "llm-calibration", "diet-and-mortality", "ml-fairness"):
         try:
-            pg.select_option(".lib-switcher select", slug, timeout=3000)
+            pg.click(".lib-switcher .menu-select-btn", timeout=3000)          # a menu, not a native select
+            pg.click(f".lib-switcher [role=option][data-value='{slug}']", timeout=3000)
         except Exception:
             pass
         pg.wait_for_timeout(120)

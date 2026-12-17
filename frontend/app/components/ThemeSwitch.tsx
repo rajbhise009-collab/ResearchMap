@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { currentTheme, toggleTheme } from "../../lib/theme";
 import { toast } from "../../lib/toast";
 
-/** Dark mode wipe: the new theme is revealed by a circle growing from the switch (260 ms). This is the only View
+/** Dark mode wipe: the new theme is revealed by a circle growing from the switch (560 ms, eased in and out). This is the only View
  *  Transition on the site: it never runs on navigation (one on navigation once held every page for 4 s). Without
  *  support, or under reduced motion, the theme simply changes. */
 function wipe(from: HTMLElement, change: () => void) {
@@ -15,7 +15,7 @@ function wipe(from: HTMLElement, change: () => void) {
   const t = doc.startViewTransition(change);
   t.ready.then(() => {
     document.documentElement.animate({ clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${r}px at ${x}px ${y}px)`] },
-      { duration: 260, easing: "cubic-bezier(0.2, 0, 0, 1)", pseudoElement: "::view-transition-new(root)" });
+      { duration: 560, easing: "cubic-bezier(0.65, 0, 0.35, 1)", pseudoElement: "::view-transition-new(root)" });
   }).catch(() => { /* skipped: the theme has changed anyway */ });
 }
 

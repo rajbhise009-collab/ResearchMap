@@ -2,6 +2,7 @@
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import Glide from "./Glide";
 
 const LINKS: Array<[string, string, string[]]> = [
   // [href, label, other routes that belong to this section]
@@ -32,6 +33,7 @@ export default function Nav() {
   }, [path]);
   return (
     <nav id="site-nav" aria-label="Main" ref={navRef}>
+      <Glide active=".on" />
       {LINKS.map(([href, label, also]) => {
         const on = path.startsWith(href) || also.some((a) => path.startsWith(a));
         return (

@@ -29,7 +29,7 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
     : m.findings.filter((f) => labelKey(labelOf(lx, f.slug).name) === label), [m, lx, label]);
   const [open, setOpen] = useState<{ wid: string; finding: string } | null>(null);
   // Expand the same element: the detail grows out of the cell that was pressed (a FLIP from the cell's box, transform
-  // and opacity only, 240 ms ease-out). It is the same object, the cell, shown at full size. Reduced motion: none.
+  // and opacity only, 480 ms soft ease-out). It is the same object, the cell, shown at full size. Reduced motion: none.
   const from = useRef<DOMRect | null>(null);
   const detail = useRef<HTMLElement>(null);
   useLayoutEffect(() => {
@@ -41,7 +41,7 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
     el.animate([{ transformOrigin: "0 0", opacity: 0.4,
                   transform: `translate(${b.left - t.left}px, ${b.top - t.top}px) scale(${b.width / t.width}, ${b.height / t.height})` },
                 { transformOrigin: "0 0", opacity: 1, transform: "none" }],
-               { duration: 240, easing: "cubic-bezier(0.2, 0, 0, 1)" });
+               { duration: 480, easing: "cubic-bezier(0.22, 1, 0.36, 1)" });
   }, [open]);
   // Only one of the two layouts is in the page: the paper cards on a phone, the full table from 701 px. (Both at once
   // doubled the cells the browser had to build before the first paint.)
@@ -169,7 +169,8 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
       </ul>}
       {!papers.length && <p className="muted">No paper matches. Clear the search or the mark filter.</p>}
 
-      {open && finding && paper && openMark && (
+      {open && finding && paper && openMark && (<>
+        <div className="stage-backdrop mx-stage" aria-hidden="true" onClick={() => setOpen(null)} />
         <aside className="mx-detail" aria-label="The selected cell" ref={detail}>
           <p className="status"><Glyph shape={SHAPE[openMark] ?? "dot"} /> {WORD[openMark] ?? openMark}</p>
           <p><Link href={`/paper/${paper.wid}/${libQuery}`}>{paper.title || paper.wid}</Link>{paper.year ? <> (<span className="tnum mono">{paper.year}</span>)</> : null}</p>
@@ -178,7 +179,7 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
           <p><LabelBadge slug={finding.slug} /></p>
           <button type="button" className="btn btn-quiet" onClick={() => setOpen(null)}>Close</button>
         </aside>
-      )}
+      </>)}
 
       <h2 className="small">Findings</h2>
       <ol className="small matrix-findings">

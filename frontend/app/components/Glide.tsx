@@ -7,7 +7,8 @@ import { useEffect, useRef } from "react";
 
 const ACTIVE = '[aria-pressed="true"], [aria-current="page"]';
 
-export default function Glide() {
+/** `active`: the selector for the chosen option among the group's children (default: pressed or current page). */
+export default function Glide({ active = ACTIVE }: { active?: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     const el = ref.current, host = el?.parentElement;
@@ -16,7 +17,7 @@ export default function Glide() {
     let last: { x: number; y: number; w: number; h: number } | null = null;   // relative to the group
     const reduce = matchMedia("(prefers-reduced-motion: reduce)");
     const place = (animate: boolean) => {
-      const on = host.querySelector<HTMLElement>(`:scope > ${ACTIVE}`);
+      const on = host.querySelector<HTMLElement>(`:scope > :is(${active})`);
       if (!on) { el.removeAttribute("data-ready"); host.removeAttribute("data-glide"); last = null; return; }
       const hb = host.getBoundingClientRect(), b = on.getBoundingClientRect();
       const x = b.left - hb.left + host.scrollLeft, y = b.top - hb.top + host.scrollTop;
@@ -36,10 +37,10 @@ export default function Glide() {
     };
     place(false);
     const mo = new MutationObserver(() => place(true));
-    mo.observe(host, { subtree: true, attributes: true, attributeFilter: ["aria-pressed", "aria-current"], childList: true });
+    mo.observe(host, { subtree: true, attributes: true, attributeFilter: ["aria-pressed", "aria-current", "class"], childList: true });
     const ro = new ResizeObserver(() => place(false));
     ro.observe(host);
     return () => { mo.disconnect(); ro.disconnect(); host.removeAttribute("data-glide"); };
-  }, []);
+  }, [active]);
   return <span ref={ref} className="glide" aria-hidden="true" />;
 }

@@ -34,11 +34,11 @@ export default function ScopeLine({ query, libSlug, libName }: { query: string; 
   return (
     <p className="scope-line small muted" aria-live="polite">
       Searched only the {libName} library.{" "}
-      {rows === null ? <span className="scope-wait">Checking the other libraries…</span>
-        : rows.length === 0 ? "No other library has results for these words."
-        : <>Also in{" "}{rows.map((r, i) => (
+      {rows === null ? null
+        : rows.length === 0 ? <span className="scope-counts">No other library has results for these words.</span>
+        : <span className="scope-counts">Also in{" "}{rows.map((r, i) => (
             <span key={r.lib.slug}>{i ? ", " : ""}<a href={`?lib=${encodeURIComponent(r.lib.slug)}`}
-              onClick={(e) => switchTo(e, r.lib.slug, query)}>{r.lib.name} ({r.n} {r.n === 1 ? "result" : "results"})</a></span>))}.</>}
+              onClick={(e) => switchTo(e, r.lib.slug, query)}>{r.lib.name} ({r.n} {r.n === 1 ? "result" : "results"})</a></span>))}.</span>}
     </p>
   );
 }

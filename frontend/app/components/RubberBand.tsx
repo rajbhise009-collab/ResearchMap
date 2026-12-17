@@ -6,7 +6,7 @@
 // switched off in motion.css so the two never stack. Touch only; reduced motion: none. One listener for the page.
 import { useEffect } from "react";
 
-const SCROLLERS = ".lmap-pills, .kind-list, .matrix-scroll, .mapzoom-view, .table-scroll, .plot-scroll";
+const SCROLLERS = ".map-pills, .lmap-pills, .kind-list, .matrix-scroll, .mapzoom-view, .table-scroll, .plot-scroll";
 const MAX = 56;
 
 export default function RubberBand() {
@@ -33,7 +33,7 @@ export default function RubberBand() {
         const from = pulled;
         el.style.transform = "";
         el.animate([{ transform: `translateX(${from}px)` }, { transform: "none" }],
-                   { duration: 280, easing: "cubic-bezier(0.34, 1.4, 0.64, 1)" });
+                   { duration: 520, easing: "cubic-bezier(0.34, 1.32, 0.64, 1)" });
       }
       el = null; pulled = 0;
     };

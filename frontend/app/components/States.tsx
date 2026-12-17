@@ -12,17 +12,19 @@ export function LoadingCards({ label, count = 3, detail = false }: {
   /** A detail page: a title block and paragraphs instead of a list of cards. */
   detail?: boolean;
 }) {
-  // Skeleton handoff: what replaces this skeleton fades in where it stood (opacity, 180 ms), instead of popping in.
+  // Skeleton handoff: what replaces this skeleton fades in where it stood (420 ms), instead of popping in.
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const parent = ref.current?.parentElement;
     if (!parent) return;
     const before = new Set(Array.from(parent.children));
+    const t0 = performance.now();
     return () => {
-      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      // a load under 300 ms never showed the skeleton (motion.css holds it back), so there is nothing to hand off
+      if (performance.now() - t0 < 300 || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
       requestAnimationFrame(() => {
         for (const c of Array.from(parent.children)) {
-          if (!before.has(c)) c.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 180, easing: "cubic-bezier(0.2, 0, 0, 1)" });
+          if (!before.has(c)) c.animate([{ opacity: 0, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }], { duration: 420, easing: "cubic-bezier(0.22, 1, 0.36, 1)" });
         }
       });
     };

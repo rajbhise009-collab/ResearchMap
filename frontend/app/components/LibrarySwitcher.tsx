@@ -15,7 +15,7 @@ import { getLibraries } from "../../lib/prefetch";
 import type { LibrariesManifest, LibraryManifest } from "../../lib/types";
 import { storageGet, storageSet, LIBRARY_KEY } from "../../lib/storage";
 import { LIBRARY_EVENT, heroLibrary } from "../../lib/activeLibrary";
-import { Select } from "./Controls";
+import MenuSelect from "./MenuSelect";
 
 const LS_KEY = LIBRARY_KEY;
 
@@ -71,36 +71,28 @@ function libraryUrl(slug: string | null): string {
 export function LibrarySwitcher() {
   const libraries = useLibraries();
   const current = useCurrentLibrary(libraries);
-  const onChange = useCallback((e: React.ChangeEvent<HTMLSelectElement>) => {
-    const s = e.target.value;
+  const onChange = useCallback((s: string) => {
     storageSet(LS_KEY, s);
     // A client navigation, not a reload (a reload cost up to 7 s on a cold edge): the address changes in place, and
     // every client section that reads the library (useLibraryData, the search, this switcher) hears the event and
     // reads the new library's data. The static HTML is the same for every ?lib=, so nothing server-made goes stale.
     window.history.pushState(window.history.state, "", libraryUrl(s));
     window.dispatchEvent(new CustomEvent(LIBRARY_EVENT, { detail: { slug: s } }));
-    // a short cross-fade of the page body marks the change (opacity and a 2 px blur; none under reduced motion)
+    // a cross-fade of the page body marks the change (opacity, a 3 px blur, a small rise; none under reduced motion)
     const main = document.querySelector("main");
     if (main && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      main.animate([{ opacity: 0.4, filter: "blur(2px)" }, { opacity: 1, filter: "blur(0)" }],
-                   { duration: 240, easing: "cubic-bezier(0.2, 0, 0, 1)" });
+      main.animate([{ opacity: 0.35, filter: "blur(3px)", transform: "translateY(6px)" }, { opacity: 1, filter: "blur(0)", transform: "none" }],
+                   { duration: 480, easing: "cubic-bezier(0.22, 1, 0.36, 1)" });
     }
   }, []);
 
   if (!libraries || libraries.libraries.length < 2) return null;
   return (
-    <label className="lib-switcher">
-      <span className="lib-switcher-label">Library:</span>
-      <Select
-        value={current?.slug ?? libraries.default_slug}
-        onChange={onChange}
-        aria-label="Select which library to browse"
-      >
-        {libraries.libraries.map((l) => (
-          <option key={l.slug} value={l.slug}>{l.name}</option>
-        ))}
-      </Select>
-    </label>
+    <div className="lib-switcher">
+      <span className="lib-switcher-label" aria-hidden="true">Library:</span>
+      <MenuSelect label="Library to browse" value={current?.slug ?? libraries.default_slug} onChange={onChange}
+                  options={libraries.libraries.map((l) => ({ value: l.slug, label: l.name, hint: `${l.n_papers} papers` }))} />
+    </div>
   );
 }
 

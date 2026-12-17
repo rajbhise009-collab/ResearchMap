@@ -3,7 +3,7 @@
 // matched words marked like a highlighter, and a sticky map that rings the region where the matches sit.
 import Glide from "./Glide";
 import ScopeLine from "./ScopeLine";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import type { GapDoc } from "../../lib/types";
 import type { TerrainData } from "../../lib/terrain";
@@ -101,6 +101,30 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
     ? (b.g.consumer.paper_count - a.g.consumer.paper_count) || a.g.consumer.headline.localeCompare(b.g.consumer.headline)
     : a.g.consumer.headline.localeCompare(b.g.consumer.headline));
   const hits = rows.map((r) => r.id);
+  // Swipe between the filter tabs on a phone: a clearly sideways swipe (60 px, at least twice as wide as tall) moves to
+  // the next or previous filter, and the list slides in from that side. Vertical scrolling is never caught.
+  const mainRef = useRef<HTMLDivElement>(null);
+  const touch = useRef<{ x: number; y: number } | null>(null);
+  const swipeStart = (e: React.TouchEvent) => {
+    const t = e.target as Element;
+    touch.current = t.closest(".res-pills, .res-map, input, select, .table-scroll") ? null : { x: e.touches[0].clientX, y: e.touches[0].clientY };
+  };
+  const swipeEnd = (e: React.TouchEvent) => {
+    const s0 = touch.current; touch.current = null;
+    if (!s0) return;
+    const dx = e.changedTouches[0].clientX - s0.x, dy = e.changedTouches[0].clientY - s0.y;
+    if (Math.abs(dx) < 60 || Math.abs(dx) < 2 * Math.abs(dy)) return;
+    const tabs = pills.filter((p) => p.n > 0 || p.id === "all").map((p) => p.id);
+    const i = tabs.indexOf(filter), j = i + (dx < 0 ? 1 : -1);
+    if (i < 0 || j < 0 || j >= tabs.length) return;
+    setFilter(tabs[j]);
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    requestAnimationFrame(() => requestAnimationFrame(() => {        // after the new filter has rendered
+      mainRef.current?.querySelectorAll<HTMLElement>(".res-group").forEach((g) =>
+        g.animate([{ transform: `translateX(${dx < 0 ? 28 : -28}px)`, opacity: 0.3 }, { transform: "none", opacity: 1 }],
+                  { duration: 380, easing: "cubic-bezier(0.22, 1, 0.36, 1)" }));
+    }));
+  };
   // Opt-in only: the text goes into the copied link after the #, never into the address bar (lib/shareLink.ts).
   const copySearchLink = async () => {
     const url = buildSearchLink(query, libSlug, filter === "all" ? null : filter);
@@ -112,7 +136,7 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
 
   return (
     <div className="res-grid" onClickCapture={(e) => { if ((e.target as Element).closest("a[href]")) saveForBack(query, libSlug); }}>
-      <div className="res-main">
+      <div className="res-main" ref={mainRef} onTouchStart={swipeStart} onTouchEnd={swipeEnd}>
         <h2 className="res-h">What {libName} holds on <span className="lit">‘{query}’</span></h2>
         <ScopeLine query={query} libSlug={libSlug} libName={libName} />
         <div className="res-pills" role="group" aria-label="Filter results">

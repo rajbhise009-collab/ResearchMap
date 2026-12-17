@@ -154,15 +154,15 @@ html[data-rail="hidden"] .rec-grid { grid-template-columns: minmax(0, 1fr); }
 .mx .matrix-scroll { position: relative; }  /* the visually-hidden words inside cells are absolutely positioned: keep them inside the scroller */
 
 /* ---- instant feedback ---- */
-a:active, button:active, summary:active, [role="tab"]:active, select:active { opacity: .72; transition: none; }
+/* a press tints in the theme's own colours (motion.css), it does not grey out */
 button:active:not(.menu-btn), .btn:active, .cta:active { transform: scale(.98); }
 html[data-nav="pending"] { cursor: progress; }
-html[data-nav="pending"]::before {   /* a progress bar at the top, visible on the first frame after the click */
+html[data-nav="pending"]::before {   /* a progress bar at the top, shown only if the page takes longer than 150 ms */
   content: ""; position: fixed; left: 0; top: 0; height: 3px; width: 100%; z-index: 3000;
-  background: var(--accent, #2f5d56); transform-origin: left; animation: nav-bar 8s cubic-bezier(.1, .7, .2, 1) forwards;
+  background: var(--accent, #2f5d56); transform-origin: left; animation: nav-bar 8s cubic-bezier(.1, .7, .2, 1) 150ms both, nav-bar-show 1ms 150ms both;
 }
-html[data-nav="pending"] main { opacity: .6; transition: opacity .12s ease; }
 @keyframes nav-bar { from { transform: scaleX(.04); } to { transform: scaleX(.94); } }
+@keyframes nav-bar-show { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { html[data-nav="pending"]::before { animation: none; transform: scaleX(.5); } }
 
 .res-tools { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: end; margin: 6px 0 14px; }
@@ -189,3 +189,39 @@ html[data-nav="pending"] main { opacity: .6; transition: opacity .12s ease; }
 .why-status dd { margin: 0; font-size: 1rem; font-weight: 400; }
 .why-status .lbl { font-size: .875rem; }
 .why-status dl > div { display: contents; }
+
+/* ---- Home: the map section (HomeMapPills.tsx) ---- */
+.home-map-frame { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(16rem, 1fr); gap: var(--s-6);
+  align-items: start; margin-top: var(--s-5); }
+.home-map-canvas { border: 1px solid var(--rule); border-radius: var(--radius-lg); background: var(--raise-1);
+  padding: var(--s-4); box-shadow: var(--shadow-2); }
+.home-terrain { border-radius: 12px; overflow: hidden; background: var(--paper); }
+.home-terrain svg { display: block; width: 100%; height: auto; }
+.home-map-frame[data-swapped] .home-terrain > svg:first-child:not(:only-child) { display: none; }
+.home-map .legend { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); list-style: none; margin: 0;
+  padding: var(--s-4) var(--s-2) var(--s-1); font-size: var(--step--1); color: var(--ink-soft); }
+.home-map .legend li { display: inline-flex; align-items: center; gap: 8px; }
+.map-pills { margin: 0 0 var(--s-4); }
+.map-side { border: 1px solid var(--rule); border-radius: var(--radius-lg); background: var(--raise-1);
+  padding: var(--s-5); animation: m-in var(--m-page) var(--m-out); }
+.map-side-kind { margin: 0 0 var(--s-1); text-transform: uppercase; letter-spacing: .06em; }
+.map-side-h { margin: 0 0 var(--s-4); font-size: var(--step-1); }
+.map-side-figs { list-style: none; padding: 0; margin: 0 0 var(--s-5); display: grid; grid-template-columns: 1fr 1fr;
+  gap: var(--s-4) var(--s-3); color: var(--ink-soft); font-size: var(--step--1); }
+.map-side-figs strong { display: block; font-size: var(--step-2); color: var(--ink-strong); font-weight: 600; }
+.map-side-go { width: 100%; justify-content: center; }
+.map-callout { margin-top: var(--s-4); padding: var(--s-4) var(--s-5); border-radius: var(--radius-lg);
+  background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
+.map-callout .callout-kind { display: flex; align-items: center; gap: 8px; margin: 0 0 var(--s-2); color: var(--ink-soft); }
+.map-callout .callout-q { margin: 0 0 var(--s-2); font-size: var(--step-0); }
+.map-callout p:last-of-type { margin-bottom: var(--s-1); }
+.home-map-frame[data-swapped] .map-callout { display: none; }
+@media (max-width: 900px) {
+  .home-map-frame { grid-template-columns: 1fr; gap: var(--s-4); }
+  .home-map-aside { order: -1; }
+  .map-pills { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 4px; }
+  .map-pills .res-pill { flex: 0 0 auto; scroll-snap-align: start; }
+  .map-side-figs { grid-template-columns: repeat(4, 1fr); }
+  .map-callout { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .map-side { animation: none; } }
