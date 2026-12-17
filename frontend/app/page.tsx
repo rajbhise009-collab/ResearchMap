@@ -118,7 +118,7 @@ export default function Landing() {
 
       {/* ---- 2. how it works ---- */}
       <section className="sec" id="how-it-works" aria-labelledby="how-h">
-        <h2 id="how-h" className="sec-h">How it works</h2>
+        <h2 id="how-h" className="sec-h"><span className="mask-in"><span>How it works</span></span></h2>
         <ol className="steps">
           <li><span className="step-n mono" aria-hidden="true">1</span><h3>Choose a library</h3>
             <p>Each library is one subject, read the same way. Papers come from open sources and are never republished.</p></li>
@@ -131,7 +131,7 @@ export default function Landing() {
 
       {/* ---- 3. what it can do today ---- */}
       <section className="sec marks-sec" aria-labelledby="marks-h">
-        <h2 id="marks-h" className="sec-h">What it finds today</h2>
+        <h2 id="marks-h" className="sec-h"><span className="mask-in"><span>What it finds today</span></span></h2>
         <p className="sec-lead">Four kinds of result. Each comes from sentences in real papers, and each says in words what it is.</p>
         <ul className="kind-cards">
           <li><Glyph shape="circle" size={18} /><strong>Open question</strong><em className="tnum mono"><Odometer value={counts.open} /></em>
@@ -164,7 +164,7 @@ export default function Landing() {
 
       {/* ---- 3. built to be checked ---- */}
       <section className="sec" aria-labelledby="checked-h">
-        <h2 id="checked-h" className="sec-h">Built to be checked</h2>
+        <h2 id="checked-h" className="sec-h"><span className="mask-in"><span>Built to be checked</span></span></h2>
         <p className="sec-lead">A gap you can&rsquo;t verify is a guess. Everything here can be traced and tested.</p>
         <div className="proofs">
           <div className="proof">
@@ -232,7 +232,7 @@ export default function Landing() {
 
       {/* ---- 4. redrawn every week ---- */}
       <section className="sec" aria-labelledby="weekly-h">
-        <h2 id="weekly-h" className="sec-h">The map is redrawn every week</h2>
+        <h2 id="weekly-h" className="sec-h"><span className="mask-in"><span>The map is redrawn every week</span></span></h2>
         <p className="sec-lead">Questions are tracked, not made up on the spot. Each keeps a dated history, including the day a newer paper answers it.</p>
         <ol className="week-log">
           {events.map((e) => (
@@ -249,7 +249,7 @@ export default function Landing() {
 
       {/* ---- 5. fields mapped so far ---- */}
       <section className="sec" aria-labelledby="fields-h">
-        <h2 id="fields-h" className="sec-h">{plural(libs.length, "field")} mapped so far</h2>
+        <h2 id="fields-h" className="sec-h"><span className="mask-in"><span>{plural(libs.length, "field")} mapped so far</span></span></h2>
         <p className="sec-lead">Each map is drawn from that library&rsquo;s own papers.</p>
         <p className="trust-line"><strong>{libs.length}</strong> libraries <span aria-hidden="true">·</span> <strong>{papers.toLocaleString("en")}</strong> papers read
           <span aria-hidden="true"> ·</span> <strong>{getRecords().length}</strong> questions tracked, each with a dated history
@@ -280,7 +280,7 @@ export default function Landing() {
       </section>
 
       <section className="sec final-cta" aria-labelledby="final-h">
-        <h2 id="final-h" className="sec-h">Start with a question you care about</h2>
+        <h2 id="final-h" className="sec-h"><span className="mask-in"><span>Start with a question you care about</span></span></h2>
         <p className="sec-lead">Results come only from the papers in the library you choose. They are a starting point for reading, not a verdict.</p>
         <p className="cta-row">
           <Link className="btn btn-primary" href="/library/">Explore the libraries</Link>

@@ -18,6 +18,8 @@ import FooterLibs from "./components/FooterLibs";
 import FooterScope from "./components/FooterScope";
 import MenuButton from "./components/MenuButton";
 import ThemeSwitch from "./components/ThemeSwitch";
+import RubberBand from "./components/RubberBand";
+import MaskReveal from "./components/MaskReveal";
 import Toaster from "./components/Toaster";
 import Crumbs from "./components/Crumbs";
 import NextSteps from "./components/NextSteps";
@@ -59,6 +61,7 @@ const TRUST_LINKS: Array<[string, string]> = [
   ["/about/", "About"], ["/method/", "Method"], ["/accuracy/", "Accuracy"], ["/gaps/", "What we found"],
   ["/papers/", "Papers"], ["/privacy/", "Privacy"],
   ["/terms/", "Terms"], ["/contact/", "Contact · report a problem"],
+  ["/saved/", "Saved"], ["/settings/", "Settings"],
 ];
 // Next's metadata.icons doesn't apply basePath — it emits the raw URL as
 // given. For a subpath deploy that would 404. Compose the correct URL
@@ -191,6 +194,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <OptionalAnalytics />
             <Toaster />
             <ClientNav />
+            <RubberBand />
+            <MaskReveal />
             <ChunkGuard />
           </DevModeProvider>
         </div>

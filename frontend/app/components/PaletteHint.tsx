@@ -1,6 +1,24 @@
 "use client";
 import { useEffect, useState } from "react";
 
+/** Search expands from the icon: when the palette appears, it grows out of the button that opened it (a third of
+ *  the way from the button, scaled from 0.92, 220 ms ease-out; transform and opacity only). Opened by keyboard it
+ *  keeps its own rise. Reduced motion: no movement. */
+function expandFrom(from: DOMRect) {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let tries = 0;
+  const look = () => {
+    const box = document.querySelector<HTMLElement>(".cmdk");
+    if (!box) { if (++tries < 40) requestAnimationFrame(look); return; }
+    const b = box.getBoundingClientRect();
+    const dx = (from.left + from.width / 2 - (b.left + b.width / 2)) / 3;
+    const dy = (from.top + from.height / 2 - (b.top + b.height / 2)) / 3;
+    box.animate([{ transform: `translate(${dx}px, ${dy}px) scale(0.92)`, opacity: 0 }, { transform: "none", opacity: 1 }],
+                { duration: 220, easing: "cubic-bezier(0.2, 0, 0, 1)" });
+  };
+  requestAnimationFrame(look);
+}
+
 // Keyboard-hint chip in the masthead — the affordance that teaches ⌘K
 // exists. Separate export because RSC's client-manifest can't resolve the
 // static-property pattern (`Palette.Hint = ...`) reliably across builds.
@@ -12,10 +30,11 @@ export function PaletteHint() {
   return (
     <button
       className="kbd-hint"
-      onClick={() => {
+      onClick={(e) => {
         // The palette loads lazily; if it is not there yet it opens on arrival.
         (window as Window & { __rmOpenPalette?: boolean }).__rmOpenPalette = true;
         window.dispatchEvent(new Event("researchmap:open-palette"));
+        expandFrom(e.currentTarget.getBoundingClientRect());
       }}
       aria-label="Open command palette"
     >

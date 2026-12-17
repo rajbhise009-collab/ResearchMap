@@ -86,3 +86,52 @@ html[data-menu="open"] #site-nav { transform-origin: top right; animation: m-gro
   html[data-menu="open"] #site-nav, .pop-origin, .stage-backdrop { animation: none; }
   .btn-state .spin { animation-duration: 2s; }
 }
+
+/* Skeleton handoff: content that replaces a skeleton fades in where it stood (Handoff.tsx). */
+@keyframes m-in { from { opacity: 0; } to { opacity: 1; } }
+.handoff { animation: m-in var(--m-base) var(--m-out); }
+
+/* Results stagger in: the first eight rows of a result list rise into place, 25 ms apart (palette and search). */
+@keyframes m-rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.res-list > .result, .cmdk-item, .stagger > * { animation: m-rise var(--m-base) var(--m-out) backwards; }
+.res-list > .result:nth-child(2), .cmdk-item:nth-child(3), .stagger > :nth-child(2) { animation-delay: 25ms; }
+.res-list > .result:nth-child(3), .cmdk-item:nth-child(4), .stagger > :nth-child(3) { animation-delay: 50ms; }
+.res-list > .result:nth-child(4), .cmdk-item:nth-child(5), .stagger > :nth-child(4) { animation-delay: 75ms; }
+.res-list > .result:nth-child(5), .cmdk-item:nth-child(6), .stagger > :nth-child(5) { animation-delay: 100ms; }
+.res-list > .result:nth-child(6), .cmdk-item:nth-child(7), .stagger > :nth-child(6) { animation-delay: 125ms; }
+.res-list > .result:nth-child(n+7), .cmdk-item:nth-child(n+8), .stagger > :nth-child(n+7) { animation-delay: 150ms; }
+
+/* Mask reveal (home section headings; MaskReveal.tsx): the words slide up from behind their own line. */
+.mask-in { display: block; overflow: hidden; padding-bottom: 0.12em; margin-bottom: -0.12em; }
+.mask-in > span { display: inline-block; transition: transform var(--m-slow) var(--m-out); }
+.mask-in[data-pending] > span { transform: translateY(110%); }
+/* the library map's legend rises in, 30 ms apart, once, when the map is drawn (CSS only) */
+.lmap-toolbar .tg-label { animation: m-rise var(--m-slow) var(--m-out) backwards; }
+.lmap-toolbar .tg-label:nth-child(2) { animation-delay: 30ms; }
+.lmap-toolbar .tg-label:nth-child(3) { animation-delay: 60ms; }
+.lmap-toolbar .tg-label:nth-child(n+4) { animation-delay: 90ms; }
+
+/* Rubber band (RubberBand.tsx): the browser's own overscroll is off on these strips, so the two never stack. */
+.lmap-pills, .kind-list, .matrix-scroll, .mapzoom-view, .table-scroll, .plot-scroll { overscroll-behavior-x: none; }
+
+/* Hold to confirm (HoldButton.tsx): the bar under the label fills for 1.2 s. */
+.hold-btn { position: relative; overflow: hidden; isolation: isolate; touch-action: none; user-select: none; -webkit-user-select: none; }
+.hold-fill { position: absolute; inset: 0; z-index: -1; background: var(--accent-soft); transform: scaleX(0); transform-origin: left; }
+.hold-btn[data-phase="done"] .hold-fill { transform: scaleX(1); }
+
+/* Saved and Settings */
+.saved-list, .kept-list { list-style: none; padding: 0; margin: 0 0 var(--s-5); }
+.saved-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.saved-main { min-width: 0; }
+.saved-main p { margin: 4px 0 0; }
+.skel-row { display: block; }
+.skel-row .skel-line { display: block; height: 1em; width: 80%; margin: 6px 0; border-radius: 4px; background: var(--rule); }
+.skel-row .skel-line.short { width: 40%; }
+.kept-list li { padding: 6px 0; }
+.settings-field { display: grid; gap: 6px; max-width: 24rem; margin-bottom: var(--s-4); }
+
+@media (prefers-reduced-motion: reduce) {
+  .handoff, .res-list > .result, .cmdk-item, .stagger > *, .lmap-toolbar .tg-label { animation: none; }
+  .mask-in > span { transition: none; }
+  .mask-in[data-pending] > span { transform: none; }
+}
