@@ -30,7 +30,8 @@ CACHE = REPO_ROOT / "data" / "cache" / "extractions"
 UNKNOWN = "unknown"
 # fields that make up a record's content (a change in any of them is a new version)
 CONTENT = ("kind", "library", "paper_id", "doi", "text", "source_sentence", "evidence_note", "input_source",
-           "model", "prompt_version", "extracted_at", "made_by", "audit", "paper_ids", "claim_ids")
+           "model", "prompt_version", "extracted_at", "made_by", "audit", "paper_ids", "claim_ids",
+           "label", "label_why", "label_since", "pending_since")
 _CACHE_RX = re.compile(r"^(?P<prov>[a-z]+)_(?P<model>.+)__(?P<src>abstract|fulltext)__(?P<hash>[0-9a-f]+)\.json$")
 AUDITED = {"genuine", "artifact", "duplicate"}          # disagreement verdicts set by the owner's audit
 
@@ -66,6 +67,8 @@ def _extraction(cache: Path, wid: str, input_source: str | None) -> tuple[dict, 
 def current(pub: Path | None = None, cache: Path | None = None) -> dict[str, dict]:
     """record_id -> content, for everything the published snapshot displays."""
     pub, cache = pub or PUB, cache or CACHE
+    from backend.app.provenance import labels as L
+    marks = L.current_for_ledger(pub)      # only results that are not plain Machine-generated; the rest add nothing
     out: dict[str, dict] = {}
     for slug, d in _libs(pub):
         for f in sorted((d / "paper").glob("*.json")) if (d / "paper").exists() else []:
@@ -108,6 +111,11 @@ def current(pub: Path | None = None, cache: Path | None = None) -> dict[str, dic
                 "audit": "human-audited" if human else "machine",
                 **({"audit_verdict": verdict} if human else {}),
             }
+            lab = marks.get(f"result:{slug}/{o.get('slug') or f.stem}")
+            if lab:       # a label change is a new version of the item, with the reason and the date it was set
+                out[f"result:{slug}/{o.get('slug') or f.stem}"].update(
+                    {"label": lab["name"], "label_why": lab["why"], "label_since": lab.get("since"),
+                     "pending_since": lab.get("pending_since")})
     return out
 
 

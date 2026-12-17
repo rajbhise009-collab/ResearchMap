@@ -44,7 +44,7 @@ KINDS = {"unfollowed_future_work": "open question", "disagreement": "disagreemen
          "unaddressed_limitation": "limitation"}
 RELATED_MIN_COSINE = 0.85
 EVENT_ORDER = {"first listed": 0, "listed again": 1, "evidence added": 2, "evidence changed": 3, "audited": 4,
-               "status changed": 5, "no longer listed": 6}
+               "label": 5, "queued for review": 6, "status changed": 7, "no longer listed": 8}
 RELATED_MAX = 4
 
 
@@ -130,6 +130,24 @@ def _working_reader(pub: Path):
 # events
 # ---------------------------------------------------------------------------
 
+DEFAULT_LABEL = "Machine-generated"
+
+
+def _label_event(prev: dict | None, cur: dict) -> list[dict]:
+    """A label change, with the reason. A state with no label recorded counts as Machine-generated, so a first
+    label that is the default says nothing."""
+    before = (prev or {}).get("label") or DEFAULT_LABEL
+    after = cur.get("label") or DEFAULT_LABEL
+    out = []
+    if before != after:
+        why = cur.get("label_why") or ""
+        out.append({"event": "label", "detail": f"Label: {before} → {after}. {why}".strip(), "paper_ids": cur["papers"]})
+    if cur.get("pending_since") and cur.get("pending_since") != (prev or {}).get("pending_since"):
+        out.append({"event": "queued for review", "detail": f"Queued for a hand audit on {cur['pending_since']}; "
+                    "not yet read by a person.", "paper_ids": cur["papers"]})
+    return out
+
+
 def diff_events(date: str, prev: dict | None, cur: dict | None, *, source: str) -> list[dict]:
     """Events for one record between two states (None = not listed)."""
     ev = []
@@ -138,6 +156,7 @@ def diff_events(date: str, prev: dict | None, cur: dict | None, *, source: str) 
                    "paper_ids": cur["papers"]})
         if cur.get("verdict") and cur["verdict"] != "unaudited":
             ev.append({"event": "audited", "detail": f"Audit verdict: {cur['verdict']}.", "paper_ids": cur["papers"]})
+        ev += _label_event(None, cur)
     elif prev is not None and cur is not None:
         if not prev.get("listed", True):
             ev.append({"event": "listed again", "detail": "Back in the library's results.", "paper_ids": cur["papers"]})
@@ -151,6 +170,7 @@ def diff_events(date: str, prev: dict | None, cur: dict | None, *, source: str) 
                        "paper_ids": gone})
         if (cur.get("verdict") or None) != (prev.get("verdict") or None) and cur.get("verdict") not in (None, "unaudited"):
             ev.append({"event": "audited", "detail": f"Audit verdict: {cur['verdict']}.", "paper_ids": cur["papers"]})
+        ev += _label_event(prev, cur)
     elif prev is not None and prev.get("listed", True) and cur is None:
         ev.append({"event": "no longer listed", "detail": "Left the library's results.", "paper_ids": prev["papers"]})
     return [{"date": date, "source": source, **e} for e in ev]
@@ -274,6 +294,14 @@ def update(*, d: Path | None = None, today: str | None = None, backfill_from_git
     reg = json.loads(reg_p.read_text()) if reg_p.exists() else {"records": {}}
     hist = _load_jsonl(hist_p)
     cur = snapshot_state(_working_reader(PUB))
+    from backend.app.provenance import labels as _labels
+    _snap = _labels.snapshot(PUB)
+    for _a, _s in cur.items():
+        _lab = (_snap.get(_s["library"]) or {}).get("items", {}).get(_s["slug"])
+        if _lab:
+            _s.update({"label": _lab["name"], "label_why": _lab["why"],
+                       **({"label_since": _lab["since"]} if _lab.get("since") else {}),
+                       **({"pending_since": _lab["pending_since"]} if _lab.get("pending_since") else {})})
     # retired pages: still a record (their pages stay), state "not listed"
     retired = {}
     for slug, sub in _libs(PUB):
@@ -370,6 +398,14 @@ def _related(reg: dict) -> dict[str, list[dict]]:
     return out
 
 
+def _label_doc(s: dict) -> dict:
+    """The record's label as shown: name, why, and the dates that are recorded (never made up)."""
+    from backend.app.provenance import labels as _labels
+    return {"name": s.get("label") or DEFAULT_LABEL, "why": s.get("label_why") or _labels.DEFINITIONS[DEFAULT_LABEL],
+            **({"since": s["label_since"]} if s.get("label_since") else {}),
+            **({"pending_since": s["pending_since"]} if s.get("pending_since") else {})}
+
+
 def write_snapshot(reg: dict, hist: list[dict]) -> None:
     qd = PUB / "questions"
     qd.mkdir(parents=True, exist_ok=True)
@@ -392,6 +428,7 @@ def write_snapshot(reg: dict, hist: list[dict]) -> None:
                "result_slug": s["slug"], "result_path": f"/gap/{s['slug']}/" if has_page else None,
                "status": status,
                "verdict": s.get("verdict"), "first_seen": r.get("first_seen"), "paper_ids": s["papers"],
+               "label": _label_doc(s),
                "history": [{k: e[k] for k in ("date", "event", "detail", "paper_ids", "source") if k in e}
                            for e in events],
                "related_proposals": rel.get(r["qid"], []),
@@ -399,7 +436,8 @@ def write_snapshot(reg: dict, hist: list[dict]) -> None:
                                "Records are never merged automatically."}
         (qd / f"{r['qid']}.json").write_text(json.dumps(doc, ensure_ascii=False))
         index.append({k: doc[k] for k in ("qid", "kind", "library", "title", "title_full", "status", "verdict",
-                                          "first_seen", "result_path") if k in doc} | {"events": len(events)})
+                                          "first_seen", "result_path") if k in doc}
+                     | {"events": len(events), "label": doc["label"]["name"]})
     (qd / "index.json").write_text(json.dumps({"note": "Question records v1", "items": index}, ensure_ascii=False))
     # by result slug, so a result page can link to its record
     (qd / "by-result.json").write_text(json.dumps({d["result_path"]: d["qid"] for d in index if d["result_path"]},
