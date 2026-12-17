@@ -2,6 +2,7 @@
 // The search results: grouped by kind of mark, set-aside items last and greyed, filter pills with counts,
 // matched words marked like a highlighter, and a sticky map that rings the region where the matches sit.
 import Glide from "./Glide";
+import ScopeLine from "./ScopeLine";
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import type { GapDoc } from "../../lib/types";
@@ -113,6 +114,7 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
     <div className="res-grid" onClickCapture={(e) => { if ((e.target as Element).closest("a[href]")) saveForBack(query, libSlug); }}>
       <div className="res-main">
         <h2 className="res-h">What {libName} holds on <span className="lit">‘{query}’</span></h2>
+        <ScopeLine query={query} libSlug={libSlug} libName={libName} />
         <div className="res-pills" role="group" aria-label="Filter results">
           <Glide />
           {pills.filter((p) => p.n > 0 || p.id === "all").map((p) => (

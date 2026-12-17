@@ -10,6 +10,7 @@ import { asset } from "../../lib/basePath";
 import { readWatched, toggleWatch, WATCH_EVENT } from "../../lib/watch";
 import { clearSaved, clearEverything, keptInThisBrowser, type Kept } from "../../lib/localData";
 import HoldButton from "../components/HoldButton";
+import { Select, TextInput } from "../components/Controls";
 import Handoff from "../components/Handoff";
 
 type Row = { qid: string; title: string; since: string; changes: Array<{ date: string; event: string }>; missing?: boolean };
@@ -25,7 +26,7 @@ async function load(): Promise<Row[]> {
       return { qid, title: String(q.title), since, changes };
     } catch { return { qid, title: qid, since, changes: [], missing: true }; }
   }));
-  return rows.sort((a, b) => b.changes.length - a.changes.length || b.since.localeCompare(a.since));
+  return rows;
 }
 
 export default function SavedClient() {
@@ -56,8 +57,16 @@ function KeptHere() {
   );
 }
 
+const SORTS: Record<string, [string, (a: Row, b: Row) => number]> = {
+  changed: ["Most changes first", (a, b) => b.changes.length - a.changes.length || b.since.localeCompare(a.since)],
+  newest: ["Saved most recently", (a, b) => b.since.localeCompare(a.since) || a.title.localeCompare(b.title)],
+  title: ["Title, A to Z", (a, b) => a.title.localeCompare(b.title)],
+};
+
 function SavedList() {
   const [rows, setRows] = useState<Row[] | null>(null);
+  const [q, setQ] = useState("");
+  const [sort, setSort] = useState("changed");
   useEffect(() => {
     let live = true;
     const go = () => load().then((r) => { if (live) setRows(r); });
@@ -84,9 +93,16 @@ function SavedList() {
   return (
     <Handoff>
       <h2 id="saved-h">{rows.length} {rows.length === 1 ? "question" : "questions"} saved</h2>
+      {rows.length > 3 && (
+        <form className="filters" role="search" onSubmit={(e) => e.preventDefault()} aria-label="Filter your saved questions">
+          <label>Search the titles<TextInput type="search" value={q} onChange={(e) => setQ(e.target.value)} /></label>
+          <label>Sort<Select value={sort} onChange={(e) => setSort(e.target.value)}>
+            {Object.entries(SORTS).map(([k, [label]]) => <option key={k} value={k}>{label}</option>)}</Select></label>
+        </form>
+      )}
       <ul className="saved-list stagger">
-        {rows.map((r, i) => (
-          <li key={r.qid} className="saved-row" style={{ ["--i" as string]: i }}>
+        {rows.filter((r) => !q || r.title.toLowerCase().includes(q.toLowerCase())).sort(SORTS[sort][1]).map((r) => (
+          <li key={r.qid} className="saved-row">
             <div className="saved-main">
               {r.missing ? <span>{r.title} <span className="muted small">(this record could not be read)</span></span>
                 : <Link href={`/q/${r.qid}/`}>{r.title}</Link>}

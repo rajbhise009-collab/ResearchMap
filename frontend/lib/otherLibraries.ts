@@ -32,3 +32,18 @@ export async function matchingLibraries(others: OtherLib[], query: string): Prom
     .sort((a, b) => b.s - a.s || a.o.slug.localeCompare(b.o.slug))
     .map((x) => x.o);
 }
+
+/** How many results (gaps, not papers) each other library holds for `query`, for the scope line under search results.
+ *  Only libraries whose index says in_domain are counted; the order is most results first. All in this browser. */
+export async function otherLibraryCounts(others: OtherLib[], query: string): Promise<Array<{ lib: OtherLib; n: number }>> {
+  const rows = await Promise.all(others.map(async (o) => {
+    const idx = await loadIndex(o.snapshot_path);
+    if (!idx) return null;
+    const r = search(idx, query, 500);
+    if (r.verdict !== "in_domain") return null;
+    const n = r.hits.filter((h) => h.type === "opportunity").length;
+    return n ? { lib: o, n } : null;
+  }));
+  return rows.filter((x): x is { lib: OtherLib; n: number } => x !== null)
+    .sort((a, b) => b.n - a.n || a.lib.name.localeCompare(b.lib.name));
+}
