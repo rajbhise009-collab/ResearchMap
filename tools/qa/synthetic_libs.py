@@ -110,9 +110,17 @@ def main() -> int:
             pg.on("console", lambda m: errs.append(m.text[:120]) if m.type == "error" else None)
             pg.goto(base + "/")
             pg.wait_for_timeout(1500)
-            opts = pg.locator(".lib-switcher select option").all_inner_texts()
+            menu = pg.locator(".lib-switcher .menu-select-btn").count() > 0   # a menu (MenuSelect.tsx) or a native select
+            if menu:
+                pg.click(".lib-switcher .menu-select-btn")
+                opts = pg.locator(".lib-switcher [role=option]").all_inner_texts()
+            else:
+                opts = pg.locator(".lib-switcher select option").all_inner_texts()
             rec(len(opts) == N_TOTAL, f"{label}: picker offers {N_TOTAL} libraries", str(len(opts)))
-            pg.select_option(".lib-switcher select", "synthetic-1")
+            if menu:
+                pg.click(".lib-switcher [role=option][data-value='synthetic-1']")
+            else:
+                pg.select_option(".lib-switcher select", "synthetic-1")
             pg.wait_for_timeout(1200)
             card = pg.locator(".about-card").first.inner_text() if pg.locator(".about-card").count() else ""
             rec("lib=synthetic-1" in pg.url and "Synthetic library 1" in card,
