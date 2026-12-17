@@ -304,7 +304,9 @@ def run_pages(base, prof, cap, only, log):
                 res.update({"page": name, "kind": "click"})
                 rows.append(res)
                 log("  %-34s fv=%s ready=%s inp=%s%s%s" % (res["label"][:34], res["first_visible_ms"], res["ready_ms"], res["inp_ms"], " DEAD" if res["dead"] else "", " ERR" if res["events"] else ""))
-                if urlparse(page.url).path != path:
+                if res.get("hard") or urlparse(page.url).path != path:
+                    # after a full page load (the library switcher reloads on purpose) start the page again and wait for it
+                    # to hydrate, so the next tap is not made on a half-loaded page
                     r.goto(path)
                     if prof == "phone":
                         r.open_menu() if False else None

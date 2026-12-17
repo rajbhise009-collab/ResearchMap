@@ -23,13 +23,13 @@ listed) · Paper · Retracted paper · Finding · Accuracy · Briefs · Brief ·
 | Claims guard (`check-build`, `check`) | pass, 0 failures |
 | Frozen sitemap | 749 of 749 URLs resolve |
 | Privacy check (search text never leaves the browser) | OK, 17 ways of searching |
-| axe, 33 templates × 390/1440 × light/dark (132 captures) | 0 violations |
+| axe, 33 templates × 390/768/1024/1440 × light/dark (264 captures) | 0 violations. Correction: axe had only ever been run at 1440 before 2026-12-17, so the earlier "0 at 390" was not verified. Running it at 390 found `/method/` tables that scroll without keyboard access; fixed (each table is a labelled, focusable scroll region) |
 | Console errors | 0 (except the browser's own log line for the 404 template's 404 status) |
 | Crawler, every sitemap page | 1143 pages, 1739 internal links, 0 broken |
 | Smoke | 41 of 41 |
-| Click-through (every button and link on each template once) | 1440: 172 buttons, 885 links, 0 failures; 390: 205 buttons, 883 links, 0 failures |
+| Click-through (every button and link on each template once) | 1440, 1024 and 768: 173 buttons, 832 links each, 0 failures; 390: 206 buttons, 830 links, 0 failures (2026-12-17, final tree) |
 | Live check after each merge | 14 of 14 |
-| Responsive widths | 390 and 1440: full audit, click-through, axe, Lighthouse (390). 1024 and 768: a lighter pass on 7 templates (home, library, papers, matrix, questions, paper, about): no horizontal overflow, desktop header without menu button, no console errors; home and matrix viewed. That pass found the matrix page 6000 px wide (hidden cell words escaping the scroller); fixed. axe and click-through were not run at 1024 or 768. |
+| Responsive widths | 390, 768, 1024 and 1440: full audit, click-through and axe (2026-12-17). The earlier lighter pass at 1024/768 found the matrix page 6000 px wide (hidden cell words escaping the scroller); fixed |
 
 The audit lists four "issues": all are the 404 template, whose only finding is the browser logging its own 404 status.
 
@@ -101,3 +101,12 @@ the 0.1 CLS gate. Accessibility 100 on all 15; performance 93–98. The table is
 
 Eight screenshots are kept in `~/ResearchMap-private/signoff/key-screens-2026-12-16/` (home 1440 and 390; question
 record 1440 open question and 390 disagreement; paper 1440; evidence matrix 1440 and 390; library 1440 dark).
+
+## Speed and clicks batch (2026-12-17)
+
+Local gate on the final tree: pytest 1281 passed, 3 skipped; smoke 41 of 41; crawler 1143 pages, 0 broken; privacy OK;
+claims guard and frozen sitemap pass; Lighthouse (median of 3, against the pre-batch baseline) no template slower;
+`tools/qa/prod_clicks.py --gate` on desktop (69 clicks, max INP 152 ms) and phone (64 clicks, max INP 136 ms): 0 dead,
+0 errors, 0 chunk 404s. Every built page title is at most 70 characters and unique. Measured production timings are in
+`docs/perf/production-audit.md`. Search rows show year, venue, DOI and whether the full text was read; authors and an
+excerpt are not in the data the browser loads, so they are not shown (they would have to be invented otherwise).
