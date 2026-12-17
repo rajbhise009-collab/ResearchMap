@@ -6,7 +6,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getLibraries, readFromLibrary } from "../../../lib/data";
 import { getRecord, getRecords, longDate, plain, statusOf, STATUS } from "../../../lib/records";
-import { pageMeta, clip } from "../../../lib/meta";
+import { pageMeta, clip, clipTitle } from "../../../lib/meta";
 import { absUrl } from "../../../lib/site";
 import StatusLine from "../../components/StatusLine";
 import { BibtexButtons } from "../../components/CiteExport";
@@ -32,7 +32,7 @@ export function generateMetadata({ params }: { params: { id: string } }): Metada
   const r = getRecord(params.id);
   const lib = getLibraries().libraries.find((l) => l.slug === r.library);
   return pageMeta({
-    title: `${clip(plain(r.title), 80)} (${r.qid})`,
+    title: `${clipTitle(plain(r.title), 56 - r.qid.length - 3)} (${r.qid})`,   // the whole title is at most 70 characters; the id keeps it unique
     description: clip(`${KIND_LABEL[r.kind] ?? r.kind} in the ${lib?.name ?? r.library} library: status, dated history `
       + "and the papers behind it. A starting point to check against the papers, not a verdict.", 158),
     path: `/q/${r.qid}/`, librarySlug: r.library, image: `/og/q/${r.qid}.jpg`,

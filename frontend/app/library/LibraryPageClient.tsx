@@ -7,7 +7,7 @@ import RequestLink from "../components/RequestLink";
 import type { Stats, LanguagePack, SiteFactsLibrary } from "../../lib/types";
 import { LoadingCards } from "../components/States";
 import { longDate, shortDate } from "../components/StatusChange";
-import type { ReactNode } from "react";
+import { useEffect, type ReactNode } from "react";
 import { KINDS, KIND_ORDER, KIND_OF_LANG, KIND_OF_SCORER } from "../../lib/kinds";
 
 interface OpportunitiesFile {
@@ -51,6 +51,12 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
   const findings = findingsRes.state === "ready" ? findingsRes.data.items : [];
   const library = statsRes.state === "ready" ? statsRes.library
                     : oppsRes.state === "ready" ? oppsRes.library : null;
+  // The same address shows whichever library was chosen: give the tab its name (the built page's title is generic).
+  useEffect(() => {
+    if (!library || fixed) return;
+    const t = `${library.name}: the library — ResearchMap`;
+    if (document.title !== t) document.title = t;
+  }, [library, fixed]);
   const suffix = library ? `?lib=${encodeURIComponent(library.slug)}` : "";
   const fact = library ? facts.find((x) => x.slug === library.slug) : undefined;
 

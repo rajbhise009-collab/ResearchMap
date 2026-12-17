@@ -164,6 +164,7 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
             wid: p.wid, title: p.title ?? p.wid,
             year: p.year, abstract_only: p.abstract_only,
             domain_centrality: p.domain_centrality,
+            doi: p.doi ?? null, venue: p.venue ?? null,
             dev: { year: p.year, abstract_only: p.abstract_only ?? null,
                     domain_centrality: p.domain_centrality ?? "" },
           })));

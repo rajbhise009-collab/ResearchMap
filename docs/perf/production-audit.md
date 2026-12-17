@@ -57,6 +57,29 @@ and the empty "Check it".
 - The audit tool itself (`tools/qa/prod_clicks.py --gate`) is the production click-and-timing test; wiring it into
   daily health is a separate PR (a workflow file, outside the frontend-only series).
 
-## After
+## After (production, 2026-12-17, same tool and profiles, after PRs #54, #56 and #57 were live)
 
-See the section appended after the merge (production, same tool, same profiles).
+| | Before | After |
+|---|---|---|
+| Desktop: page-to-page clicks (n) | 54 | 48 |
+| Desktop: median click to settled page | 4,098 ms | 210 ms |
+| Desktop: slowest | 4,817 ms | 1,259 ms |
+| Desktop: console/page errors | 48 | 0 |
+| Desktop: dead clicks | 11 | 0 |
+| Desktop: longest input-event duration (INP) | 232 ms | 144 ms |
+| Phone (4× CPU, Fast 3G): median click to settled page (n = 32 before, 8 after) | 4,064 ms | 719 ms |
+| Phone: slowest click | 4,580 ms | 1,504 ms |
+| Phone: errors / dead clicks | 31 / 6 | 0 / 0 |
+| Phone: longest INP | 184 ms | 120 ms |
+| Stale tab (script chunk or page data returns 404): click does nothing | yes | no: goes to the page clicked |
+| Failed script/chunk requests | 0 | 0 |
+
+One run per profile, not a median of three; the click gate in daily health repeats it every day. The desktop gate
+still reports two clicks above 1 s (the header "Research preview" badge at 1.26 s and Briefs at 1.11 s, both full
+pages fetched from the real network from this machine); the median is 210 ms. The phone first-load rows are 3.4 to
+7.4 s on Fast 3G with a 4× slower CPU (page load, not a click). Not done: authors and an excerpt in search rows (not
+in the data the browser loads), Vercel Speed Insights (no access).
+
+Later fixes found by the same tool: plain `<a>` links (the header badge and links in server-rendered pages)
+reloaded the whole page; they now go through the router. The library switcher reloads the page on purpose (the
+server-rendered content depends on it).

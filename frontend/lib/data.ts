@@ -218,7 +218,7 @@ export function clippedTitleCollisions(clipFn: (s: string, n: number) => string)
   if (_clipDup) return _clipDup;
   const byClip = new Map<string, Set<string>>();
   for (const h of builtGapHeadlines()) {
-    const c = clipFn(h, 90);
+    const c = clipFn(h, 47);   // as long as a title leaves room for once the tag is added (see app/gap/[slug]/page.tsx)
     if (!byClip.has(c)) byClip.set(c, new Set());
     byClip.get(c)!.add(h);
   }
