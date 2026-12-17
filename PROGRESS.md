@@ -1,5 +1,24 @@
 # PROGRESS
 
+## Speed and broken buttons, verification labels, effect sizes (2026-12-12 to 2026-12-17)
+
+**Phase 6 (validation) is still outstanding.** Nothing below is validated; no item carries the label "Independently validated".
+
+**Speed and broken buttons (live, PRs #55 to #58).** Cause of the 4 s stalls: a View Transition held every navigation; stale tabs stuck on a missing chunk (now a once-a-minute reload guard); plain links did full reloads (now routed through the router); `/data` was revalidated on every visit. Fixed with an immediate "pending" state, prefetch on hover and touch, and cached data. `tools/qa/prod_clicks.py` is the click-and-timing test; daily health now runs it (desktop and phone) and the hunt allows the site's own JSON-LD. Titles are at most 70 characters and unique. Before and after numbers are in `docs/perf/production-audit.md`.
+
+**Verification labels (PRs #59 and #60).** Every finding, disagreement, limitation, open question and lead carries Machine-generated, Machine-checked, Researcher-reviewed or Independently validated, set by `backend/app/provenance/labels.py` from records on disk, written to the ledger with date and reason, shown on the question record ("Why this status") and filterable in the URL (`#label=`). Counts now: disagreements 39 Researcher-reviewed and 5 Machine-generated (pending review); open questions 117 Machine-checked and 63 Machine-generated; limitations 12 and leads 20 Machine-generated; findings 3094 Machine-generated; none Independently validated. The weekly run regenerates labels before the ledger and records read them.
+
+Decisions to revisit:
+- **Machine-checked** is defined as "the two-stage future-work matcher examined it" (`fw_checked.json`), because no other verifier pass is recorded anywhere. So only open questions are Machine-checked. If a verifier pass for findings or limitations is added, this should widen.
+- **Researcher-reviewed** is the builder's hand audit (disagreement audit; ego depletion 7 genuine, 11 artifact, 5 duplicate). Some of those audits were done in build sessions by Claude, not an outside expert. The site says so; it is not an expert review.
+- The 5 social-media disagreements with no audit were queued for review (`data/review/queue.json`, shown as "Pending review" with the date).
+- A per-claim link to its exact sentence is not possible: `source_sentence` is "unknown" in the ledger. Record pages link the closest abstract sentence found by code.
+- Two existing guards fought the label copy and were kept as they are: the validated-claims guard (the word is allowed only in a negated sentence, so the unawarded label is stated in a sentence, not a table row) and the no-internal-phase-numbers guard.
+
+**Effect sizes for disagreement papers (built, NOT run).** `backend/app/effectsize/`: measure, value, CI or SE, n, direction and the exact source sentence; "Not reported" when absent, never computed; deterministic checks turn failures into "Not yet verified" (the value is kept). Disagreement pages show a side-by-side table and a dot-and-interval chart only when both papers report the same measure with a verified estimate; no pooling, no verdict. Free dry run in `docs/runs/effect-size-dryrun.md`: 71 calls over 48 papers, projected 90.45 INR, padded 135.67 INR. Needs the owner's dispatch: `python -m backend.app.effectsize.run --cap 136 --pay`. Until then no effect-size data exists and no section is shown.
+
+Known gaps: Speed Insights is not available to read; search rows have no authors or excerpts (not in the data); the production audit is one run per profile. The live click test is sensitive to the network and machine load: on 2026-12-17 the connection had about 195 ms round trip (every request about 0.65 s), so its 1 s navigation limit flagged slow navigations on pages this work never touched, and a few single interactions showed INP of 176, 240 and 440 ms (a different interaction each run, machine load average up to 14) against 88 to 120 ms in the other runs and 104 and 96 ms in the local gate. Dead clicks, console errors and chunk 404s were zero in every run. Worth rerunning on a quiet connection.
+
 ## Launch week, ego depletion, Survey: docs sync (branch `docs-sync`) — 2026-12-11
 
 Covers 2026-12-09 to 2026-12-11. Docs only in this branch (PROGRESS, the
