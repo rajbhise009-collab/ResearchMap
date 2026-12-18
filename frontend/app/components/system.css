@@ -1,0 +1,174 @@
+/* ResearchMap design system, layer 2 (docs/design/system.md). The colours stay the site's own (owners preferred
+   them); the plan's semantic roles are mapped onto them here, so every screen names a role, not a colour.
+   Status is never colour alone: every role is drawn with its shape (Glyph.tsx) and its word.
+   Built once, used by every screen: nothing below is page-specific. */
+:root {
+  /* type: Newsreader headings, Inter interface, JetBrains Mono for IDs, DOIs and provenance (all self-hosted) */
+  --font-sans: var(--rm-ui), -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-ui: var(--font-sans);
+
+  /* semantic roles (plan §2): open question, limitation, method transfer, disagreement */
+  --sem-open: var(--flag);         --sem-open-ink: var(--ink-strong);
+  --sem-limit: var(--ridge);       --sem-limit-ink: var(--ink-strong);
+  --sem-transfer: var(--bridge);   --sem-transfer-ink: var(--ink-strong);
+  --sem-conflict: var(--fault);    --sem-conflict-ink: var(--fault-text);
+
+  /* information states on a paper or claim (plan screen 7): reported, unavailable, unverified */
+  --state-reported: var(--accent);
+  --state-missing: var(--muted);
+  --state-unverified: var(--warn);
+
+  /* layout */
+  --side-w: 15rem;
+  --side-rail: 4.25rem;
+  --insp-w: 22rem;
+  --head-h: 53px;
+  --r-sm: 6px; --r-md: 10px; --r-lg: var(--radius-lg, 14px);
+}
+html { font-family: var(--font-sans); }
+
+/* ---- Status label: shape + word (+ optional count), in the role's colour ---- */
+.status-label { display: inline-flex; align-items: center; gap: 6px; font: 500 var(--step--1)/1.3 var(--font-sans); color: var(--ink-soft); white-space: nowrap; }
+.status-label[data-role="open"] .glyph { color: var(--sem-open); }
+.status-label[data-role="limit"] .glyph { color: var(--sem-limit); }
+.status-label[data-role="transfer"] .glyph { color: var(--sem-transfer); }
+.status-label[data-role="conflict"] .glyph { color: var(--sem-conflict); }
+.status-label .n { font-family: var(--font-mono); font-size: 0.875em; color: var(--ink-strong); }
+
+/* ---- Badge (counts, small facts) and info-state chips ---- */
+.badge { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--rule);
+  font: 500 0.75rem/1.4 var(--font-sans); color: var(--ink-soft); background: var(--raise-1); white-space: nowrap; }
+.badge.mono { font-family: var(--font-mono); }
+.info-state { display: inline-flex; align-items: center; gap: 6px; padding: 2px 8px 2px 6px; border-radius: 6px;
+  font: 600 0.75rem/1.4 var(--font-sans); white-space: nowrap; }
+.info-state::before { content: ""; width: 8px; height: 8px; border-radius: 2px; }
+.info-state[data-state="reported"] { color: var(--state-reported); background: color-mix(in oklab, var(--state-reported) 12%, transparent); }
+.info-state[data-state="reported"]::before { background: var(--state-reported); }
+.info-state[data-state="missing"] { color: var(--state-missing); background: transparent; border: 1px dashed var(--rule-strong); }
+.info-state[data-state="missing"]::before { border: 1.5px solid var(--state-missing); width: 6px; height: 6px; }
+.info-state[data-state="unverified"] { color: var(--state-unverified); background: color-mix(in oklab, var(--state-unverified) 12%, transparent); }
+.info-state[data-state="unverified"]::before { background: repeating-linear-gradient(45deg, var(--state-unverified) 0 2px, transparent 2px 4px); }
+
+/* ---- Card ---- */
+.card { background: var(--raise-1); border: 1px solid var(--rule); border-radius: var(--r-lg); padding: var(--s-5); box-shadow: var(--shadow-1); }
+.card-h { margin: 0 0 var(--s-2); font: 600 var(--step-0)/1.3 var(--font-sans); color: var(--ink-strong); }
+.card-grid { display: grid; gap: var(--s-4); grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); }
+a.card { display: block; color: inherit; text-decoration: none; transition: border-color var(--m-base) var(--m-out), transform var(--m-base) var(--m-out); }
+@media (hover: hover) { a.card:hover { border-color: var(--accent); transform: translateY(-2px); } }
+
+/* ---- Page header: crumbs line, title, lede, actions on the right ---- */
+.page-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-2) var(--s-5); align-items: end;
+  padding: var(--s-2) 0 var(--s-5); margin-bottom: var(--s-5); border-bottom: 1px solid var(--rule); }
+.page-head .ph-kicker { grid-column: 1 / -1; margin: 0; font: 600 0.75rem/1.4 var(--font-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.page-head h1 { margin: 0; font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.4rem); line-height: 1.12; }
+.page-head .ph-lede { grid-column: 1; margin: var(--s-2) 0 0; max-width: 44rem; color: var(--ink-soft); font-size: var(--step-0); line-height: 1.55; }
+.page-head .ph-actions { grid-column: 2; grid-row: 2 / span 2; display: flex; flex-wrap: wrap; gap: var(--s-2); justify-content: flex-end; align-self: end; }
+@media (max-width: 720px) { .page-head { grid-template-columns: 1fr; } .page-head .ph-actions { grid-column: 1; grid-row: auto; justify-content: flex-start; } }
+
+/* ---- Tabs (Tabs.tsx): a pill group with the glide; panels swap with a short fade ---- */
+.tabs-list { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--raise-2); border: 1px solid var(--rule); max-width: 100%; overflow-x: auto; }
+.tabs-list [role="tab"] { all: unset; box-sizing: border-box; cursor: pointer; min-height: 40px; padding: 0 var(--s-4); border-radius: 999px;
+  display: inline-flex; align-items: center; gap: 8px; font: 500 var(--step--1)/1 var(--font-sans); color: var(--ink-soft); white-space: nowrap;
+  transition: color var(--m-base) var(--m-out); }
+.tabs-list [role="tab"][aria-selected="true"] { color: var(--paper); background: var(--ctl-on); }
+.tabs-list[data-glide] [role="tab"][aria-selected="true"] { background: transparent; }
+.tabs-list [role="tab"]:focus-visible { box-shadow: var(--focus); }
+.tabs-list .glide { background: var(--ctl-on); }
+.tab-panel { animation: m-in var(--m-base) var(--m-out); }
+.tab-panel[hidden] { display: none; }
+
+/* ---- Tooltip: CSS only, on hover and keyboard focus; the text is also the element's accessible description ---- */
+.tip { position: relative; display: inline-flex; }
+.tip-bubble { position: absolute; left: 50%; bottom: calc(100% + 8px); z-index: 60; width: max-content; max-width: 16rem;
+  padding: 6px 10px; border-radius: 8px; background: var(--ink-strong); color: var(--paper); font: 500 0.75rem/1.45 var(--font-sans);
+  opacity: 0; pointer-events: none; transform: translate(-50%, 4px) scale(.96); transform-origin: 50% 100%;
+  transition: opacity 120ms var(--m-out), transform 120ms var(--m-out); }
+.tip:hover .tip-bubble, .tip:focus-within .tip-bubble { opacity: 1; transform: translate(-50%, 0) scale(1); transition-duration: 200ms; transition-delay: 300ms; }
+
+/* ---- Pagination ---- */
+.pager { display: flex; align-items: center; justify-content: center; gap: var(--s-2); margin: var(--s-5) 0; }
+.pager .pg-info { font: 500 var(--step--1)/1 var(--font-sans); color: var(--muted); padding: 0 var(--s-3); }
+
+/* ---- Data grid (DataGrid.tsx): sticky header, sortable columns, row hover in the accent ---- */
+.grid-wrap { overflow: auto; max-height: min(70vh, 48rem); border: 1px solid var(--rule); border-radius: var(--r-lg); background: var(--raise-1); }
+table.grid { width: 100%; border-collapse: separate; border-spacing: 0; font: 400 var(--step--1)/1.45 var(--font-sans); }
+table.grid th, table.grid td { padding: 10px 12px; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+table.grid thead th { position: sticky; top: 0; z-index: 2; background: var(--raise-2); font-weight: 600; color: var(--ink-strong); white-space: nowrap; }
+table.grid th[aria-sort] button { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; min-height: 28px; }
+table.grid th[aria-sort] button:focus-visible { box-shadow: var(--focus); border-radius: 4px; }
+table.grid th .sort-ind { width: 10px; color: var(--muted); }
+table.grid th[aria-sort="ascending"] .sort-ind::after { content: "↑"; color: var(--accent); }
+table.grid th[aria-sort="descending"] .sort-ind::after { content: "↓"; color: var(--accent); }
+table.grid tbody tr { transition: background-color var(--m-press) var(--m-out); }
+table.grid tbody tr[aria-selected="true"] { background: color-mix(in oklab, var(--accent) 12%, transparent); }
+@media (hover: hover) { table.grid tbody tr:hover { background: var(--m-react); } }
+table.grid td.num, table.grid th.num { text-align: right; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+table.grid tr.clickable { cursor: pointer; }
+table.grid tr.clickable:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+/* on a phone, a grid with data-cards becomes a list of cards (no sideways table) */
+@media (max-width: 640px) {
+  .grid-wrap[data-cards] { border: 0; background: transparent; max-height: none; overflow: visible; }
+  .grid-wrap[data-cards] table, .grid-wrap[data-cards] tbody, .grid-wrap[data-cards] tr, .grid-wrap[data-cards] td { display: block; width: auto; }
+  .grid-wrap[data-cards] thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .grid-wrap[data-cards] tr { margin-bottom: var(--s-3); padding: var(--s-3) var(--s-4); border: 1px solid var(--rule); border-radius: var(--r-md); background: var(--raise-1); }
+  .grid-wrap[data-cards] td { border: 0; padding: 3px 0; text-align: left !important; }
+  .grid-wrap[data-cards] td[data-label]::before { content: attr(data-label) ": "; color: var(--muted); font-family: var(--font-sans); }
+}
+
+/* ---- Inspector (Inspector.tsx): a collapsible right panel; a bottom sheet on a phone ---- */
+.workspace { display: grid; grid-template-columns: minmax(0, 1fr) var(--insp-w); gap: var(--s-5); align-items: start; }
+.workspace[data-insp="closed"] { grid-template-columns: minmax(0, 1fr) 0; gap: 0; }
+.inspector { position: sticky; top: calc(var(--head-h) + 12px); max-height: calc(100vh - var(--head-h) - 24px); overflow: auto;
+  border: 1px solid var(--rule); border-radius: var(--r-lg); background: var(--raise-1); box-shadow: var(--shadow-2);
+  animation: m-in var(--m-base) var(--m-out); }
+.workspace[data-insp="closed"] .inspector { display: none; }
+.insp-head { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: var(--s-3);
+  padding: var(--s-3) var(--s-4); border-bottom: 1px solid var(--rule); background: inherit; }
+.insp-title { margin: 0; font: 600 var(--step--1)/1.3 var(--font-sans); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.insp-body { padding: var(--s-4); font-size: var(--step--1); line-height: 1.55; }
+.insp-body h3 { margin: 0 0 var(--s-2); font: 600 var(--step-0)/1.35 var(--font-sans); color: var(--ink-strong); }
+.insp-body section + section { margin-top: var(--s-4); padding-top: var(--s-4); border-top: 1px solid var(--rule); }
+.insp-body .insp-k { display: block; margin-bottom: 4px; font: 600 0.75rem/1.4 var(--font-sans); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+.insp-empty { color: var(--muted); }
+.insp-toggle { min-height: 40px; }
+@media (max-width: 1100px) {
+  .workspace, .workspace[data-insp="closed"] { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .inspector { position: fixed; left: 8px; right: 8px; bottom: 8px; top: auto; z-index: 95; max-height: 72vh; border-radius: 16px;
+    box-shadow: 0 -10px 40px color-mix(in oklab, var(--ink-strong) 22%, transparent); animation: sheet-up 320ms var(--m-out); }
+  .inspector::before { content: ""; display: block; width: 40px; height: 4px; margin: 8px auto 0; border-radius: 2px; background: var(--rule-strong); }
+  .workspace[data-insp="closed"] .inspector, .workspace:not([data-sel]) .inspector { display: none; }
+  .workspace[data-sel]:not([data-insp="closed"]) .insp-scrim { display: block; }
+}
+.insp-scrim { display: none; position: fixed; inset: 0; z-index: 94; background: color-mix(in oklab, var(--ink-strong) 26%, transparent);
+  backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); animation: m-fade var(--m-base) var(--m-out); }
+@keyframes sheet-up { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* ---- Dialog (Dialog.tsx, native <dialog>): grows from 0.95; what is behind blurs (focus staging) ---- */
+dialog.dlg { border: 1px solid var(--rule-strong); border-radius: 16px; padding: 0; width: min(32rem, calc(100vw - 32px));
+  background: var(--raise-1); color: var(--ink); box-shadow: 0 24px 60px color-mix(in oklab, var(--ink-strong) 25%, transparent); }
+dialog.dlg[open] { animation: m-grow 250ms var(--m-out); }
+dialog.dlg::backdrop { background: color-mix(in oklab, var(--ink-strong) 30%, transparent); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.dlg-head { padding: var(--s-4) var(--s-5) 0; }
+.dlg-head h2 { margin: 0; font-size: var(--step-1); }
+.dlg-body { padding: var(--s-3) var(--s-5); color: var(--ink-soft); }
+.dlg-foot { display: flex; justify-content: flex-end; gap: var(--s-2); padding: var(--s-3) var(--s-5) var(--s-5); }
+
+/* ---- States: empty, error, unavailable (one look everywhere) ---- */
+.state { display: grid; justify-items: start; gap: var(--s-2); padding: var(--s-6) var(--s-5); border: 1px dashed var(--rule-strong);
+  border-radius: var(--r-lg); background: color-mix(in oklab, var(--raise-1) 60%, transparent); }
+.state h2, .state h3 { margin: 0; font: 600 var(--step-0)/1.3 var(--font-sans); color: var(--ink-strong); }
+.state p { margin: 0; color: var(--ink-soft); max-width: 40rem; }
+.state[data-kind="error"] { border-style: solid; border-color: color-mix(in oklab, var(--sem-conflict) 50%, var(--rule)); }
+.state[data-kind="unavailable"] { border-style: dotted; }
+.state .state-k { font: 600 0.75rem/1.4 var(--font-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+
+/* ---- Filter bar (shared by explorer, matrix, lists) ---- */
+.filterbar { display: flex; flex-wrap: wrap; align-items: end; gap: var(--s-3); margin: 0 0 var(--s-4); }
+.filterbar label { display: grid; gap: 4px; font: 600 0.75rem/1.3 var(--font-sans); color: var(--muted); letter-spacing: .03em; }
+.filterbar .grow { flex: 1 1 14rem; }
+.filterbar .fb-actions { margin-left: auto; display: flex; gap: var(--s-2); }
+
+@media (prefers-reduced-motion: reduce) {
+  .tab-panel, .inspector, .insp-scrim, dialog.dlg[open] { animation: none; }
+  .tip-bubble { transition: none; }
+}

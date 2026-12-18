@@ -4,6 +4,7 @@ import "./records.css";
 import "./components/ui.css";
 import "./components/controls.css";
 import "./components/motion.css";    // motion tokens and the few purposeful animations (docs/design/system.md)   // the one place controls are styled (after the rest, so nothing restyles a control)
+import "./components/system.css";   // the design system: semantic roles, type, and the shared components (docs/design/system.md)
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { site, SITE_URL, IS_PRODUCTION, NON_AFFILIATION } from "../lib/site";
@@ -26,7 +27,7 @@ import NextSteps from "./components/NextSteps";
 import ClientNav from "./components/ClientNav";
 import ChunkGuard from "./components/ChunkGuard";
 import { THEME_BOOT } from "../lib/theme";
-import { newsreader, jetbrainsMono } from "./fonts";
+import { newsreader, jetbrainsMono, inter } from "./fonts";
 
 const lang = getLanguage();
 
@@ -91,7 +92,7 @@ function splitSupport(note: string): { rest: string; support: string } {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${newsreader.variable} ${jetbrainsMono.variable}`}>
+    <html lang="en" className={`${newsreader.variable} ${jetbrainsMono.variable} ${inter.variable}`}>
       <head>
         <link rel="icon" type="image/svg+xml" href={`${BASE}/favicon.svg`} />
         <link rel="icon" type="image/png" sizes="32x32" href={`${BASE}/favicon-32.png`} />
