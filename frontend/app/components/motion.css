@@ -1,3 +1,6 @@
+/* Older styles sit in one cascade layer, so components/system.css (unlayered) always wins, whatever order the
+   production build happens to load the stylesheets in (it differed between a local and a Vercel build on 2026-12-18). */
+@layer legacy {
 /* Motion: purposeful, unhurried, and only transform, opacity and filter. One timing system for the whole site: the
    older --dur / --ease tokens in globals.css are aliases of these, so one change retunes everything.
    - press feedback 140 ms (it must feel instant);
@@ -210,3 +213,5 @@ html[data-menu="open"] #site-nav { transform-origin: top right; animation: m-gro
 /* toasts leave in 150 ms (Toaster.tsx sets data-out just before removing one) */
 .toast[data-out] { animation: m-shrink 150ms cubic-bezier(0.4, 0, 1, 1) forwards; }
 @media (prefers-reduced-motion: reduce) { .toast[data-out] { animation: none; } }
+
+}

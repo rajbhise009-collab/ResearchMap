@@ -1,3 +1,6 @@
+/* Older styles sit in one cascade layer, so components/system.css (unlayered) always wins, whatever order the
+   production build happens to load the stylesheets in (it differed between a local and a Vercel build on 2026-12-18). */
+@layer legacy {
 /* Launch components (docs/design/audit-2026-12.md, "Redesign spec").
    Existing tokens only; status is a word plus a shape, never colour alone. */
 
@@ -173,3 +176,5 @@ details.panel > summary:focus-visible { box-shadow: var(--focus); outline: none;
 /* ---- copy link -------------------------------------------------------------- */
 .copy-link { text-decoration: none; display: inline-block; }
 .copy-link-wrap [role="status"] { margin-left: 6px; }
+
+}

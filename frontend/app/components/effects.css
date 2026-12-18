@@ -1,3 +1,6 @@
+/* Older styles sit in one cascade layer, so components/system.css (unlayered) always wins, whatever order the
+   production build happens to load the stylesheets in (it differed between a local and a Vercel build on 2026-12-18). */
+@layer legacy {
 /* Effect sizes: same colours and type as the rest of the site; shapes, not colour, tell the two papers apart */
 .effect-sizes .es-table td, .effect-sizes .es-table th { vertical-align: top; }
 .effect-sizes .es-val { text-decoration: underline; text-underline-offset: 2px; }
@@ -10,3 +13,5 @@
 .es-chart .es-ci { stroke: var(--ink-soft); stroke-width: 2; }
 .es-chart .es-dot { fill: var(--ink); }
 .es-chart .es-axis { fill: var(--muted); font: .75rem var(--font-sans); }
+
+}

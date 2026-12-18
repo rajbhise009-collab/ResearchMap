@@ -623,3 +623,7 @@ html[data-searching] .lp-try .lib-card { border-left: 0; border-top: 1px solid v
   .lp-try { grid-template-columns: minmax(0, 1fr); }
   .lp-try .lib-card { border-left: 0; border-top: 1px solid var(--rule); padding: var(--s-4) 0 0; }
 }
+/* kept from the older styles, which now sit in a lower cascade layer and so no longer win on specificity alone */
+.hero.page-head h1, .doc .hero h1 { font-size: clamp(2.25rem, 1.2rem + 3.4vw, 3.25rem); line-height: 1.05; }
+.masthead .site-links { gap: var(--s-6); }
+@media (min-width: 621px) and (max-width: 1180px) { .masthead .site-links { gap: var(--s-4); } }

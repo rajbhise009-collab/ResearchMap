@@ -1,3 +1,6 @@
+/* Older styles sit in one cascade layer, so components/system.css (unlayered) always wins, whatever order the
+   production build happens to load the stylesheets in (it differed between a local and a Vercel build on 2026-12-18). */
+@layer legacy {
 /* Loading states for list and detail pages (imported by States.tsx, so it
    ships only with the pages that load a library file). */
 
@@ -22,3 +25,5 @@
 .skel-detail .skel-line { height: 1em; margin: 0.7em 0; }
 .skel-detail .skel-line.s { width: 70%; }
 
+
+}

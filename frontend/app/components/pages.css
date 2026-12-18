@@ -1,3 +1,6 @@
+/* Older styles sit in one cascade layer, so components/system.css (unlayered) always wins, whatever order the
+   production build happens to load the stylesheets in (it differed between a local and a Vercel build on 2026-12-18). */
+@layer legacy {
 /* Styles for every page except home: detail pages, citation, timeline,
    findings markdown, 404 and the trust pages. Imported by those pages, so
    the home page's first paint does not wait for them. */
@@ -206,3 +209,5 @@ section.block p { color: var(--ink-soft); }
 .matrix td[data-mark="conflicts"] { font-weight: 600; }
 .matrix caption { text-align: left; padding: 0.3rem 0; }
 @media (max-width: 480px) { .matrix tbody th { min-width: 9rem; max-width: 11rem; } }
+
+}
