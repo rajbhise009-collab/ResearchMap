@@ -49,6 +49,12 @@ export function download(name: string, text: string, type: string) {
 export function toCSV(rows: Array<Record<string, unknown>>): string {
   if (!rows.length) return "";
   const cols = Object.keys(rows[0]);
-  const esc = (v: unknown) => { const s = v == null ? "" : String(v); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
+  // a cell that starts with = + - @ is prefixed with ' so a spreadsheet shows it as text, never runs it
+  const esc = (v: unknown) => { let s = v == null ? "" : String(v); if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
   return [cols.join(","), ...rows.map((r) => cols.map((c) => esc(r[c])).join(","))].join("\n") + "\n";
+}
+
+/** Saved questions (lib/watch.ts store) as rows, for the export. */
+export function readWatchedForExport(): Array<{ qid: string; since: string }> {
+  return Object.entries(get<Record<string, { since: string }>>("rm.watch.v1", {})).map(([qid, v]) => ({ qid, since: v.since }));
 }

@@ -13,9 +13,9 @@ export default function Saved() {
   return (
     <DocLayout><article className="trust">
       <h1>Saved</h1>
-      <p className="lede">The questions you watch, and what changed in each since you started. The list is kept in this
-        browser only; nothing is sent anywhere, and there is no account. At the bottom: everything else this site keeps
-        here, and a way to clear it.</p>
+      <p className="lede">The questions you watch (and what changed in each since you started), the papers and searches you
+        saved. The lists are kept in this browser only; nothing is sent anywhere, and there is no account. At the bottom:
+        everything else this site keeps here, and a way to clear it.</p>
       <SavedClient />
     </article></DocLayout>
   );

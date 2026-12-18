@@ -30,7 +30,10 @@ export default function Privacy() {
           server. If you press &ldquo;Copy link to this search&rdquo;, the link you copy holds your
           search text after the # sign, a part of a link that browsers never send to a server; the
           site itself never puts your search text in the address bar.</li>
-        <li><strong>Downloads.</strong> BibTeX, RIS and CSV files are generated in your browser.</li>
+        <li><strong>Recent and saved searches, saved papers and questions.</strong> Kept in your browser&apos;s local storage
+          so you can come back to them. They never leave your device; the <a href="/saved/">Saved</a> page lists them and
+          clears them.</li>
+        <li><strong>Downloads.</strong> BibTeX, RIS, CSV and JSON files are generated in your browser.</li>
         <li><strong>Your library choice.</strong> The library you picked is remembered in your
           browser&apos;s local storage so the next visit opens it. It never leaves your
           device, and the site works the same if storage is blocked.</li>
