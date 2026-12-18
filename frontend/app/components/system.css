@@ -664,11 +664,11 @@ strong, b, th { font-weight: 600; }
 .caveat-compact[open] { background: var(--note-bg); border-radius: 0 8px 8px 0; padding: 4px 12px 8px; }
 .caveat-compact .cav-text { font-size: var(--step--1); line-height: 1.55; color: var(--note); }
 /* quiet tags: hairline, no fill; the warning ones keep their ink, not a yellow block */
-.tag { font: 500 0.75rem/1.2 var(--font-sans); padding: 3px 7px; border-radius: 6px; border-color: var(--rule); }
+.tag { font: 500 0.75rem/1.2 var(--font-sans); padding: 4px 8px; border-radius: 6px; border-color: var(--rule); }
 .tag.warn { background: transparent; border-color: var(--note-rule); color: var(--note-ink); }
 .strength { font: 500 0.8125rem/1.4 var(--font-sans); letter-spacing: 0.005em; text-transform: none; }
 /* "Research preview" in the masthead: a quiet tag, sentence case, readable */
-.preview-badge { font: 500 0.75rem/1 var(--font-sans); letter-spacing: 0.005em; text-transform: none; padding: 6px 9px; border-radius: 6px; }
+.preview-badge { font: 500 0.75rem/1 var(--font-sans); letter-spacing: 0.005em; text-transform: none; padding: 6px 8px; border-radius: 6px; }
 .preview-label { font-size: 0.75rem; letter-spacing: 0.005em; text-transform: none; }
 
 /* ---- controls sized by role, not every control a pill ---- */
@@ -731,3 +731,10 @@ section[aria-labelledby="ex-missing"] .card-grid { grid-template-columns: repeat
 .verdict-chip { border-radius: 8px; }
 .request-link.btn { display: inline-flex; align-items: center; min-height: 40px; border-radius: 10px; font-weight: 500; }
 .foot-links a[href^="mailto:"] { flex-basis: 100%; width: max-content; color: var(--muted); }
+/* the paper's own words keep their own serif, apart from the site's headings */
+main#main :is(.lit-title, h1.quoted) { font-family: var(--font-lit); }
+/* phones: caveats and footer links stay full tap targets */
+@media (max-width: 620px), (pointer: coarse) {
+  .caveat-compact > summary { min-height: 44px; }
+  .foot-links a { min-height: 44px; }
+}
