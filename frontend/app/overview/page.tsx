@@ -1,10 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMeta } from "../../lib/meta";
-import { getSiteFacts, getLanguage } from "../../lib/data";
-import Ask from "../components/Ask";
-import LibraryCard from "../components/LibraryCard";
-import { RESEARCH } from "../components/navItems";
+import { getSiteFacts } from "../../lib/data";
 import { latestEvents, libraryTiles, plural } from "../../lib/survey";
 import { longDate, STATUS } from "../../lib/records";
 import { Glyph } from "../components/Glyph";
@@ -26,33 +23,8 @@ export default function Overview() {
   return (
     <div className="overview">
       <PageHeader kicker="Overview" title="Where to start"
-        lede={<>{tiles.length} libraries, each one subject read the same way. Every count below comes from the published records;
-          nothing is a score. <strong>Research preview, not yet validated.</strong></>}
-        actions={<><Link className="btn btn-primary" href="/library/">Search a library</Link><Link className="btn" href="/explore/">Explore evidence</Link></>} />
-
-      {/* the search from the landing page, in the same place in the reader's path, and the three steps beside it */}
-      <section className="ov-start" aria-label="Start with a question">
-        <div className="ov-ask">
-          <Ask lang={getLanguage()} gaps={[]} papers={[]} hero />
-          <LibraryCard facts={facts} />
-        </div>
-        <ol className="ov-path">
-          {[["/library/", "Ask a library", "Type a question; see what the papers hold, or that they hold nothing."],
-            ["/explore/", "See what is covered", "Counts for every library, and where the evidence stops."],
-            ["/questions/", "Read the records", "Each question with its papers, its status and a dated history."]].map(([href, t, d], i) => {
-            const it = RESEARCH.find((x) => x.href === href)!;
-            return (
-              <li key={href} style={{ ["--i" as string]: i }}>
-                <Link href={href} className="ov-step">
-                  <span className="ov-step-n mono" aria-hidden="true">{i + 1}</span>
-                  <span className="side-ic">{it.icon}</span>
-                  <span><strong>{t}</strong><span className="small muted">{d}</span></span>
-                </Link>
-              </li>
-            );
-          })}
-        </ol>
-      </section>
+        lede={<>Pick up where you left off, or open one of {tiles.length} libraries. Every count here comes from the published records.</>}
+        actions={<Link className="btn btn-primary" href="/library/">Search a library</Link>} />
 
       <section className="pg-sec" aria-labelledby="ov-continue">
         <h2 id="ov-continue" className="pg-h">Continue where you left off</h2>

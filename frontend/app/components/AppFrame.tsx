@@ -55,7 +55,7 @@ export default function AppFrame({ children }: { children: ReactNode }) {
           </div>
         </details>
         <Link prefetch={false} href="/accuracy/" className="side-note">
-          <strong>Research preview.</strong> <span>Not yet validated: see what has been measured.</span>
+          <strong>Not yet validated.</strong> <span>See what has been measured.</span>
         </Link>
       </nav>
       <div className="frame-main">{children}</div>
