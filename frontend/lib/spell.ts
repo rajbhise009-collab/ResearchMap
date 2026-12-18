@@ -7,7 +7,8 @@
 // exactly what was typed, so a misspelt or off-topic question can never be quietly made to look understood.
 //
 // The rule (deterministic, no model): a word of 5 or more letters may be off by one edit (a letter added, dropped,
-// changed, or two neighbours swapped); a word of 8 or more letters by two. The replacement must start with the same
+// changed, or two neighbours swapped) from a real form of a library word; a word of 11 or more letters by two. If any
+// unfamiliar word of 5 or more letters has no such neighbour, nothing is corrected. The replacement must start with the same
 // letter, be a single library word (not a two-word pair), and, among equally close words, the one found in the most
 // papers wins.
 import type { SearchIndex, SearchResult } from "./types";
@@ -67,6 +68,7 @@ export function correctQuery(index: SearchIndex, query: string, keepLast = false
   const idf = index.idf;
   const vocab = vocabByLetter(index);
   const words: Array<[string, string]> = [];
+  let missed = 0;   // unfamiliar words with no close library word
   // keepLast: the last word is still being typed (type-ahead), so it is left to the search's own prefix matching
   const lastAt = keepLast ? query.search(/[A-Za-z]+$/) : -1;
   const to = query.replace(/[A-Za-z]+/g, (w, at: number) => {
@@ -75,18 +77,26 @@ export function correctQuery(index: SearchIndex, query: string, keepLast = false
     if (lw.length < 5 || stop.has(lw) || syn[lw]) return w;
     const s = stem(lw);
     if (s in idf) return w;
-    const max = lw.length >= 8 ? 2 : 1;
-    let best: string | null = null, bestD = max + 1;
-    for (const t of vocab.get(s[0]) ?? []) {
-      const d = Math.min(editDistance(s, t, max), editDistance(lw, t, max));
-      if (d < bestD || (d === bestD && best !== null && idf[t] < idf[best])) { best = t; bestD = d; }
+    const max = lw.length >= 11 ? 2 : 1;
+    // distances are measured between what was typed and real word forms (the library word, or it with the typed
+    // word's own ending), never between two stems: stems are short, so "driving" would sit one edit from "deriv"
+    const ending = lw.startsWith(s) ? lw.slice(s.length) : "";
+    const forms = (t: string) => [t, surface(t), ...(ending && stem(t + ending) === t ? [t + ending] : [])];
+    let best: string | null = null, bestD = max + 1, bestForm = "";
+    for (const t of vocab.get(lw[0]) ?? []) {
+      for (const f of forms(t)) {
+        const d = editDistance(lw, f, max);
+        if (d < bestD || (d === bestD && best !== null && best !== t && idf[t] < idf[best])) { best = t; bestD = d; bestForm = f; }
+      }
     }
-    if (!best || bestD > max) return w;
-    const fixed = surface(best);
+    if (!best || bestD > max) { missed++; return w; }
+    const fixed = bestForm;
     words.push([w, fixed]);
     return fixed;
   });
-  return words.length ? { from: query, to, words } : null;
+  // all or nothing: if any unfamiliar word has no close library word, the question is probably not about this library,
+  // and correcting only the other words could make it look understood
+  return words.length && !missed ? { from: query, to, words } : null;
 }
 
 const RANK: Record<SearchResult["verdict"], number> = { in_domain: 3, typing: 2, borderline: 2, out_of_domain: 1, empty: 0 };

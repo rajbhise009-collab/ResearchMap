@@ -75,7 +75,6 @@ export default function Landing() {
           <LibraryCard facts={facts} />
           <p className="cta-row">
             <Link className="btn btn-primary" href="/library/">Explore the libraries</Link>
-            <a className="btn btn-quiet" href="#how-it-works">See how it works</a>
           </p>
           <p className="hero-scope small muted">Redrawn weekly, last on {longDate(lastRun)}. Open means no later paper in the library followed it up.</p>
         </div>
@@ -122,8 +121,8 @@ export default function Landing() {
       </section>
 
       {/* ---- 2. how it works ---- */}
-      <section className="sec" id="how-it-works" aria-labelledby="how-h">
-        <h2 id="how-h" className="sec-h"><span className="mask-in"><span>How it works</span></span></h2>
+      <section className="sec how-strip" id="how-it-works" aria-labelledby="how-h">
+        <h2 id="how-h" className="sec-h sec-h-sm">How it works</h2>
         <ol className="steps">
           <li><span className="step-n mono" aria-hidden="true">1</span><h3>Choose a library</h3>
             <p>Each library is one subject, read the same way. Papers come from open sources and are never republished.</p></li>
@@ -188,7 +187,7 @@ export default function Landing() {
         <div className="more-list">
           <details className="more">
             <summary><span className="more-q">How do I know it&rsquo;s right?</span>
-              <span className="more-a">Built to be checked: every mark leads to the papers and sentences behind it.</span></summary>
+              <span className="more-a">Every mark leads to the papers and sentences behind it. <strong>Not yet validated</strong>: see what has been measured.</span></summary>
             <div className="more-body">
               <p className="sec-lead">A gap you can&rsquo;t verify is a guess. Everything here can be traced and tested.</p>
             <div className="proofs">

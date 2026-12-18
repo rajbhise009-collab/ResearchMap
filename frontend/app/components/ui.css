@@ -284,8 +284,8 @@ html[data-nav="pending"]::before {   /* a progress bar at the top, shown only if
 @media (prefers-reduced-motion: reduce) { .more[open] > .more-body { animation: none; } }
 
 /* ---- Capped lists (Capped.tsx): the first 20 rows, then "Show all" ---- */
-.capped[data-capped] .cap-list > :nth-child(n+21) { display: none; }
-.capped[data-expanded] .cap-list > :nth-child(n+21) { animation: m-rise 420ms var(--m-out) backwards; }
+.capped-20[data-capped] .cap-list > :nth-child(n+21), .capped-10[data-capped] .cap-list > :nth-child(n+11) { display: none; }
+.capped-20[data-expanded] .cap-list > :nth-child(n+21), .capped-10[data-expanded] .cap-list > :nth-child(n+11) { animation: m-rise 420ms var(--m-out) backwards; }
 .capped[data-expanded] .cap-list > :nth-child(n+22) { animation-delay: 40ms; }
 .capped[data-expanded] .cap-list > :nth-child(n+24) { animation-delay: 80ms; }
 .capped[data-expanded] .cap-list > :nth-child(n+27) { animation-delay: 120ms; }
@@ -295,3 +295,10 @@ html[data-nav="pending"]::before {   /* a progress bar at the top, shown only if
 .spell-note { margin: var(--s-2) 0 var(--s-4); padding: var(--s-2) var(--s-3); border-radius: 8px; background: var(--accent-soft);
   animation: m-in var(--m-base) var(--m-out); }
 .spell-note .text-btn { color: var(--accent); }
+
+/* ---- Home: "How it works" as a compact strip right under the hero (it no longer needs its own screen) ---- */
+.how-strip { padding-block: var(--s-5) var(--s-6) !important; }
+.how-strip .sec-h { margin-bottom: var(--s-3); }
+.how-strip .steps { margin: 0; }
+.how-strip .steps h3 { margin-top: var(--s-1); }
+.how-strip .steps p { margin-bottom: 0; }

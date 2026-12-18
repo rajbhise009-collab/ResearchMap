@@ -104,7 +104,7 @@ export default function GapsClient({ gaps, lang, aside, after }: {
           </div>
         )
       ) : (
-        <Capped total={shown.length} resetKey={shown.length + ":" + (shown[0]?.slug ?? "")} noun={["result", "results"]}>
+        <Capped cap={10} total={shown.length} resetKey={shown.length + ":" + (shown[0]?.slug ?? "")} noun={["result", "results"]}>
           <h2 className="sr-only">Results</h2>
           <div className="results-list cap-list stagger">
             {shown.map((g) => (

@@ -3,7 +3,7 @@
 // opens and closes the part below it (up to the next h2), so the page reads as a short list of questions first.
 // The text is all in the static HTML: without JavaScript every part is simply open, and the browser's find, a link to
 // a section (#id) or a screen reader's heading list still reach it (a linked or searched part opens itself).
-// The first `open` parts start open. Opening fades the part in (opacity and a small rise, 280 ms); closing is instant.
+// The first `open` parts start open, and so does any part inside a .fold-open (caveats: never tucked away). Opening fades the part in (opacity and a small rise, 280 ms); closing is instant.
 import { useEffect } from "react";
 
 export default function Fold({ scope, open = 1 }: { scope: string; open?: number }) {
@@ -34,7 +34,7 @@ export default function Fold({ scope, open = 1 }: { scope: string; open?: number
           }
         }
       };
-      set(i < open, false);
+      set(i < open || !!h.closest(".fold-open"), false);
       btn.addEventListener("click", () => set(btn.getAttribute("aria-expanded") !== "true", true));
       return { h, body, set };
     });

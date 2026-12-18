@@ -37,6 +37,16 @@ function CommandPalette({ lang, gaps, papers }: {
 }) {
   const [open, setOpen] = useState(false);
   const [q, setQ] = useState("");
+  // Dismissing (Escape, a click outside, the close button) fades and shrinks the palette for 150 ms first: a short
+  // exit, so it does not vanish. Choosing a result closes at once (the next page is what matters then).
+  const dismiss = useCallback(() => {
+    const scrim = document.querySelector<HTMLElement>(".cmdk-scrim");
+    if (!scrim || matchMedia("(prefers-reduced-motion: reduce)").matches) { setOpen(false); return; }
+    const ease = "cubic-bezier(0.4, 0, 1, 1)";
+    scrim.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 150, easing: ease, fill: "forwards" });
+    scrim.querySelector(".cmdk")?.animate([{ transform: "none" }, { transform: "scale(0.97)" }], { duration: 150, easing: ease, fill: "forwards" });
+    window.setTimeout(() => setOpen(false), 150);
+  }, []);
   const [result, setResult] = useState<SearchResult | null>(null);
   const [fixed, setFixed] = useState<string | null>(null);
   const [selected, setSelected] = useState(0);
@@ -135,7 +145,7 @@ function CommandPalette({ lang, gaps, papers }: {
         e.preventDefault();
         setOpen(true);
       } else if (e.key === "Escape" && open) {
-        setOpen(false);
+        dismiss();
       }
     };
     window.addEventListener("keydown", onKey);
@@ -313,7 +323,7 @@ function CommandPalette({ lang, gaps, papers }: {
     <div
       className="cmdk-scrim"
       role="dialog" aria-modal="true" aria-label="Quick search"
-      onClick={(e) => { if (e.target === e.currentTarget) setOpen(false); }}
+      onClick={(e) => { if (e.target === e.currentTarget) dismiss(); }}
     >
       <div className="cmdk" onKeyDown={onKeyDown}>
         <div className="cmdk-head ctl-search ctl-search-flat">
@@ -336,7 +346,7 @@ function CommandPalette({ lang, gaps, papers }: {
             aria-autocomplete="list"
             aria-activedescendant={items[selected] ? `cmdk-opt-${selected}` : undefined}
           />
-          <button type="button" className="cmdk-close" onClick={() => setOpen(false)}
+          <button type="button" className="cmdk-close" onClick={() => dismiss()}
                   aria-label="Close quick search">
             Close
           </button>

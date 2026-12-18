@@ -197,11 +197,11 @@ export default function AccuracyPage() {
           a person reads it.</p>}
       </section>
 
-      <section className="block" aria-labelledby="unmeasured">
+      <section className="block fold-open" aria-labelledby="unmeasured">
         <h2 id="unmeasured">What has not been measured?<span className="h2-sub">Not yet measured</span></h2>
         <ul>{a.not_yet_measured.map((x) => <li key={x}>{x}</li>)}</ul>
       </section>
-      <section className="block" aria-labelledby="limits">
+      <section className="block fold-open" aria-labelledby="limits">
         <h2 id="limits">Known limitations</h2>
         <ul>{a.known_limitations.map((x) => <li key={x}>{x}</li>)}</ul>
       </section>

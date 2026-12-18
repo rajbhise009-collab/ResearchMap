@@ -35,7 +35,7 @@ export default function Method() {
         <h2 id="glance-h" className="glance-h">In one minute</h2>
         <ol className="glance-steps">
           <li><strong>Collect</strong><span>Papers on one subject come from open sources and are sorted by fixed keyword rules.</span></li>
-          <li><strong>Read</strong><span>A language model turns each paper into notes: claims, methods, limits, open questions. That is all it decides.</span></li>
+          <li><strong>Read</strong><span>A language model turns each paper into notes (claims, methods, limits, open questions) and answers narrow yes-or-no questions about one pair at a time. It never counts, ranks or picks what to show.</span></li>
           <li><strong>Connect and count</strong><span>Ordinary code links the notes across papers, counts, ranks and picks what to show. Every rule is written below.</span></li>
           <li><strong>Redraw weekly</strong><span>New papers are added each week; every change to a question is dated and kept.</span></li>
         </ol>
@@ -281,7 +281,7 @@ export default function Method() {
         );
       })()}
 
-      <h2 id="limits">Known limits</h2>
+      <h2 id="limits" className="fold-open">Known limits</h2>
       <ul>
         <li><strong>Partial reading.</strong>{" "}
           {facts.libraries.map((l, i) => (

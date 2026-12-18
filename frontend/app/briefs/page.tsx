@@ -24,14 +24,15 @@ export default function BriefsPage() {
         <h1>A proposal check, before you commit</h1>
         <p className="lede">
           You give us one research question you are thinking of working on. You get back a short written report,
-          a <em>brief</em>, on what one library already shows about it, so you can see whether the question is
-          still open before you spend months on it.
+          a <em>brief</em>, on what one library already shows about it, before you spend months on it. Where the
+          library has them, a brief lists:
         </p>
         <ol className="brief-gets">
-          <li><strong>Is it already answered?</strong> Papers in the library that come close, and how close.</li>
-          <li><strong>Do studies disagree?</strong> Findings that conflict, with the sentences from each paper.</li>
-          <li><strong>What keeps going wrong?</strong> Limits several teams ran into, so you can plan around them.</li>
-          <li><strong>What to read first.</strong> The papers behind each point, as a reading list.</li>
+          <li><strong>What is still open.</strong> Questions papers raised that no later paper in the library took up.</li>
+          <li><strong>Where studies disagree.</strong> Findings that appear to conflict, with the claim from each paper.</li>
+          <li><strong>What keeps going wrong.</strong> Limits several teams ran into, so you can plan around them.</li>
+          <li><strong>Who says what, and what to read.</strong> An evidence matrix of papers against findings, and the
+            papers behind every point.</li>
         </ol>
         <p className="small muted">It is a check to run before writing a proposal, not a literature review. Open a
           sample below to see exactly what one looks like.</p>
