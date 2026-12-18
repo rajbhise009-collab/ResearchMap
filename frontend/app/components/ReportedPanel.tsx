@@ -1,8 +1,9 @@
-// "What this paper reports": design, datasets, conditions and counts as extracted, each row marked in words and a
-// shape as Reported (something was extracted), Not reported (nothing was) — and one standing line that none of it
-// has been checked by hand: Not yet verified. Server-safe: no state, no data of its own.
+// "What this paper reports": design, datasets, conditions and counts as extracted, then the study details (population,
+// exposure, outcomes...) from the study-design pass. Each row is marked in words and a shape: Reported (something was
+// extracted), Not reported (nothing was), Not accepted (the model's quote was not found in the text, so the value is
+// not shown), Not extracted (the pass has not run on this paper). Server-safe: no state, no data of its own.
 import { InfoState } from "./ui-kit";
-import type { PaperDetail } from "../../lib/types";
+import type { PaperDetail, SDField } from "../../lib/types";
 
 type Row = { label: string; values: string[]; note?: string };
 
@@ -17,11 +18,48 @@ function rows(p: PaperDetail): Row[] {
     { label: "Future work the authors name", values: p.future_work.length ? [`${p.future_work.length}`] : [] },
   ];
 }
-// Fields the plan asks for that this release does not extract at all: shown as such, never guessed.
-const NOT_EXTRACTED = ["Authors", "Population studied", "Exposure or intervention", "Outcomes measured"];
+
+// The study-design pass's fields, in reading order, with the plan's names.
+const SD_ROWS: [keyof NonNullable<PaperDetail["study_design"]>["fields"], string][] = [
+  ["design", "Kind of study"],
+  ["population", "Population studied"],
+  ["sample_size", "Sample size"],
+  ["follow_up", "Follow-up"],
+  ["exposure_or_intervention", "Exposure or intervention"],
+  ["outcome_definition", "Outcomes measured"],
+  ["measurement", "How it was measured"],
+];
+
+function show(v: unknown): string {
+  if (Array.isArray(v)) return v.map(String).join("; ");
+  if (v == null) return "";
+  return String(v);
+}
+
+function SDValue({ f }: { f: SDField | undefined }) {
+  if (!f || f.status !== "reported") {
+    if (f?.note) {
+      return <><InfoState state="unverified">Not accepted</InfoState>{" "}
+        <span className="muted small">{f.note}, so the value is not shown</span></>;
+    }
+    return <InfoState state="missing">Not reported</InfoState>;
+  }
+  return (
+    <>
+      <InfoState state="reported" />{" "}<span data-from-paper="">{show(f.value)}</span>
+      {f.source_sentence && f.source_sentence !== "not reported" && (
+        <details className="src-passage sd-src">
+          <summary>The sentence it came from</summary>
+          <p><q className="lit" data-from-paper="">{f.source_sentence}</q></p>
+        </details>
+      )}
+    </>
+  );
+}
 
 export default function ReportedPanel({ p }: { p: PaperDetail }) {
   const list = rows(p);
+  const sd = p.study_design ?? null;
   return (
     <section id="reported" className="block reported" aria-labelledby="reported-h">
       <h2 id="reported-h">What this paper reports</h2>
@@ -42,10 +80,24 @@ export default function ReportedPanel({ p }: { p: PaperDetail }) {
             </dd>
           </div>
         ))}
-        {NOT_EXTRACTED.map((label) => (
-          <div className="reported-row" key={label}>
+      </dl>
+      <h3 className="reported-sub">Study details</h3>
+      {sd ? (
+        <p className="muted small">
+          Each value was copied from one sentence of the {sd.input_source === "fulltext" ? "full text" : "abstract"}, shown
+          under it. Code checked that each sentence is in that text; a value whose sentence was not found is not shown.
+        </p>
+      ) : (
+        <p className="muted small">The study details have not been read from this paper yet.</p>
+      )}
+      <dl className="reported-list">
+        {SD_ROWS.map(([k, label]) => (
+          <div className="reported-row" key={k}>
             <dt>{label}</dt>
-            <dd><InfoState state="missing">Not extracted</InfoState> <span className="muted small">not read from papers in this release</span></dd>
+            <dd>
+              {sd ? <SDValue f={sd.fields[k]} />
+                  : <><InfoState state="missing">Not extracted</InfoState> <span className="muted small">not read from this paper yet</span></>}
+            </dd>
           </div>
         ))}
       </dl>

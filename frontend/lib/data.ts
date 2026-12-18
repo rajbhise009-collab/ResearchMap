@@ -119,6 +119,8 @@ export function getPaperDocs(): PaperDoc[] {
     abstract_only: p.abstract_only,
     domain_centrality: p.domain_centrality,
     input_source: p.input_source,
+    doi: p.doi ?? null, venue: p.venue ?? null,
+    authors: p.authors ?? null, n_authors: p.n_authors ?? null, is_oa: p.is_oa ?? null, excerpt: p.excerpt ?? null,
     dev: {
       paper_id: p.paper_id,
       input_source: p.input_source,

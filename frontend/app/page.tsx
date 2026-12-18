@@ -267,7 +267,9 @@ export default function Landing() {
               <li><strong>A conclusive accuracy test.</strong> The first pre-registered test (freeze the papers at an earlier year, then check
                 whether what was flagged was later studied) was <Link href="/findings/validation-v1/">inconclusive</Link>: too few open questions
                 to tell a useful ranking from chance. Until a test settles it, every result is <strong>not yet validated</strong>.</li>
-              <li><strong>Study details on every paper.</strong> Authors, study design, population, exposure and outcomes are not extracted yet; paper pages say &ldquo;Not extracted&rdquo; rather than guess.</li>
+              <li><strong>Study details on every paper.</strong> Population, study design, exposure and outcomes are on the paper pages where the
+                study-design reading has run (most papers in four libraries), each with the sentence it came from. The other papers say
+                &ldquo;Not extracted&rdquo; rather than guess.</li>
               <li><strong>Review by people outside the project.</strong> No result has been independently reviewed yet.</li>
             </ul>
           </div>

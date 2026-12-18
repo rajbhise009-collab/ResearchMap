@@ -7,7 +7,8 @@ Playwright (outside frontend/).
 Writes frontend/public/og/<slug>.png and og/default.png (each must be
 < 150 KB), plus apple-touch-icon.png (180), icon-192.png, icon-512.png
 rendered from frontend/public/favicon.svg. Colours are read from
-frontend/app/globals.css (:root tokens); numbers from
+frontend/app/globals.css (the light theme's tokens), type is the site's own
+(Newsreader, Inter, JetBrains Mono from frontend/app/fonts); numbers from
 frontend/public/data/site-facts.json; the name from site.config.json.
 """
 from __future__ import annotations
@@ -33,7 +34,7 @@ def tokens() -> dict:
     return dict(re.findall(r"--([a-z-]+):\s*(#[0-9a-fA-F]{3,8})", root))
 
 
-FONTS = Path(__file__).resolve().parent / 'fonts'   # share-card fonts (not shipped on the site)
+SITE_FONTS = FE / "app" / "fonts"   # the site's own type, embedded so a card never depends on the machine's fonts
 
 
 def _b64(p: Path) -> str:
@@ -42,15 +43,28 @@ def _b64(p: Path) -> str:
 
 
 def font_css() -> str:
-    """Archivo (variable) and STIX Two Text, embedded so a share card never depends on the machine's fonts."""
-    return ("@font-face{font-family:'RM Archivo';font-weight:100 900;font-stretch:62% 125%;"
-            f"src:url(data:font/woff2;base64,{_b64(FONTS / 'Archivo-latin-variable.woff2')}) format('woff2');}}"
-            "@font-face{font-family:'RM Stix';font-weight:400;font-style:normal;"
-            f"src:url(data:font/woff2;base64,{_b64(FONTS / 'StixTwoText-latin-400.woff2')}) format('woff2');}}")
+    """Newsreader for the question, Inter for the interface words, JetBrains Mono for the address: the site's type."""
+    return "".join(
+        f"@font-face{{font-family:'RM {name}';font-weight:{w};font-style:normal;"
+        f"src:url(data:font/woff2;base64,{_b64(SITE_FONTS / f)}) format('woff2');}}"
+        for name, f, w in (("Newsreader", "Newsreader-latin-variable.woff2", "200 800"),
+                           ("Inter", "Inter-latin-variable.woff2", "100 900"),
+                           ("Mono", "JetBrainsMono-latin-variable.woff2", "100 800")))
 
 
-# the survey colours: a share card is always light, whatever theme the visitor uses
-PAPER, INK, MUTED, FLAG, FAULT, RIDGE, BRIDGE, CONTOUR = "#EDF1EE", "#0F2C3F", "#4D6676", "#FFD23F", "#F2643D", "#C9B8FF", "#3CC6B4", "#8FB3C7"
+def site_tokens() -> dict:
+    """Every `--name: #hex` in globals.css, first (light-theme) value of each."""
+    out: dict = {}
+    for k, v in re.findall(r"--([a-z0-9-]+):\s*(#[0-9a-fA-F]{3,8})", (FE / "app" / "globals.css").read_text()):
+        out.setdefault(k, v)
+    return out
+
+
+# The site's light theme: a share card is always light, whatever theme the visitor uses.
+_T = site_tokens()
+PAPER, INK, STRONG, SOFT, MUTED, RULE, ACCENT = (_T["paper"], _T["ink"], _T["ink-strong"], _T["ink-soft"], _T["muted"],
+                                                  _T["rule"], _T["accent"])
+FLAG, FAULT, RIDGE, BRIDGE, CONTOUR = _T["flag"], _T["fault"], _T["ridge"], _T["bridge"], _T["contour"]
 GLYPH = {
     "open": f"<circle cx='8' cy='8' r='5.2' fill='{FLAG}' stroke='{INK}' stroke-width='1.6'/>",
     "real": f"<path d='M8 2 14 8 8 14 2 8Z' fill='{FAULT}' stroke='{INK}' stroke-width='1.6' stroke-linejoin='round'/>",
@@ -59,7 +73,7 @@ GLYPH = {
     "limit": f"<path d='M8 2.2 14 13H2Z' fill='{RIDGE}' stroke='{INK}' stroke-width='1.6' stroke-linejoin='round'/>",
     "gone": f"<path d='M3 8h10' stroke='{INK}' stroke-width='2' stroke-linecap='round'/>",
 }
-ICON = (f"<svg width='44' height='44' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='#0D2738'/>"
+ICON = (f"<svg width='40' height='40' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='#0D2738'/>"
         "<path d='M32 11.5c9.6-.4 19.8 6.3 20.7 16.6.9 10.4-6.2 20.9-17.4 22.3-11.4 1.4-21.6-5.9-22.5-16.5C11.9 23.2 21 12 32 11.5Z' "
         "fill='none' stroke='#EEF4F2' stroke-width='2.6' stroke-linejoin='round'/>"
         "<path d='M32.6 21.6c5.6-.5 10.9 3.2 11.5 8.9.6 6-3.5 11.1-9.4 11.7-6 .6-11.2-3.4-11.8-9.1-.5-5.4 3.3-10.9 9.7-11.5Z' "
@@ -107,31 +121,34 @@ def terrain_svg(tr: dict | None, lit: list[list[int]] | None = None, kind: str =
 def card(t: dict, site: str, eyebrow: str, title: str, lines: list[str], note: str | None,
          terrain: dict | None = None, lit: list[list[int]] | None = None, kind: str = "open",
          status: tuple[str, str] | None = None, url: str | None = None) -> str:
-    """A 1200x630 share card in the Survey look: survey paper ground, Archivo for ResearchMap, STIX for the
-    question, the library's terrain with the record's mark lit. Always the light theme."""
+    """A 1200x630 share card in the site's look: the warm paper ground, Inter for the interface words, Newsreader for
+    the question, JetBrains Mono for the address, the library's terrain with the record's mark lit, and the research
+    preview line the site keeps visible. Always the light theme."""
     e = html.escape
     body = "".join(f"<div class='line'>{e(x)}</div>" for x in lines)
     foot = f"<div class='note'>{e(note)}</div>" if note else ""
-    size = 56 if len(title) <= 70 else 46 if len(title) <= 110 else 40
-    st = (f"<div class='status'><svg width='30' height='30' viewBox='0 0 16 16'>{GLYPH.get(status[0], GLYPH['open'])}</svg>"
+    size = 58 if len(title) <= 70 else 48 if len(title) <= 110 else 41
+    st = (f"<div class='status'><svg width='26' height='26' viewBox='0 0 16 16'>{GLYPH.get(status[0], GLYPH['open'])}</svg>"
           f"<span>{e(status[1])}</span></div>") if status else ""
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{font_css()}
   html,body{{margin:0;width:1200px;height:630px;background:{PAPER};overflow:hidden}}
-  .c{{position:relative;box-sizing:border-box;width:1200px;height:630px;padding:48px 64px;display:flex;flex-direction:column}}
-  .txt{{position:relative;z-index:2;width:700px;display:flex;flex-direction:column;height:100%}}
-  .site{{display:flex;align-items:center;gap:14px;font:700 32px 'RM Archivo',Arial,sans-serif;font-stretch:108%;color:{INK}}}
-  .eyebrow{{margin-top:34px;font:500 22px 'RM Archivo',Arial,sans-serif;color:{MUTED}}}
-  .status{{display:flex;align-items:center;gap:12px;margin-top:14px;font:650 26px 'RM Archivo',Arial,sans-serif;color:{INK}}}
-  .title{{margin-top:18px;font:400 {size}px/1.18 'RM Stix',Georgia,serif;color:{INK}}}
+  .c{{position:relative;box-sizing:border-box;width:1200px;height:630px;padding:52px 64px 44px;display:flex;flex-direction:column}}
+  .txt{{position:relative;z-index:2;width:{700 if terrain else 1000}px;display:flex;flex-direction:column;height:100%}}
+  .site{{display:flex;align-items:center;gap:14px;font:600 30px 'RM Inter',Arial,sans-serif;letter-spacing:-0.01em;color:{STRONG}}}
+  .pre{{margin-left:6px;font:500 17px 'RM Inter',Arial,sans-serif;color:{SOFT};border:1px solid {RULE};background:#fffdf7;
+        border-radius:999px;padding:5px 12px}}
+  .eyebrow{{margin-top:36px;font:500 21px 'RM Inter',Arial,sans-serif;color:{MUTED}}}
+  .status{{display:flex;align-items:center;gap:10px;margin-top:14px;font:600 24px 'RM Inter',Arial,sans-serif;color:{INK}}}
+  .title{{margin-top:16px;font:500 {size}px/1.14 'RM Newsreader',Georgia,serif;letter-spacing:-0.012em;color:{STRONG};
+          text-wrap:balance}}
   .lines{{margin-top:22px}}
-  .line{{font:400 24px/1.4 'RM Archivo',Arial,sans-serif;color:{INK}}}
+  .line{{font:400 23px/1.45 'RM Inter',Arial,sans-serif;color:{SOFT}}}
   .grow{{flex:1}}
-  .note{{font:400 20px/1.35 'RM Archivo',Arial,sans-serif;color:{MUTED};border-top:2px solid #D3DCD9;padding-top:12px}}
-  .url{{position:absolute;right:64px;bottom:40px;z-index:3;font:600 22px 'RM Archivo',Arial,sans-serif;color:{INK};
-        background:{PAPER};padding:4px 10px;border-radius:8px}}
-</style></head><body><div class="c">{terrain_svg(terrain, lit, kind, status[0] if status else None)}<div class="txt"><div class="site">{ICON}<span>{e(site)}</span></div>
+  .note{{font:400 19px/1.4 'RM Inter',Arial,sans-serif;color:{MUTED};border-top:1px solid {RULE};padding-top:14px}}
+  .url{{margin-top:10px;font:500 20px 'RM Mono',monospace;color:{ACCENT}}}
+</style></head><body><div class="c">{terrain_svg(terrain, lit, kind, status[0] if status else None)}<div class="txt"><div class="site">{ICON}<span>{e(site)}</span><span class="pre">Research preview · not yet validated</span></div>
 <div class="eyebrow">{e(eyebrow)}</div>{st}<div class="title">{e(title)}</div>
-<div class="lines">{body}</div><div class="grow"></div>{foot}</div>{f"<div class='url'>{e(url)}</div>" if url else ""}</div></body></html>"""
+<div class="lines">{body}</div><div class="grow"></div>{foot}{f"<div class='url'>{e(url)}</div>" if url else ""}</div></div></body></html>"""
 
 
 def main() -> int:
@@ -155,7 +172,7 @@ def main() -> int:
     total = sum(l["papers"] for l in facts)
     jobs.append((OUT / "default.png", card(
         t, site, f"{len(facts)} libraries · {total} papers",
-        "Find research questions nobody has answered yet.",
+        "Understand the evidence. Uncover what the research misses.",
         [", ".join(l["name"] for l in facts)],
         "Results come only from the papers in the selected library. A starting point, not a verdict.",
         url="research-map.com")))   # no terrain backdrop: the default card lists every library name and must stay under the size limit as libraries are added

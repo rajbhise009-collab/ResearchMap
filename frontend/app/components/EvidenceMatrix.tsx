@@ -7,8 +7,10 @@ import Link from "next/link";
 export interface MatrixData {
   library: string;
   marks: Record<string, string>;
-  findings: Array<{ slug: string; headline: string; headline_full?: string; kind_id: string }>;
-  papers: Array<{ wid: string; title: string | null; year: number | null }>;
+  // n_papers / n_fulltext: how many papers a finding rests on and how many of them were read in full (not the abstract).
+  findings: Array<{ slug: string; headline: string; headline_full?: string; kind_id: string; n_papers?: number; n_fulltext?: number }>;
+  // abstract_only: what ResearchMap read; is_oa: a free copy exists (OpenAlex). Two different facts.
+  papers: Array<{ wid: string; title: string | null; year: number | null; abstract_only?: boolean | null; is_oa?: boolean | null }>;
   cells: Array<{ wid: string; finding: string; mark: string }>;
 }
 

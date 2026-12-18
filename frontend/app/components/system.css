@@ -930,3 +930,15 @@ html, body { overflow-x: clip; }
 @media (max-width: 900px) { .home-map-frame { grid-template-columns: minmax(0, 1fr); } .home-map-frame > * { min-width: 0; } }
 /* the home map's figures: two to a row on a phone, so "disagreements" is never broken mid-word */
 @media (max-width: 620px) { .map-side-figs { grid-template-columns: repeat(2, minmax(0, 1fr)); } .map-side-figs li { overflow-wrap: normal; } }
+
+/* ---- Paper records: authors, abstract excerpts, study details, text read in the matrix (2026-12-18) ---- */
+.detail-head .byline { margin: 8px 0 0; color: var(--ink-soft); font-size: 0.9375rem; line-height: 1.5; max-width: 72ch; }
+.paper-result .paper-authors { margin: 6px 0 0; color: var(--ink-soft); }
+.paper-result .paper-excerpt { margin: 6px 0 0; color: var(--ink-soft); line-height: 1.55; max-width: 68ch; }
+.paper-line .t .pl-authors { display: block; margin-top: 2px; color: var(--muted); font-size: 0.875rem; line-height: 1.4; }
+.reported .reported-sub { margin: 24px 0 4px; font: 500 1rem/1.4 var(--font-sans); color: var(--ink-strong); }
+.reported-row dd .sd-src { flex-basis: 100%; margin: 2px 0 0; }
+.reported-row dd .sd-src summary { font-size: 0.8125rem; color: var(--muted); }
+.mx-cell:has(.mx-read) { display: inline-grid; grid-template-columns: auto auto; column-gap: 6px; row-gap: 0;
+  align-items: center; justify-items: start; min-height: 44px; padding: 4px 8px; }
+.mx-cell .mx-read { grid-column: 2; font-size: 0.75rem; line-height: 1.2; color: var(--muted); }

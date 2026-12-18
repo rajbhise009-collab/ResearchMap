@@ -1,4 +1,5 @@
 "use client";
+import { cleanTitle } from "../../../lib/text";
 // Library-aware client wrapper for paper detail. Reads the active
 // library, fetches paper/{wid}.json from that library's snapshot; if
 // missing, shows a NotInLibrary fallback naming which other libraries
@@ -20,6 +21,7 @@ import { LoadingCards, LoadError } from "../../components/States";
 import ReportedPanel from "../../components/ReportedPanel";
 import SaveButton from "../../components/SaveButton";
 import { nearestSentence } from "../../../lib/nearest";
+import { authorLineLong, OA_NOTE } from "../../../lib/authors";
 
 const wid = (pid: string) => pid.split(":").pop() as string;
 
@@ -89,7 +91,10 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
             <span className="sep" aria-hidden>·</span>
             <span className="small muted">{res.library.name}</span>
           </div>
-          <h1 className="lit-title"><span data-from-paper="">{p.title}</span></h1>
+          <h1 className="lit-title"><span data-from-paper="">{cleanTitle(p.title) || p.wid}</span></h1>
+          {authorLineLong(p.authors, p.n_authors) && (
+            <p className="byline">{authorLineLong(p.authors, p.n_authors)}</p>
+          )}
           {(venue || p.doi) && (
             <p className="subtitle">
               {venue}{venue && p.doi ? " · " : ""}
@@ -100,11 +105,19 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
               )}
             </p>
           )}
-          <p className="detail-actions"><SaveButton type="paper" id={p.wid} title={p.title ?? p.wid} lib={librarySlug} /></p>
+          <p className="detail-actions"><SaveButton type="paper" id={p.wid} title={cleanTitle(p.title) || p.wid} lib={librarySlug} /></p>
           <dl className="ids" aria-label="Identifiers">
             <div><dt>OpenAlex</dt><dd className="mono"><a href={`https://openalex.org/${p.wid}`} target="_blank" rel="noopener noreferrer">{p.wid}</a></dd></div>
             <div><dt>DOI</dt><dd className="mono">{p.doi ? bareDoi(p.doi) : <span className="muted">none recorded</span>}</dd></div>
             <div><dt>Text read</dt><dd>{p.abstract_only ? "Abstract only" : "Full text"}</dd></div>
+            <div><dt>Free copy</dt><dd>
+              {p.is_oa === true
+                ? (p.oa_url
+                    ? <a href={p.oa_url} target="_blank" rel="noopener noreferrer" title={OA_NOTE}>Free to read</a>
+                    : <span title={OA_NOTE}>Free to read</span>)
+                : p.is_oa === false ? <span>None known</span> : <span className="muted">not recorded</span>}
+              {p.is_oa != null && <span className="muted small"> (OpenAlex)</span>}
+            </dd></div>
             <div><dt>Library</dt><dd>{res.library.name}</dd></div>
           </dl>
         </header>
@@ -229,10 +242,10 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
         )}
 
         <PaperExport paper={{
-          paper_id: p.paper_id, wid: p.wid, title: p.title,
+          paper_id: p.paper_id, wid: p.wid, title: cleanTitle(p.title) || null,
           year: p.year, doi: p.doi,
           venue: (p as any).venue ?? null,
-          authors: (p as any).authors ?? undefined,
+          authors: p.authors ?? undefined,
         }} />
 
         <DevKV title={lang.dev.provenance_heading} data={{

@@ -1,3 +1,4 @@
+import { cleanTitle } from "./text";
 // Client-side exports: BibTeX, RIS + CSV.
 //
 // - BibTeX cite keys are stable, collision-safe (paper id fallback for
@@ -114,7 +115,7 @@ export function paperToBibtex(p: PaperLike, key: string): string {
     ? bibField("author", authors.join(" and "))
     : null;
   const fields = [
-    bibField("title", p.title || null),
+    bibField("title", cleanTitle(p.title) || null),
     authorField,
     bibField("year", Number.isFinite(p.year as number) ? String(p.year) : null),
     bibField("journal", p.venue || null),
@@ -148,7 +149,7 @@ export function paperToRis(p: PaperLike): string {
   const doi = rawDoi && rawDoi !== "null" && rawDoi !== "undefined" ? rawDoi : null;
   const lines = [
     `TY  - ${p.venue ? "JOUR" : "GEN"}`,
-    risLine("TI", p.title || null),
+    risLine("TI", cleanTitle(p.title) || null),
     ...authors.map((a) => risLine("AU", a)),
     risLine("PY", Number.isFinite(p.year as number) ? String(p.year) : null),
     risLine("JO", p.venue || null),
@@ -189,7 +190,7 @@ export function papersToMarkdown(papers: PaperLike[], heading?: string, url?: st
     const who = authors.length > 3 ? `${authors[0]} et al.` : authors.join(", ");
     const year = Number.isFinite(p.year as number) ? String(p.year) : null;
     const rawDoi = clean(bareDoi(p.doi));
-    const title = clean(p.title) || clean(p.wid) || clean((p.paper_id || "").split(":").pop()) || "Untitled";
+    const title = clean(cleanTitle(p.title)) || clean(p.wid) || clean((p.paper_id || "").split(":").pop()) || "Untitled";
     const parts = [
       [who && escapeMarkdown(who), year && `(${year})`].filter(Boolean).join(" "),
       `*${escapeMarkdown(title)}*`,
