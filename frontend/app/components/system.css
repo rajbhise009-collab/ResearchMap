@@ -119,6 +119,7 @@ table.grid tr.clickable:focus-visible { outline: 2px solid var(--accent); outlin
 /* ---- Inspector (Inspector.tsx): a collapsible right panel; a bottom sheet on a phone ---- */
 .workspace { display: grid; grid-template-columns: minmax(0, 1fr) var(--insp-w); gap: var(--s-5); align-items: start; }
 .workspace[data-insp="closed"] { grid-template-columns: minmax(0, 1fr) 0; gap: 0; }
+.workspace:not([data-sel]) { grid-template-columns: minmax(0, 1fr) 15rem; }   /* nothing chosen yet: the panel only says how to use it */
 .inspector { position: sticky; top: calc(var(--head-h) + 12px); max-height: calc(100vh - var(--head-h) - 24px); overflow: auto;
   border: 1px solid var(--rule); border-radius: var(--r-lg); background: var(--raise-1); box-shadow: var(--shadow-2);
   animation: m-in var(--m-base) var(--m-out); }
