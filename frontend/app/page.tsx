@@ -246,7 +246,9 @@ export default function Landing() {
             <span className="more-a">Kept apart so nothing above is mistaken for a promise.</span></summary>
           <div className="more-body">
             <ul className="planned-list">
-              <li><strong>The retrospective accuracy test.</strong> Freeze a library at an earlier year and check whether what it flagged was later studied. Until it runs, every result is <strong>not yet validated</strong>.</li>
+              <li><strong>A conclusive accuracy test.</strong> The first pre-registered test (freeze the papers at an earlier year, then check
+                whether what was flagged was later studied) was <Link href="/findings/validation-v1/">inconclusive</Link>: too few open questions
+                to tell a useful ranking from chance. Until a test settles it, every result is <strong>not yet validated</strong>.</li>
               <li><strong>Study details on every paper.</strong> Authors, study design, population, exposure and outcomes are not extracted yet; paper pages say &ldquo;Not extracted&rdquo; rather than guess.</li>
               <li><strong>Review by people outside the project.</strong> No result has been independently reviewed yet.</li>
             </ul>

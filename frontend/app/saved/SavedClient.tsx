@@ -13,7 +13,7 @@ import HoldButton from "../components/HoldButton";
 import { Select, TextInput } from "../components/Controls";
 import Handoff from "../components/Handoff";
 import { Tabs } from "../components/ui-interactive";
-import { SavedItems, SavedExport, ClearSavedItems } from "./SavedItems";
+import { SavedItems, SavedExport, ClearSavedItems, HistorySwitch } from "./SavedItems";
 
 type Row = { qid: string; title: string; since: string; changes: Array<{ date: string; event: string }>; missing?: boolean };
 
@@ -37,7 +37,7 @@ export default function SavedClient() {
       <Tabs label="What is saved" tabs={[
         { id: "questions", label: "Questions", panel: <SavedList /> },
         { id: "papers", label: "Papers", panel: <SavedItems type="paper" /> },
-        { id: "searches", label: "Searches", panel: <SavedItems type="search" /> },
+        { id: "searches", label: "Searches", panel: <><HistorySwitch /><SavedItems type="search" /></> },
       ]} />
       <h2 id="export-h">Export everything saved</h2>
       <SavedExport />
@@ -58,7 +58,7 @@ function KeptHere() {
   return (
     <>
       <h2 id="kept-h">What this browser keeps</h2>
-      <p className="small muted">Kept in this browser only and never sent. Search text is never sent; recent searches and saved searches stay in this browser until you clear them; see <Link href="/privacy/">Privacy</Link>.</p>
+      <p className="small muted">Kept in this browser only and never sent. Search text is never sent. Searches are kept only if you save one or turn on recent searches, and then only in this browser; see <Link href="/privacy/">Privacy</Link>.</p>
       {kept === null ? <p className="muted" aria-busy="true">Reading…</p> : (
         <ul className="kept-list">
           {kept.map((k) => <li key={k.key}><strong>{k.what}</strong>: {k.value ?? <span className="muted">nothing kept</span>}</li>)}

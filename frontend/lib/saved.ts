@@ -31,8 +31,17 @@ export function renameSaved(id: string, name: string) {
 export function removeSaved(id: string) { put(SAVED_KEY, readSaved().filter((x) => x.id !== id)); }
 export function clearAllSaved() { put(SAVED_KEY, []); }
 
-export function readHistory(): HistoryItem[] { return get<HistoryItem[]>(HISTORY_KEY, []); }
+// Recent searches are kept only after the reader turns them on (Saved page): until then no search text is stored
+// anywhere (tools/qa/query_privacy.py checks that). The switch itself holds no search text.
+export const HISTORY_ON_KEY = "rm.search.history.on";
+export function historyOn(): boolean { try { return localStorage.getItem(HISTORY_ON_KEY) === "1"; } catch { return false; } }
+export function setHistoryOn(on: boolean) {
+  try { if (on) localStorage.setItem(HISTORY_ON_KEY, "1"); else { localStorage.removeItem(HISTORY_ON_KEY); localStorage.removeItem(HISTORY_KEY); } } catch { /* blocked */ }
+  window.dispatchEvent(new Event(SAVED_EVENT));
+}
+export function readHistory(): HistoryItem[] { return historyOn() ? get<HistoryItem[]>(HISTORY_KEY, []) : []; }
 export function pushHistory(q: string, lib?: string) {
+  if (!historyOn()) return;
   const t = q.trim(); if (t.length < 2) return;
   const rest = readHistory().filter((h) => !(h.q.toLowerCase() === t.toLowerCase() && h.lib === lib));
   put(HISTORY_KEY, [{ q: t, lib, at: today() }, ...rest].slice(0, 10));

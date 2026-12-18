@@ -2,6 +2,7 @@
 // judging: each cell is a count of records or papers, and an empty cell means "none in this corpus".
 import { getLibraries, getSiteFacts, readFromLibrary } from "./data";
 import { libraryTiles } from "./survey";
+import { getRecords } from "./records";
 
 import type { CovPaper, CovLibrary, Coverage } from "./coverageTypes";
 export type { CovPaper, CovLibrary, Coverage };
@@ -25,7 +26,9 @@ export function getCoverage(topCategories = 8): Coverage {
       for (const c of cats) (limits[c] ??= []).push({ wid: p.wid, title: p.title, year: p.year });
     }
     return { slug: l.slug, name: l.name, papers: f?.papers ?? l.n_papers, fullText: f?.full_text ?? 0, abstractOnly: f?.abstract_only ?? 0,
-      kinds: { open: t?.open ?? 0, real: t?.real ?? 0, limit: t?.limits ?? 0, method: t?.methods ?? 0 }, limits };
+      kinds: { open: t?.open ?? 0, real: t?.real ?? 0, limit: t?.limits ?? 0, method: t?.methods ?? 0 },
+      flagged: getRecords().filter((r) => r.library === l.slug && r.kind === "disagreement" && r.status === "listed" && !r.verdict).length,
+      limits };
   });
   // the categories reported by the most papers across all libraries, by count (ties by name)
   const n = new Map<string, number>();

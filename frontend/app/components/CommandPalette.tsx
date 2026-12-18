@@ -282,6 +282,13 @@ function CommandPalette({ lang, gaps, papers }: {
     if (!t) return all;
     return all.filter((a) => a.title.toLowerCase().includes(t) || (t.length >= 3 && /theme|dark|light|system|library|libraries|field|request/.test(a.title.toLowerCase() + " " + t) && a.title.toLowerCase().split(/\W+/).some((w) => w.length >= 3 && (w.startsWith(t) || t.startsWith(w)))));
   }, [q]);
+  // Record ids, fetched only when what is typed looks like one, so "Open record" is offered only for a record that exists.
+  const [qids, setQids] = useState<Set<string> | null>(null);
+  useEffect(() => {
+    if (qids || !/^q[a-z0-9]{7}$/i.test(q.trim())) return;
+    fetch(asset("/data/questions/index.json")).then((r) => (r.ok ? r.json() : null))
+      .then((d) => { if (d?.items) setQids(new Set((d.items as Array<{ qid: string }>).map((x) => x.qid))); }).catch(() => {});
+  }, [q, qids]);
   // Go to: every section, every library, and a question record by its id (Q followed by 7 letters or digits).
   // All of it is a list in this page; nothing is sent anywhere.
   const goItems: Item[] = useMemo(() => {
@@ -292,11 +299,13 @@ function CommandPalette({ lang, gaps, papers }: {
     ].map(([href, title]) => ({ href, title, kind: "Go to" }));
     const libs: Item[] = lang.libraries_note.items.map((l) => ({ href: `/library/${l.slug}/`, title: `${l.name} library`, kind: "Go to" }));
     const t = q.trim().toLowerCase();
-    const rec = /^q[a-z0-9]{7}$/i.test(q.trim()) ? [{ href: `/q/${q.trim().toUpperCase()}/`, title: `Open record ${q.trim().toUpperCase()}`, kind: "Go to" }] : [];
+    const id = q.trim().toUpperCase();
+    const rec = qids?.has(id) ? [{ href: `/q/${id}/`, title: `Open record ${id}`, kind: "Go to" }] : [];
     if (!t) return [];
     return [...rec, ...[...pages, ...libs].filter((x) => x.title.toLowerCase().split(/\W+/).some((w) => w.startsWith(t)) || x.title.toLowerCase().includes(t))].slice(0, 6);
-  }, [q, lang]);
-  const items: Item[] = useMemo(() => [...goItems, ...hitItems, ...actionItems], [goItems, hitItems, actionItems]);
+  }, [q, lang, qids]);
+  // search hits first (Enter opens the top hit), then the pages, then the actions
+  const items: Item[] = useMemo(() => [...hitItems, ...goItems, ...actionItems], [goItems, hitItems, actionItems]);
 
   // Keep the selected row in view while moving with the arrow keys.
   useEffect(() => {
@@ -379,9 +388,9 @@ function CommandPalette({ lang, gaps, papers }: {
             <div className="cmdk-empty cmdk-note" role="presentation">Showing results for <strong>{fixed}</strong></div>
           )}
           {[
-            { label: "Go to", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind === "Go to") },
             { label: "Questions", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind !== "Paper" && x.it.kind !== "Action" && x.it.kind !== "Go to") },
             { label: "Papers", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind === "Paper") },
+            { label: "Go to", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind === "Go to") },
             { label: "Actions", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind === "Action") },
           ].filter((g) => g.rows.length > 0).map((g) => (
             <div key={g.label} role="group" aria-labelledby={`cmdk-g-${g.label}`}>

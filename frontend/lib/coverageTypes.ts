@@ -3,6 +3,7 @@ export interface CovPaper { wid: string; title: string; year: number | null }
 export interface CovLibrary {
   slug: string; name: string; papers: number; fullText: number; abstractOnly: number;
   kinds: { open: number; real: number; limit: number; method: number };
+  flagged: number;                         // disagreements flagged by code but not yet audited (not counted as real)
   limits: Record<string, CovPaper[]>;     // limitation category -> the papers that report it
 }
 export interface Coverage { libraries: CovLibrary[]; categories: string[]; totals: { papers: number; fullText: number } }

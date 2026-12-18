@@ -13,13 +13,13 @@ import { Workspace } from "../components/ui-interactive";
 import Glide from "../components/Glide";
 
 type Sel = { lib: string; col: string } | null;
-const KIND_COLS: Array<{ id: keyof CovLibrary["kinds"]; role: Role; label: string; qkind?: string;
+const KIND_COLS: Array<{ id: keyof CovLibrary["kinds"]; role: Role; label: string; qkind?: string; qstatus?: string;
   means: string }> = [
-  { id: "open", role: "open", label: "Open questions", qkind: "open question",
+  { id: "open", role: "open", label: "Open questions", qkind: "open question", qstatus: "open",
     means: "A paper said this needed studying, and no later paper in the library followed it up." },
-  { id: "real", role: "conflict", label: "Disagreements", qkind: "disagreement",
+  { id: "real", role: "conflict", label: "Disagreements", qkind: "disagreement", qstatus: "real",
     means: "Two papers' findings conflict; an AI audit during the build confirmed the conflict. No person has reviewed it yet." },
-  { id: "limit", role: "limit", label: "Recurring limits", qkind: "limitation",
+  { id: "limit", role: "limit", label: "Recurring limits", qkind: "limitation", qstatus: "limit",
     means: "Several independent teams report the same limitation." },
   { id: "method", role: "transfer", label: "Might transfer",
     means: "A method from one area looks related to a problem in another. Not yet verified." },
@@ -46,12 +46,14 @@ export default function ExploreClient({ cov }: { cov: Coverage }) {
         <span className="insp-k">{selLib.name}</span>
         <h3><StatusLabel role={kindCol.role} n={selLib.kinds[kindCol.id]}>{kindCol.label}</StatusLabel></h3>
         <p>{kindCol.means}</p>
-        {selLib.kinds[kindCol.id] === 0 && <p><strong>None in this corpus.</strong> That is a statement about these {selLib.papers} papers only.</p>}
+        {selLib.kinds[kindCol.id] === 0 && (kindCol.id === "real" && selLib.flagged > 0
+          ? <p><strong>None confirmed.</strong> {selLib.flagged} {selLib.flagged === 1 ? "pair is" : "pairs are"} flagged by code and not yet audited; they are not counted here.</p>
+          : <p><strong>None in this corpus.</strong> That is a statement about these {selLib.papers} papers only.</p>)}
       </section>
       <section>
         <span className="insp-k">Read them</span>
         {kindCol.qkind
-          ? <Link className="btn" href={`/questions/?lib=${selLib.slug}&kind=${encodeURIComponent(kindCol.qkind)}`}>Open these records</Link>
+          ? <Link className="btn" href={`/questions/?lib=${selLib.slug}&kind=${encodeURIComponent(kindCol.qkind)}${kindCol.qstatus ? `&status=${kindCol.qstatus}` : ""}`}>Open these records</Link>
           : <Link className="btn" href={`/library/${selLib.slug}/`}>Open the library</Link>}
       </section>
     </>
@@ -124,8 +126,9 @@ export default function ExploreClient({ cov }: { cov: Coverage }) {
                     return (
                       <td key={c} className={n ? "cov-cell" : "cov-cell cov-none"}>
                         <button type="button" aria-pressed={on} onClick={() => pick(l.slug, c)}
-                                aria-label={`${l.name}: ${n ? n : "none in this corpus"} — ${view === "kinds" ? KIND_COLS.find((k) => k.id === c)?.label : catLabel(c)}`}>
-                          {n ? <span className="mono cov-n">{n}</span> : <span className="cov-empty">None in this corpus</span>}
+                                aria-label={`${l.name}: ${n ? n : view === "kinds" && c === "real" && l.flagged > 0 ? "none confirmed" : "none in this corpus"} — ${view === "kinds" ? KIND_COLS.find((k) => k.id === c)?.label : catLabel(c)}`}>
+                          {n ? <span className="mono cov-n">{n}</span>
+                            : <span className="cov-empty">{view === "kinds" && c === "real" && l.flagged > 0 ? "None confirmed" : "None in this corpus"}</span>}
                         </button>
                       </td>
                     );

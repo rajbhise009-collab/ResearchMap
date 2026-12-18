@@ -364,3 +364,11 @@ table.cov tbody th a { color: var(--ink-strong); text-decoration: none; display:
 .pg-sec:first-of-type { margin-top: var(--s-5); }
 .pg-h { margin: 0 0 var(--s-3); font-family: var(--font-display); font-weight: 400; font-size: var(--step-2); line-height: 1.2; color: var(--ink-strong); }
 .docs-page .pg-sec h2 { font-size: var(--step-2); margin: 0 0 var(--s-3); }
+
+/* Fitts: every target in the shell and the new screens is at least 44 px tall */
+.side-link, .side-link.sm, .tabs-list [role="tab"], .insp-toggle, .src-passage summary, .cov-cell button, .export-btns .btn, .saved-acts .btn { min-height: 44px; }
+.src-passage summary { padding-right: 8px; }
+/* the phone drawer slides in from the left edge (an id selector in motion.css would otherwise grow it from the top right) */
+@media (max-width: 900px) {
+  html[data-js][data-menu="open"] #site-nav.side-nav { transform-origin: top left; animation: drawer-in 280ms var(--m-out); }
+}

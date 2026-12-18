@@ -18,8 +18,14 @@ export default function MenuButton() {
   useEffect(() => {
     if (!open) return;
     const esc = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(false); };
+    // a press outside the drawer (on the dimmed page) closes it
+    const out = (e: PointerEvent) => {
+      const t = e.target as Element | null;
+      if (t && !t.closest("#site-nav") && !t.closest(".menu-btn")) setOpen(false);
+    };
     window.addEventListener("keydown", esc);
-    return () => window.removeEventListener("keydown", esc);
+    document.addEventListener("pointerdown", out);
+    return () => { window.removeEventListener("keydown", esc); document.removeEventListener("pointerdown", out); };
   }, [open]);
   return (
     <button type="button" className="menu-btn" aria-expanded={open} aria-controls="site-nav"

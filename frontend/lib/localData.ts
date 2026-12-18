@@ -3,7 +3,7 @@
 import { LIBRARY_KEY } from "./storage";
 import { WATCH_KEY, WATCH_EVENT } from "./watch";
 import { THEME_KEY } from "./theme";
-import { SAVED_KEY, HISTORY_KEY, SAVED_EVENT } from "./saved";
+import { SAVED_KEY, HISTORY_KEY, HISTORY_ON_KEY, SAVED_EVENT } from "./saved";
 
 export interface Kept { key: string; what: string; value: string | null }
 
@@ -35,7 +35,7 @@ export function clearSaved(): void {
 /** Clear everything this site keeps here: saved questions, the remembered library, the theme choice, and this tab's
  *  search back-state. */
 export function clearEverything(): void {
-  for (const k of [WATCH_KEY, LIBRARY_KEY, THEME_KEY, SAVED_KEY, HISTORY_KEY]) { try { localStorage.removeItem(k); } catch { /* unavailable */ } }
+  for (const k of [WATCH_KEY, LIBRARY_KEY, THEME_KEY, SAVED_KEY, HISTORY_KEY, HISTORY_ON_KEY]) { try { localStorage.removeItem(k); } catch { /* unavailable */ } }
   window.dispatchEvent(new Event(SAVED_EVENT));
   try { sessionStorage.clear(); } catch { /* unavailable */ }
   document.documentElement.removeAttribute("data-theme");

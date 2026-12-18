@@ -8,6 +8,8 @@ import { Select, TextInput } from "../components/Controls";
 import HoldButton from "../components/HoldButton";
 import { StateBox } from "../components/ui-kit";
 import { toast } from "../../lib/toast";
+import RunSearch from "../components/RunSearch";
+import { historyOn, setHistoryOn } from "../../lib/saved";
 
 const SORTS: Record<string, [string, (a: SavedItem, b: SavedItem) => number]> = {
   newest: ["Saved most recently", (a, b) => b.at.localeCompare(a.at)],
@@ -51,10 +53,12 @@ export function SavedItems({ type }: { type: SavedItem["type"] }) {
                     <button className="btn" type="submit">Save name</button>
                     <button className="btn btn-quiet" type="button" onClick={() => setEditing(null)}>Cancel</button>
                   </form>
+                ) : x.type === "search" ? (
+                  <RunSearch q={x.title} lib={x.lib}>{x.name ?? x.title}</RunSearch>
                 ) : (
                   <Link href={href}>{x.name ?? x.title}</Link>
                 )}
-                <p className="small muted">{x.type === "search" ? <>Search{x.name ? <>: &ldquo;{x.title}&rdquo;</> : null}{x.lib ? ` in ${x.lib}` : ""}. Open the library and run it again; </> : null}
+                <p className="small muted">{x.type === "search" ? <>Search{x.name ? <>: &ldquo;{x.title}&rdquo;</> : null}{x.lib ? ` in ${x.lib}` : ""}; opening it runs it again. </> : null}
                   Saved on {x.at}.</p>
               </div>
               <span className="saved-acts">
@@ -67,6 +71,19 @@ export function SavedItems({ type }: { type: SavedItem["type"] }) {
       </ul>
       {shown.length === 0 && <p className="muted">Nothing saved matches that filter.</p>}
     </>
+  );
+}
+
+/** The switch for recent searches: off unless the reader turns it on. Turning it off deletes the list. */
+export function HistorySwitch() {
+  const [on, setOn] = useState<boolean | null>(null);
+  useEffect(() => { const s = () => setOn(historyOn()); s(); addEventListener(SAVED_EVENT, s); return () => removeEventListener(SAVED_EVENT, s); }, []);
+  if (on === null) return null;
+  return (
+    <p className="history-switch small">
+      <label><input type="checkbox" checked={on} onChange={(e) => { setHistoryOn(e.target.checked); toast(e.target.checked ? "Recent searches will be kept on this device" : "Recent searches deleted and no longer kept", "info"); }} />
+        {" "}Keep my recent searches on this device (shown under the search box). Off by default; turning it off deletes them.</label>
+    </p>
   );
 }
 

@@ -7,6 +7,7 @@ import { readSaved, readHistory, SAVED_EVENT, type SavedItem, type HistoryItem }
 import { readWatched, WATCH_EVENT } from "../../lib/watch";
 import { LIBRARY_KEY } from "../../lib/storage";
 import { StateBox } from "../components/ui-kit";
+import RunSearch from "../components/RunSearch";
 
 export default function ContinueHere() {
   const [st, setSt] = useState<{ lib: string | null; recent: HistoryItem[]; saved: SavedItem[]; watched: number } | null>(null);
@@ -30,11 +31,11 @@ export default function ContinueHere() {
       {st.lib && <Link className="card" href={`/library/${st.lib}/`}><span className="card-h">Your library</span><span className="small muted">Open the library you chose last: {st.lib.replace(/-/g, " ")}</span></Link>}
       {st.recent.length > 0 && (
         <div className="card"><span className="card-h">Recent searches</span>
-          <ul className="ov-mini">{st.recent.map((h) => <li key={h.q + h.at}><Link href={`/library/${h.lib ? `${h.lib}/` : ""}`}>{h.q}</Link></li>)}</ul></div>
+          <ul className="ov-mini">{st.recent.map((h) => <li key={h.q + h.at}><RunSearch q={h.q} lib={h.lib}>{h.q}</RunSearch></li>)}</ul></div>
       )}
       {(st.saved.length > 0 || st.watched > 0) && (
         <div className="card"><span className="card-h">Saved</span>
-          <ul className="ov-mini">{st.saved.map((x) => <li key={x.id}>{x.type === "paper" ? <Link href={`/paper/${x.ref}/`}>{x.name ?? x.title}</Link> : <span>{x.name ?? x.title}</span>}</li>)}</ul>
+          <ul className="ov-mini">{st.saved.map((x) => <li key={x.id}>{x.type === "paper" ? <Link href={`/paper/${x.ref}/`}>{x.name ?? x.title}</Link> : <RunSearch q={x.title} lib={x.lib}>{x.name ?? x.title}</RunSearch>}</li>)}</ul>
           <p className="small"><Link href="/saved/">{st.watched ? `${st.watched} watched ${st.watched === 1 ? "question" : "questions"} and more` : "Everything saved"}</Link></p></div>
       )}
     </div>
