@@ -92,6 +92,25 @@ function Mark({ m, featured }: { m: TerrainMark; featured: boolean }) {
   return <a href={m.href} aria-label={label} className={`mark ${cls}`} data-mark={m.id} data-status={dis ?? m.status}><title>{label}</title>{glyph}</a>;
 }
 
+/** Two one-point marks (open questions, limitations) of the same paper sit on the same spot, and the one drawn last
+ *  covered the other completely: it could not be clicked. Each one that lands within a mark's width of an earlier one
+ *  moves a little way round it, so every mark keeps a part of its own to click. Display only: the data is unchanged. */
+function spread(marks: TerrainMark[]): TerrainMark[] {
+  const one = (m: TerrainMark) => m.kind === "open" || m.kind === "limit";
+  // the two-ended marks (bridges, disagreements) stay on their papers; their ends are the first spots taken
+  const placed: [number, number][] = marks.filter((m) => !one(m)).flatMap((m) => m.pts.slice(0, 2) as [number, number][]);
+  return marks.map((m) => {
+    if (!one(m)) return m;
+    let [x, y] = m.pts[0];
+    for (let k = 0; k < 12 && placed.some(([px, py]) => Math.hypot(px - x, py - y) < 9); k++) {
+      const ang = (k * 2.4) % (2 * Math.PI), rad = 11 + 3 * Math.floor(k / 6);    // golden-angle steps round the spot
+      x = m.pts[0][0] + rad * Math.cos(ang); y = m.pts[0][1] + rad * Math.sin(ang);
+    }
+    placed.push([x, y]);
+    return x === m.pts[0][0] && y === m.pts[0][1] ? m : { ...m, pts: [[x, y], ...m.pts.slice(1)] as TerrainMark["pts"] };
+  });
+}
+
 /** The map: contours, one dot per paper, region labels, and every mark as a real link.
  *  Server-rendered SVG (no JavaScript needed to read it). `crop` frames the papers (library pages);
  *  the home page uses the whole field, which leans right so the headline sits on open ground. */
@@ -102,7 +121,7 @@ export default function Terrain({ data, featured, animate = false, crop = false,
   thin?: boolean;
 }) {
   const [x0, y0, x1, y1] = crop ? data.bbox : [0, 0, data.W, data.H];
-  const shown = hits ? data.marks.filter((m) => hits.includes(m.id)) : data.marks;
+  const shown = spread(hits ? data.marks.filter((m) => hits.includes(m.id)) : data.marks);
   return (
     <svg className={`terrain terrain-${theme}${animate ? " animate" : ""}`} viewBox={`${x0} ${y0} ${x1 - x0} ${y1 - y0}`}
          preserveAspectRatio="xMidYMid meet" role={marks && shown.length > 0 ? "group" : "img"}
