@@ -3,7 +3,7 @@
 The full fetch (`snowball.json`, ~15-18 MB per library) stays local and
 gitignored. `records.slim.json` is the committed subset: only the fields
 the pipeline reads (ids, title, year, DOI, venue, field, first-author
-names, references, OA locations, abstract index), so a fresh checkout —
+names, references, OA locations and status, abstract index), so a fresh checkout —
 including the weekly growth workflow — can rebuild every library.
 """
 
@@ -30,6 +30,9 @@ def slim(r: dict) -> dict:
     out["primary_topic"] = ({"display_name": pt.get("display_name"),
                              "field": {"display_name": (pt.get("field") or {}).get("display_name")}}
                             if pt else None)
+    oa = r.get("open_access")
+    if isinstance(oa, dict) and "is_oa" in oa:     # free copy exists or not (backend/app/corpus/paper_meta.py)
+        out["open_access"] = {"is_oa": oa.get("is_oa"), "oa_status": oa.get("oa_status"), "oa_url": oa.get("oa_url")}
     out["locations"] = [{"landing_page_url": l.get("landing_page_url"), "pdf_url": l.get("pdf_url"),
                          "source": {"display_name": ((l.get("source") or {}).get("display_name"))}}
                         for l in (r.get("locations") or [])]

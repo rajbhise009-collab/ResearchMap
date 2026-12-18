@@ -57,15 +57,22 @@ def export(outdir: Path = DEFAULT_OUT) -> int:
     for c in cards:
         _write(outdir / "opportunity" / f"{c['slug']}.json", c)
 
+    # Authors and open-access status from OpenAlex (committed store, backend/app/corpus/paper_meta.py);
+    # the excerpt is the opening of the stored abstract. No network here.
+    from backend.app.corpus import paper_meta
+    meta_store = paper_meta.load()
     papers = [{**p, "wid": _wid(p["paper_id"])} for p in data.paper_summaries()]
-    _write(outdir / "papers.json", {"total": len(papers), "items": papers})
     details = []
     for p in papers:
         detail = data.paper_detail(p["paper_id"])
         detail["wid"] = p["wid"]
+        meta = paper_meta.for_paper(p["wid"], "llm-calibration", meta_store)
+        detail.update(meta)
+        p.update(paper_meta.summary(meta), excerpt=paper_meta.excerpt(detail.get("abstract")))
         detail["consumer"] = language.consumer_paper(detail)
         _write(outdir / "paper" / f"{p['wid']}.json", detail)
         details.append(detail)
+    _write(outdir / "papers.json", {"total": len(papers), "items": papers})
 
     _write(outdir / "language.json", language.language_pack())
     _write(outdir / "search-index.json", search_index.build_index(cards, details))
