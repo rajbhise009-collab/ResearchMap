@@ -21,8 +21,8 @@ export default function ExplorePage() {
           none in the world. Pick a cell to see what is behind it.</>}
         actions={<><Link className="btn" href="/matrix/">Evidence matrix</Link><Link className="btn btn-quiet" href="/questions/">All questions</Link></>} />
       <ExploreClient cov={cov} />
-      <section className="sec explore-gaps" aria-labelledby="ex-missing">
-        <h2 id="ex-missing" className="sec-h sec-h-sm">Not mapped yet</h2>
+      <section className="pg-sec explore-gaps" aria-labelledby="ex-missing">
+        <h2 id="ex-missing" className="pg-h">Not mapped yet</h2>
         <div className="card-grid">
           <StateBox kind="unavailable" title="Populations">Who was studied (age, country, setting) is not extracted from the papers yet,
             so there is no population column. It will appear only when the extraction records it.</StateBox>

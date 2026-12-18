@@ -26,13 +26,13 @@ export default function Overview() {
           nothing is a score. <strong>Research preview, not yet validated.</strong></>}
         actions={<><Link className="btn btn-primary" href="/library/">Search a library</Link><Link className="btn" href="/explore/">Explore evidence</Link></>} />
 
-      <section className="sec ov-sec" aria-labelledby="ov-continue">
-        <h2 id="ov-continue" className="sec-h sec-h-sm">Continue where you left off</h2>
+      <section className="pg-sec" aria-labelledby="ov-continue">
+        <h2 id="ov-continue" className="pg-h">Continue where you left off</h2>
         <ContinueHere />
       </section>
 
-      <section className="sec ov-sec" aria-labelledby="ov-libs">
-        <h2 id="ov-libs" className="sec-h sec-h-sm">Libraries</h2>
+      <section className="pg-sec" aria-labelledby="ov-libs">
+        <h2 id="ov-libs" className="pg-h">Libraries</h2>
         <div className="card-grid stagger">
           {tiles.map((t) => {
             const f = facts.find((x) => x.slug === t.slug);
@@ -52,8 +52,8 @@ export default function Overview() {
         </div>
       </section>
 
-      <section className="sec ov-sec" aria-labelledby="ov-recent">
-        <h2 id="ov-recent" className="sec-h sec-h-sm">Recent changes in the records</h2>
+      <section className="pg-sec" aria-labelledby="ov-recent">
+        <h2 id="ov-recent" className="pg-h">Recent changes in the records</h2>
         <p className="small muted">The newest dated events across every library{built ? `; libraries last rebuilt ${longDate(built)}` : ""}. Every record keeps its full history.</p>
         <ol className="ov-events">
           {events.map((e) => (

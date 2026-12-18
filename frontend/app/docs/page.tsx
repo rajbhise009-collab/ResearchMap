@@ -22,7 +22,7 @@ export default function Docs() {
         lede={<>A short guide to every screen, and what each word on them means. For how results are made, read the{" "}
           <Link href="/method/">methodology</Link>; for how often they are right, read <Link href="/accuracy/">accuracy</Link>.</>} />
       <Fold scope=".docs-page" open={0} />
-      <section className="sec" aria-labelledby="d-start"><h2 id="d-start" className="fold-open">Getting started</h2>
+      <section className="pg-sec" aria-labelledby="d-start"><h2 id="d-start" className="fold-open">Getting started</h2>
         <ol className="doc-steps">
           <li><strong>Choose a library.</strong> Each library is one subject. Results come only from its papers; nothing outside it is searched.</li>
           <li><strong>Search it.</strong> Type a question on the <Link href="/library/">library page</Link> or press <kbd>⌘</kbd> <kbd>K</kbd> (<kbd>Ctrl</kbd> <kbd>K</kbd>) anywhere.
@@ -31,7 +31,7 @@ export default function Docs() {
           <li><strong>Save what matters.</strong> Watch a question, save a paper or a search. It stays in this browser; see <Link href="/saved/">Saved</Link>.</li>
         </ol>
       </section>
-      <section className="sec" aria-labelledby="d-screens"><h2 id="d-screens">The screens</h2>
+      <section className="pg-sec" aria-labelledby="d-screens"><h2 id="d-screens">The screens</h2>
         <dl className="doc-dl">
           <div><dt><Link href="/overview/">Overview</Link></dt><dd>Where you left off (from this browser), every library, and the newest dated changes.</dd></div>
           <div><dt><Link href="/library/">Libraries</Link></dt><dd>One library&rsquo;s search, its map of papers and its results.</dd></div>
@@ -42,27 +42,27 @@ export default function Docs() {
           <div><dt><Link href="/briefs/">Proposal check</Link></dt><dd>Describe a research idea; see what in the library is still open, disputed or keeps going wrong near it.</dd></div>
         </dl>
       </section>
-      <section className="sec" aria-labelledby="d-kinds"><h2 id="d-kinds">Kinds of result</h2>
+      <section className="pg-sec" aria-labelledby="d-kinds"><h2 id="d-kinds">Kinds of result</h2>
         <dl className="doc-dl">
           {KIND_ORDER.map((k) => (
             <div key={k}><dt><StatusLabel role={ROLE_OF_KIND[k]}>{KINDS[k].one}</StatusLabel></dt><dd>{KINDS[k].blurb}</dd></div>
           ))}
         </dl>
       </section>
-      <section className="sec" aria-labelledby="d-status"><h2 id="d-status">Statuses</h2>
+      <section className="pg-sec" aria-labelledby="d-status"><h2 id="d-status">Statuses</h2>
         <dl className="doc-dl">
           {Object.entries(STATUS).map(([k, s]) => (
             <div key={k}><dt><span className="status"><Glyph shape={s.shape} /> {s.word}</span></dt><dd>{s.explain}</dd></div>
           ))}
         </dl>
       </section>
-      <section className="sec" aria-labelledby="d-labels"><h2 id="d-labels">Verification labels</h2>
+      <section className="pg-sec" aria-labelledby="d-labels"><h2 id="d-labels">Verification labels</h2>
         <dl className="doc-dl">
           {labels.names.map((n) => <div key={n}><dt><strong>{n}</strong></dt><dd>{labels.definitions[n]}</dd></div>)}
         </dl>
         {labels.pending_note && <p className="small muted">{labels.pending_note}</p>}
       </section>
-      <section className="sec" aria-labelledby="d-info"><h2 id="d-info">What a paper page says about each field</h2>
+      <section className="pg-sec" aria-labelledby="d-info"><h2 id="d-info">What a paper page says about each field</h2>
         <dl className="doc-dl">
           <div><dt><InfoState state="reported" /></dt><dd>Something was extracted for this field.</dd></div>
           <div><dt><InfoState state="missing">Not reported</InfoState></dt><dd>Nothing was extracted. It does not mean the paper never mentions it.</dd></div>
@@ -70,18 +70,18 @@ export default function Docs() {
           <div><dt><InfoState state="unverified" /></dt><dd>Extracted by a language model; nobody has checked it against the paper by hand.</dd></div>
         </dl>
       </section>
-      <section className="sec" aria-labelledby="d-keys"><h2 id="d-keys">Keyboard</h2>
+      <section className="pg-sec" aria-labelledby="d-keys"><h2 id="d-keys">Keyboard</h2>
         <dl className="doc-dl">
           <div><dt><kbd>⌘</kbd> <kbd>K</kbd> or <kbd>Ctrl</kbd> <kbd>K</kbd></dt><dd>Search, or jump to any page, library or record (type a record id such as Q followed by seven characters).</dd></div>
           <div><dt><kbd>↑</kbd> <kbd>↓</kbd> <kbd>Enter</kbd></dt><dd>Move through results and open one.</dd></div>
           <div><dt><kbd>Esc</kbd></dt><dd>Close the search, a menu, or the details panel on a phone.</dd></div>
         </dl>
       </section>
-      <section className="sec" aria-labelledby="d-export"><h2 id="d-export">Saving and exporting</h2>
+      <section className="pg-sec" aria-labelledby="d-export"><h2 id="d-export">Saving and exporting</h2>
         <p>Saved questions, papers and searches stay in this browser. The <Link href="/saved/">Saved</Link> page renames, deletes and exports them as JSON or CSV.
           Paper pages export citations (BibTeX, RIS). Every file is made in your browser; nothing is uploaded. See <Link href="/privacy/">Privacy</Link>.</p>
       </section>
-      <section className="sec" aria-labelledby="d-limits"><h2 id="d-limits" className="fold-open">Limits to keep in mind</h2>
+      <section className="pg-sec" aria-labelledby="d-limits"><h2 id="d-limits" className="fold-open">Limits to keep in mind</h2>
         <ul>
           <li>Results come only from the papers in a library; an absence means none in that library, not none anywhere.</li>
           <li>Language models extract the claims; they can misread a paper. Ordinary code decides what is open, disputed or recurring.</li>

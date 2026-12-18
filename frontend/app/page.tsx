@@ -36,6 +36,12 @@ function readHighlights(): Highlight[] {
   return fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")).items as Highlight[]) : [];
 }
 
+// A history line for a small card: no internal file names, the first sentence only (the record has the whole line).
+const histLine = (d: string) => {
+  const s = plain(d).replace(/\s*\([^)]*\.(?:jsonl?|py)\)/g, "").replace(/\bpaper\(s\)/g, "papers");
+  const first = s.split(/(?<=[.!?])\s+/)[0];
+  return first.length > 140 ? first.slice(0, 137).replace(/\s+\S*$/, "") + "…" : first;
+};
 const dateShort = (iso: string | null) => (iso ? longDate(iso).replace(/^(\d+) (\w{3})\w* (\d{4})$/, "$1 $2 $3") : "");
 
 export default function Landing() {
@@ -170,7 +176,7 @@ export default function Landing() {
               <h3 className="card-h">Every question keeps a dated history</h3>
               <ol className="mini-hist">
                 {livingRec.history.filter((e) => e.date).slice(-4).map((e, i) => (
-                  <li key={i}><time className="mono" dateTime={e.date ?? undefined}>{dateShort(e.date)}</time> <span>{plain(e.detail)}</span></li>
+                  <li key={i}><time className="mono" dateTime={e.date ?? undefined}>{dateShort(e.date)}</time> <span>{histLine(e.detail)}</span></li>
                 ))}
               </ol>
               <p className="small muted">Record <span className="mono">{livingRec.qid}</span>: {plain(livingRec.title).slice(0, 90)}{plain(livingRec.title).length > 90 ? "…" : ""}{" "}
