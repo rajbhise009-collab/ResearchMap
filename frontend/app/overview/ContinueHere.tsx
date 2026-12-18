@@ -6,8 +6,8 @@ import { useEffect, useState } from "react";
 import { readSaved, readHistory, SAVED_EVENT, type SavedItem, type HistoryItem } from "../../lib/saved";
 import { readWatched, WATCH_EVENT } from "../../lib/watch";
 import { LIBRARY_KEY } from "../../lib/storage";
-import { StateBox } from "../components/ui-kit";
 import RunSearch from "../components/RunSearch";
+import { icon, P } from "../components/navItems";
 
 export default function ContinueHere() {
   const [st, setSt] = useState<{ lib: string | null; recent: HistoryItem[]; saved: SavedItem[]; watched: number } | null>(null);
@@ -23,8 +23,14 @@ export default function ContinueHere() {
   if (!st) return <div className="card-grid" aria-busy="true"><div className="card skel-block" style={{ minHeight: 120 }} /></div>;
   const empty = !st.lib && !st.recent.length && !st.saved.length && !st.watched;
   if (empty) {
-    return <StateBox title="Nothing to pick up yet">Search a library or save a question, and it shows here next time. It is kept
-      in this browser only. <Link href="/library/">Start with a library</Link>.</StateBox>;
+    return (
+      <div className="ov-empty">
+        <span className="cap-ic">{icon(P.saved, 20)}</span>
+        <div><strong>Nothing to pick up yet</strong>
+          <p>Searches you save, papers and questions you keep appear here next time. Kept in this browser only.</p></div>
+        <Link className="btn" href="/library/">Start with a library</Link>
+      </div>
+    );
   }
   return (
     <div className="card-grid">

@@ -145,7 +145,7 @@ export default function Landing() {
               <p>Every record lists the claims, the papers and the sentences they came from, its limits, and a dated history.</p></div></li>
           </ol>
           <div className="lp-try" id="try">
-            <p className="lp-try-k">Try step 1 now</p>
+            <p className="lp-try-k">Step 1, right here</p>
             <Ask lang={lang} gaps={[]} papers={[]} hero />
             <LibraryCard facts={facts} />
           </div>
