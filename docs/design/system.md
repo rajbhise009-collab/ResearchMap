@@ -78,6 +78,13 @@ Live baseline: `~/ResearchMap-private/signoff/lighthouse-live-baseline.json` (pr
   library change (480 ms), a matrix cell growing into its detail (480 ms), the odometer roll (about 640 ms) and the
   section-heading mask reveal (640 ms). The owner may veto this; the values live in `motion.css` and the components
   named in the table below.
+- **2026-12-18, at the owner's request:** position changes ease in and out. The pill and tab glide is 440 ms
+  `cubic-bezier(0.65, 0, 0.35, 1)` with a slight stretch at mid-travel (no longer a spring; the spring stays only on
+  the press). Menus and popovers open in 250 ms from 0.95 scale and close faster, in 150 ms. Long lists show 20 rows,
+  then "Show all"; the extra rows rise in, staggered.
+- Progressive disclosure keeps every word in the static HTML: native `<details>` on the home page, `Fold.tsx` on
+  Accuracy and Method (open without JavaScript, opened by a link to a section or by find-in-page), `Capped.tsx` for
+  long lists.
 - Every reaction uses the theme's tokens (`--accent`, `--accent-soft`, `--ctl-on`, `--ink-strong`), so light and dark
   match. A press no longer greys a control out; it squashes and washes in the accent.
 - Navigation: nothing dims. The top progress bar appears only if a page takes longer than 150 ms, and a skeleton only
