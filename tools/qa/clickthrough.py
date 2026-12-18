@@ -29,15 +29,22 @@ SKIP_BTN = ("copy", "print", "download", "export")  # clicked, but a failure of 
 
 
 def fresh(pg, url: str) -> None:
-    """Load url. Firefox aborts a load that an earlier click's late navigation interrupts (NS_BINDING_ABORTED;
-    Chromium reports it as an interrupted navigation): wait, then load again once. A second failure is raised."""
-    try:
-        pg.goto(url)
-    except Exception as ex:  # noqa: BLE001
-        if "NS_BINDING_ABORTED" not in str(ex) and "interrupted by another navigation" not in str(ex):
-            raise
-        pg.wait_for_timeout(500)
-        pg.goto(url)
+    """Load url. Firefox can refuse the next load after a click that started a late navigation or a download
+    (NS_BINDING_ABORTED, NS_ERROR_FAILURE; Chromium: "interrupted by another navigation"): reset to a blank page and
+    load again, up to twice more. A load that still fails is raised (the caller records it as a failure)."""
+    for attempt in range(3):
+        try:
+            pg.goto(url)
+            return
+        except Exception as ex:  # noqa: BLE001
+            if attempt == 2 or not any(s in str(ex) for s in ("NS_BINDING_ABORTED", "NS_ERROR_FAILURE",
+                                                               "interrupted by another navigation")):
+                raise
+            pg.wait_for_timeout(700)
+            try:
+                pg.goto("about:blank")
+            except Exception:  # noqa: BLE001
+                pass
 
 
 def main() -> int:
@@ -102,7 +109,11 @@ def main() -> int:
                         continue
                     n_link += 1
                     errs.clear()
-                    fresh(pg, base + path)
+                    try:
+                        fresh(pg, base + path)
+                    except Exception as ex:  # noqa: BLE001  the page itself would not load again: a failure, not a crash
+                        fails.append({"page": name, "kind": "reload before a link", "what": h, "error": str(ex)[:160]})
+                        continue
                     pg.wait_for_timeout(300)
                     try:
                         el = pg.query_selector(f'a[href="{h}"]')
