@@ -99,7 +99,7 @@ def main() -> int:
                             pg.keyboard.press("Escape")
                     except Exception as ex:  # noqa: BLE001
                         if not any(s in label.lower() for s in SKIP_BTN):
-                            errs.append(f"click failed: {str(ex)[:100]}")
+                            errs.append(f"click failed: {str(ex)[:600]}")
                     if errs:
                         fails.append({"page": name, "kind": "button", "what": label, "errors": errs[:2]})
                 for h in hrefs:
@@ -132,7 +132,7 @@ def main() -> int:
         srv.terminate()
     Path(a.out).write_text(json.dumps({"buttons": n_btn, "links": n_link, "failures": fails}, indent=1))
     print(f"{n_btn} buttons and {n_link} links used once, {len(fails)} failures -> {a.out}")
-    for f in fails[:12]:
+    for f in fails:
         print(f)
     return 1 if fails else 0
 

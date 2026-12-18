@@ -138,3 +138,12 @@ jobs:
 
       - name: Firefox click-through
         run: python tools/qa/clickthrough.py --port 8805 --engine firefox --out "$RUNNER_TEMP/clickthrough-firefox.json"
+
+      - name: Keep the Firefox click-through report
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02  # v4.6.2
+        with:
+          name: clickthrough-firefox
+          path: ${{ runner.temp }}/clickthrough-firefox.json
+          if-no-files-found: ignore
+          retention-days: 7
