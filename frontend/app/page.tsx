@@ -16,6 +16,8 @@ import WatchLazy from "./components/WatchLazy";
 import { Glyph } from "./components/Glyph";
 import { StatusLabel } from "./components/ui-kit";
 import { histLine } from "../lib/histLine";
+import AppDoor from "./components/AppDoor";
+import MiniRail from "./components/MiniRail";
 import { pageMeta } from "../lib/meta";
 import { site, SITE_URL } from "../lib/site";
 import JsonLd from "./components/JsonLd";
@@ -89,7 +91,9 @@ export default function Landing() {
         </div>
         {spec ? (
           <aside className="home-preview" aria-label="A real question record">
-            <p className="preview-label small muted">A real question record</p>
+            <p className="preview-label small muted">A real question record, where it lives in the application</p>
+            <div className="app-window">
+            <MiniRail />
             <article className="specimen sp-dis">
               <p className="sp-status"><span className="status"><Glyph shape="diamond" /> Disagreement: real</span>
                 <span className="muted"> audited by AI against the abstracts during the build</span></p>
@@ -114,6 +118,7 @@ export default function Landing() {
                 <Link className="btn btn-dark" href={`/q/${spec.qid}/`}>Open the record</Link>
               </div>
             </article>
+            </div>
           </aside>
         ) : feat ? (
           <aside className="home-preview" aria-label="A real question record">
@@ -128,6 +133,12 @@ export default function Landing() {
           </aside>
         ) : null}
       </section>
+
+      {/* ---- 1a. the way in: the application's sections, drawn as the sidebar draws them ---- */}
+      <AppDoor counts={{
+        "/library/": `${libs.length}`, "/questions/": `${getRecords().filter((r) => r.status === "listed").length}`,
+        "/papers/": papers.toLocaleString("en"),
+      }} />
 
       {/* ---- 1c. the product in three concepts, each drawn from real data in this build (not pictures) ---- */}
       <section className="sec concepts" id="product" aria-labelledby="concepts-h">

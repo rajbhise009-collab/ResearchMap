@@ -15,9 +15,18 @@ export default function ClientNav() {
   // The first load stays plain. Only this effect changes the flag on arrival (Nav.tsx used to as well, and the two
   // raced, so the entry sometimes never ran).
   const firstPath = useRef(true);
+  const lastPath = useRef<string | null>(null);
   useEffect(() => {
-    if (firstPath.current) { firstPath.current = false; delete document.documentElement.dataset.nav; return; }
-    document.documentElement.dataset.nav = "";
+    const root = document.documentElement;
+    const from = lastPath.current; lastPath.current = pathname;
+    if (firstPath.current) { firstPath.current = false; delete root.dataset.nav; return; }
+    root.dataset.nav = "";
+    // From the landing page into the application: the sidebar slides in and its sections arrive one after another, so the
+    // reader sees where they now are (system.css, "entering the application"). Cleared once it has played.
+    if (from === "/" && pathname !== "/") {
+      root.dataset.enter = "app";
+      window.setTimeout(() => { if (root.dataset.enter === "app") delete root.dataset.enter; }, 900);
+    }
   }, [pathname]);
 
   useEffect(() => {
