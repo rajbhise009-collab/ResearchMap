@@ -49,9 +49,9 @@ section.block { margin: var(--s-7) 0; max-width: var(--measure); scroll-margin-t
 section.block.wide { max-width: var(--wide); }
 section.block > h2 {
   font-family: var(--font-sans);
-  font-size: var(--step--2);
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
+  font-size: 0.8125rem;
+  letter-spacing: 0.005em;
+  text-transform: none;
   color: var(--muted);
   font-weight: 500;
   margin-bottom: var(--s-4);
@@ -74,9 +74,9 @@ section.block p { color: var(--ink-soft); }
   padding-left: var(--s-4);
 }
 .detail-sidebar .kicker {
-  font-size: var(--step--2);
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
+  font-size: 0.8125rem;
+  letter-spacing: 0.005em;
+  text-transform: none;
   color: var(--muted);
   margin-bottom: var(--s-3);
   font-weight: 500;

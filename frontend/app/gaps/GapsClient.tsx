@@ -47,27 +47,27 @@ export default function GapsClient({ gaps, lang, aside, after }: {
       {aside}
       <div className="filters">
         <label>
-          kind
+          Kind
           <Select value={kind} onChange={(e) => setKind(e.target.value)}>
-            <option value="all">everything</option>
+            <option value="all">Everything</option>
             {kinds.map((k) => (
               <option key={k.id} value={k.id}>{k.name}</option>
             ))}
           </Select>
         </label>
         <label>
-          how sure
+          How sure
           <Select value={strength} onChange={(e) => setStrength(e.target.value)}>
-            <option value="all">any</option>
+            <option value="all">Any</option>
             {strengths.map((s) => (
               <option key={s} value={s}>{s}</option>
             ))}
           </Select>
         </label>
         <label>
-          checked how far
+          Checked how far
           <Select value={label} onChange={(e) => setLabelParam(e.target.value === "all" ? null : e.target.value)}>
-            <option value="all">any label</option>
+            <option value="all">Any label</option>
             {lx.names.map((n) => <option key={n} value={labelKey(n)}>{n}</option>)}
           </Select>
         </label>
