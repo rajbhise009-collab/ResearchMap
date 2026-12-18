@@ -85,7 +85,7 @@ export default function Docs() {
         <ul>
           <li>Results come only from the papers in a library; an absence means none in that library, not none anywhere.</li>
           <li>Language models extract the claims; they can misread a paper. Ordinary code decides what is open, disputed or recurring.</li>
-          <li>Nothing here is independently validated yet. It is a starting point for reading, not a verdict.</li>
+          <li>It is not yet validated by anyone outside the project. It is a starting point for reading, not a verdict.</li>
         </ul>
       </section>
     </div>
