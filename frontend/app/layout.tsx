@@ -60,7 +60,7 @@ export const viewport: Viewport = {
 };
 
 const TRUST_LINKS: Array<[string, string]> = [
-  ["/overview/", "Product"], ["/docs/", "Documentation"], ["/method/", "Methodology"], ["/accuracy/", "Accuracy"],
+  ["/overview/", "Product"], ["/documentation/", "Documentation"], ["/method/", "Methodology"], ["/accuracy/", "Accuracy"],
   ["/about/", "About"], ["/gaps/", "What we found"],
   ["/papers/", "Papers"], ["/privacy/", "Privacy"],
   ["/terms/", "Terms"], ["/contact/", "Contact · report a problem"],

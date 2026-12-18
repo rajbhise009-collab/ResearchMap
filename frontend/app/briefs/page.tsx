@@ -30,7 +30,7 @@ export default function BriefsPage() {
         <ol className="brief-gets">
           <li><strong>What is still open.</strong> Questions papers raised that no later paper in the library took up.</li>
           <li><strong>Where studies disagree.</strong> Findings that appear to conflict, with the claim from each paper.</li>
-          <li><strong>What keeps going wrong.</strong> Limits several teams ran into, so you can plan around them.</li>
+          <li><strong>What keeps going wrong.</strong> Limits several teams ran into, so you can work around them.</li>
           <li><strong>Who says what, and what to read.</strong> An evidence matrix of papers against findings, and the
             papers behind every point.</li>
         </ol>

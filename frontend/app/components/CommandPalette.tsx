@@ -295,7 +295,7 @@ function CommandPalette({ lang, gaps, papers }: {
     const pages: Item[] = [
       ["/overview/", "Overview"], ["/library/", "Libraries"], ["/explore/", "Explore evidence"], ["/matrix/", "Evidence matrix"],
       ["/questions/", "Questions"], ["/papers/", "Papers"], ["/saved/", "Saved"], ["/method/", "Methodology"],
-      ["/accuracy/", "Accuracy"], ["/docs/", "Documentation"], ["/briefs/", "Proposal check"], ["/about/", "About"],
+      ["/accuracy/", "Accuracy"], ["/documentation/", "Documentation"], ["/briefs/", "Proposal check"], ["/about/", "About"],
     ].map(([href, title]) => ({ href, title, kind: "Go to" }));
     const libs: Item[] = lang.libraries_note.items.map((l) => ({ href: `/library/${l.slug}/`, title: `${l.name} library`, kind: "Go to" }));
     const t = q.trim().toLowerCase();

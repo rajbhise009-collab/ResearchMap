@@ -77,7 +77,7 @@ which pull request builds it; this file is updated as each one merges.
 | 51 | Evidence matrix: virtualise large tables (screen 6) | not needed | The largest matrix is 16 findings by 13 papers; nothing to virtualise | |
 | 52 | Search rows: authors, excerpt; local search history; saved searches (screen 4) | partly | Recent searches (clearable) and Save this search: built. Authors and excerpts: see item 12 | 4 |
 | 53 | Saved: questions, papers, searches; rename, delete, sort, filter, export JSON / CSV (screen 9) | built | Tabs for the three kinds; questions keep their Watch store | 4 |
-| 54 | Documentation (footer, public nav) | built | `/docs/`: screens, kinds, statuses, labels, field states, keyboard, export, limits | 4 |
+| 54 | Documentation (footer, public nav) | built | `/documentation/`: screens, kinds, statuses, labels, field states, keyboard, export, limits | 4 |
 | 55 | Export the visible matrix, list or citations as CSV / JSON | built | Matrix, papers list, questions list, Saved; citations were already on records and papers | 4 |
 | 56 | Global ⌘K: jump to any page, library or record | built | Searched in the browser; nothing is sent | 4 |
 | 57 | Filter state in the address and across navigation, never the search text | built | Questions (library, kind, status), explorer (view, library), papers (text read, sort), matrix (label) | 4 |

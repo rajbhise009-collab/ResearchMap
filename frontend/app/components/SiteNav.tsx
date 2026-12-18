@@ -27,7 +27,7 @@ export default function SiteNav() {
         <a href="#product">Product</a>
         <a href="#capabilities">Capabilities</a>
         <Link prefetch={false} href="/method/">Methodology</Link>
-        <Link prefetch={false} href="/docs/">Documentation</Link>
+        <Link prefetch={false} href="/documentation/">Documentation</Link>
       </nav>
       <span className="site-cta" data-lit={lit || undefined}>
         <CtaButton href="/overview/" size="sm" track="cta-explore-nav">Explore ResearchMap</CtaButton>

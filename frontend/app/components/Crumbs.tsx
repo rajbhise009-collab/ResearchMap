@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 
 const SECTIONS: Record<string, [string, string]> = {
   library: ["Libraries", "/library/"], gaps: ["Libraries", "/library/"], matrix: ["Explore evidence", "/explore/"],
-  explore: ["Explore evidence", "/explore/"], overview: ["Overview", "/overview/"], docs: ["Documentation", "/docs/"],
+  explore: ["Explore evidence", "/explore/"], overview: ["Overview", "/overview/"], docs: ["Documentation", "/documentation/"],
   questions: ["Questions", "/questions/"], gap: ["Questions", "/questions/"],
   papers: ["Papers", "/papers/"], paper: ["Papers", "/papers/"],
   briefs: ["Proposal check", "/briefs/"], accuracy: ["Accuracy", "/accuracy/"], findings: ["Accuracy", "/accuracy/"],
