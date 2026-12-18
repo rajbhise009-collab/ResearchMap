@@ -378,7 +378,19 @@ def stale_test(b, p, prof, base, log):
             except PWError:
                 pass
         for href in ("/questions/", "/accuracy/", "/briefs/", "/method/"):
-            loc = page.locator('a[href="%s"]' % href).first
+            # the site navigation first (the sidebar; on a phone the menu), opening a closed More or the phone menu;
+            # a content link only when the navigation has none (a link behind an open phone menu is covered)
+            nav = 'nav#site-nav a[href="%s"]:visible' % href
+            if not page.locator(nav).count():
+                try:
+                    page.evaluate("""h => { const a = document.querySelector(`nav#site-nav a[href="${h}"]`);
+                        const d = a && a.closest('details:not([open])'); if (d) d.open = true; }""", href)
+                    if prof == "phone" and not page.locator(nav).count() and page.locator(".menu-btn:visible").count():
+                        page.locator(".menu-btn").first.click(timeout=3000)
+                    page.wait_for_timeout(400)
+                except PWError:
+                    pass
+            loc = page.locator(nav).first if page.locator(nav).count() else page.locator('a[href="%s"]:visible' % href).first
             if not loc.count():
                 result.append({"variant": variant, "to": href, "outcome": "no link on the page"})
                 continue
@@ -398,7 +410,7 @@ def stale_test(b, p, prof, base, log):
                 result.append({"variant": variant, "to": href, "outcome": "reached" if ok else "STUCK at %s" % urlparse(page.url).path,
                                "ms": round((time.perf_counter() - t0) * 1000), "errors": errors[-2:]})
             except PWError as e:
-                result.append({"variant": variant, "to": href, "outcome": "click failed: %s" % str(e)[:60]})
+                result.append({"variant": variant, "to": href, "outcome": "click failed: %s" % str(e)[:400]})
             if urlparse(page.url).path != "/":
                 page.unroute("**/*")
                 page.goto(base + "/", wait_until="networkidle", timeout=60000)
