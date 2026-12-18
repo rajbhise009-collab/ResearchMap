@@ -570,7 +570,7 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
                     <p className="section-eyebrow sr-only" role="heading" aria-level={2}>Gaps we found</p>
                     <SearchResults gaps={gapHits} libSlug={activeLib?.slug ?? null}
                                    libName={activeLib?.name || "this library"}
-                                   query={committed} readMore={lang.ui.read_more} />
+                                   query={corrected ? corrected.to : committed} readMore={lang.ui.read_more} />
                   </section>
                 ) : (
                   /* ZERO-GAP HONESTY: the library has papers matching
