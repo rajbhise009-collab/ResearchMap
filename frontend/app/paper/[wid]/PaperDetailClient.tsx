@@ -112,7 +112,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
             <div><dt>Text read</dt><dd>{p.abstract_only ? "Abstract only" : "Full text"}</dd></div>
             <div><dt>Free copy</dt><dd>
               {p.is_oa === true
-                ? (p.oa_url
+                ? (p.oa_url && /^https?:\/\//i.test(p.oa_url)
                     ? <a href={p.oa_url} target="_blank" rel="noopener noreferrer" title={OA_NOTE}>Free to read</a>
                     : <span title={OA_NOTE}>Free to read</span>)
                 : p.is_oa === false ? <span>None known</span> : <span className="muted">not recorded</span>}

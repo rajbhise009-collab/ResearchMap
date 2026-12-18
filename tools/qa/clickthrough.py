@@ -1,6 +1,6 @@
 """Click-through: every button and link on each page template is used once.
 
-  .venv/bin/python tools/qa/clickthrough.py [--port 8814] [--out FILE] [--width 1440]
+  .venv/bin/python tools/qa/clickthrough.py [--port 8814] [--out FILE] [--width 1440] [--engine chromium|firefox|webkit]
 
 For each template from design_audit.pages():
   * every visible, enabled <button> is clicked once on a fresh load; the run fails on a page error or a console
@@ -33,6 +33,7 @@ def main() -> int:
     ap.add_argument("--port", default="8814")
     ap.add_argument("--out", default=str(Path.home() / "ResearchMap-private" / "signoff" / "clickthrough.json"))
     ap.add_argument("--width", type=int, default=1440)
+    ap.add_argument("--engine", default="chromium", choices=("chromium", "firefox", "webkit"))
     a = ap.parse_args()
     base = f"http://127.0.0.1:{a.port}"
     srv = subprocess.Popen([sys.executable, str(ROOT / "tools/qa/serve.py"), a.port], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
@@ -42,7 +43,7 @@ def main() -> int:
     seen_chrome: set[str] = set()   # header/footer/breadcrumb links are the same on every page: used once, on the first page
     try:
         with sync_playwright() as p:
-            b = p.chromium.launch()
+            b = getattr(p, a.engine).launch()
             ctx = b.new_context(viewport={"width": a.width, "height": 900}, accept_downloads=True)
             ctx.add_init_script("window.open = () => null;")
             for name, path in DA.pages():

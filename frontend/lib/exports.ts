@@ -206,8 +206,9 @@ export function papersToMarkdown(papers: PaperLike[], heading?: string, url?: st
 
 export function csvCell(v: unknown): string {
   if (v == null || v === "undefined" || v === "null") return '""';
-  const s = String(v).replace(/"/g, '""');
-  return `"${s}"`;
+  let s = String(v);
+  if (/^[=+\-@\t\r]/.test(s)) s = "'" + s;     // a spreadsheet shows it as text, never runs it
+  return `"${s.replace(/"/g, '""')}"`;
 }
 
 export function toCsv(headers: string[], rows: Array<Array<unknown>>): string {
