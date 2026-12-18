@@ -21,11 +21,22 @@ export default function QuestionsClient({ items, libs, statuses }: {
   const [status, setStatus] = useState("");
   const [q, setQ] = useState("");
   const libName = useMemo(() => new Map(libs.map((l) => [l.slug, l.name])), [libs]);
-  // ?lib=<slug> (from a library page) preselects that library
+  // The filters live in the address (?lib, ?kind, ?status), so they survive Back, a reload and a shared link.
+  // The search text never goes into the address: what a reader types stays on their device.
+  const [ready, setReady] = useState(false);
   useEffect(() => {
-    const l = new URLSearchParams(window.location.search).get("lib");
-    if (l && libs.some((x) => x.slug === l)) setLib(l);
-  }, [libs]);
+    const sp = new URLSearchParams(window.location.search);
+    const l = sp.get("lib"); if (l && libs.some((x) => x.slug === l)) setLib(l);
+    const k = sp.get("kind"); if (k && ["open question", "disagreement", "limitation"].includes(k)) setKind(k);
+    const st = sp.get("status"); if (st && st in statuses) setStatus(st);
+    setReady(true);
+  }, [libs, statuses]);
+  useEffect(() => {
+    if (!ready) return;
+    const u = new URL(window.location.href);
+    for (const [key, v] of [["lib", lib], ["kind", kind], ["status", status]] as const) { if (v) u.searchParams.set(key, v); else u.searchParams.delete(key); }
+    if (u.href !== window.location.href) history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+  }, [ready, lib, kind, status]);
   const shown = items.filter((i) => (!lib || i.library === lib) && (!kind || i.kind === kind)
     && (!status || i.statusKey === status) && (!q || i.title.toLowerCase().includes(q.toLowerCase())));
   const counts = shown.reduce<Record<string, number>>((m, i) => ({ ...m, [i.statusKey]: (m[i.statusKey] || 0) + 1 }), {});

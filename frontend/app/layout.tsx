@@ -11,7 +11,8 @@ import { site, SITE_URL, IS_PRODUCTION, NON_AFFILIATION } from "../lib/site";
 import { ogImageFor } from "../lib/meta";
 import { getLanguage } from "../lib/data";
 import { DevModeProvider, DevBanner } from "./components/DevMode";
-import Nav from "./components/Nav";
+import AppFrame from "./components/AppFrame";
+import SiteNav from "./components/SiteNav";
 import PaletteLoader from "./components/PaletteLoader";
 import { PaletteHint } from "./components/PaletteHint";
 import OptionalAnalytics from "./components/OptionalAnalytics";
@@ -127,20 +128,22 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <a className="wordmark" href="/">{site.siteName}</a>
                 <a className="preview-badge" href="/accuracy/" title="Not yet validated: see what has and has not been measured">
                   Research preview</a>
-                <Nav />
                 <span className="grow" />
+                <SiteNav />
                 <PaletteHint />
                 <ThemeSwitch />
                 <MenuButton />
               </div>
             </header>
 
-            <Crumbs />
-            <main id="main">
-              <DevBanner note={lang.dev.on_note} />
-              {children}
-            </main>
-            <NextSteps />
+            <AppFrame>
+              <Crumbs />
+              <main id="main">
+                <DevBanner note={lang.dev.on_note} />
+                {children}
+              </main>
+              <NextSteps />
+            </AppFrame>
 
             <footer className="foot" role="contentinfo">
               <div className="foot-wrap">
