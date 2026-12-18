@@ -377,7 +377,10 @@ table.cov tbody th a { color: var(--ink-strong); text-decoration: none; display:
 /* ======================= Uniform edges (measured 2026-12-18) ======================= */
 /* The masthead is the same on every page: full width, the name at the same spot, so nothing jumps between the landing
    page and the application. */
-@media (min-width: 901px) { .masthead-in { max-width: none; padding-left: var(--s-5); padding-right: var(--s-5); } }
+/* the name, the sidebar's icons and the landing page's content all start on the page gutter */
+@media (min-width: 901px) { .masthead-in { max-width: none; padding-left: var(--gutter); padding-right: var(--s-5); }
+ }
+@media (min-width: 1181px) { .side-nav { padding-left: calc(var(--gutter) - 12px); } }
 /* pages that carried their own side padding inside main doubled the gutter (library, record): one gutter only */
 main#main .lib-wide, main#main .rec { padding-left: 0; padding-right: 0; }
 /* the footer sits in the workspace column, under the content, not under the sidebar */
@@ -465,5 +468,9 @@ html[data-enter="app"] .side-nav .side-link.on .side-ic { animation: door-pulse 
 .mini-link.on .side-ic { color: var(--accent); }
 @media (hover: hover) { .mini-link:not(.on):hover { background: var(--m-react); color: var(--ink-strong); } }
 .mini-link:focus-visible { box-shadow: var(--focus); outline: none; }
-@media (max-width: 620px) { .app-window { grid-template-columns: 1fr; } .mini-rail { flex-direction: row; overflow-x: auto; border-right: 0; border-bottom: 1px solid var(--rule); }
-  .mini-link { flex: 1 0 64px; } }
+/* below 1181 px the column is too narrow to share: the rail sits along the top of the window, as tabs */
+@media (max-width: 1180px) { .app-window { grid-template-columns: 1fr; } .mini-rail { flex-direction: row; overflow-x: auto; border-right: 0; border-bottom: 1px solid var(--rule); padding: 6px; }
+  .mini-link { flex: 1 0 64px; } .mini-link.on { box-shadow: inset 0 -3px 0 var(--accent); } }
+
+/* the landing page has one left edge: its sections and the way in line up with the hero (the page is already the container) */
+.home > .sec, .home > .app-door { max-width: none; padding-left: 0; padding-right: 0; }
