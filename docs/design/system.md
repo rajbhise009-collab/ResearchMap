@@ -64,7 +64,8 @@ Scale: `--step--2` … `--step-6`, ratio 1.2. At most one font file is preloaded
   the principles below describe, and a toast rises above it.
 - **Phone**: tables that do not fit become stacked blocks (Explore's coverage as one card per library with its counts
   in a grid, About's libraries as one block each); the accuracy chart puts its labels above the lines instead of
-  scrolling sideways; filters sit two to a row with their labels above; record breadcrumbs stay on one line, the
+  scrolling sideways; the home map fits the screen (its column had been widened to about 1,800 px by the library
+  pills' scroll row); filters sit two to a row with their labels above; record breadcrumbs stay on one line, the
   library name shortening first.
 
 ## Performance and accessibility gate (restated 2026-12-16)

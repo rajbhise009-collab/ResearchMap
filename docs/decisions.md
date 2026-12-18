@@ -9,7 +9,9 @@ pills move to the accent (one interactive colour); the "Where next" arrows go (t
 findings all carry the same unreviewed label says it once above the list; a result's question-record line sits beside
 Share under the title instead of above the back link. **Sticky parts now stick**: since 2026-08-01, `overflow-x:
 hidden` on `html` and `body` had silently stopped the masthead, side nav, side column and record rail from staying in
-view; `overflow-x: clip` keeps the no-sideways-scroll guarantee without that. Map label overlaps on the library map
+view; `overflow-x: clip` keeps the no-sideways-scroll guarantee without that. **The home map works on a phone**: its one-column
+grid was widened to about 1,800 px by the library pills' scroll row, so a phone showed 3 of its 66 marks at a huge
+zoom; the column can no longer grow past the screen. Map label overlaps on the library map
 come from the terrain build's label positions and are left for a build change.
 
 ## 2026-12-18 — the plan's shell, landing and remaining screens

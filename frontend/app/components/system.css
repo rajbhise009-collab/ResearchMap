@@ -800,12 +800,8 @@ form.filters { display: grid; grid-template-columns: minmax(12rem, 1.4fr) repeat
 .btn, .cite-btn { font-weight: 500; }
 
 /* ---- links in the page: a light underline that darkens on hover, so long titles do not read as heavy rules ---- */
-main#main a { text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: color-mix(in oklab, currentColor 40%, transparent); }
-@media (hover: hover) { main#main a:hover { text-decoration-color: currentColor; } }
-/* ---- title lists: a hairline underline, not a heavy rule under every long title ---- */
-:is(.record-list .rl-title, .ov-changes a, .lp-try a, .brief-results a, .rec-papers a, .evidence-list a, .papers-list a) {
-  text-decoration-color: color-mix(in oklab, currentColor 30%, transparent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
-@media (hover: hover) { :is(.record-list .rl-title, .ov-changes a, .brief-results a):hover { text-decoration-color: currentColor; } }
+:where(main#main) a { text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: color-mix(in oklab, currentColor 40%, transparent); }
+@media (hover: hover) { :where(main#main) a:hover { text-decoration-color: currentColor; } }
 
 /* ---- folds (Method, Documentation, Accuracy): the subtitle sits under the title; one heading size ---- */
 .fold-h { font-size: 1.375rem; }
@@ -844,8 +840,9 @@ main h2.small, main h3.small { margin: var(--s-6) 0 var(--s-3); font: 600 0.9375
 .brief-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin: 8px 0 0; color: var(--muted); }
 .brief-meta .brief-share { margin-left: auto; }
 
-/* ---- records: the side-panel toggle sits at the end of the action row on a desktop ---- */
-@media (min-width: 901px) {
+/* ---- records: the side-panel toggle sits at the end of the action row where the row has room for both (measured:
+   the four actions need about 500 px, the toggle 150; the column is 688 px at 1400 and 568 at 1280) ---- */
+@media (min-width: 1400px) {
   .rec-main > .rec-actions { padding-right: 180px; }
   .rec-main > .rail-toggle-row { display: flex; justify-content: flex-end; margin: -64px 0 20px; height: 44px; align-items: center; position: relative; }
 }
@@ -929,3 +926,7 @@ html, body { overflow-x: clip; }
 }
 /* on a phone the record's action bar is two rows when it sticks to the bottom; a toast rises above it */
 @media (max-width: 620px) and (min-height: 40.0625em) { body:has(.rec-actions) .toaster { bottom: calc(141px + env(safe-area-inset-bottom)); } }
+/* the home map on a phone: one column that cannot be widened by the library pills' scroll row (it was 1,800 px wide) */
+@media (max-width: 900px) { .home-map-frame { grid-template-columns: minmax(0, 1fr); } .home-map-frame > * { min-width: 0; } }
+/* the home map's figures: two to a row on a phone, so "disagreements" is never broken mid-word */
+@media (max-width: 620px) { .map-side-figs { grid-template-columns: repeat(2, minmax(0, 1fr)); } .map-side-figs li { overflow-wrap: normal; } }
