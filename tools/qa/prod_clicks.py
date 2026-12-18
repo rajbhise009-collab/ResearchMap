@@ -63,7 +63,7 @@ LIST = """
     const r = el.getBoundingClientRect();
     const cs = getComputedStyle(el);
     if (r.width < 4 || r.height < 4 || cs.visibility === 'hidden' || cs.display === 'none' || el.disabled) continue;
-    if (el.closest('[aria-hidden=true],[inert]')) continue;
+    if (el.closest('[aria-hidden=true],[inert],[hidden]')) continue;   // [hidden=until-found]: a closed part keeps stale boxes
     if (el.matches('[aria-pressed=true],[aria-selected=true],[aria-current=page]')) continue;   // already the selected one
     { const dt = el.closest('details:not([open])'); if (dt && !(el.tagName === 'SUMMARY' && el.parentElement === dt)) continue; }
     const isA = el.tagName.toUpperCase() === 'A';
@@ -75,7 +75,7 @@ LIST = """
     const key = [el.tagName, el.type || '', text, href || ''].join('|');
     const n = [...seen].filter(k => k === key).length; seen.add(key);
     const idx = [...document.querySelectorAll(%r)].filter(e => [e.tagName, e.type || '', (e.getAttribute('aria-label') || e.textContent || e.getAttribute('placeholder') || e.value || '').trim().replace(/\\s+/g, ' ').slice(0, 60), e.tagName.toUpperCase() === 'A' ? e.getAttribute('href') : ''].join('|') === key).indexOf(el);
-    out.push({key, idx, tag: el.tagName.toLowerCase(), type: el.type || '', text, href, chrome, dup: n});
+    out.push({key, idx, tag: el.tagName.toLowerCase(), type: el.type || '', text, href, chrome, nav: !!el.closest('#site-nav'), dup: n});
   }
   return out;
 }
@@ -84,17 +84,39 @@ LIST = """
 FIND = """
 ([key, idx]) => {
   const els = [...document.querySelectorAll(%r)].filter(e => [e.tagName, e.type || '', (e.getAttribute('aria-label') || e.textContent || e.getAttribute('placeholder') || e.value || '').trim().replace(/\\s+/g, ' ').slice(0, 60), e.tagName.toUpperCase() === 'A' ? e.getAttribute('href') : ''].join('|') === key);
-  const el = els[idx] || els[0];
-  if (!el) return null;
+  if (!els.length) return null;
+  // the index was taken when the page loaded; an opened section can add a same-named element before it, so when the
+  // indexed one cannot be brought on screen, the first one that can is used
+  const onScreen = (e) => { e.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'});
+    let q = e.getBoundingClientRect();
+    if (q.width > 3 && q.height > 3 && (q.bottom <= 0 || q.top >= innerHeight)) {
+      window.scrollTo({top: scrollY + q.top - innerHeight / 2 + q.height / 2, behavior: 'instant'}); q = e.getBoundingClientRect(); }
+    return q.width > 3 && q.height > 3 && q.bottom > 0 && q.top < innerHeight; };
+  let el = els[idx] || els[0];
+  if (!onScreen(el)) el = els.find(onScreen) || el;
   el.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'});
+  { const q = el.getBoundingClientRect();     // scrollIntoView can be a no-op after opened sections; scroll the page itself
+    if (q.bottom <= 0 || q.top >= innerHeight) window.scrollTo({top: scrollY + q.top - innerHeight / 2 + q.height / 2, behavior: 'instant'}); }
   const rs = el.getClientRects();
   const r = rs.length ? rs[0] : el.getBoundingClientRect();   // a link that wraps over lines: aim at its first line
   const cs = getComputedStyle(el);
   const dt = el.closest('details:not([open])');
-  const visible = r.width > 3 && r.height > 3 && cs.visibility !== 'hidden' && cs.display !== 'none' && !el.closest('[aria-hidden=true],[inert]') && !(dt && !(el.tagName === 'SUMMARY' && el.parentElement === dt));
-  const cx = r.x + r.width / 2, cy = r.y + r.height / 2;
-  const top = document.elementFromPoint(cx, cy);
-  const covered = !!visible && !(top && (top === el || el.contains(top) || top.contains(el)));
+  const visible = r.width > 3 && r.height > 3 && cs.visibility !== 'hidden' && cs.display !== 'none' && !el.closest('[aria-hidden=true],[inert],[hidden]') && !(dt && !(el.tagName === 'SUMMARY' && el.parentElement === dt));
+  // reachable at a point: the element itself, inside it, or its own label (a styled checkbox sits under its label)
+  // strictly its own: the element, something inside it, or its own label (a styled checkbox sits under its label).
+  // An ancestor at the point (the bare <svg> inside a curved mark's box) is only good enough when nothing better is found.
+  const own = (t) => !!t && (t === el || el.contains(t) || (t.closest && t.closest('label') && t.closest('label').control === el));
+  const loose = (t) => own(t) || (!!t && t.contains(el) && !(el.closest('svg') && t.closest('svg')));
+  let cx = r.x + r.width / 2, cy = r.y + r.height / 2;
+  let top = document.elementFromPoint(cx, cy);
+  if (visible && !own(top)) {           // a mark drawn partly under another, or a curve whose box is mostly empty
+    const pts = [[0.25, 0.5], [0.75, 0.5], [0.5, 0.25], [0.5, 0.75], [0.25, 0.25], [0.75, 0.75], [0.25, 0.75], [0.75, 0.25]]
+      .map(([fx, fy]) => [r.x + r.width * fx, r.y + r.height * fy]);
+    for (const s of el.querySelectorAll('circle, path, rect, polygon')) { const q = s.getBoundingClientRect(); if (q.width > 1 && q.height > 1 && q.width < 40 && q.height < 40) pts.push([q.x + q.width / 2, q.y + q.height / 2]); }
+    const hit = pts.find(([px, py]) => own(document.elementFromPoint(px, py)));
+    if (hit) { [cx, cy] = hit; top = document.elementFromPoint(cx, cy); }
+  }
+  const covered = !!visible && !loose(top);
   const chain = []; for (let n = el; n && chain.length < 4; n = n.parentElement) chain.push(n.tagName.toLowerCase() + (n.className && typeof n.className === 'string' ? '.' + n.className.split(' ')[0] : ''));
   return {chain: chain.join(' < '), x: cx, y: cy, w: r.width, h: r.height, visible, covered, by: covered && top ? top.tagName.toLowerCase() + '.' + String(top.className).slice(0, 40) : ''};
 }
@@ -127,8 +149,17 @@ class Run:
     def open_menu(self):
         try:
             b = self.page.locator(".menu-btn")
-            if b.count() and b.first.is_visible():
+            if b.count() and b.first.is_visible() and b.first.get_attribute("aria-expanded") != "true":   # a second press closes it
                 b.first.click(timeout=3000)
+                self.page.wait_for_timeout(400)
+        except PWError:
+            pass
+
+    def close_menu(self):
+        """The phone drawer covers the page while it is open: close it before tapping anything on the page itself."""
+        try:
+            if self.page.evaluate("document.documentElement.dataset.menu === 'open'"):
+                self.page.keyboard.press("Escape")
                 self.page.wait_for_timeout(400)
         except PWError:
             pass
@@ -137,6 +168,13 @@ class Run:
         page = self.page
         if menu:
             self.open_menu()
+        elif self.prof == "phone":
+            self.close_menu()
+        # let a scroll the last click started finish (an opened section scrolls itself into view, smoothly): aiming
+        # while it runs puts the pointer where the element was, not where it is
+        page.evaluate("""() => new Promise(done => { let y = scrollY, still = 0, n = 0;
+            const tick = () => { n++; if (scrollY === y) still++; else { still = 0; y = scrollY; }
+              if (still >= 6 || n > 120) done(); else requestAnimationFrame(tick); }; requestAnimationFrame(tick); })""")
         pos = page.evaluate(FIND, [spec["key"], spec["idx"]])
         if pos and pos.get("covered"):
             page.wait_for_timeout(500)     # a drawer or sheet that is still sliding away is not a dead click
@@ -204,6 +242,14 @@ class Run:
             elif s:
                 res["first_visible_ms"] = round((s["vis"] or s["last"] or s["now"]) - s["t0"])
                 res["ready_ms"] = round(s["last"] - s["t0"]) if s["last"] else None
+        if not res["dead"] and not res["navigated"] and spec["tag"] == "a" and spec["href"] and "#" not in spec["href"]:
+            # a link's first response can be a style change (the drawer closing) well before the route commits: wait for
+            # the route, so the next tap is not made on a page that is about to leave
+            try:
+                page.wait_for_function("(p) => location.pathname === p", arg=urlparse(spec["href"]).path, timeout=5000)
+                res["navigated"] = True
+            except PWError:
+                res["slow_route"] = True
         if res["dead"]:
             # a second try
             try:
@@ -298,7 +344,7 @@ def run_pages(base, prof, cap, only, log):
                     picks = (nav or picks[:0]) + [s for s in picks if s not in nav]
             for spec in picks:
                 r.step = "%s: %s" % (name, spec["text"] or spec["href"])
-                res = r.click_one(spec, menu=(prof == "phone" and spec["chrome"] and spec["tag"] == "a"))
+                res = r.click_one(spec, menu=(prof == "phone" and spec.get("nav") and spec["tag"] == "a"))   # only the drawer's own links need it open
                 if res is None:
                     continue
                 res.update({"page": name, "kind": "click"})
