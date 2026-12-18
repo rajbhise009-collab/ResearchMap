@@ -4,8 +4,8 @@
 // inspector (a right panel; a bottom sheet on a phone). The view and the library filter live in the address (#view, #lib).
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import type { Coverage, CovLibrary } from "../../lib/coverage";
-import { catLabel } from "../../lib/coverage";
+import type { Coverage, CovLibrary } from "../../lib/coverageTypes";
+import { catLabel } from "../../lib/coverageTypes";
 import { useHashParam } from "../../lib/urlstate";
 import { Select } from "../components/Controls";
 import { StatusLabel, type Role } from "../components/ui-kit";

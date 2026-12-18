@@ -3,13 +3,8 @@
 import { getLibraries, getSiteFacts, readFromLibrary } from "./data";
 import { libraryTiles } from "./survey";
 
-export interface CovPaper { wid: string; title: string; year: number | null }
-export interface CovLibrary {
-  slug: string; name: string; papers: number; fullText: number; abstractOnly: number;
-  kinds: { open: number; real: number; limit: number; method: number };
-  limits: Record<string, CovPaper[]>;     // limitation category -> the papers that report it
-}
-export interface Coverage { libraries: CovLibrary[]; categories: string[]; totals: { papers: number; fullText: number } }
+import type { CovPaper, CovLibrary, Coverage } from "./coverageTypes";
+export type { CovPaper, CovLibrary, Coverage };
 
 interface PaperRow { wid: string; title: string; year: number | null }
 interface PaperFile { limitations?: Array<{ normalized_category?: string | null }> }
@@ -41,6 +36,4 @@ export function getCoverage(topCategories = 8): Coverage {
   return { libraries: libs, categories,
     totals: { papers: libs.reduce((s, l) => s + l.papers, 0), fullText: libs.reduce((s, l) => s + l.fullText, 0) } };
 }
-
-/** "small-sample-size" -> "Small sample size" */
-export const catLabel = (c: string) => { const s = c.replace(/[-_]+/g, " ").trim(); return s.charAt(0).toUpperCase() + s.slice(1); };
+export { catLabel } from "./coverageTypes";
