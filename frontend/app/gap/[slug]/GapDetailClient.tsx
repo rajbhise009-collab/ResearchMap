@@ -90,7 +90,7 @@ interface OpportunityLike {
 }
 
 export type { OpportunityLike };
-export default function GapDetailClient({ slug, lang, owners, initial, face, trail, trailCount, serverLib, recordStatus }: {
+export default function GapDetailClient({ slug, lang, owners, initial, face, trail, trailCount, serverLib, recordStatus, recordLine }: {
   slug: string;
   lang: LanguagePack;
   owners: string[];
@@ -102,6 +102,7 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
   serverLib?: string;
   /** The question record's status (built on the server from its history), which wins over the kind-and-verdict guess. */
   recordStatus?: ReactNode;
+  recordLine?: ReactNode;
 }) {
   const res = useLibraryData<OpportunityLike>(`opportunity/${slug}.json`, owners, initial);
 
@@ -191,7 +192,10 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
           </h1>
           {c.headline_full && <p className="small muted title-full">Full title: {plain(c.headline_full)}</p>}
           {c.kind_short && <p className="subtitle">{c.kind_short}.</p>}
-          <p className="small"><CopyLink path={`/gap/${slug}/`} /></p>
+          <div className="detail-actions small">
+            <CopyLink path={`/gap/${slug}/`} />
+            {recordLine && <p className="record-link">{recordLine}</p>}
+          </div>
           {c.verdict_label && (
             <p className="verdict-chip small sans"
                data-verdict={c.verdict || "unaudited"}

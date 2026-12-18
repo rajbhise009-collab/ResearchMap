@@ -101,7 +101,7 @@
 .text-btn:hover { background: transparent; color: var(--accent-hover); }
 .cmdk-close { background: transparent; border-color: transparent; color: var(--muted); font-weight: 500; font-size: var(--step--1); padding: 0 var(--s-3); }
 .cmdk-close:hover { color: var(--ink); background-color: var(--accent-soft); }
-.ask-btn { flex-shrink: 0; padding: 0 18px; border-radius: calc(var(--ctl-radius) - 2px); font-weight: 650; }
+.ask-btn { flex-shrink: 0; padding: 0 18px; border-radius: calc(var(--ctl-radius) - 2px); font-weight: 600; }
 button:disabled, .btn[aria-disabled="true"] { cursor: not-allowed; }
 .ask-btn:disabled, .ask-btn:disabled:hover { background-color: color-mix(in oklab, var(--primary) 35%, var(--ctl-fill)); border-color: transparent; color: var(--muted); }
 
@@ -113,10 +113,10 @@ button:disabled, .btn[aria-disabled="true"] { cursor: not-allowed; }
 .tg-label { background-color: var(--ctl-fill); color: var(--ink); }
 .hero-pill:hover:not([aria-pressed="true"]), .res-pill:hover:not([aria-pressed="true"]), .hero-pill-link:hover:not([aria-current="page"]),
 .lib-pill:hover:not([aria-pressed="true"]), .example-chip:hover, .tg-label:hover { background-color: var(--ctl-fill-hover); border-color: var(--ctl-border-hover); color: var(--ink-strong); }
-.res-pill[aria-pressed="true"], .hero-pill-link[aria-current="page"], .lib-pill[aria-pressed="true"] { background-color: var(--ctl-on); border-color: var(--ctl-on); color: var(--ctl-on-ink); font-weight: 650; }
+.res-pill[aria-pressed="true"], .hero-pill-link[aria-current="page"], .lib-pill[aria-pressed="true"] { background-color: var(--ctl-on); border-color: var(--ctl-on); color: var(--ctl-on-ink); font-weight: 600; }
 .res-pill .tnum, .hero-pill .tnum, .lib-pill .tnum { margin-left: 4px; color: var(--muted); }
 .res-pill[aria-pressed="true"] .tnum { color: var(--ctl-on-ink); }
-.hero-pill[aria-pressed="true"] { background-color: var(--room-pill-on); border-color: var(--room-pill-on); color: var(--room-pill-on-ink); font-weight: 650; }
+.hero-pill[aria-pressed="true"] { background-color: var(--room-pill-on); border-color: var(--room-pill-on); color: var(--room-pill-on-ink); font-weight: 600; }
 .hero-pill[aria-pressed="true"] .tnum { color: var(--room-pill-on-muted); }
 .hero-pill { border-color: transparent; }
 .example-chip { text-align: left; }

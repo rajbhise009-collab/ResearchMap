@@ -28,6 +28,11 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
   const label = lx.names.some((n) => labelKey(n) === labelParam) ? (labelParam as string) : "all";
   const findings = useMemo(() => label === "all" ? m.findings
     : m.findings.filter((f) => labelKey(labelOf(lx, f.slug).name) === label), [m, lx, label]);
+  // When every finding shown carries the same label, with no date or review queued, it is said once above the list.
+  const sameLabel = useMemo(() => {
+    const ls = findings.map((f) => labelOf(lx, f.slug));
+    return ls.length > 1 && ls.every((l) => l.index === ls[0].index && !l.since && !l.pending);
+  }, [findings, lx]);
   const [open, setOpen] = useState<{ wid: string; finding: string } | null>(null);
   // Expand the same element: the detail grows out of the cell that was pressed (a FLIP from the cell's box, transform
   // and opacity only, 480 ms soft ease-out). It is the same object, the cell, shown at full size. Reduced motion: none.
@@ -187,10 +192,11 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
       </>)}
 
       <h2 className="small">Findings</h2>
+      {sameLabel && <p className="small muted mx-label-once">All {findings.length} findings carry the same label: <LabelBadge slug={findings[0].slug} /></p>}
       <ol className="small matrix-findings">
         {findings.map((f) => { const i = m.findings.indexOf(f); return (
-          <li key={f.slug} id={`finding-${i + 1}`} value={i + 1}><Link href={`/gap/${f.slug}/${libQuery}`} title={f.headline_full}>{f.headline}</Link>{" "}
-            <LabelBadge slug={f.slug} /></li>
+          <li key={f.slug} id={`finding-${i + 1}`} value={i + 1}><Link href={`/gap/${f.slug}/${libQuery}`} title={f.headline_full}>{f.headline}</Link>
+            {!sameLabel && <>{" "}<LabelBadge slug={f.slug} /></>}</li>
         ); })}
       </ol>
       <h2 className="small">What the marks mean</h2>

@@ -80,17 +80,17 @@ export default function PapersPageClient({ lang, initial }: {
           <aside className="page-aside" aria-label="Filters">
           <div className="filters">
             <label>
-              what we had
+              What we had
               <Select value={source} onChange={(e) => { setSource(e.target.value); remember("src", e.target.value, "all"); }}>
-                <option value="all">everything</option>
+                <option value="all">Everything</option>
                 <option value="full">{lang.full_text.label}</option>
                 <option value="abstract">{lang.abstract_only.label}</option>
               </Select>
             </label>
             <label>
-              sort
+              Sort
               <Select value={sort} onChange={(e) => { setSort(e.target.value); remember("sort", e.target.value, "listed"); }}>
-                <option value="listed">as listed</option>
+                <option value="listed">As listed</option>
                 <option value="title">title, A to Z</option>
                 <option value="year-new">year, newest first</option>
                 <option value="year-old">year, oldest first</option>
@@ -98,7 +98,7 @@ export default function PapersPageClient({ lang, initial }: {
               </Select>
             </label>
             <label>
-              find a title
+              Find a title
               <TextInput value={find} onChange={(e) => setFind(e.target.value)} placeholder="Words in a title" />
             </label>
             <span className="count">{shown.length} of {papers.length}</span>

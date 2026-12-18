@@ -19,9 +19,9 @@ export default function PapersClient({ papers, lang }: {
     <>
       <div className="filters">
         <label>
-          what we had
+          What we had
           <Select value={source} onChange={(e) => setSource(e.target.value)}>
-            <option value="all">everything</option>
+            <option value="all">Everything</option>
             <option value="full">{lang.full_text.label}</option>
             <option value="abstract">{lang.abstract_only.label}</option>
           </Select>

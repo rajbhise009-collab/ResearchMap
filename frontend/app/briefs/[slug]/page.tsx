@@ -69,14 +69,16 @@ export default function BriefPage({ params }: { params: { slug: string } }) {
                     {k === "unfollowed_future_work" && <span className="small muted"> Future-work item, as extracted</span>}
                   </p>
                   <Link className={k === "unfollowed_future_work" ? "lit lit-md" : "brief-headline"} href={`/gap/${r.slug}/${lib}`} title={r.headline_full}>{r.headline}</Link>
-                  {r.papers.length > 0 && (
-                    <span className="small"> · papers: {r.papers.map((w, j) => (
-                      <span key={w}>{j ? ", " : ""}<Link href={`/paper/${w}/`}>{w}</Link></span>))}</span>
-                  )}
-                  {recordForResult(r.slug) && (
-                    <span className="small"> · <Link href={`/q/${recordForResult(r.slug)}/`}>the claims and sentences behind it</Link></span>
-                  )}
-                  <span className="small"> · <CopyLink path={`/gap/${r.slug}/`} /></span>
+                  <p className="brief-meta small">
+                    {r.papers.length > 0 && (
+                      <span>Papers: {r.papers.map((w, j) => (
+                        <span key={w}>{j ? ", " : ""}<Link href={`/paper/${w}/`}>{w}</Link></span>))}</span>
+                    )}
+                    {recordForResult(r.slug) && (
+                      <span><Link href={`/q/${recordForResult(r.slug)}/`}>the claims and sentences behind it</Link></span>
+                    )}
+                    <span className="brief-share"><CopyLink path={`/gap/${r.slug}/`} /></span>
+                  </p>
                 </li>
                 );
               })}

@@ -126,7 +126,7 @@ export default function ContradictionTimeline({ a, b, citesBoth, queryDate }: Ti
               <line x1={x(aYear)} y1={midY - 34} x2={x(aYear)} y2={midY + 8}
                      stroke="var(--fg)" strokeWidth={2} />
               <text x={x(aYear)} y={midY - 40} textAnchor="middle"
-                     fontSize="11" fill="var(--fg)" fontWeight="bold">
+                     fontSize="11" fill="var(--fg)" fontWeight="600">
                 A · {aYear}
               </text>
             </g>
@@ -137,7 +137,7 @@ export default function ContradictionTimeline({ a, b, citesBoth, queryDate }: Ti
               <line x1={x(bYear)} y1={midY + 8} x2={x(bYear)} y2={midY + 40}
                      stroke="var(--fg)" strokeWidth={2} />
               <text x={x(bYear)} y={midY + 52} textAnchor="middle"
-                     fontSize="11" fill="var(--fg)" fontWeight="bold">
+                     fontSize="11" fill="var(--fg)" fontWeight="600">
                 B · {bYear}
               </text>
             </g>
