@@ -7,6 +7,7 @@ import { longDate, STATUS } from "../../lib/records";
 import { Glyph } from "../components/Glyph";
 import { PageHeader, StatusLabel } from "../components/ui-kit";
 import ContinueHere from "./ContinueHere";
+import { histLine } from "../../lib/histLine";
 
 export const metadata: Metadata = pageMeta({
   title: "Overview: your starting point in ResearchMap",
@@ -61,7 +62,7 @@ export default function Overview() {
               <time className="mono" dateTime={e.date}>{longDate(e.date)}</time>
               <span className="status"><Glyph shape={STATUS[e.status].shape} /> {e.label}</span>
               <Link href={`/q/${e.qid}/`} title={e.titleFull}>{e.title}</Link>
-              <span className="small muted">{e.line}</span>
+              <span className="small muted">{histLine(e.line, 200)}</span>
             </li>
           ))}
         </ol>

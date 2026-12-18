@@ -15,6 +15,7 @@ import LibraryCard from "./components/LibraryCard";
 import WatchLazy from "./components/WatchLazy";
 import { Glyph } from "./components/Glyph";
 import { StatusLabel } from "./components/ui-kit";
+import { histLine } from "../lib/histLine";
 import { pageMeta } from "../lib/meta";
 import { site, SITE_URL } from "../lib/site";
 import JsonLd from "./components/JsonLd";
@@ -36,12 +37,6 @@ function readHighlights(): Highlight[] {
   return fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")).items as Highlight[]) : [];
 }
 
-// A history line for a small card: no internal file names, the first sentence only (the record has the whole line).
-const histLine = (d: string) => {
-  const s = plain(d).replace(/\s*\([^)]*\.(?:jsonl?|py)\)/g, "").replace(/\bpaper\(s\)/g, "papers");
-  const first = s.split(/(?<=[.!?])\s+/)[0];
-  return first.length > 140 ? first.slice(0, 137).replace(/\s+\S*$/, "") + "…" : first;
-};
 const dateShort = (iso: string | null) => (iso ? longDate(iso).replace(/^(\d+) (\w{3})\w* (\d{4})$/, "$1 $2 $3") : "");
 
 export default function Landing() {
@@ -362,7 +357,7 @@ export default function Landing() {
                   <time dateTime={e.date}>{dateShort(e.date)}</time>
                   <p className="status"><Glyph shape={STATUS[e.status].shape} /> {e.label}</p>
                   <p className="lit"><Link href={`/q/${e.qid}/`} title={e.titleFull}>{e.title}</Link></p>
-                  <p className="small muted">{e.line}</p>
+                  <p className="small muted">{histLine(e.line, 200)}</p>
                 </li>
               ))}
             </ol>
