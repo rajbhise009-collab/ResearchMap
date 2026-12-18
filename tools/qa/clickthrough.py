@@ -28,6 +28,18 @@ ROOT = Path(__file__).resolve().parents[2]
 SKIP_BTN = ("copy", "print", "download", "export")  # clicked, but a failure of the OS-level action is not ours
 
 
+def fresh(pg, url: str) -> None:
+    """Load url. Firefox aborts a load that an earlier click's late navigation interrupts (NS_BINDING_ABORTED;
+    Chromium reports it as an interrupted navigation): wait, then load again once. A second failure is raised."""
+    try:
+        pg.goto(url)
+    except Exception as ex:  # noqa: BLE001
+        if "NS_BINDING_ABORTED" not in str(ex) and "interrupted by another navigation" not in str(ex):
+            raise
+        pg.wait_for_timeout(500)
+        pg.goto(url)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--port", default="8814")
@@ -52,7 +64,7 @@ def main() -> int:
                 pg.on("pageerror", lambda e, errs=errs: errs.append(f"pageerror: {e}"))
                 pg.on("console", lambda m, errs=errs: errs.append(m.text) if m.type == "error" and "404" not in m.text and "_vercel/insights" not in m.text else None)
                 pg.on("dialog", lambda d: d.dismiss())
-                pg.goto(base + path)
+                fresh(pg, base + path)
                 pg.wait_for_timeout(900)
                 labels = pg.evaluate("""() => [...document.querySelectorAll('main button, header button, footer button')]
                     .filter(e => e.offsetParent && !e.disabled && e.getAttribute('aria-disabled') !== 'true')
@@ -70,7 +82,7 @@ def main() -> int:
                     n_btn += 1
                     errs.clear()
                     try:
-                        pg.goto(base + path)
+                        fresh(pg, base + path)
                         pg.wait_for_timeout(500)
                         els = pg.query_selector_all("main button, header button, footer button")
                         els = [e for e in els if e.is_visible() and e.is_enabled()]
@@ -90,7 +102,7 @@ def main() -> int:
                         continue
                     n_link += 1
                     errs.clear()
-                    pg.goto(base + path)
+                    fresh(pg, base + path)
                     pg.wait_for_timeout(300)
                     try:
                         el = pg.query_selector(f'a[href="{h}"]')

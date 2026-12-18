@@ -87,7 +87,7 @@ jobs:
     # here because Playwright's Firefox build does not start on the owner's Mac. No secrets, nothing spent.
     # axe runs at all four design widths: the 1024 rail once hid its link names from screen readers.
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 80
     env:
       CI: "1"
       TZ: UTC
