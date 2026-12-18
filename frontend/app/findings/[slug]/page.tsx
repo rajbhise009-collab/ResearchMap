@@ -10,6 +10,25 @@ import { Caveat } from "../../components/plain";
 import CopyLink from "../../components/CopyLink";
 import DocLayout from "../../components/DocLayout";
 
+// a wide table scrolls sideways on a phone: a labelled scroll region a keyboard can reach (Firefox does not make one
+// focusable on its own; axe's scrollable-region-focusable)
+// numbered, so each region has its own name (axe's landmark-unique)
+function mdComponents() {
+  let n = 0;
+  return {
+    table: ({ node: _n, ...props }: React.ComponentPropsWithoutRef<"table"> & { node?: unknown }) => (
+      <div className="table-scroll" role="region" aria-label={`Table ${++n} (scrolls sideways on a narrow screen)`} tabIndex={0}>
+        <table {...props} />
+      </div>
+    ),
+    // a blank corner cell ("| | before | after |") is not a header: an empty th reads as a nameless column (empty-table-header)
+    th: ({ node: _n, children, ...props }: React.ComponentPropsWithoutRef<"th"> & { node?: unknown }) =>
+      children == null || (typeof children === "string" && !children.trim())
+        ? <td {...(props as React.ComponentPropsWithoutRef<"td">)} />
+        : <th {...props}>{children}</th>,
+  };
+}
+
 export function generateStaticParams() {
   return getFindings().map((f) => ({ slug: f.slug }));
 }
@@ -34,7 +53,7 @@ export default function FindingPage({ params }: { params: { slug: string } }) {
           more honest than paraphrasing them into something they are not. */}
       <Caveat label="A technical note" style={{ marginBottom: "2rem" }}>{lang.ui.findings_are_technical}</Caveat>
       <article className="md">
-        <ReactMarkdown remarkPlugins={[remarkGfm]}>{f.markdown}</ReactMarkdown>
+        <ReactMarkdown remarkPlugins={[remarkGfm]} components={mdComponents()}>{f.markdown}</ReactMarkdown>
       </article>
     </DocLayout>
   );
