@@ -696,11 +696,8 @@ kbd { font-size: 0.75rem; }
 .foot-links a { padding: 0; min-height: 32px; display: inline-flex; align-items: center; border: 0; background: none; font-size: 0.875rem; }
 
 /* ---- explore: no empty inspector until a cell is picked; the table takes the width ---- */
-@media (min-width: 1101px) {
-  .workspace:not([data-sel]) { grid-template-columns: minmax(0, 1fr) !important; }
-  .workspace:not([data-sel]) > .inspector, .workspace:not([data-sel]) > .insp-scrim { display: none; }
-}
-@media (max-width: 1100px) { .workspace:not([data-sel]) > .inspector { display: none; } }
+.workspace:not([data-sel]) { grid-template-columns: minmax(0, 1fr); gap: 0; }
+.workspace:not([data-sel]) > .inspector, .workspace:not([data-sel]) > .insp-scrim { display: none; }
 
 /* ---- overview: a card's title and line stack ---- */
 .overview .card-grid > .card { display: grid; align-content: start; gap: 4px; text-decoration: none; }
@@ -715,8 +712,9 @@ kbd { font-size: 0.75rem; }
 .ways-in a { border-radius: 12px; padding: 20px; }
 
 /* ---- the record's side-panel toggle sits with the actions as a quiet text button ---- */
-.rail-toggle { min-height: 36px; padding: 0 10px; font-size: 0.875rem; color: var(--muted); background: transparent; border-color: transparent; }
-@media (hover: hover) { .rail-toggle:hover { color: var(--ink-strong); background: var(--raise-2); } }
+@media (min-width: 901px) { .rail-toggle { min-height: 36px; padding: 0 10px; font-size: 0.875rem; color: var(--muted); background: transparent; border-color: transparent; }
+}
+@media (min-width: 901px) and (hover: hover) { .rail-toggle:hover { color: var(--ink-strong); background: var(--raise-2); } }
 
 /* ---- the landing's close: a plain raised surface, no colour wash ---- */
 .lp-final { background: var(--raise-1); }
@@ -731,3 +729,5 @@ button.cta { border-radius: 10px; }
 .paper-head .tnum, .result-head .tnum, .win-crumb .mono { font-size: 0.75rem; }
 section[aria-labelledby="ex-missing"] .card-grid { grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
 .verdict-chip { border-radius: 8px; }
+.request-link.btn { display: inline-flex; align-items: center; min-height: 40px; border-radius: 10px; font-weight: 500; }
+.foot-links a[href^="mailto:"] { flex-basis: 100%; width: max-content; color: var(--muted); }
