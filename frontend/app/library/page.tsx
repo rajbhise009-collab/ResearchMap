@@ -3,7 +3,9 @@ import { getLanguage, getSiteFacts } from "../../lib/data";
 import LibraryPageClient from "./LibraryPageClient";
 import { pageMeta } from "../../lib/meta";
 import DocLayout from "../components/DocLayout";
-import { defaultLibrary, libraryBundle } from "../../lib/libraryBundle";
+import LibraryMap from "../components/LibraryMap";
+import { defaultLibrary, libraryBundle, librarySlugs } from "../../lib/libraryBundle";
+import FollowChoice from "./FollowChoice";
 
 export const metadata = pageMeta({
   title: "The library",
@@ -14,10 +16,16 @@ export const metadata = pageMeta({
 // The static HTML carries the default library in full; ?lib=<slug> (or the
 // reader's stored choice) switches to that library once the page runs.
 export default function LibraryPage() {
+  // The map comes first here too, as on /library/<slug>/: the Libraries tab used to open without it, so the map was
+  // only reachable from the home page's "Open the full map". Its pills open each library's own page.
   return (
-    <DocLayout>
-      <LibraryPageClient lang={getLanguage()} facts={getSiteFacts().libraries}
-                         initial={libraryBundle(defaultLibrary())} />
-    </DocLayout>
+    <>
+      <FollowChoice slugs={librarySlugs()} fallback={defaultLibrary().slug} />
+      <div className="lib-wide"><LibraryMap slug={defaultLibrary().slug} /></div>
+      <DocLayout>
+        <LibraryPageClient lang={getLanguage()} facts={getSiteFacts().libraries}
+                           initial={libraryBundle(defaultLibrary())} heroless />
+      </DocLayout>
+    </>
   );
 }

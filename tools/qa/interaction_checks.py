@@ -87,7 +87,7 @@ def main(argv: list[str]) -> int:
                 pg.goto(base + "/")
                 pg.wait_for_timeout(1000)
                 if not ph:
-                    pill = pg.locator(".hero-pill:not([aria-pressed=true])").first
+                    pill = pg.locator(".map-pills .res-pill:not([aria-pressed=true])").first
                     before = pill.evaluate("e => getComputedStyle(e).backgroundColor + getComputedStyle(e).color")
                     pill.hover()
                     pg.wait_for_timeout(250)
@@ -221,7 +221,7 @@ def main(argv: list[str]) -> int:
                 # ---- hero library in the URL ----------------------------------------------------------------------------
                 pg.goto(base + "/")
                 pg.wait_for_timeout(1200)
-                pg.locator(".hero-pill", has_text="Nudges").click()
+                pg.locator(".map-pills .res-pill", has_text="Nudges").click()
                 pg.wait_for_timeout(800)
                 rec("lib=nudge-effectiveness" in pg.url, f"{device} home: the library pill puts the library in the URL", pg.url)
                 # ---- the hero callout can be clicked ----------------------------------------------------------------------

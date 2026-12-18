@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Odometer from "./Odometer";
 import { getLibraries, getSiteFacts } from "../../lib/data";
 import { getTerrain } from "../../lib/terrainServer";
 import { latestEvents, libraryTiles, plural } from "../../lib/survey";
@@ -40,6 +41,10 @@ export default function LibraryMap({ slug }: { slug: string }) {
           </Link>
         ))}
       </nav>
+      <p className="page-purpose small">
+        <strong>Libraries</strong> show one field at a time: its map, what was read and what it found.{" "}
+        To follow a single question across every field, use <Link href="/questions/">Questions</Link>.
+      </p>
       <div className="lmap-head">
         <div>
           <h1 className="lmap-title">{lib.name}</h1>
@@ -74,15 +79,15 @@ export default function LibraryMap({ slug }: { slug: string }) {
         <aside className="lmap-side">
           <div className="rail-card">
             <h2>What was read</h2>
-            <p className="read-figs"><span><strong className="tnum">{tile.papers}</strong> papers</span>
+            <p className="read-figs"><span><strong className="tnum"><Odometer value={tile.papers} /></strong> papers</span>
               {fact && <span><strong className="tnum">{fact.full_text}</strong> read in full text</span>}</p>
             {fact && <p className="small muted">The other {fact.abstract_only} were read from abstracts only, which say less about each paper&rsquo;s limits.</p>}
           </div>
           <div className="rail-card">
             <h2>Marks in this library</h2>
             <ul className="mark-counts">
-              <li><span className="status"><Glyph shape="circle" /> {KINDS.open.one}</span><span className="tnum">{tile.open}</span></li>
-              <li><span className="status"><Glyph shape="diamond" /> Disagreement: real</span><span className="tnum">{tile.real}</span></li>
+              <li><span className="status"><Glyph shape="circle" /> {KINDS.open.one}</span><span className="tnum"><Odometer value={tile.open} /></span></li>
+              <li><span className="status"><Glyph shape="diamond" /> Disagreement: real</span><span className="tnum"><Odometer value={tile.real} /></span></li>
               {unchecked > 0 && <li><span className="status"><Glyph shape={STATUS.unchecked.shape} /> {STATUS.unchecked.word}</span><span className="tnum">{unchecked}</span></li>}
               <li><span className="status"><Glyph shape="triangle" /> {KINDS.limit.one}</span><span className="tnum">{tile.limits}</span></li>
               <li><span className="status"><Glyph shape="bridge" /> {KINDS.method.one}</span><span className="tnum">{tile.methods}</span></li>

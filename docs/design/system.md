@@ -54,3 +54,62 @@ Run by `tools/qa/lh_gate.py` (mobile, simulated slow 4G, text compressed like Ve
 | CLS | below 0.1 | 0.05 |
 axe: zero violations on every template at 390 and 1440 px, light and dark (`tools/qa/design_audit.py`).
 Live baseline: `~/ResearchMap-private/signoff/lighthouse-live-baseline.json` (private, not in the repo).
+
+## Principles (recorded 2026-12-17)
+- **Frequency of use.** Order navigation and actions by how often they are used. The order is meant to come from
+  Vercel Web Analytics, which needs the owner's login and has not been read yet. Until it is, the order follows the
+  reading path: search, libraries, a record, its papers.
+- **Fitts.** Every touch target is at least 44 × 44 px (`controls.css`). On a phone, a record's primary actions
+  (Watch, Share, Cite) sit at the bottom, within thumb reach.
+- **Hick.** Show 5 to 7 choices in a group and put the rest behind "More". Today: six sections in the masthead (one
+  "Menu" on a phone); search filters show only kinds with results; the "not in this library" panel shows three other libraries and folds the rest
+  into "All N other libraries".
+- **Doherty.** Feedback within 100 ms of a press (the squash, the pressed state, the toast). Content within 400 ms,
+  or a skeleton the same shape as the content, or a progress state on the control. A control never looks dead.
+
+## Motion (recorded 2026-12-17; `components/motion.css`)
+- Animate only `transform`, `opacity` and `filter`. Never animate layout properties.
+- One timing system: the older `--dur`, `--dur-slow` and `--ease` tokens are aliases of the `--m-*` tokens.
+- Press feedback 140 ms. Controls and small elements 280 ms with a soft ease-out (`--m-out`,
+  `cubic-bezier(0.22, 1, 0.36, 1)`); staggers 55 ms apart. Springs (`--m-spring`) only for the press squash and
+  the glide.
+- **Exception (2026-12-17, after the owner found 180 to 260 ms hurried):** large surfaces take 420 to 640 ms — the
+  page entry (420 ms, a 10 px rise from 0.92 opacity, never a dim), the theme wipe (560 ms), the home map cross-fade and the
+  library change (480 ms), a matrix cell growing into its detail (480 ms), the odometer roll (about 640 ms) and the
+  section-heading mask reveal (640 ms). The owner may veto this; the values live in `motion.css` and the components
+  named in the table below.
+- **2026-12-18, at the owner's request:** position changes ease in and out. The pill and tab glide is 440 ms
+  `cubic-bezier(0.65, 0, 0.35, 1)` with a slight stretch at mid-travel (no longer a spring; the spring stays only on
+  the press). Menus and popovers open in 250 ms from 0.95 scale and close faster, in 150 ms. Long lists show 20 rows,
+  then "Show all"; the extra rows rise in, staggered.
+- Progressive disclosure keeps every word in the static HTML: native `<details>` on the home page, `Fold.tsx` on
+  Accuracy and Method (open without JavaScript, opened by a link to a section or by find-in-page), `Capped.tsx` for
+  long lists.
+- Every reaction uses the theme's tokens (`--accent`, `--accent-soft`, `--ctl-on`, `--ink-strong`), so light and dark
+  match. A press no longer greys a control out; it squashes and washes in the accent.
+- Navigation: nothing dims. The top progress bar appears only if a page takes longer than 150 ms, and a skeleton only
+  after 300 ms.
+- `prefers-reduced-motion: reduce` turns every movement off. A plain cross-fade may remain.
+- CSS and the Web Animations API come first. A library must be 5 KB gzipped or less, and no page's JavaScript may
+  grow past its baseline or the 160 KB ceiling. CLS stays below 0.1.
+- The View Transitions API is used only for the theme toggle (the circular wipe from the switch), never for
+  navigation.
+- Where each motion is used:
+
+| Motion | Where | Component |
+|---|---|---|
+| Toggle squash | buttons, pills, switches (press) | `motion.css` |
+| Pill glide | search result filters | `Glide.tsx` |
+| Icon blur cross-fade | menu and close, sun and moon, copy and copied | `.swap`, `CopyState.tsx` |
+| Origin-aware menu | phone menu grows from the menu button | `motion.css` |
+| Stage the focus | blur behind the command palette (the only modal) | `palette.css`, `.stage-backdrop` for any later dialog |
+| Dark mode wipe | theme switch only (View Transition) | `ThemeSwitch.tsx` |
+| Number odometer | headline counts on home and library pages only | `Odometer.tsx` |
+| Button to done | copy buttons show a check, then return | `CopyState.tsx` |
+| Library cross-fade | library switch and the search scope line (a client navigation, no reload) | `LibrarySwitcher.tsx`, `ScopeLine.tsx` |
+| Skeleton handoff | what replaces a loading skeleton fades in where it stood | `States.tsx` |
+| Search expand and stagger | the palette grows from the Quick search button; result rows rise in 25 ms apart | `PaletteHint.tsx`, `motion.css` |
+| Expand the same element | a matrix cell grows into its detail panel (same object only) | `MatrixExplorer.tsx` |
+| Rubber band | touch overscroll on horizontal strips, the matrix and the map's pan view | `RubberBand.tsx` |
+| Mask reveal | home section headings below the fold; the library map legend (only these) | `MaskReveal.tsx`, `motion.css` |
+| Hold to confirm | only for clearing what this browser keeps, on `/saved/` | `HoldButton.tsx` |

@@ -1,0 +1,20 @@
+"use client";
+// Export what is on screen (the rows as filtered and sorted) as CSV or JSON. The file is made in the browser.
+import { download, toCSV } from "../../lib/saved";
+import { toast } from "../../lib/toast";
+
+export default function ExportButtons({ name, rows }: { name: string; rows: () => Array<Record<string, unknown>> }) {
+  const go = (kind: "csv" | "json") => {
+    const r = rows();
+    if (!r.length) { toast("Nothing on screen to export", "info"); return; }
+    if (kind === "csv") download(`${name}.csv`, toCSV(r), "text/csv");
+    else download(`${name}.json`, JSON.stringify(r, null, 2), "application/json");
+    toast(`Exported ${r.length} ${r.length === 1 ? "row" : "rows"} as ${kind.toUpperCase()}`, "ok");
+  };
+  return (
+    <span className="export-btns" role="group" aria-label="Export what is shown">
+      <button type="button" className="btn btn-quiet" onClick={() => go("csv")}>Export CSV</button>
+      <button type="button" className="btn btn-quiet" onClick={() => go("json")}>JSON</button>
+    </span>
+  );
+}

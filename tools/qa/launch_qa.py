@@ -347,9 +347,19 @@ def keyboard(br) -> None:
     pg = c.new_page()
     pg.goto(BASE + "/?lib=llm-calibration")
     settle(pg)
-    sel = pg.locator("select").first
-    sel.focus()
-    sel.select_option("ml-fairness")
+    menu = pg.locator(".lib-switcher .menu-select-btn")
+    if menu.count():           # the library picker as a menu (MenuSelect.tsx): open it and choose by keyboard only
+        menu.first.focus()
+        pg.keyboard.press("ArrowDown")
+        for _ in range(12):
+            if pg.locator(".lib-switcher [role=option][data-active][data-value='ml-fairness']").count():
+                break
+            pg.keyboard.press("ArrowDown")
+        pg.keyboard.press("Enter")
+    else:                      # the native select
+        sel = pg.locator("select").first
+        sel.focus()
+        sel.select_option("ml-fairness")
     pg.wait_for_load_state("networkidle")
     pg.wait_for_timeout(800)
     rec(S, "lib=ml-fairness" in pg.url, "library switch by keyboard (select + change)", pg.url)

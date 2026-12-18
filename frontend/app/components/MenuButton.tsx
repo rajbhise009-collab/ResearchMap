@@ -18,15 +18,24 @@ export default function MenuButton() {
   useEffect(() => {
     if (!open) return;
     const esc = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(false); };
+    // a press outside the drawer (on the dimmed page) closes it
+    const out = (e: PointerEvent) => {
+      const t = e.target as Element | null;
+      if (t && !t.closest("#site-nav") && !t.closest(".menu-btn")) setOpen(false);
+    };
     window.addEventListener("keydown", esc);
-    return () => window.removeEventListener("keydown", esc);
+    document.addEventListener("pointerdown", out);
+    return () => { window.removeEventListener("keydown", esc); document.removeEventListener("pointerdown", out); };
   }, [open]);
   return (
     <button type="button" className="menu-btn" aria-expanded={open} aria-controls="site-nav"
             aria-label="Menu" onClick={() => setOpen((v) => !v)}>
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" aria-hidden="true">
-        {open ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
-      </svg>
+      <span className="swap" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round"
+             data-off={open ? "" : undefined}><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round"
+             data-off={open ? undefined : ""}><path d="M6 6l12 12M18 6L6 18" /></svg>
+      </span>
     </button>
   );
 }

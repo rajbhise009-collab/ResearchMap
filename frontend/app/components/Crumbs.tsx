@@ -5,11 +5,12 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const SECTIONS: Record<string, [string, string]> = {
-  library: ["Libraries", "/library/"], gaps: ["Libraries", "/library/"], matrix: ["Libraries", "/library/"],
+  library: ["Libraries", "/library/"], gaps: ["Libraries", "/library/"], matrix: ["Explore evidence", "/explore/"],
+  explore: ["Explore evidence", "/explore/"], overview: ["Overview", "/overview/"], docs: ["Documentation", "/documentation/"],
   questions: ["Questions", "/questions/"], gap: ["Questions", "/questions/"],
   papers: ["Papers", "/papers/"], paper: ["Papers", "/papers/"],
-  briefs: ["Briefs", "/briefs/"], accuracy: ["Accuracy", "/accuracy/"], findings: ["Accuracy", "/accuracy/"],
-  method: ["Method", "/method/"], about: ["About", "/about/"], privacy: ["Privacy", "/privacy/"],
+  briefs: ["Proposal check", "/briefs/"], accuracy: ["Accuracy", "/accuracy/"], findings: ["Accuracy", "/accuracy/"],
+  method: ["Methodology", "/method/"], about: ["About", "/about/"], privacy: ["Privacy", "/privacy/"],
   terms: ["Terms", "/terms/"], contact: ["Contact", "/contact/"],
 };
 const LEAF: Record<string, string> = { gaps: "Everything we found", matrix: "Evidence matrix", gap: "Result", paper: "Paper", findings: "Finding" };

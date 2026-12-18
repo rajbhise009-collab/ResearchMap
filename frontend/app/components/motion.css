@@ -1,0 +1,212 @@
+/* Motion: purposeful, unhurried, and only transform, opacity and filter. One timing system for the whole site: the
+   older --dur / --ease tokens in globals.css are aliases of these, so one change retunes everything.
+   - press feedback 140 ms (it must feel instant);
+   - controls and small elements 280 ms, a soft ease-out (--m-out);
+   - large surfaces (page entry, the theme wipe, the map cross-fade, the odometer roll, a cell growing into its
+     detail) 420 to 560 ms: a deliberate exception to the 280 ms rule, because at 280 ms they read as hurried;
+   - springs only for the squash and the glide.
+   Every reaction is drawn in the theme's own colours (accent, accent-soft, the control tokens), so it follows light
+   and dark. Under prefers-reduced-motion nothing moves. See docs/design/system.md, "Motion". */
+:root {
+  --m-press: 140ms;
+  --m-base: 280ms;
+  --m-large: 480ms;
+  --m-page: 420ms;
+  --m-stagger: 55ms;
+  --m-out: cubic-bezier(0.22, 1, 0.36, 1);       /* soft ease-out (quint): quick to start, long gentle settle */
+  --m-spring: cubic-bezier(0.34, 1.32, 0.64, 1); /* a small overshoot, then settle */
+  /* aliases: the site's older tokens now follow this system */
+  --dur-fast: var(--m-press);
+  --dur: var(--m-base);
+  --dur-slow: var(--m-large);
+  --ease: var(--m-out);
+  --m-react: color-mix(in oklab, var(--accent) 14%, transparent);   /* a press or hover wash in the theme's accent */
+}
+
+/* ---- Controls react: hover warms, press squashes and washes in the accent, release springs back ---- */
+.btn, .res-pill, .hero-pill, .lib-pill, .hero-pill-link, .tg-label, .theme-switch, .menu-btn, .example-chip,
+.cite-btn, .kbd-hint, .lbl-btn, .mx-cell {
+  transition-property: transform, background-color, border-color, color, box-shadow;
+  transition-duration: 420ms, var(--m-base), var(--m-base), var(--m-base), var(--m-base);
+  transition-timing-function: var(--m-spring), var(--m-out), var(--m-out), var(--m-out), var(--m-out);
+}
+:is(.btn, .res-pill, .hero-pill, .lib-pill, .hero-pill-link, .tg-label, .theme-switch, .menu-btn, .example-chip,
+    .cite-btn, .kbd-hint, .lbl-btn, .mx-cell):active:not(:disabled) {
+  transform: scale(0.965);
+  transition-duration: var(--m-press);
+  transition-timing-function: var(--m-out);
+}
+:is(.btn-quiet, .res-pill, .hero-pill, .lib-pill, .tg-label, .theme-switch, .menu-btn, .example-chip, .cite-btn,
+    .kbd-hint):active:not(:disabled):not([aria-pressed="true"]) {
+  background-color: color-mix(in oklab, var(--accent) 24%, transparent);
+}
+/* links in running text and the masthead: the accent, eased */
+.masthead nav a, .foot-links a, .crumbs a { transition: color var(--m-base) var(--m-out), box-shadow var(--m-base) var(--m-out); }
+/* hover only where there is a real pointer (a tap on a phone must not leave a control stuck in its hover look) */
+@media (hover: hover) {
+  .masthead nav a:hover { color: var(--accent); }
+:is(.btn, .res-pill, .hero-pill, .lib-pill, .hero-pill-link, .tg-label, .theme-switch, .menu-btn, .example-chip,
+      .cite-btn, .kbd-hint, .lbl-btn):hover:not(:disabled) { border-color: var(--accent); }
+  :is(.btn-quiet, .res-pill, .hero-pill, .lib-pill, .hero-pill-link, .tg-label, .theme-switch, .menu-btn, .example-chip,
+      .cite-btn, .kbd-hint, .lbl-btn):hover:not(:disabled):not([aria-pressed="true"]):not([aria-current="page"]) {
+    background-color: var(--m-react); color: var(--ink-strong);
+  }
+}
+
+/* ---- Tap pill glide: one indicator slides between the options of a group (Glide.tsx) ---- */
+.glide-host { position: relative; isolation: isolate; }
+.glide {
+  position: absolute; left: 0; top: 0; z-index: -1; pointer-events: none;
+  border-radius: 999px; background: var(--ctl-on); opacity: 0;
+  transform-origin: 0 0; box-shadow: 0 2px 10px color-mix(in oklab, var(--ctl-on) 22%, transparent);
+}
+.glide[data-ready] { opacity: 1; }
+.hero-pills .glide { background: var(--ctl-on); }
+.glide-host[data-glide] > [aria-pressed="true"], .glide-host[data-glide] > [aria-current="page"] {
+  background-color: transparent !important; border-color: transparent !important;
+}
+/* in the masthead the indicator is the accent underline, sliding from section to section */
+#site-nav .glide { background: transparent; box-shadow: none; border-radius: 0; }
+#site-nav .glide::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: 0; height: 2px;
+  border-radius: 2px; background: var(--accent); }
+#site-nav[data-glide] > a.on { box-shadow: none !important; }
+html[data-menu="open"] #site-nav .glide { display: none; }
+
+/* ---- Icon cross-fade with a short blur (menu and close, sun and moon, copy and copied) ---- */
+.swap { position: relative; display: inline-grid; place-items: center; }
+.swap > * { grid-area: 1 / 1; transition: opacity 320ms var(--m-out), filter 320ms var(--m-out), transform 420ms var(--m-spring); }
+.swap > [data-off] { opacity: 0; filter: blur(4px); transform: scale(0.6) rotate(-45deg); }
+
+/* ---- Origin-aware menus: a menu grows from the control that opened it ---- */
+/* opening: 250 ms from 0.95 scale (never from nothing); closing is shorter, 150 ms (.pop-out, set just before removal) */
+@keyframes m-grow { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: none; } }
+@keyframes m-shrink { from { opacity: 1; transform: none; } to { opacity: 0; transform: scale(0.97); } }
+html[data-menu="open"] #site-nav { transform-origin: top right; animation: m-grow 250ms var(--m-out); }
+.pop-origin { transform-origin: var(--pop-x, 0) var(--pop-y, 0); animation: m-grow 250ms var(--m-out); }
+.pop-origin.pop-out { animation: m-shrink 150ms cubic-bezier(0.4, 0, 1, 1) forwards; pointer-events: none; }
+
+/* ---- Stage the focus: what is behind the palette or a sheet dims and blurs, in the theme's ink ---- */
+@keyframes m-fade { from { opacity: 0; } to { opacity: 1; } }
+.stage-backdrop { position: fixed; inset: 0; z-index: 90; animation: m-fade var(--m-base) var(--m-out);
+  background: color-mix(in oklab, var(--ink-strong) 26%, transparent);
+  backdrop-filter: blur(6px) saturate(0.9); -webkit-backdrop-filter: blur(6px) saturate(0.9); }
+
+/* ---- Button to progress to done: a working button never looks dead ---- */
+.btn-state, .cite-btn { display: inline-flex; align-items: center; gap: 6px; }
+.btn-state .spin { width: 14px; height: 14px; border-radius: 50%; border: 2px solid currentColor;
+  border-right-color: transparent; animation: m-spin 800ms linear infinite; }
+@keyframes m-spin { to { transform: rotate(1turn); } }
+[aria-busy="true"] { cursor: progress; }
+[data-done] { box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent) 38%, transparent); }   /* done: an accent ring, briefly */
+
+/* ---- Number odometer (headline counts only; Odometer.tsx rolls each digit column) ---- */
+.odo { font-variant-numeric: tabular-nums; }
+/* inline-blocks (not flex items or blocks), so the page's text has no breaks between the digits; clip-path clips the
+   rolling column without moving the digit off the text baseline (overflow: hidden would) */
+.odo-d { display: inline-block; line-height: 1.2; clip-path: inset(0 -0.1em); }
+.odo-col { display: inline-block; position: relative; }
+.odo-col::before { content: attr(data-seq); content: attr(data-seq) / ""; position: absolute;   /* "/ ''": not read aloud */
+  left: 0; bottom: 100%; white-space: pre; }
+
+/* ---- Dark mode wipe: the only View Transition on the site (the theme switch; never navigation) ---- */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+
+/* ---- Skeleton handoff. A skeleton only appears if loading takes longer than 300 ms (Doherty): before that the
+   space is held, empty, so a quick load never flashes a "loading" frame. Its shimmer is the theme's raise colour. ---- */
+.loading-state { animation: m-fade var(--m-base) var(--m-out) 300ms both; }
+.loading-state .skel-block, .skel-row .skel-line { position: relative; overflow: hidden; }
+.loading-state .skel-block::after, .skel-row .skel-line::after {
+  content: ""; position: absolute; inset: 0; transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, color-mix(in oklab, var(--accent) 8%, transparent), transparent);
+  animation: m-shimmer 1.6s var(--m-out) 300ms infinite;
+}
+@keyframes m-shimmer { to { transform: translateX(100%); } }
+@keyframes m-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.handoff { animation: m-in var(--m-page) var(--m-out); }
+
+/* ---- Results stagger in: the first rows of a result list rise into place, 55 ms apart (palette and search) ---- */
+@keyframes m-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.res-list > .result, .cmdk-item, .stagger > *, .tiles-rise > * { animation: m-rise 440ms var(--m-out) backwards; }
+:is(.res-list > .result, .stagger > *, .tiles-rise > *):nth-child(2), .cmdk-item:nth-child(3) { animation-delay: calc(1 * var(--m-stagger)); }
+:is(.res-list > .result, .stagger > *, .tiles-rise > *):nth-child(3), .cmdk-item:nth-child(4) { animation-delay: calc(2 * var(--m-stagger)); }
+:is(.res-list > .result, .stagger > *, .tiles-rise > *):nth-child(4), .cmdk-item:nth-child(5) { animation-delay: calc(3 * var(--m-stagger)); }
+:is(.res-list > .result, .stagger > *, .tiles-rise > *):nth-child(5), .cmdk-item:nth-child(6) { animation-delay: calc(4 * var(--m-stagger)); }
+:is(.res-list > .result, .stagger > *, .tiles-rise > *):nth-child(6), .cmdk-item:nth-child(7) { animation-delay: calc(5 * var(--m-stagger)); }
+:is(.res-list > .result, .stagger > *, .tiles-rise > *):nth-child(n+7), .cmdk-item:nth-child(n+8) { animation-delay: calc(6 * var(--m-stagger)); }
+/* a result row reacts to the pointer: a hairline of accent on its edge and a slight lift */
+.res-list > .result { transition: transform var(--m-base) var(--m-out), box-shadow var(--m-base) var(--m-out); }
+.res-list > .result.is-hover { box-shadow: inset 3px 0 0 var(--accent); }
+@media (hover: hover) {
+  .res-list > .result:hover { transform: translateY(-2px);
+    box-shadow: inset 3px 0 0 var(--accent), 0 6px 18px color-mix(in oklab, var(--ink-strong) 8%, transparent); }
+}
+
+/* ---- Mask reveal (home section headings and the map legend only) ---- */
+.mask-in { display: block; overflow: hidden; padding-bottom: 0.12em; margin-bottom: -0.12em; }
+.mask-in > span { display: inline-block; transition: transform 640ms var(--m-out); }
+.mask-in[data-pending] > span { transform: translateY(110%); }
+.lmap-toolbar .tg-label, .home-map .legend li { animation: m-rise 480ms var(--m-out) backwards; }
+:is(.lmap-toolbar .tg-label, .home-map .legend li):nth-child(2) { animation-delay: 70ms; }
+:is(.lmap-toolbar .tg-label, .home-map .legend li):nth-child(3) { animation-delay: 140ms; }
+:is(.lmap-toolbar .tg-label, .home-map .legend li):nth-child(4) { animation-delay: 210ms; }
+:is(.lmap-toolbar .tg-label, .home-map .legend li):nth-child(n+5) { animation-delay: 280ms; }
+
+/* ---- Rubber band (RubberBand.tsx): the browser's own overscroll is off on these strips, so the two never stack ---- */
+.lmap-pills, .kind-list, .matrix-scroll, .mapzoom-view, .table-scroll, .plot-scroll, .hero-pills { overscroll-behavior-x: none; }
+
+/* ---- Hold to confirm (HoldButton.tsx): an accent wash fills the button for 1.2 s ---- */
+.hold-btn { position: relative; overflow: hidden; isolation: isolate; touch-action: none; user-select: none; -webkit-user-select: none; }
+.hold-fill { position: absolute; inset: 0; z-index: -1; background: color-mix(in oklab, var(--accent) 28%, transparent);
+  transform: scaleX(0); transform-origin: left; }
+.hold-btn[data-phase="done"] { border-color: var(--accent); color: var(--accent); }
+.hold-btn[data-phase="done"] .hold-fill { transform: scaleX(1); }
+
+/* ---- Saved (spacing on the site's --s-* rhythm, as on /about/) ---- */
+.saved-list, .kept-list { list-style: none; padding: 0; margin: var(--s-3) 0 var(--s-6); }
+.saved-row { display: flex; align-items: center; justify-content: space-between; gap: var(--s-4);
+  padding: var(--s-4) var(--s-3); margin: 0 calc(-1 * var(--s-3)); border-bottom: 1px solid var(--rule);
+  border-radius: var(--radius, 8px); transition: background-color var(--m-base) var(--m-out); }
+@media (hover: hover) { .saved-row:hover { background: var(--m-react); } }
+.saved-main { min-width: 0; }
+.saved-main a { font-weight: 600; }
+.saved-main p { margin: var(--s-1) 0 0; }
+.skel-row { display: block; }
+.skel-row .skel-line { display: block; height: 1em; width: 80%; margin: var(--s-2) 0; border-radius: 4px; background: var(--rule); }
+.skel-row .skel-line.short { width: 40%; }
+.kept-list li { padding: var(--s-2) 0; border-bottom: 1px solid var(--rule); }
+.trust .hold-btn { margin-top: var(--s-3); }
+.trust .filters { margin: var(--s-3) 0 var(--s-2); }
+
+/* ---- Search scope line: its height is held from the start, so nothing jumps when the counts arrive ---- */
+.scope-line { min-height: 1.6em; margin: calc(-1 * var(--s-2)) 0 var(--s-4); }
+.scope-line .scope-counts { animation: m-fade var(--m-base) var(--m-out); }
+.scope-line a { color: var(--accent); }
+
+@media (prefers-reduced-motion: reduce) {
+  :is(.btn, .res-pill, .hero-pill, .lib-pill, .hero-pill-link, .tg-label, .theme-switch, .menu-btn, .example-chip,
+      .cite-btn, .kbd-hint, .lbl-btn, .mx-cell) { transition-duration: 0s !important; }
+  :is(.btn, .res-pill, .hero-pill, .lib-pill, .hero-pill-link, .tg-label, .theme-switch, .menu-btn, .example-chip,
+      .cite-btn, .kbd-hint, .lbl-btn, .mx-cell):active { transform: none; }
+  .swap > * { transition: opacity var(--m-press) linear; }
+  .swap > [data-off] { filter: none; transform: none; }
+  html[data-menu="open"] #site-nav, .pop-origin, .pop-origin.pop-out, .stage-backdrop, .scope-line .scope-counts { animation: none; }
+  .btn-state .spin { animation-duration: 2s; }
+  .handoff, .res-list > .result, .cmdk-item, .stagger > *, .tiles-rise > *, .lmap-toolbar .tg-label, .home-map .legend li,
+  .loading-state .skel-block::after, .skel-row .skel-line::after { animation: none; }
+  .loading-state { animation: none; }
+  .res-list > .result:hover { transform: none; }
+  .mask-in > span { transition: none; }
+  .mask-in[data-pending] > span { transform: none; }
+}
+
+/* ---- Stage the focus on a phone: the matrix's cell detail rises as a sheet and the matrix behind it dims ---- */
+.mx-stage { display: none; }
+@media (max-width: 700px) {
+  .mx-stage { display: block; }
+  .mx-detail { position: fixed !important; left: 8px; right: 8px; bottom: 8px; margin: 0 !important; z-index: 91;
+    max-height: 70vh; overflow: auto; box-shadow: 0 -8px 30px color-mix(in oklab, var(--ink-strong) 18%, transparent); }
+}
+
+/* toasts leave in 150 ms (Toaster.tsx sets data-out just before removing one) */
+.toast[data-out] { animation: m-shrink 150ms cubic-bezier(0.4, 0, 1, 1) forwards; }
+@media (prefers-reduced-motion: reduce) { .toast[data-out] { animation: none; } }

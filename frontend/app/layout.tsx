@@ -2,27 +2,33 @@ import "./globals.css";
 import "./components/launch.css";
 import "./records.css";
 import "./components/ui.css";
-import "./components/controls.css";   // the one place controls are styled (after the rest, so nothing restyles a control)
+import "./components/controls.css";
+import "./components/motion.css";    // motion tokens and the few purposeful animations (docs/design/system.md)   // the one place controls are styled (after the rest, so nothing restyles a control)
+import "./components/system.css";   // the design system: semantic roles, type, and the shared components (docs/design/system.md)
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { site, SITE_URL, IS_PRODUCTION, NON_AFFILIATION } from "../lib/site";
 import { ogImageFor } from "../lib/meta";
 import { getLanguage } from "../lib/data";
 import { DevModeProvider, DevBanner } from "./components/DevMode";
-import Nav from "./components/Nav";
+import AppFrame from "./components/AppFrame";
+import SiteNav from "./components/SiteNav";
 import PaletteLoader from "./components/PaletteLoader";
 import { PaletteHint } from "./components/PaletteHint";
 import OptionalAnalytics from "./components/OptionalAnalytics";
 import FooterLibs from "./components/FooterLibs";
 import FooterScope from "./components/FooterScope";
 import MenuButton from "./components/MenuButton";
+import ThemeSwitch from "./components/ThemeSwitch";
+import RubberBand from "./components/RubberBand";
+import MaskReveal from "./components/MaskReveal";
 import Toaster from "./components/Toaster";
 import Crumbs from "./components/Crumbs";
 import NextSteps from "./components/NextSteps";
 import ClientNav from "./components/ClientNav";
 import ChunkGuard from "./components/ChunkGuard";
 import { THEME_BOOT } from "../lib/theme";
-import { newsreader, jetbrainsMono } from "./fonts";
+import { newsreader, jetbrainsMono, inter } from "./fonts";
 
 const lang = getLanguage();
 
@@ -54,9 +60,11 @@ export const viewport: Viewport = {
 };
 
 const TRUST_LINKS: Array<[string, string]> = [
-  ["/about/", "About"], ["/method/", "Method"], ["/accuracy/", "Accuracy"], ["/gaps/", "What we found"],
+  ["/overview/", "Product"], ["/documentation/", "Documentation"], ["/method/", "Methodology"], ["/accuracy/", "Accuracy"],
+  ["/about/", "About"], ["/gaps/", "What we found"],
   ["/papers/", "Papers"], ["/privacy/", "Privacy"],
   ["/terms/", "Terms"], ["/contact/", "Contact · report a problem"],
+  ["/saved/", "Saved"],
 ];
 // Next's metadata.icons doesn't apply basePath — it emits the raw URL as
 // given. For a subpath deploy that would 404. Compose the correct URL
@@ -86,7 +94,7 @@ function splitSupport(note: string): { rest: string; support: string } {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${newsreader.variable} ${jetbrainsMono.variable}`}>
+    <html lang="en" className={`${newsreader.variable} ${jetbrainsMono.variable} ${inter.variable}`}>
       <head>
         <link rel="icon" type="image/svg+xml" href={`${BASE}/favicon.svg`} />
         <link rel="icon" type="image/png" sizes="32x32" href={`${BASE}/favicon-32.png`} />
@@ -121,19 +129,22 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <a className="wordmark" href="/">{site.siteName}</a>
                 <a className="preview-badge" href="/accuracy/" title="Not yet validated: see what has and has not been measured">
                   Research preview</a>
-                <Nav />
                 <span className="grow" />
+                <SiteNav />
                 <PaletteHint />
+                <ThemeSwitch />
                 <MenuButton />
               </div>
             </header>
 
-            <Crumbs />
-            <main id="main">
-              <DevBanner note={lang.dev.on_note} />
-              {children}
-            </main>
-            <NextSteps />
+            <AppFrame>
+              <Crumbs />
+              <main id="main">
+                <DevBanner note={lang.dev.on_note} />
+                {children}
+              </main>
+              <NextSteps />
+            </AppFrame>
 
             <footer className="foot" role="contentinfo">
               <div className="foot-wrap">
@@ -152,6 +163,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     {TRUST_LINKS.map(([href, label]) => (
                       <Link prefetch={false} key={href} href={href}>{label}</Link>
                     ))}
+                    {site.contactEmail && <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>}
                   </nav>
                 </div>
                 <div className="foot-cols">
@@ -188,6 +200,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <OptionalAnalytics />
             <Toaster />
             <ClientNav />
+            <RubberBand />
+            <MaskReveal />
             <ChunkGuard />
           </DevModeProvider>
         </div>

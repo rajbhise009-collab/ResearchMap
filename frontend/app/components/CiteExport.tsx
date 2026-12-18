@@ -8,6 +8,7 @@
 // - "How to cite this page" line — ResearchMap analysis-tool citation
 //   with URL + access date, states the output has not been validated.
 
+import CopyState from "./CopyState";
 import { toast } from "../../lib/toast";
 import { useEffect, useState } from "react";
 import {
@@ -57,7 +58,7 @@ export function BibtexButtons({ papers, filename, heading }: {
           setTimeout(() => setCopied(null), 2400);
         }}
       >
-        {copied === "ok" ? "Copied BibTeX" : "Cite"}
+        <CopyState done={copied === "ok"} /> {copied === "ok" ? "Copied BibTeX" : "Cite"}
       </button>
       <button
         type="button"
@@ -84,7 +85,7 @@ export function BibtexButtons({ papers, filename, heading }: {
           setTimeout(() => setMdCopied(null), 2400);
         }}
       >
-        {mdCopied === "ok" ? "Copied Markdown" : "Copy as Markdown"}
+        <CopyState done={mdCopied === "ok"} /> {mdCopied === "ok" ? "Copied Markdown" : "Copy as Markdown"}
       </button>
       <span className="small muted" role="status" aria-live="polite">
         {copied === "blocked" ? "Your browser blocked copying. Use “Download .bib” instead."

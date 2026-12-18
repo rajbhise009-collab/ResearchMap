@@ -16,7 +16,7 @@ import { useRouter } from "next/navigation";
 import type {
   GapDoc, PaperDoc, LanguagePack, SearchIndex, SearchResult,
 } from "../../lib/types";
-import { search } from "../../lib/search";
+import { forgivingSearch } from "../../lib/spell";
 import { asset } from "../../lib/basePath";
 import { storageGet, typingInField, LIBRARY_KEY } from "../../lib/storage";
 import { cleanQuery, MAX_QUERY } from "../../lib/query";
@@ -37,7 +37,18 @@ function CommandPalette({ lang, gaps, papers }: {
 }) {
   const [open, setOpen] = useState(false);
   const [q, setQ] = useState("");
+  // Dismissing (Escape, a click outside, the close button) fades and shrinks the palette for 150 ms first: a short
+  // exit, so it does not vanish. Choosing a result closes at once (the next page is what matters then).
+  const dismiss = useCallback(() => {
+    const scrim = document.querySelector<HTMLElement>(".cmdk-scrim");
+    if (!scrim || matchMedia("(prefers-reduced-motion: reduce)").matches) { setOpen(false); return; }
+    const ease = "cubic-bezier(0.4, 0, 1, 1)";
+    scrim.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 150, easing: ease, fill: "forwards" });
+    scrim.querySelector(".cmdk")?.animate([{ transform: "none" }, { transform: "scale(0.97)" }], { duration: 150, easing: ease, fill: "forwards" });
+    window.setTimeout(() => setOpen(false), 150);
+  }, []);
   const [result, setResult] = useState<SearchResult | null>(null);
+  const [fixed, setFixed] = useState<string | null>(null);
   const [selected, setSelected] = useState(0);
   const [index, setIndex] = useState<SearchIndex | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -134,7 +145,7 @@ function CommandPalette({ lang, gaps, papers }: {
         e.preventDefault();
         setOpen(true);
       } else if (e.key === "Escape" && open) {
-        setOpen(false);
+        dismiss();
       }
     };
     window.addEventListener("keydown", onKey);
@@ -201,7 +212,8 @@ function CommandPalette({ lang, gaps, papers }: {
       setResult(null); setSelected(0); return;
     }
     const t = setTimeout(() => {
-      setResult(search(index, q, 12, { prefixLast: true }));
+      const f = forgivingSearch(index, q, 12, { prefixLast: true });   // close misspellings are forgiven, and said so
+      setResult(f.result); setFixed(f.corrected ? f.corrected.words.map(([, b]) => b).join(", ") : null);
       setSelected(0);
     }, DEBOUNCE_MS);
     return () => clearTimeout(t);
@@ -270,7 +282,30 @@ function CommandPalette({ lang, gaps, papers }: {
     if (!t) return all;
     return all.filter((a) => a.title.toLowerCase().includes(t) || (t.length >= 3 && /theme|dark|light|system|library|libraries|field|request/.test(a.title.toLowerCase() + " " + t) && a.title.toLowerCase().split(/\W+/).some((w) => w.length >= 3 && (w.startsWith(t) || t.startsWith(w)))));
   }, [q]);
-  const items: Item[] = useMemo(() => [...hitItems, ...actionItems], [hitItems, actionItems]);
+  // Record ids, fetched only when what is typed looks like one, so "Open record" is offered only for a record that exists.
+  const [qids, setQids] = useState<Set<string> | null>(null);
+  useEffect(() => {
+    if (qids || !/^q[a-z0-9]{7}$/i.test(q.trim())) return;
+    fetch(asset("/data/questions/index.json")).then((r) => (r.ok ? r.json() : null))
+      .then((d) => { if (d?.items) setQids(new Set((d.items as Array<{ qid: string }>).map((x) => x.qid))); }).catch(() => {});
+  }, [q, qids]);
+  // Go to: every section, every library, and a question record by its id (Q followed by 7 letters or digits).
+  // All of it is a list in this page; nothing is sent anywhere.
+  const goItems: Item[] = useMemo(() => {
+    const pages: Item[] = [
+      ["/overview/", "Overview"], ["/library/", "Libraries"], ["/explore/", "Explore evidence"], ["/matrix/", "Evidence matrix"],
+      ["/questions/", "Questions"], ["/papers/", "Papers"], ["/saved/", "Saved"], ["/method/", "Methodology"],
+      ["/accuracy/", "Accuracy"], ["/documentation/", "Documentation"], ["/briefs/", "Proposal check"], ["/about/", "About"],
+    ].map(([href, title]) => ({ href, title, kind: "Go to" }));
+    const libs: Item[] = lang.libraries_note.items.map((l) => ({ href: `/library/${l.slug}/`, title: `${l.name} library`, kind: "Go to" }));
+    const t = q.trim().toLowerCase();
+    const id = q.trim().toUpperCase();
+    const rec = qids?.has(id) ? [{ href: `/q/${id}/`, title: `Open record ${id}`, kind: "Go to" }] : [];
+    if (!t) return [];
+    return [...rec, ...[...pages, ...libs].filter((x) => x.title.toLowerCase().split(/\W+/).some((w) => w.startsWith(t)) || x.title.toLowerCase().includes(t))].slice(0, 6);
+  }, [q, lang, qids]);
+  // search hits first (Enter opens the top hit), then the pages, then the actions
+  const items: Item[] = useMemo(() => [...hitItems, ...goItems, ...actionItems], [goItems, hitItems, actionItems]);
 
   // Keep the selected row in view while moving with the arrow keys.
   useEffect(() => {
@@ -311,7 +346,7 @@ function CommandPalette({ lang, gaps, papers }: {
     <div
       className="cmdk-scrim"
       role="dialog" aria-modal="true" aria-label="Quick search"
-      onClick={(e) => { if (e.target === e.currentTarget) setOpen(false); }}
+      onClick={(e) => { if (e.target === e.currentTarget) dismiss(); }}
     >
       <div className="cmdk" onKeyDown={onKeyDown}>
         <div className="cmdk-head ctl-search ctl-search-flat">
@@ -334,7 +369,7 @@ function CommandPalette({ lang, gaps, papers }: {
             aria-autocomplete="list"
             aria-activedescendant={items[selected] ? `cmdk-opt-${selected}` : undefined}
           />
-          <button type="button" className="cmdk-close" onClick={() => setOpen(false)}
+          <button type="button" className="cmdk-close" onClick={() => dismiss()}
                   aria-label="Close quick search">
             Close
           </button>
@@ -349,9 +384,13 @@ function CommandPalette({ lang, gaps, papers }: {
           {q.trim() && !index && (
             <div className="cmdk-empty" role="presentation">{lang.search.searching}</div>
           )}
+          {fixed && result && result.hits.length > 0 && (
+            <div className="cmdk-empty cmdk-note" role="presentation">Showing results for <strong>{fixed}</strong></div>
+          )}
           {[
-            { label: "Questions", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind !== "Paper" && x.it.kind !== "Action") },
+            { label: "Questions", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind !== "Paper" && x.it.kind !== "Action" && x.it.kind !== "Go to") },
             { label: "Papers", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind === "Paper") },
+            { label: "Go to", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind === "Go to") },
             { label: "Actions", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind === "Action") },
           ].filter((g) => g.rows.length > 0).map((g) => (
             <div key={g.label} role="group" aria-labelledby={`cmdk-g-${g.label}`}>

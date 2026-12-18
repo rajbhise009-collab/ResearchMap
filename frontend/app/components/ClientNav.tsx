@@ -1,9 +1,9 @@
 "use client";
 // Instant feedback for navigation. A click on an internal link marks the page as "going somewhere" at once
-// (html[data-nav="pending"]: a progress bar at the top and the main area dims), and Next makes the navigation as usual.
+// (html[data-nav="pending"]: after 150 ms a progress bar at the top; nothing dims), and Next makes the navigation as usual.
 // There is deliberately no page transition: View Transitions hold the screen on the old page until the new one is
 // ready and, in practice, left every click waiting several seconds (and some clicks looking dead).
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { hashSet } from "../../lib/urlstate";
 
@@ -11,8 +11,23 @@ export default function ClientNav() {
   const router = useRouter();
   const pathname = usePathname();
 
-  // The new page has arrived: stop showing "pending".
-  useEffect(() => { delete document.documentElement.dataset.nav; }, [pathname]);
+  // The new page has arrived: "pending" becomes "" (globals.css: the new page settles in, from near full opacity).
+  // The first load stays plain. Only this effect changes the flag on arrival (Nav.tsx used to as well, and the two
+  // raced, so the entry sometimes never ran).
+  const firstPath = useRef(true);
+  const lastPath = useRef<string | null>(null);
+  useEffect(() => {
+    const root = document.documentElement;
+    const from = lastPath.current; lastPath.current = pathname;
+    if (firstPath.current) { firstPath.current = false; delete root.dataset.nav; return; }
+    root.dataset.nav = "";
+    // From the landing page into the application: the sidebar slides in and its sections arrive one after another, so the
+    // reader sees where they now are (system.css, "entering the application"). Cleared once it has played.
+    if (from === "/" && pathname !== "/") {
+      root.dataset.enter = "app";
+      window.setTimeout(() => { if (root.dataset.enter === "app") delete root.dataset.enter; }, 900);
+    }
+  }, [pathname]);
 
   useEffect(() => {
     const root = document.documentElement;

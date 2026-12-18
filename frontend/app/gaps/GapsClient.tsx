@@ -1,4 +1,5 @@
 "use client";
+import Capped from "../components/Capped";
 import { KINDS, KIND_ORDER, KIND_OF_LANG } from "../../lib/kinds";
 import { useState, type ReactNode } from "react";
 import Link from "next/link";
@@ -103,12 +104,14 @@ export default function GapsClient({ gaps, lang, aside, after }: {
           </div>
         )
       ) : (
-        <div className="results-list">
+        <Capped cap={10} total={shown.length} resetKey={shown.length + ":" + (shown[0]?.slug ?? "")} noun={["result", "results"]}>
           <h2 className="sr-only">Results</h2>
-          {shown.map((g) => (
-            <GapResult key={g.slug} gap={g} readMore={lang.ui.read_more} />
-          ))}
-        </div>
+          <div className="results-list cap-list stagger">
+            {shown.map((g) => (
+              <GapResult key={g.slug} gap={g} readMore={lang.ui.read_more} />
+            ))}
+          </div>
+        </Capped>
       )}
       {after}
       </div>

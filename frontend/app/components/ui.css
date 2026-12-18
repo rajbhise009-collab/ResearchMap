@@ -52,7 +52,7 @@ h1, h2, .display, .rec-title, .sec-h, .sp-title, section.block > h2, main sectio
 @media (max-width: 560px) { .kind-cards { grid-template-columns: minmax(0, 1fr); } }
 /* while a search is showing, the results take the page */
 html[data-searching] .home-hero { grid-template-columns: minmax(0, 1fr); }
-html[data-searching] .home-preview, html[data-searching] .home > section:not(.home-hero) { display: none; }
+html[data-searching] .home-preview, html[data-searching] .home:not(.lp) > section:not(.home-hero) { display: none; }
 .watch-slot { min-height: 5.5rem; }
 .what-it-does { max-width: 46rem; margin: 24px 0 0; color: var(--ink-soft); }
 
@@ -63,7 +63,7 @@ html[data-searching] .home-preview, html[data-searching] .home > section:not(.ho
 .crumbs-global { flex-wrap: nowrap; min-width: 0; justify-content: flex-start; margin: 0; width: 100%; }
 .crumbs-global > * { flex: none; }
 .crumbs-global > [aria-current] { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.home .about-card.lib-card { min-height: 17.5rem; }  /* holds the card's height while its summary loads (no layout shift) */
+.home .about-card.lib-card { min-height: 10.5rem; }  /* holds the card's height while its summary loads (no layout shift) */
 
 /* ---- header on tablets and phones (from the blend work): one row, then the sections as a list under a menu button ---- */
 /* Tablet widths: the header fits on one row (the quick-search button keeps only its icon; its label and keys return from 1181 px). */
@@ -85,6 +85,7 @@ html[data-searching] .home-preview, html[data-searching] .home > section:not(.ho
   html[data-js] .wordmark { order: 1; }
   html[data-js] .masthead .grow { display: block; order: 2; flex: 1 1 0; min-width: 0; }
   html[data-js] .kbd-hint { order: 3; }
+  html[data-js] .theme-switch { order: 4; }
   html[data-js] .menu-btn { display: inline-flex; align-items: center; justify-content: center; order: 5; }
   html[data-js] .masthead-in::before { content: ""; order: 6; flex: 0 0 100%; height: 0; }
   html[data-js] .preview-badge { order: 7; margin: 0 0 8px; }
@@ -153,15 +154,15 @@ html[data-rail="hidden"] .rec-grid { grid-template-columns: minmax(0, 1fr); }
 .mx .matrix-scroll { position: relative; }  /* the visually-hidden words inside cells are absolutely positioned: keep them inside the scroller */
 
 /* ---- instant feedback ---- */
-a:active, button:active, summary:active, [role="tab"]:active, select:active { opacity: .72; transition: none; }
+/* a press tints in the theme's own colours (motion.css), it does not grey out */
 button:active:not(.menu-btn), .btn:active, .cta:active { transform: scale(.98); }
 html[data-nav="pending"] { cursor: progress; }
-html[data-nav="pending"]::before {   /* a progress bar at the top, visible on the first frame after the click */
+html[data-nav="pending"]::before {   /* a progress bar at the top, shown only if the page takes longer than 150 ms */
   content: ""; position: fixed; left: 0; top: 0; height: 3px; width: 100%; z-index: 3000;
-  background: var(--accent, #2f5d56); transform-origin: left; animation: nav-bar 8s cubic-bezier(.1, .7, .2, 1) forwards;
+  background: var(--accent, #2f5d56); transform-origin: left; animation: nav-bar 8s cubic-bezier(.1, .7, .2, 1) 150ms both, nav-bar-show 1ms 150ms both;
 }
-html[data-nav="pending"] main { opacity: .6; transition: opacity .12s ease; }
 @keyframes nav-bar { from { transform: scaleX(.04); } to { transform: scaleX(.94); } }
+@keyframes nav-bar-show { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { html[data-nav="pending"]::before { animation: none; transform: scaleX(.5); } }
 
 .res-tools { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: end; margin: 6px 0 14px; }
@@ -188,3 +189,145 @@ html[data-nav="pending"] main { opacity: .6; transition: opacity .12s ease; }
 .why-status dd { margin: 0; font-size: 1rem; font-weight: 400; }
 .why-status .lbl { font-size: .875rem; }
 .why-status dl > div { display: contents; }
+
+/* ---- Home: the map section (HomeMapPills.tsx) ---- */
+.home-map-frame { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(16rem, 1fr); gap: var(--s-6);
+  align-items: start; margin-top: var(--s-5); }
+.home-map-canvas { border: 1px solid var(--rule); border-radius: var(--radius-lg); background: var(--raise-1);
+  padding: var(--s-4); box-shadow: var(--shadow-2); }
+.home-terrain { border-radius: 12px; overflow: hidden; background: var(--paper); }
+.home-terrain svg { display: block; width: 100%; height: auto; }
+.home-map-frame[data-swapped] .home-terrain > svg:first-child:not(:only-child) { display: none; }
+.home-map .legend { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); list-style: none; margin: 0;
+  padding: var(--s-4) var(--s-2) var(--s-1); font-size: var(--step--1); color: var(--ink-soft); }
+.home-map .legend li { display: inline-flex; align-items: center; gap: 8px; }
+.map-pills { margin: 0 0 var(--s-4); }
+.map-side { border: 1px solid var(--rule); border-radius: var(--radius-lg); background: var(--raise-1);
+  padding: var(--s-5); animation: m-in var(--m-page) var(--m-out); }
+.map-side-kind { margin: 0 0 var(--s-1); text-transform: uppercase; letter-spacing: .06em; }
+.map-side-h { margin: 0 0 var(--s-4); font-size: var(--step-1); }
+.map-side-figs { list-style: none; padding: 0; margin: 0 0 var(--s-5); display: grid; grid-template-columns: 1fr 1fr;
+  gap: var(--s-4) var(--s-3); color: var(--ink-soft); font-size: var(--step--1); }
+.map-side-figs strong { display: block; font-size: var(--step-2); color: var(--ink-strong); font-weight: 600; }
+.map-side-go { width: 100%; justify-content: center; }
+.map-callout { margin-top: var(--s-4); padding: var(--s-4) var(--s-5); border-radius: var(--radius-lg);
+  background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
+.map-callout .callout-kind { display: flex; align-items: center; gap: 8px; margin: 0 0 var(--s-2); color: var(--ink-soft); }
+.map-callout .callout-q { margin: 0 0 var(--s-2); font-size: var(--step-0); }
+.map-callout p:last-of-type { margin-bottom: var(--s-1); }
+.home-map-frame[data-swapped] .map-callout { display: none; }
+@media (max-width: 900px) {
+  .home-map-frame { grid-template-columns: 1fr; gap: var(--s-4); }
+  .home-map-aside { order: -1; }
+  .map-pills { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 4px; }
+  .map-pills .res-pill { flex: 0 0 auto; scroll-snap-align: start; }
+  .map-side-figs { grid-template-columns: repeat(4, 1fr); }
+  .map-callout { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .map-side { animation: none; } }
+.map-pills .res-pill { white-space: nowrap; }
+
+/* ---- One-line page purpose (Libraries, Questions): what this page is for, and where to go instead ---- */
+.page-purpose { margin: 0 0 var(--s-4); color: var(--ink-soft); }
+.page-purpose a { color: var(--accent); }
+.brief-gets { margin: var(--s-4) 0 var(--s-3); padding-left: 1.3em; display: grid; gap: var(--s-2); }
+.brief-gets li { padding-left: var(--s-1); }
+
+/* ---- Fold (Fold.tsx): a long reference page reads as a list of questions; each opens in place ---- */
+.fold-h { margin: 0; border-top: 1px solid var(--rule); }
+[data-fold] section.block { margin: 0; padding: 0; }
+.fold-btn { all: unset; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: var(--s-4);
+  width: 100%; min-height: 56px; padding: var(--s-4) var(--s-2); margin: 0 calc(-1 * var(--s-2)); cursor: pointer;
+  border-radius: 10px; font: inherit; color: inherit; transition: background-color var(--m-base) var(--m-out); }
+.fold-btn:focus-visible { box-shadow: var(--focus); }
+@media (hover: hover) { .fold-btn:hover { background: var(--m-react); } }
+.fold-btn .h2-sub { display: block; }
+.fold-chev { flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--rule-strong);
+  position: relative; transition: transform var(--m-base) var(--m-out), border-color var(--m-base) var(--m-out); }
+.fold-chev::before { content: ""; position: absolute; left: 50%; top: 45%; width: 7px; height: 7px;
+  border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translate(-50%, -50%) rotate(45deg); }
+.fold-h[data-open] .fold-chev { transform: rotate(180deg); border-color: var(--accent); color: var(--accent); }
+[data-fold] .fold-h + * { margin-top: var(--s-2); }
+[data-fold] > :last-child { margin-bottom: var(--s-6); }
+
+/* ---- Method: the one-minute summary ---- */
+.glance { margin: var(--s-5) 0 var(--s-6); padding: var(--s-5); border-radius: var(--radius-lg); background: var(--accent-soft); }
+.glance-h { margin: 0 0 var(--s-4); font-size: var(--step-1); border: 0; }
+.glance-steps { list-style: none; counter-reset: g; margin: 0 0 var(--s-4); padding: 0; display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: var(--s-4); }
+.glance-steps li { counter-increment: g; display: grid; gap: var(--s-1); }
+.glance-steps li::before { content: counter(g); width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--accent); color: var(--paper); font-size: var(--step--1); font-weight: 600; }
+.glance-steps span { color: var(--ink-soft); font-size: var(--step--1); }
+
+/* ---- Home: "more" rows. A question and a one-line answer; the detail opens in place (native <details>, so the
+   text is in the HTML and works without JavaScript) ---- */
+.more-list { margin-top: var(--s-6); border-top: 1px solid var(--rule); }
+.more { border-bottom: 1px solid var(--rule); }
+.more > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr auto; column-gap: var(--s-4);
+  align-items: center; min-height: 64px; padding: var(--s-4) var(--s-3); margin: 0 calc(-1 * var(--s-3));
+  border-radius: 12px; transition: background-color var(--m-base) var(--m-out); }
+.more > summary::-webkit-details-marker { display: none; }
+.more > summary::after { content: ""; grid-row: 1 / span 2; grid-column: 2; width: 30px; height: 30px; border-radius: 50%;
+  border: 1px solid var(--rule-strong);
+  background: linear-gradient(currentColor, currentColor) center / 12px 2px no-repeat,
+              linear-gradient(currentColor, currentColor) center / 2px 12px no-repeat;
+  transition: transform var(--m-base) var(--m-out), border-color var(--m-base) var(--m-out); }
+.more[open] > summary::after { transform: rotate(45deg); border-color: var(--accent); color: var(--accent); }
+@media (hover: hover) { .more > summary:hover { background: var(--m-react); } }
+.more > summary:focus-visible { box-shadow: var(--focus); outline: none; }
+.more-q { font-size: var(--step-1); font-weight: 600; color: var(--ink-strong); }
+.more-a { grid-column: 1; color: var(--ink-soft); font-size: var(--step--1); margin-top: 2px; }
+.more-body { padding: var(--s-2) 0 var(--s-6); }
+.more[open] > .more-body { animation: m-in 320ms var(--m-out); }
+.more-h3 { margin: var(--s-6) 0 var(--s-1); font-size: var(--step-0); }
+@media (prefers-reduced-motion: reduce) { .more[open] > .more-body { animation: none; } }
+
+/* ---- Capped lists (Capped.tsx): the first 20 rows, then "Show all" ---- */
+.capped-20[data-capped] .cap-list > :nth-child(n+21), .capped-10[data-capped] .cap-list > :nth-child(n+11) { display: none; }
+.capped-20[data-expanded] .cap-list > :nth-child(n+21), .capped-10[data-expanded] .cap-list > :nth-child(n+11) { animation: m-rise 420ms var(--m-out) backwards; }
+.capped[data-expanded] .cap-list > :nth-child(n+22) { animation-delay: 40ms; }
+.capped[data-expanded] .cap-list > :nth-child(n+24) { animation-delay: 80ms; }
+.capped[data-expanded] .cap-list > :nth-child(n+27) { animation-delay: 120ms; }
+.capped-more { display: flex; justify-content: center; margin: var(--s-5) 0 var(--s-6); }
+.capped-more .btn { min-height: 48px; padding-inline: var(--s-5); }
+@media (prefers-reduced-motion: reduce) { .capped[data-expanded] .cap-list > * { animation: none; } }
+.spell-note { margin: var(--s-2) 0 var(--s-4); padding: var(--s-2) var(--s-3); border-radius: 8px; background: var(--accent-soft);
+  animation: m-in var(--m-base) var(--m-out); }
+.spell-note .text-btn { color: var(--accent); }
+
+/* ---- Home: "How it works" as a compact strip right under the hero (it no longer needs its own screen) ---- */
+.how-strip { padding-block: var(--s-5) var(--s-6) !important; }
+.how-strip .sec-h { margin-bottom: var(--s-3); }
+.how-strip .steps { margin: 0; }
+.how-strip .steps h3 { margin-top: var(--s-1); }
+.how-strip .steps p { margin-bottom: 0; }
+
+/* ---- Masthead: the name sits on the same centre line as the badge and the sections ---- */
+.wordmark { display: inline-flex; align-items: center; line-height: 1; }
+
+/* ---- Home: the search area on one left edge and one vertical rhythm (field, hint, examples, library card, button) ---- */
+.home-hero .ask-hint { padding-left: 0; margin-top: var(--s-3); max-width: 34rem; }
+.home-hero .examples { margin-top: var(--s-4); padding-left: 0; gap: var(--s-2); }
+@media (min-width: 621px) {
+  /* "Try" sits in its own column, so a second row of examples lines up under the first, not under the label */
+  .home-hero .examples { position: relative; padding-left: 3.25rem; }
+  .home-hero .examples .label { position: absolute; left: 0; top: 0; height: 44px; display: flex; align-items: center; margin: 0; }
+}
+.home-hero .lib-card { margin-top: var(--s-5); padding: var(--s-4) var(--s-5) var(--s-3); }
+.lib-card-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-3); }
+.lib-card-label { color: var(--muted); font-size: var(--step--1); white-space: nowrap; }
+.lib-card-name { font-weight: 600; color: var(--ink-strong); }
+.lib-card .lib-switcher { gap: 0; }
+.lib-card .lib-switcher-label { display: none; }   /* "Searching in" already says it */
+.lib-card .lib-summary { margin-top: var(--s-3); padding-top: var(--s-3); border-top: 1px solid var(--rule); }
+.lib-card .lib-summary-line { font-size: var(--step-0); font-weight: 600; }
+.lib-card .lib-summary-zero { margin-top: var(--s-1); line-height: 1.5; }
+.lib-card .lib-summary-toggle { margin-top: var(--s-1); padding: 0; }
+.lib-card .not-advice { margin-top: var(--s-3); }
+.home-hero .cta-row { margin-top: var(--s-5); }
+.home-hero .hero-scope { margin-top: var(--s-3); }
+
+/* ---- MenuSelect button: its own chevron only (the shared select's drawn arrow is switched off) ---- */
+.menu-select-btn.ctl-select { background-image: none; padding-right: var(--s-3); }
+.menu-select-value { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

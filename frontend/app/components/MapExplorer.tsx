@@ -4,6 +4,7 @@
 // brings you back to the same highlighted mark. A tooltip opens on hover and focus (desktop); on phones a tap selects
 // the mark and a bottom sheet offers "Open the question". Esc, or a tap outside, closes it. Zoom buttons scale the map.
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import { useHashParam } from "../../lib/urlstate";
 
 interface Tip { id: string; label: string; href: string; x: number; y: number }
@@ -111,12 +112,13 @@ export default function MapExplorer({ children, list }: { children: ReactNode; l
         )}
       </div>
       <div className="mapx-list" aria-label="The marks, as a list">{list}</div>
-      {sheet && phone && (
+      {/* in document.body, so an ancestor's transform (a page or library-switch animation) never pins it inside the page */}
+      {sheet && phone && createPortal(
         <div className="sheet" role="dialog" aria-label="Selected mark">
           <p>{sheet.label}</p>
           <div className="sheet-actions"><a className="btn btn-primary" href={sheet.href}>Open the question</a>
             <button type="button" className="btn" onClick={close}>Close</button></div>
-        </div>
+        </div>, document.body
       )}
     </div>
   );

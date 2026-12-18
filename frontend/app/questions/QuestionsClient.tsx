@@ -1,6 +1,8 @@
 "use client";
+import Capped from "../components/Capped";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import ExportButtons from "../components/ExportButtons";
 import StatusLine from "../components/StatusLine";
 import { shortDate } from "../components/StatusChange";
 import { Glyph } from "../components/Glyph";
@@ -20,11 +22,22 @@ export default function QuestionsClient({ items, libs, statuses }: {
   const [status, setStatus] = useState("");
   const [q, setQ] = useState("");
   const libName = useMemo(() => new Map(libs.map((l) => [l.slug, l.name])), [libs]);
-  // ?lib=<slug> (from a library page) preselects that library
+  // The filters live in the address (?lib, ?kind, ?status), so they survive Back, a reload and a shared link.
+  // The search text never goes into the address: what a reader types stays on their device.
+  const [ready, setReady] = useState(false);
   useEffect(() => {
-    const l = new URLSearchParams(window.location.search).get("lib");
-    if (l && libs.some((x) => x.slug === l)) setLib(l);
-  }, [libs]);
+    const sp = new URLSearchParams(window.location.search);
+    const l = sp.get("lib"); if (l && libs.some((x) => x.slug === l)) setLib(l);
+    const k = sp.get("kind"); if (k && ["open question", "disagreement", "limitation"].includes(k)) setKind(k);
+    const st = sp.get("status"); if (st && st in statuses) setStatus(st);
+    setReady(true);
+  }, [libs, statuses]);
+  useEffect(() => {
+    if (!ready) return;
+    const u = new URL(window.location.href);
+    for (const [key, v] of [["lib", lib], ["kind", kind], ["status", status]] as const) { if (v) u.searchParams.set(key, v); else u.searchParams.delete(key); }
+    if (u.href !== window.location.href) history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+  }, [ready, lib, kind, status]);
   const shown = items.filter((i) => (!lib || i.library === lib) && (!kind || i.kind === kind)
     && (!status || i.statusKey === status) && (!q || i.title.toLowerCase().includes(q.toLowerCase())));
   const counts = shown.reduce<Record<string, number>>((m, i) => ({ ...m, [i.statusKey]: (m[i.statusKey] || 0) + 1 }), {});
@@ -46,11 +59,14 @@ export default function QuestionsClient({ items, libs, statuses }: {
       <p className="counts" aria-live="polite">
         <strong>{shown.length} of {items.length} records</strong>
         {Object.entries(counts).map(([k, n]) => <span key={k} className="status"><Glyph shape={STATUS[k as StatusKey].shape} />{statuses[k]}: {n}</span>)}
+        <ExportButtons name="researchmap-questions" rows={() => shown.map((i) => ({ record: i.qid, title: i.title, kind: i.kind,
+          library: libName.get(i.library) ?? i.library, status: statuses[i.statusKey] ?? i.statusKey, first_seen: i.first_seen ?? "", link: `/q/${i.qid}/` }))} />
       </p>
       {shown.length === 0 ? (
         <p className="empty-state">No record matches these filters. Clear the search or choose “All”.</p>
       ) : (
-        <ul className="record-list">
+        <Capped total={shown.length} resetKey={[lib, kind, status, q].join("|")} noun={["record", "records"]}>
+        <ul className="record-list cap-list stagger">
           {shown.map((i) => (
             <li key={i.qid}>
               <span className="rl-meta"><StatusLine status={i.statusKey as StatusKey} />
@@ -61,6 +77,7 @@ export default function QuestionsClient({ items, libs, statuses }: {
             </li>
           ))}
         </ul>
+        </Capped>
       )}
     </>
   );

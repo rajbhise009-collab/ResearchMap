@@ -829,7 +829,11 @@ main.reading { max-width: calc(var(--measure) + var(--s-6) * 2); }
 .results-enter .result:nth-child(n+5) { animation-delay: 160ms; }
 /* Moving between pages inside the app: a quiet fade. Never on first load
    (it would delay the first paint of the headline). */
-html[data-nav] main#main > * { animation: enter var(--dur) var(--ease) both; }
+/* Only once the new page is in (data-nav=""), never while the old one is still showing (data-nav="pending": matching
+   that too restarted the fade on the page being left, which blinked to blank for a frame). It starts near full
+   opacity, so a page never flashes empty. */
+html[data-nav=""] main#main > * { animation: page-in var(--m-page) var(--m-out) both; }
+@keyframes page-in { from { opacity: .92; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 
 /* Papers under a search: a compact list, secondary to the gaps above it. */
 .results-list.papers { gap: 0; }

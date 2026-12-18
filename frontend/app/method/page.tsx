@@ -4,6 +4,7 @@ import { getSiteFacts, getValidation } from "../../lib/data";
 import { pageMeta } from "../../lib/meta";
 import { site } from "../../lib/site";
 import DocLayout from "../components/DocLayout";
+import Fold from "../components/Fold";
 import { shortDate } from "../components/StatusChange";
 
 export const metadata = pageMeta({
@@ -18,7 +19,7 @@ export default function Method() {
   const facts = getSiteFacts();
   const v = getValidation();
   return (
-    <DocLayout><article className="trust">
+    <DocLayout><article className="trust method-page"><Fold scope=".method-page" open={0} />
       <h1>Method</h1>
       <p className="lede">
         The rule behind the whole project: a language model only turns paper text into
@@ -30,7 +31,20 @@ export default function Method() {
         <Link href="/accuracy/">what has and has not been measured</Link>.
       </p>
 
-      <h2>The pipeline</h2>
+      <section className="glance fold-skip" aria-labelledby="glance-h">
+        <h2 id="glance-h" className="glance-h">In one minute</h2>
+        <ol className="glance-steps">
+          <li><strong>Collect</strong><span>Papers on one subject come from open sources and are sorted by fixed keyword rules.</span></li>
+          <li><strong>Read</strong><span>A language model turns each paper into notes (claims, methods, limits, open questions) and answers narrow yes-or-no questions about one pair at a time. It never counts, ranks or picks what to show.</span></li>
+          <li><strong>Connect and count</strong><span>Ordinary code links the notes across papers, counts, ranks and picks what to show. Every rule is written below.</span></li>
+          <li><strong>Redraw weekly</strong><span>New papers are added each week; every change to a question is dated and kept.</span></li>
+        </ol>
+        <p className="small muted">Open any part below for the detail: <a href="#pipeline">the pipeline</a>,{" "}
+          <a href="#checked">what was checked</a>, <a href="#tested">whether it has been tested</a>,{" "}
+          <a href="#limits">known limits</a>.</p>
+      </section>
+
+      <h2 id="pipeline">The pipeline</h2>
       <ol>
         <li><strong>Collect.</strong> Papers on one subject are gathered from OpenAlex and
           sorted into on-topic, borderline and off-topic by fixed keyword rules (venue, field,
@@ -124,7 +138,7 @@ export default function Method() {
       </table>
       </div>
 
-      <h2>How the libraries grow</h2>
+      <h2 id="grow">How the libraries grow</h2>
       <p>
         {facts.libraries.filter((l) => l.growth.grows).map((l) => l.name).join(" and ")} are set up
         to grow once a week. An automated run looks in OpenAlex for three kinds of new paper: papers that cite
@@ -193,7 +207,7 @@ export default function Method() {
         {facts.libraries[0]?.not_run}
       </p>
 
-      <h2>What was checked, and by whom</h2>
+      <h2 id="checked">What was checked, and by whom</h2>
       <div className="table-scroll" role="region" aria-label="Table 4 of 5 (scrolls sideways on a narrow screen)" tabIndex={0}>
       <table>
         <thead><tr><th>Library</th><th>Similar claim pairs checked</th><th>Flagged as disagreeing</th><th>Kept after checking</th><th>Set aside</th><th>How</th></tr></thead>
@@ -233,7 +247,7 @@ export default function Method() {
         </>
       )}
 
-      <h2>Has this been tested?</h2>
+      <h2 id="tested">Has this been tested?</h2>
       {(() => {
         if (!v) return <p>Not yet. No test of whether the results anticipate later research has been run.</p>;
         return (
@@ -267,7 +281,7 @@ export default function Method() {
         );
       })()}
 
-      <h2>Known limits</h2>
+      <h2 id="limits" className="fold-open">Known limits</h2>
       <ul>
         <li><strong>Partial reading.</strong>{" "}
           {facts.libraries.map((l, i) => (

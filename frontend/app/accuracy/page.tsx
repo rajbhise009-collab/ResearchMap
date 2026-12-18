@@ -1,3 +1,4 @@
+import Fold from "../components/Fold";
 import "../components/pages.css";
 import "../components/launch.css";
 import Link from "next/link";
@@ -51,7 +52,7 @@ export default function AccuracyPage() {
   const au = a.disagreement_audit;
   const mt = a.method_transfer_confirmations;
   return (
-    <article className="doc accuracy">
+    <article className="doc accuracy"><Fold scope=".accuracy" open={1} />
       <div className="acc-hero">
         <div>
           <p className="eyebrow">How accurate is ResearchMap?</p>
@@ -196,11 +197,11 @@ export default function AccuracyPage() {
           a person reads it.</p>}
       </section>
 
-      <section className="block" aria-labelledby="unmeasured">
+      <section className="block fold-open" aria-labelledby="unmeasured">
         <h2 id="unmeasured">What has not been measured?<span className="h2-sub">Not yet measured</span></h2>
         <ul>{a.not_yet_measured.map((x) => <li key={x}>{x}</li>)}</ul>
       </section>
-      <section className="block" aria-labelledby="limits">
+      <section className="block fold-open" aria-labelledby="limits">
         <h2 id="limits">Known limitations</h2>
         <ul>{a.known_limitations.map((x) => <li key={x}>{x}</li>)}</ul>
       </section>
