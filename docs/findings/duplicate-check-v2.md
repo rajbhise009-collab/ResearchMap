@@ -45,7 +45,7 @@ already handle them (they need a shared author).
 | pair | outcome | action |
 |:--|:--|:--|
 | AI Fairness 360: `W4289438483` (arXiv 2018) and `W2974817986` (IBM J. Res. Dev. 2019) | passes every condition | **Merged** (owner decision; 2019 journal version kept, `merged_from` recorded; `data/domains/ml-fairness/merge_log.json`). |
-| LLM calibration: `W7131427313` (2025 review) and `W7147133480` (2026 empirical study) | blocked: abstract overlap | Not merged. Hand-checked in `duplicate-check.md`: different works. |
+| LLM calibration: `W7131427313` (2025 review) and `W7147133480` (2026 empirical study) | blocked: abstract overlap | Not merged. Checked one by one (by AI during the build) in `duplicate-check.md`: different works. |
 | Diet sweep: GBD comparative risk assessment, 2016 vs 2015 records | blocked: numeric tokens | Not in the published library; nothing to do. |
 | Diet sweep: ADA Standards of Care chapters (2017 vs 2018; 2022 vs 2024 records) | blocked: title overlap / numeric tokens | Not in the published library; nothing to do. Different annual editions. |
 

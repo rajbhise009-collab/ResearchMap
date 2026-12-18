@@ -1,4 +1,4 @@
-# Ego depletion: the builder's hand audit of the flagged disagreements (2026-12-10)
+# Ego depletion: the AI audit of the flagged disagreements, made during the build (2026-12-10)
 
 **Written 2026-12-11. Research preview; not validated.** This note records
 how the ego-depletion library's flagged disagreements were checked, what
@@ -15,7 +15,8 @@ resource, and the replication dispute that followed) was built on
 other library ran on it. For disagreements, code shortlisted pairs of claims from
 different papers whose wording is very similar (the shortlist settings
 are in the yield table in `multi-domain.md`), and a language model was asked about each pair on its own. Pairs
-it labelled as contradicting were then read by hand.
+it labelled as contradicting were then read one by one against the two abstracts, by AI (Claude, in the build
+session; correction of 2026-12-17: this said "by hand", but no person read them).
 
 <!-- gen:ego-summary -->
 Audit dated 2026-12-10: 23 flagged pairs, of which 7 genuine, 11 artifact and 5 duplicate.
@@ -96,7 +97,7 @@ Where the two studies do not both describe enough of the compared fields,
 the label is "not enough information" rather than a guess.
 
 <!-- gen:ego-labels -->
-| explainer label (made by code) | hand verdict: genuine | artifact | duplicate |
+| explainer label (made by code) | AI audit verdict: genuine | artifact | duplicate |
 |:--|--:|--:|--:|
 | `differs in measurement` | 1 | 0 | 0 |
 | `differs in outcome definition` | 0 | 1 | 0 |

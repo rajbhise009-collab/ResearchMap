@@ -99,7 +99,7 @@ def yield_table() -> str:
                      v.count("genuine"), v.count("artifact") if v else "—",
                      v.count("duplicate") if v else "—"])
     return _table(["library (shortlist settings)", "shortlisted pairs", "classified",
-                   "flagged by classifier", "hand-audited genuine", "artifact", "duplicate"],
+                   "flagged by classifier", "AI-audited genuine", "artifact", "duplicate"],
                   ["l", "r", "r", "r", "r", "r", "r"], rows)
 
 
@@ -133,7 +133,7 @@ def ego_audit() -> str:
 
 
 def ego_explainer_labels() -> str:
-    """Explainer label (made by code) against the hand verdict, ego-depletion pairs only."""
+    """Explainer label (made by code) against the AI audit verdict, ego-depletion pairs only."""
     from collections import Counter
     pub = REPO_ROOT / "frontend" / "public" / "data" / "explainers"
     c: Counter = Counter()
@@ -142,7 +142,7 @@ def ego_explainer_labels() -> str:
         c[(e["label"], e["audit_verdict"])] += 1
     labels = sorted({k[0] for k in c})
     rows = [[f"`{lab}`"] + [c[(lab, v)] for v in ("genuine", "artifact", "duplicate")] for lab in labels]
-    return _table(["explainer label (made by code)", "hand verdict: genuine", "artifact", "duplicate"],
+    return _table(["explainer label (made by code)", "AI audit verdict: genuine", "artifact", "duplicate"],
                   ["l", "r", "r", "r"], rows)
 
 
@@ -197,7 +197,7 @@ def predictor() -> str:
         v = _predictor_verdict(slug)
         rows.append([LIB_NAMES[slug], f"{v['contested_score']} ({v['contested_band']})",
                      _stats(slug)["n_confirmed_contradictions"]])
-    return _table(["library", "predictor contested score", "hand-audited confirmed contradictions"],
+    return _table(["library", "predictor contested score", "AI-audited confirmed contradictions"],
                   ["l", "r", "r"], rows)
 
 
@@ -272,7 +272,7 @@ def duplicates() -> str:
     rows = [[LIB_NAMES[l["slug"]], l["n_papers"], l["four_pass_replay"]["n_after"],
              len(l["candidates_for_hand_review"])] for l in d["libraries"]]
     return _table(["library", "papers", "after replaying the 4-pass dedup",
-                   "candidates for hand review"], ["l", "r", "r", "r"], rows)
+                   "candidates for one-by-one review"], ["l", "r", "r", "r"], rows)
 
 
 def _check(slug: str) -> tuple[int, int, int, int]:
@@ -293,10 +293,10 @@ def _flagged(slug: str) -> int:
 
 CONFOUNDS = {
     "llm-calibration": "own shortlist settings (0.78, cap 10); both flags set aside as regime conflation",
-    "diet-and-mortality": "hand audit is the builder's, not expert review",
+    "diet-and-mortality": "audited by AI during the build (Claude), not by a person or an expert",
     "ml-fairness": "zero not explained (see multi-domain.md §2, hypotheses untested)",
     "social-media-teen-mental-health": ("22% full text; the rubric does not enforce the adolescent population "
-                                        "(blind audit 87% in/out, 67% exact); builder's audit, not experts"),
+                                        "(blind audit 87% in/out, 67% exact); the disagreement audit was by AI during the build, not experts"),
 }
 
 
@@ -308,7 +308,7 @@ def measured() -> str:
         rows.append([slug, v["contested_score"], v["contested_band"], _flagged(slug),
                      _stats(slug)["n_confirmed_contradictions"],
                      f"{ext} / {n} ({round(100 * ext / n)}%)", f"{cl} / {sl}",
-                     CONFOUNDS.get(slug, "built 2026-10 or later; one hand audit by the builder, not experts")])
+                     CONFOUNDS.get(slug, "built 2026-10 or later; one AI audit during the build (Claude), not experts")])
     return _table(["library", "predictor score", "predictor label", "raw flagged",
                    "audited genuine", "claims-read coverage", "pairs checked", "confounds"],
                   ["l", "r", "l", "r", "r", "l", "l", "l"], rows)

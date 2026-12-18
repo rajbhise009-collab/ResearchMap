@@ -9,7 +9,7 @@ from backend.app.provenance import labels as L
 from backend.app.provenance import ledger as P
 
 
-def _world(tmp_path, *, audited=True, fw=True):
+def _world(tmp_path, *, audited=True, fw=True, auditor=None):
     pub, dom = tmp_path / "pub", tmp_path / "domains"
     (pub / "opportunity").mkdir(parents=True)
     (pub / "paper").mkdir()
@@ -27,7 +27,8 @@ def _world(tmp_path, *, audited=True, fw=True):
     (pub / "paper" / "W1.json").write_text(json.dumps({"wid": "W1", "claims": [{"id": "openalex:W1:c1", "text": "x"}]}))
     r = dom / "lib" / "reasoning"
     r.mkdir(parents=True)
-    (r / "contradiction_audit.json").write_text(json.dumps({"date": "2026-09-30", "basis": "hand review", "verdicts": []}))
+    (r / "contradiction_audit.json").write_text(json.dumps({"date": "2026-09-30", "basis": "review against the abstracts",
+                                                           "verdicts": [], **({"auditor": auditor} if auditor else {})}))
     if fw:
         (r / "fw_checked.json").write_text(json.dumps({"ids": ["openalex:W1:f1"]}))
     return pub, dom
@@ -37,12 +38,26 @@ def _by(snap):
     return {k: v["name"] for k, v in snap["lib"]["items"].items()}
 
 
+HUMAN = {"kind": "human", "name": "A. Researcher"}
+
+
 def test_labels_come_from_records_that_exist(tmp_path):
     pub, dom = _world(tmp_path)
     got = _by(L.snapshot(pub, dom, {}))
-    assert got == {"d": L.REVIEWED, "opp-lib-orphan-openalex-w1-f1": L.CHECKED, "l": L.GENERATED, "m": L.GENERATED}
+    # an audit whose record names no human auditor (every audit so far: Claude in a build session) is Machine-checked
+    assert got == {"d": L.CHECKED, "opp-lib-orphan-openalex-w1-f1": L.CHECKED, "l": L.GENERATED, "m": L.GENERATED}
     why = L.snapshot(pub, dom, {})["lib"]["items"]["d"]
-    assert why["since"] == "2026-09-30" and "not an expert review" in why["why"]
+    assert why["since"] == "2026-09-30" and "Audited by AI during build" in why["why"] and "not Researcher-reviewed" in why["why"]
+
+
+def test_researcher_reviewed_needs_a_named_human_auditor(tmp_path):
+    pub, dom = _world(tmp_path, auditor=HUMAN)
+    lab = L.snapshot(pub, dom, {})["lib"]["items"]["d"]
+    assert lab["name"] == L.REVIEWED and lab["since"] == "2026-09-30" and "named person" in lab["why"]
+    for i, who in enumerate([{"kind": "human"}, {"kind": "human", "name": " "}, {"kind": "human", "name": "Claude"},
+                             {"kind": "ai", "name": "Claude Opus"}, "Raj"]):
+        p, d = _world(tmp_path / f"w{i}", auditor=who)
+        assert L.snapshot(p, d, {})["lib"]["items"]["d"]["name"] == L.CHECKED, who
 
 
 def test_without_an_audit_or_a_recorded_check_everything_is_machine_generated(tmp_path):
@@ -71,7 +86,10 @@ def test_pending_review_is_a_dated_state_that_keeps_the_label_and_ends_when_audi
     lab = L.snapshot(pub, dom, q)["lib"]["items"]["d"]
     assert lab["name"] == L.GENERATED and lab["pending_since"] == "2026-12-17"
     pub2, dom2 = _world(tmp_path / "b", audited=True)
-    done = L.snapshot(pub2, dom2, q)["lib"]["items"]["d"]
+    ai = L.snapshot(pub2, dom2, q)["lib"]["items"]["d"]
+    assert ai["name"] == L.CHECKED and ai["pending_since"] == "2026-12-17"         # an AI audit does not end it
+    pub3, dom3 = _world(tmp_path / "c", audited=True, auditor=HUMAN)
+    done = L.snapshot(pub3, dom3, q)["lib"]["items"]["d"]
     assert done["name"] == L.REVIEWED and "pending_since" not in done
 
 
@@ -82,7 +100,9 @@ def test_queue_adds_only_machine_only_items_of_the_kind_once(tmp_path):
     assert L.queue_add("disagreement", pub, dom, "2026-12-18", qp) == 0
     assert json.loads(qp.read_text())["items"][L.result_id("lib", "d")]["queued"] == "2026-12-17"
     pub2, dom2 = _world(tmp_path / "b")
-    assert L.queue_add("disagreement", pub2, dom2, "2026-12-17", tmp_path / "q2.json") == 0     # already reviewed
+    assert L.queue_add("disagreement", pub2, dom2, "2026-12-17", tmp_path / "q2.json") == 1     # AI-audited: still needs a person
+    pub3, dom3 = _world(tmp_path / "c", auditor=HUMAN)
+    assert L.queue_add("disagreement", pub3, dom3, "2026-12-17", tmp_path / "q3.json") == 0     # a person reviewed it
 
 
 def test_a_label_change_is_a_new_ledger_version_with_reason_and_date(tmp_path):

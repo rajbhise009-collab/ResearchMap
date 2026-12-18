@@ -8,7 +8,7 @@ import { shortDate } from "../components/StatusChange";
 
 export const metadata = pageMeta({
   title: "Method",
-  description: `How ${site.siteName} reads papers, how questions, disagreements and maps are made, what was checked by hand and by whom, and the known limits of each library.`,
+  description: `How ${site.siteName} reads papers, how questions, disagreements and maps are made, what was checked and by whom, and the known limits of each library.`,
   path: "/method/",
 });
 
@@ -54,18 +54,18 @@ export default function Method() {
           hold in a later run, and kept afterwards until a named condition stops holding.</li>
         <li><strong>Order.</strong> Code ranks results by fixed rules. The model&apos;s own
           confidence is never used in a score.</li>
-        <li><strong>Check.</strong> Flagged disagreements are checked by hand (below). Doubts
+        <li><strong>Check.</strong> Flagged disagreements are audited against the abstracts (below); so far by an AI, Claude, during the build, not by a person. Doubts
           about our own checks are published, not hidden. Beside each checked disagreement the
           page sets the two studies side by side, field by field, with the sentence behind
           every value, and code adds one label (for example &ldquo;differs in
           population&rdquo; or &ldquo;not enough information&rdquo;). The label never changes
-          the hand verdict. Each week the papers are also checked against Crossref and OpenAlex
+          the audit verdict. Each week the papers are also checked against Crossref and OpenAlex
           for corrections and retractions. A retracted paper is flagged on its page, and a
           correction or retraction appears in the history of each question that rests on it.</li>
         <li><strong>Record.</strong> Every open question, disagreement and recurring limit
           gets a question record: a page with a stable identifier that is never reassigned,
           the papers behind it, how we know it, and a dated history that is only ever added
-          to (first listed, evidence changed, checked by hand, status changed). Code may
+          to (first listed, evidence changed, audited, label changed, status changed). Code may
           suggest that two records are &ldquo;possibly related&rdquo;, from shared papers or
           similar wording; records are never merged automatically. Question records are listed
           at <Link href="/questions/">/questions/</Link>.</li>
@@ -91,8 +91,8 @@ export default function Method() {
           from it, and distance on it is not evidence.</li>
         <li><strong>One set of status words.</strong> Every page uses the same labels: Open,
           Partly addressed, Addressed, Disagreement: real, Set aside, Not yet checked, Recurring
-          limit, and No longer listed. &ldquo;Disagreement: real&rdquo; means checked by hand and
-          kept, with the caveats below.</li>
+          limit, and No longer listed. &ldquo;Disagreement: real&rdquo; means audited (so far by AI during
+          the build) and kept, with the caveats below.</li>
         <li><strong>Watching a question.</strong> The Watch button keeps your list in this
           browser only. Nothing is sent to us, there is no account, and clearing the
           browser&apos;s site data clears the list.</li>
@@ -136,8 +136,8 @@ export default function Method() {
       </p>
       <ul>
         <li>A newly found disagreement is shown as &ldquo;Flagged by the system, not yet
-          checked&rdquo; and is not counted anywhere on this site until it has been checked by
-          hand.</li>
+          checked&rdquo; and is not counted anywhere on this site until it has been audited
+          against the papers (so far always by AI, during the build).</li>
         <li>A method-transfer lead is shown only after the language-model check has looked at
           it.</li>
         <li>Spending on the language model is capped per week and in total, in code, before any
@@ -193,7 +193,7 @@ export default function Method() {
         {facts.libraries[0]?.not_run}
       </p>
 
-      <h2>What was checked by hand, and by whom</h2>
+      <h2>What was checked, and by whom</h2>
       <div className="table-scroll" role="region" aria-label="Table 4 of 5 (scrolls sideways on a narrow screen)" tabIndex={0}>
       <table>
         <thead><tr><th>Library</th><th>Similar claim pairs checked</th><th>Flagged as disagreeing</th><th>Kept after checking</th><th>Set aside</th><th>How</th></tr></thead>
@@ -215,9 +215,9 @@ export default function Method() {
       </table>
       </div>
       <p className="small">
-        All hand checks so far were done by the person who built the project, not by
-        independent experts; the ego-depletion check was made in a build session with an AI
-        assistant, as its audit file records. A blind review packet for the diet disagreements
+        Every audit so far was done by AI (Claude) in a build session, not by a person and not
+        by independent experts: the audit files and the commits that added them say so, and no
+        audit record names a human auditor. A blind review packet for the diet disagreements
         has been prepared for outside experts but has not been sent. A larger check with two
         independent raters per item is registered with its pass marks written down, and has not
         been run: see <Link href="/accuracy/">/accuracy/</Link>.

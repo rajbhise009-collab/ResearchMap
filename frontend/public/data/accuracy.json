@@ -128,7 +128,7 @@
   {
    "id": "fw-matcher-2026-07",
    "what": "Open-question matcher: does a later paper address an earlier paper's open question?",
-   "method": "40 hand-labelled items in the threshold-sensitive band, labelled by the builder (not expert review)",
+   "method": "40 items in the threshold-sensitive band, labelled in a build session (docs/relationship-layer.md says \"labelled in-session\"; no person is recorded as the labeller; not expert review)",
    "measured_on": "2026-07-30",
    "source": "docs/relationship-layer.md",
    "rows": [
@@ -243,6 +243,6 @@
   "Libraries are small (tens to about a hundred papers each), so a paper outside a library can answer a question the site still lists as open.",
   "Many papers were read from the abstract only; abstracts state fewer limitations and open questions than full text.",
   "A language model reads the papers. It can misread, and its own confidence is never used to rank anything.",
-  "Disagreements are audited by the builder, not by experts in the field."
+  "Disagreements were audited by AI during the build (Claude, in a build session), not by a person or an expert in the field."
  ]
 }
