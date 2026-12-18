@@ -66,7 +66,8 @@ def main() -> int:
         with sync_playwright() as p:
             b = getattr(p, a.engine).launch()
             ctx = b.new_context(viewport={"width": a.width, "height": 900}, accept_downloads=True)
-            ctx.add_init_script("window.open = () => null;")
+            # new tabs and the print dialog are the browser's own: headless Firefox detaches the page at window.print()
+            ctx.add_init_script("window.open = () => null; window.print = () => { document.documentElement.dataset.printed = '1'; };")
             k, n = (int(x) for x in a.shard.split("/"))
             pages = [pp for j, pp in enumerate(DA.pages()) if j % n == k - 1]
             # the header and footer links are used on the first page only: in a shard after the first they are skipped
