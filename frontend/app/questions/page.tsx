@@ -1,5 +1,6 @@
 import "../components/pages.css";
 import "../components/launch.css";
+import Link from "next/link";
 import type { Metadata } from "next";
 import { getLibraries } from "../../lib/data";
 import { getRecords, plain, statusOf, STATUS } from "../../lib/records";
@@ -19,11 +20,12 @@ export default function QuestionsPage() {
   return (
     <article className="doc">
       <div className="hero">
-        <div className="eyebrow">Question records</div>
+        <div className="eyebrow">Questions · across every library</div>
         <h1>Every question we track</h1>
-        <p className="lede">Each open question, disagreement and limitation the libraries have listed has a
-          permanent record: its status in words, when it was first seen, and every change since, with the papers
-          behind each change.</p>
+        <p className="lede">One list of every open question, disagreement and limitation, from all libraries. Use it to
+          filter, follow or cite a single question: each has a permanent record with its status in words, when it was
+          first seen, and every change since, with the papers behind each change.</p>
+        <p className="page-purpose small">To explore one field as a whole, with its map, open <Link href="/library/">Libraries</Link>.</p>
       </div>
       <QuestionsClient items={items} libs={libs}
                        statuses={Object.fromEntries(Object.entries(STATUS).map(([k, v]) => [k, v.word]))} />

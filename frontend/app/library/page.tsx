@@ -4,7 +4,8 @@ import LibraryPageClient from "./LibraryPageClient";
 import { pageMeta } from "../../lib/meta";
 import DocLayout from "../components/DocLayout";
 import LibraryMap from "../components/LibraryMap";
-import { defaultLibrary, libraryBundle } from "../../lib/libraryBundle";
+import { defaultLibrary, libraryBundle, librarySlugs } from "../../lib/libraryBundle";
+import FollowChoice from "./FollowChoice";
 
 export const metadata = pageMeta({
   title: "The library",
@@ -19,6 +20,7 @@ export default function LibraryPage() {
   // only reachable from the home page's "Open the full map". Its pills open each library's own page.
   return (
     <>
+      <FollowChoice slugs={librarySlugs()} fallback={defaultLibrary().slug} />
       <div className="lib-wide"><LibraryMap slug={defaultLibrary().slug} /></div>
       <DocLayout>
         <LibraryPageClient lang={getLanguage()} facts={getSiteFacts().libraries}

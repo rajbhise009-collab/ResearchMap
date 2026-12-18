@@ -61,7 +61,6 @@
   transform-origin: 0 0; box-shadow: 0 2px 10px color-mix(in oklab, var(--ctl-on) 22%, transparent);
 }
 .glide[data-ready] { opacity: 1; }
-.glide[data-moving] { transition: transform 460ms var(--m-spring); }
 .hero-pills .glide { background: var(--ctl-on); }
 .glide-host[data-glide] > [aria-pressed="true"], .glide-host[data-glide] > [aria-current="page"] {
   background-color: transparent !important; border-color: transparent !important;
@@ -79,9 +78,12 @@ html[data-menu="open"] #site-nav .glide { display: none; }
 .swap > [data-off] { opacity: 0; filter: blur(4px); transform: scale(0.6) rotate(-45deg); }
 
 /* ---- Origin-aware menus: a menu grows from the control that opened it ---- */
-@keyframes m-grow { from { opacity: 0; transform: scale(0.94) translateY(-4px); } to { opacity: 1; transform: none; } }
-html[data-menu="open"] #site-nav { transform-origin: top right; animation: m-grow 360ms var(--m-out); }
-.pop-origin { transform-origin: var(--pop-x, 0) var(--pop-y, 0); animation: m-grow 320ms var(--m-out); }
+/* opening: 250 ms from 0.95 scale (never from nothing); closing is shorter, 150 ms (.pop-out, set just before removal) */
+@keyframes m-grow { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: none; } }
+@keyframes m-shrink { from { opacity: 1; transform: none; } to { opacity: 0; transform: scale(0.97); } }
+html[data-menu="open"] #site-nav { transform-origin: top right; animation: m-grow 250ms var(--m-out); }
+.pop-origin { transform-origin: var(--pop-x, 0) var(--pop-y, 0); animation: m-grow 250ms var(--m-out); }
+.pop-origin.pop-out { animation: m-shrink 150ms cubic-bezier(0.4, 0, 1, 1) forwards; pointer-events: none; }
 
 /* ---- Stage the focus: what is behind the palette or a sheet dims and blurs, in the theme's ink ---- */
 @keyframes m-fade { from { opacity: 0; } to { opacity: 1; } }
@@ -185,10 +187,9 @@ html[data-menu="open"] #site-nav { transform-origin: top right; animation: m-gro
       .cite-btn, .kbd-hint, .lbl-btn, .mx-cell) { transition-duration: 0s !important; }
   :is(.btn, .res-pill, .hero-pill, .lib-pill, .hero-pill-link, .tg-label, .theme-switch, .menu-btn, .example-chip,
       .cite-btn, .kbd-hint, .lbl-btn, .mx-cell):active { transform: none; }
-  .glide[data-moving] { transition: none; }
   .swap > * { transition: opacity var(--m-press) linear; }
   .swap > [data-off] { filter: none; transform: none; }
-  html[data-menu="open"] #site-nav, .pop-origin, .stage-backdrop, .scope-line .scope-counts { animation: none; }
+  html[data-menu="open"] #site-nav, .pop-origin, .pop-origin.pop-out, .stage-backdrop, .scope-line .scope-counts { animation: none; }
   .btn-state .spin { animation-duration: 2s; }
   .handoff, .res-list > .result, .cmdk-item, .stagger > *, .tiles-rise > *, .lmap-toolbar .tg-label, .home-map .legend li,
   .loading-state .skel-block::after, .skel-row .skel-line::after { animation: none; }

@@ -8,7 +8,7 @@ const SECTIONS: Record<string, [string, string]> = {
   library: ["Libraries", "/library/"], gaps: ["Libraries", "/library/"], matrix: ["Libraries", "/library/"],
   questions: ["Questions", "/questions/"], gap: ["Questions", "/questions/"],
   papers: ["Papers", "/papers/"], paper: ["Papers", "/papers/"],
-  briefs: ["Briefs", "/briefs/"], accuracy: ["Accuracy", "/accuracy/"], findings: ["Accuracy", "/accuracy/"],
+  briefs: ["Proposal check", "/briefs/"], accuracy: ["Accuracy", "/accuracy/"], findings: ["Accuracy", "/accuracy/"],
   method: ["Method", "/method/"], about: ["About", "/about/"], privacy: ["Privacy", "/privacy/"],
   terms: ["Terms", "/terms/"], contact: ["Contact", "/contact/"],
 };

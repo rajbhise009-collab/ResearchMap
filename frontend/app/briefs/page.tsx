@@ -20,13 +20,21 @@ export default function BriefsPage() {
   return (
     <article className="doc">
       <div className="hero">
-        <div className="eyebrow">Briefs</div>
+        <div className="eyebrow">Proposal check</div>
         <h1>A proposal check, before you commit</h1>
         <p className="lede">
-          You have a research question in mind. A brief pulls together what one library already shows about it:
-          where studies disagree, which questions are still open, the problems several teams ran into, and the
-          papers behind each. It is a check to run before writing a proposal, not a literature review.
+          You give us one research question you are thinking of working on. You get back a short written report,
+          a <em>brief</em>, on what one library already shows about it, so you can see whether the question is
+          still open before you spend months on it.
         </p>
+        <ol className="brief-gets">
+          <li><strong>Is it already answered?</strong> Papers in the library that come close, and how close.</li>
+          <li><strong>Do studies disagree?</strong> Findings that conflict, with the sentences from each paper.</li>
+          <li><strong>What keeps going wrong?</strong> Limits several teams ran into, so you can plan around them.</li>
+          <li><strong>What to read first.</strong> The papers behind each point, as a reading list.</li>
+        </ol>
+        <p className="small muted">It is a check to run before writing a proposal, not a literature review. Open a
+          sample below to see exactly what one looks like.</p>
       </div>
       <p className="not-advice" role="note">
         <strong>Accuracy not yet measured.</strong> Nobody has yet checked how often a brief misses or misreads

@@ -1,4 +1,5 @@
 "use client";
+import Capped from "../components/Capped";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import StatusLine from "../components/StatusLine";
@@ -50,7 +51,8 @@ export default function QuestionsClient({ items, libs, statuses }: {
       {shown.length === 0 ? (
         <p className="empty-state">No record matches these filters. Clear the search or choose “All”.</p>
       ) : (
-        <ul className="record-list">
+        <Capped total={shown.length} resetKey={[lib, kind, status, q].join("|")} noun={["record", "records"]}>
+        <ul className="record-list cap-list stagger">
           {shown.map((i) => (
             <li key={i.qid}>
               <span className="rl-meta"><StatusLine status={i.statusKey as StatusKey} />
@@ -61,6 +63,7 @@ export default function QuestionsClient({ items, libs, statuses }: {
             </li>
           ))}
         </ul>
+        </Capped>
       )}
     </>
   );

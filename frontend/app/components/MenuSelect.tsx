@@ -1,6 +1,6 @@
 "use client";
 // A select whose list grows out of the button that opened it (origin-aware: it unfolds from the button's edge, down or
-// up depending on the room below; 320 ms, transform and opacity). Keyboard: Enter, Space or the arrow keys open it;
+// up depending on the room below; opens in 250 ms from 0.95 scale, closes in 150 ms; transform and opacity). Keyboard: Enter, Space or the arrow keys open it;
 // arrows move, Home and End jump, a letter jumps to the next option starting with it, Enter picks, Escape or Tab
 // closes and returns focus. A click outside closes it. The chosen option carries a check, and the list is drawn in the
 // theme's own colours. ARIA: a button with aria-haspopup="listbox" and a listbox with options.
@@ -19,12 +19,22 @@ export default function MenuSelect({ value, options, onChange, label, className 
   const id = useId();
   const current = options.find((o) => o.value === value) ?? options[0];
 
+  const closing = useRef(0);
   const openAt = (i: number) => {
+    window.clearTimeout(closing.current); list.current?.classList.remove("pop-out");   // reopened mid-exit
     const b = btn.current?.getBoundingClientRect();
     setUp(!!b && innerHeight - b.bottom < Math.min(360, options.length * 48 + 16) && b.top > innerHeight - b.bottom);
     setActive(Math.max(0, i)); setOpen(true);
   };
-  const close = (focus = true) => { setOpen(false); if (focus) btn.current?.focus(); };
+  const close = (focus = true) => {
+    if (focus) btn.current?.focus();
+    const l = list.current;
+    // a short exit (150 ms, motion.css .pop-out), then the list goes; none under reduced motion
+    if (l && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      l.classList.add("pop-out");
+      closing.current = window.setTimeout(() => setOpen(false), 150);
+    } else setOpen(false);
+  };
   const pick = (i: number) => { const o = options[i]; close(); if (o && o.value !== value) onChange(o.value); };
 
   useLayoutEffect(() => { if (open) list.current?.focus(); }, [open]);

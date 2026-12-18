@@ -16,7 +16,7 @@ import { useRouter } from "next/navigation";
 import type {
   GapDoc, PaperDoc, LanguagePack, SearchIndex, SearchResult,
 } from "../../lib/types";
-import { search } from "../../lib/search";
+import { forgivingSearch } from "../../lib/spell";
 import { asset } from "../../lib/basePath";
 import { storageGet, typingInField, LIBRARY_KEY } from "../../lib/storage";
 import { cleanQuery, MAX_QUERY } from "../../lib/query";
@@ -38,6 +38,7 @@ function CommandPalette({ lang, gaps, papers }: {
   const [open, setOpen] = useState(false);
   const [q, setQ] = useState("");
   const [result, setResult] = useState<SearchResult | null>(null);
+  const [fixed, setFixed] = useState<string | null>(null);
   const [selected, setSelected] = useState(0);
   const [index, setIndex] = useState<SearchIndex | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -201,7 +202,8 @@ function CommandPalette({ lang, gaps, papers }: {
       setResult(null); setSelected(0); return;
     }
     const t = setTimeout(() => {
-      setResult(search(index, q, 12, { prefixLast: true }));
+      const f = forgivingSearch(index, q, 12, { prefixLast: true });   // close misspellings are forgiven, and said so
+      setResult(f.result); setFixed(f.corrected ? f.corrected.words.map(([, b]) => b).join(", ") : null);
       setSelected(0);
     }, DEBOUNCE_MS);
     return () => clearTimeout(t);
@@ -348,6 +350,9 @@ function CommandPalette({ lang, gaps, papers }: {
           )}
           {q.trim() && !index && (
             <div className="cmdk-empty" role="presentation">{lang.search.searching}</div>
+          )}
+          {fixed && result && result.hits.length > 0 && (
+            <div className="cmdk-empty cmdk-note" role="presentation">Showing results for <strong>{fixed}</strong></div>
           )}
           {[
             { label: "Questions", rows: items.map((it, i) => ({ it, i })).filter((x) => x.it.kind !== "Paper" && x.it.kind !== "Action") },

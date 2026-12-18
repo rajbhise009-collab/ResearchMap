@@ -226,3 +226,72 @@ html[data-nav="pending"]::before {   /* a progress bar at the top, shown only if
 }
 @media (prefers-reduced-motion: reduce) { .map-side { animation: none; } }
 .map-pills .res-pill { white-space: nowrap; }
+
+/* ---- One-line page purpose (Libraries, Questions): what this page is for, and where to go instead ---- */
+.page-purpose { margin: 0 0 var(--s-4); color: var(--ink-soft); }
+.page-purpose a { color: var(--accent); }
+.brief-gets { margin: var(--s-4) 0 var(--s-3); padding-left: 1.3em; display: grid; gap: var(--s-2); }
+.brief-gets li { padding-left: var(--s-1); }
+
+/* ---- Fold (Fold.tsx): a long reference page reads as a list of questions; each opens in place ---- */
+.fold-h { margin: 0; border-top: 1px solid var(--rule); }
+[data-fold] section.block { margin: 0; padding: 0; }
+.fold-btn { all: unset; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: var(--s-4);
+  width: 100%; min-height: 56px; padding: var(--s-4) var(--s-2); margin: 0 calc(-1 * var(--s-2)); cursor: pointer;
+  border-radius: 10px; font: inherit; color: inherit; transition: background-color var(--m-base) var(--m-out); }
+.fold-btn:focus-visible { box-shadow: var(--focus); }
+@media (hover: hover) { .fold-btn:hover { background: var(--m-react); } }
+.fold-btn .h2-sub { display: block; }
+.fold-chev { flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--rule-strong);
+  position: relative; transition: transform var(--m-base) var(--m-out), border-color var(--m-base) var(--m-out); }
+.fold-chev::before { content: ""; position: absolute; left: 50%; top: 45%; width: 7px; height: 7px;
+  border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translate(-50%, -50%) rotate(45deg); }
+.fold-h[data-open] .fold-chev { transform: rotate(180deg); border-color: var(--accent); color: var(--accent); }
+[data-fold] .fold-h + * { margin-top: var(--s-2); }
+[data-fold] > :last-child { margin-bottom: var(--s-6); }
+
+/* ---- Method: the one-minute summary ---- */
+.glance { margin: var(--s-5) 0 var(--s-6); padding: var(--s-5); border-radius: var(--radius-lg); background: var(--accent-soft); }
+.glance-h { margin: 0 0 var(--s-4); font-size: var(--step-1); border: 0; }
+.glance-steps { list-style: none; counter-reset: g; margin: 0 0 var(--s-4); padding: 0; display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: var(--s-4); }
+.glance-steps li { counter-increment: g; display: grid; gap: var(--s-1); }
+.glance-steps li::before { content: counter(g); width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--accent); color: var(--paper); font-size: var(--step--1); font-weight: 600; }
+.glance-steps span { color: var(--ink-soft); font-size: var(--step--1); }
+
+/* ---- Home: "more" rows. A question and a one-line answer; the detail opens in place (native <details>, so the
+   text is in the HTML and works without JavaScript) ---- */
+.more-list { margin-top: var(--s-6); border-top: 1px solid var(--rule); }
+.more { border-bottom: 1px solid var(--rule); }
+.more > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr auto; column-gap: var(--s-4);
+  align-items: center; min-height: 64px; padding: var(--s-4) var(--s-3); margin: 0 calc(-1 * var(--s-3));
+  border-radius: 12px; transition: background-color var(--m-base) var(--m-out); }
+.more > summary::-webkit-details-marker { display: none; }
+.more > summary::after { content: ""; grid-row: 1 / span 2; grid-column: 2; width: 30px; height: 30px; border-radius: 50%;
+  border: 1px solid var(--rule-strong);
+  background: linear-gradient(currentColor, currentColor) center / 12px 2px no-repeat,
+              linear-gradient(currentColor, currentColor) center / 2px 12px no-repeat;
+  transition: transform var(--m-base) var(--m-out), border-color var(--m-base) var(--m-out); }
+.more[open] > summary::after { transform: rotate(45deg); border-color: var(--accent); color: var(--accent); }
+@media (hover: hover) { .more > summary:hover { background: var(--m-react); } }
+.more > summary:focus-visible { box-shadow: var(--focus); outline: none; }
+.more-q { font-size: var(--step-1); font-weight: 600; color: var(--ink-strong); }
+.more-a { grid-column: 1; color: var(--ink-soft); font-size: var(--step--1); margin-top: 2px; }
+.more-body { padding: var(--s-2) 0 var(--s-6); }
+.more[open] > .more-body { animation: m-in 320ms var(--m-out); }
+.more-h3 { margin: var(--s-6) 0 var(--s-1); font-size: var(--step-0); }
+@media (prefers-reduced-motion: reduce) { .more[open] > .more-body { animation: none; } }
+
+/* ---- Capped lists (Capped.tsx): the first 20 rows, then "Show all" ---- */
+.capped[data-capped] .cap-list > :nth-child(n+21) { display: none; }
+.capped[data-expanded] .cap-list > :nth-child(n+21) { animation: m-rise 420ms var(--m-out) backwards; }
+.capped[data-expanded] .cap-list > :nth-child(n+22) { animation-delay: 40ms; }
+.capped[data-expanded] .cap-list > :nth-child(n+24) { animation-delay: 80ms; }
+.capped[data-expanded] .cap-list > :nth-child(n+27) { animation-delay: 120ms; }
+.capped-more { display: flex; justify-content: center; margin: var(--s-5) 0 var(--s-6); }
+.capped-more .btn { min-height: 48px; padding-inline: var(--s-5); }
+@media (prefers-reduced-motion: reduce) { .capped[data-expanded] .cap-list > * { animation: none; } }
+.spell-note { margin: var(--s-2) 0 var(--s-4); padding: var(--s-2) var(--s-3); border-radius: 8px; background: var(--accent-soft);
+  animation: m-in var(--m-base) var(--m-out); }
+.spell-note .text-btn { color: var(--accent); }

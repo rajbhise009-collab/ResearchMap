@@ -15,6 +15,7 @@ import type {
 } from "../../lib/types";
 import { matchingLibraries, type OtherLib } from "../../lib/otherLibraries";
 import { search } from "../../lib/search";
+import { forgivingSearch, type Correction } from "../../lib/spell";
 import { useDev, DevKV, DevJSON } from "./DevMode";
 import { asset } from "../../lib/basePath";
 import { PaperResult } from "./ResultCard";
@@ -238,6 +239,8 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
   // after BANNER_PAUSE_MS of silence or when they press Enter / Ask.
   // That way the typing path never flashes a refusal between keystrokes.
   const [bannerAllowed, setBannerAllowed] = useState(false);
+  // misspelt words the search corrected (lib/spell.ts), shown above the results; null when the query ran as typed
+  const [corrected, setCorrected] = useState<Correction | null>(null);
 
   const run = useCallback((text: string) => {
     if (!text.trim()) return;
@@ -245,7 +248,8 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
     // Enter / Ask expands a trailing prefix to its best completion so
     // "alc" + Enter behaves like "alcohol" + Enter — the verdict reads
     // the full word.
-    setResult(search(index, text, 24, { expandTrailing: true }));
+    const f = forgivingSearch(index, text, 24, { expandTrailing: true });
+    setResult(f.result); setCorrected(f.corrected);
     setRunKey((k) => k + 1);
     setCommitted(text);
     setBannerAllowed(true);
@@ -282,7 +286,8 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
       // retrieves the alcohol gaps mid-typing. The verdict is still
       // computed from complete tokens only; a half-typed trailing word
       // produces verdict "typing" rather than out_of_domain.
-      setResult(search(index, q, 24, { prefixLast: true }));
+      const f = forgivingSearch(index, q, 24, { prefixLast: true });
+      setResult(f.result); setCorrected(f.corrected);
       setCommitted(q);
       setAsking(false);
     }, DEBOUNCE_MS);
@@ -504,7 +509,7 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
                 {paperHits.length} paper{paperHits.length === 1 ? "" : "s"}
               </span>
               <span>for</span>
-              <span className="query">“<bdi>{echoQuery(committed)}</bdi>”</span>
+              <span className="query">“<bdi>{echoQuery(corrected ? corrected.to : committed)}</bdi>”</span>
               {/* Edge-of-library tag held back until the banner is
                   allowed — same reason as the OOD panel. Never fires
                   during the typing state. */}
@@ -512,6 +517,17 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
                 <span style={{ color: "var(--note-icon)" }}>· at the edge of this library</span>
               )}
             </div>
+            {corrected && (
+              <p className="spell-note small" role="note">
+                Showing results for <strong>{corrected.words.map(([, b]) => b).join(", ")}</strong>; you typed{" "}
+                <em>{corrected.words.map(([a]) => a).join(", ")}</em>.{" "}
+                <button type="button" className="text-btn" onClick={() => {
+                  if (!index) return;
+                  setResult(search(index, corrected.from, 24, { expandTrailing: true }));
+                  setCommitted(corrected.from); setCorrected(null); setBannerAllowed(true);
+                }}>Search for exactly what I typed</button>
+              </p>
+            )}
 
             {/* Medical safety: in a library with a not-advice note (Diet),
                 results always lead with it; advice-like phrasing adds a

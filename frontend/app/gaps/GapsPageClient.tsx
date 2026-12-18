@@ -53,13 +53,14 @@ export default function GapsPageClient({ lang, facts }: {
   return (
     <>
       <div className="hero page-head">
-        <div className="eyebrow">The library</div>
+        <div className="eyebrow">Libraries · one library&rsquo;s results</div>
         <h1>
           {lang.ui.all_opportunities}
         </h1>
         <p className="lede">
           {res.state === "ready" && (
-            <>Everything the tool found in the <em>{libName}</em> library, strongest first. Each one says how sure we are and what would undermine it.</>
+            <>Everything the tool found in the <em>{libName}</em> library, strongest first. Each one says how sure we are and what would undermine it.{" "}
+              The same items, across every library and with their dated history, are in <Link href="/questions/">Questions</Link>.</>
           )}
         </p>
         {res.state === "ready" && res.data.audit && (

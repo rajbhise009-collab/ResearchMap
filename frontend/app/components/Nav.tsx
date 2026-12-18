@@ -4,6 +4,15 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Glide from "./Glide";
 
+// what each section is for, in one line (the link's title, shown on hover)
+const PURPOSE: Record<string, string> = {
+  "/library/": "Explore one field: its map, what was read and what it found",
+  "/questions/": "Every tracked question across all fields, with its history",
+  "/briefs/": "Check a research idea against one library before you commit to it",
+  "/accuracy/": "What has been measured about how right the tool is, and what has not",
+  "/method/": "How a paper becomes a mark on the map, step by step",
+  "/about/": "Who makes this and why",
+};
 const LINKS: Array<[string, string, string[]]> = [
   // [href, label, other routes that belong to this section]
   ["/library/", "Libraries", ["/gaps/", "/papers/", "/paper/", "/matrix/"]],
@@ -32,7 +41,7 @@ export default function Nav() {
       {LINKS.map(([href, label, also]) => {
         const on = path.startsWith(href) || also.some((a) => path.startsWith(a));
         return (
-        <Link prefetch={false} key={href} href={href}
+        <Link prefetch={false} key={href} href={href} title={PURPOSE[href]}
           aria-current={path.startsWith(href) ? "page" : undefined}
           className={on ? "on" : undefined}
           // A mouse or touch click (detail > 0) gives up focus after it

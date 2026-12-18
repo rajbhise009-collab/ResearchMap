@@ -121,12 +121,25 @@ export default function Landing() {
         ) : null}
       </section>
 
+      {/* ---- 2. how it works ---- */}
+      <section className="sec" id="how-it-works" aria-labelledby="how-h">
+        <h2 id="how-h" className="sec-h"><span className="mask-in"><span>How it works</span></span></h2>
+        <ol className="steps">
+          <li><span className="step-n mono" aria-hidden="true">1</span><h3>Choose a library</h3>
+            <p>Each library is one subject, read the same way. Papers come from open sources and are never republished.</p></li>
+          <li><span className="step-n mono" aria-hidden="true">2</span><h3>Search or browse the questions</h3>
+            <p>Type a question. You see what the library holds on it, or a plain statement that it holds nothing.</p></li>
+          <li><span className="step-n mono" aria-hidden="true">3</span><h3>Open the record and check it</h3>
+            <p>Every record lists the claims, the papers and the sentences they came from, with a dated history.</p></li>
+        </ol>
+      </section>
+
       {/* ---- 1b. the map: one library drawn as a map of its papers; pills redraw it ---- */}
       {terrain && mapSlug && (
         <section className="sec home-map" aria-labelledby="map-h">
           <h2 id="map-h" className="sec-h"><span className="mask-in"><span>See a field as a map</span></span></h2>
           <p className="sec-lead">Each dot is a paper; papers that say similar things sit close together. The marks show
-            what is still open, where findings disagree, and where teams keep hitting the same limit.</p>
+            what is still open, where findings disagree, and where teams keep hitting the same limit. Pick a field to redraw it.</p>
           <div className="home-map-frame">
             <div className="home-map-canvas">
               <div id="home-terrain" className="home-terrain">
@@ -157,20 +170,7 @@ export default function Landing() {
         </section>
       )}
 
-      {/* ---- 2. how it works ---- */}
-      <section className="sec" id="how-it-works" aria-labelledby="how-h">
-        <h2 id="how-h" className="sec-h"><span className="mask-in"><span>How it works</span></span></h2>
-        <ol className="steps">
-          <li><span className="step-n mono" aria-hidden="true">1</span><h3>Choose a library</h3>
-            <p>Each library is one subject, read the same way. Papers come from open sources and are never republished.</p></li>
-          <li><span className="step-n mono" aria-hidden="true">2</span><h3>Search or browse the questions</h3>
-            <p>Type a question. You see what the library holds on it, or a plain statement that it holds nothing.</p></li>
-          <li><span className="step-n mono" aria-hidden="true">3</span><h3>Open the record and check it</h3>
-            <p>Every record lists the claims, the papers and the sentences they came from, with a dated history.</p></li>
-        </ol>
-      </section>
-
-      {/* ---- 3. what it can do today ---- */}
+      {/* ---- 3. what you will find, and how to check it: the summary first, the detail one click away ---- */}
       <section className="sec marks-sec" aria-labelledby="marks-h">
         <h2 id="marks-h" className="sec-h"><span className="mask-in"><span>What it finds today</span></span></h2>
         <p className="sec-lead">Four kinds of result. Each comes from sentences in real papers, and each says in words what it is.</p>
@@ -185,138 +185,141 @@ export default function Landing() {
             <small>A method from one area looks related to a problem in another. Not yet verified.</small></li>
         </ul>
         <p className="what-it-does">{lang.ui.what_it_does}</p>
-      </section>
-
-      {cards.length > 0 && (
-        <section className="sec sec-tight" aria-labelledby="picked-h">
-          <h2 id="picked-h" className="sec-h sec-h-sm">From the libraries this week</h2>
-          <p className="sec-lead">Picked by code in rotation from the question records, a new set each weekly update. Not a ranking.</p>
-          <ul className="picked">
-            {cards.map((c) => (
-              <li key={c.qid} className="highlight-card">
-                <p className="small muted">{c.label} · {libs.find((l) => l.slug === c.library)?.name}</p>
-                <p className={c.kind === "open question" ? "lit picked-t" : "picked-t"}><Link href={`/q/${c.qid}/`} title={c.title_full}>{plain(c.title)}</Link></p>
-                <p className="small muted">First seen {longDate(c.first_seen)} · record {c.qid}</p>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
-      {/* ---- 3. built to be checked ---- */}
-      <section className="sec" aria-labelledby="checked-h">
-        <h2 id="checked-h" className="sec-h"><span className="mask-in"><span>Built to be checked</span></span></h2>
-        <p className="sec-lead">A gap you can&rsquo;t verify is a guess. Everything here can be traced and tested.</p>
-        <div className="proofs">
-          <div className="proof">
-            <div className="proof-vis flow" aria-hidden="true">
-              <span className="flow-box">A paper&rsquo;s future-work line</span><span className="flow-arrow" />
-              <span className="flow-box">Checked against {feat?.later != null ? plural(feat.later, "later paper") : "later papers"}</span>
-              <span className="flow-arrow" /><span className="status"><Glyph shape="circle" /> Open</span>
+        <div className="more-list">
+          <details className="more">
+            <summary><span className="more-q">How do I know it&rsquo;s right?</span>
+              <span className="more-a">Built to be checked: every mark leads to the papers and sentences behind it.</span></summary>
+            <div className="more-body">
+              <p className="sec-lead">A gap you can&rsquo;t verify is a guess. Everything here can be traced and tested.</p>
+            <div className="proofs">
+              <div className="proof">
+                <div className="proof-vis flow" aria-hidden="true">
+                  <span className="flow-box">A paper&rsquo;s future-work line</span><span className="flow-arrow" />
+                  <span className="flow-box">Checked against {feat?.later != null ? plural(feat.later, "later paper") : "later papers"}</span>
+                  <span className="flow-arrow" /><span className="status"><Glyph shape="circle" /> Open</span>
+                </div>
+                <h3>Code decides, not a chatbot</h3>
+                <p>Language models only lift sentences out of papers. Published rules decide what counts as open.</p>
+              </div>
+              <div className="proof">
+                <div className="proof-vis quote">
+                  <p className="small">From the abstract</p>
+                  {sampleProof
+                    ? <p className="lit lit-md">{sampleProof.before} <mark className="hit">{sampleProof.hit}</mark> {sampleProof.after}</p>
+                    : <p className="lit lit-md">Each claim links to the sentence it came from.</p>}
+                </div>
+                <h3>Every mark shows its receipts</h3>
+                <p>Open any mark to see the extracted claims, the abstract or full text they came from, and how the result was checked.</p>
+              </div>
+              <div className="proof">
+                <div className="proof-vis zero">
+                  <span className="zero-n">0</span>
+                  <span className="small">{zero ? <>real disagreements in {zero.classified.toLocaleString("en")} closely matched claim pairs</> : "real disagreements found where none exist"}</span>
+                </div>
+                <h3>It says when it finds nothing</h3>
+                <p>{zero ? <>In the {zero.library} library the disagreement check came back empty, so the map shows none.</> : "When a check finds nothing, the map shows nothing."}</p>
+              </div>
             </div>
-            <h3>Code decides, not a chatbot</h3>
-            <p>Language models only lift sentences out of papers. Published rules decide what counts as open.</p>
-          </div>
-          <div className="proof">
-            <div className="proof-vis quote">
-              <p className="small">From the abstract</p>
-              {sampleProof
-                ? <p className="lit lit-md">{sampleProof.before} <mark className="hit">{sampleProof.hit}</mark> {sampleProof.after}</p>
-                : <p className="lit lit-md">Each claim links to the sentence it came from.</p>}
+            <dl className="ledger" aria-label="How to check this site">
+              <div className="ledger-row">
+                <dt>Where the papers come from</dt>
+                <dd>
+                  <p>{lang.attribution.intro}</p>
+                  <ul className="ledger-sources">
+                    {lang.attribution.items.map(([name, url, note]) => (
+                      <li key={name}><a href={url} target="_blank" rel="noopener noreferrer">{name}</a>
+                        <span className="muted">, {note}</span></li>
+                    ))}
+                  </ul>
+                </dd>
+              </div>
+              <div className="ledger-row">
+                <dt>Who decides</dt>
+                <dd><p>Language models only lift sentences out of papers. What counts as open, disputed or stuck is decided by
+                  published code rules. <Link href="/method/">Read the method</Link>.</p></dd>
+              </div>
+              <div className="ledger-row">
+                <dt>Where each mark leads</dt>
+                <dd><p>Each mark opens a record: the claim as extracted, the paper it came from and, where code can find one, the
+                  closest sentence in that paper&rsquo;s abstract.{" "}
+                  {spec ? <Link href={`/q/${spec.qid}/#evidence`}>See the evidence on one record</Link> : null}</p></dd>
+              </div>
+              <div className="ledger-row">
+                <dt>How often the check is right</dt>
+                <dd><p>{fup
+                  ? <>When the follow-up check says a later paper takes up a question, a check of labelled pairs agreed in about {fup.pct} of 100
+                    cases{fup.n ? ` (${fup.n} pairs, labelled ${fup.by})` : ""}.</>
+                  : "The follow-up check has not been measured."}{" "}
+                  <strong>Not yet validated.</strong> <Link href="/accuracy/">See what has and hasn&rsquo;t been measured</Link>.</p></dd>
+              </div>
+            </dl>
             </div>
-            <h3>Every mark shows its receipts</h3>
-            <p>Open any mark to see the extracted claims, the abstract or full text they came from, and how the result was checked.</p>
-          </div>
-          <div className="proof">
-            <div className="proof-vis zero">
-              <span className="zero-n">0</span>
-              <span className="small">{zero ? <>real disagreements in {zero.classified.toLocaleString("en")} closely matched claim pairs</> : "real disagreements found where none exist"}</span>
+          </details>
+          <details className="more">
+            <summary><span className="more-q">What changed recently?</span>
+              <span className="more-a">The map is redrawn every week; each question keeps a dated history.</span></summary>
+            <div className="more-body">
+              <p className="sec-lead">Questions are tracked, not made up on the spot. Each keeps a dated history, including the day a newer paper answers it.</p>
+            <ol className="week-log">
+              {events.map((e) => (
+                <li key={e.qid + e.date + e.line}>
+                  <time dateTime={e.date}>{dateShort(e.date)}</time>
+                  <p className="status"><Glyph shape={STATUS[e.status].shape} /> {e.label}</p>
+                  <p className="lit"><Link href={`/q/${e.qid}/`} title={e.titleFull}>{e.title}</Link></p>
+                  <p className="small muted">{e.line}</p>
+                </li>
+              ))}
+            </ol>
+            <WatchLazy />
+              {cards.length > 0 && (
+                <>
+                  <h3 className="more-h3">From the libraries this week</h3>
+                  <p className="small muted">Picked by code in rotation from the question records, a new set each weekly update. Not a ranking.</p>
+                <ul className="picked">
+                  {cards.map((c) => (
+                    <li key={c.qid} className="highlight-card">
+                      <p className="small muted">{c.label} · {libs.find((l) => l.slug === c.library)?.name}</p>
+                      <p className={c.kind === "open question" ? "lit picked-t" : "picked-t"}><Link href={`/q/${c.qid}/`} title={c.title_full}>{plain(c.title)}</Link></p>
+                      <p className="small muted">First seen {longDate(c.first_seen)} · record {c.qid}</p>
+                    </li>
+                  ))}
+                </ul>
+                </>
+              )}
             </div>
-            <h3>It says when it finds nothing</h3>
-            <p>{zero ? <>In the {zero.library} library the disagreement check came back empty, so the map shows none.</> : "When a check finds nothing, the map shows nothing."}</p>
-          </div>
-        </div>
-        <dl className="ledger" aria-label="How to check this site">
-          <div className="ledger-row">
-            <dt>Where the papers come from</dt>
-            <dd>
-              <p>{lang.attribution.intro}</p>
-              <ul className="ledger-sources">
-                {lang.attribution.items.map(([name, url, note]) => (
-                  <li key={name}><a href={url} target="_blank" rel="noopener noreferrer">{name}</a>
-                    <span className="muted">, {note}</span></li>
-                ))}
-              </ul>
-            </dd>
-          </div>
-          <div className="ledger-row">
-            <dt>Who decides</dt>
-            <dd><p>Language models only lift sentences out of papers. What counts as open, disputed or stuck is decided by
-              published code rules. <Link href="/method/">Read the method</Link>.</p></dd>
-          </div>
-          <div className="ledger-row">
-            <dt>Where each mark leads</dt>
-            <dd><p>Each mark opens a record: the claim as extracted, the paper it came from and, where code can find one, the
-              closest sentence in that paper&rsquo;s abstract.{" "}
-              {spec ? <Link href={`/q/${spec.qid}/#evidence`}>See the evidence on one record</Link> : null}</p></dd>
-          </div>
-          <div className="ledger-row">
-            <dt>How often the check is right</dt>
-            <dd><p>{fup
-              ? <>When the follow-up check says a later paper takes up a question, a check of labelled pairs agreed in about {fup.pct} of 100
-                cases{fup.n ? ` (${fup.n} pairs, labelled ${fup.by})` : ""}.</>
-              : "The follow-up check has not been measured."}{" "}
-              <strong>Not yet validated.</strong> <Link href="/accuracy/">See what has and hasn&rsquo;t been measured</Link>.</p></dd>
-          </div>
-        </dl>
-      </section>
-
-      {/* ---- 4. redrawn every week ---- */}
-      <section className="sec" aria-labelledby="weekly-h">
-        <h2 id="weekly-h" className="sec-h"><span className="mask-in"><span>The map is redrawn every week</span></span></h2>
-        <p className="sec-lead">Questions are tracked, not made up on the spot. Each keeps a dated history, including the day a newer paper answers it.</p>
-        <ol className="week-log">
-          {events.map((e) => (
-            <li key={e.qid + e.date + e.line}>
-              <time dateTime={e.date}>{dateShort(e.date)}</time>
-              <p className="status"><Glyph shape={STATUS[e.status].shape} /> {e.label}</p>
-              <p className="lit"><Link href={`/q/${e.qid}/`} title={e.titleFull}>{e.title}</Link></p>
-              <p className="small muted">{e.line}</p>
-            </li>
-          ))}
-        </ol>
-        <WatchLazy />
-      </section>
-
-      {/* ---- 5. fields mapped so far ---- */}
-      <section className="sec" aria-labelledby="fields-h">
-        <h2 id="fields-h" className="sec-h"><span className="mask-in"><span>{plural(libs.length, "field")} mapped so far</span></span></h2>
-        <p className="sec-lead">Each map is drawn from that library&rsquo;s own papers.</p>
-        <p className="trust-line"><strong>{libs.length}</strong> libraries <span aria-hidden="true">·</span> <strong>{papers.toLocaleString("en")}</strong> papers read
-          <span aria-hidden="true"> ·</span> <strong>{getRecords().length}</strong> questions tracked, each with a dated history
-          {updated && <> <span aria-hidden="true">·</span> last updated <strong>{longDate(updated)}</strong></>}</p>
-        <div className="tiles">
-          {tiles.map((t) => {
-            return (
-              <Link key={t.slug} href={`/library/${t.slug}/`} className="tile">
-                <span className="tile-body">
-                  <strong>{t.name}</strong>
-                  <span className="muted">{plural(t.papers, "paper")}</span>
-                  <span className="tile-counts">
-                    {t.real > 0 && <span><Glyph shape="diamond" /> {plural(t.real, "real disagreement")}</span>}
-                    <span><Glyph shape="circle" /> {t.open} open</span>
-                    {t.limits > 0 && <span><Glyph shape="triangle" /> {t.limits} recurring</span>}
-                    {t.methods > 0 && <span><Glyph shape="bridge" /> {t.methods} might transfer</span>}
-                  </span>
-                </span>
-              </Link>
-            );
-          })}
-          <div className="tile tile-ask">
-            <strong>Your field isn&rsquo;t here yet?</strong>
-            <p>Requests decide which field gets mapped next. Tell us the topic and what you&rsquo;re trying to find out.</p>
-            <a className="btn request-link" href={requestMailto("home page")}>Ask for a field</a>
-          </div>
+          </details>
+          <details className="more">
+            <summary><span className="more-q">{plural(libs.length, "field")} mapped so far</span>
+              <span className="more-a">Each map is drawn from that library&rsquo;s own papers. Yours not here? Ask for it.</span></summary>
+            <div className="more-body">
+            <p className="trust-line"><strong>{libs.length}</strong> libraries <span aria-hidden="true">·</span> <strong>{papers.toLocaleString("en")}</strong> papers read
+              <span aria-hidden="true"> ·</span> <strong>{getRecords().length}</strong> questions tracked, each with a dated history
+              {updated && <> <span aria-hidden="true">·</span> last updated <strong>{longDate(updated)}</strong></>}</p>
+            <div className="tiles">
+              {tiles.map((t) => {
+                return (
+                  <Link key={t.slug} href={`/library/${t.slug}/`} className="tile">
+                    <span className="tile-body">
+                      <strong>{t.name}</strong>
+                      <span className="muted">{plural(t.papers, "paper")}</span>
+                      <span className="tile-counts">
+                        {t.real > 0 && <span><Glyph shape="diamond" /> {plural(t.real, "real disagreement")}</span>}
+                        <span><Glyph shape="circle" /> {t.open} open</span>
+                        {t.limits > 0 && <span><Glyph shape="triangle" /> {t.limits} recurring</span>}
+                        {t.methods > 0 && <span><Glyph shape="bridge" /> {t.methods} might transfer</span>}
+                      </span>
+                    </span>
+                  </Link>
+                );
+              })}
+              <div className="tile tile-ask">
+                <strong>Your field isn&rsquo;t here yet?</strong>
+                <p>Requests decide which field gets mapped next. Tell us the topic and what you&rsquo;re trying to find out.</p>
+                <a className="btn request-link" href={requestMailto("home page")}>Ask for a field</a>
+              </div>
+            </div>
+            </div>
+          </details>
         </div>
       </section>
 

@@ -41,6 +41,10 @@ export default function LibraryMap({ slug }: { slug: string }) {
           </Link>
         ))}
       </nav>
+      <p className="page-purpose small">
+        <strong>Libraries</strong> show one field at a time: its map, what was read and what it found.{" "}
+        To follow a single question across every field, use <Link href="/questions/">Questions</Link>.
+      </p>
       <div className="lmap-head">
         <div>
           <h1 className="lmap-title">{lib.name}</h1>
