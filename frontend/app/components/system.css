@@ -607,7 +607,7 @@ a.card.ov-lib { display: grid; align-content: start; }
 .lp .cap-grid a:focus-visible .cap-ic { transform: translateY(-2px) scale(1.06); }
 /* phone: running text on the landing stays at reading size; the window's rail labels stay legible */
 @media (max-width: 620px) {
-  .lp .bounds li, .lp .mini-side, .lp .trust-row li span, .lp .concept .small { font-size: 1rem; }
+  .lp .bounds li, .lp .mini-side, .lp .trust-row li, .lp .trust-row li span, .lp .concept .small { font-size: 1rem; }
 }
 .lp-window .mini-tx { font-size: 0.75rem; }
 /* how it works: the three steps in a row, step 1's search full width under them, so a search's results get the whole
@@ -683,13 +683,10 @@ kbd { font-size: 0.75rem; }
   padding: var(--s-7) var(--gutter) var(--s-8); border-top: 1px solid var(--rule); }
 .next-steps .next-h { font: 500 0.8125rem/1.4 var(--font-sans); color: var(--muted); margin: 0 0 var(--s-3); }
 .next-steps ul { grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: var(--s-3); }
-.next-steps li a { position: relative; gap: 4px; padding: 16px 44px 16px 16px; border-radius: 12px; color: var(--ink-strong);
+.next-steps li a { gap: 4px; padding: 16px; border-radius: 12px; color: var(--ink-strong);
   transition: border-color var(--m-base) var(--m-out), background-color var(--m-base) var(--m-out); }
 .next-steps li a strong { font: 500 var(--step-0)/1.3 var(--font-sans); }
-.next-steps li a::after { content: "→"; position: absolute; right: 16px; top: 16px; color: var(--muted);
-  transition: transform var(--m-base) var(--m-out), color var(--m-base) var(--m-out); }
-@media (hover: hover) { .next-steps li a:hover { border-color: var(--rule-strong); box-shadow: none; background: var(--raise-2); }
-  .next-steps li a:hover::after { transform: translateX(3px); color: var(--accent); } }
+@media (hover: hover) { .next-steps li a:hover { border-color: var(--rule-strong); box-shadow: none; background: var(--raise-2); } }
 
 /* ---- footer: one row of links on a desktop, no boxed links ---- */
 .foot-links { display: flex; flex-wrap: wrap; gap: 4px 20px; }
@@ -729,7 +726,7 @@ button.cta { border-radius: 10px; }
 .paper-head .tnum, .result-head .tnum, .win-crumb .mono { font-size: 0.75rem; }
 section[aria-labelledby="ex-missing"] .card-grid { grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
 .verdict-chip { border-radius: 8px; }
-.request-link.btn { display: inline-flex; align-items: center; min-height: 40px; border-radius: 10px; font-weight: 500; }
+.request-link.btn { display: inline-flex; align-items: center; min-height: 44px; border-radius: 10px; font-weight: 500; }
 .foot-links a[href^="mailto:"] { flex-basis: 100%; width: max-content; color: var(--muted); }
 /* the paper's own words keep their own serif, apart from the site's headings */
 main#main :is(.lit-title, h1.quoted) { font-family: var(--font-lit); }
@@ -738,3 +735,197 @@ main#main :is(.lit-title, h1.quoted) { font-family: var(--font-lit); }
   .caveat-compact > summary { min-height: 44px; }
   .foot-links a { min-height: 44px; }
 }
+
+/* =====================================================================================================
+   Second pass (2026-12-18): one note, one chip, one field, one selected state; phone layouts curated.
+   ===================================================================================================== */
+
+/* ---- notes: one style for every note that must stay open (health, accuracy, our own doubt, status changes) ---- */
+.not-advice, .verdict-doubt, .status-banner, .status-change {
+  background: var(--note-bg); border: 0; border-left: 3px solid var(--note-rule); border-radius: 0 8px 8px 0;
+  padding: 12px 16px; color: var(--ink-soft); font: 400 0.875rem/1.6 var(--font-serif); box-shadow: none; }
+:is(.not-advice, .verdict-doubt, .status-banner, .status-change) strong { color: var(--ink-strong); font-weight: 600; }
+:is(.not-advice, .verdict-doubt, .status-banner, .status-change) a { color: inherit; }
+.status-banner { font-size: 1rem; }
+.status-change p { margin: 0 0 8px; } .status-change p:last-child { margin-bottom: 0; }
+/* two notes in a row read as one box with two paragraphs */
+.not-advice:has(+ .not-advice) { margin-bottom: 0; border-bottom-right-radius: 0; padding-bottom: 8px; }
+.not-advice + .not-advice { margin-top: 0; border-top-right-radius: 0; padding-top: 8px; }
+.lib-switch-notice { display: block; background: transparent; border: 0; border-radius: 0; padding: 0; margin: 0 0 12px;
+  font: 400 0.875rem/1.5 var(--font-sans); color: var(--muted); }
+.lib-switch-notice strong { color: var(--ink-soft); font-weight: 500; }
+
+/* ---- chips: "Summary only", "Full text read" and the year chips share the tag: sans, hairline, no fill ---- */
+.chip, .chip-fid { display: inline-flex; align-items: center; font: 500 0.75rem/1.2 var(--font-sans); letter-spacing: 0.005em;
+  padding: 3px 8px; border-radius: 6px; background: transparent; border: 1px solid var(--rule-strong); color: var(--ink-soft); }
+/* the highlighter: a soft marker stroke, not neon */
+mark, mark.hit { background: color-mix(in oklab, var(--flag) 38%, transparent); color: inherit; border-radius: 2px; padding: 0 1px;
+  box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+/* ---- fields: every select and text box is the same boxed control ---- */
+.filters { align-items: end; }
+.filters label { display: grid; gap: 6px; align-content: start; color: var(--muted); font: 500 0.8125rem/1.3 var(--font-sans); }
+select.ctl-select, input.ctl-input, .filters select, .filters input {
+  height: 44px; min-height: 44px; width: 100%; box-sizing: border-box; padding: 0 38px 0 12px;
+  font: 400 0.9375rem/1.25 var(--font-ui); color: var(--ink); background-color: var(--ctl-fill);
+  border: 1px solid var(--ctl-border); border-radius: 8px; }
+input.ctl-input, .filters input { padding: 0 12px; }
+@media (hover: hover) { select.ctl-select:hover, input.ctl-input:hover { border-color: var(--ctl-border-hover); background-color: var(--ctl-fill-hover); } }
+select.ctl-select:focus-visible, input.ctl-input:focus-visible { border-color: var(--ctl-border-focus); box-shadow: var(--focus); outline: none; }
+@media (max-width: 900px) { select.ctl-select, input.ctl-input, .filters select, .filters input { font-size: 16px; } }
+/* questions: filters on one row, then the counts and the exports on one quiet toolbar line */
+form.filters { display: grid; grid-template-columns: minmax(12rem, 1.4fr) repeat(3, minmax(9rem, 1fr)); gap: 12px; padding: 16px 0 12px; }
+.list-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px;
+  padding: 8px 0 16px; border-bottom: 1px solid var(--rule); margin-bottom: 8px; }
+.list-toolbar .counts { flex: 1 1 28rem; min-width: 0; margin: 0; gap: 4px 16px; color: var(--muted); font: 400 0.8125rem/1.5 var(--font-sans); }
+.list-toolbar .counts strong { color: var(--ink-strong); font-weight: 600; }
+.list-toolbar .counts .status { margin: 0; }
+.export-btns { display: inline-flex; gap: 8px; }
+.list-toolbar .export-btns { margin-left: auto; }
+
+/* ---- one selected state: segmented tabs are a raised thumb on a tinted track; chosen pills take the accent ---- */
+.tabs-list { background: color-mix(in oklab, var(--ink) 5%, var(--paper)); border: 1px solid var(--rule); border-radius: 10px; padding: 3px; }
+.tabs-list [role="tab"] { color: var(--ink-soft); font: 500 0.875rem/1.2 var(--font-sans); border-radius: 7px; }
+.tabs-list [role="tab"][aria-selected="true"] { color: var(--ink-strong); background: var(--raise-2); box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 0 0 1px var(--rule); }
+.tabs-list[data-glide] [role="tab"][aria-selected="true"] { background: transparent; box-shadow: none; }
+.tabs-list .glide { background: var(--raise-2); box-shadow: 0 1px 2px rgba(0,0,0,.08), 0 0 0 1px var(--rule); border-radius: 7px; }
+.res-pill[aria-pressed="true"], .hero-pill-link[aria-current="page"], .lib-pill[aria-pressed="true"] {
+  background-color: var(--accent-soft); border-color: color-mix(in oklab, var(--accent) 45%, transparent); color: var(--accent); font-weight: 500; }
+.res-pill[aria-pressed="true"] .tnum, .lib-pill[aria-pressed="true"] .tnum { color: var(--accent); }
+.glide-host:not(.tabs-list):not(.hero-pills):not(#site-nav) .glide { background: var(--accent-soft);
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--accent) 45%, transparent); }
+/* the dark button is the primary action, so it takes the accent like every other primary */
+.btn-dark { background-color: var(--primary); border-color: var(--primary); color: var(--primary-ink); }
+@media (hover: hover) { .btn-dark:hover { background-color: var(--primary-hover); border-color: var(--primary-hover); color: var(--primary-ink); } }
+.btn, .cite-btn { font-weight: 500; }
+
+/* ---- links in the page: a light underline that darkens on hover, so long titles do not read as heavy rules ---- */
+main#main a { text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: color-mix(in oklab, currentColor 40%, transparent); }
+@media (hover: hover) { main#main a:hover { text-decoration-color: currentColor; } }
+/* ---- title lists: a hairline underline, not a heavy rule under every long title ---- */
+:is(.record-list .rl-title, .ov-changes a, .lp-try a, .brief-results a, .rec-papers a, .evidence-list a, .papers-list a) {
+  text-decoration-color: color-mix(in oklab, currentColor 30%, transparent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+@media (hover: hover) { :is(.record-list .rl-title, .ov-changes a, .brief-results a):hover { text-decoration-color: currentColor; } }
+
+/* ---- folds (Method, Documentation, Accuracy): the subtitle sits under the title; one heading size ---- */
+.fold-h { font-size: 1.375rem; }
+.fold-btn { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 16px; row-gap: 0; align-items: center;
+  font: 400 1.375rem/1.3 var(--font-display); padding-block: 16px; }
+.fold-btn .h2-sub { grid-column: 1; grid-row: 2; margin-top: 4px; font: 400 0.875rem/1.4 var(--font-sans); color: var(--muted); }
+.fold-btn .fold-chev { grid-column: 2; grid-row: 1 / span 2; }
+
+/* ---- the map's mark list shows it scrolls ---- */
+.mapx-list { padding-bottom: 24px; -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent); }
+.lmap-toolbar { display: flex; flex-direction: row; flex-wrap: wrap; gap: 8px; }
+.lmap-toolbar .tg-label { width: auto; border-radius: 8px; min-height: 44px; font: 500 0.875rem/1.2 var(--font-sans); }
+
+/* ---- small section labels inside a page (matrix, brief) get room from what is above them ---- */
+main h2.small, main h3.small { margin: var(--s-6) 0 var(--s-3); font: 600 0.9375rem/1.4 var(--font-sans); color: var(--ink-strong); }
+
+/* ---- result cards: the caveats sit on one line under the title; one opened takes the full width ---- */
+.caveats { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 4px 20px; margin: 12px 0 0; max-width: var(--measure); }
+.caveats > .caveat.caveat-compact { margin: 0; }
+.caveats > .caveat-compact[open] { flex-basis: 100%; }
+.result .caveats + .why, .result .caveats + .verdict-chip { margin-top: var(--s-4); }
+
+/* ---- the result page: Share and the record line sit together under the title ---- */
+.detail-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 16px 0 0; }
+.detail-actions .record-link { margin: 0; color: var(--muted); font: 400 0.8125rem/1.5 var(--font-sans); }
+.detail-actions .record-link a { color: var(--ink-soft); }
+.record-link a { display: inline; min-height: 0; padding-block: 12px; margin-block: -12px; }
+.detail-grid > div > .crumb { margin-bottom: 12px; }
+
+/* ---- footer: the email starts the line, the library notes keep even line spacing ---- */
+.foot-links a[href^="mailto:"] { flex-basis: 100%; justify-content: flex-start; text-align: left; }
+.foot-cols a { display: inline; min-height: 0; padding-block: 10px; margin-block: -10px; }
+
+/* ---- brief results: links and Share on their own line under the headline ---- */
+.brief-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin: 8px 0 0; color: var(--muted); }
+.brief-meta .brief-share { margin-left: auto; }
+
+/* ---- records: the side-panel toggle sits at the end of the action row on a desktop ---- */
+@media (min-width: 901px) {
+  .rec-main > .rec-actions { padding-right: 180px; }
+  .rec-main > .rail-toggle-row { display: flex; justify-content: flex-end; margin: -64px 0 20px; height: 44px; align-items: center; position: relative; }
+}
+.rec-crumbs .rec-crumb-lib { flex: 0 1 auto; min-width: 44px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; line-height: 44px; }
+
+/* ---- the landing's last-redraw stat sits on the same line as the counts ---- */
+.lp-stats dd.lp-date { height: clamp(2rem, 1.4rem + 1.8vw, 2.75rem); display: flex; align-items: flex-end; padding-bottom: 0.1em; box-sizing: border-box;
+  font: 400 clamp(1.125rem, 0.9rem + 0.6vw, 1.5rem)/1 var(--font-display); letter-spacing: 0; color: var(--ink-strong); }
+
+/* =====================================================================================================
+   Phone (≤ 620px): single column, filters in pairs, wide tables as cards, nothing squeezed
+   ===================================================================================================== */
+@media (max-width: 620px) {
+  /* titles break between words, not inside them */
+  main#main h1:not(.lp-h1) { text-wrap: pretty; hyphens: manual; font-size: clamp(1.75rem, 1.4rem + 1.6vw, 2.125rem); }
+  main#main :is(.rec-title, .lit-title, h1.quoted, .detail-head h1, .paper-head h1) { font-size: 1.625rem; line-height: 1.2; }
+  /* filters: label above, two per row */
+  form.filters { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  form.filters label:first-child { grid-column: 1 / -1; }
+  .page-aside .filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .page-aside .filters > :not(label) { grid-column: 1 / -1; }
+  .list-toolbar { padding-bottom: 12px; }
+  /* record crumbs: one line, the library name shortens */
+  .rec-crumbs { flex-wrap: nowrap; gap: 4px; white-space: nowrap; }
+  .rec-crumbs > a, .rec-crumbs > span { flex: none; }
+  .rec-crumbs > .rec-crumb-lib { flex: 0 1 auto; }
+  /* folds */
+  .fold-btn { font-size: 1.1875rem; padding-block: 14px; }
+  /* About: each library is one block, what it covers under its name */
+  article.trust table:has(td a[href^="/?lib="]) { display: block; }
+  article.trust table:has(td a[href^="/?lib="]) thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  article.trust table:has(td a[href^="/?lib="]) tbody { display: grid; gap: 0; }
+  article.trust table:has(td a[href^="/?lib="]) tr { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; column-gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+  article.trust table:has(td a[href^="/?lib="]) td { padding: 0; border: 0; }
+  article.trust table:has(td a[href^="/?lib="]) td:nth-child(2) { grid-column: 1 / -1; grid-row: 2; margin-top: 4px; color: var(--ink-soft); }
+  article.trust table:has(td a[href^="/?lib="]) td:nth-child(3)::after { content: " papers"; color: var(--muted); }
+  article.trust table:has(td a[href^="/?lib="]) td:nth-child(4) { color: var(--muted); }
+  /* Explore: each library is a card with its counts in a grid */
+  .cov-wrap { overflow: visible; border: 0; background: transparent; }
+  table.cov, table.cov tbody { display: block; }
+  table.cov thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  table.cov tbody tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 16px; margin: 0 0 12px;
+    background: var(--raise-1); border: 1px solid var(--rule); border-radius: 12px; }
+  table.cov tbody th, table.cov td.cov-text { grid-column: 1 / -1; padding: 0; border: 0; min-width: 0; }
+  table.cov tbody th a { display: inline; font: 600 1rem/1.3 var(--font-sans); }
+  table.cov td.cov-cell { padding: 0 !important; border: 0; min-width: 0; }
+  table.cov td.cov-cell::before { content: attr(data-label); display: block; margin: 0 0 4px; font: 500 0.75rem/1.3 var(--font-sans); color: var(--muted); }
+  table.cov td.cov-cell button { min-height: 44px; justify-items: start; padding: 0 12px; border: 1px solid var(--rule); border-radius: 8px; }
+  /* the brief's matrix and other wide tables scroll inside their own box */
+  .doc .mx-wrap, .doc .table-scroll { overflow-x: auto; }
+  /* the gap and paper pages: the library notice is one quiet line */
+  .lib-switch-notice { font-size: 0.875rem; }
+  /* footer links: even rows */
+  .foot-links { gap: 0 20px; }
+}
+/* the record's breadcrumb sits where every other page's does */
+.rec > .rec-crumbs { margin-top: -52px; margin-bottom: 28px; }
+@media (max-width: 620px) { .rec > .rec-crumbs { margin-top: -36px; } }
+/* the results' filters stack full width in the side column */
+.page-aside .filters { align-items: stretch; }
+.page-aside .filters label { width: 100%; justify-content: stretch; }
+/* the matrix says a shared label once */
+.mx-label-once { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 8px; }
+.matrix-findings li { margin-bottom: 4px; }
+/* the accuracy chart: a wide plot on a desktop, labels above the lines on a phone; never scrolls sideways */
+.plot-fit .auc-narrow { display: none; }
+@media (max-width: 620px) { .plot-fit .auc-wide { display: none; } .plot-fit .auc-narrow { display: block; width: 100%; max-width: 380px; } }
+.auc-plot.auc-narrow .auc-label, .auc-plot.auc-narrow .auc-axis { font-size: 13px; }
+
+/* ---- sticky parts actually stick: the masthead, the side nav, the results' side column, the record rail, the inspector.
+   "hidden" on html and body made body a scroll box of its own, so nothing inside it could stick; "clip" stops sideways
+   scroll the same way without that. Browsers without "clip" keep the old behaviour. ---- */
+html, body { overflow-x: clip; }
+@media (min-width: 901px) {
+  /* a jump to an anchor, or keyboard focus, never lands under the masthead */
+  html { scroll-padding-top: calc(var(--head-h) + 16px); }
+  .page-aside, .about-card, .doc-aside, .detail-sidebar { top: calc(var(--head-h) + 24px); }
+  .page-aside { max-height: calc(100vh - var(--head-h) - 40px); overflow-y: auto; overscroll-behavior: contain;
+    padding: 4px; margin: -4px; scrollbar-width: thin; }
+  .rec-rail { top: calc(var(--head-h) + 24px); max-height: calc(100vh - var(--head-h) - 40px); overscroll-behavior: contain; scrollbar-width: thin; }
+}
+/* on a phone the record's action bar is two rows when it sticks to the bottom; a toast rises above it */
+@media (max-width: 620px) and (min-height: 40.0625em) { body:has(.rec-actions) .toaster { bottom: calc(141px + env(safe-area-inset-bottom)); } }

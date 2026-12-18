@@ -96,9 +96,10 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
   const kindWord = isDis ? "Disagreements" : isOpen ? "Open questions" : "Recurring limits";
   return (
     <article className="rec">
-      <nav className="crumbs" aria-label="Breadcrumb">
-        <Link href={`/library/${lib.slug}/`}>{lib.name}</Link><span aria-hidden="true">›</span>
-        <Link href="/questions/">{kindWord}</Link><span aria-hidden="true">›</span><span className="mono">{r.qid}</span>
+      <nav className="crumbs crumbs-global rec-crumbs" aria-label="Breadcrumb">
+        <Link href="/">Home</Link><span aria-hidden="true">›</span>
+        <Link className="rec-crumb-lib" href={`/library/${lib.slug}/`}>{lib.name}</Link><span aria-hidden="true">›</span>
+        <Link href="/questions/">{kindWord}</Link><span aria-hidden="true">›</span><span className="mono" aria-current="page">{r.qid}</span>
       </nav>
       <div className="rec-grid">
         <div className="rec-main">
@@ -255,7 +256,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
                 <li key={i}>
                   <time dateTime={e.date ?? undefined}>{longDate(e.date)}</time>
                   <span className="ev">{e.event[0].toUpperCase() + e.event.slice(1)}.</span>{" "}
-                  {plain(e.detail).replace(r.library, lib.name)
+                  {plain(e.detail).replace(new RegExp(`^${e.event.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}:\\s*`, "i"), "").replace(r.library, lib.name)
                     .replace(/ as open question\./, " as an open question.")
                     .replace(/ as (disagreement|limitation)\./, " as a $1.")}
                   {e.paper_ids.length > 0 && (

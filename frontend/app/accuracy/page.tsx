@@ -17,23 +17,28 @@ export const metadata: Metadata = pageMeta({
 const judge = (v: string) => (/^0 of 0$/.test(v) ? "none old enough to judge yet" : v);
 const pct = (x: number | null | undefined) => (x == null ? "no figure recorded" : `${Math.round(x * 100)}%`);
 
-/** AUC dot plot with 95% intervals; 0.5 is chance. Text table below carries the same numbers. */
-function AucPlot({ rows }: { rows: Array<{ ranking: string; auc: number; ci: [number, number] | null }> }) {
-  const W = 560, L = 170, R = 20, rowH = 34, H = rows.length * rowH + 36;
+/** AUC dot plot with 95% intervals; 0.5 is chance. Text table below carries the same numbers. On a phone the
+ *  labels sit above their lines so the whole axis fits without scrolling sideways. */
+function AucPlot({ rows, narrow = false }: { rows: Array<{ ranking: string; auc: number; ci: [number, number] | null }>; narrow?: boolean }) {
+  const W = narrow ? 300 : 560, L = narrow ? 8 : 170, R = narrow ? 14 : 20, rowH = narrow ? 46 : 34;
+  const top = narrow ? 34 : 22, H = rows.length * rowH + (narrow ? 50 : 36);
   const x = (v: number) => L + ((v - 0.3) / 0.5) * (W - L - R);      // axis 0.3 .. 0.8
   return (
-    <svg className="auc-plot" viewBox={`0 0 ${W} ${H}`} role="img"
+    <svg className={`auc-plot ${narrow ? "auc-narrow" : "auc-wide"}`} viewBox={`0 0 ${W} ${H}`} role="img"
          aria-label="Area under the curve for each ranking, with 95% intervals; 0.5 is chance. Same numbers as the table below.">
-      <line x1={x(0.5)} x2={x(0.5)} y1={8} y2={H - 26} className="auc-chance" />
-      <text x={x(0.5)} y={H - 10} className="auc-axis" textAnchor="middle">0.5 = chance</text>
+      <line x1={x(0.5)} x2={x(0.5)} y1={8} y2={H - (narrow ? 38 : 26)} className="auc-chance" />
+      {narrow ? <>
+        <text x={x(0.5)} y={H - 22} className="auc-axis" textAnchor="middle">0.5</text>
+        <text x={x(0.5)} y={H - 8} className="auc-axis" textAnchor="middle">chance</text>
+      </> : <text x={x(0.5)} y={H - 10} className="auc-axis" textAnchor="middle">0.5 = chance</text>}
       {[0.3, 0.4, 0.6, 0.7, 0.8].map((t) => (
-        <text key={t} x={x(t)} y={H - 10} className="auc-axis" textAnchor="middle">{t.toFixed(1)}</text>
+        <text key={t} x={x(t)} y={H - (narrow ? 22 : 10)} className="auc-axis" textAnchor="middle">{t.toFixed(1)}</text>
       ))}
       {rows.map((r, i) => {
-        const y = 22 + i * rowH;
+        const y = top + i * rowH;
         return (
           <g key={r.ranking}>
-            <text x={0} y={y + 4} className="auc-label">{r.ranking}</text>
+            <text x={narrow ? L : 0} y={narrow ? y - 12 : y + 4} className="auc-label">{r.ranking}</text>
             {r.ci && <line x1={x(r.ci[0])} x2={x(r.ci[1])} y1={y} y2={y} className="auc-ci" />}
             <circle cx={x(r.auc)} cy={y} r={5} className="auc-dot" />
           </g>
@@ -74,7 +79,7 @@ export default function AccuracyPage() {
         <p className="small muted">{v.n} open questions were tested, {v.addressed} of them later addressed. The test needed about {v.n_required} to
           tell a useful ranking from chance; with {v.n}, its power was {pct(v.power)}. Protocol fixed in commit <code>{v.protocol_commit}</code>{" "}
           before the test ran. <Link href={v.links.result}>The full result</Link> · <Link href={v.links.protocol}>the protocol</Link>.</p>
-        <div className="plot-scroll" tabIndex={0} role="region" aria-label="Ranking comparison chart (scrolls sideways on a phone)"><AucPlot rows={v.rows.filter((r) => r.auc != null)} /></div>
+        <div className="plot-fit"><AucPlot rows={v.rows.filter((r) => r.auc != null)} /><AucPlot narrow rows={v.rows.filter((r) => r.auc != null)} /></div>
         <table className="data-table">
           <caption>How well each ranking picked the questions a later paper took up (area under the curve; 0.5 is chance)</caption>
           <thead><tr><th scope="col">Ranking</th><th scope="col">AUC</th><th scope="col">95% interval</th></tr></thead>

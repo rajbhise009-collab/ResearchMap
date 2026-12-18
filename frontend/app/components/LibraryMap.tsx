@@ -70,7 +70,7 @@ export default function LibraryMap({ slug }: { slug: string }) {
               <MapExplorer list={<MarkList data={terrain} limit={60} />}>
                 <Terrain data={terrain} crop theme="chart" labels />
               </MapExplorer>
-              <p className="lmap-caption">Each dot is one of {terrain.n} papers. {terrain.caption}</p>
+              <p className="lmap-caption">Each dot is one of {terrain.n} papers. {terrain.caption.replace(/^Each dot is one paper\.\s*/, "")}</p>
             </>
           ) : (
             <><p className="muted">This library&rsquo;s map is drawn on the next weekly update. Until then its marks are listed below.</p>{zero}</>

@@ -116,7 +116,7 @@ export default function ExploreClient({ cov }: { cov: Coverage }) {
               {libs.map((l) => (
                 <tr key={l.slug}>
                   <th scope="row"><Link href={`/library/${l.slug}/`}>{l.name}</Link><span className="muted small"> {l.papers} papers</span></th>
-                  <td className="cov-text">
+                  <td className="cov-text" data-label="Text read">
                     <span className="cov-ft" aria-hidden="true"><span style={{ width: `${l.papers ? (l.fullText / l.papers) * 100 : 0}%` }} /></span>
                     <span className="small"><span className="mono">{l.fullText}</span> full text, <span className="mono">{l.abstractOnly}</span> abstract only</span>
                   </td>
@@ -124,7 +124,7 @@ export default function ExploreClient({ cov }: { cov: Coverage }) {
                     const n = view === "kinds" ? l.kinds[c as keyof CovLibrary["kinds"]] : (l.limits[c] ?? []).length;
                     const on = sel?.lib === l.slug && sel.col === c;
                     return (
-                      <td key={c} className={n ? "cov-cell" : "cov-cell cov-none"}>
+                      <td key={c} className={n ? "cov-cell" : "cov-cell cov-none"} data-label={view === "kinds" ? KIND_COLS.find((k) => k.id === c)?.label : catLabel(c)}>
                         <button type="button" aria-pressed={on} onClick={() => pick(l.slug, c)}
                                 aria-label={`${l.name}: ${n ? n : view === "kinds" && c === "real" && l.flagged > 0 ? "none confirmed" : "none in this corpus"} — ${view === "kinds" ? KIND_COLS.find((k) => k.id === c)?.label : catLabel(c)}`}>
                           {n ? <span className="mono cov-n">{n}</span>

@@ -44,6 +44,29 @@ Scale: `--step--2` … `--step-6`, ratio 1.2. At most one font file is preloaded
 - Shared page sheet: `components/ui.css` (type, home, steps, kind cards). Record, results, library map and accuracy
   rules: `records.css`. Old per-page sheets: `launch.css`, `pages.css`, `palette.css`.
 
+## One of each (second polish pass, recorded 2026-12-18; `components/system.css`)
+- **Notes that stay open** (health note, accuracy note, our own doubt, a status change): one style, the note surface with
+  a 3 px left rule, 14 px serif, body in `--ink-soft`, the lead-in in `--ink-strong`. Two notes in a row read as one box.
+  The "Opened in … library" notice is a muted line, not a box.
+- **Chips and tags** ("Summary only", "Full text read", years): sans 12 px, hairline border, no fill.
+- **Fields**: every select and text box is the boxed control (44 px, 8 px radius, chevron), label above it.
+- **Selected state**: segmented tabs are a raised thumb on a tinted track; a chosen pill takes the accent-soft fill
+  with accent text; the dark button is the primary action, so it takes the accent like every other primary.
+- **Links in the page** carry a light underline (40 % of the text colour, 1 px, 3 px offset) that darkens on hover,
+  so long titles do not read as heavy rules. No arrows are appended to links (survey voice rule), so the "Where next"
+  cards have none; the landing's "See how it works →" is the hero the owner approved and stays.
+- **Folds** (Method, Documentation, Accuracy): one heading size (1.375 rem), the subtitle under the title.
+- **Sticky parts stick.** `html` and `body` clip sideways overflow with `overflow-x: clip`; `hidden` had made `body` a
+  scroll box of its own, so since 2026-08-01 nothing inside it could stick. The masthead, the side nav, the results'
+  side column, the record rail, the result page's "On this page" list and the inspector now stay in view on a desktop;
+  the side column and the rail scroll inside themselves when taller than the window, and anchors land below the
+  masthead (`scroll-padding-top`). On a phone the record's Watch, Cite, Share and Print bar sticks to the bottom as
+  the principles below describe, and a toast rises above it.
+- **Phone**: tables that do not fit become stacked blocks (Explore's coverage as one card per library with its counts
+  in a grid, About's libraries as one block each); the accuracy chart puts its labels above the lines instead of
+  scrolling sideways; filters sit two to a row with their labels above; record breadcrumbs stay on one line, the
+  library name shortening first.
+
 ## Performance and accessibility gate (restated 2026-12-16)
 Run by `tools/qa/lh_gate.py` (mobile, simulated slow 4G, text compressed like Vercel):
 

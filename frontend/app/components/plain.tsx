@@ -41,9 +41,9 @@ export function Caveat({ label, children, className = "", style }: {
 export function Caveats({ items }: { items: PlainCaveat[] }) {
   if (!items?.length) return null;
   return (
-    <>
+    <div className="caveats">
       {items.map((c) => <Caveat key={c.code} label={c.label}>{c.text}</Caveat>)}
-    </>
+    </div>
   );
 }
 
