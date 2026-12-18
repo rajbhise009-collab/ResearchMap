@@ -589,7 +589,7 @@ html[data-enter="app"] .side-nav .side-link.on .side-ic { animation: door-pulse 
 @media (hover: hover) { .lp .cap-grid a:hover .cap-ic { transform: translateY(-2px) scale(1.06); } }
 @media (max-width: 960px) { .lp .cap-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 620px) { .lp .cap-grid { grid-template-columns: 1fr; } }
-.lp .planned, .lp .more-list { max-width: 56rem; margin-left: auto; margin-right: auto; }
+.lp .planned, .lp .more-list { max-width: none; margin-left: 0; margin-right: 0; }
 .lp .trust-row { margin: 0 0 var(--s-6); }
 
 /* the map inside the rhythm */

@@ -22,7 +22,7 @@ import { site, SITE_URL } from "../lib/site";
 import JsonLd from "./components/JsonLd";
 import { requestMailto } from "./components/RequestLink";
 import CtaButton from "./components/CtaButton";
-import { RESEARCH } from "./components/navItems";
+import { RESEARCH, icon, P } from "./components/navItems";
 import fs from "fs";
 import path from "path";
 
@@ -65,7 +65,7 @@ export default function Landing() {
   const spec2 = specs[1] ?? spec;
   const maxPapers = Math.max(1, ...facts.map((f) => f.papers));
   const tracked = getRecords().filter((r) => r.status === "listed").length;
-  const capIcon = (href: string) => RESEARCH.find((x) => x.href === href)?.icon;
+  const capIcon = (href: string) => href === "/briefs/" ? icon(P.brief) : RESEARCH.find((x) => x.href === href)?.icon;
 
   return (
     <div className="home lp">

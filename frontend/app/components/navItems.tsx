@@ -17,6 +17,7 @@ export const P = {
   method: "M4 6h16M4 12h10M4 18h7M17 15l2 2 3-4",
   accuracy: "M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6zM9 12l2 2 4-4",
   more: "M5 12h.01M12 12h.01M19 12h.01",
+  brief: "M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8zM14 3v5h5M9 14.5l2 2 4-4.5",
 };
 export const RESEARCH: NavItem[] = [
   { href: "/overview/", label: "Overview", also: [], icon: icon(P.overview), what: "Start here: your libraries and what changed" },
