@@ -759,7 +759,8 @@ main#main :is(.lit-title, h1.quoted) { font-family: var(--font-lit); }
 .chip, .chip-fid { display: inline-flex; align-items: center; font: 500 0.75rem/1.2 var(--font-sans); letter-spacing: 0.005em;
   padding: 3px 8px; border-radius: 6px; background: transparent; border: 1px solid var(--rule-strong); color: var(--ink-soft); }
 /* the highlighter: a soft marker stroke, not neon */
-mark, mark.hit { background: color-mix(in oklab, var(--flag) 38%, transparent); color: inherit; border-radius: 2px; padding: 0 1px;
+/* the marked words take the strongest ink: on a softer line (the trail sentences) the dark theme's marker fell to 3.8:1 */
+mark, mark.hit { background: color-mix(in oklab, var(--flag) 38%, transparent); color: var(--ink-strong); border-radius: 2px; padding: 0 1px;
   box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 
 /* ---- fields: every select and text box is the same boxed control ---- */
