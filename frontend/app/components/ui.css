@@ -251,6 +251,11 @@ html[data-nav="pending"]::before {   /* a progress bar at the top, shown only if
   border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translate(-50%, -50%) rotate(45deg); }
 .fold-h[data-open] .fold-chev { transform: rotate(180deg); border-color: var(--accent); color: var(--accent); }
 [data-fold] .fold-h + * { margin-top: var(--s-2); }
+/* hidden="until-found" hides through content-visibility, which a table box ignores: a closed part's table stayed on
+   screen, drawn over the links above it. As a block it is hidden like the rest (find-in-page still opens it); the
+   content-visibility is set here too, so a browser that reads until-found as plain hidden (WebKit) still hides it. */
+[data-fold] [hidden="until-found"] { content-visibility: hidden; padding-block: 0; border-block-width: 0; }   /* also a list whose own display wins over [hidden] */
+[data-fold] table[hidden="until-found"] { display: block; }
 [data-fold] > :last-child { margin-bottom: var(--s-6); }
 
 /* ---- Method: the one-minute summary ---- */
