@@ -4,7 +4,7 @@ import Terrain from "./components/Terrain";
 import HomeMapPills from "./components/HomeMapPills";
 import { getTerrain } from "../lib/terrainServer";
 import { getLanguage, getSiteFacts, getLibraries } from "../lib/data";
-import { plain, longDate, getRecords, STATUS } from "../lib/records";
+import { plain, longDate, getRecords, getRecord, STATUS } from "../lib/records";
 import {
   featuredOpen, specimens, limitSpecimen, methodSpecimen, kindCounts, followUpCheck, latestEvents, libraryTiles,
   emptyCheck, highlightedSentence, plural,
@@ -14,6 +14,7 @@ import LibraryCard from "./components/LibraryCard";
 // below the fold: loads when it scrolls near, so it never counts against the home page's first JavaScript
 import WatchLazy from "./components/WatchLazy";
 import { Glyph } from "./components/Glyph";
+import { StatusLabel } from "./components/ui-kit";
 import { pageMeta } from "../lib/meta";
 import { site, SITE_URL } from "../lib/site";
 import JsonLd from "./components/JsonLd";
@@ -59,6 +60,11 @@ export default function Landing() {
   const hl = feat?.source && feat.record.title ? highlightedSentence(plain(feat.record.title), feat.source.abstract) : null;
   const cards = readHighlights().filter((h) => h.qid !== feat?.record.qid && h.qid !== spec?.qid).slice(0, 4);
   const sampleProof = hl ?? (spec ? highlightedSentence(spec.a.claim, spec.a.paper.abstract) : null);
+  // the record with the longest dated history: the "living record" shown below (picked by count, not by judgement)
+  const living = [...getRecords()].sort((a, b) => b.events - a.events || a.qid.localeCompare(b.qid))[0];
+  const livingRec = living ? getRecord(living.qid) : null;
+  const spec2 = specs[1] ?? spec;
+  const maxPapers = Math.max(1, ...facts.map((f) => f.papers));
 
   return (
     <div className="home">
@@ -68,13 +74,15 @@ export default function Landing() {
       <section className="home-hero" aria-labelledby="home-h1">
         <div className="home-hero-copy">
           <p className="eyebrow"><span className="live-dot" aria-hidden="true" /><span><Odometer value={papers} /> papers read in <Odometer value={libs.length} /> fields</span></p>
-          <h1 id="home-h1" className="display hero-h1">Find research questions nobody has answered yet.</h1>
-          <p className="lead hero-lead">Map the evidence, see where findings conflict, find what&rsquo;s still unknown.
-            Every claim is traceable to its source paper.</p>
+          <h1 id="home-h1" className="display hero-h1">Understand the evidence. Uncover what the research misses.</h1>
+          <p className="lead hero-lead">{site.siteName} helps researchers map scientific evidence, investigate conflicting
+            findings and identify what remains unknown, with every claim traceable to its source paper.</p>
+          <p className="hero-promise">Find research questions nobody has answered yet.</p>
           <Ask lang={lang} gaps={[]} papers={[]} hero />
           <LibraryCard facts={facts} />
           <p className="cta-row">
-            <Link className="btn btn-primary" href="/library/">Explore the libraries</Link>
+            <Link className="btn btn-primary" href="/overview/" data-track="cta-explore-hero">Explore ResearchMap</Link>
+            <Link className="btn btn-quiet" href="/method/">Discover the methodology</Link>
           </p>
           <p className="hero-scope small muted">Redrawn weekly, last on {longDate(lastRun)}. Open means no later paper in the library followed it up.</p>
         </div>
@@ -120,16 +128,68 @@ export default function Landing() {
         ) : null}
       </section>
 
+      {/* ---- 1c. the product in three concepts, each drawn from real data in this build (not pictures) ---- */}
+      <section className="sec concepts" id="product" aria-labelledby="concepts-h">
+        <h2 id="concepts-h" className="sec-h"><span className="mask-in"><span>Three things it shows you</span></span></h2>
+        <div className="concept-grid">
+          <article className="card concept">
+            <p className="concept-k">Evidence boundaries</p>
+            <h3 className="card-h">What each library holds, and what it does not</h3>
+            <ul className="bounds" aria-label="Papers per library, full text and abstract only">
+              {facts.map((f) => (
+                <li key={f.slug}>
+                  <Link href={`/library/${f.slug}/`} className="bounds-name">{f.short_name ?? f.name}</Link>
+                  <span className="bounds-bar" aria-hidden="true" style={{ width: `${(f.papers / maxPapers) * 100}%` }}>
+                    <span className="bb-full" style={{ width: `${f.papers ? (f.full_text / f.papers) * 100 : 0}%` }} />
+                  </span>
+                  <span className="bounds-n mono">{f.papers}</span>
+                  <span className="sr-only">{f.papers} papers: {f.full_text} read in full text, {f.abstract_only} from the abstract only</span>
+                </li>
+              ))}
+            </ul>
+            <p className="small muted"><span className="key-swatch full" aria-hidden="true" /> read in full text
+              <span className="key-swatch abs" aria-hidden="true" /> abstract only. Papers outside a library are never searched, and the page says so.</p>
+          </article>
+          {spec2 && (
+            <article className="card concept">
+              <p className="concept-k">Disagreements</p>
+              <h3 className="card-h">Two papers, side by side, with no verdict</h3>
+              <div className="mini-face">
+                {[spec2.a, spec2.b].map((s, i) => (
+                  <p key={i} className="mini-side"><span className="mini-tag mono">{i ? "B" : "A"} · {s.paper.year ?? "n.d."}</span>
+                    <span className="lit">{s.claim.length > 150 ? s.claim.slice(0, 147).replace(/\s+\S*$/, "") + "…" : s.claim}</span></p>
+                ))}
+              </div>
+              <p className="small muted"><StatusLabel role="conflict" /> in {spec2.lib.name}. You read both; the site does not pick a side.{" "}
+                <Link href={`/q/${spec2.qid}/`}>Compare them</Link></p>
+            </article>
+          )}
+          {livingRec && (
+            <article className="card concept">
+              <p className="concept-k">A living record</p>
+              <h3 className="card-h">Every question keeps a dated history</h3>
+              <ol className="mini-hist">
+                {livingRec.history.filter((e) => e.date).slice(-4).map((e, i) => (
+                  <li key={i}><time className="mono" dateTime={e.date ?? undefined}>{dateShort(e.date)}</time> <span>{plain(e.detail)}</span></li>
+                ))}
+              </ol>
+              <p className="small muted">Record <span className="mono">{livingRec.qid}</span>: {plain(livingRec.title).slice(0, 90)}{plain(livingRec.title).length > 90 ? "…" : ""}{" "}
+                <Link href={`/q/${livingRec.qid}/`}>Open it</Link></p>
+            </article>
+          )}
+        </div>
+      </section>
+
       {/* ---- 2. how it works ---- */}
       <section className="sec how-strip" id="how-it-works" aria-labelledby="how-h">
         <h2 id="how-h" className="sec-h sec-h-sm">How it works</h2>
         <ol className="steps">
-          <li><span className="step-n mono" aria-hidden="true">1</span><h3>Choose a library</h3>
-            <p>Each library is one subject, read the same way. Papers come from open sources and are never republished.</p></li>
-          <li><span className="step-n mono" aria-hidden="true">2</span><h3>Search or browse the questions</h3>
-            <p>Type a question. You see what the library holds on it, or a plain statement that it holds nothing.</p></li>
-          <li><span className="step-n mono" aria-hidden="true">3</span><h3>Open the record and check it</h3>
-            <p>Every record lists the claims, the papers and the sentences they came from, with a dated history.</p></li>
+          <li><span className="step-n mono" aria-hidden="true">1</span><h3>Define a research question</h3>
+            <p>Choose a library (one subject, read the same way) and type your question. You see what it holds on it, or a plain statement that it holds nothing.</p></li>
+          <li><span className="step-n mono" aria-hidden="true">2</span><h3>Explore and organise the evidence</h3>
+            <p>See the papers on a map and in a matrix of findings, filter them, and save what matters on this device.</p></li>
+          <li><span className="step-n mono" aria-hidden="true">3</span><h3>Understand what is known and what is not</h3>
+            <p>Every record lists the claims, the papers and the sentences they came from, its limits, and a dated history.</p></li>
         </ol>
       </section>
 
@@ -169,9 +229,33 @@ export default function Landing() {
         </section>
       )}
 
+      {/* ---- 2b. capabilities: what works today; what is planned is separate and folded ---- */}
+      <section className="sec caps" id="capabilities" aria-labelledby="caps-h">
+        <h2 id="caps-h" className="sec-h"><span className="mask-in"><span>What you can do today</span></span></h2>
+        <ul className="cap-grid">
+          <li><Link href="/library/"><strong>Search one field&rsquo;s papers</strong><span>Typo-forgiving, in your browser; says plainly when nothing matches.</span></Link></li>
+          <li><Link href="/explore/"><strong>Explore the evidence</strong><span>A coverage map of kinds of result by library, and a sortable matrix of findings by paper.</span></Link></li>
+          <li><Link href="/questions/"><strong>Read question records</strong><span>Status, why it has that status, the papers behind it and a dated history.</span></Link></li>
+          <li><Link href="/papers/"><strong>Check a paper</strong><span>What was extracted, what was not, and the closest source sentence for each claim.</span></Link></li>
+          <li><Link href="/briefs/"><strong>Check a proposal</strong><span>Paste a research idea; see what in the library is still open, disputed or stuck near it.</span></Link></li>
+          <li><Link href="/saved/"><strong>Save and export</strong><span>Keep questions, papers and searches on this device; export CSV or JSON.</span></Link></li>
+        </ul>
+        <details className="more planned">
+          <summary><span className="more-q">Planned, not built</span>
+            <span className="more-a">Kept apart so nothing above is mistaken for a promise.</span></summary>
+          <div className="more-body">
+            <ul className="planned-list">
+              <li><strong>The retrospective accuracy test.</strong> Freeze a library at an earlier year and check whether what it flagged was later studied. Until it runs, every result is <strong>not yet validated</strong>.</li>
+              <li><strong>Study details on every paper.</strong> Authors, study design, population, exposure and outcomes are not extracted yet; paper pages say &ldquo;Not extracted&rdquo; rather than guess.</li>
+              <li><strong>Review by people outside the project.</strong> No result has been independently reviewed yet.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
       {/* ---- 3. what you will find, and how to check it: the summary first, the detail one click away ---- */}
       <section className="sec marks-sec" aria-labelledby="marks-h">
-        <h2 id="marks-h" className="sec-h"><span className="mask-in"><span>What it finds today</span></span></h2>
+        <h2 id="marks-h" className="sec-h"><span className="mask-in"><span>What it finds, and how to check it</span></span></h2>
         <p className="sec-lead">Four kinds of result. Each comes from sentences in real papers, and each says in words what it is.</p>
         <ul className="kind-cards">
           <li><Glyph shape="circle" size={18} /><strong>Open question</strong><em className="tnum mono"><Odometer value={counts.open} /></em>
@@ -184,6 +268,13 @@ export default function Landing() {
             <small>A method from one area looks related to a problem in another. Not yet verified.</small></li>
         </ul>
         <p className="what-it-does">{lang.ui.what_it_does}</p>
+        <ul className="trust-row" aria-label="Methodology and trust">
+          <li><strong>Traceable</strong><span>Each claim links to its paper and the closest sentence in it.</span></li>
+          <li><strong>Scoped</strong><span>Only the papers in the library you chose; never the whole literature.</span></li>
+          <li><strong>Transparent</strong><span>Models only extract sentences. Ordinary, published code decides.</span></li>
+          <li><strong>Limits shown</strong><span>Caveats sit next to results, not in a footnote.</span></li>
+          <li><strong>Not yet validated</strong><span>Machine-checked during the build; no independent review yet. <Link href="/accuracy/">What is measured</Link></span></li>
+        </ul>
         <div className="more-list">
           <details className="more">
             <summary><span className="more-q">How do I know it&rsquo;s right?</span>
@@ -326,7 +417,8 @@ export default function Landing() {
         <h2 id="final-h" className="sec-h"><span className="mask-in"><span>Start with a question you care about</span></span></h2>
         <p className="sec-lead">Results come only from the papers in the library you choose. They are a starting point for reading, not a verdict.</p>
         <p className="cta-row">
-          <Link className="btn btn-primary" href="/library/">Explore the libraries</Link>
+          <Link className="btn btn-primary" href="/overview/" data-track="cta-explore-final">Explore ResearchMap</Link>
+          <Link className="btn btn-quiet" href="/library/">Browse the libraries</Link>
           <Link className="btn btn-quiet" href="/method/">Read the method</Link>
         </p>
       </section>

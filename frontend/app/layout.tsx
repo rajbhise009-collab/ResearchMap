@@ -60,7 +60,8 @@ export const viewport: Viewport = {
 };
 
 const TRUST_LINKS: Array<[string, string]> = [
-  ["/about/", "About"], ["/method/", "Method"], ["/accuracy/", "Accuracy"], ["/gaps/", "What we found"],
+  ["/overview/", "Product"], ["/docs/", "Documentation"], ["/method/", "Methodology"], ["/accuracy/", "Accuracy"],
+  ["/about/", "About"], ["/gaps/", "What we found"],
   ["/papers/", "Papers"], ["/privacy/", "Privacy"],
   ["/terms/", "Terms"], ["/contact/", "Contact · report a problem"],
   ["/saved/", "Saved"],
@@ -162,6 +163,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     {TRUST_LINKS.map(([href, label]) => (
                       <Link prefetch={false} key={href} href={href}>{label}</Link>
                     ))}
+                    {site.contactEmail && <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>}
                   </nav>
                 </div>
                 <div className="foot-cols">
