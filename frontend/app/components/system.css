@@ -848,6 +848,9 @@ main h2.small, main h3.small { margin: var(--s-6) 0 var(--s-3); font: 600 0.9375
 @media (min-width: 1400px) {
   .rec-main > .rec-actions { padding-right: 180px; }
   .rec-main > .rail-toggle-row { display: flex; justify-content: flex-end; margin: -64px 0 20px; height: 44px; align-items: center; position: relative; }
+  /* the row is pulled up over the action row: only the toggle takes clicks (it had covered Watch, Cite and Share) */
+  .rec-main > .rail-toggle-row { pointer-events: none; }
+  .rec-main > .rail-toggle-row > * { pointer-events: auto; }
 }
 .rec-crumbs .rec-crumb-lib { flex: 0 1 auto; min-width: 44px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; line-height: 44px; }
 
