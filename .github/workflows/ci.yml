@@ -83,8 +83,9 @@ jobs:
 
   firefox:
     # The same production build in Playwright Firefox: the smoke (with axe on its pages, desktop and phone size),
-    # axe on one page of every template (light and dark, 1440 and 390 wide), and the click-through. Firefox runs
+    # axe on one page of every template (light and dark, at 1440, 1024, 768 and 390), and the click-through. Firefox runs
     # here because Playwright's Firefox build does not start on the owner's Mac. No secrets, nothing spent.
+    # axe runs at all four design widths: the 1024 rail once hid its link names from screen readers.
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
@@ -124,10 +125,14 @@ jobs:
           for i in $(seq 1 30); do curl -sf -o /dev/null http://127.0.0.1:8799/ && break; sleep 1; done
           python tools/qa/smoke.py --engines=firefox http://127.0.0.1:8799
 
-      - name: Firefox axe on every template (light and dark, 1440 and 390)
+      - name: Firefox axe on every template (light and dark; 1440, 1024, 768 and 390)
         run: |
           python tools/qa/axe_probe.py 8801 1440 --firefox --templates --strict
           python tools/qa/axe_probe.py 8802 1440 --firefox --dark --templates --strict
+          python tools/qa/axe_probe.py 8806 1024 --firefox --templates --strict
+          python tools/qa/axe_probe.py 8807 1024 --firefox --dark --templates --strict
+          python tools/qa/axe_probe.py 8808 768 --firefox --templates --strict
+          python tools/qa/axe_probe.py 8809 768 --firefox --dark --templates --strict
           python tools/qa/axe_probe.py 8803 390 --firefox --templates --strict
           python tools/qa/axe_probe.py 8804 390 --firefox --dark --templates --strict
 
