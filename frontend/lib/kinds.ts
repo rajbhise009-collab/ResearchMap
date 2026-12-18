@@ -8,7 +8,7 @@ export const KINDS: Record<KindKey, { one: string; many: string; blurb: string }
   open:   { one: "Open question", many: "Open questions",
             blurb: "A paper said it needed studying. Nothing later in the library followed it up." },
   real:   { one: "Disagreement", many: "Disagreements",
-            blurb: "Two papers’ findings conflict, and the conflict was checked by hand." },
+            blurb: "Two papers’ findings conflict; an AI audit during the build confirmed it (no person has reviewed it yet)." },
   limit:  { one: "Recurring limit", many: "Recurring limits",
             blurb: "Several independent teams hit the same wall." },
   method: { one: "Method that might transfer", many: "Methods that might transfer",

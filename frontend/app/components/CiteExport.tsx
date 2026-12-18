@@ -204,7 +204,7 @@ export function GapExport({
         pageName={contradictionExplanation
           ? `Flagged contradiction: ${contradictionExplanation.slice(0, 80)}`
           : `Gap ${gapSlug}`}
-        note="Contradiction flags are automated shortlist output; the hand-audit verdict is the pipeline builder's own read, not expert review."
+        note="Contradiction flags are automated shortlist output; the audit verdict was made by AI during the build, not by a person or an expert."
       />
     </section>
   );

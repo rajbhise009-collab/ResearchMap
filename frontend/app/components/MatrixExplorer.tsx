@@ -192,7 +192,7 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
       <ul className="small">
         {Object.entries(m.marks).map(([k, v]) => <li key={k}><strong>{WORD[k] ?? k}</strong>: {v}</li>)}
       </ul>
-      <p className="small muted">Marks are computed by code from the library&rsquo;s own records. A disagreement was checked by hand only where its record says so. Full-text coverage per cell is not part of this data yet.</p>
+      <p className="small muted">Marks are computed by code from the library&rsquo;s own records. A disagreement was audited (by AI during the build) only where its record says so. Full-text coverage per cell is not part of this data yet.</p>
     </div>
   );
 }

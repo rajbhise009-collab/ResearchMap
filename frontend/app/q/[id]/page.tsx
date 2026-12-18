@@ -105,9 +105,9 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
           <p className="rec-status">
             <StatusLine status={status} />
             <span className="muted">
-              {isDis && r.verdict && r.verdict !== "unaudited" ? ` checked by hand against the abstracts${checked?.date ? ` on ${dateOf(checked.date)}` : ""}`
+              {isDis && r.verdict && r.verdict !== "unaudited" ? ` audited by AI against the abstracts during the build${checked?.date ? ` on ${dateOf(checked.date)}` : ""}`
                 : isOpen ? " no later paper here followed it up"
-                : status === "unchecked" ? " flagged by code; nobody has checked it by hand" : ""}
+                : status === "unchecked" ? " flagged by code; not audited yet" : ""}
             </span>
           </p>
           {isOpen
@@ -138,10 +138,10 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
               <div><dt>Status</dt><dd>{STATUS[status].word}: {STATUS[status].explain}</dd></div>
               {r.label && <div><dt>Label</dt><dd>
                 <LabelBadgeView name={r.label.name} definition={r.label.why} since={r.label.since ?? null}
-                                pending={r.label.pending_since ?? null} pendingNote="Queued for a hand audit; not yet read by a person." />
+                                pending={r.label.pending_since ?? null} pendingNote="Queued for a person to audit; not yet read by a person." />
               </dd></div>}
               {isDis && r.verdict && r.verdict !== "unaudited" && explainer?.note &&
-                <div><dt>Hand audit</dt><dd>{r.verdict}. {explainer.note}</dd></div>}
+                <div><dt>Audit (AI, during the build)</dt><dd>{r.verdict}. {explainer.note}</dd></div>}
               {r.status === "no longer listed" && last && <div><dt>Left the results</dt><dd>{last.detail}</dd></div>}
             </dl>
             <p className="small muted">The label says how far the record has been checked; the dated history on the right lists every
@@ -160,8 +160,8 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
                     judged to take it up. Open here means no later paper in this library followed it up; it does not mean no one has.</p>
                 </>
               ) : <p>No later paper in this library was judged to take it up. Open here means within this library, not in the world.</p>}
-              {fup && <p className="small muted">How reliable is the check? When it says a later paper takes up a question, a hand check agreed in about {fup.pct} of 100
-                cases{fup.n ? ` (${fup.n} pairs, labelled by ${fup.by})` : ""}. <Link href="/accuracy/">See how it was measured</Link>.</p>}
+              {fup && <p className="small muted">How reliable is the check? When it says a later paper takes up a question, a check of labelled pairs agreed in about {fup.pct} of 100
+                cases{fup.n ? ` (${fup.n} pairs, labelled ${fup.by})` : ""}. <Link href="/accuracy/">See how it was measured</Link>.</p>}
             </section>
           )}
 
@@ -191,14 +191,14 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
               </div>
               )}
               <div className="verdicts">
-                <div className="verdict"><p className="small muted">The hand check</p>
+                <div className="verdict"><p className="small muted">The audit (AI, during the build)</p>
                   <p><StatusLine status={status} /></p>
-                  <p className="small">{explainer.audit_verdict ? `Hand audit: ${explainer.audit_verdict}. ` : "Not yet checked by hand. "}{explainer.note}</p></div>
+                  <p className="small">{explainer.audit_verdict ? `AI audit during the build: ${explainer.audit_verdict}. ` : "Not audited yet. "}{explainer.note}</p></div>
                 <div className="verdict"><p className="small muted">The code label</p>
                   <p><strong>{explainer.label}</strong></p>
                   <p className="small">Rule: {explainer.label_rule}.</p></div>
               </div>
-              <p className="small muted">The two verdicts are never merged. The label says what the code could compare; the hand check says whether the claims truly conflict.</p>
+              <p className="small muted">The two verdicts are never merged. The label says what the code could compare; the audit says whether the claims truly conflict.</p>
             </section>
           )}
 

@@ -143,7 +143,7 @@ def _label_event(prev: dict | None, cur: dict) -> list[dict]:
         why = cur.get("label_why") or ""
         out.append({"event": "label", "detail": f"Label: {before} → {after}. {why}".strip(), "paper_ids": cur["papers"]})
     if cur.get("pending_since") and cur.get("pending_since") != (prev or {}).get("pending_since"):
-        out.append({"event": "queued for review", "detail": f"Queued for a hand audit on {cur['pending_since']}; "
+        out.append({"event": "queued for review", "detail": f"Queued for a person to audit on {cur['pending_since']}; "
                     "not yet read by a person.", "paper_ids": cur["papers"]})
     return out
 

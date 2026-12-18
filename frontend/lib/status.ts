@@ -7,10 +7,10 @@ export const STATUS: Record<StatusKey, { word: string; shape: GlyphShape; explai
   open: { word: "Open", shape: "circle", explain: "No paper in this library has taken it up yet." },
   partly: { word: "Partly addressed", shape: "half", explain: "A later paper took up part of it." },
   addressed: { word: "Addressed", shape: "dot", explain: "A later paper in this library was judged to address it." },
-  real: { word: "Disagreement: real", shape: "diamond", explain: "Checked by hand against the papers: the claims conflict." },
+  real: { word: "Disagreement: real", shape: "diamond", explain: "Audited by AI during the build against the papers’ abstracts: the claims conflict. No person has reviewed it yet." },
   "set-aside": { word: "Disagreement: set aside", shape: "diamond-open",
-                 explain: "Checked by hand: the papers measure different things, or one restates the other." },
-  unchecked: { word: "Not yet checked", shape: "circle-dash", explain: "Flagged by code; nobody has checked it by hand yet." },
+                 explain: "Audited by AI during the build: the papers measure different things, or one restates the other." },
+  unchecked: { word: "Not yet checked", shape: "circle-dash", explain: "Flagged by code; not audited yet, by AI or by a person." },
   limit: { word: "Recurring limit", shape: "triangle", explain: "Several independent teams report the same wall." },
   gone: { word: "No longer listed", shape: "dash", explain: "It left the library's results; its history stays here." },
 };

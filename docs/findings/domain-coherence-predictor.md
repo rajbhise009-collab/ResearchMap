@@ -256,17 +256,17 @@ starting table, not a prediction claim.
 | library | predictor score | predictor label | raw flagged | audited genuine | claims-read coverage | pairs checked | confounds |
 |:--|--:|:--|--:|--:|:--|:--|:--|
 | llm-calibration | 0.818 | high | 2 | 0 | 113 / 113 (100%) | 437 / 437 | own shortlist settings (0.78, cap 10); both flags set aside as regime conflation |
-| diet-and-mortality | 0.44 | moderate | 10 | 5 | 112 / 112 (100%) | 181 / 181 | hand audit is the builder's, not expert review |
+| diet-and-mortality | 0.44 | moderate | 10 | 5 | 112 / 112 (100%) | 181 / 181 | audited by AI during the build (Claude), not by a person or an expert |
 | ml-fairness | 0.667 | high | 0 | 0 | 124 / 124 (100%) | 102 / 102 | zero not explained (see multi-domain.md §2, hypotheses untested) |
-| nudge-effectiveness | 0.504 | moderate | 0 | 0 | 52 / 52 (100%) | 28 / 28 | built 2026-10 or later; one hand audit by the builder, not experts |
-| social-media-teen-mental-health | 0.833 | high | 11 | 2 | 119 / 120 (99%) | 268 / 268 | 22% full text; the rubric does not enforce the adolescent population (blind audit 87% in/out, 67% exact); builder's audit, not experts |
-| ego-depletion | 0.5 | moderate | 23 | 7 | 68 / 68 (100%) | 289 / 289 | built 2026-10 or later; one hand audit by the builder, not experts |
+| nudge-effectiveness | 0.504 | moderate | 0 | 0 | 52 / 52 (100%) | 28 / 28 | built 2026-10 or later; one AI audit during the build (Claude), not experts |
+| social-media-teen-mental-health | 0.833 | high | 11 | 2 | 119 / 120 (99%) | 268 / 268 | 22% full text; the rubric does not enforce the adolescent population (blind audit 87% in/out, 67% exact); the disagreement audit was by AI during the build, not experts |
+| ego-depletion | 0.5 | moderate | 23 | 7 | 68 / 68 (100%) | 289 / 289 | built 2026-10 or later; one AI audit during the build (Claude), not experts |
 <!-- /gen:measured -->
 
 Two of three predictions miss, now without coverage confounding:
 - **diet** scored moderate yet produced 5 genuine contradictions. The
-  three extra flags from the full-coverage pass were set aside by hand
-  audit (one artifact, two duplicates), so the count did not move.
+  three extra flags from the full-coverage pass were set aside by the AI
+  audit during the build (one artifact, two duplicates), so the count did not move.
 - **ml-fairness** scored high yet produced 0 at full coverage. Of the
   25 shortlisted pairs touching the impossibility-result papers, 0 were
   flagged; Friedler et al.'s "(im)possibility" paper had no shortlisted

@@ -15,7 +15,7 @@ export interface LabelOf { index: number; name: string; since: string | null; pe
 const FALLBACK: LabelsIndex = {
   names: ["Machine-generated", "Machine-checked", "Researcher-reviewed", "Independently validated"],
   definitions: ["Made by a language model reading the papers, or by code from what it read. No check of it is recorded.", "", "", ""],
-  pending_note: "Queued for a hand audit; not yet read by a person.", items: {},
+  pending_note: "Queued for a person to audit; not yet read by a person.", items: {},
 };
 
 let cache: Promise<LabelsIndex> | null = null;

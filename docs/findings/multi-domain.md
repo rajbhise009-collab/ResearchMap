@@ -12,9 +12,9 @@ Every table in this document is generated from data files by
 script). Prose between the tables is hand-written.
 
 **Update 2026-12-11.** The tables below are regenerated for every library
-built so far, now including ego depletion (built 2026-12-10). Its hand audit
+built so far, now including ego depletion (built 2026-12-10). Its audit
 of the flagged disagreements has its own note, `ego-depletion-hand-audit.md`
-(a builder's audit, not expert review). The title said "3-library" when the
+(an AI audit in the build session, not a person's and not expert review). The title said "3-library" when the
 note was first written and no longer does; the slug is unchanged.
 
 FX: 1 USD = ₹84.
@@ -40,7 +40,7 @@ coverage.
 ## 2. Contradiction yield
 
 <!-- gen:yield -->
-| library (shortlist settings) | shortlisted pairs | classified | flagged by classifier | hand-audited genuine | artifact | duplicate |
+| library (shortlist settings) | shortlisted pairs | classified | flagged by classifier | AI-audited genuine | artifact | duplicate |
 |:--|--:|--:|--:|--:|--:|--:|
 | LLM calibration (frozen 2026-07; threshold 0.78, cap 10) | 437 | 437 | 2 | 0 | — | — |
 | Diet & mortality (threshold 0.80, cap 2) | 181 | 181 | 10 | 5 | 2 | 3 |
@@ -213,7 +213,7 @@ Diet-and-mortality was picked despite its moderate contested score, on the
 reputational grounds that meta-analyses in this field famously disagree.
 
 <!-- gen:predictor -->
-| library | predictor contested score | hand-audited confirmed contradictions |
+| library | predictor contested score | AI-audited confirmed contradictions |
 |:--|--:|--:|
 | LLM calibration | 0.818 (high) | 0 |
 | Diet & mortality | 0.44 (moderate) | 5 |

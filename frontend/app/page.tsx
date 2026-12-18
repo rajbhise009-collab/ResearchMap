@@ -84,7 +84,7 @@ export default function Landing() {
             <p className="preview-label small muted">A real question record</p>
             <article className="specimen sp-dis">
               <p className="sp-status"><span className="status"><Glyph shape="diamond" /> Disagreement: real</span>
-                <span className="muted"> checked by hand against the abstracts</span></p>
+                <span className="muted"> audited by AI against the abstracts during the build</span></p>
               <h2 className="sp-title">{spec.title}</h2>
               <div className="face">
                 {[spec.a, spec.b].map((s, i) => (
@@ -178,7 +178,7 @@ export default function Landing() {
           <li><Glyph shape="circle" size={18} /><strong>Open question</strong><em className="tnum mono"><Odometer value={counts.open} /></em>
             <small>A paper said it needed studying. Nothing later in the library followed it up.</small></li>
           <li><Glyph shape="diamond" size={18} /><strong>Disagreement</strong><em className="tnum mono"><Odometer value={counts.real} /></em>
-            <small>Two papers&rsquo; findings conflict, and the conflict was checked by hand.</small></li>
+            <small>Two papers&rsquo; findings conflict; an AI audit during the build confirmed it (no person has reviewed it yet).</small></li>
           <li><Glyph shape="triangle" size={18} /><strong>Recurring limit</strong><em className="tnum mono">{counts.limits}</em>
             <small>Several independent teams hit the same wall.</small></li>
           <li><Glyph shape="bridge" size={18} /><strong>Method that might transfer</strong><em className="tnum mono">{counts.methods}</em>
@@ -263,8 +263,8 @@ export default function Landing() {
           <div className="ledger-row">
             <dt>How often the check is right</dt>
             <dd><p>{fup
-              ? <>When the follow-up check says a later paper takes up a question, a hand check agreed in about {fup.pct} of 100
-                cases{fup.n ? ` (${fup.n} pairs, labelled by ${fup.by})` : ""}.</>
+              ? <>When the follow-up check says a later paper takes up a question, a check of labelled pairs agreed in about {fup.pct} of 100
+                cases{fup.n ? ` (${fup.n} pairs, labelled ${fup.by})` : ""}.</>
               : "The follow-up check has not been measured."}{" "}
               <strong>Not yet validated.</strong> <Link href="/accuracy/">See what has and hasn&rsquo;t been measured</Link>.</p></dd>
           </div>

@@ -38,8 +38,9 @@ similar claims yield several pairs.
 | ML fairness | 100 | 100 | 2 |
 <!-- /gen:duplicates -->
 
-Each candidate, reviewed by hand against titles, DOIs, years and
-abstracts:
+Each candidate, reviewed one by one against titles, DOIs, years and
+abstracts, by AI during the build (Claude; correction of 2026-12-17: this said "by hand", but no person reviewed
+them):
 
 | library | candidate | verdict |
 |:--|:--|:--|

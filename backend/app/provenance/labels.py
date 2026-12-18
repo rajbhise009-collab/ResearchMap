@@ -6,7 +6,7 @@ and nothing is set by hand here.
 
   Machine-generated      Made by a language model or by code from papers. No check recorded. (the default)
   Machine-checked        A machine check is recorded for it in the data (see MACHINE_CHECKS below).
-  Researcher-reviewed    A person read it against the papers and recorded the outcome (the hand audits).
+  Researcher-reviewed    A named person, not an AI, read it against the papers and recorded the outcome (none yet).
   Independently validated  Checked by someone outside the project, or by the retrospective time-split test (Phase 6).
                          Nothing has this label yet: Phase 6 has not been run and no outside review is recorded.
 
@@ -39,14 +39,14 @@ GENERATED, CHECKED, REVIEWED, VALIDATED = ("Machine-generated", "Machine-checked
 NAMES = (GENERATED, CHECKED, REVIEWED, VALIDATED)
 DEFINITIONS = {
     GENERATED: "Made by a language model reading the papers, or by code from what it read. No check of it is recorded.",
-    CHECKED: "A machine check is recorded for it: code compared it against other papers in the library. "
-             "Still no person has read it.",
-    REVIEWED: "A person read it against the source papers and recorded the outcome. The project builder did this "
-              "for internal QA; it is not an outside expert review.",
+    CHECKED: "A machine check is recorded for it: code compared it against other papers in the library, or an AI "
+             "audited it against the papers' abstracts during the build. No person is recorded as having read it.",
+    REVIEWED: "A named person, not an AI, read it against the source papers and recorded the outcome. An audit only "
+              "counts when its record names a human auditor. No item has this label yet.",
     VALIDATED: "Checked by someone outside the project, or by the retrospective time-split test. "
                "No item has this label yet: that test has not been run.",
 }
-PENDING_NOTE = "Queued for a hand audit; not yet read by a person."
+PENDING_NOTE = "Queued for a person to audit; not yet read by a person."
 
 AUDITED = {"genuine", "artifact", "duplicate"}          # same set as the provenance ledger
 KIND_OF = {"disagreement": "disagreement", "unaddressed_limitation": "limitation",
@@ -92,6 +92,12 @@ class Context:
         a = _read(dom / "contradiction_audit.json") or {}
         self.audit_date = a.get("date")
         self.audit_basis = a.get("basis")
+        # Researcher-reviewed needs a human auditor named in the audit record ({"auditor": {"kind": "human", "name": ...}}).
+        # Every audit on disk so far was done by Claude in a build session (its notes and commits say so), or does not
+        # say who did it: either way it is not a person's review.
+        who = a.get("auditor") if isinstance(a.get("auditor"), dict) else {}
+        self.audit_human = who.get("kind") == "human" and bool(str(who.get("name") or "").strip()) \
+            and "claude" not in str(who.get("name")).lower()
         fw = _read(dom / "fw_checked.json")
         self.fw_checked = set(fw["ids"]) if fw else None       # None: no check recorded for this library
         self.queue = queue if queue is not None else load_queue()
@@ -111,10 +117,14 @@ def result_label(ctx: Context, card: dict) -> dict:
     gap = card.get("gap_type")
     pend = (ctx.queue.get(result_id(ctx.slug, str(card.get("slug") or card.get("id") or ""))) or {}).get("queued")
     if gap == "disagreement" and _verdict(card) in AUDITED:
-        why = (f"Hand audit dated {ctx.audit_date}: {ctx.audit_basis}. Verdict: {_verdict(card)}. "
-               "The project builder's read, not an expert review.") if ctx.audit_date else \
-              f"Hand audit; verdict: {_verdict(card)}. The project builder's read, not an expert review."
-        return label(REVIEWED, why, since=ctx.audit_date)
+        if ctx.audit_human:
+            why = (f"Reviewed by a named person on {ctx.audit_date}: {ctx.audit_basis}. Verdict: {_verdict(card)}. "
+                   "Not an outside expert review.")
+            return label(REVIEWED, why, since=ctx.audit_date)
+        why = (f"Audited by AI during build{f' on {ctx.audit_date}' if ctx.audit_date else ''} (Claude, in a build "
+               f"session, against the two papers' abstracts). Verdict: {_verdict(card)}. No person is recorded as "
+               "having reviewed it, so it is not Researcher-reviewed.")
+        return label(CHECKED, why, since=ctx.audit_date, pending_since=pend)
     if gap == "unfollowed_future_work" and ctx.fw_checked is not None:
         ids = [t.get("id") for t in card.get("evidence_trail") or [] if t.get("kind") == "future_work"]
         if not ids:                                       # the summary has no trail: the id is in the slug
@@ -224,7 +234,7 @@ def queue_add(kind: str, pub: Path | None = None, domains: Path | None = None, t
             gap_kind = KIND_OF.get(str(card.get("gap_type")))
             rid = result_id(slug, opp_slug)
             if gap_kind == kind and lab["name"] in (GENERATED, CHECKED) and rid not in items:
-                items[rid] = {"queued": today, "reason": f"machine-only {kind}, queued for a hand audit"}
+                items[rid] = {"queued": today, "reason": f"not reviewed by a person: {kind}, queued for a person to audit"}
                 added += 1
     if added:
         path.parent.mkdir(parents=True, exist_ok=True)
