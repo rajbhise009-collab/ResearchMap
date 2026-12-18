@@ -18,6 +18,8 @@ import type { PaperDetail, LanguagePack } from "../../../lib/types";
 import { bareDoi, doiUrl } from "../../../lib/doi";
 import { LoadingCards, LoadError } from "../../components/States";
 import ReportedPanel from "../../components/ReportedPanel";
+import SaveButton from "../../components/SaveButton";
+import { nearestSentence } from "../../../lib/nearest";
 
 const wid = (pid: string) => pid.split(":").pop() as string;
 
@@ -98,6 +100,13 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
               )}
             </p>
           )}
+          <p className="detail-actions"><SaveButton type="paper" id={p.wid} title={p.title ?? p.wid} lib={librarySlug} /></p>
+          <dl className="ids" aria-label="Identifiers">
+            <div><dt>OpenAlex</dt><dd className="mono"><a href={`https://openalex.org/${p.wid}`} target="_blank" rel="noopener noreferrer">{p.wid}</a></dd></div>
+            <div><dt>DOI</dt><dd className="mono">{p.doi ? bareDoi(p.doi) : <span className="muted">none recorded</span>}</dd></div>
+            <div><dt>Text read</dt><dd>{p.abstract_only ? "Abstract only" : "Full text"}</dd></div>
+            <div><dt>Library</dt><dd>{res.library.name}</dd></div>
+          </dl>
         </header>
 
         {p.abstract_only && (
@@ -121,7 +130,19 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
           {asExtracted}
           {p.claims.length ? (
             <ul className="quote-list">
-              {p.claims.map((x) => <li key={x.id}><span data-from-paper="">{plain(x.text)}</span></li>)}
+              {p.claims.map((x) => {
+                const near = nearestSentence(x.text, p.abstract);
+                return (
+                  <li key={x.id}><span data-from-paper="">{plain(x.text)}</span>
+                    <details className="src-passage">
+                      <summary>{near ? "Nearest sentence in the abstract" : "No close sentence in the abstract"}</summary>
+                      {near
+                        ? <p><q className="lit" data-from-paper="">{plain(near.sentence)}</q><span className="muted small"> The nearest sentence by shared words ({near.shared}); claims do not yet record the exact sentence they came from.</span></p>
+                        : <p className="muted small">{p.abstract_only ? "The claim may paraphrase several sentences." : "It was read from the full text, which is not republished here."} Claims do not yet record the exact sentence they came from.</p>}
+                    </details>
+                  </li>
+                );
+              })}
             </ul>
           ) : <p className="muted">{c.no_claims}</p>}
         </section>

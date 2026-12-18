@@ -1,7 +1,7 @@
 // "What this paper reports": design, datasets, conditions and counts as extracted, each row marked in words and a
 // shape as Reported (something was extracted), Not reported (nothing was) — and one standing line that none of it
 // has been checked by hand: Not yet verified. Server-safe: no state, no data of its own.
-import { Glyph } from "./Glyph";
+import { InfoState } from "./ui-kit";
 import type { PaperDetail } from "../../lib/types";
 
 type Row = { label: string; values: string[]; note?: string };
@@ -17,6 +17,8 @@ function rows(p: PaperDetail): Row[] {
     { label: "Future work the authors name", values: p.future_work.length ? [`${p.future_work.length}`] : [] },
   ];
 }
+// Fields the plan asks for that this release does not extract at all: shown as such, never guessed.
+const NOT_EXTRACTED = ["Authors", "Population studied", "Exposure or intervention", "Outcomes measured"];
 
 export default function ReportedPanel({ p }: { p: PaperDetail }) {
   const list = rows(p);
@@ -33,15 +35,21 @@ export default function ReportedPanel({ p }: { p: PaperDetail }) {
             <dt>{r.label}</dt>
             <dd>
               {r.values.length
-                ? <><span className="status"><Glyph shape="dot" /> Reported</span>{" "}
+                ? <><InfoState state="reported" />{" "}
                     {r.values.length === 1 && /^\d+$/.test(r.values[0])
                       ? <span className="tnum mono">{r.values[0]}</span> : <span>{r.values.join("; ")}</span>}</>
-                : <span className="status status-none"><Glyph shape="dash" /> Not reported</span>}
+                : <InfoState state="missing">Not reported</InfoState>}
             </dd>
           </div>
         ))}
+        {NOT_EXTRACTED.map((label) => (
+          <div className="reported-row" key={label}>
+            <dt>{label}</dt>
+            <dd><InfoState state="missing">Not extracted</InfoState> <span className="muted small">not read from papers in this release</span></dd>
+          </div>
+        ))}
       </dl>
-      <p className="reported-verify small"><span className="status"><Glyph shape="circle-dash" /> Not yet verified</span>{" "}
+      <p className="reported-verify small"><InfoState state="unverified" />{" "}
         These rows were extracted by a language model. Nobody has checked them against the paper by hand.</p>
     </section>
   );
