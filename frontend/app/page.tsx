@@ -128,7 +128,7 @@ export default function Landing() {
         <div><dt>Papers read</dt><dd className="mono"><Odometer value={papers} /></dd></div>
         <div><dt>Fields mapped</dt><dd className="mono"><Odometer value={libs.length} /></dd></div>
         <div><dt>Questions tracked</dt><dd className="mono"><Odometer value={tracked} /></dd></div>
-        <div><dt>Redrawn weekly, last</dt><dd className="lp-date">{longDate(lastRun)}</dd></div>
+        <div><dt>Last weekly redraw</dt><dd className="lp-date">{longDate(lastRun)}</dd></div>
       </dl>
 
       {/* ---- 3. how it works, and step one to try right here ---- */}
