@@ -63,7 +63,7 @@ html[data-searching] .home-preview, html[data-searching] .home > section:not(.ho
 .crumbs-global { flex-wrap: nowrap; min-width: 0; justify-content: flex-start; margin: 0; width: 100%; }
 .crumbs-global > * { flex: none; }
 .crumbs-global > [aria-current] { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.home .about-card.lib-card { min-height: 17.5rem; }  /* holds the card's height while its summary loads (no layout shift) */
+.home .about-card.lib-card { min-height: 10.5rem; }  /* holds the card's height while its summary loads (no layout shift) */
 
 /* ---- header on tablets and phones (from the blend work): one row, then the sections as a list under a menu button ---- */
 /* Tablet widths: the header fits on one row (the quick-search button keeps only its icon; its label and keys return from 1181 px). */
@@ -302,3 +302,32 @@ html[data-nav="pending"]::before {   /* a progress bar at the top, shown only if
 .how-strip .steps { margin: 0; }
 .how-strip .steps h3 { margin-top: var(--s-1); }
 .how-strip .steps p { margin-bottom: 0; }
+
+/* ---- Masthead: the name sits on the same centre line as the badge and the sections ---- */
+.wordmark { display: inline-flex; align-items: center; line-height: 1; }
+
+/* ---- Home: the search area on one left edge and one vertical rhythm (field, hint, examples, library card, button) ---- */
+.home-hero .ask-hint { padding-left: 0; margin-top: var(--s-3); max-width: 34rem; }
+.home-hero .examples { margin-top: var(--s-4); padding-left: 0; gap: var(--s-2); }
+@media (min-width: 621px) {
+  /* "Try" sits in its own column, so a second row of examples lines up under the first, not under the label */
+  .home-hero .examples { position: relative; padding-left: 3.25rem; }
+  .home-hero .examples .label { position: absolute; left: 0; top: 0; height: 44px; display: flex; align-items: center; margin: 0; }
+}
+.home-hero .lib-card { margin-top: var(--s-5); padding: var(--s-4) var(--s-5) var(--s-3); }
+.lib-card-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-3); }
+.lib-card-label { color: var(--muted); font-size: var(--step--1); white-space: nowrap; }
+.lib-card-name { font-weight: 600; color: var(--ink-strong); }
+.lib-card .lib-switcher { gap: 0; }
+.lib-card .lib-switcher-label { display: none; }   /* "Searching in" already says it */
+.lib-card .lib-summary { margin-top: var(--s-3); padding-top: var(--s-3); border-top: 1px solid var(--rule); }
+.lib-card .lib-summary-line { font-size: var(--step-0); font-weight: 600; }
+.lib-card .lib-summary-zero { margin-top: var(--s-1); line-height: 1.5; }
+.lib-card .lib-summary-toggle { margin-top: var(--s-1); padding: 0; }
+.lib-card .not-advice { margin-top: var(--s-3); }
+.home-hero .cta-row { margin-top: var(--s-5); }
+.home-hero .hero-scope { margin-top: var(--s-3); }
+
+/* ---- MenuSelect button: its own chevron only (the shared select's drawn arrow is switched off) ---- */
+.menu-select-btn.ctl-select { background-image: none; padding-right: var(--s-3); }
+.menu-select-value { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

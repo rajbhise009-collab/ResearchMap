@@ -12,10 +12,12 @@ export default function LibraryCard({ facts }: { facts: SiteFactsLibrary[] }) {
   const fact = current ? facts.find((f) => f.slug === current.slug) : undefined;
   return (
     <aside className="about-card lib-card" aria-label="About the selected library">
-      <dl>
-        <div><dt>Searching the library on</dt><dd>{current?.name ?? "…"}</dd></div>
-      </dl>
-      <LibrarySwitcher />
+      {/* one row: what is being searched, and the control that changes it (the name is not repeated above it) */}
+      <div className="lib-card-head">
+        <span className="lib-card-label">Searching in</span>
+        <LibrarySwitcher />
+        {!libraries && <span className="lib-card-name">{current?.name ?? ""}</span>}
+      </div>
       {current?.not_advice_note && (
         <p className="not-advice card-note" role="note"><strong>Note:</strong> {current.not_advice_note}</p>
       )}
