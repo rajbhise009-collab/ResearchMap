@@ -40,7 +40,7 @@ which pull request builds it; this file is updated as each one merges.
 | 24 | Settings: theme, motion, clearing what the browser keeps (master plan screen 11) | not built | The owner ruled out a settings screen on 2026-12-16 (`docs/decisions.md`: no accounts, no settings). The theme switch is in the masthead; motion follows the device's Reduce motion; clearing what the browser keeps is on `/saved/` | |
 | 25 | Evidence matrix: sticky headers, filters, counts, full-text indicator, status labels, drill-down, tooltips (master plan screen 6) | live | | |
 | 26 | Evidence matrix: search within the matrix (master plan screen 6) | live | Search papers, filter by mark and label, sort | |
-| 27 | Paper detail: title, authors, publication, abstract, DOI, study design, population, outcomes, findings, full-text availability, source passages, reported / not reported / not verified (master plan screen 7) | live | | |
+| 27 | Paper detail: title, authors, publication, abstract, DOI, study design, population, outcomes, findings, full-text availability, source passages, reported / not reported / not verified (master plan screen 7) | partly | Corrected 2026-12-18 (it was marked live). Title, venue, year, DOI, OpenAlex id, abstract, methods, datasets, findings, limitations, text read, save: live. Reported / Not reported / Not extracted / Not yet verified are drawn distinctly. Each claim shows its nearest abstract sentence and says it is the nearest. Authors, population, exposure and outcomes are not in the data: shown as "Not extracted" (see "Data the screens need") | 4 |
 | 28 | Disagreement comparison: effect sizes side by side with sentences (master plan screen 8) | live | Shown only once a paid extraction has produced data; none yet | |
 | 29 | Methodology and provenance (master plan screen 10) | live | /method/, /accuracy/ | |
 | 30 | Loading, empty and error states (master plan 5) | live | Skeletons shaped like the list or detail that follows, which fades in where they stood (item 34) | 2 |
@@ -66,19 +66,48 @@ which pull request builds it; this file is updated as each one merges.
 | 45 | Number odometer for headline counts | live | Home: papers, fields, open questions, disagreements. Library pages: papers, open questions, disagreements | 1 |
 | 46 | Swipe between tabs on a phone, if it does not fight scrolling | not built | There are no tabbed views to swipe between (the library page uses toggles and links, not tabs) |  |
 
+## The plan's remaining screens (batch 4, owner's brief of 2026-12-18)
+
+| # | Item (source) | Status | What is there / what is missing | Batch |
+|---|---|---|---|---|
+| 47 | Overview / dashboard: continue where you left off, libraries, recent additions (screen 3) | built | `/overview/`: from this browser only (last library, recent searches, saved); every library with its counts; the newest dated record events. No invented figures | 4 |
+| 48 | Three-zone shell: left navigation, workspace, collapsible right inspector; rail on a tablet, drawer and bottom sheet on a phone (section 3) | built | Sidebar in two groups (Research: Overview, Libraries, Explore evidence, Questions, Papers, Saved; How it is checked: Methodology, Accuracy) plus More (Proposal check, Documentation, About, Contact). The landing page keeps a public top bar. The inspector is on `/explore/`; records keep their right rail | 4 |
+| 49 | Landing: plan headline and supporting line, real interface preview, three concepts, three steps, capabilities now vs planned, methodology and trust, final call (screen 1) | built | The original promise ("Find research questions nobody has answered yet.") stays visible under the new headline (claims list). The concepts are drawn from this build's data, not pictures. Planned items sit in a closed fold | 4 |
+| 50 | Evidence explorer: scope, counts, filters, coverage map, empty means none in this corpus, inspector (screen 5) | partly | `/explore/`: kinds of result and reported limitation categories by library, text read per library. Populations: not in the data. Methods: free text per paper (almost every paper names its own), so not grouped into columns | 4 |
+| 51 | Evidence matrix: virtualise large tables (screen 6) | not needed | The largest matrix is 16 findings by 13 papers; nothing to virtualise | |
+| 52 | Search rows: authors, excerpt; local search history; saved searches (screen 4) | partly | Recent searches (clearable) and Save this search: built. Authors and excerpts: see item 12 | 4 |
+| 53 | Saved: questions, papers, searches; rename, delete, sort, filter, export JSON / CSV (screen 9) | built | Tabs for the three kinds; questions keep their Watch store | 4 |
+| 54 | Documentation (footer, public nav) | built | `/docs/`: screens, kinds, statuses, labels, field states, keyboard, export, limits | 4 |
+| 55 | Export the visible matrix, list or citations as CSV / JSON | built | Matrix, papers list, questions list, Saved; citations were already on records and papers | 4 |
+| 56 | Global ⌘K: jump to any page, library or record | built | Searched in the browser; nothing is sent | 4 |
+| 57 | Filter state in the address and across navigation, never the search text | built | Questions (library, kind, status), explorer (view, library), papers (text read, sort), matrix (label) | 4 |
+| 58 | Inter for the interface | built | Self-hosted, latin subset, not preloaded, metric-matched fallback; Newsreader headings and the reading serif unchanged | 4 |
+| 59 | Analytics events (owner's brief, batch 8) | waiting | Vercel custom events need a paid plan (a spend: CLAUDE.md hard stop a). Return-visit counts would need an identifier, which the privacy page rules out. The calls to track are marked in the markup (`data-track`); nothing is sent | |
+
+### Data the screens need (not shown until it exists)
+
+| Screen | Field | Where it would come from |
+|---|---|---|
+| Search rows, paper detail | Authors | Not in `papers.json` or paper files; needs the backend export to carry them |
+| Paper detail | Study design as a category, population, exposure, outcomes | Not extracted; needs an extraction change (paid run, owner's decision) |
+| Paper detail | The exact source sentence of a claim | `source_sentence_id` is empty; the nearest abstract sentence is shown and labelled as the nearest |
+| Explorer | Populations | Not extracted |
+| Disagreement workspace | Effect sizes | Built; shown once the owner dispatches the extraction |
+
 ## Not built, with the reason
 
 | Item (source) | Reason |
 |---|---|
 | Public nav "Pricing", "Sign in", "Get Started"; sign-up flows; billing (master plan 3, screen 1; mandate 16) | No pricing, ads, paid sign-ups or company wording until 31 May 2027 (CLAUDE.md) |
 | Accounts, user account screens, notifications by email, onboarding behind an account (mandate 4, 14, 15) | No accounts by design: Watch and history stay in the browser, nothing is sent |
-| Dashboard with KPI cards and "recent workspaces" (master plan screen 3) | No accounts, so nothing to resume beyond the watch list (item 23 covers it); KPI cards for their own sake are ruled out by the plan itself |
-| Three-zone shell with a permanent left sidebar (master plan 3) | The site's choices fit in one top bar (6 sections) plus the palette; a sidebar would repeat them. The right contextual rail exists on records and result pages. The plan allows a different composition where it is better |
+| KPI cards on the dashboard (master plan screen 3) | No figure for its own sake; `/overview/` (item 47) shows only counts from the records |
 | Conflict engine, Finding Camps, new extraction pipelines (master plan 11) | Out of scope for the frontend milestone; effect sizes are built but run only on the owner's dispatch |
 | Ordering navigation by real use from Vercel Analytics (owner's principle 3) | The analytics dashboard needs the owner's login; no usage data is readable from here. Order kept until the owner shares the top pages |
 | "Swipe actions" (owner's list) | Skipped on purpose (owner) |
 
 ## Count
+
+Batch 4 (2026-12-18) adds items 47 to 59 and corrects item 27 to partly. Not yet counted below until it merges.
 
 46 items. On production before batch 1, after re-checking: 23 live (one more, item 7, live without its
 odometer). Once batches 1 to 3 are merged: 43 live (item 2, the home map, came back on 2026-12-17), 1 partly (item 12, which

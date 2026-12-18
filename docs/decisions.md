@@ -1,5 +1,14 @@
 # Decisions log
 
+## 2026-12-18 — the plan's shell, landing and remaining screens
+
+The owner asked for everything still missing from the frontend master plan. Reverses two "not built" rows of
+`docs/design/plan-vs-live.md`: the three-zone shell (left sidebar, workspace, inspector) and a dashboard (`/overview/`, with
+no KPI cards and nothing invented). The landing headline becomes the plan's ("Understand the evidence. Uncover what the
+research misses."); the claims-list sentence stays visible under it. Settings stay out (2026-12-16). Analytics events
+wait: custom events are a paid Vercel feature, and return-visit counts would need an identifier the privacy page rules out.
+Motion keeps the timings the owner approved on 2026-12-17 (large surfaces 420 to 640 ms), not the brief's 280 ms ceiling.
+
 ## 2026-12-17 — home map back
 - **The home page shows a library's map again** (a section under the hero: the map with its featured open question,
   the key, and library pills that redraw it). The owner asked for it on 2026-12-17 after seeing the preview, which
