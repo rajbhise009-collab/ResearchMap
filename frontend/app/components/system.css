@@ -610,3 +610,16 @@ a.card.ov-lib { display: grid; align-content: start; }
   .lp .bounds li, .lp .mini-side, .lp .trust-row li span, .lp .concept .small { font-size: 1rem; }
 }
 .lp-window .mini-tx { font-size: 0.75rem; }
+/* how it works: the three steps in a row, step 1's search full width under them, so a search's results get the whole
+   width and nothing moves while someone types */
+.lp-how { grid-template-columns: minmax(0, 1fr); gap: var(--s-6); }
+@media (min-width: 961px) { .lp-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-6); } }
+.lp-try { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: var(--s-3) var(--s-6); align-items: start; }
+.lp-try > .lp-try-k { grid-column: 1 / -1; margin: 0; }
+.lp-try .lib-card { margin-top: 0; border-top: 0; border-left: 1px solid var(--rule); padding: 0 0 0 var(--s-6); }
+html[data-searching] .lp-try { grid-template-columns: minmax(0, 1fr); }
+html[data-searching] .lp-try .lib-card { border-left: 0; border-top: 1px solid var(--rule); padding: var(--s-4) 0 0; }
+@media (max-width: 960px) {
+  .lp-try { grid-template-columns: minmax(0, 1fr); }
+  .lp-try .lib-card { border-left: 0; border-top: 1px solid var(--rule); padding: var(--s-4) 0 0; }
+}
