@@ -355,3 +355,4 @@ table.cov tbody th a { color: var(--ink-strong); text-decoration: none; display:
 .doc-dl dt { font-weight: 600; } .doc-dl dd { margin: 0; color: var(--ink-soft); line-height: 1.55; }
 @media (max-width: 640px) { .doc-dl > div { grid-template-columns: 1fr; gap: 4px; } }
 .docs-page kbd { font: 500 0.8125rem/1 var(--font-mono); padding: 2px 6px; border: 1px solid var(--rule-strong); border-bottom-width: 2px; border-radius: 5px; background: var(--raise-1); }
+.export-btns { display: inline-flex; gap: 4px; flex-wrap: wrap; }

@@ -7,6 +7,7 @@ import { doiUrl, bareDoi } from "../../lib/doi";
 import { useEffect, useMemo, useState } from "react";
 import { LoadingCards, LoadError } from "../components/States";
 import { Select, TextInput } from "../components/Controls";
+import ExportButtons from "../components/ExportButtons";
 
 type PapersFile = { total: number; items: PaperSummary[] };
 
@@ -101,6 +102,9 @@ export default function PapersPageClient({ lang, initial }: {
               <TextInput value={find} onChange={(e) => setFind(e.target.value)} placeholder="Words in a title" />
             </label>
             <span className="count">{shown.length} of {papers.length}</span>
+            <ExportButtons name={`researchmap-papers-${librarySlug ?? "library"}`} rows={() => shown.map((p) => ({
+              paper_id: p.wid, title: p.title ?? "", year: p.year ?? "", venue: p.venue ?? "", doi: p.doi ?? "",
+              text_read: p.abstract_only ? "abstract only" : "full text" }))} />
           </div>
           </aside>
           <div className="page-main">

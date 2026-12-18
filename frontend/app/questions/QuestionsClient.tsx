@@ -2,6 +2,7 @@
 import Capped from "../components/Capped";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import ExportButtons from "../components/ExportButtons";
 import StatusLine from "../components/StatusLine";
 import { shortDate } from "../components/StatusChange";
 import { Glyph } from "../components/Glyph";
@@ -58,6 +59,8 @@ export default function QuestionsClient({ items, libs, statuses }: {
       <p className="counts" aria-live="polite">
         <strong>{shown.length} of {items.length} records</strong>
         {Object.entries(counts).map(([k, n]) => <span key={k} className="status"><Glyph shape={STATUS[k as StatusKey].shape} />{statuses[k]}: {n}</span>)}
+        <ExportButtons name="researchmap-questions" rows={() => shown.map((i) => ({ record: i.qid, title: i.title, kind: i.kind,
+          library: libName.get(i.library) ?? i.library, status: statuses[i.statusKey] ?? i.statusKey, first_seen: i.first_seen ?? "", link: `/q/${i.qid}/` }))} />
       </p>
       {shown.length === 0 ? (
         <p className="empty-state">No record matches these filters. Clear the search or choose “All”.</p>

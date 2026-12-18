@@ -8,6 +8,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Glyph, type GlyphShape } from "./Glyph";
 import { Select, TextInput } from "./Controls";
 import type { MatrixData } from "./EvidenceMatrix";
+import ExportButtons from "./ExportButtons";
 
 const WORD: Record<string, string> = { supports: "Supports", conflicts: "Conflicts", "partly addresses": "Partly addresses" };
 const SHAPE: Record<string, GlyphShape> = { supports: "dot", conflicts: "diamond", "partly addresses": "half" };
@@ -119,6 +120,10 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
             <option value="year-new">Year, newest first</option><option value="year-old">Year, oldest first</option>
           </Select></label>
         <p className="small muted mx-count" aria-live="polite"><span className="tnum mono">{papers.length}</span> of <span className="tnum mono">{m.papers.length}</span> papers</p>
+        <ExportButtons name="researchmap-evidence-matrix" rows={() => papers.map((p) => ({
+          paper_id: p.wid, title: p.title ?? "", year: p.year ?? "",
+          ...Object.fromEntries(findings.map((f) => [f.headline, at.get(`${p.wid}|${f.slug}`) ?? ""])),
+        }))} />
       </div>
 
       {wide && <div className="matrix-scroll mx-wide" role="region" aria-label="Papers against findings (scrolls both ways)" tabIndex={0}>
