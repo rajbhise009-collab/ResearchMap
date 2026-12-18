@@ -1,6 +1,7 @@
 """Click-through: every button and link on each page template is used once.
 
   .venv/bin/python tools/qa/clickthrough.py [--port 8814] [--out FILE] [--width 1440] [--engine chromium|firefox|webkit]
+                                            [--shard K/N]   # templates K, K+N, K+2N, ... (CI runs Firefox in shards)
 
 For each template from design_audit.pages():
   * every visible, enabled <button> is clicked once on a fresh load; the run fails on a page error or a console
@@ -53,6 +54,7 @@ def main() -> int:
     ap.add_argument("--out", default=str(Path.home() / "ResearchMap-private" / "signoff" / "clickthrough.json"))
     ap.add_argument("--width", type=int, default=1440)
     ap.add_argument("--engine", default="chromium", choices=("chromium", "firefox", "webkit"))
+    ap.add_argument("--shard", default="1/1")
     a = ap.parse_args()
     base = f"http://127.0.0.1:{a.port}"
     srv = subprocess.Popen([sys.executable, str(ROOT / "tools/qa/serve.py"), a.port], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
@@ -65,7 +67,12 @@ def main() -> int:
             b = getattr(p, a.engine).launch()
             ctx = b.new_context(viewport={"width": a.width, "height": 900}, accept_downloads=True)
             ctx.add_init_script("window.open = () => null;")
-            for name, path in DA.pages():
+            k, n = (int(x) for x in a.shard.split("/"))
+            pages = [pp for j, pp in enumerate(DA.pages()) if j % n == k - 1]
+            # the header and footer links are used on the first page only: in a shard after the first they are skipped
+            if k > 1:
+                seen_chrome.add("(an earlier shard)")
+            for name, path in pages:
                 pg = ctx.new_page()
                 errs: list[str] = []
                 pg.on("pageerror", lambda e, errs=errs: errs.append(f"pageerror: {e}"))
@@ -127,6 +134,8 @@ def main() -> int:
                     if st != want and not (name == "not-found" and st == 404):
                         fails.append({"page": name, "kind": "link", "what": h, "status": st})
                 pg.close()
+                # written after every page: a run stopped by a time limit still leaves what it found
+                Path(a.out).write_text(json.dumps({"buttons": n_btn, "links": n_link, "failures": fails, "partial": True}, indent=1))
             b.close()
     finally:
         srv.terminate()
