@@ -1,3 +1,6 @@
+/* Older styles sit in one cascade layer, so components/system.css (unlayered) always wins, whatever order the
+   production build happens to load the stylesheets in (it differed between a local and a Vercel build on 2026-12-18). */
+@layer legacy {
 /* ResearchMap — design system.
  *
  * A single design rule outranks the rest: nothing in here may make a
@@ -1553,3 +1556,5 @@ main#main { min-height: 100vh; }
 }
 /* the search sheet reads the page palette (pre-Survey look: the box is a light sheet on paper) */
 :root, .field { --query-bg: var(--raise-1); --query-ink: var(--ink); --query-muted: var(--muted); --query-faint: var(--faint); }
+
+}

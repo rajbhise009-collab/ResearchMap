@@ -1,3 +1,6 @@
+/* Older styles sit in one cascade layer, so components/system.css (unlayered) always wins, whatever order the
+   production build happens to load the stylesheets in (it differed between a local and a Vercel build on 2026-12-18). */
+@layer legacy {
 /* Records, results, terrain view, library map, accuracy and shared page rules (the Survey masthead, hero, buttons and footer-island rules are not here; the pre-Survey look is in globals.css, launch.css, pages.css). */
 
 /* terrain styling (shared by hero, tiles, library page) */
@@ -573,3 +576,5 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
 .foot-libs-compact { display: flex; flex-wrap: wrap; gap: 0 var(--s-5); }
 .foot-libs-compact a { display: inline-flex; align-items: center; min-height: 44px; padding: 0; }
 .paper-line a.y { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); }
+
+}

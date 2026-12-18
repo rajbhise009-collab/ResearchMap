@@ -1,3 +1,6 @@
+/* Older styles sit in one cascade layer, so components/system.css (unlayered) always wins, whatever order the
+   production build happens to load the stylesheets in (it differed between a local and a Vercel build on 2026-12-18). */
+@layer legacy {
 /* ResearchMap UI — shared type, status and layout rules for every template.
    Colours are named tokens in globals.css (docs/design/system.md); nothing here has a hex value.
    Status is always a shape plus a word (components/Glyph.tsx), never colour alone. */
@@ -331,3 +334,5 @@ html[data-nav="pending"]::before {   /* a progress bar at the top, shown only if
 /* ---- MenuSelect button: its own chevron only (the shared select's drawn arrow is switched off) ---- */
 .menu-select-btn.ctl-select { background-image: none; padding-right: var(--s-3); }
 .menu-select-value { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+}

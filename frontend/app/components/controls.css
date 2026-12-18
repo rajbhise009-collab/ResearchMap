@@ -1,3 +1,6 @@
+/* Older styles sit in one cascade layer, so components/system.css (unlayered) always wins, whatever order the
+   production build happens to load the stylesheets in (it differed between a local and a Vercel build on 2026-12-18). */
+@layer legacy {
 /* Controls: the ONE place that styles a select, text box, search box, filter pill, button or icon button.
  *
  * Pages and other stylesheets place a control (margin, width, flex, order, visibility); they never give it a
@@ -154,3 +157,5 @@ button:disabled, .btn[aria-disabled="true"] { cursor: not-allowed; }
 .menu-select-list li[aria-selected="true"] { font-weight: 600; }
 .menu-select-check { width: 1em; color: var(--accent); }
 .lib-switcher { align-items: center; }
+
+}

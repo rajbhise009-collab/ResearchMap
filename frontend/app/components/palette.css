@@ -1,3 +1,6 @@
+/* Older styles sit in one cascade layer, so components/system.css (unlayered) always wins, whatever order the
+   production build happens to load the stylesheets in (it differed between a local and a Vercel build on 2026-12-18). */
+@layer legacy {
 /* Command palette (Cmd+K). Loaded with the palette itself (it is imported
    lazily from PaletteLoader), so none of this blocks the first paint. */
 
@@ -126,3 +129,5 @@
 }
 @media (hover: none) { .cmdk-foot { display: none; } }
 .cmdk-input:focus-visible { box-shadow: none; }
+
+}
