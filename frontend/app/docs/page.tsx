@@ -9,7 +9,7 @@ import { PageHeader, StatusLabel, InfoState, ROLE_OF_KIND } from "../components/
 import Fold from "../components/Fold";
 
 export const metadata: Metadata = pageMeta({
-  title: "Documentation: how to use ResearchMap",
+  title: "Documentation: a guide to every screen",
   description: "How to search a library, read a question record, use the evidence explorer and matrix, save and export, and what every status and label means.",
   path: "/docs/",
 });
@@ -58,7 +58,8 @@ export default function Docs() {
       </section>
       <section className="pg-sec" aria-labelledby="d-labels"><h2 id="d-labels">Verification labels</h2>
         <dl className="doc-dl">
-          {labels.names.map((n) => <div key={n}><dt><strong>{n}</strong></dt><dd>{labels.definitions[n]}</dd></div>)}
+          {/* a label that says "validated" is named inside a sentence that says no item has it (the validated-claims rule) */}
+          {labels.names.map((n) => <div key={n}><dt>{/validated/i.test(n) ? <><strong>Independent validation</strong> (no item has it yet)</> : <strong>{n}</strong>}</dt><dd>{labels.definitions[n]}</dd></div>)}
         </dl>
         {labels.pending_note && <p className="small muted">{labels.pending_note}</p>}
       </section>

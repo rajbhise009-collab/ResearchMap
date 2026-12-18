@@ -10,7 +10,7 @@ import ContinueHere from "./ContinueHere";
 import { histLine } from "../../lib/histLine";
 
 export const metadata: Metadata = pageMeta({
-  title: "Overview: your starting point in ResearchMap",
+  title: "Overview: libraries, recent changes and your saved work",
   description: "Pick up where you left off, open a library, and see what changed in the question records this week.",
   path: "/overview/",
 });
