@@ -52,7 +52,7 @@ h1, h2, .display, .rec-title, .sec-h, .sp-title, section.block > h2, main sectio
 @media (max-width: 560px) { .kind-cards { grid-template-columns: minmax(0, 1fr); } }
 /* while a search is showing, the results take the page */
 html[data-searching] .home-hero { grid-template-columns: minmax(0, 1fr); }
-html[data-searching] .home-preview, html[data-searching] .home > section:not(.home-hero) { display: none; }
+html[data-searching] .home-preview, html[data-searching] .home:not(.lp) > section:not(.home-hero) { display: none; }
 .watch-slot { min-height: 5.5rem; }
 .what-it-does { max-width: 46rem; margin: 24px 0 0; color: var(--ink-soft); }
 

@@ -324,7 +324,7 @@ table.cov tbody th a { color: var(--ink-strong); text-decoration: none; display:
 .ids { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: var(--s-3); margin: var(--s-4) 0 0; padding: var(--s-3) var(--s-4);
   border: 1px solid var(--rule); border-radius: var(--r-md); background: var(--raise-1); font-size: var(--step--1); }
 .ids div { display: grid; gap: 2px; min-width: 0; }
-.ids dt { font: 600 0.6875rem/1.3 var(--font-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.ids dt { font: 600 0.75rem/1.3 var(--font-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .ids dd { margin: 0; overflow-wrap: anywhere; }
 .src-passage { margin-top: 6px; font-size: var(--step--1); }
 .src-passage summary { cursor: pointer; color: var(--accent); font: 500 0.8125rem/1.6 var(--font-sans); min-height: 32px; display: inline-flex; align-items: center; }
@@ -388,32 +388,6 @@ main#main .lib-wide, main#main .rec { padding-left: 0; padding-right: 0; }
 @media (min-width: 901px) and (max-width: 1180px) { .frame[data-frame="app"] ~ .foot { margin-left: var(--side-rail); } }
 .side-home { margin-bottom: calc(var(--s-2) * -1); }
 
-/* ======================= The way in (AppDoor.tsx) ======================= */
-.app-door { max-width: 1280px; margin: var(--s-7) auto 0; padding: 0 var(--gutter); }
-.door-k { display: flex; align-items: center; gap: 8px; margin: 0 0 var(--s-3); font: 600 0.75rem/1.4 var(--font-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-.door-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px color-mix(in oklab, var(--accent) 18%, transparent); }
-.door-list { list-style: none; margin: 0; padding: 6px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px;
-  border: 1px solid var(--rule); border-radius: 16px; background: color-mix(in oklab, var(--raise-1) 55%, transparent); box-shadow: var(--shadow-1); }
-.door-link { position: relative; display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; align-items: start; gap: 4px 10px; height: 100%;
-  min-height: 44px; padding: 14px 14px 14px 12px; border-radius: 11px; color: var(--ink-soft); text-decoration: none; font-family: var(--font-sans);
-  transition: background-color var(--m-base) var(--m-out), color var(--m-base) var(--m-out), transform var(--m-press) var(--m-out); }
-.door-ic { margin-top: 1px; transition: color var(--m-base) var(--m-out), transform var(--m-base) var(--m-spring); }
-.door-tx { display: grid; gap: 3px; min-width: 0; }
-.door-tx strong { font: 600 0.9375rem/1.25 var(--font-sans); color: var(--ink-strong); }
-.door-tx span { font-size: 0.8125rem; line-height: 1.4; color: var(--muted); }
-.door-n { grid-column: 3; grid-row: 1; font-size: 0.75rem; color: var(--muted); padding: 2px 7px; border-radius: 999px; background: var(--raise-2); }
-.door-arrow { position: absolute; right: 12px; bottom: 12px; color: var(--accent); opacity: 0; transform: translateX(-6px);
-  transition: opacity var(--m-base) var(--m-out), transform var(--m-base) var(--m-out); }
-@media (hover: hover) {
-  .door-link:hover { background: color-mix(in oklab, var(--accent) 12%, transparent); color: var(--ink-strong); }
-  .door-link:hover .door-ic { color: var(--accent); transform: translateY(-1px); }
-  .door-link:hover .door-arrow { opacity: 1; transform: none; }
-}
-.door-link:active { transform: scale(.98); }
-.door-link:focus-visible { box-shadow: var(--focus); outline: none; }
-.door-list li { animation: m-in var(--m-page) var(--m-out) both; animation-delay: calc(var(--i, 0) * var(--m-stagger)); }
-@media (max-width: 1100px) { .door-list { grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); } }
-@media (max-width: 620px) { .door-list { grid-template-columns: 1fr; } .door-link { padding: 12px; } .door-arrow { opacity: 1; transform: none; top: 50%; bottom: auto; margin-top: -8px; } .door-n { margin-right: 22px; } }
 
 /* ======================= Entering the application from the landing page ======================= */
 /* The sidebar slides in from the left and its sections arrive one after another, the way the door listed them. */
@@ -432,26 +406,12 @@ html[data-enter="app"] .side-group:nth-of-type(1) .side-link:nth-of-type(5) { an
 html[data-enter="app"] .side-group:nth-of-type(1) .side-link:nth-of-type(6) { animation-delay: 265ms; }
 html[data-enter="app"] .side-group:nth-of-type(2) .side-h, html[data-enter="app"] .side-group:nth-of-type(2) .side-link { animation-delay: 300ms; }
 html[data-enter="app"] .side-note { animation-delay: 340ms; }
-html[data-enter="app"] .side-nav .side-link.on .side-ic { animation: door-pulse var(--m-large) var(--m-spring) 320ms both; }
-@keyframes door-pulse { 0% { transform: scale(1); } 45% { transform: scale(1.25); color: var(--accent); } 100% { transform: scale(1); } }
+html[data-enter="app"] .side-nav .side-link.on .side-ic { animation: side-pulse var(--m-large) var(--m-spring) 320ms both; }
+@keyframes side-pulse { 0% { transform: scale(1); } 45% { transform: scale(1.25); color: var(--accent); } 100% { transform: scale(1); } }
 
-/* ======================= Overview: the search and the path ======================= */
-.ov-start { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(16rem, 1fr); gap: var(--s-6); align-items: start; margin: 0 0 var(--s-6); }
-.ov-ask .ask { margin: 0; }
-.ov-path { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-2); counter-reset: none; }
-.ov-path li { animation: m-in var(--m-page) var(--m-out) both; animation-delay: calc(var(--i, 0) * var(--m-stagger)); }
-.ov-step { display: grid; grid-template-columns: 22px 20px minmax(0, 1fr); gap: 4px 10px; align-items: start; padding: 14px 16px; border: 1px solid var(--rule);
-  border-radius: var(--r-md); background: var(--raise-1); color: var(--ink-soft); text-decoration: none;
-  transition: border-color var(--m-base) var(--m-out), background-color var(--m-base) var(--m-out), transform var(--m-press) var(--m-out); }
-.ov-step > span:last-child { display: grid; gap: 2px; }
-.ov-step strong { font: 600 var(--step-0)/1.3 var(--font-sans); color: var(--ink-strong); }
-.ov-step-n { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--raise-2); color: var(--ink-strong); font-size: 0.75rem; }
-@media (hover: hover) { .ov-step:hover { border-color: var(--accent); background: var(--m-react); } .ov-step:hover .side-ic { color: var(--accent); } }
-.ov-step:active { transform: scale(.985); }
-@media (max-width: 1100px) { .ov-start { grid-template-columns: 1fr; } }
 
 @media (prefers-reduced-motion: reduce) {
-  html[data-enter="app"] .side-nav, html[data-enter="app"] .side-nav *, .door-list li, .ov-path li { animation: none !important; }
+  html[data-enter="app"] .side-nav, html[data-enter="app"] .side-nav * { animation: none !important; }
 }
 
 /* ======================= The hero preview as a window of the application (MiniRail.tsx) ======================= */
@@ -473,7 +433,7 @@ html[data-enter="app"] .side-nav .side-link.on .side-ic { animation: door-pulse 
   .mini-link { flex: 1 0 64px; } .mini-link.on { box-shadow: inset 0 -3px 0 var(--accent); } }
 
 /* the landing page has one left edge: its sections and the way in line up with the hero (the page is already the container) */
-.home > .sec, .home > .app-door { max-width: none; padding-left: 0; padding-right: 0; }
+.home > .sec { max-width: none; padding-left: 0; padding-right: 0; }
 
 /* =====================================================================================================
    Landing page, final composition (2026-12-18). One rhythm: every section is a centred head (kicker, title, lead)
@@ -640,3 +600,13 @@ a.card.ov-lib { display: grid; align-content: start; }
 .ov-empty p { margin: 2px 0 0; color: var(--ink-soft); font-size: var(--step--1); }
 @media (max-width: 620px) { .ov-empty { grid-template-columns: auto minmax(0, 1fr); } .ov-empty .btn { grid-column: 1 / -1; justify-self: start; } }
 @media (max-width: 760px) { .lp-stats .lp-date { font-size: 1.125rem; padding-top: 0.5em; } .lp-stats > div { padding-inline: var(--s-3); } }
+/* the primary action answers the keyboard as it answers the pointer */
+.cta-main:focus-visible::before { opacity: 1; }
+.cta-main:focus-visible .cta-arrow { transform: translateX(3px); background: color-mix(in oklab, white 28%, transparent); }
+.lp-link:focus-visible::after { transform: translateX(3px); }
+.lp .cap-grid a:focus-visible .cap-ic { transform: translateY(-2px) scale(1.06); }
+/* phone: running text on the landing stays at reading size; the window's rail labels stay legible */
+@media (max-width: 620px) {
+  .lp .bounds li, .lp .mini-side, .lp .trust-row li span, .lp .concept .small { font-size: 1rem; }
+}
+.lp-window .mini-tx { font-size: 0.75rem; }

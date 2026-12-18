@@ -394,8 +394,8 @@ def main(argv: list[str]) -> int:
                 q.goto(base + "/")
                 q.wait_for_timeout(2600)
                 g = q.evaluate("""() => { const rr = (s) => { const e = document.querySelector(s); if (!e) return null; const r = e.getBoundingClientRect(); return [Math.round(r.left), Math.round(r.right), Math.round(r.height)]; };
-                    const marks = [...document.querySelectorAll('.hero-map svg a.mark')].map((a) => { const r = a.getBoundingClientRect(); return (r.left + r.right) / 2; });
-                    return {W: innerWidth, sw: document.documentElement.scrollWidth, strip: rr('.hero-map'), callout: rr('.callout'), legend: rr('.hero-map .legend'),
+                    const marks = [...document.querySelectorAll('.home-map svg a.mark')].map((a) => { const r = a.getBoundingClientRect(); return (r.left + r.right) / 2; });
+                    return {W: innerWidth, sw: document.documentElement.scrollWidth, strip: rr('.home-map-frame'), callout: rr('.map-callout'), legend: rr('.home-map .legend'),
                             marks: marks.length, marksOnScreen: marks.filter((x) => x >= 0 && x <= innerWidth).length}; }""")
                 # the map itself is cropped on purpose (a wide terrain behind a narrow strip); what must fit is the strip, the callout and the legend,
                 # and most marks must be on screen
