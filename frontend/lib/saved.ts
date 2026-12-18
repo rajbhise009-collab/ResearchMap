@@ -50,8 +50,8 @@ export function toCSV(rows: Array<Record<string, unknown>>): string {
   if (!rows.length) return "";
   const cols = Object.keys(rows[0]);
   // a cell that starts with = + - @ is prefixed with ' so a spreadsheet shows it as text, never runs it
-  const esc = (v: unknown) => { let s = v == null ? "" : String(v); if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
-  return [cols.join(","), ...rows.map((r) => cols.map((c) => esc(r[c])).join(","))].join("\n") + "\n";
+  const esc = (v: unknown) => { let s = v == null ? "" : String(v); if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
+  return [cols.map(esc).join(","), ...rows.map((r) => cols.map((c) => esc(r[c])).join(","))].join("\n") + "\n";
 }
 
 /** Saved questions (lib/watch.ts store) as rows, for the export. */
