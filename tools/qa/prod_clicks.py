@@ -268,6 +268,8 @@ class Run:
             res["where"] = pos.get("chain")
         res["events"] = [e for e in self.events[n_ev:]]
         res["label"] = (spec["text"] or spec["href"] or spec["tag"])[:50]
+        res["spec"] = {k: spec.get(k) for k in ("key", "idx", "tag", "type", "text", "href", "chrome", "nav")}
+        res["menu"] = bool(menu)
         res["tag"] = spec["tag"]
         res["href"] = spec["href"]
         res["path_after"] = urlparse(page.url).path
@@ -302,20 +304,57 @@ class Run:
         return out[:cap]
 
 
+def open_profile(b, p, prof):
+    """A context and page for the profile: a phone is an iPhone 13 with a 4x slower CPU and a slow 4G network."""
+    if prof == "phone":
+        ctx = b.new_context(**p.devices["iPhone 13"])
+    else:
+        ctx = b.new_context(viewport={"width": 1440, "height": 900})
+    page = ctx.new_page()
+    if prof == "phone":
+        cdp = ctx.new_cdp_session(page)
+        cdp.send("Emulation.setCPUThrottlingRate", {"rate": 4})
+        cdp.send("Network.enable")
+        cdp.send("Network.emulateNetworkConditions", {"offline": False, "latency": 562, "downloadThroughput": 1.6 * 1024 * 1024 / 8, "uploadThroughput": 750 * 1024 / 8})
+    return ctx, page
+
+
+def remeasure_inp(base, prof, rows, log, limit=200, most=3):
+    """One input over the limit is measured twice more, each time on a freshly loaded page, and judged by the median
+    of the three (the median-of-3 rule of the performance audit). A slow handler is slow every time and still fails;
+    a single sample taken while the machine was busy does not. Every sample stays in the row (inp_samples)."""
+    over = [r for r in rows if r.get("kind") == "click" and (r.get("inp_ms") or 0) > limit and r.get("spec") and r.get("page") in PAGES]
+    if not over:
+        return
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        for row in sorted(over, key=lambda r: -r["inp_ms"])[:most]:
+            samples = [row["inp_ms"]]
+            for _ in range(2):
+                ctx, page = open_profile(b, p, prof)
+                try:
+                    r = Run(ctx, page, prof, base, log)
+                    if r.goto(PAGES[row["page"]]):
+                        if prof == "phone" and row.get("menu"):
+                            r.open_menu()
+                        res = r.click_one(row["spec"], menu=row.get("menu", False))
+                        if res is not None:
+                            samples.append(res["inp_ms"])
+                except PWError as e:
+                    log("remeasure %s %s failed (%s)" % (row["page"], row["label"], str(e)[:80]))
+                finally:
+                    ctx.close()
+            row["inp_samples"] = samples
+            row["inp_ms"] = sorted(samples)[len(samples) // 2] if len(samples) == 3 else max(samples)
+            log("remeasured %s: %s inp samples %s -> %s" % (row["page"], row["label"], samples, row["inp_ms"]))
+        b.close()
+
+
 def run_pages(base, prof, cap, only, log):
     rows, stale = [], {}
     with sync_playwright() as p:
         b = p.chromium.launch()
-        if prof == "phone":
-            ctx = b.new_context(**p.devices["iPhone 13"])
-        else:
-            ctx = b.new_context(viewport={"width": 1440, "height": 900})
-        page = ctx.new_page()
-        if prof == "phone":
-            cdp = ctx.new_cdp_session(page)
-            cdp.send("Emulation.setCPUThrottlingRate", {"rate": 4})
-            cdp.send("Network.enable")
-            cdp.send("Network.emulateNetworkConditions", {"offline": False, "latency": 562, "downloadThroughput": 1.6 * 1024 * 1024 / 8, "uploadThroughput": 750 * 1024 / 8})
+        ctx, page = open_profile(b, p, prof)
         r = Run(ctx, page, prof, base, log)
         for name, path in PAGES.items():
             if only and name not in only:
@@ -522,6 +561,8 @@ def main():
             r["events"] = [e for e in r.get("events", []) if "_vercel/insights" not in e[2] and "_vercel/insights" not in e[1]
                            and not (e[0] == "console" and "Refused to execute script" in e[1])]
         events = [e for e in events if "_vercel/insights" not in e[2]]
+    if a.gate:
+        remeasure_inp(a.base, a.profile, rows, log)
     summ = summarize(rows)
     json.dump({"profile": a.profile, "base": a.base, "rows": rows, "stale": stale, "summary": summ, "all_events": events}, open(a.out, "w"), indent=1)
     print(json.dumps({k: v for k, v in summ.items() if k in ("clicks", "dead", "needs_two", "errors", "chunk404", "median_ready_ms", "max_inp_ms")}))
@@ -540,6 +581,9 @@ def main():
                     print("  %s: %s: %s %s" % (r.get("page"), r.get("label"), e[0], str(e[1])[:100]))
             for st in stuck:
                 print("  stale tab: %s -> %s: %s" % (st["variant"], st["to"], st["outcome"]))
+            for r in rows:
+                if (r.get("inp_ms") or 0) > 200:
+                    print("  slow input (%d ms; samples %s): %s: %s" % (r["inp_ms"], r.get("inp_samples", [r["inp_ms"]]), r.get("page"), r.get("label")))
             print("GATE FAIL: dead=%d errors=%d chunk404=%d slow_nav=%d stale_stuck=%d max_inp=%d" % (summ["dead"], summ["errors"], summ["chunk404"], len(bad), len(stuck), summ["max_inp_ms"]))
             sys.exit(1)
         print("GATE OK")
