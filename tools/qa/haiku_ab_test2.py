@@ -37,7 +37,7 @@ VERDICT_MD = REPO / "docs" / "runs" / "haiku-ab-test2-verdict.md"
 BLIND_MD = REPO / "docs" / "runs" / "haiku-ab-test2-blind-rating.md"
 BLIND_KEY = OUT / "t2_blind_key.json"
 GEMINI_MODEL = "gemini-3.6-flash"
-CAP_INR = 150.0
+CAP_INR = 170.0                 # amendment 1 (owner, 2026-12-20); pre-registered 150
 FX = M.FX_USD_TO_INR
 PAD = 1.5
 MARGIN_PTS = 0.03
@@ -385,7 +385,7 @@ def finish(plan: dict, st: dict) -> int:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--pay", action="store_true", help="the dispatch (spends money)")
-    ap.add_argument("--cap", type=float, default=CAP_INR, help="test-2 total cap in ₹ (pre-registered: 150)")
+    ap.add_argument("--cap", type=float, default=CAP_INR, help="test-2 total cap in ₹ (pre-registered 150; amendment 1: 170)")
     a = ap.parse_args()
     plan = build_plan(json.loads(PLAN1.read_text()))
     proj = project(plan, _haiku_usage_t1())

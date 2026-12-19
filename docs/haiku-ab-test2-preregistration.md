@@ -78,3 +78,10 @@ outputs and reported; they are not retried.
 
 Not blind to test 1. Small samples (57, 23, 117). The audit labels and the "not reported" cues were made by
 AI in build sessions, not by experts. Gemini's set A is not a fresh run.
+
+## Amendment 1, 2026-12-20 (owner decision; before the dispatch; no test-2 paid call made)
+
+Total cap raised from ₹150 to **₹170**. Reason: the free projection is ₹166.54 padded (about ₹111 unpadded),
+dominated by Gemini's measured study-design output (about 3,200 tokens per paper, `data/spend_ledger.json`).
+Padding was not reduced to fit. Nothing else changes: samples, prompts, schema, bars and scorer stay as
+committed (scorer `6c88e2a4`). Dispatch: `.venv/bin/python tools/qa/haiku_ab_test2.py --pay --cap 170`.
