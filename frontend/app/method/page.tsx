@@ -28,7 +28,7 @@ export default function Method() {
         question, whether a possible method-transfer lead is substantive. Everything that counts,
         ranks or decides what to show is ordinary code: fixed rules, written down and described on this page.
         This is a research preview and it has not been validated: see{" "}
-        <Link href="/accuracy/">what has and has not been measured</Link>.
+        <Link prefetch={false} href="/accuracy/">what has and has not been measured</Link>.
       </p>
 
       <section className="glance fold-skip" aria-labelledby="glance-h">
@@ -82,7 +82,7 @@ export default function Method() {
           to (first listed, evidence changed, audited, label changed, status changed). Code may
           suggest that two records are &ldquo;possibly related&rdquo;, from shared papers or
           similar wording; records are never merged automatically. Question records are listed
-          at <Link href="/questions/">/questions/</Link>.</li>
+          at <Link prefetch={false} href="/questions/">/questions/</Link>.</li>
       </ol>
 
       <h2>What happens when something leaves a library</h2>
@@ -234,7 +234,7 @@ export default function Method() {
         audit record names a human auditor. A blind review packet for the diet disagreements
         has been prepared for outside experts but has not been sent. A larger check with two
         independent raters per item is registered with its pass marks written down, and has not
-        been run: see <Link href="/accuracy/">/accuracy/</Link>.
+        been run: see <Link prefetch={false} href="/accuracy/">/accuracy/</Link>.
       </p>
       {facts.libraries.some((l) => l.audit_doubts.length) && (
         <>
@@ -274,7 +274,7 @@ export default function Method() {
             <p className="small">
               &ldquo;Taken up&rdquo; is a proxy: a citing paper whose summary is close in meaning to
               the question. Citing is not the same as answering. Full report:{" "}
-              <Link href="/findings/validation-v1/">Validation v1</Link> (protocol committed before the
+              <Link prefetch={false} href="/findings/validation-v1/">Validation v1</Link> (protocol committed before the
               run, {v.protocol_commit}).
             </p>
           </>
@@ -308,8 +308,8 @@ export default function Method() {
           is shown as no longer listed, with the reason, not hidden.</li>
       </ul>
       <p className="small muted">
-        The detailed working notes are on the <Link href="/library/">library page</Link>, and
-        what has been measured, and what has not, is on the <Link href="/accuracy/">accuracy page</Link>.
+        The detailed working notes are on the <Link prefetch={false} href="/library/">library page</Link>, and
+        what has been measured, and what has not, is on the <Link prefetch={false} href="/accuracy/">accuracy page</Link>.
         Numbers on this page are generated from the project&apos;s data files by a script.
       </p>
     </article></DocLayout>

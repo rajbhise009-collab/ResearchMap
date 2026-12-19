@@ -71,7 +71,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
   return (
     <div className="detail-grid">
       <div>
-        <Link href={`/papers/${librarySuffix}`} className="crumb">
+        <Link prefetch={false} href={`/papers/${librarySuffix}`} className="crumb">
           {lang.ui.all_papers}
         </Link>
 
@@ -214,7 +214,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
                 {p.cites.map((x) => (
                   <div className="paper-line" key={`c-${x.paper_id}`}>
                     <span className="t">
-                      <Link href={`/paper/${wid(x.paper_id)}/${librarySuffix}`}>
+                      <Link prefetch={false} href={`/paper/${wid(x.paper_id)}/${librarySuffix}`}>
                         {x.title ?? wid(x.paper_id)}
                       </Link>
                     </span>
@@ -230,7 +230,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
                 {p.cited_by.map((x) => (
                   <div className="paper-line" key={`b-${x.paper_id}`}>
                     <span className="t">
-                      <Link href={`/paper/${wid(x.paper_id)}/${librarySuffix}`}>
+                      <Link prefetch={false} href={`/paper/${wid(x.paper_id)}/${librarySuffix}`}>
                         {x.title ?? wid(x.paper_id)}
                       </Link>
                     </span>

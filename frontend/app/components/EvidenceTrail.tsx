@@ -21,7 +21,7 @@ export default function EvidenceTrail({ lib, items }: { lib: LibraryManifest; it
             </div>
             <div className="trail-step">
               <p className="trail-label">From the paper</p>
-              <p className="lit trail-paper"><Link href={`/paper/${e.wid}/`}>{p.title || e.title || e.wid}</Link></p>
+              <p className="lit trail-paper"><Link prefetch={false} href={`/paper/${e.wid}/`}>{p.title || e.title || e.wid}</Link></p>
               <p className="small muted">
                 {[p.year, p.venue].filter(Boolean).join(", ")}
                 {p.doi && <>{p.year || p.venue ? " · " : ""}<a href={doiUrl(p.doi) ?? undefined} target="_blank" rel="noopener noreferrer">doi:{bareDoi(p.doi)}</a></>}

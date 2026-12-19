@@ -22,12 +22,12 @@ export default function WatchBar() {
           : state.changed.length === 0
             ? <p className="muted">You watch {state.watching} {state.watching === 1 ? "question" : "questions"}. Nothing has changed since you started.</p>
             : <p>{state.changed.length} {state.changed.length === 1 ? "question you watch changed" : "questions you watch changed"}.</p>}
-        {state && state.watching > 0 && <p className="small"><Link href="/saved/">See everything you saved</Link></p>}
+        {state && state.watching > 0 && <p className="small"><Link prefetch={false} href="/saved/">See everything you saved</Link></p>}
       </div>
       {state && state.changed.length > 0 && (
         <ul className="watch-changes">
           {state.changed.map((c) => (
-            <li key={c.qid}><Link href={`/q/${c.qid}/`}>{c.title}</Link>
+            <li key={c.qid}><Link prefetch={false} href={`/q/${c.qid}/`}>{c.title}</Link>
               <span className="muted"> · {c.events[c.events.length - 1].date}: {c.events[c.events.length - 1].event}</span></li>
           ))}
         </ul>

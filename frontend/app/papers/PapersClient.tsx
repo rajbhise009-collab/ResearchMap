@@ -31,7 +31,7 @@ export default function PapersClient({ papers, lang }: {
 
       {shown.map((p) => (
         <div className="paper-line" key={p.wid}>
-          <span className="t"><Link href={`/paper/${p.wid}/`}>{p.title}</Link></span>
+          <span className="t"><Link prefetch={false} href={`/paper/${p.wid}/`}>{p.title}</Link></span>
           {p.abstract_only && (
             <Tag warn title={lang.abstract_only.text}>{lang.abstract_only.label}</Tag>
           )}

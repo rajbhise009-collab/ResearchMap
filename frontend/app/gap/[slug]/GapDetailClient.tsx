@@ -165,7 +165,7 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
   return (
     <div className="detail-grid">
       <div>
-        <Link href={`/gaps/${librarySuffix}`} className="crumb">
+        <Link prefetch={false} href={`/gaps/${librarySuffix}`} className="crumb">
           {lang.ui.all_opportunities}
         </Link>
 
@@ -228,7 +228,7 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
                   <div className="src">
                     <span>Paper A</span>
                     {o.a_paper_id && (
-                      <Link href={`/paper/${wid(o.a_paper_id)}/${librarySuffix}`}>see the paper</Link>
+                      <Link prefetch={false} href={`/paper/${wid(o.a_paper_id)}/${librarySuffix}`}>see the paper</Link>
                     )}
                   </div>
                   <blockquote data-from-paper="">{plain(o.a_text)}</blockquote>
@@ -237,7 +237,7 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
                   <div className="src">
                     <span>Paper B</span>
                     {o.b_paper_id && (
-                      <Link href={`/paper/${wid(o.b_paper_id)}/${librarySuffix}`}>see the paper</Link>
+                      <Link prefetch={false} href={`/paper/${wid(o.b_paper_id)}/${librarySuffix}`}>see the paper</Link>
                     )}
                   </div>
                   <blockquote data-from-paper="">{plain(o.b_text)}</blockquote>
@@ -273,7 +273,7 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
           {supporters.map((p) => (
             <div className="paper-line" key={p.paper_id}>
               <span className="t">
-                <Link href={`/paper/${wid(p.paper_id)}/${librarySuffix}`}>
+                <Link prefetch={false} href={`/paper/${wid(p.paper_id)}/${librarySuffix}`}>
                   {p.title ?? wid(p.paper_id)}
                 </Link>
               </span>
@@ -295,7 +295,7 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
                 <div className="evidence-item" key={`${e.id}-${i}`}>
                   <div className="src">
                     <span>{KIND_WORD[e.kind] ?? "From a paper"}</span>
-                    {w && <Link href={`/paper/${w}/${librarySuffix}`}>see the paper</Link>}
+                    {w && <Link prefetch={false} href={`/paper/${w}/${librarySuffix}`}>see the paper</Link>}
                   </div>
                   <blockquote data-from-paper="">{plain(e.text)}</blockquote>
                 </div>

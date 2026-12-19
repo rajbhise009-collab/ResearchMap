@@ -36,14 +36,14 @@ export default function LibraryMap({ slug }: { slug: string }) {
     <section className="lmap" aria-label={`The ${lib.name} map`}>
       <nav className="lmap-pills" aria-label="The libraries">
         {libs.map((l) => (
-          <Link key={l.slug} href={`/library/${l.slug}/`} className="hero-pill-link" aria-current={l.slug === slug ? "page" : undefined}>
+          <Link prefetch={false} key={l.slug} href={`/library/${l.slug}/`} className="hero-pill-link" aria-current={l.slug === slug ? "page" : undefined}>
             {l.name}
           </Link>
         ))}
       </nav>
       <p className="page-purpose small">
         <strong>Libraries</strong> show one field at a time: its map, what was read and what it found.{" "}
-        To follow a single question across every field, use <Link href="/questions/">Questions</Link>.
+        To follow a single question across every field, use <Link prefetch={false} href="/questions/">Questions</Link>.
       </p>
       <div className="lmap-head">
         <div>
@@ -51,8 +51,8 @@ export default function LibraryMap({ slug }: { slug: string }) {
           <p className="lead">{lib.blurb || `What is in the ${lib.name} library, what we could read of it, and what the tool found.`}</p>
         </div>
         <div className="lmap-actions">
-          <Link className="btn" href={`/papers/?lib=${slug}`}>Papers as .bib</Link>
-          <Link className="btn btn-dark" href={`/questions/?lib=${slug}`}>List every question</Link>
+          <Link prefetch={false} className="btn" href={`/papers/?lib=${slug}`}>Papers as .bib</Link>
+          <Link prefetch={false} className="btn btn-dark" href={`/questions/?lib=${slug}`}>List every question</Link>
         </div>
       </div>
       {lib.not_advice_note && <p className="not-advice" role="note"><strong>Note:</strong> {lib.not_advice_note}</p>}
@@ -99,7 +99,7 @@ export default function LibraryMap({ slug }: { slug: string }) {
               <ol className="changed-list">
                 {events.map((e) => (
                   <li key={e.qid + e.date + e.line}><time dateTime={e.date}>{longDate(e.date)}</time>
-                    <Link href={`/q/${e.qid}/`} title={e.titleFull}>{e.label}: {e.title}</Link></li>
+                    <Link prefetch={false} href={`/q/${e.qid}/`} title={e.titleFull}>{e.label}: {e.title}</Link></li>
                 ))}
               </ol>
             </div>

@@ -20,26 +20,26 @@ export default function Docs() {
     <div className="docs-page">
       <PageHeader kicker="Documentation" title="How to use ResearchMap"
         lede={<>A short guide to every screen, and what each word on them means. For how results are made, read the{" "}
-          <Link href="/method/">methodology</Link>; for how often they are right, read <Link href="/accuracy/">accuracy</Link>.</>} />
+          <Link prefetch={false} href="/method/">methodology</Link>; for how often they are right, read <Link prefetch={false} href="/accuracy/">accuracy</Link>.</>} />
       <Fold scope=".docs-page" open={0} />
       <section className="pg-sec" aria-labelledby="d-start"><h2 id="d-start" className="fold-open">Getting started</h2>
         <ol className="doc-steps">
           <li><strong>Choose a library.</strong> Each library is one subject. Results come only from its papers; nothing outside it is searched.</li>
-          <li><strong>Search it.</strong> Type a question on the <Link href="/library/">library page</Link> or press <kbd>⌘</kbd> <kbd>K</kbd> (<kbd>Ctrl</kbd> <kbd>K</kbd>) anywhere.
+          <li><strong>Search it.</strong> Type a question on the <Link prefetch={false} href="/library/">library page</Link> or press <kbd>⌘</kbd> <kbd>K</kbd> (<kbd>Ctrl</kbd> <kbd>K</kbd>) anywhere.
             Small typos are corrected openly, with a link to search exactly what you typed. When the library holds nothing on it, the page says so.</li>
           <li><strong>Open a record.</strong> Each question record shows its status, why it has that status, the papers and claims behind it, and a dated history.</li>
-          <li><strong>Save what matters.</strong> Watch a question, save a paper or a search. It stays in this browser; see <Link href="/saved/">Saved</Link>.</li>
+          <li><strong>Save what matters.</strong> Watch a question, save a paper or a search. It stays in this browser; see <Link prefetch={false} href="/saved/">Saved</Link>.</li>
         </ol>
       </section>
       <section className="pg-sec" aria-labelledby="d-screens"><h2 id="d-screens">The screens</h2>
         <dl className="doc-dl">
-          <div><dt><Link href="/overview/">Overview</Link></dt><dd>Where you left off (from this browser), every library, and the newest dated changes.</dd></div>
-          <div><dt><Link href="/library/">Libraries</Link></dt><dd>One library&rsquo;s search, its map of papers and its results.</dd></div>
-          <div><dt><Link href="/explore/">Explore evidence</Link></dt><dd>A coverage map: counts by library of each kind of result, text read, and reported limitations. Empty means none in that library.</dd></div>
-          <div><dt><Link href="/matrix/">Evidence matrix</Link></dt><dd>Papers by findings for one library: which papers a finding rests on and where they disagree. Sort, filter, search; a card list on a phone.</dd></div>
-          <div><dt><Link href="/questions/">Questions</Link></dt><dd>Every question record across all libraries, filterable by library, kind and status. Filters stay in the address; what you type does not.</dd></div>
-          <div><dt><Link href="/papers/">Papers</Link></dt><dd>Every paper in a library, and for each what was extracted, what was not, and the nearest source sentence for each claim.</dd></div>
-          <div><dt><Link href="/briefs/">Proposal check</Link></dt><dd>Describe a research idea; see what in the library is still open, disputed or keeps going wrong near it.</dd></div>
+          <div><dt><Link prefetch={false} href="/overview/">Overview</Link></dt><dd>Where you left off (from this browser), every library, and the newest dated changes.</dd></div>
+          <div><dt><Link prefetch={false} href="/library/">Libraries</Link></dt><dd>One library&rsquo;s search, its map of papers and its results.</dd></div>
+          <div><dt><Link prefetch={false} href="/explore/">Explore evidence</Link></dt><dd>A coverage map: counts by library of each kind of result, text read, and reported limitations. Empty means none in that library.</dd></div>
+          <div><dt><Link prefetch={false} href="/matrix/">Evidence matrix</Link></dt><dd>Papers by findings for one library: which papers a finding rests on and where they disagree. Sort, filter, search; a card list on a phone.</dd></div>
+          <div><dt><Link prefetch={false} href="/questions/">Questions</Link></dt><dd>Every question record across all libraries, filterable by library, kind and status. Filters stay in the address; what you type does not.</dd></div>
+          <div><dt><Link prefetch={false} href="/papers/">Papers</Link></dt><dd>Every paper in a library, and for each what was extracted, what was not, and the nearest source sentence for each claim.</dd></div>
+          <div><dt><Link prefetch={false} href="/briefs/">Proposal check</Link></dt><dd>Describe a research idea; see what in the library is still open, disputed or keeps going wrong near it.</dd></div>
         </dl>
       </section>
       <section className="pg-sec" aria-labelledby="d-kinds"><h2 id="d-kinds">Kinds of result</h2>
@@ -83,8 +83,8 @@ export default function Docs() {
         </dl>
       </section>
       <section className="pg-sec" aria-labelledby="d-export"><h2 id="d-export">Saving and exporting</h2>
-        <p>Saved questions, papers and searches stay in this browser. The <Link href="/saved/">Saved</Link> page renames, deletes and exports them as JSON or CSV.
-          Paper pages export citations (BibTeX, RIS). Every file is made in your browser; nothing is uploaded. See <Link href="/privacy/">Privacy</Link>.</p>
+        <p>Saved questions, papers and searches stay in this browser. The <Link prefetch={false} href="/saved/">Saved</Link> page renames, deletes and exports them as JSON or CSV.
+          Paper pages export citations (BibTeX, RIS). Every file is made in your browser; nothing is uploaded. See <Link prefetch={false} href="/privacy/">Privacy</Link>.</p>
       </section>
       <section className="pg-sec" aria-labelledby="d-limits"><h2 id="d-limits" className="fold-open">Limits to keep in mind</h2>
         <ul>
