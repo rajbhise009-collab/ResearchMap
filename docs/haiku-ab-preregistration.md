@@ -256,3 +256,15 @@ with the reason above. Set-B metrics (item 2's set-B fields, item 6a, item 6c's 
 from the re-run. Sets A and C keep their first-attempt answers. The blind-sheet builder refuses to build
 if either model has fewer than 20 reported items. If the re-run also fails, set B is reported as not
 scorable and every bar that depends on it is "not met". Nothing else in the test changes.
+
+## Amendment 4 — blind-sheet rater, 2026-12-20 (before the answer key is opened)
+
+The owner chose not to rate further. Item 6c is scored with a single AI rater (rater A: Claude Opus 5.5
+via chat, rating blind to model); ratings are stored in `data/qa/haiku/blind_ratings_raterA.json`. Every
+6c result is labelled **"single AI rater, not human-validated"**. Pass bars are unchanged (Haiku ≥16/20
+fully correct; Haiku wrong ≤ Gemini wrong; all 6a bars). Non-correct items are also reported split by
+cause, using the rater's note, fixed here before the key is opened: schema problems are items 8, 28
+(design has no lab-experiment category), 13, 40 (randomized controlled trial overstated, same cause) and
+14, 33 (result_direction ambiguous for moderation effects); every other non-correct item counts as a
+model problem. The split is reported only; it does not change a bar. Scored by `score_blind` in
+`tools/qa/haiku_ab_amend1.py`.

@@ -500,3 +500,26 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+
+# ------------------------------------------------------------------ item 6c scoring (amendment 4)
+
+def score_blind(ratings: str, key: list[dict], schema_items: list[int]) -> dict:
+    """Amendment 4: ratings 'nX' (X in C/P/W) joined to the key. Bars unchanged:
+    haiku fully correct >= 16/20 AND haiku wrong <= gemini wrong. The schema-vs-
+    model split of non-correct items is reported only."""
+    r = {int(t[:-1]): t[-1].upper() for t in ratings.split()}
+    if sorted(r) != sorted(k["n"] for k in key) or set(r.values()) - set("CPW"):
+        raise ValueError("ratings do not match the sheet")
+    out = {w: {"C": 0, "P": 0, "W": 0, "n": 0, "not_correct_schema": 0, "not_correct_model": 0, "items": {}}
+           for w in ("haiku", "gemini")}
+    for k in key:
+        o, v = out[k["model"]], r[k["n"]]
+        o[v] += 1
+        o["n"] += 1
+        o["items"][k["n"]] = f"{k['field']}:{v}"
+        if v != "C":
+            o["not_correct_schema" if k["n"] in schema_items else "not_correct_model"] += 1
+    h, g = out["haiku"], out["gemini"]
+    return {"per_model": out, "bar_correct": h["C"] >= 16, "bar_wrong": h["W"] <= g["W"],
+            "met": h["C"] >= 16 and h["W"] <= g["W"], "label": "single AI rater, not human-validated"}
