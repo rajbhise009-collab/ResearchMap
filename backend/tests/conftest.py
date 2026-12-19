@@ -70,6 +70,7 @@ def _isolated_ledger(tmp_path, monkeypatch):
     from backend.app.extraction import spend_ledger as sl
     monkeypatch.setenv("SPEND_LEDGER_PATH", str(tmp_path / "ledger.json"))
     monkeypatch.setenv("SPEND_PROJECTIONS_PATH", str(tmp_path / "projections.jsonl"))
+    monkeypatch.setenv("RM_ANTHROPIC_LEDGER_PATH", str(tmp_path / "ledger_anthropic.json"))   # Anthropic ledger too
     monkeypatch.setattr(sl.SpendLedger, "_instance",
                         sl.SpendLedger(path=tmp_path / "ledger.json"))
     yield

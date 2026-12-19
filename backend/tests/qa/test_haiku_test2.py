@@ -223,5 +223,5 @@ def test_dispatch_refuses_over_cap_before_anything(world, tmp_path, monkeypatch)
     monkeypatch.setattr(T.A, "AnthropicBatchClient", _HB)
     _HB.created = 0
     with pytest.raises(SystemExit, match="cap"):
-        T.dispatch(world["plan"], {"total_inr": 166.0, "haiku_usd": 0.3, "gemini_usd": 1.7, "n_gemini": 80})
+        T.dispatch(world["plan"], {"total_inr": T.CAP_INR + 1, "haiku_usd": 0.3, "gemini_usd": 1.7, "n_gemini": 80})
     assert _HB.created == 0 and not (tmp_path / "s.json").exists()

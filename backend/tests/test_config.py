@@ -36,3 +36,11 @@ def test_settings_repr_does_not_leak_secrets(monkeypatch):
     repr_str = repr(cfg.get_settings())
     assert "SUPER-SECRET-VALUE" not in repr_str
     assert "pw" not in repr_str
+
+
+
+def test_tests_never_write_the_real_anthropic_ledger():
+    """Regression (2026-12-20): a mocked dispatch test wrote to data/spend_ledger_anthropic.json."""
+    from backend.app.config import REPO_ROOT
+    from backend.app.extraction import anthropic_money as M
+    assert M.ledger_path().resolve() != (REPO_ROOT / "data" / "spend_ledger_anthropic.json").resolve()
