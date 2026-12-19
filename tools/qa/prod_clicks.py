@@ -451,9 +451,24 @@ def stale_test(b, p, prof, base, log):
                             break
                     except PWError:
                         pass
-                ok = urlparse(page.url).path.rstrip("/") == href.rstrip("/") and page.locator("h1").count() > 0
-                reloads = page.evaluate("performance.getEntriesByType('navigation').length")
-                result.append({"variant": variant, "to": href, "outcome": "reached" if ok else "STUCK at %s" % urlparse(page.url).path,
+                at = lambda: urlparse(page.url).path.rstrip("/") == href.rstrip("/")
+                ok = at() and page.locator("h1").count() > 0
+                if not ok and at():
+                    # on the right address but still loading (the recovery reloads the page; a loaded machine can take
+                    # longer than 12 s): give the load itself a last 15 s, then judge. The time stays in the result.
+                    try:
+                        page.wait_for_load_state("load", timeout=15000)
+                        page.wait_for_selector("h1", timeout=3000)
+                    except PWError:
+                        pass
+                    ok = at() and page.locator("h1").count() > 0
+                state = ""
+                if not ok:
+                    try:
+                        state = " (%s)" % page.evaluate("JSON.stringify({ready: document.readyState, nav: document.documentElement.dataset.nav || '', h1: document.querySelectorAll('h1').length, loads: performance.getEntriesByType('navigation').length, body: (document.body && document.body.innerText || '').slice(0, 80)})")
+                    except PWError as e:
+                        state = " (page not readable: %s)" % str(e)[:80]
+                result.append({"variant": variant, "to": href, "outcome": "reached" if ok else "STUCK at %s%s" % (urlparse(page.url).path, state),
                                "ms": round((time.perf_counter() - t0) * 1000), "errors": errors[-2:]})
             except PWError as e:
                 result.append({"variant": variant, "to": href, "outcome": "click failed: %s" % str(e)[:400]})
