@@ -223,3 +223,36 @@ The requests the paid run sends are unchanged except for item 3 (two pairs added
 
 Limits added: the 60-paper labels and the ego-depletion audit were made in build sessions (by AI), not by
 experts; 6a's "not reported" cues are keyword heuristics, so a flag means "check", not "wrong".
+
+## Amendment 3 — set-B re-run, 2026-12-20 (after the paid batch; before any set-B answer exists)
+
+(Numbered by the owner. The 2026-12-19 addendum and amendment 1 come before it; there is no separate
+amendment titled "2".)
+
+**What happened.** The paid batch (197 requests, `data/qa/haiku/ab_state.json`) returned sets A
+(117/117) and C (23/23). All 57 set-B (study design) requests errored before any answer was produced,
+each with the API message "The compiled grammar is too large, which would cause performance issues."
+This is our format bug, not the model's: the enforced answer format for the 12 fields (a value that may
+be text, number or list, per field) compiled to a grammar the API refuses. `count_tokens` accepted the
+same format, so the free dry run did not catch it. Spend for the first attempt: $0.1747 in the
+Anthropic ledger, which records only the 140 returned requests.
+
+**Change (owner decision, option 1).** Re-run set B only, once, with a simplified enforced format:
+each field is `{value, source_sentence}` where value is flat text or a number. No lists, no `anyOf`.
+A list field (datasets) comes back as delimited text and code turns it back into a list by one fixed
+rule (`unflatten_answer`): a value that parses as a JSON array is that array; otherwise it is split on
+`;`, trimmed, empties dropped; "not reported" is left as is; a whole-number float becomes an int. Then
+the unchanged code validation (`studydesign.extract.validate`) runs. Same 57 papers, same prompts and
+content (taken from the paid plan, not rebuilt), same model, effort, batch path and money rule. The
+re-run is capped at the quality-test cap minus the spend so far.
+
+**Pre-flight (new, before any paid batch).** Every distinct output format is compiled against the real
+API with one minimal standard request (`preflight_formats`) before a batch is submitted. A refusal stops
+the run with nothing submitted. Not free: an accepted check bills a few hundred input tokens (about
+$0.0003), recorded in the ledger at standard rates.
+
+**Reporting.** The first attempt is reported in the results, not hidden: 57/57 set-B requests errored,
+with the reason above. Set-B metrics (item 2's set-B fields, item 6a, item 6c's blind sheet) come only
+from the re-run. Sets A and C keep their first-attempt answers. The blind-sheet builder refuses to build
+if either model has fewer than 20 reported items. If the re-run also fails, set B is reported as not
+scorable and every bar that depends on it is "not met". Nothing else in the test changes.
