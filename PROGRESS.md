@@ -1,5 +1,21 @@
 # PROGRESS
 
+## Haiku 5.5 vs Gemini: token fit, cost to 5,000, A/B harness (2026-12-19) — STOP for owner dispatch
+
+**Phase 6 (validation) is still outstanding.** PR #67 and its e2e are parked until this is decided.
+
+**Key checks (free).** RESEARCHMAP_ANTHROPIC_KEY present (106 chars, sk-ant- prefix); the generic Anthropic variable unset; `/v1/models` 200 lists `claude-haiku-5-5` (max_input_tokens 1,000,000); count_tokens 200. `tools/qa/key_check.py` repeats these checks.
+
+**Token fit (free, `docs/runs/haiku-token-fit.md`).** 100K is a price tier for Haiku 5.5 (5x above it), not a request limit. 941 existing papers: median 3,653, p95 36,721, max 388,207 tokens; 9 over 100K (all full text). After 90K chunking: 960 requests, largest 86,877, none over 100K. 300 candidates (abstracts): median 3,599, max 4,909.
+
+**Cost to 5,000 (`docs/runs/haiku-cost-5000.md`).** 4,411 new papers. Padded x1.5, extraction + population/outcome + effect sizes (upper bound): Haiku batch $26.92 (₹2,261); Gemini batch $429.92 (₹36,113); Gemini standard $859.84. Haiku thinking is padded x2, not measured.
+
+**Provider (wired, default unchanged).** `backend/app/extraction/anthropic_client.py` (Batch API, effort low, structured JSON, explicit key, never a zero-arg client), `providers.py` (gemini default), `anthropic_money.py` (separate account rule and ledger, `--pay` required), `config/money.json` "anthropic". The weekly-grow `provider` input defaults to gemini; anthropic stops the run cleanly (CI auth not decided). The generic Anthropic variable now appears only on two guard lines (the hook that blocks setting it, the weekly run's scrub list), allowlisted in `backend/tests/test_no_anthropic_api_key.py`. Owner to confirm the allowlist.
+
+**Quality test.** Pre-registered first (`docs/haiku-ab-preregistration.md`, own commit). Harness `tools/qa/haiku_ab.py`; dry run `docs/runs/haiku-ab-dryrun.md`: ₹46.81 padded, under the ₹150 cap. Flagged: (1) the 40 follow-up gold labels were never saved, so follow-up precision can't be measured until they are relabelled; (2) 57% is the cosine-only ceiling, and the Gemini check measured 0.64 (`survey-spec.md:11` conflicts with `accuracy.json`); (3) field agreement can't be scored as "worse than Gemini" without an owner floor or a Gemini re-run.
+
+Tests: backend suite 1325 passed, 1 failed (`test_rendered_output` footer reads a stale local static build), 1 browser test deselected after a Playwright timeout (`test_query_privacy`). Neither touches extraction.
+
 ## Speed and broken buttons, verification labels, effect sizes (2026-12-12 to 2026-12-17)
 
 **Phase 6 (validation) is still outstanding.** Nothing below is validated; no item carries the label "Independently validated".

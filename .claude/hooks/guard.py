@@ -34,7 +34,7 @@ PAID_TARGETS = (
     "run_weekly.py", "multi_domain_extract", "run_batch_corpus", "multi_domain_reason",
     "run_library_scorers", "library_corpus", "cites_both", "validation.v1", "validation/v1.py",
     "build_library", "weekly_candidates", "snowball", "multi_domain_snowball", "recover_abstracts",
-    "time_split_refresh",
+    "time_split_refresh", "haiku_ab",
 )
 FREE_MARKERS = ("--dry-run", "GROW_MOCK=1", "--help", " -h ")
 
@@ -148,7 +148,7 @@ def _paid_rules(seg: str, whole: str) -> dict | None:
         if any(t in target for t in PAID_TARGETS) and not any(f in whole for f in FREE_MARKERS):
             return _out("ask", f"`{target}` can spend money or API credits when run for real. "
                                "Spend needs the owner's approval with a cost estimate first.")
-    if re.search(r"\b(?:GEMINI_API_KEY|OPENALEX_API_KEY|ANTHROPIC_API_KEY)=\S", seg):
+    if re.search(r"\b(?:GEMINI_API_KEY|OPENALEX_API_KEY|ANTHROPIC_API_KEY|RESEARCHMAP_ANTHROPIC_KEY)=\S", seg):
         return _out("ask", "This sets an API key inline: a live, possibly paid call. Confirm with a cost estimate.")
     if re.search(r"(?:generativelanguage\.googleapis\.com|api\.anthropic\.com)", seg) or \
             re.search(r"api\.openalex\.org\S*api_key", seg):

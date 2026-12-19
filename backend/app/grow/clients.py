@@ -11,6 +11,12 @@ from backend.app.grow.core import Clients, GrowStop
 
 
 def real_clients() -> Clients:
+    from backend.app.extraction.providers import provider_from_env
+    if provider_from_env() != "gemini":
+        raise GrowStop(
+            "extraction provider 'anthropic' is wired but not enabled for weekly growth",
+            "Weekly growth extracts with Gemini until the owner decides how CI authenticates "
+            "to Anthropic. Re-run with provider = gemini.")
     missing = [k for k in ("OPENALEX_API_KEY", "GEMINI_API_KEY") if not os.environ.get(k)]
     if missing:
         raise GrowStop(

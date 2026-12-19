@@ -27,7 +27,7 @@ def _isolated_env(monkeypatch):
     for var in (
         "OPENALEX_API_KEY",
         "GEMINI_API_KEY",
-        "ANTHROPIC_API_KEY",
+        "RESEARCHMAP_ANTHROPIC_KEY",
         "SEMANTIC_SCHOLAR_API_KEY",
         "DATABASE_URL",
     ):

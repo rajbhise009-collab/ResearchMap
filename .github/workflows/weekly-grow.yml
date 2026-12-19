@@ -44,6 +44,12 @@ on:
         type: boolean
         required: false
         default: false
+      provider:
+        description: "Extraction provider. gemini (default). anthropic is wired but NOT enabled in this workflow (no secret, CI auth not decided): choosing it stops the run cleanly before any call"
+        type: choice
+        options: ["gemini", "anthropic"]
+        required: false
+        default: "gemini"
       republish_branch:
         description: "Zero-spend republish of a failed run, e.g. grow/2026-10-10: regenerate on main, run every gate, publish only if all pass (no API calls, ledger untouched)"
         type: string
@@ -148,6 +154,7 @@ jobs:
           GROW_BUILD_QUEUED: ${{ inputs.build_queued }}
           GROW_GATES_ONLY: ${{ inputs.gates_only }}
           GROW_MODE: ${{ inputs.mode }}
+          EXTRACTION_PROVIDER: ${{ inputs.provider || 'gemini' }}
           GROW_TARGET_PAPERS: ${{ inputs.target_papers }}
           GROW_TIME_BUDGET_S: "18000"
           GROW_REPUBLISH: ${{ inputs.republish_branch }}

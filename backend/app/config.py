@@ -7,8 +7,9 @@ root). Nothing here is ever logged in cleartext — `Settings` overrides
 The offline seed pipeline runs with every one of these unset. Live
 ingestion requires OPENALEX_API_KEY (mandatory since 2026-02-13; the
 old polite-pool mailto convention was retired); live extraction
-requires GEMINI_API_KEY; live synthesis (Phase 4+) requires
-ANTHROPIC_API_KEY.
+requires GEMINI_API_KEY; the optional Claude Haiku extraction provider
+requires RESEARCHMAP_ANTHROPIC_KEY (read only by
+backend/app/extraction/anthropic_client.py).
 """
 
 from __future__ import annotations
@@ -173,7 +174,7 @@ class Settings(BaseSettings):
         alias="REASON_GATED_CATEGORIES",
     )
 
-    anthropic_api_key: SecretStr | None = Field(default=None, alias="ANTHROPIC_API_KEY")
+    anthropic_api_key: SecretStr | None = Field(default=None, alias="RESEARCHMAP_ANTHROPIC_KEY")
 
     openalex_api_key: SecretStr | None = Field(default=None, alias="OPENALEX_API_KEY")
     semantic_scholar_api_key: SecretStr | None = Field(
