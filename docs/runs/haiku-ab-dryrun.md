@@ -1,6 +1,6 @@
 # Haiku A/B — free dry run
 
-Generated 2026-12-20 00:17 IST by `tools/qa/haiku_ab.py` (count_tokens only; no generation, no spend).
+Generated 2026-12-20 00:26 IST by `tools/qa/haiku_ab.py` (count_tokens only; no generation, no spend).
 Pre-registration: `docs/haiku-ab-preregistration.md`.
 
 | set | papers/pairs | requests | input tokens | output tokens (est.) | USD (unpadded) |

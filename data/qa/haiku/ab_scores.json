@@ -1,0 +1,99 @@
+{
+ "A": {
+  "papers": 113,
+  "valid_haiku": 8,
+  "valid_rate_haiku": 0.07079646017699115,
+  "valid_rate_gemini": 1.0,
+  "field_agreement": 0.309375,
+  "claim_type_agreement": 0.5714285714285714,
+  "invented_number_rate_haiku": 0.0,
+  "invented_number_rate_gemini": 0.0,
+  "claims_with_numbers": {
+   "haiku": 4,
+   "gemini": 5
+  }
+ },
+ "B": {
+  "papers": 57,
+  "valid_rate_haiku": 0.0,
+  "valid_rate_gemini": 1.0,
+  "faithfulness_haiku": null,
+  "faithfulness_gemini": null,
+  "invented_value_rate_haiku": null,
+  "invented_value_rate_gemini": null,
+  "not_reported_accuracy_haiku": null,
+  "not_reported_accuracy_gemini": null,
+  "status_agreement": null,
+  "value_agreement_when_both_report": null
+ },
+ "C": {
+  "pairs": 23,
+  "valid_rate_haiku": 1.0,
+  "valid_rate_gemini": 1.0,
+  "haiku": {
+   "genuine": [
+    6,
+    7
+   ],
+   "artifact": [
+    3,
+    11
+   ],
+   "duplicate": [
+    3,
+    5
+   ]
+  },
+  "gemini": {
+   "genuine": [
+    7,
+    7
+   ],
+   "artifact": [
+    0,
+    11
+   ],
+   "duplicate": [
+    5,
+    5
+   ]
+  },
+  "balanced_accuracy_haiku": 0.5649350649350648,
+  "balanced_accuracy_gemini": 0.5
+ },
+ "pass_bar": {
+  "A valid-output (\u22645 pts worse)": {
+   "points_worse": 92.9,
+   "pass": false
+  },
+  "B valid-output (\u22645 pts worse)": {
+   "points_worse": 100.0,
+   "pass": false
+  },
+  "C valid-output (\u22645 pts worse)": {
+   "points_worse": 0.0,
+   "pass": true
+  },
+  "B not-reported accuracy (\u22645 pts worse)": {
+   "points_worse": null,
+   "pass": false
+  },
+  "C audited balanced accuracy (\u22645 pts worse; original rule)": {
+   "points_worse": -6.5,
+   "pass": true
+  },
+  "B faithfulness (no worse)": {
+   "points_worse": null,
+   "pass": false
+  },
+  "A invented numbers (no worse)": {
+   "points_worse": 0.0,
+   "pass": true
+  },
+  "B invented values (no worse)": {
+   "points_worse": null,
+   "pass": false
+  }
+ },
+ "passed": false
+}
