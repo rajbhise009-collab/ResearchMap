@@ -1,0 +1,129 @@
+# Haiku 5.5 vs Gemini 3.6 Flash — pre-registration (A/B quality test)
+
+Written 2026-12-19, **before any paid call** and before the harness that runs
+the test was committed. The git commit that adds this file is its timestamp.
+Any deviation from it in the results is reported as a deviation.
+
+## Question
+
+Can extraction move from Gemini 3.6 Flash (`gemini:gemini-3.6-flash`) to
+Claude Haiku 5.5 (`anthropic:claude-haiku-5-5`) without losing quality?
+The LLM still only extracts; nothing in this test asks it to rank or judge
+importance.
+
+## Arms
+
+- **Gemini (reference):** the outputs already stored in the repo. No new
+  Gemini calls.
+- **Haiku:** `claude-haiku-5-5`, Message Batches API, `output_config.effort =
+  "low"`, structured JSON output (`output_config.format` json_schema from the
+  stage's Pydantic model, unsupported keywords stripped), `max_tokens` 16000.
+  The prompt text is **byte-identical** to the stored Gemini run's prompt
+  (same prompt version and hash), and so is the paper text (same input source).
+  Requests whose input would exceed 90,000 tokens are split into chunks on
+  paragraph boundaries and merged deterministically
+  (`anthropic_client.merge_extractions`). One run; no prompt tuning.
+
+## Sets (fixed now)
+
+| set | what | n | Gemini reference |
+|:--|:--|--:|:--|
+| A | **Frozen LLM-calibration library**: every paper in `data/live_samples/expanded_corpus_manifest.json` with a stored Gemini extraction at prompt v1.1.0 under its manifest input source | ≤ 113 | `data/cache/extractions/<paper>/gemini_gemini-3.6-flash__<src>__<hash>.json` |
+| B | **Study design (population, outcome and 10 other fields)**: every ego-depletion paper with a stored Gemini study-design output | 57 | `data/studydesign/ego-depletion/W*.json` |
+| C | **Ego-depletion audited disagreements**: the 23 flagged pairs in `data/domains/ego-depletion/reasoning/contradiction_audit.json` (7 genuine / 11 artifact / 5 duplicate), each matched to its stored pair input in `reasoning/verdicts.jsonl` by both paper IDs and both claim texts | 23 (21 match uniquely today; unmatched pairs are excluded and listed) | the stored Gemini `relationship` |
+| D | **Follow-up precision benchmark** | — | see "Not measurable" |
+
+## Metrics (definitions fixed now)
+
+1. **Valid-output rate** (A, B, C): share of requests that return a result
+   which parses and passes the existing code validation unchanged
+   (`PaperExtraction` + paper_id match for A; `studydesign.extract.validate`
+   for B; `parse_verdict` for C). Chunked papers count as valid only if every
+   chunk is valid. Gemini reference: share of the set with a stored valid
+   output (survivor-biased toward Gemini; stated, not corrected).
+2. **Field agreement with stored Gemini outputs** (A, B).
+   - A: per paper and per list field (claims, limitations, future_work,
+     methodologies — `text`, or `name + description`), greedy one-to-one
+     matching by token-set Jaccard ≥ 0.5 (lower-cased alphanumeric tokens);
+     field F1 = 2·matched / (n_haiku + n_gemini), 1.0 when both are empty.
+     Field agreement = mean over papers and fields. Claim-type agreement on
+     matched claims is reported alongside.
+   - B: per paper and field, status agreement (reported / not reported); when
+     both report, value agreement (exact after lower-casing for design,
+     result_direction, sample_size; Jaccard ≥ 0.5 otherwise).
+3. **Source-sentence faithfulness** (B): of the fields a model reported a
+   value for, the share whose `source_sentence` is found verbatim in the
+   paper text by the existing check (`studydesign.extract._quoted`).
+   Gemini: stored fields with a value count as found; stored fields carrying
+   the note "the quoted sentence was not found in the paper text" count as
+   not found. Set A has no verbatim quote field, so faithfulness is B only.
+4. **"Not reported" accuracy** (B): of the fields a model marked "not
+   reported", the share for which the other arm has no verbatim-verified
+   value either (a "not reported" contradicted by a verified quote from the
+   other arm counts as wrong). Computed symmetrically for both arms.
+5. **Invented-value rate**
+   - B: share of attempted values the code rejects (quote not in text,
+     disallowed design/direction, non-integer sample size, bad datasets).
+   - A: share of claims containing a number (digit run, ignoring the paper's
+     own year) that does not appear anywhere in the paper's input text.
+6. **Reproduction of audited disagreement verdicts** (C): genuine pairs
+   should be classed `contradicts`; artifact pairs should not. Reported as
+   genuine recall (of 7), artifact rejection (of 11 matched), and balanced
+   accuracy over genuine + artifact. Duplicates are a counting property (the
+   same dispute counted twice), not a property of the pair, so they are
+   reported but not scored. Gemini reference: its stored verdicts. **Bias:
+   all 23 pairs were selected because Gemini flagged them**, so Gemini's
+   genuine recall is 7/7 and its artifact rejection is 0 by construction.
+7. **Follow-up precision**: not measurable (below).
+
+## Pass bar (fixed now)
+
+Haiku passes only if **all** hold:
+- valid-output rate, "not reported" accuracy and audited-verdict balanced
+  accuracy: each no more than **5 percentage points worse** than Gemini;
+- source-sentence faithfulness: **no worse at all** than Gemini;
+- invented-value rate (A and B): **no worse at all** (Haiku ≤ Gemini).
+
+**Field agreement (metric 2) is reported, not pass/fail.** It measures
+Haiku against Gemini; Gemini agrees with itself by construction, so "5
+points worse than Gemini" has no reference value. Scoring it needs either
+an owner-set floor or a paid Gemini re-run of the same sets to measure
+Gemini's own run-to-run agreement; neither is assumed here.
+
+## Not measurable: follow-up precision (set D)
+
+The follow-up check's benchmark is 40 items "labelled in-session" on
+2026-07-30 (`docs/relationship-layer.md:193-196`). **The 40 labels were never
+saved** — no file in the repo or its git history holds them — so Haiku's
+precision cannot be computed against them. Note also that **57% is not
+Gemini's follow-up precision**: 0.57 is the best precision of raw cosine
+similarity alone (`relationship-layer.md:141, 204`); the Gemini-confirmed
+check used on the site measured **0.64** precision / 0.90 recall on those 40
+items (`relationship-layer.md:156`, `frontend/public/data/accuracy.json`).
+`docs/design/survey-spec.md:11` says "about 57%"; that conflicts with the
+data file and is flagged, not changed. Set D therefore needs 40 items
+relabelled (by the owner) before it can be scored; it is excluded from the
+pass bar until then.
+
+## Limits
+
+- **Some audits were done by AI.** The ego-depletion audit (set C) is the
+  pipeline builder's own read (Claude, in a build session;
+  `not_expert_review: true`). The follow-up labels were made in a build
+  session with no labeller recorded. Gemini's stored outputs are a
+  reference, not ground truth.
+- Small sets (≤ 113, 57, 18 scored pairs); one Haiku run; no confidence
+  intervals are claimed. A 5-point margin on 18 pairs is under one pair.
+- Set C is selected on Gemini's own flags (see metric 6).
+- Haiku runs at effort `low`; a higher effort could change results and cost.
+- Set A covers one library (the frozen LLM-calibration corpus); set B one
+  library (ego depletion, abstracts).
+
+## Money
+
+One batch, capped at **₹150** (`config/money.json` → `anthropic.
+quality_test_cap_inr`), refused unless `--pay` is given and the padded
+projection fits both the cap and the Anthropic account's remaining money
+(account $5.00, buffer $0.50; separate from the Gemini rule). The free dry
+run (`docs/runs/haiku-ab-dryrun.md`) gives the projection first. Errored
+requests are reported, not silently retried.
