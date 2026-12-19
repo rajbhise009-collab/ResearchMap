@@ -143,3 +143,83 @@ requests are reported, not silently retried.
   `frontend/public/data/validation.json`, `data/validation/`, `data/review/`, `data/relationships/`,
   `tools/benchmark/`, `docs/findings/validation-v1.md`, `docs/benchmark-preregistration*.md`, and the full git
   history of file names. No saved follow-up labels and no ~0.57 follow-up measurement were found.
+
+## Amendment 1 — owner decisions, 2026-12-20 (before dispatch; no paid call made yet)
+
+These decisions are the owner's. Where they conflict with anything above, this amendment wins.
+The requests the paid run sends are unchanged except for item 3 (two pairs added).
+
+1. **Guard lines.** The two lines that name the generic Anthropic key variable to block or scrub it
+   (`.claude/hooks/guard.py`, `tools/grow/run_weekly.py` SECRET_ENV) stay allowlisted in
+   `backend/tests/test_no_anthropic_api_key.py`. Approved.
+
+2. **Field agreement with Gemini: minimum 80% per field.** Pass needs every field at ≥ 0.80:
+   set A, each list field's mean F1 (claims, limitations, future_work, methodologies, as defined in
+   metric 2); set B, each of the 12 fields' status agreement, and value agreement where both arms
+   report (a field where neither arm reports a value in any paper is n/a, not a fail). Also export
+   **20 Haiku-vs-Gemini disagreements** (seeded, set B first: status or value disagreements, each with
+   both values and both source sentences; topped up from set A unmatched items if B has fewer than 20)
+   to `docs/runs/haiku-ab-disagreements.md` for the owner to judge.
+
+3. **Audited pairs: all 23** (7 genuine / 11 artifact / 5 duplicate). The two pairs that matched two
+   stored rows (audit items 12 and 13) are matched to the row Gemini flagged `contradicts` — the audit
+   covers flagged pairs only, and exactly one candidate row of each is flagged. Correct verdict:
+   genuine → `contradicts`; artifact → not `contradicts`; duplicate → `contradicts` (a duplicate is a
+   real dispute counted twice, which no pair-level classifier can see). Gemini's stored verdicts give
+   12 / 23 correct (7 genuine, 0 artifact, 5 duplicate). **Pass: Haiku correct ≥ Gemini correct AND
+   Haiku misses no more of the 7 genuine than Gemini (0).**
+
+4. **Follow-up precision: dropped from this test.** Recorded for a later test: Gemini's measured
+   precision is **0.64** (recall 0.90) on the 40-item band (`docs/relationship-layer.md:156`).
+   Correction to "Not measurable" above: the 40 labels **were** saved, but only in the git-ignored
+   `scratch/` folder (`scratch/fw_labelled.json`, 40 items with a `gold` field; `scratch/fw_band.json`),
+   so the later test may not need relabelling.
+
+5. **New libraries:** deferred until after the result.
+
+6. **Absolute quality** (only outputs this run produces; no extra paid calls).
+   a. **Deterministic checks on every Haiku and Gemini output**, error rate per field per model:
+      - quote verbatim: the source sentence is found in the paper text (`studydesign.extract._quoted`) — set B;
+      - numbers: every number in a set-B value appears in its own source sentence; every number in a set-A
+        claim appears in the paper's input text (the paper's year excluded);
+      - value checks: design and result_direction in the allowed lists; sample_size a whole number > 0;
+        datasets a list of names (`studydesign.extract.validate`);
+      - effect-size consistency (CI contains the estimate, n > 0, units and direction consistent):
+        **not applicable** — this run has no effect-size outputs; sample_size > 0 is checked above;
+      - "not reported" only where absent: a "not reported" is flagged when the paper text matches that
+        field's cue pattern (fixed now, case-insensitive): population `participants|subjects|sample of|adults|children|students|patients`;
+        sample_size `\bn\s*=\s*\d|\d+\s+(participants|subjects|students|adults|children|patients)`;
+        design `random|experiment|cohort|cross-sectional|meta-analy|longitudinal|survey|trial`;
+        follow_up `follow-up|followed up|weeks later|months later|years later`;
+        exposure_or_intervention `condition|manipulat|intervention|exposed|treatment|task`;
+        outcome_definition `outcome|dependent variable|measured|performance on`;
+        measurement `scale|questionnaire|measured (with|using|by)|inventory|task`;
+        datasets `dataset|data set|database|panel|registry`;
+        result_direction `significant|no effect|did not|increase|decrease|reduc|improv`;
+        data_availability `data (are|is) available|osf\.io|open data|available (on|upon) request|repository`;
+        code_availability `code (is|are) available|github|software is available|scripts`;
+        preregistration `pre-?regist|registered report|clinicaltrials\.gov|aspredicted`.
+      **Pass: on every field, Haiku's error rate ≤ Gemini's.** (Gemini's stored set-B outputs were
+      saved after code validation, so its quote and value failures are read from the stored notes.)
+   b. **Hand labels.** Score both arms against `scratch/corpus_review.csv` (60 papers; git-ignored; labelled
+      in a build session) on the **33 of its papers that are in set A**: `limitation_scope` (prior / own /
+      both / none; "unknown" excluded; an arm's label is derived from its limitations' `source_scope`:
+      only prior_work → prior, only this_work → own, both → both, no limitations → none),
+      `has_limitation` and `has_future_work`. Reported next to Gemini's earlier **73% (22/30)**
+      (`PROGRESS.md:2861`; a different 30-paper subset). The 60-paper `on_domain` label is **not
+      scorable**: extraction outputs no domain judgement. Reported only; no pass bar.
+   c. **Blind rating sheet**: 40 extractions (20 Haiku, 20 Gemini), drawn seeded from set-B reported
+      fields, stratified round-robin across the 12 fields, model hidden, shuffled, each next to its
+      source sentence and paper title, in `docs/runs/haiku-ab-blind-rating.md` with columns correct /
+      partly / wrong. The answer key is written to `data/qa/haiku/blind_key.json`; Claude does not open
+      or summarise it until the owner says rating is finished.
+   **Pass bars:** Haiku ≥ 80% fully correct on its 20 blind items (≥ 16), Haiku "wrong" ≤ Gemini
+   "wrong", and every deterministic error rate (6a) no worse than Gemini's on any field.
+
+7. **Final verdict rule.** Haiku passes only if it meets **every** pass bar in items 2, 3 and 6. Each bar
+   is reported as met / not met with its numbers. The metrics and bars in the original sections above are
+   still computed and reported, but they do not decide the verdict. **No verdict is given until the
+   owner's blind ratings are in.**
+
+Limits added: the 60-paper labels and the ego-depletion audit were made in build sessions (by AI), not by
+experts; 6a's "not reported" cues are keyword heuristics, so a flag means "check", not "wrong".

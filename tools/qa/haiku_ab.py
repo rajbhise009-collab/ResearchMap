@@ -113,6 +113,9 @@ def set_c() -> tuple[list[dict], list[dict]]:
             return r["a_text"].startswith(start) or r["b_text"].startswith(start)
         m = [r for r in rows if {r["a_paper_id"], r["b_paper_id"]} == {v["a_paper_id"], v["b_paper_id"]}
              and has(r, v["a_text_starts"]) and has(r, v["b_text_starts"])]
+        if len(m) > 1:   # amendment 1, item 3: the audit covers flagged pairs; take the flagged row
+            flagged = [r for r in m if r["relationship"] == "contradicts"]
+            m = flagged if len(flagged) == 1 else m
         if len(m) != 1:
             unmatched.append({"i": i, "verdict": v["verdict"], "a": v["a_paper_id"], "b": v["b_paper_id"], "matches": len(m)})
             continue
@@ -446,7 +449,7 @@ def score(plan: dict) -> dict:
         "B valid-output (≤5 pts worse)": worse_by(out["B"]["valid_rate_haiku"], 1.0),
         "C valid-output (≤5 pts worse)": worse_by(out["C"]["valid_rate_haiku"], 1.0),
         "B not-reported accuracy (≤5 pts worse)": worse_by(out["B"]["not_reported_accuracy_haiku"], out["B"]["not_reported_accuracy_gemini"]),
-        "C audited balanced accuracy (≤5 pts worse)": worse_by(out["C"]["balanced_accuracy_haiku"], out["C"]["balanced_accuracy_gemini"]),
+        "C audited balanced accuracy (≤5 pts worse; original rule)": worse_by(out["C"]["balanced_accuracy_haiku"], out["C"]["balanced_accuracy_gemini"]),
         "B faithfulness (no worse)": worse_by(out["B"]["faithfulness_haiku"], out["B"]["faithfulness_gemini"]),
         "A invented numbers (no worse)": worse_by(out["A"]["invented_number_rate_gemini"], out["A"]["invented_number_rate_haiku"]),
         "B invented values (no worse)": worse_by(out["B"]["invented_value_rate_gemini"], out["B"]["invented_value_rate_haiku"]),
@@ -465,8 +468,8 @@ def write_results(res: dict) -> None:
          "| check | points worse than Gemini | pass |", "|:--|--:|:--|"]
     for k, v in res["pass_bar"].items():
         L.append(f"| {k} | {v['points_worse']} | {'yes' if v['pass'] else 'NO'} |")
-    L += ["", f"**Overall: {'PASS' if res['passed'] else 'FAIL'}** (field agreement is reported, not pass/fail; "
-          "follow-up precision not measurable).", "", "```json", json.dumps({k: res[k] for k in ('A', 'B', 'C')}, indent=1), "```",
+    L += ["", "**No verdict.** These are the original pre-registered metrics, reported only; amendment 1 "
+          "(2026-12-20) sets the verdict rule (items 2, 3, 6) and no verdict is given before the owner's blind ratings.", "", "```json", json.dumps({k: res[k] for k in ('A', 'B', 'C')}, indent=1), "```",
           "", "Limits: some audits were done by AI (set C; follow-up labels); Gemini outputs are a reference, not truth; small n."]
     RESULTS_MD.write_text("\n".join(L) + "\n")
     (OUT / "ab_scores.json").write_text(json.dumps(res, indent=1) + "\n")
@@ -499,9 +502,13 @@ def main() -> int:
         print(f"dry run only (free). Wrote {DRYRUN_MD.relative_to(REPO)}", flush=True)
         return 0
     pay(plan, proj)
-    res = score(plan)
-    write_results(res)
-    print(f"{'PASS' if res['passed'] else 'FAIL'} — see {RESULTS_MD.relative_to(REPO)}", flush=True)
+    try:
+        res = score(plan)
+        write_results(res)
+    except Exception as e:  # raw answers are saved; scoring re-runs free with --score
+        print(f"scoring failed ({type(e).__name__}); raw results are saved in {RESULTS.relative_to(REPO)}", flush=True)
+    print("Results collected. NO VERDICT: amendment 1 (2026-12-20) decides the verdict only after the "
+          "owner's blind ratings; the amended checks are scored next, free.", flush=True)
     return 0
 
 
