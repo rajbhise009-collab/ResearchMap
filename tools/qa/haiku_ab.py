@@ -192,8 +192,10 @@ def project(plan: dict) -> dict:
         s["input_tokens"] += r["tokens"]
         s["output_tokens_est"] += int(out_t)
         s["usd"] += c
+    worst = sum(M.request_cost_usd(r["tokens"], A.MAX_TOKENS, cfg) for r in plan["reqs"])
     return {"requests": len(plan["reqs"]), "input_tokens": int(tot_in), "output_tokens_est": int(tot_out),
-            "usd": usd, "usd_padded": usd * PAD, "inr_padded": usd * PAD * FX_USD_TO_INR,
+            "usd": usd, "usd_padded": usd * PAD, "usd_worst_case": worst,
+            "inr_worst_case": worst * FX_USD_TO_INR, "inr_padded": usd * PAD * FX_USD_TO_INR,
             "cap_inr": cfg["quality_test_cap_inr"], "max_request_tokens": max(r["tokens"] for r in plan["reqs"]),
             "over_100k": sum(r["tokens"] > A.PRICE_TIER_BOUNDARY for r in plan["reqs"]),
             "answer_tokens_assumed": ans, "by_set": by_set, "remaining_usd": M.remaining_usd(cfg)}
@@ -221,6 +223,9 @@ def write_dryrun(plan: dict, proj: dict) -> None:
               f"- **Projected: ${proj['usd']:.4f} → padded x{PAD:g} ${proj['usd_padded']:.4f} = ₹{proj['inr_padded']:.2f}** "
               f"against the ₹{proj['cap_inr']} cap: **{'fits' if fits else 'DOES NOT FIT'}**. "
               f"Anthropic account remaining (ledger): ${proj['remaining_usd']:.2f}.",
+              f"- **Hard ceiling** (every request uses all {A.MAX_TOKENS:,} max_tokens, thinking included; none over 100K): "
+              f"${proj['usd_worst_case']:.4f} = ₹{proj['inr_worst_case']:.2f}. The guard checks the larger of this and the "
+              "padded projection against the cap, so the cap holds however much Haiku thinks.",
               f"- Set C: {plan['n']['C']} of 23 audited pairs matched uniquely; unmatched (excluded): "
               f"{json.dumps(plan['unmatched_c'])}.",
               "- Set D (follow-up precision): not measurable — the 40 gold labels were never saved (see pre-registration).",
@@ -233,7 +238,7 @@ def write_dryrun(plan: dict, proj: dict) -> None:
 # ---------------------------------------------------------------- paid run
 
 def pay(plan: dict, proj: dict) -> None:
-    facts = M.guard(proj["usd_padded"], pay=True, cap_inr=float(M.config()["quality_test_cap_inr"]))
+    facts = M.guard(max(proj["usd_padded"], proj["usd_worst_case"]), pay=True, cap_inr=float(M.config()["quality_test_cap_inr"]))
     print(f"money rule passed: {facts}", flush=True)
     schemas = _schemas()
     st = json.loads(STATE.read_text()) if STATE.exists() else {}
@@ -307,6 +312,7 @@ def _invented_numbers(ext: dict, source: str, year) -> tuple[int, int]:
 
 
 def score(plan: dict) -> dict:
+    from backend.app.extraction.parse import enforce_compound_splitting
     from backend.app.models import PaperExtraction
     from backend.app.relationships.contradiction import parse_verdict
     from backend.app.studydesign import extract as SD
@@ -338,7 +344,7 @@ def score(plan: dict) -> dict:
         merged = A.merge_extractions(parts) if len(parts) > 1 else parts[0]
         merged["extractor"], merged["extracted_at"] = A.cache_model_id(), "2026-12-19T00:00:00+00:00"
         try:
-            h = PaperExtraction.model_validate(merged).model_dump(mode="json")
+            h = enforce_compound_splitting(PaperExtraction.model_validate(merged)).model_dump(mode="json")
         except Exception:
             continue
         valid += 1
@@ -351,7 +357,7 @@ def score(plan: dict) -> dict:
             agree.append(1.0 if not xs and not ys else 2 * len(m) / (len(xs) + len(ys)))
             if f == "claims":
                 type_agree += [h["claims"][i]["type"] == g["claims"][j]["type"] for i, j in m]
-        prompt = rs[0]["prompt"]
+        prompt = "\n".join(r["prompt"] for r in rs)       # all chunks' text
         year = re.search(r"\b(19|20)\d\d\b", prompt)
         b1, n1 = _invented_numbers(h, prompt, year.group(0) if year else "")
         b2, n2 = _invented_numbers(g, prompt, year.group(0) if year else "")

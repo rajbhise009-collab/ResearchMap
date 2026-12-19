@@ -33,7 +33,9 @@ class AnthropicSpendRefused(RuntimeError):
 
 
 def ledger_path() -> Path:
-    env = os.environ.get("RM_ANTHROPIC_LEDGER_PATH")
+    # The override exists for tests only: outside pytest it is ignored, so
+    # the real ledger cannot be pointed elsewhere to dodge the money rule.
+    env = os.environ.get("RM_ANTHROPIC_LEDGER_PATH") if os.environ.get("PYTEST_CURRENT_TEST") else None
     return Path(env) if env else _REPO_ROOT / "data" / "spend_ledger_anthropic.json"
 
 

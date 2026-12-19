@@ -127,3 +127,19 @@ projection fits both the cap and the Anthropic account's remaining money
 (account $5.00, buffer $0.50; separate from the Gemini rule). The free dry
 run (`docs/runs/haiku-ab-dryrun.md`) gives the projection first. Errored
 requests are reported, not silently retried.
+
+## Addendum — 2026-12-19, still before any paid call
+
+- **Same augment step for both arms (set A).** Stored Gemini extractions went through the extractor's
+  compound-claim splitting (`parse.enforce_compound_splitting`); Haiku's output now goes through the same
+  step before scoring, so claim counts and the invented-number denominator are comparable.
+- **Chunked papers (3 in set A):** the invented-number check compares against the text of all chunks.
+- **Hard spend ceiling:** the guard checks the larger of the padded projection and the worst case (every
+  request uses all 16,000 `max_tokens`, thinking included): ₹77.22, under the ₹150 cap.
+- **Metric 6 note:** Gemini's balanced accuracy on set C is 0.5 by construction (it flagged all pairs), so a
+  constant answer would also pass the "≤ 5 points worse" bar; read set C's genuine recall and artifact
+  rejection separately, not only the bar.
+- **Set D, where we looked:** `docs/relationship-layer.md`, every entry of `frontend/public/data/accuracy.json`,
+  `frontend/public/data/validation.json`, `data/validation/`, `data/review/`, `data/relationships/`,
+  `tools/benchmark/`, `docs/findings/validation-v1.md`, `docs/benchmark-preregistration*.md`, and the full git
+  history of file names. No saved follow-up labels and no ~0.57 follow-up measurement were found.
