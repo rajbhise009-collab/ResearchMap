@@ -186,3 +186,16 @@ def test_batch_client_round_trip_with_fake_sdk():
 def test_usage_to_ledger_bills_all_input_and_output():
     u = A.usage_to_ledger({"input_tokens": 10, "cache_read_input_tokens": 5, "output_tokens": 9})
     assert u == {"prompt_tokens": 15, "candidates_tokens": 9, "thoughts_tokens": 0}
+
+
+def test_strict_schema_keeps_every_model_field_including_description():
+    """Regression (2026-12-20): stripping the 'description' annotation also
+    dropped data fields named 'description' (Evidence, Methodology)."""
+    from backend.app.extraction.anthropic_client import strict_schema
+    from backend.app.models import PaperExtraction
+    sch = strict_schema(PaperExtraction)
+    defs = PaperExtraction.model_json_schema()["$defs"]
+    for top, model in (("evidence", "Evidence"), ("methodologies", "Methodology"), ("claims", "Claim"),
+                       ("limitations", "Limitation"), ("future_work", "FutureWork")):
+        got = set(sch["properties"][top]["items"]["properties"])
+        assert got == set(defs[model]["properties"]), (top, set(defs[model]["properties"]) - got)

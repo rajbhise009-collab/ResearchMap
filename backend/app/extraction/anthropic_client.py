@@ -94,7 +94,10 @@ def strict_schema(model_cls) -> dict:
             return node
         if "$ref" in node:
             return walk(copy.deepcopy(defs[node["$ref"].rsplit("/", 1)[-1]]))
-        out = {k: walk(v) for k, v in node.items() if k not in _STRIP_KEYS}
+        # keywords are stripped; property NAMES are never stripped (a field
+        # called "description" is data, not an annotation: fixed 2026-12-20)
+        out = {k: ({pk: walk(pv) for pk, pv in v.items()} if k == "properties" and isinstance(v, dict) else walk(v))
+               for k, v in node.items() if k not in _STRIP_KEYS}
         if out.get("type") == "object" and "properties" in out:
             out["additionalProperties"] = False
             out["required"] = sorted(out["properties"])

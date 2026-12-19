@@ -495,8 +495,72 @@
   "bar": "reported only"
  },
  "item6c": {
-  "status": "pending owner ratings",
-  "bar": "haiku >= 80% fully correct (>=16/20) AND haiku wrong <= gemini wrong"
+  "per_model": {
+   "haiku": {
+    "C": 14,
+    "P": 6,
+    "W": 0,
+    "n": 20,
+    "not_correct_schema": 3,
+    "not_correct_model": 3,
+    "items": {
+     "1": "sample_size:C",
+     "2": "population:P",
+     "4": "population:P",
+     "9": "outcome_definition:C",
+     "11": "population:C",
+     "12": "follow_up:C",
+     "13": "design:P",
+     "17": "measurement:C",
+     "19": "sample_size:C",
+     "20": "design:C",
+     "25": "result_direction:C",
+     "26": "data_availability:P",
+     "29": "measurement:C",
+     "30": "data_availability:C",
+     "32": "outcome_definition:C",
+     "33": "result_direction:P",
+     "36": "exposure_or_intervention:C",
+     "38": "exposure_or_intervention:C",
+     "39": "preregistration:C",
+     "40": "design:P"
+    }
+   },
+   "gemini": {
+    "C": 14,
+    "P": 4,
+    "W": 2,
+    "n": 20,
+    "not_correct_schema": 3,
+    "not_correct_model": 3,
+    "items": {
+     "3": "sample_size:C",
+     "5": "population:C",
+     "6": "exposure_or_intervention:C",
+     "7": "population:C",
+     "8": "design:W",
+     "10": "result_direction:C",
+     "14": "result_direction:P",
+     "15": "measurement:P",
+     "16": "design:C",
+     "18": "code_availability:C",
+     "21": "measurement:C",
+     "22": "outcome_definition:P",
+     "23": "data_availability:C",
+     "24": "sample_size:P",
+     "27": "data_availability:C",
+     "28": "design:W",
+     "31": "preregistration:C",
+     "34": "outcome_definition:C",
+     "35": "exposure_or_intervention:C",
+     "37": "population:C"
+    }
+   }
+  },
+  "bar_correct": false,
+  "bar_wrong": true,
+  "met": false,
+  "label": "single AI rater, not human-validated"
  },
  "verdict": "withheld until the owner's blind ratings are in (amendment 1, item 7)",
  "bars_known_so_far": {
