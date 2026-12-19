@@ -12,8 +12,9 @@ for free the next day):
   -> token count -> chunk under 90K -> money rule (run cap + provider ledger rule)
   -> Batch API in batches within limits -> poll -> collect (ledger once per batch) -> validate
   -> add to library (Machine-generated; the weekly add rules) -> incremental pairing (new vs existing
-  claims only, blocked by shared outcome/topic terms; pairs wait for the paid check and are not featured)
-  -> regenerate -> gates -> one publish PR per library (new disagreements queued as Pending review).
+  claims only, blocked by shared outcome/topic terms). Free and deterministic; it stops there.
+The paid disagreement check is its own stage with its own dry run and cap (tools/grow/bulk_pairs.py);
+extraction never triggers it. Publishing is one combined, gated PR (tools/grow/bulk_publish.py).
 
 Both providers use the test-2 fixes (fixed extraction schema; study-design schema v2 for later stages).
 --dry-run is free: no OpenAlex retrieval, no LLM call; it plans, projects and writes the dry-run report.
@@ -151,7 +152,10 @@ def pair_candidates(new: list[dict], existing: list[dict], *, min_shared: int = 
             a, b = sorted((pool[i]["id"], pool[j]["id"]))
             if (a, b) not in seen:
                 seen.add((a, b))
-                out.append({"from": a, "to": b, "shared_terms": shared[j], "status": "awaiting paid check"})
+                by = {pool[i]["id"]: pool[i], pool[j]["id"]: pool[j]}
+                out.append({"from": a, "to": b, "a_paper_id": by[a]["paper_id"], "a_text": by[a]["text"],
+                            "b_paper_id": by[b]["paper_id"], "b_text": by[b]["text"],
+                            "shared_terms": shared[j], "status": "awaiting paid check"})
     return out
 
 
@@ -400,16 +404,6 @@ def incremental_pairs(slug: str, added: list[str]) -> list[dict]:
     return pair_candidates(new, old)
 
 
-# ------------------------------------------------------------------ publish (one PR per library)
-
-def publish(slug: str, run: str, report: dict) -> None:
-    """Not built safely yet. One PR per library conflicts: every library's papers land in the same
-    working tree, and regenerate rewrites shared files (site facts, search index, sitemap) that every
-    per-library PR would then touch. Until it is designed and tested, publish with the weekly run's gate."""
-    raise NotImplementedError(
-        "bulk publish (one PR per library) is not built safely yet: per-library PRs conflict on shared "
-        "regenerated files. Run with --no-publish; the data stays in the working tree for a reviewed publish.")
-
 
 # ------------------------------------------------------------------ dry run (free)
 
@@ -573,7 +567,7 @@ def main(argv: list[str] | None = None) -> int:
     mode.add_argument("--dry-run", action="store_true")
     mode.add_argument("--pay", action="store_true")
     ap.add_argument("--run", default=dt.date.today().isoformat())
-    ap.add_argument("--no-publish", action="store_true", help="required for now: the publish step is not built safely")
+    ap.add_argument("--no-publish", action="store_true", help="required: publishing is the separate tools/grow/bulk_publish.py")
     ap.add_argument("--build-seconds", type=float, default=None, help="measured local build time (dry run)")
     a = ap.parse_args(argv)
     growable = list(grow_slugs())
@@ -588,7 +582,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"dry run written: {out.relative_to(REPO)}")
         return 0
     if not a.no_publish:                                           # refuse before anything is spent
-        raise SystemExit("the publish step is not built safely yet: add --no-publish")
+        raise SystemExit("add --no-publish: publishing is one combined, gated PR via tools/grow/bulk_publish.py")
     cl = make_clients(a.provider)
     rp = run_dir(a.run) / "report.json"
     report = _read(rp, {"run": a.run, "provider": a.provider, "libraries": {}, "spent_usd": 0.0})
