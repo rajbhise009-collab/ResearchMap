@@ -167,3 +167,60 @@ def test_report_lists_failures_by_reason(tmp_path, monkeypatch):
                                                   "billed_usd": 0.5, "status": "scored"}}}, "haiku")
     t = p.read_text()
     assert "parse-fail 1" in t and "₹42.00" in t
+
+
+def test_committed_spend_counts_before_billing(monkeypatch, tmp_path):
+    """Cap fits one library's batch but not two: the second is refused while the first is unbilled."""
+    _setup(monkeypatch, tmp_path)
+    monkeypatch.setattr(B, "cost_usd", lambda r, provider: 1.0)          # 3 requests -> $3, padded $4.5
+    cl = type("C", (), {"openalex": object(), "batch": FakeBatch()})()
+    report = {"libraries": {}, "spent_usd": 0.0}
+    kw = dict(provider="gemini", cap_inr=4.5 * 84 * 1.5, run="r5", cl=cl, ref=dt.date(2026, 12, 21), report=report)
+    B.run_library("ego-depletion", 3, **kw)
+    B.run_library("diet-and-mortality", 3, **kw)
+    assert len(cl.batch.submitted) == 1 and "money rule" in report["libraries"]["diet-and-mortality"]["status"]
+
+
+def test_credit_limit_keeps_retrieval_resumable(monkeypatch, tmp_path):
+    _setup(monkeypatch, tmp_path)
+    from backend.app.grow import core
+
+    class OA:
+        def get(self, path, params):
+            raise RuntimeError("HTTP 429 daily credit limit")
+
+    def prepare(slug, cl, oa, **k):
+        try:
+            oa.get("works", {"filter": "x"})
+        except core.CallBudget.Spent:
+            pass                                                         # core swallows it and returns what it has
+        return {"items": [], "funnel": {}}
+    monkeypatch.setattr(core, "prepare", prepare)
+    report = {"libraries": {}, "spent_usd": 0.0}
+    cl = type("C", (), {"openalex": OA(), "batch": FakeBatch()})()
+    B.run_library("ego-depletion", 3, provider="gemini", cap_inr=100, run="r6", cl=cl, ref=dt.date(2026, 12, 21), report=report)
+    assert "credit limit" in report["libraries"]["ego-depletion"]["status"]
+    assert json.loads((tmp_path / "data" / "bulk" / "r6" / "ego-depletion.json").read_text())["stage"] == "planned"
+
+
+def test_haiku_preflight_runs_once_and_refusal_stops_submit(monkeypatch, tmp_path):
+    _setup(monkeypatch, tmp_path)
+    from backend.app.extraction import anthropic_client as A
+    from backend.app.extraction import anthropic_money as M
+    monkeypatch.setattr(M, "guard", lambda *a, **k: {})
+    monkeypatch.setattr(M, "record_batch", lambda *a, **k: 0.0)
+    seen = []
+    monkeypatch.setattr(A, "preflight_formats", lambda sdk, sch: seen.append(1) or {"extraction": ("grammar too large", None)})
+    fb = FakeBatch()
+    fb._schema, fb._client = {"type": "object"}, (lambda: None)
+    cl = type("C", (), {"openalex": object(), "batch": fb})()
+    report = {"libraries": {}, "spent_usd": 0.0}
+    with pytest.raises(SystemExit, match="REFUSED"):
+        B.run_library("ego-depletion", 3, provider="haiku", cap_inr=100, run="r7", cl=cl, ref=dt.date(2026, 12, 21), report=report)
+    assert fb.submitted == [] and seen == [1]
+
+
+def test_pay_refuses_without_no_publish_before_spending(monkeypatch):
+    monkeypatch.setattr(B, "make_clients", lambda p: (_ for _ in ()).throw(AssertionError("clients built")))
+    with pytest.raises(SystemExit, match="no-publish"):
+        B.main(["--target", "5000", "--provider", "gemini", "--cap", "1", "--pay"])

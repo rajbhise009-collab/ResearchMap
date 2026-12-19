@@ -11,7 +11,9 @@ No API call, no OpenAlex retrieval. Per-paper cost and tokens are measured value
 | ego-depletion | 68 | 945 | 1013 | 975 | 2.30 | 29.67 | 125 |
 | **total** | 589 | 4411 | 5000 | 4551 | **10.72 (₹900)** | **138.48 (₹11,633)** | 1084 |
 
-Tokens per new paper (extraction, measured): 14,798 in / 3,509 out; full-text share 31%. Extraction only; study design and effect sizes are later stages.
+Tokens per new paper (extraction, measured): 14,798 in / 3,509 out; full-text share 31%.
+
+**What this leaves out.** Extraction only. With study design and effect sizes added, the earlier full-pipeline projection to 5,000 was Haiku $26.92 and Gemini $429.92 padded (`docs/runs/haiku-cost-5000.md`). New claim pairs for the paid disagreement check are not costed: at about 1 claims per paper and up to 25 topic-blocked pairs per new claim, that is up to ~110,088 pairs (an upper bound; they wait as 'awaiting paid check' and are not featured). Availability per library is unknown until retrieval: the weekly rubric and core scope may not find this many on-scope papers in every library (smaller fields such as ego depletion are the most doubtful); such a library ends `exhausted`.
 
 ## Money rules today
 

@@ -165,6 +165,7 @@ class CachingOA:
         self.oa, self.dir = oa, cache_dir
         self.dir.mkdir(parents=True, exist_ok=True)
         self.hits = self.calls = 0
+        self.credit_stopped = False
 
     def get(self, path: str, params: dict) -> dict:
         safe = {k: v for k, v in params.items() if k not in ("api_key", "mailto")}
@@ -174,7 +175,15 @@ class CachingOA:
             self.hits += 1
             return json.loads(p.read_text())
         self.calls += 1
-        out = self.oa.get(path, params)
+        try:
+            out = self.oa.get(path, params)
+        except Exception as e:  # noqa: BLE001
+            code = getattr(getattr(e, "response", None), "status_code", None)
+            if code in (402, 429) or "429" in str(e) or "credit" in str(e).lower():
+                from backend.app.grow.core import CallBudget
+                self.credit_stopped = True               # core stops the search on Spent; we keep the stage
+                raise CallBudget.Spent(f"OpenAlex credit limit: {type(e).__name__}") from None
+            raise
         p.write_text(json.dumps(out))
         return out
 
@@ -234,6 +243,11 @@ def run_library(slug: str, need: int, *, provider: str, cap_inr: float, run: str
             _write(sp, st)
             lib["status"] = "retrieval paused (re-run to resume from the cache)"
             return
+        if oa.credit_stopped:                                      # under-filled: resume tomorrow from the cache
+            st["errors"].append("retrieve paused: OpenAlex credit limit")
+            _write(sp, st)
+            lib["status"] = "retrieval paused: OpenAlex credit limit (re-run tomorrow; cached calls are free)"
+            return
         reqs = [r for it in prep["items"] for r in requests_for(it, provider)]
         _write(rd / f"{slug}.items.json", {"items": prep["items"], "requests": reqs})
         st.update(stage="retrieved", found=len(prep["items"]), funnel=prep.get("funnel"),
@@ -245,13 +259,24 @@ def run_library(slug: str, need: int, *, provider: str, cap_inr: float, run: str
 
     if st["stage"] == "retrieved":                                 # money rule, then submit in batches
         proj_usd = sum(cost_usd(r, provider) for r in reqs)
-        spent = report["spent_usd"]
+        committed = sum(report.setdefault("committed_usd", {}).values())    # submitted, not yet billed
+        spent = report["spent_usd"] + committed
         if (spent + proj_usd * PAD) * FX > cap_inr:
             lib["status"] = f"money rule: projection ₹{proj_usd * PAD * FX:.2f} over the run cap (₹{cap_inr - spent * FX:.2f} left)"
             return
         if provider == "haiku":
             from backend.app.extraction import anthropic_money as M
             M.guard(proj_usd * PAD, pay=True, cap_inr=cap_inr - spent * FX)
+            if not report.get("preflight_ok"):                     # amendment 3: compile the format first
+                from backend.app.extraction import anthropic_client as A
+                pf = A.preflight_formats(cl.batch._client(), {"extraction": cl.batch._schema})
+                billed = {f"bulk_preflight|{k}": ("", u) for k, (_e, u) in pf.items() if u}
+                if billed:
+                    M.record_batch(billed, stage="bulk_preflight", model=A.cache_model_id(), price_mult=2.0)
+                bad = {k: e for k, (e, _u) in pf.items() if e}
+                if bad:
+                    raise SystemExit(f"format pre-flight REFUSED, nothing submitted: {bad}")
+                report["preflight_ok"] = True
         else:
             from backend.app.extraction.spend_gate import preflight
             preflight(stage=f"bulk_extract_{slug}", projected_inr=proj_usd * FX, n_calls=len(reqs), multiplier=PAD)
@@ -262,6 +287,7 @@ def run_library(slug: str, need: int, *, provider: str, cap_inr: float, run: str
             _write(sp, st)                                         # checkpoint after every submit
         st["stage"] = "submitted"
         st["projected_usd"] = proj_usd
+        report["committed_usd"][slug] = proj_usd * PAD
         _write(sp, st)
 
     if st["stage"] == "submitted":                                 # poll -> collect -> ledger once per batch
@@ -282,6 +308,7 @@ def run_library(slug: str, need: int, *, provider: str, cap_inr: float, run: str
             b["returned"] = len(res)
             _write(sp, st)
         st["stage"] = "collected"
+        report.setdefault("committed_usd", {}).pop(slug, None)     # now billed: counted in spent
         _write(sp, st)
     lib["billed_usd"] = sum(b.get("billed_usd", 0.0) for b in st["batches"])
 
@@ -376,29 +403,12 @@ def incremental_pairs(slug: str, added: list[str]) -> list[dict]:
 # ------------------------------------------------------------------ publish (one PR per library)
 
 def publish(slug: str, run: str, report: dict) -> None:
-    """Regenerate, gates, queue new disagreements as Pending review, one PR. Uses the weekly helpers."""
-    import importlib.util
-    spec = importlib.util.spec_from_file_location("run_weekly", REPO / "tools" / "grow" / "run_weekly.py")
-    W = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(W)
-    branch = f"bulk-grow/{slug}-{run}"
-    W.git("checkout", "-b", branch)
-    W.regenerate()
-    W.sh([W.PY, "-m", "backend.app.provenance.labels", "queue", "--kind", "disagreement"])
-    res = W.gates()
-    failed = [g for g in res if not g.get("ok")]
-    if failed:
-        report["libraries"][slug]["publish"] = f"gates failed: {[g.get('gate') for g in failed]}; no PR"
-        W.git("checkout", "-")
-        return
-    W.git("add", "-A")
-    W.git("commit", "-m", f"Bulk grow {run}: {slug} (+{report['libraries'][slug].get('added', 0)} papers, Machine-generated)")
-    W.git("push", "-u", "origin", branch)
-    W.sh(["gh", "pr", "create", "--base", "main", "--head", branch, "--title", f"Bulk grow {run}: {slug}",
-          "--body", f"Bulk grow run {run}. New items are Machine-generated; new disagreements are Pending review and "
-                    f"not featured until audited. Run report: docs/runs/bulk-grow-{run}.md"])
-    report["libraries"][slug]["publish"] = "PR opened"
-    W.git("checkout", "-")
+    """Not built safely yet. One PR per library conflicts: every library's papers land in the same
+    working tree, and regenerate rewrites shared files (site facts, search index, sitemap) that every
+    per-library PR would then touch. Until it is designed and tested, publish with the weekly run's gate."""
+    raise NotImplementedError(
+        "bulk publish (one PR per library) is not built safely yet: per-library PRs conflict on shared "
+        "regenerated files. Run with --no-publish; the data stays in the working tree for a reviewed publish.")
 
 
 # ------------------------------------------------------------------ dry run (free)
@@ -422,7 +432,8 @@ def dry_run(libs: list[str], alloc: dict[str, int], sizes: dict[str, int]) -> di
                      "requests": round(n * (1 + ft * (c5["fulltext_requests_per_paper_after_chunking"] - 1))),
                      "haiku_usd": n * per["haiku"] * PAD, "gemini_usd": n * per["gemini"] * PAD,
                      "audit_items": round(n * res_per_paper)})
-    return {"rows": rows, "tokens_per_paper": tok, "fulltext_share": ft}
+    cpp = sum(l.get("claims_read", 0) for l in facts["libraries"]) / max(sum(l["papers"] for l in facts["libraries"]), 1)
+    return {"rows": rows, "tokens_per_paper": tok, "fulltext_share": ft, "claims_per_paper": cpp}
 
 
 def scale_check(total_after: int, sizes: dict[str, int]) -> dict:
@@ -455,7 +466,14 @@ def write_dryrun(path: Path, target: int, libs, alloc, sizes, dr, sc, build_s: f
           f"{sum(r['requests'] for r in dr['rows'])} | **{h:.2f} (₹{h * FX:,.0f})** | **{g:.2f} (₹{g * FX:,.0f})** | "
           f"{sum(r['audit_items'] for r in dr['rows'])} |", "",
           f"Tokens per new paper (extraction, measured): {dr['tokens_per_paper'][0]:,} in / {dr['tokens_per_paper'][1]:,} "
-          f"out; full-text share {dr['fulltext_share']:.0%}. Extraction only; study design and effect sizes are later stages.",
+          f"out; full-text share {dr['fulltext_share']:.0%}.", "",
+          "**What this leaves out.** Extraction only. With study design and effect sizes added, the earlier "
+          "full-pipeline projection to 5,000 was Haiku $26.92 and Gemini $429.92 padded (`docs/runs/haiku-cost-5000.md`). "
+          f"New claim pairs for the paid disagreement check are not costed: at about {dr['claims_per_paper']:.0f} claims per "
+          f"paper and up to 25 topic-blocked pairs per new claim, that is up to ~{n_new * dr['claims_per_paper'] * 25:,.0f} "
+          "pairs (an upper bound; they wait as 'awaiting paid check' and are not featured). Availability per library is "
+          "unknown until retrieval: the weekly rubric and core scope may not find this many on-scope papers in every "
+          "library (smaller fields such as ego depletion are the most doubtful); such a library ends `exhausted`.",
           "", "## Money rules today", "",
           "- Haiku: `config/money.json` anthropic account total is $5.00 (buffer $0.50). The Haiku projection is "
           f"${h:.2f}, so the money rule refuses until the owner raises that total.",
@@ -555,7 +573,7 @@ def main(argv: list[str] | None = None) -> int:
     mode.add_argument("--dry-run", action="store_true")
     mode.add_argument("--pay", action="store_true")
     ap.add_argument("--run", default=dt.date.today().isoformat())
-    ap.add_argument("--no-publish", action="store_true")
+    ap.add_argument("--no-publish", action="store_true", help="required for now: the publish step is not built safely")
     ap.add_argument("--build-seconds", type=float, default=None, help="measured local build time (dry run)")
     a = ap.parse_args(argv)
     growable = list(grow_slugs())
@@ -569,6 +587,8 @@ def main(argv: list[str] | None = None) -> int:
         write_dryrun(out, a.target, libs, alloc, sizes, dr, sc, a.build_seconds, openalex_counts(PROPOSALS))
         print(f"dry run written: {out.relative_to(REPO)}")
         return 0
+    if not a.no_publish:                                           # refuse before anything is spent
+        raise SystemExit("the publish step is not built safely yet: add --no-publish")
     cl = make_clients(a.provider)
     rp = run_dir(a.run) / "report.json"
     report = _read(rp, {"run": a.run, "provider": a.provider, "libraries": {}, "spent_usd": 0.0})
@@ -579,11 +599,6 @@ def main(argv: list[str] | None = None) -> int:
         report["spent_usd"] = sum(l.get("billed_usd", 0) for l in report["libraries"].values())
         _write(rp, report)
     pending = [s for s in libs if report["libraries"][s].get("status") != "scored"]
-    if not pending and not a.no_publish:
-        for s in libs:
-            if not report["libraries"][s].get("publish"):
-                publish(s, a.run, report)
-                _write(rp, report)
     print(f"report: {write_report(a.run, report, a.provider).relative_to(REPO)}"
           + (f"; waiting on {pending} (re-run the same command to resume)" if pending else ""))
     return 0
