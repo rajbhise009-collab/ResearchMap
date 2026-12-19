@@ -38,6 +38,8 @@ OUT = REPO / "data" / "qa" / "haiku"
 PLAN = OUT / "ab_plan.json"
 STATE = OUT / "ab_state.json"
 RESULTS = OUT / "ab_results.jsonl"
+STATE_B2 = OUT / "ab_state_B2.json"          # amendment 3: set-B re-run (attempt 2)
+RESULTS_B2 = OUT / "ab_results_B2.jsonl"
 DRYRUN_MD = REPO / "docs" / "runs" / "haiku-ab-dryrun.md"
 RESULTS_MD = REPO / "docs" / "runs" / "haiku-ab-results.md"
 GEMINI = "gemini:gemini-3.6-flash"
@@ -270,6 +272,74 @@ def pay(plan: dict, proj: dict) -> None:
     print(f"results {len(res)}/{st['n']}; errored/expired {len(missing)}", flush=True)
 
 
+def preflight_b2(sdk, schema: dict) -> None:
+    """Compile the set-B format against the real API (amendment 3); record its
+    tiny cost in the ledger at standard rates; stop before any batch if refused."""
+    pf = A.preflight_formats(sdk, {"B_flat": schema})
+    billed = {f"preflight|{k}": ("", u) for k, (_e, u) in pf.items() if u}
+    if billed:
+        M.record_batch(billed, stage="haiku_ab_preflight", model=A.cache_model_id(), price_mult=2.0)
+    refused = {k: e for k, (e, _u) in pf.items() if e}
+    if refused:
+        raise SystemExit(f"format pre-flight REFUSED, nothing submitted: {refused}")
+    print("format pre-flight: accepted by the API", flush=True)
+
+
+def pay_b2(plan: dict) -> None:
+    """Amendment 3: re-run ONLY set B, same prompts (from the paid plan), with the
+    flat answer format. Order: money guard -> format pre-flight (aborts on any
+    refusal) -> one batch (resumed, never paid twice) -> ledger once -> results."""
+    from backend.app.studydesign import extract as SD
+    reqs = [r for r in plan["reqs"] if r["set"] == "B"]
+    schema = A.flat_answer_schema(SD.FIELDS)
+    cfg = M.config()
+    ans = json.loads((OUT / "token_fit_summary.json").read_text()).get("stored_output_tokens_studydesign", {}).get(
+        "p95", ANSWER_P95["B"]) if (OUT / "token_fit_summary.json").exists() else ANSWER_P95["B"]
+    proj = sum(M.request_cost_usd(r["tokens"], int(ans * THINK_MULT), cfg) for r in reqs) * PAD
+    worst = sum(M.request_cost_usd(r["tokens"], A.MAX_TOKENS, cfg) for r in reqs) + 0.001   # + pre-flight
+    facts = M.guard(max(proj, worst), pay=True, cap_inr=float(cfg["quality_test_cap_inr"]) - M.spent_usd() * FX_USD_TO_INR)
+    print(f"money rule passed (cap = quality-test cap minus spend so far): {facts}", flush=True)
+    st = json.loads(STATE_B2.read_text()) if STATE_B2.exists() else {}
+    batch = A.AnthropicBatchClient()
+    if not st.get("batch_id"):
+        preflight_b2(batch._client(), schema)
+        b = batch._client().messages.batches.create(requests=[
+            {"custom_id": A._custom_id(r["key"]), "params": A.request_params(r["prompt"], schema)} for r in reqs])
+        st = {"batch_id": b.id, "submitted_at": time.time(), "n": len(reqs), "ledger_recorded": False,
+              "attempt": 2, "format": "flat (amendment 3)", "keys": {A._custom_id(r["key"]): r["key"] for r in reqs}}
+        STATE_B2.write_text(json.dumps(st, indent=1))
+        print(f"submitted set-B batch {b.id} ({len(reqs)} requests)", flush=True)
+    job = batch.wait(st["batch_id"], poll_interval_s=60)
+    if not job.done:
+        raise SystemExit(f"batch {st['batch_id']} not finished; re-run the same command to collect it (nothing is paid twice)")
+    res = batch.results_with_usage(job, key_of=lambda c: st["keys"].get(c, c))
+    if not st.get("ledger_recorded"):
+        usd = M.record_batch(res, stage="haiku_ab_b2", model=A.cache_model_id())
+        st["ledger_recorded"], st["billed_usd"] = True, usd
+        STATE_B2.write_text(json.dumps(st, indent=1))
+        print(f"billed to Anthropic ledger: ${usd:.4f} (₹{usd * FX_USD_TO_INR:.2f})", flush=True)
+    with RESULTS_B2.open("w") as fh:
+        for k in sorted(res):
+            fh.write(json.dumps({"key": k, "text": res[k][0], "usage": res[k][1]}) + "\n")
+    print(f"set-B results {len(res)}/{st['n']}; errored/expired {st['n'] - len(res)}. No verdict.", flush=True)
+
+
+def load_raw(results: Path = None, results_b2: Path = None) -> dict[str, str]:
+    """Raw answers by key: the first attempt, with set-B answers taken from the
+    amendment-3 re-run (list fields unflattened by its fixed rule)."""
+    results = results or RESULTS
+    results_b2 = results_b2 or RESULTS_B2
+    raw = {}
+    for f, b2 in ((results, False), (results_b2, True)):
+        if not f.exists():
+            continue
+        for line in f.read_text().splitlines():
+            if line.strip():
+                d = json.loads(line)
+                raw[d["key"]] = A.unflatten_answer(d["text"]) if b2 else d["text"]
+    return raw
+
+
 # ---------------------------------------------------------------- scoring
 
 _TOK = re.compile(r"[a-z0-9]+")
@@ -319,7 +389,7 @@ def score(plan: dict) -> dict:
     from backend.app.models import PaperExtraction
     from backend.app.relationships.contradiction import parse_verdict
     from backend.app.studydesign import extract as SD
-    raw = {json.loads(line)["key"]: json.loads(line)["text"] for line in RESULTS.read_text().splitlines() if line.strip()}
+    raw = load_raw()
     reqs = plan["reqs"]
     out: dict = {}
 
@@ -479,6 +549,8 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--pay", action="store_true")
     ap.add_argument("--score", action="store_true")
+    ap.add_argument("--preflight-b", action="store_true", help="amendment 3: with --pay, compile the set-B format only")
+    ap.add_argument("--rerun-b", action="store_true", help="amendment 3: with --pay, re-run set B only (flat format)")
     ap.add_argument("--dry-run", action="store_true", help="the default: free, count_tokens only")
     a = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
@@ -486,6 +558,18 @@ def main() -> int:
         res = score(json.loads(PLAN.read_text()))
         write_results(res)
         print(json.dumps(res["pass_bar"], indent=1))
+        return 0
+    if a.preflight_b:
+        if not a.pay:
+            raise SystemExit("--preflight-b bills a few hundred tokens (~$0.0003): add --pay")
+        from backend.app.studydesign import extract as SD
+        M.guard(0.001, pay=True, cap_inr=float(M.config()["quality_test_cap_inr"]) - M.spent_usd() * FX_USD_TO_INR)
+        preflight_b2(A.make_sdk_client(), A.flat_answer_schema(SD.FIELDS))
+        return 0
+    if a.rerun_b:
+        if not a.pay:
+            raise SystemExit("--rerun-b spends money: add --pay")
+        pay_b2(json.loads(PLAN.read_text()))
         return 0
     if a.pay and a.dry_run:
         raise SystemExit("--pay and --dry-run together: pick one")

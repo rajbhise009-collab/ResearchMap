@@ -190,3 +190,82 @@ def test_score_all_withholds_verdict(world, tmp_path):
     assert "withheld" in r["verdict"]
     assert r["item6c"]["status"] == "pending owner ratings"
     assert set(r["bars_known_so_far"]) == {"item2", "item3", "item6a"}
+
+
+# ---------------------------------------------------------------- amendment 3: set-B re-run
+
+from backend.app.extraction import anthropic_client as A  # noqa: E402
+
+
+def test_flat_schema_has_no_lists_or_anyof():
+    sch = A.flat_answer_schema(SD.FIELDS)
+    text = json.dumps(sch)
+    assert '"array"' not in text and "anyOf" not in text
+    assert set(sch["required"]) == set(SD.FIELDS) and sch["additionalProperties"] is False
+    assert sch["properties"]["datasets"]["properties"]["value"]["type"] == ["string", "number"]
+
+
+def test_unflatten_rule():
+    raw = json.dumps({"datasets": {"value": "UK Biobank; NHANES ;", "source_sentence": "s"},
+                      "sample_size": {"value": 120.0, "source_sentence": "s"},
+                      "population": {"value": "a; b", "source_sentence": "s"}})
+    d = json.loads(A.unflatten_answer(raw))
+    assert d["datasets"]["value"] == ["UK Biobank", "NHANES"]
+    assert d["sample_size"]["value"] == 120 and isinstance(d["sample_size"]["value"], int)
+    assert d["population"]["value"] == "a; b"                          # only list fields are split
+    assert json.loads(A.unflatten_answer(json.dumps({"datasets": {"value": '["X", "Y"]'}})))["datasets"]["value"] == ["X", "Y"]
+    assert json.loads(A.unflatten_answer(json.dumps({"datasets": {"value": "not reported"}})))["datasets"]["value"] == "not reported"
+    assert A.unflatten_answer("not json") == "not json"
+
+
+class _Err(Exception):
+    def __init__(self, code, msg):
+        super().__init__(msg)
+        self.status_code, self.message = code, msg
+
+
+class _Usage:
+    def model_dump(self):
+        return {"input_tokens": 300, "output_tokens": 16}
+
+
+class _Msgs:
+    def __init__(self, refuse=None, other=False):
+        self.refuse, self.other, self.calls = refuse, other, []
+
+    def create(self, **kw):
+        self.calls.append(kw)
+        if self.other:
+            raise _Err(529, "overloaded")
+        if self.refuse and json.dumps(kw["output_config"]).count(self.refuse):
+            raise _Err(400, "The compiled grammar is too large")
+        return type("R", (), {"usage": _Usage()})()
+
+
+def test_preflight_reports_refusal_accepts_and_raises_on_non_400():
+    good, bad = A.flat_answer_schema(["a"]), {"type": "object", "properties": {"zz_big": {"type": "string"}},
+                                                "required": ["zz_big"], "additionalProperties": False}
+    sdk = type("S", (), {"messages": _Msgs(refuse="zz_big")})()
+    r = A.preflight_formats(sdk, {"good": good, "bad": bad})
+    assert r["good"] == (None, {"input_tokens": 300, "output_tokens": 16})
+    assert "grammar" in r["bad"][0] and r["bad"][1] is None
+    assert all(c["max_tokens"] == 16 for c in sdk.messages.calls)
+    with pytest.raises(_Err):
+        A.preflight_formats(type("S", (), {"messages": _Msgs(other=True)})(), {"good": good})
+
+
+def test_blind_sheet_refuses_with_fewer_than_20_per_model(world):
+    raw = {k: v for k, v in world["raw"].items() if not k.startswith("B|")}   # no Haiku set-B answers
+    with pytest.raises(ValueError, match="refused"):
+        S.blind_items(world["plan"], raw, world["repo"])
+
+
+def test_load_raw_takes_set_b_from_rerun_and_unflattens(tmp_path):
+    spec = importlib.util.spec_from_file_location("haiku_ab", REPO / "tools" / "qa" / "haiku_ab.py")
+    H = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(H)
+    r1, r2 = tmp_path / "r1.jsonl", tmp_path / "r2.jsonl"
+    r1.write_text(json.dumps({"key": "A|x", "text": "a"}) + "\n")
+    r2.write_text(json.dumps({"key": "B|y", "text": json.dumps({"datasets": {"value": "P; Q", "source_sentence": "s"}})}) + "\n")
+    raw = H.load_raw(r1, r2)
+    assert raw["A|x"] == "a" and json.loads(raw["B|y"])["datasets"]["value"] == ["P", "Q"]

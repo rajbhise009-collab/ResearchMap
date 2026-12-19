@@ -422,6 +422,10 @@ def blind_items(plan: dict, raw: dict, repo: Path, per_model: int = 20) -> tuple
                 if pool[f] and len(got) < per_model:
                     got.append({**pool[f].pop(), "model": who})
         chosen += got
+    for who in ("haiku", "gemini"):
+        n = sum(c["model"] == who for c in chosen)
+        if n < per_model:
+            raise ValueError(f"blind sheet refused: only {n} reported items for one model (need {per_model} per model)")
     rng.shuffle(chosen)
     sheet, key = [], []
     for i, it in enumerate(chosen, 1):
@@ -478,12 +482,12 @@ def score_all(plan: dict, raw: dict, repo: Path, labels_csv: Path) -> dict:
 
 
 def main() -> int:
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("haiku_ab", Path(__file__).with_name("haiku_ab.py"))
+    H = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(H)
     plan = json.loads((OUT / "ab_plan.json").read_text())
-    raw = {}
-    for line in (OUT / "ab_results.jsonl").read_text().splitlines():
-        if line.strip():
-            d = json.loads(line)
-            raw[d["key"]] = d["text"]
+    raw = H.load_raw(OUT / "ab_results.jsonl", OUT / "ab_results_B2.jsonl")
     res = score_all(plan, raw, REPO, REPO / "scratch" / "corpus_review.csv")
     write_disagreements(res["item2"].pop("disagreements"), REPO / "docs" / "runs" / "haiku-ab-disagreements.md")
     sheet, key = blind_items(plan, raw, REPO)

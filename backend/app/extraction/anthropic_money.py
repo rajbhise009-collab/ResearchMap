@@ -85,7 +85,7 @@ def guard(projected_usd: float, *, pay: bool, cap_inr: float | None) -> dict:
 
 
 def record_batch(results: dict[str, tuple[str, dict]], *, stage: str, model: str,
-                 provider: str = "anthropic") -> float:
+                 provider: str = "anthropic", price_mult: float = 1.0) -> float:
     """Append one ledger entry per returned result, at batch prices by
     prompt tier. Returns USD recorded. Call once per collected batch."""
     from backend.app.extraction.anthropic_client import usage_to_ledger
@@ -96,7 +96,7 @@ def record_batch(results: dict[str, tuple[str, dict]], *, stage: str, model: str
     total = 0.0
     for key, (_text, usage) in sorted(results.items()):
         u = usage_to_ledger(usage)
-        c = request_cost_usd(u["prompt_tokens"], u["candidates_tokens"], cfg)
+        c = request_cost_usd(u["prompt_tokens"], u["candidates_tokens"], cfg) * price_mult   # 2.0 = standard (non-batch)
         state["entries"].append({"ts": time.time(), "stage": stage, "provider": provider, "model": model,
                                  "batch": True, "key": key, "prompt_tokens": u["prompt_tokens"],
                                  "output_tokens": u["candidates_tokens"], "cost_usd": c,

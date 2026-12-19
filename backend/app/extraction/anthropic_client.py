@@ -117,6 +117,76 @@ def answer_schema(fields: Iterable[str]) -> dict:
             "additionalProperties": False}
 
 
+def flat_answer_schema(fields: Iterable[str]) -> dict:
+    """Simplified field-by-field schema (amendment 3, 2026-12-20): every value
+    is flat text or a number, no lists and no anyOf, because the nested
+    answer_schema compiled to a grammar the API refused as too large. A list
+    (datasets) arrives as delimited text; `unflatten_answer` turns it back
+    into a list before the unchanged code validation runs."""
+    fld = {"type": "object",
+           "properties": {"value": {"type": ["string", "number"]}, "source_sentence": {"type": "string"}},
+           "required": ["source_sentence", "value"], "additionalProperties": False}
+    fields = sorted(fields)
+    return {"type": "object", "properties": {f: fld for f in fields}, "required": fields,
+            "additionalProperties": False}
+
+
+def unflatten_answer(text: str, list_fields: Iterable[str] = ("datasets",)) -> str:
+    """Fixed rule (amendment 3) for a flat answer's list fields: a value that
+    parses as a JSON array is that array; otherwise text is split on ';'
+    (trimmed, empties dropped); an empty value or 'not reported' is left as
+    is. A whole-number float becomes an int. Returns JSON text; text that is
+    not a JSON object is returned unchanged (validation then rejects it)."""
+    try:
+        data = json.loads(text)
+    except (json.JSONDecodeError, TypeError):
+        return text
+    if not isinstance(data, dict):
+        return text
+    for f, item in data.items():
+        if not isinstance(item, dict):
+            continue
+        v = item.get("value")
+        if isinstance(v, float) and v.is_integer():
+            item["value"] = int(v)
+        if f in set(list_fields) and isinstance(v, str) and v.strip() and v.strip().lower() != "not reported":
+            vs = v.strip()
+            parsed = None
+            if vs.startswith("["):
+                try:
+                    parsed = json.loads(vs)
+                except json.JSONDecodeError:
+                    parsed = None
+            item["value"] = ([str(x) for x in parsed] if isinstance(parsed, list)
+                             else [x.strip() for x in vs.split(";") if x.strip()])
+    return json.dumps(data)
+
+
+def preflight_formats(sdk, schemas: dict[str, dict]) -> dict[str, tuple[str | None, dict | None]]:
+    """Compile each distinct output format against the real API before a
+    paid batch: one minimal standard Messages request per schema (tiny
+    prompt, max_tokens 16). count_tokens does not compile the grammar, so it
+    cannot catch a format the API refuses. NOT free: an accepted check bills
+    its few hundred input tokens at standard rates (about $0.0003); a refused
+    one returns a 400. Returns {name: (None if accepted else the API's
+    message, usage dict if billed)}; callers run it under the money guard
+    and record the usage."""
+    out: dict[str, tuple[str | None, dict | None]] = {}
+    for name, schema in sorted(schemas.items()):
+        try:
+            resp = sdk.messages.create(**{**request_params("Reply with any JSON matching the format.", schema),
+                                          "max_tokens": 16})
+        except Exception as e:  # noqa: BLE001 — a 400 is the result; anything else propagates
+            if getattr(e, "status_code", None) != 400:
+                raise
+            out[name] = (str(getattr(e, "message", None) or e)[:300], None)
+            continue
+        u = getattr(resp, "usage", None)
+        usage = u.model_dump() if hasattr(u, "model_dump") else dict(u or {})
+        out[name] = (None, usage)
+    return out
+
+
 def request_params(prompt: str, schema: dict | None) -> dict:
     """The Messages API params for one extraction request."""
     p: dict = {
@@ -317,6 +387,6 @@ def _custom_id(key: str) -> str:
 
 __all__ = ["KEY_ENV", "PROVIDER", "MODEL_ID", "EFFORT", "CHUNK_LIMIT_TOKENS",
            "PRICE_TIER_BOUNDARY", "AnthropicKeyMissing", "get_key", "key_fingerprint",
-           "make_sdk_client", "strict_schema", "answer_schema", "request_params", "count_params",
+           "make_sdk_client", "strict_schema", "answer_schema", "flat_answer_schema", "unflatten_answer", "preflight_formats", "request_params", "count_params",
            "cache_model_id", "chunk_text", "chunks_needed", "merge_extractions",
            "AnthropicBatchClient", "AnthropicBatchJob", "usage_to_ledger"]
