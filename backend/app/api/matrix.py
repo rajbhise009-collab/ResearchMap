@@ -16,6 +16,10 @@ are excluded), a cell says how the paper relates to that finding:
 Every cell comes from a field already on the result card or in the
 recorded addressal verdicts. Nothing is inferred, scored or ranked here,
 and no LLM is called.
+
+Text read: each paper says whether it was read in full or from the abstract only (`abstract_only`), and
+each finding counts its papers and how many of them were read in full (`n_papers`, `n_fulltext`).
+`is_oa` (a free copy exists, per OpenAlex) is a different fact and is shown apart.
 """
 from __future__ import annotations
 
@@ -86,6 +90,11 @@ def build(lib_dir: Path, slug: str) -> dict:
             if w in papers:
                 cells.append({"wid": w, "finding": it["slug"], "mark": mark})
     used = sorted({c["wid"] for c in cells}, key=lambda w: (-(papers[w].get("year") or 0), w))
+    # Text read, per finding: how many of its papers were read in full (the rest from the abstract only).
+    for f in findings:
+        ws = {c["wid"] for c in cells if c["finding"] == f["slug"]}
+        f["n_papers"] = len(ws)
+        f["n_fulltext"] = sum(1 for w in ws if papers[w].get("abstract_only") is False)
     return {
         "library": slug,
         "marks": {SUPPORTS: "The finding rests on this paper: it reports the problem, raises the question, "
@@ -93,7 +102,9 @@ def build(lib_dir: Path, slug: str) -> dict:
                   CONFLICTS: "This paper is one side of a disagreement: its claim conflicts with the other paper's.",
                   PARTLY: "A later paper judged to partly address the open question."},
         "findings": findings,
-        "papers": [{"wid": w, "title": papers[w].get("title"), "year": papers[w].get("year")} for w in used],
+        "papers": [{"wid": w, "title": papers[w].get("title"), "year": papers[w].get("year"),
+                    "abstract_only": papers[w].get("abstract_only"), "is_oa": papers[w].get("is_oa")}
+                   for w in used],
         "cells": cells,
     }
 
