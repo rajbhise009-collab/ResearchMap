@@ -84,6 +84,20 @@ which pull request builds it; this file is updated as each one merges.
 | 58 | Inter for the interface | built | Self-hosted, latin subset, not preloaded, metric-matched fallback; Newsreader headings and the reading serif unchanged | 4 |
 | 59 | Analytics events (owner's brief, batch 8) | waiting | Vercel custom events need a paid plan (a spend: CLAUDE.md hard stop a). Return-visit counts would need an identifier, which the privacy page rules out. The calls to track are marked in the markup (`data-track`); nothing is sent | |
 
+## Today's list (owner's brief, 2026-12-18 evening: finish the frontend milestone)
+
+| # | Item (source) | Status | What is there / what is missing | Batch |
+|---|---|---|---|---|
+| 60 | Authors, free-copy status and excerpts from OpenAlex and the stored abstracts, no paid extraction (correction to the brief) | built | Backend export in its own pull request (`paper-meta`): authors on 588 of 589 papers, an excerpt on 522, a free copy known for 382. Missing authorships fetched free from OpenAlex with the API key (the polite pool is retired; about 28 free credits), cached in `data/openalex_meta.json` | 5 |
+| 61 | Authors and excerpts on search rows and paper pages (items 12, 27, 52) | built | Search rows: first three authors and "N others", one excerpt from the abstract. Paper pages: up to twelve authors, the free copy, study design where the reading has run | 5 |
+| 62 | Full-text coverage per matrix cell (item 25) | built | Each cell says whether that paper was read in full or from its abstract; each finding's column counts its studies read in full | 5 |
+| 63 | Footer "Terms": link only to pages that exist; no new legal wording | built | `/terms/` exists since 2026-10-05 and stays linked; no legal text was added or changed. Its wording was written by an earlier session and is listed for the owner's review | 5 |
+| 64 | The one page title over 75 characters, shortened (aim 70) | built | All 1,148 built pages have titles of 70 characters or fewer, none repeated | 5 |
+| 65 | Share images redrawn in the current design, each under the old size limit | built | 250 record images (largest 103 KB), library cards 115 to 123 KB, the default 82 KB | 5 |
+| 66 | Firefox: axe, click-through and smoke; fix what fails | built | Run in CI (Playwright Firefox does not start on the build Mac): smoke 76 of 76; axe 0 violations on 33 page types at 390, 768, 1024 and 1440 in both themes; click-through in four shards, 0 failures. Fixed on the way: dark highlight contrast, the findings table's focus and labels, rail link names at 1024, Watch / Cite / Share covered at 1400 and wider, a closed Accuracy part's table left on screen, map marks of one paper on the same spot | 5 |
+| 67 | Performance on production for every page type (JS, LCP, CLS, INP; median of 3) against the 16 Dec baselines | built | Measured after the batch merges; the result is in `docs/design/signoff.md` | 5 |
+| 68 | Population, exposure and outcomes for the papers not yet read: free dry run only | prepared | `docs/runs/pico-dryrun.md`: 124 papers, projected cost and the dispatch command. Not run; the owner dispatches it | |
+
 ### Data the screens need (not shown until it exists)
 
 | Screen | Field | Where it would come from |
@@ -107,7 +121,10 @@ which pull request builds it; this file is updated as each one merges.
 
 ## Count
 
-Batch 4 (2026-12-18) adds items 47 to 59 and corrects item 27 to partly. Not yet counted below until it merges.
+Batch 4 (2026-12-18) adds items 47 to 59; batch 5 (today's list) adds items 60 to 68. Before batch 5 merges: 42 live,
+12 built (waiting to merge), 1 partly (item 50: populations are per paper, not grouped), 1 not needed (item 51), 1 waiting
+(item 59, analytics: a paid plan), 2 not built (items 24, 46), and items 60 to 67 built, 68 prepared. This section is
+updated when batch 5 is live.
 
 46 items. On production before batch 1, after re-checking: 23 live (one more, item 7, live without its
 odometer). Once batches 1 to 3 are merged: 43 live (item 2, the home map, came back on 2026-12-17), 1 partly (item 12, which
