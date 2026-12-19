@@ -31,14 +31,15 @@ SKIP_BTN = ("copy", "print", "download", "export")  # clicked, but a failure of 
 
 def fresh(pg, url: str) -> None:
     """Load url. Firefox can refuse the next load after a click that started a late navigation or a download
-    (NS_BINDING_ABORTED, NS_ERROR_FAILURE; Chromium: "interrupted by another navigation"): reset to a blank page and
+    (NS_BINDING_ABORTED, NS_ERROR_FAILURE, or a bare "<unknown error>"; Chromium: "interrupted by another navigation"):
+    reset to a blank page and
     load again, up to twice more. A load that still fails is raised (the caller records it as a failure)."""
     for attempt in range(3):
         try:
             pg.goto(url)
             return
         except Exception as ex:  # noqa: BLE001
-            if attempt == 2 or not any(s in str(ex) for s in ("NS_BINDING_ABORTED", "NS_ERROR_FAILURE",
+            if attempt == 2 or not any(s in str(ex) for s in ("NS_BINDING_ABORTED", "NS_ERROR_FAILURE", "<unknown error>",
                                                                "interrupted by another navigation")):
                 raise
             pg.wait_for_timeout(700)
