@@ -215,11 +215,13 @@ dialog.dlg::backdrop { background: color-mix(in oklab, var(--ink-strong) 30%, tr
 @media (min-width: 901px) and (max-width: 1180px) {
   .frame[data-frame="app"] { grid-template-columns: var(--side-rail) minmax(0, 1fr); }
   .side-nav { padding-inline: 10px; overflow: visible; }
-  .side-h, .side-tx, .side-note, .side-more-list { display: none; }
+  .side-h, .side-note, .side-more-list { display: none; }
+  /* the names stay for screen readers (an icon-only link had no name: axe link-name and summary-name at 1024) */
+  .side-link > .side-tx { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .side-more[open] .side-more-list { display: grid; position: absolute; left: calc(100% + 6px); padding: 6px; width: 12rem; border: 1px solid var(--rule);
     border-radius: 12px; background: var(--raise-2); box-shadow: var(--shadow-2); }
   .side-more { position: relative; }
-  .side-more[open] .side-more-list .side-tx { display: inline; }
+  .side-more[open] .side-more-list .side-tx { display: inline; position: static; width: auto; height: auto; overflow: visible; clip: auto; }
   .side-link { justify-content: center; padding: 0; position: relative; }
   .side-link[data-tip]:hover::after, .side-link[data-tip]:focus-visible::after { content: attr(data-tip); position: absolute; left: calc(100% + 10px); top: 50%;
     transform: translateY(-50%); z-index: 70; white-space: nowrap; padding: 6px 10px; border-radius: 8px; background: var(--ink-strong); color: var(--paper);
@@ -759,7 +761,8 @@ main#main :is(.lit-title, h1.quoted) { font-family: var(--font-lit); }
 .chip, .chip-fid { display: inline-flex; align-items: center; font: 500 0.75rem/1.2 var(--font-sans); letter-spacing: 0.005em;
   padding: 3px 8px; border-radius: 6px; background: transparent; border: 1px solid var(--rule-strong); color: var(--ink-soft); }
 /* the highlighter: a soft marker stroke, not neon */
-mark, mark.hit { background: color-mix(in oklab, var(--flag) 38%, transparent); color: inherit; border-radius: 2px; padding: 0 1px;
+/* the marked words take the strongest ink: on a softer line (the trail sentences) the dark theme's marker fell to 3.8:1 */
+mark, mark.hit { background: color-mix(in oklab, var(--flag) 38%, transparent); color: var(--ink-strong); border-radius: 2px; padding: 0 1px;
   box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 
 /* ---- fields: every select and text box is the same boxed control ---- */
@@ -933,3 +936,15 @@ html, body { overflow-x: clip; }
 @media (max-width: 900px) { .home-map-frame { grid-template-columns: minmax(0, 1fr); } .home-map-frame > * { min-width: 0; } }
 /* the home map's figures: two to a row on a phone, so "disagreements" is never broken mid-word */
 @media (max-width: 620px) { .map-side-figs { grid-template-columns: repeat(2, minmax(0, 1fr)); } .map-side-figs li { overflow-wrap: normal; } }
+
+/* ---- Paper records: authors, abstract excerpts, study details, text read in the matrix (2026-12-18) ---- */
+.detail-head .byline { margin: 8px 0 0; color: var(--ink-soft); font-size: 0.9375rem; line-height: 1.5; max-width: 72ch; }
+.paper-result .paper-authors { margin: 6px 0 0; color: var(--ink-soft); }
+.paper-result .paper-excerpt { margin: 6px 0 0; color: var(--ink-soft); line-height: 1.55; max-width: 68ch; }
+.paper-line .t .pl-authors { display: block; margin-top: 2px; color: var(--muted); font-size: 0.875rem; line-height: 1.4; }
+.reported .reported-sub { margin: 24px 0 4px; font: 500 1rem/1.4 var(--font-sans); color: var(--ink-strong); }
+.reported-row dd .sd-src { flex-basis: 100%; margin: 2px 0 0; }
+.reported-row dd .sd-src summary { font-size: 0.8125rem; color: var(--muted); }
+.mx-cell:has(.mx-read) { display: inline-grid; grid-template-columns: auto auto; column-gap: 6px; row-gap: 0;
+  align-items: center; justify-items: start; min-height: 44px; padding: 4px 8px; }
+.mx-cell .mx-read { grid-column: 2; font-size: 0.75rem; line-height: 1.2; color: var(--muted); }

@@ -125,6 +125,18 @@ export interface PaperSummary {
   input_source: string; abstract_only: boolean; domain_centrality: string;
   provenance: string | null; doi: string | null;
   venue?: string | null;   // present in the newer libraries' paper lists
+  // From OpenAlex (data/openalex_meta.json): the first three names and the true count; a free copy exists
+  // (is_oa) is not the same as what ResearchMap read (abstract_only). Null when not recorded.
+  authors?: string[] | null; n_authors?: number | null;
+  is_oa?: boolean | null; oa_status?: string | null;
+  excerpt?: string | null;   // the opening of the stored abstract, copied
+}
+export interface OpenAccess { is_oa?: boolean | null; oa_status?: string | null; oa_url?: string | null; }
+export interface SDField { value: unknown; source_sentence: string | null; status: "reported" | "not reported"; note?: string; }
+export interface StudyDesign {
+  schema_version: string; input_source: "abstract" | "fulltext";
+  fields: Partial<Record<"design" | "population" | "sample_size" | "follow_up" | "exposure_or_intervention"
+    | "outcome_definition" | "measurement", SDField>>;
 }
 export interface Claim { id: string; text: string; type: string; confidence: number; }
 export interface Limitation { id: string; text: string; normalized_category: string; source_scope: string; }
@@ -135,6 +147,9 @@ export interface PaperDetail {
   paper_id: string; wid: string; title: string | null; year: number | null; doi: string | null;
   input_source: string; abstract_only: boolean; domain_centrality: string; provenance: string | null;
   abstract: string | null;
+  authors?: string[] | null; n_authors?: number | null;            // OpenAlex order, up to 50 names
+  is_oa?: boolean | null; oa_status?: string | null; oa_url?: string | null;
+  study_design?: StudyDesign | null;                                 // null: the study-design pass has not run on it
   claims: Claim[]; limitations: Limitation[]; future_work: FutureWork[]; methodologies: Methodology[];
   cites: PaperLink[]; cited_by: PaperLink[];
   consumer: ConsumerPaper;
@@ -255,6 +270,7 @@ export interface PaperDoc {
   domain_centrality: string;
   input_source: string;
   doi?: string | null; venue?: string | null;   // where the library's paper list has them
+  authors?: string[] | null; n_authors?: number | null; is_oa?: boolean | null; excerpt?: string | null;
   dev: Record<string, unknown>;
 }
 

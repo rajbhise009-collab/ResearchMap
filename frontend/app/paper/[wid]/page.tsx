@@ -4,6 +4,7 @@ import {
   allPaperWidsAcrossLibraries, getLanguage, ownersOf, primaryOwner, readFromLibrary,
 } from "../../../lib/data";
 import { pageMeta, clip } from "../../../lib/meta";
+import { cleanTitle } from "../../../lib/text";
 import PaperDetailClient from "./PaperDetailClient";
 import JsonLd from "../../components/JsonLd";
 import { SITE_URL } from "../../../lib/site";
@@ -17,6 +18,7 @@ export function generateStaticParams() {
 
 interface PaperRecord {
   title?: string | null; year?: number | string | null; venue?: string | null;
+  authors?: string[] | null;
   abstract_only?: boolean;
   status_change?: StatusChangeRecord;
   retraction?: PaperRetraction;
@@ -53,10 +55,11 @@ export default function PaperDetail({ params }: { params: { wid: string } }) {
     <>
       {rec?.title && (
         <JsonLd data={{
-          "@context": "https://schema.org", "@type": "ScholarlyArticle", name: rec.title,
+          "@context": "https://schema.org", "@type": "ScholarlyArticle", name: cleanTitle(rec.title),
           ...(rec.year ? { datePublished: String(rec.year) } : {}),
           ...(doi ? { identifier: `https://doi.org/${doi.replace(/^https?:\/\/(dx\.)?doi\.org\//, "")}` } : {}),
           ...(rec.venue ? { isPartOf: { "@type": "Periodical", name: rec.venue } } : {}),
+          ...(rec.authors?.length ? { author: rec.authors.map((name) => ({ "@type": "Person", name })) } : {}),
           url: `${SITE_URL}/paper/${params.wid}/`,
         }} />
       )}

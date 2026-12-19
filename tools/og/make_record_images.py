@@ -26,6 +26,9 @@ OUT = FE / "public" / "og" / "q"
 DATA = FE / "public" / "data"
 MAX_BYTES = 120_000
 KIND = {"open question": "Open question", "disagreement": "Disagreement", "limitation": "Recurring limitation"}
+NOTE = {"open question": "Open means no later paper in this library followed it up, not that no one has.",
+        "disagreement": "Two papers in this library report conflicting findings. A starting point, not a verdict.",
+        "limitation": "A limit several papers in this library report. A starting point, not a verdict."}
 STATUS = {"genuine": "checked by hand: a real conflict", "artifact": "checked by hand: set aside",
           "duplicate": "checked by hand: set aside", "unaudited": "not yet checked by hand"}
 
@@ -76,7 +79,7 @@ def what(r: dict, libs: dict, terrains: dict) -> dict:
             "title": clip(plain(r["title"]), 140), "lines": lines, "kind": {"open question": "open", "disagreement": "disagreement", "limitation": "limit"}[r["kind"]],
             "lit": (mark or {}).get("pts"), "n": (tr or {}).get("n"),
             "note": (re.split(r"(?<=\.)\s", lib["not_advice_note"])[0] if lib.get("not_advice_note")
-                     else "Open means no later paper in this library followed it up, not that no one has.")}
+                     else NOTE.get(r["kind"], NOTE["open question"]))}
 
 
 def main(argv: list[str]) -> int:
@@ -92,7 +95,7 @@ def main(argv: list[str]) -> int:
     new, jobs = {}, []
     for r in recs:
         w = what(r, libs, terrains)
-        h = hashlib.sha1(json.dumps([w, t, site, "survey-1"], sort_keys=True).encode()).hexdigest()[:16]
+        h = hashlib.sha1(json.dumps([w, t, site, "site-2"], sort_keys=True).encode()).hexdigest()[:16]
         new[r["qid"]] = h
         if old.get(r["qid"]) != h or not (OUT / f"{r['qid']}.jpg").exists():
             jobs.append((OUT / f"{r['qid']}.jpg", card(t, site, w["eyebrow"], w["title"], w["lines"], w["note"],

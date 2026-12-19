@@ -26,7 +26,8 @@ function visible(file) {
     .replace(/<template\b[\s\S]*?<\/template>/gi, " ");
   return ent(body.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ");
 }
-const norm = (s) => ent(String(s || "")).replace(/\s+/g, " ").trim();
+// as the pages show a title (lib/text.ts cleanTitle): markup some source titles carry ("<i>…</i>") is dropped
+const norm = (s) => ent(String(s || "")).replace(/<\/?[a-z][a-z0-9]*(\s[^<>]*)?>/gi, " ").replace(/\s+/g, " ").trim();
 const snippet = (s, n = 50) => norm(s).slice(0, n);
 // as the pages show it (lib/plainIds.ts): internal ids become plain paper ids
 const plain = (s) => String(s || "").replace(/\bopenalex:(W\d+)(?::[a-z]\d+)?/gi, "$1");

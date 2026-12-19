@@ -67,9 +67,13 @@ export default function Docs() {
         <dl className="doc-dl">
           <div><dt><InfoState state="reported" /></dt><dd>Something was extracted for this field.</dd></div>
           <div><dt><InfoState state="missing">Not reported</InfoState></dt><dd>Nothing was extracted. It does not mean the paper never mentions it.</dd></div>
-          <div><dt><InfoState state="missing">Not extracted</InfoState></dt><dd>This release does not read this field from any paper (authors, population, exposure, outcomes).</dd></div>
+          <div><dt><InfoState state="missing">Not extracted</InfoState></dt><dd>The reading behind this field has not run on this paper yet (the study details: population, exposure, outcomes and the rest).</dd></div>
+          <div><dt><InfoState state="unverified">Not accepted</InfoState></dt><dd>The model gave a value, but the sentence it quoted was not found in the text it read, so the value is not shown.</dd></div>
           <div><dt><InfoState state="unverified" /></dt><dd>Extracted by a language model; nobody has checked it against the paper by hand.</dd></div>
         </dl>
+        <p className="small">Authors and <strong>Free copy</strong> come from OpenAlex, as it lists them. <strong>Free copy</strong> says a free
+          version of the paper exists online; <strong>Text read</strong> says what ResearchMap read (the full text or the abstract only).
+          They are different facts. The line under a paper in search results is the opening of its abstract, copied.</p>
       </section>
       <section className="pg-sec" aria-labelledby="d-keys"><h2 id="d-keys">Keyboard</h2>
         <dl className="doc-dl">
