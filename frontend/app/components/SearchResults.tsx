@@ -177,17 +177,17 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
                         onFocus={() => setHover(id)} onBlur={() => setHover(undefined)}>
                       <div className="res-row">
                         <h4 className={LITERATURE.has(grp.id) ? "lit res-title" : "res-title"}>
-                          <Link href={href} title={c.headline_full}><Marked text={c.headline} terms={terms} /></Link>
+                          <Link prefetch={false} href={href} title={c.headline_full}><Marked text={c.headline} terms={terms} /></Link>
                         </h4>
                         <span className="status res-status"><Glyph shape={rowStatus(grp, c.verdict).shape} />
                           {rowStatus(grp, c.verdict).word}</span>
                       </div>
                       <p className="small muted">{c.paper_count} {c.paper_count === 1 ? "paper" : "papers"}
                         {c.verdict_label ? ` · ${c.verdict_label}` : ""}{c.strength ? ` · ${c.strength}` : ""}
-                        {recMap[href] && <> · <Link href={`/q/${recMap[href]}/`}>Question record {recMap[href]}</Link></>}</p>
+                        {recMap[href] && <> · <Link prefetch={false} href={`/q/${recMap[href]}/`}>Question record {recMap[href]}</Link></>}</p>
                       <p className="small"><LabelBadge slug={g.slug} /></p>
                       <Caveats items={c.caveats} />
-                      <p className="small res-why">{c.why} <Link href={href}>{readMore}</Link></p>
+                      <p className="small res-why">{c.why} <Link prefetch={false} href={href}>{readMore}</Link></p>
                     </article>
                   );
                 })}
@@ -205,7 +205,7 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
                  if (a) { const b = a.getBoundingClientRect(); if (b.bottom < 0 || b.top > innerHeight) window.scrollBy({ top: b.top - innerHeight / 3, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); } } }}>
           <Terrain data={terrain} crop theme="chart" labels thin hits={hits} featured={hover} />
           <p className="small muted">Rings show where the matches sit. {terrain.caption}</p>
-          {libSlug && <Link className="small" href={`/library/${libSlug}/`}>Open the map</Link>}
+          {libSlug && <Link prefetch={false} className="small" href={`/library/${libSlug}/`}>Open the map</Link>}
         </aside>
       )}
     </div>

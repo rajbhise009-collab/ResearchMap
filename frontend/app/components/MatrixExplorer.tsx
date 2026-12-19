@@ -166,7 +166,7 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
             {papers.map((p) => (
               <tr key={p.wid}>
                 <th scope="row">
-                  <Link href={`/paper/${p.wid}/${libQuery}`}>{cleanTitle(p.title) || p.wid}</Link>
+                  <Link prefetch={false} href={`/paper/${p.wid}/${libQuery}`}>{cleanTitle(p.title) || p.wid}</Link>
                   {p.year ? <span className="muted"> (<span className="tnum mono">{p.year}</span>)</span> : null}
                 </th>
                 {findings.map((f) => <td key={f.slug}>{cell(p.wid, f.slug)}</td>)}
@@ -179,7 +179,7 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
       {!wide && <ul className="mx-cards" aria-label="Papers and their findings">
         {papers.map((p) => (
           <li key={p.wid}>
-            <Link href={`/paper/${p.wid}/${libQuery}`}>{cleanTitle(p.title) || p.wid}</Link>
+            <Link prefetch={false} href={`/paper/${p.wid}/${libQuery}`}>{cleanTitle(p.title) || p.wid}</Link>
             {p.year ? <span className="muted"> (<span className="tnum mono">{p.year}</span>)</span> : null}
             <ul>
               {findings.filter((f) => at.has(`${p.wid}|${f.slug}`)).map((f) => (
@@ -195,11 +195,11 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
         <div className="stage-backdrop mx-stage" aria-hidden="true" onClick={() => setOpen(null)} />
         <aside className="mx-detail" aria-label="The selected cell" ref={detail}>
           <p className="status"><Glyph shape={SHAPE[openMark] ?? "dot"} /> {WORD[openMark] ?? openMark}</p>
-          <p><Link href={`/paper/${paper.wid}/${libQuery}`}>{cleanTitle(paper.title) || paper.wid}</Link>{paper.year ? <> (<span className="tnum mono">{paper.year}</span>)</> : null}</p>
+          <p><Link prefetch={false} href={`/paper/${paper.wid}/${libQuery}`}>{cleanTitle(paper.title) || paper.wid}</Link>{paper.year ? <> (<span className="tnum mono">{paper.year}</span>)</> : null}</p>
           <p className="small muted">{m.marks[openMark]}</p>
           <p className="small">Text read: {paper.abstract_only === false ? "the full text" : paper.abstract_only === true ? "the abstract only" : "not recorded"}
             {paper.is_oa != null && <> · Free copy: {paper.is_oa ? "yes" : "none known"} <span className="muted">(OpenAlex)</span></>}</p>
-          <p>Finding: <Link href={`/gap/${finding.slug}/${libQuery}`} title={finding.headline_full}>{finding.headline}</Link></p>
+          <p>Finding: <Link prefetch={false} href={`/gap/${finding.slug}/${libQuery}`} title={finding.headline_full}>{finding.headline}</Link></p>
           <p><LabelBadge slug={finding.slug} /></p>
           <button type="button" className="btn btn-quiet" onClick={() => setOpen(null)}>Close</button>
         </aside>
@@ -209,7 +209,7 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
       {sameLabel && <p className="small muted mx-label-once">All {findings.length} findings carry the same label: <LabelBadge slug={findings[0].slug} /></p>}
       <ol className="small matrix-findings">
         {findings.map((f) => { const i = m.findings.indexOf(f); return (
-          <li key={f.slug} id={`finding-${i + 1}`} value={i + 1}><Link href={`/gap/${f.slug}/${libQuery}`} title={f.headline_full}>{f.headline}</Link>
+          <li key={f.slug} id={`finding-${i + 1}`} value={i + 1}><Link prefetch={false} href={`/gap/${f.slug}/${libQuery}`} title={f.headline_full}>{f.headline}</Link>
             {f.n_papers != null && <span className="muted"> ({countLine(f, f.n_papers)})</span>}
             {!sameLabel && <>{" "}<LabelBadge slug={f.slug} /></>}</li>
         ); })}

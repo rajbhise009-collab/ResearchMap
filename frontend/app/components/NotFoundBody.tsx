@@ -16,7 +16,7 @@ export default function NotFoundBody({ libraries, what = "page" }: {
         be mistyped, or it may be from an older version of the site.
       </p>
       <p>
-        <Link href="/" className="go-back"><span aria-hidden>←</span> Search a library</Link>
+        <Link prefetch={false} href="/" className="go-back"><span aria-hidden>←</span> Search a library</Link>
       </p>
       {libraries.length > 0 && (
         <>
@@ -24,7 +24,7 @@ export default function NotFoundBody({ libraries, what = "page" }: {
           <ul className="small">
             {libraries.map((l) => (
               <li key={l.slug}>
-                <Link href={`/?lib=${encodeURIComponent(l.slug)}`}>{l.name}</Link>
+                <Link prefetch={false} href={`/?lib=${encodeURIComponent(l.slug)}`}>{l.name}</Link>
                 {typeof l.n_papers === "number" && <span className="muted"> ({l.n_papers} papers)</span>}
               </li>
             ))}

@@ -39,7 +39,7 @@ export default function BriefPage({ params }: { params: { slug: string } }) {
   return (
     <article className="doc">
       <div className="hero">
-        <div className="eyebrow"><Link href="/briefs/">Briefs</Link> · Proposal check (sample) · {b.library_name}</div>
+        <div className="eyebrow"><Link prefetch={false} href="/briefs/">Briefs</Link> · Proposal check (sample) · {b.library_name}</div>
         <h1>{b.question}</h1>
         <p className="lede">
           Drawn from the {b.library_name} library ({b.library_papers} papers). It only knows the papers in
@@ -68,14 +68,14 @@ export default function BriefPage({ params }: { params: { slug: string } }) {
                       : k === "method_transfer" ? <span className="status"><Glyph shape="bridge" /><span>Method that might transfer</span></span> : null}
                     {k === "unfollowed_future_work" && <span className="small muted"> Future-work item, as extracted</span>}
                   </p>
-                  <Link className={k === "unfollowed_future_work" ? "lit lit-md" : "brief-headline"} href={`/gap/${r.slug}/${lib}`} title={r.headline_full}>{r.headline}</Link>
+                  <Link prefetch={false} className={k === "unfollowed_future_work" ? "lit lit-md" : "brief-headline"} href={`/gap/${r.slug}/${lib}`} title={r.headline_full}>{r.headline}</Link>
                   <p className="brief-meta small">
                     {r.papers.length > 0 && (
                       <span>Papers: {r.papers.map((w, j) => (
-                        <span key={w}>{j ? ", " : ""}<Link href={`/paper/${w}/`}>{w}</Link></span>))}</span>
+                        <span key={w}>{j ? ", " : ""}<Link prefetch={false} href={`/paper/${w}/`}>{w}</Link></span>))}</span>
                     )}
                     {recordForResult(r.slug) && (
-                      <span><Link href={`/q/${recordForResult(r.slug)}/`}>the claims and sentences behind it</Link></span>
+                      <span><Link prefetch={false} href={`/q/${recordForResult(r.slug)}/`}>the claims and sentences behind it</Link></span>
                     )}
                     <span className="brief-share"><CopyLink path={`/gap/${r.slug}/`} /></span>
                   </p>
@@ -96,7 +96,7 @@ export default function BriefPage({ params }: { params: { slug: string } }) {
         <ul className="small">
           {b.papers.map((p) => (
             <li key={p.wid}>
-              <Link href={`/paper/${p.wid}/`}>{p.title || p.wid}</Link>
+              <Link prefetch={false} href={`/paper/${p.wid}/`}>{p.title || p.wid}</Link>
               {p.year ? ` (${p.year})` : ""} · read from the {p.read_from}
             </li>
           ))}
@@ -105,7 +105,7 @@ export default function BriefPage({ params }: { params: { slug: string } }) {
           <p className="small muted">
             {b.other_matching_papers} more paper{b.other_matching_papers === 1 ? "" : "s"} in the library{" "}
             {b.other_matching_papers === 1 ? "has" : "have"} a title on this topic but no listed result.{" "}
-            <Link href={`/papers/${lib}`}>Browse the papers</Link>.
+            <Link prefetch={false} href={`/papers/${lib}`}>Browse the papers</Link>.
           </p>
         )}
       </section>

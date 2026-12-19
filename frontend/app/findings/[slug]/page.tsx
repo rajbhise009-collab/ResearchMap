@@ -47,7 +47,7 @@ export default function FindingPage({ params }: { params: { slug: string } }) {
   const lang = getLanguage();
   return (
     <DocLayout>
-      <Link href="/library/" className="crumb">← The library</Link>
+      <Link prefetch={false} href="/library/" className="crumb">← The library</Link>
       <p className="small"><CopyLink path={`/findings/${params.slug}/`} /></p>
       {/* These reports are raw working notes and read like it. Saying so is
           more honest than paraphrasing them into something they are not. */}

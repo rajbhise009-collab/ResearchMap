@@ -54,7 +54,7 @@ export default function About() {
           and every result keeps a trail back to the papers.</li>
         <li>We check results where we can and write down what we found — including
           the verdicts we now doubt. So far the checks were made by code and by an AI during the build; no person has
-          reviewed them yet. See <Link href="/method/">Method</Link>.</li>
+          reviewed them yet. See <Link prefetch={false} href="/method/">Method</Link>.</li>
       </ol>
 
       <h2>The libraries</h2>
@@ -63,7 +63,7 @@ export default function About() {
         <tbody>
           {facts.libraries.map((l) => (
             <tr key={l.slug}>
-              <td><Link href={`/?lib=${encodeURIComponent(l.slug)}`}>{l.name}</Link></td>
+              <td><Link prefetch={false} href={`/?lib=${encodeURIComponent(l.slug)}`}>{l.name}</Link></td>
               <td>{l.blurb}</td>
               <td>{l.papers}</td>
               <td>{l.built ? shortDate(l.built) : "Date not recorded"}</td>
@@ -75,7 +75,7 @@ export default function About() {
         Libraries are built one subject at a time.{" "}
         {facts.libraries.filter((l) => l.growth.grows).map((l) => l.name).join(" and ")} are set up
         to add new papers once a week, and a week&apos;s additions are published only when every
-        automated check passes (see <Link href="/method/">Method</Link>).{" "}
+        automated check passes (see <Link prefetch={false} href="/method/">Method</Link>).{" "}
         {facts.libraries.filter((l) => !l.growth.grows).map((l) => l.name).join(" and ")} is kept
         fixed.
       </p>

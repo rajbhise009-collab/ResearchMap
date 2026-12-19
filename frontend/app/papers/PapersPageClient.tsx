@@ -116,7 +116,7 @@ export default function PapersPageClient({ lang, initial }: {
           {shown.slice(0, limit).map((p) => (
             <div className="paper-line" key={p.wid}>
               <span className="t">
-                <Link href={`/paper/${p.wid}/${suffix}`}>{cleanTitle(p.title) || p.wid}</Link>
+                <Link prefetch={false} href={`/paper/${p.wid}/${suffix}`}>{cleanTitle(p.title) || p.wid}</Link>
                 {authorLine(p.authors, p.n_authors) && <span className="pl-authors">{authorLine(p.authors, p.n_authors)}</span>}
               </span>
               <span className="chip chip-fid">

@@ -25,7 +25,7 @@ export default function QuestionsPage() {
         <p className="lede">One list of every open question, disagreement and limitation, from all libraries. Use it to
           filter, follow or cite a single question: each has a permanent record with its status in words, when it was
           first seen, and every change since, with the papers behind each change.</p>
-        <p className="page-purpose small">To explore one field as a whole, with its map, open <Link href="/library/">Libraries</Link>.</p>
+        <p className="page-purpose small">To explore one field as a whole, with its map, open <Link prefetch={false} href="/library/">Libraries</Link>.</p>
       </div>
       <QuestionsClient items={items} libs={libs}
                        statuses={Object.fromEntries(Object.entries(STATUS).map(([k, v]) => [k, v.word]))} />

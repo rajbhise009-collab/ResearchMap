@@ -53,8 +53,8 @@ export default function ExploreClient({ cov }: { cov: Coverage }) {
       <section>
         <span className="insp-k">Read them</span>
         {kindCol.qkind
-          ? <Link className="btn" href={`/questions/?lib=${selLib.slug}&kind=${encodeURIComponent(kindCol.qkind)}${kindCol.qstatus ? `&status=${kindCol.qstatus}` : ""}`}>Open these records</Link>
-          : <Link className="btn" href={`/library/${selLib.slug}/`}>Open the library</Link>}
+          ? <Link prefetch={false} className="btn" href={`/questions/?lib=${selLib.slug}&kind=${encodeURIComponent(kindCol.qkind)}${kindCol.qstatus ? `&status=${kindCol.qstatus}` : ""}`}>Open these records</Link>
+          : <Link prefetch={false} className="btn" href={`/library/${selLib.slug}/`}>Open the library</Link>}
       </section>
     </>
   ) : (
@@ -71,7 +71,7 @@ export default function ExploreClient({ cov }: { cov: Coverage }) {
           <span className="insp-k">Papers</span>
           <ul className="insp-list">
             {(selLib.limits[sel.col] ?? []).slice(0, 12).map((p) => (
-              <li key={p.wid}><Link href={`/paper/${p.wid}/`}>{p.title}</Link> <span className="muted mono">{p.year ?? ""}</span></li>
+              <li key={p.wid}><Link prefetch={false} href={`/paper/${p.wid}/`}>{p.title}</Link> <span className="muted mono">{p.year ?? ""}</span></li>
             ))}
           </ul>
         </section>
@@ -115,7 +115,7 @@ export default function ExploreClient({ cov }: { cov: Coverage }) {
             <tbody>
               {libs.map((l) => (
                 <tr key={l.slug}>
-                  <th scope="row"><Link href={`/library/${l.slug}/`}>{l.name}</Link><span className="muted small"> {l.papers} papers</span></th>
+                  <th scope="row"><Link prefetch={false} href={`/library/${l.slug}/`}>{l.name}</Link><span className="muted small"> {l.papers} papers</span></th>
                   <td className="cov-text" data-label="Text read">
                     <span className="cov-ft" aria-hidden="true"><span style={{ width: `${l.papers ? (l.fullText / l.papers) * 100 : 0}%` }} /></span>
                     <span className="small"><span className="mono">{l.fullText}</span> full text, <span className="mono">{l.abstractOnly}</span> abstract only</span>

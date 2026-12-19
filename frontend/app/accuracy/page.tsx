@@ -78,7 +78,7 @@ export default function AccuracyPage() {
         <p><strong>Result: {v.verdict}.</strong> {v.plain}</p>
         <p className="small muted">{v.n} open questions were tested, {v.addressed} of them later addressed. The test needed about {v.n_required} to
           tell a useful ranking from chance; with {v.n}, its power was {pct(v.power)}. Protocol fixed in commit <code>{v.protocol_commit}</code>{" "}
-          before the test ran. <Link href={v.links.result}>The full result</Link> · <Link href={v.links.protocol}>the protocol</Link>.</p>
+          before the test ran. <Link prefetch={false} href={v.links.result}>The full result</Link> · <Link prefetch={false} href={v.links.protocol}>the protocol</Link>.</p>
         <div className="plot-fit"><AucPlot rows={v.rows.filter((r) => r.auc != null)} /><AucPlot narrow rows={v.rows.filter((r) => r.auc != null)} /></div>
         <table className="data-table">
           <caption>How well each ranking picked the questions a later paper took up (area under the curve; 0.5 is chance)</caption>
@@ -132,7 +132,7 @@ export default function AccuracyPage() {
         <section className="block" aria-labelledby="churn">
           <h2 id="churn">Method-transfer leads: week-to-week stability</h2>
           <p>Replayed over the last six weekly runs, before and after the method change of 8 December 2026
-            (<Link href="/findings/method-transfer-stability/">the finding</Link>).</p>
+            (<Link prefetch={false} href="/findings/method-transfer-stability/">the finding</Link>).</p>
           <table className="data-table">
             <thead><tr><th scope="col"><span className="sr-only">Measure</span></th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
             <tbody>{Object.keys(a.lead_churn.before).map((k) => (

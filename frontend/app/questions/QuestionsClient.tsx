@@ -74,7 +74,7 @@ export default function QuestionsClient({ items, libs, statuses }: {
               <span className="rl-meta"><StatusLine status={i.statusKey as StatusKey} />
                 {" · "}{KIND[i.kind] ?? i.kind} · {libName.get(i.library) ?? i.library}</span>
               {i.kind === "open question" && <span className="rl-meta">Future-work item, as extracted</span>}
-              <Link className={i.kind === "open question" ? "rl-title" : "rl-title rl-ours"} href={`/q/${i.qid}/`} title={i.title_full}>{i.title}</Link>
+              <Link prefetch={false} className={i.kind === "open question" ? "rl-title" : "rl-title rl-ours"} href={`/q/${i.qid}/`} title={i.title_full}>{i.title}</Link>
               <span className="rl-meta">Record {i.qid} · first seen {shortDate(i.first_seen)} · {i.events} event{i.events === 1 ? "" : "s"}</span>
             </li>
           ))}

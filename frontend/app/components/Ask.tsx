@@ -798,11 +798,11 @@ function OutOfDomain({ lang, query, activeLibrary }: {
         <h2>{S.what_we_have}</h2>
         <p>{summary}</p>
         <p className="small" style={{ marginTop: "var(--s-4)" }}>
-          <Link href={`/gaps/${activeLibrary ? `?lib=${activeLibrary.slug}` : ""}`}>
+          <Link prefetch={false} href={`/gaps/${activeLibrary ? `?lib=${activeLibrary.slug}` : ""}`}>
             {lang.ui.all_opportunities}
           </Link>
           <span className="foot-dot" style={{ margin: "0 var(--s-3)", color: "var(--rule-strong)" }}>·</span>
-          <Link href={`/papers/${activeLibrary ? `?lib=${activeLibrary.slug}` : ""}`}>
+          <Link prefetch={false} href={`/papers/${activeLibrary ? `?lib=${activeLibrary.slug}` : ""}`}>
             {lang.ui.all_papers}
           </Link>
         </p>
@@ -860,7 +860,7 @@ function OutOfDomain({ lang, query, activeLibrary }: {
           <h2>{B.title}</h2>
           {!dev ? (
             <p>
-              {B.consumer_body} <Link href="/contact/">Contact</Link>
+              {B.consumer_body} <Link prefetch={false} href="/contact/">Contact</Link>
             </p>
           ) : (<>
           {/* Developer mode only: says where the query goes before the

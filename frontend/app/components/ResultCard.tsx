@@ -36,7 +36,7 @@ export function GapResult({ gap, readMore }: { gap: GapDoc; readMore: string }) 
       </div>
 
       <h3>
-        <Link href={href} className={c.headline_is_quoted ? "quoted" : undefined} title={c.headline_full}>
+        <Link prefetch={false} href={href} className={c.headline_is_quoted ? "quoted" : undefined} title={c.headline_full}>
           {c.headline}
         </Link>
       </h3>
@@ -55,14 +55,14 @@ export function GapResult({ gap, readMore }: { gap: GapDoc; readMore: string }) 
       <p className="why">{c.why}</p>
 
       <div className="result-foot">
-        <Link href={href} className="read-more">
+        <Link prefetch={false} href={href} className="read-more">
           {readMore}
         </Link>
         <span>
           {c.paper_count} {c.paper_count === 1 ? "paper" : "papers"} behind this
         </span>
         {qid && (
-          <Link href={`/q/${qid}/`} className="small">Question record {qid}: its history</Link>
+          <Link prefetch={false} href={`/q/${qid}/`} className="small">Question record {qid}: its history</Link>
         )}
       </div>
 
@@ -78,7 +78,7 @@ export function PaperResult({ paper, fidelityLabel, fidelityNote }: {
 }) {
   return (
     <article className="result paper-result">
-      <h3><Link href={`/paper/${paper.wid}/`}>{cleanTitle(paper.title) || paper.wid}</Link></h3>
+      <h3><Link prefetch={false} href={`/paper/${paper.wid}/`}>{cleanTitle(paper.title) || paper.wid}</Link></h3>
       <div className="result-head">
         <span>Paper</span>
         {paper.year && (<><span className="sep" aria-hidden>·</span><span>{paper.year}</span></>)}

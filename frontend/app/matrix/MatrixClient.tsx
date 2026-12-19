@@ -13,7 +13,7 @@ export default function MatrixClient() {
   return (
     <article className="doc">
       <div className="hero">
-        <div className="eyebrow"><Link href={`/library/${q}`}>The library</Link> · Evidence matrix</div>
+        <div className="eyebrow"><Link prefetch={false} href={`/library/${q}`}>The library</Link> · Evidence matrix</div>
         <h1>Evidence matrix{lib ? <span className="h1-lib"> · {lib.name}</span> : null}</h1>
         <p className="lede">
           Each row is a paper and each column a finding this library lists. A cell says how the paper relates

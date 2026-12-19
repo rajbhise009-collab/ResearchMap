@@ -29,8 +29,8 @@ export function SavedItems({ type }: { type: SavedItem["type"] }) {
   if (items === null) return <p className="muted" aria-busy="true">Reading…</p>;
   if (!items.length) {
     return type === "paper"
-      ? <StateBox title="No papers saved yet">Press <em>Save</em> on any paper page and it shows here. <Link href="/papers/">Browse the papers</Link>.</StateBox>
-      : <StateBox title="No searches saved yet">After a search, press <em>Save this search</em>. The text stays in this browser. <Link href="/library/">Search a library</Link>.</StateBox>;
+      ? <StateBox title="No papers saved yet">Press <em>Save</em> on any paper page and it shows here. <Link prefetch={false} href="/papers/">Browse the papers</Link>.</StateBox>
+      : <StateBox title="No searches saved yet">After a search, press <em>Save this search</em>. The text stays in this browser. <Link prefetch={false} href="/library/">Search a library</Link>.</StateBox>;
   }
   const shown = items.filter((x) => !q || (x.name ?? x.title).toLowerCase().includes(q.toLowerCase())).sort(SORTS[sort][1]);
   return (
@@ -56,7 +56,7 @@ export function SavedItems({ type }: { type: SavedItem["type"] }) {
                 ) : x.type === "search" ? (
                   <RunSearch q={x.title} lib={x.lib}>{x.name ?? x.title}</RunSearch>
                 ) : (
-                  <Link href={href}>{x.name ?? x.title}</Link>
+                  <Link prefetch={false} href={href}>{x.name ?? x.title}</Link>
                 )}
                 <p className="small muted">{x.type === "search" ? <>Search{x.name ? <>: &ldquo;{x.title}&rdquo;</> : null}{x.lib ? ` in ${x.lib}` : ""}; opening it runs it again. </> : null}
                   Saved on {x.at}.</p>

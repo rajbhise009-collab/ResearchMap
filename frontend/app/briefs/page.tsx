@@ -39,13 +39,13 @@ export default function BriefsPage() {
       </div>
       <p className="not-advice" role="note">
         <strong>Accuracy not yet measured.</strong> Nobody has yet checked how often a brief misses or misreads
-        something. Use it as a reading list to check against the papers. <Link href="/accuracy/">What has been measured</Link>.
+        something. Use it as a reading list to check against the papers. <Link prefetch={false} href="/accuracy/">What has been measured</Link>.
       </p>
       <section className="block" aria-labelledby="samples">
         <h2 id="samples">Two sample briefs</h2>
         <div className="ways-in">
           {briefs.map((b) => (
-            <Link key={b.slug} href={`/briefs/${b.slug}/`}>
+            <Link prefetch={false} key={b.slug} href={`/briefs/${b.slug}/`}>
               <strong>{b.question}</strong>
               <span>{b.library_name}: {b.n_results} results, {b.n_papers} papers</span>
             </Link>

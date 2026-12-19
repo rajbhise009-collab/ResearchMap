@@ -19,7 +19,7 @@ export default function ExplorePage() {
         title="What the evidence covers, and where it stops"
         lede={<>A count in every cell, from the published records. An empty cell means <strong>none in this corpus</strong>, not
           none in the world. Pick a cell to see what is behind it.</>}
-        actions={<><Link className="btn" href="/matrix/">Evidence matrix</Link><Link className="btn btn-quiet" href="/questions/">All questions</Link></>} />
+        actions={<><Link prefetch={false} className="btn" href="/matrix/">Evidence matrix</Link><Link prefetch={false} className="btn btn-quiet" href="/questions/">All questions</Link></>} />
       <ExploreClient cov={cov} />
       <section className="pg-sec explore-gaps" aria-labelledby="ex-missing">
         <h2 id="ex-missing" className="pg-h">Not mapped yet</h2>

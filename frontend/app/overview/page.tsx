@@ -24,7 +24,7 @@ export default function Overview() {
     <div className="overview">
       <PageHeader kicker="Overview" title="Where to start"
         lede={<>Pick up where you left off, or open one of {tiles.length} libraries. Every count here comes from the published records.</>}
-        actions={<Link className="btn btn-primary" href="/library/">Search a library</Link>} />
+        actions={<Link prefetch={false} className="btn btn-primary" href="/library/">Search a library</Link>} />
 
       <section className="pg-sec" aria-labelledby="ov-continue">
         <h2 id="ov-continue" className="pg-h">Continue where you left off</h2>
@@ -37,7 +37,7 @@ export default function Overview() {
           {tiles.map((t) => {
             const f = facts.find((x) => x.slug === t.slug);
             return (
-              <Link key={t.slug} href={`/library/${t.slug}/`} className="card ov-lib">
+              <Link prefetch={false} key={t.slug} href={`/library/${t.slug}/`} className="card ov-lib">
                 <span className="card-h">{t.name}</span>
                 <span className="small muted">{plural(t.papers, "paper")}{f ? `, ${f.full_text} in full text` : ""}{f?.built ? ` · built ${longDate(f.built)}` : ""}</span>
                 <span className="ov-counts">
@@ -60,12 +60,12 @@ export default function Overview() {
             <li key={e.qid + e.date + e.line}>
               <time className="mono" dateTime={e.date}>{longDate(e.date)}</time>
               <span className="status"><Glyph shape={STATUS[e.status].shape} /> {e.label}</span>
-              <Link href={`/q/${e.qid}/`} title={e.titleFull}>{e.title}</Link>
+              <Link prefetch={false} href={`/q/${e.qid}/`} title={e.titleFull}>{e.title}</Link>
               <span className="small muted">{histLine(e.line, 200)}</span>
             </li>
           ))}
         </ol>
-        <p><Link href="/questions/">All question records</Link></p>
+        <p><Link prefetch={false} href="/questions/">All question records</Link></p>
       </section>
     </div>
   );

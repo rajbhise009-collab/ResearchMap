@@ -97,9 +97,9 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
   return (
     <article className="rec">
       <nav className="crumbs crumbs-global rec-crumbs" aria-label="Breadcrumb">
-        <Link href="/">Home</Link><span aria-hidden="true">›</span>
-        <Link className="rec-crumb-lib" href={`/library/${lib.slug}/`}>{lib.name}</Link><span aria-hidden="true">›</span>
-        <Link href="/questions/">{kindWord}</Link><span aria-hidden="true">›</span><span className="mono" aria-current="page">{r.qid}</span>
+        <Link prefetch={false} href="/">Home</Link><span aria-hidden="true">›</span>
+        <Link prefetch={false} className="rec-crumb-lib" href={`/library/${lib.slug}/`}>{lib.name}</Link><span aria-hidden="true">›</span>
+        <Link prefetch={false} href="/questions/">{kindWord}</Link><span aria-hidden="true">›</span><span className="mono" aria-current="page">{r.qid}</span>
       </nav>
       <div className="rec-grid">
         <div className="rec-main">
@@ -130,7 +130,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
           <p className="rail-toggle-row"><RailToggle /></p>
           {lib.not_advice_note && <p className="not-advice" role="note"><strong>Note:</strong> {lib.not_advice_note}</p>}
           {r.result_path
-            ? <p className="small"><Link href={r.result_path}>See the full evidence on the result page</Link></p>
+            ? <p className="small"><Link prefetch={false} href={r.result_path}>See the full evidence on the result page</Link></p>
             : <p className="small muted">This result left the library before result pages were kept (7 December 2026); this record keeps its history.</p>}
 
           <section className="block why-status" aria-labelledby="why-status">
@@ -162,7 +162,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
                 </>
               ) : <p>No later paper in this library was judged to take it up. Open here means within this library, not in the world.</p>}
               {fup && <p className="small muted">How reliable is the check? When it says a later paper takes up a question, a check of labelled pairs agreed in about {fup.pct} of 100
-                cases{fup.n ? ` (${fup.n} pairs, labelled ${fup.by})` : ""}. <Link href="/accuracy/">See how it was measured</Link>.</p>}
+                cases{fup.n ? ` (${fup.n} pairs, labelled ${fup.by})` : ""}. <Link prefetch={false} href="/accuracy/">See how it was measured</Link>.</p>}
             </section>
           )}
 
@@ -231,7 +231,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
             <h2 id="papers">The papers</h2>
             <ul className="paper-list">
               {rows.map((p) => (
-                <li key={p.wid}><Link className="lit" href={`/paper/${p.wid}/`}>{p.title || p.wid}</Link>
+                <li key={p.wid}><Link prefetch={false} className="lit" href={`/paper/${p.wid}/`}>{p.title || p.wid}</Link>
                   {p.year ? ` (${p.year})` : ""}<span className="small muted"> · read from {p.input_source === "fulltext" ? "the full text" : "the abstract"}</span></li>
               ))}
             </ul>
@@ -261,7 +261,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
                     .replace(/ as (disagreement|limitation)\./, " as a $1.")}
                   {e.paper_ids.length > 0 && (
                     <div className="papers">Papers: {e.paper_ids.map((w, j) => (
-                      <span key={w}>{j ? ", " : ""}<Link href={`/paper/${w}/`}>{w}</Link></span>))}</div>
+                      <span key={w}>{j ? ", " : ""}<Link prefetch={false} href={`/paper/${w}/`}>{w}</Link></span>))}</div>
                   )}
                 </li>
               ))}
@@ -306,7 +306,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
               <h2 id="related">Possibly related</h2>
               <p className="proposal-note small">{r.related_note}</p>
               <ul className="related-list">{related.map((p) => (
-                <li key={p.qid}><StatusLine status={statusOf(p.rec!)} /><br /><Link className="lit" href={`/q/${p.qid}/`} title={p.rec!.title_full}>{plain(p.rec!.title)}</Link>
+                <li key={p.qid}><StatusLine status={statusOf(p.rec!)} /><br /><Link prefetch={false} className="lit" href={`/q/${p.qid}/`} title={p.rec!.title_full}>{plain(p.rec!.title)}</Link>
                   <span className="small muted"> ({p.why})</span></li>
               ))}</ul>
             </section>
@@ -322,14 +322,14 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
       <section className="keep-exploring" aria-labelledby="keep-h">
         <h2 id="keep-h">Keep exploring</h2>
         <div className="keep-grid">
-          <Link className="keep-card" href={`/library/${lib.slug}/#mark=${r.qid}`}><strong>See it on the {lib.name} map</strong>
+          <Link prefetch={false} className="keep-card" href={`/library/${lib.slug}/#mark=${r.qid}`}><strong>See it on the {lib.name} map</strong>
             <span>Back to the library map, with this mark highlighted.</span></Link>
-          <Link className="keep-card" href={`/?lib=${lib.slug}`}><strong>Search this library</strong><span>Check your own question against {lib.n_papers} papers.</span></Link>
-          <Link className="keep-card" href={`/questions/?lib=${lib.slug}`}><strong>Every question in this library</strong><span>With its status and dated history.</span></Link>
+          <Link prefetch={false} className="keep-card" href={`/?lib=${lib.slug}`}><strong>Search this library</strong><span>Check your own question against {lib.n_papers} papers.</span></Link>
+          <Link prefetch={false} className="keep-card" href={`/questions/?lib=${lib.slug}`}><strong>Every question in this library</strong><span>With its status and dated history.</span></Link>
         </div>
         {moreFromLib.length > 0 && (
           <ul className="more-from">{moreFromLib.map((x) => (
-            <li key={x.qid}><StatusLine status={statusOf(x)} /><br /><Link className="lit" href={`/q/${x.qid}/`} title={x.title_full}>{plain(x.title)}</Link></li>))}</ul>
+            <li key={x.qid}><StatusLine status={statusOf(x)} /><br /><Link prefetch={false} className="lit" href={`/q/${x.qid}/`} title={x.title_full}>{plain(x.title)}</Link></li>))}</ul>
         )}
       </section>
     </article>

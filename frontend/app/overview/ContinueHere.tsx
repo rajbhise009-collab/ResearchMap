@@ -28,21 +28,21 @@ export default function ContinueHere() {
         <span className="cap-ic">{icon(P.saved, 20)}</span>
         <div><strong>Nothing to pick up yet</strong>
           <p>Searches you save, papers and questions you keep appear here next time. Kept in this browser only.</p></div>
-        <Link className="btn" href="/library/">Start with a library</Link>
+        <Link prefetch={false} className="btn" href="/library/">Start with a library</Link>
       </div>
     );
   }
   return (
     <div className="card-grid">
-      {st.lib && <Link className="card" href={`/library/${st.lib}/`}><span className="card-h">Your library</span><span className="small muted">Open the library you chose last: {st.lib.replace(/-/g, " ")}</span></Link>}
+      {st.lib && <Link prefetch={false} className="card" href={`/library/${st.lib}/`}><span className="card-h">Your library</span><span className="small muted">Open the library you chose last: {st.lib.replace(/-/g, " ")}</span></Link>}
       {st.recent.length > 0 && (
         <div className="card"><span className="card-h">Recent searches</span>
           <ul className="ov-mini">{st.recent.map((h) => <li key={h.q + h.at}><RunSearch q={h.q} lib={h.lib}>{h.q}</RunSearch></li>)}</ul></div>
       )}
       {(st.saved.length > 0 || st.watched > 0) && (
         <div className="card"><span className="card-h">Saved</span>
-          <ul className="ov-mini">{st.saved.map((x) => <li key={x.id}>{x.type === "paper" ? <Link href={`/paper/${x.ref}/`}>{x.name ?? x.title}</Link> : <RunSearch q={x.title} lib={x.lib}>{x.name ?? x.title}</RunSearch>}</li>)}</ul>
-          <p className="small"><Link href="/saved/">{st.watched ? `${st.watched} watched ${st.watched === 1 ? "question" : "questions"} and more` : "Everything saved"}</Link></p></div>
+          <ul className="ov-mini">{st.saved.map((x) => <li key={x.id}>{x.type === "paper" ? <Link prefetch={false} href={`/paper/${x.ref}/`}>{x.name ?? x.title}</Link> : <RunSearch q={x.title} lib={x.lib}>{x.name ?? x.title}</RunSearch>}</li>)}</ul>
+          <p className="small"><Link prefetch={false} href="/saved/">{st.watched ? `${st.watched} watched ${st.watched === 1 ? "question" : "questions"} and more` : "Everything saved"}</Link></p></div>
       )}
     </div>
   );

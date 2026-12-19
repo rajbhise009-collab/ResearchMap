@@ -68,7 +68,7 @@ export default function HomeMapPills({ libs, active }: { libs: MapLib[]; active:
             <li><strong className="tnum"><Odometer value={lib.real} /></strong> disagreements</li>
             <li><strong className="tnum"><Odometer value={lib.limits} /></strong> recurring limits</li>
           </ul>
-          <Link className="btn btn-primary map-side-go" href={`/library/${lib.slug}/`}>Open the full map</Link>
+          <Link prefetch={false} className="btn btn-primary map-side-go" href={`/library/${lib.slug}/`}>Open the full map</Link>
         </div>
       )}
     </>

@@ -114,13 +114,13 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
           {fact?.built && <p className="small muted">Library built {shortDate(fact.built)}.</p>}
           {!fixed && library && (
             <p className="small">
-              <Link href={`/library/${library.slug}/`}>This library&apos;s own page (a link that always opens it)</Link>
+              <Link prefetch={false} href={`/library/${library.slug}/`}>This library&apos;s own page (a link that always opens it)</Link>
             </p>
           )}
           <p className="small">
-            <Link href={`/papers/${suffix}`}>Browse the papers</Link>{" "}
-            · <Link href={`/matrix/${suffix}`}>See the evidence matrix</Link>{" "}
-            · <Link href={`/questions/${suffix}`}>Its question records, with history</Link>
+            <Link prefetch={false} href={`/papers/${suffix}`}>Browse the papers</Link>{" "}
+            · <Link prefetch={false} href={`/matrix/${suffix}`}>See the evidence matrix</Link>{" "}
+            · <Link prefetch={false} href={`/questions/${suffix}`}>Its question records, with history</Link>
           </p>
         </section>
       )}
@@ -139,7 +139,7 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
                 <p>{lang.no_disagreements.body}</p>
                 {findings.length > 0 && (
                   <p className="small">
-                    <Link href={`/findings/${findings[0].slug}/`}>
+                    <Link prefetch={false} href={`/findings/${findings[0].slug}/`}>
                       {lang.no_disagreements.link_label}
                     </Link>
                   </p>
@@ -165,7 +165,7 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
               )}
               {n > 0 && (
                 <p className="small" style={{ marginTop: "var(--s-3)" }}>
-                  <Link href={`/gaps/${suffix}`}>See them</Link>
+                  <Link prefetch={false} href={`/gaps/${suffix}`}>See them</Link>
                 </p>
               )}
             </div>
@@ -183,7 +183,7 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
           <ul className="small">
             {changes.items.map((c) => (
               <li key={c.slug || c.wid}>
-                <Link href={c.kind === "result" ? `/gap/${c.slug}/` : `/paper/${c.wid}/`} title={c.headline_full}>{c.headline}</Link>
+                <Link prefetch={false} href={c.kind === "result" ? `/gap/${c.slug}/` : `/paper/${c.wid}/`} title={c.headline_full}>{c.headline}</Link>
                 {" — "}{longDate(c.date)}: {c.status}
               </li>
             ))}
@@ -210,7 +210,7 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
           {lang.ui.budget_note && <p className="small muted">{lang.ui.budget_note}</p>}
           <ul className="tech-list">
             {findings.map((f) => (
-              <li key={f.slug}><Link href={`/findings/${f.slug}/`}>{f.title}</Link></li>
+              <li key={f.slug}><Link prefetch={false} href={`/findings/${f.slug}/`}>{f.title}</Link></li>
             ))}
           </ul>
         </details>
