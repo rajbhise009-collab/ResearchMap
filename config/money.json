@@ -7,7 +7,7 @@
   "brief_cap_inr": 250,
   "note": "The only spending limit. Ceiling = account_total_inr - safety_buffer_inr, measured on data/spend_ledger.json. If console_spent_inr is set (with console_spent_date, YYYY-MM-DD), remaining = ceiling - console_spent_inr - ledger spend recorded after that date (after console_spent_at, the reading's exact time, when it is set). How much one run may do is config/growth.json (target_papers_per_run, per_run_cost_cap_inr). See backend/app/extraction/money.py and docs/OPERATIONS.md.",
   "anthropic": {
-    "account_total_usd": 6.35,
+    "account_total_usd": 10.58,
     "safety_buffer_usd": 0.5,
     "model": "claude-haiku-5-5",
     "batch_prices_usd_per_mtok": {
@@ -25,6 +25,12 @@
       "date": "2026-12-20",
       "provider": "anthropic",
       "amount": 1.35,
+      "unit": "usd"
+    },
+    {
+      "date": "2026-12-20",
+      "provider": "anthropic",
+      "amount": 4.23,
       "unit": "usd"
     }
   ]
