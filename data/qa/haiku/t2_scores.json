@@ -1,0 +1,132 @@
+{
+ "bars": {
+  "1_deterministic_errors_within_3pts": {
+   "met": false,
+   "numbers": {
+    "population": {
+     "haiku": 0.07017543859649122,
+     "gemini": 0.03508771929824561
+    },
+    "design": {
+     "haiku": 0.3684210526315789,
+     "gemini": 0.017543859649122806
+    },
+    "sample_size": {
+     "haiku": 0.017543859649122806,
+     "gemini": 0.0
+    },
+    "follow_up": {
+     "haiku": 0.0,
+     "gemini": 0.0
+    },
+    "exposure_or_intervention": {
+     "haiku": 0.10526315789473684,
+     "gemini": 0.0
+    },
+    "outcome_definition": {
+     "haiku": 0.0,
+     "gemini": 0.0
+    },
+    "measurement": {
+     "haiku": 0.05263157894736842,
+     "gemini": 0.0
+    },
+    "datasets": {
+     "haiku": 0.017543859649122806,
+     "gemini": 0.0
+    },
+    "result_direction": {
+     "haiku": 0.017543859649122806,
+     "gemini": 0.0
+    },
+    "data_availability": {
+     "haiku": 0.0,
+     "gemini": 0.0
+    },
+    "code_availability": {
+     "haiku": 0.0,
+     "gemini": 0.0
+    },
+    "preregistration": {
+     "haiku": 0.017543859649122806,
+     "gemini": 0.017543859649122806
+    }
+   }
+  },
+  "2_invented_numbers_no_higher": {
+   "met": true,
+   "numbers": {
+    "haiku": {
+     "rate": 0.04398826979472141,
+     "bad": 15,
+     "items": 341
+    },
+    "gemini": {
+     "rate": 0.05862068965517241,
+     "bad": 17,
+     "items": 290
+    }
+   }
+  },
+  "3_verdict_accuracy_within_1": {
+   "met": false,
+   "numbers": {
+    "haiku": "12/23",
+    "gemini": "14/23"
+   }
+  },
+  "4_false_genuine_no_higher": {
+   "met": true,
+   "numbers": {
+    "haiku": 8,
+    "gemini": 9
+   }
+  },
+  "5_genuine_misses_within_1": {
+   "met": true,
+   "numbers": {
+    "haiku": 1,
+    "gemini": 0
+   },
+   "note": "n = 7 genuine pairs: a weak check"
+  },
+  "6_validity_at_least_95pct": {
+   "met": true,
+   "numbers": {
+    "haiku": {
+     "rate": 0.9844559585492227,
+     "valid": 190,
+     "outputs": 193
+    },
+    "gemini": {
+     "rate": 1.0,
+     "valid": 193,
+     "outputs": 193
+    }
+   }
+  },
+  "7_not_reported_misuse_no_higher": {
+   "met": true,
+   "numbers": {
+    "haiku": {
+     "rate": 0.043859649122807015,
+     "flagged": 30,
+     "slots": 684
+    },
+    "gemini": {
+     "rate": 0.05116959064327485,
+     "flagged": 35,
+     "slots": 684
+    }
+   }
+  }
+ },
+ "verdict": "FAIL",
+ "cost": {
+  "usd": 0.8966852999999999,
+  "haiku_usd": 0.20267150000000006,
+  "gemini_usd": 0.6936509999999999,
+  "errored_haiku": 0,
+  "errored_gemini": 0
+ }
+}
