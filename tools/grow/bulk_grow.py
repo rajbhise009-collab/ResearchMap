@@ -211,6 +211,23 @@ def fulltext_hook(retrieve, contested: set[str], mode: str):
     return lambda e, r: retrieve(e, r) if e.get("wid") in contested else None
 
 
+def openalex_key() -> str:
+    """OPENALEX_API_KEY from the environment, else from settings (.env). Empty when neither has it."""
+    import os
+    from backend.app.config import get_settings
+    k = os.environ.get("OPENALEX_API_KEY")
+    if k:
+        return k
+    s = get_settings().openalex_api_key
+    return s.get_secret_value() if s else ""
+
+
+def require_openalex_key() -> None:
+    if not openalex_key():
+        raise SystemExit("OPENALEX_API_KEY is missing (environment and .env): bulk grow cannot retrieve or count "
+                         "papers. Export it and re-run. Nothing was done.")
+
+
 def make_clients(provider: str, contested: set[str] | None = None):
     """OpenAlex + full text as in weekly grow; the batch client per provider (Haiku: Batch API with
     the fixed extraction schema)."""
@@ -257,8 +274,17 @@ def run_library(slug: str, need: int, *, provider: str, cap_inr: float, run: str
     st = _read(sp, {"slug": slug, "need": need, "stage": "planned", "batches": [], "errors": []})
     lib = report["libraries"].setdefault(slug, {"need": need})
     lib.pop("status", None)                                        # recomputed on every pass
+    if st["stage"] == "scored" and not st.get("found") and not st.get("batches"):
+        st["stage"] = "planned"                                    # an empty pass is retried, never kept as done
+        st["errors"].append("retry: earlier pass found 0 papers")
 
     if st["stage"] == "planned":                                   # retrieve -> dedupe -> gate -> full text
+        if core.pending_path(slug).exists():                       # a weekly-grow batch is still out: never touch it
+            sub = _read(core.pending_path(slug), {}).get("submitted_on", "?")
+            lib["status"] = (f"blocked: weekly-grow batch submitted {sub} is not collected yet; it is collected by the "
+                             "weekly grow (Monday 10:53 IST). Re-run after that; this library is retried.")
+            _write(sp, st)
+            return
         oa = CachingOA(cl.openalex, rd / "openalex_cache")
         try:
             prep = core.prepare(slug, cl, ref=ref, errors=st["errors"], need=need, oa=oa)
@@ -271,6 +297,11 @@ def run_library(slug: str, need: int, *, provider: str, cap_inr: float, run: str
             st["errors"].append("retrieve paused: OpenAlex credit limit")
             _write(sp, st)
             lib["status"] = "retrieval paused: OpenAlex credit limit (re-run tomorrow; cached calls are free)"
+            return
+        if not prep["items"] and not (prep.get("funnel") or {}).get("exhausted"):
+            st["errors"].append(f"retrieve found 0: {(prep.get('funnel') or {}).get('stopped') or 'no candidates'}")
+            _write(sp, st)
+            lib["status"] = "retrieval found 0 papers (kept 'planned'; re-run retries)"
             return
         reqs = [r for it in prep["items"] for r in requests_for(it, provider)]
         _write(rd / f"{slug}.items.json", {"items": prep["items"], "requests": reqs})
@@ -739,6 +770,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--no-publish", action="store_true", help="required: publishing is the separate tools/grow/bulk_publish.py")
     ap.add_argument("--build-seconds", type=float, default=None, help="measured local build time (dry run)")
     a = ap.parse_args(argv)
+    if a.pay and not a.no_publish:                                 # refuse before anything is spent
+        raise SystemExit("add --no-publish: publishing is one combined, gated PR via tools/grow/bulk_publish.py")
+    if a.pay or (a.dry_run and a.provider == CFG["provider"] and a.libraries == "all"):
+        require_openalex_key()                                     # fail loudly before planning or spending
     growable = list(grow_slugs())
     libs = growable if a.libraries == "all" else [s for s in a.libraries.split(",") if s in growable]
     sizes = current_sizes()
