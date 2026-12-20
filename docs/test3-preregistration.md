@@ -58,6 +58,7 @@ unchanged, for every arm; the hardened prompt is the study-design prompt.
 - Each paper has text, a stored production extraction by gemini-3.6-flash (default thinking) on the **same input**
   the candidates read (a paper whose full text is missing locally is excluded), and was not in tests 1–2 (sets A
   and B, and any paper named in the pair prompts).
+- The drawn sample is committed in `data/qa/test3/sample.json` (paper, library, input, stored baseline file); `--pay` refuses if the plan differs from it.
 - Plus the **23 audited disagreement pairs**, reused from tests 1–2 **only for verdict accuracy** (bars 3–5).
   They are not held out; stated.
 

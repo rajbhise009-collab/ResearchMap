@@ -38,6 +38,7 @@ OUT = REPO / "data" / "qa" / "test3"
 STATE = OUT / "state.json"
 PLAN = OUT / "plan.json"                 # gitignored: holds paper text
 SCORES = OUT / "scores.json"
+SAMPLE = OUT / "sample.json"             # committed: the pre-registered 55 papers
 VERDICT_MD = REPO / "docs" / "runs" / "test3-verdict.md"
 SEED = 20261221
 LIBS = ("diet-and-mortality", "ml-fairness", "nudge-effectiveness", "social-media-teen-mental-health", "ego-depletion")
@@ -145,6 +146,18 @@ def build_plan(plan1: dict, sample: list[dict] | None = None) -> dict:
             reqs.append({"set": "C", "key": r["key"], "audit": r["audit"], "prompt": r["prompt"],
                          "tokens": estimate_tokens(r["prompt"])})
     return {"reqs": reqs, "prompt_version": H.PROMPT_VERSION, "prompt_hash": H.PROMPT_HASH, "seed": SEED}
+
+
+def sample_record(plan: dict) -> list[dict]:
+    """The pre-registered sample: one row per paper (set B), in plan order."""
+    return [{"paper_id": r["paper_id"], "library": r["library"], "src": r["src"], "gemini_file": r["gemini_file"]}
+            for r in plan["reqs"] if r["set"] == "B"]
+
+
+def check_sample(plan: dict, committed: list[dict]) -> None:
+    if sample_record(plan) != committed:
+        raise SystemExit("REFUSED: the plan's sample differs from the committed data/qa/test3/sample.json; "
+                         "nothing submitted")
 
 
 def arm_reqs(plan: dict, arm: str) -> list[dict]:
@@ -467,8 +480,12 @@ def main() -> int:
           + f"; stage 1 (Haiku + baseline) ₹{(proj['haiku_medium'] + proj['baseline']) * FX:.2f} of ₹{a.cap:.0f}; "
           f"Gemini left on ledger ₹{gemini_left_inr():.2f}", flush=True)
     if not a.pay:
+        if not SAMPLE.exists():
+            SAMPLE.write_text(json.dumps(sample_record(plan), indent=1) + "\n")
+            print(f"sample written to {SAMPLE.relative_to(REPO)} (commit it)")
         print("free run: nothing submitted. Dispatch with --pay.")
         return 0
+    check_sample(plan, json.loads(SAMPLE.read_text()))
     return dispatch(plan, proj, a.cap, a.cap_gemini)
 
 

@@ -50,7 +50,7 @@ def world(tmp_path):
     for i in range(1, 21):
         pid = f"openalex:W{i}"
         (tmp_path / f"W{i}.json").write_text(json.dumps({"extraction": _ext(pid, ["Persistence fell 42 percent."])}))
-        base = {"paper_id": pid, "src": "fulltext" if i <= 4 else "abstract", "gemini_file": f"W{i}.json"}
+        base = {"paper_id": pid, "src": "fulltext" if i <= 4 else "abstract", "gemini_file": f"W{i}.json", "library": "x"}
         prompt = "Paper title: T\nAbstract: persistence fell 42 percent."
         reqs.append({**base, "set": "A", "key": f"A|{pid}|0", "prompt": prompt, "chunk": [0, 1], "tokens": 100})
         reqs.append({**base, "set": "AG", "key": f"A|{pid}", "prompt": prompt, "chunk": None, "tokens": 100})
@@ -295,3 +295,11 @@ def test_refuses_before_anything_over_cap_or_on_preflight_refusal(world, fakes, 
     with pytest.raises(SystemExit, match="pre-flight REFUSED"):
         T.dispatch(world["plan"], fakes["proj"])
     assert _HB.created == 0 and not _GB.submitted
+
+
+def test_pay_refuses_if_sample_differs_from_committed(world):
+    rec = T.sample_record(world["plan"])
+    assert len(rec) == 20 and rec[0]["paper_id"] == "openalex:W1"
+    T.check_sample(world["plan"], rec)
+    with pytest.raises(SystemExit, match="sample differs"):
+        T.check_sample(world["plan"], rec[1:])
