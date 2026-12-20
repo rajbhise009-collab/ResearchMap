@@ -16,6 +16,7 @@ import type {
 import { matchingLibraries, type OtherLib } from "../../lib/otherLibraries";
 import { search } from "../../lib/search";
 import { forgivingSearch, type Correction } from "../../lib/spell";
+import { withSlices } from "../../lib/slices";
 import { useDev, DevKV, DevJSON } from "./DevMode";
 import { asset } from "../../lib/basePath";
 import { PaperResult } from "./ResultCard";
@@ -248,12 +249,13 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
     // Enter / Ask expands a trailing prefix to its best completion so
     // "alc" + Enter behaves like "alcohol" + Enter — the verdict reads
     // the full word.
-    const f = forgivingSearch(index, text, 24, { expandTrailing: true });
-    setResult(f.result); setCorrected(f.corrected);
-    setRunKey((k) => k + 1);
-    setCommitted(text);
-    setBannerAllowed(true);
-    requestAnimationFrame(() => resultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }));
+    withSlices(index, () => forgivingSearch(index, text, 24, { expandTrailing: true }), (f) => {
+      setResult(f.result); setCorrected(f.corrected);
+      setRunKey((k) => k + 1);
+      setCommitted(text);
+      setBannerAllowed(true);
+      requestAnimationFrame(() => resultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }));
+    });
   }, [index]);
 
   // Debounced live search: as-you-type once the query settles.
@@ -281,19 +283,21 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
     }
     setAsking(true);
     setBannerAllowed(false);
+    let cancelSlices = () => {};
     const t = setTimeout(() => {
       // prefixLast: expand the last typed word as a prefix so "alc"
       // retrieves the alcohol gaps mid-typing. The verdict is still
       // computed from complete tokens only; a half-typed trailing word
       // produces verdict "typing" rather than out_of_domain.
-      const f = forgivingSearch(index, q, 24, { prefixLast: true });
-      setResult(f.result); setCorrected(f.corrected);
-      setCommitted(q);
-      setAsking(false);
+      cancelSlices = withSlices(index, () => forgivingSearch(index, q, 24, { prefixLast: true }), (f) => {
+        setResult(f.result); setCorrected(f.corrected);
+        setCommitted(q);
+        setAsking(false);
+      });
     }, DEBOUNCE_MS);
     const banner = setTimeout(() => setBannerAllowed(true), BANNER_PAUSE_MS);
     return () => {
-      clearTimeout(t); clearTimeout(banner); setAsking(false);
+      clearTimeout(t); clearTimeout(banner); cancelSlices(); setAsking(false);
     };
   }, [q, index]);
 

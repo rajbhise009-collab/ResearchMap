@@ -34,6 +34,13 @@ from backend.app.api import export as llm_cal_export  # noqa: E402
 DEFAULT_ROOT = REPO_ROOT / "frontend" / "public" / "data"
 
 
+def _site_dir(lib_dir) -> str:
+    """The directory's URL path under frontend/public ("/data/library/<slug>")."""
+    from pathlib import Path
+    parts = Path(lib_dir).resolve().parts
+    return "/" + "/".join(parts[parts.index("public") + 1:]) if "public" in parts else ""
+
+
 def _slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", (text or "").lower()).strip("-")
 
@@ -470,7 +477,8 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
         if _p.exists():
             _paper_details_for_idx.append(json.loads(_p.read_text()))
     idx = _build_real_idx(_opp_cards_for_idx, _paper_details_for_idx)
-    (lib_dir / "search-index.json").write_text(json.dumps(idx))
+    from backend.app.api.search_index import write_index
+    write_index(lib_dir, idx, site_dir=_site_dir(lib_dir))
 
     # language.json — copy the shared translation layer so the frontend
     # loads the same shape from any library.

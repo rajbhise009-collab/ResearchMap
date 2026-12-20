@@ -68,7 +68,9 @@ def export(outdir: Path = DEFAULT_OUT) -> int:
         details.append(detail)
 
     _write(outdir / "language.json", language.language_pack())
-    _write(outdir / "search-index.json", search_index.build_index(cards, details))
+    _parts = Path(outdir).resolve().parts
+    search_index.write_index(outdir, search_index.build_index(cards, details),
+                             site_dir="/" + "/".join(_parts[_parts.index("public") + 1:]) if "public" in _parts else "")
 
     # not deployed (no page reads it; it carried pipeline fields such as
     # prompt_hash): see backend/tests/api/test_public_surface.py

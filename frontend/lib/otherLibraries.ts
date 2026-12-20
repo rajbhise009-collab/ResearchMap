@@ -2,6 +2,7 @@
 // other library's search index, in parallel, and returns the library whose
 // index matches it most strongly (in_domain only). Indexes are fetched once
 // per page load. Scales to any number of libraries.
+import { ensureSlices } from "./slices";
 import { asset } from "./basePath";
 import { search } from "./search";
 
@@ -25,6 +26,7 @@ export async function matchingLibraries(others: OtherLib[], query: string): Prom
   const scored = await Promise.all(others.map(async (o) => {
     const idx = await loadIndex(o.snapshot_path);
     if (!idx) return null;
+    await ensureSlices(idx, () => search(idx, query, 1)).catch(() => undefined);
     const r = search(idx, query, 1);
     return r.verdict === "in_domain" ? { o, s: r.best + r.coverage } : null;
   }));
@@ -39,6 +41,7 @@ export async function otherLibraryCounts(others: OtherLib[], query: string): Pro
   const rows = await Promise.all(others.map(async (o) => {
     const idx = await loadIndex(o.snapshot_path);
     if (!idx) return null;
+    await ensureSlices(idx, () => search(idx, query, 500)).catch(() => undefined);
     const r = search(idx, query, 500);
     if (r.verdict !== "in_domain") return null;
     const n = r.hits.filter((h) => h.type === "opportunity").length;
