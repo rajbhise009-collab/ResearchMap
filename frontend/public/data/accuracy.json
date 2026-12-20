@@ -243,6 +243,7 @@
   "Libraries are small (tens to about a hundred papers each), so a paper outside a library can answer a question the site still lists as open.",
   "Many papers were read from the abstract only; abstracts state fewer limitations and open questions than full text.",
   "A language model reads the papers. It can misread, and its own confidence is never used to rank anything.",
-  "Disagreements were audited by AI during the build (Claude, in a build session), not by a person or an expert in the field."
+  "Disagreements were audited by AI during the build (Claude, in a build session), not by a person or an expert in the field.",
+  "From December 2026, new papers are read by Claude Haiku 5.5, chosen for cost (about ₹828 instead of ₹11,653 for 5,000 papers). In a pre-registered test it did not match the model used before (Gemini 3.6 Flash): it missed 3 of 7 bars, with more errors on population, sample size, follow-up and exposure, more numbers not found in the paper, and more misuse of \"not reported\". Code therefore checks every value against the paper text; a value it cannot find there is withheld and shown as \"not verified\"."
  ]
 }

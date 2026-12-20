@@ -45,7 +45,8 @@ def quoted(source_sentence: str, text: str) -> bool:
     return bool(parts) and all(SD._quoted(p, text) for p in parts)
 
 
-def validate(raw: str, *, paper_id: str, text: str, source: str, model: str):
+def validate(raw: str, *, paper_id: str, text: str, source: str, model: str,
+             prompt_hash: str = PROMPT_HASH, prompt_version: str = PROMPT_VERSION):
     """Code checks every field: allowed values, whole-number sample size, every quoted sentence verbatim in the
     text, randomization stated for 'randomized experiment'. Provenance carries this prompt's hash."""
     from backend.app.extraction.anthropic_client import unflatten_answer
@@ -74,4 +75,4 @@ def validate(raw: str, *, paper_id: str, text: str, source: str, model: str):
     dz = sd.fields["design"]
     if dz.status == "reported" and str(dz.value).lower() == "randomized experiment" and not re.search("random", text or "", re.I):
         sd.fields["design"] = dz.model_copy(update={"value": None, "status": SD.NOT_REPORTED, "note": NOTE_NOT_RANDOM})
-    return sd.model_copy(update={"prompt_hash": PROMPT_HASH, "schema_version": PROMPT_VERSION})
+    return sd.model_copy(update={"prompt_hash": prompt_hash, "schema_version": prompt_version})

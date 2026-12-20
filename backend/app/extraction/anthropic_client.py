@@ -329,9 +329,10 @@ class AnthropicBatchClient:
 
     name = cache_model_id()
 
-    def __init__(self, *, schema: dict | None = None, sdk=None) -> None:
+    def __init__(self, *, schema: dict | None = None, sdk=None, effort: str = EFFORT) -> None:
         self._schema = schema
         self._sdk = sdk
+        self._effort = effort
 
     @property
     def model_name(self) -> str:
@@ -343,7 +344,7 @@ class AnthropicBatchClient:
         return self._sdk
 
     def submit(self, requests: dict[str, str], *, display_name: str = "") -> str:
-        reqs = [{"custom_id": _custom_id(k), "params": request_params(p, self._schema)}
+        reqs = [{"custom_id": _custom_id(k), "params": request_params(p, self._schema, self._effort)}
                 for k, p in sorted(requests.items())]
         self._ids = {_custom_id(k): k for k in requests}
         batch = self._client().messages.batches.create(requests=reqs)

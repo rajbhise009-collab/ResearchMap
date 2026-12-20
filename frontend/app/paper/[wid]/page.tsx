@@ -20,6 +20,7 @@ interface PaperRecord {
   abstract_only?: boolean;
   status_change?: StatusChangeRecord;
   retraction?: PaperRetraction;
+  not_verified?: { field: string; value: unknown; reason: string }[];
 }
 
 // Built from data at build time: the owning library's own record.
@@ -62,6 +63,13 @@ export default function PaperDetail({ params }: { params: { wid: string } }) {
       )}
       {retraction && <PaperRetractionFlag flag={retraction} />}
       {change && <StatusChange change={change} what="paper" />}
+      {rec?.not_verified && rec.not_verified.length > 0 && (
+        <p className="small muted" data-not-verified={rec.not_verified.length}>
+          Not verified: {rec.not_verified.length} value{rec.not_verified.length === 1 ? " was" : "s were"} read
+          from this paper but withheld, because code could not find {rec.not_verified.length === 1 ? "it" : "them"} in
+          the paper&rsquo;s text ({rec.not_verified.map((w) => w.field.replace(/_/g, " ")).join(", ")}).
+        </p>
+      )}
       <PaperDetailClient wid={params.wid} lang={getLanguage()}
                          owners={ownersOf("paper", params.wid)}
                          initial={lib ? { data: rec as unknown as PaperDetailData, library: lib } : null} />

@@ -36,7 +36,12 @@ sys.path.insert(0, str(REPO))
 FX = 84.0
 PAD = 1.5
 CHUNK_LIMIT = 88_000                    # estimated tokens; keeps every Haiku request under the 90K line
-HAIKU_OUT_PER_REQ = 1748                # measured: test-1 set A mean output (answer + thinking), per request
+HAIKU_OUT_PER_REQ = 1971                # measured: test-3 Haiku MEDIUM effort, extraction output per abstract paper
+CFG = json.loads((REPO / "config" / "bulk_grow.json").read_text())
+# measured, test 3 (docs/runs/test3-verdict.md): Haiku medium extraction per paper, batch prices, unpadded
+HAIKU_MEDIUM_PER_PAPER = {"abstract": {"in": 3971, "out": 1971, "usd": 0.00069},
+                          "fulltext": {"in": 45964, "out": 3986, "usd": 0.00329}}
+WITHHELD_CLAIM_RATE = 1 / 377           # gate on test-3 Haiku medium outputs: 1 of 377 claims (54 papers)
 HAIKU_MAX_PER_BATCH = 5000
 PRIORITY = ("diet-and-mortality", "ego-depletion", "social-media-teen-mental-health", "nudge-effectiveness")
 PRIORITY_WEIGHT = 1.5                   # owner: deepen these four first
@@ -192,7 +197,21 @@ class CachingOA:
         return out
 
 
-def make_clients(provider: str):
+def contested_wids(slug: str) -> set[str]:
+    """Papers in a disagreement (the contested subset): the only ones read from full text in this mode."""
+    import re as _re
+    p = REPO / "data" / "domains" / slug / "reasoning" / "contradictions.json"
+    return set(_re.findall(r"W\d{4,}", p.read_text())) if p.exists() else set()
+
+
+def fulltext_hook(retrieve, contested: set[str], mode: str):
+    """abstract_except_contested: full text only for contested papers; every other paper stays abstract-only."""
+    if mode != "abstract_except_contested":
+        return retrieve
+    return lambda e, r: retrieve(e, r) if e.get("wid") in contested else None
+
+
+def make_clients(provider: str, contested: set[str] | None = None):
     """OpenAlex + full text as in weekly grow; the batch client per provider (Haiku: Batch API with
     the fixed extraction schema)."""
     import os
@@ -210,13 +229,14 @@ def make_clients(provider: str):
     if provider == "haiku":
         from backend.app.extraction import anthropic_client as A
         from backend.app.models import PaperExtraction
-        batch = A.AnthropicBatchClient(schema=A.strict_schema(PaperExtraction))
+        batch = A.AnthropicBatchClient(schema=A.strict_schema(PaperExtraction), effort=CFG["effort"])
     else:
         from backend.app.extraction.batch_client import GeminiBatchClient
         batch = GeminiBatchClient(model_name="gemini-3.6-flash")
     http = httpx.Client(timeout=25.0, follow_redirects=True, headers={"User-Agent": "ResearchMap/0.3 bulk-grow"})
     return Clients(openalex=LiveOpenAlexClient(key), batch=batch, embed=None, llm=None,
-                   fulltext=lambda e, r: retrieve_fulltext_one(e, r, client=http))
+                   fulltext=fulltext_hook(lambda e, r: retrieve_fulltext_one(e, r, client=http), contested or set(),
+                                          CFG["mode"]))
 
 
 def model_id(provider: str) -> str:
@@ -351,6 +371,62 @@ def record(res: dict, slug: str, provider: str) -> float:
     return record_batch_usage(res, stage=f"bulk_extract_{slug}_batch", model="gemini-3.6-flash") / FX
 
 
+def gate_text(slug: str, pid: str, text: str, paper, src: str, provider: str) -> str | None:
+    """Withhold claims whose numbers are not in the paper text; log them; return the gated extraction JSON."""
+    from backend.app.quality import gate as G
+    try:
+        ext = json.loads(text)
+    except json.JSONDecodeError:
+        return None
+    if not isinstance(ext, dict):
+        return None
+    body = " ".join(x for x in (paper.title, paper.abstract, paper.fulltext if src == "fulltext" else "") if x)
+    ext, withheld = G.gate_claims(ext, body)
+    G.log_withheld(REPO / "data" / "domains" / slug / "withheld.jsonl", withheld,
+                   run=dt.date.today().isoformat(), provider=provider)
+    return json.dumps(ext)
+
+
+def allocate_by_supply(libs: list[str], sizes: dict[str, int], supply: dict[str, int], target_total: int,
+                       *, new: set[str], new_min: int, contested: set[str], weight: float) -> dict[str, int]:
+    """New papers per library so the whole collection (frozen libraries included) reaches target_total. Each new
+    library first gets new_min (capped by its supply); the rest is shared by sqrt(OpenAlex supply) x weight for
+    contested libraries, never more than a library's remaining supply. Deterministic."""
+    room = {s: max(0, supply.get(s, 0) - sizes.get(s, 0)) for s in libs}
+    total_new = max(0, target_total - sum(sizes.values()))
+    out = {s: min(new_min, room[s]) if s in new else 0 for s in libs}
+    left = total_new - sum(out.values())
+    w = {s: (supply.get(s, 0) ** 0.5) * (weight if s in contested else 1.0) for s in libs}
+    while left > 0:
+        open_ = [s for s in libs if out[s] < room[s] and w[s] > 0]
+        if not open_:
+            break
+        tw = sum(w[s] for s in open_)
+        give = {s: min(room[s] - out[s], int(left * w[s] / tw)) for s in open_}
+        if not any(give.values()):                                 # rounding: one each, heaviest first
+            for s in sorted(open_, key=lambda s: (-w[s], s))[:left]:
+                give[s] = 1
+        for s, g in give.items():
+            out[s] += g
+        left = total_new - sum(out.values())
+    return out
+
+
+def supply_counts(libs: list[str]) -> dict[str, int | None]:
+    """OpenAlex supply per library: its seed filter (built libraries) or its supply filter (new ones); one filter
+    call each (1 credit), through openalex_counts."""
+    from backend.app.api import registry
+    from backend.app.corpus.multi_domain import DOMAINS
+    keys = {l["slug"]: l.get("domain_key") for l in registry.load()}
+    props = []
+    for s in libs:
+        f = (CFG["new_libraries"].get(s) or {}).get("supply_filter")
+        if not f and keys.get(s) in DOMAINS:
+            f = DOMAINS[keys[s]].seed_filter
+        props.append({"slug": s, "query": s, "filter": f})
+    return {p["slug"]: p["count"] for p in openalex_counts(props)}
+
+
 def validate_and_add(slug: str, data: dict, raw: dict[str, str], provider: str, ref: dt.date):
     from backend.app.corpus.multi_domain_extract import _paper_from_entry
     from backend.app.corpus.run_batch_corpus import _validate_and_cache
@@ -378,6 +454,11 @@ def validate_and_add(slug: str, data: dict, raw: dict[str, str], provider: str, 
         else:
             text = raw[rs[0]["key"]]
         it = items[pid]
+        if CFG["gate"]:                                            # validation gate: before anything is stored
+            text = gate_text(slug, pid, text, _paper_from_entry(it["entry"]), rs[0]["src"], provider)
+            if text is None:
+                fails.append([pid, "parse-fail"])
+                continue
         out = _validate_and_cache(_paper_from_entry(it["entry"]), text, src=rs[0]["src"], model=model_id(provider),
                                   cache=cache)
         (ok.append(pid) if out == "ok" else fails.append([pid, out]))
@@ -526,13 +607,101 @@ def openalex_counts(props: list[dict]) -> list[dict]:
         c = None
         if key:
             try:
-                r = httpx.get("https://api.openalex.org/works", params={"filter": f'title_and_abstract.search:"{p["query"]}"', "per-page": 1, "api_key": key},
+                f = p.get("filter") or f'title_and_abstract.search:"{p["query"]}"'
+                r = httpx.get("https://api.openalex.org/works", params={"filter": f, "per-page": 1, "api_key": key},
                               timeout=20)
                 c = r.json()["meta"]["count"] if r.status_code == 200 else None
             except Exception:  # noqa: BLE001
                 c = None
         out.append({**p, "count": c})
     return out
+
+
+# ------------------------------------------------------------------ dry run v2 (config/bulk_grow.json; free)
+
+def plan_5000(target: int) -> dict:
+    """Libraries, supply, allocation and padded Haiku-medium cost, from the config and measured per-paper numbers."""
+    from backend.app.grow.core import grow_slugs
+    sizes = current_sizes()
+    built = set(grow_slugs())
+    deepen = [s for s in CFG["deepen"] if s in built]
+    new = [s for s in CFG["new_libraries"] if s not in built]
+    libs = deepen + new
+    supply = supply_counts(libs)
+    alloc = allocate_by_supply(libs, sizes, {s: (v if v is not None else 0) for s, v in supply.items()}, target,
+                               new=set(new), new_min=CFG["new_min_papers"], contested=set(CFG["contested"]),
+                               weight=CFG["contested_weight"])
+    ab, ft = HAIKU_MEDIUM_PER_PAPER["abstract"], HAIKU_MEDIUM_PER_PAPER["fulltext"]
+    from backend.app.extraction import pricing as P
+    g_ab = P.cost(ab["in"], P.OUT_TOKENS_ABSTRACT, batch=True)
+    rows = []
+    for s in libs:
+        n = alloc[s]
+        rows.append({"slug": s, "now": sizes.get(s, 0), "new": n, "after": sizes.get(s, 0) + n, "supply": supply.get(s),
+                     "runs_now": s in deepen, "haiku_usd": n * ab["usd"] * PAD, "gemini_usd": n * g_ab * PAD,
+                     "tokens_in": n * ab["in"], "tokens_out": n * ab["out"],
+                     "withheld_claims": n * 7 * WITHHELD_CLAIM_RATE})
+    return {"sizes": sizes, "rows": rows, "deepen": deepen, "new": new, "ft_usd": ft["usd"]}
+
+
+def write_dryrun_v2(path: Path, target: int, pl: dict, build_s: float | None) -> None:
+    now_rows = [r for r in pl["rows"] if r["runs_now"]]
+    h_now = sum(r["haiku_usd"] for r in now_rows)
+    h_all = sum(r["haiku_usd"] for r in pl["rows"])
+    n_now, n_all = sum(r["new"] for r in now_rows), sum(r["new"] for r in pl["rows"])
+    frozen = sum(v for k, v in pl["sizes"].items() if k in CFG["frozen"])
+    L = [f"# Bulk grow to {target:,} papers: free dry run ({dt.date.today().isoformat()})", "",
+         f"Config `config/bulk_grow.json`: **{CFG['model']}, {CFG['effort']} effort** (owner override on cost grounds; "
+         "test 3 FAILED, `docs/runs/test3-verdict.md`), the validation gate on, mode **abstract-only except papers in "
+         "disagreements**. Gemini 3.6 Flash is the fallback. Per-paper tokens and cost are test 3's measured Haiku-medium "
+         "values; padded x1.5; ₹84/$. Supply = OpenAlex works matching each library's seed or supply filter (before the "
+         "library's on-scope rubric, so an upper bound).", "",
+         "| library | now | new | after | OpenAlex supply | runs now | tokens in / out | Haiku $ (padded) | Gemini $ (padded) | est. withheld claims |",
+         "|:--|--:|--:|--:|--:|:--|--:|--:|--:|--:|"]
+    for r in pl["rows"]:
+        L.append(f"| {r['slug']} | {r['now']} | {r['new']} | {r['after']} | {r['supply'] if r['supply'] is not None else 'not checked'} | "
+                 f"{'yes' if r['runs_now'] else 'no: build + blind self-audit first'} | {r['tokens_in']:,} / {r['tokens_out']:,} | "
+                 f"{r['haiku_usd']:.2f} | {r['gemini_usd']:.2f} | {r['withheld_claims']:.0f} |")
+    L += [f"| **total** | {sum(pl['sizes'].values()) - frozen} (+{frozen} frozen) | {n_all} | {sum(pl['sizes'].values()) + n_all} | | | | "
+          f"**{h_all:.2f} (₹{h_all * FX:,.0f})** | {sum(r['gemini_usd'] for r in pl['rows']):.2f} | "
+          f"{sum(r['withheld_claims'] for r in pl['rows']):.0f} |", "",
+          f"**This run (the 5 built libraries): {n_now:,} new papers, ₹{h_now * FX:,.0f} padded of the ₹{CFG['extraction_cap_inr']} "
+          f"extraction cap.** The 5 new libraries' {n_all - n_now:,} papers (at least {CFG['new_min_papers']} each) are reserved: "
+          "a new library takes papers only after it is built and passes the blind self-audit (80% agreement, "
+          "`docs/findings/domain-selection-2026-10-09.md`). Their extraction then costs about "
+          f"₹{(h_all - h_now) * FX:,.0f} more (padded).", "",
+          "## What the numbers assume", "",
+          f"- Every new paper is read from its abstract: new papers are in no disagreement yet. A full-text paper costs "
+          f"${pl['ft_usd']:.5f} vs ${HAIKU_MEDIUM_PER_PAPER['abstract']['usd']:.5f} (unpadded); papers that enter a "
+          "disagreement are re-read from full text in a later stage.",
+          f"- Withheld values: the gate withheld {WITHHELD_CLAIM_RATE:.1%} of claims on test 3's Haiku-medium outputs "
+          "(1 of 377, 54 papers); estimate at ~7 claims per paper. Every withheld value is logged in "
+          "`data/domains/<slug>/withheld.jsonl` and shown as \"not verified\".",
+          "- Extraction only. Study design (prompt v3, `studydesign-v3`) is a separate later stage with its own dry run "
+          "and cap (`tools/grow/bulk_studydesign.py`); until then new papers' study-design fields show \"not yet extracted\". "
+          "The paid disagreement check is also separate (`tools/grow/bulk_pairs.py --dry-run`).",
+          "- Availability: a library whose search tiers run dry ends `exhausted` and the shortfall is reported.", "",
+          "## Money rules today", "",
+          f"- Haiku: Anthropic remaining per the money rule ${_anthropic_left():.2f}; this run's padded projection "
+          f"${h_now:.2f}. The run refuses anything over the ₹{CFG['extraction_cap_inr']} cap.", "",
+          "## Run time (estimate)", "",
+          f"- Retrieval (abstract-only, no full-text fetch): ~{n_now * 1.2 / 3600:.1f} h at about 1.2 s per kept paper; "
+          "cached and resumable.",
+          "- Batches: Anthropic usually under 1 h each (up to 24 h).",
+          "- Collect, gate, validate: minutes per library. Publishing and the grow e2e are a later session.",
+          ("- Build time now: " + f"{build_s:.0f} s; measured 6,000-paper synthetic build 98 s.") if build_s else
+          "- Build: a measured 6,000-paper synthetic build took 98 s (`docs/runs/bulk-6000-dryrun.md`).", "",
+          "## Labels", "",
+          "New items are Machine-generated / Pending review; new disagreements are not featured until audited."]
+    path.write_text("\n".join(L) + "\n")
+
+
+def _anthropic_left() -> float:
+    try:
+        from backend.app.extraction import anthropic_money as M
+        return M.remaining_usd()
+    except Exception:  # noqa: BLE001
+        return float("nan")
 
 
 # ------------------------------------------------------------------ main
@@ -560,9 +729,9 @@ def main(argv: list[str] | None = None) -> int:
     from backend.app.grow.core import grow_slugs
     ap = argparse.ArgumentParser()
     ap.add_argument("--libraries", default="all")
-    ap.add_argument("--target", type=int, required=True, help="total papers across all libraries")
-    ap.add_argument("--provider", choices=("haiku", "gemini"), required=True)
-    ap.add_argument("--cap", type=float, required=True, help="₹ cap for this run")
+    ap.add_argument("--target", type=int, default=CFG["target_total"], help="total papers across all libraries")
+    ap.add_argument("--provider", choices=("haiku", "gemini"), default=CFG["provider"])
+    ap.add_argument("--cap", type=float, default=CFG["extraction_cap_inr"], help="₹ cap for this run")
     mode = ap.add_mutually_exclusive_group(required=True)
     mode.add_argument("--dry-run", action="store_true")
     mode.add_argument("--pay", action="store_true")
@@ -574,6 +743,12 @@ def main(argv: list[str] | None = None) -> int:
     libs = growable if a.libraries == "all" else [s for s in a.libraries.split(",") if s in growable]
     sizes = current_sizes()
     alloc = allocate(libs, sizes, a.target)
+    if a.dry_run and a.provider == CFG["provider"] and a.libraries == "all":
+        pl = plan_5000(a.target)
+        out = REPO / "docs" / "runs" / ("bulk-5000-dryrun.md" if a.target == 5000 else f"bulk-{a.target}-dryrun.md")
+        write_dryrun_v2(out, a.target, pl, a.build_seconds)
+        print(f"dry run written: {out.relative_to(REPO)}")
+        return 0
     if a.dry_run:
         dr = dry_run(libs, alloc, sizes)
         sc = scale_check(sum(sizes.values()) + sum(alloc.values()), sizes)
@@ -583,7 +758,10 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if not a.no_publish:                                           # refuse before anything is spent
         raise SystemExit("add --no-publish: publishing is one combined, gated PR via tools/grow/bulk_publish.py")
-    cl = make_clients(a.provider)
+    if a.libraries == "all" and a.provider == CFG["provider"]:     # the configured run: deepen the built libraries
+        pl = plan_5000(a.target)
+        libs, alloc = pl["deepen"], {r["slug"]: r["new"] for r in pl["rows"]}
+    cl = make_clients(a.provider, set().union(*(contested_wids(s) for s in libs)) if libs else set())
     rp = run_dir(a.run) / "report.json"
     report = _read(rp, {"run": a.run, "provider": a.provider, "libraries": {}, "spent_usd": 0.0})
     if report["provider"] != a.provider:

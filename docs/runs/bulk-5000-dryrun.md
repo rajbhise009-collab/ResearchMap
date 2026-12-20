@@ -1,46 +1,41 @@
 # Bulk grow to 5,000 papers: free dry run (2026-12-20)
 
-No API call, no OpenAlex retrieval. Per-paper cost and tokens are measured values from `data/qa/haiku/cost_5000.json` (941-paper token fit); padded x1.5; ₹84/$. Availability per library is checked only at retrieval: a library whose search tiers run dry reports `exhausted`.
+Config `config/bulk_grow.json`: **claude-haiku-5-5, medium effort** (owner override on cost grounds; test 3 FAILED, `docs/runs/test3-verdict.md`), the validation gate on, mode **abstract-only except papers in disagreements**. Gemini 3.6 Flash is the fallback. Per-paper tokens and cost are test 3's measured Haiku-medium values; padded x1.5; ₹84/$. Supply = OpenAlex works matching each library's seed or supply filter (before the library's on-scope rubric, so an upper bound).
 
-| library | now | new | after | requests | Haiku $ (padded) | Gemini $ (padded) | audit items |
-|:--|--:|--:|--:|--:|--:|--:|--:|
-| diet-and-mortality | 112 | 946 | 1058 | 976 | 2.30 | 29.70 | 135 |
-| ml-fairness | 124 | 630 | 754 | 650 | 1.53 | 19.78 | 366 |
-| nudge-effectiveness | 52 | 945 | 997 | 975 | 2.30 | 29.67 | 182 |
-| social-media-teen-mental-health | 120 | 945 | 1065 | 975 | 2.30 | 29.67 | 276 |
-| ego-depletion | 68 | 945 | 1013 | 975 | 2.30 | 29.67 | 125 |
-| **total** | 589 | 4411 | 5000 | 4551 | **10.72 (₹900)** | **138.48 (₹11,633)** | 1084 |
+| library | now | new | after | OpenAlex supply | runs now | tokens in / out | Haiku $ (padded) | Gemini $ (padded) | est. withheld claims |
+|:--|--:|--:|--:|--:|:--|--:|--:|--:|--:|
+| diet-and-mortality | 112 | 300 | 412 | 8883 | yes | 1,191,300 / 591,300 | 0.31 | 5.56 | 6 |
+| ego-depletion | 68 | 335 | 403 | 11027 | yes | 1,330,285 / 660,285 | 0.35 | 6.21 | 6 |
+| social-media-teen-mental-health | 120 | 328 | 448 | 10551 | yes | 1,302,488 / 646,488 | 0.34 | 6.08 | 6 |
+| nudge-effectiveness | 52 | 209 | 261 | 4303 | yes | 829,939 / 411,939 | 0.22 | 3.87 | 4 |
+| ml-fairness | 124 | 101 | 225 | 2284 | yes | 401,071 / 199,071 | 0.10 | 1.87 | 2 |
+| stereotype-threat | 0 | 499 | 499 | 3928 | no: build + blind self-audit first | 1,981,529 / 983,529 | 0.52 | 9.25 | 9 |
+| growth-mindset | 0 | 616 | 616 | 9770 | no: build + blind self-audit first | 2,446,136 / 1,214,136 | 0.64 | 11.41 | 11 |
+| moderate-drinking-health | 0 | 533 | 533 | 5349 | no: build + blind self-audit first | 2,116,543 / 1,050,543 | 0.55 | 9.88 | 10 |
+| ultra-processed-foods-health | 0 | 614 | 614 | 9650 | no: build + blind self-audit first | 2,438,194 / 1,210,194 | 0.64 | 11.38 | 11 |
+| remote-work-productivity | 0 | 876 | 876 | 32484 | no: build + blind self-audit first | 3,478,596 / 1,726,596 | 0.91 | 16.23 | 16 |
+| **total** | 476 (+113 frozen) | 4411 | 5000 | | | | **4.57 (₹383)** | 81.74 | 82 |
 
-Tokens per new paper (extraction, measured): 14,798 in / 3,509 out; full-text share 31%.
+**This run (the 5 built libraries): 1,273 new papers, ₹111 padded of the ₹600 extraction cap.** The 5 new libraries' 3,138 papers (at least 300 each) are reserved: a new library takes papers only after it is built and passes the blind self-audit (80% agreement, `docs/findings/domain-selection-2026-10-09.md`). Their extraction then costs about ₹273 more (padded).
 
-**What this leaves out.** Extraction only. With study design and effect sizes added, the earlier full-pipeline projection to 5,000 was Haiku $26.92 and Gemini $429.92 padded (`docs/runs/haiku-cost-5000.md`). New claim pairs for the paid disagreement check are not costed: at about 1 claims per paper and up to 25 topic-blocked pairs per new claim, that is up to ~110,088 pairs (an upper bound; they wait as 'awaiting paid check' and are not featured). Availability per library is unknown until retrieval: the weekly rubric and core scope may not find this many on-scope papers in every library (smaller fields such as ego depletion are the most doubtful); such a library ends `exhausted`.
+## What the numbers assume
+
+- Every new paper is read from its abstract: new papers are in no disagreement yet. A full-text paper costs $0.00329 vs $0.00069 (unpadded); papers that enter a disagreement are re-read from full text in a later stage.
+- Withheld values: the gate withheld 0.3% of claims on test 3's Haiku-medium outputs (1 of 377, 54 papers); estimate at ~7 claims per paper. Every withheld value is logged in `data/domains/<slug>/withheld.jsonl` and shown as "not verified".
+- Extraction only. Study design (prompt v3, `studydesign-v3`) is a separate later stage with its own dry run and cap (`tools/grow/bulk_studydesign.py`); until then new papers' study-design fields show "not yet extracted". The paid disagreement check is also separate (`tools/grow/bulk_pairs.py --dry-run`).
+- Availability: a library whose search tiers run dry ends `exhausted` and the shortfall is reported.
 
 ## Money rules today
 
-- Haiku: `config/money.json` anthropic account total is $5.00 (buffer $0.50). The Haiku projection is $10.72, so the money rule refuses until the owner raises that total.
-- Gemini: the lifetime ledger ceiling applies (`spend_gate`): ₹303 left of ₹2,292. The Gemini projection is ₹11,633, so it is refused unless the owner raises the ceiling.
-
-## Build impact (scale check, linear from the current build)
-
-- Papers 589 → 5000 (x8.49); pages 1,149 → ~9,754; build output 219 MB → ~1,863 MB; largest search index 392 KB → ~3,325 KB.
-- Build time now: 16 s (warm cache, local); linear ~2.3 min. Vercel Hobby allows 45 min per build: no pre-rendering limit is needed on time.
-- Watch: the per-library search index would pass ~2 MB, which every visitor downloads; shard it if it does. Output size and file count against Vercel's deployment limits are unverified; check the first PR's preview build before merging the rest. No pre-rendering limit applied now.
+- Haiku: Anthropic remaining per the money rule $9.50; this run's padded projection $1.32. The run refuses anything over the ₹600 cap.
 
 ## Run time (estimate)
 
-- Retrieval + full text: ~3.1 h (about 2.5 s per kept paper, cached on resume).
-- Batches: Anthropic usually under 1 h, Gemini a few hours; both up to 24 h.
-- Collect, validate, regenerate, gates: under 1 h per library.
+- Retrieval (abstract-only, no full-text fetch): ~0.4 h at about 1.2 s per kept paper; cached and resumable.
+- Batches: Anthropic usually under 1 h each (up to 24 h).
+- Collect, gate, validate: minutes per library. Publishing and the grow e2e are a later session.
+- Build: a measured 6,000-paper synthetic build took 98 s (`docs/runs/bulk-6000-dryrun.md`).
 
-## Audit workload
+## Labels
 
-New results arrive Machine-generated; new disagreements are Pending review and not featured until audited. 'audit items' scales each library's current results per paper.
-
-## Proposed new contested-field libraries (owner approves; not built)
-
-| proposal | OpenAlex works (exact phrase in title/abstract) | why contested |
-|:--|--:|:--|
-| Stereotype threat | 3926 | large early effects; replications and meta-analyses disagree |
-| Growth mindset interventions | 9760 | national trials vs meta-analyses showing tiny effects |
-| Moderate alcohol and health | 2041 | J-curve vs Mendelian randomization |
-| Minimum wage and employment | 22077 | decades of opposing estimates |
+New items are Machine-generated / Pending review; new disagreements are not featured until audited.

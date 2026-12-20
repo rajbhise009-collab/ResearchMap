@@ -1,5 +1,22 @@
 # Decisions log
 
+## 2026-12-20 — extraction model for the 5,000-paper expansion: owner override on cost
+
+**Test 3 FAILED and that verdict stands** (`docs/test3-preregistration.md`, `docs/runs/test3-verdict.md`): Claude
+Haiku 5.5 at medium effort did not match Gemini 3.6 Flash (default thinking) on 3 of the 7 pre-registered bars —
+bar 1, field errors more than 3 points above Gemini on population (5.5% vs 0.0%), sample size (18.2% vs 14.5%),
+follow-up (3.6% vs 0.0%) and exposure/intervention (9.1% vs 3.6%); bar 2, invented numbers (11.6% vs 9.0%); bar 7,
+"not reported" misuse (5.5% vs 4.5%). Haiku has not passed any of the three tests.
+
+**Owner decision, on cost grounds only:** new papers are extracted by `claude-haiku-5-5` at medium effort, because
+5,000 papers cost about ₹828 with it against ₹11,653 with Gemini (padded, test 3's measured tokens). Gemini stays the
+fallback. To limit the quality gap, a **validation gate** (`backend/app/quality/gate.py`) runs on every provider's
+output before publish: it withholds any value whose quote is not in the paper, whose numbers are not in its quote
+(claims: not in the paper text), or that fails a deterministic check; withheld values are marked "not verified" in
+data and on pages and logged in `data/domains/<slug>/withheld.jsonl`. Study design moves to prompt v3
+(`studydesign-v3`) as its own later stage; until it runs, new papers' study-design fields read "not yet extracted".
+Config: `config/bulk_grow.json` (locked by `backend/tests/grow/test_bulk_config.py`).
+
 ## 2026-12-18 — second polish pass (unslop)
 
 The owner asked for a final pass over every page with the unslop method (Damir Sokolovsky, CC BY 4.0), desktop first

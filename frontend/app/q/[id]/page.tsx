@@ -170,7 +170,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
             <section className="block explainer" aria-labelledby="explain">
               <h2 id="explain">How the two studies differ</h2>
               <p className="small muted">Read from each paper by code. Hover or focus a value to see the sentence it came from.</p>
-              {explainer.rows.every((row) => row.a.value === "not extracted" && row.b.value === "not extracted") ? (
+              {explainer.rows.every((row) => row.a.value === "not yet extracted" && row.b.value === "not yet extracted") ? (
                 <p className="small">The two studies&apos; designs (population, design, follow-up, measurement, outcome) have not
                   been extracted yet; that step is waiting. Until then the code cannot compare them, so the label says
                   so instead of guessing.</p>

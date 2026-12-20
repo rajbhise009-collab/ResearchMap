@@ -189,6 +189,8 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
     paper_dir = lib_dir / "paper"
     paper_dir.mkdir(exist_ok=True)
     _keep = {f"{e['wid']}.json" for e in entries}
+    from backend.app.quality.gate import withheld_for
+    _withheld = withheld_for(REPO_ROOT / "data" / "domains" / slug / "withheld.jsonl")
     for e in entries:
         pid = f"openalex:{e['wid']}"
         ext = ext_by_pid.get(pid)
@@ -202,6 +204,8 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
             "abstract": lang_mod.public_abstract(e.get("abstract")),
             # Records merged into this one (docs/merge-policy.md provenance).
             "merged_from": e.get("merged_from", []),
+            # values the validation gate withheld (docs/decisions.md 2026-12-20): shown as "not verified"
+            "not_verified": _withheld.get(pid, []),
             "claims": [c.model_dump() for c in (ext.claims or [])] if ext else [],
             "limitations": [l.model_dump() for l in (ext.limitations or [])] if ext else [],
             "future_work": [f.model_dump() for f in (ext.future_work or [])] if ext else [],

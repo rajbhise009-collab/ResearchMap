@@ -44,7 +44,7 @@ OUT_TOKENS = 3800        # measured 2026-12-09 (diet pair papers, batch): 629 an
 class FieldValue(BaseModel):
     value: Any = NOT_REPORTED
     source_sentence: str = NOT_REPORTED
-    status: Literal["reported", "not reported"] = "not reported"
+    status: Literal["reported", "not reported", "not verified"] = "not reported"   # not verified: withheld by the gate
     note: str | None = None             # why a value was not accepted, when it was not
 
 
