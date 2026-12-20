@@ -7,7 +7,7 @@
   "brief_cap_inr": 250,
   "note": "The only spending limit. Ceiling = account_total_inr - safety_buffer_inr, measured on data/spend_ledger.json. If console_spent_inr is set (with console_spent_date, YYYY-MM-DD), remaining = ceiling - console_spent_inr - ledger spend recorded after that date (after console_spent_at, the reading's exact time, when it is set). How much one run may do is config/growth.json (target_papers_per_run, per_run_cost_cap_inr). See backend/app/extraction/money.py and docs/OPERATIONS.md.",
   "anthropic": {
-    "account_total_usd": 5.0,
+    "account_total_usd": 6.35,
     "safety_buffer_usd": 0.5,
     "model": "claude-haiku-5-5",
     "batch_prices_usd_per_mtok": {
@@ -19,5 +19,13 @@
     "prices_verified": "2026-12-19, platform.claude.com/docs/en/about-claude/pricing (Batch processing table)",
     "quality_test_cap_inr": 150,
     "note": "Separate account, separate ledger (data/spend_ledger_anthropic.json, written only by code). Ceiling = account_total_usd - safety_buffer_usd, measured on that ledger; Gemini spend never counts here and Anthropic spend never counts against account_total_inr. Every real call needs --pay and a passing rule (backend/app/extraction/anthropic_money.py). FX from the main ledger (84 INR/USD)."
-  }
+  },
+  "topups": [
+    {
+      "date": "2026-12-20",
+      "provider": "anthropic",
+      "amount": 1.35,
+      "unit": "usd"
+    }
+  ]
 }
