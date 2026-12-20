@@ -29,6 +29,10 @@ NOTE_NOT_RANDOM = "design 'randomized experiment' but the paper text never state
 _RANDOM = re.compile(r"random", re.I)
 
 
+def quoted(source_sentence: str, text: str) -> bool:
+    return SD._quoted(source_sentence, text)
+
+
 def render(title: str, text: str, source: str) -> str:
     return string.Template(PROMPT).safe_substitute(title=title or "", text=text or "", source=source or "")
 

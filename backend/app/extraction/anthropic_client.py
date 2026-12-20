@@ -190,13 +190,13 @@ def preflight_formats(sdk, schemas: dict[str, dict]) -> dict[str, tuple[str | No
     return out
 
 
-def request_params(prompt: str, schema: dict | None) -> dict:
+def request_params(prompt: str, schema: dict | None, effort: str = EFFORT) -> dict:
     """The Messages API params for one extraction request."""
     p: dict = {
         "model": MODEL_ID,
         "max_tokens": MAX_TOKENS,
         "messages": [{"role": "user", "content": prompt}],
-        "output_config": {"effort": EFFORT},
+        "output_config": {"effort": effort},
     }
     if schema is not None:
         p["output_config"]["format"] = {"type": "json_schema", "schema": schema}

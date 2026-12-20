@@ -120,7 +120,8 @@ class GeminiBatchClient:
 
     # --- Submit -----------------------------------------------------
 
-    def submit(self, requests: dict[str, str], *, display_name: str) -> str:
+    def submit(self, requests: dict[str, str], *, display_name: str, thinking_level: str | None = None,
+               max_output_tokens: int | None = None) -> str:
         """Submit inline batch requests. `requests` maps a key (paper id)
         to a rendered prompt. Returns the batch id.
 
@@ -135,6 +136,8 @@ class GeminiBatchClient:
                     "generationConfig": {
                         "temperature": self._temperature,
                         "response_mime_type": "application/json",
+                        **({"thinkingConfig": {"thinkingLevel": thinking_level}} if thinking_level else {}),
+                        **({"maxOutputTokens": max_output_tokens} if max_output_tokens else {}),
                     },
                 },
                 "metadata": {"key": key},

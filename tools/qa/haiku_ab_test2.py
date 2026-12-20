@@ -89,7 +89,7 @@ def project(plan: dict, haiku_usage: dict[str, list[int]]) -> dict:
 
 # ------------------------------------------------------------------ scoring (pure)
 
-def fields_v2(r: dict, raw_text: str | None) -> dict | None:
+def fields_v2(r: dict, raw_text: str | None, schema=V2) -> dict | None:
     """Raw answer per field (after the flat-list rule) + the v2-validated result."""
     if raw_text is None:
         return None
@@ -97,9 +97,9 @@ def fields_v2(r: dict, raw_text: str | None) -> dict | None:
     d = S1._json_or_none(t)
     if d is None:
         return None
-    val = V2.validate(raw_text, paper_id=r["paper_id"], text=r["text"], source=r["src"], model="x")
+    val = schema.validate(raw_text, paper_id=r["paper_id"], text=r["text"], source=r["src"], model="x")
     out = {}
-    for f in V2.FIELDS:
+    for f in schema.FIELDS:
         item = d.get(f) if isinstance(d.get(f), dict) else {}
         v, s = item.get("value", "not reported"), str(item.get("source_sentence") or "not reported")
         att = not (v in (None, "", "not reported", []) or s == "not reported")
@@ -109,7 +109,7 @@ def fields_v2(r: dict, raw_text: str | None) -> dict | None:
     return out
 
 
-def det_fail(field: str, fv: dict, text: str) -> dict:
+def det_fail(field: str, fv: dict, text: str, schema=V2) -> dict:
     """Bar-1 checks (quote, numbers, value) and the bar-7 'not reported' cue check."""
     from backend.app.studydesign import extract as SD
     f = {"quote": False, "numbers": False, "value": False, "nr_misuse": False, "has_numbers": False}
@@ -117,16 +117,16 @@ def det_fail(field: str, fv: dict, text: str) -> dict:
         f["nr_misuse"] = bool(re.search(S1.NR_CUES[field], text or "", re.I))
         return f
     v, s = fv["value"], fv["sentence"] or ""
-    f["quote"] = not SD._quoted(s, text or "")
+    f["quote"] = not schema.quoted(s, text or "")
     vs = json.dumps(v) if isinstance(v, (list, dict)) else str(v)
     nums = _NUM.findall(vs)
     f["has_numbers"] = bool(nums)
     f["numbers"] = any(x not in set(_NUM.findall(s)) for x in nums)
     if field == "design":
-        f["value"] = str(v).lower() not in V2.DESIGNS or (
+        f["value"] = str(v).lower() not in schema.DESIGNS or (
             str(v).lower() == "randomized experiment" and not re.search("random", text or "", re.I))
     elif field == "result_direction":
-        f["value"] = str(v).lower() not in V2.DIRECTIONS
+        f["value"] = str(v).lower() not in schema.DIRECTIONS
     elif field == "sample_size":
         ok = (isinstance(v, int) and not isinstance(v, bool)) or (isinstance(v, str) and v.isdigit())
         f["value"] = not ok or int(v) <= 0
@@ -150,7 +150,7 @@ def _claim_numbers(ext: dict | None, src: str) -> tuple[int, int]:
     return items, bad
 
 
-def score(plan: dict, raw_h: dict[str, str], raw_g: dict[str, str], repo: Path) -> dict:
+def score(plan: dict, raw_h: dict[str, str], raw_g: dict[str, str], repo: Path, schema=V2) -> dict:
     from backend.app.relationships.contradiction import parse_verdict
     W = ("haiku", "gemini")
     fe = {w: {f: [0, 0] for f in V2.FIELDS} for w in W}           # [errors, items]
@@ -159,7 +159,7 @@ def score(plan: dict, raw_h: dict[str, str], raw_g: dict[str, str], repo: Path) 
     valid = {w: [0, 0] for w in W}                                 # [valid, outputs]
     for r in (r for r in plan["reqs"] if r["set"] == "B"):
         for w, raw in (("haiku", raw_h), ("gemini", raw_g)):
-            fs = fields_v2(r, raw.get(r["key"]))
+            fs = fields_v2(r, raw.get(r["key"]), schema)
             valid[w][1] += 1
             valid[w][0] += fs is not None
             for f in V2.FIELDS:
@@ -168,7 +168,7 @@ def score(plan: dict, raw_h: dict[str, str], raw_g: dict[str, str], repo: Path) 
                 if fs is None:                                     # invalid output: an error on every field
                     fe[w][f][0] += 1
                     continue
-                d = det_fail(f, fs[f], r["text"])
+                d = det_fail(f, fs[f], r["text"], schema)
                 fe[w][f][0] += d["quote"] or d["numbers"] or d["value"]
                 nr[w][0] += d["nr_misuse"]
                 if d["has_numbers"]:
