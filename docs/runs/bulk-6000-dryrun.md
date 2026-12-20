@@ -44,3 +44,13 @@ New results arrive Machine-generated; new disagreements are Pending review and n
 | Growth mindset interventions | 9760 | national trials vs meta-analyses showing tiny effects |
 | Moderate alcohol and health | 2041 | J-curve vs Mendelian randomization |
 | Minimum wage and employment | 22077 | decades of opposing estimates |
+
+## Measured: synthetic 6,000-paper build (2026-12-20, `tools/qa/scale_build.py`)
+
+Real paper records copied under new ids to 6,000 papers; results and question pages not multiplied.
+Local `next build`: **98 s, OK**; 6,560 HTML pages; **20,545 output files; 1,018 MB**; largest file 4.6 MB.
+Vercel Hobby (docs/limits, read 2026-12-20): Git builds have a 45-minute build limit and no output size or
+file-count limit (the 15,000-file / 100 MB limits apply to CLI uploads only; 100,000+ files may slow builds).
+At several times local build time this fits, so **no pre-rendering limit is applied**. Results and question
+pages also grow with new audits (today 118 MB); even multiplied 8x the tree stays well under 100,000 files.
+Not deployed: a real preview needs the Vercel CLI logged in or a pushed branch of synthetic data (owner's call).
