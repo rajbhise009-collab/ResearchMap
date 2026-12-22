@@ -198,6 +198,12 @@ CAVEATS = {
                 "is {n} papers, not the whole field. Somebody outside it may "
                 "well have answered this already. Check before you invest.",
     },
+    "newer_papers_not_compared": {
+        # {m}: later papers close to this question that nothing has compared with it yet
+        "label": "Not yet compared with {m} newer matches",
+        "text": "This library has grown since this question was checked. Papers added since then that look close to it, "
+                "and have not been compared with it yet: {m}. One of them may already answer it.",
+    },
     "corpus_relative_problem": {
         # {n}: the card's own library size, as for corpus_relative above.
         "label": "Only counted within these {n} papers",
@@ -289,6 +295,10 @@ def caveats_for(card: dict[str, Any]) -> list[dict[str, str]]:
                 return v.replace("these {n} papers", "this library's papers").replace(
                     "is {n} papers", "is a limited set of papers").replace(
                     "this library of {n} papers", "this library")
+            if card.get("uncompared_papers"):
+                fill_n, m = fill, str(card["uncompared_papers"])
+                fill = lambda v: fill_n(v).replace("{m}", m).replace(  # noqa: E731
+                    "Nothing in this library followed this up", "None of the papers we compared followed this up")
             out.append({"code": code, **{k: fill(v) for k, v in t.items()}})
     if is_hole and status:
         cs = CONFIRM_STATUS.get(status)

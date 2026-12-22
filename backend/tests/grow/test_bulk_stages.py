@@ -100,8 +100,25 @@ class FakeW:
         self.log[-1] += (tuple(cmd[2:]),)
         return SimpleNamespace(returncode=code, stdout="", stderr="")
 
+    gone: list = []
+
     def regenerate(self):
         self.log.append(("regenerate",))
+
+    def items_snapshot(self):
+        return {}
+
+    def diff_items(self, before, after):
+        return {"x": {"removed_shown": [{"id": g} for g in self.gone]}}
+
+    def diff_lines(self, diff):
+        return []
+
+    def unexplained(self, diff):
+        return []
+
+    def changelog(self, run, lines):
+        self.log.append(("changelog",))
 
     def gates(self):
         self.log.append(("gates",))
@@ -141,3 +158,12 @@ def test_resuming_at_a_later_stage_needs_a_clean_tree_and_repeats_nothing():
     w = FakeW(dirty="")
     assert PUB.publish("r1", w, start="pr")["ok"]
     assert not any(e[0] in ("regenerate", "gates") for e in w.log)
+
+
+def test_a_published_disagreement_may_not_leave_and_a_range_stops_where_asked():
+    w = FakeW()
+    w.gone = ["opp-contra-x-01-a-b"]
+    assert "left without a reason" in PUB.publish("r1", w)["why"] and not _pushed(w)
+    w = FakeW()
+    r = PUB.publish("r1", w, stop="gates")
+    assert r["ok"] and not _pushed(w) and not any("e2e_mock" in e[1] for e in w.log if e[0] == "sh")

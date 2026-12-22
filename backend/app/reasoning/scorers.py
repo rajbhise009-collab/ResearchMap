@@ -260,6 +260,7 @@ def orphan_evaluation(corpus: ReasoningCorpus) -> dict[str, dict]:
             idx = np.where(later)[0]
             near_pids = {corpus.claim_paper.get(corpus.claim_ids[int(k)])
                         for k in idx if sims[k] >= s.rel_futurework_topical_threshold}
+        near_pids -= corpus.not_compared          # nobody looked at these: they are no evidence of silence
         ev["near_later"] = len(near_pids)
         ev["age"] = (cutoff - meta_year) if cutoff else 0
         if ev["near_later"] < s.rel_futurework_min_near_later:

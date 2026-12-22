@@ -53,6 +53,7 @@ class ReasoningCorpus:
     fw_ids: list[str] = field(default_factory=list)
     fw_vectors: np.ndarray = None
     claim_paper: dict[str, str] = field(default_factory=dict)
+    not_compared: frozenset = frozenset()            # papers the future-work matcher never ran on (bulk runs)
     _loaded: LoadedCorpus = field(repr=False, default=None)
 
     def year(self, pid: str) -> int | None:

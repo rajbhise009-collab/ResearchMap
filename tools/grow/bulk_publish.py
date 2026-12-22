@@ -3,7 +3,7 @@
   python tools/grow/bulk_publish.py --run 2026-12-22            # on the bulk branch, main merged in
 
 Run on the branch that holds the run's data AND code, so the tree the e2e tests is the tree that merges.
-Stages, each resumable with --from: prepare (coverage, authors, regenerate, queue new disagreements as Pending
+Stages (--from and --to pick a range): prepare (coverage, authors, regenerate, queue new disagreements as Pending
 review, commit) -> gates (the weekly gates: typecheck, build, full tests incl. frozen URLs / public surface /
 query privacy, browser hunt, smoke incl. axe, claims guard; plus the browser privacy check, click-through and
 the Lighthouse JS ceiling) -> e2e (the grow e2e ONCE on that commit; its marker is committed and verified) ->
@@ -41,13 +41,14 @@ def extra_gates(W) -> list[dict]:
 
 STAGES = ("prepare", "gates", "e2e", "pr")
 MARKER = "docs/releases/growth-e2e-passed.json"
+TRAILER = "\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
 
 
 def _dirty(W) -> list[str]:
     return [ln[3:] for ln in W.git("status", "--porcelain").splitlines() if ln.strip()]
 
 
-def publish(run: str, W=None, start: str = "prepare") -> dict:
+def publish(run: str, W=None, start: str = "prepare", stop: str = "pr") -> dict:
     W = W or weekly()
     branch = W.git("rev-parse", "--abbrev-ref", "HEAD").strip()
     if branch == "main":
@@ -55,7 +56,8 @@ def publish(run: str, W=None, start: str = "prepare") -> dict:
     W.git("fetch", "origin", "main")
     if W.sh(["git", "merge-base", "--is-ancestor", "origin/main", "HEAD"], check=False).returncode != 0:
         return {"ok": False, "why": "main moved: merge origin/main into this branch first"}
-    stages = STAGES[STAGES.index(start):]
+    stages = STAGES[STAGES.index(start):STAGES.index(stop) + 1]
+    before = W.items_snapshot() if "prepare" in stages else None
     if "prepare" in stages:
         stray = [p for p in _dirty(W) if not p.startswith(("data/", "frontend/public/"))]
         if stray:
@@ -64,9 +66,16 @@ def publish(run: str, W=None, start: str = "prepare") -> dict:
         W.sh([W.PY, "-m", "backend.app.corpus.paper_meta", "fill"])
         W.regenerate()
         W.sh([W.PY, "-m", "backend.app.provenance.labels", "queue", "--kind", "disagreement"])
+        diff = W.diff_items(before, W.items_snapshot())
+        lines = W.diff_lines(diff)
+        print("\n".join(lines))
+        lost = [r["id"] for d in diff.values() for r in d["removed_shown"] if r["id"].startswith("opp-contra-")]
+        if W.unexplained(diff) or lost:
+            return {"ok": False, "why": f"results left without a reason: {(W.unexplained(diff) + lost)[:10]}"}
+        W.changelog(run, lines)
         W.git("add", "-A")
         W.git("commit", "-m", f"Bulk grow {run}: new papers across libraries (Machine-generated; new disagreements "
-                              "Pending review)")
+                              "Pending review)" + TRAILER)
     if _dirty(W):
         return {"ok": False, "why": "uncommitted changes: the gates must test what is committed"}
     if "gates" in stages:
@@ -80,7 +89,9 @@ def publish(run: str, W=None, start: str = "prepare") -> dict:
         if W.sh([W.PY, "tools/grow/e2e_mock.py"], check=False, timeout=8 * 3600).returncode != 0:
             return {"ok": False, "why": "grow e2e failed on the final commit", "branch": branch}
         W.git("add", MARKER)
-        W.git("commit", "-m", "Grow e2e passed on this tree (marker)")
+        W.git("commit", "-m", "Grow e2e passed on this tree (marker)" + TRAILER)
+    if "pr" not in stages:
+        return {"ok": True, "branch": branch, "why": f"stopped after {stop}, as asked"}
     if W.sh([W.PY, "tools/grow/e2e_mock.py", "--verify-marker", "HEAD"], check=False).returncode != 0:
         return {"ok": False, "why": "the e2e marker does not match this commit", "branch": branch}
     W.git("push", "-u", "origin", branch)
@@ -96,8 +107,11 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", required=True)
     ap.add_argument("--from", dest="start", choices=STAGES, default="prepare")
+    ap.add_argument("--to", dest="stop", choices=STAGES, default="pr")
     a = ap.parse_args(argv)
-    r = publish(a.run, start=a.start)
+    if STAGES.index(a.stop) < STAGES.index(a.start):
+        ap.error("--to is before --from")
+    r = publish(a.run, start=a.start, stop=a.stop)
     for g in r.get("gates") or []:
         if not g.get("ok"):
             print(f"--- {g['gate']}\n{g.get('tail', '')}")

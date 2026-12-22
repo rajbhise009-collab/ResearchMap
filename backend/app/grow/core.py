@@ -85,11 +85,12 @@ class Budget:
     approved last week) is recorded but does not count against this week."""
     weekly_inr: float
     committed: float = 0.0
+    held: float = 0.0            # kept back for reading new papers while the follow-on checks run
     lines: list[dict] = field(default_factory=list)
 
     @property
     def remaining(self) -> float:
-        return max(0.0, self.weekly_inr - self.committed)
+        return max(0.0, self.weekly_inr - self.committed - self.held)
 
     def fits(self, padded_inr: float) -> bool:
         return padded_inr <= self.remaining + 1e-9
@@ -110,6 +111,26 @@ def grow_dir(slug: str) -> Path:
 
 def pending_path(slug: str) -> Path:
     return grow_dir(slug) / "pending.json"
+
+
+def backlog_path(slug: str) -> Path:
+    return grow_dir(slug) / "backlog.json"
+
+
+def write_backlog(slug: str, *, ref: dt.date, published_ids: set[str]) -> int:
+    """After a bulk run: the papers whose checks AMONG THEMSELVES weekly growth does not work through (they would
+    take every run's budget for years). Those pairs stay unchecked, and coverage.json keeps counting them so.
+    Papers not in published_ids (the library before the run) never went through the future-work matcher either."""
+    from backend.app.corpus import multi_domain_reason as R
+    ids = sorted(e.paper_id for e in R.load_extractions(slug))
+    _write(backlog_path(slug), {"date": ref.isoformat(), "note": write_backlog.__doc__.split(":")[0] + ".",
+                                "paper_ids": ids, "not_compared_ids": [i for i in ids if i not in published_ids]})
+    return len(ids)
+
+
+def backlog(slug: str) -> set[str]:
+    p = backlog_path(slug)
+    return set(_read(p)["paper_ids"]) if p.exists() else set()
 
 
 def _wid(x: str) -> str:
@@ -962,7 +983,13 @@ def _followon(slug: str, cl: Clients, budget: Budget) -> dict:
     exts = R.load_extractions(slug)
     pairs = R.compute_shortlist(exts, use_real_embeddings=True, slug=slug, embed_client=cl.embed)
     done = R.load_classified_keys(slug)
+    old = backlog(slug)
     unseen = [p for p in pairs if (p.from_claim_id, p.to_claim_id) not in done]
+    if old:
+        paper_of = {c.id: e.paper_id for e in exts for c in e.claims}
+        new = [p for p in unseen if not (paper_of[p.from_claim_id] in old and paper_of[p.to_claim_id] in old)]
+        out["backlog_pairs_left_unchecked"] = len(unseen) - len(new)
+        unseen = new
     per = R.projected_inr_per_pair()
     n_fit = min(len(unseen), int(budget.remaining / (per * CLASSIFY_MULT))) if per > 0 else len(unseen)
     # bounded per run as libraries grow: the rest stay unchecked (hidden,
@@ -992,19 +1019,20 @@ def _followon(slug: str, cl: Clients, budget: Budget) -> dict:
             budget.commit(f"embed_fw_{slug}", dry["projected_inr"], EXTRACTION_MULT)
         else:
             out["fw_embed"] = "skipped: over this run's budget"
-    fwd = S.fwmatch(slug, dry_run=True, max_items=st.max_fw_pairs_per_run)
+    fwd = S.fwmatch(slug, dry_run=True, max_items=st.max_fw_pairs_per_run, skip_among=old)
     if fwd["to_classify"] or S._state(slug, "fw_match").exists():
         if S._state(slug, "fw_match").exists() or budget.fits(fwd["projected_inr"] * CLASSIFY_MULT):
             if not S._state(slug, "fw_match").exists():
                 budget.commit(f"fw_match_{slug}", fwd["projected_inr"], CLASSIFY_MULT)
             try:
                 out["fw_match"] = S.fwmatch(slug, dry_run=False, client=cl.batch,
-                                            wait_timeout_s=followon_wait_s(), max_items=st.max_fw_pairs_per_run)
+                                            wait_timeout_s=followon_wait_s(), max_items=st.max_fw_pairs_per_run,
+                                            skip_among=old)
             except S.BatchPending as e:
                 out["fw_match"] = f"pending: {e}"
         else:
             out["fw_match"] = "skipped: over this run's budget"
-    else:
+    elif not fwd["left_unchecked"]:
         # nothing to classify: every embedded item has been looked at
         from backend.app.reasoning.library_corpus import load_library_corpus, mark_fw_checked
         mark_fw_checked(slug, load_library_corpus(slug).fw_ids)

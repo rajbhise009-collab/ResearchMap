@@ -249,6 +249,12 @@ def load_addressals(slug: str) -> list[FutureWorkAddressal]:
     return [FutureWorkAddressal.model_validate_json(l) for l in p.read_text().splitlines() if l.strip()]
 
 
+def not_compared(slug: str) -> frozenset[str]:
+    """Papers a bulk run added without running the future-work matcher on them (grow/core.py write_backlog)."""
+    p = _dir(slug).parent / "grow" / "backlog.json"
+    return frozenset(json.loads(p.read_text()).get("not_compared_ids", [])) if p.exists() else frozenset()
+
+
 def load_library_corpus(slug: str) -> ReasoningCorpus:
     lc = load_loaded_corpus(slug)
     first, edges = _authors_and_edges(slug, lc)
@@ -270,7 +276,7 @@ def load_library_corpus(slug: str) -> ReasoningCorpus:
         future_work=[(fw, m) for fw, m in lc.future_work() if fw.id in checked],
         addressals=load_addressals(slug), contradictions=[], citation_edges=edges,
         claim_ids=cids, claim_vectors=cvecs, paper_vectors=paper_vecs,
-        fw_ids=fids, fw_vectors=fvecs, claim_paper=lc.claim_paper, _loaded=lc)
+        fw_ids=fids, fw_vectors=fvecs, claim_paper=lc.claim_paper, not_compared=not_compared(slug), _loaded=lc)
 
 
 __all__ = ["load_library_corpus", "load_loaded_corpus", "embed_future_work",

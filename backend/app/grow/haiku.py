@@ -28,6 +28,12 @@ def cost_inr(prompt: str) -> float:
     return M.request_cost_usd(estimate_tokens(prompt), OUT_TOKENS, M.config()) * M.FX_USD_TO_INR
 
 
+def reserve_inr(target_papers: int) -> float:
+    """Padded cost of reading one run's target: held back from the follow-on checks, inside the same per-run cap."""
+    from backend.app.extraction import anthropic_money as M
+    return target_papers * M.request_cost_usd(6000, OUT_TOKENS, M.config()) * M.FX_USD_TO_INR * PAD
+
+
 def pending_inr() -> float:
     """Haiku batches submitted by weekly growth and not billed yet."""
     total = 0.0

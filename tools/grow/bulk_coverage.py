@@ -1,10 +1,14 @@
-"""Record what the disagreement check has covered in every grown library (reasoning/coverage.json). Free: the
+"""Record what the disagreement check has covered in every grown library (reasoning/coverage.json), and the papers
+weekly growth does not check among themselves (grow/backlog.json). Free: the
 shortlist uses cached vectors only, and a missing vector stops it instead of calling the embedding API.
 
   python tools/grow/bulk_coverage.py
 """
 from __future__ import annotations
 
+import datetime as dt
+import json
+import subprocess
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -26,6 +30,12 @@ def one(slug: str) -> str:
     pairs = R.compute_shortlist(exts, use_real_embeddings=True, slug=slug, embed_client=NoPaidEmbedding())
     c = write_coverage(slug, exts, pairs, threshold=R.LIBRARY_THRESHOLD, max_per_claim=R.LIBRARY_MAX_PER_CLAIM,
                        note="updated after the bulk run")
+    from backend.app.grow import core
+    was = subprocess.run(["git", "show", f"origin/main:data/domains/{slug}/prelabelled.json"], cwd=REPO,
+                         capture_output=True, text=True)
+    old = {f"openalex:{e['wid']}" for e in json.loads(was.stdout)["entries"]} if was.returncode == 0 else set()
+    if not old or len(old) < len(exts):          # after the merge main holds the run: never overwrite the record with it
+        core.write_backlog(slug, ref=dt.date.today(), published_ids=old)
     return f"{slug}: {c['classified_pairs']} of {c['shortlist_pairs']} closest pairs checked"
 
 

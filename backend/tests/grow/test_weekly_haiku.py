@@ -95,3 +95,39 @@ def test_haiku_batches_are_not_gemini_commitments(monkeypatch, tmp_path):
 def test_settings_match_the_locked_bulk_config():
     import bulk_grow as B
     assert (haiku.EFFORT, haiku.OUT_TOKENS) == (B.CFG["effort"], B.HAIKU_OUT_PER_REQ)
+
+
+def test_bulk_backlog_is_left_unchecked_but_new_pairs_are_not(monkeypatch, tmp_path):
+    """Pairs among the bulk run's own papers never use a weekly run's budget; a pair with a new paper does."""
+    from backend.app.corpus import multi_domain_reason as R
+    from backend.app.corpus import multi_domain_reason_incremental as I
+    from backend.app.reasoning import library_corpus as L
+    from backend.app.reasoning import run_library_scorers as S
+    monkeypatch.setattr(core, "grow_dir", lambda slug: tmp_path / slug / "grow")
+    ext = lambda p: NS(paper_id=p, claims=[NS(id=f"{p}:c1", text=p)])  # noqa: E731
+    exts = [ext("a"), ext("b"), ext("new")]
+    monkeypatch.setattr(R, "load_extractions", lambda s: exts[:2])
+    assert core.write_backlog(SLUG, ref=REF, published_ids={"openalex:a", "a"}) == 2
+    assert json.loads(core.backlog_path(SLUG).read_text())["not_compared_ids"] == ["b"]
+    monkeypatch.setattr(R, "load_extractions", lambda s: exts)
+    pair = lambda x, y: NS(from_claim_id=f"{x}:c1", to_claim_id=f"{y}:c1")  # noqa: E731
+    monkeypatch.setattr(R, "compute_shortlist", lambda *a, **k: [pair("a", "b"), pair("a", "new")])
+    monkeypatch.setattr(R, "load_classified_keys", lambda s: set())
+    sent = []
+    monkeypatch.setattr(R, "classify_pairs", lambda slug, e, todo, llm: sent.extend(todo) or {"stats": {}, "halted": None})
+    monkeypatch.setattr(I, "write_coverage", lambda slug, e, pairs, **k: sent.append(len(pairs)))
+    monkeypatch.setattr(L, "embed_future_work", lambda s, **k: {"to_embed": 0})
+    monkeypatch.setattr(S, "fwmatch", lambda s, **k: {"to_classify": 0, "left_unchecked": 1, "skip": k["skip_among"]})
+    monkeypatch.setattr(L, "mark_fw_checked", lambda *a: pytest.fail("an unchecked item was marked checked"))
+    monkeypatch.setattr(S, "confirm", lambda s, **k: {"to_confirm": 0})
+    out = core.followon(SLUG, NS(embed=None, llm=object(), batch=None), core.Budget(25.0))
+    assert [p.to_claim_id for p in sent[:-1]] == ["new:c1"] and sent[-1] == 2      # coverage still counts both
+    assert out["backlog_pairs_left_unchecked"] == 1 and out["disagreement_unchecked_pairs"] == 0
+
+
+def test_money_for_new_papers_is_held_back_from_the_follow_on_checks():
+    b = core.Budget(25.0)
+    b.held = haiku.reserve_inr(55)
+    assert 3 < b.held < 10 and not b.fits(25.0) and b.fits(15.0)
+    b.held = 0.0
+    assert b.fits(25.0)
