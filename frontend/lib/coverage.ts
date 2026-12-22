@@ -27,7 +27,7 @@ export function getCoverage(topCategories = 8): Coverage {
     }
     return { slug: l.slug, name: l.name, papers: f?.papers ?? l.n_papers, fullText: f?.full_text ?? 0, abstractOnly: f?.abstract_only ?? 0,
       kinds: { open: t?.open ?? 0, real: t?.real ?? 0, limit: t?.limits ?? 0, method: t?.methods ?? 0 },
-      flagged: getRecords().filter((r) => r.library === l.slug && r.kind === "disagreement" && r.status === "listed" && !r.verdict).length,
+      flagged: getRecords().filter((r) => r.library === l.slug && r.kind === "disagreement" && r.status === "listed" && (!r.verdict || r.verdict === "unaudited")).length,
       limits };
   });
   // the categories reported by the most papers across all libraries, by count (ties by name)

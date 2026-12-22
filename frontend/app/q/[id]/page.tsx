@@ -36,7 +36,9 @@ export function generateMetadata({ params }: { params: { id: string } }): Metada
     title: `${clipTitle(plain(r.title), 56 - r.qid.length - 3)} (${r.qid})`,   // the whole title is at most 70 characters; the id keeps it unique
     description: clip(`${KIND_LABEL[r.kind] ?? r.kind} in the ${lib?.name ?? r.library} library: status, dated history `
       + "and the papers behind it. A starting point to check against the papers, not a verdict.", 158),
-    path: `/q/${r.qid}/`, librarySlug: r.library, image: `/og/q/${r.qid}.jpg`,
+    path: `/q/${r.qid}/`, librarySlug: r.library,
+    // a flag nobody has reviewed yet shares its library's image (tools/og/make_record_images.py)
+    ...(r.kind === "disagreement" && r.verdict === "unaudited" ? {} : { image: `/og/q/${r.qid}.jpg` }),
   });
 }
 

@@ -1,4 +1,4 @@
-"""A share image (1200x630) for every question record, rendered from the
+"""A share image (1200x630) for every question record except disagreements nobody has reviewed yet, rendered from the
 record's own data with the design tokens. Free; offline; system Chrome via
 Playwright, like make_og_images.py.
 
@@ -94,6 +94,8 @@ def main(argv: list[str]) -> int:
     old = json.loads(mp.read_text()) if mp.exists() and "--all" not in argv else {}
     new, jobs = {}, []
     for r in recs:
+        if r["kind"] == "disagreement" and r.get("verdict") == "unaudited":
+            continue                      # thousands of unreviewed flags: the page uses its library's image until reviewed
         w = what(r, libs, terrains)
         h = hashlib.sha1(json.dumps([w, t, site, "site-2"], sort_keys=True).encode()).hexdigest()[:16]
         new[r["qid"]] = h
@@ -112,7 +114,7 @@ def main(argv: list[str]) -> int:
             br.close()
     mp.write_text(json.dumps(dict(sorted(new.items())), indent=1) + "\n")
     bad = [p.name for p, _ in jobs if p.stat().st_size >= MAX_BYTES]
-    print(f"record share images: {len(jobs)} rendered, {len(recs) - len(jobs)} up to date"
+    print(f"record share images: {len(jobs)} rendered, {len(new) - len(jobs)} up to date"
           + (f"; over {MAX_BYTES // 1000} KB: {bad}" if bad else ""))
     return 1 if bad else 0
 
