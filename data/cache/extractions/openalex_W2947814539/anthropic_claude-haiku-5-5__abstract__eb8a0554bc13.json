@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W2947814539",
+  "claims": [
+    {
+      "id": "openalex:W2947814539:c1",
+      "paper_id": "openalex:W2947814539",
+      "text": "Sales of poultry increased during the combined display-area and quantity nudge intervention in the experimental butchery.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2947814539:c2",
+      "paper_id": "openalex:W2947814539",
+      "text": "Sales of less sustainable meat products did not decrease during the nudging intervention.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2947814539:c3",
+      "paper_id": "openalex:W2947814539",
+      "text": "Sales of poultry decreased significantly in the experimental store when the nudge was removed.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2947814539:e1",
+      "claim_id": "openalex:W2947814539:c1",
+      "description": "Four-week field experiment in a supermarket butchery; sales data (weight and revenue) compared against a control store with pre- and post-intervention measurement; three-way ANOVA and post hoc contrast tests.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2947814539:e2",
+      "claim_id": "openalex:W2947814539:c2",
+      "description": "Abstract states that sales of poultry increased during the nudging intervention but did not decrease for less sustainable meat products.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2947814539:e3",
+      "claim_id": "openalex:W2947814539:c3",
+      "description": "Abstract states that when the nudge was removed, poultry sales decreased again significantly in the experimental store.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2947814539:m1",
+      "paper_id": "openalex:W2947814539",
+      "name": "Field experiment with control store and pre/post-intervention sales measurement",
+      "description": "Combined nudge of display area size and quantity of displayed poultry and less sustainable meat products, evaluated via sales data and three-way ANOVA with post hoc contrasts.",
+      "datasets": [
+        "Sales records of sold meat (amount of weight and revenue) from experimental and control stores"
+      ],
+      "conditions": [
+        "Four-week field experiment in a butchery located in a supermarket",
+        "Pre- and post-intervention measurement with a control store",
+        "Nudge removed after intervention period"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.217661Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

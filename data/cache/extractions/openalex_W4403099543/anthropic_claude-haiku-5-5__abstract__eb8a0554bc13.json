@@ -1,0 +1,75 @@
+{
+  "paper_id": "openalex:W4403099543",
+  "claims": [
+    {
+      "id": "openalex:W4403099543:c1",
+      "paper_id": "openalex:W4403099543",
+      "text": "The current pool of research on youth social media use and internalizing mental health disorders is unable to support claims of harmful effects of social media use on youth.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403099543:c2",
+      "paper_id": "openalex:W4403099543",
+      "text": "Methodological weaknesses, such as evident demand characteristics and lack of preregistration, remain common in research on social media use and youth mental health.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403099543:c3",
+      "paper_id": "openalex:W4403099543",
+      "text": "Social media use does not predict mental health problems in youth.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4403099543:e1",
+      "claim_id": "openalex:W4403099543:c1",
+      "description": "Results from a meta-analysis of 46 studies indicated that the current pool of research is unable to support claims of harmful effects for social media use on youth internalizing disorders.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4403099543:e2",
+      "claim_id": "openalex:W4403099543:c2",
+      "description": "Some types of methodological weaknesses, such as evident demand characteristics and lack of preregistration, remain common in this area.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4403099543:e3",
+      "claim_id": "openalex:W4403099543:c3",
+      "description": "The present study finds that the evidence for such beliefs is lacking, and social media use does not predict mental health problems in youth.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4403099543:m1",
+      "paper_id": "openalex:W4403099543",
+      "name": "Meta-analysis of youth social media use and mental health",
+      "description": "A meta-analysis of 46 studies examining whether youth social media use is associated with internalizing mental health disorders such as anxiety and depression.",
+      "datasets": [
+        "46 studies of youth social media use and mental health"
+      ],
+      "conditions": [
+        "youth internalizing mental health disorders (anxiety, depression)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4403099543:l1",
+      "paper_id": "openalex:W4403099543",
+      "text": "Some types of methodological weaknesses, such as evident demand characteristics and lack of preregistration, remain common in this area.",
+      "normalized_category": "methodological-weaknesses-in-prior-studies",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.194661Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

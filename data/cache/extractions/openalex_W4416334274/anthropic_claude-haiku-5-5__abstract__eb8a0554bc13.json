@@ -1,0 +1,74 @@
+{
+  "paper_id": "openalex:W4416334274",
+  "claims": [
+    {
+      "id": "openalex:W4416334274:c1",
+      "paper_id": "openalex:W4416334274",
+      "text": "Hypothetical scenarios nearly always estimated the correct direction of real-world nudge treatment effects across 20 experiments (N = 16,114).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4416334274:c2",
+      "paper_id": "openalex:W4416334274",
+      "text": "Hypothetical scenarios varied widely in estimating the magnitudes of treatment effects.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4416334274:c3",
+      "paper_id": "openalex:W4416334274",
+      "text": "Hypothetical estimates are unreliable inputs to real-world policy applications such as cost-benefit analyses.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4416334274:e1",
+      "claim_id": "openalex:W4416334274:c1",
+      "description": "Across our 20 experiments (N = 16,114), hypothetical scenarios nearly always estimated the correct direction of treatment effects.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4416334274:e2",
+      "claim_id": "openalex:W4416334274:c2",
+      "description": "However, they varied widely in estimating magnitudes, making them unreliable inputs to real-world policy applications such as cost-benefit analyses.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4416334274:e3",
+      "claim_id": "openalex:W4416334274:c3",
+      "description": "they varied widely in estimating magnitudes, making them unreliable inputs to real-world policy applications such as cost-benefit analyses.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4416334274:m1",
+      "paper_id": "openalex:W4416334274",
+      "name": "Field-study comparison with hypothetical scenarios",
+      "description": "Identifies five recent field studies of real-world nudges and designs four styles of hypothetical scenarios to approximate each, then compares the estimated treatment effects.",
+      "datasets": [],
+      "conditions": [
+        "five recent field studies of real-world nudges in distinct domains",
+        "four styles of hypothetical scenarios",
+        "20 experiments with N = 16,114 total"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4416334274:f1",
+      "paper_id": "openalex:W4416334274",
+      "text": "Greater investigation into strategies to calibrate hypothetical estimates.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:26.269668Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

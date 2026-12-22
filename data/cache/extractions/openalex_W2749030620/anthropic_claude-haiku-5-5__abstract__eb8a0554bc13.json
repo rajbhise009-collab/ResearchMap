@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W2749030620",
+  "claims": [
+    {
+      "id": "openalex:W2749030620:c1",
+      "paper_id": "openalex:W2749030620",
+      "text": "The study evaluated criterion validity of the 2015 food-based Dutch dietary guidelines by scoring adherence to 14 items (sum-score 0-14) in 9701 Rotterdam Study participants",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2749030620:c2",
+      "paper_id": "openalex:W2749030620",
+      "text": "Each additional guideline component adhered to was associated with a 3% lower all-cause mortality risk (HR 0.97, 95% CI 0.95-0.98)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2749030620:c3",
+      "paper_id": "openalex:W2749030620",
+      "text": "Each additional guideline component adhered to was associated with lower stroke risk (HR 0.95, 95% CI 0.92-0.99)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2749030620:c4",
+      "paper_id": "openalex:W2749030620",
+      "text": "Each additional guideline component adhered to was associated with lower chronic obstructive pulmonary disease risk (HR 0.94, 95% CI 0.91-0.98)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2749030620:c5",
+      "paper_id": "openalex:W2749030620",
+      "text": "Each additional guideline component adhered to was associated with lower colorectal cancer risk (HR 0.90, 95% CI 0.84-0.96)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2749030620:c6",
+      "paper_id": "openalex:W2749030620",
+      "text": "Each additional guideline component adhered to was associated with lower depression risk (HR 0.97, 95% CI 0.95-0.999)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2749030620:c7",
+      "paper_id": "openalex:W2749030620",
+      "text": "Adherence was not associated with incidence of coronary heart disease, type 2 diabetes, heart failure, lung cancer, breast cancer, or dementia",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2749030620:c8",
+      "paper_id": "openalex:W2749030620",
+      "text": "The associations were not driven by any of the individual dietary components",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2749030620:e1",
+      "claim_id": "openalex:W2749030620:c1",
+      "description": "Adherence (yes/no) to fourteen items assessed with a food-frequency questionnaire at baseline; total adherence calculated as sum-score 0-14 in 9701 participants aged 45 and over",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2749030620:e2",
+      "claim_id": "openalex:W2749030620:c2",
+      "description": "Cox proportional-hazards models adjusted for confounders, median follow-up 13.5 years: HR 0.97, 95% CI 0.95; 0.98 for mortality",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2749030620:e3",
+      "claim_id": "openalex:W2749030620:c3",
+      "description": "Cox proportional-hazards models adjusted for confounders: HR 0.95, 95% CI 0.92; 0.99 for stroke",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2749030620:e4",
+      "claim_id": "openalex:W2749030620:c4",
+      "description": "Cox proportional-hazards models adjusted for confounders: HR 0.94, 95% CI 0.91; 0.98 for COPD",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2749030620:e5",
+      "claim_id": "openalex:W2749030620:c5",
+      "description": "Cox proportional-hazards models adjusted for confounders: HR 0.90, 95% CI 0.84; 0.96 for colorectal cancer",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2749030620:e6",
+      "claim_id": "openalex:W2749030620:c6",
+      "description": "Cox proportional-hazards models adjusted for confounders: HR 0.97, 95% CI 0.95; 0.999 for depression",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2749030620:e7",
+      "claim_id": "openalex:W2749030620:c7",
+      "description": "Abstract reports no association with CHD, type 2 diabetes, heart failure, lung cancer, breast cancer, or dementia incidence",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2749030620:e8",
+      "claim_id": "openalex:W2749030620:c8",
+      "description": "Abstract states the associations were not driven by any of the individual dietary components",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2749030620:m1",
+      "paper_id": "openalex:W2749030620",
+      "name": "Adherence sum-score with Cox proportional-hazards modelling in the Rotterdam Study",
+      "description": "Food-frequency questionnaire adherence to 14 Dutch guideline items summed to a 0-14 score and related to disease incidence and mortality with adjusted Cox models.",
+      "datasets": [
+        "Rotterdam Study"
+      ],
+      "conditions": [
+        "Population-based prospective cohort aged 45 and over",
+        "Median follow-up 13.5 years (range 0-27.0)",
+        "Adjusted for confounders"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.615005Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

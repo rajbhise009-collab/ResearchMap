@@ -1,0 +1,149 @@
+{
+  "paper_id": "openalex:W3001349133",
+  "claims": [
+    {
+      "id": "openalex:W3001349133:c1",
+      "paper_id": "openalex:W3001349133",
+      "text": "The NutriRECS consortium's recommendations to continue current red and processed meat consumption are not justified.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3001349133:c2",
+      "paper_id": "openalex:W3001349133",
+      "text": "The GRADE criteria are primarily designed to grade the strength of evidence for clinical interventions, especially pharmacotherapy.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3001349133:c3",
+      "paper_id": "openalex:W3001349133",
+      "text": "The infeasibility of large, long-term randomized clinical trials on dietary, lifestyle, and environmental exposures makes GRADE criteria inappropriate in these areas.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3001349133:c4",
+      "paper_id": "openalex:W3001349133",
+      "text": "Applying NutriGRADE, the evidence on the association between red and processed meats and type 2 diabetes was rated as high quality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3001349133:c5",
+      "paper_id": "openalex:W3001349133",
+      "text": "Applying NutriGRADE, the evidence on the association between red and processed meats and mortality was rated as moderate quality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3001349133:c6",
+      "paper_id": "openalex:W3001349133",
+      "text": "The NutriRECS red/processed meat recommendations paid inadequate attention to what might replace red meat, such as plant-based proteins, refined carbohydrates, or other foods.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3001349133:c7",
+      "paper_id": "openalex:W3001349133",
+      "text": "Dietary guidelines should continue to emphasize dietary patterns low in red and processed meats and high in minimally processed plant foods.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3001349133:e1",
+      "claim_id": "openalex:W3001349133:c1",
+      "description": "The paper states the NutriRECS recommendations are not justified, in large part because of flawed methodologies used to review and grade nutritional evidence.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3001349133:e2",
+      "claim_id": "openalex:W3001349133:c2",
+      "description": "The abstract states GRADE criteria are primarily designed to grade the strength of evidence for clinical interventions especially pharmacotherapy.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3001349133:e3",
+      "claim_id": "openalex:W3001349133:c3",
+      "description": "The abstract states the infeasibility for conducting large, long-term randomized clinical trials on most dietary, lifestyle, and environmental exposures makes the criteria inappropriate in these areas.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3001349133:e4",
+      "claim_id": "openalex:W3001349133:c4",
+      "description": "The abstract reports that applying NutriGRADE rated the evidence on red and processed meats and type 2 diabetes as high quality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3001349133:e5",
+      "claim_id": "openalex:W3001349133:c5",
+      "description": "The abstract reports that applying NutriGRADE rated the evidence on red and processed meats and mortality as moderate quality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3001349133:e6",
+      "claim_id": "openalex:W3001349133:c6",
+      "description": "The abstract states inadequate attention was paid to what might be replacing red meat, be it plant-based proteins, refined carbohydrates, or other foods.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3001349133:e7",
+      "claim_id": "openalex:W3001349133:c7",
+      "description": "The abstract concludes dietary guidelines should continue to emphasize diets low in red and processed meats and high in minimally processed plant foods.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3001349133:m1",
+      "paper_id": "openalex:W3001349133",
+      "name": "GRADE criteria",
+      "description": "Grading of Recommendations, Assessment, Development, and Evaluation system for rating strength of evidence, primarily designed for clinical interventions.",
+      "datasets": [],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W3001349133:m2",
+      "paper_id": "openalex:W3001349133",
+      "name": "NutriGRADE",
+      "description": "A modified and validated system for rating meta-evidence on nutritional studies, proposed to address limitations of GRADE.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3001349133:l1",
+      "paper_id": "openalex:W3001349133",
+      "text": "The GRADE criteria are primarily designed for clinical interventions especially pharmacotherapy and are inappropriate for dietary, lifestyle, and environmental exposures due to infeasibility of large long-term randomized trials.",
+      "normalized_category": "grade-inappropriate-for-nutrition",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3001349133:l2",
+      "paper_id": "openalex:W3001349133",
+      "text": "The NutriRECS consortium's methodologies for reviewing and grading nutritional evidence are flawed.",
+      "normalized_category": "flawed-review-methodology",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3001349133:l3",
+      "paper_id": "openalex:W3001349133",
+      "text": "The NutriRECS evaluation paid inadequate attention to what might be replacing red meat in diets.",
+      "normalized_category": "replacement-foods-unaddressed",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.628472Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

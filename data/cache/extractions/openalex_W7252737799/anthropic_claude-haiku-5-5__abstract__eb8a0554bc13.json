@@ -1,0 +1,154 @@
+{
+  "paper_id": "openalex:W7252737799",
+  "claims": [
+    {
+      "id": "openalex:W7252737799:c1",
+      "paper_id": "openalex:W7252737799",
+      "text": "The study proposes a unified framework for detecting and mitigating five representation-related bias dimensions: sampling, coverage, distribution, proxy, and latent bias.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252737799:c2",
+      "paper_id": "openalex:W7252737799",
+      "text": "A stage-wise ablation analysis is used to examine how successive mitigation steps affect representation bias.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252737799:c3",
+      "paper_id": "openalex:W7252737799",
+      "text": "Experiments on four public financial datasets reveal clear differences in their initial bias profiles.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252737799:c4",
+      "paper_id": "openalex:W7252737799",
+      "text": "Experiments on four public financial datasets reveal differences in dataset responses to mitigation.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252737799:c5",
+      "paper_id": "openalex:W7252737799",
+      "text": "Additional mitigation interventions do not always produce better fairness or predictive performance.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252737799:c6",
+      "paper_id": "openalex:W7252737799",
+      "text": "Cross-toolkit validation is used to examine the consistency of the findings.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252737799:c7",
+      "paper_id": "openalex:W7252737799",
+      "text": "Repeated-split robustness analysis is used to examine the stability of the findings.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252737799:e1",
+      "claim_id": "openalex:W7252737799:c1",
+      "description": "Abstract: a unified framework for detecting and mitigating five representation related bias dimensions: sampling, coverage, distribution, proxy, and latent bias.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252737799:e2",
+      "claim_id": "openalex:W7252737799:c2",
+      "description": "Abstract: a stage wise ablation analysis is used to examine how successive mitigation steps affect representation bias, predictive utility, and group fairness.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252737799:e3",
+      "claim_id": "openalex:W7252737799:c3",
+      "description": "Abstract: experiments on four public financial datasets reveal clear differences in their initial bias profiles.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252737799:e4",
+      "claim_id": "openalex:W7252737799:c4",
+      "description": "Abstract: experiments on four public financial datasets reveal differences in their responses to mitigation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252737799:e5",
+      "claim_id": "openalex:W7252737799:c5",
+      "description": "Abstract: additional interventions not always producing better fairness or predictive performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252737799:e6",
+      "claim_id": "openalex:W7252737799:c6",
+      "description": "Abstract: cross toolkit validation is used to examine the consistency and stability of the findings.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7252737799:e7",
+      "claim_id": "openalex:W7252737799:c7",
+      "description": "Abstract: repeated split robustness analysis is used to examine the consistency and stability of the findings.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252737799:m1",
+      "paper_id": "openalex:W7252737799",
+      "name": "Unified multi-bias detection and mitigation framework",
+      "description": "A framework covering five representation bias dimensions (sampling, coverage, distribution, proxy, latent) with dataset-specific selective mitigation.",
+      "datasets": [
+        "four public financial datasets (not named in abstract)"
+      ],
+      "conditions": [
+        "dataset-specific final configuration",
+        "stage-wise mitigation steps"
+      ]
+    },
+    {
+      "id": "openalex:W7252737799:m2",
+      "paper_id": "openalex:W7252737799",
+      "name": "Stage-wise ablation analysis",
+      "description": "Successive mitigation steps are applied and their effects on representation bias, predictive utility, and group fairness are examined.",
+      "datasets": [
+        "four public financial datasets (not named in abstract)"
+      ],
+      "conditions": [
+        "successive mitigation stages"
+      ]
+    },
+    {
+      "id": "openalex:W7252737799:m3",
+      "paper_id": "openalex:W7252737799",
+      "name": "Cross-toolkit validation",
+      "description": "Findings are checked for consistency across toolkits.",
+      "datasets": [],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W7252737799:m4",
+      "paper_id": "openalex:W7252737799",
+      "name": "Repeated-split robustness analysis",
+      "description": "Findings are checked for stability across repeated data splits.",
+      "datasets": [],
+      "conditions": [
+        "repeated train-test splits"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.101370Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2989721356",
+  "claims": [
+    {
+      "id": "openalex:W2989721356:c1",
+      "paper_id": "openalex:W2989721356",
+      "text": "The median prevalence of problematic smartphone use among children and young people was 23.3% (range 14.0-31.2%)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2989721356:c2",
+      "paper_id": "openalex:W2989721356",
+      "text": "Problematic smartphone use was associated with increased odds of depression (OR = 3.17; 95% CI 2.30-4.37; I2 = 78%)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2989721356:c3",
+      "paper_id": "openalex:W2989721356",
+      "text": "Problematic smartphone use was associated with increased odds of anxiety (OR = 3.05; 95% CI 2.64-3.53; I2 = 0%)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2989721356:c4",
+      "paper_id": "openalex:W2989721356",
+      "text": "Problematic smartphone use was associated with higher perceived stress (OR = 1.86; 95% CI 1.24-2.77; I2 = 65%)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2989721356:c5",
+      "paper_id": "openalex:W2989721356",
+      "text": "Problematic smartphone use was associated with poorer sleep quality (OR = 2.60; 95% CI 1.39-4.85; I2 = 78%)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2989721356:e1",
+      "claim_id": "openalex:W2989721356:c1",
+      "description": "The median prevalence of PSU amongst CYP was 23.3% (14.0-31.2%) across the synthesized studies (41 included studies, 41,871 CYP).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2989721356:e2",
+      "claim_id": "openalex:W2989721356:c2",
+      "description": "PSU was associated with an increased odds of depression (OR = 3.17; 95%CI 2.30-4.37; I2 = 78%).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2989721356:e3",
+      "claim_id": "openalex:W2989721356:c3",
+      "description": "PSU was associated with an increased odds of anxiety (OR = 3.05 95%CI 2.64-3.53; I2 = 0%).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2989721356:e4",
+      "claim_id": "openalex:W2989721356:c4",
+      "description": "PSU was associated with higher perceived stress (OR = 1.86; 95%CI 1.24-2.77; I2 = 65%).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2989721356:e5",
+      "claim_id": "openalex:W2989721356:c5",
+      "description": "PSU was associated with poorer sleep quality (OR = 2.60; 95%CI 1.39-4.85, I2 = 78%).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2989721356:m1",
+      "paper_id": "openalex:W2989721356",
+      "name": "Systematic review and meta-analysis with GRADE assessment",
+      "description": "A MeSH-based literature search across eight databases, synthesizing self-reported mental health outcomes according to an a priori protocol.",
+      "datasets": [
+        "41 included studies (3 cohort, 38 cross-sectional) covering 41,871 children and young people"
+      ],
+      "conditions": [
+        "Studies published January 1, 2011 to October 15, 2017",
+        "No language restriction applied",
+        "Self-reported outcomes: depression, anxiety, stress, poor sleep quality, decreased educational attainment"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2989721356:f1",
+      "paper_id": "openalex:W2989721356",
+      "text": "Greater study is needed to determine the boundary between helpful and harmful technology use",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2989721356:f2",
+      "paper_id": "openalex:W2989721356",
+      "text": "Policy guidance is needed to outline harm reduction strategies",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.100829Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

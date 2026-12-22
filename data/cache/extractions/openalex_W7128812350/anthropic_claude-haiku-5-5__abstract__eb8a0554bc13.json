@@ -1,0 +1,141 @@
+{
+  "paper_id": "openalex:W7128812350",
+  "claims": [
+    {
+      "id": "openalex:W7128812350:c1",
+      "paper_id": "openalex:W7128812350",
+      "text": "Five dietary patterns (AHEI-2010, AMED, hPDI, DASH, DRRD) were associated with lower all-cause mortality in UK Biobank participants.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7128812350:c2",
+      "paper_id": "openalex:W7128812350",
+      "text": "The five dietary patterns were associated with longer life expectancy.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7128812350:c3",
+      "paper_id": "openalex:W7128812350",
+      "text": "DRRD showed slightly stronger associations with mortality than hPDI.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7128812350:c4",
+      "paper_id": "openalex:W7128812350",
+      "text": "Comparing the top with the bottom quintile of dietary scores was associated with 1.9 to 3.0 years of life gained at age 45 in men.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7128812350:c5",
+      "paper_id": "openalex:W7128812350",
+      "text": "Comparing the top with the bottom quintile of dietary scores was associated with 1.5 to 2.3 years of life gained at age 45 in women.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7128812350:c6",
+      "paper_id": "openalex:W7128812350",
+      "text": "The life gained was longest for DRRD in males.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7128812350:c7",
+      "paper_id": "openalex:W7128812350",
+      "text": "The life gained was longest for AMED in females.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7128812350:c8",
+      "paper_id": "openalex:W7128812350",
+      "text": "The associations of dietary patterns with mortality remained significant when accounting for genetic susceptibility.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7128812350:e1",
+      "claim_id": "openalex:W7128812350:c1",
+      "description": "Prospective associations of five dietary patterns with mortality in 103,649 UK Biobank participants over a median follow-up of 10.6 years, with 4314 total deaths.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7128812350:e2",
+      "claim_id": "openalex:W7128812350:c2",
+      "description": "Abstract states the five dietary patterns were associated with lower all-cause mortality and longer life expectancy.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7128812350:e3",
+      "claim_id": "openalex:W7128812350:c3",
+      "description": "Abstract states DRRD showed slightly stronger associations than hPDI.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7128812350:e4",
+      "claim_id": "openalex:W7128812350:c4",
+      "description": "Abstract reports 1.9 to 3.0 years of life gained at 45 years in men for top versus bottom quintile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7128812350:e5",
+      "claim_id": "openalex:W7128812350:c5",
+      "description": "Abstract reports 1.5 to 2.3 years of life gained at 45 years in women for top versus bottom quintile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7128812350:e6",
+      "claim_id": "openalex:W7128812350:c6",
+      "description": "Abstract states the life gained was longest in DRRD for males.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7128812350:e7",
+      "claim_id": "openalex:W7128812350:c7",
+      "description": "Abstract states the life gained was longest in AMED for females.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7128812350:e8",
+      "claim_id": "openalex:W7128812350:c8",
+      "description": "Abstract states significant associations remained when accounting for genetic susceptibility.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7128812350:m1",
+      "paper_id": "openalex:W7128812350",
+      "name": "Prospective cohort analysis of dietary pattern scores and mortality/life expectancy",
+      "description": "Prospective cohort association analysis of five dietary pattern scores with all-cause mortality and life expectancy, adjusted for genetic susceptibility.",
+      "datasets": [
+        "UK Biobank"
+      ],
+      "conditions": [
+        "103,649 participants",
+        "median follow-up 10.6 years",
+        "4314 total deaths",
+        "quintile comparisons of dietary scores",
+        "stratified by sex"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.689093Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

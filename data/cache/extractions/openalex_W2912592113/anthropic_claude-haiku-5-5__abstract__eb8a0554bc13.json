@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W2912592113",
+  "claims": [
+    {
+      "id": "openalex:W2912592113:c1",
+      "paper_id": "openalex:W2912592113",
+      "text": "Existing federated training and inference can bias federated models towards different clients.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2912592113:c2",
+      "paper_id": "openalex:W2912592113",
+      "text": "The paper proposes an agnostic federated learning framework in which the centralized model is optimized for any target distribution formed by a mixture of the client distributions.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2912592113:c3",
+      "paper_id": "openalex:W2912592113",
+      "text": "The agnostic federated learning framework naturally yields a notion of fairness.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2912592113:c4",
+      "paper_id": "openalex:W2912592113",
+      "text": "Data-dependent Rademacher complexity guarantees are presented for learning with the agnostic federated learning objective.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2912592113:c5",
+      "paper_id": "openalex:W2912592113",
+      "text": "A fast stochastic optimization algorithm is given for solving the corresponding optimization problem.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2912592113:c6",
+      "paper_id": "openalex:W2912592113",
+      "text": "Convergence bounds are proved for the stochastic optimization algorithm, assuming a convex loss function and hypothesis set.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2912592113:e1",
+      "claim_id": "openalex:W2912592113:c2",
+      "description": "Abstract: we propose a new framework of agnostic federated learning, where the centralized model is optimized for any target distribution formed by a mixture of the client distributions.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2912592113:e2",
+      "claim_id": "openalex:W2912592113:c4",
+      "description": "Abstract: We present data-dependent Rademacher complexity guarantees for learning with this objective, which guide the definition of an algorithm for agnostic federated learning.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2912592113:e3",
+      "claim_id": "openalex:W2912592113:c6",
+      "description": "Abstract: for which we prove convergence bounds, assuming a convex loss function and hypothesis set.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2912592113:m1",
+      "paper_id": "openalex:W2912592113",
+      "name": "Agnostic federated learning",
+      "description": "A centralized model is optimized for any target distribution formed as a mixture of client distributions, solved with a fast stochastic optimization algorithm.",
+      "datasets": [],
+      "conditions": [
+        "convex loss function",
+        "convex hypothesis set"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2912592113:l1",
+      "paper_id": "openalex:W2912592113",
+      "text": "With existing training and inference, federated models can be biased towards different clients.",
+      "normalized_category": "client-bias",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2912592113:f1",
+      "paper_id": "openalex:W2912592113",
+      "text": "Extend the framework and algorithm to other learning scenarios such as cloud computing, domain adaptation, drifting, and other contexts where training and test distributions do not coincide.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.068738Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W4411653831",
+  "claims": [
+    {
+      "id": "openalex:W4411653831:c1",
+      "paper_id": "openalex:W4411653831",
+      "text": "Participants show signs of classical psychological reactance when they learn the purpose of the nudge",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411653831:c2",
+      "paper_id": "openalex:W4411653831",
+      "text": "A majority of participants prefer a nudged product",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411653831:c3",
+      "paper_id": "openalex:W4411653831",
+      "text": "The nudge fails in a transparent context",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411653831:c4",
+      "paper_id": "openalex:W4411653831",
+      "text": "The study attempts to replicate a well-known nudge intended to reduce snack food consumption",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4411653831:e1",
+      "claim_id": "openalex:W4411653831:c1",
+      "description": "Abstract: \"In an additional condition, participants learn the purpose of the nudge and show signs of classical reactance.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4411653831:e2",
+      "claim_id": "openalex:W4411653831:c2",
+      "description": "Abstract: \"A majority prefer a nudged product, though the nudge fails in this transparent context...\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4411653831:e3",
+      "claim_id": "openalex:W4411653831:c3",
+      "description": "Abstract: \"...though the nudge fails in this transparent context, raising questions about the effectiveness of nudges in commercial contexts.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4411653831:e4",
+      "claim_id": "openalex:W4411653831:c4",
+      "description": "Abstract: \"We attempt to replicate a well-known nudge intended to reduce snack food consumption. Our study consists of four treatments, with the first two used for replication.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4411653831:m1",
+      "paper_id": "openalex:W4411653831",
+      "name": "Laboratory nudge replication experiment",
+      "description": "A laboratory experiment with four treatments that replicates a well-known snack-reduction nudge and tests reactance and commercial feasibility of a nudged product.",
+      "datasets": [],
+      "conditions": [
+        "four treatments, the first two used for replication",
+        "transparent context where participants learn the nudge's purpose",
+        "commercial feasibility condition gauging interest in a nudged product"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.262345Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

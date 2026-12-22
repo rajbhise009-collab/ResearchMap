@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W1989008924",
+  "claims": [
+    {
+      "id": "openalex:W1989008924:c1",
+      "paper_id": "openalex:W1989008924",
+      "text": "Depressive symptoms were associated with the quality of social networking interactions.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989008924:c2",
+      "paper_id": "openalex:W1989008924",
+      "text": "Depressive symptoms were not associated with the quantity of social networking.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989008924:c3",
+      "paper_id": "openalex:W1989008924",
+      "text": "There was some evidence that depressive rumination moderated associations between social networking and depressive symptoms.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989008924:c4",
+      "paper_id": "openalex:W1989008924",
+      "text": "Depressive rumination and corumination were associated with aspects of social networking usage and quality.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1989008924:e1",
+      "claim_id": "openalex:W1989008924:c1",
+      "description": "Abstract: \"Results indicated that depressive symptoms were associated with quality of social networking interactions, not quantity.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1989008924:e2",
+      "claim_id": "openalex:W1989008924:c2",
+      "description": "Abstract: \"Results indicated that depressive symptoms were associated with quality of social networking interactions, not quantity.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1989008924:e3",
+      "claim_id": "openalex:W1989008924:c3",
+      "description": "Abstract: \"There was some evidence that depressive rumination moderated associations, and both depressive rumination and corumination were associated with aspects of social networking usage and quality.\"",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W1989008924:e4",
+      "claim_id": "openalex:W1989008924:c4",
+      "description": "Abstract: \"both depressive rumination and corumination were associated with aspects of social networking usage and quality.\"",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1989008924:m1",
+      "paper_id": "openalex:W1989008924",
+      "name": "Study 1 cross-sectional survey",
+      "description": "Survey of 384 young adults (68% female; mean age 20.22 years) on social networking frequency and quality and depressive symptoms.",
+      "datasets": [],
+      "conditions": [
+        "cross-sectional survey",
+        "n=384",
+        "68% female",
+        "mean age 20.22 years (SD 2.90)"
+      ]
+    },
+    {
+      "id": "openalex:W1989008924:m2",
+      "paper_id": "openalex:W1989008924",
+      "name": "Study 2 two-wave survey",
+      "description": "Survey of 334 young adults (62% female; mean age 19.44 years) administered initially and again 3 weeks later to examine social networking and depressive symptoms.",
+      "datasets": [],
+      "conditions": [
+        "two waves",
+        "3-week follow-up",
+        "n=334",
+        "62% female",
+        "mean age 19.44 years (SD 2.05)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.069138Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

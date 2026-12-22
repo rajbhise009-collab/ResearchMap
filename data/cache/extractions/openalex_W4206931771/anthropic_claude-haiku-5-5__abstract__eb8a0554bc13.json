@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W4206931771",
+  "claims": [
+    {
+      "id": "openalex:W4206931771:c1",
+      "paper_id": "openalex:W4206931771",
+      "text": "A visibility nudge suggesting a healthier alternative immediately after scanning an unhealthy product increased the percentage of healthier products purchased to 37.7% compared to 29.9% in the control condition.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4206931771:c2",
+      "paper_id": "openalex:W4206931771",
+      "text": "The percentage of healthier products purchased was 30.0% in the visibility nudge version with an additional descriptive nutritional label nudge.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4206931771:c3",
+      "paper_id": "openalex:W4206931771",
+      "text": "The percentage of healthier products purchased was 28.2% in the visibility nudge version with an additional evaluative nutritional label nudge.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4206931771:c4",
+      "paper_id": "openalex:W4206931771",
+      "text": "An additional nutritional label nudge emphasizing health may cancel out the effect of saliently suggesting a healthier alternative.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4206931771:e1",
+      "claim_id": "openalex:W4206931771:c1",
+      "description": "The percentage of healthier products purchased was significantly higher for the visibility nudge version (37.7% healthier) compared to the control condition (29.9%) over a 5-week sales data collection period.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4206931771:e2",
+      "claim_id": "openalex:W4206931771:c2",
+      "description": "Sales data collected over a 5-week period show 30.0% healthier purchases in the descriptive label nudge version.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4206931771:e3",
+      "claim_id": "openalex:W4206931771:c3",
+      "description": "Sales data collected over a 5-week period show 28.2% healthier purchases in the evaluative label nudge version.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4206931771:e4",
+      "claim_id": "openalex:W4206931771:c4",
+      "description": "The findings imply that saliently suggesting a healthier alternative stimulates healthier purchasing behavior but that an additional nudge emphasizing health may cancel this effect out.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4206931771:m1",
+      "paper_id": "openalex:W4206931771",
+      "name": "Digital just-in-time nudge field experiment with self-scanning smartphone app",
+      "description": "Four app versions (control, visibility nudge, visibility plus descriptive label nudge, visibility plus evaluative label nudge) integrated into in-store self-scanning, with sales data collected over 5 weeks.",
+      "datasets": [
+        "Supermarket sales data over a 5-week period"
+      ],
+      "conditions": [
+        "Control version without adaptations",
+        "Visibility nudge with healthier alternative pop-up",
+        "Visibility nudge plus descriptive nutritional label nudge",
+        "Visibility nudge plus evaluative nutritional label nudge"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.233702Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

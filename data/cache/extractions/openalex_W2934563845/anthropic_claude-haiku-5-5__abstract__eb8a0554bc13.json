@@ -1,0 +1,107 @@
+{
+  "paper_id": "openalex:W2934563845",
+  "claims": [
+    {
+      "id": "openalex:W2934563845:c1",
+      "paper_id": "openalex:W2934563845",
+      "text": "There is little clear-cut evidence that screen time decreases adolescent well-being.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2934563845:c2",
+      "paper_id": "openalex:W2934563845",
+      "text": "Across three nationally representative data sets (N = 17,247 after exclusions) from Ireland, the United States, and the United Kingdom, little evidence was found for substantial negative associations between digital-screen engagement and adolescent well-being.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2934563845:c3",
+      "paper_id": "openalex:W2934563845",
+      "text": "Digital-screen engagement measured throughout the day shows little substantial negative association with adolescent well-being.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2934563845:c4",
+      "paper_id": "openalex:W2934563845",
+      "text": "Digital-screen engagement measured particularly before bedtime shows little substantial negative association with adolescent well-being.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2934563845:c5",
+      "paper_id": "openalex:W2934563845",
+      "text": "Most prior psychological results are based on single-country, exploratory studies that rely on inaccurate self-report measures of digital-screen engagement.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2934563845:e1",
+      "claim_id": "openalex:W2934563845:c1",
+      "description": "Abstract: 'There is little clear-cut evidence that screen time decreases adolescent well-being.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2934563845:e2",
+      "claim_id": "openalex:W2934563845:c2",
+      "description": "Abstract: 'We found little evidence for substantial negative associations between digital-screen engagement... and adolescent well-being' across three nationally representative data sets (N = 17,247 after data exclusions).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2934563845:e3",
+      "claim_id": "openalex:W2934563845:c3",
+      "description": "Abstract: findings on digital-screen engagement measured throughout the day show little evidence for substantial negative associations with adolescent well-being.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2934563845:e4",
+      "claim_id": "openalex:W2934563845:c4",
+      "description": "Abstract: findings on digital-screen engagement measured particularly before bedtime show little evidence for substantial negative associations with adolescent well-being.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2934563845:e5",
+      "claim_id": "openalex:W2934563845:c5",
+      "description": "Abstract: 'most psychological results are based on single-country, exploratory studies that rely on inaccurate but popular self-report measures of digital-screen engagement.'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2934563845:m1",
+      "paper_id": "openalex:W2934563845",
+      "name": "Time-use-diary analysis of digital-screen engagement",
+      "description": "Uses time-use-diary measures of digital-screen engagement across three nationally representative data sets, with both exploratory and confirmatory designs, to assess associations with adolescent well-being.",
+      "datasets": [
+        "Ireland national data set",
+        "United States national data set",
+        "United Kingdom national data set"
+      ],
+      "conditions": [
+        "Adolescent participants",
+        "Time-use-diary measures of screen engagement throughout the day and before bedtime",
+        "Exploratory and confirmatory study designs"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2934563845:l1",
+      "paper_id": "openalex:W2934563845",
+      "text": "Most prior psychological studies are single-country, exploratory studies relying on self-report measures of digital-screen engagement.",
+      "normalized_category": "single-country-exploratory-self-report-measures",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.094382Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W1511688403",
+  "claims": [
+    {
+      "id": "openalex:W1511688403:c1",
+      "paper_id": "openalex:W1511688403",
+      "text": "The default pull is the effect that even subtle default options have on decision makers' uncertainty about their own preferences.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1511688403:c2",
+      "paper_id": "openalex:W1511688403",
+      "text": "The default pull shapes what a decision maker prefers by causing her to consider whether she prefers the default.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1511688403:c3",
+      "paper_id": "openalex:W1511688403",
+      "text": "Default pull effects can be demonstrated using a simple decision making task that strips away many of the usual reasons defaults could affect choices.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1511688403:c4",
+      "paper_id": "openalex:W1511688403",
+      "text": "Defaults can have substantial effects on choice even when the default itself was not chosen.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1511688403:e1",
+      "claim_id": "openalex:W1511688403:c3",
+      "description": "Abstract: \"We demonstrate default pull effects using a simple decision making task that strips away many of the usual reasons that defaults could affect choices.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1511688403:e2",
+      "claim_id": "openalex:W1511688403:c4",
+      "description": "Abstract: \"we show that defaults can have substantial effects on choice, even when the default itself was not chosen.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1511688403:m1",
+      "paper_id": "openalex:W1511688403",
+      "name": "Simple decision making task stripping usual default confounds",
+      "description": "A simple choice task designed to remove loss aversion, inattention, information leakage, and switching costs so that default pull effects can be isolated.",
+      "datasets": [],
+      "conditions": [
+        "subtle default options present",
+        "default not chosen by the decision maker"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.198616Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

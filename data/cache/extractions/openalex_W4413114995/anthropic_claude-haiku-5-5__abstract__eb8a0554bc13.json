@@ -1,0 +1,109 @@
+{
+  "paper_id": "openalex:W4413114995",
+  "claims": [
+    {
+      "id": "openalex:W4413114995:c1",
+      "paper_id": "openalex:W4413114995",
+      "text": "Clinical decision support tools produce mixed results and are often disliked by clinicians.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413114995:c2",
+      "paper_id": "openalex:W4413114995",
+      "text": "This paper describes a systematic and pragmatic approach grounded in implementation science to identify and prioritize how to incorporate different types of nudges into CDS tools.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413114995:c3",
+      "paper_id": "openalex:W4413114995",
+      "text": "The approach was applied in a case example designing a CDS tool to improve guideline-concordant prescribing of mineralocorticoid receptor antagonists for patients with heart failure and reduced ejection fraction.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413114995:c4",
+      "paper_id": "openalex:W4413114995",
+      "text": "The approach defines four iterative steps guided by the Practical, Robust Implementation and Sustainability Model: engage partners for user-centered design, develop a shared understanding of nudge types, determine the overarching CDS format, and brainstorm and prioritize nudge types to address each modifiable contextual issue.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413114995:c5",
+      "paper_id": "openalex:W4413114995",
+      "text": "The steps are iterative and intended to be adapted to local resources and needs of various clinical scenarios and settings.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4413114995:e1",
+      "claim_id": "openalex:W4413114995:c1",
+      "description": "Background: CDS tools produce mixed results and are often disliked by clinicians.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4413114995:e2",
+      "claim_id": "openalex:W4413114995:c2",
+      "description": "Methods: We applied the MINDSPACE nudge framework and the PRISM implementation science framework to systematically and pragmatically identify and prioritize nudges for CDS tools.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4413114995:e3",
+      "claim_id": "openalex:W4413114995:c3",
+      "description": "Methods: We use a case example of a CDS tool to improve guideline-concordant prescribing for patients with heart failure; lessons learned and illustrative examples are provided.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4413114995:e4",
+      "claim_id": "openalex:W4413114995:c4",
+      "description": "Results: We defined four iterative steps guided by the Practical, Robust Implementation and Sustainability Model: (1) engage partners for user-centered design, (2) develop a shared understanding of the nudge types, (3) determine the overarching CDS format, and (4) brainstorm and prioritize nudge types to address each modifiable contextual issue.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4413114995:e5",
+      "claim_id": "openalex:W4413114995:c5",
+      "description": "Results: These steps are iterative and intended to be adapted to align with the local resources and needs of various clinical scenarios and settings.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4413114995:m1",
+      "paper_id": "openalex:W4413114995",
+      "name": "Nudge-and-implementation-science CDS design approach",
+      "description": "Four iterative steps guided by PRISM to apply the MINDSPACE nudge framework to design and prioritize nudges in clinical decision support tools.",
+      "datasets": [],
+      "conditions": [
+        "Clinical decision support tool design",
+        "Case example: guideline-concordant MRA prescribing for heart failure with reduced ejection fraction"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4413114995:l1",
+      "paper_id": "openalex:W4413114995",
+      "text": "Clinical decision support tools produce mixed results and are often disliked by clinicians, motivating the need for better design approaches.",
+      "normalized_category": "prior-cds-mixed-results-and-low-satisfaction",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4413114995:f1",
+      "paper_id": "openalex:W4413114995",
+      "text": "The approach can be adapted and generalized to other health settings and clinical situations, advancing learning health system goals.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:26.265270Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

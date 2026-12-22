@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W2015746229",
+  "claims": [
+    {
+      "id": "openalex:W2015746229:c1",
+      "paper_id": "openalex:W2015746229",
+      "text": "Higher adherence to the Alternate Mediterranean Diet Score was associated with lower risk of incident coronary heart disease in women (RR 0.71; 95% CI 0.62 to 0.82) comparing top to bottom quintile.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2015746229:c2",
+      "paper_id": "openalex:W2015746229",
+      "text": "Higher adherence to the Alternate Mediterranean Diet Score was associated with lower risk of stroke in women (RR 0.87; 95% CI 0.73 to 1.02) comparing top to bottom quintile.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2015746229:c3",
+      "paper_id": "openalex:W2015746229",
+      "text": "Cardiovascular disease mortality was significantly lower among women in the top quintile of the Alternate Mediterranean Diet Score (RR 0.61; 95% CI 0.49 to 0.76).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2015746229:e1",
+      "claim_id": "openalex:W2015746229:c1",
+      "description": "Women in the top Alternate Mediterranean Diet Score quintile were at lower risk for CHD compared with the bottom quintile (RR 0.71; 95% CI 0.62 to 0.82; P for trend<0.0001) in 74,886 women followed for 20 years.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2015746229:e2",
+      "claim_id": "openalex:W2015746229:c2",
+      "description": "Women in the top quintile were at lower risk for stroke compared with the bottom quintile (RR 0.87; 95% CI 0.73 to 1.02; P for trend=0.03) based on 1763 incident stroke cases.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2015746229:e3",
+      "claim_id": "openalex:W2015746229:c3",
+      "description": "Cardiovascular disease mortality was significantly lower in the top quintile (RR 0.61; 95% CI 0.49 to 0.76; P for trend<0.0001) based on 1077 cardiovascular deaths.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2015746229:m1",
+      "paper_id": "openalex:W2015746229",
+      "name": "Nurses' Health Study prospective cohort with Cox proportional-hazards models",
+      "description": "Prospective cohort of female nurses where an Alternate Mediterranean Diet Score from food frequency questionnaires was related to incident CHD, stroke, and fatal cardiovascular disease using Cox models adjusted for cardiovascular risk factors.",
+      "datasets": [
+        "Nurses' Health Study"
+      ],
+      "conditions": [
+        "Women aged 38 to 63 years without prior cardiovascular disease or diabetes",
+        "Follow-up 1984 to 2004",
+        "Dietary data from food frequency questionnaires administered 6 times between 1984 and 2002"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.593011Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,159 @@
+{
+  "paper_id": "openalex:W1979209029",
+  "claims": [
+    {
+      "id": "openalex:W1979209029:c1",
+      "paper_id": "openalex:W1979209029",
+      "text": "Risk of coronary heart disease decreased from 0 to 20 g/day of alcohol (RR = 0.80; 95% CI 0.78-0.83)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1979209029:c2",
+      "paper_id": "openalex:W1979209029",
+      "text": "There was evidence of a protective effect of alcohol up to 72 g/day (RR = 0.96; 95% CI 0.92-1.00)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1979209029:c3",
+      "paper_id": "openalex:W1979209029",
+      "text": "Alcohol intake above 89 g/day was associated with increased risk of coronary heart disease (RR = 1.05; 95% CI 1.00-1.11)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1979209029:c4",
+      "paper_id": "openalex:W1979209029",
+      "text": "Protective effects of alcohol were lower in women",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1979209029:c5",
+      "paper_id": "openalex:W1979209029",
+      "text": "Protective effects of alcohol were lower in men living in countries outside the Mediterranean area",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1979209029:c6",
+      "paper_id": "openalex:W1979209029",
+      "text": "Lower protective effects and harmful effects were found in studies where fatal events were used as the outcome",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1979209029:c7",
+      "paper_id": "openalex:W1979209029",
+      "text": "Evidence of publication bias was found for moderate alcohol intakes",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1979209029:c8",
+      "paper_id": "openalex:W1979209029",
+      "text": "Heterogeneity of estimates across studies was found for higher alcohol intakes",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1979209029:c9",
+      "paper_id": "openalex:W1979209029",
+      "text": "Qualitative characteristics of the studies were significant sources of heterogeneity in estimates",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1979209029:c10",
+      "paper_id": "openalex:W1979209029",
+      "text": "The degree of protection from moderate doses of alcohol should be reconsidered",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1979209029:e1",
+      "claim_id": "openalex:W1979209029:c1",
+      "description": "Pooled dose-response from 28 higher-quality cohort studies: risk decreased from 0 to 20 g/day (RR = 0.80; 95% CI: 0.78, 0.83)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1979209029:e2",
+      "claim_id": "openalex:W1979209029:c2",
+      "description": "RR = 0.96; 95% CI: 0.92, 1.00 for protective effect up to 72 g/day",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1979209029:e3",
+      "claim_id": "openalex:W1979209029:c3",
+      "description": "Increased risk above >= 89 g/day (RR = 1.05; 95% CI: 1.00, 1.11)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1979209029:e4",
+      "claim_id": "openalex:W1979209029:c7",
+      "description": "Evidence of publication bias for moderate intakes was found",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1979209029:e5",
+      "claim_id": "openalex:W1979209029:c9",
+      "description": "Qualitative characteristics of the studies were significant sources of heterogeneity, so pooling used the 28 higher-quality cohort studies",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1979209029:m1",
+      "paper_id": "openalex:W1979209029",
+      "name": "Meta-regression of alcohol intake and coronary heart disease relative risk",
+      "description": "Literature search of 1966-1998 across bibliographic databases, with meta-regression fitting non-linear dose-response models and study quality as a heterogeneity moderator.",
+      "datasets": [
+        "28 higher-quality cohort studies selected from 51 articles (196 initially reviewed)"
+      ],
+      "conditions": [
+        "Study quality index used to select cohort studies",
+        "Stratified analyses by sex, Mediterranean vs. other countries, and fatal-event outcome",
+        "Publication bias investigated"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1979209029:l1",
+      "paper_id": "openalex:W1979209029",
+      "text": "Caution is needed in making general recommendations based on these pooled estimates",
+      "normalized_category": "generalizability",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W1979209029:l2",
+      "paper_id": "openalex:W1979209029",
+      "text": "Included studies showed heterogeneity in estimates and evidence of publication bias for moderate intakes",
+      "normalized_category": "heterogeneity-publication-bias",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W1979209029:f1",
+      "paper_id": "openalex:W1979209029",
+      "text": "Further research investigating the effect of drinking patterns on the risk of coronary heart disease should be performed",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:23.591020Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

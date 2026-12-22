@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W4414559582",
+  "claims": [
+    {
+      "id": "openalex:W4414559582:c1",
+      "paper_id": "openalex:W4414559582",
+      "text": "The overall treatment effect of the nudging interventions on adoption of digital receipts did not exceed 0.5 percentage points.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414559582:c2",
+      "paper_id": "openalex:W4414559582",
+      "text": "Digital nudges requiring explicit decision-making were slightly more effective than other digital nudges.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414559582:c3",
+      "paper_id": "openalex:W4414559582",
+      "text": "Second email reminders captured late responders.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414559582:c4",
+      "paper_id": "openalex:W4414559582",
+      "text": "Only 8.6% of recipients opened the nudge emails.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414559582:c5",
+      "paper_id": "openalex:W4414559582",
+      "text": "Nudging through digital channels alone is insufficient to drive large-scale adoption of digital receipts.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414559582:c6",
+      "paper_id": "openalex:W4414559582",
+      "text": "Combining digital nudging with value-added digital services that address cognitive and structural barriers is important for promoting adoption.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4414559582:e1",
+      "claim_id": "openalex:W4414559582:c1",
+      "description": "Abstract: the overall treatment effect of our interventions did not exceed 0.5% points.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4414559582:e2",
+      "claim_id": "openalex:W4414559582:c2",
+      "description": "Abstract: Digital nudges requiring explicit decision-making were slightly more effective.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4414559582:e3",
+      "claim_id": "openalex:W4414559582:c3",
+      "description": "Abstract: particularly in leveraging second email reminders, which captured late responders.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4414559582:e4",
+      "claim_id": "openalex:W4414559582:c4",
+      "description": "Abstract: only 8.6% of recipients opened the emails, highlighting the need for strategies to overcome initial attention barriers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4414559582:e5",
+      "claim_id": "openalex:W4414559582:c5",
+      "description": "Abstract: The results demonstrate that nudging through digital channels alone is insufficient to drive large-scale adoption of digital receipts.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4414559582:e6",
+      "claim_id": "openalex:W4414559582:c6",
+      "description": "Abstract: they also point to the importance of combining digital nudging with value-added digital services that address both cognitive and structural barriers.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4414559582:m1",
+      "paper_id": "openalex:W4414559582",
+      "name": "Field experiment with email-based digital nudges",
+      "description": "A field experiment testing digital nudging (modifying choice architecture) and nudging in digital settings via email prompts to encourage adoption of electronic receipts over paper receipts.",
+      "datasets": [
+        "Loyal customers of a Latvian retail chain"
+      ],
+      "conditions": [
+        "Email-based nudges",
+        "Second email reminder",
+        "Adoption of digital receipts versus paper receipts"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4414559582:l1",
+      "paper_id": "openalex:W4414559582",
+      "text": "Only 8.6% of recipients opened the emails, which limited the reach of the interventions and highlights an initial attention barrier.",
+      "normalized_category": "low-engagement-reach",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4414559582:f1",
+      "paper_id": "openalex:W4414559582",
+      "text": "Develop strategies to overcome initial attention barriers and combine behavioural interventions with enhanced customer value and value-added digital services.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:26.268334Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

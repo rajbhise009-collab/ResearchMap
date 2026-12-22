@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W2887628504",
+  "claims": [
+    {
+      "id": "openalex:W2887628504:c1",
+      "paper_id": "openalex:W2887628504",
+      "text": "Social nudge targeting conservation during peak load events reduces peak load electricity consumption by 2 to 4% when implemented in isolation",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2887628504:c2",
+      "paper_id": "openalex:W2887628504",
+      "text": "Social nudge promoting aggregate conservation reduces peak load electricity consumption by 2 to 4% when implemented in isolation",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2887628504:c3",
+      "paper_id": "openalex:W2887628504",
+      "text": "Both social nudges reduce peak load electricity consumption by nearly 7% when implemented in combination",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2887628504:c4",
+      "paper_id": "openalex:W2887628504",
+      "text": "Social nudges play a limited role for crowd out effects in electricity markets",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2887628504:e1",
+      "claim_id": "openalex:W2887628504:c1",
+      "description": "Natural field experiment with 42,100 households; both social nudges reduce peak load electricity consumption by 2 to 4% when implemented in isolation",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2887628504:e2",
+      "claim_id": "openalex:W2887628504:c2",
+      "description": "Natural field experiment with 42,100 households; both social nudges reduce peak load electricity consumption by 2 to 4% when implemented in isolation",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2887628504:e3",
+      "claim_id": "openalex:W2887628504:c3",
+      "description": "Natural field experiment with 42,100 households; combined implementation reduces peak load by nearly 7%",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2887628504:e4",
+      "claim_id": "openalex:W2887628504:c4",
+      "description": "Findings suggest a limited role for crowd out effects in the regulation of electricity markets",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2887628504:m1",
+      "paper_id": "openalex:W2887628504",
+      "name": "Natural field experiment with social nudges during peak load events",
+      "description": "Randomized-style natural field experiment comparing two social nudges (peak conservation and aggregate conservation), in isolation and combined, on household electricity consumption.",
+      "datasets": [
+        "Household electricity consumption data from 42,100 households"
+      ],
+      "conditions": [
+        "Peak load events",
+        "Social nudges implemented in isolation",
+        "Social nudges implemented in combination"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.214552Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

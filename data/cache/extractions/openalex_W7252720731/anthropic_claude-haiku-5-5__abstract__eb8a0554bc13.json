@@ -1,0 +1,146 @@
+{
+  "paper_id": "openalex:W7252720731",
+  "claims": [
+    {
+      "id": "openalex:W7252720731:c1",
+      "paper_id": "openalex:W7252720731",
+      "text": "Increased screen time was reported by 60.3% of students.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252720731:c2",
+      "paper_id": "openalex:W7252720731",
+      "text": "The prevalence of depression among university students was 19.3%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252720731:c3",
+      "paper_id": "openalex:W7252720731",
+      "text": "The prevalence of anxiety among university students was 27.2%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252720731:c4",
+      "paper_id": "openalex:W7252720731",
+      "text": "No statistically significant association was found between increased screen time and depression (p = 0.48).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252720731:c5",
+      "paper_id": "openalex:W7252720731",
+      "text": "No statistically significant association was found between increased screen time and anxiety (p = 0.26).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252720731:c6",
+      "paper_id": "openalex:W7252720731",
+      "text": "Unemployment was significantly associated with depression (p = 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252720731:c7",
+      "paper_id": "openalex:W7252720731",
+      "text": "No variables showed a significant association with anxiety.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252720731:c8",
+      "paper_id": "openalex:W7252720731",
+      "text": "The average daily screen time among participants was 7.25 ± 2.51 hours.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252720731:e1",
+      "claim_id": "openalex:W7252720731:c1",
+      "description": "Increased screen time was reported by 60.3% of students.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252720731:e2",
+      "claim_id": "openalex:W7252720731:c2",
+      "description": "The prevalence of depression and anxiety was 19.3% and 27.2%, respectively.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252720731:e3",
+      "claim_id": "openalex:W7252720731:c3",
+      "description": "The prevalence of depression and anxiety was 19.3% and 27.2%, respectively.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252720731:e4",
+      "claim_id": "openalex:W7252720731:c4",
+      "description": "No statistically significant association between increased screen time and depression (p = 0.48).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252720731:e5",
+      "claim_id": "openalex:W7252720731:c5",
+      "description": "No statistically significant association between increased screen time and anxiety (p = 0.26).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252720731:e6",
+      "claim_id": "openalex:W7252720731:c6",
+      "description": "Additionally, unemployment was significantly associated with depression (p = 0.01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252720731:e7",
+      "claim_id": "openalex:W7252720731:c7",
+      "description": "No variables showed a significant association with anxiety.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252720731:e8",
+      "claim_id": "openalex:W7252720731:c8",
+      "description": "The average daily screen time was 7.25 ± 2.51 hours.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252720731:m1",
+      "paper_id": "openalex:W7252720731",
+      "name": "Descriptive cross-sectional survey with chi-square analysis",
+      "description": "Structured questionnaires assessed demographics, screen time, depression (PHQ) and anxiety (GAD) among 383 students, analyzed with descriptive statistics and chi-square tests.",
+      "datasets": [
+        "Structured questionnaire responses from 383 university students at the University of Karachi"
+      ],
+      "conditions": [
+        "Conducted September 12, 2020 to March 12, 2021",
+        "Screen time categorized as increased or not increased",
+        "Significance threshold p <= 0.05"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W7252720731:f1",
+      "paper_id": "openalex:W7252720731",
+      "text": "Future research should focus on the quality and purpose of screen time to better understand its impact on mental health.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.227880Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

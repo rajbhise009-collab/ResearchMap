@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W2923571346",
+  "claims": [
+    {
+      "id": "openalex:W2923571346:c1",
+      "paper_id": "openalex:W2923571346",
+      "text": "In experiment A, the vegetarian choice increased from 2% to 87% (N = 108, P < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2923571346:c2",
+      "paper_id": "openalex:W2923571346",
+      "text": "In experiment B, the vegetarian choice increased from 6% to 86% (N = 112, P < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2923571346:c3",
+      "paper_id": "openalex:W2923571346",
+      "text": "In experiment C, the vegetarian choice increased from 12.5% to 89% (N = 110, P < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2923571346:c4",
+      "paper_id": "openalex:W2923571346",
+      "text": "A significant tendency was found for men, but not women, to opt out of the vegetarian default.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2923571346:c5",
+      "paper_id": "openalex:W2923571346",
+      "text": "A clear majority of participants reported positive attitudes toward the nudge.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2923571346:e1",
+      "claim_id": "openalex:W2923571346:c1",
+      "description": "RESULTS: In experiment A the vegetarian choice increased from 2% to 87% (N = 108, P < 0.001).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2923571346:e2",
+      "claim_id": "openalex:W2923571346:c2",
+      "description": "RESULTS: In experiment B it increased from 6% to 86% (N = 112, P < 0.001).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2923571346:e3",
+      "claim_id": "openalex:W2923571346:c3",
+      "description": "RESULTS: In experiment C it increased from 12.5% to 89% (N = 110, P < 0.001).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2923571346:e4",
+      "claim_id": "openalex:W2923571346:c4",
+      "description": "RESULTS: A significant tendency for men, but not women, to opt out of the vegetarian default was found.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2923571346:e5",
+      "claim_id": "openalex:W2923571346:c5",
+      "description": "RESULTS: a clear majority of participants reported positive attitudes toward the nudge.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2923571346:m1",
+      "paper_id": "openalex:W2923571346",
+      "name": "Randomized controlled field experiment with vegetarian lunch-default",
+      "description": "Participants registering electronically at conferences were randomized into groups receiving either a non-vegetarian buffet default or a vegetarian buffet default, with the alternative available by active choice.",
+      "datasets": [
+        "Electronic conference registrations from three conferences (experiments A, B, C)"
+      ],
+      "conditions": [
+        "Non-vegetarian buffet as default (Group 1)",
+        "Vegetarian buffet as default (Group 2)",
+        "Gender differences assessed for two conferences",
+        "Participant acceptance assessed at one conference"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.216362Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W4288617757",
+  "claims": [
+    {
+      "id": "openalex:W4288617757:c1",
+      "paper_id": "openalex:W4288617757",
+      "text": "Quantitative definitions of fairness have been introduced in multiple disciplines for well over 50 years, including education, hiring, and machine learning.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4288617757:c2",
+      "paper_id": "openalex:W4288617757",
+      "text": "Some earlier fairness definitions in the testing communities of education and hiring are similar or identical to fairness definitions in current machine learning research.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4288617757:c3",
+      "paper_id": "openalex:W4288617757",
+      "text": "Insights into what fairness means and how to measure it in testing communities have largely gone overlooked in current research.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4288617757:c4",
+      "paper_id": "openalex:W4288617757",
+      "text": "The paper compares past and current notions of fairness along dimensions including fairness criteria, the focus of criteria (test, model, or its use), the relationship of fairness to individuals, groups, and subgroups, and the mathematical method for measuring fairness.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4288617757:e1",
+      "claim_id": "openalex:W4288617757:c1",
+      "description": "Abstract: Quantitative definitions of what is unfair and what is fair have been introduced in multiple disciplines for well over 50 years, including in education, hiring, and machine learning.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4288617757:e2",
+      "claim_id": "openalex:W4288617757:c2",
+      "description": "Abstract: In some cases, earlier definitions of fairness are similar or identical to definitions of fairness in current machine learning research, and foreshadow current formal work.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4288617757:e3",
+      "claim_id": "openalex:W4288617757:c3",
+      "description": "Abstract: In other cases, insights into what fairness means and how to measure it have largely gone overlooked.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4288617757:e4",
+      "claim_id": "openalex:W4288617757:c4",
+      "description": "Abstract: We compare past and current notions of fairness along several dimensions, including the fairness criteria, the focus of the criteria, the relationship of fairness to individuals, groups, and subgroups, and the mathematical method for measuring fairness.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4288617757:m1",
+      "paper_id": "openalex:W4288617757",
+      "name": "Historical review and comparison of fairness definitions",
+      "description": "Traces how fairness has been defined within education and hiring testing communities over the past half century and compares these to current machine learning fairness notions along several dimensions.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4288617757:f1",
+      "paper_id": "openalex:W4288617757",
+      "text": "Points the way towards future research and measurement of (un)fairness that builds from modern understanding of fairness while incorporating insights from the past.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.079757Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

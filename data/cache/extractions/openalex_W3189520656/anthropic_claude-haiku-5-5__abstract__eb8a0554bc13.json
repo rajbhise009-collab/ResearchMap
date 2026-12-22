@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W3189520656",
+  "claims": [
+    {
+      "id": "openalex:W3189520656:c3",
+      "paper_id": "openalex:W3189520656",
+      "text": "After a median follow-up of 27 years, 450 deaths occurred among 4679 subjects aged 5 to 59 years at baseline.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3189520656:c4",
+      "paper_id": "openalex:W3189520656",
+      "text": "Substitution of UPF with minimally processed foods was significantly associated with a decreased risk of mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3189520656:c5",
+      "paper_id": "openalex:W3189520656",
+      "text": "Theoretical substitution of UPF with unprocessed or minimally processed foods leads to a decrease in mortality.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3189520656:e3",
+      "claim_id": "openalex:W3189520656:c3",
+      "description": "After a median follow-up of 27 years, 450 deaths occurred.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3189520656:e4",
+      "claim_id": "openalex:W3189520656:c4",
+      "description": "Substitution of UPF with minimally processed foods was significantly associated with a decreased risk of mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3189520656:e5",
+      "claim_id": "openalex:W3189520656:c5",
+      "description": "Moreover, the theoretical substitution of UPF with unprocessed or minimally processed foods leads to a decrease in mortality.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3189520656:m1",
+      "paper_id": "openalex:W3189520656",
+      "name": "Prospective cohort analysis with Cox models",
+      "description": "Prospective cohort design using Cox models to relate NOVA-classified UPF intake to all-cause mortality.",
+      "datasets": [
+        "Diet and Risk of Cardiovascular Diseases in Spain (DRECE) cohort"
+      ],
+      "conditions": [
+        "Representative Spanish population sample",
+        "Baseline 1991; follow-up to mortality date or 31 December 2017",
+        "Participants aged 5 to 59 years",
+        "Dietary intake from validated frequency questionnaire categorised by NOVA"
+      ]
+    },
+    {
+      "id": "openalex:W3189520656:m2",
+      "paper_id": "openalex:W3189520656",
+      "name": "Isoenergetic substitution models",
+      "description": "Isoenergetic substitution models comparing health effects of NOVA food groups.",
+      "datasets": [
+        "Diet and Risk of Cardiovascular Diseases in Spain (DRECE) cohort"
+      ],
+      "conditions": [
+        "Isoenergetic substitution of UPF with minimally processed or unprocessed foods"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.643031Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

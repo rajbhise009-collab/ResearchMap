@@ -1,0 +1,117 @@
+{
+  "paper_id": "openalex:W3162304072",
+  "claims": [
+    {
+      "id": "openalex:W3162304072:c1",
+      "paper_id": "openalex:W3162304072",
+      "text": "The BIAS project launched 15 tests of behavioral interventions involving close to 100,000 clients in eight participating agencies.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3162304072:c2",
+      "paper_id": "openalex:W3162304072",
+      "text": "All BIAS sites had at least one intervention with a statistically significant impact on a primary outcome, as evaluated through randomized controlled trials.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3162304072:c3",
+      "paper_id": "openalex:W3162304072",
+      "text": "The magnitude of improvements typically ranged from 2 to 4 percentage points.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3162304072:c4",
+      "paper_id": "openalex:W3162304072",
+      "text": "Intervention costs ranged from $0.15 per person to $10.46 per person.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3162304072:c5",
+      "paper_id": "openalex:W3162304072",
+      "text": "Nudge-style changes in program outreach or information conveyance can reduce some complexities low-income populations face when interacting with human services agencies.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3162304072:c6",
+      "paper_id": "openalex:W3162304072",
+      "text": "Each BIAS intervention involved at least one behavioral principle from the SIMPLER framework.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3162304072:e1",
+      "claim_id": "openalex:W3162304072:c1",
+      "description": "The team launched 15 tests of behavioral interventions, involving close to 100,000 clients, in eight of the participating agencies.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3162304072:e2",
+      "claim_id": "openalex:W3162304072:c2",
+      "description": "Evaluated through randomized controlled trials, all BIAS sites had at least one intervention with a statistically significant impact on a primary outcome of interest.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3162304072:e3",
+      "claim_id": "openalex:W3162304072:c3",
+      "description": "The magnitude of the improvements typically ranged from 2 to 4 percentage points (in line with other behavioral research findings), though in several cases impacts were much larger.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3162304072:e4",
+      "claim_id": "openalex:W3162304072:c4",
+      "description": "Interventions cost between $0.15 per person and $10.46 per person.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3162304072:e5",
+      "claim_id": "openalex:W3162304072:c5",
+      "description": "The project's findings suggest that small changes in program outreach or the way information is conveyed can help reduce some complexities low-income populations face.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3162304072:e6",
+      "claim_id": "openalex:W3162304072:c6",
+      "description": "All interventions involved at least one of the behavioral principles described by the SIMPLER framework (social influence, implementation prompts, making deadlines, personalization, loss aversion, ease, and reminders).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3162304072:m1",
+      "paper_id": "openalex:W3162304072",
+      "name": "Behavioral diagnosis and design with randomized controlled trials",
+      "description": "A systematic approach identifying problems suitable for behavioral interventions, designing interventions, and testing them via RCTs where appropriate.",
+      "datasets": [
+        "Client data from 15 state and local human services agencies across child support, child care, and work support domains"
+      ],
+      "conditions": [
+        "Randomized controlled trials where appropriate",
+        "Tests across eight participating agencies"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W3162304072:f1",
+      "paper_id": "openalex:W3162304072",
+      "text": "Extend the behavioral approach beyond program implementation to program design (local or state level) and policy formation (state or federal level), including changes to program rules and agency practices.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:26.228343Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

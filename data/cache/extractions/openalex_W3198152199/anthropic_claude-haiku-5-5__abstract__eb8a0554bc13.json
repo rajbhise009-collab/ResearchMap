@@ -1,0 +1,153 @@
+{
+  "paper_id": "openalex:W3198152199",
+  "claims": [
+    {
+      "id": "openalex:W3198152199:c1",
+      "paper_id": "openalex:W3198152199",
+      "text": "More screen time is moderately associated with worse mental health in 9-10 year old children.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3198152199:c2",
+      "paper_id": "openalex:W3198152199",
+      "text": "More screen time is associated with increased behavioral problems in 9-10 year old children.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3198152199:c3",
+      "paper_id": "openalex:W3198152199",
+      "text": "More screen time is associated with decreased academic performance in 9-10 year old children.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3198152199:c4",
+      "paper_id": "openalex:W3198152199",
+      "text": "More screen time is associated with poorer sleep in 9-10 year old children.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3198152199:c5",
+      "paper_id": "openalex:W3198152199",
+      "text": "More screen time is associated with heightened quality of peer relationships in 9-10 year old children.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3198152199:c6",
+      "paper_id": "openalex:W3198152199",
+      "text": "SES was more strongly associated with each outcome measure than screen time was.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3198152199:c7",
+      "paper_id": "openalex:W3198152199",
+      "text": "Increased screen time is unlikely to be directly harmful to 9-and-10-year-old children.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3198152199:c8",
+      "paper_id": "openalex:W3198152199",
+      "text": "The analyses do not establish causality between screen time and outcomes.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3198152199:e1",
+      "claim_id": "openalex:W3198152199:c1",
+      "description": "Abstract: more screen time is moderately associated with worse mental health; correlation and regression analyses controlling for SES and race/ethnicity in 11,875 ABCD participants.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3198152199:e2",
+      "claim_id": "openalex:W3198152199:c2",
+      "description": "Abstract: more screen time is associated with increased behavioral problems in the ABCD sample.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3198152199:e3",
+      "claim_id": "openalex:W3198152199:c3",
+      "description": "Abstract: more screen time is associated with decreased academic performance in the ABCD sample.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3198152199:e4",
+      "claim_id": "openalex:W3198152199:c4",
+      "description": "Abstract: more screen time is associated with poorer sleep in the ABCD sample.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3198152199:e5",
+      "claim_id": "openalex:W3198152199:c5",
+      "description": "Abstract: more screen time is associated with heightened quality of peer relationships in the ABCD sample.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3198152199:e6",
+      "claim_id": "openalex:W3198152199:c6",
+      "description": "Abstract: SES was more strongly associated with each outcome measure than screen time.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3198152199:e7",
+      "claim_id": "openalex:W3198152199:c7",
+      "description": "Abstract: effect sizes associated with screen time were modest and small, suggesting screen time is unlikely to be directly harmful.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3198152199:e8",
+      "claim_id": "openalex:W3198152199:c8",
+      "description": "Abstract: the authors state their analyses do not establish causality.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3198152199:m1",
+      "paper_id": "openalex:W3198152199",
+      "name": "Correlation and regression analyses of screen time and outcomes",
+      "description": "Series of correlation and regression analyses relating screen time to mental health, behavior, academic performance, sleep, and peer relationships, controlling for SES and race/ethnicity.",
+      "datasets": [
+        "Adolescent Brain Cognitive Development (ABCD) Study"
+      ],
+      "conditions": [
+        "Nationwide US sample of 11,875 participants aged 9 to 10 years",
+        "Controls for SES and race/ethnicity"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3198152199:l1",
+      "paper_id": "openalex:W3198152199",
+      "text": "The analyses do not establish causality.",
+      "normalized_category": "correlational-design-no-causality",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3198152199:l2",
+      "paper_id": "openalex:W3198152199",
+      "text": "Effect sizes associated with screen time and the various outcomes were modest.",
+      "normalized_category": "small-effect-sizes",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.142364Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

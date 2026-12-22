@@ -1,0 +1,123 @@
+{
+  "paper_id": "openalex:W4410841559",
+  "claims": [
+    {
+      "id": "openalex:W4410841559:c1",
+      "paper_id": "openalex:W4410841559",
+      "text": "Users who received low-popularity feedback significantly increased self-marketing efforts and lowered their selectivity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410841559:c2",
+      "paper_id": "openalex:W4410841559",
+      "text": "Users who received high-popularity feedback showed the opposite pattern of adaptation to low-popularity feedback users.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410841559:c3",
+      "paper_id": "openalex:W4410841559",
+      "text": "Men readily adapted their selectivity calibration and self-marketing in response to popularity feedback.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410841559:c4",
+      "paper_id": "openalex:W4410841559",
+      "text": "Women's behaviors were more persistent, exhibiting little strategic change in response to popularity feedback.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410841559:c5",
+      "paper_id": "openalex:W4410841559",
+      "text": "Revealing absolute popularity instead of comparative popularity produced no significant changes in adaptation strategies.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410841559:c6",
+      "paper_id": "openalex:W4410841559",
+      "text": "The social comparison information associated with comparative popularity, rather than popularity information alone, drives user behavioral changes.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4410841559:e1",
+      "claim_id": "openalex:W4410841559:c1",
+      "description": "First randomized field experiment with an online dating provider: low-popularity feedback significantly increased self-marketing and lowered selectivity.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4410841559:e2",
+      "claim_id": "openalex:W4410841559:c2",
+      "description": "First randomized field experiment: high-popularity feedback produced the opposite behavioral change to low-popularity feedback.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4410841559:e3",
+      "claim_id": "openalex:W4410841559:c3",
+      "description": "Gender comparison in the first experiment: men readily made adaptations to selectivity calibration and self-marketing.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4410841559:e4",
+      "claim_id": "openalex:W4410841559:c4",
+      "description": "Gender comparison in the first experiment: women's behaviors were more persistent with little strategic change.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4410841559:e5",
+      "claim_id": "openalex:W4410841559:c5",
+      "description": "Second randomized field experiment revealing absolute popularity observed no significant changes in adaptation strategies.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4410841559:e6",
+      "claim_id": "openalex:W4410841559:c6",
+      "description": "Authors compare outcomes of the two experiments and argue that social comparison information drives behavioral change.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4410841559:m1",
+      "paper_id": "openalex:W4410841559",
+      "name": "Randomized field experiment with comparative popularity feedback",
+      "description": "Users of an online dating service were randomly given feedback on their popularity relative to other users and their subsequent selectivity and profile modification were tracked.",
+      "datasets": [
+        "Online dating platform user behavior data"
+      ],
+      "conditions": [
+        "Comparative popularity feedback",
+        "Low versus high popularity level",
+        "Gender (men vs women)"
+      ]
+    },
+    {
+      "id": "openalex:W4410841559:m2",
+      "paper_id": "openalex:W4410841559",
+      "name": "Randomized field experiment with absolute popularity feedback",
+      "description": "Users of an online dating service were randomly given absolute popularity information and behavioral changes were compared with the comparative-popularity experiment.",
+      "datasets": [
+        "Online dating platform user behavior data"
+      ],
+      "conditions": [
+        "Absolute popularity feedback"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.261018Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

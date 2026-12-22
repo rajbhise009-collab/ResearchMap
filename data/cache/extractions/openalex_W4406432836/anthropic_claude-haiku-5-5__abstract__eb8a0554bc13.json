@@ -1,0 +1,53 @@
+{
+  "paper_id": "openalex:W4406432836",
+  "claims": [
+    {
+      "id": "openalex:W4406432836:c1",
+      "paper_id": "openalex:W4406432836",
+      "text": "The gain-frame effect was more pronounced than the loss-frame effect in encouraging sustainable hotel bookings.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406432836:c2",
+      "paper_id": "openalex:W4406432836",
+      "text": "There was a significant difference among the control, gain-frame, and loss-frame scenarios in visitors' sustainable hotel booking choices.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4406432836:e1",
+      "claim_id": "openalex:W4406432836:c1",
+      "description": "Abstract: \"The significant difference among the three scenarios was evident; the gain-frame effect was more pronounced.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4406432836:e2",
+      "claim_id": "openalex:W4406432836:c2",
+      "description": "Abstract: \"We studied 116 people who booked hotels online in a randomised, controlled study. The three groups consisted of a control group, a gain-frame group ... and a loss-frame group ... The significant difference among the three scenarios was evident.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4406432836:m1",
+      "paper_id": "openalex:W4406432836",
+      "name": "Randomised controlled study of gain-and-loss message framing",
+      "description": "Participants booking hotels online were randomly assigned to a control group, a gain-frame group, or a loss-frame group to test framing effects on sustainable hotel booking, grounded in prospect theory and framing effects.",
+      "datasets": [],
+      "conditions": [
+        "control group",
+        "gain-frame message about benefits of sustainable hotels",
+        "loss-frame message about disadvantages of non-sustainable hotels"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.255004Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

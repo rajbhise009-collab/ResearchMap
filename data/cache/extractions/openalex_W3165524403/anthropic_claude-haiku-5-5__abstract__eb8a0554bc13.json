@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W3165524403",
+  "claims": [
+    {
+      "id": "openalex:W3165524403:c1",
+      "paper_id": "openalex:W3165524403",
+      "text": "19.4% of adolescents reported being lonely.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3165524403:c2",
+      "paper_id": "openalex:W3165524403",
+      "text": "Parental divorce is significantly associated with loneliness in adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3165524403:c3",
+      "paper_id": "openalex:W3165524403",
+      "text": "Having an ill family member is significantly associated with loneliness in adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3165524403:c4",
+      "paper_id": "openalex:W3165524403",
+      "text": "Being bullied at school is significantly associated with loneliness in adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3165524403:c5",
+      "paper_id": "openalex:W3165524403",
+      "text": "A poor student-teacher relationship is significantly associated with loneliness in adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3165524403:c6",
+      "paper_id": "openalex:W3165524403",
+      "text": "Problematic use of social media is significantly associated with loneliness in adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3165524403:e1",
+      "claim_id": "openalex:W3165524403:c1",
+      "description": "Abstract: \"In the current study, 19.4% of adolescents reported being lonely.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3165524403:e2",
+      "claim_id": "openalex:W3165524403:c2",
+      "description": "Abstract: \"Parental divorce ... were factors significantly associated with loneliness\" from multivariate logistic analyses.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3165524403:e3",
+      "claim_id": "openalex:W3165524403:c3",
+      "description": "Abstract: \"having an ill family member ... were factors significantly associated with loneliness\" from multivariate logistic analyses.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3165524403:e4",
+      "claim_id": "openalex:W3165524403:c4",
+      "description": "Abstract: \"being bullied at school ... were factors significantly associated with loneliness\" from multivariate logistic analyses.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3165524403:e5",
+      "claim_id": "openalex:W3165524403:c5",
+      "description": "Abstract: \"poor student-teacher relationship ... were factors significantly associated with loneliness\" from multivariate logistic analyses.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3165524403:e6",
+      "claim_id": "openalex:W3165524403:c6",
+      "description": "Abstract: \"problematic use of social media ... were factors significantly associated with loneliness\" from multivariate logistic analyses.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3165524403:m1",
+      "paper_id": "openalex:W3165524403",
+      "name": "Multivariate logistic regression on National Youth Health Monitor data",
+      "description": "Multivariate logistic analyses assessed associations between loneliness and family, school, and social media factors among Dutch adolescents.",
+      "datasets": [
+        "National Youth Health Monitor (South Limburg, Netherlands)"
+      ],
+      "conditions": [
+        "7956 Dutch adolescents aged 12 to 18",
+        "Family, school, and social media domains"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.136148Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

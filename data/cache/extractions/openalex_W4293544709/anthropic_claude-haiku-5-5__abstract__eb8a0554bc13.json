@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W4293544709",
+  "claims": [
+    {
+      "id": "openalex:W4293544709:c1",
+      "paper_id": "openalex:W4293544709",
+      "text": "Public health messages increased COVID-19 vaccination intentions among unvaccinated Medicaid enrollees.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4293544709:c2",
+      "paper_id": "openalex:W4293544709",
+      "text": "None of the tested interventions (public health messages, $10 or $50 financial incentives, vaccination appointment scheduler) increased COVID-19 vaccination rates.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4293544709:c3",
+      "paper_id": "openalex:W4293544709",
+      "text": "Estimates for financial incentives rule out even relatively small increases in vaccination rates.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4293544709:c4",
+      "paper_id": "openalex:W4293544709",
+      "text": "Small financial incentives and other behavioral nudges do not meaningfully increase COVID-19 vaccination rates among the vaccine hesitant.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4293544709:e1",
+      "claim_id": "openalex:W4293544709:c1",
+      "description": "Randomized control trial of unvaccinated members of a Medicaid managed care plan in California (n = 2,701) randomly assigned to public health messages, incentives, scheduler, or control; messages increased vaccination intentions.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4293544709:e2",
+      "claim_id": "openalex:W4293544709:c2",
+      "description": "Randomized trial in which none of the interventions increased vaccination rates relative to control.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4293544709:e3",
+      "claim_id": "openalex:W4293544709:c3",
+      "description": "Estimates for financial incentives rule out even relatively small increases in vaccination rates.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4293544709:e4",
+      "claim_id": "openalex:W4293544709:c4",
+      "description": "Small financial incentives and other behavioral nudges do not meaningfully increase COVID-19 vaccination rates amongst the vaccine hesitant.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4293544709:m1",
+      "paper_id": "openalex:W4293544709",
+      "name": "Randomized control trial of vaccination nudges",
+      "description": "Unvaccinated Medicaid managed care members in California were randomly assigned to public health messages, $10 or $50 financial incentives, a vaccination appointment scheduler, or control in mid-2021.",
+      "datasets": [
+        "Medicaid managed care plan members in California (n = 2,701)"
+      ],
+      "conditions": [
+        "Mid-2021",
+        "Unvaccinated adults",
+        "Randomized assignment to messages, $10 or $50 incentives, scheduler, or control"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.239921Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W4411672116",
+  "claims": [
+    {
+      "id": "openalex:W4411672116:c1",
+      "paper_id": "openalex:W4411672116",
+      "text": "Menu repositioning is an effective tool for promoting climate-friendly food choices when decisions are made quickly.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411672116:c2",
+      "paper_id": "openalex:W4411672116",
+      "text": "The effect of menu repositioning fades when subjects have time to revise their choices.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411672116:c3",
+      "paper_id": "openalex:W4411672116",
+      "text": "Carbon labels showed minimal impact overall on food choice emissions.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411672116:c4",
+      "paper_id": "openalex:W4411672116",
+      "text": "Carbon labels reduced emissions among highly educated and climate-conscious individuals when they made fast decisions.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411672116:c5",
+      "paper_id": "openalex:W4411672116",
+      "text": "Decision time available in different contexts might partly explain differences in nudge effect sizes found in previous studies.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4411672116:e1",
+      "claim_id": "openalex:W4411672116:c1",
+      "description": "Incentivized online randomized controlled trial with quasi-representative British consumers (N = 3,052) ordering meals through an experimental food-delivery platform, with a time-pressure manipulation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4411672116:e2",
+      "claim_id": "openalex:W4411672116:c2",
+      "description": "Time-pressure mechanism used to contrast fast and slow decision-making processes in the same randomized trial.",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W4411672116:e3",
+      "claim_id": "openalex:W4411672116:c3",
+      "description": "Carbon footprint labelling arm in the randomized controlled trial with N = 3,052 participants showed minimal overall impact.",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W4411672116:e4",
+      "claim_id": "openalex:W4411672116:c4",
+      "description": "Heterogeneity analysis by education and climate consciousness under fast decision time within the randomized trial.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4411672116:e5",
+      "claim_id": "openalex:W4411672116:c5",
+      "description": "Authors suggest decision time may at least partly explain differences in effect sizes across previous nudge studies.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4411672116:m1",
+      "paper_id": "openalex:W4411672116",
+      "name": "Incentivized online randomized controlled trial with time-pressure manipulation",
+      "description": "Randomized online food-ordering experiment on an experimental delivery platform comparing carbon footprint labelling and menu repositioning under fast and slow decision conditions.",
+      "datasets": [
+        "Quasi-representative sample of British consumers (N = 3,052)"
+      ],
+      "conditions": [
+        "Time pressure (fast decisions)",
+        "Time to revise choices (slow decisions)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.262762Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

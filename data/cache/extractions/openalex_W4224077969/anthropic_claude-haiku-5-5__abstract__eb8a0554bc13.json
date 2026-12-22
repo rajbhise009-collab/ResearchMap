@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W4224077969",
+  "claims": [
+    {
+      "id": "openalex:W4224077969:c1",
+      "paper_id": "openalex:W4224077969",
+      "text": "Healthy lower-carbohydrate-diet score was significantly associated with a lower risk of mortality in adults with type 2 diabetes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224077969:c2",
+      "paper_id": "openalex:W4224077969",
+      "text": "Patients in the third quartile of overall LCD score had lower mortality risk (HR 0.65; 95% CI 0.50-0.85) compared with the first quartile.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224077969:c3",
+      "paper_id": "openalex:W4224077969",
+      "text": "Healthy LCD score quartiles showed multivariable-adjusted mortality HRs of 1.00 (reference), 0.78 (0.64-0.96), 0.73 (0.58-0.91), and 0.74 (0.58-0.95) with Ptrend = .01.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224077969:c4",
+      "paper_id": "openalex:W4224077969",
+      "text": "Isocalorically replacing 2% of energy from carbohydrates with plant-based protein or polyunsaturated fatty acids was associated with 23% to approximately 37% lower total mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224077969:c5",
+      "paper_id": "openalex:W4224077969",
+      "text": "Similar results were observed when analyses were stratified by age, sex, race/ethnicity, smoking status, body mass index, physical activity, and diabetes duration.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4224077969:e1",
+      "claim_id": "openalex:W4224077969:c1",
+      "description": "CONCLUSION: Healthy LCD score was significantly associated with a lower risk of mortality in adults with T2D.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4224077969:e2",
+      "claim_id": "openalex:W4224077969:c2",
+      "description": "After multivariable adjustment, patients in the third quartile of overall LCD score had the lowest risk of mortality (HR: 0.65; 95% CI, 0.50-0.85), compared with the first quartile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4224077969:e3",
+      "claim_id": "openalex:W4224077969:c3",
+      "description": "The multivariable-adjusted HRs (95% CIs) of mortality across quartiles of healthy lower-carbohydrate-diet score were 1.00 (reference), 0.78 (0.64-0.96), 0.73 (0.58-0.91), and 0.74 (0.58-0.95) (Ptrend = .01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4224077969:e4",
+      "claim_id": "openalex:W4224077969:c4",
+      "description": "Isocalorically replacing 2% of energy from carbohydrates with plant-based protein or polyunsaturated fatty acids was associated with 23% to approximately 37% lower total mortality.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4224077969:e5",
+      "claim_id": "openalex:W4224077969:c5",
+      "description": "Similar results were observed when analyses were stratified by age, sex, race/ethnicity, smoking status, body mass index, physical activity, and diabetes duration.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4224077969:m1",
+      "paper_id": "openalex:W4224077969",
+      "name": "Prospective cohort study with Cox proportional hazards models",
+      "description": "Prospective cohort of 5677 patients with T2D; LCD scores derived from percentage energy from carbohydrate, protein, and fat; deaths ascertained via National Death Index linkage through December 31, 2015.",
+      "datasets": [
+        "Prospective cohort of 5677 patients with type 2 diabetes",
+        "National Death Index records"
+      ],
+      "conditions": [
+        "Median follow-up of 6.3 years (39 401 person-years)",
+        "1432 deaths documented",
+        "Multivariable adjustment for lifestyle factors, diabetes duration, and glycated hemoglobin A1c"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.651106Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

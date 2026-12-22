@@ -1,0 +1,99 @@
+{
+  "paper_id": "openalex:W7252272218",
+  "claims": [
+    {
+      "id": "openalex:W7252272218:c3",
+      "paper_id": "openalex:W7252272218",
+      "text": "Participants with high adherence to unhealthy plant-based diet index (uPDI) had higher CVD risk regardless of whether diets were enriched with ultra-processed or less processed foods (HR 1.11 (1.08-1.13) and 1.10 (1.07-1.13)).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252272218:c4",
+      "paper_id": "openalex:W7252272218",
+      "text": "Similar patterns of associations were observed for type 2 diabetes and mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252272218:c5",
+      "paper_id": "openalex:W7252272218",
+      "text": "There was no clear evidence that associations of healthy or unhealthy plant-based diets with CVD, T2D, and mortality differ by UPF content.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252272218:c6",
+      "paper_id": "openalex:W7252272218",
+      "text": "Multiple sensitivity analyses demonstrated robustness of the observed associations.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252272218:e3",
+      "claim_id": "openalex:W7252272218:c3",
+      "description": "HRs of 1.11 (1.08-1.13) and 1.10 (1.07-1.13) for uPDI with high and low UPF contents respectively.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252272218:e4",
+      "claim_id": "openalex:W7252272218:c4",
+      "description": "Abstract reports similar patterns of association for T2D (21 006 cases) and mortality (55 493 deaths).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252272218:e5",
+      "claim_id": "openalex:W7252272218:c5",
+      "description": "Conclusions state no clear evidence that associations differ by UPF contents.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252272218:e6",
+      "claim_id": "openalex:W7252272218:c6",
+      "description": "Abstract states multiple sensitivity analyses demonstrated robustness of observations.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252272218:m1",
+      "paper_id": "openalex:W7252272218",
+      "name": "Cox proportional hazards models of dietary indices in prospective US cohorts",
+      "description": "Prospective cohort analysis estimating hazard ratios for CVD, T2D, and mortality by hPDI/uPDI and UPF content dimensions.",
+      "datasets": [
+        "Nurses' Health Study I",
+        "Nurses' Health Study II",
+        "Health Professionals Follow-Up Study"
+      ],
+      "conditions": [
+        "Participants free of cancer, CVD, and T2D at baseline",
+        "203 275 participants"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252272218:l1",
+      "paper_id": "openalex:W7252272218",
+      "text": "Future studies are warranted to examine these associations using instruments that measure UPF intake with improved precision.",
+      "normalized_category": "measurement-precision-of-upf-intake",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7252272218:f1",
+      "paper_id": "openalex:W7252272218",
+      "text": "Examine associations of plant-based diets with CVD, T2D, and mortality using instruments that measure UPF intake with improved precision.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:23.693478Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

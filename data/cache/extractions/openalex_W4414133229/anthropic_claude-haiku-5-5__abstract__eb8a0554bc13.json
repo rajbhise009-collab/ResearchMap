@@ -1,0 +1,54 @@
+{
+  "paper_id": "openalex:W4414133229",
+  "claims": [
+    {
+      "id": "openalex:W4414133229:c1",
+      "paper_id": "openalex:W4414133229",
+      "text": "The effectiveness of laws, especially regarding regulatory clarity and personal data protection, has a significant positive influence on consumer trust in digital transactions in Indonesia.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414133229:c2",
+      "paper_id": "openalex:W4414133229",
+      "text": "Trust drives consumers' intentions to continue digital transactions, leading to continuous and sustainable growth of the digital economy.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4414133229:e1",
+      "claim_id": "openalex:W4414133229:c1",
+      "description": "Quantitative survey of 400 active digital consumers in Indonesia analyzed using multiple linear regression; results indicate a significant positive influence of law effectiveness on consumer trust.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4414133229:e2",
+      "claim_id": "openalex:W4414133229:c2",
+      "description": "The abstract argues that trust drives intentions to continue digital transactions based on the same survey-and-regression model; the abstract does not report a specific coefficient for this path.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4414133229:m1",
+      "paper_id": "openalex:W4414133229",
+      "name": "Online survey with multiple linear regression",
+      "description": "Quantitative survey of 400 active digital consumers in Indonesia analyzed with multiple linear regression to examine the effect of digital consumer protection law on trust and online transaction growth.",
+      "datasets": [
+        "Online survey responses from 400 active digital consumers in Indonesia"
+      ],
+      "conditions": [
+        "Indonesian digital consumers",
+        "Online survey administration"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.267106Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

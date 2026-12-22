@@ -1,0 +1,141 @@
+{
+  "paper_id": "openalex:W4414082831",
+  "claims": [
+    {
+      "id": "openalex:W4414082831:c1",
+      "paper_id": "openalex:W4414082831",
+      "text": "Light-touch outreach increased take-up of tax-based benefits by 0.14 to 2 percentage points (a 150% to over 500% relative increase), regardless of message, sample, timing, or modality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414082831:c2",
+      "paper_id": "openalex:W4414082831",
+      "text": "Light-touch approaches resulted in over $4 million disbursed in benefits.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414082831:c3",
+      "paper_id": "openalex:W4414082831",
+      "text": "Light-touch approaches returned $50 to over $8,000 per $1 spent.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414082831:c4",
+      "paper_id": "openalex:W4414082831",
+      "text": "Higher-touch proactive outreach yielded minimal additional benefits beyond light-touch approaches.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414082831:c5",
+      "paper_id": "openalex:W4414082831",
+      "text": "Proactive outreach showed negative returns.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414082831:c6",
+      "paper_id": "openalex:W4414082831",
+      "text": "Varying message framing yielded minimal additional benefits.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414082831:c7",
+      "paper_id": "openalex:W4414082831",
+      "text": "More precise targeting yielded minimal additional benefits.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4414082831:e1",
+      "claim_id": "openalex:W4414082831:c1",
+      "description": "Four field experiments over 2 years (n = 542,804 low-income households) in California; light-touch outreach consistently increased take-up of the 2021 expanded Child Tax Credit and Economic Impact Payments by 0.14 to 2 percentage points.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4414082831:e2",
+      "claim_id": "openalex:W4414082831:c2",
+      "description": "Abstract reports that light-touch approaches resulted in over $4 million disbursed.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4414082831:e3",
+      "claim_id": "openalex:W4414082831:c3",
+      "description": "Abstract reports a return of $50 to over $8,000 per $1 spent for light-touch approaches.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4414082831:e4",
+      "claim_id": "openalex:W4414082831:c4",
+      "description": "Abstract states higher-touch proactive outreach, varying messaging, and more precise targeting yielded minimal additional benefits.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4414082831:e5",
+      "claim_id": "openalex:W4414082831:c5",
+      "description": "Abstract states proactive outreach even showed negative returns.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4414082831:e6",
+      "claim_id": "openalex:W4414082831:c6",
+      "description": "Abstract states varying messaging yielded minimal additional benefits.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4414082831:e7",
+      "claim_id": "openalex:W4414082831:c7",
+      "description": "Abstract states more precise targeting yielded minimal additional benefits.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4414082831:m1",
+      "paper_id": "openalex:W4414082831",
+      "name": "Multi-arm field experiments on government benefit outreach",
+      "description": "Four randomized field experiments over 2 years comparing light-touch, proactive, framing, and targeted outreach to increase take-up of tax-based benefits.",
+      "datasets": [
+        "Low-income households in California (n = 542,804)",
+        "2021 expanded Child Tax Credit take-up records",
+        "Economic Impact Payment take-up records"
+      ],
+      "conditions": [
+        "Extremely vulnerable households, most with no prior-year earnings",
+        "Reduced compliance burden contexts"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4414082831:l1",
+      "paper_id": "openalex:W4414082831",
+      "text": "Light-touch outreach effects are shown in contexts with reduced compliance burdens, so the conclusions may depend on that setting.",
+      "normalized_category": "context-dependence",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4414082831:f1",
+      "paper_id": "openalex:W4414082831",
+      "text": "Rethink the role of higher-touch strategies in closing take-up gaps in social safety net programs.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:26.266682Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

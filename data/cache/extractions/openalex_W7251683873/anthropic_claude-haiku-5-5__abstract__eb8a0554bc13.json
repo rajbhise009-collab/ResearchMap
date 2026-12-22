@@ -1,0 +1,123 @@
+{
+  "paper_id": "openalex:W7251683873",
+  "claims": [
+    {
+      "id": "openalex:W7251683873:c1",
+      "paper_id": "openalex:W7251683873",
+      "text": "Social media addiction was positively associated with insomnia among high school students.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251683873:c2",
+      "paper_id": "openalex:W7251683873",
+      "text": "Social media addiction was positively associated with depressive symptoms among high school students.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251683873:c3",
+      "paper_id": "openalex:W7251683873",
+      "text": "Insomnia was strongly associated with depression.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251683873:c4",
+      "paper_id": "openalex:W7251683873",
+      "text": "Insomnia fully mediated the relationship between social media addiction and depressive symptoms.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251683873:c5",
+      "paper_id": "openalex:W7251683873",
+      "text": "Students attending public schools reported significantly higher levels of social media addiction than those in private schools.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251683873:c6",
+      "paper_id": "openalex:W7251683873",
+      "text": "Students attending public schools reported significantly higher levels of insomnia than those in private schools.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251683873:c7",
+      "paper_id": "openalex:W7251683873",
+      "text": "Students attending public schools reported significantly higher levels of depressive symptoms than those in private schools.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7251683873:e1",
+      "claim_id": "openalex:W7251683873:c1",
+      "description": "Social media addiction was positively associated with insomnia and depressive symptoms, while insomnia was strongly associated with depression.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7251683873:e2",
+      "claim_id": "openalex:W7251683873:c2",
+      "description": "Social media addiction was positively associated with insomnia and depressive symptoms, while insomnia was strongly associated with depression.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7251683873:e3",
+      "claim_id": "openalex:W7251683873:c3",
+      "description": "Social media addiction was positively associated with insomnia and depressive symptoms, while insomnia was strongly associated with depression.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7251683873:e4",
+      "claim_id": "openalex:W7251683873:c4",
+      "description": "Mediation analysis demonstrated that insomnia fully mediated the relationship between social media addiction and depressive symptoms.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7251683873:e5",
+      "claim_id": "openalex:W7251683873:c5",
+      "description": "Students attending public schools reported significantly higher levels of social media addiction, insomnia, and depressive symptoms than those in private schools.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7251683873:e6",
+      "claim_id": "openalex:W7251683873:c6",
+      "description": "Students attending public schools reported significantly higher levels of social media addiction, insomnia, and depressive symptoms than those in private schools.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7251683873:e7",
+      "claim_id": "openalex:W7251683873:c7",
+      "description": "Students attending public schools reported significantly higher levels of social media addiction, insomnia, and depressive symptoms than those in private schools.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7251683873:m1",
+      "paper_id": "openalex:W7251683873",
+      "name": "Cross-sectional survey with mediation analysis",
+      "description": "Cross-sectional study of 600 Moroccan high school students completing the Bergen Social Media Addiction Scale, Insomnia Severity Index, and Beck Depression Inventory-13, analyzed with mediation analysis.",
+      "datasets": [
+        "600 Moroccan high school students from public and private schools"
+      ],
+      "conditions": [
+        "Public versus private school comparison"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.221961Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

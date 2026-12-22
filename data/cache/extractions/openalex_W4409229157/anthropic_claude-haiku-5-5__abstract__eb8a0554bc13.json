@@ -1,0 +1,149 @@
+{
+  "paper_id": "openalex:W4409229157",
+  "claims": [
+    {
+      "id": "openalex:W4409229157:c1",
+      "paper_id": "openalex:W4409229157",
+      "text": "Sulfur microbial diet score (SMDS) was associated with increased all-cause mortality among Black/African American participants (HR 1.21, 95% CI 1.15-1.27, highest vs. lowest quartile)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409229157:c2",
+      "paper_id": "openalex:W4409229157",
+      "text": "SMDS was associated with increased cardiovascular disease mortality among Black/African American participants (HR 1.18, 95% CI 1.08-1.29, highest vs. lowest quartile)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409229157:c3",
+      "paper_id": "openalex:W4409229157",
+      "text": "SMDS was associated with increased cancer mortality among Black/African American participants (HR 1.13, 95% CI 1.02-1.25, highest vs. lowest quartile)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409229157:c4",
+      "paper_id": "openalex:W4409229157",
+      "text": "SMDS was associated with increased gastrointestinal cancer-specific mortality among Black/African American participants (HR 1.22, 95% CI 1.00-1.49, highest vs. lowest quartile)",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409229157:c5",
+      "paper_id": "openalex:W4409229157",
+      "text": "SMDS was associated with 112 circulating metabolites",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409229157:c6",
+      "paper_id": "openalex:W4409229157",
+      "text": "Circulating metabolites mediated 36.15% of the SMDS-mortality association (P = 0.002)",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409229157:c7",
+      "paper_id": "openalex:W4409229157",
+      "text": "Similar mortality results were observed among non-Hispanic White participants",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409229157:c8",
+      "paper_id": "openalex:W4409229157",
+      "text": "A dietary pattern promoting sulfur-metabolising gut bacteria may contribute to increased total and disease mortality in low-income American adults",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4409229157:e1",
+      "claim_id": "openalex:W4409229157:c1",
+      "description": "Among Black/African American participants, SMDS associated with all-cause mortality HR 1.21 [1.15-1.27] for highest vs. lowest quartiles over average 13.9-year follow-up",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4409229157:e2",
+      "claim_id": "openalex:W4409229157:c2",
+      "description": "SMDS cardiovascular disease mortality HR 1.18 [1.08-1.29] among Black/African American participants",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4409229157:e3",
+      "claim_id": "openalex:W4409229157:c3",
+      "description": "SMDS cancer mortality HR 1.13 [1.02-1.25] among Black/African American participants, P-trend<0.05",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4409229157:e4",
+      "claim_id": "openalex:W4409229157:c4",
+      "description": "SMDS gastrointestinal cancer-specific mortality HR 1.22 [1.00-1.49] among Black/African American participants, P-trend<0.05",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4409229157:e5",
+      "claim_id": "openalex:W4409229157:c5",
+      "description": "SMDS associated with 112 of 1110 circulating metabolites by linear regression among 1688 participants with untargeted metabolomics",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4409229157:e6",
+      "claim_id": "openalex:W4409229157:c6",
+      "description": "Mediation analysis: circulating metabolites mediated 36.15% of the SMDS-mortality association (P = 0.002)",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W4409229157:e7",
+      "claim_id": "openalex:W4409229157:c7",
+      "description": "Among non-Hispanic White participants, similar results were observed for SMDS and mortality",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4409229157:e8",
+      "claim_id": "openalex:W4409229157:c8",
+      "description": "Interpretation statement in the abstract; observational cohort association, causal language is interpretive",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4409229157:m1",
+      "paper_id": "openalex:W4409229157",
+      "name": "Sulfur microbial diet score (SMDS) construction and cohort association analysis",
+      "description": "SMDS built by linking food frequency questionnaire intakes with faecal shotgun metagenomic abundance of sulfur-metabolising bacteria, then tested against mortality via Cox and Fine-Gray models and against plasma metabolites via linear regression with mediation analysis.",
+      "datasets": [
+        "Southern Community Cohort Study (SCCS)"
+      ],
+      "conditions": [
+        "Black/African American participants (n=514 for SMDS development; 50,114 for mortality analysis)",
+        "non-Hispanic White participants (n=23,923)",
+        "1688 participants with untargeted plasma metabolomics",
+        "average 13.9-year follow-up",
+        "baseline 2002-2009"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4409229157:l1",
+      "paper_id": "openalex:W4409229157",
+      "text": "Observational cohort design; associations between SMDS and mortality do not establish causation",
+      "normalized_category": "observational-design-causality",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.673309Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

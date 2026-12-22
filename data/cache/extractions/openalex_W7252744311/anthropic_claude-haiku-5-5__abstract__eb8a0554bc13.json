@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W7252744311",
+  "claims": [
+    {
+      "id": "openalex:W7252744311:c1",
+      "paper_id": "openalex:W7252744311",
+      "text": "Social media usage was positively and significantly, but weakly, correlated with perceived stress (r = .165, p < .001) among 500 college students in Chennai.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252744311:c2",
+      "paper_id": "openalex:W7252744311",
+      "text": "68.2% of respondents spent three or more hours a day on social media.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252744311:c3",
+      "paper_id": "openalex:W7252744311",
+      "text": "Principal component analysis extracted four components that jointly explained 71.2% of the variance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252744311:c4",
+      "paper_id": "openalex:W7252744311",
+      "text": "The instrument showed good reliability (Cronbach's alpha = .805).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252744311:c5",
+      "paper_id": "openalex:W7252744311",
+      "text": "Stress is shaped not by usage alone but by the interplay of emotional awareness, emotional regulation, comparison and response pressure, and boundary-setting.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252744311:e1",
+      "claim_id": "openalex:W7252744311:c1",
+      "description": "Pearson's correlation between social media usage and perceived stress: r = .165, p < .001 (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252744311:e2",
+      "claim_id": "openalex:W7252744311:c2",
+      "description": "Percentage analysis of survey responses: 68.2% of respondents spent three or more hours a day on social media (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252744311:e3",
+      "claim_id": "openalex:W7252744311:c3",
+      "description": "Principal component analysis in SPSS extracted four components explaining 71.2% of variance (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252744311:e4",
+      "claim_id": "openalex:W7252744311:c4",
+      "description": "Cronbach's alpha = .805; KMO = .821; Bartlett's chi-square = 4359.259, p < .001 (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252744311:e5",
+      "claim_id": "openalex:W7252744311:c5",
+      "description": "Abstract states findings suggest stress is shaped by the interplay of these dimensions; the factor analysis supports the dimensional structure but the abstract gives no separate measured result for the interplay itself.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252744311:m1",
+      "paper_id": "openalex:W7252744311",
+      "name": "Descriptive and analytical survey with structured questionnaire",
+      "description": "Cross-sectional survey of 500 arts and science college students in Chennai selected by convenience sampling, analyzed with percentage analysis, Pearson's correlation, and exploratory factor analysis in SPSS.",
+      "datasets": [
+        "Primary survey data from 500 arts and science college students in Chennai"
+      ],
+      "conditions": [
+        "Convenience sampling",
+        "Structured questionnaire",
+        "Cronbach's alpha reliability check",
+        "KMO and Bartlett's test for factor analysis suitability"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252744311:l1",
+      "paper_id": "openalex:W7252744311",
+      "text": "Convenience sampling of students in a single city (Chennai) limits generalizability of the findings.",
+      "normalized_category": "sampling-convenience-single-site",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252744311:l2",
+      "paper_id": "openalex:W7252744311",
+      "text": "The social media usage and stress relationship is weak (r = .165), so usage alone explains little of perceived stress.",
+      "normalized_category": "weak-effect-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7252744311:f1",
+      "paper_id": "openalex:W7252744311",
+      "text": "Implications for emotional-intelligence-based digital well-being programmes in higher education are offered.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.228885Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

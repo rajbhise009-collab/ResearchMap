@@ -1,0 +1,154 @@
+{
+  "paper_id": "openalex:W7242582926",
+  "claims": [
+    {
+      "id": "openalex:W7242582926:c1",
+      "paper_id": "openalex:W7242582926",
+      "text": "Threshold optimization achieved the lowest mean absolute equal opportunity difference (EOD) for both classifiers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242582926:c2",
+      "paper_id": "openalex:W7242582926",
+      "text": "Threshold optimization reduced accuracy in every run.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242582926:c3",
+      "paper_id": "openalex:W7242582926",
+      "text": "Exponentiated gradient reduced EOD in all ten runs for Logistic Regression.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242582926:c4",
+      "paper_id": "openalex:W7242582926",
+      "text": "Exponentiated gradient reduced EOD in only two runs for Random Forest.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242582926:c5",
+      "paper_id": "openalex:W7242582926",
+      "text": "Reweighing reduced demographic parity difference in every run.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242582926:c6",
+      "paper_id": "openalex:W7242582926",
+      "text": "Reweighing reduced the false positive rate gap in every run.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242582926:c7",
+      "paper_id": "openalex:W7242582926",
+      "text": "Reweighing reversed the true positive rate disparity in 19 of 20 paired comparisons with the corresponding baselines.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242582926:c8",
+      "paper_id": "openalex:W7242582926",
+      "text": "Mitigation outcomes depend on both the classifier and the fairness metric.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242582926:c9",
+      "paper_id": "openalex:W7242582926",
+      "text": "Signed disparities complement absolute metrics by revealing whether mitigation reduces a disparity, reverses its direction, or does both.",
+      "type": "method",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7242582926:e1",
+      "claim_id": "openalex:W7242582926:c1",
+      "description": "Abstract: Threshold optimization achieved the lowest mean absolute equal opportunity difference (EOD) for both classifiers but reduced accuracy in every run.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242582926:e2",
+      "claim_id": "openalex:W7242582926:c2",
+      "description": "Abstract: Threshold optimization ... reduced accuracy in every run.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242582926:e3",
+      "claim_id": "openalex:W7242582926:c3",
+      "description": "Abstract: Exponentiated gradient reduced EOD in all ten runs for Logistic Regression but in only two for Random Forest.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242582926:e4",
+      "claim_id": "openalex:W7242582926:c4",
+      "description": "Abstract: Exponentiated gradient reduced EOD in all ten runs for Logistic Regression but in only two for Random Forest.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242582926:e5",
+      "claim_id": "openalex:W7242582926:c5",
+      "description": "Abstract: Reweighing reduced demographic parity difference and the false positive rate gap in every run.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242582926:e6",
+      "claim_id": "openalex:W7242582926:c6",
+      "description": "Abstract: Reweighing reduced demographic parity difference and the false positive rate gap in every run.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242582926:e7",
+      "claim_id": "openalex:W7242582926:c7",
+      "description": "Abstract: Reweighing ... reversed the true positive rate disparity in 19 of 20 paired comparisons with the corresponding baselines.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242582926:e8",
+      "claim_id": "openalex:W7242582926:c8",
+      "description": "Abstract: Mitigation outcomes depend on both the classifier and the fairness metric.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7242582926:e9",
+      "claim_id": "openalex:W7242582926:c9",
+      "description": "Abstract: Signed disparities complement absolute metrics by revealing whether mitigation reduces a disparity, reverses its direction, or does both.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7242582926:m1",
+      "paper_id": "openalex:W7242582926",
+      "name": "Cross-model bias mitigation fairness evaluation",
+      "description": "Logistic Regression and Random Forest are compared under an unmitigated baseline, reweighing, threshold optimization, and exponentiated gradient, using predictive and group fairness metrics, bootstrap confidence intervals, and Pareto analysis.",
+      "datasets": [
+        "ACSIncome task, Illinois (2018), 67,016 observations"
+      ],
+      "conditions": [
+        "Ten random seeds",
+        "80 model-strategy evaluations",
+        "Two predictive performance metrics",
+        "Three group fairness metrics"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.087090Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W3210539104",
+  "claims": [
+    {
+      "id": "openalex:W3210539104:c1",
+      "paper_id": "openalex:W3210539104",
+      "text": "Modest positive intervention effects were found in dietary restraint at 6-month follow-up in girls",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3210539104:c2",
+      "paper_id": "openalex:W3210539104",
+      "text": "Modest positive intervention effects were found in depressive symptoms at 6-month follow-up in girls",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3210539104:c3",
+      "paper_id": "openalex:W3210539104",
+      "text": "Few positive intervention effects emerged for boys",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3210539104:c4",
+      "paper_id": "openalex:W3210539104",
+      "text": "The findings provide only preliminary support for the social media literacy intervention",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3210539104:e1",
+      "claim_id": "openalex:W3210539104:c1",
+      "description": "Cluster RCT with 892 adolescents randomized by school (n = 8) to SoMe (n = 483) or control (n = 409); modest positive effects on dietary restraint at 6-month follow-up in girls.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3210539104:e2",
+      "claim_id": "openalex:W3210539104:c2",
+      "description": "Modest positive intervention effects on depressive symptoms at 6-month follow-up in girls, per abstract.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3210539104:e3",
+      "claim_id": "openalex:W3210539104:c3",
+      "description": "Abstract states few positive effects emerged for boys.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3210539104:e4",
+      "claim_id": "openalex:W3210539104:c4",
+      "description": "Abstract states the findings provide only preliminary support for a social media literacy intervention.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3210539104:m1",
+      "paper_id": "openalex:W3210539104",
+      "name": "SoMe social media literacy program cluster randomized controlled trial",
+      "description": "Cluster RCT randomizing schools to weekly 4-week SoMe social media literacy body image sessions or usual-lessons control, with surveys at baseline, 1-week, 6-month, and 12-month follow-up.",
+      "datasets": [
+        "Adolescent survey data (n = 892, ages 11-15)"
+      ],
+      "conditions": [
+        "Baseline, 1-week post-intervention, 6-month and 12-month follow-up",
+        "Randomization by school (n = 8)",
+        "Separate analyses for girls and boys"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3210539104:l1",
+      "paper_id": "openalex:W3210539104",
+      "text": "The intervention effects were modest and few positive effects emerged for boys, requiring refinement of the intervention to maximize effects.",
+      "normalized_category": "modest-effect-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3210539104:f1",
+      "paper_id": "openalex:W3210539104",
+      "text": "Refine the intervention to maximize intervention effects",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W3210539104:f2",
+      "paper_id": "openalex:W3210539104",
+      "text": "Identify those who benefit most from a universally delivered intervention",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.151687Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

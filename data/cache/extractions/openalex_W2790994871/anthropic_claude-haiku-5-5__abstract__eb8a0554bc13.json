@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2790994871",
+  "claims": [
+    {
+      "id": "openalex:W2790994871:c1",
+      "paper_id": "openalex:W2790994871",
+      "text": "The worksite cafeteria 2.0 intervention produced significant positive effects on purchases for 3 of the 7 studied product groups.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790994871:c2",
+      "paper_id": "openalex:W2790994871",
+      "text": "Significant intervention effects were found for healthier sandwiches, healthier cheese as a sandwich filling, and the inclusion of fruit.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790994871:c3",
+      "paper_id": "openalex:W2790994871",
+      "text": "Increased sales of the healthier meal options were constant throughout the 12-week intervention period.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790994871:c4",
+      "paper_id": "openalex:W2790994871",
+      "text": "Some product groups only indicated an upward trend in purchases.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790994871:c5",
+      "paper_id": "openalex:W2790994871",
+      "text": "The way worksite cafeterias offer products affects purchase behavior.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2790994871:e1",
+      "claim_id": "openalex:W2790994871:c1",
+      "description": "Adjusted multilevel models showed significant positive effects of the intervention on purchases for 3 of the 7 studied product groups in a randomized controlled trial in 30 worksite cafeterias.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2790994871:e2",
+      "claim_id": "openalex:W2790994871:c2",
+      "description": "Results: Adjusted multilevel models showed significant positive effects of the intervention on purchases for healthier sandwiches, healthier cheese as a sandwich filling, and the inclusion of fruit.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2790994871:e3",
+      "claim_id": "openalex:W2790994871:c3",
+      "description": "The increased sales of these healthier meal options were constant throughout the 12-wk intervention period.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2790994871:e4",
+      "claim_id": "openalex:W2790994871:c4",
+      "description": "Some product groups only indicated an upward trend in purchases.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2790994871:e5",
+      "claim_id": "openalex:W2790994871:c5",
+      "description": "Conclusions: This study shows that the way worksite cafeterias offer products affects purchase behavior.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2790994871:m1",
+      "paper_id": "openalex:W2790994871",
+      "name": "Worksite cafeteria 2.0 randomized controlled trial",
+      "description": "Randomized controlled trial in 30 worksite cafeterias assigning cafeterias to intervention or control, with a 14-strategy nudging and social marketing intervention over 12 weeks, analyzed with adjusted multilevel models.",
+      "datasets": [
+        "Cafeteria purchase data from Dutch employees"
+      ],
+      "conditions": [
+        "12-week intervention period",
+        "Intervention vs control worksite cafeterias",
+        "Randomized allocation of cafeterias"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.213388Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

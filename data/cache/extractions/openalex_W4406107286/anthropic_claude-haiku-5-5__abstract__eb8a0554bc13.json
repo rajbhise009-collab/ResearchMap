@@ -1,0 +1,127 @@
+{
+  "paper_id": "openalex:W4406107286",
+  "claims": [
+    {
+      "id": "openalex:W4406107286:c1",
+      "paper_id": "openalex:W4406107286",
+      "text": "Personalizing nudge type increased nudge effectiveness, measured as the proportion of accepted nudges when choosing products from categories.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406107286:c2",
+      "paper_id": "openalex:W4406107286",
+      "text": "Personalizing nudge content seemed to exert a delayed effect of increasing healthier product replacements prior to checkout.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406107286:c3",
+      "paper_id": "openalex:W4406107286",
+      "text": "User perceptions of just-in-time nudges did not vary with personalization.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406107286:c4",
+      "paper_id": "openalex:W4406107286",
+      "text": "Regardless of personalization, all just-in-time nudging conditions had more final healthier food purchases compared to the control condition.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406107286:c5",
+      "paper_id": "openalex:W4406107286",
+      "text": "Regardless of personalization, all just-in-time nudging conditions had greater satisfaction with food choices compared to the control condition.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406107286:c6",
+      "paper_id": "openalex:W4406107286",
+      "text": "Personalizing the content and type of digital just-in-time nudges yields small positive benefits on the healthiness of online food choices.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4406107286:e1",
+      "claim_id": "openalex:W4406107286:c1",
+      "description": "In a 2x2 randomized controlled trial with 200 healthy participants, personalizing nudge type increased the proportion of accepted nudges when choosing products from categories.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4406107286:e2",
+      "claim_id": "openalex:W4406107286:c2",
+      "description": "Personalizing nudge content seemed to exert a delayed effect of increasing healthier product replacements prior to checkout.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4406107286:e3",
+      "claim_id": "openalex:W4406107286:c3",
+      "description": "User perceptions of JIT nudges did not vary with personalization.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4406107286:e4",
+      "claim_id": "openalex:W4406107286:c4",
+      "description": "Regardless of personalization, all JIT nudging conditions had more final healthier food purchases compared to the control condition.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4406107286:e5",
+      "claim_id": "openalex:W4406107286:c5",
+      "description": "Regardless of personalization, all JIT nudging conditions had greater satisfaction with food choices compared to the control condition.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4406107286:e6",
+      "claim_id": "openalex:W4406107286:c6",
+      "description": "Collectively, this pre-registered proof-of-principle study yields small positive benefits of personalizing content and type of digital JIT nudges on healthiness of online food choices.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4406107286:m1",
+      "paper_id": "openalex:W4406107286",
+      "name": "2x2 randomized controlled trial of personalized digital just-in-time nudges",
+      "description": "Participants completed an online grocery shopping task on a mock supermarket app with non-personalized versus personalized nudge content and nudge type.",
+      "datasets": [
+        "Mock supermarket app online grocery shopping task with 10 product categories"
+      ],
+      "conditions": [
+        "Nudge content: non-personalized vs personalized",
+        "Nudge type: non-personalized vs personalized",
+        "Control condition",
+        "Healthy adult participants (n=200)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4406107286:l1",
+      "paper_id": "openalex:W4406107286",
+      "text": "The study is a proof-of-principle study, and personalization effects were small.",
+      "normalized_category": "small-effect-size",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4406107286:l2",
+      "paper_id": "openalex:W4406107286",
+      "text": "The effect of personalizing nudge content appeared delayed and was not clearly established.",
+      "normalized_category": "delayed-or-unclear-effect",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.253131Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,107 @@
+{
+  "paper_id": "openalex:W4378069961",
+  "claims": [
+    {
+      "id": "openalex:W4378069961:c1",
+      "paper_id": "openalex:W4378069961",
+      "text": "Vegetarian and vegan diets reduced total cholesterol compared with an omnivorous diet, with a mean difference of -0.34 mmol/L (95% CI -0.44, -0.23; P = 1 × 10-9).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4378069961:c2",
+      "paper_id": "openalex:W4378069961",
+      "text": "Vegetarian and vegan diets reduced LDL cholesterol compared with an omnivorous diet, with a mean difference of -0.30 mmol/L (95% CI -0.40, -0.19; P = 4 × 10-8).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4378069961:c3",
+      "paper_id": "openalex:W4378069961",
+      "text": "Plant-based diets reduced apolipoprotein B compared with an omnivorous diet, with a mean difference of -12.92 mg/dL (95% CI -22.63, -3.20; P = 0.01).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4378069961:c4",
+      "paper_id": "openalex:W4378069961",
+      "text": "No significant difference was observed for triglyceride levels between plant-based and omnivorous diets.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4378069961:c5",
+      "paper_id": "openalex:W4378069961",
+      "text": "The effect of plant-based diets on total cholesterol, LDL cholesterol, and apolipoprotein B was similar across age, continent, study duration, health status, intervention diet, intervention program, and study design.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4378069961:c6",
+      "paper_id": "openalex:W4378069961",
+      "text": "Plant-based diets have the potential to lessen the atherosclerotic burden from atherogenic lipoproteins and thereby reduce cardiovascular disease risk.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4378069961:e1",
+      "claim_id": "openalex:W4378069961:c1",
+      "description": "Compared with the omnivorous group, plant-based diets reduced total cholesterol with mean difference -0.34 mmol/L (95% CI -0.44, -0.23; P = 1 × 10-9) across 30 trials.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4378069961:e2",
+      "claim_id": "openalex:W4378069961:c2",
+      "description": "Compared with the omnivorous group, plant-based diets reduced LDL cholesterol with mean difference -0.30 mmol/L (-0.40, -0.19; P = 4 × 10-8).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4378069961:e3",
+      "claim_id": "openalex:W4378069961:c3",
+      "description": "Plant-based diets reduced apolipoprotein B with mean difference -12.92 mg/dL (-22.63, -3.20; P = 0.01).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4378069961:e4",
+      "claim_id": "openalex:W4378069961:c4",
+      "description": "No significant difference was observed for triglyceride levels.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4378069961:e5",
+      "claim_id": "openalex:W4378069961:c5",
+      "description": "The effect sizes were similar across age, continent, duration of study, health status, intervention diet, intervention program, and study design.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4378069961:m1",
+      "paper_id": "openalex:W4378069961",
+      "name": "Systematic review and random-effects meta-analysis of randomized controlled trials",
+      "description": "Pooled RCTs comparing vegetarian or vegan diets with omnivorous diets on blood lipid levels using a random-effects model.",
+      "datasets": [
+        "PubMed",
+        "Embase",
+        "references of previous reviews"
+      ],
+      "conditions": [
+        "Adults over 18 years",
+        "Studies published between 1980 and October 2022",
+        "Randomized controlled trials comparing vegetarian or vegan diet vs. omnivorous diet"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.659065Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,63 @@
+{
+  "paper_id": "openalex:W4411640277",
+  "claims": [
+    {
+      "id": "openalex:W4411640277:c1",
+      "paper_id": "openalex:W4411640277",
+      "text": "Higher relative intake of ultra-processed food was prospectively associated with higher risk of cardiovascular mortality in an Australian cohort.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411640277:c2",
+      "paper_id": "openalex:W4411640277",
+      "text": "Participants with the highest relative intake of ultra-processed food (quartile 4 vs. quartile 1) had 19% higher risk of cardiovascular mortality (HR 1.19, 95% CI 1.09-1.29, P-value for trend < 0.001) after adjustment for sociodemographic, lifestyle, and health-related factors.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411640277:c3",
+      "paper_id": "openalex:W4411640277",
+      "text": "Ultra-processed food exposure was estimated from baseline food frequency questionnaire data using the Nova classification system.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4411640277:e1",
+      "claim_id": "openalex:W4411640277:c1",
+      "description": "Fine and Gray competing risk models in 39,544 participants with 4229 cardiovascular deaths over a median follow-up of 25.1 years; the abstract concludes higher exposure was prospectively associated with higher cardiovascular mortality risk.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4411640277:e2",
+      "claim_id": "openalex:W4411640277:c2",
+      "description": "HR for quartile 4 vs. quartile 1 = 1.19, 95% CI 1.09-1.29, P-value for trend < 0.001, after adjusting for sociodemographic, lifestyle, and health-related factors.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4411640277:m1",
+      "paper_id": "openalex:W4411640277",
+      "name": "Fine and Gray competing risk survival models in the Melbourne Collaborative Cohort Study",
+      "description": "Prospective cohort analysis relating energy-adjusted Nova-classified ultra-processed food exposure from baseline FFQ to cardiovascular mortality, treating other deaths as competing risks.",
+      "datasets": [
+        "Melbourne Collaborative Cohort Study"
+      ],
+      "conditions": [
+        "Baseline 1990-94 to 31 March 2019 follow-up",
+        "Energy-adjusted ultra-processed food intake quartiles",
+        "Adjustment for sociodemographic, lifestyle, and health-related factors"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.679526Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

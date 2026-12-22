@@ -1,0 +1,66 @@
+{
+  "paper_id": "openalex:W4400268289",
+  "claims": [
+    {
+      "id": "openalex:W4400268289:c9",
+      "paper_id": "openalex:W4400268289",
+      "text": "The authors developed a microsimulation model using NHANES data to estimate effects of reduced processed and unprocessed red meat consumption on chronic disease and mortality rates",
+      "type": "method",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4400268289:e9",
+      "claim_id": "openalex:W4400268289:c9",
+      "description": "Methods: data from NHANES 2015-16 and 2017-18 used to create a simulated US population; all stages repeated for ten iterations with each scenario repeated 50 times for uncertainty analysis",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4400268289:m1",
+      "paper_id": "openalex:W4400268289",
+      "name": "Microsimulation of processed and unprocessed red meat reduction scenarios",
+      "description": "A simulated US adult population built from NHANES respondents applies previously developed risk models and relative risks to estimate prevented type 2 diabetes, cardiovascular disease, colorectal cancer, and mortality under meat reduction scenarios.",
+      "datasets": [
+        "NHANES 2015-2016",
+        "NHANES 2017-2018"
+      ],
+      "conditions": [
+        "Respondents aged 18 years or older who were not pregnant and had 2 days of dietary recall data",
+        "Reduction scenarios of 5%, 10%, 30%, 50%, 75%, and 100% in grams consumed of processed meat, unprocessed red meat, or both",
+        "Ten iterations corresponding to a 10-year time span",
+        "Each scenario repeated 50 times for uncertainty analysis",
+        "Logistic regression for type 2 diabetes and Cox proportional-hazard models for cardiovascular disease and colorectal cancer"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4400268289:l1",
+      "paper_id": "openalex:W4400268289",
+      "text": "There is substantial uncertainty regarding the relationship between unprocessed red meat consumption and chronic disease risk",
+      "normalized_category": "uncertain-unprocessed-red-meat-evidence",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W4400268289:l2",
+      "paper_id": "openalex:W4400268289",
+      "text": "Certainty in the estimated effects of reducing unprocessed red meat consumption is limited and more research is needed",
+      "normalized_category": "limited-certainty-unprocessed-red-meat-estimates",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4400268289:f1",
+      "paper_id": "openalex:W4400268289",
+      "text": "More research is needed to increase certainty in the estimated effects of reducing unprocessed red meat consumption",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:23.664866Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

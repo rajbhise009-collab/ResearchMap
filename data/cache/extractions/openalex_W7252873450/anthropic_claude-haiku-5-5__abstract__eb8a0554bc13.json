@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W7252873450",
+  "claims": [
+    {
+      "id": "openalex:W7252873450:c1",
+      "paper_id": "openalex:W7252873450",
+      "text": "The review used a structured, PRISMA-inspired screening protocol to bring together 50 primary peer-reviewed studies and 11 foundational, methodological, and statutory references.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252873450:c2",
+      "paper_id": "openalex:W7252873450",
+      "text": "The review is organised around three linked areas of trustworthy deep learning: explainability, fairness, and responsible governance.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252873450:c3",
+      "paper_id": "openalex:W7252873450",
+      "text": "The authors build a conceptual four-layer Trustworthy Deep Learning Framework from the reviewed studies.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252873450:c4",
+      "paper_id": "openalex:W7252873450",
+      "text": "The framework is paired with a six-dimensional evaluation matrix measuring faithfulness, stability, fairness, transparency, computational efficiency, and human usefulness.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252873450:c5",
+      "paper_id": "openalex:W7252873450",
+      "text": "Existing surveys mostly examine one piece at a time, focusing on explainability or algorithmic fairness alone.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252873450:e1",
+      "claim_id": "openalex:W7252873450:c1",
+      "description": "Abstract: 'we used a structured, PRISMA-inspired screening protocol to bring together 50 primary peer- reviewed studies, supported by 11 foundational, methodological, and statutory references.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252873450:e2",
+      "claim_id": "openalex:W7252873450:c3",
+      "description": "Abstract: 'From these studies, we build a conceptual four-layer Trustworthy Deep Learning Framework and pair it with a six-dimensional evaluation matrix.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252873450:e3",
+      "claim_id": "openalex:W7252873450:c5",
+      "description": "Abstract: 'Existing surveys mostly examine one piece at a time. Papers tend to focus on explainability or algorithmic fairness alone.'",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252873450:m1",
+      "paper_id": "openalex:W7252873450",
+      "name": "PRISMA-inspired structured screening protocol",
+      "description": "Structured literature screening used to select 50 primary peer-reviewed studies and 11 supporting references.",
+      "datasets": [],
+      "conditions": [
+        "50 primary peer-reviewed studies",
+        "11 foundational, methodological, and statutory references"
+      ]
+    },
+    {
+      "id": "openalex:W7252873450:m2",
+      "paper_id": "openalex:W7252873450",
+      "name": "Conceptual four-layer Trustworthy Deep Learning Framework with six-dimensional evaluation matrix",
+      "description": "Conceptual framework built from the reviewed studies, paired with an evaluation matrix covering faithfulness, stability, fairness, transparency, computational efficiency, and human usefulness.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252873450:l1",
+      "paper_id": "openalex:W7252873450",
+      "text": "Existing surveys mostly examine one piece at a time, focusing on explainability or algorithmic fairness alone.",
+      "normalized_category": "narrow-scope-prior-surveys",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7252873450:f1",
+      "paper_id": "openalex:W7252873450",
+      "text": "Lays out future directions toward verifiable, human-centred intelligent systems.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.103161Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

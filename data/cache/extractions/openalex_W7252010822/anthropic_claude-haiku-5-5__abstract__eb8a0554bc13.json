@@ -1,0 +1,123 @@
+{
+  "paper_id": "openalex:W7252010822",
+  "claims": [
+    {
+      "id": "openalex:W7252010822:c1",
+      "paper_id": "openalex:W7252010822",
+      "text": "Every admissible linear predictor either discards the mediator or removes the average effect of the sensitive attribute on the mediator.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252010822:c2",
+      "paper_id": "openalex:W7252010822",
+      "text": "Predictors that discard the mediator remain admissible under every distribution shift.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252010822:c3",
+      "paper_id": "openalex:W7252010822",
+      "text": "Predictors that preserve the average effect of the sensitive attribute on the mediator remain admissible exactly when this average effect is preserved under the shift.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252010822:c4",
+      "paper_id": "openalex:W7252010822",
+      "text": "Admissibility degrades linearly when the average effect of the sensitive attribute on the mediator is not preserved under shift.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252010822:c5",
+      "paper_id": "openalex:W7252010822",
+      "text": "A change in population composition alone can break fairness.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252010822:c6",
+      "paper_id": "openalex:W7252010822",
+      "text": "Relaxing exact admissibility to a tolerance yields an invariance-accuracy frontier with an exact price of full invariance and a computable invariance radius.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252010822:c7",
+      "paper_id": "openalex:W7252010822",
+      "text": "Experiments support the paper's claims.",
+      "type": "finding",
+      "confidence": 0.4,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252010822:e1",
+      "claim_id": "openalex:W7252010822:c1",
+      "description": "We show that every admissible linear predictor either discards the mediator or removes the average effect of the sensitive attribute on it.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252010822:e2",
+      "claim_id": "openalex:W7252010822:c2",
+      "description": "The former remain admissible under every shift.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252010822:e3",
+      "claim_id": "openalex:W7252010822:c3",
+      "description": "The latter [admissible predictors preserving the average effect] remain admissible exactly when this average effect is preserved.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252010822:e4",
+      "claim_id": "openalex:W7252010822:c4",
+      "description": "The latter [admissible predictors preserving the average effect] fail linearly otherwise.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252010822:e5",
+      "claim_id": "openalex:W7252010822:c5",
+      "description": "Since this average depends on the composition of the population, a change in composition alone can break fairness.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252010822:e6",
+      "claim_id": "openalex:W7252010822:c6",
+      "description": "Relaxing exact admissibility to a tolerance, we derive an invariance-accuracy frontier connecting the two forms, with the exact price of full invariance and a computable invariance radius.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252010822:e7",
+      "claim_id": "openalex:W7252010822:c7",
+      "description": "Experiments support these claims (no specific measured results given in the abstract).",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252010822:m1",
+      "paper_id": "openalex:W7252010822",
+      "name": "Causal invariance classes analysis of linear fair predictors",
+      "description": "Formalizes causal fairness via vanishing direct and indirect effects of a sensitive attribute and characterizes which distribution shifts preserve admissibility using causal invariance classes.",
+      "datasets": [],
+      "conditions": [
+        "standard fairness model",
+        "linear predictors",
+        "distribution shift"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.095192Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

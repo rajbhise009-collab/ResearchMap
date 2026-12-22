@@ -1,0 +1,53 @@
+{
+  "paper_id": "openalex:W3014898655",
+  "claims": [
+    {
+      "id": "openalex:W3014898655:c1",
+      "paper_id": "openalex:W3014898655",
+      "text": "A preregistered multilab replication across 12 labs (N = 1,775) revealed a small and significant ego depletion effect (d = 0.10).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3014898655:c2",
+      "paper_id": "openalex:W3014898655",
+      "text": "After excluding participants who might have responded randomly during the outcome task, the ego depletion effect size increased to d = 0.16.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3014898655:e1",
+      "claim_id": "openalex:W3014898655:c1",
+      "description": "Data from 12 labs across the globe (N = 1,775) revealed a small and significant ego depletion effect, d = 0.10.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3014898655:e2",
+      "claim_id": "openalex:W3014898655:c2",
+      "description": "After excluding participants who might have responded randomly during the outcome task, the effect size increased to d = 0.16.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3014898655:m1",
+      "paper_id": "openalex:W3014898655",
+      "name": "Preregistered multilab replication of the Stroop-antisaccade ego depletion experiment",
+      "description": "A preregistered replication of a prior Stroop depletion and antisaccade outcome experiment, conducted across 12 labs.",
+      "datasets": [],
+      "conditions": [
+        "Stroop task as depleting task",
+        "Antisaccade task as outcome task",
+        "Exclusion of participants who might have responded randomly during the outcome task"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:29.204691Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

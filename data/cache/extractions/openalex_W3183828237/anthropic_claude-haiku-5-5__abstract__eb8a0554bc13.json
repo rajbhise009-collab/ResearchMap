@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W3183828237",
+  "claims": [
+    {
+      "id": "openalex:W3183828237:c1",
+      "paper_id": "openalex:W3183828237",
+      "text": "Informational nudges play a role in determining the stated preference of respondents for electric motorcycles.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3183828237:c2",
+      "paper_id": "openalex:W3183828237",
+      "text": "The effectiveness of informational nudges depends on gender.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3183828237:c3",
+      "paper_id": "openalex:W3183828237",
+      "text": "The effectiveness of informational nudges depends on health status.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3183828237:c4",
+      "paper_id": "openalex:W3183828237",
+      "text": "The effectiveness of informational nudges depends on education.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3183828237:e1",
+      "claim_id": "openalex:W3183828237:c1",
+      "description": "Using randomization, the authors evaluate the effects of informational nudges on stated choice to buy an electric motorcycle among more than 2,000 potential buyers in Kathmandu; they find evidence to suggest the interventions play a role in determining stated preference.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3183828237:e2",
+      "claim_id": "openalex:W3183828237:c2",
+      "description": "Results hint at the importance of gender in determining the effectiveness of these nudges.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W3183828237:e3",
+      "claim_id": "openalex:W3183828237:c3",
+      "description": "Results hint at the importance of health status in determining the effectiveness of these nudges.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W3183828237:e4",
+      "claim_id": "openalex:W3183828237:c4",
+      "description": "Results hint at the importance of education in determining the effectiveness of these nudges.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3183828237:m1",
+      "paper_id": "openalex:W3183828237",
+      "name": "Randomized informational nudge experiment on stated choice",
+      "description": "Novel survey data from more than 2,000 potential motorcycle buyers in Kathmandu are used in a randomized evaluation of informational nudges on stated choice to buy an electric motorcycle.",
+      "datasets": [
+        "Novel survey data from more than 2,000 potential motorcycle buyers in Kathmandu, Nepal"
+      ],
+      "conditions": [
+        "Randomized assignment of informational nudges",
+        "Stated choice outcome",
+        "Heterogeneity by gender, health status, and education"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3183828237:l1",
+      "paper_id": "openalex:W3183828237",
+      "text": "Results only provide evidence to suggest (hint at) nudge effects and heterogeneity, rather than definitive conclusions.",
+      "normalized_category": "weak-evidence-strength",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3183828237:l2",
+      "paper_id": "openalex:W3183828237",
+      "text": "Outcome is stated choice rather than observed purchase behavior.",
+      "normalized_category": "stated-vs-revealed-preference",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.229699Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

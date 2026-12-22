@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W4382749425",
+  "claims": [
+    {
+      "id": "openalex:W4382749425:c1",
+      "paper_id": "openalex:W4382749425",
+      "text": "Within-person changes in self- and other-oriented social media behavior were unrelated to within-person changes in symptoms of depression or anxiety two years later.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4382749425:c2",
+      "paper_id": "openalex:W4382749425",
+      "text": "Within-person changes in symptoms of depression or anxiety were unrelated to subsequent within-person changes in self- and other-oriented social media behavior.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4382749425:c3",
+      "paper_id": "openalex:W4382749425",
+      "text": "The null finding was evident across all timepoints.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4382749425:c4",
+      "paper_id": "openalex:W4382749425",
+      "text": "The null finding was evident for both sexes.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4382749425:c5",
+      "paper_id": "openalex:W4382749425",
+      "text": "The frequency of posting, liking, and commenting is unrelated to future symptoms of depression and anxiety.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4382749425:c6",
+      "paper_id": "openalex:W4382749425",
+      "text": "The null finding holds when gold standard measures of depression and anxiety are applied.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4382749425:e1",
+      "claim_id": "openalex:W4382749425:c1",
+      "description": "Results: Within-person changes in self- and other oriented social media behavior were unrelated to within-person changes in symptoms of depression or anxiety two years later, analyzed with Random Intercept Cross-lagged Panel Modeling.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4382749425:e2",
+      "claim_id": "openalex:W4382749425:c2",
+      "description": "Results: ...and vice versa.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4382749425:e3",
+      "claim_id": "openalex:W4382749425:c3",
+      "description": "Results: This null finding was evident across all timepoints and for both sexes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4382749425:e4",
+      "claim_id": "openalex:W4382749425:c4",
+      "description": "Results: This null finding was evident across all timepoints and for both sexes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4382749425:e5",
+      "claim_id": "openalex:W4382749425:c5",
+      "description": "Conclusions: The frequency of posting, liking, and commenting is unrelated to future symptoms of depression and anxiety.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4382749425:e6",
+      "claim_id": "openalex:W4382749425:c6",
+      "description": "Conclusions: This is true also when gold standard measures of depression and anxiety are applied.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4382749425:m1",
+      "paper_id": "openalex:W4382749425",
+      "name": "Random Intercept Cross-lagged Panel Modeling",
+      "description": "Birth-cohort study of Norwegian children interviewed about social media use at ages 10, 12, 14 and 16, with psychiatric interviews for depression and anxiety analyzed via random intercept cross-lagged panel modeling.",
+      "datasets": [
+        "Norwegian birth-cohort sample (n = 810)"
+      ],
+      "conditions": [
+        "Ages 10, 12, 14 and 16 years",
+        "Self-oriented vs other-oriented social media activity",
+        "Diagnostically-defined depression, social anxiety and generalized anxiety via psychiatric interview"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.183432Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

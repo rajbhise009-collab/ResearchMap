@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2783729939",
+  "claims": [
+    {
+      "id": "openalex:W2783729939:c1",
+      "paper_id": "openalex:W2783729939",
+      "text": "Undepleted participants were slower to process the color of negative and taboo words than neutral words in the emotional Stroop task.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2783729939:c2",
+      "paper_id": "openalex:W2783729939",
+      "text": "Depleted participants (lowered self-control capacity) did not react differently to taboo or negative words than to neutral words.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2783729939:c3",
+      "paper_id": "openalex:W2783729939",
+      "text": "Self-control failure may manifest as a failure to recognize social cues.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2783729939:c4",
+      "paper_id": "openalex:W2783729939",
+      "text": "Many instances of disinhibited online behavior may occur because people do not realize that a situation calls for self-control, rather than because they are unable to control themselves.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2783729939:e1",
+      "claim_id": "openalex:W2783729939:c1",
+      "description": "Undepleted participants were slower to process the color of negative and taboo words; sensitivity to social cues measured as increased reaction time to negative and taboo words relative to neutral words in an online emotional Stroop experiment.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2783729939:e2",
+      "claim_id": "openalex:W2783729939:c2",
+      "description": "Depleted participants (ego depletion via color Stroop task) did not show differential reaction times to taboo or negative words compared with neutral words.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2783729939:m1",
+      "paper_id": "openalex:W2783729939",
+      "name": "Online ego depletion and emotional Stroop experiment",
+      "description": "An online experiment that lowers self-control capacity with a color Stroop ego depletion task and measures sensitivity to social cues via reaction-time increases on an emotional Stroop task with neutral, negative, and taboo words.",
+      "datasets": [],
+      "conditions": [
+        "depleted (lowered self-control capacity)",
+        "undepleted"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:29.203362Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,137 @@
+{
+  "paper_id": "openalex:W4400041032",
+  "claims": [
+    {
+      "id": "openalex:W4400041032:c1",
+      "paper_id": "openalex:W4400041032",
+      "text": "In Experiment 1 (paper towel consumption in a German university women's restroom), the social norm nudge condition used fewer paper towels than the control condition, d = 0.48.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400041032:c2",
+      "paper_id": "openalex:W4400041032",
+      "text": "In Experiment 2 (women's restroom at a German Christmas market), the social norm nudge reduced paper towel consumption relative to control, d = 0.32.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400041032:c3",
+      "paper_id": "openalex:W4400041032",
+      "text": "In Experiment 3, the prescriptive social norm nudge ('do-norm') reduced paper towel consumption relative to control, d = 0.46.",
+      "type": "finding",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400041032:c4",
+      "paper_id": "openalex:W4400041032",
+      "text": "In Experiment 3, the proscriptive social norm nudge ('do not-norm') reduced paper towel consumption relative to control, d = 0.40.",
+      "type": "finding",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400041032:c5",
+      "paper_id": "openalex:W4400041032",
+      "text": "In Experiment 3, prescriptive and proscriptive social norm manipulations did not differ in their effects on paper towel consumption.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400041032:c6",
+      "paper_id": "openalex:W4400041032",
+      "text": "In Experiment 4 (plastic lid use in a coffee shop), the social norm nudge had no detectable effect.",
+      "type": "negative",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400041032:c7",
+      "paper_id": "openalex:W4400041032",
+      "text": "In Experiment 5 (mask wearing in a bakery in Germany near the end of Covid-19 restrictions), more visitors put on face masks in the nudge condition than in the control group, d = 0.39.",
+      "type": "finding",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4400041032:e1",
+      "claim_id": "openalex:W4400041032:c1",
+      "description": "Experiment 1 (N = 179): nudge condition used less paper towels than control condition, d = 0.48.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4400041032:e2",
+      "claim_id": "openalex:W4400041032:c2",
+      "description": "Experiment 2 (N = 183) replicated this result (d = 0.32) in a more diverse setting of a women's restroom at a German Christmas market.",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W4400041032:e3",
+      "claim_id": "openalex:W4400041032:c3",
+      "description": "Experiment 3 (N = 250): effectiveness of the social norm nudge conditions shown in comparison to control (d = 0.46 for the prescriptive condition).",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W4400041032:e4",
+      "claim_id": "openalex:W4400041032:c4",
+      "description": "Experiment 3 (N = 250): effectiveness of the proscriptive nudge condition shown in comparison to control (d = 0.40).",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W4400041032:e5",
+      "claim_id": "openalex:W4400041032:c5",
+      "description": "Experiment 3: while the prescriptive and proscriptive social norm manipulations did not differ.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4400041032:e6",
+      "claim_id": "openalex:W4400041032:c6",
+      "description": "Experiment 4 (N = 206) applied the nudging approach to the use of plastic lids in a coffee shop, where no effect was found.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4400041032:e7",
+      "claim_id": "openalex:W4400041032:c7",
+      "description": "Experiment 5 (N = 345): in the nudge condition, more visitors put on face masks compared to the control group, d = 0.39.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4400041032:m1",
+      "paper_id": "openalex:W4400041032",
+      "name": "'Be like Bill' social norm nudge with stick figure Toni in field experiments",
+      "description": "A field-experimental nudge using a stick figure named Toni communicating descriptive and injunctive norms, compared against no-intervention controls across five field settings.",
+      "datasets": [
+        "Paper towel consumption in a university women's restroom (Exp 1 and 3)",
+        "Paper towel consumption at a Christmas market women's restroom (Exp 2)",
+        "Plastic lid use in a coffee shop (Exp 4)",
+        "Mask wearing in a bakery (Exp 5)"
+      ],
+      "conditions": [
+        "Nudge condition vs no-intervention control",
+        "Prescriptive ('do-norm') vs proscriptive ('do not-norm') norm framing (Exp 3)",
+        "Pro-environmental and pro-social behaviors",
+        "Field settings in Germany"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4400041032:l1",
+      "paper_id": "openalex:W4400041032",
+      "text": "The nudge's effectiveness is context dependent: it showed no effect on plastic lid use in a coffee shop (Experiment 4), and the paper discusses contextual factors limiting applicability.",
+      "normalized_category": "context-dependency",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.249211Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

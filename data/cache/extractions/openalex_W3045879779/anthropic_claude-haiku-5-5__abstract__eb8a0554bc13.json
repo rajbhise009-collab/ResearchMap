@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W3045879779",
+  "claims": [
+    {
+      "id": "openalex:W3045879779:c1",
+      "paper_id": "openalex:W3045879779",
+      "text": "Defaults have the predicted impact on a customer's decision in an online shopping scenario.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3045879779:c2",
+      "paper_id": "openalex:W3045879779",
+      "text": "Social influence has the predicted impact on a customer's decision in an online shopping scenario.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3045879779:c3",
+      "paper_id": "openalex:W3045879779",
+      "text": "Nudge effectiveness was partially impacted by Need for Cognition.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3045879779:c4",
+      "paper_id": "openalex:W3045879779",
+      "text": "Nudge effectiveness was not impacted at all by Need for Uniqueness.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3045879779:c5",
+      "paper_id": "openalex:W3045879779",
+      "text": "Defaults and social influence are effective across different levels of consumers' Need for Cognition or Need for Uniqueness.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3045879779:e1",
+      "claim_id": "openalex:W3045879779:c1",
+      "description": "Two experiments (total N = 1,561) reveal that defaults and social influence have the predicted impact on a customer's decision.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3045879779:e2",
+      "claim_id": "openalex:W3045879779:c2",
+      "description": "Two experiments (total N = 1,561) reveal that defaults and social influence have the predicted impact on a customer's decision.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3045879779:e3",
+      "claim_id": "openalex:W3045879779:c3",
+      "description": "Across both studies, nudge effectiveness was partially impacted by Need for Cognition.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3045879779:e4",
+      "claim_id": "openalex:W3045879779:c4",
+      "description": "Across both studies, nudge effectiveness was not impacted at all by Need for Uniqueness.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3045879779:e5",
+      "claim_id": "openalex:W3045879779:c5",
+      "description": "These findings imply that both types of nudges are effective across different levels of consumer's Need for Cognition or Need for Uniqueness.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3045879779:m1",
+      "paper_id": "openalex:W3045879779",
+      "name": "Experimental online shopping scenario",
+      "description": "Two online experiments testing whether Need for Cognition and Need for Uniqueness moderate the effectiveness of defaults and social influence nudges.",
+      "datasets": [
+        "Two experimental samples stratified by age, gender, and education (total N = 1,561)"
+      ],
+      "conditions": [
+        "Defaults",
+        "Social influence",
+        "Need for Cognition",
+        "Need for Uniqueness"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.223852Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

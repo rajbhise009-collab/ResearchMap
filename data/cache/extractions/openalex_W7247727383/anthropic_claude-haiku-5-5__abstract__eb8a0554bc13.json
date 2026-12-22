@@ -1,0 +1,137 @@
+{
+  "paper_id": "openalex:W7247727383",
+  "claims": [
+    {
+      "id": "openalex:W7247727383:c1",
+      "paper_id": "openalex:W7247727383",
+      "text": "From an initial pool of 101 studies, 60 peer-reviewed articles were retained following PRISMA-guided screening.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7247727383:c2",
+      "paper_id": "openalex:W7247727383",
+      "text": "Five recurring challenges were identified in explainability for AI-based recruitment.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7247727383:c3",
+      "paper_id": "openalex:W7247727383",
+      "text": "Explainability is treated primarily as a technical, model-level property rather than as a socio-technical support for recruitment decisions in the existing literature.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7247727383:c4",
+      "paper_id": "openalex:W7247727383",
+      "text": "Fairness is operationalised mainly through algorithmic metrics rather than recruiters' lived understanding of fairness and legitimacy.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7247727383:c5",
+      "paper_id": "openalex:W7247727383",
+      "text": "The links between explainability and trust, accountability and adoption remain underexamined.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7247727383:c6",
+      "paper_id": "openalex:W7247727383",
+      "text": "This study integrates technical, behavioural and governance perspectives into a single socio-technical account of explainability in recruitment.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7247727383:e1",
+      "claim_id": "openalex:W7247727383:c1",
+      "description": "This research systematically reviews and thematically analyses explainability challenges in AI-based recruitment. From an initial pool of 101 studies, 60 peer-reviewed articles were retained following PRISMA-guided screening.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7247727383:e2",
+      "claim_id": "openalex:W7247727383:c2",
+      "description": "Five recurring challenges were identified: black-box decision complexity, computational (metric-based) fairness, limited explanation usability, fragmented human-AI interaction, and weak integration of governance and accountability.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7247727383:e3",
+      "claim_id": "openalex:W7247727383:c3",
+      "description": "Explainability is treated primarily as a technical, model-level property rather than as a socio-technical support for recruitment decisions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7247727383:e4",
+      "claim_id": "openalex:W7247727383:c4",
+      "description": "Fairness is operationalised mainly through algorithmic metrics rather than recruiters' lived understanding of fairness and legitimacy.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7247727383:e5",
+      "claim_id": "openalex:W7247727383:c5",
+      "description": "The links between explainability and trust, accountability and adoption remain underexamined.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7247727383:e6",
+      "claim_id": "openalex:W7247727383:c6",
+      "description": "Pairing PRISMA-based screening with thematic synthesis and text-mining validation (word-frequency and topic-modelling analysis), this study integrates technical, behavioural and governance perspectives.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7247727383:m1",
+      "paper_id": "openalex:W7247727383",
+      "name": "PRISMA-guided systematic review with thematic analysis",
+      "description": "Systematic screening of 101 studies down to 60 peer-reviewed articles followed by thematic synthesis.",
+      "datasets": [
+        "101 initial studies",
+        "60 retained peer-reviewed articles"
+      ],
+      "conditions": [
+        "PRISMA-guided screening"
+      ]
+    },
+    {
+      "id": "openalex:W7247727383:m2",
+      "paper_id": "openalex:W7247727383",
+      "name": "Text-mining validation (word-frequency and topic-modelling)",
+      "description": "Word-frequency and topic-modelling analysis used to validate the thematic synthesis.",
+      "datasets": [
+        "retained peer-reviewed articles"
+      ],
+      "conditions": [
+        "applied alongside thematic synthesis"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7247727383:l1",
+      "paper_id": "openalex:W7247727383",
+      "text": "The literature on explainable AI in recruitment remains fragmented and largely technical.",
+      "normalized_category": "fragmented-technical-literature",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7247727383:l2",
+      "paper_id": "openalex:W7247727383",
+      "text": "Prior reviews catalogue XAI techniques or ethical principles in isolation.",
+      "normalized_category": "isolated-prior-reviews",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.087910Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

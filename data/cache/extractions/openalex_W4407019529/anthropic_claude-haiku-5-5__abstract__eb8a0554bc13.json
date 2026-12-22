@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W4407019529",
+  "claims": [
+    {
+      "id": "openalex:W4407019529:c1",
+      "paper_id": "openalex:W4407019529",
+      "text": "Positioning all meat substitutes in the meat shelf backfired and led to a decrease in meat substitute sales (field Study 1a).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4407019529:c2",
+      "paper_id": "openalex:W4407019529",
+      "text": "Merging meat substitutes into the meat shelf shifted meat substitutes towards the meat category in the mind of consumers (lab Study 1b).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4407019529:c3",
+      "paper_id": "openalex:W4407019529",
+      "text": "Positioning a selection of meat substitutes in the meat shelf, while maintaining a separate vegetarian shelf, led to an increase in meat substitute sales over the long term (field Study 2).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4407019529:c4",
+      "paper_id": "openalex:W4407019529",
+      "text": "The increase in meat substitute sales from positioning a selection of meat substitutes in the meat shelf was especially amongst meat-eaters and flexitarians.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4407019529:c5",
+      "paper_id": "openalex:W4407019529",
+      "text": "Meat sales did not decrease in both field studies.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4407019529:c6",
+      "paper_id": "openalex:W4407019529",
+      "text": "Maintaining a separate vegetarian shelf is important to keep serving meat reducers (vegans, vegetarians, and flexitarians).",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4407019529:e1",
+      "claim_id": "openalex:W4407019529:c1",
+      "description": "In field Study 1a, we positioned all meat substitutes in the meat shelf, which backfired and led to a decrease in meat substitute sales.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4407019529:e2",
+      "claim_id": "openalex:W4407019529:c2",
+      "description": "In lab Study 1b, we explored the effect of merging meat substitutes into the meat shelf which shifted meat substitutes towards the meat category in the mind of consumers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4407019529:e3",
+      "claim_id": "openalex:W4407019529:c3",
+      "description": "In field Study 2, we placed a selection of meat substitutes in the meat shelf, while maintaining a separate vegetarian shelf. Positioning a selection of meat substitutes in the meat shelf led to an increase in meat substitute sales over the long term.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4407019529:e4",
+      "claim_id": "openalex:W4407019529:c4",
+      "description": "Positioning a selection of meat substitutes in the meat shelf led to an increase in meat substitute sales over the long term, especially amongst meat-eaters and flexitarians.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4407019529:e5",
+      "claim_id": "openalex:W4407019529:c5",
+      "description": "However, meat sales did not decrease in both field studies.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4407019529:e6",
+      "claim_id": "openalex:W4407019529:c6",
+      "description": "Maintaining a separate vegetarian shelf is important to keep serving meat reducers (i.e., vegans, vegetarians, and flexitarians).",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4407019529:m1",
+      "paper_id": "openalex:W4407019529",
+      "name": "Field experiments in supermarkets (Studies 1a and 2)",
+      "description": "Shelf-positioning interventions of meat substitutes in the meat shelf tested in two large Dutch supermarket chains.",
+      "datasets": [
+        "supermarket sales data from two large Dutch supermarket chains"
+      ],
+      "conditions": [
+        "all meat substitutes placed in meat shelf (Study 1a)",
+        "selection of meat substitutes placed in meat shelf with separate vegetarian shelf maintained (Study 2)"
+      ]
+    },
+    {
+      "id": "openalex:W4407019529:m2",
+      "paper_id": "openalex:W4407019529",
+      "name": "Lab experiment on category merging (Study 1b)",
+      "description": "Lab experiment examining how merging meat substitutes into the meat shelf shifts consumers' category perception, grounded in categorisation theory.",
+      "datasets": [],
+      "conditions": [
+        "meat substitutes merged into meat shelf"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.256881Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,137 @@
+{
+  "paper_id": "openalex:W4412098954",
+  "claims": [
+    {
+      "id": "openalex:W4412098954:c1",
+      "paper_id": "openalex:W4412098954",
+      "text": "After adjusting for confounders, dietary fiber intake in quartile 4 (≥20.8 g/day) was linked with a 26% lower incidence of obesity than quartile 1 (≤9.1 g/day).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412098954:c2",
+      "paper_id": "openalex:W4412098954",
+      "text": "Quartile 4 dietary fiber intake was associated with lower odds of obesity compared to quartile 1 (OR = 0.74, 95% CI 0.67-0.83, p < 0.0001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412098954:c3",
+      "paper_id": "openalex:W4412098954",
+      "text": "Higher dietary fiber intake in quartile 4 compared to quartile 1 was linked with a 21% decrease in all-cause mortality (HR = 0.79, 95% CI 0.65-0.96, p = 0.02).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412098954:c4",
+      "paper_id": "openalex:W4412098954",
+      "text": "The association between dietary fiber intake and all-cause mortality is non-linear and U-shaped (p < 0.05).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412098954:c5",
+      "paper_id": "openalex:W4412098954",
+      "text": "The turning point of the U-shaped dietary fiber and all-cause mortality association is 26.3 g/day.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412098954:c6",
+      "paper_id": "openalex:W4412098954",
+      "text": "Adequate dietary fiber intake has a favorable effect on reducing the incidence of obesity events.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412098954:c7",
+      "paper_id": "openalex:W4412098954",
+      "text": "Obese patients with high dietary fiber intake exhibit lower all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4412098954:e1",
+      "claim_id": "openalex:W4412098954:c1",
+      "description": "Multifactorial logistic regression in 39,184 NHANES 1999-2018 adults: quartile 4 (≥20.8 g/day) vs quartile 1 (≤9.1 g/day) with 26% lower obesity incidence after adjustment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4412098954:e2",
+      "claim_id": "openalex:W4412098954:c2",
+      "description": "Reported OR = 0.74, 95% CI 0.67-0.83, p < 0.0001 for quartile 4 vs quartile 1 obesity.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4412098954:e3",
+      "claim_id": "openalex:W4412098954:c3",
+      "description": "Cox regression: quartile 4 vs quartile 1 HR = 0.79, 95% CI 0.65-0.96, p = 0.02 for all-cause mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4412098954:e4",
+      "claim_id": "openalex:W4412098954:c4",
+      "description": "Restricted cubic spline analysis showed a non-linear U-shaped association between fiber intake and all-cause mortality (p < 0.05); HR curve initially decreased then increased.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4412098954:e5",
+      "claim_id": "openalex:W4412098954:c5",
+      "description": "Restricted cubic spline analysis identified 26.3 g/day as the turning point.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4412098954:e6",
+      "claim_id": "openalex:W4412098954:c6",
+      "description": "Conclusion states adequate fiber intake has a favorable effect on reducing obesity incidence; supported by quartile comparison results.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4412098954:e7",
+      "claim_id": "openalex:W4412098954:c7",
+      "description": "Conclusion states obese patients with high fiber intake exhibit lower all-cause mortality; supported by Cox regression results.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4412098954:m1",
+      "paper_id": "openalex:W4412098954",
+      "name": "Multifactorial logistic regression and Cox regression on NHANES data",
+      "description": "Logistic and Cox regression models with confounder adjustment assess associations of dietary fiber quartiles with obesity incidence and all-cause mortality.",
+      "datasets": [
+        "NHANES 1999-2018"
+      ],
+      "conditions": [
+        "Adults aged in NHANES 1999-2018 cohort (n = 39,184)",
+        "Quartile 4 (≥20.8 g/day) vs quartile 1 (≤9.1 g/day) dietary fiber"
+      ]
+    },
+    {
+      "id": "openalex:W4412098954:m2",
+      "paper_id": "openalex:W4412098954",
+      "name": "Restricted cubic spline and Kaplan-Meier analyses with subgroup analyses",
+      "description": "Restricted cubic splines describe dose-response between fiber intake and obesity or mortality; Kaplan-Meier and subgroup analyses test robustness.",
+      "datasets": [
+        "NHANES 1999-2018"
+      ],
+      "conditions": [
+        "Dose-response modeling of dietary fiber intake",
+        "Robustness checks via Kaplan-Meier survival and subgroup analyses"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.681183Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

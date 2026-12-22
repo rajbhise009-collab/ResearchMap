@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W4411740674",
+  "claims": [
+    {
+      "id": "openalex:W4411740674:c1",
+      "paper_id": "openalex:W4411740674",
+      "text": "The messenger and priming nudges lowered the required interest rate for JPY-denominated blue bonds.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411740674:c2",
+      "paper_id": "openalex:W4411740674",
+      "text": "The other seven MINDSPACE nudges had no significant effect on willingness to invest in JPY-denominated blue bonds.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411740674:c3",
+      "paper_id": "openalex:W4411740674",
+      "text": "Ensemble machine learning confirmed the importance of the messenger and priming nudges.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411740674:c4",
+      "paper_id": "openalex:W4411740674",
+      "text": "None of the nudging components influenced investment in USD-denominated blue bonds.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411740674:c5",
+      "paper_id": "openalex:W4411740674",
+      "text": "When returns are high, behavioral nudges lose their effectiveness.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4411740674:e1",
+      "claim_id": "openalex:W4411740674:c1",
+      "description": "Abstract: 'The findings indicate that the messenger and priming nudges lowered the required interest rate for JPY-denominated BBs', from DBDC-CVM analysis of 1215 investors.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4411740674:e2",
+      "claim_id": "openalex:W4411740674:c2",
+      "description": "Abstract: 'the other seven nudges had no significant effect' on JPY-denominated BBs.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4411740674:e3",
+      "claim_id": "openalex:W4411740674:c3",
+      "description": "Abstract: 'Ensemble machine learning confirmed the importance of these two nudges.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4411740674:e4",
+      "claim_id": "openalex:W4411740674:c4",
+      "description": "Abstract: 'none of the nudging components influenced investment in USD-denominated BBs'.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4411740674:e5",
+      "claim_id": "openalex:W4411740674:c5",
+      "description": "Abstract: 'suggesting that when returns are high, behavioral nudges lose their effectiveness'; this is stated as a suggestion from the USD results rather than a directly tested finding.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4411740674:m1",
+      "paper_id": "openalex:W4411740674",
+      "name": "DBDC-CVM with MINDSPACE nudges and ensemble machine learning",
+      "description": "Double-bounded dichotomous choice contingent valuation applied to nine MINDSPACE nudges to assess willingness to invest in JPY and USD blue bonds at different interest rates, with ensemble ML for nudge importance.",
+      "datasets": [
+        "Online survey of 1215 Japanese retail investors, August 2023"
+      ],
+      "conditions": [
+        "JPY-denominated blue bonds",
+        "USD-denominated blue bonds",
+        "varying interest rate levels"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4411740674:l1",
+      "paper_id": "openalex:W4411740674",
+      "text": "Nudges showed no effect on USD-denominated blue bond investment, indicating that nudging is limited when returns are high, which the abstract highlights as a limitation of nudging in shaping investment decisions.",
+      "normalized_category": "nudge-effectiveness-limited-high-returns",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.263174Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

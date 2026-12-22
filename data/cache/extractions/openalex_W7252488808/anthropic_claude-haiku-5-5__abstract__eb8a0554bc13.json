@@ -1,0 +1,53 @@
+{
+  "paper_id": "openalex:W7252488808",
+  "claims": [
+    {
+      "id": "openalex:W7252488808:c1",
+      "paper_id": "openalex:W7252488808",
+      "text": "Depressive symptoms mediated the association between social comparison and feedback-seeking on social media (SCFS-SM) and suicidal ideation in adolescents.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252488808:c2",
+      "paper_id": "openalex:W7252488808",
+      "text": "Gratitude moderated the association between depressive symptoms and suicidal ideation in adolescents.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252488808:e1",
+      "claim_id": "openalex:W7252488808:c1",
+      "description": "A total of 387 adolescents completed questionnaires assessing SCFS-SM (MEIS-SCFS), depressive symptoms (DASS), and suicidal ideation (FSII); results showed depressive symptoms mediated the association between SCFS-SM and suicidal ideation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252488808:e2",
+      "claim_id": "openalex:W7252488808:c2",
+      "description": "Gratitude (GQ-5) was assessed in the same sample of 387 adolescents; results showed gratitude moderated the association between depressive symptoms and suicidal ideation.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252488808:m1",
+      "paper_id": "openalex:W7252488808",
+      "name": "Mediation and moderation analysis of questionnaire data",
+      "description": "Cross-sectional questionnaire study examining depressive symptoms as mediator and gratitude as moderator of the SCFS-SM to suicidal ideation association.",
+      "datasets": [
+        "Questionnaire responses from 387 adolescents"
+      ],
+      "conditions": [
+        "Measures: GQ-5 (gratitude), MEIS-SCFS (SCFS-SM), DASS (depressive symptoms), FSII (suicidal ideation)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.225353Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

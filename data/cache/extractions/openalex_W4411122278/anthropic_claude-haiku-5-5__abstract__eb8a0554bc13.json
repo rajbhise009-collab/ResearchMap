@@ -1,0 +1,71 @@
+{
+  "paper_id": "openalex:W4411122278",
+  "claims": [
+    {
+      "id": "openalex:W4411122278:c1",
+      "paper_id": "openalex:W4411122278",
+      "text": "Electronic letter-based nudges to patients with CKD did not increase filled prescriptions of RAS inhibitor or SGLT2 inhibitor within 6 months compared with usual care (65.1% vs 65.9%; difference -0.79 percentage points, 95% CI -2.03 to 0.45; P=0.21).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411122278:c2",
+      "paper_id": "openalex:W4411122278",
+      "text": "Electronic informational letters to general practices caring for patients with CKD did not increase filled prescriptions of RAS inhibitor or SGLT2 inhibitor compared with usual care (63.9% vs 64.4%; difference -0.49 percentage points, 95% CI -1.64 to 0.66; P=0.41).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411122278:c3",
+      "paper_id": "openalex:W4411122278",
+      "text": "No interaction was observed between the patient-level and provider-level nudge interventions (P for interaction=0.85).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4411122278:e1",
+      "claim_id": "openalex:W4411122278:c1",
+      "description": "During follow-up, 7303 (65.1%) allocated to the patient-directed nudge had filled a prescription for a RAS inhibitor or SGLT2 inhibitor compared with 7505 (65.9%) in usual care (difference, -0.79 percentage points [95% CI, -2.03 to 0.45]; P=0.21).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4411122278:e2",
+      "claim_id": "openalex:W4411122278:c2",
+      "description": "Among patients of practices receiving the provider-directed letter, 8921 (63.9%) filled a prescription compared with 9086 (64.4%) in the usual care group (difference, -0.49 percentage points [95% CI, -1.64 to 0.66]; P=0.41).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4411122278:e3",
+      "claim_id": "openalex:W4411122278:c3",
+      "description": "No interaction was observed between the two interventions (Pinteraction=0.85).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4411122278:m1",
+      "paper_id": "openalex:W4411122278",
+      "name": "Nationwide 2x2 factorial pragmatic randomized implementation trial",
+      "description": "Patients with CKD were individually randomized 1:1 to an electronic nudge letter or usual care, and general practices were independently randomized 1:1 to an informational letter or usual care, with outcomes from Danish administrative registries.",
+      "datasets": [
+        "Danish administrative health registries",
+        "Danish electronic letter system population with hospital-diagnosed CKD"
+      ],
+      "conditions": [
+        "Patients with chronic kidney disease",
+        "General practices caring for patients with CKD",
+        "Intervention letters delivered August 19, 2024",
+        "Primary end point: filled RAS inhibitor or SGLT2 inhibitor prescription within 6 months"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.261510Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

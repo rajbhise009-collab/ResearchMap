@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W7252963516",
+  "claims": [
+    {
+      "id": "openalex:W7252963516:c1",
+      "paper_id": "openalex:W7252963516",
+      "text": "Average daily social media use was positively associated with depressive symptoms among emerging adults (rs = .33, p < .001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252963516:c2",
+      "paper_id": "openalex:W7252963516",
+      "text": "Daily spiritual experiences were negatively associated with depressive symptoms among emerging adults (r = -.44, p < .001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252963516:c3",
+      "paper_id": "openalex:W7252963516",
+      "text": "Daily spiritual experiences did not significantly moderate the relationship between average daily social media use and depressive symptoms (interaction term not statistically significant).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252963516:e1",
+      "claim_id": "openalex:W7252963516:c1",
+      "description": "Results indicated a statistically significant positive association between average daily social media use and depressive symptoms, rs = .33, p < .001 (PHQ-9 outcome; n = 106 analytic sample).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252963516:e2",
+      "claim_id": "openalex:W7252963516:c2",
+      "description": "Results indicated a statistically significant negative relationship between daily spiritual experiences (DSES, BMMRS 6-item short form) and depressive symptoms, r = -.44, p < .001.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252963516:e3",
+      "claim_id": "openalex:W7252963516:c3",
+      "description": "The interaction term was not statistically significant; daily spiritual experiences did not significantly moderate the relationship between average daily social media use and depressive symptoms.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252963516:m1",
+      "paper_id": "openalex:W7252963516",
+      "name": "Cross-sectional correlational online survey with moderation analysis",
+      "description": "Quantitative, cross-sectional, correlational study using an anonymous Qualtrics survey with convenience sampling to test social media use, spiritual experiences, and depressive symptoms (PHQ-9, DSES) among emerging adults.",
+      "datasets": [
+        "Anonymous online survey administered via Qualtrics (117 completed, 106 analytic sample)"
+      ],
+      "conditions": [
+        "Emerging adults aged 18 to 25",
+        "Convenience sampling",
+        "Complete data across all three primary study variables"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252963516:l1",
+      "paper_id": "openalex:W7252963516",
+      "text": "Participants were recruited through convenience sampling, which constrains the sample.",
+      "normalized_category": "convenience-sampling",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252963516:l2",
+      "paper_id": "openalex:W7252963516",
+      "text": "Only 106 of 117 participants with complete data across all three primary study variables were included in the final analytic sample.",
+      "normalized_category": "reduced-analytic-sample",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.231853Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

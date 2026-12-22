@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W3120564787",
+  "claims": [
+    {
+      "id": "openalex:W3120564787:c1",
+      "paper_id": "openalex:W3120564787",
+      "text": "Substituting eggs, processed meat, unprocessed red meat or poultry with nuts, whole grains, legumes or fish was associated with lower risks of incident CVD and all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3120564787:c2",
+      "paper_id": "openalex:W3120564787",
+      "text": "Estimated relative risk reductions from simultaneous animal-to-plant or animal-to-fish protein substitution ranged from 1% (HR 0.99, 95% CI 0.98-1.00) to 54% (HR 0.46, 95% CI 0.35-0.60), depending on substitution amount and number of foods substituted.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3120564787:c3",
+      "paper_id": "openalex:W3120564787",
+      "text": "Estimated 30-year absolute risk differences from substitution ranged from -0.29% (95% CI -0.48% to -0.05%) to -13.96% (95% CI -17.29% to -9.96%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3120564787:c4",
+      "paper_id": "openalex:W3120564787",
+      "text": "Nuts, whole grains, legumes and fish appeared to be healthier protein sources than eggs, processed meat, unprocessed red meat and poultry for preventing incident CVD and premature death.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3120564787:c5",
+      "paper_id": "openalex:W3120564787",
+      "text": "The magnitude of lower risk for incident CVD and all-cause mortality was driven by the amount and number of animal protein foods substituted.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3120564787:e1",
+      "claim_id": "openalex:W3120564787:c1",
+      "description": "RESULTS: Substituting eggs, processed meat, unprocessed red meat or poultry with nuts, whole grains, legumes or fish was associated with lower risks of incident CVD and all-cause mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3120564787:e2",
+      "claim_id": "openalex:W3120564787:c2",
+      "description": "Estimates ranged between 1%: HR, 0.99 [95% CI, 0.98-1.00], and 54%: HR, 0.46 (0.35-0.60), lower risks on the relative scale across substitution amounts and numbers of foods substituted.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3120564787:e3",
+      "claim_id": "openalex:W3120564787:c3",
+      "description": "Estimates ranged between 0.3%: ARD, -0.29% (-0.48% to -0.05%), and 14.0%: ARD, -13.96% (-17.29% to -9.96%), lower risks on the absolute scale.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3120564787:e4",
+      "claim_id": "openalex:W3120564787:c4",
+      "description": "CONCLUSIONS: Nuts, whole grains, legumes and fish appeared to be healthier protein sources than eggs, processed meat, unprocessed red meat and poultry for preventing incident CVD and premature death.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3120564787:e5",
+      "claim_id": "openalex:W3120564787:c5",
+      "description": "CONCLUSIONS: The magnitude of lower risk for incident CVD and all-cause mortality was driven by amount and number of animal protein foods substituted.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3120564787:m1",
+      "paper_id": "openalex:W3120564787",
+      "name": "Pooled prospective cohort substitution analysis",
+      "description": "Pooled analysis of six prospective cohorts estimating adjusted hazard ratios and 30-year absolute risk differences for simultaneous substitution of animal protein foods with other animal or plant protein foods.",
+      "datasets": [
+        "Six prospective US cohort studies (29,682 participants, data collected 1985-2016)"
+      ],
+      "conditions": [
+        "Simultaneous substitution of one or more animal protein foods",
+        "Substitution amounts from one serving per week to one serving per day",
+        "One to four protein foods substituted simultaneously"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.634990Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,196 @@
+{
+  "paper_id": "openalex:W7159669816",
+  "claims": [
+    {
+      "id": "openalex:W7159669816:c1",
+      "paper_id": "openalex:W7159669816",
+      "text": "Incorporating contextual windows around annotated spans improved macro-F1 from 0.90 to 0.94 during validation.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7159669816:c2",
+      "paper_id": "openalex:W7159669816",
+      "text": "In full-note evaluation of a manually reviewed prediction-stratified audit sample of 900 notes, FLAN-T5-Large achieved site-specific macro-F1 values ranging from 0.69 to 0.81.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7159669816:c3",
+      "paper_id": "openalex:W7159669816",
+      "text": "Population-level IPW analysis of the underlying population yielded macro-F1 of 0.65 (95% CI 0.59-0.74).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7159669816:c4",
+      "paper_id": "openalex:W7159669816",
+      "text": "For social isolation, recall decreased from 0.96 in the prediction-stratified audit sample to 0.31 (95% CI 0.18-0.64) after IPW adjustment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7159669816:c5",
+      "paper_id": "openalex:W7159669816",
+      "text": "For social isolation, precision remained relatively high at 0.76 (95% CI 0.69-0.82) after IPW adjustment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7159669816:c6",
+      "paper_id": "openalex:W7159669816",
+      "text": "In IPW analyses, statistical parity differences remained minimal across demographic and social vulnerability groups (SPD 0.00-0.03).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7159669816:c7",
+      "paper_id": "openalex:W7159669816",
+      "text": "In IPW analyses, equal opportunity differences were larger, especially across note types.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7159669816:c8",
+      "paper_id": "openalex:W7159669816",
+      "text": "Fine-tuned FLAN-T5-Large demonstrated moderate capability for detecting social isolation and other social context information from clinical narratives.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7159669816:c9",
+      "paper_id": "openalex:W7159669816",
+      "text": "Prevalence-adjusted analyses revealed substantially lower sensitivity for social isolation extraction.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7159669816:e1",
+      "claim_id": "openalex:W7159669816:c1",
+      "description": "Contextual windows around annotated spans improved macro-F1 from 0.90 to 0.94 during validation.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7159669816:e2",
+      "claim_id": "openalex:W7159669816:c2",
+      "description": "FLAN-T5-Large achieved site-specific macro-F1 values ranging from 0.69 to 0.81 on 900 manually reviewed prediction-stratified audit notes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7159669816:e3",
+      "claim_id": "openalex:W7159669816:c3",
+      "description": "Similar overall performance was observed in IPW analyses of the underlying population (macro-F1 0.65; 95% CI 0.59-0.74).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7159669816:e4",
+      "claim_id": "openalex:W7159669816:c4",
+      "description": "Recall for social isolation decreased from 0.96 in the audit sample to 0.31 (95% CI 0.18-0.64) after IPW adjustment.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7159669816:e5",
+      "claim_id": "openalex:W7159669816:c5",
+      "description": "Precision remained relatively high at 0.76 (95% CI 0.69-0.82) for social isolation after IPW adjustment.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7159669816:e6",
+      "claim_id": "openalex:W7159669816:c6",
+      "description": "SPDs remained minimal across demographic and social vulnerability groups (SPD 0.00-0.03) in IPW analyses.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7159669816:e7",
+      "claim_id": "openalex:W7159669816:c7",
+      "description": "EODs were larger in IPW analyses, especially across note types; authors caution estimates because some strata contained few social isolation cases.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7159669816:e8",
+      "claim_id": "openalex:W7159669816:c8",
+      "description": "Conclusions state fine-tuned FLAN-T5-Large demonstrated moderate capability for detecting social isolation and other social context information.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7159669816:e9",
+      "claim_id": "openalex:W7159669816:c9",
+      "description": "Prevalence-adjusted analyses revealed substantially lower sensitivity, underscoring challenges in complete case ascertainment and generalizability.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7159669816:m1",
+      "paper_id": "openalex:W7159669816",
+      "name": "Span-level FLAN-T5-Large contextualized span classification",
+      "description": "A FLAN-T5-Large model fine-tuned on 2967 annotated spans from 9578 clinical notes across 3 health care systems using a contextualized span classification framework with context windows.",
+      "datasets": [
+        "2967 unique annotated spans from 9578 clinical notes across 3 health care systems",
+        "Manually reviewed prediction-stratified audit sample of 900 notes"
+      ],
+      "conditions": [
+        "Cross-site evaluation across 3 health care systems",
+        "Full-note evaluation on audit sample",
+        "Inverse-probability weighting for population-level performance",
+        "Fairness evaluation across demographic variables, social vulnerability strata, and note types"
+      ]
+    },
+    {
+      "id": "openalex:W7159669816:m2",
+      "paper_id": "openalex:W7159669816",
+      "name": "Gemma-2-2B sensitivity analysis",
+      "description": "A Gemma-2-2B model evaluated as a sensitivity analysis to assess architecture-related performance differences.",
+      "datasets": [
+        "Clinical notes from the same multisite corpus"
+      ],
+      "conditions": [
+        "Sensitivity analysis only"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7159669816:l1",
+      "paper_id": "openalex:W7159669816",
+      "text": "Some demographic and note-type strata contained few social isolation cases, so fairness estimates should be interpreted cautiously.",
+      "normalized_category": "sparse-subgroup-counts",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7159669816:l2",
+      "paper_id": "openalex:W7159669816",
+      "text": "Prevalence-adjusted sensitivity for social isolation was substantially lower (recall 0.31), indicating the model misses many cases under population-level prevalence.",
+      "normalized_category": "low-recall-under-prevalence-adjustment",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7159669816:l3",
+      "paper_id": "openalex:W7159669816",
+      "text": "Additional validation using larger subgroup-specific samples is needed to more precisely characterize equity in model performance.",
+      "normalized_category": "insufficient-subgroup-sample-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7159669816:f1",
+      "paper_id": "openalex:W7159669816",
+      "text": "Additional validation using larger subgroup-specific samples to more precisely characterize equity in model performance.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.083513Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,57 @@
+{
+  "paper_id": "openalex:W3203934955",
+  "claims": [
+    {
+      "id": "openalex:W3203934955:c1",
+      "paper_id": "openalex:W3203934955",
+      "text": "A randomised survey experiment with 1,800 farmers tested two nudge interventions (injunctive norm and social signalling) used individually and in combination.",
+      "type": "method",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3203934955:c2",
+      "paper_id": "openalex:W3203934955",
+      "text": "Findings are indicative of limited crowd out effects when nudges are used in combination.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3203934955:c3",
+      "paper_id": "openalex:W3203934955",
+      "text": "There may be scope for employing non-monetary interventions in combination to encourage technology uptake.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3203934955:e1",
+      "claim_id": "openalex:W3203934955:c2",
+      "description": "Abstract: using a randomised survey experiment of 1,800 farmers, the study tested individual and combined nudges and reports that its findings are indicative of limited crowd out effects.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3203934955:m1",
+      "paper_id": "openalex:W3203934955",
+      "name": "Randomised survey experiment on nudge combinations",
+      "description": "A randomised survey experiment with 1,800 farmers compares injunctive norm and social signalling nudges used alone and in combination.",
+      "datasets": [
+        "Survey responses from 1,800 farmers"
+      ],
+      "conditions": [
+        "Injunctive norm nudge alone",
+        "Social signalling nudge alone",
+        "Injunctive norm and social signalling nudges combined"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.231652Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

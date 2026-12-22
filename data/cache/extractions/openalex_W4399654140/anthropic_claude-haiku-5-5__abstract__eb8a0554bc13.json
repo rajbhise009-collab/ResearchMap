@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W4399654140",
+  "claims": [
+    {
+      "id": "openalex:W4399654140:c1",
+      "paper_id": "openalex:W4399654140",
+      "text": "Every 10 percentage point increase in plant-sourced non-UPF consumption was associated with a 7% lower risk of CVD (95% CI 0.91-0.95)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399654140:c2",
+      "paper_id": "openalex:W4399654140",
+      "text": "Every 10 percentage point increase in plant-sourced non-UPF consumption was associated with a 13% lower risk of CVD mortality (0.80-0.94)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399654140:c3",
+      "paper_id": "openalex:W4399654140",
+      "text": "Every 10 percentage point increase in plant-sourced UPF consumption was associated with a 5% increased risk of CVD (1.03-1.07)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399654140:c4",
+      "paper_id": "openalex:W4399654140",
+      "text": "Every 10 percentage point increase in plant-sourced UPF consumption was associated with a 12% higher CVD mortality (1.05-1.20)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399654140:c5",
+      "paper_id": "openalex:W4399654140",
+      "text": "The contribution of all UPF was linked to higher CVD risk",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399654140:c6",
+      "paper_id": "openalex:W4399654140",
+      "text": "The contribution of all UPF was linked to higher CVD mortality",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399654140:c7",
+      "paper_id": "openalex:W4399654140",
+      "text": "No evidence was observed for an association between contribution of all plant-sourced foods and CVD incidence",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399654140:c8",
+      "paper_id": "openalex:W4399654140",
+      "text": "No evidence was observed for an association between contribution of all plant-sourced foods and CVD mortality",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4399654140:e1",
+      "claim_id": "openalex:W4399654140:c1",
+      "description": "Findings: every 10 percentage points increase in plant-sourced non-UPF consumption was associated with a 7% lower risk of CVD (95% CI 0.91-0.95).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4399654140:e2",
+      "claim_id": "openalex:W4399654140:c2",
+      "description": "Findings: a 13% lower risk of CVD mortality (0.80-0.94) with plant-sourced non-UPF consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4399654140:e3",
+      "claim_id": "openalex:W4399654140:c3",
+      "description": "Findings: plant-sourced UPF consumption was associated with a 5% increased risk (1.03-1.07).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4399654140:e4",
+      "claim_id": "openalex:W4399654140:c4",
+      "description": "Findings: plant-sourced UPF consumption was associated with a 12% higher mortality (1.05-1.20).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4399654140:e5",
+      "claim_id": "openalex:W4399654140:c5",
+      "description": "Findings: the contribution of all UPF was linked to higher CVD risk and mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4399654140:e6",
+      "claim_id": "openalex:W4399654140:c6",
+      "description": "Findings: the contribution of all UPF was linked to higher CVD risk and mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4399654140:e7",
+      "claim_id": "openalex:W4399654140:c7",
+      "description": "Findings: no evidence for an association between contribution of all plant-sourced foods and CVD incidence and mortality was observed.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4399654140:e8",
+      "claim_id": "openalex:W4399654140:c8",
+      "description": "Findings: no evidence for an association between contribution of all plant-sourced foods and CVD incidence and mortality was observed.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4399654140:m1",
+      "paper_id": "openalex:W4399654140",
+      "name": "UK Biobank cohort analysis of plant-sourced UPF and non-UPF dietary contribution",
+      "description": "Prospective cohort analysis linking repeated 24-h dietary recalls, classified by plant origin and processing level, to hospital and mortality records.",
+      "datasets": [
+        "UK Biobank"
+      ],
+      "conditions": [
+        "Adults aged 40-69 years",
+        "At least two 24-h dietary recalls between 2009 and 2012 (n = 126,842)",
+        "Median follow-up of 9 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.664093Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

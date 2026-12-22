@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W7252580535",
+  "claims": [
+    {
+      "id": "openalex:W7252580535:c1",
+      "paper_id": "openalex:W7252580535",
+      "text": "Three project characteristics influence practitioner fairness perceptions: purpose, ML type, and data nature.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252580535:c2",
+      "paper_id": "openalex:W7252580535",
+      "text": "The study proposes a typology for anticipating fairness challenges in ML development.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252580535:c3",
+      "paper_id": "openalex:W7252580535",
+      "text": "A survey instrument was developed to measure perceived fairness throughout the ML development lifecycle and deployed with 119 ML practitioners.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252580535:c4",
+      "paper_id": "openalex:W7252580535",
+      "text": "Responses were analyzed using deductive thematic analysis through human-artificial intelligence collaboration combining OpenAI language models with expert human validation.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252580535:e1",
+      "claim_id": "openalex:W7252580535:c1",
+      "description": "The findings reveal three influential project characteristics: purpose, ML type, and data nature.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252580535:e2",
+      "claim_id": "openalex:W7252580535:c2",
+      "description": "On the basis of these insights, the study proposes a typology and discusses strategies for anticipating fairness challenges and aligning design decisions with stakeholder expectations.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252580535:e3",
+      "claim_id": "openalex:W7252580535:c3",
+      "description": "This study developed a survey instrument to measure perceived fairness throughout the ML development life cycle and deployed it with 119 ML practitioners.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252580535:e4",
+      "claim_id": "openalex:W7252580535:c4",
+      "description": "Responses were analyzed using deductive thematic analysis through human–artificial intelligence collaboration, combining OpenAI language models with expert human validation.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252580535:m1",
+      "paper_id": "openalex:W7252580535",
+      "name": "Survey-based deductive thematic analysis with human-AI collaboration",
+      "description": "A survey of 119 ML practitioners on perceived fairness was analyzed via deductive thematic analysis using OpenAI language models with expert human validation.",
+      "datasets": [
+        "Survey responses from 119 ML practitioners"
+      ],
+      "conditions": [
+        "Deductive thematic analysis",
+        "Human-AI collaboration with OpenAI language models",
+        "Expert human validation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.098861Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

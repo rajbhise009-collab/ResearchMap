@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W3112674396",
+  "claims": [
+    {
+      "id": "openalex:W3112674396:c1",
+      "paper_id": "openalex:W3112674396",
+      "text": "Frequency of general Internet use is not substantially related to subjective well-being of adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3112674396:c2",
+      "paper_id": "openalex:W3112674396",
+      "text": "Frequency of social networking site (SNS) use is not substantially related to subjective well-being of adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3112674396:c3",
+      "paper_id": "openalex:W3112674396",
+      "text": "The explanatory power of general Internet use or SNS use for predicting between-person differences or within-person change in subjective well-being is close to zero.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3112674396:c4",
+      "paper_id": "openalex:W3112674396",
+      "text": "TV use is negatively related to life satisfaction.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3112674396:c5",
+      "paper_id": "openalex:W3112674396",
+      "text": "TV use does not affect depressive symptomatology.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3112674396:c6",
+      "paper_id": "openalex:W3112674396",
+      "text": "The negative effect of TV use on life satisfaction is too small to be of practical relevance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3112674396:e1",
+      "claim_id": "openalex:W3112674396:c1",
+      "description": "Abstract: 'frequency of Internet use in general and use of SNS in particular is not substantially related subjective well-being' based on five-wave panel data over nine years.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3112674396:e2",
+      "claim_id": "openalex:W3112674396:c2",
+      "description": "Abstract: 'use of SNS in particular is not substantially related subjective well-being' based on five-wave panel data over nine years.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3112674396:e3",
+      "claim_id": "openalex:W3112674396:c3",
+      "description": "Abstract: 'The explanatory power of general Internet use or SNS use to predict between-person differences or within-person change in subjective well-being is close to zero.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3112674396:e4",
+      "claim_id": "openalex:W3112674396:c4",
+      "description": "Abstract: 'TV use, a potentially confounding variable, is negatively related to satisfaction with life.'",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3112674396:e5",
+      "claim_id": "openalex:W3112674396:c5",
+      "description": "Abstract: 'it does not affect depressive symptomatology.'",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3112674396:e6",
+      "claim_id": "openalex:W3112674396:c6",
+      "description": "Abstract: 'However, this effect is too small to be of practical relevance.'",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3112674396:m1",
+      "paper_id": "openalex:W3112674396",
+      "name": "Longitudinal panel analysis of between-person and within-person effects",
+      "description": "Analyzes five-wave panel data over nine years to disentangle between-person and within-person effects of Internet and SNS use on depressive symptoms and life satisfaction.",
+      "datasets": [
+        "Five-wave panel data of adolescents in Germany covering nine years"
+      ],
+      "conditions": [
+        "Outcomes: depressive symptomatology and life satisfaction",
+        "Controls for TV use, self-esteem, and satisfaction with friends"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.120465Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

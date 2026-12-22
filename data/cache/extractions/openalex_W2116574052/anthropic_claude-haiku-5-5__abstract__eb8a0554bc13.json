@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W2116574052",
+  "claims": [
+    {
+      "id": "openalex:W2116574052:c1",
+      "paper_id": "openalex:W2116574052",
+      "text": "Performing two self-control-intensive tasks improved subsequent self-control when participants swished a drink containing sucrose between tasks.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2116574052:c2",
+      "paper_id": "openalex:W2116574052",
+      "text": "For participants who swished control drinks, no evidence of ego depletion was found.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2116574052:c3",
+      "paper_id": "openalex:W2116574052",
+      "text": "The results were either null or contrary to predictions from the limited strength model of self-control.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2116574052:c4",
+      "paper_id": "openalex:W2116574052",
+      "text": "Claims that self-control failure is caused by depletion of a limited resource merit greater circumspection.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2116574052:e1",
+      "claim_id": "openalex:W2116574052:c1",
+      "description": "RESULTS: We found that performing two self-control-intensive tasks actually improved subsequent self-control when participants swished a drink containing sucrose between tasks.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2116574052:e2",
+      "claim_id": "openalex:W2116574052:c2",
+      "description": "For participants who swished control drinks, we found no evidence of ego depletion.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2116574052:e3",
+      "claim_id": "openalex:W2116574052:c3",
+      "description": "Our results-all of which were either null or contrary to predictions from the limited strength model-are important for researchers interested in patterns of self-control failure.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2116574052:e4",
+      "claim_id": "openalex:W2116574052:c4",
+      "description": "CONCLUSIONS: We conclude that claims that self-control failure is caused by the depletion of a resource (or that it functions as if it relies on a limited resource) merit greater circumspection.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2116574052:m1",
+      "paper_id": "openalex:W2116574052",
+      "name": "Two-task sucrose swish ego depletion experiment",
+      "description": "Participants completed two self-control-intensive or two less intensive tasks, then swished a sucrose drink or control drink, and subsequent self-control was measured and analyzed with ANOVA, t-tests, and Bayes factors.",
+      "datasets": [],
+      "conditions": [
+        "two self-control-intensive tasks versus two less self-control-intensive tasks",
+        "sucrose drink swish versus control drink swish"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:29.196378Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

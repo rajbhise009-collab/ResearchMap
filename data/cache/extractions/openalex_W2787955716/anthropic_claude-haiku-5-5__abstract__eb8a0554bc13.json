@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W2787955716",
+  "claims": [
+    {
+      "id": "openalex:W2787955716:c1",
+      "paper_id": "openalex:W2787955716",
+      "text": "Procedural fairness may be achieved with little cost to outcome fairness.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787955716:c2",
+      "paper_id": "openalex:W2787955716",
+      "text": "Some loss of prediction accuracy is unavoidable when optimizing for procedural fairness.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787955716:c3",
+      "paper_id": "openalex:W2787955716",
+      "text": "The proposed procedural fairness measures capture important properties of procedurally fair decision making.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787955716:c4",
+      "paper_id": "openalex:W2787955716",
+      "text": "The paper proposes measures of procedural fairness that consider the input features used in the decision process.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787955716:c5",
+      "paper_id": "openalex:W2787955716",
+      "text": "The paper evaluates human moral judgments regarding the use of decision input features.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787955716:c6",
+      "paper_id": "openalex:W2787955716",
+      "text": "The procedural fairness measures are operationalized on two real-world datasets using human surveys on Amazon Mechanical Turk.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787955716:c7",
+      "paper_id": "openalex:W2787955716",
+      "text": "The paper provides fast submodular mechanisms to optimize the tradeoff between procedural fairness and prediction accuracy.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2787955716:e1",
+      "claim_id": "openalex:W2787955716:c1",
+      "description": "Abstract: 'On our datasets, we observe empirically that procedural fairness may be achieved with little cost to outcome fairness.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2787955716:e2",
+      "claim_id": "openalex:W2787955716:c2",
+      "description": "Abstract: 'but that some loss of accuracy is unavoidable.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2787955716:e3",
+      "claim_id": "openalex:W2787955716:c3",
+      "description": "Abstract: 'demonstrating that our measures capture important properties of procedurally fair decision making' based on AMT human surveys.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2787955716:e4",
+      "claim_id": "openalex:W2787955716:c6",
+      "description": "Abstract: 'We operationalize these measures on two real world datasets using human surveys on the Amazon Mechanical Turk (AMT) platform.'",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2787955716:m1",
+      "paper_id": "openalex:W2787955716",
+      "name": "Procedural fairness measures via human surveys",
+      "description": "Procedural fairness measures over input features, operationalized using moral-judgment surveys on Amazon Mechanical Turk.",
+      "datasets": [
+        "two real-world datasets (unnamed in abstract)"
+      ],
+      "conditions": [
+        "human survey responses from Amazon Mechanical Turk"
+      ]
+    },
+    {
+      "id": "openalex:W2787955716:m2",
+      "paper_id": "openalex:W2787955716",
+      "name": "Fast submodular mechanisms for procedural fairness-accuracy tradeoff",
+      "description": "Fast submodular optimization mechanisms that trade off procedural fairness against prediction accuracy.",
+      "datasets": [
+        "two real-world datasets (unnamed in abstract)"
+      ],
+      "conditions": [
+        "optimizing tradeoff between procedural fairness and prediction accuracy"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2787955716:l1",
+      "paper_id": "openalex:W2787955716",
+      "text": "Some loss of accuracy is unavoidable when enforcing procedural fairness.",
+      "normalized_category": "accuracy-tradeoff",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.064613Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

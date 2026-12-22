@@ -1,0 +1,130 @@
+{
+  "paper_id": "openalex:W3013019311",
+  "claims": [
+    {
+      "id": "openalex:W3013019311:c1",
+      "paper_id": "openalex:W3013019311",
+      "text": "Social media users post about the blue whale challenge to raise awareness and discourage participation.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3013019311:c2",
+      "paper_id": "openalex:W3013019311",
+      "text": "Social media users post about the blue whale challenge to express sorrow for the participants.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3013019311:c3",
+      "paper_id": "openalex:W3013019311",
+      "text": "Social media users post about the blue whale challenge to criticize the participants.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3013019311:c4",
+      "paper_id": "openalex:W3013019311",
+      "text": "Social media users post about the blue whale challenge to describe a relevant experience.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3013019311:c5",
+      "paper_id": "openalex:W3013019311",
+      "text": "Most of the analyzed YouTube videos violated at least 50% of the SPRC safe and effective messaging guidelines.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3013019311:c6",
+      "paper_id": "openalex:W3013019311",
+      "text": "These posts might normalize the blue whale challenge through repeated exposure, modeling, and reinforcement of self-harming and suicidal behaviors, especially among vulnerable populations such as adolescents.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3013019311:e1",
+      "claim_id": "openalex:W3013019311:c1",
+      "description": "Thematic analysis of 60 YouTube videos, 1112 comments on those videos, and 150 Twitter posts referencing the blue whale challenge.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3013019311:e2",
+      "claim_id": "openalex:W3013019311:c2",
+      "description": "Thematic analysis of 60 YouTube videos, 1112 comments, and 150 Twitter posts referencing the blue whale challenge.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3013019311:e3",
+      "claim_id": "openalex:W3013019311:c3",
+      "description": "Thematic analysis of 60 YouTube videos, 1112 comments, and 150 Twitter posts referencing the blue whale challenge.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3013019311:e4",
+      "claim_id": "openalex:W3013019311:c4",
+      "description": "Thematic analysis of 60 YouTube videos, 1112 comments, and 150 Twitter posts referencing the blue whale challenge.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3013019311:e5",
+      "claim_id": "openalex:W3013019311:c5",
+      "description": "Deductive coding of the 60 YouTube videos against the Suicide Prevention Resource Center (SPRC) safe messaging guidelines.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3013019311:e6",
+      "claim_id": "openalex:W3013019311:c6",
+      "description": "Authors' conclusion drawn from the thematic and deductive coding results, stated with hedged language ('might have').",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3013019311:m1",
+      "paper_id": "openalex:W3013019311",
+      "name": "Thematic analysis of social media posts",
+      "description": "Qualitative thematic coding of YouTube videos, their comments, and Twitter posts referencing the blue whale challenge.",
+      "datasets": [
+        "60 publicly posted YouTube videos",
+        "1112 comments on those YouTube videos",
+        "150 Twitter posts explicitly referencing the blue whale challenge"
+      ],
+      "conditions": [
+        "Publicly posted content only"
+      ]
+    },
+    {
+      "id": "openalex:W3013019311:m2",
+      "paper_id": "openalex:W3013019311",
+      "name": "Deductive coding against SPRC safe messaging guidelines",
+      "description": "Deductive coding of YouTube videos using Suicide Prevention Resource Center safe messaging guidelines as a metric for contagion risk.",
+      "datasets": [
+        "60 publicly posted YouTube videos"
+      ],
+      "conditions": [
+        "Coding based on SPRC safe messaging guidelines"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W3013019311:f1",
+      "paper_id": "openalex:W3013019311",
+      "text": "More effort is needed to educate social media users and content generators on safe messaging guidelines and on factors that encourage versus discourage contagion effects.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.107124Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

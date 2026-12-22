@@ -1,0 +1,107 @@
+{
+  "paper_id": "openalex:W3039258535",
+  "claims": [
+    {
+      "id": "openalex:W3039258535:c1",
+      "paper_id": "openalex:W3039258535",
+      "text": "Reviews of the social media and youth wellbeing field suggest the picture is not as clear-cut as previously thought, with some studies reporting positive effects and some reporting negative effects.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3039258535:c2",
+      "paper_id": "openalex:W3039258535",
+      "text": "The authors conducted a narrative review of 94 social media use and wellbeing studies.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3039258535:c3",
+      "paper_id": "openalex:W3039258535",
+      "text": "Self-report measures of general statistics around social media use dominate the field.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3039258535:c4",
+      "paper_id": "openalex:W3039258535",
+      "text": "The field often falls short in terms of ecological validity.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3039258535:c5",
+      "paper_id": "openalex:W3039258535",
+      "text": "The field makes insufficient use of experimental designs that would enable causal inference.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3039258535:e1",
+      "claim_id": "openalex:W3039258535:c1",
+      "description": "Abstract: reviews of the field strongly suggest that the picture may not be as clear-cut as previously thought, with some studies suggesting positive effects and some suggesting negative effects on youth wellbeing.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3039258535:e2",
+      "claim_id": "openalex:W3039258535:c2",
+      "description": "Abstract: we have conducted a narrative review of 94 social media use and wellbeing studies.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3039258535:e3",
+      "claim_id": "openalex:W3039258535:c3",
+      "description": "Abstract: self-report measures of general statistics around social media use dominate the field.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3039258535:e4",
+      "claim_id": "openalex:W3039258535:c5",
+      "description": "Abstract: sufficient use of experimental designs that would enable causal inference is lacking in the field.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3039258535:m1",
+      "paper_id": "openalex:W3039258535",
+      "name": "Narrative review",
+      "description": "A narrative review of 94 social media use and wellbeing studies examining methodological practices in the field.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3039258535:l1",
+      "paper_id": "openalex:W3039258535",
+      "text": "Self-report measures of general statistics around social media use dominate the field and often fall short in terms of ecological validity.",
+      "normalized_category": "self-report-measurement-validity",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3039258535:l2",
+      "paper_id": "openalex:W3039258535",
+      "text": "Studies in the field lack sufficient experimental designs that would enable causal inference.",
+      "normalized_category": "lack-of-causal-inference-designs",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3039258535:f1",
+      "paper_id": "openalex:W3039258535",
+      "text": "Concrete improvements in methodological practices for future studies investigating the relationship between social media use and wellbeing.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.112263Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

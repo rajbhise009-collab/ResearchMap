@@ -1,0 +1,100 @@
+{
+  "paper_id": "openalex:W2152559148",
+  "claims": [
+    {
+      "id": "openalex:W2152559148:c1",
+      "paper_id": "openalex:W2152559148",
+      "text": "Default contribution rates for 401(k) pension plans powerfully influence choices.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152559148:c2",
+      "paper_id": "openalex:W2152559148",
+      "text": "The optimal default contribution rate depends on the behavioral model used.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152559148:c3",
+      "paper_id": "openalex:W2152559148",
+      "text": "The magnitude of the welfare effects of defaults depends on the behavioral model used.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152559148:c4",
+      "paper_id": "openalex:W2152559148",
+      "text": "The degree of normative ambiguity depends on the behavioral model used.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152559148:c5",
+      "paper_id": "openalex:W2152559148",
+      "text": "The analysis provides reasonably robust justification for setting the 401(k) default at the highest contribution rate matched by the employer.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152559148:c6",
+      "paper_id": "openalex:W2152559148",
+      "text": "The analysis provides reasonably robust justification for setting the 401(k) default at zero, contrary to common wisdom.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2152559148:e1",
+      "claim_id": "openalex:W2152559148:c1",
+      "description": "Abstract: \"Default contribution rates for 401(k) pension plans powerfully influence choices.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2152559148:e2",
+      "claim_id": "openalex:W2152559148:c5",
+      "description": "Abstract: \"our analysis provides reasonably robust justifications for setting the default either at the highest contribution rate matched by the employer or ... at zero.\"",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2152559148:e3",
+      "claim_id": "openalex:W2152559148:c6",
+      "description": "Abstract: \"our analysis provides reasonably robust justifications for setting the default either at the highest contribution rate matched by the employer or—contrary to common wisdom—at zero.\"",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2152559148:m1",
+      "paper_id": "openalex:W2152559148",
+      "name": "Realistically parameterized welfare models of 401(k) defaults",
+      "description": "Welfare analysis of optimal 401(k) default contribution rates using realistically parameterized models of behavioral mechanisms such as opt-out costs, procrastination, inattention, and psychological anchoring.",
+      "datasets": [],
+      "conditions": [
+        "behavioral model choice",
+        "scope of welfare-relevant choice domain",
+        "use of penalties for passive choice",
+        "other 401(k) plan features"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2152559148:l1",
+      "paper_id": "openalex:W2152559148",
+      "text": "While results are theory-specific, the conclusions depend on the particular behavioral model assumed.",
+      "normalized_category": "theory-specificity",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.202392Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

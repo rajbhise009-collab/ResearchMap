@@ -1,0 +1,88 @@
+{
+  "paper_id": "openalex:W7252931164",
+  "claims": [
+    {
+      "id": "openalex:W7252931164:c1",
+      "paper_id": "openalex:W7252931164",
+      "text": "The paper introduces the Data-Intelligence-Decision-Governance (DIDG) framework for conceptualizing value creation across four layers.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252931164:c2",
+      "paper_id": "openalex:W7252931164",
+      "text": "The paper puts forward six propositions to guide future research.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252931164:c3",
+      "paper_id": "openalex:W7252931164",
+      "text": "The paper is an integrative review mapping the use of AI across the spectrum of financial management, including credit and risk assessment, investment and market analysis, corporate finance and treasury, reporting and control, and fraud detection.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252931164:c4",
+      "paper_id": "openalex:W7252931164",
+      "text": "The paper describes a design for using supervised learning to predict the likelihood of a trade receivable being paid late and to prioritize collection of those receivables.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252931164:e1",
+      "claim_id": "openalex:W7252931164:c1",
+      "description": "Abstract: 'It introduces the Data-Intelligence-Decision-Governance (DIDG) framework as a way of conceptualizing value creation across four layers'.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252931164:e2",
+      "claim_id": "openalex:W7252931164:c4",
+      "description": "Abstract: 'As a practical example of the application of the framework, the paper describes a design for using supervised learning to predict the likelihood of a trade receivable being paid late and to prioritize the collection of those receivables'.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252931164:m1",
+      "paper_id": "openalex:W7252931164",
+      "name": "Integrative review",
+      "description": "Conceptual integrative review of research in finance, information systems and management on AI in financial management.",
+      "datasets": [],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W7252931164:m2",
+      "paper_id": "openalex:W7252931164",
+      "name": "Supervised learning design for late-payment prediction",
+      "description": "Described design applying supervised learning to predict late payment of trade receivables and prioritize collections.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252931164:l1",
+      "paper_id": "openalex:W7252931164",
+      "text": "The paper is explicitly conceptual; the receivables prediction example is described as a design and no empirical evaluation of the framework or example is reported in the abstract.",
+      "normalized_category": "no-empirical-validation",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7252931164:f1",
+      "paper_id": "openalex:W7252931164",
+      "text": "A research agenda and six propositions to guide future research on AI in financial management.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.103461Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

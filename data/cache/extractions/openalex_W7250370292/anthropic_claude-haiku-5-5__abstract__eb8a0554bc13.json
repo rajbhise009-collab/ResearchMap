@@ -1,0 +1,99 @@
+{
+  "paper_id": "openalex:W7250370292",
+  "claims": [
+    {
+      "id": "openalex:W7250370292:c1",
+      "paper_id": "openalex:W7250370292",
+      "text": "Algorithmic bias, automated discrimination, surveillance, opacity and weak human oversight can erode the rights of individuals, especially those from vulnerable and disadvantaged communities.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250370292:c2",
+      "paper_id": "openalex:W7250370292",
+      "text": "Constitutional morality, understood as fidelity to the Constitution's substantive values rather than to prevailing social or administrative convenience, supplies a necessary compass for AI-driven governance in India.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250370292:c3:s1",
+      "paper_id": "openalex:W7250370292",
+      "text": "Union of India and Navtej Singh Johar",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": "openalex:W7250370292:c3"
+    },
+    {
+      "id": "openalex:W7250370292:c3:s2",
+      "paper_id": "openalex:W7250370292",
+      "text": "Union of India furnish a normative foundation in dignity, autonomy, equality and proportionality.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": "openalex:W7250370292:c3"
+    },
+    {
+      "id": "openalex:W7250370292:c4",
+      "paper_id": "openalex:W7250370292",
+      "text": "Neither Puttaswamy nor Navtej Singh Johar addressed AI.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250370292:c5",
+      "paper_id": "openalex:W7250370292",
+      "text": "AI can become a tool of good governance only if it is subordinated to constitutional guarantees through a rights-based framework.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250370292:c6",
+      "paper_id": "openalex:W7250370292",
+      "text": "The rights-based framework consists of legality, proportionality, transparency, non-discrimination, meaningful human oversight, accountability and effective remedies.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250370292:e1",
+      "claim_id": "openalex:W7250370292:c4",
+      "description": "Abstract: \"Neither decisions addressed AI, but both furnish a normative foundation in dignity, autonomy, equality and proportionality.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7250370292:e2",
+      "claim_id": "openalex:W7250370292:c3",
+      "description": "Abstract: \"both furnish a normative foundation in dignity, autonomy, equality and proportionality.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250370292:m1",
+      "paper_id": "openalex:W7250370292",
+      "name": "Doctrinal and analytical method",
+      "description": "Examines Articles 14, 19 and 21 of the Indian Constitution and two Supreme Court decisions to derive a rights-based framework for AI governance.",
+      "datasets": [],
+      "conditions": [
+        "Analysis limited to Articles 14, 19 and 21 and to Puttaswamy and Navtej Singh Johar"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7250370292:l1",
+      "paper_id": "openalex:W7250370292",
+      "text": "Neither Puttaswamy nor Navtej Singh Johar addressed AI.",
+      "normalized_category": "precedent-lacks-ai-coverage",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.092593Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+  "paper_id": "openalex:W4402210755",
+  "claims": [
+    {
+      "id": "openalex:W4402210755:c4",
+      "paper_id": "openalex:W4402210755",
+      "text": "The Planetary Health Diet is a promising strategy to promote both human and planetary health.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4402210755:e4",
+      "claim_id": "openalex:W4402210755:c4",
+      "description": "Interpretation section states the observations support the Planetary Health Diet as a promising strategy; this is an interpretive statement of the authors rather than a directly measured result.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4402210755:m1",
+      "paper_id": "openalex:W4402210755",
+      "name": "Cox proportional hazards regression with time-varying covariates and inverse variance-weighted fixed effects meta-analysis across cohorts",
+      "description": "Cumulatively averaged Planetary Health Diet Index (15 food groups, 0-140 score) from food frequency questionnaires was related to incident cardiovascular disease across three US cohorts.",
+      "datasets": [
+        "Nurses' Health Study (NHS I, 1986-2016)",
+        "Nurses' Health Study II (NHS II, 1991-2017)",
+        "Health Professionals Follow-up Study (HPFS, 1986-2016)"
+      ],
+      "conditions": [
+        "Participants free of cardiovascular disease, cancer, and diabetes at baseline",
+        "Dietary data collected every 4 years via validated semi-quantitative food frequency questionnaire",
+        "Adjusted for demographic, health, and lifestyle confounders"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.666421Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

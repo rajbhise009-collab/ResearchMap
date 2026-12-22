@@ -1,0 +1,40 @@
+{
+  "paper_id": "openalex:W4411639165",
+  "claims": [
+    {
+      "id": "openalex:W4411639165:c1",
+      "paper_id": "openalex:W4411639165",
+      "text": "Lower DASH diet adherence was associated with advanced cardiovascular-kidney metabolic (CKM) syndrome stages among U.S. adults.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4411639165:e1",
+      "claim_id": "openalex:W4411639165:c1",
+      "description": "Highlights state: 'Lower DASH adherence was strongly associated with advanced CKM syndrome stages.' No effect size is reported in the provided text.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4411639165:m1",
+      "paper_id": "openalex:W4411639165",
+      "name": "Cross-sectional analysis of NHANES 2011-2020 with DASH adherence scoring",
+      "description": "Cross-sectional analysis of NHANES data relating DASH adherence scores, computed from 24-hour dietary recalls across 8 food components, to CKM syndrome stages.",
+      "datasets": [
+        "NHANES 2011-2020"
+      ],
+      "conditions": [
+        "Adults aged 20 years or older with complete anthropometric and metabolic data for CKM classification",
+        "2017-2018 and 2019-2020 cycles combined due to COVID-19-related disruptions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.679125Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

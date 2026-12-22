@@ -1,0 +1,74 @@
+{
+  "paper_id": "openalex:W2109223890",
+  "claims": [
+    {
+      "id": "openalex:W2109223890:c1",
+      "paper_id": "openalex:W2109223890",
+      "text": "Subjects who suppressed their emotions while watching an emotional movie performed worse on a subsequent Stroop task than control subjects.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2109223890:c2",
+      "paper_id": "openalex:W2109223890",
+      "text": "The Stroop task performance deficit after emotion suppression was mediated by weaker error-related negativity (ERN) signals.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2109223890:c3",
+      "paper_id": "openalex:W2109223890",
+      "text": "Prior regulatory exertion constrains the conflict-monitoring system, as indexed by the ERN.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2109223890:c4",
+      "paper_id": "openalex:W2109223890",
+      "text": "The results offer a neural account for the self-regulatory-strength model.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2109223890:e1",
+      "claim_id": "openalex:W2109223890:c1",
+      "description": "Compared with subjects in the control condition, those who suppressed their emotions performed worse on the Stroop task.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2109223890:e2",
+      "claim_id": "openalex:W2109223890:c2",
+      "description": "This deficit was mediated by weaker ERN signals, measured via electroencephalographic activity during the Stroop task.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2109223890:e3",
+      "claim_id": "openalex:W2109223890:c4",
+      "description": "Results were interpreted as offering a neural account for the self-regulatory-strength model.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2109223890:m1",
+      "paper_id": "openalex:W2109223890",
+      "name": "Emotion suppression during movie viewing followed by Stroop task with EEG recording",
+      "description": "Subjects either watched an emotional movie normally or suppressed emotions, then completed a Stroop task while ERN was recorded via EEG.",
+      "datasets": [],
+      "conditions": [
+        "emotion suppression condition",
+        "control condition (normal viewing)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:29.195992Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

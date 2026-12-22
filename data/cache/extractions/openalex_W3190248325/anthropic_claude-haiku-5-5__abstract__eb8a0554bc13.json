@@ -1,0 +1,153 @@
+{
+  "paper_id": "openalex:W3190248325",
+  "claims": [
+    {
+      "id": "openalex:W3190248325:c1",
+      "paper_id": "openalex:W3190248325",
+      "text": "UCI Adult dataset has idiosyncrasies that limit its external validity",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3190248325:c2",
+      "paper_id": "openalex:W3190248325",
+      "text": "The authors reconstruct a superset of the UCI Adult data from available US Census sources",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3190248325:c3",
+      "paper_id": "openalex:W3190248325",
+      "text": "The paper provides a suite of new datasets derived from US Census surveys for research on fair machine learning",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3190248325:c4",
+      "paper_id": "openalex:W3190248325",
+      "text": "The new datasets create prediction tasks relating to income, employment, health, transportation, and housing",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3190248325:c5",
+      "paper_id": "openalex:W3190248325",
+      "text": "The new datasets span multiple years and all states of the United States, allowing study of temporal shift and geographic variation",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3190248325:c6",
+      "paper_id": "openalex:W3190248325",
+      "text": "The paper reports empirical insights relating to trade-offs between fairness criteria based on the new datasets",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3190248325:c7",
+      "paper_id": "openalex:W3190248325",
+      "text": "The paper reports empirical insights relating to performance of algorithmic interventions based on the new datasets",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3190248325:c8",
+      "paper_id": "openalex:W3190248325",
+      "text": "The paper reports empirical insights relating to the role of distribution shift based on the new datasets",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3190248325:e1",
+      "claim_id": "openalex:W3190248325:c1",
+      "description": "Abstract: reveal idiosyncrasies of the UCI Adult dataset that limit its external validity",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3190248325:e2",
+      "claim_id": "openalex:W3190248325:c2",
+      "description": "Abstract: We reconstruct a superset of the UCI Adult data from available US Census sources",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3190248325:e3",
+      "claim_id": "openalex:W3190248325:c3",
+      "description": "Abstract: Our primary contribution is a suite of new datasets derived from US Census surveys that extend the existing data ecosystem for research on fair machine learning",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3190248325:e4",
+      "claim_id": "openalex:W3190248325:c4",
+      "description": "Abstract: We create prediction tasks relating to income, employment, health, transportation, and housing",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3190248325:e5",
+      "claim_id": "openalex:W3190248325:c5",
+      "description": "Abstract: The data span multiple years and all states of the United States, allowing researchers to study temporal shift and geographic variation",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W3190248325:e6",
+      "claim_id": "openalex:W3190248325:c6",
+      "description": "Abstract: We highlight a broad initial sweep of new empirical insights relating to trade-offs between fairness criteria",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3190248325:e7",
+      "claim_id": "openalex:W3190248325:c7",
+      "description": "Abstract: new empirical insights relating to performance of algorithmic interventions",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3190248325:e8",
+      "claim_id": "openalex:W3190248325:c8",
+      "description": "Abstract: new empirical insights relating to the role of distribution shift based on our new datasets",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3190248325:m1",
+      "paper_id": "openalex:W3190248325",
+      "name": "US Census-derived dataset construction (folktables)",
+      "description": "Reconstructs a superset of UCI Adult from US Census sources and builds new multi-year, all-state prediction task datasets.",
+      "datasets": [
+        "UCI Adult",
+        "US Census surveys (multiple years, all US states)"
+      ],
+      "conditions": [
+        "Prediction tasks: income, employment, health, transportation, housing"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3190248325:l1",
+      "paper_id": "openalex:W3190248325",
+      "text": "UCI Adult dataset idiosyncrasies limit its external validity",
+      "normalized_category": "external-validity",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3190248325:f1",
+      "paper_id": "openalex:W3190248325",
+      "text": "The paper points to future research directions for fair machine learning using the new datasets",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.077962Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

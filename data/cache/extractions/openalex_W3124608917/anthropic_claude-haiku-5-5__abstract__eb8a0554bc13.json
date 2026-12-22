@@ -1,0 +1,148 @@
+{
+  "paper_id": "openalex:W3124608917",
+  "claims": [
+    {
+      "id": "openalex:W3124608917:c1",
+      "paper_id": "openalex:W3124608917",
+      "text": "Highest vs. lowest quintile of ultra-processed food consumption is associated with higher risk of cardiovascular disease mortality (HR 1.50; 95% CI 1.36-1.64)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3124608917:c2",
+      "paper_id": "openalex:W3124608917",
+      "text": "Highest vs. lowest quintile of ultra-processed food consumption is associated with higher risk of heart disease mortality (HR 1.68; 95% CI 1.50-1.87)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3124608917:c3",
+      "paper_id": "openalex:W3124608917",
+      "text": "Highest vs. lowest quintile of ultra-processed food consumption is not associated with cerebrovascular disease mortality (HR 0.94; 95% CI 0.76-1.17)",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3124608917:c4",
+      "paper_id": "openalex:W3124608917",
+      "text": "A nonlinear dose-response pattern is observed between ultra-processed food consumption and overall cardiovascular and heart disease mortality",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3124608917:c5",
+      "paper_id": "openalex:W3124608917",
+      "text": "A threshold effect is observed at ultra-processed food consumption of 2.4 servings/day for overall cardiovascular mortality",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3124608917:c6",
+      "paper_id": "openalex:W3124608917",
+      "text": "A threshold effect is observed at ultra-processed food consumption of 2.3 servings/day for heart disease mortality",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3124608917:c7",
+      "paper_id": "openalex:W3124608917",
+      "text": "Below the thresholds, no significant associations between ultra-processed food consumption and cardiovascular or heart disease mortality are observed",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3124608917:c8",
+      "paper_id": "openalex:W3124608917",
+      "text": "The increased risk of mortality associated with ultra-processed food consumption is significantly higher in women than in men",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3124608917:e1",
+      "claim_id": "openalex:W3124608917:c1",
+      "description": "In the fully adjusted model, highest vs. lowest quintile HRquintile 5 vs. 1 = 1.50; 95% CI 1.36-1.64 for cardiovascular disease death.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3124608917:e2",
+      "claim_id": "openalex:W3124608917:c2",
+      "description": "HRquintile 5 vs. 1 = 1.68; 95% CI 1.50-1.87 for heart disease death.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3124608917:e3",
+      "claim_id": "openalex:W3124608917:c3",
+      "description": "HRquintile 5 vs. 1 = 0.94; 95% CI 0.76-1.17 for cerebrovascular disease death.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3124608917:e4",
+      "claim_id": "openalex:W3124608917:c4",
+      "description": "Restricted cubic spline regression showed nonlinear dose-response for overall cardiovascular and heart disease mortality (all Pnonlinearity < 0.05).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W3124608917:e5",
+      "claim_id": "openalex:W3124608917:c5",
+      "description": "Threshold effect observed at 2.4 servings/day for overall cardiovascular mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3124608917:e6",
+      "claim_id": "openalex:W3124608917:c6",
+      "description": "Threshold effect observed at 2.3 servings/day for heart disease mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3124608917:e7",
+      "claim_id": "openalex:W3124608917:c7",
+      "description": "Below the thresholds, no significant associations were observed for these two outcomes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3124608917:e8",
+      "claim_id": "openalex:W3124608917:c8",
+      "description": "Subgroup analyses showed increased risks of mortality from ultra-processed foods were significantly higher in women than in men (all Pinteraction < 0.05).",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3124608917:m1",
+      "paper_id": "openalex:W3124608917",
+      "name": "Prospective cohort analysis with Cox regression and restricted cubic splines",
+      "description": "Population-based cohort of 91,891 PLCO participants, diet assessed by 137-item FFQ, UPF classified by NOVA, Cox regression for cardiovascular mortality with spline nonlinearity tests and subgroup analyses.",
+      "datasets": [
+        "Prostate, Lung, Colorectal, and Ovarian Cancer Screening Trial (PLCO) cohort"
+      ],
+      "conditions": [
+        "US population",
+        "average follow-up 13.5 years",
+        "1,236,049.2 person-years",
+        "5490 cardiovascular deaths"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3124608917:l1",
+      "paper_id": "openalex:W3124608917",
+      "text": "Findings need to be confirmed in other populations and settings.",
+      "normalized_category": "generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.635899Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

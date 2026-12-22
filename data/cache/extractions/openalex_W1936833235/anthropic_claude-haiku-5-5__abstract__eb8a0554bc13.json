@@ -1,0 +1,60 @@
+{
+  "paper_id": "openalex:W1936833235",
+  "claims": [
+    {
+      "id": "openalex:W1936833235:c1",
+      "paper_id": "openalex:W1936833235",
+      "text": "ESC Guidelines represent the official position of the European Society of Cardiology on the management of stable coronary artery disease and are regularly updated.",
+      "type": "method",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1936833235:c2",
+      "paper_id": "openalex:W1936833235",
+      "text": "Stable coronary artery disease is a chronic condition with a predominantly low annual risk of acute myocardial infarction.",
+      "type": "finding",
+      "confidence": 0.4,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1936833235:c3",
+      "paper_id": "openalex:W1936833235",
+      "text": "Pre-test probability of coronary artery disease is used to guide the choice of diagnostic testing.",
+      "type": "method",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1936833235:e1",
+      "claim_id": "openalex:W1936833235:c1",
+      "description": "Members of the Task Force were selected by the ESC; ESC Guidelines represent the official position of the ESC on a given topic and are regularly updated.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1936833235:e2",
+      "claim_id": "openalex:W1936833235:c3",
+      "description": "The diagnostic strategy recommendations take into account the pre-test probability of coronary artery disease, the clinical presentation, and the risk-benefit ratio of diagnostic tests.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1936833235:m1",
+      "paper_id": "openalex:W1936833235",
+      "name": "ESC Task Force guideline development",
+      "description": "Expert Task Force undertook a comprehensive review of published evidence and graded recommendations by class and level of evidence according to ESC Committee for Practice Guidelines policy.",
+      "datasets": [],
+      "conditions": [
+        "stable coronary artery disease",
+        "evidence graded per ESC CPG policy"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.587479Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,149 @@
+{
+  "paper_id": "openalex:W2996974038",
+  "claims": [
+    {
+      "id": "openalex:W2996974038:c1",
+      "paper_id": "openalex:W2996974038",
+      "text": "The proposed algorithm jointly learns compact local representations on each device and a global model across all devices.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996974038:c2",
+      "paper_id": "openalex:W2996974038",
+      "text": "The global model can be smaller because it only operates on local representations.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996974038:c3",
+      "paper_id": "openalex:W2996974038",
+      "text": "The approach reduces the number of communicated parameters.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996974038:c4",
+      "paper_id": "openalex:W2996974038",
+      "text": "A generalization analysis shows that combining local and global models reduces variance in the data.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996974038:c5",
+      "paper_id": "openalex:W2996974038",
+      "text": "A generalization analysis shows that combining local and global models reduces variance across device distributions.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996974038:c6",
+      "paper_id": "openalex:W2996974038",
+      "text": "Local models enable communication-efficient training.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996974038:c7",
+      "paper_id": "openalex:W2996974038",
+      "text": "Local models retain performance while enabling communication-efficient training.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996974038:c8",
+      "paper_id": "openalex:W2996974038",
+      "text": "Local models handle heterogeneous data from new devices.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996974038:c9",
+      "paper_id": "openalex:W2996974038",
+      "text": "Local models learn fair representations that obfuscate protected attributes such as race, age, and gender.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2996974038:e1",
+      "claim_id": "openalex:W2996974038:c1",
+      "description": "Abstract: we propose a new federated learning algorithm that jointly learns compact local representations on each device and a global model across all devices.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2996974038:e2",
+      "claim_id": "openalex:W2996974038:c2",
+      "description": "Abstract: As a result, the global model can be smaller since it only operates on local representations, reducing the number of communicated parameters.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2996974038:e3",
+      "claim_id": "openalex:W2996974038:c3",
+      "description": "Abstract: reducing the number of communicated parameters.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2996974038:e4",
+      "claim_id": "openalex:W2996974038:c4",
+      "description": "Abstract: Theoretically, we provide a generalization analysis which shows that a combination of local and global models reduces both variance in the data as well as variance across device distributions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2996974038:e5",
+      "claim_id": "openalex:W2996974038:c5",
+      "description": "Abstract: Theoretically, we provide a generalization analysis which shows that a combination of local and global models reduces both variance in the data as well as variance across device distributions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2996974038:e6",
+      "claim_id": "openalex:W2996974038:c6",
+      "description": "Abstract: Empirically, we demonstrate that local models enable communication-efficient training while retaining performance.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2996974038:e7",
+      "claim_id": "openalex:W2996974038:c7",
+      "description": "Abstract: Empirically, we demonstrate that local models enable communication-efficient training while retaining performance.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2996974038:e8",
+      "claim_id": "openalex:W2996974038:c8",
+      "description": "Abstract: Finally, local models handle heterogeneous data from new devices, and learn fair representations that obfuscate protected attributes such as race, age, and gender.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2996974038:e9",
+      "claim_id": "openalex:W2996974038:c9",
+      "description": "Abstract: Finally, local models handle heterogeneous data from new devices, and learn fair representations that obfuscate protected attributes such as race, age, and gender.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2996974038:m1",
+      "paper_id": "openalex:W2996974038",
+      "name": "Federated learning with jointly learned local and global representations",
+      "description": "A federated learning algorithm that jointly trains compact per-device local representations and a global model that operates on those representations.",
+      "datasets": [
+        "real-world mobile data for personalized mood prediction"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.074613Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

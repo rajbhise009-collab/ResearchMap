@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W4214829207",
+  "claims": [
+    {
+      "id": "openalex:W4214829207:c1",
+      "paper_id": "openalex:W4214829207",
+      "text": "The extended theory of planned behavior predicted the public transport ticket subscription (purchase) decision well.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214829207:c2",
+      "paper_id": "openalex:W4214829207",
+      "text": "The impact of environmental concern on the subscription decision was surprisingly low.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214829207:c3",
+      "paper_id": "openalex:W4214829207",
+      "text": "Most tickets were purchased in the default condition.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214829207:c4",
+      "paper_id": "openalex:W4214829207",
+      "text": "No nudge condition reached statistical significance.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4214829207:e1",
+      "claim_id": "openalex:W4214829207:c1",
+      "description": "Results of structural equation modeling revealed that the theory predicted the purchase decision well (online experiment, N = 373).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214829207:e2",
+      "claim_id": "openalex:W4214829207:c2",
+      "description": "Results of structural equation modeling showed the impact of environmental concern was surprisingly low.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214829207:e3",
+      "claim_id": "openalex:W4214829207:c3",
+      "description": "Most tickets were purchased in the default condition of the online experiment (N = 373).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4214829207:e4",
+      "claim_id": "openalex:W4214829207:c4",
+      "description": "Participants were randomly assigned to nudging conditions or a control condition; no nudge reached statistical significance.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4214829207:m1",
+      "paper_id": "openalex:W4214829207",
+      "name": "Online randomized experiment with structural equation modeling",
+      "description": "Participants (N = 373) were randomly assigned to nudging conditions or a control condition in an online questionnaire mimicking a working contract, and the extended theory of planned behavior was tested with structural equation modeling.",
+      "datasets": [
+        "Online experiment participants (N = 373)"
+      ],
+      "conditions": [
+        "Favorable default",
+        "Manipulated social norm",
+        "Control condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.237284Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

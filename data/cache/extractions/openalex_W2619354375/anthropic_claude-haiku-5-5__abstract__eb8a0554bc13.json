@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W2619354375",
+  "claims": [
+    {
+      "id": "openalex:W2619354375:c1",
+      "paper_id": "openalex:W2619354375",
+      "text": "The moderated online social therapy (MOST) web application provides an interactive social media-based platform for recovery in mental health.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2619354375:c2",
+      "paper_id": "openalex:W2619354375",
+      "text": "The MOST system has demonstrated viability in a series of clinical research trials.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2619354375:c3",
+      "paper_id": "openalex:W2619354375",
+      "text": "Online interventions have relied on human moderators to deliver therapeutic content.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2619354375:c4",
+      "paper_id": "openalex:W2619354375",
+      "text": "The Horyzons site is an ongoing 5-year randomized controlled trial for youth recovering from early psychosis, powered by MOST.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2619354375:e1",
+      "claim_id": "openalex:W2619354375:c2",
+      "description": "To date, the innovative MOST system has demonstrated viability in a series of clinical research trials.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2619354375:e2",
+      "claim_id": "openalex:W2619354375:c4",
+      "description": "Our case study is the ongoing Horyzons site (5-year randomized controlled trial for youth recovering from early psychosis), which is powered by MOST.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2619354375:m1",
+      "paper_id": "openalex:W2619354375",
+      "name": "Moderated online social therapy (MOST) web application",
+      "description": "An interactive social media-based web platform for youth mental health recovery, with planned incorporation of natural language analysis and chatbot technologies.",
+      "datasets": [],
+      "conditions": [
+        "youth recovering from early psychosis"
+      ]
+    },
+    {
+      "id": "openalex:W2619354375:m2",
+      "paper_id": "openalex:W2619354375",
+      "name": "Horyzons 5-year randomized controlled trial",
+      "description": "Ongoing 5-year randomized controlled trial of the MOST-powered Horyzons site as a case study.",
+      "datasets": [],
+      "conditions": [
+        "youth recovering from early psychosis"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2619354375:l1",
+      "paper_id": "openalex:W2619354375",
+      "text": "Benefits from mental health early interventions may not be sustained over time.",
+      "normalized_category": "intervention-benefit-durability",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2619354375:l2",
+      "paper_id": "openalex:W2619354375",
+      "text": "Due to the high intensity of face-to-face early intervention treatments, longer-term face-to-face programs may not be feasible.",
+      "normalized_category": "face-to-face-feasibility",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2619354375:l3",
+      "paper_id": "openalex:W2619354375",
+      "text": "The paper identifies certain limitations of the MOST system, which motivated its current focus on computational and AI methods (specific limitations not enumerated in the abstract).",
+      "normalized_category": "system-limitations-unspecified",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2619354375:f1",
+      "paper_id": "openalex:W2619354375",
+      "text": "Use natural language analysis and chatbot technologies to tailor interventions and scale up the system.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2619354375:f2",
+      "paper_id": "openalex:W2619354375",
+      "text": "Incorporate advanced and automated content delivery mechanisms as a next step in the system's evolution, including deployment on a greater scale.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.082651Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

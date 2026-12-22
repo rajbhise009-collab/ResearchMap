@@ -1,0 +1,147 @@
+{
+  "paper_id": "openalex:W3199441715",
+  "claims": [
+    {
+      "id": "openalex:W3199441715:c1",
+      "paper_id": "openalex:W3199441715",
+      "text": "Of 27,910 students from 180 schools, 50.1% would opt-in to COVID-19 vaccination, 37.0% were undecided, and 12.9% would opt-out.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3199441715:c2",
+      "paper_id": "openalex:W3199441715",
+      "text": "A lower percentage of younger students would opt-in to vaccination: 35.7% of 9-year-olds and 51.3% of 13-year-olds compared to 77.8% of 17-year-olds.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3199441715:c3",
+      "paper_id": "openalex:W3199441715",
+      "text": "Students who were opt-out or undecided (vaccine hesitant) were more likely to come from deprived socioeconomic contexts with higher rates of home rental versus home ownership.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3199441715:c4",
+      "paper_id": "openalex:W3199441715",
+      "text": "Vaccine hesitant students were more likely to be in schools located in areas of greater deprivation.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3199441715:c5",
+      "paper_id": "openalex:W3199441715",
+      "text": "Vaccine hesitant students were more likely to smoke or vape and to spend longer on social media.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3199441715:c6",
+      "paper_id": "openalex:W3199441715",
+      "text": "Vaccine hesitant students felt that they did not belong in their school community.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3199441715:c7",
+      "paper_id": "openalex:W3199441715",
+      "text": "Vaccine hesitant students had lower levels of anxiety and depression.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3199441715:c8",
+      "paper_id": "openalex:W3199441715",
+      "text": "Opt-out students had higher reported confirmed or probable previous COVID-19 infection than opt-in students, whereas undecided students did not.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3199441715:e1",
+      "claim_id": "openalex:W3199441715:c1",
+      "description": "FINDINGS: 13984 (50.1%) would opt-in, 10322 (37.0%) undecided, and 3604 (12.9%) would opt-out.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3199441715:e2",
+      "claim_id": "openalex:W3199441715:c2",
+      "description": "35.7% of 9-year-olds and 51.3% of 13-year-olds compared to 77.8% of 17-year-olds would opt-in.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3199441715:e3",
+      "claim_id": "openalex:W3199441715:c3",
+      "description": "Vaccine hesitant students were more likely to come from deprived socioeconomic contexts with higher rates of home rental versus home ownership.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3199441715:e4",
+      "claim_id": "openalex:W3199441715:c4",
+      "description": "School locations were more likely to be in areas of greater deprivation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3199441715:e5",
+      "claim_id": "openalex:W3199441715:c5",
+      "description": "They were more likely to smoke or vape, spend longer on social media.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3199441715:e6",
+      "claim_id": "openalex:W3199441715:c6",
+      "description": "Feel that they did not belong in their school community.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3199441715:e7",
+      "claim_id": "openalex:W3199441715:c7",
+      "description": "But had lower levels of anxiety and depression.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3199441715:e8",
+      "claim_id": "openalex:W3199441715:c8",
+      "description": "The opt-out students had higher reported confirmed or probable previous COVID-19 infection than the opt-in group, whereas those undecided, did not.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3199441715:m1",
+      "paper_id": "openalex:W3199441715",
+      "name": "School-based self-report survey with multinomial regression",
+      "description": "Cross-sectional OxWell Student Survey of students aged 9-18 in England, with vaccine hesitancy clustered into opt-in, undecided, and opt-out groups and analysed via multinomial regression.",
+      "datasets": [
+        "OxWell Student Survey"
+      ],
+      "conditions": [
+        "Students aged 9-18 in four English counties",
+        "Survey fielded 14 May to 21 July 2021",
+        "Schools recruited by local authority partners"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3199441715:l1",
+      "paper_id": "openalex:W3199441715",
+      "text": "The participant group may not be wholly representative of England or the UK, which may bias population-level estimates of willingness to be vaccinated.",
+      "normalized_category": "sample-representativeness",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.144429Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

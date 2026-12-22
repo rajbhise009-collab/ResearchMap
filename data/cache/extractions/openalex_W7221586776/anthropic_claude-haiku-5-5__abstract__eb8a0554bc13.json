@@ -1,0 +1,134 @@
+{
+  "paper_id": "openalex:W7221586776",
+  "claims": [
+    {
+      "id": "openalex:W7221586776:c1",
+      "paper_id": "openalex:W7221586776",
+      "text": "Fairness observed for GNNs at a conventional decision threshold need not remain stable under stricter high-threshold decision rules (fixed-threshold fairness fragility).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7221586776:c2",
+      "paper_id": "openalex:W7221586776",
+      "text": "HT-FairGNN reduces average high-threshold Statistical Parity disparity by roughly two-thirds relative to FairGNN across five benchmark datasets.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7221586776:c3",
+      "paper_id": "openalex:W7221586776",
+      "text": "HT-FairGNN reduces average high-threshold Equal Opportunity disparity by roughly two-thirds relative to FairGNN across five benchmark datasets.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7221586776:c4",
+      "paper_id": "openalex:W7221586776",
+      "text": "The HTSFA objective controls empirical hard-threshold Statistical Parity disparity up to terms determined by near-threshold score mass and sigmoid approximation error.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7221586776:c5",
+      "paper_id": "openalex:W7221586776",
+      "text": "The HTSFA objective controls empirical hard-threshold Equal Opportunity disparity up to terms determined by near-threshold score mass and sigmoid approximation error.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7221586776:c6",
+      "paper_id": "openalex:W7221586776",
+      "text": "Predictive-utility outcomes vary across datasets and evaluation metrics.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7221586776:e1",
+      "claim_id": "openalex:W7221586776:c1",
+      "description": "Abstract: fairness observed at a conventional decision threshold need not remain stable under stricter high-threshold decision rules, termed fixed-threshold fairness fragility.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7221586776:e2",
+      "claim_id": "openalex:W7221586776:c2",
+      "description": "Abstract: across five benchmark datasets, HT-FairGNN reduces average high-threshold SP and EO disparities by roughly two-thirds relative to FairGNN.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7221586776:e3",
+      "claim_id": "openalex:W7221586776:c3",
+      "description": "Abstract: across five benchmark datasets, HT-FairGNN reduces average high-threshold SP and EO disparities by roughly two-thirds relative to FairGNN.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7221586776:e4",
+      "claim_id": "openalex:W7221586776:c4",
+      "description": "Abstract: soft-to-hard bounds showing the HTSFA objective controls empirical hard-threshold SP disparity up to terms determined by near-threshold score mass and sigmoid approximation error.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7221586776:e5",
+      "claim_id": "openalex:W7221586776:c5",
+      "description": "Abstract: soft-to-hard bounds showing the HTSFA objective controls empirical hard-threshold EO disparity up to terms determined by near-threshold score mass and sigmoid approximation error.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7221586776:e6",
+      "claim_id": "openalex:W7221586776:c6",
+      "description": "Abstract: predictive-utility outcomes vary across datasets and evaluation metrics.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7221586776:m1",
+      "paper_id": "openalex:W7221586776",
+      "name": "HT-FairGNN (high-threshold soft survival-function alignment, HTSFA)",
+      "description": "A model-agnostic in-processing framework that aligns group-wise soft survival functions over a high-threshold region using differentiable soft-threshold estimators.",
+      "datasets": [
+        "five benchmark datasets (not named in abstract)"
+      ],
+      "conditions": [
+        "high-threshold region",
+        "differentiable soft-threshold estimators",
+        "sigmoid approximation",
+        "comparison against FairGNN"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7221586776:l1",
+      "paper_id": "openalex:W7221586776",
+      "text": "Predictive-utility outcomes show dataset- and metric-dependent trade-offs.",
+      "normalized_category": "utility-tradeoff-dataset-dependence",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7221586776:l2",
+      "paper_id": "openalex:W7221586776",
+      "text": "The soft-to-hard bounds contain terms determined by near-threshold score mass and sigmoid approximation error.",
+      "normalized_category": "bound-approximation-error",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7221586776:l3",
+      "paper_id": "openalex:W7221586776",
+      "text": "The effectiveness results hold only under the evaluated settings.",
+      "normalized_category": "evaluation-scope-limited",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.084683Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

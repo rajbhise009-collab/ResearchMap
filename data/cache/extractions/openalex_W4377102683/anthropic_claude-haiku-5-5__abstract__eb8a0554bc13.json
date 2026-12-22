@@ -1,0 +1,79 @@
+{
+  "paper_id": "openalex:W4377102683",
+  "claims": [
+    {
+      "id": "openalex:W4377102683:c1",
+      "paper_id": "openalex:W4377102683",
+      "text": "Positive reinforcement digital nudges mediate between external motivators (social media and restaurant service) and reduction of food waste behavior.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4377102683:c2",
+      "paper_id": "openalex:W4377102683",
+      "text": "Nudging has roughly three times the effect on reducing food waste compared with no nudging (control).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4377102683:c3:s1",
+      "paper_id": "openalex:W4377102683",
+      "text": "and a control group (n =",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": "openalex:W4377102683:c3"
+    },
+    {
+      "id": "openalex:W4377102683:c3:s2",
+      "paper_id": "openalex:W4377102683",
+      "text": "across two dining locations over four weeks.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": "openalex:W4377102683:c3"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4377102683:e1",
+      "claim_id": "openalex:W4377102683:c1",
+      "description": "SEM analysis reveals that positive reinforcement mediates between external motivators (social media and restaurant service) and reduction of food waste behavior.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4377102683:e2",
+      "claim_id": "openalex:W4377102683:c2",
+      "description": "Further analysis reveals that nudging has a higher three times effect on reducing food waste as compared with no nudging (control).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4377102683:e3",
+      "claim_id": "openalex:W4377102683:c3",
+      "description": "A field experiment was conducted on 628 diners randomly split into experiment (n = 412) and control group (n = 216) in two separate dining locations over four weeks.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4377102683:m1",
+      "paper_id": "openalex:W4377102683",
+      "name": "Digital nudging field experiment with tent cards",
+      "description": "Diners in a field experiment received tent cards with positive or negative reinforcement nudges, and food waste per unit revenue and questionnaire responses were analyzed with SEM.",
+      "datasets": [
+        "Consumption waste per unit revenue from 628 diners",
+        "Questionnaire responses from 412 nudged diners"
+      ],
+      "conditions": [
+        "Two separate dining locations",
+        "Four-week field experiment",
+        "Random assignment to experiment (n = 412) and control (n = 216) groups",
+        "Positive (n = 228) and negative (n = 184) reinforcement tent cards"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.244865Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

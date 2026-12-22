@@ -1,0 +1,63 @@
+{
+  "paper_id": "openalex:W2920187767",
+  "claims": [
+    {
+      "id": "openalex:W2920187767:c1",
+      "paper_id": "openalex:W2920187767",
+      "text": "The paper offers a set of novel metrics for evaluating algorithmic fairness concerns in recommender systems.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2920187767:c2",
+      "paper_id": "openalex:W2920187767",
+      "text": "Measuring fairness based on pairwise comparisons from randomized experiments provides a tractable means to reason about fairness in rankings from recommender systems.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2920187767:c3",
+      "paper_id": "openalex:W2920187767",
+      "text": "The paper offers a new regularizer that encourages improving the pairwise fairness metric during model training.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2920187767:c4",
+      "paper_id": "openalex:W2920187767",
+      "text": "Applying the pairwise regularization to a large-scale production recommender system significantly improves the system's pairwise fairness.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2920187767:e1",
+      "claim_id": "openalex:W2920187767:c4",
+      "description": "Abstract: 'We apply this pairwise regularization to a large-scale, production recommender system and show that we are able to significantly improve the system's pairwise fairness.' No numeric result is given in the abstract.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2920187767:m1",
+      "paper_id": "openalex:W2920187767",
+      "name": "Pairwise-comparison fairness metric with pairwise regularizer",
+      "description": "A fairness metric based on pairwise comparisons from randomized experiments, used as a regularizer during recommender model training to improve ranking fairness.",
+      "datasets": [
+        "large-scale production recommender system (unnamed in abstract)"
+      ],
+      "conditions": [
+        "pairwise comparisons derived from randomized experiments"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.069210Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

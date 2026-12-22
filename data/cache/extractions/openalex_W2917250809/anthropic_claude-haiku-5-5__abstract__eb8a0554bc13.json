@@ -1,0 +1,127 @@
+{
+  "paper_id": "openalex:W2917250809",
+  "claims": [
+    {
+      "id": "openalex:W2917250809:c1",
+      "paper_id": "openalex:W2917250809",
+      "text": "Social media addiction was negatively associated with college students' mental health.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2917250809:c2",
+      "paper_id": "openalex:W2917250809",
+      "text": "Social media addiction was negatively associated with college students' academic performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2917250809:c3",
+      "paper_id": "openalex:W2917250809",
+      "text": "The relation between social media addiction and mental health was mediated by self-esteem.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2917250809:c4",
+      "paper_id": "openalex:W2917250809",
+      "text": "The two-stage self-help intervention was effective in reducing students' social media addiction.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2917250809:c5",
+      "paper_id": "openalex:W2917250809",
+      "text": "The intervention improved students' mental health.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2917250809:c6",
+      "paper_id": "openalex:W2917250809",
+      "text": "The intervention improved students' academic efficiency.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2917250809:c7",
+      "paper_id": "openalex:W2917250809",
+      "text": "The authors developed and tested a two-stage self-help intervention program for college students meeting criteria for social media addiction.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2917250809:e1",
+      "claim_id": "openalex:W2917250809:c1",
+      "description": "Study 1 survey of college students (N = 232) found social media addiction negatively associated with mental health.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2917250809:e2",
+      "claim_id": "openalex:W2917250809:c2",
+      "description": "Study 1 survey of college students (N = 232) found social media addiction negatively associated with academic performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2917250809:e3",
+      "claim_id": "openalex:W2917250809:c3",
+      "description": "Study 1 reports the relation between social media addiction and mental health was mediated by self-esteem.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2917250809:e4",
+      "claim_id": "openalex:W2917250809:c4",
+      "description": "Study 2 (N = 38 students meeting criteria for social media addiction) reports the intervention was effective in reducing social media addiction.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2917250809:e5",
+      "claim_id": "openalex:W2917250809:c5",
+      "description": "Study 2 (N = 38) reports improved mental health after the intervention.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2917250809:e6",
+      "claim_id": "openalex:W2917250809:c6",
+      "description": "Study 2 (N = 38) reports improved academic efficiency after the intervention.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2917250809:m1",
+      "paper_id": "openalex:W2917250809",
+      "name": "Survey study of social media addiction, mental health, and academic performance",
+      "description": "Study 1 used a survey method with a sample of college students to examine associations and a self-esteem mediation.",
+      "datasets": [
+        "College student survey sample (N = 232)"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W2917250809:m2",
+      "paper_id": "openalex:W2917250809",
+      "name": "Two-stage self-help intervention program",
+      "description": "Study 2 developed and tested a two-stage self-help intervention for college students who met criteria for social media addiction.",
+      "datasets": [
+        "College students meeting social media addiction criteria (N = 38)"
+      ],
+      "conditions": [
+        "Students met criteria for social media addiction"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.093929Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

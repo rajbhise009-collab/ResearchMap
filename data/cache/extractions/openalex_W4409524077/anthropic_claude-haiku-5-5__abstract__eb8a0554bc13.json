@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W4409524077",
+  "claims": [
+    {
+      "id": "openalex:W4409524077:c1",
+      "paper_id": "openalex:W4409524077",
+      "text": "The global burden of type 2 diabetes attributable to dietary risks increased from 1990 to 2021, with a 1.92-fold rise in DALYs.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409524077:c2",
+      "paper_id": "openalex:W4409524077",
+      "text": "Total mortality cases of type 2 diabetes due to dietary risks rose 1.28-fold.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409524077:c3",
+      "paper_id": "openalex:W4409524077",
+      "text": "High intake of processed meat is a major contributor to the increasing burden of type 2 diabetes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409524077:c4",
+      "paper_id": "openalex:W4409524077",
+      "text": "High intake of sugar-sweetened beverages is a major contributor to the increasing burden of type 2 diabetes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409524077:c5",
+      "paper_id": "openalex:W4409524077",
+      "text": "Age-standardized mortality rates attributable to low vegetable intake declined over time.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409524077:c6",
+      "paper_id": "openalex:W4409524077",
+      "text": "Health disparity gaps between high and low SDI countries have grown.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4409524077:e1",
+      "claim_id": "openalex:W4409524077:c1",
+      "description": "The results revealed a significant increase in the global burden of T2D, with a 1.92-fold rise in DALYs due to dietary risks.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4409524077:e2",
+      "claim_id": "openalex:W4409524077:c2",
+      "description": "A 1.28-fold rise in total mortality cases due to dietary risks was reported.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4409524077:e3",
+      "claim_id": "openalex:W4409524077:c3",
+      "description": "High intake of processed meat and sugar-sweetened beverages were identified as major contributors to the increasing burden.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4409524077:e4",
+      "claim_id": "openalex:W4409524077:c4",
+      "description": "High intake of processed meat and sugar-sweetened beverages were identified as major contributors to the increasing burden.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4409524077:e5",
+      "claim_id": "openalex:W4409524077:c5",
+      "description": "The age-standardized mortality rates attributable to low vegetable intake declined over time.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4409524077:e6",
+      "claim_id": "openalex:W4409524077:c6",
+      "description": "The study noted the growing health disparity gaps between high and low SDI countries.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4409524077:m1",
+      "paper_id": "openalex:W4409524077",
+      "name": "GBD 2021 secondary analysis with joinpoint regression and age-period-cohort analysis",
+      "description": "Analysis of GBD 2021 data on dietary risk factors for T2D across 204 countries using age-standardized metrics, SDI quintiles, and joinpoint regression.",
+      "datasets": [
+        "Global Burden of Disease Study 2021"
+      ],
+      "conditions": [
+        "1990-2021",
+        "204 countries",
+        "SDI quintiles",
+        "age-standardized metrics"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.674384Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

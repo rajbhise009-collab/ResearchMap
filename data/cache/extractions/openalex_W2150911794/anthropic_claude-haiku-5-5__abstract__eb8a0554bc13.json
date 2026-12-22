@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W2150911794",
+  "claims": [
+    {
+      "id": "openalex:W2150911794:c1",
+      "paper_id": "openalex:W2150911794",
+      "text": "Participants who simulated the perspective of a person exercising self-control exhibited less restraint over spending on consumer products than other participants.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2150911794:c2",
+      "paper_id": "openalex:W2150911794",
+      "text": "Participants who took the perspective of a person using self-control exerted less willpower on an unrelated lexical generation task than participants who took the perspective of a person who did not use self-control.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2150911794:c3",
+      "paper_id": "openalex:W2150911794",
+      "text": "Participants who merely read about another person's self-control exerted more willpower than participants who read about actions not requiring self-control.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2150911794:c4",
+      "paper_id": "openalex:W2150911794",
+      "text": "The actions of other people may either deplete or boost one's own self-control, depending on whether one mentally simulates those actions or merely perceives them.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2150911794:e1",
+      "claim_id": "openalex:W2150911794:c1",
+      "description": "Study 1: participants who simulated the perspective of a person exercising self-control exhibited less restraint over spending on consumer products than did other participants.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2150911794:e2",
+      "claim_id": "openalex:W2150911794:c2",
+      "description": "Study 2: participants who took the perspective of a person using self-control exerted less willpower on an unrelated lexical generation task than did participants who took the perspective of a person who did not use self-control.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2150911794:e3",
+      "claim_id": "openalex:W2150911794:c3",
+      "description": "Study 2: participants who merely read about another person's self-control exerted more willpower than did those who read about actions not requiring self-control.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2150911794:e4",
+      "claim_id": "openalex:W2150911794:c4",
+      "description": "Authors conclude that these findings suggest other people's actions may either deplete or boost one's own self-control, depending on simulation versus mere perception.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2150911794:m1",
+      "paper_id": "openalex:W2150911794",
+      "name": "Perspective simulation versus mere perception manipulation",
+      "description": "Participants either simulate the perspective of a person using or not using self-control, or merely read about another person's self-control.",
+      "datasets": [],
+      "conditions": [
+        "simulating perspective of self-control use",
+        "simulating perspective of non-self-control action",
+        "reading about self-control use",
+        "reading about actions not requiring self-control"
+      ]
+    },
+    {
+      "id": "openalex:W2150911794:m2",
+      "paper_id": "openalex:W2150911794",
+      "name": "Consumer spending restraint task and unrelated lexical generation task",
+      "description": "Self-control is measured by restraint over consumer product spending (Study 1) and willpower exerted on an unrelated lexical generation task (Study 2).",
+      "datasets": [],
+      "conditions": [
+        "Study 1 consumer spending",
+        "Study 2 lexical generation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:29.197842Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

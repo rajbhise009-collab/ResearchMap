@@ -2,8 +2,8 @@
   "cap_inr": 2291.515752,
   "cap_usd": 27.279949428571427,
   "fx_usd_to_inr": 84.0,
-  "cumulative_usd": 25.45442175,
-  "cumulative_inr": 2138.171427,
+  "cumulative_usd": 25.62257325,
+  "cumulative_inr": 2152.296153,
   "entries": [
     {
       "ts": 1790650958.237036,
@@ -40072,6 +40072,90 @@
       "billed_output_tokens": 515,
       "cost_usd": 0.00210075,
       "cost_inr": 0.176463
+    },
+    {
+      "ts": 1797783770.403213,
+      "stage": "grow_extract_diet-and-mortality_batch",
+      "model": "gemini-3.6-flash",
+      "batch": true,
+      "prompt_tokens": 16862,
+      "candidates_tokens": 3630,
+      "thoughts_tokens": 1306,
+      "billed_output_tokens": 4936,
+      "cost_usd": 0.031156499999999997,
+      "cost_inr": 2.6171459999999995
+    },
+    {
+      "ts": 1797783770.43194,
+      "stage": "grow_extract_diet-and-mortality_batch",
+      "model": "gemini-3.6-flash",
+      "batch": true,
+      "prompt_tokens": 24124,
+      "candidates_tokens": 4375,
+      "thoughts_tokens": 0,
+      "billed_output_tokens": 4375,
+      "cost_usd": 0.03449925,
+      "cost_inr": 2.897937
+    },
+    {
+      "ts": 1797783770.451823,
+      "stage": "grow_extract_diet-and-mortality_batch",
+      "model": "gemini-3.6-flash",
+      "batch": true,
+      "prompt_tokens": 6857,
+      "candidates_tokens": 2924,
+      "thoughts_tokens": 2027,
+      "billed_output_tokens": 4951,
+      "cost_usd": 0.023709,
+      "cost_inr": 1.991556
+    },
+    {
+      "ts": 1797783772.3734488,
+      "stage": "grow_extract_nudge-effectiveness_batch",
+      "model": "gemini-3.6-flash",
+      "batch": true,
+      "prompt_tokens": 24593,
+      "candidates_tokens": 3865,
+      "thoughts_tokens": 0,
+      "billed_output_tokens": 3865,
+      "cost_usd": 0.032938499999999996,
+      "cost_inr": 2.766834
+    },
+    {
+      "ts": 1797783772.398092,
+      "stage": "grow_extract_nudge-effectiveness_batch",
+      "model": "gemini-3.6-flash",
+      "batch": true,
+      "prompt_tokens": 1539,
+      "candidates_tokens": 973,
+      "thoughts_tokens": 1846,
+      "billed_output_tokens": 2819,
+      "cost_usd": 0.0117255,
+      "cost_inr": 0.984942
+    },
+    {
+      "ts": 1797783772.417768,
+      "stage": "grow_extract_nudge-effectiveness_batch",
+      "model": "gemini-3.6-flash",
+      "batch": true,
+      "prompt_tokens": 1522,
+      "candidates_tokens": 1109,
+      "thoughts_tokens": 0,
+      "billed_output_tokens": 1109,
+      "cost_usd": 0.00530025,
+      "cost_inr": 0.44522100000000003
+    },
+    {
+      "ts": 1797783774.2985752,
+      "stage": "grow_extract_social-media-teen-mental-health_batch",
+      "model": "gemini-3.6-flash",
+      "batch": true,
+      "prompt_tokens": 12065,
+      "candidates_tokens": 3645,
+      "thoughts_tokens": 1628,
+      "billed_output_tokens": 5273,
+      "cost_usd": 0.0288225,
+      "cost_inr": 2.42109
     }
   ]
 }

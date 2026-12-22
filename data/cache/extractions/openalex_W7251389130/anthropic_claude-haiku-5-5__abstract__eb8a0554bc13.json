@@ -1,0 +1,215 @@
+{
+  "paper_id": "openalex:W7251389130",
+  "claims": [
+    {
+      "id": "openalex:W7251389130:c1",
+      "paper_id": "openalex:W7251389130",
+      "text": "Each LLM-generated explanation is split into atomic claims.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251389130:c2",
+      "paper_id": "openalex:W7251389130",
+      "text": "Atomic claims are classified into five types.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251389130:c3",
+      "paper_id": "openalex:W7251389130",
+      "text": "Atomic claims are checked against the audit record by deterministic rules with a numerical tolerance of ±0.015 absolute or 5% relative.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251389130:c4",
+      "paper_id": "openalex:W7251389130",
+      "text": "Numerical faithfulness was lower for Gemini 2.5 Flash (88.13% ± 10.82%) than for the deterministic template control (100.00% ± 0.00%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251389130:c5",
+      "paper_id": "openalex:W7251389130",
+      "text": "The mean difference in numerical faithfulness between Gemini 2.5 Flash and the control was −11.87 percentage points (paired t = −6.581, p = 1.34e-7, Cohen's d = −1.097).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251389130:c6",
+      "paper_id": "openalex:W7251389130",
+      "text": "Directional faithfulness was 94.18% ± 21.02% over 23 conditions with directional claims.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251389130:c7",
+      "paper_id": "openalex:W7251389130",
+      "text": "The difference in directional faithfulness from the control was not statistically significant (p = 0.1979).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251389130:c8",
+      "paper_id": "openalex:W7251389130",
+      "text": "Unsupported claims made up 8.51% ± 8.72% of claims per condition.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251389130:c9",
+      "paper_id": "openalex:W7251389130",
+      "text": "Pooled across conditions, 113 of 1,306 claims (8.65%) were unsupported.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251389130:c10",
+      "paper_id": "openalex:W7251389130",
+      "text": "A secondary sensitivity check using a locally hosted 8B model (llama3:latest) agreed with the automated evaluator on 77.0% of 100 sampled claims.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7251389130:e1",
+      "claim_id": "openalex:W7251389130:c1",
+      "description": "Each explanation is split into atomic claims, which are classified into five types.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7251389130:e2",
+      "claim_id": "openalex:W7251389130:c2",
+      "description": "Atomic claims are classified into five types.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7251389130:e3",
+      "claim_id": "openalex:W7251389130:c3",
+      "description": "Checked against the audit record by deterministic rules (numerical tolerance of ±0.015 absolute or 5% relative).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7251389130:e4",
+      "claim_id": "openalex:W7251389130:c4",
+      "description": "Numerical faithfulness: Gemini 2.5 Flash 88.13% ± 10.82% versus control 100.00% ± 0.00%.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7251389130:e5",
+      "claim_id": "openalex:W7251389130:c5",
+      "description": "Mean difference −11.87 pp, paired t = −6.581, p = 1.34e-7, Cohen's d = −1.097.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7251389130:e6",
+      "claim_id": "openalex:W7251389130:c6",
+      "description": "Directional faithfulness 94.18% ± 21.02% over 23 conditions with directional claims.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7251389130:e7",
+      "claim_id": "openalex:W7251389130:c7",
+      "description": "The difference from the control was not statistically significant (p = 0.1979); the comparison has limited power.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7251389130:e8",
+      "claim_id": "openalex:W7251389130:c8",
+      "description": "Unsupported claims 8.51% ± 8.72% of claims per condition.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7251389130:e9",
+      "claim_id": "openalex:W7251389130:c9",
+      "description": "113 of 1,306 claims pooled (8.65%) unsupported.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7251389130:e10",
+      "claim_id": "openalex:W7251389130:c10",
+      "description": "Sensitivity check of 100 sampled claims with llama3:latest agreed with the automated evaluator on 77.0% of claims; the abstract states this is not human validation.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7251389130:m1",
+      "paper_id": "openalex:W7251389130",
+      "name": "Claim-level rule-based faithfulness evaluation of LLM explanations",
+      "description": "Explanations are split into atomic claims, classified into five types, and checked against audit records by deterministic rules with numerical tolerance.",
+      "datasets": [
+        "Adult Census Income",
+        "COMPAS",
+        "German Credit"
+      ],
+      "conditions": [
+        "Full-factorial benchmark of 36 conditions",
+        "2 models",
+        "2 mitigation methods",
+        "3 seeds",
+        "Gemini 2.5 Flash explanations compared with deterministic template control (72 runs forming 36 pairs)",
+        "Tolerance ±0.015 absolute or 5% relative"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7251389130:l1",
+      "paper_id": "openalex:W7251389130",
+      "text": "The results concern one model (gemini-2.5-flash), one prompt, one temperature and three tabular benchmark datasets.",
+      "normalized_category": "limited-model-and-dataset-coverage",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7251389130:l2",
+      "paper_id": "openalex:W7251389130",
+      "text": "The rule-based evaluator has not been compared with human annotation.",
+      "normalized_category": "no-human-validation-of-evaluator",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7251389130:l3",
+      "paper_id": "openalex:W7251389130",
+      "text": "The 36 conditions share datasets and model families, so p-values should be read as descriptive.",
+      "normalized_category": "non-independent-conditions-limit-inference",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7251389130:l4",
+      "paper_id": "openalex:W7251389130",
+      "text": "The directional faithfulness comparison has limited statistical power.",
+      "normalized_category": "limited-statistical-power",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7251389130:l5",
+      "paper_id": "openalex:W7251389130",
+      "text": "The 8B model sensitivity check is not human validation.",
+      "normalized_category": "no-human-validation-of-evaluator",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7251389130:l6",
+      "paper_id": "openalex:W7251389130",
+      "text": "The experiments were not independently reproduced for this record.",
+      "normalized_category": "no-independent-reproduction",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.094432Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

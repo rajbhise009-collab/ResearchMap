@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W2962787423",
+  "claims": [
+    {
+      "id": "openalex:W2962787423:c1",
+      "paper_id": "openalex:W2962787423",
+      "text": "Datasets for multilabel object classification and visual semantic role labeling contain significant gender bias.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962787423:c2",
+      "paper_id": "openalex:W2962787423",
+      "text": "Models trained on these datasets further amplify existing gender bias.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962787423:c3",
+      "paper_id": "openalex:W2962787423",
+      "text": "The activity cooking is over 33% more likely to involve females than males in a training set.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962787423:c4",
+      "paper_id": "openalex:W2962787423",
+      "text": "A trained model amplifies the cooking gender disparity to 68% at test time.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962787423:c5",
+      "paper_id": "openalex:W2962787423",
+      "text": "Injecting corpus-level constraints decreases the magnitude of bias amplification by 47.5% for multilabel classification.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962787423:c6",
+      "paper_id": "openalex:W2962787423",
+      "text": "Injecting corpus-level constraints decreases the magnitude of bias amplification by 40.5% for visual semantic role labeling.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962787423:c7",
+      "paper_id": "openalex:W2962787423",
+      "text": "The paper proposes injecting corpus-level constraints to calibrate existing structured prediction models.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962787423:c8",
+      "paper_id": "openalex:W2962787423",
+      "text": "The paper designs a Lagrangian relaxation based algorithm for collective inference.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2962787423:e1",
+      "claim_id": "openalex:W2962787423:c1",
+      "description": "The abstract states that datasets for these tasks contain significant gender bias.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2962787423:e2",
+      "claim_id": "openalex:W2962787423:c2",
+      "description": "The abstract states that models trained on these datasets further amplify existing bias.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2962787423:e3",
+      "claim_id": "openalex:W2962787423:c3",
+      "description": "The abstract states the cooking activity is over 33% more likely to involve females than males in a training set.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2962787423:e4",
+      "claim_id": "openalex:W2962787423:c4",
+      "description": "The abstract states a trained model further amplifies the disparity to 68% at test time.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2962787423:e5",
+      "claim_id": "openalex:W2962787423:c5",
+      "description": "The abstract reports a 47.5% decrease in bias amplification for multilabel classification.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2962787423:e6",
+      "claim_id": "openalex:W2962787423:c6",
+      "description": "The abstract reports a 40.5% decrease in bias amplification for visual semantic role labeling.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2962787423:m1",
+      "paper_id": "openalex:W2962787423",
+      "name": "Corpus-level constraints with Lagrangian relaxation",
+      "description": "Injects corpus-level constraints to calibrate structured prediction models and uses Lagrangian relaxation for collective inference.",
+      "datasets": [],
+      "conditions": [
+        "multilabel object classification",
+        "visual semantic role labeling"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.071509Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

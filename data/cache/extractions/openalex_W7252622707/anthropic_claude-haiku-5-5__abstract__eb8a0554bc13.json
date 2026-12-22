@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W7252622707",
+  "claims": [
+    {
+      "id": "openalex:W7252622707:c1",
+      "paper_id": "openalex:W7252622707",
+      "text": "Dust and debris can reduce photovoltaic solar panel output.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252622707:c2",
+      "paper_id": "openalex:W7252622707",
+      "text": "An autonomous robotic cleaning system is being developed for photovoltaic solar panels.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252622707:c3",
+      "paper_id": "openalex:W7252622707",
+      "text": "The robotic cleaning system compares measured panel performance with expected output under current environmental conditions to determine when cleaning is necessary.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252622707:c4",
+      "paper_id": "openalex:W7252622707",
+      "text": "Research has identified associations between social media use and negative mental health outcomes in adolescents.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252622707:c5",
+      "paper_id": "openalex:W7252622707",
+      "text": "The strength and causes of the relationship between social media use and adolescent wellbeing remain subjects of debate.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252622707:c6",
+      "paper_id": "openalex:W7252622707",
+      "text": "Researchers, parents, advocacy organizations, social media companies, and policymakers approach the social media and adolescent wellbeing issue from different institutional perspectives, priorities, and interpretations of the evidence.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252622707:e1",
+      "claim_id": "openalex:W7252622707:c1",
+      "description": "Abstract states that dust and debris can reduce photovoltaic solar panel output.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7252622707:e2",
+      "claim_id": "openalex:W7252622707:c2",
+      "description": "Abstract states an autonomous robotic cleaning system is being developed as a lower-cost alternative that reduces the need for manual maintenance.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W7252622707:e3",
+      "claim_id": "openalex:W7252622707:c3",
+      "description": "Abstract states that by comparing measured panel performance with expected output under current environmental conditions, the system is designed to determine when cleaning is necessary and initiate a cleaning cycle.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W7252622707:e4",
+      "claim_id": "openalex:W7252622707:c4",
+      "description": "Abstract states research has identified associations between social media use and negative mental health outcomes, without reported measured results.",
+      "strength": 0.3
+    },
+    {
+      "id": "openalex:W7252622707:e5",
+      "claim_id": "openalex:W7252622707:c5",
+      "description": "Abstract states the strength and causes of these relationships remain subjects of debate.",
+      "strength": 0.3
+    },
+    {
+      "id": "openalex:W7252622707:e6",
+      "claim_id": "openalex:W7252622707:c6",
+      "description": "Abstract states these groups approach the issue from different institutional perspectives, priorities, and interpretations of the available evidence.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252622707:m1",
+      "paper_id": "openalex:W7252622707",
+      "name": "Autonomous robotic solar panel cleaning system",
+      "description": "A system that compares measured photovoltaic panel output with expected output under current environmental conditions to decide when to start a cleaning cycle with minimal human intervention.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.226841Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,109 @@
+{
+  "paper_id": "openalex:W4407985391",
+  "claims": [
+    {
+      "id": "openalex:W4407985391:c1",
+      "paper_id": "openalex:W4407985391",
+      "text": "In 2019, colorectal cancer deaths globally attributable to smoking increased to 142,931 cases.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4407985391:c2",
+      "paper_id": "openalex:W4407985391",
+      "text": "In 2019, colorectal cancer deaths globally attributable to alcohol consumption increased to 52,495 cases.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4407985391:c3",
+      "paper_id": "openalex:W4407985391",
+      "text": "In 2019, colorectal cancer deaths globally attributable to obesity increased to 85,882 cases.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4407985391:c4",
+      "paper_id": "openalex:W4407985391",
+      "text": "Smoking, alcohol consumption, and obesity collectively account for approximately one-third of all colorectal cancer-related deaths.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4407985391:c5",
+      "paper_id": "openalex:W4407985391",
+      "text": "There is an upward trend in early-onset colorectal cancer mortality associated with smoking, alcohol use, and high BMI.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4407985391:e1",
+      "claim_id": "openalex:W4407985391:c1",
+      "description": "Results: the number of colorectal cancer deaths globally attributable to smoking increased to 142,931 cases in 2019 (GBD 2019 data).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4407985391:e2",
+      "claim_id": "openalex:W4407985391:c2",
+      "description": "Results: the number of colorectal cancer deaths globally attributable to alcohol consumption increased to 52,495 cases in 2019 (GBD 2019 data).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4407985391:e3",
+      "claim_id": "openalex:W4407985391:c3",
+      "description": "Results: the number of colorectal cancer deaths globally attributable to obesity increased to 85,882 cases in 2019 (GBD 2019 data).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4407985391:e4",
+      "claim_id": "openalex:W4407985391:c4",
+      "description": "Results: collectively accounting for approximately one-third of all colorectal cancer-related deaths.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4407985391:e5",
+      "claim_id": "openalex:W4407985391:c5",
+      "description": "Results: Notably, there is an upward trend in early-onset colorectal cancer mortality associated with these factors.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4407985391:m1",
+      "paper_id": "openalex:W4407985391",
+      "name": "Bayesian age-period-cohort (BAPC) mortality projection",
+      "description": "BAPC model applied to GBD 2019 data to predict colorectal cancer mortality trends from 2020 to 2030.",
+      "datasets": [
+        "Global Burden of Disease (GBD) study 2019"
+      ],
+      "conditions": [
+        "Attributable to smoking, alcohol use, and high BMI",
+        "Projection period 2020-2030"
+      ]
+    },
+    {
+      "id": "openalex:W4407985391:m2",
+      "paper_id": "openalex:W4407985391",
+      "name": "Restricted cubic splines and quantile regression of SDI vs ASMR/ASDR",
+      "description": "Restricted cubic splines and quantile regression used to explore the relationship between Socio-Demographic Index and age-standardized mortality or DALY rates.",
+      "datasets": [
+        "Global Burden of Disease (GBD) study 2019"
+      ],
+      "conditions": [
+        "Stratified by gender, SDI level, and age group",
+        "30-year period (1990-2019)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.670622Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

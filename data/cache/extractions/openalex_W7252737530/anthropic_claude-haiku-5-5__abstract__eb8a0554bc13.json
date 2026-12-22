@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W7252737530",
+  "claims": [
+    {
+      "id": "openalex:W7252737530:c1",
+      "paper_id": "openalex:W7252737530",
+      "text": "The main fairness criteria (demographic parity, equal opportunity, equalized odds, calibration and individual fairness) cannot all be satisfied at once.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252737530:c2",
+      "paper_id": "openalex:W7252737530",
+      "text": "Fairness criteria must be chosen according to clinical context.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252737530:c3",
+      "paper_id": "openalex:W7252737530",
+      "text": "In documented cases in risk prediction, chest radiography, dermatology and clinical measurement, bias often comes from problem formulation and data rather than from the learning algorithm itself.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252737530:c4",
+      "paper_id": "openalex:W7252737530",
+      "text": "Mitigation methods can be mapped to pre-processing, in-processing and post-processing categories.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252737530:c5",
+      "paper_id": "openalex:W7252737530",
+      "text": "The chapter proposes a five-phase lifecycle fairness framework with a phased implementation roadmap for health systems.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252737530:c6",
+      "paper_id": "openalex:W7252737530",
+      "text": "No single metric or method achieves fairness.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252737530:c7",
+      "paper_id": "openalex:W7252737530",
+      "text": "Fairness requires representative data.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252737530:c8",
+      "paper_id": "openalex:W7252737530",
+      "text": "Fairness requires deliberately chosen metrics, documentation, stakeholder participation and ongoing monitoring.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252737530:e1",
+      "claim_id": "openalex:W7252737530:c1",
+      "description": "Abstract: fairness criteria are introduced and \"explains why they cannot all be satisfied at once and must be chosen according to clinical context.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252737530:e2",
+      "claim_id": "openalex:W7252737530:c3",
+      "description": "Abstract: \"Documented cases in risk prediction, chest radiography, dermatology and clinical measurement show that bias often comes from problem formulation and data rather than from the learning algorithm itself.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252737530:e3",
+      "claim_id": "openalex:W7252737530:c5",
+      "description": "Abstract: \"It proposes a five-phase lifecycle fairness framework with a phased implementation roadmap for health systems.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252737530:e4",
+      "claim_id": "openalex:W7252737530:c6",
+      "description": "Abstract: \"The chapter argues that no single metric or method achieves fairness.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252737530:m1",
+      "paper_id": "openalex:W7252737530",
+      "name": "Five-phase lifecycle fairness framework",
+      "description": "A proposed five-phase framework with a phased implementation roadmap for fairness in health system predictive models across the healthcare AI lifecycle.",
+      "datasets": [],
+      "conditions": [
+        "healthcare AI lifecycle",
+        "low- and middle-income settings"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252737530:l1",
+      "paper_id": "openalex:W7252737530",
+      "text": "Low- and middle-income settings present added challenges including data scarcity, population shift and infrastructure limits.",
+      "normalized_category": "lmic-deployment-constraints",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.101045Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

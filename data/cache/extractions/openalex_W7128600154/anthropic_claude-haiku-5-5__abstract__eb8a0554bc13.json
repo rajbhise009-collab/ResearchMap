@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W7128600154",
+  "claims": [
+    {
+      "id": "openalex:W7128600154:c1",
+      "paper_id": "openalex:W7128600154",
+      "text": "Small navigation costs have a tangible effect on how privacy-protective consumers' choices are.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7128600154:c2",
+      "paper_id": "openalex:W7128600154",
+      "text": "Small navigation costs often produce choices in sharp contrast with individual stated preferences about privacy.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7128600154:c3",
+      "paper_id": "openalex:W7128600154",
+      "text": "The introduction of irrelevant but reassuring information about privacy protection makes consumers less likely to avoid surveillance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7128600154:c4",
+      "paper_id": "openalex:W7128600154",
+      "text": "The effect of reassuring privacy information on reduced avoidance of surveillance holds regardless of consumers' stated privacy preferences.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7128600154:e1",
+      "claim_id": "openalex:W7128600154:c1",
+      "description": "Abstract: data from a field experiment at MIT distributing Bitcoin to all undergraduates; first primary finding that small navigation costs have a tangible effect on privacy-protective choices.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7128600154:e2",
+      "claim_id": "openalex:W7128600154:c2",
+      "description": "Abstract: small navigation costs have a tangible effect on privacy-protective choices, often in sharp contrast with individual stated privacy preferences.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7128600154:e3",
+      "claim_id": "openalex:W7128600154:c3",
+      "description": "Abstract: second primary finding that introduction of irrelevant but reassuring privacy-protection information makes consumers less likely to avoid surveillance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7128600154:e4",
+      "claim_id": "openalex:W7128600154:c4",
+      "description": "Abstract: the reassuring-information effect occurs regardless of stated privacy preferences toward privacy.",
+      "strength": 0.65
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7128600154:m1",
+      "paper_id": "openalex:W7128600154",
+      "name": "Field experiment distributing Bitcoin to undergraduates",
+      "description": "A field experiment at MIT distributed a new product, Bitcoin, to all undergraduates to observe privacy-related choices under notice and choice.",
+      "datasets": [
+        "MIT undergraduate population field experiment data"
+      ],
+      "conditions": [
+        "Navigation cost manipulation",
+        "Reassuring privacy information manipulation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.271376Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

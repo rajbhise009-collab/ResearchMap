@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W4387322976",
+  "claims": [
+    {
+      "id": "openalex:W4387322976:c1",
+      "paper_id": "openalex:W4387322976",
+      "text": "UltraFeedback contains over 1 million GPT-4 feedback annotations for 250k user-assistant conversations.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387322976:c2",
+      "paper_id": "openalex:W4387322976",
+      "text": "AI feedback can be collected automatically as a scalable alternative to human feedback for training language models.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387322976:c3",
+      "paper_id": "openalex:W4387322976",
+      "text": "A LLaMA-based model is aligned using best-of-n sampling and reinforcement learning on UltraFeedback.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387322976:c4",
+      "paper_id": "openalex:W4387322976",
+      "text": "Scale and diversity are identified as the key factors for AI feedback data to be effective.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4387322976:e1",
+      "claim_id": "openalex:W4387322976:c1",
+      "description": "\"UltraFeedback, a large-scale, high-quality, and diversified AI feedback dataset, which contains over 1 million GPT-4 feedback for 250k user-assistant conversations from various aspects.\"",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4387322976:m1",
+      "paper_id": "openalex:W4387322976",
+      "name": "UltraFeedback AI feedback dataset construction",
+      "description": "Broadens instructions and responses in amount and breadth, then applies techniques to mitigate annotation biases to collect GPT-4 AI feedback.",
+      "datasets": [
+        "UltraFeedback"
+      ],
+      "conditions": [
+        "GPT-4 annotations",
+        "250k user-assistant conversations",
+        "over 1 million feedback annotations"
+      ]
+    },
+    {
+      "id": "openalex:W4387322976:m2",
+      "paper_id": "openalex:W4387322976",
+      "name": "Best-of-n sampling and reinforcement learning alignment of a LLaMA-based model",
+      "description": "Aligns a LLaMA-based chat model using best-of-n sampling and reinforcement learning with UltraFeedback data.",
+      "datasets": [
+        "UltraFeedback"
+      ],
+      "conditions": [
+        "LLaMA-based model",
+        "chat benchmarks"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4387322976:f1",
+      "paper_id": "openalex:W4387322976",
+      "text": "Future feedback learning research can build on UltraFeedback as a foundation.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.081178Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

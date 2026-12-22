@@ -1,0 +1,54 @@
+{
+  "paper_id": "openalex:W2963178340",
+  "claims": [
+    {
+      "id": "openalex:W2963178340:c1",
+      "paper_id": "openalex:W2963178340",
+      "text": "Calibration is compatible only with a single error constraint, namely equal false-negative rates across groups.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2963178340:c2",
+      "paper_id": "openalex:W2963178340",
+      "text": "Any algorithm that satisfies this relaxation is no better than randomizing a percentage of predictions for an existing classifier.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2963178340:c3",
+      "paper_id": "openalex:W2963178340",
+      "text": "The findings on the tension between error disparity and calibration are empirically confirmed on several datasets.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2963178340:e1",
+      "claim_id": "openalex:W2963178340:c1",
+      "description": "Abstract: \"We show that calibration is compatible only with a single error constraint (i.e. equal false-negatives rates across groups)\".",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2963178340:e2",
+      "claim_id": "openalex:W2963178340:c2",
+      "description": "Abstract: \"any algorithm that satisfies this relaxation is no better than randomizing a percentage of predictions for an existing classifier\".",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2963178340:e3",
+      "claim_id": "openalex:W2963178340:c3",
+      "description": "Abstract: \"These unsettling findings, which extend and generalize existing results, are empirically confirmed on several datasets.\" No specific measured values given in abstract.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.071926Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

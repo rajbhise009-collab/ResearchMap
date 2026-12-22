@@ -1,0 +1,100 @@
+{
+  "paper_id": "openalex:W3046113390",
+  "claims": [
+    {
+      "id": "openalex:W3046113390:c1",
+      "paper_id": "openalex:W3046113390",
+      "text": "Fairness concerns apply specifically when algorithms are used to support polar decisions, where one pole of prediction leads to decisions that are generally more desired than the other.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3046113390:c2",
+      "paper_id": "openalex:W3046113390",
+      "text": "Different algorithmic fairness criteria are mutually incompatible.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3046113390:c3",
+      "paper_id": "openalex:W3046113390",
+      "text": "For non-polar decisions, model, data, or sampling issues can lead to biased predictions that support decisions that are differentially harmful or beneficial across groups.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3046113390:c4",
+      "paper_id": "openalex:W3046113390",
+      "text": "Remedies for algorithmic fairness may be more problematic because there are no agreed-upon definitions of fairness.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3046113390:c5",
+      "paper_id": "openalex:W3046113390",
+      "text": "The paper proposes a provisional framework for the evaluation of clinical prediction models.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3046113390:e1",
+      "claim_id": "openalex:W3046113390:c2",
+      "description": "Abstract: 'We review different fairness criteria and demonstrate their mutual incompatibility.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3046113390:e2",
+      "claim_id": "openalex:W3046113390:c1",
+      "description": "Abstract: 'Fairness concerns apply specifically when algorithms are used to support polar decisions (i.e., where one pole of prediction leads to decisions that are generally more desired than the other)'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3046113390:e3",
+      "claim_id": "openalex:W3046113390:c5",
+      "description": "Abstract: 'Finally, we propose a provisional framework for the evaluation of clinical prediction models offered for further elaboration and refinement.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3046113390:m1",
+      "paper_id": "openalex:W3046113390",
+      "name": "Provisional framework for evaluating clinical prediction models",
+      "description": "A proposed, provisional framework for evaluating clinical prediction models, offered for further elaboration and refinement.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3046113390:l1",
+      "paper_id": "openalex:W3046113390",
+      "text": "There are no agreed-upon definitions of algorithmic fairness, which makes remedies for algorithmic fairness more problematic.",
+      "normalized_category": "lack-of-consensus-on-fairness-definitions",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3046113390:f1",
+      "paper_id": "openalex:W3046113390",
+      "text": "Further elaboration and refinement of the provisional framework for evaluating clinical prediction models.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W3046113390:f2",
+      "paper_id": "openalex:W3046113390",
+      "text": "Developing consensus on how fairness and bias concerns in clinical prediction can be addressed.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.075809Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

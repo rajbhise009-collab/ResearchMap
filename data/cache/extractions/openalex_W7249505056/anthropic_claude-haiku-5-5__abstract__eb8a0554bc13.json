@@ -1,0 +1,94 @@
+{
+  "paper_id": "openalex:W7249505056",
+  "claims": [
+    {
+      "id": "openalex:W7249505056:c1",
+      "paper_id": "openalex:W7249505056",
+      "text": "Statistical fairness metrics identify disparities without determining which errors or risks are ethically defensible.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249505056:c2",
+      "paper_id": "openalex:W7249505056",
+      "text": "Metric-centred approaches to algorithmic bias have epistemological and moral limits.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249505056:c3",
+      "paper_id": "openalex:W7249505056",
+      "text": "Aristotelian ethical principles (eudaimonia, dikaiosyne, epieikeia, phronesis) can offer a perspective for the ethical evaluation of algorithmic decision-making.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7249505056:e1",
+      "claim_id": "openalex:W7249505056:c1",
+      "description": "Abstract: statistical fairness metrics identify disparities without determining which errors or risks are ethically defensible; decisions require judgements about institutional purposes and the distribution of burdens among affected communities.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7249505056:e2",
+      "claim_id": "openalex:W7249505056:c2",
+      "description": "Abstract: the inquiry examines the epistemological and moral limits of metric-centred approaches to algorithmic bias through an interdisciplinary conceptual synthesis.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7249505056:e3",
+      "claim_id": "openalex:W7249505056:c3",
+      "description": "Abstract: concepts are brought together in four normative propositions and a comparative governance matrix, offering an Aristotelian perspective for ethical evaluation of algorithmic decision-making.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7249505056:m1",
+      "paper_id": "openalex:W7249505056",
+      "name": "Interdisciplinary conceptual synthesis",
+      "description": "Brings Aristotelian ethical principles into dialogue with contemporary scholarship on algorithmic fairness to produce four normative propositions and a comparative governance matrix.",
+      "datasets": [],
+      "conditions": [
+        "No empirical validation; conceptual basis for institutional deliberation rather than an empirically validated audit model"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7249505056:l1",
+      "paper_id": "openalex:W7249505056",
+      "text": "The proposed synthesis provides a conceptual basis for institutional deliberation rather than an empirically validated audit model.",
+      "normalized_category": "no-empirical-validation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7249505056:l2",
+      "paper_id": "openalex:W7249505056",
+      "text": "Practical implications of the synthesis require further examination in specific institutional contexts.",
+      "normalized_category": "untested-practical-applicability",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7249505056:l3",
+      "paper_id": "openalex:W7249505056",
+      "text": "Statistical fairness metrics identify disparities without determining which errors or risks are ethically defensible.",
+      "normalized_category": "metrics-lack-ethical-criteria",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7249505056:f1",
+      "paper_id": "openalex:W7249505056",
+      "text": "Examine the practical implications of the Aristotelian synthesis in specific institutional contexts.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.088621Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W2765939845",
+  "claims": [
+    {
+      "id": "openalex:W2765939845:c1",
+      "paper_id": "openalex:W2765939845",
+      "text": "All meta-analyses comparing highest versus lowest dietary fiber intake reported statistically significant reductions in relative risk of cardiovascular disease mortality (RR = 0.77-0.83)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2765939845:c2",
+      "paper_id": "openalex:W2765939845",
+      "text": "Highest versus lowest dietary fiber intake was associated with statistically significant reductions in relative risk of cardiovascular disease incidence (RR = 0.72-0.91)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2765939845:c3",
+      "paper_id": "openalex:W2765939845",
+      "text": "Highest versus lowest dietary fiber intake was associated with statistically significant reductions in relative risk of coronary heart disease (RR = 0.76-0.93)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2765939845:c4",
+      "paper_id": "openalex:W2765939845",
+      "text": "Highest versus lowest dietary fiber intake was associated with statistically significant reductions in relative risk of stroke (RR = 0.83-0.93)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2765939845:c5",
+      "paper_id": "openalex:W2765939845",
+      "text": "Supplementation with beta-glucan or psyllium fibers was associated with statistically significant reductions in total serum cholesterol concentrations",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2765939845:c6",
+      "paper_id": "openalex:W2765939845",
+      "text": "Supplementation with beta-glucan or psyllium fibers was associated with statistically significant reductions in low-density lipoprotein cholesterol concentrations",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2765939845:c7",
+      "paper_id": "openalex:W2765939845",
+      "text": "Dietary fiber effects on reducing total serum and LDL cholesterol may mechanistically explain the cardiovascular benefits, with reductions of 9.3 to 14.7 mg/dL and 10.8 to 13.5 mg/dL respectively",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2765939845:e1",
+      "claim_id": "openalex:W2765939845:c1",
+      "description": "Thirty-one meta-analyses were retrieved; all comparing highest vs lowest fiber intake reported significant reductions in CVD mortality RR (0.77-0.83)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2765939845:e2",
+      "claim_id": "openalex:W2765939845:c2",
+      "description": "Meta-analyses reported significant reductions in CVD incidence RR = 0.72-0.91",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2765939845:e3",
+      "claim_id": "openalex:W2765939845:c3",
+      "description": "Meta-analyses reported significant reductions in coronary heart disease RR = 0.76-0.93",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2765939845:e4",
+      "claim_id": "openalex:W2765939845:c4",
+      "description": "Meta-analyses reported significant reductions in stroke RR = 0.83-0.93",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2765939845:e5",
+      "claim_id": "openalex:W2765939845:c5",
+      "description": "Meta-analyses on supplementation studies using beta-glucan or psyllium reported significant reductions in total serum cholesterol",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2765939845:e6",
+      "claim_id": "openalex:W2765939845:c6",
+      "description": "Meta-analyses on supplementation studies using beta-glucan or psyllium reported significant reductions in LDL cholesterol",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2765939845:e7",
+      "claim_id": "openalex:W2765939845:c7",
+      "description": "Authors suggest mechanistic effects may be due to reductions in total serum and LDL cholesterol of 9.3 to 14.7 mg/dL and 10.8 to 13.5 mg/dL",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2765939845:m1",
+      "paper_id": "openalex:W2765939845",
+      "name": "Umbrella review of meta-analyses",
+      "description": "PubMed search (1980-2017) of English-language meta-analyses on fiber and cardiovascular disease, lipids, or blood pressure, synthesized across 31 retrieved meta-analyses.",
+      "datasets": [
+        "PubMed"
+      ],
+      "conditions": [
+        "English-language publications",
+        "Quantitative statistical analysis on cardiovascular disease, lipid concentrations, or blood pressure"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.615933Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

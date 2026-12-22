@@ -1,0 +1,122 @@
+{
+  "paper_id": "openalex:W4410892612",
+  "claims": [
+    {
+      "id": "openalex:W4410892612:c1",
+      "paper_id": "openalex:W4410892612",
+      "text": "Each 10-point increase in PHDI was associated with an 11% lower risk of depression (OR = 0.89, 95% CI 0.84-0.94).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410892612:c2",
+      "paper_id": "openalex:W4410892612",
+      "text": "Each 10-point increase in PHDI was associated with a 0.13-point lower total PHQ-9 score (β = -0.13, 95% CI -0.18 to -0.08).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410892612:c3",
+      "paper_id": "openalex:W4410892612",
+      "text": "Each 10-point increase in PHDI was associated with a 17% lower all-cause mortality (HR = 0.83, 95% CI 0.73-0.95).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410892612:c4",
+      "paper_id": "openalex:W4410892612",
+      "text": "Restricted cubic spline analysis indicated an inverse L-shaped association between PHDI and depression.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410892612:c5",
+      "paper_id": "openalex:W4410892612",
+      "text": "Threshold effects analyses showed the PHDI associations were more significant in those with PHDI ≥ 76.01.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410892612:c6",
+      "paper_id": "openalex:W4410892612",
+      "text": "Adherence to the PHDI dietary pattern is associated with a reduced risk of both depression and all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4410892612:e1",
+      "claim_id": "openalex:W4410892612:c1",
+      "description": "Adjusting for confounding variables, each 10-point increase in PHDI was associated with an 11% lower risk of depression (OR = 0.89, 95% CI = 0.84, 0.94).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4410892612:e2",
+      "claim_id": "openalex:W4410892612:c2",
+      "description": "each 10-point increase in PHDI was associated with ... 0.13 score of total PHQ (β=-0.13, 95% CI=-0.18, -0.08).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4410892612:e3",
+      "claim_id": "openalex:W4410892612:c3",
+      "description": "17% of all-cause mortality (HR = 0.83, 95% CI = 0.73, 0.95).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4410892612:e4",
+      "claim_id": "openalex:W4410892612:c4",
+      "description": "RCS indicated an inverse L-shaped association between PHDI and depression.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4410892612:e5",
+      "claim_id": "openalex:W4410892612:c5",
+      "description": "threshold effects analyses showed that the above associations were more significant in those with PHDI ≥ 76.01.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4410892612:e6",
+      "claim_id": "openalex:W4410892612:c6",
+      "description": "Conclusions: Adherence to the PHDI dietary pattern is associated with a reduced risk of both depression and all-cause mortality.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4410892612:m1",
+      "paper_id": "openalex:W4410892612",
+      "name": "Planetary Health Diet Index (PHDI) scoring",
+      "description": "PHDI is a 0-140 dietary score calculated from 14 self-reported dietary groups, integrating human health and environmental sustainability.",
+      "datasets": [
+        "National Health and Nutrition Examination Survey (NHANES) 2005-2018"
+      ],
+      "conditions": [
+        "Depression assessed by PHQ-9 with score ≥ 10 indicating depression"
+      ]
+    },
+    {
+      "id": "openalex:W4410892612:m2",
+      "paper_id": "openalex:W4410892612",
+      "name": "Multivariable regression, Cox proportional hazards, and restricted cubic spline analyses",
+      "description": "Weighted multivariable logistic and linear regression for depression and PHQ-9 score, Cox regression for mortality, with RCS, threshold, subgroup, and multiple imputation analyses.",
+      "datasets": [
+        "National Health and Nutrition Examination Survey (NHANES) 2005-2018"
+      ],
+      "conditions": [
+        "Adjusted for confounding variables",
+        "Multiple imputation sensitivity analysis"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.677882Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

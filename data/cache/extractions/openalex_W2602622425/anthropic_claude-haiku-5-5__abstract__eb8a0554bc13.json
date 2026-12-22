@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2602622425",
+  "claims": [
+    {
+      "id": "openalex:W2602622425:c1",
+      "paper_id": "openalex:W2602622425",
+      "text": "The majority of energy reductions caused by the nudge persist in the home after treatment ends.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2602622425:c2",
+      "paper_id": "openalex:W2602622425",
+      "text": "The persistence of energy reductions is consonant with a technology adoption channel.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2602622425:c3",
+      "paper_id": "openalex:W2602622425",
+      "text": "The paper formalizes a research design that isolates the role of technology adoption by comparing treatment and control homes after the initial resident moves, which discontinues the treatment for a home.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2602622425:e1",
+      "claim_id": "openalex:W2602622425:c1",
+      "description": "Using data from 38 natural field experiments, the authors find that the majority of energy reductions persist in the home after treatment ends.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2602622425:e2",
+      "claim_id": "openalex:W2602622425:c2",
+      "description": "The authors show this persistence is consonant with a technology adoption channel.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2602622425:e3",
+      "claim_id": "openalex:W2602622425:c3",
+      "description": "Treatment and control homes are compared after the initial resident moves, which discontinues the treatment for a home, using data from 38 natural field experiments.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2602622425:m1",
+      "paper_id": "openalex:W2602622425",
+      "name": "Post-move comparison of treatment and control homes in natural field experiments",
+      "description": "Isolates the technology adoption channel by comparing treatment and control homes after residents move out, discontinuing treatment, across 38 natural field experiments.",
+      "datasets": [
+        "Data from 38 natural field experiments on energy consumption"
+      ],
+      "conditions": [
+        "Long-term energy reductions from a widely implemented nudge",
+        "Post-treatment period after initial resident move"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.207386Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

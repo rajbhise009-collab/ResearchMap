@@ -1,0 +1,195 @@
+{
+  "paper_id": "openalex:W7224114897",
+  "claims": [
+    {
+      "id": "openalex:W7224114897:c1",
+      "paper_id": "openalex:W7224114897",
+      "text": "Lowering the barrier in a double-well potential speeds both leaving the resting state and relapse, per simulation.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7224114897:c2",
+      "paper_id": "openalex:W7224114897",
+      "text": "A steady outside pull shortens leaving time and lengthens relapse time in the double-well model, but this effect fails once the pull is removed.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7224114897:c3:s1",
+      "paper_id": "openalex:W7224114897",
+      "text": "The Coulomb friction model has no intermediate optimum of friction",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": "openalex:W7224114897:c3"
+    },
+    {
+      "id": "openalex:W7224114897:c3:s2",
+      "paper_id": "openalex:W7224114897",
+      "text": "moving forward requires grip rather than resistance.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": "openalex:W7224114897:c3"
+    },
+    {
+      "id": "openalex:W7224114897:c4",
+      "paper_id": "openalex:W7224114897",
+      "text": "A rule requiring two tutoring sessions per classmate before unlocking must jam a closed class.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7224114897:c5",
+      "paper_id": "openalex:W7224114897",
+      "text": "Only a version of the tutoring rule counted by tutoring sessions is workable in a closed class.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7224114897:c6",
+      "paper_id": "openalex:W7224114897",
+      "text": "A closed class cannot spread exponentially under the modelled complex contagion rule.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7224114897:c7",
+      "paper_id": "openalex:W7224114897",
+      "text": "Learning by teaching shows effect sizes g of about 0.35 to 0.56 in the reviewed evidence.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7224114897:c8",
+      "paper_id": "openalex:W7224114897",
+      "text": "The ego depletion effect has nearly disappeared in large pre-registered replications.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7224114897:e1",
+      "claim_id": "openalex:W7224114897:c1",
+      "description": "Simulation of the overdamped Langevin equation and Kramers escape rate in a double well, as described in the abstract.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7224114897:e2",
+      "claim_id": "openalex:W7224114897:c2",
+      "description": "Simulation result: steady outside pull shortens leaving and lengthens relapse but fails when removed.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7224114897:e3",
+      "claim_id": "openalex:W7224114897:c3",
+      "description": "Analysis of the Coulomb static and kinetic friction model, checked after derivation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7224114897:e4",
+      "claim_id": "openalex:W7224114897:c4",
+      "description": "Proof stated in the book that the tutor-two-classmates rule must jam a closed class.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7224114897:e5",
+      "claim_id": "openalex:W7224114897:c5",
+      "description": "Proof stated that only a version counted by tutoring sessions is workable.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7224114897:e6",
+      "claim_id": "openalex:W7224114897:c6",
+      "description": "Proof stated that a closed class cannot spread exponentially.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7224114897:e7",
+      "claim_id": "openalex:W7224114897:c7",
+      "description": "Review of the evidence on learning by teaching, reported effect sizes g about 0.35 to 0.56.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7224114897:e8",
+      "claim_id": "openalex:W7224114897:c8",
+      "description": "Summary of large pre-registered replications of ego depletion, cited in the book.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7224114897:m1",
+      "paper_id": "openalex:W7224114897",
+      "name": "Damped restoring and switching-cost models",
+      "description": "Mathematical models of status quo bias using a damped restoring force and a switching cost.",
+      "datasets": [],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W7224114897:m2",
+      "paper_id": "openalex:W7224114897",
+      "name": "Overdamped Langevin simulation with Kramers escape rate",
+      "description": "Simulation of escape and relapse rates in a double-well potential using the overdamped Langevin equation.",
+      "datasets": [],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W7224114897:m3",
+      "paper_id": "openalex:W7224114897",
+      "name": "Pre-registered randomised controlled trial design",
+      "description": "Proposed trial comparing solo study with a two-tutoring-session unlock rule, with 469 participants per arm.",
+      "datasets": [],
+      "conditions": [
+        "not yet run"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7224114897:l1",
+      "paper_id": "openalex:W7224114897",
+      "text": "The book applies physics equations to people as cross-disciplinary analogies or simplified models, and the limits of each analogy are noted.",
+      "normalized_category": "analogy-validity",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7224114897:l2",
+      "paper_id": "openalex:W7224114897",
+      "text": "The book is not psychotherapy or medical advice and makes no diagnostic or therapeutic claim.",
+      "normalized_category": "scope-restriction",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7224114897:l3",
+      "paper_id": "openalex:W7224114897",
+      "text": "The proposed Chapter 8 trial has not been run; the book offers a design only.",
+      "normalized_category": "no-empirical-test",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7224114897:l4",
+      "paper_id": "openalex:W7224114897",
+      "text": "The ego depletion effect has nearly disappeared in large pre-registered replications, undermining prior claims.",
+      "normalized_category": "replication-failure",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7224114897:f1",
+      "paper_id": "openalex:W7224114897",
+      "text": "Run and analyse the pre-registered randomised controlled trial comparing solo study with a two-tutoring-session unlock rule, using 30-day completion and blind-marked test score as co-primary outcomes.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:29.207514Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

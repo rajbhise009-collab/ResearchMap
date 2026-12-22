@@ -1,0 +1,131 @@
+{
+  "paper_id": "openalex:W4404856366",
+  "claims": [
+    {
+      "id": "openalex:W4404856366:c1",
+      "paper_id": "openalex:W4404856366",
+      "text": "Screen time has a direct, positive, and significant impact on anxiety level (β = 0.123, p < 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404856366:c2",
+      "paper_id": "openalex:W4404856366",
+      "text": "Screen time has a direct, positive, and significant impact on depression level (β = 0.194, p < 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404856366:c3",
+      "paper_id": "openalex:W4404856366",
+      "text": "Screen time has a low effect on sleep quality (β = 0.117, p < 0.05).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404856366:c4",
+      "paper_id": "openalex:W4404856366",
+      "text": "Sleep quality was not significant in the indirect effect of screen time on anxiety (β = 0.040, p > 0.05).",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404856366:c5",
+      "paper_id": "openalex:W4404856366",
+      "text": "The indirect effect of screen time on depression via sleep quality is reported as β = 0.043 (p < 0.05) and described in the abstract as not significant.",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404856366:c6",
+      "paper_id": "openalex:W4404856366",
+      "text": "Excessive screen time is associated with poorer sleep quality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4404856366:e1",
+      "claim_id": "openalex:W4404856366:c1",
+      "description": "Smart PLS analysis: Mean = 0.134, β = 0.123, p < 0.01 for screen time on anxiety.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4404856366:e2",
+      "claim_id": "openalex:W4404856366:c2",
+      "description": "Smart PLS analysis: Mean = 0.202, β = 0.194, p < 0.01 for screen time on depression.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4404856366:e3",
+      "claim_id": "openalex:W4404856366:c3",
+      "description": "Smart PLS analysis: Mean = 0.128, β = 0.117, p < 0.05 for screen time on sleep quality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4404856366:e4",
+      "claim_id": "openalex:W4404856366:c4",
+      "description": "Smart PLS analysis: indirect effect via sleep quality on anxiety Mean = 0.047, β = 0.040, p > 0.05.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4404856366:e5",
+      "claim_id": "openalex:W4404856366:c5",
+      "description": "Smart PLS analysis: indirect effect via sleep quality on depression Mean = 0.044, β = 0.043, p < 0.05; abstract states the mediator was not significant.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W4404856366:e6",
+      "claim_id": "openalex:W4404856366:c6",
+      "description": "Discussion: excessive screen time appears to be associated with poorer sleep quality, ultimately increasing anxiety and depression.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4404856366:m1",
+      "paper_id": "openalex:W4404856366",
+      "name": "Cross-sectional questionnaire survey analyzed with Smart PLS",
+      "description": "Cross-sectional questionnaire study (PSQI Malay, SCREENS-Q, HSCL-25 Malay) analyzed with Smart Partial Least Squares to examine screen time, sleep quality, anxiety, and depression.",
+      "datasets": [
+        "Questionnaire responses from 353 secondary school students in Klang Valley, Malaysia"
+      ],
+      "conditions": [
+        "Stratified and convenience sampling",
+        "Malay-language instruments"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4404856366:l1",
+      "paper_id": "openalex:W4404856366",
+      "text": "More longitudinal research is needed to confirm the causality of these relationships, since the cross-sectional design cannot establish causality.",
+      "normalized_category": "cross-sectional-design-causality",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4404856366:f1",
+      "paper_id": "openalex:W4404856366",
+      "text": "Conduct more longitudinal research to confirm the causality of the relationships between screen time, sleep quality, anxiety, and depression.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4404856366:f2",
+      "paper_id": "openalex:W4404856366",
+      "text": "Investigate potential intervention strategies addressing screen time and sleep.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.196530Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

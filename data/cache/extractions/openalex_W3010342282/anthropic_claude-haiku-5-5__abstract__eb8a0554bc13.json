@@ -1,0 +1,62 @@
+{
+  "paper_id": "openalex:W3010342282",
+  "claims": [
+    {
+      "id": "openalex:W3010342282:c1",
+      "paper_id": "openalex:W3010342282",
+      "text": "Self-regulation affects the quality of life of students.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3010342282:c2",
+      "paper_id": "openalex:W3010342282",
+      "text": "The role of self-regulation in affecting student quality of life varies according to the degree of smartphone addiction.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3010342282:c3",
+      "paper_id": "openalex:W3010342282",
+      "text": "Emotional intelligence and self-regulation play a central role in influencing adolescents' psychological and scholastic well-being.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3010342282:e1",
+      "claim_id": "openalex:W3010342282:c1",
+      "description": "Results from PLS-SEM analysis of 215 Italian middle school students confirm that self-regulation affects QoL.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3010342282:e2",
+      "claim_id": "openalex:W3010342282:c2",
+      "description": "Results from PLS-SEM analysis of 215 Italian middle school students indicate the effect of self-regulation on QoL depends on the degree of smartphone addiction.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3010342282:m1",
+      "paper_id": "openalex:W3010342282",
+      "name": "Partial least squares structural equation modeling (PLS-SEM)",
+      "description": "Structural equation modeling using PLS-SEM applied to survey data from 215 Italian middle school students to examine relationships among emotional intelligence, self-regulation, smartphone addiction, and quality of life.",
+      "datasets": [
+        "Survey data from 215 Italian middle school students"
+      ],
+      "conditions": [
+        "Adolescent student sample",
+        "Italian middle school setting"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.105715Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

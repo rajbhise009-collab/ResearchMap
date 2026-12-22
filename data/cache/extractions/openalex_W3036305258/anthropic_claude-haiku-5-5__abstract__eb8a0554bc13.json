@@ -1,0 +1,63 @@
+{
+  "paper_id": "openalex:W3036305258",
+  "claims": [
+    {
+      "id": "openalex:W3036305258:c1",
+      "paper_id": "openalex:W3036305258",
+      "text": "A social proof nudge was effective in steering participants' choices.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3036305258:c2",
+      "paper_id": "openalex:W3036305258",
+      "text": "The facilitation effect of the social proof nudge (reduced experienced uncertainty during decision-making) was observed only for conflicting preferences and not under indifference.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3036305258:c3",
+      "paper_id": "openalex:W3036305258",
+      "text": "A social proof nudge is particularly effective when people have no clear prior preference.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3036305258:e1",
+      "claim_id": "openalex:W3036305258:c1",
+      "description": "Results showed that the nudge was effective in steering participants' decisions across two studies (Study 1, N = 255 color-categorization task; Study 2, N = 97 meat-product shopping decisions).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3036305258:e2",
+      "claim_id": "openalex:W3036305258:c2",
+      "description": "The facilitation effect (i.e., reduced uncertainty regarding the decision) was only observed for conflicting preferences, but not under indifference, as assessed with a mouse-tracker paradigm.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3036305258:m1",
+      "paper_id": "openalex:W3036305258",
+      "name": "Social proof nudge with mouse-tracker paradigm",
+      "description": "Participants' choices were steered by a social proof nudge, and experienced uncertainty was implicitly assessed with a mouse-tracker paradigm across two studies.",
+      "datasets": [
+        "Study 1 color-categorization task (N = 255)",
+        "Study 2 meat-product shopping decisions (N = 97)"
+      ],
+      "conditions": [
+        "Indifference (Study 1)",
+        "Choice conflict (Study 2)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.223475Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

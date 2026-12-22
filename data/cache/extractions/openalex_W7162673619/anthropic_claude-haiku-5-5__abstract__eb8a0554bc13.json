@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W7162673619",
+  "claims": [
+    {
+      "id": "openalex:W7162673619:c1",
+      "paper_id": "openalex:W7162673619",
+      "text": "Existing algorithmic fairness approaches rely on provider-centric corrections, leaving users with no external lever when faced with harm.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7162673619:c2",
+      "paper_id": "openalex:W7162673619",
+      "text": "Existing algorithmic collective action mechanisms require the provider to retrain on the collective's modified data.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7162673619:c3",
+      "paper_id": "openalex:W7162673619",
+      "text": "Modestly-sized collectives close most of the subgroup accuracy gap on CIFAR-10, CIFAR-100, and FairFace.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7162673619:c4",
+      "paper_id": "openalex:W7162673619",
+      "text": "The proxy-based perturbations transfer across architectures, with a small proxy able to attack a larger platform.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7162673619:c5",
+      "paper_id": "openalex:W7162673619",
+      "text": "The collective approach improves worst-group accuracy, equal-opportunity gap, and disparate impact.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7162673619:c6",
+      "paper_id": "openalex:W7162673619",
+      "text": "Pooling query budget is cheaper than each subgroup member attacking alone with a per-user black-box attack baseline.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7162673619:e1",
+      "claim_id": "openalex:W7162673619:c1",
+      "description": "Abstract: existing approaches rely on provider-centric approaches to correct these failures, leaving users with no external lever when faced with harm.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7162673619:e2",
+      "claim_id": "openalex:W7162673619:c2",
+      "description": "Abstract: the existing mechanisms require the provider to retrain on the collective's modified data which users may not have control over.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7162673619:e3",
+      "claim_id": "openalex:W7162673619:c3",
+      "description": "Abstract: empirically evaluated on CIFAR-10, CIFAR-100, and FairFace, showing modestly-sized collectives close most of the subgroup accuracy gap.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7162673619:e4",
+      "claim_id": "openalex:W7162673619:c4",
+      "description": "Abstract: transfer across architectures (a small proxy can attack a larger platform).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7162673619:e5",
+      "claim_id": "openalex:W7162673619:c5",
+      "description": "Abstract: improve worst-group accuracy, equal-opportunity gap, and disparate impact.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7162673619:e6",
+      "claim_id": "openalex:W7162673619:c6",
+      "description": "Abstract: a query-budget analysis comparing a per-user black-box attack baseline shows that pooling is cheaper than each subgroup member attacking alone.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7162673619:m1",
+      "paper_id": "openalex:W7162673619",
+      "name": "Test-Time Collective Action (TTCA) proxy-based universal perturbation",
+      "description": "Collective pools query access to a black-box API to extract a proxy model, optimizes a per-class universal perturbation against the proxy, and members apply it to their inputs at submission time.",
+      "datasets": [
+        "CIFAR-10",
+        "CIFAR-100",
+        "FairFace"
+      ],
+      "conditions": [
+        "black-box query access",
+        "shared query budget among collective members",
+        "proxy model smaller than platform model in transfer experiments"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.083937Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W7250709000",
+  "claims": [
+    {
+      "id": "openalex:W7250709000:c1",
+      "paper_id": "openalex:W7250709000",
+      "text": "The measurement model fit the data well, χ²(149) = 238.45, CFI = .971, TLI = .967, RMSEA = .045, SRMR = .038.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250709000:c2",
+      "paper_id": "openalex:W7250709000",
+      "text": "Social media engagement positively predicted social comparison (β = .54, p < .001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250709000:c3",
+      "paper_id": "openalex:W7250709000",
+      "text": "Social comparison negatively predicted self-esteem (β = −.62, p < .001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250709000:c4",
+      "paper_id": "openalex:W7250709000",
+      "text": "The direct path from social media engagement to self-esteem was not significant (β = −.06, p = .341).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250709000:c5",
+      "paper_id": "openalex:W7250709000",
+      "text": "The indirect effect of social media engagement on self-esteem through social comparison was significant (B = −0.27, 95% CI [−0.38, −0.19]).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250709000:c6",
+      "paper_id": "openalex:W7250709000",
+      "text": "The pattern of results is consistent with full statistical mediation.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250709000:c7",
+      "paper_id": "openalex:W7250709000",
+      "text": "Metric and structural invariance across gender were supported.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250709000:e1",
+      "claim_id": "openalex:W7250709000:c1",
+      "description": "Measurement model fit indices reported in abstract: χ²(149) = 238.45, CFI = .971, TLI = .967, RMSEA = .045, SRMR = .038.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250709000:e2",
+      "claim_id": "openalex:W7250709000:c2",
+      "description": "Abstract reports standardized path β = .54, p < .001 from engagement to social comparison.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250709000:e3",
+      "claim_id": "openalex:W7250709000:c3",
+      "description": "Abstract reports standardized path β = −.62, p < .001 from social comparison to self-esteem.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250709000:e4",
+      "claim_id": "openalex:W7250709000:c4",
+      "description": "Abstract reports direct path β = −.06, p = .341, not significant.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250709000:e5",
+      "claim_id": "openalex:W7250709000:c5",
+      "description": "Abstract reports indirect effect B = −0.27, 95% CI [−0.38, −0.19].",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250709000:e6",
+      "claim_id": "openalex:W7250709000:c6",
+      "description": "Abstract states the pattern (significant indirect, non-significant direct effect) is consistent with full statistical mediation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250709000:e7",
+      "claim_id": "openalex:W7250709000:c7",
+      "description": "Abstract states metric and structural invariance across gender were supported in multi-group testing.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250709000:m1",
+      "paper_id": "openalex:W7250709000",
+      "name": "Covariance-based structural equation modeling with multi-group invariance testing",
+      "description": "CB-SEM with maximum likelihood estimation used to test social comparison as a mediator, with multi-group invariance testing across gender.",
+      "datasets": [
+        "Cross-sectional survey of 300 college students aged 18–25 from three university campuses (153 female, 147 male)"
+      ],
+      "conditions": [
+        "Stratified purposive sampling",
+        "Adapted Social Media Addiction Scale–Student Form",
+        "Adapted Upward and Downward Social Comparison Scale",
+        "Rosenberg Self-Esteem Scale"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.220055Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

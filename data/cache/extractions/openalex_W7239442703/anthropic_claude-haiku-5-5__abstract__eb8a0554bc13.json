@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W7239442703",
+  "claims": [
+    {
+      "id": "openalex:W7239442703:c1",
+      "paper_id": "openalex:W7239442703",
+      "text": "Obesity is a chronic, relapsing disease and a modifiable determinant of cardiovascular morbidity and mortality.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239442703:c2",
+      "paper_id": "openalex:W7239442703",
+      "text": "Selected Mediterranean dietary interventions have demonstrated reductions in cardiovascular events in populations at elevated cardiovascular risk or with established coronary heart disease.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239442703:c3",
+      "paper_id": "openalex:W7239442703",
+      "text": "The cardiovascular benefits of Mediterranean dietary interventions have not been established as independent of changes in body weight.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239442703:c4",
+      "paper_id": "openalex:W7239442703",
+      "text": "Semaglutide has established randomized evidence of major adverse cardiovascular event reduction in individuals with overweight or obesity and established cardiovascular disease without diabetes.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239442703:c5",
+      "paper_id": "openalex:W7239442703",
+      "text": "Tirzepatide provides substantial weight loss in obesity-related heart failure with preserved ejection fraction.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239442703:c6",
+      "paper_id": "openalex:W7239442703",
+      "text": "Metabolic and bariatric surgery is consistently associated with reductions in cardiovascular events and mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239442703:c7",
+      "paper_id": "openalex:W7239442703",
+      "text": "Evidence for hard cardiovascular outcomes of metabolic and bariatric surgery remains predominantly observational.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239442703:c8",
+      "paper_id": "openalex:W7239442703",
+      "text": "Weight-loss efficacy and evidence of cardiovascular protection represent distinct dimensions of therapeutic benefit.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7239442703:e1",
+      "claim_id": "openalex:W7239442703:c2",
+      "description": "Abstract states selected Mediterranean dietary interventions have demonstrated reductions in cardiovascular events in populations at elevated cardiovascular risk or with established coronary heart disease.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7239442703:e2",
+      "claim_id": "openalex:W7239442703:c4",
+      "description": "Abstract cites established randomized evidence of major adverse cardiovascular event reduction with semaglutide in overweight or obesity and established cardiovascular disease without diabetes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7239442703:e3",
+      "claim_id": "openalex:W7239442703:c6",
+      "description": "Abstract states metabolic and bariatric surgery is consistently associated with reductions in cardiovascular events and mortality, while noting hard-outcome evidence is predominantly observational.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7239442703:m1",
+      "paper_id": "openalex:W7239442703",
+      "name": "Narrative review",
+      "description": "Narrative review of cardiovascular effects of medical nutrition therapy, anti-obesity pharmacotherapy, and metabolic and bariatric surgery.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7239442703:l1",
+      "paper_id": "openalex:W7239442703",
+      "text": "Mediterranean dietary benefits are not established as independent of changes in body weight.",
+      "normalized_category": "confounding-by-weight-change",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7239442703:l2",
+      "paper_id": "openalex:W7239442703",
+      "text": "Evidence for hard cardiovascular outcomes of metabolic and bariatric surgery remains predominantly observational.",
+      "normalized_category": "observational-evidence-only",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7239442703:l3",
+      "paper_id": "openalex:W7239442703",
+      "text": "Broader cardiovascular outcome evidence for tirzepatide continues to evolve.",
+      "normalized_category": "limited-cv-outcome-evidence",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.690993Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

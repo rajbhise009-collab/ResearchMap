@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W4412032134",
+  "claims": [
+    {
+      "id": "openalex:W4412032134:c1",
+      "paper_id": "openalex:W4412032134",
+      "text": "Incorporating most behavioral science principles into EHR alerts did not significantly improve deprescribing in older adults.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412032134:c2",
+      "paper_id": "openalex:W4412032134",
+      "text": "Across both stages, 33.6% of usual care patients experienced deprescribing.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412032134:c3",
+      "paper_id": "openalex:W4412032134",
+      "text": "In primary models, none of the behavioral science factors significantly increased the odds of deprescribing compared to arms not containing that factor.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412032134:c4",
+      "paper_id": "openalex:W4412032134",
+      "text": "Open encounter timing was more effective than order entry for deprescribing (OR: 1.25, 95% CI: 1.01-1.56).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412032134:c5",
+      "paper_id": "openalex:W4412032134",
+      "text": "Among open encounter tools, pre-commitment significantly increased deprescribing (OR: 1.67, 95% CI: 1.00-2.87).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4412032134:e1",
+      "claim_id": "openalex:W4412032134:c1",
+      "description": "Abstract: 'Incorporating most behavioral science principles into EHR alerts did not significantly improve deprescribing in older adults.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4412032134:e2",
+      "claim_id": "openalex:W4412032134:c2",
+      "description": "Abstract: 'Across both stages, 33.6% of usual care patients experienced deprescribing; unadjusted intervention group rates ranged from 25.9% to 45.1%.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4412032134:e3",
+      "claim_id": "openalex:W4412032134:c3",
+      "description": "Abstract: 'In primary models, none of the factors significantly increased the odds of deprescribing compared to arms not containing that factor.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4412032134:e4",
+      "claim_id": "openalex:W4412032134:c4",
+      "description": "Abstract: 'In secondary comparisons, open encounter timing was more effective than order entry (OR: 1.25, 95% CI: 1.01-1.56).'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4412032134:e5",
+      "claim_id": "openalex:W4412032134:c5",
+      "description": "Abstract: 'among open encounter tools, pre-commitment significantly increased deprescribing (OR: 1.67, 95% CI: 1.00-2.87).'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4412032134:m1",
+      "paper_id": "openalex:W4412032134",
+      "name": "NUDGE-EHR adaptive randomized trial",
+      "description": "Two-stage adaptive cluster randomization of primary care providers to usual care, 14 behavioral-science EHR deprescribing tools, or a standard alert, analyzed with generalized linear mixed models.",
+      "datasets": [
+        "EHR data from a large healthcare system"
+      ],
+      "conditions": [
+        "Patients aged 65 years or older using long-term benzodiazepines or sedative hypnotics",
+        "Primary care providers randomized (n=216)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.263641Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

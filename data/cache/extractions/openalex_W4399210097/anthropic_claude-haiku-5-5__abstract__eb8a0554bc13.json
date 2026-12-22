@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W4399210097",
+  "claims": [
+    {
+      "id": "openalex:W4399210097:c1",
+      "paper_id": "openalex:W4399210097",
+      "text": "Higher Mediterranean diet adherence (upper group, score 6-9 vs low score 0-3) was associated with lower risk of all-cause mortality (HR 0.77, 95% CI 0.70-0.84).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399210097:c2",
+      "paper_id": "openalex:W4399210097",
+      "text": "Middle Mediterranean diet adherence (score 4-5 vs low score 0-3) was associated with lower risk of all-cause mortality (HR 0.84, 95% CI 0.78-0.90).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399210097:c3",
+      "paper_id": "openalex:W4399210097",
+      "text": "After further adjustment for lifestyle factors, the risk reductions were attenuated but remained statistically significant for the upper adherence group (HR 0.89, 95% CI 0.82-0.98).",
+      "type": "finding",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399210097:c4",
+      "paper_id": "openalex:W4399210097",
+      "text": "Small molecule metabolites explained 14.8% of the association between Mediterranean diet adherence and lower mortality risk.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399210097:c5",
+      "paper_id": "openalex:W4399210097",
+      "text": "Inflammatory biomarkers explained 13.0% of the association between Mediterranean diet adherence and lower mortality risk.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399210097:c6",
+      "paper_id": "openalex:W4399210097",
+      "text": "The inverse association between Mediterranean diet adherence and all-cause mortality was partially explained by multiple cardiometabolic factors.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4399210097:e1",
+      "claim_id": "openalex:W4399210097:c1",
+      "description": "Compared with low adherence (score 0-3), adjusted risk reductions were observed for the upper group (score 6-9), HR 0.77 (95% CI, 0.70-0.84), P for trend < .001.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4399210097:e2",
+      "claim_id": "openalex:W4399210097:c2",
+      "description": "Compared with low adherence (score 0-3), adjusted risk reductions were observed for the middle group (score 4-5), HR 0.84 (95% CI, 0.78-0.90).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4399210097:e3",
+      "claim_id": "openalex:W4399210097:c3",
+      "description": "Further adjusting for lifestyle factors attenuated the risk reductions, but they remained statistically significant (upper adherence group: HR, 0.89 [95% CI, 0.82-0.98]; P for trend = .001).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4399210097:e4",
+      "claim_id": "openalex:W4399210097:c4",
+      "description": "Of the biomarkers examined, small molecule metabolites contributed most to the lower mortality risk (explaining 14.8% of the association).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4399210097:e5",
+      "claim_id": "openalex:W4399210097:c5",
+      "description": "Inflammatory biomarkers contributed most to the lower mortality risk (explaining 13.0% of the association).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4399210097:e6",
+      "claim_id": "openalex:W4399210097:c6",
+      "description": "This inverse association was partially explained by multiple cardiometabolic factors, per the mediation analyses and conclusions.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4399210097:m1",
+      "paper_id": "openalex:W4399210097",
+      "name": "Cox proportional hazards regression with mediation analysis",
+      "description": "Cohort study in the Women's Health Study estimating hazard ratios for Mediterranean diet adherence and mortality, with mediation analyses of 33 blood biomarkers.",
+      "datasets": [
+        "Women's Health Study"
+      ],
+      "conditions": [
+        "Initially healthy women",
+        "Baseline blood samples and food-frequency questionnaire",
+        "Mean follow-up 24.7 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.663318Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

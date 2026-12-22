@@ -1,0 +1,148 @@
+{
+  "paper_id": "openalex:W2742773638",
+  "claims": [
+    {
+      "id": "openalex:W2742773638:c1",
+      "paper_id": "openalex:W2742773638",
+      "text": "Defaults have a considerable influence on decision-making (pooled d = 0.68, 95% CI 0.53–0.83) across 58 default studies (pooled n = 73,675).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2742773638:c2",
+      "paper_id": "openalex:W2742773638",
+      "text": "The majority of default studies find positive effects of defaults.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2742773638:c3",
+      "paper_id": "openalex:W2742773638",
+      "text": "Several default studies do not find a significant effect of defaults.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2742773638:c4",
+      "paper_id": "openalex:W2742773638",
+      "text": "Two default studies demonstrate negative effects of defaults.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2742773638:c5",
+      "paper_id": "openalex:W2742773638",
+      "text": "Defaults are more effective in consumer domains.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2742773638:c6",
+      "paper_id": "openalex:W2742773638",
+      "text": "Defaults are less effective in environmental domains.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2742773638:c7",
+      "paper_id": "openalex:W2742773638",
+      "text": "Defaults are more effective when they operate through endorsement.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2742773638:c8",
+      "paper_id": "openalex:W2742773638",
+      "text": "Defaults are more effective when they operate through endowment.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2742773638:e1",
+      "claim_id": "openalex:W2742773638:c1",
+      "description": "Meta-analysis of 58 default studies (pooled n = 73,675) reports d = 0.68, 95% CI = 0.53–0.83.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2742773638:e2",
+      "claim_id": "openalex:W2742773638:c2",
+      "description": "Abstract: the majority of default studies find positive effects, but several do not find a significant effect, and two even demonstrate negative effects.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2742773638:e3",
+      "claim_id": "openalex:W2742773638:c3",
+      "description": "Abstract: several default studies do not find a significant effect.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2742773638:e4",
+      "claim_id": "openalex:W2742773638:c4",
+      "description": "Abstract: two default studies even demonstrate negative effects.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2742773638:e5",
+      "claim_id": "openalex:W2742773638:c5",
+      "description": "Abstract: analysis finds defaults in consumer domains are more effective.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2742773638:e6",
+      "claim_id": "openalex:W2742773638:c6",
+      "description": "Abstract: analysis finds defaults in environmental domains are less effective.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2742773638:e7",
+      "claim_id": "openalex:W2742773638:c7",
+      "description": "Abstract: defaults are more effective when they operate through endorsement (seen as conveying what the choice architect thinks the decision-maker should do).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2742773638:e8",
+      "claim_id": "openalex:W2742773638:c8",
+      "description": "Abstract: defaults are more effective when they operate through endowment (seen as reflecting the status quo).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2742773638:m1",
+      "paper_id": "openalex:W2742773638",
+      "name": "Literature search and meta-analysis of default effects",
+      "description": "Literature search and meta-analysis of 58 default studies (pooled n = 73,675) estimating the effect of defaults and moderators such as domain and mechanism (endorsement, endowment).",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2742773638:l1",
+      "paper_id": "openalex:W2742773638",
+      "text": "The two identified factors (domain and mechanism) only partially account for the variability in defaults' effectiveness.",
+      "normalized_category": "partial-explanation-of-variability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2742773638:f1",
+      "paper_id": "openalex:W2742773638",
+      "text": "A future research program on defaults, including potential additional moderators of default effectiveness.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:26.210690Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

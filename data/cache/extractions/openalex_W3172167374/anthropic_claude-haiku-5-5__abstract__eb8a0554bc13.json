@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W3172167374",
+  "claims": [
+    {
+      "id": "openalex:W3172167374:c1",
+      "paper_id": "openalex:W3172167374",
+      "text": "Loneliness was the main proximal factor associated with emotional problems among Brazilian adolescents during COVID-19 (AdjOR = 8.12, p < 0.001)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3172167374:c2",
+      "paper_id": "openalex:W3172167374",
+      "text": "Excessive screen time was associated with emotional problems among adolescents (AdjOR = 2.05, p < 0.001)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3172167374:c3",
+      "paper_id": "openalex:W3172167374",
+      "text": "Alcohol consumption was associated with emotional problems among adolescents (AdjOR = 1.73, p < 0.001)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3172167374:c4",
+      "paper_id": "openalex:W3172167374",
+      "text": "Problems related to school closures played an important role in adolescent emotional well-being",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3172167374:c5",
+      "paper_id": "openalex:W3172167374",
+      "text": "Regular intake of fruits and vegetables had a positive influence on emotional well-being among adolescents",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3172167374:c6",
+      "paper_id": "openalex:W3172167374",
+      "text": "Physical activity had a positive influence on emotional well-being among adolescents",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3172167374:c7",
+      "paper_id": "openalex:W3172167374",
+      "text": "Less affluent adolescents were the most affected emotionally",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3172167374:c8",
+      "paper_id": "openalex:W3172167374",
+      "text": "Males reported fewer emotional problems than females",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3172167374:e1",
+      "claim_id": "openalex:W3172167374:c1",
+      "description": "The main proximal factor was loneliness (AdjOR = 8.12 p < 0.001) from hierarchical logistic regression on 9470 adolescents.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3172167374:e2",
+      "claim_id": "openalex:W3172167374:c2",
+      "description": "Excessive screen time (AdjOR = 2.05, p < 0.001) negatively affected outcomes.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3172167374:e3",
+      "claim_id": "openalex:W3172167374:c3",
+      "description": "Alcohol consumption negatively affected outcomes (AdjOR = 1.73, p < 0.001).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3172167374:e4",
+      "claim_id": "openalex:W3172167374:c7",
+      "description": "As for distal variables, less affluent adolescents were the most affected.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3172167374:e5",
+      "claim_id": "openalex:W3172167374:c8",
+      "description": "Males reported fewer emotional problems than females.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3172167374:m1",
+      "paper_id": "openalex:W3172167374",
+      "name": "Nationwide web-based cross-sectional survey with virtual snowball sampling and hierarchical logistic regression",
+      "description": "Cross-sectional web survey of Brazilian adolescents aged 12-17 using virtual snowball sampling and hierarchical logistic regression to identify factors associated with reporting at least two of sadness, irritability, and sleep problems.",
+      "datasets": [
+        "Nationwide web-based survey of Brazilian adolescents aged 12-17 (n=9470), data collected 27 June to 17 September 2020"
+      ],
+      "conditions": [
+        "School closures and confinement during COVID-19 pandemic",
+        "Students from private and public schools"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.136882Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

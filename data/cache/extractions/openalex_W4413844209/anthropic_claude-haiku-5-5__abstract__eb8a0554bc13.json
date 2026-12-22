@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W4413844209",
+  "claims": [
+    {
+      "id": "openalex:W4413844209:c1",
+      "paper_id": "openalex:W4413844209",
+      "text": "Cardiovascular-focused messaging did not increase influenza vaccination rates compared with usual care messaging in a large U.S. health system trial.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413844209:c2",
+      "paper_id": "openalex:W4413844209",
+      "text": "Vaccination rates were 32.41% in participants receiving cardiovascular-focused messaging at any time point versus 32.60% in those receiving two rounds of usual care communication (absolute change -0.19 percentage points; 99.2% CI -0.34 to -0.04).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413844209:c3",
+      "paper_id": "openalex:W4413844209",
+      "text": "Time to vaccination did not differ between cardiovascular-focused messaging and usual care groups.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413844209:c4",
+      "paper_id": "openalex:W4413844209",
+      "text": "The overall influenza vaccination rate at the end of the trial was 32.46% among 3,668,428 randomly assigned adults.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413844209:c5",
+      "paper_id": "openalex:W4413844209",
+      "text": "This trial illustrates the feasibility of conducting large care-embedded trials of nudges in U.S. health systems.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4413844209:e1",
+      "claim_id": "openalex:W4413844209:c1",
+      "description": "Compared with two rounds of usual care communication, cardiovascular-focused messaging at any time point had similar vaccination rates in a randomized trial of 3,668,428 adults.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4413844209:e2",
+      "claim_id": "openalex:W4413844209:c2",
+      "description": "Vaccination rates were 32.41% vs. 32.60%; absolute change, -0.19 percentage points; 99.2% confidence interval, -0.34 to -0.04.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4413844209:e3",
+      "claim_id": "openalex:W4413844209:c3",
+      "description": "Time to vaccination did not differ.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4413844209:e4",
+      "claim_id": "openalex:W4413844209:c4",
+      "description": "Overall vaccination rate at the end of the trial was 32.46%.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4413844209:e5",
+      "claim_id": "openalex:W4413844209:c5",
+      "description": "Nevertheless, this trial illustrates the feasibility of conducting large care-embedded trials of nudges in U.S. health systems.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4413844209:m1",
+      "paper_id": "openalex:W4413844209",
+      "name": "Prospective randomized open blinded end point trial of cardiovascular-focused electronic messaging",
+      "description": "Adults in a multiregional U.S. health system were randomized 1:1:1:1 to cardiovascular-focused nudges or usual care messaging at two time points to encourage influenza vaccination.",
+      "datasets": [
+        "Kaiser Permanente multiregional health care system adult patients (3,668,428 randomized across three U.S. states and Washington, DC)"
+      ],
+      "conditions": [
+        "Two rounds of cardiovascular-focused nudges",
+        "Cardiovascular-focused nudge followed by usual care communication",
+        "Usual care communication followed by cardiovascular-focused nudge",
+        "Two rounds of usual care communication"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4413844209:l1",
+      "paper_id": "openalex:W4413844209",
+      "text": "Influenza vaccination rates were low overall (32.46%), providing a background of low uptake against which the nudge was evaluated.",
+      "normalized_category": "low-baseline-uptake",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.265737Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

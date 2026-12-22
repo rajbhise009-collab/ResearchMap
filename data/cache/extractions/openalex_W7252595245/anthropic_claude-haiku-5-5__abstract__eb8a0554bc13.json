@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W7252595245",
+  "claims": [
+    {
+      "id": "openalex:W7252595245:c1",
+      "paper_id": "openalex:W7252595245",
+      "text": "Even when applicants proactively specify their job preferences, the platform's algorithms exhibit significant biases based on applicant age in the IT industry.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252595245:c2",
+      "paper_id": "openalex:W7252595245",
+      "text": "Despite identical qualifications and job intentions, older applicants receive significantly more mismatched job recommendations.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252595245:c3",
+      "paper_id": "openalex:W7252595245",
+      "text": "There is a non-linear, inverted U-shaped relationship between applicant age and the salary levels of recommended jobs.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252595245:c4",
+      "paper_id": "openalex:W7252595245",
+      "text": "Applicant gender has no significant main effect on job recommendation quality.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252595245:e1",
+      "claim_id": "openalex:W7252595245:c1",
+      "description": "Field test on a leading Chinese online recruitment platform focusing on the IT industry, reporting significant age-based bias in recommendations despite proactive job preference specification.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252595245:e2",
+      "claim_id": "openalex:W7252595245:c2",
+      "description": "Field test comparing applicants with identical qualifications and job intentions, finding older applicants receive significantly more mismatched recommendations.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252595245:e3",
+      "claim_id": "openalex:W7252595245:c3",
+      "description": "Reported non-linear inverted U-shaped relationship between applicant age and salary levels of recommended jobs in the field test.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252595245:e4",
+      "claim_id": "openalex:W7252595245:c4",
+      "description": "Applicant gender reported as having no significant main effect on job recommendation quality in the field test.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252595245:m1",
+      "paper_id": "openalex:W7252595245",
+      "name": "Empirical field test of AI-driven job recommendation",
+      "description": "A field test on a leading Chinese online recruitment platform auditing age and gender bias in job recommendations.",
+      "datasets": [
+        "Recruitment platform applicant and job recommendation data (IT industry)"
+      ],
+      "conditions": [
+        "Applicants proactively specify job preferences",
+        "Identical qualifications and job intentions across age groups",
+        "IT industry focus"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.099211Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

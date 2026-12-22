@@ -1,0 +1,57 @@
+{
+  "paper_id": "openalex:W2810290439",
+  "claims": [
+    {
+      "id": "openalex:W2810290439:c1",
+      "paper_id": "openalex:W2810290439",
+      "text": "COMPAS recidivism prediction score has been shown by past research to be biased against black inmates according to certain fairness measures.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2810290439:c2",
+      "paper_id": "openalex:W2810290439",
+      "text": "An adversarially-trained neural network is presented that predicts recidivism and is trained to remove racial bias.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2810290439:c3",
+      "paper_id": "openalex:W2810290439",
+      "text": "Compared with COMPAS, the proposed model gets closer to achieving two of three fairness measures: parity and equality of odds.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2810290439:e1",
+      "claim_id": "openalex:W2810290439:c1",
+      "description": "Abstract states COMPAS, used in California and Florida, is one that past research has shown to be biased against black inmates according to certain measures of fairness.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2810290439:e2",
+      "claim_id": "openalex:W2810290439:c3",
+      "description": "Abstract states that when comparing the model's results to COMPAS, the model gets closer to achieving parity and equality of odds; no numeric values are given in the abstract.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2810290439:m1",
+      "paper_id": "openalex:W2810290439",
+      "name": "Adversarially-trained neural network for fair recidivism prediction",
+      "description": "A neural network trained adversarially to predict recidivism while removing racial bias.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.066907Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

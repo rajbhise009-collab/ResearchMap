@@ -1,0 +1,224 @@
+{
+  "paper_id": "openalex:W7243899616",
+  "claims": [
+    {
+      "id": "openalex:W7243899616:c1",
+      "paper_id": "openalex:W7243899616",
+      "text": "Tuning raised the AUC of the Decision Tree from 0.785 to 0.884",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7243899616:c2",
+      "paper_id": "openalex:W7243899616",
+      "text": "Bald Eagle Search matched exhaustive grid search for tuning the Decision Tree",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7243899616:c3",
+      "paper_id": "openalex:W7243899616",
+      "text": "Platt calibration of an average of three cross-fitted trees raised the AUC to 0.900",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7243899616:c4",
+      "paper_id": "openalex:W7243899616",
+      "text": "A single tree with a single sigmoid calibration reached an AUC of 0.888",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7243899616:c5",
+      "paper_id": "openalex:W7243899616",
+      "text": "An uncalibrated average of the trees matched the AUC of the calibrated average",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7243899616:c6",
+      "paper_id": "openalex:W7243899616",
+      "text": "A fairness penalty in the tuning objective narrowed the equalized-odds gap in the full main dataset",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7243899616:c7",
+      "paper_id": "openalex:W7243899616",
+      "text": "A tree of the same depth without the fairness penalty narrowed the equalized-odds gap equally",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7243899616:c8",
+      "paper_id": "openalex:W7243899616",
+      "text": "The fairness penalty benefit was absent in small subsamples",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7243899616:c9",
+      "paper_id": "openalex:W7243899616",
+      "text": "The fairness penalty benefit was absent in the second cohort",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7243899616:c10",
+      "paper_id": "openalex:W7243899616",
+      "text": "In the main dataset women were less well calibrated than men",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7243899616:c11",
+      "paper_id": "openalex:W7243899616",
+      "text": "About 60% of the subgroup calibration gap for women is expected from their smaller group size alone",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7243899616:c12",
+      "paper_id": "openalex:W7243899616",
+      "text": "The remainder of the calibration gap reflected over-estimated risk for women",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7243899616:e1",
+      "claim_id": "openalex:W7243899616:c1",
+      "description": "Tuning raised the AUC from 0.785 to 0.884 across 30 repeats of stratified five-fold cross-validation.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7243899616:e2",
+      "claim_id": "openalex:W7243899616:c2",
+      "description": "BES matched exhaustive grid search in the abstract's tuning comparison.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7243899616:e3",
+      "claim_id": "openalex:W7243899616:c3",
+      "description": "The further AUC gain to 0.900 was attributed to Platt calibration from averaging three cross-fitted trees.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7243899616:e4",
+      "claim_id": "openalex:W7243899616:c4",
+      "description": "A single tree with a single sigmoid reached 0.888.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7243899616:e5",
+      "claim_id": "openalex:W7243899616:c5",
+      "description": "An uncalibrated average of the trees matched the calibrated one.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7243899616:e6",
+      "claim_id": "openalex:W7243899616:c6",
+      "description": "The fairness penalty narrowed the equalized-odds gap in the full main dataset, but this benefit was not stable.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7243899616:e7",
+      "claim_id": "openalex:W7243899616:c7",
+      "description": "A tree of the same depth without the penalty did so equally.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7243899616:e8",
+      "claim_id": "openalex:W7243899616:c8",
+      "description": "The benefit was absent in small subsamples.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7243899616:e9",
+      "claim_id": "openalex:W7243899616:c9",
+      "description": "The benefit was absent in the second cohort (Z-Alizadeh Sani, 303 patients).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7243899616:e10",
+      "claim_id": "openalex:W7243899616:c10",
+      "description": "Women were less well calibrated than men in the main dataset.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7243899616:e11",
+      "claim_id": "openalex:W7243899616:c11",
+      "description": "About 60% of this gap is expected from the smaller group size alone.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7243899616:e12",
+      "claim_id": "openalex:W7243899616:c12",
+      "description": "The remainder reflected over-estimated risk for women.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7243899616:m1",
+      "paper_id": "openalex:W7243899616",
+      "name": "Bald Eagle Search tuned Decision Tree (BES-DT) with Platt calibration and fairness penalty",
+      "description": "A Decision Tree tuned with Bald Eagle Search, calibrated inside each training fold, and evaluated for sex-specific discrimination, calibration, and equalized-odds parity.",
+      "datasets": [
+        "Heart Failure Prediction (918 patients, 193 women)",
+        "Z-Alizadeh Sani (303 patients)"
+      ],
+      "conditions": [
+        "30 repeats of stratified five-fold cross-validation",
+        "tuning and calibration inside each training fold",
+        "compared against exhaustive grid search"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7243899616:l1",
+      "paper_id": "openalex:W7243899616",
+      "text": "The fairness penalty benefit was not stable; it was equally achieved by a tree without the penalty.",
+      "normalized_category": "unstable-fairness-benefit",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7243899616:l2",
+      "paper_id": "openalex:W7243899616",
+      "text": "The fairness penalty benefit was absent in small subsamples and in the second cohort.",
+      "normalized_category": "sample-size-and-cohort-dependence",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7243899616:f1",
+      "paper_id": "openalex:W7243899616",
+      "text": "Subgroup calibration should be reported with methods that account for group size.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7243899616:f2",
+      "paper_id": "openalex:W7243899616",
+      "text": "Fairness remedies should be tested across sample sizes and cohorts.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.087500Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

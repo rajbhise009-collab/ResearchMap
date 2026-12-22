@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W4404185143",
+  "claims": [
+    {
+      "id": "openalex:W4404185143:c1",
+      "paper_id": "openalex:W4404185143",
+      "text": "Multimodal bundles present an appealing alternative for users and help them reduce their private car use.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404185143:c2",
+      "paper_id": "openalex:W4404185143",
+      "text": "Subscription bundles could be used as a tool to nudge users towards more sustainable mode choices.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404185143:c3",
+      "paper_id": "openalex:W4404185143",
+      "text": "Empirical evidence of MaaS effectiveness in achieving sustainable goals is scarce due to limited real-world trials and commercial offers.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404185143:c4",
+      "paper_id": "openalex:W4404185143",
+      "text": "Simulations provide guidance for designing multimodal bundles that are attractive to users and friendly to the environment.",
+      "type": "finding",
+      "confidence": 0.4,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4404185143:e1",
+      "claim_id": "openalex:W4404185143:c1",
+      "description": "Results from an Error Components-Random Parameter Logit Model using Sydney MaaS trial data indicate multimodal bundles help reduce private car use.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4404185143:e2",
+      "claim_id": "openalex:W4404185143:c2",
+      "description": "Analysis of how subscription bundles reshape mode choices indicates their potential as a nudging tool.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W4404185143:e3",
+      "claim_id": "openalex:W4404185143:c3",
+      "description": "The abstract states empirical evidence of MaaS effectiveness is scarce due to limited real-world trials and commercial offers.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W4404185143:e4",
+      "claim_id": "openalex:W4404185143:c4",
+      "description": "Simulations were conducted to provide guidance for designing multimodal bundles.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4404185143:m1",
+      "paper_id": "openalex:W4404185143",
+      "name": "Error Components-Random Parameter Logit Model",
+      "description": "A discrete choice model developed on Sydney MaaS trial and API data to describe transport mode choices in the MaaS era, followed by simulations of multimodal bundle designs.",
+      "datasets": [
+        "Sydney MaaS trial data",
+        "Application of Programming Interface (API) data"
+      ],
+      "conditions": [
+        "MaaS era mode choice",
+        "multimodal subscription bundles"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.250702Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

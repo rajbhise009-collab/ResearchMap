@@ -1,0 +1,89 @@
+{
+  "paper_id": "openalex:W2611124736",
+  "claims": [
+    {
+      "id": "openalex:W2611124736:c1",
+      "paper_id": "openalex:W2611124736",
+      "text": "Very low-cost interventions substantially increased Medicaid enrollment among eligible Oregon residents.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2611124736:c2",
+      "paper_id": "openalex:W2611124736",
+      "text": "Effects of the interventions were larger in a population whose members had already expressed interest in obtaining coverage.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2611124736:c3",
+      "paper_id": "openalex:W2611124736",
+      "text": "Effects of the interventions were more persistent in low-income populations already enrolled in other state assistance programs who had not expressed interest in health insurance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2611124736:c4",
+      "paper_id": "openalex:W2611124736",
+      "text": "The intervention effects were similar across different demographic groups.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2611124736:c5",
+      "paper_id": "openalex:W2611124736",
+      "text": "Improving the design of enrollment processes and using low-cost mass-outreach efforts have the potential to substantially increase insurance coverage of vulnerable populations.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2611124736:e1",
+      "claim_id": "openalex:W2611124736:c1",
+      "description": "Randomized controlled design evaluating improved communication and behaviorally informed nudges in two Oregon study populations; even very low-cost interventions substantially increased enrollment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2611124736:e2",
+      "claim_id": "openalex:W2611124736:c2",
+      "description": "Abstract reports larger effects in the population that had already expressed interest in coverage.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2611124736:e3",
+      "claim_id": "openalex:W2611124736:c3",
+      "description": "Abstract reports effects were more persistent in low-income populations already enrolled in other state assistance programs without prior expressed interest in insurance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2611124736:e4",
+      "claim_id": "openalex:W2611124736:c4",
+      "description": "Abstract reports the effects were similar across different demographic groups.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2611124736:m1",
+      "paper_id": "openalex:W2611124736",
+      "name": "Randomized controlled trial of behavioral nudges and improved communication for Medicaid take-up",
+      "description": "Randomized controlled design fielding low-cost communication and behaviorally informed nudges in two Oregon study populations to measure Medicaid enrollment.",
+      "datasets": [],
+      "conditions": [
+        "Two study populations in Oregon",
+        "Eligible but not enrolled residents",
+        "Low-income residents already enrolled in other state assistance programs"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.208453Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

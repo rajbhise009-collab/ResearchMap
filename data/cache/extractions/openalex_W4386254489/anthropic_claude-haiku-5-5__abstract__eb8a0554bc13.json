@@ -1,0 +1,109 @@
+{
+  "paper_id": "openalex:W4386254489",
+  "claims": [
+    {
+      "id": "openalex:W4386254489:c1",
+      "paper_id": "openalex:W4386254489",
+      "text": "Implementing the digital salience nudge in an online supermarket decreased the proportion of unhealthy food products chosen by 63%",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386254489:c2",
+      "paper_id": "openalex:W4386254489",
+      "text": "Implementing the digital salience nudge in an online supermarket increased the proportion of healthy alternatives chosen by 30%",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386254489:c3",
+      "paper_id": "openalex:W4386254489",
+      "text": "Disclosing transparent information about the nudge did not impact its effectiveness",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386254489:c4",
+      "paper_id": "openalex:W4386254489",
+      "text": "Offering the nudge as a self-nudge led to effects comparable to a preset nudge when combined with transparent information",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386254489:c5",
+      "paper_id": "openalex:W4386254489",
+      "text": "Digital salience nudging is effective in promoting healthier food product choices",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386254489:c6",
+      "paper_id": "openalex:W4386254489",
+      "text": "Nudges can be ethically designed without compromising their behavioural impact",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4386254489:e1",
+      "claim_id": "openalex:W4386254489:c1",
+      "description": "Preregistered online experiment (N = 600) reported a 63% decrease in the proportion of unhealthy food products chosen with the digital salience nudge.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4386254489:e2",
+      "claim_id": "openalex:W4386254489:c2",
+      "description": "Preregistered online experiment (N = 600) reported a 30% increase in the proportion of healthy alternatives chosen with the digital salience nudge.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4386254489:e3",
+      "claim_id": "openalex:W4386254489:c3",
+      "description": "Abstract reports that disclosing transparent information about the nudge did not impact its effectiveness.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4386254489:e4",
+      "claim_id": "openalex:W4386254489:c4",
+      "description": "Abstract reports self-nudge with transparent information led to comparable effects to a preset nudge.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4386254489:e5",
+      "claim_id": "openalex:W4386254489:c5",
+      "description": "Abstract conclusion based on the reported decrease in unhealthy and increase in healthy product choices in the online experiment.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4386254489:e6",
+      "claim_id": "openalex:W4386254489:c6",
+      "description": "Abstract conclusion that transparency and self-nudging measures preserved behavioural impact of the nudge.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4386254489:m1",
+      "paper_id": "openalex:W4386254489",
+      "name": "Preregistered online experiment with digital salience nudge",
+      "description": "Online supermarket experiment (N = 600) assessing a digital salience nudge's effect on healthiness of food product choices, with transparency and self-nudging manipulations.",
+      "datasets": [],
+      "conditions": [
+        "digital salience nudge",
+        "transparent information disclosure",
+        "self-nudge vs preset nudge"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.246244Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

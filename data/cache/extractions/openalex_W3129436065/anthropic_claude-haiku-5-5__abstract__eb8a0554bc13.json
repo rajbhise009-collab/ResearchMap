@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W3129436065",
+  "claims": [
+    {
+      "id": "openalex:W3129436065:c13",
+      "paper_id": "openalex:W3129436065",
+      "text": "Substituting animal protein with plant protein was associated with lower risk of all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3129436065:c14",
+      "paper_id": "openalex:W3129436065",
+      "text": "Substituting animal protein with plant protein was associated with lower risk of cardiovascular disease mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3129436065:c15",
+      "paper_id": "openalex:W3129436065",
+      "text": "Substituting animal protein with plant protein was associated with lower risk of dementia mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3129436065:c16",
+      "paper_id": "openalex:W3129436065",
+      "text": "Substituting total red meat, eggs, or dairy products with nuts was associated with lower risk of all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3129436065:c17",
+      "paper_id": "openalex:W3129436065",
+      "text": "Different dietary protein sources have varying associations with all-cause mortality, cardiovascular disease mortality, and dementia mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3129436065:c18",
+      "paper_id": "openalex:W3129436065",
+      "text": "Findings support the need for consideration of protein sources in future dietary guidelines.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3129436065:e13",
+      "claim_id": "openalex:W3129436065:c13",
+      "description": "Substitution analysis reported lower all-cause mortality risk when animal protein substituted with plant protein.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3129436065:e14",
+      "claim_id": "openalex:W3129436065:c14",
+      "description": "Substitution analysis reported lower cardiovascular disease mortality risk when animal protein substituted with plant protein.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3129436065:e15",
+      "claim_id": "openalex:W3129436065:c15",
+      "description": "Substitution analysis reported lower dementia mortality risk when animal protein substituted with plant protein.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3129436065:e16",
+      "claim_id": "openalex:W3129436065:c16",
+      "description": "Substitution of total red meat, eggs, or dairy products with nuts associated with lower all-cause mortality risk.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3129436065:e17",
+      "claim_id": "openalex:W3129436065:c17",
+      "description": "Pattern of cause-specific associations across protein sources reported in the conclusions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3129436065:e18",
+      "claim_id": "openalex:W3129436065:c18",
+      "description": "Authors conclude findings support considering protein sources in future dietary guidelines.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3129436065:m1",
+      "paper_id": "openalex:W3129436065",
+      "name": "Prospective cohort study with Cox proportional hazards substitution analysis",
+      "description": "Prospective cohort of postmenopausal women in the Women's Health Initiative assessing dietary protein source intake quintiles and cause-specific mortality hazard ratios.",
+      "datasets": [
+        "Women's Health Initiative cohort (102,521 postmenopausal women, enrolled 1993-1998, followed through February 2017)"
+      ],
+      "conditions": [
+        "Comparison of highest vs lowest quintile of protein source consumption",
+        "Substitution analysis of animal protein with plant protein and nuts"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.637291Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

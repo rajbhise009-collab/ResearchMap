@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W4403889817",
+  "claims": [
+    {
+      "id": "openalex:W4403889817:c1",
+      "paper_id": "openalex:W4403889817",
+      "text": "Girls spent more time on TikTok than boys.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403889817:c2",
+      "paper_id": "openalex:W4403889817",
+      "text": "Girls engaged more with beauty and fashion content on TikTok than boys.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403889817:c3",
+      "paper_id": "openalex:W4403889817",
+      "text": "Boys engaged more with video games and sports content on TikTok than girls.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403889817:c4",
+      "paper_id": "openalex:W4403889817",
+      "text": "Adolescents reported a rather positive self-perception of digital well-being on TikTok.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403889817:c5",
+      "paper_id": "openalex:W4403889817",
+      "text": "Increased TikTok usage was associated with a reduced ability to set boundaries and limit time on the app.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4403889817:e1",
+      "claim_id": "openalex:W4403889817:c1",
+      "description": "Results showed significant gender differences in TikTok usage: girls spent more time on TikTok (quantitative cross-sectional study, 737 Spanish adolescents aged 12 to 18).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4403889817:e2",
+      "claim_id": "openalex:W4403889817:c2",
+      "description": "Girls spent more time on TikTok and notably engaged more with beauty and fashion content, while boys engaged with video games and sports content.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4403889817:e3",
+      "claim_id": "openalex:W4403889817:c3",
+      "description": "Boys engaged more with video games and sports content, suggesting traditional gender roles in content consumption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4403889817:e4",
+      "claim_id": "openalex:W4403889817:c4",
+      "description": "Beyond that, a rather positive self-perception of digital well-being on TikTok by teenagers was observed.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4403889817:e5",
+      "claim_id": "openalex:W4403889817:c5",
+      "description": "Despite this, an increased TikTok usage was associated with a reduced ability to set boundaries and limit their time on the app.",
+      "strength": 0.65
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4403889817:m1",
+      "paper_id": "openalex:W4403889817",
+      "name": "Quantitative cross-sectional online questionnaire survey",
+      "description": "Cross-sectional study using an online questionnaire with validated scales and items on daily TikTok usage time, type of content consumption, and digital well-being.",
+      "datasets": [
+        "Survey responses from 737 Spanish adolescents aged 12 to 18"
+      ],
+      "conditions": [
+        "Cross-sectional design",
+        "Online questionnaire",
+        "Validated scales and items",
+        "Gender comparison"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.196070Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

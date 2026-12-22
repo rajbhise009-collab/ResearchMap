@@ -1,0 +1,95 @@
+{
+  "paper_id": "openalex:W2888424849",
+  "claims": [
+    {
+      "id": "openalex:W2888424849:c1",
+      "paper_id": "openalex:W2888424849",
+      "text": "The Kearns et al. rich subgroup fairness algorithm converges quickly when instantiated with fast heuristics in place of learning oracles.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2888424849:c2",
+      "paper_id": "openalex:W2888424849",
+      "text": "Large gains in fairness can be obtained with mild costs to accuracy.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2888424849:c3",
+      "paper_id": "openalex:W2888424849",
+      "text": "Optimizing accuracy subject only to marginal fairness leads to classifiers with substantial subgroup unfairness.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2888424849:e1",
+      "claim_id": "openalex:W2888424849:c1",
+      "description": "We investigate the basic convergence of the algorithm when instantiated with fast heuristics in place of learning oracles on four real datasets; the abstract states the Kearns et al. algorithm converges quickly.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2888424849:e2",
+      "claim_id": "openalex:W2888424849:c2",
+      "description": "Abstract: 'large gains in fairness can be obtained with mild costs to accuracy', measured by tradeoffs between fairness and accuracy on four real datasets.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2888424849:e3",
+      "claim_id": "openalex:W2888424849:c3",
+      "description": "Abstract: optimizing accuracy subject only to marginal fairness (compared against the Agarwal et al. ICML 2018 reductions approach) 'leads to classifiers with substantial subgroup unfairness'.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2888424849:m1",
+      "paper_id": "openalex:W2888424849",
+      "name": "Kearns et al. rich subgroup fairness algorithm with fast heuristic oracles",
+      "description": "Empirical evaluation of the Kearns et al. (ICML 2018) rich subgroup fairness algorithm using fast heuristics in place of learning oracles.",
+      "datasets": [
+        "four real datasets for which fairness is a concern (unnamed in abstract)"
+      ],
+      "conditions": [
+        "fast heuristics substituted for learning oracles",
+        "fairness constraint over a large class of subgroups defined by bounded VC dimension functions"
+      ]
+    },
+    {
+      "id": "openalex:W2888424849:m2",
+      "paper_id": "openalex:W2888424849",
+      "name": "Agarwal et al. marginal fairness reduction (comparison baseline)",
+      "description": "Comparison approach from Agarwal, Beygelzeimer, Dudik, Langford, and Wallach (ICML 2018) enforcing marginal fairness constraints defined by individual protected attributes.",
+      "datasets": [
+        "four real datasets for which fairness is a concern (unnamed in abstract)"
+      ],
+      "conditions": [
+        "marginal fairness constraints on individual protected attributes"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2888424849:l1",
+      "paper_id": "openalex:W2888424849",
+      "text": "The evaluation instantiates the algorithm with fast heuristics in place of the learning oracles assumed by the theory, so results depend on heuristic oracle quality.",
+      "normalized_category": "heuristic-oracle-substitution",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2888424849:l2",
+      "paper_id": "openalex:W2888424849",
+      "text": "The Kearns et al. algorithm guarantees learning only under the condition that it has access to oracles for perfectly learning absent a fairness constraint.",
+      "normalized_category": "requires-perfect-oracles",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.067364Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

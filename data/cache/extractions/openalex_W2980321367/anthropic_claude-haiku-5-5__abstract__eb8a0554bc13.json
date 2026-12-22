@@ -1,0 +1,99 @@
+{
+  "paper_id": "openalex:W2980321367",
+  "claims": [
+    {
+      "id": "openalex:W2980321367:c1",
+      "paper_id": "openalex:W2980321367",
+      "text": "Higher consumption of ultra-processed food is associated with higher all-cause mortality in the general Spanish population.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2980321367:c2",
+      "paper_id": "openalex:W2980321367",
+      "text": "The hazard ratio for mortality in the highest versus lowest quartile of ultra-processed food consumption was 1.44 (95% CI, 1.01-2.07; P trend=.03) in percent of energy.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2980321367:c3",
+      "paper_id": "openalex:W2980321367",
+      "text": "The hazard ratio for mortality in the highest versus lowest quartile of ultra-processed food consumption was 1.46 (95% CI, 1.04-2.05; P trend=.03) in grams per day per kilogram.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2980321367:c4",
+      "paper_id": "openalex:W2980321367",
+      "text": "Isocaloric substitution of ultra-processed food with unprocessed or minimally processed foods was associated with a significant nonlinear decrease in mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2980321367:c5",
+      "paper_id": "openalex:W2980321367",
+      "text": "Theoretical iso-caloric substitution of ultra-processed food by unprocessed or minimally processed foods would be associated with a reduction of mortality risk.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2980321367:e1",
+      "claim_id": "openalex:W2980321367:c1",
+      "description": "Cohort of 11,898 individuals from the ENRICA study followed for mean 7.7 years, with 440 deaths; Cox models adjusted for main confounders.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2980321367:e2",
+      "claim_id": "openalex:W2980321367:c2",
+      "description": "Reported in Results: hazard ratio 1.44 (95% CI, 1.01-2.07; P trend=.03) for highest vs lowest quartile, percent of energy.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2980321367:e3",
+      "claim_id": "openalex:W2980321367:c3",
+      "description": "Reported in Results: hazard ratio 1.46 (95% CI, 1.04-2.05; P trend=.03) for highest vs lowest quartile, grams per day per kilogram.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2980321367:e4",
+      "claim_id": "openalex:W2980321367:c4",
+      "description": "Restricted cubic-spline dose-response analysis of iso-caloric substitutions showed a significant nonlinear decrease in mortality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2980321367:e5",
+      "claim_id": "openalex:W2980321367:c5",
+      "description": "Conclusion states the theoretical iso-caloric substitution would suppose a reduction of mortality risk, and that findings require confirmation ('If confirmed').",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2980321367:m1",
+      "paper_id": "openalex:W2980321367",
+      "name": "Prospective cohort analysis with Cox models and restricted cubic splines",
+      "description": "Prospective association of NOVA-classified ultra-processed food consumption with all-cause mortality, using Cox models and restricted cubic splines for iso-caloric substitution analysis.",
+      "datasets": [
+        "ENRICA study cohort (n=11,898, Spain)",
+        "National Death Index"
+      ],
+      "conditions": [
+        "Baseline 2008-2010",
+        "Follow-up to December 31, 2016",
+        "Dietary data from computer-based dietary history",
+        "Adjusted for main confounders"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.626345Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

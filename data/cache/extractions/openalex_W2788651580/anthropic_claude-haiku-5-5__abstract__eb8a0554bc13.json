@@ -1,0 +1,77 @@
+{
+  "paper_id": "openalex:W2788651580",
+  "claims": [
+    {
+      "id": "openalex:W2788651580:c1",
+      "paper_id": "openalex:W2788651580",
+      "text": "The paper introduces three counterfactual measures of transmission of change from stimulus to effect: counterfactual direct effect (Ctf-DE), indirect effect (Ctf-IE), and spurious effect (Ctf-SE).",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2788651580:c2",
+      "paper_id": "openalex:W2788651580",
+      "text": "The paper derives a causal explanation formula that allows quantitative evaluation of fairness and explanation of the total observed disparity of decisions through different discriminatory mechanisms.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2788651580:c3",
+      "paper_id": "openalex:W2788651580",
+      "text": "The paper applies the proposed measures to various discrimination analysis tasks and runs extensive simulations including detection, evaluation, and optimization of decision-making under fairness constraints.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2788651580:c4",
+      "paper_id": "openalex:W2788651580",
+      "text": "The paper studies the trade-off between different types of fairness criteria, namely outcome and procedural fairness.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2788651580:e1",
+      "claim_id": "openalex:W2788651580:c1",
+      "description": "We start by introducing three new fine-grained measures of transmission of change from stimulus to effect, which we called counterfactual direct (Ctf-DE), indirect (Ctf-IE), and spurious (Ctf-SE) effects.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2788651580:e2",
+      "claim_id": "openalex:W2788651580:c2",
+      "description": "We then derive what we call the causal explanation formula, which allows the AI designer to quantitatively evaluate fairness and explain the total observed disparity of decisions through different discriminatory mechanisms.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2788651580:e3",
+      "claim_id": "openalex:W2788651580:c3",
+      "description": "We apply these measures to various discrimination analysis tasks and run extensive simulations, including detection, evaluation, and optimization of decision-making under fairness constraints.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2788651580:e4",
+      "claim_id": "openalex:W2788651580:c4",
+      "description": "We conclude studying the trade-off between different types of fairness criteria (outcome and procedural), and provide a quantitative approach to policy implementation and the design of fair AI systems.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2788651580:m1",
+      "paper_id": "openalex:W2788651580",
+      "name": "Structural causal counterfactual decomposition of fairness measures",
+      "description": "Uses structural causality (Pearl) to define counterfactual direct, indirect, and spurious effects and a causal explanation formula for decomposing observed decision disparity.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.065254Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

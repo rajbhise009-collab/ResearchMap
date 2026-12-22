@@ -1,0 +1,108 @@
+{
+  "paper_id": "openalex:W2606758773",
+  "claims": [
+    {
+      "id": "openalex:W2606758773:c1",
+      "paper_id": "openalex:W2606758773",
+      "text": "Reminder letters improved participation (rate of land offered into the CRP) for farms with expiring CRP contracts.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2606758773:c2",
+      "paper_id": "openalex:W2606758773",
+      "text": "The authors interpret the participation effect among expiring-contract farms as evidence of inattentive behavior.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2606758773:c3",
+      "paper_id": "openalex:W2606758773",
+      "text": "No differences in estimated treatment effects were detected among the basic reminder letter and the letters augmented with peer comparisons and social norm messaging.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2606758773:c4",
+      "paper_id": "openalex:W2606758773",
+      "text": "No treatment effect was detected among currently unenrolled farms.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2606758773:c5",
+      "paper_id": "openalex:W2606758773",
+      "text": "The USDA can generate additional CRP offers among farms with expiring contracts at an average cost of $39 per additional offer.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2606758773:c6",
+      "paper_id": "openalex:W2606758773",
+      "text": "Assuming a twenty-five million acre program, reminder letters sent during every sign-up period would result in re-enrollment offers from an additional 420,000 acres.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2606758773:c7",
+      "paper_id": "openalex:W2606758773",
+      "text": "Simulations using offers from prior CRP sign-ups estimate that the additional offers in the CRP auction would reduce program costs.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2606758773:c8",
+      "paper_id": "openalex:W2606758773",
+      "text": "The outreach effort achieves a benefit-cost ratio of between 20:1 and 90:1, depending on the year of simulation.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2606758773:e1",
+      "claim_id": "openalex:W2606758773:c1",
+      "description": "Large-scale field experiment within the CRP evaluating three types of reminder letters on the rate at which land is offered into the CRP; participation improved for the farms with expiring contracts.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2606758773:e2",
+      "claim_id": "openalex:W2606758773:c5",
+      "description": "Cost per additional offer reported as $39 on average for farms with expiring CRP contracts.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2606758773:e3",
+      "claim_id": "openalex:W2606758773:c8",
+      "description": "Simulations based on offers from prior CRP sign-ups yield benefit-cost ratios between 20:1 and 90:1 depending on simulation year.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2606758773:m1",
+      "paper_id": "openalex:W2606758773",
+      "name": "Large-scale field experiment with three types of reminder letters",
+      "description": "Field experiment within the USDA Conservation Reserve Program that tests whether basic, peer-comparison, and social-norm reminder letters increase land offered into the CRP, with simulations of program costs.",
+      "datasets": [
+        "CRP offers from prior CRP sign-ups"
+      ],
+      "conditions": [
+        "farms with expiring CRP contracts",
+        "currently unenrolled farms"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.207892Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

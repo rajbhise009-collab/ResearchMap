@@ -1,0 +1,94 @@
+{
+  "paper_id": "openalex:W7250355584",
+  "claims": [
+    {
+      "id": "openalex:W7250355584:c1",
+      "paper_id": "openalex:W7250355584",
+      "text": "The paper presents a web-based loan eligibility system that predicts an applicant's probability of default.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250355584:c2",
+      "paper_id": "openalex:W7250355584",
+      "text": "On the held-out test set, the best model reached an ROC-AUC of 0.7582.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250355584:c3",
+      "paper_id": "openalex:W7250355584",
+      "text": "A fairness audit measures demographic parity difference, equal opportunity difference and the disparate impact ratio across gender and age groups.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250355584:c4",
+      "paper_id": "openalex:W7250355584",
+      "text": "The fairness audit applies mitigation where fairness gaps exceed accepted thresholds.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250355584:c5",
+      "paper_id": "openalex:W7250355584",
+      "text": "SHAP feature attributions and a rule-based reason generator turn model outputs into applicant-friendly explanations and risk bands.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250355584:c6",
+      "paper_id": "openalex:W7250355584",
+      "text": "An administrator dashboard lets loan officers approve or reject each case and override the model when needed.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250355584:e1",
+      "claim_id": "openalex:W7250355584:c2",
+      "description": "On the held-out test set the best model reached an ROC-AUC of 0.7582",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250355584:m1",
+      "paper_id": "openalex:W7250355584",
+      "name": "Gradient-boosted credit default classifier with feature engineering and calibration",
+      "description": "Feature engineering over application, bureau and repayment-history tables with gradient-boosted classifiers, class-imbalance handling and probability calibration.",
+      "datasets": [
+        "Home Credit Default Risk dataset"
+      ],
+      "conditions": [
+        "Class-imbalance handling applied",
+        "Probability calibration applied",
+        "Evaluated on held-out test set"
+      ]
+    },
+    {
+      "id": "openalex:W7250355584:m2",
+      "paper_id": "openalex:W7250355584",
+      "name": "Fairness audit with mitigation across demographic groups",
+      "description": "Measures demographic parity difference, equal opportunity difference and disparate impact ratio across gender and age groups, and applies mitigation where gaps exceed thresholds.",
+      "datasets": [
+        "Home Credit Default Risk dataset"
+      ],
+      "conditions": [
+        "Gender and age groups",
+        "Mitigation applied when gaps exceed accepted thresholds"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.092235Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

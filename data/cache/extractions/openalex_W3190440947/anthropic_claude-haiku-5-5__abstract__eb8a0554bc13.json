@@ -1,0 +1,78 @@
+{
+  "paper_id": "openalex:W3190440947",
+  "claims": [
+    {
+      "id": "openalex:W3190440947:c1",
+      "paper_id": "openalex:W3190440947",
+      "text": "A field experiment tests the effectiveness of two social norms in a real-life setting based on revealed preferences.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3190440947:c2",
+      "paper_id": "openalex:W3190440947",
+      "text": "Guessed norms have a nudging effect: the higher the presumed proportion of vegetarian dishes sold, the lower the probability of choosing a vegetarian dish.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3190440947:c3",
+      "paper_id": "openalex:W3190440947",
+      "text": "The effect of guessed norms is independent of the norm specification (meat norm or vegetarian norm).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3190440947:e1",
+      "claim_id": "openalex:W3190440947:c1",
+      "description": "The paper reports a field experiment that tests the effectiveness of two social norms in a real-life setting based on revealed preferences.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3190440947:e2",
+      "claim_id": "openalex:W3190440947:c2",
+      "description": "The results confirm a remarkable nudging effect of guessed norms: The higher the presumed proportion of vegetarian dishes sold, the lower the probability of choosing a vegetarian dish.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3190440947:e3",
+      "claim_id": "openalex:W3190440947:c3",
+      "description": "Surprisingly, this effect is independent of the respective norm specification (meat or vegetarian norm).",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3190440947:m1",
+      "paper_id": "openalex:W3190440947",
+      "name": "Field experiment comparing descriptive and guessed social norms",
+      "description": "A real-life field experiment in a canteen setting testing descriptive norms and guessed norms as nudges for climate-friendly food choices, measured via revealed preferences.",
+      "datasets": [
+        "canteen meal choices (revealed preferences)"
+      ],
+      "conditions": [
+        "descriptive norms",
+        "guessed norms",
+        "meat norm specification",
+        "vegetarian norm specification"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3190440947:l1",
+      "paper_id": "openalex:W3190440947",
+      "text": "There is limited evidence on the effectiveness of social norm nudges for promoting sustainable and climate-friendly food choices and their potential to reduce greenhouse gas emissions.",
+      "normalized_category": "limited-prior-evidence",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.231258Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

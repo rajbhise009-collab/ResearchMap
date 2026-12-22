@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2546836975",
+  "claims": [
+    {
+      "id": "openalex:W2546836975:c1",
+      "paper_id": "openalex:W2546836975",
+      "text": "The PCRA instrument strongly predicts future arrest for both Black and White offenders",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2546836975:c2",
+      "paper_id": "openalex:W2546836975",
+      "text": "A given PCRA score has essentially the same probability of recidivism across racial groups",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2546836975:c3",
+      "paper_id": "openalex:W2546836975",
+      "text": "Black offenders obtain higher average PCRA scores than White offenders (d = .34; 13.5 percent nonoverlap in groups' scores)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2546836975:c4",
+      "paper_id": "openalex:W2546836975",
+      "text": "Most (66 percent) of the racial difference in PCRA scores is attributable to criminal history",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2546836975:c5",
+      "paper_id": "openalex:W2546836975",
+      "text": "Criminal history is not a proxy for race but mediates the relationship between race and future arrest",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2546836975:e1",
+      "claim_id": "openalex:W2546836975:c1",
+      "description": "Based on a sample of 34,794 federal offenders, the instrument strongly predicts arrest for both Black and White offenders",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2546836975:e2",
+      "claim_id": "openalex:W2546836975:c2",
+      "description": "Test bias analysis revealed little evidence of test bias; a given score has essentially the same probability of recidivism across groups",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2546836975:e3",
+      "claim_id": "openalex:W2546836975:c3",
+      "description": "Black offenders obtain higher average PCRA scores than do White offenders (d = .34; 13.5 percent nonoverlap in groups' scores)",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2546836975:e4",
+      "claim_id": "openalex:W2546836975:c4",
+      "description": "Most (66 percent) of the racial difference in PCRA scores is attributable to criminal history",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2546836975:e5",
+      "claim_id": "openalex:W2546836975:c5",
+      "description": "Criminal history mediates the relationship between race and future arrest",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2546836975:m1",
+      "paper_id": "openalex:W2546836975",
+      "name": "PCRA predictive bias and mediation analysis",
+      "description": "Examines test bias, group score differences, and criminal history mediation of race and future arrest for the Post Conviction Risk Assessment instrument.",
+      "datasets": [
+        "Sample of 34,794 federal offenders"
+      ],
+      "conditions": [
+        "Future arrest as outcome",
+        "Black vs. White offender groups"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.059934Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

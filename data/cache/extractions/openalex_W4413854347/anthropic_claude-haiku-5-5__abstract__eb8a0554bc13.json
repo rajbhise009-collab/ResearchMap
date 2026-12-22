@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W4413854347",
+  "claims": [
+    {
+      "id": "openalex:W4413854347:c1",
+      "paper_id": "openalex:W4413854347",
+      "text": "The 10-year cumulative incidence of alcohol-related liver disease (ALD) among individuals seeking treatment for alcohol use disorder (AUD) was 7.1% (95% CI 6.9-7.4) overall.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413854347:c2",
+      "paper_id": "openalex:W4413854347",
+      "text": "The 10-year cumulative incidence of ALD was 13% in individuals seeking AUD treatment with type 2 diabetes.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413854347:c3",
+      "paper_id": "openalex:W4413854347",
+      "text": "The 10-year cumulative incidence of ALD in age- and sex-matched general population comparators was 0.6%.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413854347:c4",
+      "paper_id": "openalex:W4413854347",
+      "text": "Individuals seeking AUD treatment had a fourfold higher 10-year all-cause mortality than comparators (17.8% vs. 4.5%).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413854347:c5",
+      "paper_id": "openalex:W4413854347",
+      "text": "The 10-year risk of death from ALD was 2.1% in individuals seeking AUD treatment versus 0.2% in comparators.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413854347:c6",
+      "paper_id": "openalex:W4413854347",
+      "text": "Half of the excess deaths among individuals seeking AUD treatment were due to alcohol-related causes or external causes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413854347:c7",
+      "paper_id": "openalex:W4413854347",
+      "text": "Individuals in AUD treatment were two- to threefold more likely than comparators to die from cancer or cardiovascular disease after 10 years despite a more similar disease incidence.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4413854347:e1",
+      "claim_id": "openalex:W4413854347:c1",
+      "description": "Among 47,806 individuals seeking AUD treatment, the cumulative incidence of ALD after 10 years was 7.1% (95% CI 6.9-7.4) overall.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4413854347:e2",
+      "claim_id": "openalex:W4413854347:c2",
+      "description": "The cumulative incidence of ALD after 10 years was 13% in those with type 2 diabetes.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4413854347:e3",
+      "claim_id": "openalex:W4413854347:c3",
+      "description": "10-year risk of 0.6% in the 477,850 age- and sex-matched comparators.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4413854347:e4",
+      "claim_id": "openalex:W4413854347:c4",
+      "description": "The AUD cohort had a fourfold higher 10-year all-cause mortality (17.8% vs. 4.5%).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4413854347:e5",
+      "claim_id": "openalex:W4413854347:c5",
+      "description": "A 10-year risk of death from ALD of 2.1% vs. 0.2%.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4413854347:e6",
+      "claim_id": "openalex:W4413854347:c6",
+      "description": "Half of the excess deaths among individuals seeking treatment for AUD were due to alcohol-related causes or external causes.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4413854347:e7",
+      "claim_id": "openalex:W4413854347:c7",
+      "description": "Individuals in AUD treatment were two-to threefold more likely than comparators to die from cancer or cardiovascular disease after 10 years despite a more similar disease incidence.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4413854347:m1",
+      "paper_id": "openalex:W4413854347",
+      "name": "Nationwide registry-based matched cohort study with competing risk analysis",
+      "description": "Danish nationwide healthcare registries (2006-2022) were used to follow outpatient AUD treatment seekers and 1:10 matched general population comparators for hospital diagnoses and cause-specific mortality, analyzed with competing risk methods.",
+      "datasets": [
+        "Danish nationwide healthcare registries"
+      ],
+      "conditions": [
+        "Individuals in outpatient AUD treatment",
+        "1:10 age- and sex-matched general population comparators",
+        "Followed 2006-2022"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.683584Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

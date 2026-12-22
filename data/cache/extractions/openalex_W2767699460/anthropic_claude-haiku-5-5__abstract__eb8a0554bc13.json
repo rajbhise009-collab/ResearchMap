@@ -1,0 +1,92 @@
+{
+  "paper_id": "openalex:W2767699460",
+  "claims": [
+    {
+      "id": "openalex:W2767699460:c1",
+      "paper_id": "openalex:W2767699460",
+      "text": "The nudge intervention and the high-intensity hygiene education intervention were equally effective at sustained impact over 5 months post-intervention (adjusted IRR 0.81, 95% CI 0.61-1.09).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2767699460:c2",
+      "paper_id": "openalex:W2767699460",
+      "text": "Simultaneous delivery of the hygiene education intervention significantly outperformed sequential hygiene education delivery (adjusted IRR 1.58, 95% CI 1.20-2.08).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2767699460:c3",
+      "paper_id": "openalex:W2767699460",
+      "text": "No significant difference was observed between sequential and simultaneous nudge intervention delivery (adjusted IRR 0.75, 95% CI 0.48-1.17).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2767699460:c4",
+      "paper_id": "openalex:W2767699460",
+      "text": "The nudge intervention produced sustained improved handwashing behaviour 5 months after intervention.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2767699460:e1",
+      "claim_id": "openalex:W2767699460:c1",
+      "description": "Adjusted IRR 0.81, 95% CI 0.61-1.09, from robust-Poisson GEE regression comparing nudge and HE arms at sustained follow-up over 5 months.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2767699460:e2",
+      "claim_id": "openalex:W2767699460:c2",
+      "description": "Adjusted IRR 1.58, 95% CI 1.20-2.08 for simultaneous versus sequential HE delivery.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2767699460:e3",
+      "claim_id": "openalex:W2767699460:c3",
+      "description": "Adjusted IRR 0.75, 95% CI 0.48-1.17 for sequential versus simultaneous nudge delivery.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2767699460:e4",
+      "claim_id": "openalex:W2767699460:c4",
+      "description": "Abstract reports sustained improved handwashing with soap after a toileting event 5 months after the nudge intervention.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2767699460:m1",
+      "paper_id": "openalex:W2767699460",
+      "name": "Cluster-randomised trial with robust-Poisson regression using generalised estimating equations",
+      "description": "Twenty government primary schools in rural Bangladesh were randomly allocated without blinding to four intervention arms, and handwashing with soap after toileting was compared using robust-Poisson GEE adjusted for school-level clustering.",
+      "datasets": [
+        "Primary school students' observed handwashing after toileting events in 20 rural Bangladesh schools"
+      ],
+      "conditions": [
+        "Simultaneous handwashing infrastructure and nudge construction",
+        "Sequential infrastructure then nudge construction",
+        "Simultaneous infrastructure and high-intensity hygiene education",
+        "Sequential handwashing infrastructure and hygiene education"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2767699460:l1",
+      "paper_id": "openalex:W2767699460",
+      "text": "Schools were allocated to intervention groups without blinding.",
+      "normalized_category": "no-blinding-of-allocation",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.211229Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

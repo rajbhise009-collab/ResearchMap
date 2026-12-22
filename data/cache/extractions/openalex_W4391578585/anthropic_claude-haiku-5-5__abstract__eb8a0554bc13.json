@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W4391578585",
+  "claims": [
+    {
+      "id": "openalex:W4391578585:c1",
+      "paper_id": "openalex:W4391578585",
+      "text": "On the within-person level, FoMO increased PSMU during mid-adolescence.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391578585:c2",
+      "paper_id": "openalex:W4391578585",
+      "text": "PSMU did not increase FoMO during mid-adolescence (no reverse effect from PSMU to FoMO).",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391578585:c3",
+      "paper_id": "openalex:W4391578585",
+      "text": "Low life satisfaction predicted an increase in FoMO during early adolescence.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391578585:c4",
+      "paper_id": "openalex:W4391578585",
+      "text": "A random intercept cross-lagged panel model was applied to separate within-person level effects from between-person level effects.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4391578585:e1",
+      "claim_id": "openalex:W4391578585:c1",
+      "description": "Abstract: \"On the within-person level, findings suggested a unidirectional relationship whereby FoMO increased PSMU during mid-adolescence, but not vice versa.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4391578585:e2",
+      "claim_id": "openalex:W4391578585:c2",
+      "description": "Abstract: \"...a unidirectional relationship whereby FoMO increased PSMU during mid-adolescence, but not vice versa.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4391578585:e3",
+      "claim_id": "openalex:W4391578585:c3",
+      "description": "Abstract: \"Moreover, low life satisfaction predicted an increase in FoMO during early adolescents.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4391578585:e4",
+      "claim_id": "openalex:W4391578585:c4",
+      "description": "Abstract: \"We applied random intercept cross-lagged panel model(s) to separate within-person level effects from between-person level effects.\"",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4391578585:m1",
+      "paper_id": "openalex:W4391578585",
+      "name": "Random intercept cross-lagged panel model (RI-CLPM)",
+      "description": "Cross-lagged panel modelling with random intercepts to separate within-person from between-person effects among FoMO, PSMU and life satisfaction.",
+      "datasets": [
+        "Four-wave annual longitudinal survey of Dutch adolescents aged 11-15 years collected 2015-2019 (n = 1419, 45.9% girls)"
+      ],
+      "conditions": [
+        "Total sample",
+        "Girls analysed separately",
+        "Boys analysed separately"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.187597Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

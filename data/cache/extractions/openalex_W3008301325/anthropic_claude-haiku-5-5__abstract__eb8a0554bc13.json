@@ -1,0 +1,101 @@
+{
+  "paper_id": "openalex:W3008301325",
+  "claims": [
+    {
+      "id": "openalex:W3008301325:c1",
+      "paper_id": "openalex:W3008301325",
+      "text": "Customer-centric recommendation design may lead to unfair distribution of exposure among producers.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3008301325:c2",
+      "paper_id": "openalex:W3008301325",
+      "text": "FairRec guarantees at least Maximin Share (MMS) of exposure for most producers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3008301325:c3",
+      "paper_id": "openalex:W3008301325",
+      "text": "FairRec guarantees Envy-Free up to One Good (EF1) fairness for every customer.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3008301325:c4",
+      "paper_id": "openalex:W3008301325",
+      "text": "FairRec incurs a marginal loss in overall recommendation quality while ensuring two-sided fairness.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3008301325:c5",
+      "paper_id": "openalex:W3008301325",
+      "text": "The fair recommendation problem is mapped to a constrained version of fairly allocating indivisible goods.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3008301325:e1",
+      "claim_id": "openalex:W3008301325:c1",
+      "description": "Investigation reveals that customer-centric design may lead to unfair distribution of exposure among the producers, which may adversely impact their well-being.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3008301325:e2",
+      "claim_id": "openalex:W3008301325:c2",
+      "description": "Proposed FairRec algorithm guarantees at least Maximin Share (MMS) of exposure for most of the producers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3008301325:e3",
+      "claim_id": "openalex:W3008301325:c3",
+      "description": "Proposed FairRec algorithm guarantees Envy-Free up to One Good (EF1) fairness for every customer.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3008301325:e4",
+      "claim_id": "openalex:W3008301325:c4",
+      "description": "Extensive evaluations over multiple real-world datasets show effectiveness of FairRec in ensuring two-sided fairness while incurring a marginal loss in overall recommendation quality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3008301325:e5",
+      "claim_id": "openalex:W3008301325:c5",
+      "description": "Approach involves a novel mapping of the fair recommendation problem to a constrained version of the problem of fairly allocating indivisible goods.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3008301325:m1",
+      "paper_id": "openalex:W3008301325",
+      "name": "FairRec",
+      "description": "Two-sided fair recommendation algorithm that maps recommendation to a constrained fair allocation of indivisible goods, guaranteeing MMS for producers and EF1 for customers.",
+      "datasets": [
+        "multiple real-world datasets"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3008301325:l1",
+      "paper_id": "openalex:W3008301325",
+      "text": "FairRec incurs a marginal loss in overall recommendation quality.",
+      "normalized_category": "recommendation-quality-loss",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.075407Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

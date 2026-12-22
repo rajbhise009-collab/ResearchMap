@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W7252468619",
+  "claims": [
+    {
+      "id": "openalex:W7252468619:c1",
+      "paper_id": "openalex:W7252468619",
+      "text": "More active social media use was associated with lower levels of loneliness.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252468619:c2",
+      "paper_id": "openalex:W7252468619",
+      "text": "Greater daily time spent on social media was associated with higher levels of loneliness.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252468619:c3",
+      "paper_id": "openalex:W7252468619",
+      "text": "Passive social media use was not significantly related to loneliness.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252468619:c4",
+      "paper_id": "openalex:W7252468619",
+      "text": "Active social media use remained a significant predictor of loneliness after controlling for daily time spent on social media.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252468619:e1",
+      "claim_id": "openalex:W7252468619:c1",
+      "description": "Abstract: 'more active social media use was associated with lower levels of loneliness', from Pearson correlation analysis in a cross-sectional study of 205 users.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252468619:e2",
+      "claim_id": "openalex:W7252468619:c2",
+      "description": "Abstract: 'greater daily time spent on social media was associated with higher levels of loneliness', from Pearson correlation and hierarchical regression analyses.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252468619:e3",
+      "claim_id": "openalex:W7252468619:c3",
+      "description": "Abstract: 'passive social media use was not significantly related to loneliness'.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252468619:e4",
+      "claim_id": "openalex:W7252468619:c4",
+      "description": "Abstract: 'active social media use remained a significant predictor of loneliness after controlling for daily time spent on social media', from hierarchical multiple regression.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252468619:m1",
+      "paper_id": "openalex:W7252468619",
+      "name": "Cross-sectional survey with Pearson correlation and hierarchical multiple regression",
+      "description": "Cross-sectional study measuring loneliness with the UCLA Loneliness Scale (Version 3) and social media activity with the Social Media Activity Questionnaire, analyzed by Pearson correlation and hierarchical multiple regression.",
+      "datasets": [
+        "Cross-sectional sample of 205 social media users aged 18–29 years (M = 22.33; SD = 2.87; 77.6% women)"
+      ],
+      "conditions": [
+        "Cross-sectional design",
+        "Self-reported social media activity and loneliness",
+        "Participants aged 18–29 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.224236Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

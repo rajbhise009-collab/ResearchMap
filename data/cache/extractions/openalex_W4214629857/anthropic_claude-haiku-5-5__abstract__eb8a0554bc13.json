@@ -1,0 +1,87 @@
+{
+  "paper_id": "openalex:W4214629857",
+  "claims": [
+    {
+      "id": "openalex:W4214629857:c1",
+      "paper_id": "openalex:W4214629857",
+      "text": "AI governance is required to reap the benefits brought by AI systems.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214629857:c2",
+      "paper_id": "openalex:W4214629857",
+      "text": "AI governance is required to manage the risks brought by AI systems.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214629857:c3",
+      "paper_id": "openalex:W4214629857",
+      "text": "This paper defines AI governance at the organizational level.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214629857:c4",
+      "paper_id": "openalex:W4214629857",
+      "text": "AI governance is positioned as part of an organization's governance structure in relation to existing governance areas such as corporate governance, information technology (IT) governance, and data governance.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214629857:c5",
+      "paper_id": "openalex:W4214629857",
+      "text": "There have been few efforts to define AI governance prior to this work.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4214629857:e1",
+      "claim_id": "openalex:W4214629857:c3",
+      "description": "Abstract: \"To bridge this gap, this paper defines AI governance at the organizational level.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214629857:e2",
+      "claim_id": "openalex:W4214629857:c4",
+      "description": "Abstract: \"we position AI governance as part of an organization's governance structure in relation to these existing governance areas.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4214629857:e3",
+      "claim_id": "openalex:W4214629857:c5",
+      "description": "Abstract: \"However, there have been few efforts to define AI governance thus far.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4214629857:m1",
+      "paper_id": "openalex:W4214629857",
+      "name": "Conceptual definition and positioning of organizational AI governance",
+      "description": "The paper proposes a definition of AI governance at the organizational level and positions it within an organization's governance landscape alongside corporate, IT, and data governance.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4214629857:l1",
+      "paper_id": "openalex:W4214629857",
+      "text": "There have been few efforts to define AI governance thus far.",
+      "normalized_category": "limited-prior-definitions",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.079032Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

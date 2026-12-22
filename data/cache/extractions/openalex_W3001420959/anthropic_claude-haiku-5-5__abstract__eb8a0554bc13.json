@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W3001420959",
+  "claims": [
+    {
+      "id": "openalex:W3001420959:c1",
+      "paper_id": "openalex:W3001420959",
+      "text": "Overall low-carbohydrate-diet and low-fat-diet scores were not associated with total mortality among US adults.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3001420959:c2",
+      "paper_id": "openalex:W3001420959",
+      "text": "Unhealthy low-carbohydrate-diet score was associated with higher total mortality (HR 1.07 per 20-percentile increase, 95% CI 1.02-1.11).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3001420959:c3",
+      "paper_id": "openalex:W3001420959",
+      "text": "Healthy low-carbohydrate-diet score was associated with lower total mortality (HR 0.91 per 20-percentile increase, 95% CI 0.87-0.95).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3001420959:c4",
+      "paper_id": "openalex:W3001420959",
+      "text": "Unhealthy low-fat-diet score was associated with higher total mortality (HR 1.06 per 20-percentile increase, 95% CI 1.01-1.12).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3001420959:c5",
+      "paper_id": "openalex:W3001420959",
+      "text": "Healthy low-fat-diet score was associated with lower total mortality (HR 0.89 per 20-percentile increase, 95% CI 0.85-0.93).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3001420959:c6",
+      "paper_id": "openalex:W3001420959",
+      "text": "The associations of low-carbohydrate and low-fat diets with mortality may depend on the quality and food sources of macronutrients.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3001420959:e1",
+      "claim_id": "openalex:W3001420959:c1",
+      "description": "Overall low-carbohydrate-diet and low-fat-diet scores were not associated with total mortality in 37 233 US adults from NHANES 1999-2014 with 4866 deaths.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3001420959:e2",
+      "claim_id": "openalex:W3001420959:c2",
+      "description": "Multivariable-adjusted hazard ratio for total mortality per 20-percentile increase in unhealthy low-carbohydrate-diet score was 1.07 (95% CI, 1.02-1.11; P = .01 for trend).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3001420959:e3",
+      "claim_id": "openalex:W3001420959:c3",
+      "description": "Hazard ratio for total mortality per 20-percentile increase in healthy low-carbohydrate-diet score was 0.91 (95% CI, 0.87-0.95; P < .001 for trend).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3001420959:e4",
+      "claim_id": "openalex:W3001420959:c4",
+      "description": "Hazard ratio for total mortality per 20-percentile increase in unhealthy low-fat-diet score was 1.06 (95% CI, 1.01-1.12; P = .04 for trend).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3001420959:e5",
+      "claim_id": "openalex:W3001420959:c5",
+      "description": "Hazard ratio for total mortality per 20-percentile increase in healthy low-fat-diet score was 0.89 (95% CI, 0.85-0.93; P < .001 for trend).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3001420959:m1",
+      "paper_id": "openalex:W3001420959",
+      "name": "Prospective cohort study using NHANES with 24-hour dietary recall and National Death Index linkage",
+      "description": "Prospective cohort analysis of low-carbohydrate and low-fat diet quality scores and all-cause and cause-specific mortality among US adults.",
+      "datasets": [
+        "US National Health and Nutrition Examination Survey (NHANES) 1999-2014",
+        "National Death Index mortality data"
+      ],
+      "conditions": [
+        "Adults aged 20 years or older with 24-hour dietary recall data",
+        "Mortality follow-up through December 31, 2015",
+        "Scores per 20-percentile increase in dietary score"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.629005Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W4289258088",
+  "claims": [
+    {
+      "id": "openalex:W4289258088:c1",
+      "paper_id": "openalex:W4289258088",
+      "text": "Introduces a new notion of unfairness, disparate mistreatment, defined in terms of misclassification rates.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4289258088:c2",
+      "paper_id": "openalex:W4289258088",
+      "text": "Proposes measures of disparate mistreatment for decision boundary-based classifiers that can be incorporated into their formulation as convex-concave constraints.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4289258088:c3",
+      "paper_id": "openalex:W4289258088",
+      "text": "The methodology is effective at avoiding disparate mistreatment on synthetic and real-world datasets.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4289258088:c4",
+      "paper_id": "openalex:W4289258088",
+      "text": "Avoiding disparate mistreatment often comes at a small cost in terms of accuracy.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4289258088:e1",
+      "claim_id": "openalex:W4289258088:c3",
+      "description": "Experiments on synthetic as well as real world datasets show that our methodology is effective at avoiding disparate mistreatment, often at a small cost in terms of accuracy.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4289258088:e2",
+      "claim_id": "openalex:W4289258088:c4",
+      "description": "Experiments on synthetic as well as real world datasets show that our methodology is effective at avoiding disparate mistreatment, often at a small cost in terms of accuracy.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4289258088:m1",
+      "paper_id": "openalex:W4289258088",
+      "name": "Disparate mistreatment constraints for decision boundary-based classifiers",
+      "description": "Convex-concave constraints on misclassification-rate disparities added to the training formulation of decision boundary-based classifiers.",
+      "datasets": [
+        "synthetic datasets",
+        "real world datasets"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.080139Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

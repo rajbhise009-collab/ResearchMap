@@ -1,0 +1,95 @@
+{
+  "paper_id": "openalex:W2952745509",
+  "claims": [
+    {
+      "id": "openalex:W2952745509:c1",
+      "paper_id": "openalex:W2952745509",
+      "text": "Baseline problematic social media use was positively associated with baseline depressive symptoms (β = 0.29, p < 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2952745509:c2",
+      "paper_id": "openalex:W2952745509",
+      "text": "Changes in problematic social media use were related to changes in depressive symptoms (β = 0.22, p < 0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2952745509:c3",
+      "paper_id": "openalex:W2952745509",
+      "text": "Baseline depressive symptoms were predictive of changes in problematic social media use (β = 0.23, p < 0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2952745509:c4",
+      "paper_id": "openalex:W2952745509",
+      "text": "Baseline problematic social media use did not predict changes in depressive symptoms.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2952745509:c5",
+      "paper_id": "openalex:W2952745509",
+      "text": "Interventions should target reduction of problematic social media use to prevent adolescents' mental health problems.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2952745509:e1",
+      "claim_id": "openalex:W2952745509:c1",
+      "description": "Results revealed baseline PSMU was positively associated with baseline depressive symptoms (β = 0.29, p < 0.01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2952745509:e2",
+      "claim_id": "openalex:W2952745509:c2",
+      "description": "changes in PSMU were related to changes in depressive symptoms (β = 0.22, p < 0.05).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2952745509:e3",
+      "claim_id": "openalex:W2952745509:c3",
+      "description": "baseline depressive symptoms were predictive of changes in PSMU (β = 0.23, p < 0.05).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2952745509:e4",
+      "claim_id": "openalex:W2952745509:c4",
+      "description": "baseline PSMU did not predict changes in depressive symptoms.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2952745509:e5",
+      "claim_id": "openalex:W2952745509:c5",
+      "description": "These findings provide evidence of positive associations between increasing PSMU and depressive symptoms and suggest that interventions should target reduction of PSMU to prevent adolescents' mental health problems.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2952745509:m1",
+      "paper_id": "openalex:W2952745509",
+      "name": "Latent growth models",
+      "description": "Latent growth models tested whether changes in PSMU were related to changes in depressive symptoms across three waves spaced two years apart in adolescent girls.",
+      "datasets": [
+        "Adolescent girls cohort (n = 397), three time points across two years"
+      ],
+      "conditions": [
+        "PSMU and depressive symptoms subjectively assessed at three waves"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.096099Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

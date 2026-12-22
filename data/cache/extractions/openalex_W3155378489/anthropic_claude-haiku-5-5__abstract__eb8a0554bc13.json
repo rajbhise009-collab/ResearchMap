@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W3155378489",
+  "claims": [
+    {
+      "id": "openalex:W3155378489:c1",
+      "paper_id": "openalex:W3155378489",
+      "text": "The main dietary pattern, characterized by high intakes of chocolate and confectionery, butter and low-fiber bread, and low intakes of fresh fruit and vegetables, has a positive linear association with total CVD (HR per z-score 1.07, 95% CI 1.04-1.09).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3155378489:c2",
+      "paper_id": "openalex:W3155378489",
+      "text": "The main dietary pattern is associated with total CVD in the highest quintile (HR 1.40, 95% CI 1.31-1.50).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3155378489:c3",
+      "paper_id": "openalex:W3155378489",
+      "text": "The main dietary pattern is associated with all-cause mortality in the highest quintile (HR 1.37, 95% CI 1.27-1.47).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3155378489:c4",
+      "paper_id": "openalex:W3155378489",
+      "text": "The second dietary pattern, characterized by higher intakes of sugar-sweetened beverages, fruit juice, and table sugar/preserves, has a non-linear association with total CVD risk (HR in highest quintile 1.14, 95% CI 1.07-1.22).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3155378489:c5",
+      "paper_id": "openalex:W3155378489",
+      "text": "The second dietary pattern has a non-linear association with all-cause mortality, with increased risk in the highest quintile (HR 1.11, 95% CI 1.03-1.19).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3155378489:c6",
+      "paper_id": "openalex:W3155378489",
+      "text": "Two dietary patterns jointly explained 63% of variation in energy density, free sugars, saturated fat, and fiber intakes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3155378489:e1",
+      "claim_id": "openalex:W3155378489:c1",
+      "description": "There was a positive linear association between the dietary pattern and total CVD [hazard ratio (HR) per z-score 1.07, 95% confidence interval (CI) 1.04-1.09].",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3155378489:e2",
+      "claim_id": "openalex:W3155378489:c2",
+      "description": "HRtotal CVD 1.40, 95% CI 1.31-1.50 in highest quintile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3155378489:e3",
+      "claim_id": "openalex:W3155378489:c3",
+      "description": "HRall-cause mortality 1.37, 95% CI 1.27-1.47 in highest quintile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3155378489:e4",
+      "claim_id": "openalex:W3155378489:c4",
+      "description": "There was a non-linear association with total CVD risk and all-cause mortality, with increased risk in the highest quintile [HRtotal CVD 1.14, 95% CI 1.07-1.22].",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3155378489:e5",
+      "claim_id": "openalex:W3155378489:c5",
+      "description": "HRall-cause mortality 1.11, 95% CI 1.03-1.19 in highest quintile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3155378489:e6",
+      "claim_id": "openalex:W3155378489:c6",
+      "description": "Two dietary patterns were retained that jointly explained 63% of variation in energy density, free sugars, saturated fat, and fiber intakes in total.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3155378489:m1",
+      "paper_id": "openalex:W3155378489",
+      "name": "Reduced rank regression dietary pattern derivation with multivariable Cox proportional hazards models",
+      "description": "Food-based dietary patterns were derived by reduced rank regression from 24-h online dietary recalls and related prospectively to total and fatal CVD and all-cause mortality using Cox models.",
+      "datasets": [
+        "UK Biobank"
+      ],
+      "conditions": [
+        "Two or more 24-h online dietary assessments (n = 116,806)",
+        "Mean follow-up 4.9 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.639283Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W2955504934",
+  "claims": [
+    {
+      "id": "openalex:W2955504934:c1",
+      "paper_id": "openalex:W2955504934",
+      "text": "Increases in time spent on social media were associated with increases in symptoms of depression.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2955504934:c2",
+      "paper_id": "openalex:W2955504934",
+      "text": "Increases in time spent on social media were associated with increases in conduct problems.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2955504934:c3",
+      "paper_id": "openalex:W2955504934",
+      "text": "Increases in time spent on social media were associated with increases in episodic heavy drinking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2955504934:c4",
+      "paper_id": "openalex:W2955504934",
+      "text": "The associations between changes in social media time and changes in outcomes were estimated using first-differencing models that control for time-invariant individual factors.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2955504934:e1",
+      "claim_id": "openalex:W2955504934:c1",
+      "description": "b = 0.13 [95% CI: 0.01, 0.24], p = 0.038, after adjusting for changes in sports practice, unsupervised leisure, and peer relationship problems.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2955504934:e2",
+      "claim_id": "openalex:W2955504934:c2",
+      "description": "b = 0.07 [95% CI: 0.02, 0.10], p = 0.007, after adjusting for the three time-variant confounders.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2955504934:e3",
+      "claim_id": "openalex:W2955504934:c3",
+      "description": "b = 0.10 [95% CI: 0.06, 0.15], p < 0.001, after adjusting for the three time-variant confounders.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2955504934:e4",
+      "claim_id": "openalex:W2955504934:c4",
+      "description": "First-differencing models were applied to two questionnaires completed by 763 Norwegian adolescents 6 months apart.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2955504934:m1",
+      "paper_id": "openalex:W2955504934",
+      "name": "First-differencing models (FD-models)",
+      "description": "Within-individual panel regression estimating associations between changes in social media time and changes in depression, conduct problems, and episodic heavy drinking.",
+      "datasets": [
+        "Norwegian adolescent sample (n=763, 45.1% boys, mean age 15.22 years) completing two questionnaires 6 months apart"
+      ],
+      "conditions": [
+        "Two waves 6 months apart",
+        "Adjustment for frequency of sports practice, unsupervised leisure activities, and peer relationship problems"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2955504934:l1",
+      "paper_id": "openalex:W2955504934",
+      "text": "The effect sizes for these relationships were quite modest.",
+      "normalized_category": "small-effect-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.097521Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

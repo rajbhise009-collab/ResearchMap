@@ -1,0 +1,129 @@
+{
+  "paper_id": "openalex:W7252616649",
+  "claims": [
+    {
+      "id": "openalex:W7252616649:c1",
+      "paper_id": "openalex:W7252616649",
+      "text": "DLA-Fair keeps false alarms at the nominal level on COMPAS and on a credit-default stream with outcome-dependent reporting delays.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252616649:c2",
+      "paper_id": "openalex:W7252616649",
+      "text": "DLA-Fair detects 97.5–100% of harmful drifts.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252616649:c3",
+      "paper_id": "openalex:W7252616649",
+      "text": "On COMPAS under covariate shift, DLA-Fair shortens the delay of full-label monitoring from 40.1 to 27.9 cycles.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252616649:c4",
+      "paper_id": "openalex:W7252616649",
+      "text": "On COMPAS under concept shift, DLA-Fair shortens the delay of full-label monitoring from 33.1 to 20.2 cycles.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252616649:c5",
+      "paper_id": "openalex:W7252616649",
+      "text": "Label-free monitors miss the harmful drifts on COMPAS entirely.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252616649:c6",
+      "paper_id": "openalex:W7252616649",
+      "text": "On the real chronological COMPAS stream, a change of the decision rule is flagged 13 months after it occurs, against 30 months for full-label monitoring.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252616649:c7",
+      "paper_id": "openalex:W7252616649",
+      "text": "Outcome-conditioned fairness metrics such as the equal-opportunity gap are the only group metrics that react to changes in how outcomes are generated.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252616649:c8",
+      "paper_id": "openalex:W7252616649",
+      "text": "Early-arriving outcome labels are a biased subset of all outcomes.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252616649:e1",
+      "claim_id": "openalex:W7252616649:c1",
+      "description": "On COMPAS, where recidivism outcomes arrive over two years, and on a credit-default stream with outcome-dependent reporting delays, DLA-Fair keeps false alarms at the nominal level.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252616649:e2",
+      "claim_id": "openalex:W7252616649:c2",
+      "description": "DLA-Fair detects 97.5–100% of harmful drifts.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252616649:e3",
+      "claim_id": "openalex:W7252616649:c3",
+      "description": "shortens the delay of full-label monitoring on COMPAS from 40.1 to 27.9 cycles under covariate shift.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252616649:e4",
+      "claim_id": "openalex:W7252616649:c4",
+      "description": "from 33.1 to 20.2 cycles under concept shift.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252616649:e5",
+      "claim_id": "openalex:W7252616649:c5",
+      "description": "which label-free monitors miss entirely.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252616649:e6",
+      "claim_id": "openalex:W7252616649:c6",
+      "description": "On the real chronological COMPAS stream, a change of the decision rule is flagged 13 months after it occurs, against 30 months for full-label monitoring.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252616649:m1",
+      "paper_id": "openalex:W7252616649",
+      "name": "DLA-Fair",
+      "description": "A delayed-label-aware fairness drift monitor combining an inverse-probability-of-arrival weighted equal-opportunity gap estimator, a discrete-time hazard model of label arrival, a tolerance band, and a lag-union of anytime-valid e-detectors.",
+      "datasets": [
+        "COMPAS",
+        "credit-default stream"
+      ],
+      "conditions": [
+        "covariate shift",
+        "concept shift",
+        "outcome-dependent reporting delays",
+        "real chronological COMPAS stream"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.100152Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

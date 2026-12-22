@@ -1,0 +1,107 @@
+{
+  "paper_id": "openalex:W2502702292",
+  "claims": [
+    {
+      "id": "openalex:W2502702292:c1",
+      "paper_id": "openalex:W2502702292",
+      "text": "Mailed FIT outreach with a $5 or $10 financial incentive did not increase FIT completion within 1 year compared with outreach alone (36.9% with any incentive vs. 36.2% without, P=0.60)",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2502702292:c2",
+      "paper_id": "openalex:W2502702292",
+      "text": "FIT completion with a $10 incentive was 34.6% (P=0.32 vs. no incentive)",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2502702292:c3",
+      "paper_id": "openalex:W2502702292",
+      "text": "FIT completion with a $5 incentive was 39.2% (P=0.07 vs. no incentive)",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2502702292:c4",
+      "paper_id": "openalex:W2502702292",
+      "text": "Results did not differ substantially when stratified by age, sex, race/ethnicity, or neighborhood poverty rate",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2502702292:c5",
+      "paper_id": "openalex:W2502702292",
+      "text": "Median time to FIT return did not differ across incentive groups",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2502702292:e1",
+      "claim_id": "openalex:W2502702292:c1",
+      "description": "FIT completion was 36.9% with vs. 36.2% without any financial incentive (P=0.60) in a randomized trial of 8,565 low-income uninsured primary care patients aged 50-64 (n=6,565 outreach only; n=1,000 each for $5 and $10 incentives)",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2502702292:e2",
+      "claim_id": "openalex:W2502702292:c2",
+      "description": "FIT completion for the $10 incentive group was 34.6%, not statistically different from no incentive (P=0.32)",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2502702292:e3",
+      "claim_id": "openalex:W2502702292:c3",
+      "description": "FIT completion for the $5 incentive group was 39.2%, not statistically different from no incentive (P=0.07)",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2502702292:e4",
+      "claim_id": "openalex:W2502702292:c4",
+      "description": "Results stratified by age, sex, race/ethnicity, and neighborhood poverty rate did not differ substantially",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2502702292:e5",
+      "claim_id": "openalex:W2502702292:c5",
+      "description": "Median time to FIT return did not differ across groups",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2502702292:m1",
+      "paper_id": "openalex:W2502702292",
+      "name": "Randomized comparative effectiveness trial of financial incentives for FIT outreach",
+      "description": "Primary care patients aged 50-64 not up-to-date with CRC screening were randomized to mailed FIT outreach alone, outreach plus $5 incentive, or outreach plus $10 incentive, with reminder calls and navigation, analyzed by intent-to-screen.",
+      "datasets": [
+        "Primary care patients of a safety-net health system in Fort Worth, Texas"
+      ],
+      "conditions": [
+        "Low-income, uninsured population",
+        "Age 50-64 years",
+        "Not up-to-date with CRC screening",
+        "Mailed FIT outreach with reminder phone calls and navigation",
+        "Primary outcome: FIT completion within 1 year"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2502702292:l1",
+      "paper_id": "openalex:W2502702292",
+      "text": "The $5 incentive group showed a trend toward higher completion (39.2%, P=0.07) that did not reach statistical significance",
+      "normalized_category": "statistical-power-borderline-significance",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.205499Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

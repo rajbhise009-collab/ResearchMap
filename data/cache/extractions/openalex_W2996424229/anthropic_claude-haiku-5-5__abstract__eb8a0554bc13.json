@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2996424229",
+  "claims": [
+    {
+      "id": "openalex:W2996424229:c1",
+      "paper_id": "openalex:W2996424229",
+      "text": "Individual and group fairness are not fundamentally in conflict.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996424229:c2",
+      "paper_id": "openalex:W2996424229",
+      "text": "The apparent conflict between individual and group fairness is a misconception.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996424229:c3",
+      "paper_id": "openalex:W2996424229",
+      "text": "Accounts of egalitarian fairness encompass plausible motivations for both group and individual fairness.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996424229:c4",
+      "paper_id": "openalex:W2996424229",
+      "text": "The individual justice concept from legal philosophy and jurisprudence contradicts the notion of individual fairness as proposed in the fair machine learning literature.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996424229:c5",
+      "paper_id": "openalex:W2996424229",
+      "text": "The apparent conflict between individual and group fairness is more an artefact of the blunt application of fairness measures than a matter of conflicting principles.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996424229:c6",
+      "paper_id": "openalex:W2996424229",
+      "text": "The conflict may be resolved by nuanced consideration of the sources of unfairness in a particular deployment context and carefully justified application of measures to mitigate it.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2996424229:e1",
+      "claim_id": "openalex:W2996424229:c1",
+      "description": "The paper draws on discussions from fair machine learning research and from political and legal philosophy to argue individual and group fairness are not fundamentally in conflict.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2996424229:e2",
+      "claim_id": "openalex:W2996424229:c4",
+      "description": "The paper considers the concept of individual justice from legal philosophy and jurisprudence, which seems similar to individual fairness but actually contradicts it.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2996424229:m1",
+      "paper_id": "openalex:W2996424229",
+      "name": "Conceptual philosophical analysis",
+      "description": "The paper argues via egalitarian fairness accounts from political philosophy and the concept of individual justice from legal philosophy and jurisprudence.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2996424229:l1",
+      "paper_id": "openalex:W2996424229",
+      "text": "Existing technical research assumes group and individual fairness are conflicting and proposes ways to minimise trade-offs between them, which the paper argues rests on a misconception.",
+      "normalized_category": "misconceived-tradeoff-framing",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2996424229:l2",
+      "paper_id": "openalex:W2996424229",
+      "text": "Blunt application of fairness measures produces an apparent conflict between individual and group fairness.",
+      "normalized_category": "blunt-metric-application",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.074149Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

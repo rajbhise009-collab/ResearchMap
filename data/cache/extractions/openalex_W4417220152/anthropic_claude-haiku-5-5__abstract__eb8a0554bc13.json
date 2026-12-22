@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W4417220152",
+  "claims": [
+    {
+      "id": "openalex:W4417220152:c1",
+      "paper_id": "openalex:W4417220152",
+      "text": "The informational nudge had no significant effect on consumers' choices between meat-based and vegetarian food options.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4417220152:c2",
+      "paper_id": "openalex:W4417220152",
+      "text": "The price intervention (food vouchers for vegetarian options) significantly reduced the likelihood of choosing meat-based options over vegetarian ones.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4417220152:c3",
+      "paper_id": "openalex:W4417220152",
+      "text": "This pre-registered field experiment assesses the relative effectiveness of an informational nudge, a price intervention, and their combination on vegetarian food choices.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4417220152:e1",
+      "claim_id": "openalex:W4417220152:c1",
+      "description": "The analysis reveals no significant effect of the informational nudge, based on actual food choices at a public festival with a food market area.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4417220152:e2",
+      "claim_id": "openalex:W4417220152:c2",
+      "description": "The price intervention significantly reduces the likelihood of choosing meat-based options over vegetarian ones in analysis of actual food choices at a public festival.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4417220152:e3",
+      "claim_id": "openalex:W4417220152:c3",
+      "description": "This pre-registered field experiment analyzes actual food choices at a public festival with a food market area, with participants receiving an informational nudge and financial incentives in the form of food vouchers.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4417220152:m1",
+      "paper_id": "openalex:W4417220152",
+      "name": "Pre-registered field experiment with informational nudge and price intervention",
+      "description": "Randomized field experiment at a public festival food market comparing an informational nudge, food-voucher price incentives for vegetarian options, and their combination on actual food choices.",
+      "datasets": [
+        "Actual food choices at a public festival with a food market area"
+      ],
+      "conditions": [
+        "Public festival food market setting",
+        "Participants receiving informational nudge",
+        "Participants receiving food vouchers for vegetarian options"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.270052Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

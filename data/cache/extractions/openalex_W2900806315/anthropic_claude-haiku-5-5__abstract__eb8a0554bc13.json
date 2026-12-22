@@ -1,0 +1,188 @@
+{
+  "paper_id": "openalex:W2900806315",
+  "claims": [
+    {
+      "id": "openalex:W2900806315:c1",
+      "paper_id": "openalex:W2900806315",
+      "text": "The prior PREDIMED trial showed a 30% relative reduction in the composite cardiovascular primary endpoint (stroke, myocardial infarction or cardiovascular death).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2900806315:c2",
+      "paper_id": "openalex:W2900806315",
+      "text": "The Look AHEAD intensive body mass reduction lifestyle programme was ineffective in reducing incident CVD.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2900806315:c3",
+      "paper_id": "openalex:W2900806315",
+      "text": "The PREDIMED-Plus trial assembled a cohort of 6874 participants with overweight or obesity and metabolic syndrome.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2900806315:c4",
+      "paper_id": "openalex:W2900806315",
+      "text": "PREDIMED-Plus randomization took place between October 2013 and December 2016 across 23 Spanish study centres.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2900806315:c5",
+      "paper_id": "openalex:W2900806315",
+      "text": "The main hypothesis is that adding energy reduction, physical activity recommendations and motivational behaviour change to an erMedDiet will produce an even stronger reduction in hard cardiovascular events than a MedDiet alone.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2900806315:c6",
+      "paper_id": "openalex:W2900806315",
+      "text": "The primary endpoint is a combined cardiovascular outcome of myocardial infarction, stroke or cardiovascular mortality.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2900806315:c7",
+      "paper_id": "openalex:W2900806315",
+      "text": "Trial close is planned after 6 years of intervention (March 2022), followed by an observational multi-purpose cohort.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2900806315:e1",
+      "claim_id": "openalex:W2900806315:c1",
+      "description": "PREDIMED showed a 30% relative reduction in the composite cardiovascular primary endpoint (stroke, myocardial infarction or cardiovascular death).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2900806315:e2",
+      "claim_id": "openalex:W2900806315:c2",
+      "description": "The Look AHEAD trial was ineffective in reducing incident CVD (the primary outcome) and was stopped after a 9.6-year median follow-up due to futility.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2900806315:e3",
+      "claim_id": "openalex:W2900806315:c3",
+      "description": "A large cohort of 6874 participants (mean age 65.0 ± 4.9, range 55–75 years) with overweight or obesity, harbouring the metabolic syndrome, has been assembled for long-term follow-up.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2900806315:e4",
+      "claim_id": "openalex:W2900806315:c4",
+      "description": "After the run-in period, the randomization started in October 2013 and finished in December 2016; the trial is conducted in 23 Spanish study centres.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2900806315:e5",
+      "claim_id": "openalex:W2900806315:c5",
+      "description": "The rationale states the main hypothesis that addressing three lifestyle aspects will attain an even stronger reduction in hard cardiovascular events compared with a MedDiet alone.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2900806315:e6",
+      "claim_id": "openalex:W2900806315:c6",
+      "description": "The primary endpoint is a combined cardiovascular outcome: myocardial infarction (acute coronary syndromes with positive troponin test), stroke or cardiovascular mortality.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2900806315:e7",
+      "claim_id": "openalex:W2900806315:c7",
+      "description": "Trial close will take place after 6 years of intervention (March 2022). Subsequent follow-up will continue as an observational multi-purpose cohort.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2900806315:m1",
+      "paper_id": "openalex:W2900806315",
+      "name": "PREDIMED-Plus randomized trial",
+      "description": "Randomized trial comparing an energy-reduced Mediterranean diet plus physical activity recommendations and behavioural support against a control MedDiet on hard cardiovascular events.",
+      "datasets": [
+        "PREDIMED-Plus cohort of 6874 participants"
+      ],
+      "conditions": [
+        "Men aged 55–75 and women aged 60–75 years",
+        "Overweight or obesity (BMI 27–40 kg/m2)",
+        "At least three components of metabolic syndrome",
+        "Recruited via primary care health centres in Spain"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2900806315:l1",
+      "paper_id": "openalex:W2900806315",
+      "text": "The trial population is relatively senior (mean age 65), which may limit generalizability to younger adults.",
+      "normalized_category": "population-age-range",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2900806315:l2",
+      "paper_id": "openalex:W2900806315",
+      "text": "Not all centres delivered the physical activity intervention in the same way, so physical activity delivery is heterogeneous across centres.",
+      "normalized_category": "intervention-heterogeneity",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2900806315:l3",
+      "paper_id": "openalex:W2900806315",
+      "text": "Recruitment included more diabetic participants than initially planned (target was under 30%, approximately 25%).",
+      "normalized_category": "recruitment-deviation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2900806315:l4",
+      "paper_id": "openalex:W2900806315",
+      "text": "Because energy reduction, physical activity and behavioural components are delivered together, the separate effect of each component is difficult to isolate.",
+      "normalized_category": "component-confounding",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2900806315:l5",
+      "paper_id": "openalex:W2900806315",
+      "text": "Long-term adherence to low-fat diets proved limited, and body mass regain usually occurred after 6–12 months.",
+      "normalized_category": "low-fat-diet-adherence",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2900806315:l6",
+      "paper_id": "openalex:W2900806315",
+      "text": "Body mass reduction interventions based on low-fat diets have been ineffective in reducing CVD events.",
+      "normalized_category": "low-fat-diet-efficacy",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2900806315:f1",
+      "paper_id": "openalex:W2900806315",
+      "text": "Continue the trial as an observational multi-purpose cohort to explore other hypotheses after trial close.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2900806315:f2",
+      "paper_id": "openalex:W2900806315",
+      "text": "Develop nested case-control analyses for studies of biomarkers and gene-nutrient interactions.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2900806315:f3",
+      "paper_id": "openalex:W2900806315",
+      "text": "Store plasma, serum, buffy coat, nail and urine samples to evaluate additional risk factors and outcomes in the future, depending on available funding.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:23.622662Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

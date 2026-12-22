@@ -1,0 +1,71 @@
+{
+  "paper_id": "openalex:W4310421866",
+  "claims": [
+    {
+      "id": "openalex:W4310421866:c1",
+      "paper_id": "openalex:W4310421866",
+      "text": "Clinician nudge (active choice prompt in EHR plus monthly peer-comparison feedback) increased statin prescribing alone relative to usual care by 5.5 percentage points (95% CI, 3.4 to 7.8; P = .01).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4310421866:c2",
+      "paper_id": "openalex:W4310421866",
+      "text": "Clinician nudge combined with patient nudge increased statin prescribing relative to usual care by 7.2 percentage points (95% CI, 5.1 to 9.1; P = .001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4310421866:c3",
+      "paper_id": "openalex:W4310421866",
+      "text": "Patient nudge alone (interactive text message 4 days before visit) did not change statin prescribing relative to usual care (0.9 percentage points; 95% CI, -0.8 to 2.5; P = .32).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4310421866:e1",
+      "claim_id": "openalex:W4310421866:c1",
+      "description": "In the main adjusted analyses relative to usual care, the clinician nudge significantly increased statin prescribing alone (5.5 percentage points; 95% CI, 3.4 to 7.8 percentage points; P = .01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4310421866:e2",
+      "claim_id": "openalex:W4310421866:c2",
+      "description": "...and when combined with the patient nudge (7.2 percentage points; 95% CI, 5.1 to 9.1 percentage points; P = .001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4310421866:e3",
+      "claim_id": "openalex:W4310421866:c3",
+      "description": "The patient nudge alone did not change statin prescribing relative to usual care (0.9 percentage points; 95% CI, -0.8 to 2.5 percentage points; P = .32).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4310421866:m1",
+      "paper_id": "openalex:W4310421866",
+      "name": "Cluster randomized clinical trial of clinician, patient, and combined nudges",
+      "description": "Cluster randomized trial across 28 primary care practices (158 clinicians, 4131 patients) with a 12-month preintervention and 6-month intervention period comparing usual care, clinician nudge, patient nudge, and combined nudge arms on statin prescribing.",
+      "datasets": [
+        "EHR-based primary care patient records (4131 patients, 28 practices)"
+      ],
+      "conditions": [
+        "Usual care control",
+        "Clinician nudge: EHR active choice prompt plus monthly peer-comparison feedback",
+        "Patient nudge: interactive text message 4 days before visit",
+        "Combined clinician and patient nudge",
+        "Intervention period October 19, 2019 to April 18, 2021"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.242792Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,4 +1,18 @@
 {
-  "n": 0,
-  "items": []
+  "n": 1,
+  "items": [
+    {
+      "from_claim_id": "openalex:W3113184602:c2",
+      "to_claim_id": "openalex:W4226200993:c7",
+      "similarity": null,
+      "shared_terms": 2,
+      "a_paper_id": "openalex:W3113184602",
+      "a_text": "Multiple types of nudges succeed in altering behavior across diverse domains.",
+      "b_paper_id": "openalex:W4226200993",
+      "b_text": "Nudges that succeed in one context can backfire in another context, producing negative consequences.",
+      "source": "bulk_grow",
+      "reason": "json_decode",
+      "detail": "```json\n{\"relationship\": \"none\", \"explanation\": \"Both claims can be true together: nudges can succeed across many domains while also backfiring in some contexts, so they neither contradict nor directl"
+    }
+  ]
 }

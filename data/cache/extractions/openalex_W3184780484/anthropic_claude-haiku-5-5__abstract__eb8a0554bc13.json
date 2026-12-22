@@ -1,0 +1,75 @@
+{
+  "paper_id": "openalex:W3184780484",
+  "claims": [
+    {
+      "id": "openalex:W3184780484:c1",
+      "paper_id": "openalex:W3184780484",
+      "text": "Six preregistered large-scale field experiments with 1 million observations found no evidence that nudges affected households' likelihood of filing a tax return or claiming the EITC credit.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3184780484:c2",
+      "paper_id": "openalex:W3184780484",
+      "text": "Nudges varying in content, design, messenger, and mode did not increase EITC take-up.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3184780484:c3",
+      "paper_id": "openalex:W3184780484",
+      "text": "Even behaviorally informed low-touch outreach cannot overcome barriers faced by low-income households who do not file returns.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3184780484:e1",
+      "claim_id": "openalex:W3184780484:c1",
+      "description": "We ran six preregistered, large-scale field experiments with 1 million observations to test whether nudges could increase EITC take-up; we find no evidence that they affected households' likelihood of filing a tax return or claiming the credit.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3184780484:e2",
+      "claim_id": "openalex:W3184780484:c2",
+      "description": "Despite varying the content, design, messenger, and mode of our messages, we find no evidence that they affected households' likelihood of filing or claiming the credit.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W3184780484:e3",
+      "claim_id": "openalex:W3184780484:c3",
+      "description": "We conclude that even the most behaviorally informed low-touch outreach efforts cannot overcome the barriers faced by low-income households who do not file returns.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3184780484:m1",
+      "paper_id": "openalex:W3184780484",
+      "name": "Preregistered large-scale field experiments with nudge messages",
+      "description": "Six preregistered field experiments randomly varying content, design, messenger, and mode of nudge messages to test effects on EITC take-up.",
+      "datasets": [],
+      "conditions": [
+        "Six preregistered field experiments",
+        "Approximately 1 million observations",
+        "Low-income households eligible for the EITC"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3184780484:l1",
+      "paper_id": "openalex:W3184780484",
+      "text": "Nudges failed to affect filing or claiming, and the paper concludes low-touch outreach cannot overcome barriers for households who do not file returns, indicating the approach's scope is limited to low-touch interventions.",
+      "normalized_category": "limited-scope-of-low-touch-interventions",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.230073Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

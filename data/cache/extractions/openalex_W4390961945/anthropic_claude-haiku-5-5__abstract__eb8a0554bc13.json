@@ -1,0 +1,115 @@
+{
+  "paper_id": "openalex:W4390961945",
+  "claims": [
+    {
+      "id": "openalex:W4390961945:c1",
+      "paper_id": "openalex:W4390961945",
+      "text": "Sufficient and sharp conditions are established for compatibility between optimal postprocessing statistical parity learning and K-Lipschitz individual fairness.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4390961945:c2",
+      "paper_id": "openalex:W4390961945",
+      "text": "Sufficient and sharp conditions are established for compatibility between optimal postprocessing statistical parity learning and the alternative individual fairness requirement given in the paper.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4390961945:c3",
+      "paper_id": "openalex:W4390961945",
+      "text": "Utility-optimized statistical parity and individual fairness are often in conflict in practical applications.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4390961945:c4",
+      "paper_id": "openalex:W4390961945",
+      "text": "When a conflict arises, the optimal statistical parity solution is relaxed to the Pareto frontier representing the optimal trade-off between error and statistical disparity.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4390961945:c5",
+      "paper_id": "openalex:W4390961945",
+      "text": "Regions along the Pareto frontier that satisfy individual fairness constraints are identified.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4390961945:c6",
+      "paper_id": "openalex:W4390961945",
+      "text": "Individual fairness guarantees are provided for the composition of a trained model with the optimal postprocessing step.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4390961945:e1",
+      "claim_id": "openalex:W4390961945:c1",
+      "description": "Abstract: 'we establish sufficient (sharp) conditions for the compatibility between the optimal (postprocessing) statistical parity learning and the (K-Lipschitz ...) individual fairness requirements.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4390961945:e2",
+      "claim_id": "openalex:W4390961945:c2",
+      "description": "Abstract: 'we establish sufficient (sharp) conditions for the compatibility between the optimal (postprocessing) statistical parity learning and the (... ) individual fairness requirements.' The second individual fairness variant is not rendered in the provided text.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4390961945:e3",
+      "claim_id": "openalex:W4390961945:c3",
+      "description": "Abstract: 'Although both fairness perspectives are desirable, they often conflict in practical applications.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4390961945:e4",
+      "claim_id": "openalex:W4390961945:c4",
+      "description": "Abstract: 'When a conflict arises, we first relax the optimal statistical parity solution to the Pareto frontier, representing the optimal trade-off between error and statistical disparity.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4390961945:e5",
+      "claim_id": "openalex:W4390961945:c5",
+      "description": "Abstract: 'Our analysis identifies regions along the Pareto frontier that satisfy individual fairness constraints.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4390961945:e6",
+      "claim_id": "openalex:W4390961945:c6",
+      "description": "Abstract: 'we provide individual fairness guarantees for the composition of a trained model with the optimal postprocessing step.'",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4390961945:m1",
+      "paper_id": "openalex:W4390961945",
+      "name": "Optimal postprocessing statistical parity learning",
+      "description": "Postprocessing approach that learns optimal statistical parity solutions, analyzed for compatibility with individual fairness.",
+      "datasets": [],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W4390961945:m2",
+      "paper_id": "openalex:W4390961945",
+      "name": "Pareto frontier relaxation of optimal statistical parity",
+      "description": "Relaxes the optimal statistical parity solution to the Pareto frontier between error and statistical disparity when conflicts with individual fairness arise.",
+      "datasets": [],
+      "conditions": [
+        "applied when optimal statistical parity conflicts with individual fairness"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.082574Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

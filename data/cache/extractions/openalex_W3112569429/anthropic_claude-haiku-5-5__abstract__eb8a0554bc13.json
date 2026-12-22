@@ -1,0 +1,146 @@
+{
+  "paper_id": "openalex:W3112569429",
+  "claims": [
+    {
+      "id": "openalex:W3112569429:c1",
+      "paper_id": "openalex:W3112569429",
+      "text": "A high focus on social media self-presentation is associated with more mental health problems among adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3112569429:c2",
+      "paper_id": "openalex:W3112569429",
+      "text": "A high focus on social media self-presentation is associated with reduced quality of life among adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3112569429:c3",
+      "paper_id": "openalex:W3112569429",
+      "text": "The association between focus on social media self-presentation and symptoms of depression is large (0.75 SMD).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3112569429:c4",
+      "paper_id": "openalex:W3112569429",
+      "text": "The association between focus on social media self-presentation and symptoms of anxiety is large (0.71 SMD).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3112569429:c5",
+      "paper_id": "openalex:W3112569429",
+      "text": "The association between focus on social media self-presentation and quality of life is medium-large (-0.58 SMD).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3112569429:c6",
+      "paper_id": "openalex:W3112569429",
+      "text": "The association between focus on social media self-presentation and anxiety symptoms is similar across gender.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3112569429:c7",
+      "paper_id": "openalex:W3112569429",
+      "text": "For symptoms of depression and quality of life, the association with social media self-presentation focus is stronger for girls than for boys.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3112569429:e1",
+      "claim_id": "openalex:W3112569429:c1",
+      "description": "Cross-sectional survey of n = 513 Norwegian senior high school students; associations investigated using blobbograms, SMD, and gender-specific linear regression.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3112569429:e2",
+      "claim_id": "openalex:W3112569429:c2",
+      "description": "Cross-sectional survey of n = 513 students; quality of life association reported as -0.58 SMD.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3112569429:e3",
+      "claim_id": "openalex:W3112569429:c3",
+      "description": "Symptoms of depression association reported as 0.75 SMD in the cross-sectional survey.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3112569429:e4",
+      "claim_id": "openalex:W3112569429:c4",
+      "description": "Symptoms of anxiety association reported as 0.71 SMD in the cross-sectional survey.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3112569429:e5",
+      "claim_id": "openalex:W3112569429:c5",
+      "description": "Quality of life association reported as -0.58 SMD in the cross-sectional survey.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3112569429:e6",
+      "claim_id": "openalex:W3112569429:c6",
+      "description": "The association was similar across gender in relation to symptoms of anxiety.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3112569429:e7",
+      "claim_id": "openalex:W3112569429:c7",
+      "description": "For symptoms of depression and quality of life, the association was stronger for girls compared to boys.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3112569429:m1",
+      "paper_id": "openalex:W3112569429",
+      "name": "Cross-sectional survey with SMD and gender-specific linear regression",
+      "description": "Cross-sectional survey of senior high school students in Norway examining associations between SOME self-presentation focus and anxiety, depression, and quality of life using blobbograms, standardized mean differences, and gender-specific linear regression.",
+      "datasets": [
+        "Survey responses from n = 513 students (56% response rate; mean age 17.1 years; 58% boys) at a senior high school in Norway"
+      ],
+      "conditions": [
+        "Cross-sectional design",
+        "Single senior high school in Norway"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3112569429:l1",
+      "paper_id": "openalex:W3112569429",
+      "text": "Findings yield only preliminary evidence of a potential relationship between focus on SOME self-presentation and mental health.",
+      "normalized_category": "preliminary-evidence-cross-sectional",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3112569429:l2",
+      "paper_id": "openalex:W3112569429",
+      "text": "Cross-sectional design limits causal inference about the association between SOME self-presentation focus and mental health.",
+      "normalized_category": "cross-sectional-design",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3112569429:l3",
+      "paper_id": "openalex:W3112569429",
+      "text": "Sample drawn from a single senior high school in Norway with a 56% response rate.",
+      "normalized_category": "single-site-low-response-rate",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.120004Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

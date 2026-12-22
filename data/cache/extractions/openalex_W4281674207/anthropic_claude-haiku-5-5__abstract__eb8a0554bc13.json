@@ -1,0 +1,78 @@
+{
+  "paper_id": "openalex:W4281674207",
+  "claims": [
+    {
+      "id": "openalex:W4281674207:c1",
+      "paper_id": "openalex:W4281674207",
+      "text": "The combination condition (30% meat price increase plus information nudge) resulted in 386 g less meat purchased per household per week compared with the control condition (95% CI -579 to -193).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281674207:c2",
+      "paper_id": "openalex:W4281674207",
+      "text": "The 30% meat price increase alone reduced meat purchases by 144 g per household per week compared with control (95% CI -331 to 43), a difference not statistically significant.",
+      "type": "finding",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281674207:c3",
+      "paper_id": "openalex:W4281674207",
+      "text": "The information nudge about environmental impact of meat production produced no meaningful change in meat purchases compared with control (1 g, 95% CI -188 to 189).",
+      "type": "negative",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281674207:c4",
+      "paper_id": "openalex:W4281674207",
+      "text": "Participants (18 years or older) were randomly assigned to control, price, information nudge, or combination conditions in a parallel-design randomised controlled trial conducted in a three-dimensional virtual supermarket.",
+      "type": "method",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4281674207:e1",
+      "claim_id": "openalex:W4281674207:c1",
+      "description": "Abstract RESULTS: In the 'Combination condition', -386 g (95% CI: -579, -193) meat was purchased compared with the 'Control condition'.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4281674207:e2",
+      "claim_id": "openalex:W4281674207:c2",
+      "description": "Abstract RESULTS: less meat was purchased in the 'Price condition' (-144 g (95%CI: -331, 43)), although not statistically significant.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4281674207:e3",
+      "claim_id": "openalex:W4281674207:c3",
+      "description": "Abstract RESULTS: a similar amount of meat was purchased in the 'Information nudge condition' (1 g (95%CI: -188, 189)).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4281674207:m1",
+      "paper_id": "openalex:W4281674207",
+      "name": "Parallel-design randomised controlled trial in a three-dimensional virtual supermarket",
+      "description": "Participants were randomly assigned to control, a 30% meat price increase, an environmental information nudge, or both, and shopped for their household for one week; the primary outcome was grams of meat purchased per household per week.",
+      "datasets": [
+        "Virtual supermarket purchase data from 533 participants"
+      ],
+      "conditions": [
+        "Control",
+        "Price condition (30% meat price increase)",
+        "Information nudge condition",
+        "Combination condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.239063Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

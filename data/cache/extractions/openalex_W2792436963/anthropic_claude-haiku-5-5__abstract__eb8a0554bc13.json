@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W2792436963",
+  "claims": [
+    {
+      "id": "openalex:W2792436963:c1",
+      "paper_id": "openalex:W2792436963",
+      "text": "One quarter of survey respondents had a private video or photo shared without their permission.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792436963:c2",
+      "paper_id": "openalex:W2792436963",
+      "text": "28% of survey respondents were sent angry, vulgar, threatening or intimidating messages.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792436963:c3",
+      "paper_id": "openalex:W2792436963",
+      "text": "Perpetrators of cyber-aggression were most likely to be a friend (50%), another student (20%), or an intimate partner (18%).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792436963:c4",
+      "paper_id": "openalex:W2792436963",
+      "text": "Focus group data revealed risks of ICTs and a need for resources and support to address students' wellbeing in the context of cyber-aggression.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792436963:c5",
+      "paper_id": "openalex:W2792436963",
+      "text": "Cyber-aggression is experienced by a significant minority of university students, impacting their sense of wellbeing and mental health.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2792436963:e1",
+      "claim_id": "openalex:W2792436963:c1",
+      "description": "Internet-based survey of 5004 students with 1350 responses (28.5% response rate); one quarter of respondents had a private video or photo shared without permission.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2792436963:e2",
+      "claim_id": "openalex:W2792436963:c2",
+      "description": "Internet-based survey results: 28% were sent angry, vulgar, threatening or intimidating messages.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2792436963:e3",
+      "claim_id": "openalex:W2792436963:c3",
+      "description": "Survey results on perpetrator identity: friend (50%), another student (20%), intimate partner (18%).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2792436963:e4",
+      "claim_id": "openalex:W2792436963:c4",
+      "description": "Nine focus groups and eight individual interviews conducted to explore the survey findings.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2792436963:e5",
+      "claim_id": "openalex:W2792436963:c5",
+      "description": "Survey and qualitative data indicate cyber-aggression is experienced by a significant minority of students and affects wellbeing and mental health.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2792436963:m1",
+      "paper_id": "openalex:W2792436963",
+      "name": "Internet-based survey with focus groups and interviews",
+      "description": "An online survey of university students on the nature, extent and consequences of cyber-aggression, supplemented by nine focus groups and eight individual interviews.",
+      "datasets": [
+        "Survey responses from 1350 of 5004 university students"
+      ],
+      "conditions": [
+        "Single university campus",
+        "Response rate of 28.5%",
+        "Exploratory study"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2792436963:l1",
+      "paper_id": "openalex:W2792436963",
+      "text": "The study is exploratory and relies on a survey with a low response rate of 28.5%.",
+      "normalized_category": "low-response-rate-sampling",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.087332Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

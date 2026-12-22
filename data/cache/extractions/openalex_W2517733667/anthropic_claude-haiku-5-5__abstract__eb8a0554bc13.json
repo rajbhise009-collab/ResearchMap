@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2517733667",
+  "claims": [
+    {
+      "id": "openalex:W2517733667:c1",
+      "paper_id": "openalex:W2517733667",
+      "text": "Self-esteem and social media addiction predict 20% of daily internet use.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2517733667:c2",
+      "paper_id": "openalex:W2517733667",
+      "text": "Depression is directly associated with self-esteem.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2517733667:c3",
+      "paper_id": "openalex:W2517733667",
+      "text": "Depression is directly associated with daily internet use.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2517733667:c4",
+      "paper_id": "openalex:W2517733667",
+      "text": "Social media addiction affects depression indirectly.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2517733667:c5",
+      "paper_id": "openalex:W2517733667",
+      "text": "The tested model predicts 28% of depression among adolescents.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2517733667:e1",
+      "claim_id": "openalex:W2517733667:c1",
+      "description": "The findings revealed that self-esteem and social media addiction predict %20 of the daily internet use.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2517733667:e2",
+      "claim_id": "openalex:W2517733667:c2",
+      "description": "While depression was associated with self-esteem and daily internet use directly, social media addiction was affecting depression indirectly.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2517733667:e3",
+      "claim_id": "openalex:W2517733667:c3",
+      "description": "While depression was associated with self-esteem and daily internet use directly, social media addiction was affecting depression indirectly.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2517733667:e4",
+      "claim_id": "openalex:W2517733667:c4",
+      "description": "Social media addiction was affecting depression indirectly.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2517733667:e5",
+      "claim_id": "openalex:W2517733667:c5",
+      "description": "Tested model was able to predict %28 of the depression among adolescents.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2517733667:m1",
+      "paper_id": "openalex:W2517733667",
+      "name": "Structural equation modeling with Pearson correlation",
+      "description": "Descriptive survey of 1130 Turkish adolescents aged 12-18 using the Children's Depression Inventory, Rosenberg Self-esteem Scale, and Social Media Addiction Scale, analyzed with Pearson's correlation and structural equation modeling.",
+      "datasets": [
+        "Survey data from 1130 students aged 12-18 in the southern Aegean region of Turkey"
+      ],
+      "conditions": [
+        "Descriptive study design",
+        "Students enrolled at different schools in southern Aegean region"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.077937Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

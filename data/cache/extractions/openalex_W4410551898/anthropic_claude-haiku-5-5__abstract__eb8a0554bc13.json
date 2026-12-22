@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W4410551898",
+  "claims": [
+    {
+      "id": "openalex:W4410551898:c1",
+      "paper_id": "openalex:W4410551898",
+      "text": "Within-person increases in social media use above the person-level mean were associated with elevated depressive symptoms from year 1 to year 2 (β = 0.07; 95% CI, 0.01-0.12; P = .01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410551898:c2",
+      "paper_id": "openalex:W4410551898",
+      "text": "Within-person increases in social media use above the person-level mean were associated with elevated depressive symptoms from year 2 to year 3 (β = 0.09; 95% CI, 0.04-0.14; P < .001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410551898:c3",
+      "paper_id": "openalex:W4410551898",
+      "text": "Depressive symptoms were not associated with subsequent social media use at any interval.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410551898:c4",
+      "paper_id": "openalex:W4410551898",
+      "text": "The final random-intercept cross-lagged panel model demonstrated a good fit (CFI = 0.977; TLI = 0.968; RMSEA = 0.031).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410551898:c5",
+      "paper_id": "openalex:W4410551898",
+      "text": "Between-person differences in social media use were not associated with depressive symptoms (β = -0.01; 95% CI, -0.04 to 0.02; P = .46) after accounting for demographic and family-level factors.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4410551898:e1",
+      "claim_id": "openalex:W4410551898:c1",
+      "description": "After adjusting for stable between-person differences and covariates, within-person increases in social media use above the person-level mean were associated with elevated depressive symptoms from year 1 to year 2 (β, 0.07; 95% CI, 0.01-0.12; P = .01).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4410551898:e2",
+      "claim_id": "openalex:W4410551898:c2",
+      "description": "Within-person increases in social media use were associated with elevated depressive symptoms from year 2 to year 3 (β, 0.09; 95% CI, 0.04-0.14; P < .001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4410551898:e3",
+      "claim_id": "openalex:W4410551898:c3",
+      "description": "Whereas depressive symptoms were not associated with subsequent social media use at any interval.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4410551898:e4",
+      "claim_id": "openalex:W4410551898:c4",
+      "description": "The final random-intercept cross-lagged panel model demonstrated a good fit (comparative fit index, 0.977; Tucker-Lewis index, 0.968; root mean square error of approximation, 0.031 [90% CI, 0.029-0.033]).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4410551898:e5",
+      "claim_id": "openalex:W4410551898:c5",
+      "description": "Between-person differences in social media use were not associated with depressive symptoms (β, -0.01; 95% CI, -0.04 to 0.02; P = .46) after accounting for demographic and family-level factors.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4410551898:m1",
+      "paper_id": "openalex:W4410551898",
+      "name": "Longitudinal cross-lagged structural equation panel models (random-intercept cross-lagged panel model)",
+      "description": "Reciprocal associations between self-reported social media use and Child Behavior Checklist depressive symptoms were estimated across four annual waves using cross-lagged SEM panel models that separate within-person from between-person variance.",
+      "datasets": [
+        "Adolescent Brain Cognitive Development (ABCD) Study"
+      ],
+      "conditions": [
+        "Children aged 9-10 years at baseline followed for 3 years (4 waves)",
+        "Covariates: sex, race and ethnicity, household income, parental educational level",
+        "Analyses retained all available data at each wave; sample sizes varied due to attrition and missing data"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4410551898:l1",
+      "paper_id": "openalex:W4410551898",
+      "text": "Sample sizes varied across waves and measures due to attrition and missing data; analyses retained all available data at each wave.",
+      "normalized_category": "attrition-and-missing-data",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.208422Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}
