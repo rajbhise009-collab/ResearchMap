@@ -127,7 +127,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <div className="masthead-in">
                 <a className="wordmark" href="/">{site.siteName}</a>
                 <a className="preview-badge" href="/accuracy/" title="Not yet validated: see what has and has not been measured">
-                  <span className="pb-long">Research </span>preview</a>
+                  <span className="pb-long">Research preview</span><span className="pb-short" aria-hidden="true">Preview</span></a>
                 <span className="grow" />
                 <SiteNav />
                 <PaletteHint />

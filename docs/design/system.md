@@ -140,8 +140,8 @@ Live baseline: `~/ResearchMap-private/signoff/lighthouse-live-baseline.json` (pr
 
 ## Launch polish (recorded 2026-12-22; the last block of `components/system.css`)
 
-- **Page heads.** The breadcrumb names the section, so a title has no line above it repeating that. Every top-level page's
-  title starts at the same height. On result and paper pages the not-advice note follows the title and stays open.
+- **Page heads.** The breadcrumb names the section, so a title has no line above it repeating that. Top-level pages'
+  titles start at the same height; Accuracy keeps its question ("How accurate is ResearchMap?") above the answer. On result and paper pages the not-advice note follows the title and stays open.
 - **Shadows and scrims** are mixed from `--shade` (dark in both themes), never from the text colour, which glows in the dark theme.
 - **Home hero.** The contour lines behind it are the home map's own, reused with `<use>` (no extra data), still, and hidden
   from assistive technology.

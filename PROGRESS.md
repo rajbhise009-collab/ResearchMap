@@ -32,8 +32,8 @@ Bugs fixed that were on the live site: a misspelt last word was not corrected wh
 (`lib/spell.ts`); the theme switch announced the wrong theme; label changes were listed as "Newly open"; the "On this page" list
 stayed on a late section after scrolling back up; Documentation highlighted Methodology in the side navigation.
 
-Checked: type check, build, no-JS checks, 250 quick tests, claims and frozen URLs on the build. Not yet run: full e2e, full pytest,
-axe, Lighthouse, live click test.
+Checked: type check, build, no-JS checks, the API and page tests (613 passed, 2 skipped), claims and frozen URLs on the build, a 28-point
+click-through in Chromium, the home page in WebKit. Not yet run: full e2e, the rest of pytest, axe, Lighthouse, live click test.
 
 ## Launch week, ego depletion, Survey: docs sync (branch `docs-sync`) — 2026-12-11
 

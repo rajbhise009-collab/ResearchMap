@@ -43,7 +43,8 @@ export default function FooterLibs({ label, intro, items }: { label: string; int
           <li key={lib.slug}>
             <strong><Link prefetch={false} href={`/library/${lib.slug}/`}>{lib.name}</Link></strong>{" "}
             <span className="foot-sources-note">
-              ({lib.n_papers} papers) {lib.rest}
+              ({lib.n_papers} papers){" "}
+              <span className="foot-lib-note">{lib.rest}</span>
               {lib.support && <span className="foot-support">{lib.support}</span>}
             </span>
           </li>

@@ -13,12 +13,11 @@ export default function MatrixClient() {
   return (
     <article className="doc">
       <div className="hero">
-        <div className="eyebrow"><Link prefetch={false} href={`/library/${q}`}>The library</Link> · Evidence matrix</div>
         <h1>Evidence matrix{lib ? <span className="h1-lib"> · {lib.name}</span> : null}</h1>
         <p className="lede">
           Each row is a paper and each column a finding this library lists. A cell says how the paper relates
           to the finding: the finding rests on it, it is one side of a disagreement, or it partly addresses an
-          open question. Built from the library&apos;s own records; nothing here is a new judgement.
+          open question. Built from <Link prefetch={false} href={`/library/${q}`}>the library&apos;s own records</Link>; nothing here is a new judgement.
         </p>
       </div>
       {lib?.not_advice_note && <p className="not-advice" role="note"><strong>Note:</strong> {lib.not_advice_note}</p>}
