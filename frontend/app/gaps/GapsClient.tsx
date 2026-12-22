@@ -83,7 +83,12 @@ export default function GapsClient({ gaps, lang, aside, after }: {
       )}
 
       {shown.length === 0 ? (
-        askedForDisagreements ? (
+        gaps.length === 0 ? (
+          <div className="empty" style={{ marginTop: "2rem" }}>
+            <h2 className="empty-h">No results in this library yet</h2>
+            <p>Nothing here has passed our checks so far. Anything flagged but not yet checked is listed below, and is not counted as a result.</p>
+          </div>
+        ) : askedForDisagreements ? (
           <div className="empty" style={{ marginTop: "2rem" }}>
             <h2 className="empty-h">{lang.no_disagreements.headline}</h2>
             <p>{lang.no_disagreements.body}</p>

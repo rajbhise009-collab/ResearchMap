@@ -96,6 +96,11 @@ def test_site_never_claims_validated_unless_supported():
         quoted_from_papers = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", q)).strip(" “”")
                               for _tag, q in re.findall(r'<(span|blockquote)(?: class="src")? data-from-paper="">(.*?)</\1>',
                                                         raw, flags=re.S)]
+        # the same mark on a <p> or <q> (the evidence trail); there the matched words are highlighted, so the page's
+        # data holds the sentence in pieces: each piece shown inside the marked element is the paper's wording too
+        for _tag, q in re.findall(r'<(p|q)\b[^>]*\bdata-from-paper=""[^>]*>(.*?)</\1>', raw, flags=re.S):
+            quoted_from_papers += [re.sub(r"\s+", " ", x).strip() for x in (re.sub(r"<[^>]+>", "", q), re.sub(r"<[^>]+>", " ", q),
+                                                                           *re.findall(r">([^<]+)<", q))]
         text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", raw))
         for q in sorted({q for q in quoted_from_papers if len(q) > 12}, key=len, reverse=True):
             for form in (q, q.replace("&", "&amp;"), json.dumps(q)[1:-1]):   # as shown, and in the page's data
