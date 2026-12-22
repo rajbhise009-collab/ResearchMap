@@ -65,7 +65,7 @@
 /* sheet variant: the home page's query box, a light sheet that stands in the map room and on paper */
 .ctl-search-sheet {
   --muted: var(--query-muted); --ink: var(--query-ink); --faint: var(--query-faint);
-  min-height: 56px; padding: 6px 6px 6px 18px; border: 0; border-radius: 12px; box-shadow: var(--shadow-3);
+  min-height: 56px; padding: 6px 6px 6px 18px; border: 0; border-radius: var(--r-lg); box-shadow: var(--shadow-3);
   background-color: var(--query-bg); color: var(--query-ink);
 }
 .ctl-search-sheet:hover { background-color: var(--query-bg); }
@@ -108,7 +108,7 @@ button:disabled, .btn[aria-disabled="true"] { cursor: not-allowed; }
 /* ---- pills: filters, toggles, quick picks. Selected = filled; the state is also in aria-pressed / aria-current, never colour alone ---- */
 .hero-pill, .res-pill, .hero-pill-link, .tg-label, .lib-pill, .example-chip {
   display: inline-flex; align-items: center; gap: 8px; padding: 0 16px; cursor: pointer; font-size: 0.9375rem; font-weight: 500; line-height: 1.2;
-  background-color: transparent; border: 1px solid var(--ctl-border); border-radius: 999px; color: var(--ink-soft); text-decoration: none;
+  background-color: transparent; border: 1px solid var(--ctl-border); border-radius: var(--ctl-radius); color: var(--ink-soft); text-decoration: none;
 }
 .tg-label { background-color: var(--ctl-fill); color: var(--ink); }
 .hero-pill:hover:not([aria-pressed="true"]), .res-pill:hover:not([aria-pressed="true"]), .hero-pill-link:hover:not([aria-current="page"]),
@@ -139,7 +139,7 @@ button:disabled, .btn[aria-disabled="true"] { cursor: not-allowed; }
 .ctl-select:focus-visible, .ctl-input:focus-visible, .btn:focus-visible, .cta:focus-visible, .cite-btn:focus-visible, .text-btn:focus-visible, .cmdk-close:focus-visible,
 .theme-switch:focus-visible, .menu-btn:focus-visible, .kbd-hint:focus-visible, .mapzoom-ctl button:focus-visible { border-radius: var(--ctl-radius); }
 .ask-btn:focus-visible { border-radius: calc(var(--ctl-radius) - 2px); }
-.hero-pill:focus-visible, .res-pill:focus-visible, .hero-pill-link:focus-visible, .lib-pill:focus-visible, .example-chip:focus-visible { border-radius: 999px; }
+.hero-pill:focus-visible, .res-pill:focus-visible, .hero-pill-link:focus-visible, .lib-pill:focus-visible, .example-chip:focus-visible { border-radius: var(--ctl-radius); }
 
 /* ---- MenuSelect: a select whose list grows from its button (origin-aware), in the theme's colours ---- */
 .menu-select { position: relative; display: inline-block; }
@@ -149,10 +149,10 @@ button:disabled, .btn[aria-disabled="true"] { cursor: not-allowed; }
 .menu-select[data-open] .menu-select-btn { border-color: var(--accent); }
 .menu-select-list { position: absolute; left: 0; top: calc(100% + 6px); z-index: 120; min-width: max(100%, 18rem);
   max-height: 22rem; overflow: auto; margin: 0; padding: 6px; list-style: none; outline: none;
-  background: var(--raise-2); border: 1px solid var(--rule-strong); border-radius: 12px; box-shadow: var(--shadow-3, 0 12px 32px rgba(0,0,0,.14)); }
+  background: var(--raise-2); border: 1px solid var(--rule-strong); border-radius: var(--r-lg); box-shadow: var(--shadow-3, 0 12px 32px rgba(0,0,0,.14)); }
 .menu-select-list[data-up] { top: auto; bottom: calc(100% + 6px); }
 .menu-select-list li { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 12px 6px 8px;
-  border-radius: 8px; cursor: pointer; color: var(--ink); transition: background-color var(--m-press) var(--m-out); }
+  border-radius: calc(var(--r-lg) - 6px); cursor: pointer; color: var(--ink); transition: background-color var(--m-press) var(--m-out); }
 .menu-select-list li[data-active] { background: color-mix(in oklab, var(--accent) 14%, transparent); color: var(--ink-strong); }
 .menu-select-list li[aria-selected="true"] { font-weight: 600; }
 .menu-select-check { width: 1em; color: var(--accent); }

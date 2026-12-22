@@ -66,6 +66,23 @@ grid was widened to about 1,800 px by the library pills' scroll row, so a phone 
 zoom; the column can no longer grow past the screen. Map label overlaps on the library map
 come from the terrain build's label positions and are left for a build change.
 
+## 2026-12-22 — the home page leads with where the gaps come from
+
+The owner asked for the main point of difference (gaps and open questions taken straight from the research papers) to be the
+highlight. The headline, the claims-list sentence above it and "See how it works" stay as they were. What changed: the line under
+the headline says where the questions come from; the window shows one real open question being traced (it showed a
+disagreement; that is still the fallback, and disagreements keep their own row and card); "How it works" explains how a gap
+is found; "The product" lists the four kinds of gap, each with a real one and its paper. The three cards that were there
+moved down to "Built to be checked".
+
+## 2026-12-22 — one shape for every control, and less on each page
+
+The owner asked for consistent buttons and no information overload. Controls had eight corner sizes; they now come from one scale
+(`docs/design/system.md`). Taken off a page because the same thing was already on it: the home page's second list of the four counts
+and its small disagreement card, the library page's second list of mark counts and second tagline, three of Overview's six recent
+changes and its "Where next" row. Moved one tap away, not removed: the footer's library notes, source descriptions and privacy
+text, the home page's evidence-boundaries and living-record cards, and Explore's "Not mapped yet".
+
 ## 2026-12-18 — the plan's shell, landing and remaining screens
 
 The owner asked for everything still missing from the frontend master plan. Reverses two "not built" rows of

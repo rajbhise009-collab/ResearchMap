@@ -112,7 +112,11 @@ export function specimens(): Specimen[] {
 // ---- the weekly log ---------------------------------------------------------------------
 
 export interface WeekEvent { date: string; qid: string; title: string; status: "open" | "partly" | "addressed" | "limit" | "real" | "set-aside" | "unchecked" | "gone";
-                            label: string; line: string; library: string; titleFull?: string }
+                            label: string; line: string; library: string; titleFull?: string; more?: number }
+/** Events that change the record but not its status: named for what they are, drawn with the status the record has now. */
+const OTHER_EVENTS: Record<string, string> = { label: "Label updated", correction: "Correction noted", erratum: "Erratum noted",
+  "queued for review": "Queued for review", "listed again": "Listed again" };
+
 export function latestEvents(n = 4, library?: string): WeekEvent[] {
   const evs: WeekEvent[] = [];
   for (const r of getRecords()) {
@@ -125,7 +129,9 @@ export function latestEvents(n = 4, library?: string): WeekEvent[] {
       if (e.event === "status changed") {
         status = d.startsWith("now addressed") ? "addressed" : d.startsWith("partly") ? "partly" : "gone";
         label = status === "addressed" ? "Addressed" : status === "partly" ? "Partly addressed" : "No longer listed";
-      } else if (e.event.includes("evidence")) { status = "open"; label = "Evidence added"; }
+      } else if (e.event.includes("evidence")) { status = statusOf(rec, rec.history) as WeekEvent["status"]; label = e.event === "evidence changed" ? "Evidence changed" : "Evidence added"; }
+      else if (e.event === "no longer listed") { status = "gone"; label = "No longer listed"; }
+      else if (OTHER_EVENTS[e.event]) { status = statusOf(rec, rec.history) as WeekEvent["status"]; label = OTHER_EVENTS[e.event]; }
       else if (rec.kind === "limitation") { status = "limit"; label = "Newly recurring"; }
       else if (rec.kind === "disagreement") {
         // status, not kind, decides the glyph: only a hand-checked real one is drawn as real
@@ -136,7 +142,14 @@ export function latestEvents(n = 4, library?: string): WeekEvent[] {
       evs.push({ date: e.date, qid: rec.qid, title: plain(rec.title), titleFull: rec.title_full ? plain(rec.title_full) : undefined, status, label, line: plain(e.detail), library: rec.library });
     }
   }
-  return evs.sort((a, b) => b.date.localeCompare(a.date) || a.qid.localeCompare(b.qid)).slice(0, n);
+  // newest first; on one date, a change in the evidence comes before housekeeping (a new label, a place in a queue)
+  const quiet = (e: WeekEvent) => Number(e.label === OTHER_EVENTS.label || e.label === OTHER_EVENTS["queued for review"]);
+  evs.sort((a, b) => b.date.localeCompare(a.date) || quiet(a) - quiet(b) || a.qid.localeCompare(b.qid));
+  if (library) return evs.slice(0, n);
+  // across every library: the same change to many records of one library on one day is one line, with its count
+  const groups = new Map<string, WeekEvent[]>();
+  for (const e of evs) { const k = `${e.date}|${e.label}|${e.library}`; groups.set(k, [...(groups.get(k) ?? []), e]); }
+  return [...groups.values()].slice(0, n).map((g) => (g.length === 1 ? g[0] : { ...g[0], more: g.length - 1 }));
 }
 
 // ---- libraries --------------------------------------------------------------------------
@@ -214,4 +227,56 @@ export function highlightedSentence(claim: string, abstract: string): { before: 
   }
   if (bl < 2) return null;
   return { before: ws.slice(0, bi).join(" "), hit: ws.slice(bi, bi + bl).join(" "), after: ws.slice(bi + bl).join(" ") };
+}
+
+// ---- how one open question was found, for the drawing (GapTrace.tsx) ----------------------
+
+export interface GapTraceData {
+  slug: string; qid: string | null; question: string; lib: LibraryManifest; source: PaperInfo; year: number;
+  /** Papers in the library published after the source, by year, every year from the next one to the library's newest. */
+  years: Array<{ year: number; n: number }>;
+  later: number;
+  /** Of those, how many work on closely related topics (the scorer's own count). Which ones they are is not published. */
+  near: number;
+}
+/** The published facts behind an open question, or null when one is missing or they do not agree with each other. */
+export function gapTrace(lib: LibraryManifest, slug: string, qid: string | null = null): GapTraceData | null {
+  const card = readCard(lib, slug) as (Card & { consumer?: { headline?: string } }) | null;
+  const src = card?.gap_type === "unfollowed_future_work" ? card.supporting_papers?.[0] : undefined;
+  const near = card?.component_scores?.near_later;
+  if (!card || !src?.year || !near) return null;
+  const year = src.year;
+  const all = libraryYears(lib);
+  const last = Math.max(...all.keys());
+  const years = Array.from({ length: last - year }, (_, i) => ({ year: year + 1 + i, n: all.get(year + 1 + i) ?? 0 }));
+  const later = years.reduce((n, y) => n + y.n, 0);
+  if (!later || near > later) return null;
+  return { slug, qid, question: plain(card.consumer?.headline ?? ""), lib, source: paperInfo(lib, widOf(src.paper_id)), year, years, later, near };
+}
+const yearsCache = new Map<string, Map<number, number>>();
+/** How many papers a library holds from each year. */
+function libraryYears(lib: LibraryManifest): Map<number, number> {
+  let m = yearsCache.get(lib.slug);
+  if (!m) {
+    m = new Map();
+    for (const x of readFromLibrary<{ items: Array<{ year?: number | null }> }>(lib, "papers.json").items) if (x.year) m.set(x.year, (m.get(x.year) ?? 0) + 1);
+    yearsCache.set(lib.slug, m);
+  }
+  return m;
+}
+/** The year of the paper that raised an open question. */
+export function sourceYear(qid: string): number | null {
+  const r = getRecord(qid);
+  const lib = r ? libOf(r.library) : undefined;
+  return lib && r.result_slug ? readCard(lib, r.result_slug)?.supporting_papers?.[0]?.year ?? null : null;
+}
+/** The open questions in this week's draw (highlights.json: rotated by code, not a ranking). */
+export function drawnTraces(): GapTraceData[] {
+  const h = readOptional<{ items: Array<{ slot: string; qid: string }> }>("highlights.json");
+  return (h?.items ?? []).filter((i) => i.slot.startsWith("open-question")).flatMap((i) => {
+    const r = getRecord(i.qid);
+    const lib = r?.status === "listed" ? libOf(r.library) : undefined;
+    const t = lib && r.result_slug ? gapTrace(lib, r.result_slug, r.qid) : null;
+    return t ? [t] : [];
+  });
 }

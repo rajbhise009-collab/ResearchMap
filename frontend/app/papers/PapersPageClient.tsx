@@ -61,7 +61,6 @@ export default function PapersPageClient({ lang, initial }: {
   return (
     <>
       <div className="hero page-head">
-        <div className="eyebrow">The library · Every paper</div>
         <h1>
           {lang.ui.all_papers}
         </h1>

@@ -91,7 +91,7 @@ html[data-menu="open"] #site-nav { transform-origin: top right; animation: m-gro
 /* ---- Stage the focus: what is behind the palette or a sheet dims and blurs, in the theme's ink ---- */
 @keyframes m-fade { from { opacity: 0; } to { opacity: 1; } }
 .stage-backdrop { position: fixed; inset: 0; z-index: 90; animation: m-fade var(--m-base) var(--m-out);
-  background: color-mix(in oklab, var(--ink-strong) 26%, transparent);
+  background: color-mix(in oklab, var(--shade) 26%, transparent);
   backdrop-filter: blur(6px) saturate(0.9); -webkit-backdrop-filter: blur(6px) saturate(0.9); }
 
 /* ---- Button to progress to done: a working button never looks dead ---- */
@@ -141,7 +141,7 @@ html[data-menu="open"] #site-nav { transform-origin: top right; animation: m-gro
 .res-list > .result.is-hover { box-shadow: inset 3px 0 0 var(--accent); }
 @media (hover: hover) {
   .res-list > .result:hover { transform: translateY(-2px);
-    box-shadow: inset 3px 0 0 var(--accent), 0 6px 18px color-mix(in oklab, var(--ink-strong) 8%, transparent); }
+    box-shadow: inset 3px 0 0 var(--accent), 0 6px 18px color-mix(in oklab, var(--shade) 8%, transparent); }
 }
 
 /* ---- Mask reveal (home section headings and the map legend only) ---- */
@@ -207,7 +207,7 @@ html[data-menu="open"] #site-nav { transform-origin: top right; animation: m-gro
 @media (max-width: 700px) {
   .mx-stage { display: block; }
   .mx-detail { position: fixed !important; left: 8px; right: 8px; bottom: 8px; margin: 0 !important; z-index: 91;
-    max-height: 70vh; overflow: auto; box-shadow: 0 -8px 30px color-mix(in oklab, var(--ink-strong) 18%, transparent); }
+    max-height: 70vh; overflow: auto; box-shadow: 0 -8px 30px color-mix(in oklab, var(--shade) 18%, transparent); }
 }
 
 /* toasts leave in 150 ms (Toaster.tsx sets data-out just before removing one) */

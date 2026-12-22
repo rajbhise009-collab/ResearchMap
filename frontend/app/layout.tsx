@@ -59,12 +59,11 @@ export const viewport: Viewport = {
   ],
 };
 
-const TRUST_LINKS: Array<[string, string]> = [
-  ["/overview/", "Product"], ["/documentation/", "Documentation"], ["/method/", "Methodology"], ["/accuracy/", "Accuracy"],
-  ["/about/", "About"], ["/gaps/", "What we found"],
-  ["/papers/", "Papers"], ["/privacy/", "Privacy"],
-  ["/terms/", "Terms"], ["/contact/", "Contact · report a problem"],
-  ["/saved/", "Saved"],
+// The footer's links, in the sidebar's own order and words: the application, how it is checked, the project.
+const FOOT_LINKS: Array<[string, Array<[string, string]>]> = [
+  ["ResearchMap", [["/overview/", "Product"], ["/gaps/", "What we found"], ["/papers/", "Papers"], ["/saved/", "Saved"]]],
+  ["How it is checked", [["/method/", "Methodology"], ["/accuracy/", "Accuracy"], ["/documentation/", "Documentation"]]],
+  ["About", [["/about/", "About"], ["/contact/", "Contact · report a problem"], ["/privacy/", "Privacy"], ["/terms/", "Terms"]]],
 ];
 // Next's metadata.icons doesn't apply basePath — it emits the raw URL as
 // given. For a subpath deploy that would 404. Compose the correct URL
@@ -128,7 +127,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <div className="masthead-in">
                 <a className="wordmark" href="/">{site.siteName}</a>
                 <a className="preview-badge" href="/accuracy/" title="Not yet validated: see what has and has not been measured">
-                  Research preview</a>
+                  <span className="pb-long">Research preview</span><span className="pb-short" aria-hidden="true">Preview</span></a>
                 <span className="grow" />
                 <SiteNav />
                 <PaletteHint />
@@ -158,20 +157,26 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                         libs={lang.libraries_note.items.map((l) => ({ slug: l.slug, name: l.name, n_papers: l.n_papers }))}
                       />
                     </p>
+                    {site.contactEmail && <a className="foot-mail" href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>}
                   </div>
                   <nav className="foot-links" aria-label="About this site">
-                    {TRUST_LINKS.map(([href, label]) => (
-                      <Link prefetch={false} key={href} href={href}>{label}</Link>
+                    {FOOT_LINKS.map(([group, links]) => (
+                      <div className="foot-group" key={group}>
+                        <h2 className="foot-h">{group}</h2>
+                        <ul>
+                          {links.map(([href, label]) => (
+                            <li key={href}><Link prefetch={false} href={href}>{label}</Link></li>
+                          ))}
+                        </ul>
+                      </div>
                     ))}
-                    {site.contactEmail && <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>}
                   </nav>
                 </div>
-                <div className="foot-cols">
-                  <FooterLibs label={lang.libraries_note.label} intro={lang.libraries_note.intro}
+                <FooterLibs label={lang.libraries_note.label} intro={lang.libraries_note.intro} sources={lang.attribution.items.map(([name]) => name)}
                     items={lang.libraries_note.items.map((lib) => ({
                       slug: lib.slug, name: lib.name, n_papers: lib.n_papers,
                       rest: splitSupport(lib.note).rest, support: splitSupport(lib.note).support,
-                    }))} />
+                    }))}>
                   <section className="foot-col foot-sources">
                     <h2 className="foot-h">{lang.attribution.label}</h2>
                     <p className="foot-sources-intro">{lang.attribution.intro}</p>
@@ -188,7 +193,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     <h2 className="foot-h">{lang.privacy_note.label}</h2>
                     <p className="foot-sources-intro">{lang.privacy_note.body}</p>
                   </section>
-                </div>
+                </FooterLibs>
                 <p className="foot-legal">
                   &copy; {site.copyrightYear} {site.copyrightOwner}. Code and original text: all rights
                   reserved. Paper metadata and abstracts belong to their sources.{" "}

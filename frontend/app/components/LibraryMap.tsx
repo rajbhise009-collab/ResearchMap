@@ -2,7 +2,7 @@ import Link from "next/link";
 import Odometer from "./Odometer";
 import { getLibraries, getSiteFacts } from "../../lib/data";
 import { getTerrain } from "../../lib/terrainServer";
-import { latestEvents, libraryTiles, plural } from "../../lib/survey";
+import { latestEvents, libraryTiles } from "../../lib/survey";
 import { getRecords, longDate, statusOf, STATUS } from "../../lib/records";
 import Terrain, { MarkList } from "./Terrain";
 import MapExplorer from "./MapExplorer";
@@ -18,6 +18,8 @@ export default function LibraryMap({ slug }: { slug: string }) {
   const tile = libraryTiles().find((t) => t.slug === slug);
   const fact = getSiteFacts().libraries.find((f) => f.slug === slug);
   if (!lib || !tile) return null;
+  const facts = getSiteFacts().libraries;
+  const shortName = (l: { slug: string; name: string }) => facts.find((f) => f.slug === l.slug)?.short_name ?? l.name;
   const events = latestEvents(3, slug);
   // flagged by code, nobody has checked them by hand: their own toggle and count, never folded into the real ones
   const unchecked = getRecords().filter((r) => r.library === slug && r.status === "listed" && statusOf(r) === "unchecked").length;
@@ -34,17 +36,6 @@ export default function LibraryMap({ slug }: { slug: string }) {
     ? <p className="lmap-zero small" role="note">{KINDS.real.many} <span className="tnum">0</span>: {dis.note}.</p> : null;
   return (
     <section className="lmap" aria-label={`The ${lib.name} map`}>
-      <nav className="lmap-pills" aria-label="The libraries">
-        {libs.map((l) => (
-          <Link prefetch={false} key={l.slug} href={`/library/${l.slug}/`} className="hero-pill-link" aria-current={l.slug === slug ? "page" : undefined}>
-            {l.name}
-          </Link>
-        ))}
-      </nav>
-      <p className="page-purpose small">
-        <strong>Libraries</strong> show one field at a time: its map, what was read and what it found.{" "}
-        To follow a single question across every field, use <Link prefetch={false} href="/questions/">Questions</Link>.
-      </p>
       <div className="lmap-head">
         <div>
           <h1 className="lmap-title">{lib.name}</h1>
@@ -55,6 +46,13 @@ export default function LibraryMap({ slug }: { slug: string }) {
           <Link prefetch={false} className="btn btn-dark" href={`/questions/?lib=${slug}`}>List every question</Link>
         </div>
       </div>
+      <nav className="lmap-pills" aria-label="Switch library">
+        {libs.map((l) => (
+          <Link prefetch={false} key={l.slug} href={`/library/${l.slug}/`} className="hero-pill-link" title={l.name} aria-current={l.slug === slug ? "page" : undefined}>
+            {shortName(l)}
+          </Link>
+        ))}
+      </nav>
       {lib.not_advice_note && <p className="not-advice" role="note"><strong>Note:</strong> {lib.not_advice_note}</p>}
       <div className="lmap-grid">
         <div className="lmap-main">
@@ -83,16 +81,6 @@ export default function LibraryMap({ slug }: { slug: string }) {
               {fact && <span><strong className="tnum">{fact.full_text}</strong> read in full text</span>}</p>
             {fact && <p className="small muted">The other {fact.abstract_only} were read from abstracts only, which say less about each paper&rsquo;s limits.</p>}
           </div>
-          <div className="rail-card">
-            <h2>Marks in this library</h2>
-            <ul className="mark-counts">
-              <li><span className="status"><Glyph shape="circle" /> {KINDS.open.one}</span><span className="tnum"><Odometer value={tile.open} /></span></li>
-              <li><span className="status"><Glyph shape="diamond" /> Disagreement: real</span><span className="tnum"><Odometer value={tile.real} /></span></li>
-              {unchecked > 0 && <li><span className="status"><Glyph shape={STATUS.unchecked.shape} /> {STATUS.unchecked.word}</span><span className="tnum">{unchecked}</span></li>}
-              <li><span className="status"><Glyph shape="triangle" /> {KINDS.limit.one}</span><span className="tnum">{tile.limits}</span></li>
-              <li><span className="status"><Glyph shape="bridge" /> {KINDS.method.one}</span><span className="tnum">{tile.methods}</span></li>
-            </ul>
-          </div>
           {events.length > 0 && (
             <div className="rail-card">
               <h2>Changed recently</h2>
@@ -104,9 +92,12 @@ export default function LibraryMap({ slug }: { slug: string }) {
               </ol>
             </div>
           )}
-          <p className="small muted">{plural(tile.papers, "paper")} in {lib.name}.</p>
         </aside>
       </div>
+      <p className="page-purpose small">
+        <strong>Libraries</strong> show one field at a time: its map, what was read and what it found.{" "}
+        To follow a single question across every field, use <Link prefetch={false} href="/questions/">Questions</Link>.
+      </p>
     </section>
   );
 }

@@ -18,12 +18,15 @@ export default function GapsClient({ gaps, lang, aside, after }: {
   aside?: ReactNode;
   after?: ReactNode;
 }) {
-  const [kind, setKind] = useState("all");
   const [strength, setStrength] = useState("all");
-  // the label filter lives in the address (#label=machine-checked), like every other shareable state
+  // the kind and label filters live in the address (#kind=method&label=machine-checked), like every other shareable state
   const lx = useLabels();
   const [labelParam, setLabelParam] = useHashParam("label");
   const label = lx.names.some((n) => labelKey(n) === labelParam) ? (labelParam as string) : "all";
+
+  const [kindParam, setKindParam] = useHashParam("kind");
+  const kind = Object.keys(KIND_OF_LANG).find((i) => KIND_OF_LANG[i] === kindParam) ?? "all";
+  const setKind = (v: string) => setKindParam(KIND_OF_LANG[v] ?? null);
 
   const shown = gaps.filter(
     (g) =>

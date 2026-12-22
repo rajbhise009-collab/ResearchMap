@@ -107,7 +107,12 @@ export function forgivingSearch(index: SearchIndex, query: string, limit: number
                                 opts: Parameters<typeof search>[3] = {}): { result: SearchResult; corrected: Correction | null } {
   const result = search(index, query, limit, opts);
   if (result.verdict === "in_domain" || result.verdict === "empty") return { result, corrected: null };
-  const c = correctQuery(index, query, !!opts.prefixLast && !/\s$/.test(query));
+  // Still typing: the last word is left alone while the library has something that starts with it. When it has nothing at
+  // all, the word is treated as finished, by the same rule Enter uses; otherwise the type-ahead that runs just after a
+  // quick Enter replaced the corrected results with "not in this library".
+  const keepLast = !!opts.prefixLast && !/\s$/.test(query);
+  const c = correctQuery(index, query, keepLast)
+    ?? (keepLast && result.verdict === "out_of_domain" && !result.hits.length ? correctQuery(index, query) : null);
   if (!c) return { result, corrected: null };
   const again = search(index, c.to, limit, opts);
   const better = RANK[again.verdict] > RANK[result.verdict]

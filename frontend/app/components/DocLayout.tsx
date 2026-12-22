@@ -6,6 +6,7 @@
 // headings the aside stays empty. Hidden on narrow screens.
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useScrollSpy } from "../../lib/scrollSpy";
 
 type Heading = { id: string; text: string };
 
@@ -15,7 +16,6 @@ const slug = (t: string) =>
 export default function DocLayout({ children }: { children: ReactNode }) {
   const main = useRef<HTMLDivElement>(null);
   const [headings, setHeadings] = useState<Heading[]>([]);
-  const [active, setActive] = useState<string | null>(null);
 
   useEffect(() => {
     const root = main.current;
@@ -40,15 +40,7 @@ export default function DocLayout({ children }: { children: ReactNode }) {
     return () => mo.disconnect();
   }, []);
 
-  useEffect(() => {
-    if (!headings.length) return;
-    const io = new IntersectionObserver((entries) => {
-      const vis = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-      if (vis[0]) setActive(vis[0].target.id);
-    }, { rootMargin: "-80px 0px -60% 0px" });
-    headings.forEach((h) => { const el = document.getElementById(h.id); if (el) io.observe(el); });
-    return () => io.disconnect();
-  }, [headings]);
+  const active = useScrollSpy(headings.map((h) => h.id));
 
   return (
     <div className="doc-grid">

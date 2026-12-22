@@ -90,7 +90,7 @@ interface OpportunityLike {
 }
 
 export type { OpportunityLike };
-export default function GapDetailClient({ slug, lang, owners, initial, face, trail, trailCount, serverLib, recordStatus, recordLine }: {
+export default function GapDetailClient({ slug, lang, owners, initial, face, trail, trace, trailCount, serverLib, recordStatus, recordLine }: {
   slug: string;
   lang: LanguagePack;
   owners: string[];
@@ -98,6 +98,8 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
   /** Built on the server (needs the paper files): the two claims face to face, and the evidence trail per claim. */
   face?: ReactNode;
   trail?: ReactNode;
+  /** How an open question was found (GapTrace), made on the server. */
+  trace?: ReactNode;
   trailCount?: number;
   serverLib?: string;
   /** The question record's status (built on the server from its history), which wins over the kind-and-verdict guess. */
@@ -165,16 +167,12 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
   return (
     <div className="detail-grid">
       <div>
-        <Link prefetch={false} href={`/gaps/${librarySuffix}`} className="crumb">
-          {lang.ui.all_opportunities}
-        </Link>
-
-        {res.autoSwitched && <LibrarySwitchNotice library={res.library} />}
-        {res.library.not_advice_note && (
-          <p className="not-advice" role="note">
-            <strong>Note:</strong> {res.library.not_advice_note}
-          </p>
-        )}
+        <div className="detail-top">
+          <Link prefetch={false} href={`/gaps/${librarySuffix}`} className="crumb">
+            {lang.ui.all_opportunities}
+          </Link>
+          {res.autoSwitched && <LibrarySwitchNotice library={res.library} />}
+        </div>
         <header className="detail-head">
           <div className="result-head">
             {recordStatus ?? (status ? <StatusLine status={status} />
@@ -217,6 +215,11 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
             </div>
           )}
         </header>
+        {res.library.not_advice_note && (
+          <p className="not-advice" role="note">
+            <strong>Note:</strong> {res.library.not_advice_note}
+          </p>
+        )}
 
         {contradictionPair && (
           <section id="disagreement" className="block">
@@ -250,6 +253,7 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
         <section id="why" className="block">
           <h2>Why this came up</h2>
           <p>{c.why}</p>
+          {sameLib && trace}
         </section>
 
         <section id="how-sure" className="block">

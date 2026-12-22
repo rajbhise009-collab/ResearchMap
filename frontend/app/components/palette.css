@@ -7,7 +7,7 @@
 
 .cmdk-scrim {
   position: fixed; inset: 0;
-  background: color-mix(in oklab, var(--ink-strong) 30%, transparent);
+  background: color-mix(in oklab, var(--shade) 30%, transparent);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
   z-index: 100;
