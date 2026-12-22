@@ -15,7 +15,6 @@ import LibraryCard from "./components/LibraryCard";
 import WatchLazy from "./components/WatchLazy";
 import { Glyph, type GlyphShape } from "./components/Glyph";
 import { cleanTitle } from "../lib/text";
-import { StatusLabel } from "./components/ui-kit";
 import { histLine } from "../lib/histLine";
 import MiniRail from "./components/MiniRail";
 import GapTrace from "./components/GapTrace";
@@ -84,7 +83,6 @@ export default function Landing() {
   const sampleProof = hl ?? (spec ? highlightedSentence(spec.a.claim, spec.a.paper.abstract) : null);
   const living = [...getRecords()].sort((a, b) => b.events - a.events || a.qid.localeCompare(b.qid))[0];
   const livingRec = living ? getRecord(living.qid) : null;
-  const spec2 = specs[1] ?? spec;
   const traces = drawnTraces();
   const lead = traces.find((t) => t.qid === feat?.record.qid) ?? traces[0] ?? null;      // the question on the map, when there is one
   const other = traces.find((t) => t !== lead) ?? lead;
@@ -132,7 +130,6 @@ export default function Landing() {
               <h2 className="sp-title lit-title"><span data-from-paper="">{lead.question}</span></h2>
               <GapTrace t={lead} />
               <div className="sp-foot">
-                <p className="small">Every question has a record like this, with its papers and history.</p>
                 <Link prefetch={false} className="btn btn-dark" href={`/q/${lead.qid}/`}>Open the record</Link>
               </div>
             </article>
@@ -194,7 +191,7 @@ export default function Landing() {
             <li><span className="step-n mono" aria-hidden="true">1</span><div><h3>Read the papers</h3>
               <p>For each paper in a field, a language model notes what it claims, what held it back, and what it says still needs studying.</p></div></li>
             <li><span className="step-n mono" aria-hidden="true">2</span><div><h3>Compare them with each other</h3>
-              <p>Did a later paper take the question up? Do two papers conflict? A language model answers for one close pair at a time. Code counts the limits teams share, and written rules decide what is shown.</p></div></li>
+              <p>Did a later paper take the question up? Do two papers conflict? A language model answers for one close pair at a time; written rules decide what is shown.</p></div></li>
             <li><span className="step-n mono" aria-hidden="true">3</span><div><h3>Show what is still open</h3>
               <p>Each gap is listed with the papers it came from, how it was checked, its limits, and a dated history.</p></div></li>
           </ol>
@@ -221,7 +218,7 @@ export default function Landing() {
                 what="Several separate teams report the same thing getting in their way."
                 eg={limit && { href: `/q/${limit.record.qid}/`, text: plain(limit.record.title), from: `From ${plural(limit.record.paper_ids.length, "paper")} in ${limit.lib.name}` }} />
           {method && (
-            <Kind shape="bridge" name="Methods that might transfer" n={counts.methods} href={`/gaps/?lib=${method.lib.slug}`}
+            <Kind shape="bridge" name="Methods that might transfer" n={counts.methods} href={`/gaps/?lib=${method.lib.slug}#kind=method`}
                   what="A method in one paper looks related to a problem reported in another. Not yet checked by a person."
                   eg={{ href: `/gap/${method.slug}/`, text: method.headline, from: `In ${method.lib.name}` }} />
           )}
@@ -268,10 +265,7 @@ export default function Landing() {
       {/* ---- 6. capabilities: the application's own sections, with the sidebar's icons; planned kept apart ---- */}
       <section className="lp-sec" id="capabilities" aria-labelledby="caps-h">
         <header className="lp-head"><p className="lp-k">Capabilities</p>
-          <h2 id="caps-h" className="lp-h2">Everything you can do today</h2>
-          <p className="lp-lead">Four kinds of result: <strong className="mono">{counts.open}</strong> open questions,{" "}
-            <strong className="mono">{counts.real}</strong> confirmed disagreements, <strong className="mono">{counts.limits}</strong> recurring limits
-            and <strong className="mono">{counts.methods}</strong> methods that might transfer.</p></header>
+          <h2 id="caps-h" className="lp-h2">Everything you can do today</h2></header>
         <ul className="cap-grid">
           {[["/library/", "Search one field's papers", "Typo-forgiving, in your browser; says plainly when nothing matches."],
             ["/explore/", "Explore the evidence", "A coverage map by library, and a sortable matrix of findings by paper."],
@@ -305,52 +299,7 @@ export default function Landing() {
       <section className="lp-sec" aria-labelledby="trust-h">
         <header className="lp-head"><p className="lp-k">Methodology</p>
           <h2 id="trust-h" className="lp-h2">Built to be checked</h2>
-          <p className="lp-lead">{lang.ui.what_it_does}</p></header>
-        <div className="concept-grid">
-          <article className="card concept">
-            <p className="concept-k">Evidence boundaries</p>
-            <h3 className="card-h">What each library holds, and what it does not</h3>
-            <ul className="bounds" aria-label="Papers per library, full text and abstract only">
-              {facts.map((f) => (
-                <li key={f.slug}>
-                  <Link prefetch={false} href={`/library/${f.slug}/`} className="bounds-name">{f.short_name ?? f.name}</Link>
-                  <span className="bounds-bar" aria-hidden="true" style={{ width: `${(f.papers / maxPapers) * 100}%` }}>
-                    <span className="bb-full" style={{ width: `${f.papers ? (f.full_text / f.papers) * 100 : 0}%` }} />
-                  </span>
-                  <span className="bounds-n mono">{f.papers}</span>
-                  <span className="sr-only">{f.papers} papers: {f.full_text} read in full text, {f.abstract_only} from the abstract only</span>
-                </li>
-              ))}
-            </ul>
-            <p className="small muted"><span className="key-swatch full" aria-hidden="true" /> full text
-              <span className="key-swatch abs" aria-hidden="true" /> abstract only. Nothing outside a library is searched.</p>
-          </article>
-          {spec2 && (
-            <article className="card concept">
-              <p className="concept-k">Disagreements</p>
-              <h3 className="card-h">Two papers side by side, with no verdict</h3>
-              <div className="mini-face">
-                {[spec2.a, spec2.b].map((x, i) => (
-                  <p key={i} className="mini-side"><span className="mini-tag mono">{i ? "B" : "A"} · {x.paper.year ?? "n.d."}</span>
-                    <span className="lit">{x.claim.length > 150 ? x.claim.slice(0, 147).replace(/\s+\S*$/, "") + "…" : x.claim}</span></p>
-                ))}
-              </div>
-              <p className="small muted"><StatusLabel role="conflict" /> in {spec2.lib.name}. <Link prefetch={false} href={`/q/${spec2.qid}/`}>Compare them</Link></p>
-            </article>
-          )}
-          {livingRec && (
-            <article className="card concept">
-              <p className="concept-k">A living record</p>
-              <h3 className="card-h">Every question keeps a dated history</h3>
-              <ol className="mini-hist">
-                {livingRec.history.filter((e) => e.date).slice(-4).map((e, i) => (
-                  <li key={i}><time className="mono" dateTime={e.date ?? undefined}>{dateShort(e.date)}</time> <span>{histLine(e.detail)}</span></li>
-                ))}
-              </ol>
-              <p className="small muted">Record <span className="mono">{livingRec.qid}</span>. <Link prefetch={false} href={`/q/${livingRec.qid}/`}>Open it</Link></p>
-            </article>
-          )}
-        </div>
+          <p className="lp-lead">Follow any result back to the papers it came from, with its limits beside it.</p></header>
         <ul className="trust-row" aria-label="Methodology and trust">
           <li><strong>Traceable</strong><span>Each claim links to its paper and the closest sentence in it.</span></li>
           <li><strong>Scoped</strong><span>Only the papers in the library you chose; never the whole literature.</span></li>
@@ -363,6 +312,7 @@ export default function Landing() {
             <summary><span className="more-q">How do I know it&rsquo;s right?</span>
               <span className="more-a">Every mark leads to the papers and sentences behind it. <strong>Not yet validated</strong>: see what has been measured.</span></summary>
             <div className="more-body">
+            <p>{lang.ui.what_it_does}</p>
             <div className="proofs">
               <div className="proof">
                 <div className="proof-vis flow" aria-hidden="true">
@@ -392,6 +342,24 @@ export default function Landing() {
                 <p>{zero ? <>In the {zero.library} library the disagreement check came back empty, so the map shows none.</> : "When a check finds nothing, the map shows nothing."}</p>
               </div>
             </div>
+          <article className="card concept">
+            <p className="concept-k">Evidence boundaries</p>
+            <h3 className="card-h">What each library holds, and what it does not</h3>
+            <ul className="bounds" aria-label="Papers per library, full text and abstract only">
+              {facts.map((f) => (
+                <li key={f.slug}>
+                  <Link prefetch={false} href={`/library/${f.slug}/`} className="bounds-name">{f.short_name ?? f.name}</Link>
+                  <span className="bounds-bar" aria-hidden="true" style={{ width: `${(f.papers / maxPapers) * 100}%` }}>
+                    <span className="bb-full" style={{ width: `${f.papers ? (f.full_text / f.papers) * 100 : 0}%` }} />
+                  </span>
+                  <span className="bounds-n mono">{f.papers}</span>
+                  <span className="sr-only">{f.papers} papers: {f.full_text} read in full text, {f.abstract_only} from the abstract only</span>
+                </li>
+              ))}
+            </ul>
+            <p className="small muted"><span className="key-swatch full" aria-hidden="true" /> full text
+              <span className="key-swatch abs" aria-hidden="true" /> abstract only. Nothing outside a library is searched.</p>
+          </article>
             <dl className="ledger" aria-label="How to check this site">
               <div className="ledger-row">
                 <dt>Where the papers come from</dt>
@@ -430,6 +398,18 @@ export default function Landing() {
                 </li>
               ))}
             </ol>
+          {livingRec && (
+            <article className="card concept">
+              <p className="concept-k">A living record</p>
+              <h3 className="card-h">Every question keeps a dated history</h3>
+              <ol className="mini-hist">
+                {livingRec.history.filter((e) => e.date).slice(-4).map((e, i) => (
+                  <li key={i}><time className="mono" dateTime={e.date ?? undefined}>{dateShort(e.date)}</time> <span>{histLine(e.detail)}</span></li>
+                ))}
+              </ol>
+              <p className="small muted">Record <span className="mono">{livingRec.qid}</span>. <Link prefetch={false} href={`/q/${livingRec.qid}/`}>Open it</Link></p>
+            </article>
+          )}
             <WatchLazy />
             </div>
           </details>

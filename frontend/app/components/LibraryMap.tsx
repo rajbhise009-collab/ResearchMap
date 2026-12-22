@@ -2,7 +2,7 @@ import Link from "next/link";
 import Odometer from "./Odometer";
 import { getLibraries, getSiteFacts } from "../../lib/data";
 import { getTerrain } from "../../lib/terrainServer";
-import { latestEvents, libraryTiles, plural } from "../../lib/survey";
+import { latestEvents, libraryTiles } from "../../lib/survey";
 import { getRecords, longDate, statusOf, STATUS } from "../../lib/records";
 import Terrain, { MarkList } from "./Terrain";
 import MapExplorer from "./MapExplorer";
@@ -81,16 +81,6 @@ export default function LibraryMap({ slug }: { slug: string }) {
               {fact && <span><strong className="tnum">{fact.full_text}</strong> read in full text</span>}</p>
             {fact && <p className="small muted">The other {fact.abstract_only} were read from abstracts only, which say less about each paper&rsquo;s limits.</p>}
           </div>
-          <div className="rail-card">
-            <h2>Marks in this library</h2>
-            <ul className="mark-counts">
-              <li><span className="status"><Glyph shape="circle" /> {KINDS.open.one}</span><span className="tnum"><Odometer value={tile.open} /></span></li>
-              <li><span className="status"><Glyph shape="diamond" /> Disagreement: real</span><span className="tnum"><Odometer value={tile.real} /></span></li>
-              {unchecked > 0 && <li><span className="status"><Glyph shape={STATUS.unchecked.shape} /> {STATUS.unchecked.word}</span><span className="tnum">{unchecked}</span></li>}
-              <li><span className="status"><Glyph shape="triangle" /> {KINDS.limit.one}</span><span className="tnum">{tile.limits}</span></li>
-              <li><span className="status"><Glyph shape="bridge" /> {KINDS.method.one}</span><span className="tnum">{tile.methods}</span></li>
-            </ul>
-          </div>
           {events.length > 0 && (
             <div className="rail-card">
               <h2>Changed recently</h2>
@@ -102,7 +92,6 @@ export default function LibraryMap({ slug }: { slug: string }) {
               </ol>
             </div>
           )}
-          <p className="small muted">{plural(tile.papers, "paper")} in {lib.name}.</p>
         </aside>
       </div>
       <p className="page-purpose small">

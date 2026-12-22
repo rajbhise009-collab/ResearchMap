@@ -31,6 +31,9 @@ Design and working fixes across the whole site; no data, no backend, no new URL 
 Home, Overview, Questions and the open-question result pages now show where each gap comes from (the gap trace; `docs/decisions.md`,
 2026-12-22). It reads published fields only; nothing is scored or picked by it.
 
+Second pass the same day: one corner scale and one label for every button, less repeated text, and a bug fixed that is on the live site:
+in the dark theme, words typed into the home search box were cream on white (a leftover rule in `records.css`).
+
 Bugs fixed that were on the live site: a misspelt last word was not corrected when Enter was pressed quickly or not at all
 (`lib/spell.ts`); the theme switch announced the wrong theme; label changes were listed as "Newly open"; the "On this page" list
 stayed on a late section after scrolling back up; Documentation highlighted Methodology in the side navigation.

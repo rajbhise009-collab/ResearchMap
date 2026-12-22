@@ -95,9 +95,8 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
       {stats && (
         <section className="block">
           <h2>What it holds</h2>
-          <p>It holds {stats.papers} papers. {library?.blurb ?? ""}</p>
           <p>
-            We could read {stats.full_text} of them in full. For the other{" "}
+            {`It holds ${stats.papers} papers. ${heroless ? "" : `${library?.blurb ?? ""} `}`}We could read {stats.full_text} of them in full. For the other{" "}
             {stats.abstract_only} we had only the abstract, which says far less about what went
             wrong in a study, so we know less about those papers than about the ones read in full.
           </p>

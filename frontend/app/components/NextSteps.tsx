@@ -1,5 +1,5 @@
 "use client";
-// No dead ends: every inner page ends with a clear next step. The record page has its own, richer block.
+// No dead ends: every inner page ends with a clear next step. The record page has its own, richer block, and Overview is itself the list of next steps.
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -8,7 +8,7 @@ export default function NextSteps() {
   const path = usePathname() || "/";
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
-  if (!mounted || path === "/" || path.startsWith("/q/") || path.startsWith("/404")) return null;
+  if (!mounted || path === "/" || path.startsWith("/overview") || path.startsWith("/q/") || path.startsWith("/404")) return null;
   const steps: Array<[string, string, string]> = [
     ["/", "Search a question", "Check whether your question is still open in a library."],
     ["/library/", "Browse the libraries", "Each library drawn as a map of its papers."],

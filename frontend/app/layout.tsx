@@ -172,12 +172,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     ))}
                   </nav>
                 </div>
-                <div className="foot-cols">
-                  <FooterLibs label={lang.libraries_note.label} intro={lang.libraries_note.intro}
+                <FooterLibs label={lang.libraries_note.label} intro={lang.libraries_note.intro} sources={lang.attribution.items.map(([name]) => name)}
                     items={lang.libraries_note.items.map((lib) => ({
                       slug: lib.slug, name: lib.name, n_papers: lib.n_papers,
                       rest: splitSupport(lib.note).rest, support: splitSupport(lib.note).support,
-                    }))} />
+                    }))}>
                   <section className="foot-col foot-sources">
                     <h2 className="foot-h">{lang.attribution.label}</h2>
                     <p className="foot-sources-intro">{lang.attribution.intro}</p>
@@ -194,7 +193,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     <h2 className="foot-h">{lang.privacy_note.label}</h2>
                     <p className="foot-sources-intro">{lang.privacy_note.body}</p>
                   </section>
-                </div>
+                </FooterLibs>
                 <p className="foot-legal">
                   &copy; {site.copyrightYear} {site.copyrightOwner}. Code and original text: all rights
                   reserved. Paper metadata and abstracts belong to their sources.{" "}

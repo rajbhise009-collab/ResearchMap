@@ -19,7 +19,7 @@ export const metadata: Metadata = pageMeta({
 export default function Overview() {
   const tiles = libraryTiles();
   const facts = getSiteFacts().libraries;
-  const events = latestEvents(6);
+  const events = latestEvents(3);
   const open = drawnTraces();
   const built = facts.map((f) => f.built).filter(Boolean).sort().slice(-1)[0];
   return (

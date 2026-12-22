@@ -81,7 +81,7 @@ export default function MenuSelect({ value, options, onChange, label, className 
             <li key={o.value} id={`${id}-o${i}`} data-i={i} data-value={o.value} role="option" aria-selected={o.value === value}
                 data-active={i === active || undefined} onPointerEnter={() => setActive(i)} onClick={() => pick(i)}>
               <span className="menu-select-check" aria-hidden="true">{o.value === value ? "✓" : ""}</span>
-              <span>{o.label}{o.hint && <span className="small muted"> {o.hint}</span>}</span>
+              <span>{o.label}</span>{o.hint && <span className="menu-select-hint small muted">{o.hint}</span>}
             </li>
           ))}
         </ul>

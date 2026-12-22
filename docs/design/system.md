@@ -49,7 +49,7 @@ Scale: `--step--2` … `--step-6`, ratio 1.2. At most one font file is preloaded
   a 3 px left rule, 14 px serif, body in `--ink-soft`, the lead-in in `--ink-strong`. Two notes in a row read as one box.
   The "Opened in … library" notice is a muted line, not a box.
 - **Chips and tags** ("Summary only", "Full text read", years): sans 12 px, hairline border, no fill.
-- **Fields**: every select and text box is the boxed control (44 px, 8 px radius, chevron), label above it.
+- **Fields**: every select and text box is the boxed control (44 px, `--r-md` radius, chevron), label above it.
 - **Selected state**: segmented tabs are a raised thumb on a tinted track; a chosen pill takes the accent-soft fill
   with accent text; the dark button is the primary action, so it takes the accent like every other primary.
 - **Links in the page** carry a light underline (40 % of the text colour, 1 px, 3 px offset) that darkens on hover,
@@ -147,9 +147,15 @@ Live baseline: `~/ResearchMap-private/signoff/lighthouse-live-baseline.json` (pr
   from assistive technology.
 - **Map names** have a paper-coloured outline and are placed off marks and off each other (`placeRegions`, `Terrain.tsx`).
 - **"On this page"** lists share one scroll-spy (`lib/scrollSpy.ts`), worked out from positions, right in both directions.
+- **One shape scale** (owner request, 2026-12-22; it replaces the 8 px control). `--r-sm` 6 px labels, `--r-md` 10 px every button, pill,
+  chip and field, `--r-lg` 14 px cards and the 56 px main button, `--r-xl` 20 px panels; a part inside another takes the outer radius
+  less the inset. Every 44 px button has the same label (15 px, 500) and 18 px sides. No new radius in px.
+- **Say it once.** A count, list or explanation appears once per page. Fine print (library notes, source descriptions, privacy) is
+  one tap away in the footer, in full in the HTML. Never behind a tap: "Research preview", "Not yet validated", labels and caveats on
+  a result, the not-advice notes on the pages they belong to, and the line for a reader who is struggling.
 - **Where a gap comes from.** The gap trace (`GapTrace.tsx`, data from `gapTrace()` in `lib/survey.ts`) draws how one open
   question was found: the paper that raised it, every later paper in the library by year (dots), the question still
-  open. The tallest column stays 14 dots high: columns widen, then a dot stands for several papers and the label says so. It is in the home page's window and on each open question's result page, server-rendered. Rules: the question is
+  open; it draws with the scroll on the home page only. The tallest column stays 14 dots high: columns widen, then a dot stands for several papers and the label says so. It is in the home page's window and on each open question's result page, server-rendered. Rules: the question is
   labelled "as extracted", never quoted; no dot is marked as a related paper (which ones they are is not published); the
   library's size and "someone outside may have answered it" stay beside it; a record whose numbers are missing or do not
   agree draws nothing. The home page's "Four kinds of gap" links open
