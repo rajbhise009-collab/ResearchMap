@@ -177,6 +177,10 @@ def tokenize(text: str) -> list[str]:
 PHRASE_MIN_DOC_FREQ = 3
 # The specific-term bypass in search() needs its term in this many papers.
 SPECIFIC_MIN_DOCS = PHRASE_MIN_DOC_FREQ
+# From this many documents on, a question of three or more ideas also needs papers holding most of them together (see
+# search()). Smaller libraries keep the gate as it was: their vocabulary is narrow enough for unknown words to refuse
+# a foreign question. Set between the libraries of 2026-12-22 (179 documents, then 387 and up).
+TOGETHER_FROM_DOCS = 300
 
 
 def expand_query(tokens: Iterable[str], raw_words: Iterable[str]) -> list[str]:
@@ -621,6 +625,21 @@ def search(index: dict[str, Any], query: str, limit: int = 20,
         verdict = "borderline"
     else:
         verdict = "out_of_domain"
+
+    # A large library uses almost every everyday word SOMEWHERE, so a foreign
+    # question of three or more words can pass every gate above without one
+    # paper putting its words together (2026-12-22: five libraries claimed
+    # "social media and teenage depression"). In-domain then needs
+    # SPECIFIC_MIN_DOCS documents that each hold two thirds of the ideas.
+    if verdict == "in_domain" and n >= TOGETHER_FROM_DOCS:
+        ideas = [{t, *(_stem(s) for s in DOMAIN_SYNONYMS.get(w, []))} & idf.keys()
+                 for t, w in verdict_pairs if understood(t, w)]
+        if len(ideas) >= 3:
+            need = -(-2 * len(ideas) // 3)
+            together = sum(1 for d in index["docs"]
+                           if sum(1 for g_ in ideas if any(t in d["terms"] for t in g_)) >= need)
+            if together < SPECIFIC_MIN_DOCS:
+                verdict = "borderline"
 
     # TYPING state: a half-typed trailing word must never land as
     # out_of_domain. If the complete tokens (verdict_pairs) are empty

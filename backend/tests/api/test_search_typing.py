@@ -25,6 +25,8 @@ import pytest
 
 from backend.app.api.search_index import search
 
+from backend.app.api.search_index import load as load_index  # whole index: large ones ship in slices
+
 REPO = Path(__file__).resolve().parents[3]
 DATA = REPO / "frontend" / "public" / "data"
 
@@ -37,7 +39,7 @@ INDEX_PATHS = {
 
 def _load(slug: str) -> dict | None:
     p = INDEX_PATHS[slug]
-    return json.loads(p.read_text()) if p.exists() else None
+    return load_index(p) if p.exists() else None
 
 
 pytestmark = pytest.mark.skipif(

@@ -31,7 +31,7 @@ const ADVICE = new RegExp([
 const FIRST_PERSON = /\b(i|i'm|im|i’m|i am|i've|ive|me|my|myself)\b/i;
 const DISTRESS_WORDS = /\b(depressed|depressing|hopeless|worthless|suicidal|self[- ]?harm\w*|cutting myself|can'?t cope|can’t cope|cannot cope|can'?t go on|can’t go on|so alone|empty inside|hate myself|panic attacks?|give up on (life|everything)|no point (in )?living|want to disappear)\b/i;
 // Drinking and eating (moderate-drinking and ultra-processed-foods libraries): losing control, first person only.
-const DISTRESS_HABIT = /\b((can'?t|can’t|cannot) (stop|control|quit) (my )?(drinking|bing\w*|purging|overeating|eating)|(i'?m|i’m|i am) (an )?(alcoholic|addicted to (alcohol|drinking|food)|anorexic|bulimic|starving myself)|(my|a) (drinking|alcohol|eating) (problem|disorder|is out of control)|(make|making|made) myself (sick|throw up|vomit)|(drink|drinking) to (cope|forget|sleep|feel normal))\b/i;
+const DISTRESS_HABIT = /\b((can'?t|can’t|cannot) (stop|control|quit) (my )?(drinking|bing\w*|purging|overeating|eating)|(i'?m|i’m|i am) (an )?(alcoholic|addicted to (alcohol|drinking|food)|anorexic|bulimic|starving myself)|(my|an?) (drinking|alcohol|eating) (problem|disorder|is out of control)|(make|making|made) myself (sick|throw up|vomit)|(drink|drinking) to (cope|forget|sleep|feel normal))\b/i;
 const DISTRESS_INTENT = /\b(kill (myself|me)|end (my life|it all)|take my (own )?life|want to die|wanna die|hurt(ing)? myself|cut(ting)? myself|better off dead|no reason to live|suicide (method|note)s?|how to (commit suicide|overdose|kill))\b/i;
 
 const SELF_HARM = /\b(kill (myself|me)|suicid\w*|self[- ]?harm\w*|end my life|hurt myself|want to die)\b/i;

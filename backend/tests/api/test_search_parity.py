@@ -23,6 +23,8 @@ import pytest
 
 from backend.app.api import data, export, language, search_index as S
 
+from backend.app.api.search_index import load as load_index  # whole index: large ones ship in slices
+
 REPO = Path(__file__).resolve().parents[3]
 FRONTEND = REPO / "frontend"
 
@@ -199,7 +201,7 @@ def test_each_library_search_parity(ts_runner, slug, query):
     path = PER_LIBRARY_INDEX_PATHS[slug]
     if not path.exists():
         pytest.skip(f"index for {slug} not built — run multi_library_export")
-    idx = json.loads(path.read_text())
+    idx = load_index(path)
     py = S.search(idx, query, 5)
     ts = ts_runner(idx, [query])["verdicts"][query]
     assert py["verdict"] == ts["verdict"], (

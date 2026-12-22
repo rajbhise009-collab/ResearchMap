@@ -17,6 +17,8 @@ import json
 
 import pytest
 
+from backend.app.api.search_index import load as load_index  # whole index: large ones ship in slices
+
 from backend.app.api.search_index import tokenize as _tokenize
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
@@ -32,7 +34,7 @@ def _load_index(slug: str) -> dict | None:
         path = DATA / "library" / slug / "search-index.json"
     if not path.exists():
         return None
-    return json.loads(path.read_text())
+    return load_index(path)
 
 
 # Every built library (any number of them).
@@ -169,3 +171,16 @@ def test_social_question_is_answered_only_by_social_library():
     verdicts = {s: search(_load_index(s), q)["verdict"] for s in LIBRARIES}
     assert verdicts[SOCIAL] == "in_domain", verdicts
     assert all(v != "in_domain" for s, v in verdicts.items() if s != SOCIAL), verdicts
+
+
+def test_words_found_apart_do_not_make_a_question_in_domain():
+    """Each word somewhere in the library is not enough: some papers must put them together."""
+    from backend.app.api.search_index import search
+    docs = [{"type": "paper", "ref": str(i), "title": "", "kind": "", "strength": "", "terms": {w: 0.5}}
+            for i, w in enumerate(["social", "media", "depression"] * 100)]
+    idx = {"n_docs": 300, "max_idf": 3.0, "idf": {"social": 1.0, "media": 1.0, "depression": 1.0}, "docs": docs}
+    assert search(idx, "social media depression")["verdict"] == "borderline"
+    assert search({**idx, "n_docs": 299}, "social media depression")["verdict"] == "in_domain"   # small library: as before
+    for d in docs[:3]:
+        d["terms"] = {"social": 0.5, "media": 0.5}
+    assert search(idx, "social media depression")["verdict"] == "in_domain"

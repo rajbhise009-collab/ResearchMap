@@ -32,17 +32,9 @@ def test_every_library_gets_at_least_15_generated_in_domain_queries():
 # leave this dict (test_known_borderline_phrases_are_exactly_borderline).
 # Phrases are searched directly, so a weekly rebuild that drops one from the
 # generated list does not hide a stale entry.
-KNOWN_BORDERLINE = {
-    "ego-depletion": {
-        # Both words are understood (coverage 1.0) and one paper scores high
-        # (best 0.379), but only 2 of the library's 77 documents match
-        # (breadth 0.026, under the 0.045 in_domain gate) and 2 is under the
-        # 3-paper floor of the rare-term bypass: a thin scatter, so
-        # borderline, not in_domain and not refused. The phrase comes from
-        # one paper's title, so it is exactly the case the gate is for.
-        "labor leisure": "borderline",
-    },
-}
+# 2026-12-22: ego-depletion's "labor leisure" left this list. With the library at 406 documents, three now hold its
+# words (the SPECIFIC_MIN_DOCS floor), so the gate reads it as in_domain.
+KNOWN_BORDERLINE: dict[str, dict[str, str]] = {}
 
 
 # Libraries whose generated phrases a person has read, so the exact verdicts above are known. A library the weekly run

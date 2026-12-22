@@ -23,6 +23,7 @@ const RESCUE_BEST = 0.2;
 const RESCUE_BREADTH = 0.24;
 // The specific-term bypass needs its term in this many papers (search_index.py).
 const SPECIFIC_MIN_DOCS = 3;
+const TOGETHER_FROM_DOCS = 300;   // mirrors search_index.py
 const BREADTH_IN_DOMAIN = 0.18;
 
 const SUFFIXES: [string, string][] = [
@@ -289,6 +290,23 @@ export function search(index: SearchIndex, query: string, limit = 20,
     verdict = "borderline";
   } else {
     verdict = "out_of_domain";
+  }
+
+  // A large library uses almost every everyday word somewhere: a question of three or more ideas is in-domain only
+  // if SPECIFIC_MIN_DOCS documents each hold two thirds of them (mirrors search_index.py).
+  if (verdict === "in_domain" && nDocs >= TOGETHER_FROM_DOCS) {
+    const ideas = verdictPairs.filter(([t, w]) => understood(t, w))
+      .map(([t, w]) => [t, ...(syn[w] || []).map((s) => stem(s))].filter((x) => x in idf));
+    if (ideas.length >= 3) {
+      const need = Math.ceil((2 * ideas.length) / 3);
+      let together = 0;
+      for (const d of index.docs) {
+        let n = 0;
+        for (const g_ of ideas) if (g_.some((t) => d.terms[t] !== undefined)) n++;
+        if (n >= need) together++;
+      }
+      if (together < SPECIFIC_MIN_DOCS) verdict = "borderline";
+    }
   }
 
   // A half-typed trailing word must never land as out_of_domain.
