@@ -163,14 +163,15 @@ def test_fulltext_only_for_contested_papers():
 
 def test_dry_run_v2_reserves_unbuilt_libraries(monkeypatch, tmp_path):
     monkeypatch.setattr(B, "openalex_counts", lambda props: [{**p, "count": 4000} for p in props])
-    pl = B.plan_5000(5000)
-    assert sum(r["new"] for r in pl["rows"]) == 5000 - sum(pl["sizes"].values())
+    target = sum(B.plan_5000(5000)["sizes"].values()) + 3000        # 5,000 was reached on 2026-12-22
+    pl = B.plan_5000(target)
+    assert sum(r["new"] for r in pl["rows"]) == 3000
     assert all(r["new"] >= 300 for r in pl["rows"] if r["slug"] in pl["new"])
     assert not any(r["runs_now"] for r in pl["rows"] if r["slug"] in pl["new"]) and "llm-calibration" not in [r["slug"] for r in pl["rows"]]
     if not any(r["slug"] in pl["new"] for r in pl["rows"]):          # all five were built on 2026-12-22
         pl["rows"].append({**pl["rows"][0], "slug": "a-new-library", "runs_now": False})
     out = tmp_path / "d.md"
-    B.write_dryrun_v2(out, 5000, pl, None)
+    B.write_dryrun_v2(out, target, pl, None)
     t = out.read_text()
     assert "medium effort" in t and "FAILED" in t and "build + blind self-audit" in t and "not verified" in t
 

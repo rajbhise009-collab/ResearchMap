@@ -79,6 +79,8 @@ def publish(run: str, W=None, start: str = "prepare", stop: str = "pr") -> dict:
         W.sh([W.PY, "-m", "backend.app.corpus.paper_meta", "fill"])
         W.regenerate()
         W.sh([W.PY, "-m", "backend.app.provenance.labels", "queue", "--kind", "disagreement"])
+        for m in (("provenance.labels", "write"), ("provenance.ledger",), ("api.questions",), ("api.highlights",)):
+            W.sh([W.PY, "-m", f"backend.app.{m[0]}", *m[1:]])       # everything that shows the queued state
         diff = W.diff_items(before, W.items_snapshot())
         lines = W.diff_lines(diff)
         print("\n".join(lines))

@@ -283,7 +283,7 @@ def test_fwmatch_cap_marks_only_fully_classified_items(monkeypatch, tmp_path):
         class _loaded:
             @staticmethod
             def future_work():
-                return [(type("FW", (), {"id": f, "text": f"text {f}"})(), None) for f in ("f1", "f2", "f3", "f4")]
+                return [(type("FW", (), {"id": f, "text": f"text {f}"})(), type("M", (), {"paper_id": f"src-{f}"})()) for f in ("f1", "f2", "f3", "f4")]
     monkeypatch.setattr(S, "fw_candidates", lambda slug: (RC, cands))
     ap = tmp_path / "addr.jsonl"
     monkeypatch.setattr(S, "addressals_path", lambda slug: ap)
