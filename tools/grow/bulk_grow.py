@@ -449,19 +449,8 @@ def record(res: dict, slug: str, provider: str) -> float:
 
 
 def gate_text(slug: str, pid: str, text: str, paper, src: str, provider: str) -> str | None:
-    """Withhold claims whose numbers are not in the paper text; log them; return the gated extraction JSON."""
-    from backend.app.quality import gate as G
-    try:
-        ext = json.loads(text)
-    except json.JSONDecodeError:
-        return None
-    if not isinstance(ext, dict):
-        return None
-    body = " ".join(x for x in (paper.title, paper.abstract, paper.fulltext if src == "fulltext" else "") if x)
-    ext, withheld = G.gate_claims(ext, body)
-    G.log_withheld(REPO / "data" / "domains" / slug / "withheld.jsonl", withheld,
-                   run=dt.date.today().isoformat(), provider=provider)
-    return json.dumps(ext)
+    from backend.app.grow import haiku
+    return haiku.gate_text(slug, text, paper, src, provider)
 
 
 def allocate_by_supply(libs: list[str], sizes: dict[str, int], supply: dict[str, int], target_total: int,

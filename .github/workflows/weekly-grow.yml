@@ -45,11 +45,11 @@ on:
         required: false
         default: false
       provider:
-        description: "Extraction provider. gemini (default). anthropic is wired but NOT enabled in this workflow (no secret, CI auth not decided): choosing it stops the run cleanly before any call"
+        description: "Who reads new papers. anthropic (default): Claude Haiku 5.5, medium effort, abstracts only, batch mode only. gemini: as before. Follow-on checks and embeddings use Gemini either way"
         type: choice
         options: ["gemini", "anthropic"]
         required: false
-        default: "gemini"
+        default: "anthropic"
       republish_branch:
         description: "Zero-spend republish of a failed run, e.g. grow/2026-10-10: regenerate on main, run every gate, publish only if all pass (no API calls, ledger untouched)"
         type: string
@@ -154,7 +154,8 @@ jobs:
           GROW_BUILD_QUEUED: ${{ inputs.build_queued }}
           GROW_GATES_ONLY: ${{ inputs.gates_only }}
           GROW_MODE: ${{ inputs.mode }}
-          EXTRACTION_PROVIDER: ${{ inputs.provider || 'gemini' }}
+          EXTRACTION_PROVIDER: ${{ inputs.provider || 'anthropic' }}
+          RESEARCHMAP_ANTHROPIC_KEY: ${{ github.ref == 'refs/heads/main' && inputs.gates_only != true && !inputs.republish_branch && secrets.RESEARCHMAP_ANTHROPIC_KEY || '' }}
           GROW_TARGET_PAPERS: ${{ inputs.target_papers }}
           GROW_TIME_BUDGET_S: "18000"
           GROW_REPUBLISH: ${{ inputs.republish_branch }}

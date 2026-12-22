@@ -1,5 +1,20 @@
 # Decisions log
 
+## 2026-12-22 — 5,000 papers, five new libraries, weekly growth on Haiku
+
+- **Bulk run** (`tools/grow/bulk_all.py`, `docs/runs/bulk-all.md`): 5,022 papers read, ₹397.67 of a ₹450 Anthropic cap. New
+  papers are read from abstracts by Claude Haiku 5.5 (medium effort) behind the validation gate; study design is not
+  extracted yet. Papers added to the existing libraries have had no disagreement check beyond the pairs listed in the
+  report; in the new libraries about 14% of candidate pairs (best word overlap first) were checked. Unchecked pairs are
+  never counted, and every new disagreement is Pending review.
+- **New libraries:** stereotype threat, growth mindset, moderate drinking, ultra-processed foods, remote work. Blind
+  self-audits were labelled by AI, 15 papers each: 100%, 87%, 80%, 93%, 80% (bar 80%). After the audits the title rule in
+  `backend/app/grow/scope.py` was tightened for four of them.
+- **Embeddings:** owner top-up of ₹100 on the Gemini account; `tools/grow/bulk_embed.py`, capped at ₹214.
+- **Weekly growth** reads new papers with Haiku (`backend/app/grow/haiku.py`, workflow input `provider`, default
+  anthropic; key: the repository secret RESEARCHMAP_ANTHROPIC_KEY): abstracts only, batch mode only, on the Anthropic
+  money rule and ledger. Follow-on checks, embeddings and queued builds stay on Gemini. `provider: gemini` goes back.
+
 ## 2026-12-20 — extraction model for the 5,000-paper expansion: owner override on cost
 
 **Test 3 FAILED and that verdict stands** (`docs/test3-preregistration.md`, `docs/runs/test3-verdict.md`): Claude

@@ -93,7 +93,8 @@ class MockOpenAlex:
         # rubric terms so the rubric accepts them.
         from backend.app.corpus.multi_domain_reason import DOMAINS
         cfg = DOMAINS[slug]
-        a, t, st = cfg.anchor_terms[0], cfg.topic_terms[0], cfg.strong_topic_terms[0]
+        a, t = cfg.anchor_terms[0], cfg.topic_terms[0]
+        st = (cfg.strong_topic_terms or (t,))[0]
         pair = (cfg.pair_terms or (t,))[0]
         def synth(r, tag):
             # "among adolescents": weekly growth also requires each domain's core

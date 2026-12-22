@@ -180,6 +180,50 @@ def embed_future_work(slug: str, *, dry_run: bool, client=None) -> dict:
     return out
 
 
+def embed_claims(slug: str, *, dry_run: bool, client=None) -> dict:
+    """Embed claims not yet cached (the vectors claim_vectors needs), gated and
+    ledgered like embed_future_work. The cache is saved every few chunks and on
+    any failure, so a restart pays again for nothing that was returned."""
+    from backend.app.corpus import multi_domain_reason as R
+    from backend.app.extraction.rate_limiter import estimate_tokens
+    from backend.app.extraction.spend_gate import EXTRACTION_GATE_MULT, preflight
+    from backend.app.extraction.spend_ledger import EMBED_IN_PER_M, FX_USD_TO_INR
+    lc = load_loaded_corpus(slug)
+    p = R._embedding_cache_path(slug)
+    cache = json.loads(p.read_text()) if p.exists() else {}
+    todo = {R._claim_seed(c.id, c.text): c.text for pid in sorted(lc.extractions)
+            for c in lc.extractions[pid].claims}
+    todo = [(k, t) for k, t in todo.items() if k not in cache]
+    proj = sum(estimate_tokens(t) for _k, t in todo) * EMBED_IN_PER_M / 1e6 * FX_USD_TO_INR
+    out = {"slug": slug, "to_embed": len(todo), "projected_inr": round(proj, 4)}
+    if dry_run or not todo:
+        return out
+    preflight(stage=f"embed_{slug}", projected_inr=proj, n_calls=len(todo), multiplier=EXTRACTION_GATE_MULT)
+    if client is None:
+        from backend.app.relationships.embeddings import GeminiEmbeddingClient
+        client = GeminiEmbeddingClient(stage=f"embed_{slug}")
+    step = getattr(client, "BATCH", 100)
+
+    def save():
+        p.parent.mkdir(parents=True, exist_ok=True)
+        tmp = p.with_suffix(".tmp")
+        tmp.write_text(json.dumps(cache))
+        tmp.replace(p)
+    try:
+        for n, k in enumerate(range(0, len(todo), step), 1):
+            chunk = todo[k:k + step]
+            vecs = client.embed([t for _k, t in chunk])
+            if len(vecs) != len(chunk):
+                raise RuntimeError(f"{slug}: {len(vecs)} vectors for {len(chunk)} claims")
+            cache.update({key: [round(float(x), 6) for x in v] for (key, _t), v in zip(chunk, vecs)})
+            if n % 10 == 0:
+                save()
+    finally:
+        save()
+    out["embedded"] = len(todo)
+    return out
+
+
 def fw_vectors(slug: str, lc: LoadedCorpus) -> tuple[list[str], np.ndarray | None]:
     p = fw_cache_path(slug)
     if not p.exists():

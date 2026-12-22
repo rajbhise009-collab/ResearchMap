@@ -566,6 +566,7 @@ become untrue before 31 May 2027 (CLAUDE.md, "Add, never remove").
 |---|---|---|
 | `GEMINI_API_KEY` | secret | Weekly grow ("Grow, gate, publish" step only). Use a key restricted to the Generative Language API. |
 | `OPENALEX_API_KEY` | secret | Weekly grow (same step) |
+| `RESEARCHMAP_ANTHROPIC_KEY` | secret | Weekly grow (same step). Reads new papers with Claude Haiku (input `provider`, default anthropic). To go back to Gemini, run with provider = gemini, or change the default in the workflow. |
 | `WEEKLY_BUDGET_INR` | variable (optional) | Lowers the computed weekly budget |
 | `NEXT_PUBLIC_SITE_URL` | variable (optional) | Both workflows and the frontend build; overrides `siteUrl` in `frontend/site.config.json` (the production domain, `https://www.research-map.com`). The live checks also accept the old `vercelHost` address there when it redirects to the domain or serves the site with the domain as its canonical URL. |
 

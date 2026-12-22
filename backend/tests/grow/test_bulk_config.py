@@ -106,7 +106,8 @@ def test_gate_claims_withholds_invented_numbers_with_evidence_and_logs(tmp_path)
 
 
 def test_bulk_gate_text_logs_to_the_library(monkeypatch, tmp_path):
-    monkeypatch.setattr(B, "REPO", tmp_path)
+    from backend.app.grow import haiku
+    monkeypatch.setattr(haiku, "REPO_ROOT", tmp_path)
     paper = type("P", (), {"title": "T", "abstract": "We tested 40 people.", "fulltext": None})()
     raw = json.dumps({"paper_id": "openalex:W1", "claims": [{"id": "c1", "text": "40 people"}, {"id": "c2", "text": "99 people"}],
                       "evidence": []})
@@ -166,6 +167,8 @@ def test_dry_run_v2_reserves_unbuilt_libraries(monkeypatch, tmp_path):
     assert sum(r["new"] for r in pl["rows"]) == 5000 - sum(pl["sizes"].values())
     assert all(r["new"] >= 300 for r in pl["rows"] if r["slug"] in pl["new"])
     assert not any(r["runs_now"] for r in pl["rows"] if r["slug"] in pl["new"]) and "llm-calibration" not in [r["slug"] for r in pl["rows"]]
+    if not any(r["slug"] in pl["new"] for r in pl["rows"]):          # all five were built on 2026-12-22
+        pl["rows"].append({**pl["rows"][0], "slug": "a-new-library", "runs_now": False})
     out = tmp_path / "d.md"
     B.write_dryrun_v2(out, 5000, pl, None)
     t = out.read_text()

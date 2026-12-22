@@ -118,7 +118,7 @@ def test_api_keys_reach_the_runner_only_on_main():
     d, _on = _wf("weekly-grow.yml")
     steps = {s.get("name"): s for s in d["jobs"]["grow"]["steps"]}
     grow = steps["Grow, gate, publish"]
-    for key in ("OPENALEX_API_KEY", "GEMINI_API_KEY"):
+    for key in ("OPENALEX_API_KEY", "GEMINI_API_KEY", "RESEARCHMAP_ANTHROPIC_KEY"):
         expr = grow["env"][key]
         assert expr.startswith("${{ github.ref == 'refs/heads/main' && "), key
         assert f"secrets.{key}" in expr

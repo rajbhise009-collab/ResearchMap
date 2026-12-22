@@ -97,7 +97,7 @@ LOG: list[str] = []
 
 def redact(text: str) -> str:
     text = str(text)
-    for k in ("OPENALEX_API_KEY", "GEMINI_API_KEY", "GH_TOKEN", "GITHUB_TOKEN"):
+    for k in ("OPENALEX_API_KEY", "GEMINI_API_KEY", "RESEARCHMAP_ANTHROPIC_KEY", "GH_TOKEN", "GITHUB_TOKEN"):
         v = os.environ.get(k)
         if v and len(v) > 4:
             text = text.replace(v, "***")
@@ -1458,6 +1458,9 @@ def run_options() -> tuple[str, int]:
             if not t.isdigit() or not 0 <= int(t) <= 500:
                 raise GrowStop(f"invalid target_papers {t!r}", "Use a whole number from 0 to 500 (nothing was spent).")
             target = int(t)
+    if mode == "sync" and (os.environ.get("EXTRACTION_PROVIDER") or "").strip().lower() == "anthropic":
+        raise GrowStop("mode sync is not available with the anthropic provider",
+                       "Use mode batch, or provider gemini (nothing was spent).")
     return mode, target
 
 

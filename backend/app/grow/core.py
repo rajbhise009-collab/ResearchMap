@@ -76,6 +76,7 @@ class Clients:
     llm: Any                            # .generate(prompt) -> str
     fulltext: Callable[[dict, dict], str | None]   # (entry, raw record) -> source tag
     mock: bool = False
+    haiku: Any = None                   # set: extraction batches go to Claude Haiku (grow/haiku.py); the rest stays Gemini
 
 
 @dataclass
@@ -562,7 +563,7 @@ def prepare(slug: str, cl: Clients, *, ref: dt.date, errors: list[str], need: in
     items = []
     for e, r in chosen:
         try:
-            src = cl.fulltext(e, r)
+            src = None if cl.haiku else cl.fulltext(e, r)          # Haiku settings: abstract only
         except Exception as ex:  # noqa: BLE001
             errors.append(f"{slug}: full text {e['wid']}: {type(ex).__name__}")
             src = None
@@ -570,6 +571,9 @@ def prepare(slug: str, cl: Clients, *, ref: dt.date, errors: list[str], need: in
         e["fulltext_source"] = src
         e["abstract_only"] = not src
         prompt, src2, inr = _prompt_for(e)
+        if cl.haiku:
+            from backend.app.grow import haiku
+            inr = haiku.cost_inr(prompt)
         items.append({"entry": e, "record": r, "prompt": prompt, "src": src2, "inr": inr,
                       "inr_sync": inr * SYNC_COST_FACTOR})
     return {"slug": slug, "items": items, "candidates": funnel["seen"], "dropped": drops, "funnel": funnel}
@@ -671,14 +675,19 @@ def submit(slug: str, cl: Clients, budget: Budget, items: list[dict], *, ref: dt
     res = {"slug": slug, "submitted": len(items), "projected_inr": round(proj, 4)}
     if not items:
         return res
-    from backend.app.extraction.spend_gate import preflight
-    preflight(stage=f"grow_extract_{slug}", projected_inr=proj, n_calls=len(items),
-              multiplier=EXTRACTION_MULT)               # money rule, recorded
+    if cl.haiku:
+        from backend.app.grow import haiku
+        haiku.guard(proj, cap_inr=budget.remaining)     # the Anthropic account's own money rule
+    else:
+        from backend.app.extraction.spend_gate import preflight
+        preflight(stage=f"grow_extract_{slug}", projected_inr=proj, n_calls=len(items),
+                  multiplier=EXTRACTION_MULT)           # money rule, recorded
     prompts = {f"openalex:{it['entry']['wid']}": it["prompt"] for it in items}
-    bid = with_retry(lambda: cl.batch.submit(prompts, display_name=f"researchmap-grow-{slug}"))
+    bid = with_retry(lambda: (cl.haiku or cl.batch).submit(prompts, display_name=f"researchmap-grow-{slug}"))
     budget.commit(f"extract_{slug}", proj, EXTRACTION_MULT)
     _write(pending_path(slug), {
         "batch_id": bid, "slug": slug, "submitted_on": ref.isoformat(),
+        "provider": "anthropic" if cl.haiku else "gemini",
         "submitted_at": time.time(), "projected_inr": proj, "ledger_recorded": False,
         "input_source": {f"openalex:{it['entry']['wid']}": it["src"] for it in items},
         "entries": [it["entry"] for it in items], "records": [it["record"] for it in items]})
@@ -754,7 +763,14 @@ def collect(slug: str, cl: Clients, *, ref: dt.date) -> dict:
     if not sp.exists():
         return {"slug": slug, "status": "nothing pending", "added": []}
     st = _read(sp)
-    job = with_retry(lambda: cl.batch.poll(st["batch_id"]))
+    on_haiku = st.get("provider") == "anthropic"       # who holds this batch, whatever this run submits to
+    if on_haiku:
+        from backend.app.extraction.anthropic_client import cache_model_id
+        from backend.app.grow import haiku
+        batch, model_id = cl.haiku or haiku.make_batch(), cache_model_id()
+    else:
+        batch, model_id = cl.batch, MODEL_ID
+    job = with_retry(lambda: batch.poll(st["batch_id"]))
     if not job.done:
         return {"slug": slug, "status": "pending", "state": job.state, "added": []}
     hist = grow_dir(slug) / "history" / f"{st['submitted_on']}-{st['batch_id'].rsplit('/', 1)[-1]}.json"
@@ -763,9 +779,10 @@ def collect(slug: str, cl: Clients, *, ref: dt.date) -> dict:
         _write(hist, st)
         sp.unlink()
         return {"slug": slug, "status": "failed", "state": job.state, "added": []}
-    with_usage = with_retry(lambda: cl.batch.results_with_usage(job))
+    with_usage = with_retry(lambda: haiku.results(batch, job, list(st["input_source"])) if on_haiku
+                            else batch.results_with_usage(job))
     if not st.get("ledger_recorded"):
-        st["recorded_inr"] = record_batch_usage(
+        st["recorded_inr"] = haiku.record(with_usage, slug) if on_haiku else record_batch_usage(
             with_usage, stage=f"grow_extract_{slug}_batch", model=MODEL_ID.split(":", 1)[1])
         st["ledger_recorded"] = True
         _write(sp, st)                       # billed once, even if the rest fails
@@ -777,9 +794,14 @@ def collect(slug: str, cl: Clients, *, ref: dt.date) -> dict:
             fails.append((pid, "unknown-paper"))
             continue
         e, _r = by_pid[pid]
+        if on_haiku:
+            text = haiku.gate_text(slug, text, _paper_from_entry(e), st["input_source"].get(pid, "abstract"))
+            if text is None:
+                fails.append((pid, "parse-fail"))
+                continue
         out = _validate_and_cache(_paper_from_entry(e), text,
                                   src=st["input_source"].get(pid, "abstract"),
-                                  model=MODEL_ID, cache=cache)
+                                  model=model_id, cache=cache)
         (added if out == "ok" else fails).append(pid if out == "ok" else (pid, out))
     for pid in sorted(set(st["input_source"]) - set(with_usage)):
         fails.append((pid, "no-result-returned"))

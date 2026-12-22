@@ -152,4 +152,4 @@ def test_workflow_republish_input_gets_no_api_keys():
     text = (REPO / ".github" / "workflows" / "weekly-grow.yml").read_text()
     d = yaml.safe_load(text)
     assert "republish_branch" in d[True]["workflow_dispatch"]["inputs"]
-    assert text.count("!inputs.republish_branch && secrets.") == 2
+    assert text.count("!inputs.republish_branch && secrets.") == 3       # OpenAlex, Gemini, Anthropic
