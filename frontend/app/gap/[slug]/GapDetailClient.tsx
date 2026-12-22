@@ -90,7 +90,7 @@ interface OpportunityLike {
 }
 
 export type { OpportunityLike };
-export default function GapDetailClient({ slug, lang, owners, initial, face, trail, trailCount, serverLib, recordStatus, recordLine }: {
+export default function GapDetailClient({ slug, lang, owners, initial, face, trail, trace, trailCount, serverLib, recordStatus, recordLine }: {
   slug: string;
   lang: LanguagePack;
   owners: string[];
@@ -98,6 +98,8 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
   /** Built on the server (needs the paper files): the two claims face to face, and the evidence trail per claim. */
   face?: ReactNode;
   trail?: ReactNode;
+  /** How an open question was found (GapTrace), made on the server. */
+  trace?: ReactNode;
   trailCount?: number;
   serverLib?: string;
   /** The question record's status (built on the server from its history), which wins over the kind-and-verdict guess. */
@@ -251,6 +253,7 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
         <section id="why" className="block">
           <h2>Why this came up</h2>
           <p>{c.why}</p>
+          {sameLib && trace}
         </section>
 
         <section id="how-sure" className="block">

@@ -7,16 +7,18 @@ import { getLanguage, getSiteFacts, getLibraries } from "../lib/data";
 import { plain, longDate, getRecords, getRecord, STATUS } from "../lib/records";
 import {
   featuredOpen, specimens, kindCounts, followUpCheck, latestEvents, libraryTiles,
-  emptyCheck, highlightedSentence, plural,
+  emptyCheck, highlightedSentence, plural, drawnTraces, limitSpecimen, methodSpecimen,
 } from "../lib/survey";
 import Ask from "./components/Ask";
 import LibraryCard from "./components/LibraryCard";
 // below the fold: loads when it scrolls near, so it never counts against the home page's first JavaScript
 import WatchLazy from "./components/WatchLazy";
-import { Glyph } from "./components/Glyph";
+import { Glyph, type GlyphShape } from "./components/Glyph";
+import { cleanTitle } from "../lib/text";
 import { StatusLabel } from "./components/ui-kit";
 import { histLine } from "../lib/histLine";
 import MiniRail from "./components/MiniRail";
+import GapTrace from "./components/GapTrace";
 import { pageMeta } from "../lib/meta";
 import { site, SITE_URL } from "../lib/site";
 import JsonLd from "./components/JsonLd";
@@ -42,6 +44,26 @@ function readHighlights(): Highlight[] {
 
 const dateShort = (iso: string | null) => (iso ? longDate(iso).replace(/^(\d+) (\w{3})\w* (\d{4})$/, "$1 $2 $3") : "");
 
+/** One kind of gap: what it is, how many there are, and a real one with the paper it came from. */
+function Kind({ shape, name, n, what, href, eg }: { shape: GlyphShape; name: string; n: number; what: string; href: string;
+  eg: { href: string; text: string; from: string; lit?: boolean } | null }) {
+  return (
+    <li className="gk-row">
+      <div className="gk-what">
+        <h3><Glyph shape={shape} /> {name}</h3>
+        <p>{what}</p>
+      </div>
+      {eg && (
+        <div className="gk-eg">
+          <p className={eg.lit ? "gk-q lit" : "gk-q"}><Link prefetch={false} href={eg.href}>{eg.text}</Link></p>
+          <p className="small muted">{eg.from}</p>
+        </div>
+      )}
+      <Link prefetch={false} className="gk-n" href={href}><strong className="mono">{n}</strong> <span>See {n === 1 ? "it" : "all"}<span className="sr-only">: {name}</span></span></Link>
+    </li>
+  );
+}
+
 export default function Landing() {
   const lang = getLanguage();
   const facts = getSiteFacts().libraries;
@@ -63,6 +85,10 @@ export default function Landing() {
   const living = [...getRecords()].sort((a, b) => b.events - a.events || a.qid.localeCompare(b.qid))[0];
   const livingRec = living ? getRecord(living.qid) : null;
   const spec2 = specs[1] ?? spec;
+  const traces = drawnTraces();
+  const lead = traces.find((t) => t.qid === feat?.record.qid) ?? traces[0] ?? null;      // the question on the map, when there is one
+  const other = traces.find((t) => t !== lead) ?? lead;
+  const limit = limitSpecimen(), method = methodSpecimen();
   const maxPapers = Math.max(1, ...facts.map((f) => f.papers));
   const tracked = getRecords().filter((r) => r.status === "listed").length;
   const capIcon = (href: string) => href === "/briefs/" ? icon(P.brief) : RESEARCH.find((x) => x.href === href)?.icon;
@@ -82,8 +108,8 @@ export default function Landing() {
         )}
         <p className="lp-kicker"><span className="live-dot" aria-hidden="true" />Find research questions nobody has answered yet.</p>
         <h1 id="home-h1" className="lp-h1">Understand the evidence.<br /> <span className="lp-h1-2">Uncover what the research misses.</span></h1>
-        <p className="lp-sub">{site.siteName} maps the scientific evidence in a field, shows where findings conflict and what
-          remains unknown, and links every claim to the paper it came from.</p>
+        <p className="lp-sub">Papers say what still needs studying. {site.siteName} collects those questions across a field, checks
+          whether any later paper in the library took them up, and links each one to the paper it came from.</p>
         <div className="lp-actions">
           <CtaButton href="/overview/" id="hero-cta" track="cta-explore-hero">Explore ResearchMap</CtaButton>
           <a className="lp-link" href="#how-it-works">See how it works</a>
@@ -92,7 +118,28 @@ export default function Landing() {
           <span aria-hidden="true">·</span><Link prefetch={false} href="/accuracy/">Research preview, not yet validated</Link></p>
       </section>
 
-      {spec && (
+      {lead ? (
+        <figure className="lp-window" aria-label="How one real open question was found">
+          <div className="app-window">
+            <div className="win-bar" aria-hidden="true">
+              <span className="win-name">{site.siteName}</span>
+              <span className="win-crumb">{lead.lib.name} <span>›</span> Record <span className="mono">{lead.qid}</span></span>
+            </div>
+            <MiniRail />
+            <article className="specimen sp-gap">
+              <p className="sp-status"><span className="status"><Glyph shape="circle" /> Open question</span>
+                <span className="muted"> as extracted from the paper that raised it</span></p>
+              <h2 className="sp-title lit-title"><span data-from-paper="">{lead.question}</span></h2>
+              <GapTrace t={lead} />
+              <div className="sp-foot">
+                <p className="small">Checked only within this library&rsquo;s {lead.lib.n_papers} papers. Someone outside them may have answered it.</p>
+                <Link prefetch={false} className="btn btn-dark" href={`/q/${lead.qid}/`}>Open the record</Link>
+              </div>
+            </article>
+          </div>
+          <figcaption className="small muted">A real open question from the {lead.lib.name} library. Picked by code each week; not a ranking.</figcaption>
+        </figure>
+      ) : spec && (
         <figure className="lp-window" aria-label="A real question record, inside the application">
           <div className="app-window">
             <div className="win-bar" aria-hidden="true">
@@ -140,73 +187,45 @@ export default function Landing() {
       {/* ---- 3. how it works, and step one to try right here ---- */}
       <section className="lp-sec" id="how-it-works" aria-labelledby="how-h">
         <header className="lp-head"><p className="lp-k">How it works</p>
-          <h2 id="how-h" className="lp-h2">From a question to the evidence behind it</h2></header>
+          <h2 id="how-h" className="lp-h2">How a gap is found</h2>
+          <p className="lp-lead">These questions are not brainstormed. Each one starts in a published paper, and you can follow it back there.</p></header>
         <div className="lp-how">
           <ol className="lp-steps">
-            <li><span className="step-n mono" aria-hidden="true">1</span><div><h3>Define a research question</h3>
-              <p>Choose a library (one subject, read the same way) and type your question. You see what it holds, or a plain statement that it holds nothing.</p></div></li>
-            <li><span className="step-n mono" aria-hidden="true">2</span><div><h3>Explore and organise the evidence</h3>
-              <p>See the papers on a map and in a matrix of findings, filter them, and save what matters on this device.</p></div></li>
-            <li><span className="step-n mono" aria-hidden="true">3</span><div><h3>Understand what is known and what is not</h3>
-              <p>Every record lists the claims, the papers and the sentences they came from, its limits, and a dated history.</p></div></li>
+            <li><span className="step-n mono" aria-hidden="true">1</span><div><h3>Read the papers</h3>
+              <p>For each paper in a field, a language model notes what it claims, what held it back, and what it says still needs studying.</p></div></li>
+            <li><span className="step-n mono" aria-hidden="true">2</span><div><h3>Compare them with each other</h3>
+              <p>Did a later paper take the question up? Do two papers conflict? Did separate teams hit the same limit? A language model answers yes or no for one pair at a time; written rules decide what is shown.</p></div></li>
+            <li><span className="step-n mono" aria-hidden="true">3</span><div><h3>Show what is still open</h3>
+              <p>Each gap is listed with the papers it came from, how it was checked, its limits, and a dated history.</p></div></li>
           </ol>
           <div className="lp-try" id="try">
-            <p className="lp-try-k">Step 1, right here</p>
+            <p className="lp-try-k">Try it: search a library for what is still open</p>
             <Ask lang={lang} gaps={[]} papers={[]} hero />
             <LibraryCard facts={facts} />
           </div>
         </div>
       </section>
 
-      {/* ---- 4. the three ideas, each drawn from this build's data ---- */}
+      {/* ---- 4. the kinds of gap, each with a real one and the paper behind it ---- */}
       <section className="lp-sec" id="product" aria-labelledby="concepts-h">
         <header className="lp-head"><p className="lp-k">The product</p>
-          <h2 id="concepts-h" className="lp-h2">Three things no reading list shows you</h2></header>
-        <div className="concept-grid">
-          <article className="card concept">
-            <p className="concept-k">Evidence boundaries</p>
-            <h3 className="card-h">What each library holds, and what it does not</h3>
-            <ul className="bounds" aria-label="Papers per library, full text and abstract only">
-              {facts.map((f) => (
-                <li key={f.slug}>
-                  <Link prefetch={false} href={`/library/${f.slug}/`} className="bounds-name">{f.short_name ?? f.name}</Link>
-                  <span className="bounds-bar" aria-hidden="true" style={{ width: `${(f.papers / maxPapers) * 100}%` }}>
-                    <span className="bb-full" style={{ width: `${f.papers ? (f.full_text / f.papers) * 100 : 0}%` }} />
-                  </span>
-                  <span className="bounds-n mono">{f.papers}</span>
-                  <span className="sr-only">{f.papers} papers: {f.full_text} read in full text, {f.abstract_only} from the abstract only</span>
-                </li>
-              ))}
-            </ul>
-            <p className="small muted"><span className="key-swatch full" aria-hidden="true" /> full text
-              <span className="key-swatch abs" aria-hidden="true" /> abstract only. Nothing outside a library is searched.</p>
-          </article>
-          {spec2 && (
-            <article className="card concept">
-              <p className="concept-k">Disagreements</p>
-              <h3 className="card-h">Two papers side by side, with no verdict</h3>
-              <div className="mini-face">
-                {[spec2.a, spec2.b].map((x, i) => (
-                  <p key={i} className="mini-side"><span className="mini-tag mono">{i ? "B" : "A"} · {x.paper.year ?? "n.d."}</span>
-                    <span className="lit">{x.claim.length > 150 ? x.claim.slice(0, 147).replace(/\s+\S*$/, "") + "…" : x.claim}</span></p>
-                ))}
-              </div>
-              <p className="small muted"><StatusLabel role="conflict" /> in {spec2.lib.name}. <Link prefetch={false} href={`/q/${spec2.qid}/`}>Compare them</Link></p>
-            </article>
+          <h2 id="concepts-h" className="lp-h2">Four kinds of gap, all drawn from the papers</h2></header>
+        <ul className="gapkinds">
+          <Kind shape="circle" name="Open questions" n={counts.open} href="/questions/?status=open"
+                what="A paper said it needed studying, and no later paper in the library was found to take it up."
+                eg={other && { href: `/q/${other.qid}/`, text: other.question, lit: true, from: `Raised in ${cleanTitle(other.source.title)} (${other.year})` }} />
+          <Kind shape="diamond" name="Disagreements" n={counts.real} href="/questions/?status=real"
+                what="Two papers report findings that conflict. Both are shown; the site does not pick a side."
+                eg={spec && { href: `/q/${spec.qid}/`, text: spec.title, from: `Between ${[spec.a, spec.b].map((x) => [x.paper.venue, x.paper.year].filter(Boolean).join(", ")).join(" and ")}` }} />
+          <Kind shape="triangle" name="Recurring limits" n={counts.limits} href="/questions/?status=limit"
+                what="Several separate teams report the same thing getting in their way."
+                eg={limit && { href: `/q/${limit.record.qid}/`, text: plain(limit.record.title), from: `From ${plural(limit.record.paper_ids.length, "paper")} in ${limit.lib.name}` }} />
+          {method && (
+            <Kind shape="bridge" name="Methods that might transfer" n={counts.methods} href={`/gaps/?lib=${method.lib.slug}`}
+                  what="A method in one paper looks related to a problem reported in another. Not yet checked by a person."
+                  eg={{ href: `/gap/${method.slug}/`, text: method.headline, from: `In ${method.lib.name}` }} />
           )}
-          {livingRec && (
-            <article className="card concept">
-              <p className="concept-k">A living record</p>
-              <h3 className="card-h">Every question keeps a dated history</h3>
-              <ol className="mini-hist">
-                {livingRec.history.filter((e) => e.date).slice(-4).map((e, i) => (
-                  <li key={i}><time className="mono" dateTime={e.date ?? undefined}>{dateShort(e.date)}</time> <span>{histLine(e.detail)}</span></li>
-                ))}
-              </ol>
-              <p className="small muted">Record <span className="mono">{livingRec.qid}</span>. <Link prefetch={false} href={`/q/${livingRec.qid}/`}>Open it</Link></p>
-            </article>
-          )}
-        </div>
+        </ul>
       </section>
 
       {/* ---- 5. the map ---- */}
@@ -234,7 +253,7 @@ export default function Landing() {
                 libs={tiles.map((t) => ({ slug: t.slug, name: t.name, short: t.short, papers: t.papers, open: t.open, real: t.real, limits: t.limits }))} />
               {feat && (
                 <aside className="map-callout" aria-label="The featured open question">
-                  <p className="callout-kind small"><Glyph shape="circle" /> {feat.sinceYear ? `Open since ${feat.sinceYear}` : "Open question"}, pinned on the map</p>
+                  <p className="callout-kind small"><Glyph shape="circle" /> {lead && lead.qid === feat.record.qid ? "The question at the top of this page, on the map" : `${feat.sinceYear ? `Open since ${feat.sinceYear}` : "Open question"}, pinned on the map`}</p>
                   <p className="lit callout-q">{plain(feat.record.title)}</p>
                   <p className="small muted">{feat.later != null ? `${plural(feat.later, "later paper")} came close; none followed it up. ` : ""}
                     Picked by code each week; not a ranking.</p>
@@ -287,10 +306,55 @@ export default function Landing() {
         <header className="lp-head"><p className="lp-k">Methodology</p>
           <h2 id="trust-h" className="lp-h2">Built to be checked</h2>
           <p className="lp-lead">{lang.ui.what_it_does}</p></header>
+        <div className="concept-grid">
+          <article className="card concept">
+            <p className="concept-k">Evidence boundaries</p>
+            <h3 className="card-h">What each library holds, and what it does not</h3>
+            <ul className="bounds" aria-label="Papers per library, full text and abstract only">
+              {facts.map((f) => (
+                <li key={f.slug}>
+                  <Link prefetch={false} href={`/library/${f.slug}/`} className="bounds-name">{f.short_name ?? f.name}</Link>
+                  <span className="bounds-bar" aria-hidden="true" style={{ width: `${(f.papers / maxPapers) * 100}%` }}>
+                    <span className="bb-full" style={{ width: `${f.papers ? (f.full_text / f.papers) * 100 : 0}%` }} />
+                  </span>
+                  <span className="bounds-n mono">{f.papers}</span>
+                  <span className="sr-only">{f.papers} papers: {f.full_text} read in full text, {f.abstract_only} from the abstract only</span>
+                </li>
+              ))}
+            </ul>
+            <p className="small muted"><span className="key-swatch full" aria-hidden="true" /> full text
+              <span className="key-swatch abs" aria-hidden="true" /> abstract only. Nothing outside a library is searched.</p>
+          </article>
+          {spec2 && (
+            <article className="card concept">
+              <p className="concept-k">Disagreements</p>
+              <h3 className="card-h">Two papers side by side, with no verdict</h3>
+              <div className="mini-face">
+                {[spec2.a, spec2.b].map((x, i) => (
+                  <p key={i} className="mini-side"><span className="mini-tag mono">{i ? "B" : "A"} · {x.paper.year ?? "n.d."}</span>
+                    <span className="lit">{x.claim.length > 150 ? x.claim.slice(0, 147).replace(/\s+\S*$/, "") + "…" : x.claim}</span></p>
+                ))}
+              </div>
+              <p className="small muted"><StatusLabel role="conflict" /> in {spec2.lib.name}. <Link prefetch={false} href={`/q/${spec2.qid}/`}>Compare them</Link></p>
+            </article>
+          )}
+          {livingRec && (
+            <article className="card concept">
+              <p className="concept-k">A living record</p>
+              <h3 className="card-h">Every question keeps a dated history</h3>
+              <ol className="mini-hist">
+                {livingRec.history.filter((e) => e.date).slice(-4).map((e, i) => (
+                  <li key={i}><time className="mono" dateTime={e.date ?? undefined}>{dateShort(e.date)}</time> <span>{histLine(e.detail)}</span></li>
+                ))}
+              </ol>
+              <p className="small muted">Record <span className="mono">{livingRec.qid}</span>. <Link prefetch={false} href={`/q/${livingRec.qid}/`}>Open it</Link></p>
+            </article>
+          )}
+        </div>
         <ul className="trust-row" aria-label="Methodology and trust">
           <li><strong>Traceable</strong><span>Each claim links to its paper and the closest sentence in it.</span></li>
           <li><strong>Scoped</strong><span>Only the papers in the library you chose; never the whole literature.</span></li>
-          <li><strong>Transparent</strong><span>Models only extract sentences. Ordinary, published code decides.</span></li>
+          <li><strong>Transparent</strong><span>Models read papers and compare one pair at a time. Written rules decide what is shown.</span></li>
           <li><strong>Limits shown</strong><span>Caveats sit next to results, not in a footnote.</span></li>
           <li><strong>Not yet validated</strong><span>Machine-checked during the build; no independent review yet. <Link prefetch={false} href="/accuracy/">What is measured</Link></span></li>
         </ul>
@@ -307,7 +371,7 @@ export default function Landing() {
                   <span className="flow-arrow" /><span className="status"><Glyph shape="circle" /> Open</span>
                 </div>
                 <h3>Code decides, not a chatbot</h3>
-                <p>Language models only lift sentences out of papers. Published rules decide what counts as open.</p>
+                <p>A language model takes notes from papers and answers yes or no about one pair at a time. Written rules decide what counts as open.</p>
               </div>
               <div className="proof">
                 <div className="proof-vis quote">

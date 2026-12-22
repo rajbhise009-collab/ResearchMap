@@ -18,7 +18,8 @@ import EffectSizes from "../../components/EffectSizes";
 import { readEffects } from "../../../lib/effects";
 import EvidenceTrail from "../../components/EvidenceTrail";
 import { evidenceFor } from "../../../lib/evidence";
-import { paperInfo } from "../../../lib/survey";
+import { paperInfo, gapTrace } from "../../../lib/survey";
+import GapTrace from "../../components/GapTrace";
 
 export function generateStaticParams() {
   return allOpportunitySlugsAcrossLibraries().map((slug) => ({ slug }));
@@ -77,6 +78,7 @@ export default function GapDetail({ params }: { params: { slug: string } }) {
                b={{ paper: paperInfo(lib, widOf(rec.b_paper_id)), text: plain(rec.b_text) }} />
         {effects && <EffectSizes pair={effects} />}</> : null;
   const items = lib && !face ? evidenceFor(lib, params.slug) : [];
+  const trace = lib ? gapTrace(lib, params.slug) : null;
   const trail = lib && items.length ? <EvidenceTrail lib={lib} items={items} /> : null;
   return (
     <>
@@ -86,7 +88,7 @@ export default function GapDetail({ params }: { params: { slug: string } }) {
                        owners={ownersOf("opportunity", params.slug)}
                        initial={lib ? { data: rec as unknown as OpportunityLike, library: lib } : null}
                        recordStatus={qrec ? <StatusLine status={statusOf(qrec, qrec.history)} /> : null}
-                       face={face} trail={trail} trailCount={items.length} serverLib={lib?.slug}
+                       face={face} trace={trace ? <GapTrace t={trace} /> : null} trail={trail} trailCount={items.length} serverLib={lib?.slug}
                        recordLine={qrec ? <><Link prefetch={false} href={`/q/${qrec.qid}/`}>Question record {qrec.qid}</Link>: first seen {longDate(qrec.first_seen)},{" "}
                          {qrec.history.length} dated event{qrec.history.length === 1 ? "" : "s"} in its history.</> : null} />
     </>

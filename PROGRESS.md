@@ -28,6 +28,9 @@ Known gaps: Speed Insights is not available to read; search rows have no authors
 Design and working fixes across the whole site; no data, no backend, no new URL and none removed. Details: `docs/design/system.md`,
 "Launch polish". **Phase 6 (validation) is still outstanding.**
 
+Home, Overview, Questions and the open-question result pages now show where each gap comes from (the gap trace; `docs/decisions.md`,
+2026-12-22). It reads published fields only; nothing is scored or picked by it.
+
 Bugs fixed that were on the live site: a misspelt last word was not corrected when Enter was pressed quickly or not at all
 (`lib/spell.ts`); the theme switch announced the wrong theme; label changes were listed as "Newly open"; the "On this page" list
 stayed on a late section after scrolling back up; Documentation highlighted Methodology in the side navigation.

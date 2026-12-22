@@ -10,7 +10,7 @@ import { STATUS, type StatusKey } from "../../lib/status";
 import { Select, TextInput } from "../components/Controls";
 
 interface Item { qid: string; kind: string; library: string; title: string; title_full?: string; first_seen: string | null;
-                 statusKey: string; events: number }
+                 statusKey: string; events: number; raised?: number | null }
 // The kind as a visitor names it (the spec's vocabulary); only open questions are the papers' own words.
 const KIND: Record<string, string> = { "open question": "Open question", disagreement: "Disagreement", limitation: "Recurring limit" };
 
@@ -76,7 +76,7 @@ export default function QuestionsClient({ items, libs, statuses }: {
             <li key={i.qid}>
               <span className="rl-meta"><StatusLine status={i.statusKey as StatusKey} />
                 {saysKind(statuses[i.statusKey], i.kind) ? "" : ` · ${KIND[i.kind] ?? i.kind}`} · {libName.get(i.library) ?? i.library}
-                {i.kind === "open question" && " · Future-work item, as extracted"}</span>
+                {i.kind === "open question" && ` · Raised in ${i.raised ? `a ${i.raised} paper` : "a paper"}, as extracted`}</span>
               <Link prefetch={false} className={i.kind === "open question" ? "rl-title" : "rl-title rl-ours"} href={`/q/${i.qid}/`} title={i.title_full}>{i.title}</Link>
               <span className="rl-meta">Record {i.qid} · first seen {shortDate(i.first_seen)} · {i.events} event{i.events === 1 ? "" : "s"}</span>
             </li>

@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMeta } from "../../lib/meta";
 import { getSiteFacts } from "../../lib/data";
-import { latestEvents, libraryTiles, plural } from "../../lib/survey";
+import { drawnTraces, kindCounts, latestEvents, libraryTiles, plural } from "../../lib/survey";
+import { cleanTitle } from "../../lib/text";
 import { longDate, STATUS } from "../../lib/records";
 import { Glyph } from "../components/Glyph";
 import { PageHeader, StatusLabel } from "../components/ui-kit";
@@ -19,6 +20,7 @@ export default function Overview() {
   const tiles = libraryTiles();
   const facts = getSiteFacts().libraries;
   const events = latestEvents(6);
+  const open = drawnTraces();
   const built = facts.map((f) => f.built).filter(Boolean).sort().slice(-1)[0];
   return (
     <div className="overview">
@@ -30,6 +32,26 @@ export default function Overview() {
         <h2 id="ov-continue" className="pg-h">Continue where you left off</h2>
         <ContinueHere />
       </section>
+
+      {open.length > 0 && (
+        <section className="pg-sec" aria-labelledby="ov-open">
+          <h2 id="ov-open" className="pg-h">Questions the papers left open</h2>
+          <ul className="ov-open">
+            {open.map((t) => (
+              <li key={t.slug}>
+                <span className="status"><Glyph shape="circle" /> Open</span>
+                <div>
+                  <p className="lit"><Link prefetch={false} href={`/q/${t.qid}/`} data-from-paper="">{t.question}</Link></p>
+                  <p className="small muted">Raised in <span data-from-paper="">{cleanTitle(t.source.title)}</span> ({t.year}), as extracted. {plural(t.near, "later paper")} in
+                    the {t.lib.name} library came close; none was found to take it up.</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+          <p><Link prefetch={false} href="/questions/?status=open">All {kindCounts().open} open questions</Link>{" "}
+            <span className="small muted">Shown here: picked by code each week, not ranked.</span></p>
+        </section>
+      )}
 
       <section className="pg-sec" aria-labelledby="ov-libs">
         <h2 id="ov-libs" className="pg-h">Libraries</h2>
