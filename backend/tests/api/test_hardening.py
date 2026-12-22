@@ -10,6 +10,8 @@ from pathlib import Path
 
 import pytest
 
+from backend.app.api.search_index import load as load_index
+
 REPO = Path(__file__).resolve().parents[3]
 FE = REPO / "frontend"
 NODE = shutil.which("node")
@@ -136,9 +138,11 @@ def test_panel_blocklist():
     assert r[len(blocked):] == [False] * len(allowed), r
 
 
-def test_prototype_words_do_not_break_search():
+def test_prototype_words_do_not_break_search(tmp_path):
     """Words that are Object.prototype keys must be ordinary unknown words."""
-    idx = (FE / "public" / "data" / "library" / "diet-and-mortality" / "search-index.json").as_uri()
+    whole = tmp_path / "search-index.json"      # reassembled: a large library's index ships in slices
+    whole.write_text(json.dumps(load_index(FE / "public" / "data" / "library" / "diet-and-mortality" / "search-index.json")))
+    idx = whole.as_uri()
     script = (f"import {{ search }} from {json.dumps((FE / 'lib' / 'search.ts').as_uri())};"
               f"import fs from 'fs'; import {{ fileURLToPath }} from 'url';"
               f"const idx = JSON.parse(fs.readFileSync(fileURLToPath({json.dumps(idx)}), 'utf8'));"

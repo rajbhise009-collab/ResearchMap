@@ -685,6 +685,13 @@ def main() -> int:
         # 19 RUN ANY TIME: manual runs never double-pay, strand or block --------
         manual = dict(GROW_EVENT="workflow_dispatch", GROW_GATES="skip")
         sync_main()
+        # Scenarios 19 and 20 are about batches and supply, not the cap: with 10 libraries growing, ₹60 goes on
+        # the follow-on checks before new papers are reached. The committed cap is pinned by the unit tests.
+        g = json.loads((WORK / "config" / "growth.json").read_text())
+        g["per_run_cost_cap_inr"] = 200
+        (WORK / "config" / "growth.json").write_text(json.dumps(g, indent=2) + "\n")
+        commit_push("e2e: a ₹200 per-run cap in the mock world for scenarios 19 and 20", ["config/growth.json"])
+        _set_money(1050)
         d = "2027-03-08"                                   # a Monday: the scheduled run submits batches
         r = run_weekly(d, GROW_GATES="skip")
         sync_main()

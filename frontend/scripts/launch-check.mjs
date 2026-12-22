@@ -31,7 +31,9 @@ if (!fs.existsSync(OUT)) {
 const html = walk(OUT, (p) => p.endsWith(".html"));
 const pages = html.filter((p) => !/(^|\/)404(\.html|\/index\.html)$/.test(path.relative(OUT, p)));
 const read = (p) => fs.readFileSync(p, "utf8");
-const attr = (h, re) => { const m = h.match(re); return m ? m[1] : null; };
+// A substring keeps its whole page in memory, and thousands of pages exhaust the heap: store copies.
+const copy = (s) => Buffer.from(s).toString();
+const attr = (h, re) => { const m = h.match(re); return m ? copy(m[1]) : null; };
 
 // 1. Contact route
 check(Boolean(cfg.contactEmail?.trim()) || cfg.repoIsPublic === true,
@@ -55,7 +57,7 @@ for (const p of pages) {
   const text = read(p).replace(/<script[\s\S]*?<\/script>/g, " ").replace(/<style[\s\S]*?<\/style>/g, " ")
     .replace(/<[^>]+>/g, " ");
   const m = text.match(/\b(TODO|placeholder|lorem ipsum|lorem)\b/i);
-  if (m) bad.push(`${path.relative(OUT, p)}: "${m[0]}"`);
+  if (m) bad.push(`${path.relative(OUT, p)}: "${copy(m[0])}"`);
 }
 check(bad.length === 0, 'no "TODO" / "placeholder" / "lorem" in page text', bad.slice(0, 5).join("; "));
 
@@ -66,7 +68,7 @@ for (const p of pages) {
   const tags = h.match(/<(?:link rel="canonical"|meta (?:property|name)="(?:og|twitter):[^"]+")[^>]*>/g) || [];
   for (const t of tags) {
     if (/localhost|127\.0\.0\.1/.test(t) || (customUrl && /vercel\.app/.test(t))) {
-      leaks.push(`${path.relative(OUT, p)}: ${t.slice(0, 90)}`);
+      leaks.push(`${path.relative(OUT, p)}: ${copy(t.slice(0, 90))}`);
       break;
     }
   }
