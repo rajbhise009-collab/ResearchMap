@@ -42,7 +42,7 @@ export default function StatusChange({ change, what }: {
         <p className="small">
           {papers.length === 1 ? "The paper behind this change: " : "The papers behind this change: "}
           {papers.map((w, i) => (
-            <span key={w}>{i > 0 && ", "}<Link href={`/paper/${w}/`}>{w}</Link></span>
+            <span key={w}>{i > 0 && ", "}<Link prefetch={false} href={`/paper/${w}/`}>{w}</Link></span>
           ))}
         </p>
       )}

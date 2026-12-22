@@ -16,7 +16,7 @@ export default function FaceOff({ a, b, label = "The two claims" }: { a: FaceSid
               <span className="chip chip-fid">{s.paper.fullText ? "Full text read" : "Summary only"}</span></p>
             <p className="small muted">Claim, as extracted</p>
             <p className="lit lit-md" data-from-paper="">{s.text}</p>
-            <p className="lit face-paper"><Link href={`/paper/${s.paper.wid}/`}>{s.paper.title}</Link></p>
+            <p className="lit face-paper"><Link prefetch={false} href={`/paper/${s.paper.wid}/`}>{s.paper.title}</Link></p>
             <p className="small muted">{[s.paper.venue, s.paper.year].filter(Boolean).join(", ")}
               {s.paper.doi && <> · <a href={doiUrl(s.paper.doi) ?? undefined} target="_blank" rel="noopener noreferrer">doi:{bareDoi(s.paper.doi)}</a></>}</p>
           </div>

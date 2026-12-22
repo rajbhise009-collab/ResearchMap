@@ -60,7 +60,7 @@ export default function GapsPageClient({ lang, facts }: {
         <p className="lede">
           {res.state === "ready" && (
             <>Everything the tool found in the <em>{libName}</em> library, strongest first. Each one says how sure we are and what would undermine it.{" "}
-              The same items, across every library and with their dated history, are in <Link href="/questions/">Questions</Link>.</>
+              The same items, across every library and with their dated history, are in <Link prefetch={false} href="/questions/">Questions</Link>.</>
           )}
         </p>
         {res.state === "ready" && res.data.audit && (
@@ -89,7 +89,7 @@ export default function GapsPageClient({ lang, facts }: {
                 <div className="evidence-item" key={o.slug}>
                   <div className="src">
                     <strong title={o.consumer.headline_full}>{o.consumer.headline}</strong>
-                    <Link href={`/gap/${o.slug}/${suffix}`}>see the flagged pair</Link>
+                    <Link prefetch={false} href={`/gap/${o.slug}/${suffix}`}>see the flagged pair</Link>
                   </div>
                   <p className="verdict-chip small sans status" data-verdict="unaudited"
                      style={{ margin: "var(--s-2) 0 0" }}>
@@ -113,7 +113,7 @@ export default function GapsPageClient({ lang, facts }: {
                 <div className="evidence-item" key={o.slug}>
                   <div className="src">
                     <strong title={o.consumer.headline_full}>{o.consumer.headline}</strong>
-                    <Link href={`/gap/${o.slug}/${suffix}`}>see the flagged pair</Link>
+                    <Link prefetch={false} href={`/gap/${o.slug}/${suffix}`}>see the flagged pair</Link>
                   </div>
                   {o.consumer.verdict_label && (
                     <p className="verdict-chip small sans"

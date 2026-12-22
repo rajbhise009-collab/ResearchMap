@@ -23,7 +23,9 @@ export default function PapersPage() {
   const manifest = getLibraries();
   const libs = manifest.libraries;
   const def = libs.find((l) => l.slug === manifest.default_slug) ?? libs[0];
-  const initial = { data: readFromLibrary<PapersFile>(def, "papers.json"), library: def };
+  // The list rows do not show the abstract excerpt (search rows do), so it is left out of the page's own copy.
+  const file = readFromLibrary<PapersFile>(def, "papers.json");
+  const initial = { data: { ...file, items: file.items.map(({ excerpt: _e, ...p }) => p) }, library: def };
   const others = libs.filter((l) => l.slug !== def.slug)
     .map((l) => ({ lib: l, papers: readFromLibrary<PapersFile>(l, "papers.json").items }));
   return (

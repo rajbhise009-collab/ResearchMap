@@ -1,4 +1,6 @@
 "use client";
+import { cleanTitle } from "../../lib/text";
+import { authorLine, OA_NOTE } from "../../lib/authors";
 import Link from "next/link";
 import type { LanguagePack, PaperSummary } from "../../lib/types";
 import { DevKV } from "../components/DevMode";
@@ -103,8 +105,10 @@ export default function PapersPageClient({ lang, initial }: {
             </label>
             <span className="count">{shown.length} of {papers.length}</span>
             <ExportButtons name={`researchmap-papers-${librarySlug ?? "library"}`} rows={() => shown.map((p) => ({
-              paper_id: p.wid, title: p.title ?? "", year: p.year ?? "", venue: p.venue ?? "", doi: p.doi ?? "",
-              text_read: p.abstract_only ? "abstract only" : "full text" }))} />
+              paper_id: p.wid, title: cleanTitle(p.title), authors: authorLine(p.authors, p.n_authors) ?? "",
+              year: p.year ?? "", venue: p.venue ?? "", doi: p.doi ?? "",
+              text_read: p.abstract_only ? "abstract only" : "full text",
+              free_copy_openalex: p.is_oa == null ? "" : p.is_oa ? "yes" : "none known" }))} />
           </div>
           </aside>
           <div className="page-main">
@@ -112,7 +116,8 @@ export default function PapersPageClient({ lang, initial }: {
           {shown.slice(0, limit).map((p) => (
             <div className="paper-line" key={p.wid}>
               <span className="t">
-                <Link href={`/paper/${p.wid}/${suffix}`}>{p.title}</Link>
+                <Link prefetch={false} href={`/paper/${p.wid}/${suffix}`}>{cleanTitle(p.title) || p.wid}</Link>
+                {authorLine(p.authors, p.n_authors) && <span className="pl-authors">{authorLine(p.authors, p.n_authors)}</span>}
               </span>
               <span className="chip chip-fid">
                 {p.abstract_only ? "Summary only" : "Full text read"}</span>
@@ -122,6 +127,7 @@ export default function PapersPageClient({ lang, initial }: {
                 <a className="y" href={doiUrl(p.doi) ?? undefined} target="_blank" rel="noopener noreferrer">
                   doi:{bareDoi(p.doi)}</a>
               )}
+              {p.is_oa && <span className="y" title={OA_NOTE}>Free to read</span>}
               <DevKV title="" data={p as any} />
             </div>
           ))}

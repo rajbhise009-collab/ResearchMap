@@ -296,7 +296,9 @@ def races(br):
         pg.wait_for_timeout(120)
     settle(pg, 1200)
     lib = pg.evaluate("new URLSearchParams(location.search).get('lib')")
-    card = pg.locator(".about-card dd").first.inner_text() if pg.locator(".about-card dd").count() else ""
+    # the library the card names (LibraryCard.tsx: the picker's value; the plain name when there is no picker)
+    sel = ".about-card .menu-select-value, .about-card .lib-card-name, .about-card dd"
+    card = pg.locator(sel).first.inner_text() if pg.locator(sel).count() else ""
     rec(S, not ev["errors"] and lib == "ml-fairness" and "fairness" in card.lower(),
         "rapid library switching while loading ends on the last choice", f"lib={lib} card={card!r} {ev['errors'][:1]}")
     c.close()
@@ -474,7 +476,10 @@ def keyboard(br):
     settle(pg)
     pg.locator(".lib-switch-notice, .crumb").first.focus() if pg.locator(".crumb").count() else None
     pg.keyboard.press("Control+k")
-    pg.wait_for_timeout(300)
+    try:                                   # a loaded machine hydrates late: wait for the palette, do not skip it
+        pg.wait_for_selector(".cmdk", timeout=5000)
+    except Exception:
+        pass
     open1 = pg.locator(".cmdk").count() == 1
     seen = set()
     for _ in range(12):

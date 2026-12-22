@@ -4,6 +4,8 @@
 // caveats are always visible, and the evidence is one click away.
 
 import { doiUrl, bareDoi } from "../../lib/doi";
+import { authorLine } from "../../lib/authors";
+import { cleanTitle } from "../../lib/text";
 import Link from "next/link";
 import type { GapDoc, PaperDoc } from "../../lib/types";
 import { Strength, Caveats, Tag } from "./plain";
@@ -34,7 +36,7 @@ export function GapResult({ gap, readMore }: { gap: GapDoc; readMore: string }) 
       </div>
 
       <h3>
-        <Link href={href} className={c.headline_is_quoted ? "quoted" : undefined} title={c.headline_full}>
+        <Link prefetch={false} href={href} className={c.headline_is_quoted ? "quoted" : undefined} title={c.headline_full}>
           {c.headline}
         </Link>
       </h3>
@@ -53,14 +55,14 @@ export function GapResult({ gap, readMore }: { gap: GapDoc; readMore: string }) 
       <p className="why">{c.why}</p>
 
       <div className="result-foot">
-        <Link href={href} className="read-more">
+        <Link prefetch={false} href={href} className="read-more">
           {readMore}
         </Link>
         <span>
           {c.paper_count} {c.paper_count === 1 ? "paper" : "papers"} behind this
         </span>
         {qid && (
-          <Link href={`/q/${qid}/`} className="small">Question record {qid}: its history</Link>
+          <Link prefetch={false} href={`/q/${qid}/`} className="small">Question record {qid}: its history</Link>
         )}
       </div>
 
@@ -76,7 +78,7 @@ export function PaperResult({ paper, fidelityLabel, fidelityNote }: {
 }) {
   return (
     <article className="result paper-result">
-      <h3><Link href={`/paper/${paper.wid}/`}>{paper.title}</Link></h3>
+      <h3><Link prefetch={false} href={`/paper/${paper.wid}/`}>{cleanTitle(paper.title) || paper.wid}</Link></h3>
       <div className="result-head">
         <span>Paper</span>
         {paper.year && (<><span className="sep" aria-hidden>·</span><span>{paper.year}</span></>)}
@@ -85,9 +87,17 @@ export function PaperResult({ paper, fidelityLabel, fidelityNote }: {
           ? <Tag warn title={fidelityNote}>{fidelityLabel}</Tag>
           : <span className="chip chip-fid">Full text read</span>}
       </div>
-      {doiUrl(paper.doi) && (
+      {authorLine(paper.authors, paper.n_authors) && (
+        <p className="small paper-authors">{authorLine(paper.authors, paper.n_authors)}</p>
+      )}
+      {paper.excerpt && (
+        <p className="small paper-excerpt"><span className="sr-only">From the abstract: </span>{paper.excerpt}</p>
+      )}
+      {(doiUrl(paper.doi) || paper.is_oa) && (
         <p className="small muted paper-doi">
-          <a href={doiUrl(paper.doi) ?? undefined} target="_blank" rel="noopener noreferrer">doi:{bareDoi(paper.doi)}</a>
+          {doiUrl(paper.doi) && <a href={doiUrl(paper.doi) ?? undefined} target="_blank" rel="noopener noreferrer">doi:{bareDoi(paper.doi)}</a>}
+          {doiUrl(paper.doi) && paper.is_oa && <span className="sep" aria-hidden> · </span>}
+          {paper.is_oa && <span title="From OpenAlex: a free copy exists online. It is not what ResearchMap read.">Free to read</span>}
         </p>
       )}
       <DevKV title="Raw values" data={paper.dev} />

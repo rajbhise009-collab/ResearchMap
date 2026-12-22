@@ -63,7 +63,7 @@ LIST = """
     const r = el.getBoundingClientRect();
     const cs = getComputedStyle(el);
     if (r.width < 4 || r.height < 4 || cs.visibility === 'hidden' || cs.display === 'none' || el.disabled) continue;
-    if (el.closest('[aria-hidden=true],[inert]')) continue;
+    if (el.closest('[aria-hidden=true],[inert],[hidden]')) continue;   // [hidden=until-found]: a closed part keeps stale boxes
     if (el.matches('[aria-pressed=true],[aria-selected=true],[aria-current=page]')) continue;   // already the selected one
     { const dt = el.closest('details:not([open])'); if (dt && !(el.tagName === 'SUMMARY' && el.parentElement === dt)) continue; }
     const isA = el.tagName.toUpperCase() === 'A';
@@ -75,7 +75,7 @@ LIST = """
     const key = [el.tagName, el.type || '', text, href || ''].join('|');
     const n = [...seen].filter(k => k === key).length; seen.add(key);
     const idx = [...document.querySelectorAll(%r)].filter(e => [e.tagName, e.type || '', (e.getAttribute('aria-label') || e.textContent || e.getAttribute('placeholder') || e.value || '').trim().replace(/\\s+/g, ' ').slice(0, 60), e.tagName.toUpperCase() === 'A' ? e.getAttribute('href') : ''].join('|') === key).indexOf(el);
-    out.push({key, idx, tag: el.tagName.toLowerCase(), type: el.type || '', text, href, chrome, dup: n});
+    out.push({key, idx, tag: el.tagName.toLowerCase(), type: el.type || '', text, href, chrome, nav: !!el.closest('#site-nav'), dup: n});
   }
   return out;
 }
@@ -84,17 +84,39 @@ LIST = """
 FIND = """
 ([key, idx]) => {
   const els = [...document.querySelectorAll(%r)].filter(e => [e.tagName, e.type || '', (e.getAttribute('aria-label') || e.textContent || e.getAttribute('placeholder') || e.value || '').trim().replace(/\\s+/g, ' ').slice(0, 60), e.tagName.toUpperCase() === 'A' ? e.getAttribute('href') : ''].join('|') === key);
-  const el = els[idx] || els[0];
-  if (!el) return null;
+  if (!els.length) return null;
+  // the index was taken when the page loaded; an opened section can add a same-named element before it, so when the
+  // indexed one cannot be brought on screen, the first one that can is used
+  const onScreen = (e) => { e.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'});
+    let q = e.getBoundingClientRect();
+    if (q.width > 3 && q.height > 3 && (q.bottom <= 0 || q.top >= innerHeight)) {
+      window.scrollTo({top: scrollY + q.top - innerHeight / 2 + q.height / 2, behavior: 'instant'}); q = e.getBoundingClientRect(); }
+    return q.width > 3 && q.height > 3 && q.bottom > 0 && q.top < innerHeight; };
+  let el = els[idx] || els[0];
+  if (!onScreen(el)) el = els.find(onScreen) || el;
   el.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'});
+  { const q = el.getBoundingClientRect();     // scrollIntoView can be a no-op after opened sections; scroll the page itself
+    if (q.bottom <= 0 || q.top >= innerHeight) window.scrollTo({top: scrollY + q.top - innerHeight / 2 + q.height / 2, behavior: 'instant'}); }
   const rs = el.getClientRects();
   const r = rs.length ? rs[0] : el.getBoundingClientRect();   // a link that wraps over lines: aim at its first line
   const cs = getComputedStyle(el);
   const dt = el.closest('details:not([open])');
-  const visible = r.width > 3 && r.height > 3 && cs.visibility !== 'hidden' && cs.display !== 'none' && !el.closest('[aria-hidden=true],[inert]') && !(dt && !(el.tagName === 'SUMMARY' && el.parentElement === dt));
-  const cx = r.x + r.width / 2, cy = r.y + r.height / 2;
-  const top = document.elementFromPoint(cx, cy);
-  const covered = !!visible && !(top && (top === el || el.contains(top) || top.contains(el)));
+  const visible = r.width > 3 && r.height > 3 && cs.visibility !== 'hidden' && cs.display !== 'none' && !el.closest('[aria-hidden=true],[inert],[hidden]') && !(dt && !(el.tagName === 'SUMMARY' && el.parentElement === dt));
+  // reachable at a point: the element itself, inside it, or its own label (a styled checkbox sits under its label)
+  // strictly its own: the element, something inside it, or its own label (a styled checkbox sits under its label).
+  // An ancestor at the point (the bare <svg> inside a curved mark's box) is only good enough when nothing better is found.
+  const own = (t) => !!t && (t === el || el.contains(t) || (t.closest && t.closest('label') && t.closest('label').control === el));
+  const loose = (t) => own(t) || (!!t && t.contains(el) && !(el.closest('svg') && t.closest('svg')));
+  let cx = r.x + r.width / 2, cy = r.y + r.height / 2;
+  let top = document.elementFromPoint(cx, cy);
+  if (visible && !own(top)) {           // a mark drawn partly under another, or a curve whose box is mostly empty
+    const pts = [[0.25, 0.5], [0.75, 0.5], [0.5, 0.25], [0.5, 0.75], [0.25, 0.25], [0.75, 0.75], [0.25, 0.75], [0.75, 0.25]]
+      .map(([fx, fy]) => [r.x + r.width * fx, r.y + r.height * fy]);
+    for (const s of el.querySelectorAll('circle, path, rect, polygon')) { const q = s.getBoundingClientRect(); if (q.width > 1 && q.height > 1 && q.width < 40 && q.height < 40) pts.push([q.x + q.width / 2, q.y + q.height / 2]); }
+    const hit = pts.find(([px, py]) => own(document.elementFromPoint(px, py)));
+    if (hit) { [cx, cy] = hit; top = document.elementFromPoint(cx, cy); }
+  }
+  const covered = !!visible && !loose(top);
   const chain = []; for (let n = el; n && chain.length < 4; n = n.parentElement) chain.push(n.tagName.toLowerCase() + (n.className && typeof n.className === 'string' ? '.' + n.className.split(' ')[0] : ''));
   return {chain: chain.join(' < '), x: cx, y: cy, w: r.width, h: r.height, visible, covered, by: covered && top ? top.tagName.toLowerCase() + '.' + String(top.className).slice(0, 40) : ''};
 }
@@ -127,8 +149,17 @@ class Run:
     def open_menu(self):
         try:
             b = self.page.locator(".menu-btn")
-            if b.count() and b.first.is_visible():
+            if b.count() and b.first.is_visible() and b.first.get_attribute("aria-expanded") != "true":   # a second press closes it
                 b.first.click(timeout=3000)
+                self.page.wait_for_timeout(400)
+        except PWError:
+            pass
+
+    def close_menu(self):
+        """The phone drawer covers the page while it is open: close it before tapping anything on the page itself."""
+        try:
+            if self.page.evaluate("document.documentElement.dataset.menu === 'open'"):
+                self.page.keyboard.press("Escape")
                 self.page.wait_for_timeout(400)
         except PWError:
             pass
@@ -137,6 +168,13 @@ class Run:
         page = self.page
         if menu:
             self.open_menu()
+        elif self.prof == "phone":
+            self.close_menu()
+        # let a scroll the last click started finish (an opened section scrolls itself into view, smoothly): aiming
+        # while it runs puts the pointer where the element was, not where it is
+        page.evaluate("""() => new Promise(done => { let y = scrollY, still = 0, n = 0;
+            const tick = () => { n++; if (scrollY === y) still++; else { still = 0; y = scrollY; }
+              if (still >= 6 || n > 120) done(); else requestAnimationFrame(tick); }; requestAnimationFrame(tick); })""")
         pos = page.evaluate(FIND, [spec["key"], spec["idx"]])
         if pos and pos.get("covered"):
             page.wait_for_timeout(500)     # a drawer or sheet that is still sliding away is not a dead click
@@ -204,6 +242,14 @@ class Run:
             elif s:
                 res["first_visible_ms"] = round((s["vis"] or s["last"] or s["now"]) - s["t0"])
                 res["ready_ms"] = round(s["last"] - s["t0"]) if s["last"] else None
+        if not res["dead"] and not res["navigated"] and spec["tag"] == "a" and spec["href"] and "#" not in spec["href"]:
+            # a link's first response can be a style change (the drawer closing) well before the route commits: wait for
+            # the route, so the next tap is not made on a page that is about to leave
+            try:
+                page.wait_for_function("(p) => location.pathname === p", arg=urlparse(spec["href"]).path, timeout=5000)
+                res["navigated"] = True
+            except PWError:
+                res["slow_route"] = True
         if res["dead"]:
             # a second try
             try:
@@ -222,6 +268,8 @@ class Run:
             res["where"] = pos.get("chain")
         res["events"] = [e for e in self.events[n_ev:]]
         res["label"] = (spec["text"] or spec["href"] or spec["tag"])[:50]
+        res["spec"] = {k: spec.get(k) for k in ("key", "idx", "tag", "type", "text", "href", "chrome", "nav")}
+        res["menu"] = bool(menu)
         res["tag"] = spec["tag"]
         res["href"] = spec["href"]
         res["path_after"] = urlparse(page.url).path
@@ -256,20 +304,57 @@ class Run:
         return out[:cap]
 
 
+def open_profile(b, p, prof):
+    """A context and page for the profile: a phone is an iPhone 13 with a 4x slower CPU and a slow 4G network."""
+    if prof == "phone":
+        ctx = b.new_context(**p.devices["iPhone 13"])
+    else:
+        ctx = b.new_context(viewport={"width": 1440, "height": 900})
+    page = ctx.new_page()
+    if prof == "phone":
+        cdp = ctx.new_cdp_session(page)
+        cdp.send("Emulation.setCPUThrottlingRate", {"rate": 4})
+        cdp.send("Network.enable")
+        cdp.send("Network.emulateNetworkConditions", {"offline": False, "latency": 562, "downloadThroughput": 1.6 * 1024 * 1024 / 8, "uploadThroughput": 750 * 1024 / 8})
+    return ctx, page
+
+
+def remeasure_inp(base, prof, rows, log, limit=200, most=3):
+    """One input over the limit is measured twice more, each time on a freshly loaded page, and judged by the median
+    of the three (the median-of-3 rule of the performance audit). A slow handler is slow every time and still fails;
+    a single sample taken while the machine was busy does not. Every sample stays in the row (inp_samples)."""
+    over = [r for r in rows if r.get("kind") == "click" and (r.get("inp_ms") or 0) > limit and r.get("spec") and r.get("page") in PAGES]
+    if not over:
+        return
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        for row in sorted(over, key=lambda r: -r["inp_ms"])[:most]:
+            samples = [row["inp_ms"]]
+            for _ in range(2):
+                ctx, page = open_profile(b, p, prof)
+                try:
+                    r = Run(ctx, page, prof, base, log)
+                    if r.goto(PAGES[row["page"]]):
+                        if prof == "phone" and row.get("menu"):
+                            r.open_menu()
+                        res = r.click_one(row["spec"], menu=row.get("menu", False))
+                        if res is not None:
+                            samples.append(res["inp_ms"])
+                except PWError as e:
+                    log("remeasure %s %s failed (%s)" % (row["page"], row["label"], str(e)[:80]))
+                finally:
+                    ctx.close()
+            row["inp_samples"] = samples
+            row["inp_ms"] = sorted(samples)[len(samples) // 2] if len(samples) == 3 else max(samples)
+            log("remeasured %s: %s inp samples %s -> %s" % (row["page"], row["label"], samples, row["inp_ms"]))
+        b.close()
+
+
 def run_pages(base, prof, cap, only, log):
     rows, stale = [], {}
     with sync_playwright() as p:
         b = p.chromium.launch()
-        if prof == "phone":
-            ctx = b.new_context(**p.devices["iPhone 13"])
-        else:
-            ctx = b.new_context(viewport={"width": 1440, "height": 900})
-        page = ctx.new_page()
-        if prof == "phone":
-            cdp = ctx.new_cdp_session(page)
-            cdp.send("Emulation.setCPUThrottlingRate", {"rate": 4})
-            cdp.send("Network.enable")
-            cdp.send("Network.emulateNetworkConditions", {"offline": False, "latency": 562, "downloadThroughput": 1.6 * 1024 * 1024 / 8, "uploadThroughput": 750 * 1024 / 8})
+        ctx, page = open_profile(b, p, prof)
         r = Run(ctx, page, prof, base, log)
         for name, path in PAGES.items():
             if only and name not in only:
@@ -298,7 +383,7 @@ def run_pages(base, prof, cap, only, log):
                     picks = (nav or picks[:0]) + [s for s in picks if s not in nav]
             for spec in picks:
                 r.step = "%s: %s" % (name, spec["text"] or spec["href"])
-                res = r.click_one(spec, menu=(prof == "phone" and spec["chrome"] and spec["tag"] == "a"))
+                res = r.click_one(spec, menu=(prof == "phone" and spec.get("nav") and spec["tag"] == "a"))   # only the drawer's own links need it open
                 if res is None:
                     continue
                 res.update({"page": name, "kind": "click"})
@@ -378,7 +463,19 @@ def stale_test(b, p, prof, base, log):
             except PWError:
                 pass
         for href in ("/questions/", "/accuracy/", "/briefs/", "/method/"):
-            loc = page.locator('a[href="%s"]' % href).first
+            # the site navigation first (the sidebar; on a phone the menu), opening a closed More or the phone menu;
+            # a content link only when the navigation has none (a link behind an open phone menu is covered)
+            nav = 'nav#site-nav a[href="%s"]:visible' % href
+            if not page.locator(nav).count():
+                try:
+                    page.evaluate("""h => { const a = document.querySelector(`nav#site-nav a[href="${h}"]`);
+                        const d = a && a.closest('details:not([open])'); if (d) d.open = true; }""", href)
+                    if prof == "phone" and not page.locator(nav).count() and page.locator(".menu-btn:visible").count():
+                        page.locator(".menu-btn").first.click(timeout=3000)
+                    page.wait_for_timeout(400)
+                except PWError:
+                    pass
+            loc = page.locator(nav).first if page.locator(nav).count() else page.locator('a[href="%s"]:visible' % href).first
             if not loc.count():
                 result.append({"variant": variant, "to": href, "outcome": "no link on the page"})
                 continue
@@ -393,12 +490,27 @@ def stale_test(b, p, prof, base, log):
                             break
                     except PWError:
                         pass
-                ok = urlparse(page.url).path.rstrip("/") == href.rstrip("/") and page.locator("h1").count() > 0
-                reloads = page.evaluate("performance.getEntriesByType('navigation').length")
-                result.append({"variant": variant, "to": href, "outcome": "reached" if ok else "STUCK at %s" % urlparse(page.url).path,
+                at = lambda: urlparse(page.url).path.rstrip("/") == href.rstrip("/")
+                ok = at() and page.locator("h1").count() > 0
+                if not ok and at():
+                    # on the right address but still loading (the recovery reloads the page; a loaded machine can take
+                    # longer than 12 s): give the load itself a last 15 s, then judge. The time stays in the result.
+                    try:
+                        page.wait_for_load_state("load", timeout=15000)
+                        page.wait_for_selector("h1", timeout=3000)
+                    except PWError:
+                        pass
+                    ok = at() and page.locator("h1").count() > 0
+                state = ""
+                if not ok:
+                    try:
+                        state = " (%s)" % page.evaluate("JSON.stringify({ready: document.readyState, nav: document.documentElement.dataset.nav || '', h1: document.querySelectorAll('h1').length, loads: performance.getEntriesByType('navigation').length, body: (document.body && document.body.innerText || '').slice(0, 80)})")
+                    except PWError as e:
+                        state = " (page not readable: %s)" % str(e)[:80]
+                result.append({"variant": variant, "to": href, "outcome": "reached" if ok else "STUCK at %s%s" % (urlparse(page.url).path, state),
                                "ms": round((time.perf_counter() - t0) * 1000), "errors": errors[-2:]})
             except PWError as e:
-                result.append({"variant": variant, "to": href, "outcome": "click failed: %s" % str(e)[:60]})
+                result.append({"variant": variant, "to": href, "outcome": "click failed: %s" % str(e)[:400]})
             if urlparse(page.url).path != "/":
                 page.unroute("**/*")
                 page.goto(base + "/", wait_until="networkidle", timeout=60000)
@@ -449,6 +561,8 @@ def main():
             r["events"] = [e for e in r.get("events", []) if "_vercel/insights" not in e[2] and "_vercel/insights" not in e[1]
                            and not (e[0] == "console" and "Refused to execute script" in e[1])]
         events = [e for e in events if "_vercel/insights" not in e[2]]
+    if a.gate:
+        remeasure_inp(a.base, a.profile, rows, log)
     summ = summarize(rows)
     json.dump({"profile": a.profile, "base": a.base, "rows": rows, "stale": stale, "summary": summ, "all_events": events}, open(a.out, "w"), indent=1)
     print(json.dumps({k: v for k, v in summ.items() if k in ("clicks", "dead", "needs_two", "errors", "chunk404", "median_ready_ms", "max_inp_ms")}))
@@ -467,6 +581,9 @@ def main():
                     print("  %s: %s: %s %s" % (r.get("page"), r.get("label"), e[0], str(e[1])[:100]))
             for st in stuck:
                 print("  stale tab: %s -> %s: %s" % (st["variant"], st["to"], st["outcome"]))
+            for r in rows:
+                if (r.get("inp_ms") or 0) > 200:
+                    print("  slow input (%d ms; samples %s): %s: %s" % (r["inp_ms"], r.get("inp_samples", [r["inp_ms"]]), r.get("page"), r.get("label")))
             print("GATE FAIL: dead=%d errors=%d chunk404=%d slow_nav=%d stale_stuck=%d max_inp=%d" % (summ["dead"], summ["errors"], summ["chunk404"], len(bad), len(stuck), summ["max_inp_ms"]))
             sys.exit(1)
         print("GATE OK")

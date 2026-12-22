@@ -61,6 +61,8 @@ def ctx(p, br, mobile):
     if mobile:
         kw = {**dict(p.devices["iPhone 13"]), "accept_downloads": True}
         kw.pop("default_browser_type", None)
+        if br.browser_type.name == "firefox":
+            kw.pop("is_mobile", None)       # Firefox has no mobile emulation: phone size, touch and user agent only
     c = br.new_context(**kw)
     # Analytics is not part of the site under test (404s until enabled).
     c.route("**/_vercel/insights/**", lambda r: r.fulfill(status=200, body=""))

@@ -1,4 +1,5 @@
 "use client";
+import { cleanTitle } from "../../lib/text";
 // The evidence matrix as a working table: search the papers, filter by the kind of mark, sort, and open any cell to see
 // exactly which paper and which finding it joins. The header row and the paper column stay in view while it scrolls; on a
 // phone the same data is a list of paper cards. Every mark is a shape and a word. Nothing here is a new judgement: the
@@ -92,16 +93,25 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
   const paper = open ? m.papers.find((p) => p.wid === open.wid) : null;
   const openMark = open ? at.get(`${open.wid}|${open.finding}`) : null;
 
+  const readOf = useMemo(() => new Map(m.papers.map((p) => [p.wid, p.abstract_only])), [m]);
+  // What was read for the paper in this cell: the full text, or the abstract only (unknown: nothing said).
+  const readWord = (wid: string) => { const a = readOf.get(wid); return a === false ? "full text" : a === true ? "abstract" : null; };
   const cell = (wid: string, slug: string) => {
     const k = at.get(`${wid}|${slug}`);
     if (!k) return <span className="muted"><span className="sr-only">No link</span><span aria-hidden="true">–</span></span>;
     const on = open?.wid === wid && open?.finding === slug;
+    const rw = readWord(wid);
     return (
       <button type="button" className="mx-cell" aria-pressed={on}
               onClick={(e) => { from.current = on ? null : e.currentTarget.getBoundingClientRect(); setOpen(on ? null : { wid, finding: slug }); }}>
         <Glyph shape={SHAPE[k] ?? "dot"} /> {WORD[k] ?? k}
+        {rw && <span className="mx-read"><span className="sr-only">, read from the </span>{rw}</span>}
       </button>
     );
+  };
+  const countLine = (f: MatrixData["findings"][0], n: number) => {
+    const ft = f.n_fulltext;
+    return `${n} ${n === 1 ? "study" : "studies"}${ft == null ? "" : `, ${ft} read in full`}`;
   };
 
   return (
@@ -126,7 +136,8 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
           </Select></label>
         <p className="small muted mx-count" aria-live="polite"><span className="tnum mono">{papers.length}</span> of <span className="tnum mono">{m.papers.length}</span> papers</p>
         <ExportButtons name="researchmap-evidence-matrix" rows={() => papers.map((p) => ({
-          paper_id: p.wid, title: p.title ?? "", year: p.year ?? "",
+          paper_id: p.wid, title: cleanTitle(p.title), year: p.year ?? "",
+          text_read: p.abstract_only === false ? "full text" : p.abstract_only === true ? "abstract only" : "",
           ...Object.fromEntries(findings.map((f) => [f.headline, at.get(`${p.wid}|${f.slug}`) ?? ""])),
         }))} />
       </div>
@@ -145,6 +156,7 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
                   <th scope="col" key={f.slug}>
                     <a href={`#finding-${i + 1}`}>F{i + 1}</a>
                     <span className="mx-n small muted tnum mono">{n} {n === 1 ? "study" : "studies"}</span>
+                    {f.n_fulltext != null && <span className="mx-n small muted tnum mono">{f.n_fulltext} full text</span>}
                   </th>
                 );
               })}
@@ -154,7 +166,7 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
             {papers.map((p) => (
               <tr key={p.wid}>
                 <th scope="row">
-                  <Link href={`/paper/${p.wid}/${libQuery}`}>{p.title || p.wid}</Link>
+                  <Link prefetch={false} href={`/paper/${p.wid}/${libQuery}`}>{cleanTitle(p.title) || p.wid}</Link>
                   {p.year ? <span className="muted"> (<span className="tnum mono">{p.year}</span>)</span> : null}
                 </th>
                 {findings.map((f) => <td key={f.slug}>{cell(p.wid, f.slug)}</td>)}
@@ -167,7 +179,7 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
       {!wide && <ul className="mx-cards" aria-label="Papers and their findings">
         {papers.map((p) => (
           <li key={p.wid}>
-            <Link href={`/paper/${p.wid}/${libQuery}`}>{p.title || p.wid}</Link>
+            <Link prefetch={false} href={`/paper/${p.wid}/${libQuery}`}>{cleanTitle(p.title) || p.wid}</Link>
             {p.year ? <span className="muted"> (<span className="tnum mono">{p.year}</span>)</span> : null}
             <ul>
               {findings.filter((f) => at.has(`${p.wid}|${f.slug}`)).map((f) => (
@@ -183,9 +195,11 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
         <div className="stage-backdrop mx-stage" aria-hidden="true" onClick={() => setOpen(null)} />
         <aside className="mx-detail" aria-label="The selected cell" ref={detail}>
           <p className="status"><Glyph shape={SHAPE[openMark] ?? "dot"} /> {WORD[openMark] ?? openMark}</p>
-          <p><Link href={`/paper/${paper.wid}/${libQuery}`}>{paper.title || paper.wid}</Link>{paper.year ? <> (<span className="tnum mono">{paper.year}</span>)</> : null}</p>
+          <p><Link prefetch={false} href={`/paper/${paper.wid}/${libQuery}`}>{cleanTitle(paper.title) || paper.wid}</Link>{paper.year ? <> (<span className="tnum mono">{paper.year}</span>)</> : null}</p>
           <p className="small muted">{m.marks[openMark]}</p>
-          <p>Finding: <Link href={`/gap/${finding.slug}/${libQuery}`} title={finding.headline_full}>{finding.headline}</Link></p>
+          <p className="small">Text read: {paper.abstract_only === false ? "the full text" : paper.abstract_only === true ? "the abstract only" : "not recorded"}
+            {paper.is_oa != null && <> · Free copy: {paper.is_oa ? "yes" : "none known"} <span className="muted">(OpenAlex)</span></>}</p>
+          <p>Finding: <Link prefetch={false} href={`/gap/${finding.slug}/${libQuery}`} title={finding.headline_full}>{finding.headline}</Link></p>
           <p><LabelBadge slug={finding.slug} /></p>
           <button type="button" className="btn btn-quiet" onClick={() => setOpen(null)}>Close</button>
         </aside>
@@ -195,7 +209,8 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
       {sameLabel && <p className="small muted mx-label-once">All {findings.length} findings carry the same label: <LabelBadge slug={findings[0].slug} /></p>}
       <ol className="small matrix-findings">
         {findings.map((f) => { const i = m.findings.indexOf(f); return (
-          <li key={f.slug} id={`finding-${i + 1}`} value={i + 1}><Link href={`/gap/${f.slug}/${libQuery}`} title={f.headline_full}>{f.headline}</Link>
+          <li key={f.slug} id={`finding-${i + 1}`} value={i + 1}><Link prefetch={false} href={`/gap/${f.slug}/${libQuery}`} title={f.headline_full}>{f.headline}</Link>
+            {f.n_papers != null && <span className="muted"> ({countLine(f, f.n_papers)})</span>}
             {!sameLabel && <>{" "}<LabelBadge slug={f.slug} /></>}</li>
         ); })}
       </ol>
@@ -203,7 +218,7 @@ export default function MatrixExplorer({ m, libQuery = "" }: { m: MatrixData; li
       <ul className="small">
         {Object.entries(m.marks).map(([k, v]) => <li key={k}><strong>{WORD[k] ?? k}</strong>: {v}</li>)}
       </ul>
-      <p className="small muted">Marks are computed by code from the library&rsquo;s own records. A disagreement was audited (by AI during the build) only where its record says so. Full-text coverage per cell is not part of this data yet.</p>
+      <p className="small muted">Marks are computed by code from the library&rsquo;s own records. A disagreement was audited (by AI during the build) only where its record says so. Each cell says what was read for its paper: the full text or the abstract only; each finding counts its studies and how many were read in full. Whether a free copy exists online (OpenAlex) is a different fact, shown when a cell is opened and on the paper page.</p>
     </div>
   );
 }

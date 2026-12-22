@@ -167,7 +167,11 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
         "n_papers": len(entries),
     }, indent=2))
 
-    # papers.json (summary list)
+    # papers.json (summary list). Authors and open-access status come from OpenAlex via the committed
+    # store (backend/app/corpus/paper_meta.py); the excerpt is the opening of the stored abstract.
+    from backend.app.corpus import paper_meta
+    meta_store = paper_meta.load()
+    meta = {e["wid"]: paper_meta.for_paper(e["wid"], slug, meta_store) for e in entries}
     papers = [
         {
             "paper_id": e.get("openalex_id") or f"openalex:{e['wid']}",
@@ -179,11 +183,13 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
             "domain_centrality": e.get("domain_centrality"),
             "input_source": e.get("input_source"),
             "abstract_only": e.get("input_source") != "fulltext",
+            **paper_meta.summary(meta[e["wid"]]),
+            "excerpt": paper_meta.excerpt(lang_mod.public_abstract(e.get("abstract"))),
         }
         for e in entries
     ]
     (lib_dir / "papers.json").write_text(json.dumps(
-        {"total": len(papers), "items": papers}, indent=2))
+        {"total": len(papers), "items": papers}, separators=(",", ":")))
 
     # per-paper detail: paper/{wid}.json with full extraction embedded
     paper_dir = lib_dir / "paper"
@@ -202,6 +208,9 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
             "input_source": e.get("input_source"),
             "abstract_only": e.get("input_source") != "fulltext",
             "abstract": lang_mod.public_abstract(e.get("abstract")),
+            **meta[e["wid"]],
+            # Population, design, exposure, outcomes... from the study-design pass, when it ran on this paper.
+            "study_design": paper_meta.study_design(slug, e["wid"]),
             # Records merged into this one (docs/merge-policy.md provenance).
             "merged_from": e.get("merged_from", []),
             # values the validation gate withheld (docs/decisions.md 2026-12-20): shown as "not verified"

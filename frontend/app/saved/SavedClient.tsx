@@ -58,7 +58,7 @@ function KeptHere() {
   return (
     <>
       <h2 id="kept-h">What this browser keeps</h2>
-      <p className="small muted">Kept in this browser only and never sent. Search text is never sent. Searches are kept only if you save one or turn on recent searches, and then only in this browser; see <Link href="/privacy/">Privacy</Link>.</p>
+      <p className="small muted">Kept in this browser only and never sent. Search text is never sent. Searches are kept only if you save one or turn on recent searches, and then only in this browser; see <Link prefetch={false} href="/privacy/">Privacy</Link>.</p>
       {kept === null ? <p className="muted" aria-busy="true">Reading…</p> : (
         <ul className="kept-list">
           {kept.map((k) => <li key={k.key}><strong>{k.what}</strong>: {k.value ?? <span className="muted">nothing kept</span>}</li>)}
@@ -100,7 +100,7 @@ function SavedList() {
     return (
       <Handoff className="empty-state">
         <p><strong>Nothing saved yet.</strong> Press <em>Watch</em> on any question and it shows here, with what changed
-          since. <Link href="/questions/">Browse the questions</Link>.</p>
+          since. <Link prefetch={false} href="/questions/">Browse the questions</Link>.</p>
       </Handoff>
     );
   }
@@ -119,7 +119,7 @@ function SavedList() {
           <li key={r.qid} className="saved-row">
             <div className="saved-main">
               {r.missing ? <span>{r.title} <span className="muted small">(this record could not be read)</span></span>
-                : <Link href={`/q/${r.qid}/`}>{r.title}</Link>}
+                : <Link prefetch={false} href={`/q/${r.qid}/`}>{r.title}</Link>}
               <p className="small muted">Saved on {r.since}.{" "}
                 {r.changes.length === 0 ? "No changes since."
                   : `${r.changes.length} ${r.changes.length === 1 ? "change" : "changes"} since; latest ${r.changes[r.changes.length - 1].date}: ${r.changes[r.changes.length - 1].event}.`}

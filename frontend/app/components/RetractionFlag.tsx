@@ -22,7 +22,7 @@ export function ResultRetractionFlag({ flag }: { flag: ResultRetraction }) {
     <div className="retraction-flag not-advice" role="note">
       <p><strong>Built on a retracted paper.</strong> {flag.source} marks{" "}
         {flag.papers.map((w, i) => (
-          <span key={w}>{i > 0 && ", "}<Link href={`/paper/${w}/`}>{w}</Link></span>
+          <span key={w}>{i > 0 && ", "}<Link prefetch={false} href={`/paper/${w}/`}>{w}</Link></span>
         ))}{" "}as retracted{flag.checked_on ? ` (checked ${longDate(flag.checked_on)})` : ""}. Treat
         this result with that in mind.</p>
     </div>

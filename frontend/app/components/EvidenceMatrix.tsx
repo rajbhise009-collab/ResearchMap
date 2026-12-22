@@ -7,8 +7,10 @@ import Link from "next/link";
 export interface MatrixData {
   library: string;
   marks: Record<string, string>;
-  findings: Array<{ slug: string; headline: string; headline_full?: string; kind_id: string }>;
-  papers: Array<{ wid: string; title: string | null; year: number | null }>;
+  // n_papers / n_fulltext: how many papers a finding rests on and how many of them were read in full (not the abstract).
+  findings: Array<{ slug: string; headline: string; headline_full?: string; kind_id: string; n_papers?: number; n_fulltext?: number }>;
+  // abstract_only: what ResearchMap read; is_oa: a free copy exists (OpenAlex). Two different facts.
+  papers: Array<{ wid: string; title: string | null; year: number | null; abstract_only?: boolean | null; is_oa?: boolean | null }>;
   cells: Array<{ wid: string; finding: string; mark: string }>;
 }
 
@@ -46,7 +48,7 @@ export default function EvidenceMatrix({ m, caption, libQuery = "", headingLevel
             {m.papers.map((p) => (
               <tr key={p.wid}>
                 <th scope="row">
-                  <Link href={`/paper/${p.wid}/`}>{p.title || p.wid}</Link>
+                  <Link prefetch={false} href={`/paper/${p.wid}/`}>{p.title || p.wid}</Link>
                   {p.year ? <span className="muted"> ({p.year})</span> : null}
                 </th>
                 {m.findings.map((f) => {
@@ -61,7 +63,7 @@ export default function EvidenceMatrix({ m, caption, libQuery = "", headingLevel
       <H className="small">Findings</H>
       <ol className="small matrix-findings">
         {m.findings.map((f, i) => (
-          <li key={f.slug} id={`finding-${i + 1}`}><Link href={`/gap/${f.slug}/${libQuery}`} title={f.headline_full}>{f.headline}</Link></li>
+          <li key={f.slug} id={`finding-${i + 1}`}><Link prefetch={false} href={`/gap/${f.slug}/${libQuery}`} title={f.headline_full}>{f.headline}</Link></li>
         ))}
       </ol>
       <H className="small">What the marks mean</H>

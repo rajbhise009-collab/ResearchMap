@@ -83,7 +83,7 @@ export default function Landing() {
           <a className="lp-link" href="#how-it-works">See how it works</a>
         </div>
         <p className="lp-meta"><span>No account</span><span aria-hidden="true">·</span><span>Searches stay in your browser</span>
-          <span aria-hidden="true">·</span><Link href="/accuracy/">Research preview, not yet validated</Link></p>
+          <span aria-hidden="true">·</span><Link prefetch={false} href="/accuracy/">Research preview, not yet validated</Link></p>
       </section>
 
       {spec && (
@@ -115,7 +115,7 @@ export default function Landing() {
               <div className="sp-foot">
                 <p className="small">{spec.citesBoth != null && <><strong className="mono">{spec.citesBoth.toLocaleString("en")}</strong> papers cite both. </>}
                   The site does not pick a side.</p>
-                <Link className="btn btn-dark" href={`/q/${spec.qid}/`}>Open the record</Link>
+                <Link prefetch={false} className="btn btn-dark" href={`/q/${spec.qid}/`}>Open the record</Link>
               </div>
             </article>
           </div>
@@ -163,7 +163,7 @@ export default function Landing() {
             <ul className="bounds" aria-label="Papers per library, full text and abstract only">
               {facts.map((f) => (
                 <li key={f.slug}>
-                  <Link href={`/library/${f.slug}/`} className="bounds-name">{f.short_name ?? f.name}</Link>
+                  <Link prefetch={false} href={`/library/${f.slug}/`} className="bounds-name">{f.short_name ?? f.name}</Link>
                   <span className="bounds-bar" aria-hidden="true" style={{ width: `${(f.papers / maxPapers) * 100}%` }}>
                     <span className="bb-full" style={{ width: `${f.papers ? (f.full_text / f.papers) * 100 : 0}%` }} />
                   </span>
@@ -185,7 +185,7 @@ export default function Landing() {
                     <span className="lit">{x.claim.length > 150 ? x.claim.slice(0, 147).replace(/\s+\S*$/, "") + "…" : x.claim}</span></p>
                 ))}
               </div>
-              <p className="small muted"><StatusLabel role="conflict" /> in {spec2.lib.name}. <Link href={`/q/${spec2.qid}/`}>Compare them</Link></p>
+              <p className="small muted"><StatusLabel role="conflict" /> in {spec2.lib.name}. <Link prefetch={false} href={`/q/${spec2.qid}/`}>Compare them</Link></p>
             </article>
           )}
           {livingRec && (
@@ -197,7 +197,7 @@ export default function Landing() {
                   <li key={i}><time className="mono" dateTime={e.date ?? undefined}>{dateShort(e.date)}</time> <span>{histLine(e.detail)}</span></li>
                 ))}
               </ol>
-              <p className="small muted">Record <span className="mono">{livingRec.qid}</span>. <Link href={`/q/${livingRec.qid}/`}>Open it</Link></p>
+              <p className="small muted">Record <span className="mono">{livingRec.qid}</span>. <Link prefetch={false} href={`/q/${livingRec.qid}/`}>Open it</Link></p>
             </article>
           )}
         </div>
@@ -232,7 +232,7 @@ export default function Landing() {
                   <p className="lit callout-q">{plain(feat.record.title)}</p>
                   <p className="small muted">{feat.later != null ? `${plural(feat.later, "later paper")} came close; none followed it up. ` : ""}
                     Picked by code each week; not a ranking.</p>
-                  <Link className="callout-link" href={`/q/${feat.record.qid}/`}>See the evidence</Link>
+                  <Link prefetch={false} className="callout-link" href={`/q/${feat.record.qid}/`}>See the evidence</Link>
                 </aside>
               )}
             </div>
@@ -254,7 +254,7 @@ export default function Landing() {
             ["/papers/", "Check a paper", "What was extracted, what was not, and the closest source sentence for each claim."],
             ["/briefs/", "Check a proposal", "Describe a research idea; see what is still open, disputed or stuck near it."],
             ["/saved/", "Save and export", "Keep questions, papers and searches on this device; export CSV or JSON."]].map(([href, t, d]) => (
-            <li key={href}><Link href={href}>
+            <li key={href}><Link prefetch={false} href={href}>
               <span className="cap-ic side-ic">{capIcon(href) ?? capIcon("/questions/")}</span>
               <strong>{t}</strong><span>{d}</span></Link></li>
           ))}
@@ -265,9 +265,11 @@ export default function Landing() {
           <div className="more-body">
             <ul className="planned-list">
               <li><strong>A conclusive accuracy test.</strong> The first pre-registered test (freeze the papers at an earlier year, then check
-                whether what was flagged was later studied) was <Link href="/findings/validation-v1/">inconclusive</Link>: too few open questions
+                whether what was flagged was later studied) was <Link prefetch={false} href="/findings/validation-v1/">inconclusive</Link>: too few open questions
                 to tell a useful ranking from chance. Until a test settles it, every result is <strong>not yet validated</strong>.</li>
-              <li><strong>Study details on every paper.</strong> Authors, study design, population, exposure and outcomes are not extracted yet; paper pages say &ldquo;Not extracted&rdquo; rather than guess.</li>
+              <li><strong>Study details on every paper.</strong> Population, study design, exposure and outcomes are on the paper pages where the
+                study-design reading has run (most papers in four libraries), each with the sentence it came from. The other papers say
+                &ldquo;Not extracted&rdquo; rather than guess.</li>
               <li><strong>Review by people outside the project.</strong> No result has been independently reviewed yet.</li>
             </ul>
           </div>
@@ -284,7 +286,7 @@ export default function Landing() {
           <li><strong>Scoped</strong><span>Only the papers in the library you chose; never the whole literature.</span></li>
           <li><strong>Transparent</strong><span>Models only extract sentences. Ordinary, published code decides.</span></li>
           <li><strong>Limits shown</strong><span>Caveats sit next to results, not in a footnote.</span></li>
-          <li><strong>Not yet validated</strong><span>Machine-checked during the build; no independent review yet. <Link href="/accuracy/">What is measured</Link></span></li>
+          <li><strong>Not yet validated</strong><span>Machine-checked during the build; no independent review yet. <Link prefetch={false} href="/accuracy/">What is measured</Link></span></li>
         </ul>
         <div className="more-list">
           <details className="more">
@@ -339,7 +341,7 @@ export default function Landing() {
                   ? <>When the follow-up check says a later paper takes up a question, a check of labelled pairs agreed in about {fup.pct} of 100
                     cases{fup.n ? ` (${fup.n} pairs, labelled ${fup.by})` : ""}.</>
                   : "The follow-up check has not been measured."}{" "}
-                  <strong>Not yet validated.</strong> <Link href="/accuracy/">See what has and hasn&rsquo;t been measured</Link>.</p></dd>
+                  <strong>Not yet validated.</strong> <Link prefetch={false} href="/accuracy/">See what has and hasn&rsquo;t been measured</Link>.</p></dd>
               </div>
             </dl>
             </div>
@@ -353,7 +355,7 @@ export default function Landing() {
                 <li key={e.qid + e.date + e.line}>
                   <time dateTime={e.date}>{dateShort(e.date)}</time>
                   <p className="status"><Glyph shape={STATUS[e.status].shape} /> {e.label}</p>
-                  <p className="lit"><Link href={`/q/${e.qid}/`} title={e.titleFull}>{e.title}</Link></p>
+                  <p className="lit"><Link prefetch={false} href={`/q/${e.qid}/`} title={e.titleFull}>{e.title}</Link></p>
                   <p className="small muted">{histLine(e.line, 200)}</p>
                 </li>
               ))}

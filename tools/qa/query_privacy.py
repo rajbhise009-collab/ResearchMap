@@ -76,7 +76,13 @@ def _chip(pg, q):
 
 
 def _palette_type(pg, q):
-    pg.keyboard.press("ControlOrMeta+k"); pg.wait_for_timeout(300); pg.keyboard.type(q, delay=25)
+    pg.keyboard.press("ControlOrMeta+k"); pg.wait_for_timeout(300)
+    try:    # a loaded machine focuses the palette late: typing before then lost the first letter ("olcano")
+        pg.wait_for_function("() => document.activeElement && document.activeElement.classList.contains('cmdk-input')",
+                             timeout=5000)
+    except Exception:  # noqa: BLE001  the scenario's own check reports a palette that never opened
+        pass
+    pg.keyboard.type(q, delay=25)
     pg.wait_for_timeout(900)
 
 

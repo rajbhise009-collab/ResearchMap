@@ -87,7 +87,7 @@ export default function GapDetail({ params }: { params: { slug: string } }) {
                        initial={lib ? { data: rec as unknown as OpportunityLike, library: lib } : null}
                        recordStatus={qrec ? <StatusLine status={statusOf(qrec, qrec.history)} /> : null}
                        face={face} trail={trail} trailCount={items.length} serverLib={lib?.slug}
-                       recordLine={qrec ? <><Link href={`/q/${qrec.qid}/`}>Question record {qrec.qid}</Link>: first seen {longDate(qrec.first_seen)},{" "}
+                       recordLine={qrec ? <><Link prefetch={false} href={`/q/${qrec.qid}/`}>Question record {qrec.qid}</Link>: first seen {longDate(qrec.first_seen)},{" "}
                          {qrec.history.length} dated event{qrec.history.length === 1 ? "" : "s"} in its history.</> : null} />
     </>
   );

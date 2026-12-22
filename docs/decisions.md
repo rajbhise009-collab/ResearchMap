@@ -17,6 +17,26 @@ data and on pages and logged in `data/domains/<slug>/withheld.jsonl`. Study desi
 (`studydesign-v3`) as its own later stage; until it runs, new papers' study-design fields read "not yet extracted".
 Config: `config/bulk_grow.json` (locked by `backend/tests/grow/test_bulk_config.py`).
 
+## 2026-12-18 — authors, open access, excerpts and study design on paper records
+
+- **Authors and open-access status come from OpenAlex, free**, into one committed store, `data/openalex_meta.json`
+  (`python -m backend.app.corpus.paper_meta fill`). 410 of the 589 live papers came from the local full fetch with no
+  network; the other 179 took 22 OpenAlex calls with the API key (the polite-pool mailto was retired on 2026-02-13).
+  Sixteen frozen-library ids that OpenAlex had merged into other records were resolved through the single-work
+  endpoint (`matched_by: "merged record"`). One paper (a book) has no authors in OpenAlex. The export never fetches:
+  CI and the weekly runner read the store; papers a weekly run adds carry `authorships` and `open_access` in their slim
+  record (`records.slim()` now keeps `open_access`).
+- **Open access is not text read.** `is_oa` says a free copy exists somewhere (OpenAlex); `abstract_only` says what
+  ResearchMap read. They are published and shown apart.
+- **Excerpt**: the opening of the stored abstract, whole sentences up to 220 characters, else cut at a word with an
+  ellipsis. Copied, never rewritten. An abstract that opens with a disclosure or a notice gets no excerpt.
+- **Study design on paper pages**: the study-design pass (schema study-design-v1, paid earlier) already holds
+  population, design, sample size, follow-up, exposure, outcome and measurement for 290 papers, each value with the
+  sentence it was copied from, checked by code. Paper records now carry them (no pipeline bookkeeping); before this,
+  the paper page said they were not extracted.
+- **Evidence matrix**: each paper says whether it was read in full; each finding counts its papers and how many were
+  read in full.
+
 ## 2026-12-18 — second polish pass (unslop)
 
 The owner asked for a final pass over every page with the unslop method (Damir Sokolovsky, CC BY 4.0), desktop first
