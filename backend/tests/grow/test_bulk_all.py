@@ -27,6 +27,7 @@ class World:
         from backend.app.extraction import anthropic_money as M
         self.tmp, self.papers = tmp_path, {s: {f"{s}-old{i}" for i in range(20)} for s in BA.CFG["deepen"]}
         self.submits, self.built, self.kill = [], [], None
+        monkeypatch.setenv("RESEARCHMAP_ANTHROPIC_KEY", "test-only")
         monkeypatch.setenv("RM_ANTHROPIC_LEDGER_PATH", str(tmp_path / "ledger.json"))
         monkeypatch.setattr(BA, "STATE_DIR", tmp_path / "all")
         monkeypatch.setattr(BA, "QUEUE", tmp_path / "queue.json")
@@ -201,3 +202,11 @@ def test_pairs_that_no_longer_fit_are_left_unchecked(monkeypatch, tmp_path):
     monkeypatch.setattr(BA, "left_inr", lambda st: 0.0)
     BA.check_pairs(st, f"pairs-{NEW[0]}", NEW[0], w.pairs(NEW[0], 30))
     assert not w.submits and st["done"][f"pairs-{NEW[0]}"] == {"pairs": 0}
+
+
+def test_missing_key_stops_with_a_plain_message(monkeypatch, tmp_path):
+    w = World(monkeypatch, tmp_path)
+    monkeypatch.delenv("RESEARCHMAP_ANTHROPIC_KEY")
+    with pytest.raises(SystemExit, match="is not set in this terminal"):
+        BA.main(["--pay"])
+    assert not w.submits

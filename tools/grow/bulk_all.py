@@ -380,6 +380,11 @@ def run(mode: str) -> int:
         one_pass(st, 1, new, cl=cl, retrieve_only=True)
         say("retrieval of pass 1 is on disk")
         return 0
+    from backend.app.extraction import anthropic_client as A
+    try:
+        A.get_key()
+    except A.AnthropicKeyMissing:
+        raise Stop(f"STOPPED: {A.KEY_ENV} is not set in this terminal. Nothing was submitted.") from None
     if not st.get("started_ts"):
         st["started_ts"] = time.time()
         save(st)
