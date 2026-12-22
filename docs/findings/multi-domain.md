@@ -25,11 +25,16 @@ FX: 1 USD = ₹84.
 | library | slug | papers | core | peripheral | full text | claims extracted |
 |:--|:--|--:|--:|--:|--:|--:|
 | LLM calibration | `llm-calibration` | 113 | 100 | 13 | 67 (59%) | 113 of 113 |
-| Diet & mortality | `diet-and-mortality` | 112 | 79 | 33 | 20 (18%) | 112 of 112 |
-| ML fairness | `ml-fairness` | 124 | 124 | 0 | 63 (51%) | 124 of 124 |
-| Nudges | `nudge-effectiveness` | 52 | 45 | 7 | 14 (27%) | 52 of 52 |
-| Social media & teens | `social-media-teen-mental-health` | 120 | 88 | 32 | 29 (24%) | 119 of 120 |
-| Ego depletion | `ego-depletion` | 68 | 60 | 8 | 4 (6%) | 68 of 68 |
+| Diet & mortality | `diet-and-mortality` | 551 | 518 | 33 | 23 (4%) | 551 of 551 |
+| ML fairness | `ml-fairness` | 313 | 313 | 0 | 63 (20%) | 313 of 313 |
+| Nudges | `nudge-effectiveness` | 393 | 386 | 7 | 15 (4%) | 393 of 393 |
+| Social media & teens | `social-media-teen-mental-health` | 737 | 705 | 32 | 30 (4%) | 736 of 737 |
+| Ego depletion | `ego-depletion` | 395 | 387 | 8 | 4 (1%) | 395 of 395 |
+| Growth mindset | `growth-mindset` | 535 | 530 | 5 | 0 (0%) | 535 of 535 |
+| Stereotype threat | `stereotype-threat` | 430 | 430 | 0 | 0 (0%) | 430 of 430 |
+| Moderate drinking | `moderate-drinking-health` | 555 | 555 | 0 | 0 (0%) | 555 of 555 |
+| Ultra-processed foods | `ultra-processed-foods-health` | 520 | 520 | 0 | 0 (0%) | 520 of 520 |
+| Remote work | `remote-work-productivity` | 548 | 548 | 0 | 0 (0%) | 548 of 548 |
 <!-- /gen:corpus -->
 
 Diet & mortality was completed in iteration 3 (synchronous API). ML
@@ -43,11 +48,16 @@ coverage.
 | library (shortlist settings) | shortlisted pairs | classified | flagged by classifier | AI-audited genuine | artifact | duplicate |
 |:--|--:|--:|--:|--:|--:|--:|
 | LLM calibration (frozen 2026-07; threshold 0.78, cap 10) | 437 | 437 | 2 | 0 | — | — |
-| Diet & mortality (threshold 0.80, cap 2) | 181 | 181 | 10 | 5 | 2 | 3 |
-| ML fairness (threshold 0.80, cap 2) | 102 | 102 | 0 | 0 | — | — |
-| Nudges (threshold 0.80, cap 2) | 28 | 28 | 0 | 0 | — | — |
-| Social media & teens (threshold 0.80, cap 2) | 268 | 268 | 11 | 2 | 3 | 1 |
-| Ego depletion (threshold 0.80, cap 2) | 289 | 289 | 23 | 7 | 11 | 5 |
+| Diet & mortality (threshold 0.80, cap 2) | 2761 | 406 | 78 | 5 | 2 | 3 |
+| ML fairness (threshold 0.80, cap 2) | 336 | 94 | 0 | 0 | — | — |
+| Nudges (threshold 0.80, cap 2) | 676 | 132 | 32 | 0 | — | — |
+| Social media & teens (threshold 0.80, cap 2) | 3520 | 748 | 375 | 2 | 3 | 1 |
+| Ego depletion (threshold 0.80, cap 2) | 1607 | 204 | 62 | 7 | 11 | 5 |
+| Growth mindset (threshold 0.80, cap 2) | 2701 | 625 | 218 | 0 | — | — |
+| Stereotype threat (threshold 0.80, cap 2) | 2103 | 476 | 228 | 0 | — | — |
+| Moderate drinking (threshold 0.80, cap 2) | 4660 | 775 | 422 | 0 | — | — |
+| Ultra-processed foods (threshold 0.80, cap 2) | 3651 | 665 | 281 | 0 | — | — |
+| Remote work (threshold 0.80, cap 2) | 2306 | 562 | 324 | 0 | — | — |
 <!-- /gen:yield -->
 
 The hand-audited columns are the project builder's own reading against the
@@ -152,8 +162,8 @@ part of the honest contradiction count, not optional polish.
 ### ML fairness — what was measured
 
 <!-- gen:mlf-facts -->
-- Claims extracted from 124 of 124 papers.
-- 102 of 102 shortlisted pairs classified; 0 flagged as contradictions.
+- Claims extracted from 313 of 313 papers.
+- 94 of 336 shortlisted pairs classified; 0 flagged as contradictions.
 <!-- /gen:mlf-facts -->
 - Pairs touching the impossibility-result papers, rebuilt from the cached
   claim embeddings at the library's shortlist settings:
@@ -161,13 +171,13 @@ part of the honest contradiction count, not optional polish.
 <!-- gen:impossibility -->
 | paper | shortlisted pairs | classified | flagged |
 |:--|--:|--:|--:|
-| Inherent Trade-Offs in the Fair Determination of Risk Scores (2016) (`W4386564359`) | 12 | 12 | 0 |
+| Inherent Trade-Offs in the Fair Determination of Risk Scores (2016) (`W4386564359`) | 16 | 12 | 0 |
 | Fair Prediction with Disparate Impact: A Study of Bias in Recidivism Prediction Instruments (2017) (`W2543774860`) | 7 | 7 | 0 |
 | On the (im)possibility of fairness (2016) (`W2524301210`) | 0 | 0 | 0 |
-| Fairness in Criminal Justice Risk Assessments: The State of the Art (2018) (`W2599025709`) | 11 | 11 | 0 |
-| Algorithmic Decision Making and the Cost of Fairness (2017) (`W2584805976`) | 0 | 0 | 0 |
+| Fairness in Criminal Justice Risk Assessments: The State of the Art (2018) (`W2599025709`) | 10 | 10 | 0 |
+| Algorithmic Decision Making and the Cost of Fairness (2017) (`W2584805976`) | 1 | 0 | 0 |
 | The cost of fairness in binary classification (2018) (`W2790025105`) | 0 | 0 | 0 |
-| Inherent Trade-Offs in Algorithmic Fairness (2018) (`W2808105152`) | 2 | 2 | 0 |
+| Inherent Trade-Offs in Algorithmic Fairness (2018) (`W2808105152`) | 4 | 1 | 0 |
 <!-- /gen:impossibility -->
 
 "On the (im)possibility of fairness" was never compared with anything:
@@ -221,6 +231,11 @@ reputational grounds that meta-analyses in this field famously disagree.
 | Nudges | 0.504 (moderate) | 0 |
 | Social media & teens | 0.833 (high) | 2 |
 | Ego depletion | 0.5 (moderate) | 7 |
+| Growth mindset | 0.465 (moderate) | 0 |
+| Stereotype threat | 0.585 (moderate) | 0 |
+| Moderate drinking | 0.577 (moderate) | 0 |
+| Ultra-processed foods | 0.72 (high) | 0 |
+| Remote work | 0.741 (high) | 0 |
 <!-- /gen:predictor -->
 
 On these three libraries the predictor's ordering does not match the
@@ -288,11 +303,16 @@ killed mid-loop; the ledger entries in `data/spend_ledger.json` under
 | library | full text | abstract only | full-text share |
 |:--|--:|--:|--:|
 | LLM calibration | 67 | 46 | 59% |
-| Diet & mortality | 20 | 92 | 18% |
-| ML fairness | 63 | 61 | 51% |
-| Nudges | 14 | 38 | 27% |
-| Social media & teens | 29 | 91 | 24% |
-| Ego depletion | 4 | 64 | 6% |
+| Diet & mortality | 23 | 528 | 4% |
+| ML fairness | 63 | 250 | 20% |
+| Nudges | 15 | 378 | 4% |
+| Social media & teens | 30 | 707 | 4% |
+| Ego depletion | 4 | 391 | 1% |
+| Growth mindset | 0 | 535 | 0% |
+| Stereotype threat | 0 | 430 | 0% |
+| Moderate drinking | 0 | 555 | 0% |
+| Ultra-processed foods | 0 | 520 | 0% |
+| Remote work | 0 | 548 | 0% |
 <!-- /gen:fulltext -->
 
 Diet's full-text share is the lowest of the three. Biomedical journals are
@@ -306,11 +326,16 @@ Gap-type raw counts from the extractions:
 <!-- gen:gap-types -->
 | library | papers extracted | limitations | future-work items |
 |:--|--:|--:|--:|
-| Diet & mortality | 112 (20 full text) | 171 | 68 |
-| ML fairness | 124 (63 full text) | 300 | 190 |
-| Nudges | 52 (14 full text) | 93 | 57 |
-| Social media & teens | 119 (29 full text) | 185 | 124 |
-| Ego depletion | 68 (4 full text) | 33 | 20 |
+| Diet & mortality | 551 (23 full text) | 441 | 170 |
+| ML fairness | 313 (63 full text) | 455 | 257 |
+| Nudges | 393 (15 full text) | 262 | 152 |
+| Social media & teens | 736 (30 full text) | 548 | 423 |
+| Ego depletion | 395 (4 full text) | 158 | 99 |
+| Growth mindset | 535 (0 full text) | 156 | 124 |
+| Stereotype threat | 430 (0 full text) | 98 | 86 |
+| Moderate drinking | 555 (0 full text) | 352 | 93 |
+| Ultra-processed foods | 520 (0 full text) | 266 | 244 |
+| Remote work | 548 (0 full text) | 183 | 140 |
 <!-- /gen:gap-types -->
 
 ## 6. Spend
@@ -333,10 +358,20 @@ edited.
 | `contradiction_nudge-effectiveness` | 19 | $0.0269 | ₹2.26 |
 | `contradiction_social-media-teen-mental-health` | 179 | $0.3005 | ₹25.24 |
 | `correction_mock_test_entries` | 1 | $-0.0057 | ₹-0.48 |
-| `embed_fw_diet-and-mortality` | 1 | $0.0041 | ₹0.34 |
-| `embed_fw_ml-fairness` | 2 | $0.0098 | ₹0.83 |
+| `embed_diet-and-mortality` | 34 | $0.2073 | ₹17.41 |
+| `embed_ego-depletion` | 18 | $0.0913 | ₹7.67 |
+| `embed_fw_diet-and-mortality` | 3 | $0.0099 | ₹0.83 |
+| `embed_fw_ml-fairness` | 3 | $0.0132 | ₹1.11 |
+| `embed_fw_nudge-effectiveness` | 1 | $0.0055 | ₹0.46 |
 | `embed_fw_social-media-teen-mental-health` | 1 | $0.0060 | ₹0.50 |
-| `embed_social-media-teen-mental-health` | 5 | $0.0244 | ₹2.05 |
+| `embed_growth-mindset` | 32 | $0.1656 | ₹13.91 |
+| `embed_ml-fairness` | 12 | $0.0642 | ₹5.39 |
+| `embed_moderate-drinking-health` | 45 | $0.2646 | ₹22.23 |
+| `embed_nudge-effectiveness` | 19 | $0.1055 | ₹8.86 |
+| `embed_remote-work-productivity` | 36 | $0.1744 | ₹14.65 |
+| `embed_social-media-teen-mental-health` | 51 | $0.2648 | ₹22.24 |
+| `embed_stereotype-threat` | 23 | $0.1321 | ₹11.10 |
+| `embed_ultra-processed-foods-health` | 42 | $0.2357 | ₹19.80 |
 | `extract_diet` | 101 | $4.6220 | ₹388.25 |
 | `extract_ego_batch` | 68 | $0.6897 | ₹57.93 |
 | `extract_fairness` | 75 | $3.5563 | ₹298.73 |
@@ -353,10 +388,11 @@ edited.
 | `grow_contradiction_nudge-effectiveness` | 9 | $0.0262 | ₹2.20 |
 | `grow_contradiction_social-media-teen-mental-health` | 119 | $0.3368 | ₹28.29 |
 | `grow_embed` | 76 | $0.0756 | ₹6.35 |
-| `grow_extract_diet-and-mortality_batch` | 15 | $0.2249 | ₹18.89 |
+| `grow_extract_diet-and-mortality_batch` | 18 | $0.3142 | ₹26.40 |
 | `grow_extract_ml-fairness_batch` | 26 | $0.5545 | ₹46.58 |
-| `grow_extract_nudge-effectiveness_batch` | 10 | $0.1498 | ₹12.58 |
-| `grow_extract_social-media-teen-mental-health_batch` | 22 | $0.3641 | ₹30.58 |
+| `grow_extract_nudge-effectiveness_batch` | 13 | $0.1998 | ₹16.78 |
+| `grow_extract_social-media-teen-mental-health_batch` | 23 | $0.3929 | ₹33.00 |
+| `haiku_ab_t2_gemini` | 80 | $0.6937 | ₹58.27 |
 | `hedge_diet-and-mortality` | 200 | $0.3444 | ₹28.93 |
 | `hole_confirm_ml-fairness` | 39 | $0.0530 | ₹4.45 |
 | `hole_confirm_nudge-effectiveness` | 1 | $0.0011 | ₹0.09 |
@@ -365,11 +401,12 @@ edited.
 | `studydesign_ego-depletion` | 1 | $0.6702 | ₹56.29 |
 | `studydesign_nudge-effectiveness` | 46 | $0.7367 | ₹61.88 |
 | `studydesign_social-media-teen-mental-health` | 98 | $1.4684 | ₹123.34 |
+| `test3_baseline` | 78 | $1.0871 | ₹91.31 |
 | `unknown` | 200 | $0.0060 | ₹0.50 |
 | `validation_v1_embed` | 5 | $0.1351 | ₹11.35 |
-| **total (ledger, after corrections)** | 3124 | **$23.6737** | **₹1,988.59** |
-| ceiling (config/money.json: account total − safety buffer) |  |  | ₹1,950.00 |
-| remaining (money rule) |  |  | ₹302.93 |
+| **total (ledger, after corrections)** | 3600 | **$27.3182** | **₹2,294.72** |
+| ceiling (config/money.json: account total − safety buffer) |  |  | ₹2,050.00 |
+| remaining (money rule) |  |  | ₹96.79 |
 <!-- /gen:spend -->
 
 The project budgets against this ledger, which records more spend than
@@ -400,11 +437,16 @@ translation as LLM calibration (`backend/app/api/library_cards.py`,
 | library | disagreements kept after checking | recurring limitations | method-transfer leads | unfollowed questions | set aside after checking | total results |
 |:--|--:|--:|--:|--:|--:|--:|
 | LLM calibration | 0 | 1 | 2 | 63 | 10 | 66 |
-| Diet & mortality | 5 | 2 | 0 | 9 | 5 | 16 |
-| ML fairness | 0 | 1 | 0 | 71 | 8 | 72 |
-| Nudges | 0 | 2 | 0 | 8 | 0 | 10 |
-| Social media & teens | 2 | 6 | 0 | 27 | 9 | 35 |
-| Ego depletion | 7 | 0 | 0 | 2 | 16 | 9 |
+| Diet & mortality | 5 | 9 | 0 | 9 | 73 | 23 |
+| ML fairness | 0 | 3 | 0 | 71 | 6 | 74 |
+| Nudges | 0 | 2 | 0 | 8 | 32 | 10 |
+| Social media & teens | 2 | 15 | 0 | 27 | 373 | 44 |
+| Ego depletion | 7 | 2 | 0 | 2 | 55 | 11 |
+| Growth mindset | 0 | 4 | 0 | skipped (budget) | 218 | 4 |
+| Stereotype threat | 0 | 0 | 0 | skipped (budget) | 228 | 0 |
+| Moderate drinking | 0 | 8 | 0 | skipped (budget) | 422 | 8 |
+| Ultra-processed foods | 0 | 4 | 0 | skipped (budget) | 281 | 4 |
+| Remote work | 0 | 2 | 0 | skipped (budget) | 324 | 2 |
 <!-- /gen:scorer-yields -->
 
 - **Persistent limitations** — free, code only, same minimum of 3

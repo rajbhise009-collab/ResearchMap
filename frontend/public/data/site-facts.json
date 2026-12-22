@@ -66,13 +66,13 @@
       "name": "Diet and all-cause mortality",
       "short_name": "Diet & mortality",
       "blurb": "What the epidemiology and clinical-trial literature says about diet \u2014 food groups, dietary patterns, and specific regimes \u2014 and mortality-related outcomes.",
-      "built": "2026-12-09",
+      "built": "2026-12-22",
       "built_basis": "last run of the disagreement check over the final corpus",
-      "papers": 112,
-      "claims_read": 112,
-      "full_text": 20,
-      "abstract_only": 92,
-      "gap_cards": 16,
+      "papers": 551,
+      "claims_read": 551,
+      "full_text": 23,
+      "abstract_only": 528,
+      "gap_cards": 23,
       "results": [
         {
           "type": "unresolved_contradictions",
@@ -82,7 +82,7 @@
         },
         {
           "type": "persistent_limitations",
-          "count": 2,
+          "count": 9,
           "label": "recurring limitations",
           "note": null
         },
@@ -99,20 +99,20 @@
           "note": null
         }
       ],
-      "results_total": 16,
-      "results_including_retired": 16,
-      "set_aside_total": 5,
+      "results_total": 23,
+      "results_including_retired": 23,
+      "set_aside_total": 73,
       "growth": {
         "grows": true,
-        "added": 11,
-        "last_added": "2026-12-09"
+        "added": 450,
+        "last_added": "2026-12-22"
       },
-      "check_line": "The disagreement check compared every pair of closely similar claims from different papers (181 pairs); pairs worded differently are never compared.",
+      "check_line": "The disagreement check has compared 406 of 2761 pairs of closely similar claims so far.",
       "not_run": "A fifth, experimental check (papers linked only through a third paper) is switched off in every library until it can be validated.",
       "disagreement_check": {
-        "shortlisted": 181,
-        "classified": 181,
-        "flagged": 10,
+        "shortlisted": 2761,
+        "classified": 406,
+        "flagged": 78,
         "hand_checked": 10,
         "confirmed": 5,
         "set_aside": 5,
@@ -129,13 +129,13 @@
       "name": "Algorithmic fairness in machine learning",
       "short_name": "ML fairness",
       "blurb": "Definitions and metrics for fair machine-learning classifiers, incompatibility results between them, bias-mitigation methods, and audits of deployed systems.",
-      "built": "2026-12-09",
+      "built": "2026-12-22",
       "built_basis": "last run of the disagreement check over the final corpus",
-      "papers": 124,
-      "claims_read": 124,
+      "papers": 313,
+      "claims_read": 313,
       "full_text": 63,
-      "abstract_only": 61,
-      "gap_cards": 72,
+      "abstract_only": 250,
+      "gap_cards": 74,
       "results": [
         {
           "type": "unresolved_contradictions",
@@ -145,8 +145,8 @@
         },
         {
           "type": "persistent_limitations",
-          "count": 1,
-          "label": "recurring limitation",
+          "count": 3,
+          "label": "recurring limitations",
           "note": null
         },
         {
@@ -162,19 +162,19 @@
           "note": null
         }
       ],
-      "results_total": 72,
-      "results_including_retired": 79,
-      "set_aside_total": 8,
+      "results_total": 74,
+      "results_including_retired": 83,
+      "set_aside_total": 6,
       "growth": {
         "grows": true,
-        "added": 25,
-        "last_added": "2026-12-09"
+        "added": 214,
+        "last_added": "2026-12-22"
       },
-      "check_line": "The disagreement check compared every pair of closely similar claims from different papers (102 pairs); pairs worded differently are never compared.",
+      "check_line": "The disagreement check has compared 94 of 336 pairs of closely similar claims so far.",
       "not_run": "A fifth, experimental check (papers linked only through a third paper) is switched off in every library until it can be validated.",
       "disagreement_check": {
-        "shortlisted": 102,
-        "classified": 102,
+        "shortlisted": 336,
+        "classified": 94,
         "flagged": 0,
         "hand_checked": 0,
         "confirmed": 0,
@@ -191,12 +191,12 @@
       "name": "Nudges and choice architecture",
       "short_name": "Nudges",
       "blurb": "Whether defaults, reminders, social-norm messages and other changes to how choices are presented change what people do, and how large those effects really are.",
-      "built": "2026-12-09",
+      "built": "2026-12-22",
       "built_basis": "last run of the disagreement check over the final corpus",
-      "papers": 52,
-      "claims_read": 52,
-      "full_text": 14,
-      "abstract_only": 38,
+      "papers": 393,
+      "claims_read": 393,
+      "full_text": 15,
+      "abstract_only": 378,
       "gap_cards": 10,
       "results": [
         {
@@ -226,18 +226,18 @@
       ],
       "results_total": 10,
       "results_including_retired": 12,
-      "set_aside_total": 0,
+      "set_aside_total": 32,
       "growth": {
         "grows": true,
-        "added": 10,
-        "last_added": "2026-12-09"
+        "added": 351,
+        "last_added": "2026-12-22"
       },
-      "check_line": "The disagreement check compared every pair of closely similar claims from different papers (28 pairs); pairs worded differently are never compared.",
+      "check_line": "The disagreement check has compared 132 of 676 pairs of closely similar claims so far.",
       "not_run": "A fifth, experimental check (papers linked only through a third paper) is switched off in every library until it can be validated.",
       "disagreement_check": {
-        "shortlisted": 28,
-        "classified": 28,
-        "flagged": 0,
+        "shortlisted": 676,
+        "classified": 132,
+        "flagged": 32,
         "hand_checked": 0,
         "confirmed": 0,
         "set_aside": 0,
@@ -251,13 +251,13 @@
       "name": "Social media and adolescent mental health",
       "short_name": "Social media & teens",
       "blurb": "What studies find about young people's social-media, smartphone and screen use and their depression, anxiety, loneliness and well-being, and why they disagree.",
-      "built": "2026-12-09",
+      "built": "2026-12-22",
       "built_basis": "last run of the disagreement check over the final corpus",
-      "papers": 120,
-      "claims_read": 119,
-      "full_text": 29,
-      "abstract_only": 91,
-      "gap_cards": 35,
+      "papers": 737,
+      "claims_read": 736,
+      "full_text": 30,
+      "abstract_only": 707,
+      "gap_cards": 44,
       "results": [
         {
           "type": "unresolved_contradictions",
@@ -267,7 +267,7 @@
         },
         {
           "type": "persistent_limitations",
-          "count": 6,
+          "count": 15,
           "label": "recurring limitations",
           "note": null
         },
@@ -284,20 +284,20 @@
           "note": null
         }
       ],
-      "results_total": 35,
-      "results_including_retired": 39,
-      "set_aside_total": 9,
+      "results_total": 44,
+      "results_including_retired": 48,
+      "set_aside_total": 373,
       "growth": {
         "grows": true,
-        "added": 20,
-        "last_added": "2026-12-09"
+        "added": 637,
+        "last_added": "2026-12-22"
       },
-      "check_line": "The disagreement check compared every pair of closely similar claims from different papers (268 pairs); pairs worded differently are never compared.",
+      "check_line": "The disagreement check has compared 748 of 3520 pairs of closely similar claims so far.",
       "not_run": "A fifth, experimental check (papers linked only through a third paper) is switched off in every library until it can be validated.",
       "disagreement_check": {
-        "shortlisted": 268,
-        "classified": 268,
-        "flagged": 11,
+        "shortlisted": 3520,
+        "classified": 748,
+        "flagged": 375,
         "hand_checked": 6,
         "confirmed": 2,
         "set_aside": 4,
@@ -311,19 +311,139 @@
       "name": "Ego depletion and self-control",
       "short_name": "Ego depletion",
       "blurb": "Whether using self-control uses up a limited resource, and why large replication attempts disagree with the original findings.",
-      "built": "2026-12-10",
+      "built": "2026-12-22",
       "built_basis": "last run of the disagreement check over the final corpus",
-      "papers": 68,
-      "claims_read": 68,
+      "papers": 395,
+      "claims_read": 395,
       "full_text": 4,
-      "abstract_only": 64,
-      "gap_cards": 9,
+      "abstract_only": 391,
+      "gap_cards": 11,
       "results": [
         {
           "type": "unresolved_contradictions",
           "count": 7,
           "label": "disagreements between papers",
           "note": null
+        },
+        {
+          "type": "persistent_limitations",
+          "count": 2,
+          "label": "recurring limitations",
+          "note": null
+        },
+        {
+          "type": "structural_holes",
+          "count": 0,
+          "label": "unexplored connections",
+          "note": "none were found among the papers read, which is not the same as none existing"
+        },
+        {
+          "type": "orphaned_future_work",
+          "count": 2,
+          "label": "open questions",
+          "note": null
+        }
+      ],
+      "results_total": 11,
+      "results_including_retired": 11,
+      "set_aside_total": 55,
+      "growth": {
+        "grows": true,
+        "added": 327,
+        "last_added": "2026-12-22"
+      },
+      "check_line": "The disagreement check has compared 204 of 1607 pairs of closely similar claims so far.",
+      "not_run": "A fifth, experimental check (papers linked only through a third paper) is switched off in every library until it can be validated.",
+      "disagreement_check": {
+        "shortlisted": 1607,
+        "classified": 204,
+        "flagged": 62,
+        "hand_checked": 23,
+        "confirmed": 7,
+        "set_aside": 16,
+        "checked_how": "audited by AI during build (Claude, in a build session), against the two papers' abstracts; no person has reviewed them"
+      },
+      "audit_doubts": [],
+      "not_advice": false
+    },
+    {
+      "slug": "growth-mindset",
+      "name": "Growth-mindset interventions",
+      "short_name": "Growth mindset",
+      "blurb": "Whether teaching students that ability can grow improves their learning and grades, for whom, and by how much.",
+      "built": "2026-12-22",
+      "built_basis": "last run of the disagreement check over the final corpus",
+      "papers": 535,
+      "claims_read": 535,
+      "full_text": 0,
+      "abstract_only": 535,
+      "gap_cards": 4,
+      "results": [
+        {
+          "type": "unresolved_contradictions",
+          "count": 0,
+          "label": "disagreements between papers",
+          "note": "none were found among the papers read, which is not the same as none existing"
+        },
+        {
+          "type": "persistent_limitations",
+          "count": 4,
+          "label": "recurring limitations",
+          "note": null
+        },
+        {
+          "type": "structural_holes",
+          "count": 0,
+          "label": "unexplored connections",
+          "note": "none were found among the papers read, which is not the same as none existing"
+        },
+        {
+          "type": "orphaned_future_work",
+          "count": null,
+          "label": "open questions",
+          "note": "not checked: seeing whether later papers took up each paper's suggested next steps needs a paid language-model pass that did not fit this run's budget, so open questions are not listed for this library yet"
+        }
+      ],
+      "results_total": 4,
+      "results_including_retired": 4,
+      "set_aside_total": 218,
+      "growth": {
+        "grows": true,
+        "added": 500,
+        "last_added": "2026-12-22"
+      },
+      "check_line": "The disagreement check has compared 625 of 2701 pairs of closely similar claims so far.",
+      "not_run": "A fifth, experimental check (papers linked only through a third paper) is switched off in every library until it can be validated.",
+      "disagreement_check": {
+        "shortlisted": 2701,
+        "classified": 625,
+        "flagged": 218,
+        "hand_checked": 0,
+        "confirmed": 0,
+        "set_aside": 0,
+        "checked_how": null
+      },
+      "audit_doubts": [],
+      "not_advice": true
+    },
+    {
+      "slug": "stereotype-threat",
+      "name": "Stereotype threat",
+      "short_name": "Stereotype threat",
+      "blurb": "Whether being reminded of a negative stereotype about your group lowers your performance, how large the effect is, and why large replications and meta-analyses disagree.",
+      "built": "2026-12-22",
+      "built_basis": "last run of the disagreement check over the final corpus",
+      "papers": 430,
+      "claims_read": 430,
+      "full_text": 0,
+      "abstract_only": 430,
+      "gap_cards": 0,
+      "results": [
+        {
+          "type": "unresolved_contradictions",
+          "count": 0,
+          "label": "disagreements between papers",
+          "note": "none were found among the papers read, which is not the same as none existing"
         },
         {
           "type": "persistent_limitations",
@@ -339,32 +459,212 @@
         },
         {
           "type": "orphaned_future_work",
-          "count": 2,
+          "count": null,
           "label": "open questions",
-          "note": null
+          "note": "not checked: seeing whether later papers took up each paper's suggested next steps needs a paid language-model pass that did not fit this run's budget, so open questions are not listed for this library yet"
         }
       ],
-      "results_total": 9,
-      "results_including_retired": 9,
-      "set_aside_total": 16,
+      "results_total": 0,
+      "results_including_retired": 0,
+      "set_aside_total": 228,
       "growth": {
         "grows": true,
-        "added": 0,
-        "last_added": null
+        "added": 366,
+        "last_added": "2026-12-22"
       },
-      "check_line": "The disagreement check compared every pair of closely similar claims from different papers (289 pairs); pairs worded differently are never compared.",
+      "check_line": "The disagreement check has compared 476 of 2103 pairs of closely similar claims so far.",
       "not_run": "A fifth, experimental check (papers linked only through a third paper) is switched off in every library until it can be validated.",
       "disagreement_check": {
-        "shortlisted": 289,
-        "classified": 289,
-        "flagged": 23,
-        "hand_checked": 23,
-        "confirmed": 7,
-        "set_aside": 16,
-        "checked_how": "audited by AI during build (Claude, in a build session), against the two papers' abstracts; no person has reviewed them"
+        "shortlisted": 2103,
+        "classified": 476,
+        "flagged": 228,
+        "hand_checked": 0,
+        "confirmed": 0,
+        "set_aside": 0,
+        "checked_how": null
       },
       "audit_doubts": [],
-      "not_advice": false
+      "not_advice": true
+    },
+    {
+      "slug": "moderate-drinking-health",
+      "name": "Moderate drinking and health",
+      "short_name": "Moderate drinking",
+      "blurb": "What studies find about light and moderate drinking and the heart, cancer, the brain and length of life, and why older cohort studies and newer genetic studies disagree.",
+      "built": "2026-12-22",
+      "built_basis": "last run of the disagreement check over the final corpus",
+      "papers": 555,
+      "claims_read": 555,
+      "full_text": 0,
+      "abstract_only": 555,
+      "gap_cards": 8,
+      "results": [
+        {
+          "type": "unresolved_contradictions",
+          "count": 0,
+          "label": "disagreements between papers",
+          "note": "none were found among the papers read, which is not the same as none existing"
+        },
+        {
+          "type": "persistent_limitations",
+          "count": 8,
+          "label": "recurring limitations",
+          "note": null
+        },
+        {
+          "type": "structural_holes",
+          "count": 0,
+          "label": "unexplored connections",
+          "note": "none were found among the papers read, which is not the same as none existing"
+        },
+        {
+          "type": "orphaned_future_work",
+          "count": null,
+          "label": "open questions",
+          "note": "not checked: seeing whether later papers took up each paper's suggested next steps needs a paid language-model pass that did not fit this run's budget, so open questions are not listed for this library yet"
+        }
+      ],
+      "results_total": 8,
+      "results_including_retired": 8,
+      "set_aside_total": 422,
+      "growth": {
+        "grows": true,
+        "added": 480,
+        "last_added": "2026-12-22"
+      },
+      "check_line": "The disagreement check has compared 775 of 4660 pairs of closely similar claims so far.",
+      "not_run": "A fifth, experimental check (papers linked only through a third paper) is switched off in every library until it can be validated.",
+      "disagreement_check": {
+        "shortlisted": 4660,
+        "classified": 775,
+        "flagged": 422,
+        "hand_checked": 0,
+        "confirmed": 0,
+        "set_aside": 0,
+        "checked_how": null
+      },
+      "audit_doubts": [],
+      "not_advice": true
+    },
+    {
+      "slug": "ultra-processed-foods-health",
+      "name": "Ultra-processed foods and health",
+      "short_name": "Ultra-processed foods",
+      "blurb": "What studies find about ultra-processed foods and weight, heart disease, diabetes, cancer and mortality, and whether processing itself or the nutrients explain it.",
+      "built": "2026-12-22",
+      "built_basis": "last run of the disagreement check over the final corpus",
+      "papers": 520,
+      "claims_read": 520,
+      "full_text": 0,
+      "abstract_only": 520,
+      "gap_cards": 4,
+      "results": [
+        {
+          "type": "unresolved_contradictions",
+          "count": 0,
+          "label": "disagreements between papers",
+          "note": "none were found among the papers read, which is not the same as none existing"
+        },
+        {
+          "type": "persistent_limitations",
+          "count": 4,
+          "label": "recurring limitations",
+          "note": null
+        },
+        {
+          "type": "structural_holes",
+          "count": 0,
+          "label": "unexplored connections",
+          "note": "none were found among the papers read, which is not the same as none existing"
+        },
+        {
+          "type": "orphaned_future_work",
+          "count": null,
+          "label": "open questions",
+          "note": "not checked: seeing whether later papers took up each paper's suggested next steps needs a paid language-model pass that did not fit this run's budget, so open questions are not listed for this library yet"
+        }
+      ],
+      "results_total": 4,
+      "results_including_retired": 4,
+      "set_aside_total": 281,
+      "growth": {
+        "grows": true,
+        "added": 446,
+        "last_added": "2026-12-22"
+      },
+      "check_line": "The disagreement check has compared 665 of 3651 pairs of closely similar claims so far.",
+      "not_run": "A fifth, experimental check (papers linked only through a third paper) is switched off in every library until it can be validated.",
+      "disagreement_check": {
+        "shortlisted": 3651,
+        "classified": 665,
+        "flagged": 281,
+        "hand_checked": 0,
+        "confirmed": 0,
+        "set_aside": 0,
+        "checked_how": null
+      },
+      "audit_doubts": [],
+      "not_advice": true
+    },
+    {
+      "slug": "remote-work-productivity",
+      "name": "Remote work and productivity",
+      "short_name": "Remote work",
+      "blurb": "Whether working from home raises or lowers productivity and performance, for which jobs, and why studies reach different answers.",
+      "built": "2026-12-22",
+      "built_basis": "last run of the disagreement check over the final corpus",
+      "papers": 548,
+      "claims_read": 548,
+      "full_text": 0,
+      "abstract_only": 548,
+      "gap_cards": 2,
+      "results": [
+        {
+          "type": "unresolved_contradictions",
+          "count": 0,
+          "label": "disagreements between papers",
+          "note": "none were found among the papers read, which is not the same as none existing"
+        },
+        {
+          "type": "persistent_limitations",
+          "count": 2,
+          "label": "recurring limitations",
+          "note": null
+        },
+        {
+          "type": "structural_holes",
+          "count": 0,
+          "label": "unexplored connections",
+          "note": "none were found among the papers read, which is not the same as none existing"
+        },
+        {
+          "type": "orphaned_future_work",
+          "count": null,
+          "label": "open questions",
+          "note": "not checked: seeing whether later papers took up each paper's suggested next steps needs a paid language-model pass that did not fit this run's budget, so open questions are not listed for this library yet"
+        }
+      ],
+      "results_total": 2,
+      "results_including_retired": 2,
+      "set_aside_total": 324,
+      "growth": {
+        "grows": true,
+        "added": 479,
+        "last_added": "2026-12-22"
+      },
+      "check_line": "The disagreement check has compared 562 of 2306 pairs of closely similar claims so far.",
+      "not_run": "A fifth, experimental check (papers linked only through a third paper) is switched off in every library until it can be validated.",
+      "disagreement_check": {
+        "shortlisted": 2306,
+        "classified": 562,
+        "flagged": 324,
+        "hand_checked": 0,
+        "confirmed": 0,
+        "set_aside": 0,
+        "checked_how": null
+      },
+      "audit_doubts": [],
+      "not_advice": true
     }
   ]
 }

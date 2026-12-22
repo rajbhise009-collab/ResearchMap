@@ -19,7 +19,7 @@
       "is_default": false,
       "not_advice_note": "Research-literature analysis, not dietary or medical advice. Some papers here disagree with each other, for example on red meat and on alcohol (audited by AI during the build, not by a person or an expert). Take medical decisions to a clinician who knows you.",
       "health_adjacent": true,
-      "n_papers": 112,
+      "n_papers": 551,
       "snapshot_path": "/data/library/diet-and-mortality"
     },
     {
@@ -30,7 +30,7 @@
       "is_default": false,
       "not_advice_note": null,
       "health_adjacent": false,
-      "n_papers": 124,
+      "n_papers": 313,
       "snapshot_path": "/data/library/ml-fairness"
     },
     {
@@ -41,7 +41,7 @@
       "is_default": false,
       "not_advice_note": "Research-literature analysis, not policy or professional advice.",
       "health_adjacent": false,
-      "n_papers": 52,
+      "n_papers": 393,
       "snapshot_path": "/data/library/nudge-effectiveness"
     },
     {
@@ -52,7 +52,7 @@
       "is_default": false,
       "not_advice_note": "Research-literature analysis, not medical, parenting or mental-health advice. If you or a young person you know is struggling, talk to a doctor or a local support service.",
       "health_adjacent": true,
-      "n_papers": 120,
+      "n_papers": 737,
       "snapshot_path": "/data/library/social-media-teen-mental-health"
     },
     {
@@ -63,8 +63,63 @@
       "is_default": false,
       "not_advice_note": null,
       "health_adjacent": false,
-      "n_papers": 68,
+      "n_papers": 395,
       "snapshot_path": "/data/library/ego-depletion"
+    },
+    {
+      "slug": "growth-mindset",
+      "name": "Growth-mindset interventions",
+      "short_name": "Growth mindset",
+      "blurb": "Whether teaching students that ability can grow improves their learning and grades, for whom, and by how much.",
+      "is_default": false,
+      "not_advice_note": "Research-literature analysis, not educational or parenting advice.",
+      "health_adjacent": false,
+      "n_papers": 535,
+      "snapshot_path": "/data/library/growth-mindset"
+    },
+    {
+      "slug": "stereotype-threat",
+      "name": "Stereotype threat",
+      "short_name": "Stereotype threat",
+      "blurb": "Whether being reminded of a negative stereotype about your group lowers your performance, how large the effect is, and why large replications and meta-analyses disagree.",
+      "is_default": false,
+      "not_advice_note": "Research-literature analysis, not educational or employment advice.",
+      "health_adjacent": false,
+      "n_papers": 430,
+      "snapshot_path": "/data/library/stereotype-threat"
+    },
+    {
+      "slug": "moderate-drinking-health",
+      "name": "Moderate drinking and health",
+      "short_name": "Moderate drinking",
+      "blurb": "What studies find about light and moderate drinking and the heart, cancer, the brain and length of life, and why older cohort studies and newer genetic studies disagree.",
+      "is_default": false,
+      "not_advice_note": "Research-literature analysis, not medical advice about drinking. If alcohol is causing you or someone you know harm, talk to a doctor or a local support service.",
+      "health_adjacent": true,
+      "n_papers": 555,
+      "snapshot_path": "/data/library/moderate-drinking-health"
+    },
+    {
+      "slug": "ultra-processed-foods-health",
+      "name": "Ultra-processed foods and health",
+      "short_name": "Ultra-processed foods",
+      "blurb": "What studies find about ultra-processed foods and weight, heart disease, diabetes, cancer and mortality, and whether processing itself or the nutrients explain it.",
+      "is_default": false,
+      "not_advice_note": "Research-literature analysis, not dietary or medical advice. If eating is causing you distress, talk to a doctor or a local support service.",
+      "health_adjacent": true,
+      "n_papers": 520,
+      "snapshot_path": "/data/library/ultra-processed-foods-health"
+    },
+    {
+      "slug": "remote-work-productivity",
+      "name": "Remote work and productivity",
+      "short_name": "Remote work",
+      "blurb": "Whether working from home raises or lowers productivity and performance, for which jobs, and why studies reach different answers.",
+      "is_default": false,
+      "not_advice_note": "Research-literature analysis, not employment or management advice.",
+      "health_adjacent": false,
+      "n_papers": 548,
+      "snapshot_path": "/data/library/remote-work-productivity"
     }
   ],
   "default_slug": "llm-calibration"

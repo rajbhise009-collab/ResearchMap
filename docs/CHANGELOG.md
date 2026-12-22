@@ -2,6 +2,21 @@
 
 One entry per weekly growth run (newest first).
 
+## 2026-12-22
+
+- diet-and-mortality: results shown 16 -> 23 (+7 new, -0 no longer shown); 68 flagged disagreements (not yet checked)
+- ml-fairness: results shown 72 -> 74 (+2 new, -0 no longer shown); 0 flagged disagreements (not yet checked); 2 set aside, page kept with a status line
+-   - set aside, page kept with a status line (was set_aside): opp-ml-fairness-hole-w2157928966-w2784397426 — method-transfer lead: its pair-level evidence no longer holds (W2157928966 and W2784397426 are now linked through 3 papers they both cite or are both cited by (at most 2 allowed))
+-   - set aside, page kept with a status line (was set_aside): opp-ml-fairness-hole-w1979769549-w2784397426 — method-transfer lead: its pair-level evidence no longer holds (W1979769549 and W2784397426 are now linked through 4 papers they both cite or are both cited by (at most 2 allowed))
+- nudge-effectiveness: results shown 10 -> 10 (+0 new, -0 no longer shown); 32 flagged disagreements (not yet checked)
+- social-media-teen-mental-health: results shown 35 -> 44 (+9 new, -0 no longer shown); 364 flagged disagreements (not yet checked)
+- ego-depletion: results shown 9 -> 11 (+2 new, -0 no longer shown); 39 flagged disagreements (not yet checked)
+- growth-mindset: results shown 0 -> 4 (+4 new, -0 no longer shown); 218 flagged disagreements (not yet checked)
+- stereotype-threat: results shown 0 -> 0 (+0 new, -0 no longer shown); 228 flagged disagreements (not yet checked)
+- moderate-drinking-health: results shown 0 -> 8 (+8 new, -0 no longer shown); 422 flagged disagreements (not yet checked)
+- ultra-processed-foods-health: results shown 0 -> 4 (+4 new, -0 no longer shown); 281 flagged disagreements (not yet checked)
+- remote-work-productivity: results shown 0 -> 2 (+2 new, -0 no longer shown); 324 flagged disagreements (not yet checked)
+
 ## 2026-12-10-2
 
 - diet-and-mortality: 0 papers added

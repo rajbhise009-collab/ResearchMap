@@ -58,9 +58,14 @@ library is left for the rule to merge.
 | library | papers before | papers after | shortlisted pairs before | after | supports verdicts before | after | flagged before | after |
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|
 | LLM calibration | 113 | 113 | 437 | 437 | unchanged | unchanged | 2 | 2 |
-| Diet & mortality | 112 | 112 | 181 | 181 | unchanged | unchanged | 10 | 10 |
+| Diet & mortality | 551 | 551 | 2761 | 2761 | unchanged | unchanged | 78 | 78 |
 | ML fairness | 100 | 99 | 95 | 91 | 82 | 78 | 0 | 0 |
-| Nudges | 52 | 52 | 28 | 28 | unchanged | unchanged | 0 | 0 |
-| Social media & teens | 120 | 120 | 268 | 268 | unchanged | unchanged | 11 | 11 |
-| Ego depletion | 68 | 68 | 289 | 289 | unchanged | unchanged | 23 | 23 |
+| Nudges | 393 | 393 | 676 | 676 | unchanged | unchanged | 32 | 32 |
+| Social media & teens | 737 | 737 | 3520 | 3520 | unchanged | unchanged | 375 | 375 |
+| Ego depletion | 395 | 395 | 1607 | 1607 | unchanged | unchanged | 62 | 62 |
+| Growth mindset | 535 | 535 | 2701 | 2701 | unchanged | unchanged | 218 | 218 |
+| Stereotype threat | 430 | 430 | 2103 | 2103 | unchanged | unchanged | 228 | 228 |
+| Moderate drinking | 555 | 555 | 4660 | 4660 | unchanged | unchanged | 422 | 422 |
+| Ultra-processed foods | 520 | 520 | 3651 | 3651 | unchanged | unchanged | 281 | 281 |
+| Remote work | 548 | 548 | 2306 | 2306 | unchanged | unchanged | 324 | 324 |
 <!-- /gen:v2-counts -->
