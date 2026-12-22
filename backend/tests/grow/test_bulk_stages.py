@@ -90,6 +90,8 @@ class FakeW:
         self.log.append(("git",) + a)
         if a[0] == "commit":
             self.dirty = ""
+        if a[0] == "show":
+            return '{"libraries": []}'
         return {"rev-parse": self.branch, "status": self.dirty}.get(a[0], "")
 
     def sh(self, cmd, **k):

@@ -44,6 +44,19 @@ MARKER = "docs/releases/growth-e2e-passed.json"
 TRAILER = "\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
 
 
+def published_items(W) -> dict:
+    """W.items_snapshot() of the site as main has it, so a repeated prepare compares with what is live."""
+    import json
+    data = "frontend/public"
+    show = lambda p: json.loads(W.git("show", f"origin/main:{data}{p}"))  # noqa: E731
+    out = {}
+    for lib in show("/data/libraries.json")["libraries"]:
+        items = show(f"{lib['snapshot_path']}/opportunities.json")["items"]
+        out[lib["slug"]] = {it["slug"]: {"headline": it["consumer"]["headline"], "verdict": it.get("verdict"),
+                                         "kind": it["consumer"]["kind_id"]} for it in items}
+    return out
+
+
 def _dirty(W) -> list[str]:
     return [ln[3:] for ln in W.git("status", "--porcelain").splitlines() if ln.strip()]
 
@@ -57,7 +70,7 @@ def publish(run: str, W=None, start: str = "prepare", stop: str = "pr") -> dict:
     if W.sh(["git", "merge-base", "--is-ancestor", "origin/main", "HEAD"], check=False).returncode != 0:
         return {"ok": False, "why": "main moved: merge origin/main into this branch first"}
     stages = STAGES[STAGES.index(start):STAGES.index(stop) + 1]
-    before = W.items_snapshot() if "prepare" in stages else None
+    before = published_items(W) if "prepare" in stages else None
     if "prepare" in stages:
         stray = [p for p in _dirty(W) if not p.startswith(("data/", "frontend/public/"))]
         if stray:
