@@ -58,7 +58,7 @@ def published_items(W) -> dict:
 
 
 def _dirty(W) -> list[str]:
-    return [ln[3:] for ln in W.git("status", "--porcelain").splitlines() if ln.strip()]
+    return [ln.split(maxsplit=1)[1] for ln in W.git("status", "--porcelain").splitlines() if ln.strip()]
 
 
 def publish(run: str, W=None, start: str = "prepare", stop: str = "pr") -> dict:

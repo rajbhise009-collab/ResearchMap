@@ -169,3 +169,7 @@ def test_a_published_disagreement_may_not_leave_and_a_range_stops_where_asked():
     w = FakeW()
     r = PUB.publish("r1", w, stop="gates")
     assert r["ok"] and not _pushed(w) and not any("e2e_mock" in e[1] for e in w.log if e[0] == "sh")
+
+
+def test_a_trimmed_status_line_keeps_its_whole_path():
+    assert PUB._dirty(FakeW(dirty="M data/a.json\n M docs/b.md\n?? data/c.json")) == ["data/a.json", "docs/b.md", "data/c.json"]
