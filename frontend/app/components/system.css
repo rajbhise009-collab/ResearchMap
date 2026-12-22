@@ -1065,14 +1065,14 @@ main#main .lib-wide { padding-top: 0; }   /* the title starts where every other 
    Where a gap comes from (2026-12-22): the trace (GapTrace.tsx), the kinds of gap on the home page, the two on Overview
    ===================================================================================================== */
 .lp-kicker { font-size: clamp(1rem, 0.94rem + 0.3vw, 1.1875rem); }
-.gtrace { margin: 0; }
+.gtrace { margin: 0; container-type: inline-size; }
 .gt-source { display: flex; align-items: baseline; gap: 10px; margin: 0 0 var(--s-4); color: var(--ink-soft); font-size: 0.9375rem; line-height: 1.45; }
 .gt-source .mono { flex: none; padding: 2px 8px; border: 1px solid var(--rule-strong); border-radius: 6px; font-size: 0.8125rem; color: var(--ink-strong); }
 /* the plot: the paper on the left, a column of dots per later year, the open question on the right, one line through all */
 .gt-plot { position: relative; display: grid; grid-template-columns: 18px repeat(var(--n), minmax(0, 1fr)) 22px; column-gap: clamp(2px, 0.6vw, 8px);
   align-items: end; padding-bottom: 9px; }
-.gt-year { display: grid; justify-items: center; align-content: end; gap: 0; padding-bottom: 12px; animation: m-rise 480ms var(--m-out) backwards; animation-delay: calc(420ms + var(--i) * 45ms); }
-.gt-dots { display: block; width: calc(min(100%, 36px) * var(--c) / 3); aspect-ratio: var(--c) / var(--r);
+.gt-year { position: relative; display: grid; justify-items: center; align-content: end; gap: 0; padding-bottom: 12px; animation: m-rise 480ms var(--m-out) backwards; animation-delay: calc(420ms + var(--i) * 45ms); }
+.gt-dots { display: block; width: calc(min(100%, 12px * var(--w)) * var(--c) / var(--w)); aspect-ratio: var(--c) / var(--r);
   background: radial-gradient(circle closest-side, color-mix(in oklab, var(--accent) 62%, var(--raise-1)) 58%, transparent 66%) 0 0 / calc(100% / var(--c)) calc(100% / var(--r)); }
 .gt-line { position: absolute; left: 9px; right: 11px; bottom: 9px; height: 2px; margin-bottom: -1px; transform-origin: 0 50%;
   background: var(--ink-strong); animation: gt-draw 1.1s var(--m-out) 260ms backwards; }
@@ -1082,16 +1082,28 @@ main#main .lib-wide { padding-top: 0; }   /* the title starts where every other 
 .gt-end { width: 22px; height: 22px; margin-bottom: -11px; background: var(--flag); border: 2px solid var(--mark-edge); animation: gt-land 420ms var(--m-spring) 1.15s backwards; }
 @keyframes gt-land { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: none; } }
 .gt-axis { display: flex; justify-content: space-between; margin: 10px 0 0; font-size: 0.8125rem; color: var(--muted); }
-.gt-last { display: none; }
-.gt-year .gt-tick { position: absolute; bottom: -27px; font-size: 0.8125rem; line-height: 1; color: var(--muted); }
+.gt-year .gt-tick { display: none; position: absolute; bottom: -36px; font-size: 0.8125rem; line-height: 1; color: var(--muted); }
 .gt-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: var(--s-5) 0 0; }
 .gt-facts > div { display: grid; align-content: start; gap: 4px; padding: 0 var(--s-4); border-left: 1px solid var(--rule); }
 .gt-facts > div:first-child { padding-left: 0; border-left: 0; }
 .gt-facts dt { order: 2; font: 500 0.875rem/1.35 var(--font-sans); color: var(--muted); }
 .gt-facts dd { order: 1; margin: 0; font-size: clamp(1.625rem, 1.3rem + 1vw, 2.125rem); line-height: 1; letter-spacing: -0.02em; color: var(--ink-strong); }
 #why .gtrace { margin-top: var(--s-5); padding: var(--s-5); border: 1px solid var(--rule); border-radius: var(--r-lg); background: var(--raise-1); }
-@media (max-width: 620px) { .gt-year .gt-tick { display: none; } .gt-last { display: inline; } }
+/* a label under every year, once the card itself is wide enough to keep the last one clear of "still open" */
+@container (min-width: 520px) { .gtrace:not([data-years="4"]) .gt-tick { display: block; } .gtrace[data-years]:not([data-years="4"]) .gt-last { display: none; } }
+@container (min-width: 700px) { .gtrace .gt-tick { display: block; } .gtrace[data-years] .gt-last { display: none; } }
+.gt-scope { margin: var(--s-5) 0 0; color: var(--ink-soft); }
+/* where the browser can, it draws as it scrolls into view, and is complete by the time all of it is on screen */
+@supports (animation-timeline: view()) {
+  .gt-plot { view-timeline: --gt block; }
+  .lp-window .app-window { overflow: clip; }   /* hidden would make the window the scroller the timeline follows */
+  .gt-line, .gt-year, .gt-end { animation-timeline: --gt; animation-delay: 0s; animation-duration: auto; animation-timing-function: linear; animation-fill-mode: both; }
+  .gt-line { animation-range: entry 0% entry 90%; }
+  .gt-year { animation-range: entry calc(10% + var(--i) * 40% / var(--n)) entry calc(55% + var(--i) * 40% / var(--n)); }
+  .gt-end { animation-range: entry 80% entry 100%; }
+}
 @media (prefers-reduced-motion: reduce) { .gt-year, .gt-line, .gt-end { animation: none; } }
+@media print { .gt-year, .gt-line, .gt-end { animation: none; } }
 
 /* the kinds of gap: one row each, what it is, a real one with its paper, how many */
 .gapkinds { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }

@@ -132,7 +132,7 @@ export default function Landing() {
               <h2 className="sp-title lit-title"><span data-from-paper="">{lead.question}</span></h2>
               <GapTrace t={lead} />
               <div className="sp-foot">
-                <p className="small">Checked only within this library&rsquo;s {lead.lib.n_papers} papers. Someone outside them may have answered it.</p>
+                <p className="small">Every question has a record like this, with its papers and history.</p>
                 <Link prefetch={false} className="btn btn-dark" href={`/q/${lead.qid}/`}>Open the record</Link>
               </div>
             </article>
@@ -194,7 +194,7 @@ export default function Landing() {
             <li><span className="step-n mono" aria-hidden="true">1</span><div><h3>Read the papers</h3>
               <p>For each paper in a field, a language model notes what it claims, what held it back, and what it says still needs studying.</p></div></li>
             <li><span className="step-n mono" aria-hidden="true">2</span><div><h3>Compare them with each other</h3>
-              <p>Did a later paper take the question up? Do two papers conflict? Did separate teams hit the same limit? A language model answers yes or no for one pair at a time; written rules decide what is shown.</p></div></li>
+              <p>Did a later paper take the question up? Do two papers conflict? A language model answers for one close pair at a time. Code counts the limits teams share, and written rules decide what is shown.</p></div></li>
             <li><span className="step-n mono" aria-hidden="true">3</span><div><h3>Show what is still open</h3>
               <p>Each gap is listed with the papers it came from, how it was checked, its limits, and a dated history.</p></div></li>
           </ol>
@@ -354,7 +354,7 @@ export default function Landing() {
         <ul className="trust-row" aria-label="Methodology and trust">
           <li><strong>Traceable</strong><span>Each claim links to its paper and the closest sentence in it.</span></li>
           <li><strong>Scoped</strong><span>Only the papers in the library you chose; never the whole literature.</span></li>
-          <li><strong>Transparent</strong><span>Models read papers and compare one pair at a time. Written rules decide what is shown.</span></li>
+          <li><strong>Transparent</strong><span>Models take notes and answer narrow questions. Written rules decide what is shown.</span></li>
           <li><strong>Limits shown</strong><span>Caveats sit next to results, not in a footnote.</span></li>
           <li><strong>Not yet validated</strong><span>Machine-checked during the build; no independent review yet. <Link prefetch={false} href="/accuracy/">What is measured</Link></span></li>
         </ul>
@@ -371,7 +371,7 @@ export default function Landing() {
                   <span className="flow-arrow" /><span className="status"><Glyph shape="circle" /> Open</span>
                 </div>
                 <h3>Code decides, not a chatbot</h3>
-                <p>A language model takes notes from papers and answers yes or no about one pair at a time. Written rules decide what counts as open.</p>
+                <p>A language model takes notes from papers and answers narrow questions, such as whether one later paper took a question up. Written rules decide what counts as open.</p>
               </div>
               <div className="proof">
                 <div className="proof-vis quote">

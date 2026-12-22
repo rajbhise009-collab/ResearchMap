@@ -148,8 +148,8 @@ Live baseline: `~/ResearchMap-private/signoff/lighthouse-live-baseline.json` (pr
 - **Map names** have a paper-coloured outline and are placed off marks and off each other (`placeRegions`, `Terrain.tsx`).
 - **"On this page"** lists share one scroll-spy (`lib/scrollSpy.ts`), worked out from positions, right in both directions.
 - **Where a gap comes from.** The gap trace (`GapTrace.tsx`, data from `gapTrace()` in `lib/survey.ts`) draws how one open
-  question was found: the paper that raised it, every later paper in the library by year (one dot each), the question still
-  open. It is in the home page's window and on each open question's result page, server-rendered. Rules: the question is
+  question was found: the paper that raised it, every later paper in the library by year (dots), the question still
+  open. The tallest column stays 14 dots high: columns widen, then a dot stands for several papers and the label says so. It is in the home page's window and on each open question's result page, server-rendered. Rules: the question is
   labelled "as extracted", never quoted; no dot is marked as a related paper (which ones they are is not published); the
   library's size and "someone outside may have answered it" stay beside it; a record whose numbers are missing or do not
   agree draws nothing. The home page's "Four kinds of gap" links open
