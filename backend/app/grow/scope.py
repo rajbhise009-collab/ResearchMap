@@ -128,8 +128,15 @@ QUEUED_SCOPES = {
     "mindfulness-interventions": ("a mindfulness intervention and a health or well-being outcome", MINDFUL, MINDFUL_OUT),
 }
 # the paper's own title must name the subject: the blind audit's misses were risk-factor papers that list
-# alcohol among many exposures (2026-12-22)
-TITLE_MUST_NAME = {"moderate-drinking-health": ALCOHOL_TITLE}
+# alcohol among many exposures, and papers that mention remote work in passing (2026-12-22)
+TITLE_MUST_NAME = {"moderate-drinking-health": ALCOHOL_TITLE, "remote-work-productivity": REMOTE,
+                   "stereotype-threat": _rx(r"stereotyp", r"threat", r"identity[- ]safe"),
+                   "growth-mindset": _rx(r"(?:growth |fixed )?mind-?sets?\b", r"implicit theor", r"implicit belief", r"theor(?:y|ies) of (?:intelligence|ability)",
+                                         r"incremental theor", r"entity theor", r"self-theor", r"malleab",
+                                         r"beliefs? about (?:the )?(?:\w+ )?(?:intelligence|ability)", r"ability beliefs?")}
+# ... and must not be about something else: treatment of alcohol dependence or alcoholic disease
+TITLE_EXCLUDES = {"moderate-drinking-health": _rx(r"alcoholi(?:sm|cs?)\b", r"dependen", r"withdrawal", r"use disorder",
+                                                  r"addict", r"heavy drink", r"binge", r"abuse", r"methadone")}
 
 
 def _pair(text_title: str, text_abstract: str, a: re.Pattern, b: re.Pattern) -> tuple[bool, str]:
@@ -190,5 +197,7 @@ def core_scope(slug: str, title: str, abstract: str | None) -> tuple[bool, str]:
         _desc, a, b = QUEUED_SCOPES[slug]
         if slug in TITLE_MUST_NAME and not _hit(TITLE_MUST_NAME[slug], title):
             return False, "the title does not name the library's subject"
+        if slug in TITLE_EXCLUDES and _hit(TITLE_EXCLUDES[slug], title) and not _hit(a, title):
+            return False, "the title is about another subject"
         return _pair(title, abstract or "", a, b)
     return False, f"no core scope defined for {slug!r}; not grown unattended"

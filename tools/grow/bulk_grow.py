@@ -303,7 +303,7 @@ def already_read(pid: str) -> bool:
 
 def run_library(slug: str, need: int, *, provider: str, cap_inr: float, run: str, cl, ref: dt.date,
                 report: dict, deep: bool = False, pilot: bool = False, retrieve_only: bool = False,
-                pairing: bool = True) -> None:
+                pairing: bool = True, cache_dir: Path | None = None) -> None:
     """deep: wider vocabulary search, abstract required. pilot: also extract the library's audited pilot papers.
     retrieve_only: stop after the free retrieval. pairing=False: no pair file (bulk_all pairs new libraries itself)."""
     from backend.app.grow import core
@@ -323,7 +323,7 @@ def run_library(slug: str, need: int, *, provider: str, cap_inr: float, run: str
                              "weekly grow (Monday 10:53 IST). Re-run after that; this library is retried.")
             _write(sp, st)
             return
-        oa = CachingOA(cl.openalex, rd / "openalex_cache")
+        oa = CachingOA(cl.openalex, cache_dir or rd / "openalex_cache")
         try:
             pilots = pilot_items(slug, ref) if pilot else []
             prep = core.prepare(slug, cl, ref=ref, errors=st["errors"], need=max(0, need - len(pilots)), oa=oa,

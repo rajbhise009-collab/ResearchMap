@@ -32,3 +32,6 @@ peripheral paper reporting the same limitation is independent evidence.
 A blind self-audit of 15 papers (titles and abstracts only, labels hidden)
 must agree with the rubric on in-or-out for at least 80 %; the rubric is
 fixed once if it does not. Result: `data/domains/growth-mindset/audit_result.json`.
+
+Growth (2026-12-22): the paper's title must name the subject (`TITLE_MUST_NAME` in `backend/app/grow/scope.py`); added after the
+deeper search let papers in that only mention it in passing.

@@ -39,6 +39,7 @@ FROZEN_PAPERS = 113                    # llm-calibration (frozen; its corpus is 
 PAIR_OUT_TOKENS = 170                  # highest per-library mean measured on 2026-12-21 (121 to 170)
 PAIR_PAD = 1.15
 POLL_S = 60
+TOP_UP_EXTRA = 25                      # later passes ask for a few more than the gap: some papers sit in two libraries
 
 
 class Stop(SystemExit):
@@ -159,8 +160,23 @@ def preflight_format(st: dict, name: str, schema: dict) -> None:
 def check_pairs(st: dict, key: str, slug: str, pairs: list[dict]) -> dict:
     """Submit (once), wait, bill (once), append verdicts."""
     from backend.app.extraction import anthropic_money as M
-    prompts, base = P.prompts_for(slug, pairs)
     sp = STATE_DIR / f"{key}.batch.json"
+    if key.startswith("pairs-") and not sp.exists():               # not submitted yet: only unpaid pairs that fit
+        sel = json.loads((STATE_DIR / "pairs.json").read_text())
+        fit, room = [], left_inr(st)
+        for p in P.todo(slug, pairs):
+            room -= pair_cost_inr(P.prompts_for(slug, [p])[0])
+            if room < 0:
+                break
+            fit.append(p)
+        sel[slug]["pairs"] = pairs = fit
+        B._write(STATE_DIR / "pairs.json", sel)
+        if not pairs:
+            st["done"][key] = {"pairs": 0}
+            save(st)
+            say(f"{key}: nothing left to check (already paid, or no money left)")
+            return {}
+    prompts, base = P.prompts_for(slug, pairs)
     if not sp.exists():
         cost = pair_cost_inr(prompts)
         if cost > left_inr(st):
@@ -191,7 +207,7 @@ def one_pass(st: dict, n: int, new: list[str], *, cl, retrieve_only: bool = Fals
             raise Stop("STOPPED: OpenAlex gave no supply counts (credit limit or network); re-run later")
         ps["alloc"] = B.allocate_by_supply(
             libs, {**{s: sizes[s] for s in libs}, "_rest": total - sum(sizes[s] for s in libs)}, supply,
-            CFG["target_total"], new=set(new) if n == 1 else set(), new_min=CFG["new_min_papers"],
+            CFG["target_total"] + (TOP_UP_EXTRA if n > 1 else 0), new=set(new) if n == 1 else set(), new_min=CFG["new_min_papers"],
             contested=set(CFG["contested"]), weight=CFG["contested_weight"])
         save(st)
     alloc = {s: k for s, k in ps["alloc"].items() if k > 0}
@@ -208,7 +224,8 @@ def one_pass(st: dict, n: int, new: list[str], *, cl, retrieve_only: bool = Fals
             # this pass's cap = what is left overall + what this pass already billed (run_library subtracts that)
             cap = left_inr(st) + report["spent_usd"] * B.FX
             B.run_library(s, alloc[s], provider=CFG["provider"], cap_inr=cap, run=run, cl=cl, ref=dt.date.today(),
-                          report=report, deep=True, pilot=n == 1 and s in new, retrieve_only=retrieve_only, pairing=False)
+                          report=report, deep=True, pilot=n == 1 and s in new, retrieve_only=retrieve_only, pairing=False,
+                          cache_dir=B.run_dir("all-p1") / "openalex_cache")
             lib = report["libraries"][s]
             report["spent_usd"] = sum(x.get("billed_usd", 0) for x in report["libraries"].values())
             B._write(rp, report)

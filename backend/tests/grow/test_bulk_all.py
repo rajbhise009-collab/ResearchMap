@@ -41,6 +41,7 @@ class World:
         monkeypatch.setattr(BA, "audit_ok", lambda s: s in NEW)
         monkeypatch.setattr(BA, "preflight_format", lambda *a: None)
         monkeypatch.setattr(BA.P, "failed_pairs", lambda s: self.pairs(s, 2) if s == "diet-and-mortality" else [])
+        monkeypatch.setattr(BA.P, "todo", lambda s, pairs: pairs)
         monkeypatch.setattr(BA, "ranked_pairs", lambda s: self.pairs(s, 100))
         monkeypatch.setattr(registry, "set_status", lambda s, v: self.built.append((s, v)))
         monkeypatch.setattr(M, "remaining_usd", lambda cfg=None: 5.0)
@@ -182,3 +183,21 @@ def test_artifact_presort_is_a_hint_with_a_reason():
     a = {"a_paper_id": "p", "b_paper_id": "q", "a_text": "Sugar raised mortality.", "b_text": "Sugar had no effect."}
     r = F.annotate([a, a])
     assert r[0]["filter"] == [] and "same two papers" in r[1]["filter"][0] and "verdict" not in r[1]
+
+
+def test_new_library_titles_must_be_about_the_subject():
+    from backend.app.grow.scope import core_scope
+    ab = "Remote work raised productivity. Moderate alcohol consumption lowered mortality."
+    assert not core_scope("remote-work-productivity", "Family-friendly benefits and performance", ab)[0]
+    assert core_scope("remote-work-productivity", "Does working from home work?", ab)[0]
+    assert not core_scope("moderate-drinking-health", "Alcoholism and methadone treatment", ab)[0]
+    assert core_scope("moderate-drinking-health", "Alcohol and mortality", ab)[0]
+
+
+def test_pairs_that_no_longer_fit_are_left_unchecked(monkeypatch, tmp_path):
+    w = World(monkeypatch, tmp_path)
+    st = {"done": {}, "passes": {}, "exhausted": [], "started_ts": 1}
+    BA.select_pairs(st, NEW)
+    monkeypatch.setattr(BA, "left_inr", lambda st: 0.0)
+    BA.check_pairs(st, f"pairs-{NEW[0]}", NEW[0], w.pairs(NEW[0], 30))
+    assert not w.submits and st["done"][f"pairs-{NEW[0]}"] == {"pairs": 0}

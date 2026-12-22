@@ -17,3 +17,6 @@ takes on-domain papers only.
 
 Blind self-audit, 2026-12-22, 15 papers (titles and abstracts only, labels hidden), by AI, not by a person: in-or-out
 agreement **100%** (80% required). `data/domains/stereotype-threat/audit_result.json`.
+
+Growth (2026-12-22): the paper's title must name the subject (`TITLE_MUST_NAME` in `backend/app/grow/scope.py`); added after the
+deeper search let papers in that only mention it in passing.
