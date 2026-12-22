@@ -109,10 +109,12 @@ def load_extractions(slug: str) -> list[PaperExtraction]:
     prompt_hash = load(latest_version()).hash
     payload = json.loads(_prelabel_path(DOMAINS[slug]).read_text())
     def _cached(pid: str):
-        for src in ("fulltext", "abstract"):
-            ext = cache.get(pid, "gemini:gemini-3.6-flash", src, prompt_hash)
-            if ext is not None:
-                return ext
+        # Gemini first; papers added by the bulk grow were read by Claude Haiku (docs/decisions.md, 2026-12-20)
+        for model in ("gemini:gemini-3.6-flash", "anthropic:claude-haiku-5-5"):
+            for src in ("fulltext", "abstract"):
+                ext = cache.get(pid, model, src, prompt_hash)
+                if ext is not None:
+                    return ext
         return None
 
     out = []
@@ -296,33 +298,39 @@ def _append_verdict(slug: str, rec: dict) -> None:
 def materialize_verdicts(slug: str) -> dict:
     """Fold the verdict log into contradictions/supports/nones/failures
     JSON. Existing items are kept first and never overwritten; dedup by
-    pair key. Idempotent."""
+    pair key, except that a failed pair whose retry returned a verdict
+    leaves failures.json. Idempotent."""
     d = _reason_dir(slug)
     files = {rel: d / name for rel, name in _VERDICT_FILES.items()}
     files["fail"] = d / "failures.json"
     current: dict[str, list[dict]] = {}
     seen: set[tuple[str, str]] = set()
+    lp = _verdict_log_path(slug)
+    log = [json.loads(line) for line in lp.read_text().splitlines() if line.strip()] if lp.exists() else []
+    answered = {_pair_key(r["from_claim_id"], r["to_claim_id"]) for r in log if r.get("relationship") != "fail"}
+
+    def _retried(it: dict) -> bool:
+        pair = (it["from_claim_id"], it["to_claim_id"]) if "from_claim_id" in it else it.get("pair")
+        return bool(pair) and _pair_key(*pair) in answered
+
     for rel, p in files.items():
         items = json.loads(p.read_text()).get("items", []) if p.exists() else []
+        if rel == "fail":
+            items = [it for it in items if not _retried(it)]
         current[rel] = items
         for it in items:
             if "from_claim_id" in it:
                 seen.add(_pair_key(it["from_claim_id"], it["to_claim_id"]))
             elif "pair" in it:
                 seen.add(_pair_key(*it["pair"]))
-    lp = _verdict_log_path(slug)
-    if lp.exists():
-        for line in lp.read_text().splitlines():
-            if not line.strip():
-                continue
-            r = json.loads(line)
-            k = _pair_key(r["from_claim_id"], r["to_claim_id"])
-            if k in seen:
-                continue
-            seen.add(k)
-            rel = r.get("relationship", "none")
-            item = {kk: vv for kk, vv in r.items() if kk not in ("relationship", "ts")}
-            current["fail" if rel == "fail" else (rel if rel in _VERDICT_FILES else "none")].append(item)
+    for r in log:
+        k = _pair_key(r["from_claim_id"], r["to_claim_id"])
+        rel = r.get("relationship", "none")
+        if k in seen or (rel == "fail" and k in answered):
+            continue
+        seen.add(k)
+        item = {kk: vv for kk, vv in r.items() if kk not in ("relationship", "ts")}
+        current["fail" if rel == "fail" else (rel if rel in _VERDICT_FILES else "none")].append(item)
     for rel, p in files.items():
         p.write_text(json.dumps({"n": len(current[rel]), "items": current[rel]}, indent=2))
     return {rel: len(v) for rel, v in current.items()}

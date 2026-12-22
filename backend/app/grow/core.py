@@ -56,6 +56,7 @@ REASON_RANK = {"cites-both": 0, "orphan-citer": 1, "snowball": 2, "snowball-forw
 SEARCH_TIERS = ("recent", "forward", "backward", "vocabulary")
 LIST_PER_PAGE = 200          # OpenAlex's maximum for a filter list
 FETCH_CHUNK = 50             # records fetched per openalex_id call
+DEEP_FETCH_CHUNK = 200       # bulk grow: candidates judged per round (still 50 ids per call)
 
 
 class GrowStop(RuntimeError):
@@ -259,7 +260,7 @@ def _without_year(flt: str) -> str:
     return _YEAR_RX.sub("", flt).strip(",")
 
 
-def tier_candidates(tier: str, slug: str, oa, *, ref: dt.date, errors: list[str]) -> list[dict]:
+def tier_candidates(tier: str, slug: str, oa, *, ref: dt.date, errors: list[str], deep: bool = False) -> list[dict]:
     """Candidates of one widening search tier, before rubric and dedupe.
     Every call is an OpenAlex filter list (1 credit each), never search=.
 
@@ -271,7 +272,8 @@ def tier_candidates(tier: str, slug: str, oa, *, ref: dt.date, errors: list[str]
                   foundational papers the library is missing)
       vocabulary  the library's own seed query (its rubric's strong terms and
                   outcome terms) by year slice: the last two years, then 3-5
-                  and 6-10 years back, most cited first
+                  and 6-10 years back, most cited first; deep (bulk grow
+                  only): narrower slices back to the start, up to 5 pages each
     """
     if tier == "recent":
         return find_candidates(slug, oa, ref=ref, errors=errors)
@@ -315,9 +317,13 @@ def tier_candidates(tier: str, slug: str, oa, *, ref: dt.date, errors: list[str]
         from backend.app.corpus.multi_domain_reason import DOMAINS
         base = _without_year(DOMAINS[slug].seed_filter)
         y = ref.year
-        for y0, y1 in ((y - 1, y), (y - 5, y - 2), (y - 10, y - 6)):
+        slices = ((y - 1, y), (y - 5, y - 2), (y - 10, y - 6))
+        if deep:
+            slices = ((y - 1, y), (y - 3, y - 2), (y - 5, y - 4), (y - 7, y - 6), (y - 10, y - 8), (y - 15, y - 11),
+                      (1950, y - 16))
+        for y0, y1 in slices:
             try:
-                for w in _list(oa, f"{base},publication_year:{y0}-{y1}"):
+                for w in _list(oa, f"{base},publication_year:{y0}-{y1}", pages=5 if deep else 1):
                     c = _cand(w, "vocabulary", f"matches this library's own search terms ({y0}-{y1})")
                     if c:
                         out.append(c)
@@ -329,7 +335,7 @@ def tier_candidates(tier: str, slug: str, oa, *, ref: dt.date, errors: list[str]
     raise ValueError(f"unknown search tier {tier!r}")
 
 
-def search(slug: str, oa, *, ref: dt.date, need: int, errors: list[str]) -> dict:
+def search(slug: str, oa, *, ref: dt.date, need: int, errors: list[str], deep: bool = False) -> dict:
     """Widen the search tier by tier until the library has `need` in-scope,
     deduplicated candidates, or every tier has been tried (exhausted). The
     rubric, core scope and dedupe are exactly select()'s; nothing is loosened.
@@ -343,6 +349,7 @@ def search(slug: str, oa, *, ref: dt.date, need: int, errors: list[str]) -> dict
     chosen: list[tuple[dict, dict]] = []
     drops: dict = {}
     stopped = None
+    fetch = DEEP_FETCH_CHUNK if deep else FETCH_CHUNK
     failed: list[str] = []           # tiers an OpenAlex error cut short (after retries)
     for tier in SEARCH_TIERS:
         if len(chosen) >= need:
@@ -350,7 +357,7 @@ def search(slug: str, oa, *, ref: dt.date, need: int, errors: list[str]) -> dict
         kept_before = len(chosen)
         n_err = len(errors)
         try:
-            new = [c for c in tier_candidates(tier, slug, oa, ref=ref, errors=errors) if c["wid"] not in seen]
+            new = [c for c in tier_candidates(tier, slug, oa, ref=ref, errors=errors, **({"deep": True} if deep else {})) if c["wid"] not in seen]
             if len(errors) > n_err:            # the tier caught an OpenAlex error itself
                 failed.append(tier)
         except CallBudget.Spent as e:
@@ -372,8 +379,8 @@ def search(slug: str, oa, *, ref: dt.date, need: int, errors: list[str]) -> dict
                 tried.add(c["wid"])
         seen.update({c["wid"]: c for c in new})
         todo = [c["wid"] for c in new if c["wid"] not in records]
-        for k in range(0, max(1, len(todo)), FETCH_CHUNK):
-            chunk = todo[k:k + FETCH_CHUNK]
+        for k in range(0, max(1, len(todo)), fetch):
+            chunk = todo[k:k + fetch]
             if chunk:
                 try:
                     records.update(fetch_records(oa, chunk))
@@ -386,7 +393,7 @@ def search(slug: str, oa, *, ref: dt.date, need: int, errors: list[str]) -> dict
                     break
                 tried.update(chunk)
             chosen, drops = select(slug, [c for c in seen.values() if c["wid"] in tried], records,
-                                   ref=ref, cap=need)
+                                   ref=ref, cap=need, need_abstract=deep)
             if len(chosen) >= need:
                 break
         tiers.append({"tier": tier, "seen": len(new), "kept": len(chosen) - kept_before})
@@ -407,10 +414,11 @@ def search(slug: str, oa, *, ref: dt.date, need: int, errors: list[str]) -> dict
 
 
 def fetch_records(oa, wids: list[str]) -> dict[str, dict]:
+    from backend.app.corpus.records import OPENALEX_SELECT
     out: dict[str, dict] = {}
     for k in range(0, len(wids), 50):
         body = with_retry(lambda: oa.get("/works", {"filter": "openalex_id:" + "|".join(wids[k:k + 50]),
-                                                    "per-page": "50"}))
+                                                    "per-page": "50", "select": OPENALEX_SELECT}))
         for r in body.get("results") or []:
             out[_wid(r.get("id", ""))] = r
     return out
@@ -431,7 +439,7 @@ def _entry(rec: dict, cand: dict, label: str, rationale: str, ref: dt.date) -> d
 
 
 def select(slug: str, cands: list[dict], records: dict[str, dict], *,
-           ref: dt.date, cap: int = MAX_NEW_PER_LIBRARY) -> tuple[list[tuple[dict, dict]], dict]:
+           ref: dt.date, cap: int = MAX_NEW_PER_LIBRARY, need_abstract: bool = False) -> tuple[list[tuple[dict, dict]], dict]:
     """Rubric, then dedupe; ranked; at most `cap` (this run's need for the
     library). Returns ([(entry, raw)], drop counts)."""
     from collections import Counter
@@ -461,6 +469,9 @@ def select(slug: str, cands: list[dict], records: dict[str, dict], *,
         rec = records.get(c["wid"])
         if rec is None:
             drops["record not returned"] += 1
+            continue
+        if need_abstract and not _abstract_of(rec):   # bulk grow reads abstracts only: nothing to read here
+            drops["no abstract"] += 1
             continue
         label, why = classify(rec, abstract=_abstract_of(rec), config=cfg)
         if label != "on-domain":                 # borderline is excluded from weekly growth
@@ -493,12 +504,22 @@ def select(slug: str, cands: list[dict], records: dict[str, dict], *,
     lib_papers = [from_openalex(r) for r in raw if _wid(r.get("id", "")) in known_wids]
     base = len(deduplicate(lib_papers))
     accepted: list[tuple[dict, dict]] = []
-    for e, r in out:
-        trial = lib_papers + [from_openalex(x) for _e, x in accepted] + [from_openalex(r)]
-        if len(deduplicate(trial)) != base + len(accepted) + 1:
+    papers: list = []
+
+    def accept(group: list) -> None:
+        """In order; a group that adds no duplicate is taken whole, else it is split (same result as one by one)."""
+        ps = [from_openalex(r) for _e, r in group]
+        if len(deduplicate(lib_papers + papers + ps)) == base + len(papers) + len(ps):
+            accepted.extend(group)
+            papers.extend(ps)
+        elif len(group) == 1:
             drops["duplicate by ingestion dedupe"] += 1
-            continue
-        accepted.append((e, r))
+        else:
+            accept(group[:len(group) // 2])
+            accept(group[len(group) // 2:])
+
+    if out:
+        accept(out)
     drops["beyond this run's need for the library"] += max(0, len(accepted) - cap)
     return accepted[:cap], {k: v for k, v in drops.items() if v}
 
@@ -521,7 +542,7 @@ def _prompt_for(entry: dict) -> tuple[str, str, float]:
 
 
 def prepare(slug: str, cl: Clients, *, ref: dt.date, errors: list[str], need: int = MAX_NEW_PER_LIBRARY,
-            oa=None) -> dict:
+            oa=None, deep: bool = False) -> dict:
     """Free: widening search (search) -> rubric -> core scope -> dedupe ->
     full text -> rendered prompts with per-paper projections (batch and
     sync), best first. Nothing is submitted here. `oa`: the run's
@@ -535,7 +556,8 @@ def prepare(slug: str, cl: Clients, *, ref: dt.date, errors: list[str], need: in
         return {"slug": slug, "items": [], "candidates": 0, "dropped": {}, "note": "no share this run",
                 "funnel": {"need": 0, "seen": 0, "kept": 0, "dropped": {}, "tiers": [], "exhausted": False,
                            "stopped": None, "short": 0}}
-    found = search(slug, oa or cl.openalex, ref=ref, need=need, errors=errors)
+    found = search(slug, oa or cl.openalex, ref=ref, need=need, errors=errors,
+                   **({"deep": True} if deep else {}))
     chosen, drops, funnel = found["chosen"], found["funnel"]["dropped"], found["funnel"]
     items = []
     for e, r in chosen:

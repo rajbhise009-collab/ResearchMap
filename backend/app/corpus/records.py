@@ -18,6 +18,8 @@ DOMAINS = REPO_ROOT / "data" / "domains"
 _KEEP = ("id", "doi", "title", "display_name", "publication_year", "publication_date",
          "cited_by_count", "is_retracted", "is_paratext", "type", "referenced_works",
          "abstract_inverted_index", "ids")
+# Every OpenAlex record fetch asks only for what slim() keeps (select=): same credits, much smaller responses.
+OPENALEX_SELECT = ",".join(_KEEP + ("authorships", "primary_location", "primary_topic", "open_access", "locations"))
 
 
 def slim(r: dict) -> dict:

@@ -266,8 +266,46 @@ def model_id(provider: str) -> str:
 
 # ------------------------------------------------------------------ the paid pipeline (one library)
 
+def pilot_items(slug: str, ref: dt.date) -> list[dict]:
+    """A new library's audited pilot papers, as extraction items (abstract only). Papers outside the core scope move
+    to scope_excluded; papers without an abstract are listed under pilot_unread and leave the library (nothing to
+    read). Nothing is extracted here."""
+    from backend.app.corpus import records
+    from backend.app.corpus.multi_domain import DOMAINS
+    from backend.app.grow import core
+    from backend.app.grow.queued import apply_core_scope
+    apply_core_scope({"domain_key": next(k for k, c in DOMAINS.items() if c.slug == slug)})
+    p = core.domains_dir() / slug / "prelabelled.json"
+    pre = json.loads(p.read_text())
+    recs = {r.get("id", "").rsplit("/", 1)[-1]: r for r in records.load(slug)["records"]}
+    keep = [e for e in pre["entries"] if e.get("abstract") and e["wid"] in recs]
+    pre.setdefault("pilot_unread", []).extend({"wid": e["wid"], "title": e.get("title"), "reason": "no abstract"}
+                                              for e in pre["entries"] if e not in keep)
+    out = []
+    for e in keep:
+        e.update(input_source="abstract_only", fulltext_source=None, abstract_only=True)
+        e.setdefault("added_on", ref.isoformat())
+        prompt, src, _inr = core._prompt_for(e)
+        out.append({"entry": e, "record": recs[e["wid"]], "prompt": prompt, "src": src, "pilot": True})
+    pre["entries"], pre["n_kept"] = keep, len(keep)
+    p.write_text(json.dumps(pre))
+    return out
+
+
+def already_read(pid: str) -> bool:
+    """This paper's abstract was already extracted (another library, or an earlier run): never paid again."""
+    from backend.app.corpus.run_batch_corpus import V11
+    from backend.app.extraction.cache import ExtractionCache
+    c = ExtractionCache()
+    return any(c.get(pid, model_id(p), src, V11.hash) is not None
+               for p in ("haiku", "gemini") for src in ("abstract", "fulltext"))
+
+
 def run_library(slug: str, need: int, *, provider: str, cap_inr: float, run: str, cl, ref: dt.date,
-                report: dict) -> None:
+                report: dict, deep: bool = False, pilot: bool = False, retrieve_only: bool = False,
+                pairing: bool = True) -> None:
+    """deep: wider vocabulary search, abstract required. pilot: also extract the library's audited pilot papers.
+    retrieve_only: stop after the free retrieval. pairing=False: no pair file (bulk_all pairs new libraries itself)."""
     from backend.app.grow import core
     rd = run_dir(run)
     sp = rd / f"{slug}.json"
@@ -287,7 +325,10 @@ def run_library(slug: str, need: int, *, provider: str, cap_inr: float, run: str
             return
         oa = CachingOA(cl.openalex, rd / "openalex_cache")
         try:
-            prep = core.prepare(slug, cl, ref=ref, errors=st["errors"], need=need, oa=oa)
+            pilots = pilot_items(slug, ref) if pilot else []
+            prep = core.prepare(slug, cl, ref=ref, errors=st["errors"], need=max(0, need - len(pilots)), oa=oa,
+                                **({"deep": True} if deep else {}))
+            prep["items"] = pilots + prep["items"]
         except Exception as e:  # noqa: BLE001  (credit limit, network): checkpoint and resume later
             st["errors"].append(f"retrieve paused: {type(e).__name__}: {str(e)[:160]}")
             _write(sp, st)
@@ -303,7 +344,8 @@ def run_library(slug: str, need: int, *, provider: str, cap_inr: float, run: str
             _write(sp, st)
             lib["status"] = "retrieval found 0 papers (kept 'planned'; re-run retries)"
             return
-        reqs = [r for it in prep["items"] for r in requests_for(it, provider)]
+        reqs = [r for it in prep["items"] if not (deep and already_read(f"openalex:{it['entry']['wid']}"))
+                for r in requests_for(it, provider)]
         _write(rd / f"{slug}.items.json", {"items": prep["items"], "requests": reqs})
         st.update(stage="retrieved", found=len(prep["items"]), funnel=prep.get("funnel"),
                   openalex_calls=oa.calls, openalex_cached=oa.hits)
@@ -311,6 +353,9 @@ def run_library(slug: str, need: int, *, provider: str, cap_inr: float, run: str
     data = _read(rd / f"{slug}.items.json", {"items": [], "requests": []})
     reqs = data["requests"]
     lib.update(found=st.get("found", 0), requests=len(reqs))
+    if retrieve_only:
+        lib.update(status=st["stage"], projected_usd=sum(cost_usd(r, provider) for r in reqs))
+        return
 
     if st["stage"] == "retrieved":                                 # money rule, then submit in batches
         proj_usd = sum(cost_usd(r, provider) for r in reqs)
@@ -376,8 +421,9 @@ def run_library(slug: str, need: int, *, provider: str, cap_inr: float, run: str
         _write(sp, st)
 
     if st["stage"] == "added":                                     # incremental pairing (deterministic)
-        pairs = incremental_pairs(slug, st.get("added", []))
-        _write(core.grow_dir(slug) / "bulk_pairs_pending.json", {"run": run, "pairs": pairs})
+        pairs = incremental_pairs(slug, st.get("added", [])) if pairing else []
+        if pairing:
+            _write(core.grow_dir(slug) / "bulk_pairs_pending.json", {"run": run, "pairs": pairs})
         st.update(stage="scored", pairs=len(pairs))
         _write(sp, st)
     lib.update(added=len(st.get("added", [])), failed=st.get("failed", []), pairs_awaiting_check=st.get("pairs", 0),
@@ -493,7 +539,14 @@ def validate_and_add(slug: str, data: dict, raw: dict[str, str], provider: str, 
         out = _validate_and_cache(_paper_from_entry(it["entry"]), text, src=rs[0]["src"], model=model_id(provider),
                                   cache=cache)
         (ok.append(pid) if out == "ok" else fails.append([pid, out]))
+    ok += sorted(pid for pid in items if pid not in by_pid)         # read earlier: nothing was requested
     added = []
+    pilots = {it["entry"]["wid"] for it in data["items"] if it.get("pilot")}
+    if pilots:                                                     # pilot papers re-enter only if they were read
+        p = core.domains_dir() / slug / "prelabelled.json"
+        pre = json.loads(p.read_text())
+        pre["entries"] = [e for e in pre["entries"] if e["wid"] not in pilots]
+        _write(p, pre)
     if ok:
         pairs = [(items[p]["entry"], items[p]["record"]) for p in ok]
         added = [f"openalex:{w}" for w in core.add_to_library(slug, pairs, ref=ref, excluded=[])]

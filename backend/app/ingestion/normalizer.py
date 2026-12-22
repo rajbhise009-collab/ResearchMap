@@ -46,6 +46,7 @@ from __future__ import annotations
 
 import re
 import unicodedata
+from functools import lru_cache
 from collections.abc import Iterable
 
 from backend.app.models import Paper, Source
@@ -79,6 +80,7 @@ _NON_ALNUM_RE = re.compile(r"[^a-z0-9 ]+")
 _HTML_TAG_RE = re.compile(r"<[^>]+>")
 
 
+@lru_cache(maxsize=200_000)
 def normalize_title(title: str) -> str:
     """Case-fold, strip HTML tags/diacritics/punctuation, collapse whitespace.
 
@@ -113,6 +115,7 @@ CROSS_YEAR_WINDOW = 2
 _AUTHOR_LAST_NAME_RE = re.compile(r"[^a-z\-]")
 
 
+@lru_cache(maxsize=200_000)
 def _normalize_last_name(author: str) -> str:
     """Reduce an author string to a normalized last-name token.
 
@@ -570,8 +573,13 @@ def deduplicate(papers: Iterable[Paper], *, title_similarity: bool = True) -> li
 
         # Pass 5 — title similarity (see title_similarity_check).
         if match_id is None and title_similarity and paper.authors and paper.abstract:
+            # the check's first two conditions, tested first because they are cheap (same result)
+            first = _normalize_last_name(paper.authors[0])
             hits = [cid for cid, cand in by_id.items()
-                    if title_similarity_check(paper, cand)["merge"]]
+                    if first and paper.year is not None and cand.year is not None and cand.authors
+                    and abs(paper.year - cand.year) <= TITLE_SIM_YEAR_WINDOW
+                    and _normalize_last_name(cand.authors[0]) == first
+                    and title_similarity_check(paper, cand)["merge"]]
             if hits:
                 match_id = min(hits)
 

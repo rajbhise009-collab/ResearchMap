@@ -81,12 +81,33 @@ def append_results(slug: str, raw: dict[str, str], base: dict[str, dict]) -> dic
     return {"stats": dict(stats), "file_counts": materialize_verdicts(slug)}
 
 
-def run_haiku(slug: str, prompts: dict[str, str], base: dict[str, dict], state: Path) -> dict:
+PAIR_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["explanation", "relationship"],
+               "properties": {"relationship": {"type": "string", "enum": ["contradicts", "supports", "none"]},
+                              "explanation": {"type": "string"}}}
+
+
+def failed_pairs(slug: str) -> list[dict]:
+    """Bulk pairs whose request came back unreadable and that no later check answered, in pair-file form."""
+    from backend.app.corpus.multi_domain_reason import _pair_key, _verdict_log_path
+    p = _verdict_log_path(slug)
+    last: dict[tuple, dict] = {}
+    for line in p.read_text().splitlines() if p.exists() else []:
+        r = json.loads(line) if line.strip() else {}
+        if r.get("source") == "bulk_grow":
+            k = _pair_key(r["from_claim_id"], r["to_claim_id"])
+            if last.get(k, {"relationship": "fail"})["relationship"] == "fail":
+                last[k] = r
+    return [{"from": r["from_claim_id"], "to": r["to_claim_id"], "shared_terms": r.get("shared_terms"),
+             **{f: r[f] for f in ("a_paper_id", "a_text", "b_paper_id", "b_text")}}
+            for r in last.values() if r["relationship"] == "fail"]
+
+
+def run_haiku(slug: str, prompts: dict[str, str], base: dict[str, dict], state: Path, schema: dict | None = None) -> dict:
     """Submit once, bill once (Anthropic ledger), append verdicts."""
     from backend.app.extraction import anthropic_client as A
     from backend.app.extraction import anthropic_money as M
     st = json.loads(state.read_text()) if state.exists() else {}
-    bc = A.AnthropicBatchClient()
+    bc = A.AnthropicBatchClient(schema=schema) if schema else A.AnthropicBatchClient()
     if not st.get("batch_id"):
         st = {"batch_id": bc.submit(prompts, display_name=f"researchmap-bulk-pairs-{slug}"), "keys": sorted(prompts),
               "recorded": False}

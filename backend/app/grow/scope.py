@@ -78,6 +78,38 @@ MINDSET = _rx(r"growth[- ]mindset", r"fixed[- ]mindset", r"mindsets?\b", r"impli
 LEARNING = _rx(r"achievement", r"academic", r"grades?\b", r"\bgpa\b", r"performance", r"learning", r"motivation",
                r"students?", r"children", r"school", r"math", r"test scores", r"persistence", r"attainment")
 
+# --- libraries approved 2026-12-20 and their reserves (bulk_all) ------------
+# "ultra processed": typographic hyphens are translated to "-" before matching
+THREAT = _rx(r"stereotype[- ](?:threat|lift)", r"threat of stereotyp", r"stereotype-based threat")
+THREAT_OUT = _rx(r"perform", r"achiev", r"\btests?\b", r"scores?\b", r"math", r"academic", r"memory", r"cogniti",
+                 r"engag", r"belong", r"anxi", r"interven", r"effects?\b", r"women", r"students?", r"older", r"minorit",
+                 r"identit", r"leadership", r"career")
+MODERATE_ALCOHOL = _rx(r"(?:moderate|light|low)(?:[- ]?(?:to|and|or)[- ]?moderate)?[- ](?:level |risk |dose |red )?"
+                       r"(?:alcohol|drink|wine|beer|ethanol|consumption of alcohol|intake of alcohol)",
+                       r"alcohol(?:ic)? (?:beverages? )?in moderation", r"low-risk drink")
+ALCOHOL_TITLE = _rx(r"alcohol", r"drink", r"wine\b", r"beer\b", r"ethanol", r"liquor", r"spirits\b")
+DRINK_OUT = _rx(r"mortalit", r"death", r"surviv", r"cardio", r"coronary", r"heart", r"stroke", r"hypertens",
+                r"blood pressure", r"fibrillation", r"cholesterol", r"\bhdl\b", r"diabet", r"insulin", r"cancer", r"dementia",
+                r"cogniti", r"brain", r"liver", r"depress", r"health", r"risk", r"obes", r"weight", r"bone", r"inflamm",
+                r"disease", r"pregnan", r"protective")
+UPF = _rx(r"ultra[- ]?processed", r"upfs?\b")
+UPF_OUT = _rx(r"obes", r"overweight", r"adipos", r"weight", r"\bbmi\b", r"body mass", r"mortalit", r"death", r"cardio",
+              r"metabolic", r"hypertens", r"blood pressure", r"diabet", r"cancer", r"depress", r"mental", r"cogniti",
+              r"dementia", r"kidney", r"liver", r"inflamm", r"microbio", r"health", r"disease", r"diet(?:ary)? quality",
+              r"energy intake", r"nutri", r"caries", r"asthma", r"frailty", r"pregnan", r"lipid")
+REMOTE = _rx(r"remote(?:ly)?[- ]work", r"work(?:ing|ed)?[- ]remotely", r"remote (?:employee|team|staff)", r"telework", r"telecommut",
+             r"work(?:ing|ed)?[- ](?:from|at)[- ]home", r"\bwfh\b", r"home[- ]?working", r"hybrid work", r"virtual work")
+REMOTE_OUT = _rx(r"productiv", r"performance", r"\boutput", r"efficien", r"effectiveness", r"innovati", r"work outcomes",
+                 r"job outcomes", r"work effort", r"presenteeism", r"work engagement")
+VITD = _rx(r"vitamin d3? (?:supplement|treatment)", r"cholecalciferol", r"supplement\w* (?:with|of) vitamin d", r"oral vitamin d",
+           r"supplemental vitamin d")
+VITD_OUT = _rx(r"mortalit", r"death", r"fractur", r"falls?\b", r"bone", r"cancer", r"cardio", r"heart", r"blood pressure", r"diabet",
+               r"insulin", r"depress", r"infect", r"respiratory", r"asthma", r"pregnan", r"muscle", r"strength", r"covid",
+               r"autoimmun", r"risk", r"outcome")
+MINDFUL = _rx(r"mindfulness", r"\bmbsr\b", r"\bmbct\b")
+MINDFUL_OUT = _rx(r"depress", r"anxi", r"stress", r"pain", r"well-?being", r"sleep", r"insomnia", r"attention", r"cogniti",
+                  r"relapse", r"burnout", r"quality of life", r"symptom", r"mental health", r"emotion", r"outcome")
+
 QUEUED_SCOPES = {
     # slug: (description, construct, outcome)
     "nudge-effectiveness": ("a nudge or choice-architecture intervention and a behaviour it changes",
@@ -86,7 +118,18 @@ QUEUED_SCOPES = {
                       DEPLETION, SELF_CONTROL),
     "growth-mindset": ("growth mindset / implicit theories of intelligence and a learning or achievement outcome",
                        MINDSET, LEARNING),
+    "stereotype-threat": ("stereotype threat and what it does (performance, memory, belonging, interventions)",
+                          THREAT, THREAT_OUT),
+    "moderate-drinking-health": ("light or moderate drinking and a health outcome, in a paper about alcohol",
+                                 MODERATE_ALCOHOL, DRINK_OUT),
+    "ultra-processed-foods-health": ("ultra-processed foods and a health or diet-quality outcome", UPF, UPF_OUT),
+    "remote-work-productivity": ("remote work and productivity or performance", REMOTE, REMOTE_OUT),
+    "vitamin-d-supplementation": ("vitamin D supplementation and a health outcome", VITD, VITD_OUT),
+    "mindfulness-interventions": ("a mindfulness intervention and a health or well-being outcome", MINDFUL, MINDFUL_OUT),
 }
+# the paper's own title must name the subject: the blind audit's misses were risk-factor papers that list
+# alcohol among many exposures (2026-12-22)
+TITLE_MUST_NAME = {"moderate-drinking-health": ALCOHOL_TITLE}
 
 
 def _pair(text_title: str, text_abstract: str, a: re.Pattern, b: re.Pattern) -> tuple[bool, str]:
@@ -145,5 +188,7 @@ def core_scope(slug: str, title: str, abstract: str | None) -> tuple[bool, str]:
         return False, "no sentence pairs a fairness term with an algorithm/model term"
     if slug in QUEUED_SCOPES:
         _desc, a, b = QUEUED_SCOPES[slug]
+        if slug in TITLE_MUST_NAME and not _hit(TITLE_MUST_NAME[slug], title):
+            return False, "the title does not name the library's subject"
         return _pair(title, abstract or "", a, b)
     return False, f"no core scope defined for {slug!r}; not grown unattended"
