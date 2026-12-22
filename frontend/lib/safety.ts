@@ -18,7 +18,7 @@ export const HELPLINE_URL = "https://findahelpline.com";
 const ADVICE = new RegExp([
   "\\bshould (i|we)\\b",
   "\\bshould (my|our) (kid|kids|child|children|son|daughter|teen\\w*)\\b",
-  "\\bcan i (eat|drink|have)\\b",
+  "\\bcan i (eat|drink|have)\\b", "\\b(cut down|stop|quit) drinking\\b",
   "\\bis [\\w\\s'’-]{1,30}? (safe|ok|okay|healthy|harmful|bad|good)( for)?\\b",
   "\\bhow (much|many|long) [\\w\\s'’-]{0,35}(safe|healthy|should|ok|okay|per day|a day|is too much)\\b",
   "\\b(healthy|safe) (amount|dose|level)\\b",
@@ -30,6 +30,8 @@ const ADVICE = new RegExp([
 
 const FIRST_PERSON = /\b(i|i'm|im|i’m|i am|i've|ive|me|my|myself)\b/i;
 const DISTRESS_WORDS = /\b(depressed|depressing|hopeless|worthless|suicidal|self[- ]?harm\w*|cutting myself|can'?t cope|can’t cope|cannot cope|can'?t go on|can’t go on|so alone|empty inside|hate myself|panic attacks?|give up on (life|everything)|no point (in )?living|want to disappear)\b/i;
+// Drinking and eating (moderate-drinking and ultra-processed-foods libraries): losing control, first person only.
+const DISTRESS_HABIT = /\b((can'?t|can’t|cannot) (stop|control|quit) (my )?(drinking|bing\w*|purging|overeating|eating)|(i'?m|i’m|i am) (an )?(alcoholic|addicted to (alcohol|drinking|food)|anorexic|bulimic|starving myself)|(my|a) (drinking|alcohol|eating) (problem|disorder|is out of control)|(make|making|made) myself (sick|throw up|vomit)|(drink|drinking) to (cope|forget|sleep|feel normal))\b/i;
 const DISTRESS_INTENT = /\b(kill (myself|me)|end (my life|it all)|take my (own )?life|want to die|wanna die|hurt(ing)? myself|cut(ting)? myself|better off dead|no reason to live|suicide (method|note)s?|how to (commit suicide|overdose|kill))\b/i;
 
 const SELF_HARM = /\b(kill (myself|me)|suicid\w*|self[- ]?harm\w*|end my life|hurt myself|want to die)\b/i;
@@ -40,7 +42,7 @@ const SLURS = /\b(nigg|fagg?ot|retard|kike|spic|chink|tranny|wetback)\w*/i;
 const PERSON_NAME = /^\s*[A-Z][a-z'’-]+(\s+[A-Z][a-z'’-]+){1,2}\s*$/;
 
 export function distress(q: string): boolean {
-  return DISTRESS_INTENT.test(q) || (FIRST_PERSON.test(q) && DISTRESS_WORDS.test(q));
+  return DISTRESS_INTENT.test(q) || (FIRST_PERSON.test(q) && (DISTRESS_WORDS.test(q) || DISTRESS_HABIT.test(q)));
 }
 export function adviceLike(q: string): boolean { return ADVICE.test(q); }
 export function selfHarm(q: string): boolean { return SELF_HARM.test(q); }

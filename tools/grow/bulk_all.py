@@ -202,6 +202,9 @@ def one_pass(st: dict, n: int, new: list[str], *, cl, retrieve_only: bool = Fals
         waiting = []
         for s in alloc:
             before = report["libraries"].get(s, {}).get("status")
+            # submitted, not billed yet: read from the checkpoints, so a kill right after a submit cannot lose it
+            report["committed_usd"] = {x: c.get("projected_usd", 0) * B.PAD for x in alloc
+                                       if (c := B._read(B.run_dir(run) / f"{x}.json", {})).get("stage") == "submitted"}
             # this pass's cap = what is left overall + what this pass already billed (run_library subtracts that)
             cap = left_inr(st) + report["spent_usd"] * B.FX
             B.run_library(s, alloc[s], provider=CFG["provider"], cap_inr=cap, run=run, cl=cl, ref=dt.date.today(),
