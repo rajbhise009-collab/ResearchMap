@@ -111,14 +111,39 @@ function spread(marks: TerrainMark[]): TerrainMark[] {
   });
 }
 
+/** Region names sit just above their area, unless a mark or another name is already there: then the nearest clear spot
+ *  above or below. Widths are estimates (a phone draws the names larger, so names keep a phone's distance from each
+ *  other). Display only, and the same every time. */
+function placeRegions(regions: TerrainData["regions"], marks: TerrainMark[], [x0, y0, x1, y1]: number[]) {
+  const spots = marks.flatMap((m) => m.pts.map((p) => [p[0], p[1]]));
+  const done: { x: number; y: number; w: number }[] = [];
+  return regions.map((r) => {
+    const w = r.label.length * 7.6, wide = r.label.length * 11;
+    const x = Math.min(Math.max(r.x, x0 + w / 2 + 6), x1 - w / 2 - 6);
+    let best = { y: r.y - 18, cost: Infinity };
+    for (const dy of [-18, -30, 24, -42, 36, -54, 48, -66, 60]) {
+      const y = r.y + dy;
+      if (y < y0 + 20 || y > y1 - 10) continue;
+      const hit = spots.filter(([px, py]) => Math.abs(px - x) < w / 2 + 7 && py > y - 20 && py < y + 11).length;
+      const clash = done.filter((d) => Math.abs(d.x - x) < (d.w + wide) / 2 && Math.abs(d.y - y) < 26).length;
+      const cost = hit * 10 + clash * 40 + Math.abs(dy + 18) / 12;
+      if (cost < best.cost) best = { y, cost };
+    }
+    done.push({ x, y: best.y, w: wide });
+    return { label: r.label, x, y: best.y };
+  });
+}
+
 /** The map: contours, one dot per paper, region labels, and every mark as a real link.
  *  Server-rendered SVG (no JavaScript needed to read it). `crop` frames the papers (library pages);
  *  the home page uses the whole field, which leans right so the headline sits on open ground. */
-export default function Terrain({ data, featured, animate = false, crop = false, theme = "field", marks = true, labels = true, hits, thin = false }: {
+export default function Terrain({ data, featured, animate = false, crop = false, theme = "field", marks = true, labels = true, hits, thin = false, contoursId }: {
   data: TerrainData; featured?: string; animate?: boolean; crop?: boolean; theme?: "field" | "chart";
   marks?: boolean; labels?: boolean; hits?: string[];
   /** a lighter drawing for small tiles: every third contour level */
   thin?: boolean;
+  /** gives the contour lines an id, so another drawing on the page can reuse them (<use>) */
+  contoursId?: string;
 }) {
   const [x0, y0, x1, y1] = crop ? data.bbox : [0, 0, data.W, data.H];
   const shown = spread(hits ? data.marks.filter((m) => hits.includes(m.id)) : data.marks);
@@ -126,7 +151,7 @@ export default function Terrain({ data, featured, animate = false, crop = false,
     <svg className={`terrain terrain-${theme}${animate ? " animate" : ""}`} viewBox={`${x0} ${y0} ${x1 - x0} ${y1 - y0}`}
          preserveAspectRatio="xMidYMid meet" role={marks && shown.length > 0 ? "group" : "img"}
          aria-label={`Map of ${data.n} papers. Nearby papers describe similar work.`}>
-      <g className="contours" fill="none">
+      <g className="contours" fill="none" id={contoursId}>
         {data.contours.filter((c) => !thin || c.level % 3 === 1).map((c, i) => (
           <path key={i} d={c.d} pathLength={1} className="draw"
                 style={{ "--lv": c.level, animationDelay: `${c.level * 0.05}s`, strokeOpacity: 0.16 + 0.07 * c.level,
@@ -134,7 +159,7 @@ export default function Terrain({ data, featured, animate = false, crop = false,
         ))}
       </g>
       <g className="papers" aria-hidden="true"><path d={data.papers.map(([, x, y]) => `M${x} ${y}h.1`).join("")} /></g>
-      {labels && <g className="regions" aria-hidden="true">{data.regions.map((r) => <text key={r.label} x={r.x} y={r.y - 18}>{r.label}</text>)}</g>}
+      {labels && <g className="regions" aria-hidden="true">{placeRegions(data.regions, marks ? shown : [], [x0, y0, x1, y1]).map((r) => <text key={r.label} x={r.x} y={r.y}>{r.label}</text>)}</g>}
       {hits && hits.length > 0 && (
         <g className="rings" aria-hidden="true">
           {shown.map((m) => <circle key={m.id} cx={m.pts[0][0]} cy={m.pts[0][1]} r="26" />)}

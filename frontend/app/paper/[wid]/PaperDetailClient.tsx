@@ -71,16 +71,12 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
   return (
     <div className="detail-grid">
       <div>
-        <Link prefetch={false} href={`/papers/${librarySuffix}`} className="crumb">
-          {lang.ui.all_papers}
-        </Link>
-
-        {res.autoSwitched && <LibrarySwitchNotice library={res.library} />}
-        {res.library.not_advice_note && (
-          <p className="not-advice" role="note">
-            <strong>Note:</strong> {res.library.not_advice_note}
-          </p>
-        )}
+        <div className="detail-top">
+          <Link prefetch={false} href={`/papers/${librarySuffix}`} className="crumb">
+            {lang.ui.all_papers}
+          </Link>
+          {res.autoSwitched && <LibrarySwitchNotice library={res.library} />}
+        </div>
         <header className="detail-head">
           <div className="result-head">
             <span>Paper</span>
@@ -121,6 +117,11 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
             <div><dt>Library</dt><dd>{res.library.name}</dd></div>
           </dl>
         </header>
+        {res.library.not_advice_note && (
+          <p className="not-advice" role="note">
+            <strong>Note:</strong> {res.library.not_advice_note}
+          </p>
+        )}
 
         {p.abstract_only && (
           <Caveat label={c.fidelity.label}>{c.fidelity.text}</Caveat>

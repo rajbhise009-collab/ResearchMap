@@ -74,6 +74,12 @@ export default function Landing() {
 
       {/* ---- 1. hero: one promise, one action, and the real product under it ---- */}
       <section className="lp-hero" aria-labelledby="home-h1">
+        {terrain && (
+          <svg className="lp-topo" aria-hidden="true" preserveAspectRatio="xMidYMid slice"
+               viewBox={`${terrain.bbox[0]} ${terrain.bbox[1]} ${terrain.bbox[2] - terrain.bbox[0]} ${terrain.bbox[3] - terrain.bbox[1]}`}>
+            <use href="#home-contours" />
+          </svg>
+        )}
         <p className="lp-kicker"><span className="live-dot" aria-hidden="true" />Find research questions nobody has answered yet.</p>
         <h1 id="home-h1" className="lp-h1">Understand the evidence.<br /> <span className="lp-h1-2">Uncover what the research misses.</span></h1>
         <p className="lp-sub">{site.siteName} maps the scientific evidence in a field, shows where findings conflict and what
@@ -213,7 +219,7 @@ export default function Landing() {
           <div className="home-map-frame">
             <div className="home-map-canvas">
               <div id="home-terrain" className="home-terrain">
-                <Terrain data={terrain} featured={feat?.record.qid} animate theme="chart" crop />
+                <Terrain data={terrain} featured={feat?.record.qid} animate theme="chart" crop contoursId="home-contours" />
               </div>
               <ul className="legend" aria-label="Map key">
                 <li><Glyph shape="circle" /> Open question</li>
@@ -356,7 +362,7 @@ export default function Landing() {
                   <time dateTime={e.date}>{dateShort(e.date)}</time>
                   <p className="status"><Glyph shape={STATUS[e.status].shape} /> {e.label}</p>
                   <p className="lit"><Link prefetch={false} href={`/q/${e.qid}/`} title={e.titleFull}>{e.title}</Link></p>
-                  <p className="small muted">{histLine(e.line, 200)}</p>
+                  <p className="small muted">{histLine(e.line, 200)}{e.more ? ` ${plural(e.more, "other record")} in this library changed the same way that day.` : ""}</p>
                 </li>
               ))}
             </ol>

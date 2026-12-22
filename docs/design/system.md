@@ -137,3 +137,17 @@ Live baseline: `~/ResearchMap-private/signoff/lighthouse-live-baseline.json` (pr
 | Rubber band | touch overscroll on horizontal strips, the matrix and the map's pan view | `RubberBand.tsx` |
 | Mask reveal | home section headings below the fold; the library map legend (only these) | `MaskReveal.tsx`, `motion.css` |
 | Hold to confirm | only for clearing what this browser keeps, on `/saved/` | `HoldButton.tsx` |
+
+## Launch polish (recorded 2026-12-22; the last block of `components/system.css`)
+
+- **Page heads.** The breadcrumb names the section, so a title has no line above it repeating that. Every top-level page's
+  title starts at the same height. On result and paper pages the not-advice note follows the title and stays open.
+- **Shadows and scrims** are mixed from `--shade` (dark in both themes), never from the text colour, which glows in the dark theme.
+- **Home hero.** The contour lines behind it are the home map's own, reused with `<use>` (no extra data), still, and hidden
+  from assistive technology.
+- **Map names** have a paper-coloured outline and are placed off marks and off each other (`placeRegions`, `Terrain.tsx`).
+- **"On this page"** lists share one scroll-spy (`lib/scrollSpy.ts`), worked out from positions, right in both directions.
+- **Footer:** links in three groups, then the libraries, then sources and privacy.
+- **Recent changes:** each event is named for what happened; the same change to many records of one library on one day is
+  one line with its count.
+- **Phone masthead:** one row; the badge shows "Preview" and is read aloud as "Research preview".

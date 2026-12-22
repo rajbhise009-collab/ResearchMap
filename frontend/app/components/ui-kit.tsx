@@ -32,12 +32,11 @@ export function InfoState({ state, children }: { state: "reported" | "missing" |
   return <span className="info-state" data-state={state}>{children ?? word}</span>;
 }
 
-export function PageHeader({ kicker, title, lede, actions, id }: {
-  kicker?: ReactNode; title: ReactNode; lede?: ReactNode; actions?: ReactNode; id?: string;
+export function PageHeader({ title, lede, actions, id }: {
+  title: ReactNode; lede?: ReactNode; actions?: ReactNode; id?: string;
 }) {
   return (
     <header className="page-head">
-      {kicker && <p className="ph-kicker">{kicker}</p>}
       <h1 id={id}>{title}</h1>
       {lede && <p className="ph-lede">{lede}</p>}
       {actions && <div className="ph-actions">{actions}</div>}

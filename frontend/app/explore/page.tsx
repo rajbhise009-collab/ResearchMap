@@ -15,7 +15,7 @@ export default function ExplorePage() {
   const cov = getCoverage();
   return (
     <div className="explore">
-      <PageHeader kicker="Explore evidence · every library"
+      <PageHeader
         title="What the evidence covers, and where it stops"
         lede={<>A count in every cell, from the published records. An empty cell means <strong>none in this corpus</strong>, not
           none in the world. Pick a cell to see what is behind it.</>}

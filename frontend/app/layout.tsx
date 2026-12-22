@@ -59,12 +59,11 @@ export const viewport: Viewport = {
   ],
 };
 
-const TRUST_LINKS: Array<[string, string]> = [
-  ["/overview/", "Product"], ["/documentation/", "Documentation"], ["/method/", "Methodology"], ["/accuracy/", "Accuracy"],
-  ["/about/", "About"], ["/gaps/", "What we found"],
-  ["/papers/", "Papers"], ["/privacy/", "Privacy"],
-  ["/terms/", "Terms"], ["/contact/", "Contact · report a problem"],
-  ["/saved/", "Saved"],
+// The footer's links, in the sidebar's own order and words: the application, how it is checked, the project.
+const FOOT_LINKS: Array<[string, Array<[string, string]>]> = [
+  ["ResearchMap", [["/overview/", "Product"], ["/gaps/", "What we found"], ["/papers/", "Papers"], ["/saved/", "Saved"]]],
+  ["How it is checked", [["/method/", "Methodology"], ["/accuracy/", "Accuracy"], ["/documentation/", "Documentation"]]],
+  ["About", [["/about/", "About"], ["/contact/", "Contact · report a problem"], ["/privacy/", "Privacy"], ["/terms/", "Terms"]]],
 ];
 // Next's metadata.icons doesn't apply basePath — it emits the raw URL as
 // given. For a subpath deploy that would 404. Compose the correct URL
@@ -128,7 +127,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <div className="masthead-in">
                 <a className="wordmark" href="/">{site.siteName}</a>
                 <a className="preview-badge" href="/accuracy/" title="Not yet validated: see what has and has not been measured">
-                  Research preview</a>
+                  <span className="pb-long">Research </span>preview</a>
                 <span className="grow" />
                 <SiteNav />
                 <PaletteHint />
@@ -158,12 +157,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                         libs={lang.libraries_note.items.map((l) => ({ slug: l.slug, name: l.name, n_papers: l.n_papers }))}
                       />
                     </p>
+                    {site.contactEmail && <a className="foot-mail" href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>}
                   </div>
                   <nav className="foot-links" aria-label="About this site">
-                    {TRUST_LINKS.map(([href, label]) => (
-                      <Link prefetch={false} key={href} href={href}>{label}</Link>
+                    {FOOT_LINKS.map(([group, links]) => (
+                      <div className="foot-group" key={group}>
+                        <h2 className="foot-h">{group}</h2>
+                        <ul>
+                          {links.map(([href, label]) => (
+                            <li key={href}><Link prefetch={false} href={href}>{label}</Link></li>
+                          ))}
+                        </ul>
+                      </div>
                     ))}
-                    {site.contactEmail && <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>}
                   </nav>
                 </div>
                 <div className="foot-cols">

@@ -20,7 +20,6 @@ export default function QuestionsPage() {
   return (
     <article className="doc">
       <div className="hero">
-        <div className="eyebrow">Questions · across every library</div>
         <h1>Every question we track</h1>
         <p className="lede">One list of every open question, disagreement and limitation, from all libraries. Use it to
           filter, follow or cite a single question: each has a permanent record with its status in words, when it was

@@ -22,7 +22,7 @@ export default function Overview() {
   const built = facts.map((f) => f.built).filter(Boolean).sort().slice(-1)[0];
   return (
     <div className="overview">
-      <PageHeader kicker="Overview" title="Where to start"
+      <PageHeader title="Where to start"
         lede={<>Pick up where you left off, or open one of {tiles.length} libraries. Every count here comes from the published records.</>}
         actions={<Link prefetch={false} className="btn btn-primary" href="/library/">Search a library</Link>} />
 
@@ -61,7 +61,7 @@ export default function Overview() {
               <time className="mono" dateTime={e.date}>{longDate(e.date)}</time>
               <span className="status"><Glyph shape={STATUS[e.status].shape} /> {e.label}</span>
               <Link prefetch={false} href={`/q/${e.qid}/`} title={e.titleFull}>{e.title}</Link>
-              <span className="small muted">{histLine(e.line, 200)}</span>
+              <span className="small muted">{histLine(e.line, 200)}{e.more ? ` ${plural(e.more, "other record")} in this library changed the same way that day.` : ""}</span>
             </li>
           ))}
         </ol>

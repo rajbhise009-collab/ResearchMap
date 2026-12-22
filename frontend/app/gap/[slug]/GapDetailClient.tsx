@@ -165,16 +165,12 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
   return (
     <div className="detail-grid">
       <div>
-        <Link prefetch={false} href={`/gaps/${librarySuffix}`} className="crumb">
-          {lang.ui.all_opportunities}
-        </Link>
-
-        {res.autoSwitched && <LibrarySwitchNotice library={res.library} />}
-        {res.library.not_advice_note && (
-          <p className="not-advice" role="note">
-            <strong>Note:</strong> {res.library.not_advice_note}
-          </p>
-        )}
+        <div className="detail-top">
+          <Link prefetch={false} href={`/gaps/${librarySuffix}`} className="crumb">
+            {lang.ui.all_opportunities}
+          </Link>
+          {res.autoSwitched && <LibrarySwitchNotice library={res.library} />}
+        </div>
         <header className="detail-head">
           <div className="result-head">
             {recordStatus ?? (status ? <StatusLine status={status} />
@@ -217,6 +213,11 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
             </div>
           )}
         </header>
+        {res.library.not_advice_note && (
+          <p className="not-advice" role="note">
+            <strong>Note:</strong> {res.library.not_advice_note}
+          </p>
+        )}
 
         {contradictionPair && (
           <section id="disagreement" className="block">

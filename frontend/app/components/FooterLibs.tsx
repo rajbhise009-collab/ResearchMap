@@ -22,7 +22,7 @@ export default function FooterLibs({ label, intro, items }: { label: string; int
   const path = (usePathname() || "/").toLowerCase().replace(/\/+$/, "") || "/";
   if (COMPACT.has(path)) {
     return (
-      <section className="foot-col foot-sources">
+      <section className="foot-col foot-sources foot-libs-col">
         <h2 className="foot-h">{label}</h2>
         <ul className="foot-sources-list foot-libs-compact">
           {items.map((lib) => (
@@ -35,7 +35,7 @@ export default function FooterLibs({ label, intro, items }: { label: string; int
     );
   }
   return (
-    <section className="foot-col foot-sources">
+    <section className="foot-col foot-sources foot-libs-col">
       <h2 className="foot-h">{label}</h2>
       <p className="foot-sources-intro foot-libs-intro">{intro}</p>
       <ul className="foot-sources-list foot-libs">
@@ -43,7 +43,7 @@ export default function FooterLibs({ label, intro, items }: { label: string; int
           <li key={lib.slug}>
             <strong><Link prefetch={false} href={`/library/${lib.slug}/`}>{lib.name}</Link></strong>{" "}
             <span className="foot-sources-note">
-              ({lib.n_papers} papers) — {lib.rest}
+              ({lib.n_papers} papers) {lib.rest}
               {lib.support && <span className="foot-support">{lib.support}</span>}
             </span>
           </li>

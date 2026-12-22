@@ -18,7 +18,7 @@ export default function Docs() {
   const labels = getLabelsSummary();
   return (
     <div className="docs-page">
-      <PageHeader kicker="Documentation" title="How to use ResearchMap"
+      <PageHeader title="How to use ResearchMap"
         lede={<>A short guide to every screen, and what each word on them means. For how results are made, read the{" "}
           <Link prefetch={false} href="/method/">methodology</Link>; for how often they are right, read <Link prefetch={false} href="/accuracy/">accuracy</Link>.</>} />
       <Fold scope=".docs-page" open={0} />

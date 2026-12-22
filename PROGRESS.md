@@ -23,6 +23,18 @@ Known gaps: Speed Insights is not available to read; search rows have no authors
 
 **After the owner dispatches the effect-size batch.** `python -m backend.app.effectsize.run --cap 136 --pay` submits one batch and, run again, collects it (billed to the ledger once, at collection). Then: `python -m backend.app.effectsize.publish`, commit `data/effectsize/`, the spend ledger and the published `effects/` files on a branch, and merge through the usual gates (a weekly run also regenerates the published files, so do not merge while one is running). The comparison view appears on a disagreement page only once its papers have data.
 
+## Launch polish (branch `launch-polish`, 2026-12-22; preview only, not merged)
+
+Design and working fixes across the whole site; no data, no backend, no new URL and none removed. Details: `docs/design/system.md`,
+"Launch polish". **Phase 6 (validation) is still outstanding.**
+
+Bugs fixed that were on the live site: a misspelt last word was not corrected when Enter was pressed quickly or not at all
+(`lib/spell.ts`); the theme switch announced the wrong theme; label changes were listed as "Newly open"; the "On this page" list
+stayed on a late section after scrolling back up; Documentation highlighted Methodology in the side navigation.
+
+Checked: type check, build, no-JS checks, 250 quick tests, claims and frozen URLs on the build. Not yet run: full e2e, full pytest,
+axe, Lighthouse, live click test.
+
 ## Launch week, ego depletion, Survey: docs sync (branch `docs-sync`) — 2026-12-11
 
 Covers 2026-12-09 to 2026-12-11. Docs only in this branch (PROGRESS, the
