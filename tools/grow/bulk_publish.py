@@ -72,7 +72,7 @@ def publish(run: str, W=None, start: str = "prepare", stop: str = "pr") -> dict:
     stages = STAGES[STAGES.index(start):STAGES.index(stop) + 1]
     before = published_items(W) if "prepare" in stages else None
     if "prepare" in stages:
-        stray = [p for p in _dirty(W) if not p.startswith(("data/", "frontend/public/"))]
+        stray = [p for p in _dirty(W) if not p.strip(chr(34)).startswith(("data/", "docs/", "frontend/public/"))]
         if stray:
             return {"ok": False, "why": f"non-data changes in the tree: {stray[:5]}"}
         W.sh([W.PY, "tools/grow/bulk_coverage.py"])
