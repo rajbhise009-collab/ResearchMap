@@ -1,0 +1,133 @@
+{
+  "paper_id": "openalex:W4388907814",
+  "claims": [
+    {
+      "id": "openalex:W4388907814:c1",
+      "paper_id": "openalex:W4388907814",
+      "text": "Changes in nudge design that decrease the costliness of opting out and increase transparency increased acceptance of three of the five nudges.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388907814:c2",
+      "paper_id": "openalex:W4388907814",
+      "text": "Nudge N2.2 showed a significant acceptance increase (p = 0.000).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388907814:c3",
+      "paper_id": "openalex:W4388907814",
+      "text": "Nudge N3.2 showed a significant acceptance increase (p = 0.000).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388907814:c4",
+      "paper_id": "openalex:W4388907814",
+      "text": "Nudge N4.2 showed a significant acceptance increase (p = 0.008).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388907814:c5",
+      "paper_id": "openalex:W4388907814",
+      "text": "Perceived intrusiveness was the most prominent driver of acceptance, with a negative relationship.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388907814:c6",
+      "paper_id": "openalex:W4388907814",
+      "text": "Perceived effectiveness was the second driver of acceptance, with a positive relationship.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388907814:c7",
+      "paper_id": "openalex:W4388907814",
+      "text": "Own engagement in the target behavior and socio-demographic variables had negligible impact on nudge acceptance.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4388907814:e1",
+      "claim_id": "openalex:W4388907814:c1",
+      "description": "Examined changes in nudge design, particularly decreasing costliness of opting out and increasing transparency, increased the acceptance of three of the five nudges.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4388907814:e2",
+      "claim_id": "openalex:W4388907814:c2",
+      "description": "N2.2: p = 0.000",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4388907814:e3",
+      "claim_id": "openalex:W4388907814:c3",
+      "description": "N3.2: p = 0.000",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4388907814:e4",
+      "claim_id": "openalex:W4388907814:c4",
+      "description": "N4.2: p = 0.008",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4388907814:e5",
+      "claim_id": "openalex:W4388907814:c5",
+      "description": "Perceived intrusiveness emerged as the most prominent driver of acceptance (negative relationship); ten proportional odds ordered logit models were estimated.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4388907814:e6",
+      "claim_id": "openalex:W4388907814:c6",
+      "description": "Perceived effectiveness followed perceived intrusiveness as a driver of acceptance (positive relationship).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4388907814:e7",
+      "claim_id": "openalex:W4388907814:c7",
+      "description": "Own engagement in the target behavior of the nudge and socio-demographic variables demonstrated negligible impact on acceptance.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4388907814:m1",
+      "paper_id": "openalex:W4388907814",
+      "name": "Online survey with proportional odds ordered logit models",
+      "description": "Online survey of a German adult sample representative on age, gender and income quotas, rating nudge acceptance and drivers on seven-point Likert scales, analyzed with ten proportional odds ordered logit models estimated by maximum likelihood.",
+      "datasets": [
+        "Online survey responses from German adult population (N = 451)"
+      ],
+      "conditions": [
+        "Five food choice default nudges and a design variation of each",
+        "Seven-point Likert scales",
+        "Quotas on age, gender and income"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4388907814:l1",
+      "paper_id": "openalex:W4388907814",
+      "text": "Default nudges are the least acceptable amongst nudging strategies, although they are more acceptable than traditionally paternalistic tools.",
+      "normalized_category": "low-public-acceptance",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.544738Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

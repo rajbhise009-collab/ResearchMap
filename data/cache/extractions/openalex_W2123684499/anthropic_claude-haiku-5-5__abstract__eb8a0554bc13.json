@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W2123684499",
+  "claims": [
+    {
+      "id": "openalex:W2123684499:c1",
+      "paper_id": "openalex:W2123684499",
+      "text": "Over 80% of men and 55% of women in Germany drink alcohol on a regular basis.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2123684499:c2",
+      "paper_id": "openalex:W2123684499",
+      "text": "65% of male consumers and 87% of female consumers are light (1-20 g/day) or moderate (21-40 g/day) drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2123684499:c3",
+      "paper_id": "openalex:W2123684499",
+      "text": "Higher serum HDL-cholesterol and Gamma GT levels were observed with increasing alcohol intake.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2123684499:c4",
+      "paper_id": "openalex:W2123684499",
+      "text": "In light and moderate drinkers no significant relationship was seen with non-HDL-cholesterol, triglycerides, blood pressure and body mass index compared to teetotallers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2123684499:c5",
+      "paper_id": "openalex:W2123684499",
+      "text": "Men who consumed 1-20 g alcohol/day had a significantly lower all-cause and cardiovascular mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2123684499:c6",
+      "paper_id": "openalex:W2123684499",
+      "text": "As compared to nondrinkers, the risk of mortality among men drinking 1-20 g alcohol/day was almost 50% lower.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2123684499:c7",
+      "paper_id": "openalex:W2123684499",
+      "text": "Light (and possibly moderate) alcohol consumption reduces the risk of cardiovascular and total mortality.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2123684499:c8",
+      "paper_id": "openalex:W2123684499",
+      "text": "Light alcohol consumption is favourably related to HDL-cholesterol.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2123684499:e1",
+      "claim_id": "openalex:W2123684499:c1",
+      "description": "RESULTS: Over 80% of men and 55% of women in Germany drink alcohol on a regular base.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2123684499:e2",
+      "claim_id": "openalex:W2123684499:c2",
+      "description": "The majority of the consumers (65% of men, 87% of women) are light (1-20 g/day) or moderate (21-40 g/day) drinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2123684499:e3",
+      "claim_id": "openalex:W2123684499:c3",
+      "description": "Higher serum high density lipoprotein (HDL)-cholesterol and Gamma GT levels were observed with increasing alcohol intake.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2123684499:e4",
+      "claim_id": "openalex:W2123684499:c4",
+      "description": "In light and moderate drinkers no significant relationship was seen with non-HDL-cholesterol, triglycerides, blood pressure and body mass index, compared to teetotallers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2123684499:e5",
+      "claim_id": "openalex:W2123684499:c5",
+      "description": "Men who consumed 1-20 g alcohol/day had a significantly lower all-cause and cardiovascular mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2123684499:e6",
+      "claim_id": "openalex:W2123684499:c6",
+      "description": "As compared to nondrinkers, the risk was almost 50% lower.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2123684499:e7",
+      "claim_id": "openalex:W2123684499:c7",
+      "description": "CONCLUSION: The results suggest that light (and possibly moderate) alcohol consumption reduces the risk of cardiovascular and total mortality risk.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2123684499:e8",
+      "claim_id": "openalex:W2123684499:c8",
+      "description": "CONCLUSION: ...is favourably related to HDL-cholesterol.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2123684499:m1",
+      "paper_id": "openalex:W2123684499",
+      "name": "German National Health Surveys cross-sectional analysis with Berlin-Spandau mortality follow-up",
+      "description": "Standardized questionnaires and biochemical assays were analysed with multiple ANOVA and proportional hazard models to estimate mortality hazard ratios.",
+      "datasets": [
+        "German National Health Surveys (15,400 people, aged 25-69)",
+        "Berlin-Spandau regional population (2,370 people)"
+      ],
+      "conditions": [
+        "mortality follow-up of about 7 years for Berlin-Spandau population"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.184733Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

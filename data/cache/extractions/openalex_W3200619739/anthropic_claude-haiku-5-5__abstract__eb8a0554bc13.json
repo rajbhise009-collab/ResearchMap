@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W3200619739",
+  "claims": [
+    {
+      "id": "openalex:W3200619739:c1",
+      "paper_id": "openalex:W3200619739",
+      "text": "Higher ultra-processed food consumption is associated with a higher risk of non-alcoholic fatty liver disease.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3200619739:c2",
+      "paper_id": "openalex:W3200619739",
+      "text": "Across increasing quartiles of ultra-processed food consumption, the multivariable hazard ratios of NAFLD were 1.00 (reference), 0.99 (0.90, 1.08), 1.13 (1.03, 1.25) and 1.18 (1.07, 1.30) after adjustment for confounders.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3200619739:c3",
+      "paper_id": "openalex:W3200619739",
+      "text": "Each one standard deviation increase in ultra-processed food consumption (62.7 g/1000 kcal per day) was associated with a hazard ratio of 1.06 (95% CI 1.03, 1.09) for NAFLD.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3200619739:c4",
+      "paper_id": "openalex:W3200619739",
+      "text": "Ultra-processed food may be a modifiable dietary target to reduce the risk of NAFLD.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3200619739:e1",
+      "claim_id": "openalex:W3200619739:c1",
+      "description": "During 56 935 person-years of follow-up, 3752 incident NAFLD cases were documented in 16 168 participants of the TCLSIH cohort; P for trend <0.0001.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3200619739:e2",
+      "claim_id": "openalex:W3200619739:c2",
+      "description": "Hazard ratios across quartiles of ultra-processed food consumption after adjusting for age, sex, BMI, smoking, alcohol, education, occupation, income, physical activity, total energy intake, disease history and overall diet quality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3200619739:e3",
+      "claim_id": "openalex:W3200619739:c3",
+      "description": "Per one SD increase (equivalent to 62.7 g/1000 kcal per day), HR 1.06 (1.03, 1.09), P = 0.0001.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3200619739:e4",
+      "claim_id": "openalex:W3200619739:c4",
+      "description": "The authors state that ultra-processed food, widely consumed worldwide, might be a modifiable dietary target to reduce NAFLD risk.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3200619739:m1",
+      "paper_id": "openalex:W3200619739",
+      "name": "Prospective cohort study with multivariable Cox proportional hazards models",
+      "description": "Participants from the TCLSIH cohort had ultra-processed food intake assessed at baseline by a validated food frequency questionnaire and were followed for incident sonographic NAFLD.",
+      "datasets": [
+        "Tianjin Chronic Low-grade Systemic Inflammation and Health (TCLSIH) Cohort Study"
+      ],
+      "conditions": [
+        "Participants aged 18-90 years",
+        "Baseline validated food frequency questionnaire",
+        "NAFLD defined as sonographic fatty liver without significant alcohol intake or other liver disease"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.881871Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

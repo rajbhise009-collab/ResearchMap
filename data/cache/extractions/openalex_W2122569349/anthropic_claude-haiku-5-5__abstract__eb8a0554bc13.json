@@ -1,0 +1,89 @@
+{
+  "paper_id": "openalex:W2122569349",
+  "claims": [
+    {
+      "id": "openalex:W2122569349:c1",
+      "paper_id": "openalex:W2122569349",
+      "text": "Intoxicated women reported decreased awareness of sexual assault risk cues.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2122569349:c2",
+      "paper_id": "openalex:W2122569349",
+      "text": "Intoxicated women reported decreased discomfort with sexual assault risk cues.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2122569349:c3",
+      "paper_id": "openalex:W2122569349",
+      "text": "An established relationship decreased women's discomfort ratings of sexual assault risk cues.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2122569349:c4",
+      "paper_id": "openalex:W2122569349",
+      "text": "Alcohol may increase women's sexual victimization likelihood through reduced sexual assault risk perception.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2122569349:e1",
+      "claim_id": "openalex:W2122569349:c1",
+      "description": "Study 1 (N = 62) and Study 2 (N = 351) compared alcohol and nonalcoholic or placebo conditions; intoxicated women reported decreased awareness of risk cues.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2122569349:e2",
+      "claim_id": "openalex:W2122569349:c2",
+      "description": "Study 1 (N = 62) and Study 2 (N = 351) compared alcohol and nonalcoholic or placebo conditions; intoxicated women reported decreased discomfort with risk cues.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2122569349:e3",
+      "claim_id": "openalex:W2122569349:c3",
+      "description": "Hypothetical encounter with a new or established dating partner; an established relationship decreased discomfort ratings.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2122569349:e4",
+      "claim_id": "openalex:W2122569349:c4",
+      "description": "Authors state findings indicate alcohol may increase victimization likelihood through reduced risk perception; inferential, based on laboratory perception measures.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2122569349:m1",
+      "paper_id": "openalex:W2122569349",
+      "name": "Alcohol dose experiment with hypothetical dating encounter scenario",
+      "description": "Participants received a moderate alcohol dose or nonalcoholic beverage (Study 1) or control, placebo, low, or high alcohol doses (Study 2), then rated awareness of and discomfort with sexual assault risk cues in a hypothetical encounter with a new or established dating partner.",
+      "datasets": [],
+      "conditions": [
+        "moderate alcohol dose vs nonalcoholic beverage (Study 1, N = 62)",
+        "control, placebo, low, and high alcohol dose conditions (Study 2, N = 351)",
+        "new vs established dating partner relationship type"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2122569349:l1",
+      "paper_id": "openalex:W2122569349",
+      "text": "Study uses a hypothetical scenario rather than real encounters, so perception ratings may not reflect behavior in actual situations.",
+      "normalized_category": "hypothetical-scenario-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.183956Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

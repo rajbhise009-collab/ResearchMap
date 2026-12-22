@@ -1,0 +1,137 @@
+{
+  "paper_id": "openalex:W4311123073",
+  "claims": [
+    {
+      "id": "openalex:W4311123073:c1",
+      "paper_id": "openalex:W4311123073",
+      "text": "Students in the growth mindset intervention reported increased growth mindset directly after the intervention (post, d = .38) compared to controls.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4311123073:c2",
+      "paper_id": "openalex:W4311123073",
+      "text": "Students in the growth mindset intervention reported increased growth mindset at 1-year follow-up (d = .25) compared to controls.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4311123073:c3",
+      "paper_id": "openalex:W4311123073",
+      "text": "The growth mindset intervention demonstrated a protective effect against deterioration of math grades at 1-year follow-up (d = .36) compared to controls.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4311123073:c4",
+      "paper_id": "openalex:W4311123073",
+      "text": "Latent Transition Analysis identified three mindset profiles: Fixed, Growth competitive, and Growth non-competitive.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4311123073:c5",
+      "paper_id": "openalex:W4311123073",
+      "text": "Students in the growth mindset intervention showed more frequent transitions from the fixed profile to one of the growth mindset profiles at 1-year follow-up compared to controls (OR 2.58-2.68).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4311123073:c6",
+      "paper_id": "openalex:W4311123073",
+      "text": "The intervention produced relatively large effects on growth mindset and math grades compared to previous studies.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4311123073:c7",
+      "paper_id": "openalex:W4311123073",
+      "text": "The effects of the intervention may be attributable to synergetic effects of psychosocial and psychophysiological (neurofeedback) components.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4311123073:e1",
+      "claim_id": "openalex:W4311123073:c1",
+      "description": "Post-intervention growth mindset increase reported in LMM analysis (post, d = .38) in a randomized controlled trial with 20 high-school classes (N = 439).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4311123073:e2",
+      "claim_id": "openalex:W4311123073:c2",
+      "description": "At 1-year follow-up, growth mindset increase reported (d = .25) in LMM analysis.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4311123073:e3",
+      "claim_id": "openalex:W4311123073:c3",
+      "description": "Protective effect against deterioration of math grades at 1-year follow-up (d = .36) in LMM analysis.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4311123073:e4",
+      "claim_id": "openalex:W4311123073:c4",
+      "description": "Person-oriented Latent Transition Analysis identified three mindset profiles.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4311123073:e5",
+      "claim_id": "openalex:W4311123073:c5",
+      "description": "More frequent transitions from fixed to growth profiles at 1-year follow-up for intervention students (OR 2.58-2.68).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4311123073:e6",
+      "claim_id": "openalex:W4311123073:c6",
+      "description": "Authors state compared to previous studies, relatively large effects found on growth mindset and math grades.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4311123073:e7",
+      "claim_id": "openalex:W4311123073:c7",
+      "description": "Authors suggest effects may be attributable to synergetic effects of psychosocial and neurofeedback components; this is a speculative attribution not directly tested.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4311123073:m1",
+      "paper_id": "openalex:W4311123073",
+      "name": "Growth mindset intervention with EEG neurofeedback RCT",
+      "description": "Randomized controlled trial combining psychosocial growth mindset messaging with mobile EEG neurofeedback, compared to an active control condition.",
+      "datasets": [
+        "High-school student school outcomes (N = 439, 20 classes)"
+      ],
+      "conditions": [
+        "Pre, post, and 1-year follow-up measurement",
+        "Active control condition (no mindset messaging)",
+        "Intervention 4 x 50 min"
+      ]
+    },
+    {
+      "id": "openalex:W4311123073:m2",
+      "paper_id": "openalex:W4311123073",
+      "name": "Linear Mixed Models and Latent Transition Analysis",
+      "description": "Variable-oriented Linear Mixed Models and person-oriented Latent Transition Analysis applied to school outcome data across three timepoints.",
+      "datasets": [
+        "High-school student school outcomes (N = 439)"
+      ],
+      "conditions": [
+        "Pre, post, 1-year follow-up"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.729592Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

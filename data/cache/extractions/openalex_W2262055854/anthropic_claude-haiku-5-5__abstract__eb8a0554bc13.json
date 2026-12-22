@@ -1,0 +1,62 @@
+{
+  "paper_id": "openalex:W2262055854",
+  "claims": [
+    {
+      "id": "openalex:W2262055854:c1",
+      "paper_id": "openalex:W2262055854",
+      "text": "Accuracy and discrimination of naive baselines on the same dataset vary with different rates of positive predictions.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2262055854:c2",
+      "paper_id": "openalex:W2262055854",
+      "text": "Comparison of non-discriminatory classifiers needs to account for different rates of positive predictions, otherwise conclusions about performance may be misleading.",
+      "type": "method",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2262055854:c3",
+      "paper_id": "openalex:W2262055854",
+      "text": "The paper presents a brief theoretical analysis of tradeoffs between accuracy and non-discrimination in binary classification.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2262055854:c4",
+      "paper_id": "openalex:W2262055854",
+      "text": "The paper presents a brief empirical analysis of tradeoffs between accuracy and non-discrimination in binary classification.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2262055854:e1",
+      "claim_id": "openalex:W2262055854:c1",
+      "description": "Abstract: accuracy and discrimination of naive baselines on the same dataset vary with different rates of positive predictions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2262055854:e2",
+      "claim_id": "openalex:W2262055854:c3",
+      "description": "Abstract: present a brief theoretical and empirical analysis of tradeoffs between accuracy and non-discrimination.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2262055854:e3",
+      "claim_id": "openalex:W2262055854:c4",
+      "description": "Abstract: present a brief theoretical and empirical analysis of tradeoffs between accuracy and non-discrimination.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.658238Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

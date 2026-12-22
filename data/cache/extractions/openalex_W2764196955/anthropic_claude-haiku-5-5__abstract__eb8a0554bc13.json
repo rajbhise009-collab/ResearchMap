@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2764196955",
+  "claims": [
+    {
+      "id": "openalex:W2764196955:c1",
+      "paper_id": "openalex:W2764196955",
+      "text": "Light drinking is associated with a significantly increased risk of esophageal cancer (HR 1.51; 95% CI 1.43-1.60) compared with non-drinkers after adjustment for age, sex, smoking, exercise, income, body mass index, and diabetes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2764196955:c2",
+      "paper_id": "openalex:W2764196955",
+      "text": "Light drinking is associated with a significantly increased risk of gastric cancer (HR 1.08; 95% CI 1.06-1.09) compared with non-drinkers after adjustment for age, sex, smoking, exercise, income, body mass index, and diabetes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2764196955:c3",
+      "paper_id": "openalex:W2764196955",
+      "text": "Light drinking is associated with a significantly increased risk of colorectal cancer (HR 1.12; 95% CI 1.11-1.14) compared with non-drinkers after adjustment for age, sex, smoking, exercise, income, body mass index, and diabetes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2764196955:c4",
+      "paper_id": "openalex:W2764196955",
+      "text": "Moderate to heavy alcohol consumption is associated with significantly increased risks of esophageal, gastric and colorectal cancer compared with non-drinkers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2764196955:c5",
+      "paper_id": "openalex:W2764196955",
+      "text": "Excessive alcohol consumption synergistically increases cancer risk together with current smoking or underweight status, and this synergistic effect was observed only for esophageal cancer.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2764196955:c6",
+      "paper_id": "openalex:W2764196955",
+      "text": "Light drinking, including even one alcoholic drink a day, is associated with increased risks of esophageal, gastric and colorectal cancer.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2764196955:e1",
+      "claim_id": "openalex:W2764196955:c1",
+      "description": "Light drinking significantly increased the risk of esophageal cancer (HR 1.51; 95% CI, 1.43-1.60) in a Cox regression cohort of 23,323,730 Korean adults with median 5.4 years follow-up (9,171 esophageal cancer cases).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2764196955:e2",
+      "claim_id": "openalex:W2764196955:c2",
+      "description": "Light drinking significantly increased the risk of gastric cancer (HR 1.08; 95% CI, 1.06-1.09) in the same cohort (135,382 gastric cancer cases).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2764196955:e3",
+      "claim_id": "openalex:W2764196955:c3",
+      "description": "Light drinking significantly increased the risk of colorectal cancer (HR 1.12; 95% CI, 1.11-1.14) in the same cohort (154,970 colorectal cancer cases).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2764196955:e4",
+      "claim_id": "openalex:W2764196955:c4",
+      "description": "Moderate to heavy alcohol consumption significantly increased the risks of the three gastrointestinal cancers compared with non-drinkers after adjustment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2764196955:e5",
+      "claim_id": "openalex:W2764196955:c5",
+      "description": "The synergistically increased cancer risk between excessive alcohol consumption and currently smoking or underweight individuals was observed only in esophageal cancers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2764196955:e6",
+      "claim_id": "openalex:W2764196955:c6",
+      "description": "Conclusion states light drinking including even one alcoholic drink a day is associated with increased risks of esophageal, gastric and colorectal cancer.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2764196955:m1",
+      "paper_id": "openalex:W2764196955",
+      "name": "Population-based prospective cohort study with Cox proportional hazards regression",
+      "description": "Prospective cohort of Korean adults from National Health Insurance Corporation biennial evaluations (2009-2012) analyzed with Cox regression to estimate hazard ratios for alcohol intake and gastrointestinal cancers.",
+      "datasets": [
+        "National Health Insurance Corporation biennial health evaluation cohort, South Korea"
+      ],
+      "conditions": [
+        "Median 5.4 years of follow-up",
+        "Adjustment for age, sex, smoking, exercise, income, body mass index, and diabetes"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.271917Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

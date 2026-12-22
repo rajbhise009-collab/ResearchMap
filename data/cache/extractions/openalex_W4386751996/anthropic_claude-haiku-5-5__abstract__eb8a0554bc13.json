@@ -1,0 +1,54 @@
+{
+  "paper_id": "openalex:W4386751996",
+  "claims": [
+    {
+      "id": "openalex:W4386751996:c1",
+      "paper_id": "openalex:W4386751996",
+      "text": "WFH contributed to increased employee productivity among BURS personnel during the COVID-19 lockdown",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386751996:c2",
+      "paper_id": "openalex:W4386751996",
+      "text": "Allocating adequate resources is important for optimizing WFH performance in organizations",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4386751996:e1",
+      "claim_id": "openalex:W4386751996:c1",
+      "description": "Descriptive qualitative study with in-depth interviews with 18 BURS personnel who experienced WFH during the lockdown, analyzed via theme analysis with non-probability sampling; the findings reveal that WFH contributed to increased employee productivity.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4386751996:e2",
+      "claim_id": "openalex:W4386751996:c2",
+      "description": "The abstract states the findings underscore the importance of allocating adequate resources to optimize WFH performance in organizations.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4386751996:m1",
+      "paper_id": "openalex:W4386751996",
+      "name": "Descriptive qualitative study with in-depth interviews and theme analysis",
+      "description": "In-depth interviews with 18 BURS personnel who experienced WFH during lockdown, analyzed using theme analysis and non-probability sampling.",
+      "datasets": [
+        "Interview data from 18 BURS personnel"
+      ],
+      "conditions": [
+        "WFH during COVID-19 lockdown in Botswana",
+        "Non-probability sampling"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.473689Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W1969728057",
+  "claims": [
+    {
+      "id": "openalex:W1969728057:c1",
+      "paper_id": "openalex:W1969728057",
+      "text": "An experimental dose of 30 g of ethanol a day increased HDL cholesterol by 3.99 mg/dl (95% CI 3.25 to 4.73).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1969728057:c2",
+      "paper_id": "openalex:W1969728057",
+      "text": "An experimental dose of 30 g of ethanol a day increased apolipoprotein A I by 8.82 mg/dl (95% CI 7.79 to 9.86).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1969728057:c3",
+      "paper_id": "openalex:W1969728057",
+      "text": "An experimental dose of 30 g of ethanol a day increased triglyceride concentrations by 5.69 mg/dl (95% CI 2.49 to 8.89).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1969728057:c4",
+      "paper_id": "openalex:W1969728057",
+      "text": "Several haemostatic factors related to a thrombolytic profile were modestly affected by alcohol.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1969728057:c5",
+      "paper_id": "openalex:W1969728057",
+      "text": "Based on published associations between these biomarkers and coronary heart disease risk, 30 g of alcohol a day would cause an estimated 24.7% reduction in coronary heart disease risk.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1969728057:c6",
+      "paper_id": "openalex:W1969728057",
+      "text": "Alcohol intake is causally related to lower risk of coronary heart disease through changes in lipids and haemostatic factors.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1969728057:e1",
+      "claim_id": "openalex:W1969728057:c1",
+      "description": "Meta-analysis of 61 data records abstracted from 42 eligible experimental studies: HDL cholesterol change of 3.99 mg/dl (95% CI 3.25 to 4.73) at 30 g ethanol/day.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1969728057:e2",
+      "claim_id": "openalex:W1969728057:c2",
+      "description": "Meta-analysis of 61 data records from 42 eligible studies: apolipoprotein A I change of 8.82 mg/dl (7.79 to 9.86) at 30 g ethanol/day.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1969728057:e3",
+      "claim_id": "openalex:W1969728057:c3",
+      "description": "Meta-analysis of 61 data records from 42 eligible studies: triglyceride change of 5.69 mg/dl (2.49 to 8.89) at 30 g ethanol/day.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1969728057:e4",
+      "claim_id": "openalex:W1969728057:c4",
+      "description": "Results report haemostatic factors related to a thrombolytic profile were modestly affected by alcohol, from the same meta-analysis of 42 studies.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1969728057:e5",
+      "claim_id": "openalex:W1969728057:c5",
+      "description": "Estimate derived from published associations between the measured biomarkers and coronary heart disease risk, not from direct outcome data.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W1969728057:e6",
+      "claim_id": "openalex:W1969728057:c6",
+      "description": "Stated in the conclusions as a causal inference drawn from the biomarker changes in the meta-analysis.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1969728057:m1",
+      "paper_id": "openalex:W1969728057",
+      "name": "Meta-analysis of experimental studies of moderate alcohol intake on biomarkers of coronary heart disease risk",
+      "description": "Quantitative meta-analysis of experimental studies measuring changes in lipids, haemostatic factors, insulin, and glucose after controlled alcohol doses, used to predict change in coronary heart disease risk.",
+      "datasets": [
+        "61 data records from 42 eligible experimental studies"
+      ],
+      "conditions": [
+        "Alcohol as ethanol, beer, wine, or spirits up to 100 g/day",
+        "Experimental dose of 1 to 9 weeks (shorter period accepted for some haemostatic markers)",
+        "Men and women free of previous chronic disease and not alcohol dependent"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.067941Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

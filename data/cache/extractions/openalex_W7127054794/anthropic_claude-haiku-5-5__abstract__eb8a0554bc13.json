@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W7127054794",
+  "claims": [
+    {
+      "id": "openalex:W7127054794:c1",
+      "paper_id": "openalex:W7127054794",
+      "text": "Comprehensive nudging (Phase 1, all nudges present) yielded the highest completion rates of mobile ecological prospective assessments.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7127054794:c2",
+      "paper_id": "openalex:W7127054794",
+      "text": "Comprehensive nudging (Phase 1) yielded the fastest response times.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7127054794:c3",
+      "paper_id": "openalex:W7127054794",
+      "text": "Compliance, measured by completed mobile ecological prospective assessments, varied significantly across most phases.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7127054794:c4",
+      "paper_id": "openalex:W7127054794",
+      "text": "Loss of personalized scientist-triggered nudges had the most substantial impact on compliance.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7127054794:c5",
+      "paper_id": "openalex:W7127054794",
+      "text": "Consistent system-triggered reminders and personalized Best Picture nudges were most effective in sustaining compliance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7127054794:e1",
+      "claim_id": "openalex:W7127054794:c1",
+      "description": "Results: Comprehensive nudging (Phase 1) yielded the highest completion rates and fastest response times.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7127054794:e2",
+      "claim_id": "openalex:W7127054794:c2",
+      "description": "Results: Comprehensive nudging (Phase 1) yielded the highest completion rates and fastest response times.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7127054794:e3",
+      "claim_id": "openalex:W7127054794:c3",
+      "description": "Results: Compliance, measured by completed mobile ecological prospective assessments (mEPAs), varied significantly across most phases; data analyzed with one-way ANOVA and Tukey post hoc tests.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7127054794:e4",
+      "claim_id": "openalex:W7127054794:c4",
+      "description": "Results: Loss of personalized scientist-triggered nudges had the most substantial impact on compliance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7127054794:e5",
+      "claim_id": "openalex:W7127054794:c5",
+      "description": "Conclusions: Consistent system-triggered reminders and personalized Best Picture nudges were most effective in sustaining compliance.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7127054794:m1",
+      "paper_id": "openalex:W7127054794",
+      "name": "Serendipitous natural experiment on digital nudging via phased system disruption",
+      "description": "Four-phase natural experiment within a digital health platform comparing youth compliance under varying combinations of system-triggered, non-personalized, and personalized nudges, analyzed with one-way ANOVA and Tukey post hoc tests in R 4.4.2.",
+      "datasets": [
+        "Mobile ecological prospective assessment (mEPA) completion and response-time data from Indigenous youth in rural communities"
+      ],
+      "conditions": [
+        "Phase 1: all nudges",
+        "Phase 2: non-personalized and personalized nudges removed",
+        "Phase 3: nudges reintroduced",
+        "Phase 4: only personalized nudges removed"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7127054794:l1",
+      "paper_id": "openalex:W7127054794",
+      "text": "The nudge conditions arose from an unexpected system disruption rather than a planned experimental design, so the phased comparison was not prospectively controlled.",
+      "normalized_category": "unplanned-natural-experiment-design",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.553878Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

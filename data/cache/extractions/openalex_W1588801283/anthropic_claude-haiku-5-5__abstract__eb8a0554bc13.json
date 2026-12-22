@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W1588801283",
+  "claims": [
+    {
+      "id": "openalex:W1588801283:c1",
+      "paper_id": "openalex:W1588801283",
+      "text": "Mediterranean diet supplemented with extravirgin olive oil significantly reduced the risk of atrial fibrillation (HR 0.62; 95% CI 0.45-0.86 vs control).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1588801283:c2",
+      "paper_id": "openalex:W1588801283",
+      "text": "The Mediterranean diet with mixed nuts showed no significant effect on atrial fibrillation risk (HR 0.86; 95% CI 0.63-1.16).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1588801283:c3",
+      "paper_id": "openalex:W1588801283",
+      "text": "Among 6705 participants without prevalent atrial fibrillation, 72 new cases occurred in the extravirgin olive oil group, 92 in the mixed nuts group, and 89 in the control group after median follow-up of 4.7 years.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1588801283:c4",
+      "paper_id": "openalex:W1588801283",
+      "text": "Results did not materially change in secondary analyses after excluding all participants randomized in clusters.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1588801283:e1",
+      "claim_id": "openalex:W1588801283:c1",
+      "description": "Abstract: the Mediterranean diet with extravirgin olive oil significantly reduced the risk of atrial fibrillation (hazard ratio, 0.62; 95% confidence interval, 0.45-0.86 compared with the control group) after adjusting for propensity scores and using robust variance estimators.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1588801283:e2",
+      "claim_id": "openalex:W1588801283:c2",
+      "description": "Abstract: No effect was found for the Mediterranean diet with nuts (hazard ratio, 0.86; 95% confidence interval, 0.63-1.16).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1588801283:e3",
+      "claim_id": "openalex:W1588801283:c3",
+      "description": "Abstract: we observed 72 new cases of atrial fibrillation in the Mediterranean diet with extravirgin olive oil group, 92 in the Mediterranean diet with mixed nuts group, and 89 in the control group after median follow-up of 4.7 years.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1588801283:e4",
+      "claim_id": "openalex:W1588801283:c4",
+      "description": "Abstract: In secondary analyses done after excluding all participants randomized in clusters, the results did not materially change.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1588801283:m1",
+      "paper_id": "openalex:W1588801283",
+      "name": "Post hoc analysis of the PREDIMED randomized trial with propensity-score adjustment and robust variance estimation",
+      "description": "Post hoc analysis of incident atrial fibrillation across three PREDIMED diet arms, adjusted for propensity scores and intra-cluster correlation, with blinded adjudication of events.",
+      "datasets": [
+        "PREDIMED trial"
+      ],
+      "conditions": [
+        "primary prevention",
+        "median follow-up 4.7 years",
+        "cluster-randomized subset excluded in sensitivity analysis"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1588801283:l1",
+      "paper_id": "openalex:W1588801283",
+      "text": "This is a post hoc analysis of the PREDIMED trial, not a prespecified outcome analysis.",
+      "normalized_category": "post-hoc-analysis",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W1588801283:l2",
+      "paper_id": "openalex:W1588801283",
+      "text": "Some departures from individual randomization occurred because household members and small clinics in one recruiting center were allocated by clusters instead of individually.",
+      "normalized_category": "cluster-randomization-departure",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.939577Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

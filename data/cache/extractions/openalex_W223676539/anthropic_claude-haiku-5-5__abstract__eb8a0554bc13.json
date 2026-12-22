@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W223676539",
+  "claims": [
+    {
+      "id": "openalex:W223676539:c1",
+      "paper_id": "openalex:W223676539",
+      "text": "Sport-specific vicarious depletion of self-control strength reduces performance on a subsequent Stroop task",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W223676539:c2",
+      "paper_id": "openalex:W223676539",
+      "text": "Depleted participants showed longer latencies on the Stroop task",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W223676539:c3",
+      "paper_id": "openalex:W223676539",
+      "text": "Athletes are confronted with self-control demanding situations during sporting competitions",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W223676539:c4",
+      "paper_id": "openalex:W223676539",
+      "text": "Self-control demanding situations in sporting competitions can lead to depletion of self-control strength and impaired performance",
+      "type": "theoretical",
+      "confidence": 0.55,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W223676539:e1",
+      "claim_id": "openalex:W223676539:c1",
+      "description": "In a between-subject design N = 40 participants read a story about a soccer player who had to strongly regulate himself (depletion) or did not (non-depletion); depleted participants showed longer latencies on the Stroop task.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W223676539:e2",
+      "claim_id": "openalex:W223676539:c2",
+      "description": "The results were as expected as depleted participants showed longer latencies on the Stroop task.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W223676539:e3",
+      "claim_id": "openalex:W223676539:c3",
+      "description": "This study delivers a first indication that athletes are confronted with self-control demanding situations during sporting competitions.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W223676539:e4",
+      "claim_id": "openalex:W223676539:c4",
+      "description": "This study delivers a first indication that such situations can lead to a depletion of self-control strength and impaired performance.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W223676539:m1",
+      "paper_id": "openalex:W223676539",
+      "name": "Sport-specific vicarious depletion paradigm with Stroop task",
+      "description": "Participants read a soccer story depicting either high or no self-regulation, relived the player's thoughts and feelings, then completed a Stroop task measuring latency.",
+      "datasets": [],
+      "conditions": [
+        "depletion condition (soccer player strongly regulates himself)",
+        "non-depletion condition (soccer player does not regulate himself)",
+        "between-subject design",
+        "N = 40 participants randomly assigned"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W223676539:l1",
+      "paper_id": "openalex:W223676539",
+      "text": "The study provides only a first indication and is based on a small sample of N = 40 participants.",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.701177Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

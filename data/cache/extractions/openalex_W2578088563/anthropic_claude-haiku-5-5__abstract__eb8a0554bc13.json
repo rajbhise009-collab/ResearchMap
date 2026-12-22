@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W2578088563",
+  "claims": [
+    {
+      "id": "openalex:W2578088563:c1",
+      "paper_id": "openalex:W2578088563",
+      "text": "Ego depletion had no effect on the arousal of elite swimmers.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2578088563:c2",
+      "paper_id": "openalex:W2578088563",
+      "text": "Depletion of strength sources of self-control had no effect on elite swimmers' arousal.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2578088563:c3",
+      "paper_id": "openalex:W2578088563",
+      "text": "Arousal is an accelerator and moderator of using self-control sources.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2578088563:c4",
+      "paper_id": "openalex:W2578088563",
+      "text": "Arousal is not a factor using self-control sources.",
+      "type": "theoretical",
+      "confidence": 0.55,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2578088563:c5",
+      "paper_id": "openalex:W2578088563",
+      "text": "Ego depletion is not involved in arousal changes.",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2578088563:e1",
+      "claim_id": "openalex:W2578088563:c1",
+      "description": "Pre- and post-test design with experimental and control groups (36 elite swimmers); arousal measured by biofeedback device, ego depletion induced via Stroop test; results showed no effect of ego depletion on arousal.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2578088563:e2",
+      "claim_id": "openalex:W2578088563:c2",
+      "description": "Results showed that depletion of strength sources of self-control had no effect on elite swimmers' arousal.",
+      "strength": 0.55
+    },
+    {
+      "id": "openalex:W2578088563:e3",
+      "claim_id": "openalex:W2578088563:c5",
+      "description": "Findings indicate ego depletion is not involved in arousal changes.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2578088563:m1",
+      "paper_id": "openalex:W2578088563",
+      "name": "Pre- and post-test experimental and control group design with Stroop-based ego depletion manipulation",
+      "description": "Elite swimmers were assigned to ego depletion and non-depletion conditions in experimental and control groups, with arousal measured by biofeedback before and after the Stroop task.",
+      "datasets": [
+        "Elite Iranian swimmers invited to the national swimming team (n=36, focused and semi-focused)"
+      ],
+      "conditions": [
+        "Ego depletion condition (Stroop test)",
+        "Lack of ego depletion condition",
+        "Biofeedback-measured arousal"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.713628Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

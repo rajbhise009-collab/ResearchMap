@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W2009085956",
+  "claims": [
+    {
+      "id": "openalex:W2009085956:c1",
+      "paper_id": "openalex:W2009085956",
+      "text": "After dinner with alcohol, plasminogen activator inhibitor activity rose from 53 (SD 19)% to a maximum of 667 (283)% five hours after dinner (P < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2009085956:c2",
+      "paper_id": "openalex:W2009085956",
+      "text": "Tissue type plasminogen activator antigen levels rose from 5.3 (2.2) micrograms/l to a maximum of 10.8 (3.8) micrograms/l nine hours after dinner with alcohol (P < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2009085956:c3:s1",
+      "paper_id": "openalex:W2009085956",
+      "text": "IU/l to 323",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": "openalex:W2009085956:c3"
+    },
+    {
+      "id": "openalex:W2009085956:c3:s2",
+      "paper_id": "openalex:W2009085956",
+      "text": "IU/l five hours after eating (P < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": "openalex:W2009085956:c3"
+    },
+    {
+      "id": "openalex:W2009085956:c4:s1",
+      "paper_id": "openalex:W2009085956",
+      "text": "IU/l after alcohol versus 779",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": "openalex:W2009085956:c4"
+    },
+    {
+      "id": "openalex:W2009085956:c4:s2",
+      "paper_id": "openalex:W2009085956",
+      "text": "IU/l after water (P = 0.04).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": "openalex:W2009085956:c4"
+    },
+    {
+      "id": "openalex:W2009085956:c5",
+      "paper_id": "openalex:W2009085956",
+      "text": "Moderate alcohol consumption with dinner affects plasminogen activator inhibitor activity, plasminogen activator antigen level, and tissue type plasminogen activator activity temporarily.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2009085956:c6",
+      "paper_id": "openalex:W2009085956",
+      "text": "The early-morning effects observed are consistent with a decrease in risk of coronary heart disease in moderate drinkers.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2009085956:e1",
+      "claim_id": "openalex:W2009085956:c1",
+      "description": "RESULTS: After dinner with alcohol plasminogen activator inhibitor activity rose from 53 (SD 19)% to a maximum of 667 (283%) five hours after dinner (P < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2009085956:e2",
+      "claim_id": "openalex:W2009085956:c2",
+      "description": "RESULTS: Tissue type plasminogen activator antigen levels rose from 5.3 (2.2) micrograms/l to a maximum of 10.8 (3.8) micrograms/l nine hours after dinner with alcohol (P < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2009085956:e3",
+      "claim_id": "openalex:W2009085956:c3",
+      "description": "RESULTS: Plasminogen activator activity was reduced in the postprandial period (from 1387 (483) IU/l to 323 (288) IU/l five hours after eating; P < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2009085956:e4",
+      "claim_id": "openalex:W2009085956:c4",
+      "description": "RESULTS: higher than normal early the next morning (1516 (809) IU/l after alcohol, 779 (516) IU/l after water; P = 0.04).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2009085956:e5",
+      "claim_id": "openalex:W2009085956:c5",
+      "description": "CONCLUSION: Moderate alcohol consumption with dinner affects plasminogen activator inhibitor activity, plasminogen activator antigen level, and tissue type plasminogen activator activity temporarily.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2009085956:e6",
+      "claim_id": "openalex:W2009085956:c6",
+      "description": "CONCLUSION: The effects observed in the early morning are consistent with a decrease in risk of coronary heart disease in moderate drinkers.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2009085956:m1",
+      "paper_id": "openalex:W2009085956",
+      "name": "Randomised controlled order crossover of alcohol versus mineral water with dinner",
+      "description": "Four treatments (mineral water or 40 g alcohol as beer, wine, or spirits at dinner) were allocated in randomised order over four study days within an 11-day metabolic ward stay, with fibrinolytic markers sampled before and after dinner.",
+      "datasets": [],
+      "conditions": [
+        "Eight healthy white middle-aged men",
+        "Metabolic ward setting with food provided for 11 days",
+        "40 g alcohol as beer, wine, or spirits at dinner versus mineral water",
+        "Samples at one hour before and one, three, five, nine, and 13 hours after dinner"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.092384Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

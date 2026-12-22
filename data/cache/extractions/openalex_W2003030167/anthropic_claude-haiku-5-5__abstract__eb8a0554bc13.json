@@ -1,0 +1,127 @@
+{
+  "paper_id": "openalex:W2003030167",
+  "claims": [
+    {
+      "id": "openalex:W2003030167:c1",
+      "paper_id": "openalex:W2003030167",
+      "text": "Positive affect was not associated with coronary heart disease events (HR 1.01, 95% CI 0.82 to 1.24) after adjustment for age, sex, ethnicity, and socioeconomic position.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2003030167:c2",
+      "paper_id": "openalex:W2003030167",
+      "text": "The affect balance score was not associated with coronary heart disease events (HR 0.89, 95% CI 0.73 to 1.09) after adjustment for age, sex, ethnicity, and socioeconomic position.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2003030167:c3",
+      "paper_id": "openalex:W2003030167",
+      "text": "Participants in the highest third of negative affect had an increased incidence of coronary events (HR 1.32, 95% CI 1.09 to 1.60).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2003030167:c4",
+      "paper_id": "openalex:W2003030167",
+      "text": "The association between highest-third negative affect and coronary events remained unchanged after adjustment for multiple confounders.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2003030167:c5",
+      "paper_id": "openalex:W2003030167",
+      "text": "Further adjustment for behaviour-related risk factors, biological risk factors, and psychological stress at work did not change the null results for positive affect and affect balance.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2003030167:c6",
+      "paper_id": "openalex:W2003030167",
+      "text": "The study was a prospective cohort with 12-year follow-up of 10,308 civil servants aged 35-55 years at entry into the Whitehall II study in 1985.",
+      "type": "method",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2003030167:e1",
+      "claim_id": "openalex:W2003030167:c1",
+      "description": "Positive affect (hazard ratio=1.01, 95% confidence interval 0.82 to 1.24) was not associated with coronary heart disease in Cox regression adjusted for age, sex, ethnicity, and socioeconomic position.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2003030167:e2",
+      "claim_id": "openalex:W2003030167:c2",
+      "description": "The affect balance score (hazard ratio=0.89, 0.73 to 1.09) was not associated with coronary heart disease.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2003030167:e3",
+      "claim_id": "openalex:W2003030167:c3",
+      "description": "Participants in the highest third of negative affect had an increased incidence of coronary events (hazard ratio=1.32, 1.09 to 1.60).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2003030167:e4",
+      "claim_id": "openalex:W2003030167:c4",
+      "description": "This association remained unchanged after adjustment for multiple confounders.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2003030167:e5",
+      "claim_id": "openalex:W2003030167:c5",
+      "description": "Further adjustment for behaviour related risk factors (smoking, alcohol, fruit and vegetable intake, exercise, BMI), biological risk factors (hypertension, cholesterol, diabetes), and work stress did not change these results.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2003030167:e6",
+      "claim_id": "openalex:W2003030167:c6",
+      "description": "Design: prospective cohort study with follow-up over 12 years; participants: 10,308 civil servants aged 35-55 years at entry into Whitehall II in 1985; outcomes: fatal CHD, non-fatal MI, and definite angina (n=619, mean follow-up 12.5 years).",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2003030167:m1",
+      "paper_id": "openalex:W2003030167",
+      "name": "Whitehall II prospective cohort analysis with Cox regression",
+      "description": "Prospective cohort study following civil servants for CHD events, using Cox regression to relate positive and negative affect to incident coronary heart disease with stepwise confounder adjustment.",
+      "datasets": [
+        "Whitehall II prospective cohort study"
+      ],
+      "conditions": [
+        "Civil servants aged 35-55 years at entry in 1985",
+        "Free of diagnosed coronary heart disease at recruitment",
+        "Mean follow-up 12.5 years",
+        "Outcomes: fatal CHD, clinically verified non-fatal MI, definite angina"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2003030167:l1",
+      "paper_id": "openalex:W2003030167",
+      "text": "A weak positive association between negative affect and coronary heart disease was found and needs to be confirmed in further studies.",
+      "normalized_category": "weak-effect-needs-replication",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2003030167:f1",
+      "paper_id": "openalex:W2003030167",
+      "text": "Confirm the weak positive association between negative affect and coronary heart disease in further studies.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:50:59.956183Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

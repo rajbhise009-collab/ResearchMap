@@ -1,0 +1,100 @@
+{
+  "paper_id": "openalex:W2889641004",
+  "claims": [
+    {
+      "id": "openalex:W2889641004:c1",
+      "paper_id": "openalex:W2889641004",
+      "text": "Stereotype threat did not significantly impair women's inhibitory control in Experiments 1 and 2.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2889641004:c2",
+      "paper_id": "openalex:W2889641004",
+      "text": "Stereotype threat did not significantly impair women's mathematical performance in Experiment 2.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2889641004:c3",
+      "paper_id": "openalex:W2889641004",
+      "text": "Bayesian analyses provide support for the null hypothesis that stereotype threat does not impair women's inhibitory control or mathematical performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2889641004:e1",
+      "claim_id": "openalex:W2889641004:c1",
+      "description": "Abstract: Findings indicate that stereotype threat did not significantly impair women's inhibitory control (Experiments 1 and 2) or mathematical performance (Experiment 2), using an anti-saccade eye-tracking task and a mental arithmetic task.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2889641004:e2",
+      "claim_id": "openalex:W2889641004:c2",
+      "description": "Abstract: stereotype threat did not significantly impair women's mathematical performance (Experiment 2), measured with a mental arithmetic task.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2889641004:e3",
+      "claim_id": "openalex:W2889641004:c3",
+      "description": "Abstract: with Bayesian analyses providing support for the null hypothesis.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2889641004:m1",
+      "paper_id": "openalex:W2889641004",
+      "name": "Anti-saccade eye-tracking task under stereotype priming",
+      "description": "Females were primed with negative self or group stereotypes about visuospatial ability and completed an anti-saccade eye-tracking task to measure inhibitory control.",
+      "datasets": [],
+      "conditions": [
+        "negative self-stereotype priming",
+        "negative group-stereotype priming"
+      ]
+    },
+    {
+      "id": "openalex:W2889641004:m2",
+      "paper_id": "openalex:W2889641004",
+      "name": "Mental arithmetic task under group stereotype priming",
+      "description": "Females were primed with a negative or positive group stereotype and completed an anti-saccade task and a mental arithmetic task.",
+      "datasets": [],
+      "conditions": [
+        "negative group-stereotype priming",
+        "positive group-stereotype priming"
+      ]
+    },
+    {
+      "id": "openalex:W2889641004:m3",
+      "paper_id": "openalex:W2889641004",
+      "name": "Bayesian analysis of null effects",
+      "description": "Bayesian analyses were used to quantify support for the null hypothesis of no stereotype threat effect.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2889641004:l1",
+      "paper_id": "openalex:W2889641004",
+      "text": "Effect sizes reported in the stereotype threat literature may be inflated due to publication bias.",
+      "normalized_category": "publication-bias",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2889641004:f1",
+      "paper_id": "openalex:W2889641004",
+      "text": "Examine potential moderating factors of stereotype threat, such as task difficulty and stereotype endorsement.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:12.602492Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

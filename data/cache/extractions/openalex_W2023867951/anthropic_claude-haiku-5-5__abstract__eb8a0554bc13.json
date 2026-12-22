@@ -1,0 +1,128 @@
+{
+  "paper_id": "openalex:W2023867951",
+  "claims": [
+    {
+      "id": "openalex:W2023867951:c1",
+      "paper_id": "openalex:W2023867951",
+      "text": "Consumption of group 1 foods (unprocessed/minimally processed) decreased by 2% in Sweden during 1960-2010.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2023867951:c2",
+      "paper_id": "openalex:W2023867951",
+      "text": "Consumption of group 2 foods (processed culinary ingredients) decreased by 34% in Sweden during 1960-2010.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2023867951:c5",
+      "paper_id": "openalex:W2023867951",
+      "text": "Soda consumption increased by 315% in Sweden, from 22 to 92 litres per capita per annum.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2023867951:c6",
+      "paper_id": "openalex:W2023867951",
+      "text": "Consumption of snack foods such as crisps and candies increased by 367% in Sweden, from 7 to 34 kg per capita per annum.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2023867951:c7",
+      "paper_id": "openalex:W2023867951",
+      "text": "Adult obesity prevalence in Sweden rose from 5% in 1980 to over 11% in 2010.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2023867951:c8",
+      "paper_id": "openalex:W2023867951",
+      "text": "The increase in consumption of ultra-processed products in Sweden since 1960 mirrors the increased prevalence of obesity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2023867951:e1",
+      "claim_id": "openalex:W2023867951:c1",
+      "description": "Per capita food consumption 1960-2010 from Swedish Board of Agriculture data: group 1 foods decreased by 2%.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2023867951:e2",
+      "claim_id": "openalex:W2023867951:c2",
+      "description": "Per capita food consumption 1960-2010 from Swedish Board of Agriculture data: group 2 foods decreased by 34%.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2023867951:e5",
+      "claim_id": "openalex:W2023867951:c5",
+      "description": "Among ultra-processed products, soda rose 315% (22 v. 92 litres/capita per annum).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2023867951:e6",
+      "claim_id": "openalex:W2023867951:c6",
+      "description": "Among ultra-processed products, snack foods such as crisps and candies rose 367% (7 v. 34 kg/capita per annum).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2023867951:e7",
+      "claim_id": "openalex:W2023867951:c7",
+      "description": "Obesity prevalence data pooled from peer-reviewed literature, Statistics Sweden and WHO Global Health Observatory: adult obesity 5% in 1980 to over 11% in 2010.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2023867951:e8",
+      "claim_id": "openalex:W2023867951:c8",
+      "description": "Parallel trends in ultra-processed product consumption and adult obesity prevalence in the ecological analysis.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2023867951:m1",
+      "paper_id": "openalex:W2023867951",
+      "name": "Nationwide ecological trend analysis of food processing groups and obesity",
+      "description": "Ecological analysis comparing changes in per capita consumption of foods classified by processing level (groups 1, 2, 3.1, 3.2) with changes in adult obesity prevalence.",
+      "datasets": [
+        "Swedish Board of Agriculture per capita food consumption data",
+        "Statistics Sweden obesity data",
+        "WHO Global Health Observatory obesity data",
+        "Peer-reviewed literature obesity prevalence data"
+      ],
+      "conditions": [
+        "Sweden, 1960-2010",
+        "Swedish nationals aged 18 years and older"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2023867951:l1",
+      "paper_id": "openalex:W2023867951",
+      "text": "The study uses an ecological design, so it cannot establish the causal role of ultra-processed products in weight gain and obesity.",
+      "normalized_category": "ecological-design-causal-inference",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2023867951:f1",
+      "paper_id": "openalex:W2023867951",
+      "text": "Future research should clarify the potential causal role of ultra-processed products in weight gain and obesity.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.781955Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

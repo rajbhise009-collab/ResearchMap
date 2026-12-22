@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W2227786914",
+  "claims": [
+    {
+      "id": "openalex:W2227786914:c1",
+      "paper_id": "openalex:W2227786914",
+      "text": "Heavy current alcohol consumption (seven or more ounces per week) was associated with a modestly increased risk of hip fracture for women (RR = 1.54) after adjustment for age.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2227786914:c2",
+      "paper_id": "openalex:W2227786914",
+      "text": "Heavy current alcohol consumption (seven or more ounces per week) was associated with a modestly increased risk of hip fracture for men (RR = 1.26) after adjustment for age.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2227786914:c3",
+      "paper_id": "openalex:W2227786914",
+      "text": "In a logistic regression controlling for age, sex, weight, and smoking, current alcohol consumption was associated with a significant increase in risk of fracture (p = 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2227786914:c4",
+      "paper_id": "openalex:W2227786914",
+      "text": "For those aged less than 65 years, moderate (2-6 ounces per week) and heavy (seven or more ounces per week) alcohol consumption were associated with a substantial and significant increased risk of hip fracture.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2227786914:c5",
+      "paper_id": "openalex:W2227786914",
+      "text": "For those aged 65 years or more, there was only a marginal and nonsignificant increase in hip fracture risk associated with alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2227786914:c6",
+      "paper_id": "openalex:W2227786914",
+      "text": "Among present heavy alcohol users, past light alcohol consumption reduced the risk of fracture (p = 0.03).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2227786914:c7",
+      "paper_id": "openalex:W2227786914",
+      "text": "In those with present light consumption, past heavy intake had little effect on fracture risk (nonsignificant).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2227786914:c8",
+      "paper_id": "openalex:W2227786914",
+      "text": "Alcohol consumption, especially if long-term and heavy, increases the risk of hip fracture.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2227786914:e1",
+      "claim_id": "openalex:W2227786914:c1",
+      "description": "Heavy current alcohol consumption was associated with a modestly increased risk of hip fracture for women (RR = 1.54) after adjustment for age.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2227786914:e2",
+      "claim_id": "openalex:W2227786914:c2",
+      "description": "Heavy current alcohol consumption was associated with a modestly increased risk of hip fracture for men (RR = 1.26) after adjustment for age.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2227786914:e3",
+      "claim_id": "openalex:W2227786914:c3",
+      "description": "Logistic regression controlling for age, sex, weight, and smoking showed significant increase in fracture risk (p = 0.01).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2227786914:e4",
+      "claim_id": "openalex:W2227786914:c4",
+      "description": "Relative risks for those aged less than 65 years were substantial and significant for moderate and heavy consumption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2227786914:e5",
+      "claim_id": "openalex:W2227786914:c5",
+      "description": "Only a marginal and nonsignificant increase in risk was observed in those aged 65 years or more.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2227786914:e6",
+      "claim_id": "openalex:W2227786914:c6",
+      "description": "Among present heavy users, past light consumption reduced fracture risk (p = 0.03).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2227786914:e7",
+      "claim_id": "openalex:W2227786914:c7",
+      "description": "Among present light consumers, past heavy intake had little effect on fracture risk (p nonsignificant).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2227786914:e8",
+      "claim_id": "openalex:W2227786914:c8",
+      "description": "Conclusion: alcohol consumption, especially long-term and heavy, increases the risk of hip fracture; 217 hip fractures in 117,224 person-years.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2227786914:m1",
+      "paper_id": "openalex:W2227786914",
+      "name": "Retrospective cohort analysis of Framingham Heart Study",
+      "description": "Retrospective cohort design using repeated alcohol consumption queries over 35 years in the Framingham population, with relative risk and logistic regression analyses.",
+      "datasets": [
+        "Framingham Heart Study cohort"
+      ],
+      "conditions": [
+        "117,224 person-years of observation",
+        "217 hip fractures",
+        "stratified by sex and age (<65 vs >=65)",
+        "adjustment for age, sex, weight, and smoking"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.254229Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

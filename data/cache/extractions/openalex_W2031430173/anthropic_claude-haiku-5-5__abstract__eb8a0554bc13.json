@@ -1,0 +1,137 @@
+{
+  "paper_id": "openalex:W2031430173",
+  "claims": [
+    {
+      "id": "openalex:W2031430173:c1",
+      "paper_id": "openalex:W2031430173",
+      "text": "A healthy diet indicator based on WHO guidelines is inversely associated with all-cause mortality in men aged 50-70 over 20 years of follow-up (P for trend <0.05)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2031430173:c2",
+      "paper_id": "openalex:W2031430173",
+      "text": "After adjustment for age, smoking, and alcohol consumption, the relative risk of mortality in the healthiest diet group compared with the least healthy group was 0.87 (95% CI 0.77 to 0.98)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2031430173:c3",
+      "paper_id": "openalex:W2031430173",
+      "text": "Estimated relative risks were essentially similar within each country",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2031430173:c4",
+      "paper_id": "openalex:W2031430173",
+      "text": "Dietary intake of men aged 50-70 is associated with 20-year all-cause mortality across different cultures",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2031430173:c5",
+      "paper_id": "openalex:W2031430173",
+      "text": "In 1970, dietary intake varied greatly between the three countries; saturated fat and cholesterol intake was high and alcohol intake low in Finland and the Netherlands, with the opposite in Italy",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2031430173:c6",
+      "paper_id": "openalex:W2031430173",
+      "text": "In total, 1796 men (59%) died during 20 years of follow-up",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2031430173:c7",
+      "paper_id": "openalex:W2031430173",
+      "text": "A healthy diet is associated with a 13% reduction in 20-year all-cause mortality in men aged 50-70",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2031430173:c8",
+      "paper_id": "openalex:W2031430173",
+      "text": "The dietary pattern as a whole is more important than specific dietary components with respect to survival among older people",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2031430173:c9",
+      "paper_id": "openalex:W2031430173",
+      "text": "The healthy diet indicator is useful for evaluating the relation of mortality to dietary patterns in a cross-cultural setting",
+      "type": "method",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2031430173:e1",
+      "claim_id": "openalex:W2031430173:c1",
+      "description": "Healthy diet indicator inversely associated with mortality (P for trend <0.05) in 3045-man population-based cohort followed 20 years",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2031430173:e2",
+      "claim_id": "openalex:W2031430173:c2",
+      "description": "Relative risk 0.87 (95% CI 0.77 to 0.98) after adjustment for age, smoking, and alcohol consumption",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2031430173:e3",
+      "claim_id": "openalex:W2031430173:c3",
+      "description": "Estimated relative risks were essentially similar within each country",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2031430173:e4",
+      "claim_id": "openalex:W2031430173:c6",
+      "description": "In total 1796 men (59%) died during 20 years of follow up",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2031430173:e5",
+      "claim_id": "openalex:W2031430173:c7",
+      "description": "Key messages: healthy diet associated with a reduction of 13% after 20 years in all-cause mortality for men aged 50-70",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2031430173:m1",
+      "paper_id": "openalex:W2031430173",
+      "name": "Cohort study with 20-year mortality follow-up using cross-check dietary history and WHO-based healthy diet indicator",
+      "description": "Population-based cohort of men aged 50-70 in five cohorts in Finland, the Netherlands, and Italy; food intake estimated by cross-check dietary history and related to vital status after 20 years.",
+      "datasets": [
+        "Population based random sample of 3045 men aged 50-70 years in 1970 from five cohorts in Finland, the Netherlands, and Italy"
+      ],
+      "conditions": [
+        "Dietary intake estimated over usual 6-12 month pattern",
+        "Adjustment for age, smoking, and alcohol consumption",
+        "Follow-up of 20 years"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2031430173:l1",
+      "paper_id": "openalex:W2031430173",
+      "text": "Food intake was estimated from a dietary survey reflecting usual consumption over 6-12 months, a retrospective estimate at a single baseline time point",
+      "normalized_category": "exposure-measurement-error",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.966418Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

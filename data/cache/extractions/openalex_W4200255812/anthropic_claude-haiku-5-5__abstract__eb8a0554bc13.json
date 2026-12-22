@@ -1,0 +1,53 @@
+{
+  "paper_id": "openalex:W4200255812",
+  "claims": [
+    {
+      "id": "openalex:W4200255812:c1",
+      "paper_id": "openalex:W4200255812",
+      "text": "Under the control condition, there was no significant difference in cheating between the high conscientiousness group and the low conscientiousness group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200255812:c2",
+      "paper_id": "openalex:W4200255812",
+      "text": "Under the ego depletion condition, high conscientiousness participants showed a greater increase in cheating than low conscientiousness participants.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4200255812:e1",
+      "claim_id": "openalex:W4200255812:c1",
+      "description": "As a result of the study, there were no significant difference in the cheating between the high conscientious group and the low conscientious group under the control conditions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4200255812:e2",
+      "claim_id": "openalex:W4200255812:c2",
+      "description": "Under the condition of ego depletion, the high conscientiousness showed a greater increase in cheating than the group with low conscientiousness, confirming the ironic effect.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4200255812:m1",
+      "paper_id": "openalex:W4200255812",
+      "name": "Experimental ego depletion manipulation with conscientiousness-based group selection",
+      "description": "308 university students were screened for conscientiousness, and the 25 percent upper and lower groups (64 participants) were assigned to ego depletion or control conditions and measured for cheating.",
+      "datasets": [],
+      "conditions": [
+        "ego depletion",
+        "control (no depletion)",
+        "high vs. low conscientiousness (top and bottom 25 percent)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.754586Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

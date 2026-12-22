@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W3216812364",
+  "claims": [
+    {
+      "id": "openalex:W3216812364:c1",
+      "paper_id": "openalex:W3216812364",
+      "text": "Knowledge workers who endorsed a more fixed mindset about remote work experienced more negative emotion during remote work.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3216812364:c2",
+      "paper_id": "openalex:W3216812364",
+      "text": "Knowledge workers who endorsed a more fixed mindset about remote work experienced less positive emotion during remote work.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3216812364:c3",
+      "paper_id": "openalex:W3216812364",
+      "text": "The increased negative emotion prompted by fixed mindsets was associated with lesser perceived productivity among knowledge workers in subsequent weeks.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3216812364:c4",
+      "paper_id": "openalex:W3216812364",
+      "text": "The study was a longitudinal five-week study of 113 knowledge workers transitioning to remote work.",
+      "type": "method",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3216812364:e1",
+      "claim_id": "openalex:W3216812364:c1",
+      "description": "In a longitudinal five-week study of 113 knowledge workers transitioning to remote work, fixed-mindset endorsement was found to be associated with more negative emotion during remote work (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3216812364:e2",
+      "claim_id": "openalex:W3216812364:c2",
+      "description": "In the same longitudinal five-week study, fixed-mindset endorsement was found to be associated with less positive emotion during remote work (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3216812364:e3",
+      "claim_id": "openalex:W3216812364:c3",
+      "description": "The abstract reports that the increased negative emotion prompted by fixed mindsets was associated with lesser perceived productivity in subsequent weeks (abstract).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3216812364:m1",
+      "paper_id": "openalex:W3216812364",
+      "name": "Longitudinal five-week survey study of remote work transition",
+      "description": "Five-week longitudinal study tracking emotions and perceived productivity of 113 knowledge workers transitioning to remote work during COVID-19 lockdown.",
+      "datasets": [
+        "113 knowledge workers transitioning to remote work"
+      ],
+      "conditions": [
+        "COVID-19 pandemic lockdown",
+        "transition to remote work"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.408052Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

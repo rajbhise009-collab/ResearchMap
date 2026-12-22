@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W3030081171",
+  "claims": [
+    {
+      "id": "openalex:W3030081171:c1",
+      "paper_id": "openalex:W3030081171",
+      "text": "Fairlearn is an open source toolkit that enables data scientists and developers to assess fairness of AI systems.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3030081171:c2",
+      "paper_id": "openalex:W3030081171",
+      "text": "Fairlearn enables data scientists and developers to improve fairness of AI systems.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3030081171:c3",
+      "paper_id": "openalex:W3030081171",
+      "text": "Fairlearn has an interactive visualization dashboard component.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3030081171:c4",
+      "paper_id": "openalex:W3030081171",
+      "text": "Fairlearn has unfairness mitigation algorithms as a component.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3030081171:c5",
+      "paper_id": "openalex:W3030081171",
+      "text": "The components of Fairlearn are designed to help navigate trade-offs between fairness and model performance.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3030081171:c6",
+      "paper_id": "openalex:W3030081171",
+      "text": "Prioritizing fairness in AI systems is a sociotechnical challenge.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3030081171:c7",
+      "paper_id": "openalex:W3030081171",
+      "text": "It is not possible to fully debias an AI system or to guarantee fairness due to many complex sources of unfairness.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [],
+  "methodologies": [
+    {
+      "id": "openalex:W3030081171:m1",
+      "paper_id": "openalex:W3030081171",
+      "name": "Fairlearn toolkit",
+      "description": "Open source toolkit combining an interactive fairness visualization dashboard with unfairness mitigation algorithms for navigating fairness-performance trade-offs.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3030081171:l1",
+      "paper_id": "openalex:W3030081171",
+      "text": "It is not possible to fully debias a system or guarantee fairness because there are many complex societal and technical sources of unfairness; the goal is mitigation.",
+      "normalized_category": "fairness-guarantee-infeasible",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3030081171:f1",
+      "paper_id": "openalex:W3030081171",
+      "text": "Fairlearn will grow to include additional fairness metrics, unfairness mitigation algorithms, and visualization capabilities, shaped by a diverse community of stakeholders.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:09.671712Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

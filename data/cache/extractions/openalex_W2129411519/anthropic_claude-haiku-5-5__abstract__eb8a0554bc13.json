@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W2129411519",
+  "claims": [
+    {
+      "id": "openalex:W2129411519:c1",
+      "paper_id": "openalex:W2129411519",
+      "text": "Women consuming 5 or more drinks per week have an increased risk of spontaneous abortion in the first trimester (7-11 completed weeks of gestation).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2129411519:c2",
+      "paper_id": "openalex:W2129411519",
+      "text": "No association was found between alcohol intake and spontaneous abortion during the second trimester.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2129411519:e1",
+      "claim_id": "openalex:W2129411519:c1",
+      "description": "Cox regression with delayed entry in a cohort of 24,679 singleton pregnancies at Aarhus University Hospital (1989-1996) found an increased risk of first trimester spontaneous abortion for women consuming >=5 drinks/week.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2129411519:e2",
+      "claim_id": "openalex:W2129411519:c2",
+      "description": "The same cohort analysis found no association between alcohol intake and spontaneous abortion during the second trimester.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2129411519:m1",
+      "paper_id": "openalex:W2129411519",
+      "name": "Prospective cohort study with Cox regression using delayed entry",
+      "description": "Cohort of women attending routine antenatal care was analyzed with Cox regression with delayed entry to estimate the association between alcohol intake in pregnancy and spontaneous abortion.",
+      "datasets": [
+        "Women attending routine antenatal care at Aarhus University Hospital, Denmark, 1989-1996 (24,679 singleton pregnancies)"
+      ],
+      "conditions": [
+        "Alcohol intake of >=5 drinks/week",
+        "First trimester (7-11 completed weeks of gestation)",
+        "Second trimester"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2129411519:l1",
+      "paper_id": "openalex:W2129411519",
+      "text": "Possible under-reporting of alcohol consumption by participants.",
+      "normalized_category": "exposure-measurement-error",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2129411519:l2",
+      "paper_id": "openalex:W2129411519",
+      "text": "Common methodological problems in studies on spontaneous abortion are discussed.",
+      "normalized_category": "methodological-problems-in-prior-studies",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.193567Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

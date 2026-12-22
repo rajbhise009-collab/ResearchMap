@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W7252405403",
+  "claims": [
+    {
+      "id": "openalex:W7252405403:c1",
+      "paper_id": "openalex:W7252405403",
+      "text": "Higher ultra-processed food (Nova UPF) consumption was consistently associated with greater hazards across all obesity outcomes (BMI, waist-to-height ratio, body fat percentage, fat mass index) in ALSPAC.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252405403:c2",
+      "paper_id": "openalex:W7252405403",
+      "text": "Comparing the highest versus lowest UPF intake quartile, UPF intake was associated with a hazard ratio of 1.4 (95% CI 1.2-1.6) for BMI-defined obesity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252405403:c3",
+      "paper_id": "openalex:W7252405403",
+      "text": "The Pan American Health Organization HFSS nutrient profiling model (HFSS-PAHO) showed a BMI-defined obesity hazard ratio of 1.3 (95% CI 1.1-1.5).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252405403:c4",
+      "paper_id": "openalex:W7252405403",
+      "text": "Associations for the 2004-2005 UK HFSS model (HFSS-UK) were less consistent across outcomes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252405403:c5",
+      "paper_id": "openalex:W7252405403",
+      "text": "The revised 2018 UK HFSS model (HFSS-UK2018) was associated with a 4-7% higher hazard per 10% increase in intake in three of four obesity outcomes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252405403:c6",
+      "paper_id": "openalex:W7252405403",
+      "text": "Associations for intakes classified as both UPF and HFSS were consistent with those for UPF and HFSS analysed separately.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252405403:c7",
+      "paper_id": "openalex:W7252405403",
+      "text": "The dietary food classification approach influenced associations with childhood obesity risk.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252405403:e1",
+      "claim_id": "openalex:W7252405403:c1",
+      "description": "Among 7,814 participants followed for a median of 10.5 years, higher UPF consumption was consistently associated with greater hazards across all obesity outcomes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252405403:e2",
+      "claim_id": "openalex:W7252405403:c2",
+      "description": "Highest versus lowest quartile UPF intake: BMI-defined obesity HR 1.4, 95% CI 1.2-1.6.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252405403:e3",
+      "claim_id": "openalex:W7252405403:c3",
+      "description": "HFSS-PAHO BMI-defined obesity HR 1.3, 1.1-1.5, described as comparable to UPF associations.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252405403:e4",
+      "claim_id": "openalex:W7252405403:c4",
+      "description": "HFSS-UK associations were less consistent, whereas HFSS-UK2018 and HFSS-PAHO showed more consistent associations.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252405403:e5",
+      "claim_id": "openalex:W7252405403:c5",
+      "description": "HFSS-UK2018 was associated with a 4-7% higher hazard per 10% increase in three of four outcomes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252405403:e6",
+      "claim_id": "openalex:W7252405403:c6",
+      "description": "Associations for intakes classified as both UPF and HFSS were consistent with those for UPF and HFSS consumption analysed separately.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252405403:e7",
+      "claim_id": "openalex:W7252405403:c7",
+      "description": "Interpretation: dietary classification approach influenced associations with childhood obesity; the UK 2004-2005 model showed weaker associations than the revised HFSS-UK2018.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252405403:m1",
+      "paper_id": "openalex:W7252405403",
+      "name": "Multivariable Cox regression of food classifications on childhood obesity incidence",
+      "description": "Prospective ALSPAC cohort analysis relating %g/day intake by Nova UPF and three HFSS nutrient profiling models, assessed via three-day food diaries at ages 7, 10 and 13, to incident obesity defined by BMI, waist-to-height ratio, body fat percentage and fat mass index.",
+      "datasets": [
+        "Avon Longitudinal Study of Parents and Children (ALSPAC)"
+      ],
+      "conditions": [
+        "Three-day food diaries at ages 7, 10, and 13 years",
+        "Median follow-up of 10.5 years",
+        "7,814 participants (50.3% girls; 89.5% White)",
+        "808-1,902 incident cases across outcomes"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:26.024100Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

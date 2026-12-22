@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W2172024233",
+  "claims": [
+    {
+      "id": "openalex:W2172024233:c1",
+      "paper_id": "openalex:W2172024233",
+      "text": "Higher childhood intake of vegetables was associated with lower risk of stroke.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172024233:c2",
+      "paper_id": "openalex:W2172024233",
+      "text": "Higher childhood intake of fish was associated with higher risk of stroke.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172024233:c3",
+      "paper_id": "openalex:W2172024233",
+      "text": "Intake of any of the foods and constituents considered in childhood was not associated with coronary mortality.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172024233:c4",
+      "paper_id": "openalex:W2172024233",
+      "text": "Aspects of childhood diet may affect adult cardiovascular risk.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172024233:c5",
+      "paper_id": "openalex:W2172024233",
+      "text": "Childhood antioxidant intake does not appear to affect adult cardiovascular risk.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2172024233:e1",
+      "claim_id": "openalex:W2172024233:c1",
+      "description": "After adjustment for age, sex, energy intake, and socioeconomic and other confounders, rate ratio between highest and lowest quartiles of vegetable intake was 0.40 (95% CI 0.19 to 0.83, p for trend 0.01).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2172024233:e2",
+      "claim_id": "openalex:W2172024233:c2",
+      "description": "Fully adjusted rate ratio between highest and lowest quartiles of fish intake was 2.01 (95% CI 1.09 to 3.69, p for trend 0.01).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2172024233:m1",
+      "paper_id": "openalex:W2172024233",
+      "name": "Historical cohort study using Boyd Orr survey linkage",
+      "description": "Childhood household dietary intake from the 1937-1939 Boyd Orr family diet survey was linked to adult deaths via the National Health Service central register.",
+      "datasets": [
+        "Boyd Orr survey of family diet and health in Britain (1937-1939)",
+        "National Health Service central register"
+      ],
+      "conditions": [
+        "4028 participants from 1234 families",
+        "16 centres in England and Scotland",
+        "Exposures: fruit, vegetables, fish, oily fish, total fat, saturated fat, carotene, vitamin C, vitamin E"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.024272Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

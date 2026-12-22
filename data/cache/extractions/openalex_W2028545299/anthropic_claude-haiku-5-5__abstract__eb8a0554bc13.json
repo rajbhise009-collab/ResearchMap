@@ -1,0 +1,63 @@
+{
+  "paper_id": "openalex:W2028545299",
+  "claims": [
+    {
+      "id": "openalex:W2028545299:c2",
+      "paper_id": "openalex:W2028545299",
+      "text": "Subjects in the highest MeDi tertile had a lower AD hazard than subjects in the lowest tertile (hazard ratio 0.60; 95% CI 0.42-0.87; p for trend=0.007)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2028545299:c3",
+      "paper_id": "openalex:W2028545299",
+      "text": "Subjects in the middle MeDi tertile had a hazard ratio of 0.85 (95% CI 0.63-1.16) for AD compared with the lowest tertile",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2028545299:e2",
+      "claim_id": "openalex:W2028545299:c2",
+      "description": "RESULTS: Compared with subjects in the lowest MeDi tertile, subjects at the highest tertile had a hazard ratio of 0.60 (95% confidence interval, 0.42-0.87) for AD (p for trend=0.007).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2028545299:e3",
+      "claim_id": "openalex:W2028545299:c3",
+      "description": "RESULTS: Subjects in the middle MeDi tertile had a hazard ratio of 0.85 (95% confidence interval, 0.63-1.16) for AD.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2028545299:m1",
+      "paper_id": "openalex:W2028545299",
+      "name": "Prospective community-based cohort with adjusted hazard analysis of MeDi adherence and AD incidence",
+      "description": "2,258 nondemented community-based New York residents were evaluated every 1.5 years and MeDi adherence (0-9 scale) was related to incident AD using models adjusted for covariates.",
+      "datasets": [
+        "New York community-based nondemented cohort (n=2,258)"
+      ],
+      "conditions": [
+        "Adjusted for cohort, age, sex, ethnicity, education, apolipoprotein E genotype, caloric intake, smoking, medical comorbidity index, and body mass index",
+        "Mean follow-up 4 years (range 0.2-13.9)",
+        "262 incident AD cases"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2028545299:l1",
+      "paper_id": "openalex:W2028545299",
+      "text": "Previous Alzheimer's disease research has focused on individual dietary components rather than composite dietary patterns",
+      "normalized_category": "narrow-scope-of-prior-diet-research",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T14:08:11.567552Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

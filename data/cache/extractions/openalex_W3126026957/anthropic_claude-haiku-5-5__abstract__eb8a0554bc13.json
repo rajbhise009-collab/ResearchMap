@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W3126026957",
+  "claims": [
+    {
+      "id": "openalex:W3126026957:c1",
+      "paper_id": "openalex:W3126026957",
+      "text": "Connectivity moderates the effectiveness of social norms messages, such that individuals with higher social connectivity are more susceptible to a social norms message.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3126026957:c2",
+      "paper_id": "openalex:W3126026957",
+      "text": "Individuals who engage in information sharing (high followers and low followees) are the most susceptible to the social norms message.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3126026957:c3",
+      "paper_id": "openalex:W3126026957",
+      "text": "Social norms do not affect all users equally.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3126026957:e1",
+      "claim_id": "openalex:W3126026957:c1",
+      "description": "Randomized field experiment with more than 7,000 individuals on an online physical activity community observed over two months; abstract reports higher connectivity associated with greater susceptibility.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3126026957:e2",
+      "claim_id": "openalex:W3126026957:c2",
+      "description": "Additional analysis reveals individuals engaging in information sharing (high followers, low followees) are most susceptible to the social norms message.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3126026957:e3",
+      "claim_id": "openalex:W3126026957:c3",
+      "description": "Abstract states that social norms do not affect all users equally, based on the randomized field experiment.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3126026957:m1",
+      "paper_id": "openalex:W3126026957",
+      "name": "Randomized field experiment on an online physical activity community",
+      "description": "Randomized field experiment delivering a social norms message to over 7,000 users of an online physical activity community, observed for two months, with moderation analysis by social connectivity.",
+      "datasets": [
+        "Online physical activity community user data (more than 7,000 individuals)"
+      ],
+      "conditions": [
+        "Two-month observation period",
+        "Social norms message treatment",
+        "Moderation by user connectivity (followers/followees)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.528370Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

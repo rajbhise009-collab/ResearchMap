@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W3021429388",
+  "claims": [
+    {
+      "id": "openalex:W3021429388:c1",
+      "paper_id": "openalex:W3021429388",
+      "text": "The impact of self-compassion on ego depletion decreased without forgiveness as a mediating variable.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3021429388:c2",
+      "paper_id": "openalex:W3021429388",
+      "text": "Forgiveness was effective as a mediating variable between self-compassion and ego depletion.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3021429388:c3",
+      "paper_id": "openalex:W3021429388",
+      "text": "The study used regression analysis on data from 200 students collected by purposive sampling with self-compassion, ego depletion, and forgiveness scales.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3021429388:e1",
+      "claim_id": "openalex:W3021429388:c1",
+      "description": "Abstract: \"The result shows that the impact of self-compassion to ego depletion decreased without forgiveness as a mediating variable.\"",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3021429388:e2",
+      "claim_id": "openalex:W3021429388:c2",
+      "description": "Abstract: \"The researcher concluded that forgiveness was effective as a mediating variable to self-compassion and ego depletion.\"",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3021429388:e3",
+      "claim_id": "openalex:W3021429388:c3",
+      "description": "Abstract: \"This research used a regression technique analysis. Data were collected on 200 students by purposive sampling technique using a self-compassion scale, ego depletion scale, and forgiveness scale.\"",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3021429388:m1",
+      "paper_id": "openalex:W3021429388",
+      "name": "Regression-based mediation analysis",
+      "description": "Regression analysis testing forgiveness as a mediator of the self-compassion to ego depletion relationship in a sample of 200 students.",
+      "datasets": [
+        "200 students sampled via purposive sampling"
+      ],
+      "conditions": [
+        "Purposive sampling",
+        "Self-compassion scale",
+        "Ego depletion scale",
+        "Forgiveness scale"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.746431Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

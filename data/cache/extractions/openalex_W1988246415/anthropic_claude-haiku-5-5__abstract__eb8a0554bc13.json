@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W1988246415",
+  "claims": [
+    {
+      "id": "openalex:W1988246415:c1",
+      "paper_id": "openalex:W1988246415",
+      "text": "Alcohol intake of 5.0 to 14.9 g/d was associated with a hazard ratio of 0.59 (95% CI 0.33-1.07) for myocardial infarction compared with abstention.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1988246415:c2",
+      "paper_id": "openalex:W1988246415",
+      "text": "Alcohol intake of 15.0 to 29.9 g/d was associated with a hazard ratio of 0.38 (95% CI 0.16-0.89) for myocardial infarction compared with abstention.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1988246415:c3",
+      "paper_id": "openalex:W1988246415",
+      "text": "Alcohol intake of 0.1 to 4.9 g/d was associated with a hazard ratio of 0.98 (95% CI 0.55-1.74) for myocardial infarction compared with abstention.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1988246415:c4",
+      "paper_id": "openalex:W1988246415",
+      "text": "Alcohol intake of 30.0 g/d or more was associated with a hazard ratio of 0.86 (95% CI 0.36-2.05) for myocardial infarction compared with abstention.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1988246415:c5",
+      "paper_id": "openalex:W1988246415",
+      "text": "In men meeting 3 healthy lifestyle criteria, the lower risk associated with alcohol intake of 5.0 to 29.9 g/d tended to be similar to the lower risk associated with the remaining healthy lifestyle behavior.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1988246415:c6",
+      "paper_id": "openalex:W1988246415",
+      "text": "Moderate alcohol intake is associated with lower risk for myocardial infarction even in men already at low risk on the basis of body mass index, physical activity, smoking, and diet.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1988246415:e1",
+      "claim_id": "openalex:W1988246415:c1",
+      "description": "RESULTS: hazard ratio for MI 0.59 (95% CI, 0.33-1.07) for alcohol intake of 5.0 to 14.9 g/d, compared with abstention.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1988246415:e2",
+      "claim_id": "openalex:W1988246415:c2",
+      "description": "RESULTS: hazard ratio for MI 0.38 (95% CI, 0.16-0.89) for alcohol intake of 15.0 to 29.9 g/d, compared with abstention.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1988246415:e3",
+      "claim_id": "openalex:W1988246415:c3",
+      "description": "RESULTS: hazard ratio for MI 0.98 (95% CI, 0.55-1.74) for alcohol intake of 0.1 to 4.9 g/d, compared with abstention.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1988246415:e4",
+      "claim_id": "openalex:W1988246415:c4",
+      "description": "RESULTS: hazard ratio for MI 0.86 (95% CI, 0.36-2.05) for alcohol intake of 30.0 g/d or more, compared with abstention.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1988246415:e5",
+      "claim_id": "openalex:W1988246415:c5",
+      "description": "RESULTS: In men who met 3 criteria, the lower risk associated with alcohol intake of 5.0 to 29.9 g/d tended to be similar to the lower risk associated with the remaining healthy lifestyle behavior.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1988246415:e6",
+      "claim_id": "openalex:W1988246415:c6",
+      "description": "CONCLUSION: Even in men already at low risk on the basis of body mass index, physical activity, smoking, and diet, moderate alcohol intake is associated with lower risk for MI.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1988246415:m1",
+      "paper_id": "openalex:W1988246415",
+      "name": "Prospective cohort study within the Health Professionals Follow-up Study",
+      "description": "Prospective cohort of 8867 men free of major illness, with alcohol intake assessed by biennial questionnaires and MI incidence ascertained over 16 years of follow-up.",
+      "datasets": [
+        "Health Professionals Follow-up Study"
+      ],
+      "conditions": [
+        "Men reporting four healthy lifestyle behaviors: BMI below 25, moderate to vigorous activity 30+ min/day, abstention from smoking, top 50% diet score",
+        "Alcohol intake categorized as abstention, 0.1-4.9, 5.0-14.9, 15.0-29.9, and 30.0+ g/d"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.078755Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

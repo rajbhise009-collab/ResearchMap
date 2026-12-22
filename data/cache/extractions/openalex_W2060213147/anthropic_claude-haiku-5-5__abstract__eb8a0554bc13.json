@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2060213147",
+  "claims": [
+    {
+      "id": "openalex:W2060213147:c1",
+      "paper_id": "openalex:W2060213147",
+      "text": "Diagnosis threat had an effect on cognitive performance after group identification was taken into account.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2060213147:c2",
+      "paper_id": "openalex:W2060213147",
+      "text": "The diagnosis threat effect on cognitive performance was observed only in male participants.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2060213147:c3",
+      "paper_id": "openalex:W2060213147",
+      "text": "An underlying gender stereotype threat was observed in females across conditions.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2060213147:c4",
+      "paper_id": "openalex:W2060213147",
+      "text": "The gender stereotype condition produced a stereotype reactance effect, attributed to the type of threat cues used.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2060213147:c5",
+      "paper_id": "openalex:W2060213147",
+      "text": "Controls without a history of concussion exhibited greater symptom reporting than individuals with a concussion.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2060213147:e1",
+      "claim_id": "openalex:W2060213147:c1",
+      "description": "Results revealed an effect of diagnosis threat on cognitive performance after group identification was taken into account, but only in male participants.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2060213147:e2",
+      "claim_id": "openalex:W2060213147:c2",
+      "description": "Results revealed an effect of diagnosis threat on cognitive performance after group identification was taken into account, but only in male participants.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2060213147:e3",
+      "claim_id": "openalex:W2060213147:c3",
+      "description": "In contrast, an underlying gender stereotype threat was observed in females across conditions, which was counteracted in the gender stereotype condition.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2060213147:e4",
+      "claim_id": "openalex:W2060213147:c4",
+      "description": "The gender stereotype condition showed a stereotype reactance effect due to the type of threat cues used.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2060213147:e5",
+      "claim_id": "openalex:W2060213147:c5",
+      "description": "Also, controls exhibited greater symptom reporting than individuals with a concussion.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2060213147:m1",
+      "paper_id": "openalex:W2060213147",
+      "name": "Randomized instructional-set experiment in concussion history groups",
+      "description": "Participants with a concussion history were randomly assigned to one of three instructional sets (concussion history, gender, or neutral), with non-concussed individuals as a comparison group.",
+      "datasets": [],
+      "conditions": [
+        "concussion history",
+        "no concussion history (control)",
+        "concussion-history instructions",
+        "gender-stereotype instructions",
+        "neutral instructions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.495641Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

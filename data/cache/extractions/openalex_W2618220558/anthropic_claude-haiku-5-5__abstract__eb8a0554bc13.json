@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W2618220558",
+  "claims": [
+    {
+      "id": "openalex:W2618220558:c1",
+      "paper_id": "openalex:W2618220558",
+      "text": "Time pressure was positively related to affective irritation.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2618220558:c2",
+      "paper_id": "openalex:W2618220558",
+      "text": "Affective irritation was related to more spillover of negative mood from breaks to work.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2618220558:c3",
+      "paper_id": "openalex:W2618220558",
+      "text": "Affective irritation was related to less spillover of positive mood from breaks to work.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2618220558:c4",
+      "paper_id": "openalex:W2618220558",
+      "text": "Laughing with colleagues during breaks moderated the link between time pressure and affective irritation.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2618220558:c5",
+      "paper_id": "openalex:W2618220558",
+      "text": "The relation between time pressure and affective irritation became nonsignificant when the frequency of joint laughter during breaks increased.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2618220558:c6",
+      "paper_id": "openalex:W2618220558",
+      "text": "Pleasurable social break activities appear to be important for within-workday recovery.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2618220558:e1",
+      "claim_id": "openalex:W2618220558:c1",
+      "description": "Moderated mediation analyses with bootstrapping on a cross-sectional sample of 170 employees at four retail stores; time pressure was positively related to affective irritation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2618220558:e2",
+      "claim_id": "openalex:W2618220558:c2",
+      "description": "Time pressure was positively related to affective irritation, which in turn was related to more spillover of negative mood from breaks to work.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2618220558:e3",
+      "claim_id": "openalex:W2618220558:c3",
+      "description": "Affective irritation was related to less spillover of positive mood from breaks to work.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2618220558:e4",
+      "claim_id": "openalex:W2618220558:c4",
+      "description": "Laughing with colleagues during breaks moderated the link between time pressure and affective irritation in the moderated mediation analyses.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2618220558:e5",
+      "claim_id": "openalex:W2618220558:c5",
+      "description": "The time pressure to affective irritation relation became nonsignificant when joint laughter frequency during breaks increased.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2618220558:m1",
+      "paper_id": "openalex:W2618220558",
+      "name": "Moderated mediation analysis with bootstrapping",
+      "description": "Moderated mediation analyses with bootstrapping applied to cross-sectional survey data on time pressure, affective irritation, break laughter, and mood spillover.",
+      "datasets": [
+        "Cross-sectional sample of 170 employees working at four retail stores"
+      ],
+      "conditions": [
+        "Cross-sectional design",
+        "Within-workday breaks"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.718150Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

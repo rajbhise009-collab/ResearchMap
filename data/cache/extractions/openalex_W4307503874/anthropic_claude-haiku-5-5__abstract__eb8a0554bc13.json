@@ -1,0 +1,118 @@
+{
+  "paper_id": "openalex:W4307503874",
+  "claims": [
+    {
+      "id": "openalex:W4307503874:c1",
+      "paper_id": "openalex:W4307503874",
+      "text": "Higher UPF consumption was associated with significantly higher prevalence of Crohn's disease (OR 1.94, 95% CI 1.52-2.49, p<0.001) in cross-sectional analysis.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4307503874:c2",
+      "paper_id": "openalex:W4307503874",
+      "text": "UPF intake was significantly higher in ulcerative colitis patients than controls (OR 1.39, 95% CI 1.17-1.65, p<0.001) in cross-sectional analysis.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4307503874:c3",
+      "paper_id": "openalex:W4307503874",
+      "text": "Higher UPF consumption compared with low consumption was associated with incident Crohn's disease (HR 2.00, 95% CI 1.32-3.03, p=0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4307503874:c4",
+      "paper_id": "openalex:W4307503874",
+      "text": "Higher UPF consumption was not significantly associated with incident ulcerative colitis.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4307503874:c5",
+      "paper_id": "openalex:W4307503874",
+      "text": "UPF intake was associated with need for IBD-related surgery (HR 4.06, 95% CI 1.52-10.86, p=0.005).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4307503874:c6",
+      "paper_id": "openalex:W4307503874",
+      "text": "In individuals with a pre-existing IBD diagnosis, UPF consumption was significantly higher compared with controls.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4307503874:e1",
+      "claim_id": "openalex:W4307503874:c1",
+      "description": "CD: odds ratio [OR] 1.94 (95% CI: 1.52, 2.49, p <0.001) from multivariable logistic regression in UK Biobank cross-sectional analysis.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4307503874:e2",
+      "claim_id": "openalex:W4307503874:c2",
+      "description": "UC: OR 1.39 (95% CI: 1.17, 1.65, p <0.001) from multivariable logistic regression in UK Biobank cross-sectional analysis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4307503874:e3",
+      "claim_id": "openalex:W4307503874:c3",
+      "description": "Compared with low consumption, higher UPF consumption significantly associated with incident CD: HR 2.00 (95% CI: 1.32, 3.03, p = 0.001) from Cox proportional hazard regression.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4307503874:e4",
+      "claim_id": "openalex:W4307503874:c4",
+      "description": "Higher UPF consumption associated with incident CD but not UC in prospective cohort analysis.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4307503874:e5",
+      "claim_id": "openalex:W4307503874:c5",
+      "description": "Significant association between UPF intake and need of IBD-related surgery: HR 4.06 (95% CI: 1.52, 10.86, p = 0.005).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4307503874:e6",
+      "claim_id": "openalex:W4307503874:c6",
+      "description": "In individuals with pre-existing IBD diagnosis, consumption of UPFs was significantly higher compared with controls.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4307503874:m1",
+      "paper_id": "openalex:W4307503874",
+      "name": "Cross-sectional and prospective cohort analysis of UK Biobank using 24-h dietary recall",
+      "description": "Multivariable logistic regression for IBD prevalence and Cox proportional hazards regression for IBD incidence, relating UPF intake from 24-h dietary recall to outcomes.",
+      "datasets": [
+        "UK Biobank"
+      ],
+      "conditions": [
+        "24-h dietary recall questionnaires",
+        "mean follow-up 9.84 years",
+        "mean age 56.2 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4307503874:f1",
+      "paper_id": "openalex:W4307503874",
+      "text": "Further studies are needed to address the impact of UPF intake on disease pathogenesis and outcomes.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.916003Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

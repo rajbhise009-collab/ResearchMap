@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W2082765985",
+  "claims": [
+    {
+      "id": "openalex:W2082765985:c1",
+      "paper_id": "openalex:W2082765985",
+      "text": "Higher alcohol consumption was associated with a modest increase in total breast cancer risk (RR 1.32 for >=30 g/day vs none, 95% CI 0.96-1.82).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082765985:c2",
+      "paper_id": "openalex:W2082765985",
+      "text": "For invasive breast cancer, the multivariable relative risk for >=30 g/day of alcohol vs none was 1.43 (95% CI 1.02-2.02).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082765985:c3",
+      "paper_id": "openalex:W2082765985",
+      "text": "The increased breast cancer risk was limited to ER+PR+ tumors, with a relative risk of 1.11 (95% CI 1.03-1.20) per 10 g/day of alcohol.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082765985:c4",
+      "paper_id": "openalex:W2082765985",
+      "text": "For ER+PR- tumors (125 cases), the relative risk per 10 g/day of alcohol was 1.00 (95% CI 0.81-1.24).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082765985:c5",
+      "paper_id": "openalex:W2082765985",
+      "text": "For ER-PR- tumors (167 cases), the relative risk per 10 g/day of alcohol was 0.99 (95% CI 0.82-1.20).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082765985:c6",
+      "paper_id": "openalex:W2082765985",
+      "text": "The association between alcohol and breast cancer seemed strongest among women currently taking postmenopausal hormones.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082765985:c7",
+      "paper_id": "openalex:W2082765985",
+      "text": "The test for interaction between alcohol and current postmenopausal hormone use was not significant.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082765985:c8",
+      "paper_id": "openalex:W2082765985",
+      "text": "Moderate alcohol consumption increases breast cancer risk.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2082765985:e1",
+      "claim_id": "openalex:W2082765985:c1",
+      "description": "Higher alcohol consumption was associated with a modest increase in breast cancer risk; multivariable RR for >=30 g/day vs none was 1.32 (95% CI 0.96, 1.82) for total breast cancer.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2082765985:e2",
+      "claim_id": "openalex:W2082765985:c2",
+      "description": "Multivariable relative risks for >=30 g/day of alcohol vs none were 1.43 (95% CI: 1.02, 2.02) for invasive breast cancer.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2082765985:e3",
+      "claim_id": "openalex:W2082765985:c3",
+      "description": "An increased risk was limited to ER- and PR-positive tumors; RR for 10 g/day was 1.11 (95% CI: 1.03, 1.20) for ER+PR+ tumors (804 cases).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2082765985:e4",
+      "claim_id": "openalex:W2082765985:c4",
+      "description": "RR for 10 g/day was 1.00 (95% CI: 0.81, 1.24) for ER+PR- tumors (125 cases).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2082765985:e5",
+      "claim_id": "openalex:W2082765985:c5",
+      "description": "RR for 10 g/day was 0.99 (95% CI: 0.82, 1.20) for ER-PR- tumors (167 cases).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2082765985:e6",
+      "claim_id": "openalex:W2082765985:c6",
+      "description": "The association also seemed strongest among those taking postmenopausal hormones currently.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2082765985:e7",
+      "claim_id": "openalex:W2082765985:c7",
+      "description": "The test for interaction was not significant.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2082765985:e8",
+      "claim_id": "openalex:W2082765985:c8",
+      "description": "The findings from this prospective study suggest that moderate alcohol consumption increases breast cancer risk.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2082765985:m1",
+      "paper_id": "openalex:W2082765985",
+      "name": "Prospective cohort analysis in the Women's Health Study",
+      "description": "Prospective cohort study of 38,454 cancer-free women with baseline dietary alcohol assessment and multivariable relative risk estimation over an average of 10 years of follow-up.",
+      "datasets": [
+        "Women's Health Study (United States, 1992-2004)"
+      ],
+      "conditions": [
+        "Women free of cancer and cardiovascular disease at baseline",
+        "Average follow-up of 10 years",
+        "Alcohol intake from 12-month baseline dietary questionnaire"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.143750Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W7248797418",
+  "claims": [
+    {
+      "id": "openalex:W7248797418:c1",
+      "paper_id": "openalex:W7248797418",
+      "text": "The absence of a standardized definition of ultra-processed food has limited the comparability of epidemiological studies.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7248797418:c2",
+      "paper_id": "openalex:W7248797418",
+      "text": "The proposed HHS definition identifies ultra-processed foods primarily through the presence of selected ingredients and additives rather than through objective characterization of the nature and magnitude of processing.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7248797418:c3",
+      "paper_id": "openalex:W7248797418",
+      "text": "Food processing, food formulation, nutritional composition, and toxicological exposure are related but scientifically distinct concepts.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7248797418:c4",
+      "paper_id": "openalex:W7248797418",
+      "text": "Combining processing and nutritional composition into a single binary classification risks obscuring mechanisms by which modern food production may contribute to disease.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7248797418:c5",
+      "paper_id": "openalex:W7248797418",
+      "text": "Scientific classification of an exposure should precede, and remain independent of, a determination of its health consequences.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7248797418:e1",
+      "claim_id": "openalex:W7248797418:c1",
+      "description": "The absence of a standardized definition has limited the comparability of epidemiological studies, complicated the interpretation of nutritional research, impeded mechanistic investigations.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7248797418:e2",
+      "claim_id": "openalex:W7248797418:c2",
+      "description": "The principal limitation is that the proposed definition identifies ultra-processed foods primarily through the presence of selected ingredients and additives, rather than through an objective characterization of the nature and magnitude of the processing.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7248797418:e3",
+      "claim_id": "openalex:W7248797418:c3",
+      "description": "Food processing, food formulation, nutritional composition, and toxicological exposure are related but scientifically distinct concepts.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7248797418:e4",
+      "claim_id": "openalex:W7248797418:c4",
+      "description": "Combining them into a single binary classification, particularly one containing exemptions based on presumed nutritional benefits, risks obscuring rather than illuminating mechanisms by which modern food production may contribute to disease.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7248797418:e5",
+      "claim_id": "openalex:W7248797418:c5",
+      "description": "This distinction appropriately recognizes that the scientific classification of an exposure should precede, and remain independent of, a determination of its health consequences.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W7248797418:l1",
+      "paper_id": "openalex:W7248797418",
+      "text": "The proposed definition identifies ultra-processed foods primarily through the presence of selected ingredients and additives, rather than through an objective characterization of the nature and magnitude of the processing.",
+      "normalized_category": "proposed-definition-ingredient-based-not-processing-based",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7248797418:l2",
+      "paper_id": "openalex:W7248797418",
+      "text": "Combining processing, nutritional composition, and toxicological exposure into a single binary classification, particularly with exemptions based on presumed nutritional benefits, obscures mechanisms of disease.",
+      "normalized_category": "conflated-binary-classification",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7248797418:f1",
+      "paper_id": "openalex:W7248797418:f1",
+      "text": "Establish actual physical, chemical, and formulation-related processing as independent classification criteria.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7248797418:f2",
+      "paper_id": "openalex:W7248797418",
+      "text": "Separate nutritional composition from processing intensity and remove the FDA healthy claim exemption.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7248797418:f3",
+      "paper_id": "openalex:W7248797418",
+      "text": "Replace scientific exemptions for infant formula and medical foods with special-purpose designations.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7248797418:f4",
+      "paper_id": "openalex:W7248797418",
+      "text": "Characterize alterations to the native food matrix and distinguish the identities, technological functions, concentrations and cumulative exposures of additives.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7248797418:f5",
+      "paper_id": "openalex:W7248797418",
+      "text": "Characterize compounds generated during processing, including those not appearing on ingredient labels.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7248797418:f6",
+      "paper_id": "openalex:W7248797418",
+      "text": "Establish a tiered classification system, standardized federal reference database and coordinated research-validation program within the existing NIH-FDA Nutrition Regulatory Science Program, with USDA participation.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7248797418:f7",
+      "paper_id": "openalex:W7248797418",
+      "text": "Preserve compatibility with NOVA and other recognized systems, and distinguish processing classification from health risk, regulatory necessity and public policy.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:26.009900Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

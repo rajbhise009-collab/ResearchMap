@@ -1,0 +1,149 @@
+{
+  "paper_id": "openalex:W3086365921",
+  "claims": [
+    {
+      "id": "openalex:W3086365921:c1",
+      "paper_id": "openalex:W3086365921",
+      "text": "Obesity and related diseases cost 18 million USD per 100,000 people each year in the US.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3086365921:c2",
+      "paper_id": "openalex:W3086365921",
+      "text": "The absenteeism of employees with obesity represents around 10% of total absenteeism costs.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3086365921:c3",
+      "paper_id": "openalex:W3086365921",
+      "text": "The absenteeism of employees with obesity costs 8.65 billion USD.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3086365921:c4",
+      "paper_id": "openalex:W3086365921",
+      "text": "Employees' productivity has previously been shown to increase as a function of their wellbeing under normal office conditions.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3086365921:c5",
+      "paper_id": "openalex:W3086365921",
+      "text": "Employees' productivity has previously been shown to increase as a function of their wellbeing during telework.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3086365921:c6",
+      "paper_id": "openalex:W3086365921",
+      "text": "At least half of employees studied during the pandemic reported being unhappy with their remote work-life balance.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3086365921:c7",
+      "paper_id": "openalex:W3086365921",
+      "text": "Employees studied during the pandemic experienced more physical symptoms compared to their normal working conditions.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3086365921:c8",
+      "paper_id": "openalex:W3086365921",
+      "text": "Health is a multifactorial confluence of physical, mental and social circumstance, and not only the absence of disease.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3086365921:c9",
+      "paper_id": "openalex:W3086365921",
+      "text": "As of the time of writing, there are no specific studies on the work productivity of remote workers and their wellbeing under lockdown conditions.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3086365921:e1",
+      "claim_id": "openalex:W3086365921:c1",
+      "description": "Paper cites a US estimate that obesity and related diseases cost 18 million USD per 100,000 people each year.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3086365921:e2",
+      "claim_id": "openalex:W3086365921:c2",
+      "description": "Paper states the absenteeism of employees with obesity represents around 10% of total absenteeism costs (8.65 billion USD).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3086365921:e3",
+      "claim_id": "openalex:W3086365921:c9",
+      "description": "Paper states that as of writing there are no specific studies on work productivity of remote workers and their wellbeing, particularly under lockdown.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W3086365921:l1",
+      "paper_id": "openalex:W3086365921",
+      "text": "Little information is available on changes to work productivity in remote workers during the lockdown.",
+      "normalized_category": "evidence-gap-remote-productivity",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3086365921:l2",
+      "paper_id": "openalex:W3086365921",
+      "text": "There is presently little evidence for how the key domains of health and wellbeing and their interactions are being affected by the current circumstances.",
+      "normalized_category": "evidence-gap-wellbeing-interactions",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3086365921:l3",
+      "paper_id": "openalex:W3086365921",
+      "text": "Only a few authors have so far collected longitudinal data on wellbeing components during the pandemic.",
+      "normalized_category": "limited-longitudinal-data",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3086365921:f1",
+      "paper_id": "openalex:W3086365921",
+      "text": "More research is needed in workers, and specifically in workers who have been moved to work remotely.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W3086365921:f2",
+      "paper_id": "openalex:W3086365921",
+      "text": "Research should study the economic and individual impact of the pandemic on workers considering working-from-home arrangements.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W3086365921:f3",
+      "paper_id": "openalex:W3086365921",
+      "text": "A multidisciplinary approach considering all important spheres of wellbeing should be developed to manage the crisis and lockdown recovery.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W3086365921:f4",
+      "paper_id": "openalex:W3086365921",
+      "text": "Recommendations should be tailored to the specific needs of each national population and subgroups therein.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.372579Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

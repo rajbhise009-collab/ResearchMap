@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2162763758",
+  "claims": [
+    {
+      "id": "openalex:W2162763758:c1",
+      "paper_id": "openalex:W2162763758",
+      "text": "Alcohol consumption by women is associated with better self-perceived health status among persons older than 65.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162763758:c2",
+      "paper_id": "openalex:W2162763758",
+      "text": "Alcohol consumption by women is associated with improved cardiovascular health among persons older than 65.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162763758:c3",
+      "paper_id": "openalex:W2162763758",
+      "text": "Alcohol consumption by women is associated with lower rates of hospitalizations among persons older than 65.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162763758:c4",
+      "paper_id": "openalex:W2162763758",
+      "text": "No significant negative or positive associations between alcohol consumption and health outcomes were detected for older men.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162763758:c5",
+      "paper_id": "openalex:W2162763758",
+      "text": "Light to moderate alcohol use by older women may have beneficial health effects.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2162763758:e1",
+      "claim_id": "openalex:W2162763758:c1",
+      "description": "RESULTS: Alcohol consumption by women was associated with better self-perceived health status, improved cardiovascular health, and lower rates of hospitalizations.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2162763758:e2",
+      "claim_id": "openalex:W2162763758:c2",
+      "description": "RESULTS: Alcohol consumption by women was associated with better self-perceived health status, improved cardiovascular health, and lower rates of hospitalizations.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2162763758:e3",
+      "claim_id": "openalex:W2162763758:c3",
+      "description": "RESULTS: Alcohol consumption by women was associated with better self-perceived health status, improved cardiovascular health, and lower rates of hospitalizations.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2162763758:e4",
+      "claim_id": "openalex:W2162763758:c4",
+      "description": "RESULTS: We detected no significant negative or positive associations for older men.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2162763758:e5",
+      "claim_id": "openalex:W2162763758:c5",
+      "description": "IMPLICATIONS: These findings suggest that light to moderate alcohol use by older women may have beneficial health effects.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2162763758:m1",
+      "paper_id": "openalex:W2162763758",
+      "name": "Multivariate regression and instrumental variables analysis of NESARC wave 1",
+      "description": "Analyzes first wave of the National Epidemiologic Survey on Alcohol and Related Conditions to estimate associations between alcohol consumption and health status and health care utilization among persons older than 65.",
+      "datasets": [
+        "National Epidemiologic Survey on Alcohol and Related Conditions (wave 1)"
+      ],
+      "conditions": [
+        "Persons older than 65",
+        "Current drinking, binge drinking, and average number of drinks consumed as exposures"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2162763758:l1",
+      "paper_id": "openalex:W2162763758",
+      "text": "Experimental trials are needed to more rigorously assess the potential benefits of alcohol use by elders due to the inherent biases of observational studies.",
+      "normalized_category": "observational-study-bias",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2162763758:f1",
+      "paper_id": "openalex:W2162763758",
+      "text": "Experimental trials to more rigorously assess the potential benefits of alcohol use by elders.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.240693Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

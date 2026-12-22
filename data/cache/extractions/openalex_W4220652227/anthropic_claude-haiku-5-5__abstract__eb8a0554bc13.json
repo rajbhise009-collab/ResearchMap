@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W4220652227",
+  "claims": [
+    {
+      "id": "openalex:W4220652227:c1",
+      "paper_id": "openalex:W4220652227",
+      "text": "Flat hierarchies and self-managing processes helped team members mitigate negative effects due to spatial and temporal dispersion in forced working-from-home arrangements.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220652227:c2",
+      "paper_id": "openalex:W4220652227",
+      "text": "Forced remote work can trigger faultlines to become salient.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220652227:c3",
+      "paper_id": "openalex:W4220652227",
+      "text": "Team cohesion prevents negative effects of faultlines on team performance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220652227:c4",
+      "paper_id": "openalex:W4220652227",
+      "text": "Identification with the team prevents negative effects of faultlines on team performance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220652227:c5",
+      "paper_id": "openalex:W4220652227",
+      "text": "Individuals taking on broker roles prevent negative effects of faultlines on team performance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4220652227:e1",
+      "claim_id": "openalex:W4220652227:c1",
+      "description": "Qualitative analyses of interviews before and during the COVID-19 lockdown in spring 2020 combined with quantitative network analyses of email communication across four teams in a German medium-sized enterprise.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4220652227:e2",
+      "claim_id": "openalex:W4220652227:c2",
+      "description": "Analysis of the teams' communication networks shows forced remote work can trigger faultlines to become salient.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4220652227:e3",
+      "claim_id": "openalex:W4220652227:c3",
+      "description": "Analysis of the teams' communication networks indicates team cohesion prevents negative effects of faultlines on team performance.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4220652227:e4",
+      "claim_id": "openalex:W4220652227:c4",
+      "description": "Analysis of the teams' communication networks indicates identification with the team prevents negative effects of faultlines on team performance.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4220652227:e5",
+      "claim_id": "openalex:W4220652227:c5",
+      "description": "Analysis of the teams' communication networks indicates individuals taking on broker roles prevent negative effects of faultlines on team performance.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4220652227:m1",
+      "paper_id": "openalex:W4220652227",
+      "name": "Mixed-methods study of intra-team communication during forced working-from-home",
+      "description": "Quantitative network analysis of email communication combined with qualitative interviews before and during the COVID-19 lockdown in spring 2020 across four teams.",
+      "datasets": [
+        "Email communication networks of four teams in a German medium-sized enterprise",
+        "Interviews with team members before and during the lockdown"
+      ],
+      "conditions": [
+        "Before and during COVID-19 lockdown, spring 2020",
+        "Teams that previously did not work virtually"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.419251Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

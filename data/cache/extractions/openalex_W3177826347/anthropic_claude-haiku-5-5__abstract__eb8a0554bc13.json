@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W3177826347",
+  "claims": [
+    {
+      "id": "openalex:W3177826347:c1",
+      "paper_id": "openalex:W3177826347",
+      "text": "Work from home is negatively related to employee productivity during the COVID-19 pandemic.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3177826347:c2",
+      "paper_id": "openalex:W3177826347",
+      "text": "Gender moderates the relationship between work from home and employee productivity.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3177826347:c3",
+      "paper_id": "openalex:W3177826347",
+      "text": "The study contributes to the organizational behavior literature by providing empirical support to the organizational adaptation theory.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3177826347:e1",
+      "claim_id": "openalex:W3177826347:c1",
+      "description": "Findings provide support for the negative relationship between WFH and employee productivity; hypotheses tested using structural equation modeling on a sample of 250 respondents.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3177826347:e2",
+      "claim_id": "openalex:W3177826347:c2",
+      "description": "This study provides empirical evidence that gender moderates the relationship between WFH and employee productivity, tested using multi-group moderation analysis.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3177826347:e3",
+      "claim_id": "openalex:W3177826347:c3",
+      "description": "This study contributes to the organizational behavior literature by providing empirical support to the organizational adaptation theory.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3177826347:m1",
+      "paper_id": "openalex:W3177826347",
+      "name": "Structural equation modeling with multi-group moderation analysis",
+      "description": "Hypotheses on WFH, employee productivity, and gender moderation were tested using structural equation modeling and multi-group moderation analysis.",
+      "datasets": [
+        "Survey sample of 250 respondents from hospitality, banking and information technology in the National Capital Region and Punjab State of India"
+      ],
+      "conditions": [
+        "COVID-19 pandemic"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.395462Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

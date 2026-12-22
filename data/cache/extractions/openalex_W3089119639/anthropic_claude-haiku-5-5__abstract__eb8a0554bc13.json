@@ -1,0 +1,94 @@
+{
+  "paper_id": "openalex:W3089119639",
+  "claims": [
+    {
+      "id": "openalex:W3089119639:c1",
+      "paper_id": "openalex:W3089119639",
+      "text": "NAFLD is defined by fat accumulation in the liver that is not caused by excessive alcohol consumption.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3089119639:c2",
+      "paper_id": "openalex:W3089119639",
+      "text": "Safe limits of alcohol consumption in NAFLD are usually defined as less than 210 g per week for men and 140 g per week for women (30 g/day in men, 20 g/day in women).",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3089119639:c3",
+      "paper_id": "openalex:W3089119639",
+      "text": "Some studies showed that moderate alcohol consumption prevented the progression of fibrosis in the liver.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3089119639:c4",
+      "paper_id": "openalex:W3089119639",
+      "text": "Other reports showed worsening of liver fibrosis with moderate alcohol consumption based on serologic, radiologic and liver biopsy findings compared with total abstainers.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3089119639:c5",
+      "paper_id": "openalex:W3089119639",
+      "text": "NAFLD is a hepatic manifestation of metabolic syndrome.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3089119639:c6",
+      "paper_id": "openalex:W3089119639",
+      "text": "When NAFLD is combined with excessive alcohol consumption, it results in the development of components of metabolic syndrome and systemic harmful effects.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3089119639:c7",
+      "paper_id": "openalex:W3089119639",
+      "text": "The effects of moderate alcohol consumption on NAFLD have yet to be established.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3089119639:e1",
+      "claim_id": "openalex:W3089119639:c3",
+      "description": "Abstract states some studies showed moderate alcohol consumption prevented progression of liver fibrosis in NAFLD patients.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W3089119639:e2",
+      "claim_id": "openalex:W3089119639:c4",
+      "description": "Abstract states other reports showed worsening of fibrosis based on serologic, radiologic and liver biopsy findings compared with total abstainers.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W3089119639:e3",
+      "claim_id": "openalex:W3089119639:c7",
+      "description": "Abstract concludes that the effects of moderate alcohol consumption on NAFLD have yet to be established.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W3089119639:l1",
+      "paper_id": "openalex:W3089119639",
+      "text": "Many studies of moderate alcohol consumption in NAFLD patients report conflicting results on liver fibrosis, with some showing prevention and others worsening.",
+      "normalized_category": "conflicting-evidence-on-fibrosis",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.282878Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W3217551990",
+  "claims": [
+    {
+      "id": "openalex:W3217551990:c1",
+      "paper_id": "openalex:W3217551990",
+      "text": "Perceived overall job performance is significantly related to remote work productivity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3217551990:c2",
+      "paper_id": "openalex:W3217551990",
+      "text": "Remote work engagement mediates the relationship between perceived overall job performance and remote work productivity.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3217551990:c3",
+      "paper_id": "openalex:W3217551990",
+      "text": "Living with minor children (under 18) moderates the tested relationships between the study variables.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3217551990:c4",
+      "paper_id": "openalex:W3217551990",
+      "text": "The moderating effect of living with minor children has two opposite effects on the tested relationships.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3217551990:e1",
+      "claim_id": "openalex:W3217551990:c1",
+      "description": "Regression analysis showed a significant relationship between perceived overall job performance and RW productivity.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3217551990:e2",
+      "claim_id": "openalex:W3217551990:c2",
+      "description": "Regression analysis showed the mediation of the relationship between perceived overall job performance and RW productivity by RW engagement.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3217551990:e3",
+      "claim_id": "openalex:W3217551990:c3",
+      "description": "The moderation role of living with minor children was confirmed.",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W3217551990:e4",
+      "claim_id": "openalex:W3217551990:c4",
+      "description": "The moderation mechanism had two opposite effects on the tested relationships.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3217551990:m1",
+      "paper_id": "openalex:W3217551990",
+      "name": "Cross-sectional quantitative online questionnaire with regression-based mediated moderation analysis",
+      "description": "A cross-sectional online questionnaire survey analyzed with regression to test mediation by remote work engagement and moderation by living with minor children.",
+      "datasets": [
+        "Online questionnaire responses from 171 public servants in an Italian municipality"
+      ],
+      "conditions": [
+        "Cross-sectional design",
+        "Employees who started working remotely after the spread of the COVID-19 pandemic"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.408608Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

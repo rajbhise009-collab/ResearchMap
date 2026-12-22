@@ -1,0 +1,150 @@
+{
+  "paper_id": "openalex:W7249430553",
+  "claims": [
+    {
+      "id": "openalex:W7249430553:c1",
+      "paper_id": "openalex:W7249430553",
+      "text": "WFH operated as a scheduled, on-call arrangement at the DPD RI East Java Office.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249430553:c2",
+      "paper_id": "openalex:W7249430553",
+      "text": "Lacking technical guidance, the head of office set rules on phone availability, finishing work before Friday, and rotating assignments.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249430553:c3",
+      "paper_id": "openalex:W7249430553",
+      "text": "Management was the pivot of WFH implementation.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249430553:c4",
+      "paper_id": "openalex:W7249430553",
+      "text": "Performance was maintained rather than improved under WFH.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249430553:c5",
+      "paper_id": "openalex:W7249430553",
+      "text": "Performance maintenance was partly achieved through uncompensated extra hours.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249430553:c6",
+      "paper_id": "openalex:W7249430553",
+      "text": "Office electricity did not fall consistently: average use in April–October 2026 (309 kWh/day) matched January (305 kWh/day).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249430553:c7",
+      "paper_id": "openalex:W7249430553",
+      "text": "The mid-year electricity decline aligned more with the new head's energy-saving discipline than with WFH.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249430553:c8",
+      "paper_id": "openalex:W7249430553",
+      "text": "Part of the recorded efficiency was a cost shift to employees' homes.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7249430553:e1",
+      "claim_id": "openalex:W7249430553:c1",
+      "description": "Data from interviews with three informants at three position levels and policy letters, electricity bills, fuel records, and security rosters, verified through triangulation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7249430553:e2",
+      "claim_id": "openalex:W7249430553:c2",
+      "description": "Head of office set rules on phone availability, finishing work before Friday, and rotating assignments, as described in the abstract.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7249430553:e3",
+      "claim_id": "openalex:W7249430553:c3",
+      "description": "Abstract states WFH implementation made management the pivot of implementation.",
+      "strength": 0.55
+    },
+    {
+      "id": "openalex:W7249430553:e4",
+      "claim_id": "openalex:W7249430553:c4",
+      "description": "Abstract states performance was maintained rather than improved.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7249430553:e5",
+      "claim_id": "openalex:W7249430553:c5",
+      "description": "Abstract attributes partial performance maintenance to uncompensated extra hours.",
+      "strength": 0.55
+    },
+    {
+      "id": "openalex:W7249430553:e6",
+      "claim_id": "openalex:W7249430553:c6",
+      "description": "Average electricity use April–October 2026 at 309 kWh/day versus 305 kWh/day in January, from electricity bills.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7249430553:e7",
+      "claim_id": "openalex:W7249430553:c7",
+      "description": "Abstract states the mid-year decline aligned more with the new head's energy-saving discipline.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7249430553:e8",
+      "claim_id": "openalex:W7249430553:c8",
+      "description": "Abstract states part of the recorded efficiency was a cost shift to employees' homes.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7249430553:m1",
+      "paper_id": "openalex:W7249430553",
+      "name": "Descriptive qualitative case study guided by Winter's Integrated Implementation Model",
+      "description": "Qualitative case study of WFH policy implementation at DPD RI East Java Office using interviews, policy documents, utility and fuel records, and security rosters with triangulation.",
+      "datasets": [
+        "Interviews with three informants at three position levels",
+        "Policy letters",
+        "Electricity bills",
+        "Fuel records",
+        "Security rosters"
+      ],
+      "conditions": [
+        "Work-from-home every Friday in 2026",
+        "East Java Office of DPD RI"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7249430553:l1",
+      "paper_id": "openalex:W7249430553",
+      "text": "Lacking technical guidance for WFH implementation.",
+      "normalized_category": "lack-of-technical-guidance",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.523931Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

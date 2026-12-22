@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W2151479982",
+  "claims": [
+    {
+      "id": "openalex:W2151479982:c1",
+      "paper_id": "openalex:W2151479982",
+      "text": "The majority of packaged foods in four Auckland supermarkets were classified as ultra-processed: 84% in 2011 and 83% in 2013.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151479982:c2",
+      "paper_id": "openalex:W2151479982",
+      "text": "A significant positive association was found between level of industrial processing and nutrient profiling score (P<0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151479982:c3",
+      "paper_id": "openalex:W2151479982",
+      "text": "Mean NPSC was 11.63 for ultra-processed foods, 7.95 for culinary processed foods, and 3.27 for minimally processed foods.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151479982:c4",
+      "paper_id": "openalex:W2151479982",
+      "text": "No clear associations were observed between the three price measures (energy, unit and serving costs) and level of processing.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151479982:c5",
+      "paper_id": "openalex:W2151479982",
+      "text": "Many variations of virtually the same product were observed in the supermarket sample.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151479982:c6",
+      "paper_id": "openalex:W2151479982",
+      "text": "The ten largest food manufacturers produced 35% of all packaged foods available.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151479982:c7",
+      "paper_id": "openalex:W2151479982",
+      "text": "The lack of significant price difference between ultra-processed and less processed foods suggests ultra-processed foods might provide time-poor consumers with more value for money.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2151479982:e1",
+      "claim_id": "openalex:W2151479982:c1",
+      "description": "RESULTS: The majority (84% in 2011 and 83% in 2013) of packaged foods were classified as ultra-processed.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2151479982:e2",
+      "claim_id": "openalex:W2151479982:c2",
+      "description": "A significant positive association was found between the level of industrial processing and NPSC, P<0.001.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2151479982:e3",
+      "claim_id": "openalex:W2151479982:c3",
+      "description": "ultra-processed foods had a worse nutrient profile (NPSC=11.63) than culinary processed foods (NPSC=7.95), which in turn had a worse nutrient profile than minimally processed foods (NPSC=3.27).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2151479982:e4",
+      "claim_id": "openalex:W2151479982:c4",
+      "description": "No clear associations were observed between the three price measures and level of processing.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2151479982:e5",
+      "claim_id": "openalex:W2151479982:c5",
+      "description": "The study observed many variations of virtually the same product.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2151479982:e6",
+      "claim_id": "openalex:W2151479982:c6",
+      "description": "The ten largest food manufacturers produced 35% of all packaged foods available.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2151479982:e7",
+      "claim_id": "openalex:W2151479982:c7",
+      "description": "The lack of significant price difference between ultra- and less processed foods suggests ultra-processed foods might provide time-poor consumers with more value for money.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2151479982:m1",
+      "paper_id": "openalex:W2151479982",
+      "name": "Secondary analysis of cross-sectional supermarket survey data",
+      "description": "Secondary analysis of cross-sectional survey data on packaged supermarket food and non-alcoholic beverages, classifying products by industrial processing level and nutrient profiling score.",
+      "datasets": [
+        "Packaged supermarket food products in four major Auckland, New Zealand supermarkets, 2011 and 2013"
+      ],
+      "conditions": [
+        "Products classified as minimally, culinary, or ultra-processed",
+        "Nutrient profiling score (NPSC) computed per product",
+        "Price measured as energy, unit and serving costs",
+        "Brand variety assessed"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.783768Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

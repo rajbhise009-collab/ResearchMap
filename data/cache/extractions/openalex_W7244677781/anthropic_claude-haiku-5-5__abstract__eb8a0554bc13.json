@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W7244677781",
+  "claims": [
+    {
+      "id": "openalex:W7244677781:c1",
+      "paper_id": "openalex:W7244677781",
+      "text": "Before the intervention, 54.2% of students were in the moderate growth mindset category, 33.3% in the high category, and 12.5% in the low category.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7244677781:c2",
+      "paper_id": "openalex:W7244677781",
+      "text": "Following the intervention, all students (100%) were classified in the high category.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7244677781:c3",
+      "paper_id": "openalex:W7244677781",
+      "text": "The Wilcoxon Signed-Rank Test indicated a statistically significant difference between pretest and posttest scores (Z = -3.755; p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7244677781:c4",
+      "paper_id": "openalex:W7244677781",
+      "text": "Growth mindset education can support the development of positive learning responses and attitudes among elementary school students.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7244677781:e1",
+      "claim_id": "openalex:W7244677781:c1",
+      "description": "Pretest results reported in the abstract for 24 second-grade students at SD Pangudi Luhur 1 Yogyakarta.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7244677781:e2",
+      "claim_id": "openalex:W7244677781:c2",
+      "description": "Posttest results reported in the abstract: all students (100%) classified in the high category following the intervention.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7244677781:e3",
+      "claim_id": "openalex:W7244677781:c3",
+      "description": "Wilcoxon Signed-Rank Test comparing pretest and posttest scores yielded Z = -3.755; p < 0.001.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7244677781:e4",
+      "claim_id": "openalex:W7244677781:c4",
+      "description": "Authors suggest that the observed pretest-posttest changes indicate growth mindset education can support positive learning responses and attitudes.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7244677781:m1",
+      "paper_id": "openalex:W7244677781",
+      "name": "Pretest-posttest community service growth mindset intervention",
+      "description": "A two-day growth mindset education program comprising pretest, educational material delivery, student mentoring, and posttest, analyzed descriptively and with the Wilcoxon Signed-Rank Test.",
+      "datasets": [
+        "Pretest and posttest growth mindset scores of 24 second-grade students at SD Pangudi Luhur 1 Yogyakarta"
+      ],
+      "conditions": [
+        "Conducted over two days in October 2026",
+        "Single elementary school setting",
+        "No control group reported in abstract"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.808068Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

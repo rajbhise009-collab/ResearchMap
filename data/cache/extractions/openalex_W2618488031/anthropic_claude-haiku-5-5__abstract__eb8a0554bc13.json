@@ -1,0 +1,78 @@
+{
+  "paper_id": "openalex:W2618488031",
+  "claims": [
+    {
+      "id": "openalex:W2618488031:c1",
+      "paper_id": "openalex:W2618488031",
+      "text": "A student's mindset scale score has a small predictive value on both reading and math Student Growth Percentiles (SGPs).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2618488031:c2",
+      "paper_id": "openalex:W2618488031",
+      "text": "Students having a growth mindset are predicted to have a significantly higher SGP.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2618488031:c3",
+      "paper_id": "openalex:W2618488031",
+      "text": "An inverse relationship exists between teachers' mindset and students' mindset at the school level.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2618488031:c4",
+      "paper_id": "openalex:W2618488031",
+      "text": "Addressing psychological barriers and promoting a growth mindset may help close the achievement gap for students with disabilities.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2618488031:e1",
+      "claim_id": "openalex:W2618488031:c1",
+      "description": "Quantitative study using 2015 K-PREP assessment data and a researcher-developed mindset survey with 145 middle school students with disabilities.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2618488031:e2",
+      "claim_id": "openalex:W2618488031:c2",
+      "description": "Results indicate students with a growth mindset are predicted to have a significantly higher SGP.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2618488031:e3",
+      "claim_id": "openalex:W2618488031:c3",
+      "description": "Results indicated an inverse relationship between teachers' mindset and students' mindset at the school level, from 46 teachers across six districts.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2618488031:m1",
+      "paper_id": "openalex:W2618488031",
+      "name": "Quantitative growth mindset survey and SGP analysis",
+      "description": "Relates student mindset survey scores to K-PREP Student Growth Percentiles in reading and math, and examines teacher-student mindset correlation.",
+      "datasets": [
+        "2015 K-PREP assessment data from the Kentucky Department of Education",
+        "Researcher-developed mindset survey"
+      ],
+      "conditions": [
+        "145 middle school students with disabilities",
+        "46 middle school teachers",
+        "Six districts within the Green River Regional Educational Cooperative"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.633970Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

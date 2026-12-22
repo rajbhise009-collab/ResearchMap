@@ -1,0 +1,107 @@
+{
+  "paper_id": "openalex:W4291891860",
+  "claims": [
+    {
+      "id": "openalex:W4291891860:c1",
+      "paper_id": "openalex:W4291891860",
+      "text": "Every 100 g increase in ultra-processed food intake was associated with a 4.0% increase in hsCRP concentration (95%CI 2.1-5.9%, p < 0.001) after adjustment.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4291891860:c2",
+      "paper_id": "openalex:W4291891860",
+      "text": "Part of the association between ultra-processed food intake and hsCRP was independent of body mass index (estimated relative change in hsCRP 2.5%, 95%CI 0.8-4.3%, p = 0.004).",
+      "type": "finding",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4291891860:c3",
+      "paper_id": "openalex:W4291891860",
+      "text": "No interaction was observed between sex and ultra-processed food intake.",
+      "type": "negative",
+      "confidence": 0.92,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4291891860:c4",
+      "paper_id": "openalex:W4291891860",
+      "text": "Higher ultra-processed food intake was cross-sectionally associated with elevated hsCRP.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4291891860:e1",
+      "claim_id": "openalex:W4291891860:c1",
+      "description": "After adjustment, every 100 g increase in ultra-processed food intake was associated with a 4.0% increase in hsCRP concentration (95%CIs: 2.1−5.9%, p < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4291891860:e2",
+      "claim_id": "openalex:W4291891860:c2",
+      "description": "Supplementary analyses showed that part of this association was independent of body mass index (estimated relative change in hsCRP: 2.5%; 95%CIs: 0.8−4.3%, p = 0.004).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4291891860:e3",
+      "claim_id": "openalex:W4291891860:c3",
+      "description": "No interaction was observed between sex and ultra-processed food intake.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4291891860:e4",
+      "claim_id": "openalex:W4291891860:c4",
+      "description": "Conclusion: Higher ultra-processed food intake was cross-sectionally associated with elevated hsCRP, which appeared to occur independent of body mass index.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4291891860:m1",
+      "paper_id": "openalex:W4291891860",
+      "name": "Cross-sectional linear regression of ultra-processed food intake on hsCRP",
+      "description": "Baseline cross-sectional analysis of MCCS participants (n=2018) classifying foods via the NOVA system from an FFQ and fitting unadjusted and adjusted linear regressions for hsCRP.",
+      "datasets": [
+        "Melbourne Collaborative Cohort Study baseline data"
+      ],
+      "conditions": [
+        "n = 2018 adults",
+        "Covariates: sociodemographic characteristics and lifestyle/health-related behaviours",
+        "Supplementary adjustment for body mass index",
+        "Sex assessed as effect modifier",
+        "Intake modelled in 100 g increments"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4291891860:l1",
+      "paper_id": "openalex:W4291891860",
+      "text": "The association is cross-sectional, so directionality cannot be confirmed from these data.",
+      "normalized_category": "cross-sectional-design",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4291891860:l2",
+      "paper_id": "openalex:W4291891860",
+      "text": "Whether the observed association is causal remains unconfirmed.",
+      "normalized_category": "causality-unconfirmed",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4291891860:f1",
+      "paper_id": "openalex:W4291891860",
+      "text": "Future prospective and intervention studies are necessary to confirm directionality and whether the observed association is causal.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.907880Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

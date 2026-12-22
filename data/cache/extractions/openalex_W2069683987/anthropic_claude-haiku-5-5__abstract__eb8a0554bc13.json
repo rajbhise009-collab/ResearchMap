@@ -1,0 +1,66 @@
+{
+  "paper_id": "openalex:W2069683987",
+  "claims": [
+    {
+      "id": "openalex:W2069683987:c1",
+      "paper_id": "openalex:W2069683987",
+      "text": "The stereotype threat effect exists in a natural everyday setting, high school classrooms, when women work on math problems.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2069683987:c2",
+      "paper_id": "openalex:W2069683987",
+      "text": "Dejection emotions mediate the effect of the threat manipulation on women's math performance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2069683987:c3",
+      "paper_id": "openalex:W2069683987",
+      "text": "The study manipulated the gender fairness of a math test in an experiment.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2069683987:e1",
+      "claim_id": "openalex:W2069683987:c1",
+      "description": "Abstract: 'The results indicate that the stereotype threat effect exists in this everyday setting.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2069683987:e2",
+      "claim_id": "openalex:W2069683987:c2",
+      "description": "Abstract: 'Moreover, it appears that dejection emotions mediate the effect of threat manipulation.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2069683987:e3",
+      "claim_id": "openalex:W2069683987:c3",
+      "description": "Abstract: 'The experiment involved the manipulation of the gender fairness of a math test.'",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2069683987:m1",
+      "paper_id": "openalex:W2069683987",
+      "name": "Gender-fairness manipulation experiment in high school classrooms",
+      "description": "An experiment in natural high school classroom settings that manipulates the gender fairness of a math test to induce or reduce stereotype threat in women.",
+      "datasets": [],
+      "conditions": [
+        "gender-fair math test",
+        "threat-inducing math test (gender-unfair)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.498699Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

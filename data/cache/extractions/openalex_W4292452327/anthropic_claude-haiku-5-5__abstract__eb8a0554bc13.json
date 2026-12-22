@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W4292452327",
+  "claims": [
+    {
+      "id": "openalex:W4292452327:c1",
+      "paper_id": "openalex:W4292452327",
+      "text": "Maternal consumption of a UPF-rich diet was associated with increased risk of gestational diabetes mellitus (OR 1.48; 95% CI 1.17-1.87) in meta-analysis of cohort studies.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4292452327:c2",
+      "paper_id": "openalex:W4292452327",
+      "text": "Maternal consumption of a UPF-rich diet was associated with increased risk of preeclampsia (OR 1.28; 95% CI 1.15-1.42) in meta-analysis of cohort studies.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4292452327:c3",
+      "paper_id": "openalex:W4292452327",
+      "text": "Maternal UPF-rich diet showed no association with neonatal outcomes.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4292452327:c4",
+      "paper_id": "openalex:W4292452327",
+      "text": "The overall GRADE quality of the evidence for the associations was very low.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4292452327:c5",
+      "paper_id": "openalex:W4292452327",
+      "text": "The systematic review included 61 studies comprising 698,803 women from all gestational trimesters.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4292452327:c6",
+      "paper_id": "openalex:W4292452327",
+      "text": "Meta-analysis was conducted using a random-effects model following PRISMA guidelines.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4292452327:e1",
+      "claim_id": "openalex:W4292452327:c1",
+      "description": "Meta-analysis of cohort studies showed maternal consumption of UPF-rich diets was associated with increased risk of gestational diabetes mellitus (OR: 1.48; 95% CI: 1.17, 1.87).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4292452327:e2",
+      "claim_id": "openalex:W4292452327:c2",
+      "description": "Meta-analysis of cohort studies showed association with preeclampsia (OR: 1.28; 95% CI: 1.15, 1.42).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4292452327:e3",
+      "claim_id": "openalex:W4292452327:c3",
+      "description": "Neonatal outcomes showed no association.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4292452327:e4",
+      "claim_id": "openalex:W4292452327:c4",
+      "description": "The overall GRADE quality of the evidence for the associations was very low.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4292452327:e5",
+      "claim_id": "openalex:W4292452327:c5",
+      "description": "In total, 61 studies were included in the systematic review and the overall population comprised 698,803 women from all gestational trimesters.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4292452327:e6",
+      "claim_id": "openalex:W4292452327:c6",
+      "description": "Conducted according to PRISMA guidelines; meta-analysis was conducted according to the random-effects model.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4292452327:m1",
+      "paper_id": "openalex:W4292452327",
+      "name": "Systematic review and random-effects meta-analysis (PRISMA)",
+      "description": "Systematic review and random-effects meta-analysis of studies on maternal UPF-rich diet and perinatal outcomes, conducted per PRISMA with two independent reviewers for selection and extraction.",
+      "datasets": [
+        "Five electronic databases",
+        "Google Scholar gray literature",
+        "ProQuest Dissertations and Theses Global"
+      ],
+      "conditions": [
+        "Searched up to 31 May 2022",
+        "No language or publication date restrictions"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4292452327:l1",
+      "paper_id": "openalex:W4292452327",
+      "text": "The overall GRADE quality of the evidence for the associations was very low.",
+      "normalized_category": "low-evidence-quality",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.908581Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

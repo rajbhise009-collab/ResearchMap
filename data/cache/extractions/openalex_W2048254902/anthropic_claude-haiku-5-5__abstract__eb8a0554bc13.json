@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W2048254902",
+  "claims": [
+    {
+      "id": "openalex:W2048254902:c1",
+      "paper_id": "openalex:W2048254902",
+      "text": "In a conventional menu without calorie information, under weight-based stereotype threat, ordered food calories increased as BMI increased.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2048254902:c2",
+      "paper_id": "openalex:W2048254902",
+      "text": "In the no-threat control condition, no association between BMI and ordered calories was found.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2048254902:c3",
+      "paper_id": "openalex:W2048254902",
+      "text": "Among participants who ordered from a calorie-labeled menu, no association between BMI and ordered calories was found even under stereotype threat.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2048254902:c4",
+      "paper_id": "openalex:W2048254902",
+      "text": "Menu labeling eliminated the weight-based stereotype threat effect on food choice.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2048254902:e1",
+      "claim_id": "openalex:W2048254902:c1",
+      "description": "Study 1: participants under stereotype threat ordered food containing more calories from a conventional menu that did not present calorie information as BMI increased.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2048254902:e2",
+      "claim_id": "openalex:W2048254902:c2",
+      "description": "Study 1: no association between BMI and calories was found in the control (no threat) condition.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2048254902:e3",
+      "claim_id": "openalex:W2048254902:c3",
+      "description": "Study 2: no association between BMI and calories was found among participants who ordered from a calorie menu.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2048254902:e4",
+      "claim_id": "openalex:W2048254902:c4",
+      "description": "Study 2: participants under stereotype threat ordered more calories from a conventional menu as BMI increased, whereas no association was found with the calorie menu, demonstrating that menu labeling eliminated the stereotype threat effect.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2048254902:m1",
+      "paper_id": "openalex:W2048254902",
+      "name": "Stereotype threat food-ordering experiment (Study 1 and Study 2)",
+      "description": "Participants under weight-based stereotype threat or control ordered food from a conventional or calorie-labeled menu, and calories ordered were analyzed as a function of BMI.",
+      "datasets": [],
+      "conditions": [
+        "weight-based stereotype threat vs. no-threat control",
+        "conventional menu vs. calorie-labeled menu"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.489043Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

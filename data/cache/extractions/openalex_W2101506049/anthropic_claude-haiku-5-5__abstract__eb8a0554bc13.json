@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W2101506049",
+  "claims": [
+    {
+      "id": "openalex:W2101506049:c1",
+      "paper_id": "openalex:W2101506049",
+      "text": "Women in the highest quintile of total dietary fiber intake (median 22.9 g/d) had an age-adjusted relative risk of 0.53 (95% CI 0.40-0.69) for major CHD events compared with the lowest quintile (median 11.5 g/d).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2101506049:c2",
+      "paper_id": "openalex:W2101506049",
+      "text": "After controlling for age, cardiovascular risk factors, dietary factors, and multivitamin supplement use, the relative risk for major CHD events comparing the highest and lowest fiber quintiles was 0.77 (95% CI 0.57-1.04).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2101506049:c3",
+      "paper_id": "openalex:W2101506049:c3",
+      "text": "For a 10-g/d increase in total fiber intake, the multivariate relative risk of total CHD events was 0.81 (95% CI 0.66-0.99).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2101506049:c4",
+      "paper_id": "openalex:W2101506049",
+      "text": "Cereal fiber was strongly associated with reduced CHD risk, with a multivariate relative risk of 0.63 (95% CI 0.49-0.81) for each 5-g/d increase in cereal fiber.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2101506049:c5",
+      "paper_id": "openalex:W2101506049",
+      "text": "Fiber from sources other than cereal (eg, vegetables, fruit) was not strongly associated with reduced risk of CHD.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2101506049:e1",
+      "claim_id": "openalex:W2101506049:c1",
+      "description": "RESULTS: The age-adjusted relative risk (RR) for major CHD events was 0.53 (95% confidence interval [CI], 0.40-0.69) for women in the highest quintile of total dietary fiber intake (median, 22.9 g/d) compared with women in the lowest quintile (median, 11.5 g/d).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2101506049:e2",
+      "claim_id": "openalex:W2101506049:c2",
+      "description": "After controlling for age, cardiovascular risk factors, dietary factors, and multivitamin supplement use, the RR was 0.77 (95% CI, 0.57-1.04).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2101506049:e3",
+      "claim_id": "openalex:W2101506049:c3",
+      "description": "For a 10-g/d increase in total fiber intake (the difference between the lowest and highest quintiles), the multivariate RR of total CHD events was 0.81 (95% CI, 0.66-0.99).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2101506049:e4",
+      "claim_id": "openalex:W2101506049:c4",
+      "description": "Among different sources of dietary fiber (eg, cereal, vegetables, fruit), only cereal fiber was strongly associated with a reduced risk of CHD (multivariate RR, 0.63; 95% CI, 0.49-0.81 for each 5-g/d increase in cereal fiber).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2101506049:e5",
+      "claim_id": "openalex:W2101506049:c5",
+      "description": "Among different sources of dietary fiber (eg, cereal, vegetables, fruit), only cereal fiber was strongly associated with a reduced risk of CHD.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2101506049:m1",
+      "paper_id": "openalex:W2101506049",
+      "name": "Nurses' Health Study prospective cohort with validated semiquantitative food frequency questionnaire",
+      "description": "Prospective cohort of US women followed for 10 years from 1984, with dietary intake collected in 1984, 1986, and 1990 and CHD events analyzed by fiber intake quintile.",
+      "datasets": [
+        "Nurses' Health Study"
+      ],
+      "conditions": [
+        "US women aged 37 to 64 years",
+        "Free of prior angina, MI, stroke, cancer, hypercholesterolemia, or diabetes at baseline",
+        "10-year follow-up from 1984",
+        "Dietary data collected in 1984, 1986, and 1990"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.990527Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

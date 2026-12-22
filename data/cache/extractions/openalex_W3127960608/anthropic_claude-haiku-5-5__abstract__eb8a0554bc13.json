@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W3127960608",
+  "claims": [
+    {
+      "id": "openalex:W3127960608:c1",
+      "paper_id": "openalex:W3127960608",
+      "text": "Many private companies in India offered working from home (WFH) for employees due to the COVID-19 lockdown.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127960608:c2",
+      "paper_id": "openalex:W3127960608",
+      "text": "Random Forest, Decision Tree, and Naive Bayes are used to predict future productivity change using three datasets.",
+      "type": "method",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127960608:c3",
+      "paper_id": "openalex:W3127960608",
+      "text": "The datasets were collected from three types of general public: city, town, and village.",
+      "type": "method",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127960608:c4",
+      "paper_id": "openalex:W3127960608",
+      "text": "The research compares learning methods for predicting the rate of change of productivity of employees in the city region.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3127960608:e1",
+      "claim_id": "openalex:W3127960608:c1",
+      "description": "Abstract: Many private companies in India offered working from home (WFH) for employees due to COVID'19 lockdown.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3127960608:e2",
+      "claim_id": "openalex:W3127960608:c2",
+      "description": "Abstract: The predicting development is done by Random Forest, Decision Tree, and Naïve Bayes for future with the help of three datasets.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3127960608:e3",
+      "claim_id": "openalex:W3127960608:c3",
+      "description": "Abstract: The datasets has taken from three types of general public such as city, town, and village for this research analysis.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3127960608:e4",
+      "claim_id": "openalex:W3127960608:c4",
+      "description": "Abstract: this research work compares the learning method analysis includes prediction of rate of change of productivity from employees at city region.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3127960608:m1",
+      "paper_id": "openalex:W3127960608",
+      "name": "Comparative machine learning of Random Forest, Decision Tree, and Naive Bayes",
+      "description": "Compares three classifiers to predict the rate of change of employee productivity under WFH using three public-sector-type datasets (city, town, village).",
+      "datasets": [
+        "city dataset",
+        "town dataset",
+        "village dataset"
+      ],
+      "conditions": [
+        "WFH employees in India"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.384224Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

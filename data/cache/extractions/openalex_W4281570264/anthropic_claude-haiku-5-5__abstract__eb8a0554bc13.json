@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W4281570264",
+  "claims": [
+    {
+      "id": "openalex:W4281570264:c1",
+      "paper_id": "openalex:W4281570264",
+      "text": "A 1-SD greater percent energy intake from ultra-processed foods during pregnancy was associated with 31% higher odds of excessive gestational weight gain (p = .045, 95% CI [1.01, 1.70]).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281570264:c2",
+      "paper_id": "openalex:W4281570264",
+      "text": "A 1-SD greater percent energy intake from ultra-processed foods during pregnancy was associated with 0.68±0.29 mg/L higher c-reactive protein during pregnancy (p = .021, 95% CI [0.10, 1.26]).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281570264:c3",
+      "paper_id": "openalex:W4281570264",
+      "text": "A 1-SD greater percent energy intake from ultra-processed foods during pregnancy was associated with 6.7±3.4% greater gestational weight gain retained (p = .049, 95% CI [0.03, 13.30]).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281570264:c4",
+      "paper_id": "openalex:W4281570264",
+      "text": "A 1-SD greater percent energy intake from ultra-processed foods during pregnancy was associated with 1.09±0.36 kg greater postpartum weight retention (p = .003, 95% CI [0.38, 1.80]).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281570264:c5",
+      "paper_id": "openalex:W4281570264",
+      "text": "No other significant associations emerged between ultra-processed food intake and the other maternal and infant outcomes examined.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281570264:c6",
+      "paper_id": "openalex:W4281570264",
+      "text": "Ultra-processed food intake during pregnancy may be a modifiable behavioral risk factor for adverse maternal weight outcomes and inflammation.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281570264:c7",
+      "paper_id": "openalex:W4281570264",
+      "text": "Randomized controlled trials are needed to test whether targeting ultra-processed food intake during pregnancy may support optimal maternal health.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4281570264:e1",
+      "claim_id": "openalex:W4281570264:c1",
+      "description": "Holding covariates and total energy intake constant, a 1-SD greater percent energy intake from ultra-processed foods during pregnancy was associated with 31% higher odds of excessive gestational weight gain (p = .045, 95% CI [1.01, 1.70]).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4281570264:e2",
+      "claim_id": "openalex:W4281570264:c2",
+      "description": "Holding covariates and total energy intake constant, 0.68±0.29 mg/L higher c-reactive protein during pregnancy (p = .021, 95% CI [0.10, 1.26]).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4281570264:e3",
+      "claim_id": "openalex:W4281570264:c3",
+      "description": "Holding covariates and total energy intake constant, 6.7±3.4% greater gestational weight gain retained (p = .049, 95% CI [0.03, 13.30]).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4281570264:e4",
+      "claim_id": "openalex:W4281570264:c4",
+      "description": "Holding covariates and total energy intake constant, 1.09±0.36 kg greater postpartum weight retention (p = .003, 95% CI [0.38, 1.80]).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4281570264:e5",
+      "claim_id": "openalex:W4281570264:c5",
+      "description": "No other significant associations emerged in the RESULTS section.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4281570264:m1",
+      "paper_id": "openalex:W4281570264",
+      "name": "Pregnancy Eating Attributes Study longitudinal cohort analysis",
+      "description": "Longitudinal cohort in which mothers enrolled at ≤12 weeks gestation completed multiple 24-hour dietary recalls, with NOVA classification of ultra-processed food intake related to maternal and infant anthropometrics and maternal cardiometabolic markers.",
+      "datasets": [
+        "Pregnancy Eating Attributes Study (458 mothers enrolled, 321 retained at one-year postpartum)"
+      ],
+      "conditions": [
+        "Enrollment at ≤12 weeks gestation",
+        "Multiple 24-hour dietary recalls across six visit windows through one-year postpartum",
+        "Maternal anthropometrics throughout pregnancy and postpartum",
+        "Infant anthropometrics at birth and ages 2 months, 6 months, and 1 year",
+        "Maternal blood samples from second and third trimesters",
+        "Covariates and total energy intake held constant"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4281570264:l1",
+      "paper_id": "openalex:W4281570264",
+      "text": "Attrition: 458 mothers enrolled but only 321 were retained at one-year postpartum.",
+      "normalized_category": "sample-attrition",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4281570264:l2",
+      "paper_id": "openalex:W4281570264",
+      "text": "Prior work predominantly examined maternal ultra-processed food intake in populations with substantially lower intake than the US population, limiting generalizability of those findings.",
+      "normalized_category": "limited-population-generalizability",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4281570264:f1",
+      "paper_id": "openalex:W4281570264",
+      "text": "Randomized controlled trials to test whether targeting ultra-processed food intake during pregnancy may support optimal maternal health.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.902921Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

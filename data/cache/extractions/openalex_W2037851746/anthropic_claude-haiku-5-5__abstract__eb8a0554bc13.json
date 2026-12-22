@@ -1,0 +1,61 @@
+{
+  "paper_id": "openalex:W2037851746",
+  "claims": [
+    {
+      "id": "openalex:W2037851746:c1",
+      "paper_id": "openalex:W2037851746",
+      "text": "Men performed better on math tests under conditions of stereotype threat than under stereotype lift.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037851746:c2",
+      "paper_id": "openalex:W2037851746",
+      "text": "Women performed better under stereotype lift than under stereotype threat.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037851746:c3",
+      "paper_id": "openalex:W2037851746",
+      "text": "The study examined the effects of gender, stereotyping condition (threat, lift, or neither), and their interaction on math test performance.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2037851746:e1",
+      "claim_id": "openalex:W2037851746:c1",
+      "description": "Findings indicated that men performed better on math tests under conditions of stereotype threat than on stereotype lift.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2037851746:e2",
+      "claim_id": "openalex:W2037851746:c2",
+      "description": "Women performed better under stereotype lift than on stereotype threat.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2037851746:m1",
+      "paper_id": "openalex:W2037851746",
+      "name": "Experimental manipulation of stereotype threat and stereotype lift on math test performance",
+      "description": "Participants were assigned to stereotype threat, stereotype lift, or neither conditions and their math test performance was compared across gender.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat",
+        "stereotype lift",
+        "neither (control)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.486518Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

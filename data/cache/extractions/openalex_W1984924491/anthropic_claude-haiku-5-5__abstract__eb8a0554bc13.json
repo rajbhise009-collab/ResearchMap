@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W1984924491",
+  "claims": [
+    {
+      "id": "openalex:W1984924491:c1",
+      "paper_id": "openalex:W1984924491",
+      "text": "Among participants drinking 1 to 4 drinks per week, the hazard ratio for incident heart failure relative to <1 drink per week was 0.90 (95% CI 0.76 to 1.07).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1984924491:c2",
+      "paper_id": "openalex:W1984924491",
+      "text": "Among participants drinking 5 to 7 drinks per week, the hazard ratio for incident heart failure relative to <1 drink per week was 0.84 (95% CI 0.71 to 0.99).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1984924491:c3",
+      "paper_id": "openalex:W1984924491",
+      "text": "Among participants drinking more than 7 drinks per week, the hazard ratio for incident heart failure relative to <1 drink per week was 0.62 (95% CI 0.41 to 0.96).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1984924491:c4",
+      "paper_id": "openalex:W1984924491",
+      "text": "The trend across alcohol consumption categories for incident heart failure was significant, with P for trend = 0.012 after adjustment for age, body mass index, smoking, and history of valvular heart disease.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1984924491:c5",
+      "paper_id": "openalex:W1984924491",
+      "text": "Crude incidence rates of heart failure were 25.0, 20.0, 24.3, and 20.6 cases per 10,000 person-years for alcohol categories of <1, 1 to 4, 5 to 7, and >7 drinks per week, respectively.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1984924491:c6",
+      "paper_id": "openalex:W1984924491",
+      "text": "There was no evidence for a strong association between moderate alcohol consumption and heart failure without antecedent coronary artery disease.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1984924491:c7",
+      "paper_id": "openalex:W1984924491",
+      "text": "Moderate drinking may lower the risk of heart failure.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1984924491:c8",
+      "paper_id": "openalex:W1984924491",
+      "text": "The possible benefits of moderate drinking on heart failure may be mediated through beneficial effects of alcohol on coronary artery disease.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1984924491:e1",
+      "claim_id": "openalex:W1984924491:c1",
+      "description": "HR 0.90 (0.76 to 1.07) for 1 to 4 drinks per week vs reference, Physicians' Health Study I, 904 incident HF cases over 18.4 years average follow-up.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1984924491:e2",
+      "claim_id": "openalex:W1984924491:c2",
+      "description": "HR 0.84 (0.71 to 0.99) for 5 to 7 drinks per week vs reference, same cohort and adjustments.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1984924491:e3",
+      "claim_id": "openalex:W1984924491:c3",
+      "description": "HR 0.62 (0.41 to 0.96) for more than 7 drinks per week vs reference, same cohort and adjustments.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W1984924491:e4",
+      "claim_id": "openalex:W1984924491:c4",
+      "description": "Reported P for trend = 0.012, adjusted for age, body mass index, smoking, and history of valvular heart disease.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1984924491:e5",
+      "claim_id": "openalex:W1984924491:c5",
+      "description": "Crude incidence rates per 10,000 person-years: 25.0, 20.0, 24.3, 20.6 across the four alcohol categories.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1984924491:e6",
+      "claim_id": "openalex:W1984924491:c6",
+      "description": "Stated in results: no evidence for a strong association between moderate alcohol consumption and HF without antecedent coronary artery disease.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1984924491:e7",
+      "claim_id": "openalex:W1984924491:c7",
+      "description": "Stated in conclusions: our data indicate that moderate drinking may lower the risk of HF.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1984924491:e8",
+      "claim_id": "openalex:W1984924491:c8",
+      "description": "Conclusions suggest the lack of association without antecedent CAD implies benefits may be mediated through effects on coronary artery disease.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1984924491:m1",
+      "paper_id": "openalex:W1984924491",
+      "name": "Prospective cohort study with Cox-type hazard ratio analysis",
+      "description": "21,601 Physicians' Health Study I participants free of HF at baseline were followed from 1982 to 2005 with annual questionnaires, and incident HF was validated with Framingham criteria.",
+      "datasets": [
+        "Physicians' Health Study I"
+      ],
+      "conditions": [
+        "Free of heart failure at baseline",
+        "Alcohol intake reported at baseline",
+        "Average follow-up of 18.4 years",
+        "Hazard ratios adjusted for age, body mass index, smoking, and history of valvular heart disease"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.077577Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

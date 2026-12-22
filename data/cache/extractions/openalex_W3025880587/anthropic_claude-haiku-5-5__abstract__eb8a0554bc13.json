@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W3025880587",
+  "claims": [
+    {
+      "id": "openalex:W3025880587:c1",
+      "paper_id": "openalex:W3025880587",
+      "text": "The growth-mindset intervention produced no measurable benefits on self-report measures.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3025880587:c2",
+      "paper_id": "openalex:W3025880587",
+      "text": "The growth-mindset intervention produced no measurable benefits on objective outcomes such as grade point average and retention.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3025880587:c3",
+      "paper_id": "openalex:W3025880587",
+      "text": "Underrepresented or at-risk student groups were not differentially impacted by the growth-mindset intervention.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3025880587:e1",
+      "claim_id": "openalex:W3025880587:c1",
+      "description": "\"There were no measurable benefits of the intervention based on self-report or on objective outcomes such as grade point average and retention\" (abstract).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3025880587:e2",
+      "claim_id": "openalex:W3025880587:c2",
+      "description": "\"There were no measurable benefits of the intervention based on self-report or on objective outcomes such as grade point average and retention\" (abstract).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3025880587:e3",
+      "claim_id": "openalex:W3025880587:c3",
+      "description": "\"nor were underrepresented or at-risk groups differentially impacted\" (abstract).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3025880587:m1",
+      "paper_id": "openalex:W3025880587",
+      "name": "Institution-wide growth-mindset intervention experiment",
+      "description": "A longitudinal experiment delivering a growth-mindset intervention to first-year students at a small liberal arts college, assessing self-report and objective academic outcomes.",
+      "datasets": [
+        "First-year undergraduate cohort at a small liberal arts college"
+      ],
+      "conditions": [
+        "Institution-wide intervention",
+        "First-year students",
+        "Longitudinal follow-up",
+        "Self-report and objective outcomes (GPA, retention)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.672307Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

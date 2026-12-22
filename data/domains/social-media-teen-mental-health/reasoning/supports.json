@@ -1,5 +1,5 @@
 {
-  "n": 4473,
+  "n": 4475,
   "items": [
     {
       "from_claim_id": "openalex:W2549950368:c1",
@@ -53348,6 +53348,30 @@
       "b_text": "Low self-esteem scores corresponded to more hours spent on social networks",
       "source": "bulk_grow",
       "explanation": "Both claims associate heavier social networking use with negative mental health outcomes in adolescents (psychological distress in Claim A, low self-esteem in Claim B), so they independently reinforce a finding that more social media use goes with worse psychological well-being."
+    },
+    {
+      "from_claim_id": "openalex:W4294653578:c5",
+      "to_claim_id": "openalex:W4416859928:c3",
+      "similarity": null,
+      "shared_terms": 2,
+      "a_paper_id": "openalex:W4294653578",
+      "a_text": "Adolescent females using a smartphone for up to 2 hours had 2.11 times higher odds of sleep problems than adolescent males who did not use smartphones (AOR 2.11; CI 1.63-2.73).",
+      "b_paper_id": "openalex:W4416859928",
+      "b_text": "At age 12 years, smartphone ownership was associated with higher odds of insufficient sleep (OR 1.62, 95% CI 1.46-1.79) compared with not owning a smartphone.",
+      "source": "bulk_grow",
+      "explanation": "Both claims report that smartphone use or ownership is associated with higher odds of sleep problems in adolescents, so they reinforce the same general finding even though their populations, comparisons, and effect sizes differ."
+    },
+    {
+      "from_claim_id": "openalex:W2560611505:c5",
+      "to_claim_id": "openalex:W2581892351:c8",
+      "similarity": null,
+      "shared_terms": 3,
+      "a_paper_id": "openalex:W2560611505",
+      "a_text": "In the split model, problematic social media use was associated with Twitter use",
+      "b_paper_id": "openalex:W2581892351",
+      "b_text": "Most mental health problems were consistently associated with both problematic video-gaming and problematic social media use",
+      "source": "bulk_grow",
+      "explanation": "Both claims report an association between problematic social media use and mental health or related outcomes, with Claim A linking problematic social media use to Twitter use and Claim B linking problematic social media use to mental health problems, so they are mutually reinforcing rather than contradictory."
     }
   ]
 }

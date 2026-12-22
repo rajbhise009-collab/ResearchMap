@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W1985551860",
+  "claims": [
+    {
+      "id": "openalex:W1985551860:c1",
+      "paper_id": "openalex:W1985551860",
+      "text": "Heavy alcohol intake increases the serum concentration of HDL2.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1985551860:c2",
+      "paper_id": "openalex:W1985551860",
+      "text": "On a dose of 30 or 60 g/day alcohol, total HDL3 concentrations rose progressively, with maximum increases of 10% and 25% at the end of the respective drinking periods.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1985551860:c3",
+      "paper_id": "openalex:W1985551860",
+      "text": "HDL2 increased slightly only on the 60 g/day alcohol dose.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1985551860:c4",
+      "paper_id": "openalex:W1985551860",
+      "text": "Serum apolipoprotein A-I and A-II concentrations increased on both doses but significantly only on the 60 g/day dose, with increments of 22% and 35%, respectively.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1985551860:c5",
+      "paper_id": "openalex:W1985551860",
+      "text": "The effects of heavy and moderate alcohol intake on serum HDL subfractions are different: heavy intake preferentially increases HDL2, whereas moderate intake augments HDL3.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1985551860:c6",
+      "paper_id": "openalex:W1985551860",
+      "text": "Alcohol-induced changes in serum lipoproteins are time-dependent.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1985551860:c7",
+      "paper_id": "openalex:W1985551860",
+      "text": "Alcohol-induced changes in serum lipoproteins are dose-dependent.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1985551860:e1",
+      "claim_id": "openalex:W1985551860:c1",
+      "description": "Abstract: 'Our earlier studies have shown that heavy alcohol intake increases the serum concentration of HDL2.' (Stated as prior findings of the authors.)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1985551860:e2",
+      "claim_id": "openalex:W1985551860:c2",
+      "description": "Abstract: 'On both doses the total HDL3 concentrations rose progressively, the maximum increases being 10 and 25% at the end of respective drinking periods.' Study: 10 healthy male volunteers, two 3-week drinking periods separated by 3-week abstinence.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1985551860:e3",
+      "claim_id": "openalex:W1985551860:c3",
+      "description": "Abstract: 'In contrast, the HDL2 increased slightly only on the dose of 60 g day-1.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1985551860:e4",
+      "claim_id": "openalex:W1985551860:c4",
+      "description": "Abstract: 'The serum concentrations of apoprotein A-I and A-II increased on both doses but significantly only on the dose of 60 g day-1; the increments being 22 and 35%, respectively.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1985551860:e5",
+      "claim_id": "openalex:W1985551860:c5",
+      "description": "Abstract conclusion: '(i) the effects of heavy and moderate alcohol intake on serum HDL-subfractions are different: the former preferentially increases the HDL2 whereas the latter augments the HDL3.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1985551860:e6",
+      "claim_id": "openalex:W1985551860:c6",
+      "description": "Abstract conclusion: '(ii) alcohol-induced changes in serum lipoproteins are both time- and dose-dependent.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1985551860:e7",
+      "claim_id": "openalex:W1985551860:c7",
+      "description": "Abstract conclusion: '(ii) alcohol-induced changes in serum lipoproteins are both time- and dose-dependent.' Dose comparison of 30 vs 60 g/day.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1985551860:m1",
+      "paper_id": "openalex:W1985551860",
+      "name": "Controlled dose-comparison alcohol feeding study with sequential flotation lipoprotein fractionation",
+      "description": "Ten healthy male volunteers received 30 or 60 g/day alcohol during two 3-week drinking periods separated by a 3-week abstinence period; lipoproteins were separated by sequential flotation and apolipoproteins A-I and A-II measured.",
+      "datasets": [],
+      "conditions": [
+        "30 g/day alcohol",
+        "60 g/day alcohol",
+        "3-week abstinence period",
+        "healthy male volunteers (n=10)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.078408Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

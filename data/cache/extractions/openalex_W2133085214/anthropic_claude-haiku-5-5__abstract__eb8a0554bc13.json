@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W2133085214",
+  "claims": [
+    {
+      "id": "openalex:W2133085214:c1",
+      "paper_id": "openalex:W2133085214",
+      "text": "Participants primed with the category \"older adults\" performed significantly worse on a word recall test than participants primed with the category \"younger adults\" and participants in the control condition.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2133085214:c2",
+      "paper_id": "openalex:W2133085214",
+      "text": "The effect of the manipulation on word recall was moderated by implicit age identity, such that only participants who had begun making the identity transition into older adulthood were affected.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2133085214:c3",
+      "paper_id": "openalex:W2133085214",
+      "text": "The findings offer evidence that self-stereotyping and stereotype threat are distinct explanations for stereotype assimilation.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2133085214:e1",
+      "claim_id": "openalex:W2133085214:c1",
+      "description": "Results showed that participants primed with the presumably non-threatening category \"older adults\" performed significantly worse on a word recall test than participants primed with the category \"younger adults\" and participants in the control condition.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2133085214:e2",
+      "claim_id": "openalex:W2133085214:c2",
+      "description": "The results were moderated by implicit age identity—only participants who had begun making the identity transition into older adulthood were affected by the manipulation.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2133085214:e3",
+      "claim_id": "openalex:W2133085214:c3",
+      "description": "These findings offer evidence that self-stereotyping and stereotype threat are distinct explanations for stereotype assimilation.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2133085214:m1",
+      "paper_id": "openalex:W2133085214",
+      "name": "Random-assignment age-comparison priming experiment on word recall",
+      "description": "89 adults in late middle age (48–62 years) were randomly assigned to be told their memory performance would be compared to people over 70, people under 25, or no comparison, then completed a word recall test.",
+      "datasets": [],
+      "conditions": [
+        "low threat: comparison to people over 70",
+        "high threat: comparison to people under 25",
+        "control: no comparison information"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.530971Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

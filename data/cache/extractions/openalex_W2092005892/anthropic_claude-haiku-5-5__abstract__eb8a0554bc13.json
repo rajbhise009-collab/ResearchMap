@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W2092005892",
+  "claims": [
+    {
+      "id": "openalex:W2092005892:c1",
+      "paper_id": "openalex:W2092005892",
+      "text": "In type I diabetic patients, moderate alcohol intake with a meal left blood glucose and insulin concentrations virtually identical to the control study.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092005892:c2",
+      "paper_id": "openalex:W2092005892",
+      "text": "In type II diabetic patients, alcohol with a meal slightly enhanced meal-induced insulin secretion.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092005892:c3",
+      "paper_id": "openalex:W2092005892",
+      "text": "In type II diabetic patients, alcohol with a meal resulted in lower blood glucose concentrations the next morning.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092005892:c4",
+      "paper_id": "openalex:W2092005892",
+      "text": "No hypoglycemic glucose concentrations were observed in either group after alcohol ingestion.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092005892:c5",
+      "paper_id": "openalex:W2092005892",
+      "text": "Moderate alcohol intake with a meal does not lead to hypo- or hyperglycemia in diabetic patients.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2092005892:e1",
+      "claim_id": "openalex:W2092005892:c1",
+      "description": "RESULTS: In type I diabetic patients, blood glucose and insulin concentrations were virtually identical in both studies.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2092005892:e2",
+      "claim_id": "openalex:W2092005892:c2",
+      "description": "RESULTS: In type II diabetic patients, alcohol slightly enhanced the meal-induced insulin secretion resulting in lower blood glucose concentrations next morning.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2092005892:e3",
+      "claim_id": "openalex:W2092005892:c3",
+      "description": "RESULTS: In type II diabetic patients, alcohol slightly enhanced the meal-induced insulin secretion resulting in lower blood glucose concentrations next morning.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2092005892:e4",
+      "claim_id": "openalex:W2092005892:c4",
+      "description": "RESULTS: No hypoglycemic glucose concentrations were observed in either group after alcohol ingestion.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2092005892:e5",
+      "claim_id": "openalex:W2092005892:c5",
+      "description": "CONCLUSIONS: Moderate alcohol intake with a meal does not lead to hypo- or hyperglycemia in diabetic patients.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2092005892:m1",
+      "paper_id": "openalex:W2092005892",
+      "name": "Controlled alcohol-with-meal versus mineral water comparison",
+      "description": "Diabetic patients received alcohol (1 g/kg, aperitif, wine, and post-meal drink) or an equal amount of mineral water during dinner, with blood glucose and insulin measured until the next morning.",
+      "datasets": [
+        "10 type I diabetic patients treated with insulin",
+        "16 type II diabetic patients treated with diet alone or diet plus oral drugs"
+      ],
+      "conditions": [
+        "Alcohol 1 g/kg with a meal",
+        "Mineral water control with a meal",
+        "Measurements before, during, and after the meal until the next morning"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.154502Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

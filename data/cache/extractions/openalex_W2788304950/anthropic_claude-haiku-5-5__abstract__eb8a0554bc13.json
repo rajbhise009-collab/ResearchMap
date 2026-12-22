@@ -1,0 +1,75 @@
+{
+  "paper_id": "openalex:W2788304950",
+  "claims": [
+    {
+      "id": "openalex:W2788304950:c1",
+      "paper_id": "openalex:W2788304950",
+      "text": "The approach incorporates a fairness constraint into empirical risk minimization that encourages the conditional risk of the learned classifier to be approximately constant with respect to the sensitive variable.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2788304950:c2",
+      "paper_id": "openalex:W2788304950",
+      "text": "The paper derives risk bounds that support the statistical consistency of the approach.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2788304950:c3",
+      "paper_id": "openalex:W2788304950",
+      "text": "The paper derives fairness bounds that support the statistical consistency of the approach.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2788304950:c4",
+      "paper_id": "openalex:W2788304950",
+      "text": "For kernel methods, the fairness requirement implies an orthogonality constraint that can be easily added to the method.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2788304950:c5",
+      "paper_id": "openalex:W2788304950",
+      "text": "For linear models, the fairness constraint translates into a simple data preprocessing step.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2788304950:c6",
+      "paper_id": "openalex:W2788304950",
+      "text": "Experiments indicate that the method is empirically effective.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2788304950:e1",
+      "claim_id": "openalex:W2788304950:c6",
+      "description": "Abstract states: 'Experiments indicate that the method is empirically effective'; no quantitative result is given in the provided text.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2788304950:m1",
+      "paper_id": "openalex:W2788304950",
+      "name": "Fairness-constrained empirical risk minimization",
+      "description": "Empirical risk minimization with a constraint that makes the conditional risk approximately constant with respect to the sensitive variable, specified for kernel methods and linear models.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.661387Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

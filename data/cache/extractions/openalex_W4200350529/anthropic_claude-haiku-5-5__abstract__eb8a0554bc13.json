@@ -1,0 +1,62 @@
+{
+  "paper_id": "openalex:W4200350529",
+  "claims": [
+    {
+      "id": "openalex:W4200350529:c1",
+      "paper_id": "openalex:W4200350529",
+      "text": "Work from Home (WFH) has a statistically significant effect on employee performance (t = 4.757; p = 0.000) at PT. Sakti Mandiri Gifari Makassar during the COVID-19 pandemic.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200350529:c2",
+      "paper_id": "openalex:W4200350529",
+      "text": "Work from Home (WFH) has a high link with employee performance.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4200350529:e1",
+      "claim_id": "openalex:W4200350529:c1",
+      "description": "Regression analysis on a sample of 113 respondents reported t = 4.757 and p = 0.000 for the WFH effect on employee performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4200350529:e2",
+      "claim_id": "openalex:W4200350529:c2",
+      "description": "Abstract states WFH has a high link with employee performance (t = 4.757).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4200350529:m1",
+      "paper_id": "openalex:W4200350529",
+      "name": "Descriptive quantitative survey with random sampling and regression analysis",
+      "description": "Descriptive quantitative study using random sampling of employees, data validity tests, descriptive statistics, and regression analysis to assess WFH impact on employee performance.",
+      "datasets": [
+        "Survey responses from 113 respondents at PT. Sakti Mandiri Gifari Makassar"
+      ],
+      "conditions": [
+        "COVID-19 pandemic period",
+        "Single company setting in Makassar"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4200350529:l1",
+      "paper_id": "openalex:W4200350529",
+      "text": "The study is confined to a single company (PT. Sakti Mandiri Gifari Makassar) with a sample of 113 respondents, which may limit generalizability.",
+      "normalized_category": "limited-sample-single-site",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.410298Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

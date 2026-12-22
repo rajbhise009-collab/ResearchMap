@@ -1,0 +1,109 @@
+{
+  "paper_id": "openalex:W2716870410",
+  "claims": [
+    {
+      "id": "openalex:W2716870410:c1",
+      "paper_id": "openalex:W2716870410",
+      "text": "Nudging interventions that aim to increase fruit and/or vegetable choice, sales, or servings have a moderately significant effect (d = 0.30) on fruit and vegetable selection.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2716870410:c2",
+      "paper_id": "openalex:W2716870410",
+      "text": "The largest meta-analytic effect of nudging on fruit and vegetable choice is observed for altering placement (d = 0.39).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2716870410:c3",
+      "paper_id": "openalex:W2716870410",
+      "text": "Combined nudges have a meta-analytic effect on fruit and vegetable choice of d = 0.28.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2716870410:c4",
+      "paper_id": "openalex:W2716870410",
+      "text": "The empirical evidence regarding the effectiveness of nudging for food choice is contradictory.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2716870410:c5",
+      "paper_id": "openalex:W2716870410",
+      "text": "Problems must be addressed before more definitive conclusions can be drawn on the effectiveness of nudging for fruit and vegetable choice.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2716870410:e1",
+      "claim_id": "openalex:W2716870410:c1",
+      "description": "Meta-analysis of 12 articles (14 studies) using Comprehensive Meta-analysis software reports d = 0.30 for nudging interventions aiming to increase fruit and/or vegetable choice/sales/servings.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2716870410:e2",
+      "claim_id": "openalex:W2716870410:c2",
+      "description": "Results report the largest effect for altering placement (d = 0.39).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2716870410:e3",
+      "claim_id": "openalex:W2716870410:c3",
+      "description": "Results report combined nudges with d = 0.28.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2716870410:e4",
+      "claim_id": "openalex:W2716870410:c4",
+      "description": "Background states the empirical evidence regarding nudging effectiveness for food choice remains contradictory.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2716870410:e5",
+      "claim_id": "openalex:W2716870410:c5",
+      "description": "Conclusion highlights problems that must be addressed before more definitive conclusions can be drawn.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2716870410:m1",
+      "paper_id": "openalex:W2716870410",
+      "name": "Systematic review and meta-analysis of nudging interventions",
+      "description": "Systematic literature search across PubMed, Medline, PsycInfo, Cochrane library, Scopus and Google Scholar, with quality assessment, narrative synthesis of 20 articles (23 studies), and meta-analysis of 12 articles (14 studies) using Comprehensive Meta-analysis software.",
+      "datasets": [
+        "PubMed",
+        "Medline",
+        "PsycInfo",
+        "Cochrane library",
+        "Scopus",
+        "Google Scholar"
+      ],
+      "conditions": [
+        "Interventions aiming to increase fruit and/or vegetable choice, sales, or servings",
+        "Studies with enough information to calculate effect sizes"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2716870410:l1",
+      "paper_id": "openalex:W2716870410",
+      "text": "The empirical evidence regarding the effectiveness of nudging for food choice is contradictory, and problems must be addressed before more definitive conclusions can be drawn.",
+      "normalized_category": "inconsistent-evidence-base",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.515103Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

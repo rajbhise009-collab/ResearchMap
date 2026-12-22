@@ -1,0 +1,74 @@
+{
+  "paper_id": "openalex:W1816500357",
+  "claims": [
+    {
+      "id": "openalex:W1816500357:c1",
+      "paper_id": "openalex:W1816500357",
+      "text": "Reactive aggression of ego depleted individuals was predicted by the implicit measure (Agg-IAT).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1816500357:c2",
+      "paper_id": "openalex:W1816500357",
+      "text": "Reactive aggression of non-depleted participants was predicted by their explicit self-reports (reactive aggressiveness questionnaire).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1816500357:c3",
+      "paper_id": "openalex:W1816500357",
+      "text": "Self-regulatory efforts were experimentally manipulated using an ego depletion paradigm, and reactive aggression was subsequently measured in the Taylor Aggression Paradigm.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1816500357:e1",
+      "claim_id": "openalex:W1816500357:c1",
+      "description": "Abstract: 'Reactive aggression of ego depleted individuals was predicted by the implicit measure whereas non-depleted participants' reactive aggression was predicted by their explicit self-reports.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1816500357:e2",
+      "claim_id": "openalex:W1816500357:c2",
+      "description": "Abstract: 'non-depleted participants' reactive aggression was predicted by their explicit self-reports', described as a theoretically expected double dissociation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1816500357:e3",
+      "claim_id": "openalex:W1816500357:c3",
+      "description": "Abstract: 'we experimentally manipulated participants' self-regulatory efforts in an ego depletion paradigm and subsequently measured reactive aggression in the Taylor Aggression Paradigm.'",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1816500357:m1",
+      "paper_id": "openalex:W1816500357",
+      "name": "Ego depletion paradigm with Taylor Aggression Paradigm",
+      "description": "Participants' self-regulatory efforts were experimentally manipulated via ego depletion, and reactive aggression was then measured in the Taylor Aggression Paradigm.",
+      "datasets": [],
+      "conditions": [
+        "ego depleted",
+        "non-depleted"
+      ]
+    },
+    {
+      "id": "openalex:W1816500357:m2",
+      "paper_id": "openalex:W1816500357",
+      "name": "Implicit and explicit aggressiveness measures",
+      "description": "Automatic precursors were assessed with an Implicit Association Test of Aggressiveness (Agg-IAT) and controlled precursors with a self-report reactive aggressiveness questionnaire.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.676745Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

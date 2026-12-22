@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2159922978",
+  "claims": [
+    {
+      "id": "openalex:W2159922978:c1",
+      "paper_id": "openalex:W2159922978",
+      "text": "Ego-depletion theory postulates a mental resource necessary for self-regulation that, when diminished by a self-control task, impairs achievement in subsequent self-control tasks.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2159922978:c2",
+      "paper_id": "openalex:W2159922978",
+      "text": "Three experiments examined whether ego-depletion limits people's intentionality regarding risk behavior.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2159922978:c3",
+      "paper_id": "openalex:W2159922978",
+      "text": "People become risk averse under ego-depletion.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2159922978:c4",
+      "paper_id": "openalex:W2159922978",
+      "text": "The risk-averse effect of ego-depletion holds when controlling for the alternate assumption that ego-depletion strengthens an existing individual disposition toward risk taking.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2159922978:e1",
+      "claim_id": "openalex:W2159922978:c3",
+      "description": "Results support the assumption that people become risk averse under ego-depletion.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2159922978:e2",
+      "claim_id": "openalex:W2159922978:c4",
+      "description": "Results support risk aversion under ego-depletion even when controlling for the alternate assumption that ego-depletion strengthens an existing individual disposition toward risk taking.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2159922978:m1",
+      "paper_id": "openalex:W2159922978",
+      "name": "Ego-depletion risk choice experiments",
+      "description": "Three experiments induce ego-depletion and then measure risky option choice in an investment scenario with actual pay-offs according to expected values.",
+      "datasets": [],
+      "conditions": [
+        "ego-depletion induced by a self-control task",
+        "investment scenario with actual pay-offs according to expected values"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.696639Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

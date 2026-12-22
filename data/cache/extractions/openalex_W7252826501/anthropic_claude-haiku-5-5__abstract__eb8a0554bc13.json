@@ -1,0 +1,49 @@
+{
+  "paper_id": "openalex:W7252826501",
+  "claims": [
+    {
+      "id": "openalex:W7252826501:c1",
+      "paper_id": "openalex:W7252826501",
+      "text": "The experimental group that received group guidance using the problem-solving technique showed greater improvement in growth mindset than the control group that received the expository technique.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252826501:e1",
+      "claim_id": "openalex:W7252826501:c1",
+      "description": "The experimental group showed greater improvement than the control group; data collected with the Dweck Mindset Instrument (DMI) and analyzed with descriptive statistics and Independent Sample t-Test.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252826501:m1",
+      "paper_id": "openalex:W7252826501",
+      "name": "Quasi-experimental nonequivalent control group design with problem-solving group guidance",
+      "description": "Quantitative quasi-experimental study comparing problem-solving technique group guidance against expository technique on growth mindset using the DMI instrument.",
+      "datasets": [
+        "Dweck mindset instrument (DMI) responses from 16 fifth-grade elementary students (8 experimental, 8 control)"
+      ],
+      "conditions": [
+        "Experimental group received problem-solving group guidance",
+        "Control group received expository group guidance",
+        "Analysis by descriptive statistics and Independent Sample t-Test"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252826501:l1",
+      "paper_id": "openalex:W7252826501",
+      "text": "The sample is small, with only sixteen fifth-grade students divided into two groups of eight.",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.812767Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

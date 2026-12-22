@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W4388702835",
+  "claims": [
+    {
+      "id": "openalex:W4388702835:c1",
+      "paper_id": "openalex:W4388702835",
+      "text": "Comparing the fourth (≥566 g/day) with the first (<236 g/day) quartile of ultra-processed food consumption was associated with higher incidence of type 2 diabetes, RR 1.24 (1.10-1.39) after adjustment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388702835:c2",
+      "paper_id": "openalex:W4388702835",
+      "text": "Every 150 g/day increment in ultra-processed food consumption was associated with a RR of 1.05 (1.03-1.07) for type 2 diabetes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388702835:c3",
+      "paper_id": "openalex:W4388702835",
+      "text": "Reclassifying natural beverages with added sweeteners as ultra-processed food increased type 2 diabetes risk, RR 1.40 (1.25-1.58).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388702835:c4",
+      "paper_id": "openalex:W4388702835",
+      "text": "Consumption of processed meats increased diabetes risk among ultra-processed food subgroups (p < 0.05).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388702835:c5",
+      "paper_id": "openalex:W4388702835",
+      "text": "Consumption of sweetened beverages increased diabetes risk among ultra-processed food subgroups (p < 0.05).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388702835:c6",
+      "paper_id": "openalex:W4388702835",
+      "text": "Consumption of yogurt decreased diabetes risk among ultra-processed food subgroups (p < 0.05).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388702835:c7",
+      "paper_id": "openalex:W4388702835",
+      "text": "Consumption of dairy sweets decreased diabetes risk among ultra-processed food subgroups (p < 0.05).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388702835:c8",
+      "paper_id": "openalex:W4388702835",
+      "text": "Ultra-processed food consumption increased the incidence of type 2 diabetes in Brazilian adults.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4388702835:e1",
+      "claim_id": "openalex:W4388702835:c1",
+      "description": "Fourth vs first quartile RR 1.24 (1.10-1.39) after adjustment for socio-demographics, family history of diabetes, and behavioral risk factors.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4388702835:e2",
+      "claim_id": "openalex:W4388702835:c2",
+      "description": "Every 150 g/day increment in UPF consumption resulted in a RR of 1.05 (1.03-1.07).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4388702835:e3",
+      "claim_id": "openalex:W4388702835:c3",
+      "description": "Reclassifying natural beverages with added sweeteners as UPF increased risk (RR 1.40; 1.25-1.58).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4388702835:e4",
+      "claim_id": "openalex:W4388702835:c4",
+      "description": "Among UPF subgroupings, consumption of processed meats increased diabetes risk (p < 0.05).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4388702835:e5",
+      "claim_id": "openalex:W4388702835:c5",
+      "description": "Among UPF subgroupings, consumption of sweetened beverages increased diabetes risk (p < 0.05).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4388702835:e6",
+      "claim_id": "openalex:W4388702835:c6",
+      "description": "Among UPF subgroupings, yogurt decreased the risk (p < 0.05).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4388702835:e7",
+      "claim_id": "openalex:W4388702835:c7",
+      "description": "Among UPF subgroupings, dairy sweets decreased the risk (p < 0.05).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4388702835:e8",
+      "claim_id": "openalex:W4388702835:c8",
+      "description": "Over 8.2 (0.7) years of follow-up, 1799 (17.6%) incident cases were detected among 10,202 participants in the ELSA-Brasil cohort.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4388702835:m1",
+      "paper_id": "openalex:W4388702835",
+      "name": "ELSA-Brasil prospective cohort analysis with robust Poisson regression",
+      "description": "Prospective multicenter cohort of Brazilian adults followed with two clinic visits and annual telephone surveillance; UPF assessed via NOVA classification from a food frequency questionnaire and relative risks estimated by robust Poisson regression.",
+      "datasets": [
+        "ELSA-Brasil"
+      ],
+      "conditions": [
+        "Adults aged 35-74 years enrolled 2008-2010",
+        "Follow-up 2012-2014 and 2017-2019 with annual telephone surveillance",
+        "Exclusions for baseline diabetes, death, loss to follow-up, missing data, implausible energy intake, or bariatric surgery",
+        "Type 2 diabetes defined by self-report, medication use, or laboratory tests"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.961211Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

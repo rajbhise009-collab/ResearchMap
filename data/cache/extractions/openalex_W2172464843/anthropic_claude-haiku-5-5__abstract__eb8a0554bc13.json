@@ -1,0 +1,141 @@
+{
+  "paper_id": "openalex:W2172464843",
+  "claims": [
+    {
+      "id": "openalex:W2172464843:c1",
+      "paper_id": "openalex:W2172464843",
+      "text": "Cereal fiber was the only source of fiber negatively associated with colon cancer mortality after adjustment for the availability of total or animal fats, or total or red meats.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172464843:c2",
+      "paper_id": "openalex:W2172464843",
+      "text": "The estimate of dietary fiber from cereals was more closely associated with colon cancer mortality than the estimate of crude fiber.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172464843:c3",
+      "paper_id": "openalex:W2172464843",
+      "text": "Availability of total or animal fats was positively associated with colon cancer mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172464843:c4",
+      "paper_id": "openalex:W2172464843",
+      "text": "Availability of total or red meats was positively associated with colon cancer mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172464843:c5",
+      "paper_id": "openalex:W2172464843",
+      "text": "The international data did not support the previously postulated protective effect of vitamin C against colon cancer mortality.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172464843:c6",
+      "paper_id": "openalex:W2172464843",
+      "text": "The international data did not support the previously postulated protective effect of vitamin A against colon cancer mortality.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172464843:c7",
+      "paper_id": "openalex:W2172464843",
+      "text": "The international data did not support the previously postulated protective effect of cruciferous vegetables against colon cancer mortality.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172464843:c8",
+      "paper_id": "openalex:W2172464843",
+      "text": "The positive association previously reported between colon cancer and beer consumption disappeared after adjustment for animal fat.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2172464843:e1",
+      "claim_id": "openalex:W2172464843:c1",
+      "description": "Cereals were the only source of fiber found to be negatively associated with colon cancer mortality after adjustment for the availability of total or animal fats, or total or red meats.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2172464843:e2",
+      "claim_id": "openalex:W2172464843:c2",
+      "description": "The estimate of dietary fiber from cereals was more closely associated with mortality than that of crude fiber.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2172464843:e3",
+      "claim_id": "openalex:W2172464843:c3",
+      "description": "Total or animal fats were themselves positively associated with mortality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2172464843:e4",
+      "claim_id": "openalex:W2172464843:c4",
+      "description": "Total or red meats were themselves positively associated with mortality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2172464843:e5",
+      "claim_id": "openalex:W2172464843:c5",
+      "description": "The protective effects of vitamins C and A and of cruciferous vegetables were not supported by the international data; no evidence of a negative association with colon cancer mortality was found.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2172464843:e6",
+      "claim_id": "openalex:W2172464843:c6",
+      "description": "The protective effects of vitamins C and A and of cruciferous vegetables were not supported by the international data; no evidence of a negative association with colon cancer mortality was found.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2172464843:e7",
+      "claim_id": "openalex:W2172464843:c7",
+      "description": "The protective effects of vitamins C and A and of cruciferous vegetables were not supported by the international data; no evidence of a negative association with colon cancer mortality was found.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2172464843:e8",
+      "claim_id": "openalex:W2172464843:c8",
+      "description": "The positive association previously reported between colon cancer and beer consumption disappeared following adjustment for animal fat.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2172464843:m1",
+      "paper_id": "openalex:W2172464843",
+      "name": "International ecological correlation analysis",
+      "description": "Correlation of age-adjusted colon cancer death rates for men in 38 countries with national estimates of dietary component availability, adjusted for fat and meat availability.",
+      "datasets": [
+        "Age-adjusted colon cancer death rates for men in 38 countries",
+        "National estimates of dietary component availability"
+      ],
+      "conditions": [
+        "Men",
+        "38 countries",
+        "Age-adjusted mortality rates",
+        "Adjustment for total or animal fat and total or red meat availability"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.024700Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

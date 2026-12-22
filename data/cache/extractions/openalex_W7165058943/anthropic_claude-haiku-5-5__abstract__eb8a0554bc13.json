@@ -1,0 +1,121 @@
+{
+  "paper_id": "openalex:W7165058943",
+  "claims": [
+    {
+      "id": "openalex:W7165058943:c1",
+      "paper_id": "openalex:W7165058943",
+      "text": "All longevity indicators increased steadily from 1982 to 2025 across Italian regions.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7165058943:c2",
+      "paper_id": "openalex:W7165058943",
+      "text": "Northern and central Italian regions showed the highest longevity indicator values.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7165058943:c3",
+      "paper_id": "openalex:W7165058943",
+      "text": "Lower long-term mortality from diabetes mellitus showed the strongest regional correlation with higher LI% and CI%.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7165058943:c4",
+      "paper_id": "openalex:W7165058943",
+      "text": "Lower long-term mortality from cerebrovascular diseases showed the strongest regional correlation with higher LI% and CI%.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7165058943:c5",
+      "paper_id": "openalex:W7165058943",
+      "text": "Nutritional profiles were generally more favorable in northern regions.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7165058943:c6",
+      "paper_id": "openalex:W7165058943",
+      "text": "The Cilento area displayed longevity indicators comparable to Sardinia and above the regional average.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7165058943:e1",
+      "claim_id": "openalex:W7165058943:c1",
+      "description": "Results: All longevity indicators increased steadily from 1982 to 2025, with northern and central regions showing the highest values.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7165058943:e2",
+      "claim_id": "openalex:W7165058943:c2",
+      "description": "Results: All longevity indicators increased steadily from 1982 to 2025, with northern and central regions showing the highest values.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7165058943:e3",
+      "claim_id": "openalex:W7165058943:c3",
+      "description": "Results: Lower long-term mortality from diabetes mellitus and cerebrovascular diseases showed the strongest regional correlations with higher LI% and CI%.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7165058943:e4",
+      "claim_id": "openalex:W7165058943:c4",
+      "description": "Results: Lower long-term mortality from diabetes mellitus and cerebrovascular diseases showed the strongest regional correlations with higher LI% and CI%.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7165058943:e5",
+      "claim_id": "openalex:W7165058943:c5",
+      "description": "Results: Nutritional profiles were generally more favorable in northern regions.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7165058943:e6",
+      "claim_id": "openalex:W7165058943:c6",
+      "description": "Results: The Cilento area emerged as a notable southern hotspot, displaying longevity indicators comparable to Sardinia and above the regional average.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7165058943:m1",
+      "paper_id": "openalex:W7165058943",
+      "name": "Nationwide ecological correlation analysis of longevity and NCD mortality",
+      "description": "Ecological study using ISTAT demographic data, WHO HFA-DB NCD mortality, and HFA-Italy behavioral/nutritional indicators, with Spearman correlations across 20 Italian regions.",
+      "datasets": [
+        "ISTAT demographic data",
+        "WHO HFA-DB age-standardized NCD mortality (1990-2023)",
+        "HFA-Italy behavioral and nutritional indicators for adults aged 65+ (2024)"
+      ],
+      "conditions": [
+        "Ecological, hypothesis-generating framework",
+        "20 Italian regions",
+        "1982-2025 longevity trends"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7165058943:l1",
+      "paper_id": "openalex:W7165058943",
+      "text": "The study is ecological and hypothesis-generating, so regional correlations do not establish individual-level causation.",
+      "normalized_category": "ecological-fallacy-correlational-design",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.045651Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2098455392",
+  "claims": [
+    {
+      "id": "openalex:W2098455392:c1",
+      "paper_id": "openalex:W2098455392",
+      "text": "Moderate drinkers have a lower risk of both nonfatal myocardial infarction and fatal heart disease than abstainers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098455392:c2",
+      "paper_id": "openalex:W2098455392",
+      "text": "Consumption of up to two drinks per day can promote changes in the levels of molecules that reduce the risk of heart disease.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098455392:c3",
+      "paper_id": "openalex:W2098455392",
+      "text": "Consumption of up to two drinks per day increases the levels of certain molecules that promote heart disease.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098455392:c4",
+      "paper_id": "openalex:W2098455392",
+      "text": "Alcohol may affect the risk of heart disease by acting on other molecules involved in physiological processes related to heart disease.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098455392:c5",
+      "paper_id": "openalex:W2098455392",
+      "text": "The relationship between alcohol consumption and heart disease may be modulated by genetic factors.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2098455392:e1",
+      "claim_id": "openalex:W2098455392:c1",
+      "description": "Systematic literature review and meta-analysis of 42 published studies; abstract states several studies indicated moderate drinkers have lower risk than abstainers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2098455392:e2",
+      "claim_id": "openalex:W2098455392:c2",
+      "description": "Meta-analysis of 42 published studies found that consumption of up to two drinks per day can promote changes in protective molecule levels.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2098455392:e3",
+      "claim_id": "openalex:W2098455392:c3",
+      "description": "Meta-analysis of 42 published studies found that consumption of up to two drinks per day increases levels of certain pro-heart-disease molecules.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2098455392:m1",
+      "paper_id": "openalex:W2098455392",
+      "name": "Systematic literature review with meta-analysis",
+      "description": "Combined analysis of 42 published studies identified through a systematic literature review to assess whether alcohol prevents coronary heart disease.",
+      "datasets": [
+        "42 published studies"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.160210Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

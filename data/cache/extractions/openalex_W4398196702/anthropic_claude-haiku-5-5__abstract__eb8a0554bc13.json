@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W4398196702",
+  "claims": [
+    {
+      "id": "openalex:W4398196702:c1",
+      "paper_id": "openalex:W4398196702",
+      "text": "A 10% increase in relative intake of ultra-processed foods is associated with higher risk of incident cognitive impairment (HR = 1.16, 95% CI 1.09-1.24).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4398196702:c2",
+      "paper_id": "openalex:W4398196702",
+      "text": "Greater relative intake of unprocessed or minimally processed foods is associated with lower risk of incident cognitive impairment (HR = 0.88, 95% CI 0.83-0.94).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4398196702:c3",
+      "paper_id": "openalex:W4398196702",
+      "text": "Greater intake of ultra-processed foods is associated with higher risk of incident stroke (HR = 1.08, 95% CI 1.02-1.14).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4398196702:c4",
+      "paper_id": "openalex:W4398196702",
+      "text": "Greater intake of unprocessed or minimally processed foods is associated with lower risk of incident stroke (HR = 0.91, 95% CI 0.86-0.95).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4398196702:c5",
+      "paper_id": "openalex:W4398196702",
+      "text": "The effect of ultra-processed foods on stroke risk is greater among Black than White participants (UPF-by-race interaction HR = 1.15, 95% CI 1.03-1.29).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4398196702:c6",
+      "paper_id": "openalex:W4398196702",
+      "text": "Associations between ultra-processed foods and both cognitive impairment and stroke are independent of adherence to the Mediterranean, DASH, and MIND diets.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4398196702:e1",
+      "claim_id": "openalex:W4398196702:c1",
+      "description": "In multivariable Cox proportional hazards models, a 10% increase in relative intake of UPFs was associated with higher risk of cognitive impairment (HR = 1.16, 95% CI 1.09-1.24, p = 1.01 × 10-5); cognitive impairment cohort n = 14,175.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4398196702:e2",
+      "claim_id": "openalex:W4398196702:c2",
+      "description": "Intake of unprocessed or minimally processed foods associated with lower risk of cognitive impairment (HR = 0.88, 95% CI 0.83-0.94, p = 1.83 × 10-4).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4398196702:e3",
+      "claim_id": "openalex:W4398196702:c3",
+      "description": "Greater intake of UPFs associated with risk of stroke in multivariable Cox models (HR = 1.08, 95% CI 1.02-1.14, p = 1.12 × 10-2); stroke cohort n = 20,243.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4398196702:e4",
+      "claim_id": "openalex:W4398196702:c4",
+      "description": "Unprocessed or minimally processed foods associated with risk of stroke (HR = 0.91, 95% CI 0.86-0.95, p = 2.13 × 10-4).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4398196702:e5",
+      "claim_id": "openalex:W4398196702:c5",
+      "description": "UPF-by-race interaction HR = 1.15, 95% CI 1.03-1.29, p = 1.50 × 10-2.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4398196702:e6",
+      "claim_id": "openalex:W4398196702:c6",
+      "description": "Associations between UPFs and both cognitive impairment and stroke were independent of adherence to the Mediterranean, DASH, and MIND diets.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4398196702:m1",
+      "paper_id": "openalex:W4398196702",
+      "name": "Prospective observational cohort analysis of NOVA-classified food processing with Cox proportional hazards models",
+      "description": "Baseline food frequency questionnaire items were classified by NOVA processing level and related to incident cognitive impairment and stroke in the REGARDS cohort using multivariable Cox models adjusted for dietary pattern scores.",
+      "datasets": [
+        "REasons for Geographic and Racial Differences in Stroke (REGARDS) study"
+      ],
+      "conditions": [
+        "Black and White adults in the United States enrolled 2003-2007",
+        "Participants with incomplete or implausible dietary data excluded",
+        "Cognitive impairment cohort n = 14,175",
+        "Stroke cohort n = 20,243"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4398196702:l1",
+      "paper_id": "openalex:W4398196702",
+      "text": "Participants with incomplete or implausible self-reported dietary data were excluded.",
+      "normalized_category": "self-reported-dietary-data-exclusion",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.974228Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

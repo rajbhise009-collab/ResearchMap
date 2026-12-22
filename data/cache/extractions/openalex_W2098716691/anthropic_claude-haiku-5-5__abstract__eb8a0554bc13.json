@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2098716691",
+  "claims": [
+    {
+      "id": "openalex:W2098716691:c1",
+      "paper_id": "openalex:W2098716691",
+      "text": "The presence of peer information decreased the savings of nonparticipants who were ineligible for 401(k) automatic enrollment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098716691:c2",
+      "paper_id": "openalex:W2098716691",
+      "text": "Higher observed peer savings rates decreased savings.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098716691:c3",
+      "paper_id": "openalex:W2098716691",
+      "text": "Discouragement from upward social comparisons seems to drive the oppositional reaction to peer information.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2098716691:e1",
+      "claim_id": "openalex:W2098716691:c1",
+      "description": "Field experiment in a 401(k) plan: a randomized subset of simplified enrollment or contribution increase forms stated the fraction of age-matched coworkers participating; low-saving employees were the target population.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2098716691:e2",
+      "claim_id": "openalex:W2098716691:c2",
+      "description": "Field experiment in a 401(k) plan: randomized forms stated the share of age-matched participants contributing at least 6% of pay, and higher observed peer savings rates were associated with lower savings.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2098716691:e3",
+      "claim_id": "openalex:W2098716691:c3",
+      "description": "Abstract states that discouragement from upward social comparisons seems to drive this reaction; the mechanism is presented tentatively.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2098716691:m1",
+      "paper_id": "openalex:W2098716691",
+      "name": "Randomized field experiment in a 401(k) plan",
+      "description": "Low-saving employees received simplified plan enrollment or contribution increase forms, with a randomized subset disclosing peer participation or peer contribution information.",
+      "datasets": [],
+      "conditions": [
+        "Low-saving employees in a 401(k) plan",
+        "Randomized subset of forms stating fraction of age-matched coworkers participating",
+        "Randomized subset of forms stating fraction of age-matched participants contributing at least 6% of pay",
+        "Nonparticipants ineligible for 401(k) automatic enrollment"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.506790Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W7203833600",
+  "claims": [
+    {
+      "id": "openalex:W7203833600:c1",
+      "paper_id": "openalex:W7203833600",
+      "text": "Greater lifetime average drinks per month is significantly related to smaller right hippocampal volume in adults with low-level alcohol intake",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7203833600:c2",
+      "paper_id": "openalex:W7203833600",
+      "text": "Greater lifetime average drinks per month is significantly related to smaller average of left and right hippocampal volumes in adults with low-level alcohol intake",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7203833600:c3",
+      "paper_id": "openalex:W7203833600",
+      "text": "Lifetime alcohol consumption considered low risk for adults may have implications for the integrity of the hippocampi",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7203833600:c4",
+      "paper_id": "openalex:W7203833600",
+      "text": "Hippocampal atrophy in cognitively normal middle-aged to older adults is clinically relevant as it may serve as a surrogate biomarker for future cognitive decline or progression to mild cognitive impairment",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7203833600:e1",
+      "claim_id": "openalex:W7203833600:c1",
+      "description": "Abstract: Greater lifetime average drinks/month were significantly related to smaller right and average of left and right hippocampal volumes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7203833600:e2",
+      "claim_id": "openalex:W7203833600:c2",
+      "description": "Abstract: Greater lifetime average drinks/month were significantly related to smaller right and average of left and right hippocampal volumes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7203833600:e3",
+      "claim_id": "openalex:W7203833600:c3",
+      "description": "Abstract: Findings indicated that lifetime alcohol consumption considered low risk for adults may have implications for the integrity of the hippocampi.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7203833600:m1",
+      "paper_id": "openalex:W7203833600",
+      "name": "Cross-sectional MRI-derived bilateral hippocampal volume association analysis with recent and lifetime alcohol consumption",
+      "description": "Examines associations between recent and lifetime alcohol consumption, modeled as a continuous variable, and magnetic resonance-derived bilateral hippocampal volumes in healthy adults.",
+      "datasets": [],
+      "conditions": [
+        "Healthy non-smoking adults aged 22-70 years",
+        "No history of alcohol use disorder or conditions known to affect brain structure",
+        "Consumed 60 or fewer standard drink equivalents per month over the preceding year",
+        "Median lifetime average of 21 drinks per month"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7203833600:l1",
+      "paper_id": "openalex:W7203833600",
+      "text": "No study has concurrently assessed the associations of lifetime low-level alcohol consumption, modeled as a continuous variable, with hippocampal volumes in healthy adults",
+      "normalized_category": "unexamined-continuous-lifetime-exposure",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.298267Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

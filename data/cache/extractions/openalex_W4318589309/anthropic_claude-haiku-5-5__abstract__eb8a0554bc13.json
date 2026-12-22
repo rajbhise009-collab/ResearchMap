@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W4318589309",
+  "claims": [
+    {
+      "id": "openalex:W4318589309:c1",
+      "paper_id": "openalex:W4318589309",
+      "text": "Likes, comments, and followers were the biggest contributors to poor mental health (total utility = 56.24) among social media features analyzed with AHP.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4318589309:c2",
+      "paper_id": "openalex:W4318589309",
+      "text": "The 'games' feature was the least effective social media feature for mental health (total utility = 2.56).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4318589309:c3",
+      "paper_id": "openalex:W4318589309",
+      "text": "Entertainment was the most significant criterion among the AHP criteria.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4318589309:c4",
+      "paper_id": "openalex:W4318589309",
+      "text": "Privacy was the least significant criterion among the AHP criteria.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4318589309:e1",
+      "claim_id": "openalex:W4318589309:c1",
+      "description": "Findings suggested that likes, comments, and followers were the biggest contributors to poor mental health (total utility = 56.24).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4318589309:e2",
+      "claim_id": "openalex:W4318589309:c2",
+      "description": "The least effective feature was 'games' (total utility = 2.56).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4318589309:e3",
+      "claim_id": "openalex:W4318589309:c3",
+      "description": "Among these criteria, the study found that entertainment was the most significant, while privacy was the least significant.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4318589309:e4",
+      "claim_id": "openalex:W4318589309:c4",
+      "description": "Among these criteria, the study found that entertainment was the most significant, while privacy was the least significant.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4318589309:m1",
+      "paper_id": "openalex:W4318589309",
+      "name": "Analytical Hierarchical Process (AHP) analysis of closed-ended survey data",
+      "description": "A closed-ended survey questionnaire was analyzed with AHP to compare the effect of social media features on mental health across six criteria.",
+      "datasets": [
+        "Survey of young people in Saudi Arabia (sample size 385)"
+      ],
+      "conditions": [
+        "Social media features: private chats and calls, group chats and calls, browsing posts, games, media sharing, adverts, likes/comments/followers, pages",
+        "Criteria: entertainment, information, social interaction, privacy, esteem, communication"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T14:08:15.682340Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

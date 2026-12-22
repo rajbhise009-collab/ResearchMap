@@ -1,0 +1,142 @@
+{
+  "paper_id": "openalex:W2134553893",
+  "claims": [
+    {
+      "id": "openalex:W2134553893:c1",
+      "paper_id": "openalex:W2134553893",
+      "text": "Light to moderate drinking may decrease the risk of Alzheimer's disease (pooled RR 0.72; 95% CI 0.61-0.86)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134553893:c2",
+      "paper_id": "openalex:W2134553893",
+      "text": "Light to moderate drinking may decrease the risk of dementia (pooled RR 0.74; 95% CI 0.61-0.91)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134553893:c3",
+      "paper_id": "openalex:W2134553893",
+      "text": "Heavy to excessive drinking does not affect the risk of Alzheimer's disease (RR 0.92; 95% CI 0.59-1.45)",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134553893:c4",
+      "paper_id": "openalex:W2134553893",
+      "text": "Heavy to excessive drinking does not affect the risk of dementia (RR 1.04; 95% CI 0.69-1.56)",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134553893:c5",
+      "paper_id": "openalex:W2134553893",
+      "text": "Moderate quality systematic reviews indicate that light to moderate alcohol consumption may protect against AD and dementia",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134553893:c6",
+      "paper_id": "openalex:W2134553893",
+      "text": "There is insufficient evidence to suggest abstainers should initiate alcohol consumption to protect against dementia",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2134553893:e1",
+      "claim_id": "openalex:W2134553893:c1",
+      "description": "Pooled risk ratio 0.72; 95% CI 0.61-0.86 for AD from three moderate-quality systematic reviews (45 unique studies)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2134553893:e2",
+      "claim_id": "openalex:W2134553893:c2",
+      "description": "Pooled risk ratio 0.74; 95% CI 0.61-0.91 for dementia from systematic reviews",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2134553893:e3",
+      "claim_id": "openalex:W2134553893:c3",
+      "description": "Pooled RR 0.92; 95% CI 0.59-1.45 for AD with heavy to excessive drinking",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2134553893:e4",
+      "claim_id": "openalex:W2134553893:c4",
+      "description": "RR 1.04; 95% CI 0.69-1.56 for dementia with heavy to excessive drinking",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2134553893:e5",
+      "claim_id": "openalex:W2134553893:c5",
+      "description": "Conclusion drawn from moderate quality (AMSTAR score 4-6) systematic reviews",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2134553893:e6",
+      "claim_id": "openalex:W2134553893:c6",
+      "description": "Stated conclusion regarding abstainers initiating alcohol consumption",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2134553893:m1",
+      "paper_id": "openalex:W2134553893",
+      "name": "Overview of systematic reviews with AMSTAR quality appraisal",
+      "description": "Critical evaluation of published systematic reviews of longitudinal observational studies on alcohol consumption and dementia or cognitive decline, quality-assessed with the 11-item AMSTAR tool by two independent reviewers.",
+      "datasets": [
+        "MEDLINE",
+        "EMBASE",
+        "PsycINFO"
+      ],
+      "conditions": [
+        "Searched from inception to February 2014",
+        "Systematic reviews of longitudinal observational studies included",
+        "Quality assessed with AMSTAR"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2134553893:l1",
+      "paper_id": "openalex:W2134553893",
+      "text": "Only three moderate quality systematic reviews were identified",
+      "normalized_category": "small-evidence-base",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2134553893:l2",
+      "paper_id": "openalex:W2134553893",
+      "text": "No systematic review categorised former drinkers separately from lifetime abstainers in their analysis",
+      "normalized_category": "abstainer-category-not-separated",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2134553893:l3",
+      "paper_id": "openalex:W2134553893",
+      "text": "Definitions of alcohol consumption, light to moderate drinking and heavy-excessive drinking varied and drinking patterns were not considered",
+      "normalized_category": "heterogeneous-exposure-definitions",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2134553893:l4",
+      "paper_id": "openalex:W2134553893",
+      "text": "The importance of drinking patterns and specific beverages remain unknown",
+      "normalized_category": "drinking-patterns-unknown",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.199510Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,115 @@
+{
+  "paper_id": "openalex:W7160866468",
+  "claims": [
+    {
+      "id": "openalex:W7160866468:c1",
+      "paper_id": "openalex:W7160866468",
+      "text": "Academic stress has a causal effect on academic burnout.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7160866468:c2",
+      "paper_id": "openalex:W7160866468",
+      "text": "Academic stress depletes self-control.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7160866468:c3",
+      "paper_id": "openalex:W7160866468",
+      "text": "Self-control depletion increases academic burnout, so self-control mediates the effect of academic stress on academic burnout.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7160866468:c4",
+      "paper_id": "openalex:W7160866468",
+      "text": "Teacher expectations buffer the detrimental impact of self-control depletion.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7160866468:c5",
+      "paper_id": "openalex:W7160866468",
+      "text": "Academic stress exerts both direct and indirect (via self-control depletion) effects on academic burnout.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7160866468:c6",
+      "paper_id": "openalex:W7160866468",
+      "text": "The integrated moderated mediation model is validated in a three-wave longitudinal survey in a naturalistic setting.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7160866468:e1",
+      "claim_id": "openalex:W7160866468:c1",
+      "description": "Study 1 (n = 153) employed an experimental design to establish the causal effect of academic stress on academic burnout.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7160866468:e2",
+      "claim_id": "openalex:W7160866468:c2",
+      "description": "Study 2 (n = 348) demonstrated that academic stress depletes self-control, a resource, using an experimental paradigm.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7160866468:e3",
+      "claim_id": "openalex:W7160866468:c3",
+      "description": "Study 2 identified self-control as a key mediator, demonstrating that academic stress depletes this resource, thereby increasing academic burnout.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7160866468:e4",
+      "claim_id": "openalex:W7160866468:c4",
+      "description": "Study 3 (n = 203) applied an experimental manipulation to reveal that teacher expectations buffer the detrimental impact of self-control depletion.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7160866468:e5",
+      "claim_id": "openalex:W7160866468:c5",
+      "description": "The paper states these findings elucidate a dual-pathway process wherein academic stress exerts both direct and indirect (via self-control depletion) effects on academic burnout.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7160866468:e6",
+      "claim_id": "openalex:W7160866468:c6",
+      "description": "Study 4 (n = 944) used a three-wave longitudinal survey that validated the integrated model in a naturalistic setting.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7160866468:m1",
+      "paper_id": "openalex:W7160866468",
+      "name": "Multi-method experimental and longitudinal design testing a moderated mediation model",
+      "description": "Three experimental studies manipulate academic stress, self-control depletion, and teacher expectations, followed by a three-wave longitudinal survey validating the integrated model.",
+      "datasets": [
+        "Study 1 university students (n = 153)",
+        "Study 2 university students (n = 348)",
+        "Study 3 university students (n = 203)",
+        "Study 4 three-wave longitudinal survey (n = 944)"
+      ],
+      "conditions": [
+        "experimental manipulation of academic stress",
+        "experimental manipulation of self-control depletion",
+        "experimental manipulation of teacher expectations",
+        "three-wave longitudinal survey in a naturalistic setting"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T14:08:13.659107Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

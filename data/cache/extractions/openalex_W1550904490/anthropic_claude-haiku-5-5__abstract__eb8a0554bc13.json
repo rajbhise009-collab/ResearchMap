@@ -1,0 +1,150 @@
+{
+  "paper_id": "openalex:W1550904490",
+  "claims": [
+    {
+      "id": "openalex:W1550904490:c1",
+      "paper_id": "openalex:W1550904490",
+      "text": "Overweight frequency among the 204 children was 34% (95% CI: 28-41%).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1550904490:c2",
+      "paper_id": "openalex:W1550904490",
+      "text": "Mean energy consumption of the children was 1672.3 kcal/day.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1550904490:c3",
+      "paper_id": "openalex:W1550904490",
+      "text": "47% (95% CI: 45-49%) of children's energy consumption came from ultra-processed food.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1550904490:c4",
+      "paper_id": "openalex:W1550904490",
+      "text": "Maternal education was associated with a greater percentage of ultra-processed food in the diet (r=0.23; p=0.001) in the multiple linear regression model.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1550904490:c5",
+      "paper_id": "openalex:W1550904490",
+      "text": "Child age was associated with a greater percentage of ultra-processed food in the diet (r=0.40; p<0.001) in the multiple linear regression model.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1550904490:c6",
+      "paper_id": "openalex:W1550904490",
+      "text": "A statistically significant trend for higher ultra-processed food consumption was observed when data were stratified by child age and maternal educational level (p<0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1550904490:c7",
+      "paper_id": "openalex:W1550904490",
+      "text": "The contribution of ultra-processed food is significant in children's diets.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1550904490:c8",
+      "paper_id": "openalex:W1550904490",
+      "text": "Age appears to be an important factor for the consumption of ultra-processed food products in children.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1550904490:e1",
+      "claim_id": "openalex:W1550904490:c1",
+      "description": "Overweight frequency was 34% (95% CI: 28-41%); overweight classified by BMI-for-age Z score.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1550904490:e2",
+      "claim_id": "openalex:W1550904490:c2",
+      "description": "Mean energy consumption was 1672.3 kcal/day, from 24-h recall.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1550904490:e3",
+      "claim_id": "openalex:W1550904490:c3",
+      "description": "Ultra-processed food supplied 47% (95% CI: 45-49%) of energy.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1550904490:e4",
+      "claim_id": "openalex:W1550904490:c4",
+      "description": "Maternal education (r=0.23; p=0.001) identified as associated factor in multiple linear regression model.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1550904490:e5",
+      "claim_id": "openalex:W1550904490:c5",
+      "description": "Child age (r=0.40; p<0.001) identified as associated factor in multiple linear regression model.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1550904490:e6",
+      "claim_id": "openalex:W1550904490:c6",
+      "description": "Statistically significant trend (p<0.001) when stratified by child age and maternal educational level.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1550904490:e7",
+      "claim_id": "openalex:W1550904490:c7",
+      "description": "Conclusion that UPF contribution is significant, supported by 47% energy share from UPF.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1550904490:e8",
+      "claim_id": "openalex:W1550904490:c8",
+      "description": "Conclusion that age appears to be an important factor, supported by child age association (r=0.40; p<0.001).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1550904490:m1",
+      "paper_id": "openalex:W1550904490",
+      "name": "Cross-sectional dietary and anthropometric survey",
+      "description": "Cross-sectional study of a convenience sample of 204 children aged 2-10 years at a Basic Health Unit in Southern Brazil, using a 24-h recall and a semi-structured socio-demographic questionnaire.",
+      "datasets": [
+        "Convenience sample of 204 children aged 2-10 years, Southern Brazil"
+      ],
+      "conditions": [
+        "Children treated at a Basic Health Unit",
+        "Southern Brazil"
+      ]
+    },
+    {
+      "id": "openalex:W1550904490:m2",
+      "paper_id": "openalex:W1550904490",
+      "name": "Multiple linear regression with food processing classification",
+      "description": "Food items classified as minimally processed, processed for culinary use, or ultra-processed, and associations with maternal education and child age assessed by multiple linear regression.",
+      "datasets": [
+        "24-h recall food intake data from 204 children"
+      ],
+      "conditions": [
+        "Overweight classified by Z score >2 for under 5 years and Z score >+1 for ages 5-10 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.779498Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

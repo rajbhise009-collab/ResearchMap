@@ -1,0 +1,135 @@
+{
+  "paper_id": "openalex:W4391883887",
+  "claims": [
+    {
+      "id": "openalex:W4391883887:c1",
+      "paper_id": "openalex:W4391883887",
+      "text": "Moderate certainty of evidence was found for an association between ultra-processed food consumption and all-cause mortality (Summary Risk Ratio per 50 g: 1.02; 95% CI: 1.01, 1.03).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391883887:c2",
+      "paper_id": "openalex:W4391883887",
+      "text": "Moderate certainty of evidence was found for an association between ultra-processed food consumption and cardiovascular disease incidence (per 50 g/d: 1.04; 95% CI: 1.02, 1.06).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391883887:c3",
+      "paper_id": "openalex:W4391883887",
+      "text": "Moderate certainty of evidence was found for an association between ultra-processed food consumption and cardiovascular disease mortality (per 50 g/d: 1.05; 95% CI: 1.01, 1.08).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391883887:c4",
+      "paper_id": "openalex:W4391883887",
+      "text": "Moderate certainty of evidence was found for an association between ultra-processed food consumption and type 2 diabetes incidence (per 10%: 1.12; 95% CI: 1.10, 1.13).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391883887:c5",
+      "paper_id": "openalex:W4391883887",
+      "text": "Moderate certainty of evidence was found for an association between ultra-processed food consumption and colorectal cancer (per 10%: 1.04; 95% CI: 1.01, 1.07).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391883887:c6",
+      "paper_id": "openalex:W4391883887",
+      "text": "For inflammatory bowel diseases, obesity, metabolic syndrome, nonalcoholic fatty liver disease, mental health, and nutrient quality, similar estimates were observed.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391883887:c7",
+      "paper_id": "openalex:W4391883887",
+      "text": "Certainty of evidence was limited for inflammatory bowel diseases, obesity, metabolic syndrome, nonalcoholic fatty liver disease, mental health, and nutrient quality outcomes.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391883887:c8",
+      "paper_id": "openalex:W4391883887",
+      "text": "It remains unclear whether the processing of foods leads to increased health risks or whether ultra-processed food consumption is only a measure for poor diet quality.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4391883887:e1",
+      "claim_id": "openalex:W4391883887:c1",
+      "description": "Summary Risk Ratio per 50 g: 1.02; 95% CI: 1.01, 1.03, graded by GRADE approach across systematic reviews with meta-analyses.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4391883887:e2",
+      "claim_id": "openalex:W4391883887:c2",
+      "description": "Per 50 g/d: 1.04; 95% CI: 1.02, 1.06, graded by GRADE approach.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4391883887:e3",
+      "claim_id": "openalex:W4391883887:c3",
+      "description": "1.05; 95% CI: 1.01, 1.08, graded by GRADE approach.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4391883887:e4",
+      "claim_id": "openalex:W4391883887:c4",
+      "description": "Per 10%: 1.12; 95% CI: 1.10, 1.13, graded by GRADE approach.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4391883887:e5",
+      "claim_id": "openalex:W4391883887:c5",
+      "description": "Per 10%: 1.04; 95% CI: 1.01, 1.07, graded by GRADE approach.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4391883887:m1",
+      "paper_id": "openalex:W4391883887",
+      "name": "Umbrella review of systematic reviews with meta-analyses",
+      "description": "Systematic search of four databases until January 5, 2024 for meta-analyses of NOVA-defined ultra-processed food consumption and health outcomes, with certainty graded by GRADE.",
+      "datasets": [
+        "Four databases (systematic search)"
+      ],
+      "conditions": [
+        "Systematic reviews with meta-analyses on NOVA-classified ultra-processed food consumption",
+        "Certainty evaluated by GRADE approach"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4391883887:l1",
+      "paper_id": "openalex:W4391883887",
+      "text": "Certainty of evidence was limited for several outcomes (inflammatory bowel diseases, obesity, metabolic syndrome, nonalcoholic fatty liver disease, mental health, nutrient quality).",
+      "normalized_category": "limited-certainty-of-evidence",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W4391883887:l2",
+      "paper_id": "openalex:W4391883887",
+      "text": "Unclear whether ultra-processed food processing itself increases health risks or whether consumption merely reflects poor diet quality (confounding by diet quality).",
+      "normalized_category": "confounding-diet-quality",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.967665Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

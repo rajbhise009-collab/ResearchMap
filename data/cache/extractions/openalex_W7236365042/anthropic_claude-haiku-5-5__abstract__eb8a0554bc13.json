@@ -1,0 +1,49 @@
+{
+  "paper_id": "openalex:W7236365042",
+  "claims": [
+    {
+      "id": "openalex:W7236365042:c1",
+      "paper_id": "openalex:W7236365042",
+      "text": "Screen time is a major environmental factor contributing to sleep disturbances in children.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7236365042:c2",
+      "paper_id": "openalex:W7236365042",
+      "text": "Blue light interferes with the circadian rhythm by increasing alertness.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7236365042:e1",
+      "claim_id": "openalex:W7236365042:c1",
+      "description": "Abstract: \"Studies indicate that screen time is a major environmental factor contributing to sleep disturbances in children\" (narrative review citing prior studies).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7236365042:e2",
+      "claim_id": "openalex:W7236365042:c2",
+      "description": "Abstract: \"blue light interferes with the circadian rhythm by increasing alertness\"; the review outlines blue light characteristics and its relationship with circadian rhythms and melatonin release.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7236365042:m1",
+      "paper_id": "openalex:W7236365042",
+      "name": "Narrative review",
+      "description": "Narrative review outlining the characteristics of blue light emitted by electronic device screens and its relationship with circadian rhythms and melatonin release, with focus on sleep duration and quality in children.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.295997Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

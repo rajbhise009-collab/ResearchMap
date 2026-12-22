@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W4416413308",
+  "claims": [
+    {
+      "id": "openalex:W4416413308:c1",
+      "paper_id": "openalex:W4416413308",
+      "text": "Growth mindset mediates only a small portion of the effect of SES on student achievement, accounting for no more than 2.9% to 3.2% of the total effect depending on subject.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4416413308:c2",
+      "paper_id": "openalex:W4416413308",
+      "text": "The study uses a four-way decomposition approach to separate the total effect of SES on standardized math, reading, and science scores into direct, indirect, and interaction effects.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4416413308:c3",
+      "paper_id": "openalex:W4416413308",
+      "text": "The results do not support the idea that growth mindset can temper the effect of poverty on academic achievement.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4416413308:e1",
+      "claim_id": "openalex:W4416413308:c1",
+      "description": "The results show that growth mindset mediates only a small portion of the effect of SES on student achievements, accounting for no more than 2.9% to 3.2% of the total effect, depending on the subject.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4416413308:e2",
+      "claim_id": "openalex:W4416413308:c2",
+      "description": "This study investigates ... using data from the 2022 Programme for International Student Assessment (PISA)... we employ a four-way decomposition approach to separate the total effect of SES on standardized test scores in math, reading, and science into direct, indirect, and interaction effects.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4416413308:e3",
+      "claim_id": "openalex:W4416413308:c3",
+      "description": "These findings challenge the influential idea that growth mindset can 'temper' the effect of poverty on academic achievement.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4416413308:m1",
+      "paper_id": "openalex:W4416413308",
+      "name": "Four-way decomposition of SES effects on achievement",
+      "description": "A four-way decomposition separates the total effect of SES on PISA 2022 math, reading, and science scores into direct, indirect, and interaction effects, testing whether growth mindset mediates or moderates that effect.",
+      "datasets": [
+        "PISA 2022"
+      ],
+      "conditions": [
+        "73 countries",
+        "math",
+        "reading",
+        "science"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.793299Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,77 @@
+{
+  "paper_id": "openalex:W4387520104",
+  "claims": [
+    {
+      "id": "openalex:W4387520104:c1",
+      "paper_id": "openalex:W4387520104",
+      "text": "Goal-setting nudges allowing users to set energy consumption targets in a smartphone app produce negative effects on app utilization",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387520104:c2",
+      "paper_id": "openalex:W4387520104",
+      "text": "The goal-setting nudge has null effects on energy consumption",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387520104:c3",
+      "paper_id": "openalex:W4387520104",
+      "text": "Confidence intervals for the energy consumption effect rule out estimates from observational studies",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387520104:c4",
+      "paper_id": "openalex:W4387520104",
+      "text": "The average user is willing to pay 7.41 EUR to avoid the nudge",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4387520104:e1",
+      "claim_id": "openalex:W4387520104:c1",
+      "description": "Abstract: 'We document negative effects of the nudge on app utilization'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4387520104:e2",
+      "claim_id": "openalex:W4387520104:c2",
+      "description": "Abstract: 'estimate null effects on energy consumption with confidence intervals that rule out estimates from observational studies'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4387520104:e3",
+      "claim_id": "openalex:W4387520104:c3",
+      "description": "Abstract: 'confidence intervals that rule out estimates from observational studies'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4387520104:e4",
+      "claim_id": "openalex:W4387520104:c4",
+      "description": "Abstract: 'Using a structural model and random variation of the app's price, we estimate that the average user is willing to pay 7.41 EUR to avoid the nudge'",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4387520104:m1",
+      "paper_id": "openalex:W4387520104",
+      "name": "Randomized controlled trial of goal-setting nudge in smartphone app",
+      "description": "A large RCT randomizes a feature letting subjects set energy consumption targets in a popular smartphone app, complemented by a survey and a structural model using random app price variation.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.544052Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

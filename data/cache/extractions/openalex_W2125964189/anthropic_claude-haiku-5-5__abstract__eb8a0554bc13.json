@@ -1,0 +1,56 @@
+{
+  "paper_id": "openalex:W2125964189",
+  "claims": [
+    {
+      "id": "openalex:W2125964189:c1",
+      "paper_id": "openalex:W2125964189",
+      "text": "Self-control strength moderates the effect of red color priming on cognitive test performance: red impairs performance of participants with depleted self-control strength but does not affect participants with intact self-control strength.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2125964189:c2",
+      "paper_id": "openalex:W2125964189",
+      "text": "Brief perception of the color red or the word red prompts implicit anxious responses that impair cognitive performance in test situations.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2125964189:c3",
+      "paper_id": "openalex:W2125964189",
+      "text": "The red effect depends on people's momentary capacity to exert control over prepotent responses (self-control).",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2125964189:e1",
+      "claim_id": "openalex:W2125964189:c1",
+      "description": "In three experiments (Ns = 66, 78, and 130), self-control strength was manipulated and participants were primed with red versus gray prior to an arithmetic or intelligence test; self-control strength moderated the red effect.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2125964189:m1",
+      "paper_id": "openalex:W2125964189",
+      "name": "Ego depletion manipulation followed by color priming and cognitive test",
+      "description": "Self-control strength is manipulated, then participants are primed with red versus gray and complete an arithmetic or intelligence test.",
+      "datasets": [],
+      "conditions": [
+        "red color or word red prime",
+        "gray control prime",
+        "depleted vs intact self-control strength",
+        "arithmetic test or intelligence test"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.693290Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

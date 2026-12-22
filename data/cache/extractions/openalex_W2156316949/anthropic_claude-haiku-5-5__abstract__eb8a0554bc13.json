@@ -1,0 +1,55 @@
+{
+  "paper_id": "openalex:W2156316949",
+  "claims": [
+    {
+      "id": "openalex:W2156316949:c1",
+      "paper_id": "openalex:W2156316949",
+      "text": "A brief self-affirming writing assignment reduced the average decline in Social Studies grades over the school year compared with a neutral condition (effect size .57).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2156316949:c2",
+      "paper_id": "openalex:W2156316949",
+      "text": "Combining the affirming writing assignment with an environmental enhancement had superior effects to the writing assignment alone (effect size .53).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2156316949:e1",
+      "claim_id": "openalex:W2156316949:c1",
+      "description": "Consistent with previous findings, the self-affirming intervention reduced the average decline in Social Studies grades over the school year compared with a neutral condition (effect size, ES, .57). Sample n = 132.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2156316949:e2",
+      "claim_id": "openalex:W2156316949:c2",
+      "description": "The combination of the affirming writing assignment with an environmental enhancement had superior effects to the writing assignment alone (ES .53). Sample n = 274.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2156316949:m1",
+      "paper_id": "openalex:W2156316949",
+      "name": "Brief self-affirming writing intervention with environmental enhancement",
+      "description": "Experimental test of a brief self-affirming writing assignment, alone and combined with an environmental enhancement, against a neutral condition, measuring Social Studies grades over the school year.",
+      "datasets": [
+        "Middle-school students sample (n = 132)",
+        "Middle-school students sample (n = 274)"
+      ],
+      "conditions": [
+        "Neutral writing condition as comparison",
+        "Social Studies grade decline over the school year"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.551109Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

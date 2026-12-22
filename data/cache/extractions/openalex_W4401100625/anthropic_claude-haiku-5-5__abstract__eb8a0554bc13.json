@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W4401100625",
+  "claims": [
+    {
+      "id": "openalex:W4401100625:c1",
+      "paper_id": "openalex:W4401100625",
+      "text": "Adolescents' growth mindset beliefs at the beginning of ninth grade predicted their enrollment in college 4 years later.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401100625:c2",
+      "paper_id": "openalex:W4401100625",
+      "text": "The predictive patterns of growth mindset on college enrollment were stronger for adolescents from lower-SES backgrounds.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401100625:c3",
+      "paper_id": "openalex:W4401100625",
+      "text": "There was some evidence that the ninth-grade math teacher's support for the growth mindset moderated student mindset effects.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401100625:c4",
+      "paper_id": "openalex:W4401100625",
+      "text": "Growth mindset became less predictive of college enrollment after the onset of the COVID-19 pandemic.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401100625:c5",
+      "paper_id": "openalex:W4401100625",
+      "text": "A time-specific combination of student and teacher growth mindset support might alter long-term educational trajectories by enabling adolescents to develop and use beliefs at a critical transition point.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4401100625:e1",
+      "claim_id": "openalex:W4401100625:c1",
+      "description": "A conservative Bayesian analysis of the National Study of Learning Mindsets follow-up data (n = 10,013) revealed the prediction of college enrollment 4 years later.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4401100625:e2",
+      "claim_id": "openalex:W4401100625:c2",
+      "description": "Patterns were stronger for adolescents from lower-SES backgrounds (63% of sample from lower-SES backgrounds).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4401100625:e3",
+      "claim_id": "openalex:W4401100625:c3",
+      "description": "Abstract reports that there was some evidence that the ninth-grade math teacher's support for growth mindset moderated student mindset effects.",
+      "strength": 0.45
+    },
+    {
+      "id": "openalex:W4401100625:e4",
+      "claim_id": "openalex:W4401100625:c4",
+      "description": "Abstract notes growth mindset became less predictive of college enrollment after the onset of the COVID-19 pandemic, which occurred in the second year of college.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4401100625:m1",
+      "paper_id": "openalex:W4401100625",
+      "name": "Longitudinal follow-up of National Study of Learning Mindsets",
+      "description": "Analysis of new follow-up data to a one-year nationally representative study of ninth graders, guided by the Mindset × Context perspective.",
+      "datasets": [
+        "National Study of Learning Mindsets"
+      ],
+      "conditions": [
+        "nationally representative sample",
+        "n = 10,013",
+        "ninth graders",
+        "college enrollment measured 4 years later"
+      ]
+    },
+    {
+      "id": "openalex:W4401100625:m2",
+      "paper_id": "openalex:W4401100625",
+      "name": "Conservative Bayesian analysis",
+      "description": "Bayesian statistical analysis used to test associations between ninth-grade growth mindset beliefs and later college enrollment.",
+      "datasets": [
+        "National Study of Learning Mindsets"
+      ],
+      "conditions": [
+        "conservative prior specification"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.767586Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

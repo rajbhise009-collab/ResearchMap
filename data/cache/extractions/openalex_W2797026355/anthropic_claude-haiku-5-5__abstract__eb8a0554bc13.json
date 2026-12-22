@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2797026355",
+  "claims": [
+    {
+      "id": "openalex:W2797026355:c7",
+      "paper_id": "openalex:W2797026355",
+      "text": "All associations between ultra-processed food energy contribution and adiposity outcomes suggest a dose-response gradient.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2797026355:c8",
+      "paper_id": "openalex:W2797026355",
+      "text": "Associations between greater energy contribution from ultra-processed foods and higher BMI and waist circumference are independent of total energy intake.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2797026355:c9",
+      "paper_id": "openalex:W2797026355",
+      "text": "The findings corroborate public policies designed to reduce the intake of ultra-processed foods.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2797026355:e7",
+      "claim_id": "openalex:W2797026355:c7",
+      "description": "All associations suggest a dose-response gradient.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2797026355:e8",
+      "claim_id": "openalex:W2797026355:c8",
+      "description": "CONCLUSIONS: Results indicate the existence of associations ... which are independent of total energy intake.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2797026355:e9",
+      "claim_id": "openalex:W2797026355:c9",
+      "description": "These findings corroborate public policies designed to reduce the intake of this type of food.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2797026355:m1",
+      "paper_id": "openalex:W2797026355",
+      "name": "Cross-sectional analysis of ELSA-Brasil baseline with FFQ-based NOVA classification and regression models",
+      "description": "Dietary intake from an FFQ was classified by NOVA food processing categories to estimate percent energy from ultra-processed foods, related to BMI and waist circumference using linear and multinomial logistic regression.",
+      "datasets": [
+        "ELSA-Brasil baseline (2008-2010) cohort, n 8977"
+      ],
+      "conditions": [
+        "Adjusted for confounders and total energy intake",
+        "Active and retired civil servants aged 35-64 years in six Brazilian capital cities"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.805015Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

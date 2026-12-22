@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W4414977576",
+  "claims": [
+    {
+      "id": "openalex:W4414977576:c1",
+      "paper_id": "openalex:W4414977576",
+      "text": "Conscientiousness is positively associated with reporting higher productivity for working from home.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414977576:c2",
+      "paper_id": "openalex:W4414977576",
+      "text": "Conscientiousness is positively linked with willingness to work from home post-pandemic.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414977576:c3",
+      "paper_id": "openalex:W4414977576",
+      "text": "Openness to Experience is positively linked with willingness to work from home post-pandemic.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414977576:c4",
+      "paper_id": "openalex:W4414977576",
+      "text": "The link between Extraversion and preference for working from home is negative.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414977576:c5",
+      "paper_id": "openalex:W4414977576",
+      "text": "Pro-teleworking employers will observe positive selection into their workforce based on personality traits.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414977576:c6",
+      "paper_id": "openalex:W4414977576",
+      "text": "A one-size-fits-all work-from-home policy is unlikely to maximize firms' productivity.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414977576:c7",
+      "paper_id": "openalex:W4414977576",
+      "text": "A one-size-fits-all work-from-home policy is unlikely to maximize workers' satisfaction.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4414977576:e1",
+      "claim_id": "openalex:W4414977576:c1",
+      "description": "Survey conducted in Latvia in 2021 measuring Big Five traits for more than 1,700 recent teleworkers; other things being equal, Conscientiousness is positively associated with reporting higher WFH productivity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4414977576:e2",
+      "claim_id": "openalex:W4414977576:c2",
+      "description": "Abstract reports Conscientiousness positively linked with willingness to WFH post-pandemic, based on the Latvia 2021 teleworker survey.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4414977576:e3",
+      "claim_id": "openalex:W4414977576:c3",
+      "description": "Abstract reports Openness to Experience positively linked with willingness to WFH post-pandemic, based on the Latvia 2021 teleworker survey.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4414977576:e4",
+      "claim_id": "openalex:W4414977576:c4",
+      "description": "Abstract reports the link between Extraversion and preference for WFH is negative, based on the Latvia 2021 teleworker survey.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4414977576:m1",
+      "paper_id": "openalex:W4414977576",
+      "name": "Big Five personality survey of teleworkers",
+      "description": "Analysis of survey measures of Big Five personality traits linked to self-reported WFH productivity and willingness to WFH post-pandemic.",
+      "datasets": [
+        "Latvia 2021 teleworker survey (more than 1,700 respondents)"
+      ],
+      "conditions": [
+        "recent teleworkers",
+        "post-pandemic WFH preference"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.510847Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

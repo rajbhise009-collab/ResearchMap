@@ -1,0 +1,152 @@
+{
+  "paper_id": "openalex:W7253903378",
+  "claims": [
+    {
+      "id": "openalex:W7253903378:c1",
+      "paper_id": "openalex:W7253903378",
+      "text": "In a simulated randomized allocation of 900 participants, growth-mindset tutoring showed a mean examination performance of 63.0 compared with 53.6 in the non-tutored condition (d = 0.41).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253903378:c2",
+      "paper_id": "openalex:W7253903378",
+      "text": "Growth-mindset tutoring showed a mean examination performance of 59.4 for generic tutoring.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253903378:c3",
+      "paper_id": "openalex:W7253903378",
+      "text": "Growth-mindset tutoring provided a small and inconclusive gain on examination performance compared to generic tutoring (d = 0.16; 95% CI, 0.00 - 0.32).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253903378:c4",
+      "paper_id": "openalex:W7253903378",
+      "text": "Growth-mindset tutoring increased pass rates from 48.0% in the non-tutored condition to 66.7%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253903378:c5",
+      "paper_id": "openalex:W7253903378",
+      "text": "Growth-mindset tutoring produced a gain in growth mindset beliefs of d = 0.63 compared to generic tutoring.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253903378:c6",
+      "paper_id": "openalex:W7253903378",
+      "text": "Growth-mindset tutoring produced a gain in help seeking of d = 0.37 compared to generic tutoring.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253903378:c7",
+      "paper_id": "openalex:W7253903378",
+      "text": "The AI tutor architecture combines a dialogue manager, a retrieval-based tutoring core, a five-move growth-mindset module, and a guardrails layer.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7253903378:e1",
+      "claim_id": "openalex:W7253903378:c1",
+      "description": "Findings: mean examination performance of 63.0 for growth-mindset tutoring versus 53.6 in the non-tutored condition (d = 0.41).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7253903378:e2",
+      "claim_id": "openalex:W7253903378:c2",
+      "description": "Findings: growth-mindset tutoring mean examination performance 59.4 for generic tutoring condition.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7253903378:e3",
+      "claim_id": "openalex:W7253903378:c3",
+      "description": "Findings: small and inconclusive gain versus generic tutoring (d = 0.16; 95% CI, 0.00 - 0.32).",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W7253903378:e4",
+      "claim_id": "openalex:W7253903378:c4",
+      "description": "Findings: pass rates rose from 48.0% in the non-tutored condition to 66.7% with the growth-mindset tutor.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7253903378:e5",
+      "claim_id": "openalex:W7253903378:c5",
+      "description": "Findings: growth mindset showed a gain of d = 0.63 compared to generic tutoring.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7253903378:e6",
+      "claim_id": "openalex:W7253903378:c6",
+      "description": "Findings: help seeking showed d = 0.37 compared to generic tutoring.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7253903378:e7",
+      "claim_id": "openalex:W7253903378:c7",
+      "description": "Method: system architecture described as dialogue manager, retrieval-based tutoring core, five-move growth-mindset module, and guardrails layer.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7253903378:m1",
+      "paper_id": "openalex:W7253903378",
+      "name": "Simulated randomized three-arm experiment of AI tutor with growth-mindset module",
+      "description": "A simulation with 900 randomly allocated participants compared non-tutored, generic tutor, and growth-mindset tutor conditions.",
+      "datasets": [],
+      "conditions": [
+        "non-tutored",
+        "generic tutor",
+        "growth-mindset tutor"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7253903378:l1",
+      "paper_id": "openalex:W7253903378",
+      "text": "The evaluation is a simulation rather than a study with actual students, so effectiveness among real students in diverse HEI environments is not demonstrated.",
+      "normalized_category": "simulation-not-real-students",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7253903378:l2",
+      "paper_id": "openalex:W7253903378",
+      "text": "The gain on examination performance over generic tutoring is small and inconclusive (d = 0.16; 95% CI, 0.00 - 0.32).",
+      "normalized_category": "inconclusive-effect-vs-generic",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7253903378:l3",
+      "paper_id": "openalex:W7253903378",
+      "text": "Growth mindset interventions in higher education have tended to produce insignificant and inconsistent results, partly because single actions may fail to help students when problems arise.",
+      "normalized_category": "inconsistent-single-action-interventions",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7253903378:f1",
+      "paper_id": "openalex:W7253903378",
+      "text": "A pre-registered randomized experiment in a classroom environment using reliable measurement, delayed measurements, and a clear intervention protocol is needed to demonstrate effectiveness among actual students in diverse HEI environments.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:15.814268Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

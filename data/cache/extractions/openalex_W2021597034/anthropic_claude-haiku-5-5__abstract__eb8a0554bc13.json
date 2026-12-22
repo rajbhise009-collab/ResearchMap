@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2021597034",
+  "claims": [
+    {
+      "id": "openalex:W2021597034:c1",
+      "paper_id": "openalex:W2021597034",
+      "text": "Deprived neighbourhoods had 11% less total green space for a one standard deviation increase in NZDep2001 deprivation score (p < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2021597034:c2",
+      "paper_id": "openalex:W2021597034",
+      "text": "Deprived neighbourhoods had 2% more usable green space for a one standard deviation increase in deprivation score (p = 0.002).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2021597034:c3",
+      "paper_id": "openalex:W2021597034",
+      "text": "No significant associations between usable or total green space and mortality were observed after adjustment for confounders.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2021597034:c4",
+      "paper_id": "openalex:W2021597034",
+      "text": "No evidence was found that green space influenced cardiovascular disease mortality in New Zealand.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2021597034:c5",
+      "paper_id": "openalex:W2021597034",
+      "text": "Green space and health relationships may vary according to national, societal or environmental context.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2021597034:e1",
+      "claim_id": "openalex:W2021597034:c1",
+      "description": "RESULTS: Deprived neighbourhoods were relatively disadvantaged in total green space availability (11% less total green space for a one standard deviation increase in NZDep2001 deprivation score, p < 0.001).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2021597034:e2",
+      "claim_id": "openalex:W2021597034:c2",
+      "description": "RESULTS: ...but had marginally more usable green space (2% more for a one standard deviation increase in deprivation score, p = 0.002).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2021597034:e3",
+      "claim_id": "openalex:W2021597034:c3",
+      "description": "RESULTS: No significant associations between usable or total green space and mortality were observed after adjustment for confounders.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2021597034:e4",
+      "claim_id": "openalex:W2021597034:c4",
+      "description": "CONCLUSION: Contrary to expectations we found no evidence that green space influenced cardiovascular disease mortality in New Zealand.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2021597034:m1",
+      "paper_id": "openalex:W2021597034",
+      "name": "Ecological analysis with negative binomial regression of green space quartiles and cause-specific mortality",
+      "description": "Negative binomial regression models relating quartiles of area-level usable and total green space to cardiovascular disease and lung cancer mortality across 1009 small urban areas in New Zealand.",
+      "datasets": [
+        "New Zealand small urban area population data (1,546,405 people in 1009 areas)",
+        "Cardiovascular disease mortality records 1996-2005 (n = 9,484)",
+        "Lung cancer mortality records 1996-2005 (n = 2,603)"
+      ],
+      "conditions": [
+        "Controlled for age",
+        "Controlled for sex",
+        "Controlled for socio-economic deprivation",
+        "Controlled for smoking",
+        "Controlled for air pollution",
+        "Controlled for population density"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2021597034:l1",
+      "paper_id": "openalex:W2021597034",
+      "text": "Inability to adjust for individual-level factors with significant influence on cardiovascular disease and lung cancer mortality risk (e.g., diet and alcohol consumption) will have limited the ability of the analyses to detect green space effects, if present.",
+      "normalized_category": "unmeasured-individual-confounders",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2021597034:l2",
+      "paper_id": "openalex:W2021597034",
+      "text": "Green space variation may have lesser relevance for health in New Zealand because green space is generally more abundant and there is less social and spatial variation in its availability than found in other contexts.",
+      "normalized_category": "limited-context-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.962157Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

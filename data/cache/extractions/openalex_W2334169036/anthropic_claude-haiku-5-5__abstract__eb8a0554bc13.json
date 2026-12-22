@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2334169036",
+  "claims": [
+    {
+      "id": "openalex:W2334169036:c1",
+      "paper_id": "openalex:W2334169036",
+      "text": "Teleworking has a significant relationship with employees' quality of life.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2334169036:c2",
+      "paper_id": "openalex:W2334169036",
+      "text": "Teleworking has a significant relationship with employees' quality of work life.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2334169036:c3",
+      "paper_id": "openalex:W2334169036",
+      "text": "Teleworking has a significant relationship with employees' job satisfaction.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2334169036:e1",
+      "claim_id": "openalex:W2334169036:c1",
+      "description": "Questionnaires were sent to 150 identified teleworkers in a selected organization; 91 responded (61% response rate). The abstract reports significant relationships without giving test statistics.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2334169036:e2",
+      "claim_id": "openalex:W2334169036:c2",
+      "description": "Questionnaires were sent to 150 identified teleworkers in a selected organization; 91 responded (61% response rate). The abstract reports significant relationships without giving test statistics.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2334169036:e3",
+      "claim_id": "openalex:W2334169036:c3",
+      "description": "Questionnaires were sent to 150 identified teleworkers in a selected organization; 91 responded (61% response rate). The abstract reports significant relationships without giving test statistics.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2334169036:m1",
+      "paper_id": "openalex:W2334169036",
+      "name": "Questionnaire survey of teleworkers",
+      "description": "Questionnaires were distributed to identified teleworkers in one selected organization to examine links between teleworking and quality of life, quality of work life, and job satisfaction.",
+      "datasets": [
+        "Questionnaire responses from 91 of 150 teleworkers"
+      ],
+      "conditions": [
+        "Single selected organization",
+        "61% response rate"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.361998Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

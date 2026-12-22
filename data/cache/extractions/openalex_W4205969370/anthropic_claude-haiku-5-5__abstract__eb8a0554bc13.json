@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W4205969370",
+  "claims": [
+    {
+      "id": "openalex:W4205969370:c1",
+      "paper_id": "openalex:W4205969370",
+      "text": "Work-life balance was the only significant construct among three stress relievers that affected psychological well-being.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4205969370:c2",
+      "paper_id": "openalex:W4205969370",
+      "text": "Stress when working from home promoted non-work-related activities during working hours.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4205969370:c3",
+      "paper_id": "openalex:W4205969370",
+      "text": "Happiness improved productivity.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4205969370:c4",
+      "paper_id": "openalex:W4205969370",
+      "text": "Non-work-related activities had no significant effect on productivity.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4205969370:c5",
+      "paper_id": "openalex:W4205969370",
+      "text": "Management's maintenance of a healthy work-life balance for colleagues working from home is important for supporting their psychosocial well-being and in turn upholding work productivity.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4205969370:e1",
+      "claim_id": "openalex:W4205969370:c1",
+      "description": "Structural equation modelling of 500 valid randomized-response survey responses found work-life balance was the only significant construct affecting psychological well-being among the three stress relievers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4205969370:e2",
+      "claim_id": "openalex:W4205969370:c2",
+      "description": "Structural equation modelling of 500 valid survey responses reported that stress promoted non-work-related activities during working hours.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4205969370:e3",
+      "claim_id": "openalex:W4205969370:c3",
+      "description": "Structural equation modelling of 500 valid survey responses reported that happiness improved productivity.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4205969370:e4",
+      "claim_id": "openalex:W4205969370:c4",
+      "description": "Structural equation modelling of 500 valid survey responses reported that non-work-related activities had no significant effect on productivity.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4205969370:e5",
+      "claim_id": "openalex:W4205969370:c5",
+      "description": "The abstract states the research findings provide evidence that management's maintenance of work-life balance supports psychosocial well-being and productivity; this is an interpretive implication of the survey results.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4205969370:m1",
+      "paper_id": "openalex:W4205969370",
+      "name": "Randomized response technique survey with structural equation modelling",
+      "description": "A survey using the randomized response technique to reduce response bias on sensitive items, analyzed with structural equation modelling.",
+      "datasets": [
+        "Survey of 500 valid employee responses on work-from-home conditions during the COVID-19 pandemic"
+      ],
+      "conditions": [
+        "Work-from-home during the COVID-19 pandemic",
+        "Sensitive questions on stress and non-work-related activities"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.414238Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

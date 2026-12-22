@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W4309470321",
+  "claims": [
+    {
+      "id": "openalex:W4309470321:c1",
+      "paper_id": "openalex:W4309470321",
+      "text": "Telework dimensions are negatively related to work overload.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309470321:c2",
+      "paper_id": "openalex:W4309470321",
+      "text": "Work overload decreases emotional exhaustion.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309470321:c3",
+      "paper_id": "openalex:W4309470321",
+      "text": "Telework is associated with increased task performance via work overload.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309470321:c4",
+      "paper_id": "openalex:W4309470321",
+      "text": "Self-leadership moderates the indirect effect of work overload on the relationship between telework and emotional exhaustion.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309470321:c5",
+      "paper_id": "openalex:W4309470321",
+      "text": "The indirect effect of work overload was stronger for employees who scored higher in self-leadership.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309470321:c6",
+      "paper_id": "openalex:W4309470321",
+      "text": "Self-leadership did not significantly moderate the indirect effect of work overload on task performance.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4309470321:e1",
+      "claim_id": "openalex:W4309470321:c1",
+      "description": "Study 1 results showed that telework dimensions were negatively related to work overload (abstract, Findings).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4309470321:e2",
+      "claim_id": "openalex:W4309470321:c2",
+      "description": "Study 1 results showed that work overload consequently decreased emotional exhaustion (abstract, Findings).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4309470321:e3",
+      "claim_id": "openalex:W4309470321:c3",
+      "description": "Study 1 results showed that telework dimensions consequently increased task performance through work overload (abstract, Findings).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4309470321:e4",
+      "claim_id": "openalex:W4309470321:c4",
+      "description": "In Study 2, self-leadership moderated the indirect effect of work overload on the telework and emotional exhaustion relationship (abstract, Findings).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4309470321:e5",
+      "claim_id": "openalex:W4309470321:c5",
+      "description": "In Study 2, the indirect effect was stronger for those who scored higher in self-leadership (abstract, Findings).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4309470321:e6",
+      "claim_id": "openalex:W4309470321:c6",
+      "description": "In Study 2, the indirect effect was not significant for task performance (abstract, Findings).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4309470321:m1",
+      "paper_id": "openalex:W4309470321",
+      "name": "Two-study mediation and moderated mediation analysis using PROCESS macro in SPSS",
+      "description": "Two studies with exclusively teleworking participants (207 in Study 1, 272 in Study 2) testing mediation by work overload and moderation by self-leadership.",
+      "datasets": [
+        "Study 1 sample of 207 exclusively teleworking participants",
+        "Study 2 sample of 272 exclusively teleworking participants"
+      ],
+      "conditions": [
+        "Mandatory confinement context"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.448838Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W2991144023",
+  "claims": [
+    {
+      "id": "openalex:W2991144023:c1",
+      "paper_id": "openalex:W2991144023",
+      "text": "The 1:1 growth mindset coaching program produced significant interaction effects between time interval (pre vs post) and group (experimental vs control) on learning goal orientation and job stress.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2991144023:c2",
+      "paper_id": "openalex:W2991144023",
+      "text": "The coaching program did not produce a significant time-by-group interaction effect on growth mindset.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2991144023:c3",
+      "paper_id": "openalex:W2991144023",
+      "text": "There were no significant effects of time interval between post-test and follow-up test on any of the dependent variables, indicating the program effect was maintained over time.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2991144023:e1",
+      "claim_id": "openalex:W2991144023:c1",
+      "description": "Results showed that there were significant interaction effects between time interval(pre vs post) and groups(experiment vs control) for all the dependent variables except growth mindset.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2991144023:e2",
+      "claim_id": "openalex:W2991144023:c2",
+      "description": "Results showed that there were significant interaction effects between time interval(pre vs post) and groups(experiment vs control) for all the dependent variables except growth mindset.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2991144023:e3",
+      "claim_id": "openalex:W2991144023:c3",
+      "description": "There were non significant effects of time interval(post and follow-up) for all the dependent variables, confirming the duration of the program effect across time.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2991144023:m1",
+      "paper_id": "openalex:W2991144023",
+      "name": "1:1 growth mindset coaching program with pre/post/follow-up quasi-experimental design",
+      "description": "An 8-session, 90-minute weekly 1:1 coaching program evaluated with an experimental and control group measured at pre-test, post-test, and a follow-up three weeks after the final session.",
+      "datasets": [
+        "Employees in business fields from 5 leading companies in Seoul (6 experimental, 12 control)"
+      ],
+      "conditions": [
+        "Pre-test",
+        "Post-test",
+        "Follow-up three weeks after final coaching session"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.665426Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

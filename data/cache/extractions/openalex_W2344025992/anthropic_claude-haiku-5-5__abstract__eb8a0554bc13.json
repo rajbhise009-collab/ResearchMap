@@ -1,0 +1,181 @@
+{
+  "paper_id": "openalex:W2344025992",
+  "claims": [
+    {
+      "id": "openalex:W2344025992:c1",
+      "paper_id": "openalex:W2344025992",
+      "text": "Girls underperformed relative to boys in the geometry condition (simple slope b = -5.83, p = .007).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2344025992:c2",
+      "paper_id": "openalex:W2344025992",
+      "text": "Girls and boys performed equally well in the drawing condition.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2344025992:c3",
+      "paper_id": "openalex:W2344025992",
+      "text": "The stereotype threat effect unfavorable to girls was stronger among girls with higher math grades (3-way interaction b = -1.19, p = .032).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2344025992:c4",
+      "paper_id": "openalex:W2344025992:c4",
+      "text": "An idiosyncratic effect occurred only among boys: lower achievers underperformed relative to higher achievers in the geometry condition (b = .49, p = .024).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2344025992:c5",
+      "paper_id": "openalex:W2344025992",
+      "text": "The Gender by Task characterization interaction was significant (b = -5.22, p = .014).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2344025992:c6",
+      "paper_id": "openalex:W2344025992",
+      "text": "The Students' grades by Task characterization interaction was not significant (b = .58, p = .128).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2344025992:c7",
+      "paper_id": "openalex:W2344025992",
+      "text": "Stereotype threat and idiosyncratic effects can occur in children without cumulative effects.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2344025992:c8",
+      "paper_id": "openalex:W2344025992",
+      "text": "Girls did not experience idiosyncratic effects.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2344025992:e1",
+      "claim_id": "openalex:W2344025992:c1",
+      "description": "Girls underperformed relative to boys in the Geometry condition, b = -5.83, SE = 2.12, t(117) = -2.75, p = .007.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2344025992:e2",
+      "claim_id": "openalex:W2344025992:c2",
+      "description": "Girls and boys performed equally well in the drawing condition.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2344025992:e3",
+      "claim_id": "openalex:W2344025992:c3",
+      "description": "The higher the math grades, the stronger the ST effect; 3-way interaction b = -1.19, SE = .55, t(117) = -2.17, p = .032.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2344025992:e4",
+      "claim_id": "openalex:W2344025992:c4",
+      "description": "Lower achievers underperformed relative to higher achievers in the geometry condition among boys, b = .49, SE = .22, t(117) = 2.29, p = .024.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2344025992:e5",
+      "claim_id": "openalex:W2344025992:c5",
+      "description": "Gender by Task characterization interaction significant, b = -5.22, SE = 2.08, t(117) = -2.50, p = .014.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2344025992:e6",
+      "claim_id": "openalex:W2344025992:c6",
+      "description": "Students' grades by Task characterization interaction did not reach significance, b = .58, SE = .38, t(117) = 1.53, p = .128.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2344025992:e7",
+      "claim_id": "openalex:W2344025992:c7",
+      "description": "The present findings provide first evidence that both stereotype threat and idiosyncratic effects can occur in children without cumulative effects.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2344025992:e8",
+      "claim_id": "openalex:W2344025992:c8",
+      "description": "Why girls did not experience idiosyncratic effects is difficult to explain; the negative math-gender stereotype may have overcome other sources of threat.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2344025992:m1",
+      "paper_id": "openalex:W2344025992",
+      "name": "Reanalysis of Huguet and Regner (2009) data with moderated regression",
+      "description": "Regression of recall performance on gender, task characterization, mean-centered math grades, and interactions, with simple slopes probed at -1 and +1 SD.",
+      "datasets": [
+        "Huguet and Regner (2009) study data: 126 French middle-school students (57 girls, 69 boys) after reputation-based exclusion"
+      ],
+      "conditions": [
+        "Geometry vs. drawing task characterization",
+        "Students selected by self-perceived good or bad math reputation (average excluded)",
+        "Keppel modified Bonferroni correction for planned comparisons"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2344025992:l1",
+      "paper_id": "openalex:W2344025992",
+      "text": "Participants with average or unclear math reputation were removed, reducing the final sample to 126 participants.",
+      "normalized_category": "sample-exclusion-reduces-sample",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2344025992:l2",
+      "paper_id": "openalex:W2344025992",
+      "text": "Why girls did not experience idiosyncratic effects is difficult to explain, and the dissociation between stereotype threat and idiosyncratic effects needs to be better understood.",
+      "normalized_category": "unexplained-dissociation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2344025992:l3",
+      "paper_id": "openalex:W2344025992",
+      "text": "The analysis is a reanalysis of existing data from Huguet and Regner (2009) rather than a study designed a priori to test both effects; participants had not been selected on achievement level.",
+      "normalized_category": "secondary-data-reanalysis",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2344025992:l4",
+      "paper_id": "openalex:W2344025992",
+      "text": "Recent meta-analyses downplayed the seriousness of stereotype threat effects without considering achievement level or domain identification.",
+      "normalized_category": "meta-analysis-omits-moderators",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2344025992:f1",
+      "paper_id": "openalex:W2344025992",
+      "text": "Better understand the dissociation between stereotype threat and idiosyncratic effects.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2344025992:f2",
+      "paper_id": "openalex:W2344025992",
+      "text": "Integrate the stereotype threat literature and the literature on self-images of inferiority derived from personal failure.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:12.573219Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

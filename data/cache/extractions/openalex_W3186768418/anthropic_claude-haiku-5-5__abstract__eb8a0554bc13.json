@@ -1,0 +1,152 @@
+{
+  "paper_id": "openalex:W3186768418",
+  "claims": [
+    {
+      "id": "openalex:W3186768418:c1",
+      "paper_id": "openalex:W3186768418",
+      "text": "Chinese students are more likely than US students to hold a malleable view of success in school.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3186768418:c2",
+      "paper_id": "openalex:W3186768418",
+      "text": "Chinese students are more likely than US students to hold fixed mindsets about intelligence.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3186768418:c3",
+      "paper_id": "openalex:W3186768418",
+      "text": "In Study 1 (N > 15,000), US students endorsed more growth mindsets than Chinese students.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3186768418:c4",
+      "paper_id": "openalex:W3186768418",
+      "text": "US students' mathematics grades were positively related to growth mindsets with a medium-to-large effect.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3186768418:c5",
+      "paper_id": "openalex:W3186768418",
+      "text": "For Chinese students, the association between growth mindsets and mathematics grades was slightly negative.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3186768418:c6",
+      "paper_id": "openalex:W3186768418",
+      "text": "Study 2 conceptually replicated the Study 1 findings with US and Chinese college samples.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3186768418:c7",
+      "paper_id": "openalex:W3186768418",
+      "text": "Cross-cultural differences in intelligence mindset beliefs corresponded to how students defined intelligence.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3186768418:c8",
+      "paper_id": "openalex:W3186768418",
+      "text": "Intelligence mindsets are not necessarily associated with academic motivation or success in the same way across cultures.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3186768418:e1",
+      "claim_id": "openalex:W3186768418:c1",
+      "description": "Abstract: Chinese students are more likely than US students to hold a malleable view of success in school.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3186768418:e2",
+      "claim_id": "openalex:W3186768418:c2",
+      "description": "Abstract: yet are more likely to hold fixed mindsets about intelligence.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3186768418:e3",
+      "claim_id": "openalex:W3186768418:c3",
+      "description": "Abstract: Study 1 (N > 15,000) confirmed that US students endorsed more growth mindsets than Chinese students.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3186768418:e4",
+      "claim_id": "openalex:W3186768418:c4",
+      "description": "Abstract: US students' mathematics grades were positively related to growth mindsets with a medium-to-large effect.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3186768418:e5",
+      "claim_id": "openalex:W3186768418:c5",
+      "description": "Abstract: for Chinese students, this association was slightly negative.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3186768418:e6",
+      "claim_id": "openalex:W3186768418:c6",
+      "description": "Abstract: Study 2 conceptually replicated Study 1 findings with US and Chinese college samples.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3186768418:e7",
+      "claim_id": "openalex:W3186768418:c7",
+      "description": "Abstract: further discovered that cross-cultural differences in intelligence mindset beliefs corresponded to how students defined intelligence.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3186768418:e8",
+      "claim_id": "openalex:W3186768418:c8",
+      "description": "Abstract: intelligence mindsets are not necessarily associated with academic motivation or success in the same way across cultures.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3186768418:m1",
+      "paper_id": "openalex:W3186768418",
+      "name": "Study 1 cross-national student survey with grade comparison",
+      "description": "Compares growth and fixed mindset endorsement and mathematics grade associations between US and Chinese students in a large sample.",
+      "datasets": [
+        "US and Chinese student samples (N > 15,000)"
+      ],
+      "conditions": [
+        "US students",
+        "Chinese students"
+      ]
+    },
+    {
+      "id": "openalex:W3186768418:m2",
+      "paper_id": "openalex:W3186768418",
+      "name": "Study 2 conceptual replication with college samples",
+      "description": "Replicates Study 1 with US and Chinese college samples and examines how students define intelligence.",
+      "datasets": [
+        "US college sample",
+        "Chinese college sample"
+      ],
+      "conditions": [
+        "US college students",
+        "Chinese college students"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.702623Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W3185469917",
+  "claims": [
+    {
+      "id": "openalex:W3185469917:c1",
+      "paper_id": "openalex:W3185469917",
+      "text": "The highest UPF consumption was obtained with the IARC classification (45.9%)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3185469917:c2",
+      "paper_id": "openalex:W3185469917",
+      "text": "The lowest UPF consumption was obtained with the NOVA classification (7.9%)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3185469917:c3",
+      "paper_id": "openalex:W3185469917",
+      "text": "The concordance of the different food classification systems had an overall intra-class correlation coefficient (ICC3) of 0.51",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3185469917:c4",
+      "paper_id": "openalex:W3185469917",
+      "text": "Subjects with high UPF consumption showed a poor dietary profile",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3185469917:c5",
+      "paper_id": "openalex:W3185469917",
+      "text": "A direct association between UPF consumption and BMI was detected when using the NOVA system (p = 0.001)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3185469917:c6",
+      "paper_id": "openalex:W3185469917",
+      "text": "A direct association between UPF consumption and systolic blood pressure was detected when using the UNC system (p = 0.018)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3185469917:c7",
+      "paper_id": "openalex:W3185469917",
+      "text": "A direct association between UPF consumption and diastolic blood pressure was detected when using the UNC system (p = 0.042)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3185469917:c8",
+      "paper_id": "openalex:W3185469917",
+      "text": "Food classification methodologies markedly influenced the association between UPF consumption and cardiometabolic risk markers",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3185469917:e1",
+      "claim_id": "openalex:W3185469917:c1",
+      "description": "Abstract: highest UPF consumption was obtained with the IARC classification (45.9%) and the lowest with NOVA (7.9%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3185469917:e2",
+      "claim_id": "openalex:W3185469917:c2",
+      "description": "Abstract: the lowest UPF consumption was obtained with NOVA (7.9%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3185469917:e3",
+      "claim_id": "openalex:W3185469917:c3",
+      "description": "Abstract: The concordance of the different classifications was assessed with intra-class correlation coefficients (ICC3, overall = 0.51).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3185469917:e4",
+      "claim_id": "openalex:W3185469917:c4",
+      "description": "Abstract: Subjects with high UPF consumption showed a poor dietary profile.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3185469917:e5",
+      "claim_id": "openalex:W3185469917:c5",
+      "description": "Abstract: We detected a direct association between UPF consumption and BMI (p = 0.001) when using the NOVA system.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3185469917:e6",
+      "claim_id": "openalex:W3185469917:c6",
+      "description": "Abstract: direct association between UPF consumption and systolic (p = 0.018) blood pressure when using the UNC system.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3185469917:e7",
+      "claim_id": "openalex:W3185469917:c7",
+      "description": "Abstract: direct association between UPF consumption and diastolic (p = 0.042) blood pressure when using the UNC system.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3185469917:e8",
+      "claim_id": "openalex:W3185469917:c8",
+      "description": "Abstract: Food classification methodologies markedly influenced the association between UPF consumption and cardiometabolic risk markers.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3185469917:m1",
+      "paper_id": "openalex:W3185469917",
+      "name": "Cross-sectional comparison of four food processing classification systems for UPF consumption",
+      "description": "Baseline PREDIMED-Plus data were used to classify 143-item FFQ food consumption by NOVA, IARC, IFIC and UNC systems, then assess cardiometabolic markers by UPF quintile with linear regression and ICC3 concordance.",
+      "datasets": [
+        "PREDIMED-Plus baseline data (5636 participants with overweight or obesity and metabolic syndrome)"
+      ],
+      "conditions": [
+        "143-item food frequency questionnaire",
+        "quintiles of UPF consumption",
+        "linear regression analysis",
+        "intra-class correlation coefficient (ICC3) for concordance"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.874802Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

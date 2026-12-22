@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W1974832508",
+  "claims": [
+    {
+      "id": "openalex:W1974832508:c1",
+      "paper_id": "openalex:W1974832508",
+      "text": "Resource depleted participants performed more poorly than controls on the rule-defined category learning task",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1974832508:c2",
+      "paper_id": "openalex:W1974832508",
+      "text": "Resource depleted participants did not differ from controls on the non-rule-defined category learning task",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1974832508:c3",
+      "paper_id": "openalex:W1974832508",
+      "text": "Self-regulatory resources are required for successful rule-defined category learning",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1974832508:c4",
+      "paper_id": "openalex:W1974832508",
+      "text": "The results lend support to multiple systems theories of category learning",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1974832508:e1",
+      "claim_id": "openalex:W1974832508:c1",
+      "description": "Resource depleted participants performed more poorly than controls on the RD task, but did not differ from controls on the NRD task.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1974832508:e2",
+      "claim_id": "openalex:W1974832508:c2",
+      "description": "Resource depleted participants performed more poorly than controls on the RD task, but did not differ from controls on the NRD task.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1974832508:e3",
+      "claim_id": "openalex:W1974832508:c3",
+      "description": "suggesting that self regulatory resources are required for successful RD category learning.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1974832508:e4",
+      "claim_id": "openalex:W1974832508:c4",
+      "description": "These results lend support to multiple systems theories and clarify the role of self-regulatory resources within this theory.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1974832508:m1",
+      "paper_id": "openalex:W1974832508",
+      "name": "Resource depletion manipulation via constrained story writing",
+      "description": "Participants wrote a story either without restrictions (control) or without using two common letters (ego depletion condition), followed by learning of either RD or NRD categories.",
+      "datasets": [],
+      "conditions": [
+        "control (unrestricted story writing)",
+        "ego depletion (story writing without two common letters)",
+        "rule-defined category learning",
+        "non-rule-defined category learning"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.678314Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

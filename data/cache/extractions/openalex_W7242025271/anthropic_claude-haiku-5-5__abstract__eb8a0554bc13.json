@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W7242025271",
+  "claims": [
+    {
+      "id": "openalex:W7242025271:c1",
+      "paper_id": "openalex:W7242025271",
+      "text": "Both heterosexual and bisexual patients benefit from exposure to bisexual-specific safety cues in healthcare settings.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242025271:c2",
+      "paper_id": "openalex:W7242025271",
+      "text": "The study's results were contrary to its hypotheses.",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242025271:c3",
+      "paper_id": "openalex:W7242025271",
+      "text": "The study experimentally investigated how healthcare stereotype threat and safety cues contribute to bisexual people's healthcare visit expectations and anticipated experiences.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242025271:c4",
+      "paper_id": "openalex:W7242025271",
+      "text": "Anticipated experiences were assessed by measuring anxiety, identity concealment, provider trust, comfort, anticipated treatment, and cultural competency perceptions.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7242025271:e1",
+      "claim_id": "openalex:W7242025271:c1",
+      "description": "Abstract: findings support that both heterosexual and bisexual patients benefit from exposure to bisexual-specific safety cues in healthcare settings.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7242025271:e2",
+      "claim_id": "openalex:W7242025271:c2",
+      "description": "Abstract: 'Contrary to hypotheses, findings support...'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7242025271:m1",
+      "paper_id": "openalex:W7242025271",
+      "name": "Experimental manipulation of healthcare stereotype threat and bisexual-specific safety cues",
+      "description": "An experiment exposing participants to healthcare stereotype threat and safety cues, measuring anxiety, identity concealment, provider trust, comfort, anticipated treatment, and cultural competency perceptions.",
+      "datasets": [],
+      "conditions": [
+        "healthcare stereotype threat",
+        "bisexual-specific safety cues"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.650642Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

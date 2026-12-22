@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W2113118428",
+  "claims": [
+    {
+      "id": "openalex:W2113118428:c1",
+      "paper_id": "openalex:W2113118428",
+      "text": "Across three studies with a total sample of 931 students, school-age girls' mathematics performance was not impacted by stereotype threat.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113118428:c2",
+      "paper_id": "openalex:W2113118428",
+      "text": "In 2 of the studies, there were gender differences on the mathematics assessment regardless of whether stereotype threat was activated.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113118428:c3",
+      "paper_id": "openalex:W2113118428",
+      "text": "Stereotype threat effects may occur only in very specific circumstances or may be occurring all the time.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113118428:c4",
+      "paper_id": "openalex:W2113118428",
+      "text": "The literature on stereotype threat in children is subject to publication bias.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2113118428:e1",
+      "claim_id": "openalex:W2113118428:c1",
+      "description": "Across studies, we found no evidence that the mathematics performance of school-age girls was impacted by stereotype threat. Three activation methods were used, ranging from implicit to explicit.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2113118428:e2",
+      "claim_id": "openalex:W2113118428:c2",
+      "description": "In 2 of the studies, there were gender differences on the mathematics assessment regardless of whether stereotype threat was activated.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2113118428:e3",
+      "claim_id": "openalex:W2113118428:c4",
+      "description": "We also address the possibility that the literature regarding stereotype threat in children is subject to publication bias.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2113118428:m1",
+      "paper_id": "openalex:W2113118428",
+      "name": "Three-study stereotype threat activation experiment with school-age students",
+      "description": "Three studies (total N=931) activated stereotype threat using implicit-to-explicit methods and measured girls' standardized mathematics performance.",
+      "datasets": [],
+      "conditions": [
+        "implicit stereotype threat activation",
+        "explicit stereotype threat activation",
+        "childhood and adolescent students"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2113118428:l1",
+      "paper_id": "openalex:W2113118428",
+      "text": "Potential reasons for null findings are discussed, including the possibility that stereotype threat effects only occur in very specific circumstances or that they are in fact occurring all the time.",
+      "normalized_category": "unresolved-boundary-conditions",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2113118428:l2",
+      "paper_id": "openalex:W2113118428",
+      "text": "Prior stereotype threat literature in children may be affected by publication bias.",
+      "normalized_category": "publication-bias",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.518343Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

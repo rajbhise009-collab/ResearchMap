@@ -1,0 +1,152 @@
+{
+  "paper_id": "openalex:W3014210266",
+  "claims": [
+    {
+      "id": "openalex:W3014210266:c1",
+      "paper_id": "openalex:W3014210266",
+      "text": "NOVA category assignments were largely based on the foods' content of saturated fat, added sugars, and sodium.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3014210266:c2",
+      "paper_id": "openalex:W3014210266",
+      "text": "There were strong similarities between NOVA categories and NRF scores.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3014210266:c3",
+      "paper_id": "openalex:W3014210266",
+      "text": "The similarities between NOVA categories and NRF scores were largely driven by the foods' content of fat, sugar, and salt.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3014210266:c4",
+      "paper_id": "openalex:W3014210266",
+      "text": "Nutrient density increased NRF scores but had less impact on NOVA categories.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3014210266:c5",
+      "paper_id": "openalex:W3014210266",
+      "text": "The NOVA scheme misclassified some nutrient-rich foods.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3014210266:c6",
+      "paper_id": "openalex:W3014210266",
+      "text": "Both NOVA categories and NRF9.3 scores were strongly affected by the amounts of saturated fat, added sugars, and sodium.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3014210266:c7",
+      "paper_id": "openalex:W3014210266",
+      "text": "Ultra-processed foods and culinary ingredients received lower NRFn.3 scores.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3014210266:c8",
+      "paper_id": "openalex:W3014210266",
+      "text": "The NOVA classification scheme adds little to pre-existing nutrient profiling models.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3014210266:c9",
+      "paper_id": "openalex:W3014210266",
+      "text": "The purported links between NOVA categories and health outcomes could have been obtained using pre-existing NRFn.3 nutrient density metrics.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3014210266:e1",
+      "claim_id": "openalex:W3014210266:c1",
+      "description": "Abstract: NOVA was largely based on the foods' content of saturated fat, added sugars, and sodium.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3014210266:e2",
+      "claim_id": "openalex:W3014210266:c2",
+      "description": "Abstract: There were strong similarities between NOVA categories and NRF scores that were largely driven by the foods' content of fat, sugar, and salt.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3014210266:e3",
+      "claim_id": "openalex:W3014210266:c3",
+      "description": "Abstract: similarities between NOVA categories and NRF scores were largely driven by the foods' content of fat, sugar, and salt.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3014210266:e4",
+      "claim_id": "openalex:W3014210266:c4",
+      "description": "Abstract: Nutrient density increased NRF scores but had less impact on NOVA categories.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3014210266:e5",
+      "claim_id": "openalex:W3014210266:c5",
+      "description": "Abstract: As a result, the NOVA scheme misclassified some nutrient-rich foods.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3014210266:e6",
+      "claim_id": "openalex:W3014210266:c6",
+      "description": "Abstract: Both NOVA categories and NRF9.3 scores were strongly affected by the amounts of saturated fat, added sugars, and sodium.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3014210266:e7",
+      "claim_id": "openalex:W3014210266:c7",
+      "description": "Abstract: Ultra-processed foods and culinary ingredients received lower NRFn.3 scores.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3014210266:e8",
+      "claim_id": "openalex:W3014210266:c8",
+      "description": "Abstract: We conclude that the arbitrary NOVA classification scheme adds little to the pre-existing nutrient profiling models.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3014210266:e9",
+      "claim_id": "openalex:W3014210266:c9",
+      "description": "Abstract: The purported links between NOVA categories and health outcomes could have been obtained using pre-existing NRFn.3 nutrient density metrics.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3014210266:m1",
+      "paper_id": "openalex:W3014210266",
+      "name": "NOVA vs. NRF index comparison on Fred Hutchinson FFQ foods",
+      "description": "The 378 foods from the Fred Hutchinson Cancer Center food frequency questionnaire were assigned NOVA categories and scored with multiple NRF indices for comparison.",
+      "datasets": [
+        "Fred Hutchinson Cancer Center food frequency questionnaire food list (378 foods)"
+      ],
+      "conditions": [
+        "NOVA category assignment",
+        "NRF n.3 scoring (positive NRn and negative LIM subscores)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.832415Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

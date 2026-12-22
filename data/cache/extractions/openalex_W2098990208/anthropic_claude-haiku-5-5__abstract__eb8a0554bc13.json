@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W2098990208",
+  "claims": [
+    {
+      "id": "openalex:W2098990208:c1",
+      "paper_id": "openalex:W2098990208",
+      "text": "Daily drinkers (7 or more drinks per week) had a relative risk of peripheral arterial disease of 0.92 (95% CI 0.72 to 1.17) compared with the reference group after controlling for age and treatment assignment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098990208:c2",
+      "paper_id": "openalex:W2098990208",
+      "text": "After additional control for smoking, daily drinkers had a relative risk of peripheral arterial disease of 0.68 (95% CI 0.52 to 0.89) compared with the reference group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098990208:c3",
+      "paper_id": "openalex:W2098990208",
+      "text": "After further control for exercise, diabetes mellitus, and parental history of myocardial infarction, daily drinkers had a relative risk of peripheral arterial disease of 0.74 (95% CI 0.57 to 0.97) compared with the reference group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098990208:c4",
+      "paper_id": "openalex:W2098990208",
+      "text": "Moderate alcohol consumption appears to decrease the risk of peripheral arterial disease in apparently healthy men.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2098990208:e1",
+      "claim_id": "openalex:W2098990208:c1",
+      "description": "Physicians' Health Study, randomized trial of aspirin and beta-carotene in 22071 men; 433 incident PAD cases over 11 years; age and treatment assignment controlled; RR 0.92 (0.72 to 1.17).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2098990208:e2",
+      "claim_id": "openalex:W2098990208:c2",
+      "description": "After additional control for smoking, RR was 0.68 (0.52 to 0.89).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2098990208:e3",
+      "claim_id": "openalex:W2098990208:c3",
+      "description": "Further control for exercise, diabetes mellitus, and parental history of myocardial infarction revealed RR 0.74 (0.57 to 0.97).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2098990208:e4",
+      "claim_id": "openalex:W2098990208:c4",
+      "description": "CONCLUSIONS: Moderate alcohol consumption appears to decrease the risk of PAD in apparently healthy men.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2098990208:m1",
+      "paper_id": "openalex:W2098990208",
+      "name": "Prospective cohort analysis within the Physicians' Health Study",
+      "description": "Prospective follow-up of 22071 male physicians over 11 years with stepwise covariate-adjusted relative risk estimation of PAD by alcohol consumption.",
+      "datasets": [
+        "Physicians' Health Study"
+      ],
+      "conditions": [
+        "22071 apparently healthy US male physicians",
+        "433 incident PAD cases",
+        "11 years of follow-up",
+        "reference group < 1 drink per week",
+        "daily drinkers >= 7 drinks per week"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.161098Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

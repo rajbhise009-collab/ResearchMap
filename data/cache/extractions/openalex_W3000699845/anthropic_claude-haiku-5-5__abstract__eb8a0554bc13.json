@@ -1,0 +1,94 @@
+{
+  "paper_id": "openalex:W3000699845",
+  "claims": [
+    {
+      "id": "openalex:W3000699845:c1",
+      "paper_id": "openalex:W3000699845",
+      "text": "A growth mindset had a positive influence on mastery goal adoption following failure.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3000699845:c2",
+      "paper_id": "openalex:W3000699845",
+      "text": "A growth mindset did not predict performance goal adoption following failure.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3000699845:c3",
+      "paper_id": "openalex:W3000699845",
+      "text": "Controllability attribution had a full mediation effect on the relationship between the presence of a growth mindset and mastery goal adoption.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3000699845:c4",
+      "paper_id": "openalex:W3000699845",
+      "text": "A key element in promoting the adoption of mastery goals following failure is attributing the failure to controllable causes.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3000699845:c5",
+      "paper_id": "openalex:W3000699845",
+      "text": "The belief in controllable causes for failure arises from a stronger growth mindset.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3000699845:e1",
+      "claim_id": "openalex:W3000699845:c1",
+      "description": "Abstract: 'We empirically demonstrated that a growth mindset had a positive influence on mastery goal adoption, while it did not predict performance goal adoption.' Study of 172 4th and 5th grade students.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3000699845:e2",
+      "claim_id": "openalex:W3000699845:c2",
+      "description": "Abstract: 'while it did not predict performance goal adoption.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3000699845:e3",
+      "claim_id": "openalex:W3000699845:c3",
+      "description": "Abstract: 'We also found that controllability attribution had a full mediation effect on the relationship between the presence of a growth mindset and mastery goal adoption.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3000699845:e4",
+      "claim_id": "openalex:W3000699845:c4",
+      "description": "Abstract: 'this finding implies that a key element in promoting the adoption of mastery goals following failure is attributing the failure to controllable causes.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3000699845:e5",
+      "claim_id": "openalex:W3000699845:c5",
+      "description": "Abstract: '...a belief which arises from a stronger growth mindset.'",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3000699845:m1",
+      "paper_id": "openalex:W3000699845",
+      "name": "Experimental mindset manipulation with failure feedback and self-report scales",
+      "description": "Students received growth or fixed mindset information before a computer experimental task, were told they failed, then completed controllability attribution and achievement goal scales.",
+      "datasets": [],
+      "conditions": [
+        "growth mindset-based information (n=71)",
+        "fixed mindset-based information (n=101)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.666445Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

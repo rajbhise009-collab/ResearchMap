@@ -1,0 +1,79 @@
+{
+  "paper_id": "openalex:W4393200038",
+  "claims": [
+    {
+      "id": "openalex:W4393200038:c1",
+      "paper_id": "openalex:W4393200038",
+      "text": "Computer monitoring leads to a 7.1% productivity increase for telecommuting employees.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4393200038:c2",
+      "paper_id": "openalex:W4393200038",
+      "text": "Computer monitoring reduces employees' procrastination tendencies.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4393200038:c3",
+      "paper_id": "openalex:W4393200038",
+      "text": "Low performers' productivity increases more following the introduction of computer monitoring.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4393200038:c4",
+      "paper_id": "openalex:W4393200038",
+      "text": "Telecommuters' departure rates increase significantly following computer monitoring.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4393200038:e1",
+      "claim_id": "openalex:W4393200038:c1",
+      "description": "We find that computer monitoring leads to a 7.1% productivity increase for telecommuting employees.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4393200038:e2",
+      "claim_id": "openalex:W4393200038:c2",
+      "description": "We also find that computer monitoring reduces employees' procrastination tendencies.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4393200038:e3",
+      "claim_id": "openalex:W4393200038:c3",
+      "description": "In addition, we find that low performers' productivity increases more following the introduction of computer monitoring.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4393200038:e4",
+      "claim_id": "openalex:W4393200038:c4",
+      "description": "Finally, we find evidence that telecommuters' departure rates increase significantly following computer monitoring.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4393200038:m1",
+      "paper_id": "openalex:W4393200038",
+      "name": "Field study of computer monitoring adoption in a telecommuting setting",
+      "description": "Exploits a field-research setting in which an organization adopts computer monitoring for its telecommuting employees to estimate effects on productivity, procrastination, and departure.",
+      "datasets": [],
+      "conditions": [
+        "Organization introduces computer monitoring for telecommuting employees"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.484573Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

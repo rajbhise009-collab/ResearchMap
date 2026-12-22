@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W1989332101",
+  "claims": [
+    {
+      "id": "openalex:W1989332101:c1",
+      "paper_id": "openalex:W1989332101",
+      "text": "In overweight persons, a 100 mmol higher sodium intake was associated with a 32% increase in stroke incidence (RR 1.32; 95% CI 1.07-1.64; P = .01).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989332101:c2",
+      "paper_id": "openalex:W1989332101",
+      "text": "In overweight persons, a 100 mmol higher sodium intake was associated with an 89% increase in stroke mortality (RR 1.89; 95% CI 1.31-2.74; P<.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989332101:c3",
+      "paper_id": "openalex:W1989332101",
+      "text": "In overweight persons, a 100 mmol higher sodium intake was associated with a 44% increase in coronary heart disease mortality (RR 1.44; 95% CI 1.14-1.81; P = .002).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989332101:c4",
+      "paper_id": "openalex:W1989332101",
+      "text": "In overweight persons, a 100 mmol higher sodium intake was associated with a 61% increase in cardiovascular disease mortality (RR 1.61; 95% CI 1.32-1.96; P<.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989332101:c5",
+      "paper_id": "openalex:W1989332101",
+      "text": "In overweight persons, a 100 mmol higher sodium intake was associated with a 39% increase in all-cause mortality (RR 1.39; 95% CI 1.23-1.58; P<.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989332101:c6",
+      "paper_id": "openalex:W1989332101",
+      "text": "Dietary sodium intake was not significantly associated with cardiovascular disease risk in nonoverweight persons.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1989332101:e1",
+      "claim_id": "openalex:W1989332101:c1",
+      "description": "RR 1.32; 95% CI, 1.07-1.64; P = .01 for stroke incidence among overweight persons with average energy intake 7452 kJ.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1989332101:e2",
+      "claim_id": "openalex:W1989332101:c2",
+      "description": "RR 1.89; 95% CI, 1.31-2.74; P<.001 for stroke mortality among overweight persons.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1989332101:e3",
+      "claim_id": "openalex:W1989332101:c3",
+      "description": "RR 1.44; 95% CI, 1.14-1.81; P = .002 for coronary heart disease mortality among overweight persons.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1989332101:e4",
+      "claim_id": "openalex:W1989332101:c4",
+      "description": "RR 1.61; 95% CI, 1.32-1.96; P<.001 for cardiovascular disease mortality among overweight persons.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1989332101:e5",
+      "claim_id": "openalex:W1989332101:c5",
+      "description": "RR 1.39; 95% CI, 1.23-1.58; P<.001 for all-cause mortality among overweight persons.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1989332101:e6",
+      "claim_id": "openalex:W1989332101:c6",
+      "description": "Dietary sodium intake was not significantly associated with cardiovascular disease risk in nonoverweight persons.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1989332101:m1",
+      "paper_id": "openalex:W1989332101",
+      "name": "Prospective cohort analysis of NHANES I Epidemiologic Follow-up Study",
+      "description": "Prospective cohort study relating baseline single 24-hour dietary recall sodium and energy intake to cardiovascular outcomes over about 19 years of follow-up, stratified by overweight status.",
+      "datasets": [
+        "First National Health and Nutrition Examination Survey Epidemiologic Follow-up Study (NHANES I EFS)"
+      ],
+      "conditions": [
+        "Baseline 1971-1975 survey, follow-up 1982-1992",
+        "Ages 25-74 years",
+        "Overweight vs nonoverweight stratification",
+        "Single 24-hour dietary recall"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1989332101:l1",
+      "paper_id": "openalex:W1989332101",
+      "text": "Dietary sodium and energy intake were estimated at baseline using a single 24-hour dietary recall method.",
+      "normalized_category": "single-measurement-dietary-assessment",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.949861Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

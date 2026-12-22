@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W2098990176",
+  "claims": [
+    {
+      "id": "openalex:W2098990176:c1",
+      "paper_id": "openalex:W2098990176",
+      "text": "Moderate alcohol consumption is associated with fewer cardiovascular events compared with no alcohol consumption in patients with type 2 diabetes (aHR 0.83; 95% CI 0.72-0.95; P = 0.008).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098990176:c2",
+      "paper_id": "openalex:W2098990176",
+      "text": "Moderate alcohol consumption is associated with fewer microvascular complications compared with no alcohol consumption in patients with type 2 diabetes (aHR 0.85; 95% CI 0.73-0.99; P = 0.03).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098990176:c3",
+      "paper_id": "openalex:W2098990176",
+      "text": "Moderate alcohol consumption is associated with lower all-cause mortality compared with no alcohol consumption in patients with type 2 diabetes (aHR 0.87; 95% CI 0.75-1.00; P = 0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098990176:c4",
+      "paper_id": "openalex:W2098990176",
+      "text": "Participants who drank predominantly wine had fewer cardiovascular events (aHR 0.78; 95% CI 0.63-0.95; P = 0.01).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098990176:c5",
+      "paper_id": "openalex:W2098990176",
+      "text": "Participants who drank predominantly wine had lower all-cause mortality (aHR 0.77; 95% CI 0.62-0.95; P = 0.02).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098990176:c6",
+      "paper_id": "openalex:W2098990176",
+      "text": "Heavy alcohol consumption is associated with a dose-dependent higher risk of cardiovascular events compared with no alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098990176:c7",
+      "paper_id": "openalex:W2098990176",
+      "text": "Heavy alcohol consumption is associated with a dose-dependent higher risk of all-cause mortality compared with no alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2098990176:e1",
+      "claim_id": "openalex:W2098990176:c1",
+      "description": "RESULTS: Compared with patients who reported no alcohol consumption, those who reported moderate consumption had fewer cardiovascular events (adjusted hazard ratio [aHR] 0.83; 95% CI 0.72-0.95; P = 0.008).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2098990176:e2",
+      "claim_id": "openalex:W2098990176:c2",
+      "description": "Those who reported moderate consumption had less microvascular complications (aHR 0.85; 95% CI 0.73-0.99; P = 0.03).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2098990176:e3",
+      "claim_id": "openalex:W2098990176:c3",
+      "description": "Those who reported moderate consumption had lower all-cause mortality (aHR 0.87; 96% CI 0.75-1.00; P = 0.05).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2098990176:e4",
+      "claim_id": "openalex:W2098990176:c4",
+      "description": "The benefits were particularly evident in participants who drank predominantly wine (cardiovascular events aHR 0.78, 95% CI 0.63-0.95, P = 0.01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2098990176:e5",
+      "claim_id": "openalex:W2098990176:c5",
+      "description": "Wine-predominant drinkers showed all-cause mortality aHR 0.77, 95% CI 0.62-0.95, P = 0.02.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2098990176:e6",
+      "claim_id": "openalex:W2098990176:c6",
+      "description": "Compared with patients who reported no alcohol consumption, those who reported heavy consumption had dose-dependent higher risks of cardiovascular events.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2098990176:e7",
+      "claim_id": "openalex:W2098990176:c7",
+      "description": "Compared with patients who reported no alcohol consumption, those who reported heavy consumption had dose-dependent higher risks of all-cause mortality.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2098990176:m1",
+      "paper_id": "openalex:W2098990176",
+      "name": "Cox regression analysis of ADVANCE trial participants",
+      "description": "Alcohol use effects were explored in ADVANCE trial participants using Cox regression models adjusted for potential confounders.",
+      "datasets": [
+        "ADVANCE trial"
+      ],
+      "conditions": [
+        "type 2 diabetes",
+        "median follow-up of 5 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.160593Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

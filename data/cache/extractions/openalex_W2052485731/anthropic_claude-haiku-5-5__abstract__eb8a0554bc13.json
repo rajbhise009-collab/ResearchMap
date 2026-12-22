@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W2052485731",
+  "claims": [
+    {
+      "id": "openalex:W2052485731:c1",
+      "paper_id": "openalex:W2052485731",
+      "text": "Educational games can be improved by changing their incentive structures to promote the growth mindset, the belief that intelligence is malleable.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2052485731:c2",
+      "paper_id": "openalex:W2052485731",
+      "text": "The brain points system directly incentivizes effort, use of strategy, and incremental progress.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2052485731:c3",
+      "paper_id": "openalex:W2052485731",
+      "text": "The brain points system encourages more low-performing students to persist in the educational game Refraction when compared to a control.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2052485731:c4",
+      "paper_id": "openalex:W2052485731",
+      "text": "The brain points system increases overall time played compared to a control.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2052485731:c5",
+      "paper_id": "openalex:W2052485731",
+      "text": "The brain points system increases strategy use compared to a control.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2052485731:c6",
+      "paper_id": "openalex:W2052485731",
+      "text": "The brain points system increases perseverance after challenge compared to a control.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2052485731:e1",
+      "claim_id": "openalex:W2052485731:c3",
+      "description": "Through a study of 15,000 children, the brain points system encourages more low-performing students to persist in the educational game Refraction when compared to a control.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2052485731:e2",
+      "claim_id": "openalex:W2052485731:c4",
+      "description": "Through a study of 15,000 children, the brain points system increases overall time played.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2052485731:e3",
+      "claim_id": "openalex:W2052485731:c5",
+      "description": "Through a study of 15,000 children, the brain points system increases strategy use.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2052485731:e4",
+      "claim_id": "openalex:W2052485731:c6",
+      "description": "Through a study of 15,000 children, the brain points system increases perseverance after challenge.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2052485731:m1",
+      "paper_id": "openalex:W2052485731",
+      "name": "Brain points growth mindset incentive system",
+      "description": "A reward system in an educational game that incentivizes effort, strategy use, and incremental progress, compared against a control condition in a study of 15,000 children.",
+      "datasets": [
+        "Refraction educational game play data"
+      ],
+      "conditions": [
+        "brain points system",
+        "control condition"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2052485731:l1",
+      "paper_id": "openalex:W2052485731",
+      "text": "Educational games are not uniformly effective.",
+      "normalized_category": "inconsistent-effectiveness-of-educational-games",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2052485731:l2",
+      "paper_id": "openalex:W2052485731",
+      "text": "Little is known about how in-game rewards affect children's learning-related behavior.",
+      "normalized_category": "limited-knowledge-of-reward-effects",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.615441Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

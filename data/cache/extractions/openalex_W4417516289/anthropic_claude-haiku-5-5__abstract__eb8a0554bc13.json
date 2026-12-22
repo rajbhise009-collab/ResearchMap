@@ -1,0 +1,95 @@
+{
+  "paper_id": "openalex:W4417516289",
+  "claims": [
+    {
+      "id": "openalex:W4417516289:c1",
+      "paper_id": "openalex:W4417516289",
+      "text": "Following the COVID-19 pandemic, the urban wage premium decreased substantially for occupations with high working-from-home adoption.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4417516289:c2",
+      "paper_id": "openalex:W4417516289",
+      "text": "Occupations with high working-from-home adoption experienced an employment shift away from large cities following the COVID-19 pandemic.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4417516289:c3",
+      "paper_id": "openalex:W4417516289",
+      "text": "Working-from-home adoption lowered the productivity premium of large cities.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4417516289:c4",
+      "paper_id": "openalex:W4417516289",
+      "text": "The urban wage premium decline was largely driven by reduced wage returns to interpersonal skills in large cities.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4417516289:c5",
+      "paper_id": "openalex:W4417516289",
+      "text": "The reduced urban productivity premium reflects weakened agglomeration economies due to decreased interpersonal interactions in large cities.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4417516289:e1",
+      "claim_id": "openalex:W4417516289:c1",
+      "description": "Using job posting wage data, the paper finds a substantial decrease in the urban wage premium for occupations with high WFH adoption following COVID-19.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4417516289:e2",
+      "claim_id": "openalex:W4417516289:c2",
+      "description": "Accompanied by an employment shift away from large cities, per the abstract.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4417516289:e3",
+      "claim_id": "openalex:W4417516289:c3",
+      "description": "Empirical findings, based on a conceptual framework, suggest WFH adoption lowered the productivity premium of large cities.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4417516289:e4",
+      "claim_id": "openalex:W4417516289:c4",
+      "description": "A skill-level decomposition reveals the urban wage premium decline was largely driven by reduced wage returns to interpersonal skills in large cities.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4417516289:e5",
+      "claim_id": "openalex:W4417516289:c5",
+      "description": "Suggests the reduced urban productivity premium resulted from weakened agglomeration economies due to decreased interpersonal interactions in large cities.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4417516289:m1",
+      "paper_id": "openalex:W4417516289",
+      "name": "Job posting wage data analysis with WFH adoption measure",
+      "description": "Compares changes in urban wage premiums across occupations with high versus low working-from-home adoption using advertised wages, with a skill-level decomposition.",
+      "datasets": [
+        "job posting wage data"
+      ],
+      "conditions": [
+        "post-COVID-19 pandemic period"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.512005Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

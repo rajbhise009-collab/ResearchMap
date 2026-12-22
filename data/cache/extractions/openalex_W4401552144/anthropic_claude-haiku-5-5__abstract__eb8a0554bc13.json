@@ -1,0 +1,123 @@
+{
+  "paper_id": "openalex:W4401552144",
+  "claims": [
+    {
+      "id": "openalex:W4401552144:c1",
+      "paper_id": "openalex:W4401552144",
+      "text": "Time is often over-simplified in extant hybrid work literature.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401552144:c2",
+      "paper_id": "openalex:W4401552144",
+      "text": "Studies were conducted of five hybrid work teams across two large organisations.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401552144:c3",
+      "paper_id": "openalex:W4401552144",
+      "text": "The paper illustrates various temporal concepts that may be considered in the design of hybrid work environments.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401552144:c4",
+      "paper_id": "openalex:W4401552144",
+      "text": "The paper illustrates the impact of considering or not considering these temporal concepts in hybrid work design.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401552144:c5",
+      "paper_id": "openalex:W4401552144",
+      "text": "Temporal concepts in a physical space can be augmented in the digital space rather than assuming the digital space should simply represent the physical.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401552144:c6",
+      "paper_id": "openalex:W4401552144",
+      "text": "The paper provides a framework for the consideration of time-aware hybrid work.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4401552144:e1",
+      "claim_id": "openalex:W4401552144:c1",
+      "description": "Abstract: 'we argue that time is often over-simplified in extant hybrid work literature and tends to ignore many temporal concepts'.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4401552144:e2",
+      "claim_id": "openalex:W4401552144:c2",
+      "description": "Abstract: 'we conducted studies of five hybrid work teams across two large organisations'.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4401552144:e3",
+      "claim_id": "openalex:W4401552144:c3",
+      "description": "Abstract: 'illustrating the various temporal concepts that may be considered in the design of hybrid work environments'.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4401552144:e4",
+      "claim_id": "openalex:W4401552144:c4",
+      "description": "Abstract: 'as well as the impact of considering or not considering them'.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4401552144:e5",
+      "claim_id": "openalex:W4401552144:c5",
+      "description": "Abstract: 'illustrating how these temporal concepts in a physical space can be augmented in the digital space, rather than assuming the digital space should simply represent the physical'.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4401552144:e6",
+      "claim_id": "openalex:W4401552144:c6",
+      "description": "Abstract: 'providing a framework for the consideration of time-aware hybrid work'.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4401552144:m1",
+      "paper_id": "openalex:W4401552144",
+      "name": "Multi-team case study of hybrid work teams",
+      "description": "Studies of five hybrid work teams across two large organisations to examine temporal concepts in hybrid work design.",
+      "datasets": [],
+      "conditions": [
+        "five hybrid work teams",
+        "two large organisations"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4401552144:l1",
+      "paper_id": "openalex:W4401552144",
+      "text": "Time is over-simplified and many temporal concepts are ignored in extant hybrid work literature.",
+      "normalized_category": "oversimplified-time-in-prior-literature",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4401552144:f1",
+      "paper_id": "openalex:W4401552144",
+      "text": "Further study of the temporal nuances of hybrid work and of temporal aspects of design in other areas.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.494298Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

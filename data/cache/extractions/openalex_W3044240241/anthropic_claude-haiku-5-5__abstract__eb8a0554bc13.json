@@ -1,0 +1,40 @@
+{
+  "paper_id": "openalex:W3044240241",
+  "claims": [
+    {
+      "id": "openalex:W3044240241:c1",
+      "paper_id": "openalex:W3044240241",
+      "text": "Higher adherence to the traditional Mediterranean diet is inversely associated with energy intake from ultra-processed foods among Spanish children.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3044240241:e1",
+      "claim_id": "openalex:W3044240241:c1",
+      "description": "Cross-sectional analysis of 386 children in the SENDO project; dietary intake by semi-quantitative FFQ, UPF classified by NOVA, adherence by KIDMED index.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3044240241:m1",
+      "paper_id": "openalex:W3044240241",
+      "name": "Cross-sectional analysis of SENDO cohort dietary data",
+      "description": "Baseline cross-sectional analysis relating KIDMED Mediterranean diet adherence to NOVA-classified ultra-processed food energy intake from a semi-quantitative FFQ.",
+      "datasets": [
+        "SENDO project Spanish paediatric cohort baseline data"
+      ],
+      "conditions": [
+        "Spain",
+        "386 children (52% boys), mean age 5.3 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.837657Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

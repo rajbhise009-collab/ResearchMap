@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W50324960",
+  "claims": [
+    {
+      "id": "openalex:W50324960:c1",
+      "paper_id": "openalex:W50324960",
+      "text": "Blacks have a relatively complex, multidimensional representation of themselves.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W50324960:c2",
+      "paper_id": "openalex:W50324960",
+      "text": "Blacks have a relatively complex, multidimensional representation of Whites.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W50324960:c3",
+      "paper_id": "openalex:W50324960",
+      "text": "Whites have a more simplistic, largely negative stereotype of Blacks.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W50324960:c4",
+      "paper_id": "openalex:W50324960",
+      "text": "Whites have a more complex view of their own group.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W50324960:e1",
+      "claim_id": "openalex:W50324960:c1",
+      "description": "Abstract: 'Using cluster analysis to group the data, results indicated that Blacks have a relatively complex, multidimensional representation of themselves and of Whites.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W50324960:e2",
+      "claim_id": "openalex:W50324960:c2",
+      "description": "Abstract: 'Using cluster analysis to group the data, results indicated that Blacks have a relatively complex, multidimensional representation of themselves and of Whites.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W50324960:e3",
+      "claim_id": "openalex:W50324960:c3",
+      "description": "Abstract: 'Whites seem to have a more simplistic, and largely negative stereotype of Blacks, while having a more complex view of their own group.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W50324960:e4",
+      "claim_id": "openalex:W50324960:c4",
+      "description": "Abstract: 'Whites seem to have a more simplistic, and largely negative stereotype of Blacks, while having a more complex view of their own group.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W50324960:m1",
+      "paper_id": "openalex:W50324960",
+      "name": "Cluster analysis of stereotype data from flea market respondents",
+      "description": "Stereotypes of Black and White respondents collected in a flea market setting were grouped using cluster analysis.",
+      "datasets": [
+        "Stereotype responses from Black and White respondents sampled at flea markets"
+      ],
+      "conditions": [
+        "Working class populations",
+        "Flea market setting"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W50324960:l1",
+      "paper_id": "openalex:W50324960",
+      "text": "Stereotype content literature has been developed principally from college-student respondent populations, and its findings are confounded by predominately White, middle-upper middle class samples that were generalized to the population at large, including Blacks.",
+      "normalized_category": "college-student-sampling-bias",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.646160Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

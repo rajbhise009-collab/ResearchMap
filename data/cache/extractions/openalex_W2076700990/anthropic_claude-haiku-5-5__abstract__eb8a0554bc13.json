@@ -1,0 +1,133 @@
+{
+  "paper_id": "openalex:W2076700990",
+  "claims": [
+    {
+      "id": "openalex:W2076700990:c1",
+      "paper_id": "openalex:W2076700990",
+      "text": "Alcohol consumption was significantly inversely associated with the risk of myocardial infarction (P for trend < 0.001 after control for known coronary risk factors).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2076700990:c2",
+      "paper_id": "openalex:W2076700990",
+      "text": "The relative risk of myocardial infarction for the highest alcohol intake category (three or more drinks per day) compared with the lowest (less than one drink a month) was 0.45 (95% CI 0.26 to 0.80) in multivariate analyses.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2076700990:c3",
+      "paper_id": "openalex:W2076700990",
+      "text": "Total HDL cholesterol was strongly associated with alcohol consumption (P for trend < 0.001).",
+      "type": "finding",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2076700990:c4",
+      "paper_id": "openalex:W2076700990",
+      "text": "HDL2 and HDL3 subfractions were each strongly associated with alcohol consumption (P for trend < 0.001 for each).",
+      "type": "finding",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2076700990:c5",
+      "paper_id": "openalex:W2076700990",
+      "text": "Adding HDL or either of its subfractions to the multivariate model substantially reduced the inverse association between alcohol intake and myocardial infarction.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2076700990:c6",
+      "paper_id": "openalex:W2076700990",
+      "text": "Adding the other plasma lipid measurements did not materially alter the alcohol-myocardial infarction relation.",
+      "type": "negative",
+      "confidence": 0.88,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2076700990:c7",
+      "paper_id": "openalex:W2076700990",
+      "text": "The inverse association of moderate alcohol intake with myocardial infarction risk is mediated, in large part, by increases in HDL2 and HDL3.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2076700990:e1",
+      "claim_id": "openalex:W2076700990:c1",
+      "description": "Significant inverse association between alcohol consumption and risk of myocardial infarction in 340 cases and matched controls (P for trend < 0.001 after control for coronary risk factors).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2076700990:e2",
+      "claim_id": "openalex:W2076700990:c2",
+      "description": "In multivariate analyses, relative risk for highest vs lowest intake category was 0.45 (95 percent CI 0.26 to 0.80).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2076700990:e3",
+      "claim_id": "openalex:W2076700990:c3",
+      "description": "Total HDL cholesterol levels strongly associated with alcohol consumption (P for trend < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2076700990:e4",
+      "claim_id": "openalex:W2076700990:c4",
+      "description": "HDL2 and HDL3 levels strongly associated with alcohol consumption (P for trend < 0.001 for each).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2076700990:e5",
+      "claim_id": "openalex:W2076700990:c5",
+      "description": "Addition of HDL or either subfraction to the multivariate model substantially reduced the inverse alcohol-MI association.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2076700990:e6",
+      "claim_id": "openalex:W2076700990:c6",
+      "description": "Addition of other plasma lipid measurements did not materially alter the relation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2076700990:e7",
+      "claim_id": "openalex:W2076700990:c7",
+      "description": "Conclusions state the effect is mediated in large part by increases in both HDL2 and HDL3, inferred from the mediation-model analysis.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2076700990:m1",
+      "paper_id": "openalex:W2076700990",
+      "name": "Case-control study with food-frequency questionnaire and multivariate lipoprotein analysis",
+      "description": "340 myocardial infarction patients and age- and sex-matched controls were compared on alcohol intake via food-frequency questionnaire, with plasma HDL and subfraction levels added to multivariate models.",
+      "datasets": [
+        "340 MI patients from six Boston-area hospitals",
+        "age- and sex-matched controls"
+      ],
+      "conditions": [
+        "patients under 76 years with no prior coronary disease",
+        "confirmed myocardial infarction diagnosis"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2076700990:l1",
+      "paper_id": "openalex:W2076700990",
+      "text": "Alcohol consumption was estimated by a food-frequency questionnaire, a self-report instrument.",
+      "normalized_category": "self-report-exposure-measurement",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.139368Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

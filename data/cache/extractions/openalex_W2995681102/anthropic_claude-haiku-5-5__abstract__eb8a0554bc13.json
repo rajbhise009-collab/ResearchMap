@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W2995681102",
+  "claims": [
+    {
+      "id": "openalex:W2995681102:c1",
+      "paper_id": "openalex:W2995681102",
+      "text": "A higher percentage of ultraprocessed foods in the diet is associated with higher risk of type 2 diabetes (multi-adjusted HR 1.15 per 10-point absolute increment; 95% CI 1.06-1.25).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2995681102:c2",
+      "paper_id": "openalex:W2995681102",
+      "text": "The association between ultraprocessed food percentage and type 2 diabetes risk remained statistically significant after adjustment for markers of dietary nutritional quality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2995681102:c3",
+      "paper_id": "openalex:W2995681102:c3",
+      "text": "The association between ultraprocessed food percentage and type 2 diabetes risk remained significant after adjustment for other metabolic comorbidities (HR 1.13; 95% CI 1.03-1.23).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2995681102:c4",
+      "paper_id": "openalex:W2995681102",
+      "text": "The association between ultraprocessed food percentage and type 2 diabetes risk remained significant after adjustment for weight change (HR 1.13; 95% CI 1.01-1.27).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2995681102:c5",
+      "paper_id": "openalex:W2995681102",
+      "text": "Absolute ultraprocessed food consumption in grams per day is associated with type 2 diabetes risk (HR 1.05 per 100 g/d increase; 95% CI 1.02-1.08), including when adjusting for unprocessed or minimally processed food intake.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2995681102:e1",
+      "claim_id": "openalex:W2995681102:c1",
+      "description": "Multi-adjusted HR for an absolute increment of 10 in the percentage of UPF in the diet, 1.15; 95% CI, 1.06-1.25; 821 incident cases over 582,252 person-years.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2995681102:e2",
+      "claim_id": "openalex:W2995681102:c2",
+      "description": "Results remained statistically significant after adjustment for several markers of the nutritional quality of the diet.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2995681102:e3",
+      "claim_id": "openalex:W2995681102:c3",
+      "description": "HR 1.13; 95% CI, 1.03-1.23 after adjustment for other metabolic comorbidities.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2995681102:e4",
+      "claim_id": "openalex:W2995681102:c4",
+      "description": "HR 1.13; 95% CI, 1.01-1.27 after adjustment for weight change.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2995681102:e5",
+      "claim_id": "openalex:W2995681102:c5",
+      "description": "HR for a 100 g/d increase, 1.05; 95% CI, 1.02-1.08, even when adjusting for unprocessed or minimally processed food intake.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2995681102:m1",
+      "paper_id": "openalex:W2995681102",
+      "name": "Prospective cohort analysis with cause-specific multivariable Cox proportional hazards models",
+      "description": "Associations between NOVA-classified ultraprocessed food consumption from repeated 24-hour dietary records and incident type 2 diabetes were estimated in the NutriNet-Santé cohort.",
+      "datasets": [
+        "NutriNet-Santé prospective cohort (French, 2009-2019)"
+      ],
+      "conditions": [
+        "104,707 participants aged 18 years or older",
+        "Repeated 24-hour dietary records (5.7 per participant on average)",
+        "Adjusted for sociodemographic, anthropometric, lifestyle, medical history, and nutritional factors",
+        "Median follow-up 6.0 years"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2995681102:l1",
+      "paper_id": "openalex:W2995681102",
+      "text": "Observational design; results need to be confirmed in other populations and settings.",
+      "normalized_category": "observational-design-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2995681102:f1",
+      "paper_id": "openalex:W2995681102",
+      "text": "Confirm the associations between ultraprocessed food consumption and type 2 diabetes risk in other populations and settings.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.826670Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

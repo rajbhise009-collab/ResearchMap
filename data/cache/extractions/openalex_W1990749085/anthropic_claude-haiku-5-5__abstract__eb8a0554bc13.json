@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W1990749085",
+  "claims": [
+    {
+      "id": "openalex:W1990749085:c1",
+      "paper_id": "openalex:W1990749085",
+      "text": "Being in the most-disadvantaged SES quartile compared with the least disadvantaged was associated with a mortality risk ratio of 2.84 (95% CI 2.25-3.60).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1990749085:c2",
+      "paper_id": "openalex:W1990749085",
+      "text": "Smoking, alcohol consumption, and physical inactivity together explained 68% (35-104%) of the association between SES and all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1990749085:c3",
+      "paper_id": "openalex:W1990749085",
+      "text": "After accounting for health behaviors, the mortality risk ratio for low SES was 1.59 (1.03-2.45).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1990749085:c4",
+      "paper_id": "openalex:W1990749085",
+      "text": "The distribution of health-damaging behaviors may explain a substantial proportion of excess mortality associated with low SES in the United States.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1990749085:c5",
+      "paper_id": "openalex:W1990749085",
+      "text": "During 10-year mortality follow-up, 859 (10%) of 8037 participants died.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1990749085:e1",
+      "claim_id": "openalex:W1990749085:c1",
+      "description": "Mortality risk ratio of 2.84 (95% CI = 2.25-3.60) after accounting for age, sex, and baseline confounders.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W1990749085:e2",
+      "claim_id": "openalex:W1990749085:c2",
+      "description": "Together, smoking, alcohol consumption, and physical inactivity explained 68% (35-104%) of this association.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W1990749085:e3",
+      "claim_id": "openalex:W1990749085:c3",
+      "description": "Leaving a risk ratio of 1.59 (1.03-2.45) for low SES.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W1990749085:e4",
+      "claim_id": "openalex:W1990749085:c4",
+      "description": "CONCLUSIONS: The distribution of health-damaging behaviors may explain a substantial proportion of excess mortality associated with low SES in the United States.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1990749085:e5",
+      "claim_id": "openalex:W1990749085:c5",
+      "description": "During the 10-year mortality follow-up, 859 (10%) participants died.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1990749085:m1",
+      "paper_id": "openalex:W1990749085",
+      "name": "Inverse probability-weighted mediation models with exploratory and confirmatory factor analysis SES measure",
+      "description": "Longitudinal mediation analysis of smoking, alcohol consumption, and physical inactivity on the SES-mortality association using inverse probability weighting for time-varying covariates.",
+      "datasets": [
+        "Health and Retirement Study"
+      ],
+      "conditions": [
+        "US adults born 1931-1941",
+        "sample of 8037 participants enrolled in 1992",
+        "mortality follow-up 1998-2008"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.950248Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

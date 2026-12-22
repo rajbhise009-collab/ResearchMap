@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W3110891830",
+  "claims": [
+    {
+      "id": "openalex:W3110891830:c1",
+      "paper_id": "openalex:W3110891830",
+      "text": "Ultra-processed food consumption is positively associated with depressive symptoms among United States adults.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3110891830:c2",
+      "paper_id": "openalex:W3110891830",
+      "text": "The authors suggest that ultra-processed food may increase the risk of depressive symptoms, particularly in people with less exercise.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3110891830:c3",
+      "paper_id": "openalex:W3110891830",
+      "text": "The association between ultra-processed food consumption and depressive symptoms was assessed using logistic regression on NHANES 2011-2016 data.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3110891830:e1",
+      "claim_id": "openalex:W3110891830:c1",
+      "description": "Results of logistic regression revealed a positive association between UPF consumption and depressive symptoms.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3110891830:e2",
+      "claim_id": "openalex:W3110891830:c2",
+      "description": "The study suggests that UPF may increase the risk of depressive symptoms, particularly in people with less exercise.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3110891830:e3",
+      "claim_id": "openalex:W3110891830:c3",
+      "description": "Data were collected from the National Health and Nutrition Examination Survey 2011-2016; dietary data were obtained through 24-h dietary recall interviews; depressive symptoms were detected by a nine-item Patient Health Questionnaire, with more than 10 points indicating depressive symptoms.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3110891830:m1",
+      "paper_id": "openalex:W3110891830",
+      "name": "Logistic regression analysis of NHANES 2011-2016 data",
+      "description": "Cross-sectional logistic regression assessing association between ultra-processed food consumption from 24-h dietary recall and depressive symptoms measured by the nine-item PHQ.",
+      "datasets": [
+        "National Health and Nutrition Examination Survey 2011-2016"
+      ],
+      "conditions": [
+        "Dietary data from 24-h dietary recall interviews",
+        "Depressive symptoms defined as more than 10 points on nine-item Patient Health Questionnaire"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.857699Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

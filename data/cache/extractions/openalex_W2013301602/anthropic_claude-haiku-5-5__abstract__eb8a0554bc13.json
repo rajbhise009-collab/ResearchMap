@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W2013301602",
+  "claims": [
+    {
+      "id": "openalex:W2013301602:c1",
+      "paper_id": "openalex:W2013301602",
+      "text": "Insulin resistance was present in 54% of patients in the light-consumption group (alcohol intake less than 20 g/day) versus 78.7% in the no-alcohol group (P<0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2013301602:c2",
+      "paper_id": "openalex:W2013301602",
+      "text": "Insulin resistance prevalence was similar between the moderate-consumption group (20-40 g/day, 81.3%) and the no-alcohol group (78.7%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2013301602:c3",
+      "paper_id": "openalex:W2013301602",
+      "text": "Light-to-moderate alcohol consumption had no impact on the severity of activity and stage of liver disease in severely obese patients.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2013301602:c4",
+      "paper_id": "openalex:W2013301602",
+      "text": "Light-to-moderate alcohol consumption may have a protective effect against insulin resistance in severely obese patients.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2013301602:e1",
+      "claim_id": "openalex:W2013301602:c1",
+      "description": "RESULTS: The presence of IR was significantly less in the light consumption group (54%, P<0.05) compared with no alcohol consumption (78.7%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2013301602:e2",
+      "claim_id": "openalex:W2013301602:c2",
+      "description": "RESULTS: The presence of IR was similar in moderate and no alcohol consumption (81.3 and 78.7%).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2013301602:e3",
+      "claim_id": "openalex:W2013301602:c3",
+      "description": "CONCLUSION: LMAC had no impact on the severity of activity and stage of liver disease.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2013301602:e4",
+      "claim_id": "openalex:W2013301602:c4",
+      "description": "CONCLUSION: The results suggest that LMAC may have a protection effect against IR in severely obese patients.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2013301602:m1",
+      "paper_id": "openalex:W2013301602",
+      "name": "Liver biopsy histology with alcohol-intake stratification in bariatric surgery patients",
+      "description": "Liver biopsies taken during bariatric surgery were classified by Matteoni type and compared across three alcohol-intake groups, with insulin resistance defined by HOMA >3.",
+      "datasets": [
+        "132 morbidly obese patients undergoing liver biopsy during bariatric surgery"
+      ],
+      "conditions": [
+        "G1: alcohol intake >20 and <40 g/day (n=19)",
+        "G2: alcohol intake <20 g/day (n=56)",
+        "G3: no alcohol intake (n=57)",
+        "Insulin resistance defined by Homeostasis Model Assessment >3"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.095426Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

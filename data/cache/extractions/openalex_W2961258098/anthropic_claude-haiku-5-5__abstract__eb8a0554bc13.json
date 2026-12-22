@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2961258098",
+  "claims": [
+    {
+      "id": "openalex:W2961258098:c1",
+      "paper_id": "openalex:W2961258098",
+      "text": "Ultra-processed food accounted for 20% of total energy intake in the ELSA-Brasil baseline cohort.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2961258098:c2",
+      "paper_id": "openalex:W2961258098",
+      "text": "Among men, after adjustment for sociodemographic characteristics, there was no association between ultra-processed food intake and CRP levels.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2961258098:c3",
+      "paper_id": "openalex:W2961258098",
+      "text": "Among women, the highest tercile of ultra-processed food intake was associated with mean CRP levels 14% higher (95% CI 1.04-1.24) than the lowest tercile after adjustment for sociodemographic characteristics, smoking and physical activity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2961258098:c4",
+      "paper_id": "openalex:W2961258098",
+      "text": "After considering BMI, the association between ultra-processed food intake and CRP levels among women lost statistical significance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2961258098:c5",
+      "paper_id": "openalex:W2961258098",
+      "text": "The positive association of ultra-processed food consumption with CRP levels among women seems to be mediated by the presence of adiposity.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2961258098:e1",
+      "claim_id": "openalex:W2961258098:c1",
+      "description": "Results: Ultra-processed food accounted for 20% of total energy intake.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2961258098:e2",
+      "claim_id": "openalex:W2961258098:c2",
+      "description": "Results: Among men, after adjustments for sociodemographic characteristics, there was no association between ultra-processed food intake and CRP levels.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2961258098:e3",
+      "claim_id": "openalex:W2961258098:c3",
+      "description": "Results: Among women, after adjustment for sociodemographic characteristics, smoking and physical activity, the highest tercile of ultra-processed food intake was associated with mean CRP levels that were 14% higher (95% CI 1.04-1.24) than the lowest tercile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2961258098:e4",
+      "claim_id": "openalex:W2961258098:c4",
+      "description": "Results: However, after considering BMI, this association lost statistical significance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2961258098:e5",
+      "claim_id": "openalex:W2961258098:c5",
+      "description": "Conclusion: Our findings suggest that the positive association of ultra-processed food consumption with CRP levels among women seems to be mediated by the presence of adiposity.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2961258098:m1",
+      "paper_id": "openalex:W2961258098",
+      "name": "Cross-sectional analysis with food frequency questionnaire and generalized linear models",
+      "description": "Cross-sectional analysis of ELSA-Brasil baseline data estimating ultra-processed food energy contribution from a food frequency questionnaire and modeling sex-specific CRP associations with gamma-distribution GLMs using log link.",
+      "datasets": [
+        "ELSA-Brasil baseline cohort (2008-2010)"
+      ],
+      "conditions": [
+        "Sex-stratified analysis",
+        "Adjustment for sociodemographic characteristics, smoking, physical activity, and BMI"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.820497Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

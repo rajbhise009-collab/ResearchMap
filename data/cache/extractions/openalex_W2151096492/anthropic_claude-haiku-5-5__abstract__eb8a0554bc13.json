@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W2151096492",
+  "claims": [
+    {
+      "id": "openalex:W2151096492:c1",
+      "paper_id": "openalex:W2151096492",
+      "text": "In men, there were no differences in cognitive decline among alcohol abstainers, quitters, and light or moderate drinkers (<20 g/d).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151096492:c2",
+      "paper_id": "openalex:W2151096492",
+      "text": "In men, alcohol consumption ≥36 g/d was associated with faster decline in all cognitive domains compared with consumption between 0.1 and 19.9 g/d.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151096492:c3",
+      "paper_id": "openalex:W2151096492",
+      "text": "In men, the mean difference in 10-year decline in the global cognitive score for alcohol consumption ≥36 g/d versus 0.1 to 19.9 g/d was -0.10 (95% CI -0.16, -0.04).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151096492:c4",
+      "paper_id": "openalex:W2151096492",
+      "text": "In women, 10-year abstainers showed faster decline in the global cognitive score compared with those drinking 0.1 to 9.9 g/d (-0.21 [-0.37, -0.04]).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151096492:c5",
+      "paper_id": "openalex:W2151096492",
+      "text": "In women, 10-year abstainers showed faster decline in executive function compared with those drinking 0.1 to 9.9 g/d (-0.17 [-0.32, -0.01]).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2151096492:e1",
+      "claim_id": "openalex:W2151096492:c1",
+      "description": "RESULTS: In men, there were no differences in cognitive decline among alcohol abstainers, quitters, and light or moderate alcohol drinkers (<20 g/d).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2151096492:e2",
+      "claim_id": "openalex:W2151096492:c2",
+      "description": "Alcohol consumption ≥36 g/d was associated with faster decline in all cognitive domains compared with consumption between 0.1 and 19.9 g/d; memory mean difference -0.16 (-0.26, -0.05).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2151096492:e3",
+      "claim_id": "openalex:W2151096492:c3",
+      "description": "Mean difference (95% CI) in 10-year decline in the global cognitive score = -0.10 (-0.16, -0.04).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2151096492:e4",
+      "claim_id": "openalex:W2151096492:c4",
+      "description": "In women, compared with those drinking 0.1 to 9.9 g/d, 10-year abstainers showed faster decline in the global cognitive score (-0.21 [-0.37, -0.04]).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2151096492:e5",
+      "claim_id": "openalex:W2151096492:c5",
+      "description": "In women, 10-year abstainers showed faster decline in executive function (-0.17 [-0.32, -0.01]).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2151096492:m1",
+      "paper_id": "openalex:W2151096492",
+      "name": "Linear mixed models of cognitive decline by midlife alcohol consumption",
+      "description": "Linear mixed models assessed the association between midlife alcohol consumption and cognitive decline, expressed as z scores, across repeated cognitive tests.",
+      "datasets": [
+        "Whitehall II cohort study (5,054 men and 2,099 women)"
+      ],
+      "conditions": [
+        "Mean age 56 years at first cognitive assessment (range 44-69)",
+        "Alcohol assessed 3 times in the 10 years before first cognitive assessment (1997-1999)",
+        "Cognitive tests repeated in 2002-2004 and 2007-2009",
+        "Cognitive battery of 4 tests on memory and executive function plus a global cognitive score"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.224354Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

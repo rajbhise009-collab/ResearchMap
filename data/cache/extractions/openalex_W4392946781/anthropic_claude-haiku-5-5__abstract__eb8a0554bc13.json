@@ -1,0 +1,95 @@
+{
+  "paper_id": "openalex:W4392946781",
+  "claims": [
+    {
+      "id": "openalex:W4392946781:c1",
+      "paper_id": "openalex:W4392946781",
+      "text": "The study uses bibliometric methods to overview 86 years of teleworking research (1936-2022).",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392946781:c2",
+      "paper_id": "openalex:W4392946781",
+      "text": "The adoption of teleworking in the last three years was accelerated by the pandemic.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392946781:c3",
+      "paper_id": "openalex:W4392946781",
+      "text": "The adoption of teleworking was facilitated by innovation in remote work technologies.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392946781:c4",
+      "paper_id": "openalex:W4392946781",
+      "text": "The paper discusses factors influencing an individual's decision to join the workforce or a specific company in the context of teleworking.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392946781:c5",
+      "paper_id": "openalex:W4392946781",
+      "text": "The paper discusses unintended consequences of the rapid adoption of teleworking.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4392946781:e1",
+      "claim_id": "openalex:W4392946781:c1",
+      "description": "Abstract: 'This article investigates how teleworking adoption influenced the labor market and workforce dynamic using bibliometric methods to overview 86 years of teleworking research [1936-2022].' Articles were grouped from the Web of Science core collection using clustering and visualization techniques.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4392946781:e2",
+      "claim_id": "openalex:W4392946781:c2",
+      "description": "Abstract: 'Our results reflect the situation where the adoption of teleworking in the last three years was accelerated by the pandemic...'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4392946781:e3",
+      "claim_id": "openalex:W4392946781:c3",
+      "description": "Abstract: '...and facilitated by innovation in remote work technologies.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4392946781:e4",
+      "claim_id": "openalex:W4392946781:c4",
+      "description": "Abstract: 'We discussed the factors influencing one's decision to join the workforce or a specific company...'",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W4392946781:e5",
+      "claim_id": "openalex:W4392946781:c5",
+      "description": "Abstract: '...besides the unintended consequences of the rapid adoption of teleworking.'",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4392946781:m1",
+      "paper_id": "openalex:W4392946781",
+      "name": "Bibliometric analysis of teleworking literature",
+      "description": "Retrieves articles from the Web of Science core collection, groups them, and applies clustering and visualization to produce a holistic and topical view of teleworking research.",
+      "datasets": [
+        "Web of Science (WOS) core collection articles on teleworking, 1936-2022"
+      ],
+      "conditions": [
+        "Publication years 1936-2022"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.483734Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

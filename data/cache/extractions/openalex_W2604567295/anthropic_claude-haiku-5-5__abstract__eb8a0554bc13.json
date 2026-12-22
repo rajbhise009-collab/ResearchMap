@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W2604567295",
+  "claims": [
+    {
+      "id": "openalex:W2604567295:c1",
+      "paper_id": "openalex:W2604567295",
+      "text": "Ultra-processed foods provided a median of 1,496.5 kcal/day, or 49.23% of the median total energy consumption of 3,039.8 kcal, among adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2604567295:c2",
+      "paper_id": "openalex:W2604567295",
+      "text": "Caloric intake from minimally processed, processed, and ultra-processed foods did not differ according to adolescents' skin color.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2604567295:c3",
+      "paper_id": "openalex:W2604567295",
+      "text": "Adolescents in socioeconomic classes C and D were the most frequent consumers of calories from processed and ultra-processed foods (p<0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2604567295:c4",
+      "paper_id": "openalex:W2604567295",
+      "text": "Underactive adolescents consume fewer calories from minimally processed foods.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2604567295:c5",
+      "paper_id": "openalex:W2604567295",
+      "text": "Eutrophic adolescents consume more ultra-processed foods than overweight adolescents (p<0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2604567295:c6",
+      "paper_id": "openalex:W2604567295",
+      "text": "Ultra-processed food consumption is associated with socioeconomic level.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2604567295:c7",
+      "paper_id": "openalex:W2604567295",
+      "text": "Ultra-processed food consumption is associated with physical activity level.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2604567295:c8",
+      "paper_id": "openalex:W2604567295",
+      "text": "Ultra-processed food consumption is associated with nutritional status.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2604567295:e1",
+      "claim_id": "openalex:W2604567295:c1",
+      "description": "RESULTS: The median of the total energy consumption was 3,039.8 kcal, and that of ultra-processed foods was 1,496.5 kcal/day (49.23%).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2604567295:e2",
+      "claim_id": "openalex:W2604567295:c2",
+      "description": "RESULTS: The caloric intake from foods in G1, G2, and G3 did not differ according to the skin color of the adolescents.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2604567295:e3",
+      "claim_id": "openalex:W2604567295:c3",
+      "description": "RESULTS: Those belonging to socioeconomic classes C and D are the most frequent consumers of calories from G2 and G3 (p<0.001).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2604567295:e4",
+      "claim_id": "openalex:W2604567295:c4",
+      "description": "RESULTS: Underactive teens consume fewer calories from minimally processed foods.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2604567295:e5",
+      "claim_id": "openalex:W2604567295:c5",
+      "description": "RESULTS: Eutrophic adolescents present higher consumption of G3 foods (p<0.001) when compared to those who are overweight.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2604567295:e6",
+      "claim_id": "openalex:W2604567295:c6",
+      "description": "CONCLUSIONS: The consumption of ultra-processed foods was associated with socioeconomic level, physical activity level, and nutritional status.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2604567295:e7",
+      "claim_id": "openalex:W2604567295:c7",
+      "description": "CONCLUSIONS: The consumption of ultra-processed foods was associated with socioeconomic level, physical activity level, and nutritional status.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2604567295:e8",
+      "claim_id": "openalex:W2604567295:c8",
+      "description": "CONCLUSIONS: The consumption of ultra-processed foods was associated with socioeconomic level, physical activity level, and nutritional status.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2604567295:m1",
+      "paper_id": "openalex:W2604567295",
+      "name": "Cross-sectional dietary consumption study with semiquantitative food frequency questionnaire",
+      "description": "Cross-sectional study of 784 adolescents in which food consumption was recorded with a semiquantitative frequency questionnaire, converted to kcal/day, and foods were grouped as minimally processed, processed, or ultra-processed.",
+      "datasets": [
+        "784 adolescents aged 12-19 from public and private schools in Palmeira das Missões, Brazil"
+      ],
+      "conditions": [
+        "Mann-Whitney and Kruskal-Wallis H tests for quantitative comparisons",
+        "ANCOVA to adjust group differences for total calories"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.791309Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

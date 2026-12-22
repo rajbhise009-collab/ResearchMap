@@ -1,0 +1,130 @@
+{
+  "paper_id": "openalex:W2793064854",
+  "claims": [
+    {
+      "id": "openalex:W2793064854:c1",
+      "paper_id": "openalex:W2793064854",
+      "text": "No depletion effects were seen in monkeys' food exchange performance after the accumulation task.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2793064854:c2",
+      "paper_id": "openalex:W2793064854",
+      "text": "No order effects were observed in monkeys' performance on either self-control task when task order was counterbalanced.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2793064854:c3",
+      "paper_id": "openalex:W2793064854",
+      "text": "Individual differences in accumulation task performance were observed.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2793064854:c4",
+      "paper_id": "openalex:W2793064854",
+      "text": "Monkeys' exchange performance was not significantly correlated with their accumulation performance in either experiment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2793064854:c5",
+      "paper_id": "openalex:W2793064854",
+      "text": "The results indicate no depletion effects in capuchin monkeys' self-control performance.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2793064854:c6",
+      "paper_id": "openalex:W2793064854",
+      "text": "The accumulation and food exchange tasks may not be related in terms of the underlying mechanisms that support self-control, even though both require inhibiting eating available food.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2793064854:e1",
+      "claim_id": "openalex:W2793064854:c1",
+      "description": "Abstract: no depletion effects were seen in the monkeys' exchange performance after accumulation task.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2793064854:e2",
+      "claim_id": "openalex:W2793064854:c2",
+      "description": "Abstract: no order effects were observed in monkeys' performance on either self-control task with task order counterbalanced across individuals.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2793064854:e3",
+      "claim_id": "openalex:W2793064854:c3",
+      "description": "Abstract: individual differences in accumulation performance were observed.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2793064854:e4",
+      "claim_id": "openalex:W2793064854:c4",
+      "description": "Abstract: exchange performance was not significantly correlated with accumulation performance in either experiment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2793064854:e5",
+      "claim_id": "openalex:W2793064854:c5",
+      "description": "Abstract: these results indicate no depletion effects.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2793064854:e6",
+      "claim_id": "openalex:W2793064854:c6",
+      "description": "Abstract: these tasks may not be related in terms of underlying mechanisms that support self-control performance, even though at face value both require inhibition of eating available food.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2793064854:m1",
+      "paper_id": "openalex:W2793064854",
+      "name": "Accumulation task",
+      "description": "Monkeys were presented with food items one by one until they retrieved and ate the accumulating items, after which no more food was delivered, requiring continual inhibition of retrieval.",
+      "datasets": [],
+      "conditions": [
+        "Sequential presentation of food items",
+        "No food delivered after retrieval and eating of accumulated items"
+      ]
+    },
+    {
+      "id": "openalex:W2793064854:m2",
+      "paper_id": "openalex:W2793064854",
+      "name": "Food exchange task",
+      "description": "Monkeys chose between exchange combinations that either decreased or increased in food quality, requiring them to forego an immediately available food for a potentially better later reward.",
+      "datasets": [],
+      "conditions": [
+        "Exchange combinations decreasing in food quality",
+        "Exchange combinations increasing in food quality"
+      ]
+    },
+    {
+      "id": "openalex:W2793064854:m3",
+      "paper_id": "openalex:W2793064854",
+      "name": "Back-to-back self-control task sequence with counterbalanced order",
+      "description": "Two self-control tasks were presented consecutively within sessions, with task order counterbalanced across individuals to test for depletion and order effects.",
+      "datasets": [],
+      "conditions": [
+        "Accumulation task followed by exchange task",
+        "Exchange task followed by accumulation task"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.726624Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

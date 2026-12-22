@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W2970908566",
+  "claims": [
+    {
+      "id": "openalex:W2970908566:c1",
+      "paper_id": "openalex:W2970908566",
+      "text": "In Study 1, older adults under high age-related stereotype threat were less accurate on the final memory test than older adults under low threat when instructed to report information from either the video or the synopsis.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2970908566:c2",
+      "paper_id": "openalex:W2970908566",
+      "text": "In Study 2, when participants were required to engage in more controlled processes at retrieval and respond with only video information, older adults under stereotype threat performed as well as or better than those under low threat.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2970908566:c3",
+      "paper_id": "openalex:W2970908566",
+      "text": "The results are consistent with the Regulatory Focus Model of Stereotype Threat.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2970908566:e1",
+      "claim_id": "openalex:W2970908566:c1",
+      "description": "Study 1: when participants were instructed to report information from either the video or the synopsis to complete the final memory test, older adults under high stereotype threat were less accurate than those under low threat.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2970908566:e2",
+      "claim_id": "openalex:W2970908566:c2",
+      "description": "Study 2: when participants were required to engage in more controlled processes at retrieval and respond with only video information, older adults under stereotype threat performed as well or better than those under low threat.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2970908566:e3",
+      "claim_id": "openalex:W2970908566:c3",
+      "description": "Discussion states that the results are consistent with the Regulatory Focus Model of Stereotype Threat.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2970908566:m1",
+      "paper_id": "openalex:W2970908566",
+      "name": "Misinformation paradigm for eyewitness memory with stereotype threat manipulation",
+      "description": "Older and younger adults watched a crime video, read a synopsis with consistent or inconsistent information, were or were not exposed to negative aging stereotypes, and then completed a memory test, across two studies that varied retrieval demands.",
+      "datasets": [],
+      "conditions": [
+        "older adults",
+        "younger adults",
+        "high stereotype threat",
+        "low stereotype threat",
+        "source-instructed retrieval (Study 1)",
+        "controlled retrieval, video-only responding (Study 2)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.611374Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W3211153936",
+  "claims": [
+    {
+      "id": "openalex:W3211153936:c1",
+      "paper_id": "openalex:W3211153936",
+      "text": "WFH did not affect employee performance (b = .10, p = .08).",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3211153936:c2",
+      "paper_id": "openalex:W3211153936",
+      "text": "WFH has a significant positive effect on work discipline (b = .52, p = .00).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3211153936:c3",
+      "paper_id": "openalex:W3211153936",
+      "text": "WFH has a significant positive effect on employee performance (b = .83, p = .00).",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3211153936:c4",
+      "paper_id": "openalex:W3211153936",
+      "text": "WFH has a positive effect on employee performance through work discipline (b = .53, p = .00).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3211153936:c5",
+      "paper_id": "openalex:W3211153936",
+      "text": "The prolonged WFH policy does not improve employee performance.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3211153936:e1",
+      "claim_id": "openalex:W3211153936:c1",
+      "description": "Abstract reports the WFH-to-performance path as non-significant (b = .10, p = .08) from SEM on 105 employees' questionnaire data.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3211153936:e2",
+      "claim_id": "openalex:W3211153936:c2",
+      "description": "Abstract reports WFH effect on work discipline as b = .52, p = .00 from SEM analysis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3211153936:e3",
+      "claim_id": "openalex:W3211153936:c3",
+      "description": "Abstract reports WFH effect on employee performance as b = .83, p = .00. This conflicts with the non-significant direct effect reported in c1 and is stated as written in the abstract.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3211153936:e4",
+      "claim_id": "openalex:W3211153936:c4",
+      "description": "Abstract reports indirect effect of WFH on employee performance via work discipline as b = .53, p = .00.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3211153936:e5",
+      "claim_id": "openalex:W3211153936:c5",
+      "description": "Abstract concludes that the prolonged WFH policy does not improve employee performance, based on the SEM results.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3211153936:m1",
+      "paper_id": "openalex:W3211153936",
+      "name": "Structural equation modeling (SEM) on questionnaire survey data",
+      "description": "Quantitative online questionnaire survey of 105 employees in Indonesia analyzed with structural equation modeling to test WFH effects on performance and discipline.",
+      "datasets": [
+        "Questionnaire data from 105 employees in Indonesia"
+      ],
+      "conditions": [
+        "COVID-19 pandemic",
+        "Social restrictions requiring online survey delivery"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.405532Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

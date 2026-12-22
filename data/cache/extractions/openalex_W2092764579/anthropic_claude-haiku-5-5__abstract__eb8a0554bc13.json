@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W2092764579",
+  "claims": [
+    {
+      "id": "openalex:W2092764579:c1",
+      "paper_id": "openalex:W2092764579",
+      "text": "A significant linear relationship between alcohol consumption and all-cause mortality is found for females under 60 years of age at baseline over 15 years of follow-up.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092764579:c2",
+      "paper_id": "openalex:W2092764579",
+      "text": "A significant linear relationship between alcohol consumption and all-cause mortality is found for males under 60 years of age at baseline over 15 years of follow-up.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092764579:c3",
+      "paper_id": "openalex:W2092764579",
+      "text": "A non-significant U-shaped relationship between alcohol consumption and all-cause mortality is found for older participants.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092764579:c4",
+      "paper_id": "openalex:W2092764579",
+      "text": "The linear relationship between alcohol consumption and all-cause mortality remains stable under adjustment for nutritional variables.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092764579:c5",
+      "paper_id": "openalex:W2092764579",
+      "text": "The linear relationship between alcohol consumption and all-cause mortality remains stable under adjustment for smoking.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092764579:c6",
+      "paper_id": "openalex:W2092764579",
+      "text": "Excluding people with a baseline heart disease history yields a more pronounced linear relationship for females under 60 years of age.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092764579:c7",
+      "paper_id": "openalex:W2092764579",
+      "text": "Excluding people with a baseline heart disease history yields a more pronounced linear relationship for males under 60 years of age.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092764579:c8",
+      "paper_id": "openalex:W2092764579",
+      "text": "The curvilinear relationship for men found in previous research is partly due to the age groups examined.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2092764579:e1",
+      "claim_id": "openalex:W2092764579:c1",
+      "description": "Abstract reports a significant linear relationship for females and males under 60 years of age at baseline, based on a 15-year follow-up of a large US representative cohort.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2092764579:e2",
+      "claim_id": "openalex:W2092764579:c2",
+      "description": "Abstract reports a significant linear relationship for females and males under 60 years of age at baseline, based on a 15-year follow-up of a large US representative cohort.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2092764579:e3",
+      "claim_id": "openalex:W2092764579:c3",
+      "description": "Abstract reports a non-significant U-shape for the older ones (age 60 and over at baseline).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2092764579:e4",
+      "claim_id": "openalex:W2092764579:c4",
+      "description": "Abstract states both results remain stable for different kinds of adjustment including adjustment for nutritional variables and smoking.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2092764579:e5",
+      "claim_id": "openalex:W2092764579:c5",
+      "description": "Abstract states both results remain stable for different kinds of adjustment including adjustment for nutritional variables and smoking.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2092764579:e6",
+      "claim_id": "openalex:W2092764579:c6",
+      "description": "Abstract states excluding people with heart disease history at baseline leads to an even more pronounced linear relationship for both males and females under 60 years of age.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2092764579:e7",
+      "claim_id": "openalex:W2092764579:c7",
+      "description": "Abstract states excluding people with heart disease history at baseline leads to an even more pronounced linear relationship for both males and females under 60 years of age.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2092764579:e8",
+      "claim_id": "openalex:W2092764579:c8",
+      "description": "Abstract states the curvilinear relationship for men found in previous research is partly due to the age groups examined.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2092764579:m1",
+      "paper_id": "openalex:W2092764579",
+      "name": "Longitudinal cohort analysis with 15-year follow-up",
+      "description": "Examines the relationship between alcohol consumption at baseline and all-cause mortality over 15 years in a large US representative cohort with baseline interview and examination data.",
+      "datasets": [
+        "Large US representative cohort with detailed baseline interview and examination data"
+      ],
+      "conditions": [
+        "15-year follow-up",
+        "stratification by age under 60 versus 60 and older at baseline",
+        "adjustment for nutritional variables and smoking",
+        "exclusion of people with baseline heart disease history"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.987158Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

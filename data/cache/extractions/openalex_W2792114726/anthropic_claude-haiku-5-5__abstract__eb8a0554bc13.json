@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2792114726",
+  "claims": [
+    {
+      "id": "openalex:W2792114726:c1",
+      "paper_id": "openalex:W2792114726",
+      "text": "The percentage of residents working from home in salaried jobs had a positive and significant impact on median household income at the census-tract level.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792114726:c2",
+      "paper_id": "openalex:W2792114726",
+      "text": "The percentage of residents working from home in self-employed jobs had a positive and significant impact on median household income at the census-tract level.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792114726:c3",
+      "paper_id": "openalex:W2792114726",
+      "text": "Spillovers from levels of telework in neighbouring communities exist, although the direction of impact differs by worker category.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2792114726:e1",
+      "claim_id": "openalex:W2792114726:c1",
+      "description": "Maximum likelihood regression using a spatial Durbin error model (SDEM) on 2011–2015 American Community Survey census-tract data, controlling for employment by industry, educational attainment, and broadband availability.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2792114726:e2",
+      "claim_id": "openalex:W2792114726:c2",
+      "description": "Maximum likelihood regression using a spatial Durbin error model (SDEM) on 2011–2015 American Community Survey census-tract data, controlling for employment by industry, educational attainment, and broadband availability.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2792114726:e3",
+      "claim_id": "openalex:W2792114726:c3",
+      "description": "SDEM results indicate spillovers from telework levels in neighbouring communities, with direction differing by worker category.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2792114726:m1",
+      "paper_id": "openalex:W2792114726",
+      "name": "Spatial Durbin error model (SDEM) regression on census-tract telework data",
+      "description": "Maximum likelihood spatial Durbin error model regressing median household income on census-tract work-from-home shares, controlling for industry employment, education, and broadband availability.",
+      "datasets": [
+        "2011–2015 American Community Survey census-tract work-from-home statistics"
+      ],
+      "conditions": [
+        "census-tract level",
+        "controls for industry employment, educational attainment, and broadband availability"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.365614Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

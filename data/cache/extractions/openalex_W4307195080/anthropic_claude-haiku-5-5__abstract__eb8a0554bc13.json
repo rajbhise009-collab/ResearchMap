@@ -1,0 +1,109 @@
+{
+  "paper_id": "openalex:W4307195080",
+  "claims": [
+    {
+      "id": "openalex:W4307195080:c1",
+      "paper_id": "openalex:W4307195080",
+      "text": "Remote work is negatively related to bullying.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4307195080:c2",
+      "paper_id": "openalex:W4307195080",
+      "text": "Remote work is positively related to loneliness.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4307195080:c3",
+      "paper_id": "openalex:W4307195080",
+      "text": "Remote work is positively related to work engagement.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4307195080:c4",
+      "paper_id": "openalex:W4307195080",
+      "text": "Bullying is positively related to loneliness.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4307195080:c5",
+      "paper_id": "openalex:W4307195080",
+      "text": "Bullying is negatively related to work engagement.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4307195080:c6",
+      "paper_id": "openalex:W4307195080",
+      "text": "Bullying plays a partial mediating role in the relationship between remote work and employee outcomes.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4307195080:e1",
+      "claim_id": "openalex:W4307195080:c1",
+      "description": "Results showed remote work was negatively related to bullying in a cross-sectional sample of 1,511 Norwegian workers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4307195080:e2",
+      "claim_id": "openalex:W4307195080:c2",
+      "description": "Results showed remote work was positively related to loneliness in a cross-sectional sample of 1,511 Norwegian workers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4307195080:e3",
+      "claim_id": "openalex:W4307195080:c3",
+      "description": "Results showed remote work was positively related to work engagement in a cross-sectional sample of 1,511 Norwegian workers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4307195080:e4",
+      "claim_id": "openalex:W4307195080:c4",
+      "description": "Bullying was positively related to loneliness in the same sample.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4307195080:e5",
+      "claim_id": "openalex:W4307195080:c5",
+      "description": "Bullying was negatively related to work engagement in the same sample.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4307195080:e6",
+      "claim_id": "openalex:W4307195080:c6",
+      "description": "Bullying was found to play a partial mediating role, supporting the hypothesis.",
+      "strength": 0.65
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4307195080:m1",
+      "paper_id": "openalex:W4307195080",
+      "name": "Cross-sectional representative survey",
+      "description": "A cross-sectional survey design testing a hypothesized mediation model of remote work, bullying, loneliness, and work engagement.",
+      "datasets": [
+        "Representative sample of 1,511 Norwegian workers, collected September 2021"
+      ],
+      "conditions": [
+        "COVID-19 restrictions in Norway"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.446634Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

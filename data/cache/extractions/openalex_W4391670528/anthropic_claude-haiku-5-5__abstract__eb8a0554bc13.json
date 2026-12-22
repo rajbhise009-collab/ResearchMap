@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W4391670528",
+  "claims": [
+    {
+      "id": "openalex:W4391670528:c1",
+      "paper_id": "openalex:W4391670528",
+      "text": "L2 grit directly predicted foreign language achievement (FLA).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391670528:c2",
+      "paper_id": "openalex:W4391670528",
+      "text": "English self-efficacy directly predicted foreign language achievement (FLA).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391670528:c3",
+      "paper_id": "openalex:W4391670528",
+      "text": "Growth mindset influenced foreign language achievement (FLA) indirectly through the mediating role of L2 grit.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4391670528:e1",
+      "claim_id": "openalex:W4391670528:c1",
+      "description": "Abstract: \"both L2 grit and English self-efficacy directly predicted FLA\" (structural model, N = 379 intermediate EFL learners).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4391670528:e2",
+      "claim_id": "openalex:W4391670528:c2",
+      "description": "Abstract: \"both L2 grit and English self-efficacy directly predicted FLA\" (structural model, N = 379 intermediate EFL learners).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4391670528:e3",
+      "claim_id": "openalex:W4391670528:c3",
+      "description": "Abstract: \"the mediation analysis revealed that growth mindset influenced FLA indirectly through the mediating role of L2 grit.\"",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4391670528:m1",
+      "paper_id": "openalex:W4391670528",
+      "name": "Confirmatory factor analysis with Baron and Kenny mediation analysis",
+      "description": "Structural model examining growth mindset and self-efficacy effects on FLA, with L2 grit as mediator, tested via CFA and Baron and Kenny (1986) mediation analysis.",
+      "datasets": [
+        "Sample of 379 intermediate EFL learners"
+      ],
+      "conditions": [
+        "Intermediate learners of English as a foreign language (EFL)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.754384Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

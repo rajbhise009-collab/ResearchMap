@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W4214937718",
+  "claims": [
+    {
+      "id": "openalex:W4214937718:c1",
+      "paper_id": "openalex:W4214937718",
+      "text": "Gender stereotype lift instructions (females usually perform worse than males) led the SL group to outperform the other groups during practice on a balance task.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214937718:c2",
+      "paper_id": "openalex:W4214937718",
+      "text": "The SL group did not outperform the other groups at retention on the balance task.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214937718:c3",
+      "paper_id": "openalex:W4214937718",
+      "text": "Participants in the stereotype threat condition reported lower perceived competence.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214937718:c4",
+      "paper_id": "openalex:W4214937718",
+      "text": "Gender stereotypes can affect perceptions of competence in men.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214937718:c5",
+      "paper_id": "openalex:W4214937718",
+      "text": "Gender stereotypes can affect balance performance in men.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214937718:c6",
+      "paper_id": "openalex:W4214937718",
+      "text": "Gender stereotypes did not affect balance learning in men.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4214937718:e1",
+      "claim_id": "openalex:W4214937718:c1",
+      "description": "The results show that the SL group outperformed the other groups during practice, but not retention.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214937718:e2",
+      "claim_id": "openalex:W4214937718:c2",
+      "description": "The results show that the SL group outperformed the other groups during practice, but not retention.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214937718:e3",
+      "claim_id": "openalex:W4214937718:c3",
+      "description": "ST participants reported lower perceived competence.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214937718:e4",
+      "claim_id": "openalex:W4214937718:c4",
+      "description": "The findings show that gender stereotypes can affect perceptions of competence and balance performance, but not balance learning, in men.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4214937718:e5",
+      "claim_id": "openalex:W4214937718:c5",
+      "description": "The findings show that gender stereotypes can affect perceptions of competence and balance performance, but not balance learning, in men.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4214937718:e6",
+      "claim_id": "openalex:W4214937718:c6",
+      "description": "The findings show that gender stereotypes can affect perceptions of competence and balance performance, but not balance learning, in men.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4214937718:m1",
+      "paper_id": "openalex:W4214937718",
+      "name": "Gender stereotype instruction manipulation with balance task practice and retention test",
+      "description": "Forty-eight men received stereotype threat, stereotype lift, or control instructions before balance practice, followed by a retention test one day later.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat condition",
+        "stereotype lift condition",
+        "control condition, no gender stereotype instructions",
+        "retention test one day after practice"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.639099Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

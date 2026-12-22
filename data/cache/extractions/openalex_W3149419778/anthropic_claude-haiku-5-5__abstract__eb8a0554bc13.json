@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W3149419778",
+  "claims": [
+    {
+      "id": "openalex:W3149419778:c1",
+      "paper_id": "openalex:W3149419778",
+      "text": "Boys had significantly higher mean levels of growth mindsets than girls.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3149419778:c2",
+      "paper_id": "openalex:W3149419778",
+      "text": "Boys had significantly higher mean levels of math self-efficacy than girls.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3149419778:c3",
+      "paper_id": "openalex:W3149419778",
+      "text": "Boys had no statistically significant differences from girls on failure beliefs.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3149419778:c4",
+      "paper_id": "openalex:W3149419778",
+      "text": "Boys had no statistically significant differences from girls on math grade.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3149419778:c5",
+      "paper_id": "openalex:W3149419778",
+      "text": "Intelligence mindsets had a significant positive effect on math achievement.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3149419778:c6",
+      "paper_id": "openalex:W3149419778",
+      "text": "Failure beliefs played a full mediating role in the relationship between intelligence mindsets and math achievement.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3149419778:c7",
+      "paper_id": "openalex:W3149419778",
+      "text": "Math self-efficacy played a full mediating role in the relationship between intelligence mindsets and math achievement.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3149419778:c8",
+      "paper_id": "openalex:W3149419778",
+      "text": "Intelligence mindsets affected math achievement through the chain mediating role of failure beliefs and math self-efficacy.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3149419778:e1",
+      "claim_id": "openalex:W3149419778:c1",
+      "description": "Abstract reports boys had significantly higher mean growth mindsets than girls among 466 fifth graders (231 boys, 235 girls).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3149419778:e2",
+      "claim_id": "openalex:W3149419778:c2",
+      "description": "Abstract reports boys had significantly higher mean math self-efficacy than girls.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3149419778:e3",
+      "claim_id": "openalex:W3149419778:c3",
+      "description": "Abstract reports boys had no statistically significant differences to girls on failure beliefs.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3149419778:e4",
+      "claim_id": "openalex:W3149419778:c4",
+      "description": "Abstract reports boys had no statistically significant differences to girls on math grade.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3149419778:e5",
+      "claim_id": "openalex:W3149419778:c5",
+      "description": "Abstract reports intelligence mindsets had a significant positive effect on math achievement.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3149419778:e6",
+      "claim_id": "openalex:W3149419778:c6",
+      "description": "Abstract reports failure beliefs and math self-efficacy played a full mediating role between intelligence mindsets and math achievement.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3149419778:e7",
+      "claim_id": "openalex:W3149419778:c7",
+      "description": "Abstract reports math self-efficacy played a full mediating role, jointly with failure beliefs, between intelligence mindsets and math achievement.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3149419778:e8",
+      "claim_id": "openalex:W3149419778:c8",
+      "description": "Abstract reports intelligence mindsets affected math achievement through the chain mediating role of failure beliefs and math self-efficacy.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3149419778:m1",
+      "paper_id": "openalex:W3149419778",
+      "name": "Mediation analysis of intelligence mindsets and math achievement",
+      "description": "Examines whether failure beliefs and math self-efficacy mediate, individually and in chain, the relationship between intelligence mindsets and math achievement, with gender comparisons.",
+      "datasets": [
+        "466 fifth graders (231 boys, 235 girls) from two Chinese primary schools"
+      ],
+      "conditions": [
+        "Chinese primary school context",
+        "Fifth grade students"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.694846Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

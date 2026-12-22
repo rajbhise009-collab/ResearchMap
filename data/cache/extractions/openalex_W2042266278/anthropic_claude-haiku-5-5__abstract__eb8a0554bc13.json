@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W2042266278",
+  "claims": [
+    {
+      "id": "openalex:W2042266278:c1",
+      "paper_id": "openalex:W2042266278",
+      "text": "Engaging in a post-event discussion reinforced memory for both accurate and misleading information (replicating the memory conformity effect).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2042266278:c2",
+      "paper_id": "openalex:W2042266278",
+      "text": "When depleted participants engaged in post-event discussion, they recalled less of the accurate post-event information than non-depleted participants.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2042266278:c3",
+      "paper_id": "openalex:W2042266278",
+      "text": "When depleted participants engaged in post-event discussion, they recalled the same amount of misleading post-event information as non-depleted participants.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2042266278:c4",
+      "paper_id": "openalex:W2042266278",
+      "text": "Depleted witnesses may suffer the negative consequences of discussion (remembering incorrect post-event information) without the possible benefit of remembering correct information.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2042266278:e1",
+      "claim_id": "openalex:W2042266278:c1",
+      "description": "Replicating the memory conformity effect, engaging in a post-event discussion reinforced memory for both accurate and misleading information.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2042266278:e2",
+      "claim_id": "openalex:W2042266278:c2",
+      "description": "However, when depleted participants engaged in post-event discussion, they recalled less of the accurate (but the same amount of misleading) post-event information than non-depleted participants.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2042266278:e3",
+      "claim_id": "openalex:W2042266278:c3",
+      "description": "However, when depleted participants engaged in post-event discussion, they recalled less of the accurate (but the same amount of misleading) post-event information than non-depleted participants.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2042266278:e4",
+      "claim_id": "openalex:W2042266278:c4",
+      "description": "This research suggests that depleted witnesses may suffer the negative consequences of discussion (remembering incorrect post-event information) without the possible benefit of remembering correct information.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2042266278:m1",
+      "paper_id": "openalex:W2042266278",
+      "name": "Experimentally induced ego depletion with post-event discussion memory conformity paradigm",
+      "description": "Participants viewed a mock crime video, completed a depleting or non-depleting control task, then either discussed the video with a confederate who introduced accurate and misleading information or completed an individual recall task.",
+      "datasets": [
+        "mock crime video"
+      ],
+      "conditions": [
+        "ego depletion (depleting task)",
+        "non-depleting control task",
+        "post-event discussion with confederate",
+        "individual recall task"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.683860Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

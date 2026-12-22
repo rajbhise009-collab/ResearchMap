@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2946503936",
+  "claims": [
+    {
+      "id": "openalex:W2946503936:c1",
+      "paper_id": "openalex:W2946503936",
+      "text": "Students with learning disabilities who are more vulnerable to stereotype threat have lower academic scores at Time 2, even after controlling for Time 1 academic score.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2946503936:c2",
+      "paper_id": "openalex:W2946503936",
+      "text": "The relation between stereotype threat vulnerability and later academic score (Study 1) is moderated by psychological disengagement.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2946503936:c3",
+      "paper_id": "openalex:W2946503936",
+      "text": "In Study 2, the effect of stereotype threat on academic persistence is significant among students with low psychological disengagement.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2946503936:c4",
+      "paper_id": "openalex:W2946503936",
+      "text": "In Study 2, the effect of stereotype threat on academic persistence is not significant among psychologically disengaged students.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2946503936:e1",
+      "claim_id": "openalex:W2946503936:c1",
+      "description": "Study 1: 120 students with learning disabilities completed stereotype threat vulnerability and psychological disengagement measures; academic scores were collected at two time points.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2946503936:e2",
+      "claim_id": "openalex:W2946503936:c2",
+      "description": "Study 1 results showed the stereotype threat to Time 2 academic score relation was moderated by psychological disengagement.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2946503936:e3",
+      "claim_id": "openalex:W2946503936:c3",
+      "description": "Study 2: 62 sophomore students with learning disabilities completed stereotype threat, academic persistence, and psychological disengagement measures; the effect was significant among low-disengagement students.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2946503936:e4",
+      "claim_id": "openalex:W2946503936:c4",
+      "description": "Study 2: the effect of stereotype threat on academic persistence was not significant among psychologically disengaged students.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2946503936:m1",
+      "paper_id": "openalex:W2946503936",
+      "name": "Study 1 longitudinal moderation analysis",
+      "description": "Students with learning disabilities completed stereotype threat and psychological disengagement measures, with academic scores collected at two time points and Time 1 controlled.",
+      "datasets": [
+        "120 high school students with learning disabilities"
+      ],
+      "conditions": [
+        "students with learning disabilities",
+        "two time points",
+        "controlling for Time 1 academic score"
+      ]
+    },
+    {
+      "id": "openalex:W2946503936:m2",
+      "paper_id": "openalex:W2946503936",
+      "name": "Study 2 moderation analysis of academic persistence",
+      "description": "Sophomore students with learning disabilities completed measures of stereotype threat, academic persistence, and psychological disengagement, and the stereotype threat effect was tested across disengagement levels.",
+      "datasets": [
+        "62 sophomore students with learning disabilities"
+      ],
+      "conditions": [
+        "students with learning disabilities",
+        "low versus high psychological disengagement"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.608273Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

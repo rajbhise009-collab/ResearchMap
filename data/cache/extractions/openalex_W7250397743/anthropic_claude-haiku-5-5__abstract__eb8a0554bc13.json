@@ -1,0 +1,147 @@
+{
+  "paper_id": "openalex:W7250397743",
+  "claims": [
+    {
+      "id": "openalex:W7250397743:c1",
+      "paper_id": "openalex:W7250397743",
+      "text": "Higher smartphone recreational screen time significantly predicted a later rise in high arousal negative affect at the within-person level",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250397743:c2",
+      "paper_id": "openalex:W7250397743",
+      "text": "Smartphone recreational screen time did not significantly predict later low arousal or total negative affect",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250397743:c3",
+      "paper_id": "openalex:W7250397743",
+      "text": "Total negative affect significantly predicted a subsequent increase in smartphone recreational screen time (β = 0.15, 95% CI (0.11, 0.20))",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250397743:c4",
+      "paper_id": "openalex:W7250397743",
+      "text": "Low arousal negative affect significantly predicted a subsequent increase in smartphone recreational screen time (β = 0.20, 95% CI (0.15, 0.24))",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250397743:c5",
+      "paper_id": "openalex:W7250397743",
+      "text": "High arousal negative affect did not predict a subsequent increase in smartphone recreational screen time",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250397743:c6",
+      "paper_id": "openalex:W7250397743",
+      "text": "Physical activity moderated the path from smartphone recreational screen time to high arousal negative affect (β = −0.05, 95% CI (−0.08, −0.01))",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250397743:c7",
+      "paper_id": "openalex:W7250397743",
+      "text": "Physical activity did not moderate the other tested paths between smartphone recreational screen time and negative affect",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250397743:e1",
+      "claim_id": "openalex:W7250397743:c1",
+      "description": "Higher SRST significantly predicted a later rise in high arousal negative affect [β = 0.09, 95% CI (0.05, 0.13)]",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250397743:e2",
+      "claim_id": "openalex:W7250397743:c2",
+      "description": "Higher SRST significantly predicted a later rise in high arousal negative affect, but not in low arousal or total negative affect",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7250397743:e3",
+      "claim_id": "openalex:W7250397743:c3",
+      "description": "The reverse direction held as well: total negative affect [β = 0.15, 95% CI (0.11, 0.20)]",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250397743:e4",
+      "claim_id": "openalex:W7250397743:c4",
+      "description": "low arousal negative affect [β = 0.20, 95% CI (0.15, 0.24)] each significantly predicted a subsequent increase in SRST",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250397743:e5",
+      "claim_id": "openalex:W7250397743:c5",
+      "description": "whereas high arousal negative affect did not",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7250397743:e6",
+      "claim_id": "openalex:W7250397743:c6",
+      "description": "PA moderated only one path, from SRST to high arousal negative affect [β = −0.05, 95% CI (−0.08, −0.01)]",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250397743:e7",
+      "claim_id": "openalex:W7250397743:c7",
+      "description": "PA moderated only one path, from SRST to high arousal negative affect",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250397743:m1",
+      "paper_id": "openalex:W7250397743",
+      "name": "7-day smartphone diary study with Bayesian multilevel autoregressive cross-lagged models",
+      "description": "Objectively tracked smartphone recreational screen time and self-reported daily negative affect and physical activity were analyzed with Bayesian multilevel autoregressive cross-lagged models.",
+      "datasets": [
+        "7-day diary records from 332 young adults (mean age 19.03 years; 169 female)"
+      ],
+      "conditions": [
+        "Daily diary protocol over 7 days",
+        "SRST captured via smartphone operating system functions",
+        "Negative affect and PA from daily self-reports"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7250397743:l1",
+      "paper_id": "openalex:W7250397743",
+      "text": "Experimental designs are needed before the physical activity association is treated as a protective effect",
+      "normalized_category": "causal-inference-observational-design",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7250397743:l2",
+      "paper_id": "openalex:W7250397743",
+      "text": "Designs with activity measured before affect are needed before the physical activity association is treated as a protective effect",
+      "normalized_category": "temporal-ordering-of-measures",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7250397743:f1",
+      "paper_id": "openalex:W7250397743",
+      "text": "Experimental designs, and designs with activity measured before affect, are needed to test whether the physical activity association is a protective effect",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:05.317120Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W1968420508",
+  "claims": [
+    {
+      "id": "openalex:W1968420508:c1",
+      "paper_id": "openalex:W1968420508",
+      "text": "Structural equation modeling analyses of data from two public safety departments supported the hypothesized model in which the effect of stereotype threat on test performance is mediated by state anxiety and specific self-efficacy in a specified sequential order.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1968420508:c2",
+      "paper_id": "openalex:W1968420508",
+      "text": "The stereotype threat effect on promotion exam performance was small.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1968420508:c3",
+      "paper_id": "openalex:W1968420508",
+      "text": "The study used a self-report measure of stereotype threat.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1968420508:c4",
+      "paper_id": "openalex:W1968420508",
+      "text": "The study tested the stereotype threat effect in an actual employment context.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1968420508:e1",
+      "claim_id": "openalex:W1968420508:c1",
+      "description": "\"Using structural equation modeling analyses of data from two public safety departments in a metropolitan city indicated support for this model.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1968420508:e2",
+      "claim_id": "openalex:W1968420508:c2",
+      "description": "\"However, the stereotype threat effect was small, which may be because of the use of a job knowledge test, a promotion sample, or the composition of the applicant pool.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1968420508:e3",
+      "claim_id": "openalex:W1968420508:c3",
+      "description": "\"Noteworthy contributions include the use of a self-report measure of stereotype threat.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1968420508:e4",
+      "claim_id": "openalex:W1968420508:c4",
+      "description": "\"...a test of the stereotype threat effect in an actual employment context.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1968420508:m1",
+      "paper_id": "openalex:W1968420508",
+      "name": "Structural equation modeling field study of stereotype threat",
+      "description": "A field study using structural equation modeling to test a sequential mediation model (stereotype threat, state anxiety, specific self-efficacy) on a written job knowledge promotion test.",
+      "datasets": [
+        "Data from two public safety departments in a metropolitan city"
+      ],
+      "conditions": [
+        "Promotion context",
+        "Written job knowledge test",
+        "Self-report measure of stereotype threat"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1968420508:l1",
+      "paper_id": "openalex:W1968420508",
+      "text": "The small stereotype threat effect may be due to the use of a job knowledge test.",
+      "normalized_category": "measurement-instrument",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W1968420508:l2",
+      "paper_id": "openalex:W1968420508",
+      "text": "The small stereotype threat effect may be due to the promotion sample.",
+      "normalized_category": "sample-context",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W1968420508:l3",
+      "paper_id": "openalex:W1968420508",
+      "text": "The small stereotype threat effect may be due to the composition of the applicant pool.",
+      "normalized_category": "applicant-pool-composition",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.453504Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

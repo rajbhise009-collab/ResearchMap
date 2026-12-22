@@ -1,0 +1,121 @@
+{
+  "paper_id": "openalex:W4417447253",
+  "claims": [
+    {
+      "id": "openalex:W4417447253:c1",
+      "paper_id": "openalex:W4417447253",
+      "text": "Absent participation frictions, 94% of investors prefer holding stocks.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4417447253:c2",
+      "paper_id": "openalex:W4417447253",
+      "text": "The equity share of retirement wealth declines with age in the absence of participation frictions.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4417447253:c3",
+      "paper_id": "openalex:W4417447253",
+      "text": "Patterns of investor allocations implied by the frictionless analysis are markedly different from observed allocations.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4417447253:c4",
+      "paper_id": "openalex:W4417447253",
+      "text": "The estimated life-cycle model implies a relative risk aversion of 2.5.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4417447253:c5",
+      "paper_id": "openalex:W4417447253",
+      "text": "The estimated elasticity of intertemporal substitution (EIS) is 0.25.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4417447253:c6",
+      "paper_id": "openalex:W4417447253",
+      "text": "The estimated portfolio adjustment cost is $160.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4417447253:c7",
+      "paper_id": "openalex:W4417447253",
+      "text": "Low levels of stock market participation in retirement accounts are due to participation frictions rather than nonstandard preferences such as loss aversion.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4417447253:e1",
+      "claim_id": "openalex:W4417447253:c1",
+      "description": "Patterns of active choice in response to different default funds imply that, absent participation frictions, 94% of investors prefer holding stocks.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4417447253:e2",
+      "claim_id": "openalex:W4417447253:c2",
+      "description": "An equity share of retirement wealth declining with age, derived from patterns of active choice around 401(k) default options.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4417447253:e3",
+      "claim_id": "openalex:W4417447253:c3",
+      "description": "Frictionless implied patterns are markedly different from observed allocations.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4417447253:e4",
+      "claim_id": "openalex:W4417447253:c4",
+      "description": "Life-cycle model estimated using the 401(k) default quasi-experiment finds relative risk aversion of 2.5.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4417447253:e5",
+      "claim_id": "openalex:W4417447253:c5",
+      "description": "Life-cycle model estimated using the 401(k) default quasi-experiment finds EIS of 0.25.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4417447253:e6",
+      "claim_id": "openalex:W4417447253:c6",
+      "description": "Life-cycle model estimated using the 401(k) default quasi-experiment finds a $160 portfolio adjustment cost.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4417447253:e7",
+      "claim_id": "openalex:W4417447253:c7",
+      "description": "Results suggest low stock market participation in retirement accounts reflects participation frictions rather than nonstandard preferences such as loss aversion.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4417447253:m1",
+      "paper_id": "openalex:W4417447253",
+      "name": "401(k) default option quasi-experiment with life-cycle model estimation",
+      "description": "Uses variation in 401(k) default funds and active choice patterns to estimate a life-cycle portfolio choice model separating risk preferences from participation frictions.",
+      "datasets": [
+        "401(k) default option variation"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.553521Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

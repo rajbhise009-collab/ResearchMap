@@ -1,0 +1,59 @@
+{
+  "paper_id": "openalex:W2810544969",
+  "claims": [
+    {
+      "id": "openalex:W2810544969:c1",
+      "paper_id": "openalex:W2810544969",
+      "text": "The paper conducts a pre-registered cross-temporal meta-analysis of stereotype threat studies using multiple meta-analytic techniques.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2810544969:c2",
+      "paper_id": "openalex:W2810544969",
+      "text": "Recent reanalysis and replication attempts have failed to replicate stereotype threat findings.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2810544969:c3",
+      "paper_id": "openalex:W2810544969",
+      "text": "The paper frames two possibilities for conflicting stereotype threat results: the evidence was weak from the start, or something changed over time to reduce the likelihood of finding stereotype threat effects.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2810544969:e1",
+      "claim_id": "openalex:W2810544969:c2",
+      "description": "Abstract cites Zigerell (2017) reanalysis and Finnigan & Corker (2016) replication attempts as failing to replicate findings, while early studies tended to yield positive findings (Nguyen & Ryan, 2008).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2810544969:m1",
+      "paper_id": "openalex:W2810544969",
+      "name": "Pre-registered cross-temporal meta-analysis",
+      "description": "A pre-registered meta-analysis comparing stereotype threat effects across time periods using multiple meta-analytic techniques.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2810544969:l1",
+      "paper_id": "openalex:W2810544969",
+      "text": "Prior stereotype threat studies have yielded mixed findings, with early studies positive and recent reanalyses and replication attempts failing to replicate, which calls the paradigm's robustness into question.",
+      "normalized_category": "mixed-replication-evidence",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.599963Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

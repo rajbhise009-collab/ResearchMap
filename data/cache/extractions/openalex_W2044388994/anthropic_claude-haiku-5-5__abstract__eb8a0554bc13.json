@@ -1,0 +1,147 @@
+{
+  "paper_id": "openalex:W2044388994",
+  "claims": [
+    {
+      "id": "openalex:W2044388994:c1",
+      "paper_id": "openalex:W2044388994",
+      "text": "After controlling for covariates, the relation between total alcohol intake and the proportion reporting suboptimal health is J shaped.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2044388994:c2",
+      "paper_id": "openalex:W2044388994",
+      "text": "Heavy drinkers of any of the three types of alcoholic beverages have a higher prevalence of suboptimal health than non-drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2044388994:c3",
+      "paper_id": "openalex:W2044388994",
+      "text": "Light wine drinkers (1-2 glasses yesterday) have significantly lower odds of suboptimal health compared with non-wine drinkers (OR 0.72, 95% CI 0.56 to 0.92).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2044388994:c4",
+      "paper_id": "openalex:W2044388994",
+      "text": "Moderate wine drinkers (3-5 glasses yesterday) have significantly lower odds of suboptimal health compared with non-wine drinkers (OR 0.65, 95% CI 0.49 to 0.87).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2044388994:c5",
+      "paper_id": "openalex:W2044388994",
+      "text": "Moderate beer or spirits drinkers do not differ significantly from non-drinkers of these beverages in prevalence of suboptimal health.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2044388994:c6",
+      "paper_id": "openalex:W2044388994",
+      "text": "Beer preference drinkers have an odds ratio of 1.50 (95% CI 1.25 to 1.80) for suboptimal health compared with wine preference drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2044388994:c7",
+      "paper_id": "openalex:W2044388994",
+      "text": "A light to moderate wine intake is related to good self-perceived health.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2044388994:c8",
+      "paper_id": "openalex:W2044388994",
+      "text": "The causal relations creating the association between alcoholic beverage type and self-perceived health are unknown.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2044388994:e1",
+      "claim_id": "openalex:W2044388994:c1",
+      "description": "Main results: after controlling for covariates, the relation between total alcohol intake and proportion reporting suboptimal health was J shaped (cross-sectional survey, 12,039 subjects).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2044388994:e2",
+      "claim_id": "openalex:W2044388994:c2",
+      "description": "Main results: heavy drinkers of any of the three beverage types had a higher prevalence of suboptimal health than non-drinkers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2044388994:e3",
+      "claim_id": "openalex:W2044388994:c3",
+      "description": "Light wine (1-2 glasses yesterday) OR 0.72 (0.56 to 0.92) versus non-wine drinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2044388994:e4",
+      "claim_id": "openalex:W2044388994:c4",
+      "description": "Moderate wine (3-5 glasses yesterday) OR 0.65 (0.49 to 0.87) versus non-wine drinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2044388994:e5",
+      "claim_id": "openalex:W2044388994:c5",
+      "description": "Moderate beer or spirits drinkers did not differ significantly from non-drinkers of these beverages with regard to suboptimal health prevalence.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2044388994:e6",
+      "claim_id": "openalex:W2044388994:c6",
+      "description": "Beer preference drinkers had OR 1.50 (1.25 to 1.80) for suboptimal health compared with wine preference drinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2044388994:e7",
+      "claim_id": "openalex:W2044388994:c7",
+      "description": "Conclusions: a light to moderate wine intake is related to good self-perceived health, whereas this is not the case for beer and spirits.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2044388994:e8",
+      "claim_id": "openalex:W2044388994:c8",
+      "description": "Conclusions: the causal relations creating this association are unknown and should be considered when interpreting the relation to subsequent morbidity and mortality.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2044388994:m1",
+      "paper_id": "openalex:W2044388994",
+      "name": "Cross-sectional health survey (WHO Copenhagen Healthy City Survey)",
+      "description": "Cross-sectional survey of adults in Copenhagen, Denmark assessing beverage-specific alcohol intake and self-reported subjective health with covariate adjustment.",
+      "datasets": [
+        "WHO Copenhagen Healthy City Survey"
+      ],
+      "conditions": [
+        "4113 men and 7926 women aged 18 to 100 years",
+        "Intake assessed at last non-weekend day",
+        "Covariates: smoking, social networks, physical activity, BMI, education, chronic disease"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2044388994:l1",
+      "paper_id": "openalex:W2044388994",
+      "text": "The causal relations creating the association are unknown, so the association should be interpreted with caution.",
+      "normalized_category": "causal-inference-unidentified",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.125531Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

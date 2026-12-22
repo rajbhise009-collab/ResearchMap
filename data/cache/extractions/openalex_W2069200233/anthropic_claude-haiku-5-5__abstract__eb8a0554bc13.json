@@ -1,0 +1,130 @@
+{
+  "paper_id": "openalex:W2069200233",
+  "claims": [
+    {
+      "id": "openalex:W2069200233:c1",
+      "paper_id": "openalex:W2069200233",
+      "text": "Time 1 growth goals predicted Time 2 incremental theories positively.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2069200233:c2",
+      "paper_id": "openalex:W2069200233",
+      "text": "Time 1 growth goals predicted Time 2 entity theories negatively.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2069200233:c3",
+      "paper_id": "openalex:W2069200233",
+      "text": "Time 1 entity theories negatively predicted Time 2 entity theories.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2069200233:c4",
+      "paper_id": "openalex:W2069200233",
+      "text": "Time 1 incremental theories negatively predicted Time 2 incremental theories.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2069200233:c5",
+      "paper_id": "openalex:W2069200233",
+      "text": "Time 1 incremental theories and entity theories did not predict growth goals at Time 2.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2069200233:c6",
+      "paper_id": "openalex:W2069200233",
+      "text": "Entity and incremental theories are negatively reciprocally related across time.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2069200233:c7",
+      "paper_id": "openalex:W2069200233",
+      "text": "Growth goals seem to be directionally salient over incremental and entity theories.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2069200233:e1",
+      "claim_id": "openalex:W2069200233:c1",
+      "description": "RESULTS: Time 1 growth goals predicted Time 2 incremental theories (positively) in a classic cross-lagged panel design with 969 Australian high school students.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2069200233:e2",
+      "claim_id": "openalex:W2069200233:c2",
+      "description": "RESULTS: Time 1 growth goals predicted Time 2 entity theories (negatively).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2069200233:e3",
+      "claim_id": "openalex:W2069200233:c3",
+      "description": "RESULTS: Time 1 entity and incremental theories negatively predicted Time 2 incremental and entity theories respectively.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2069200233:e4",
+      "claim_id": "openalex:W2069200233:c4",
+      "description": "RESULTS: Time 1 entity and incremental theories negatively predicted Time 2 incremental and entity theories respectively.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2069200233:e5",
+      "claim_id": "openalex:W2069200233:c5",
+      "description": "RESULTS: Time 1 incremental theories and entity theories did not predict growth goals at Time 2.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2069200233:e6",
+      "claim_id": "openalex:W2069200233:c6",
+      "description": "CONCLUSION: This suggests that entity and incremental theories are negatively reciprocally related across time.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2069200233:e7",
+      "claim_id": "openalex:W2069200233:c7",
+      "description": "CONCLUSION: Growth goals seem to be directionally salient over incremental and entity theories.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2069200233:m1",
+      "paper_id": "openalex:W2069200233",
+      "name": "Classic cross-lagged panel design using structural equation modelling",
+      "description": "Longitudinal cross-lagged panel SEM examining ordering of growth goals, incremental theories, and entity theories across two time points one year apart.",
+      "datasets": [
+        "Longitudinal data of 969 Australian high school students"
+      ],
+      "conditions": [
+        "Time 1 and Time 2 (1 year later)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2069200233:f1",
+      "paper_id": "openalex:W2069200233",
+      "text": "Implications for promoting growth goals and growth mindsets are discussed.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:15.616620Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

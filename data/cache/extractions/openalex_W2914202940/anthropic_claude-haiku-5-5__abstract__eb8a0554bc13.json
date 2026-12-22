@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W2914202940",
+  "claims": [
+    {
+      "id": "openalex:W2914202940:c1",
+      "paper_id": "openalex:W2914202940",
+      "text": "Demographic parity is the mathematical notion of fairness that most closely matches lay people's perception of fairness in two distinct application scenarios.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914202940:c2",
+      "paper_id": "openalex:W2914202940",
+      "text": "The demographic parity finding remains intact when participants are explicitly told about alternative, more complicated definitions of fairness.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914202940:c3",
+      "paper_id": "openalex:W2914202940",
+      "text": "Adaptive experiments can identify the notion of fairness most compatible with each participant's choices through a small number of tests.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2914202940:e1",
+      "claim_id": "openalex:W2914202940:c1",
+      "description": "Perhaps surprisingly, we find that the most simplistic mathematical definition of fairness, namely demographic parity, most closely matches people's idea of fairness in two distinct application scenarios.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2914202940:e2",
+      "claim_id": "openalex:W2914202940:c2",
+      "description": "This conclusion remains intact even when we explicitly tell the participants about the alternative, more complicated definitions of fairness, and we reduce the cognitive burden of evaluating those notions for them.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2914202940:e3",
+      "claim_id": "openalex:W2914202940:c3",
+      "description": "We run adaptive experiments designed to pinpoint the most compatible notion of fairness with each participant's choices through a small number of tests.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2914202940:m1",
+      "paper_id": "openalex:W2914202940",
+      "name": "Adaptive descriptive experiments on lay-people fairness perception",
+      "description": "Adaptive experiments that identify, per participant, the mathematical fairness notion most compatible with their choices across two application scenarios.",
+      "datasets": [],
+      "conditions": [
+        "two distinct application scenarios",
+        "participants informed about alternative fairness definitions",
+        "reduced cognitive burden of evaluating notions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.665702Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

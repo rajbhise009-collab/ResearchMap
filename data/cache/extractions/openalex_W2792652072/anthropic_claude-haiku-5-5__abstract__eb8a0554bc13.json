@@ -1,0 +1,121 @@
+{
+  "paper_id": "openalex:W2792652072",
+  "claims": [
+    {
+      "id": "openalex:W2792652072:c1",
+      "paper_id": "openalex:W2792652072",
+      "text": "After the gender stereotype was activated, psychology students assessed a child's behaviors more negatively when they believed the child was a boy.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792652072:c2",
+      "paper_id": "openalex:W2792652072",
+      "text": "Boys' performance on one cognitive score declined following stereotype threat.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792652072:c3",
+      "paper_id": "openalex:W2792652072",
+      "text": "Regression path analyses suggested moderation by stigma consciousness.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792652072:c4",
+      "paper_id": "openalex:W2792652072",
+      "text": "There were mediating effects of the gender stereotype operating through stereotype endorsement.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792652072:c5",
+      "paper_id": "openalex:W2792652072",
+      "text": "There were suppressing effects of the gender stereotype operating through stereotype endorsement.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792652072:c6",
+      "paper_id": "openalex:W2792652072",
+      "text": "The gender stereotype might contribute to the overdiagnosis of ADHD in boys.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2792652072:e1",
+      "claim_id": "openalex:W2792652072:c1",
+      "description": "Experiment 1: after the stereotype was activated, psychology students rated a 'boy,' a 'girl,' or a 'child' on a behavioral assessment scale; the gender stereotype led students to assess behaviors more negatively if they thought the child was a boy.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2792652072:e2",
+      "claim_id": "openalex:W2792652072:c2",
+      "description": "Experiment 2: 103 children (boys and girls) completed neuropsychological tasks under stereotype threat or neutral conditions; boys' performance on one cognitive score declined following stereotype threat.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2792652072:e3",
+      "claim_id": "openalex:W2792652072:c3",
+      "description": "Regression path analyses suggested moderation by stigma consciousness.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2792652072:e4",
+      "claim_id": "openalex:W2792652072:c4",
+      "description": "Regression path analyses reported mediating effects through stereotype endorsement.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2792652072:e5",
+      "claim_id": "openalex:W2792652072:c5",
+      "description": "Regression path analyses reported suppressing effects through stereotype endorsement.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2792652072:e6",
+      "claim_id": "openalex:W2792652072:c6",
+      "description": "Authors state that their results suggest the gender stereotype might contribute to the overdiagnosis of ADHD in boys.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2792652072:m1",
+      "paper_id": "openalex:W2792652072",
+      "name": "Stereotype activation with behavioral assessment rating",
+      "description": "Psychology students rated a 'boy', 'girl', or 'child' on a behavioral assessment scale after stereotype activation.",
+      "datasets": [],
+      "conditions": [
+        "stereotype activated",
+        "target labelled as boy, girl, or child"
+      ]
+    },
+    {
+      "id": "openalex:W2792652072:m2",
+      "paper_id": "openalex:W2792652072",
+      "name": "Stereotype threat neuropsychological testing with path analysis",
+      "description": "103 children completed neuropsychological tasks under stereotype threat or neutral conditions, analysed with regression path analyses.",
+      "datasets": [
+        "103 children (boys and girls)"
+      ],
+      "conditions": [
+        "stereotype threat",
+        "neutral condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.597574Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

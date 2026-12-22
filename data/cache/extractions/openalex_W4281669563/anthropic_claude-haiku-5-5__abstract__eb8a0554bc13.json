@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W4281669563",
+  "claims": [
+    {
+      "id": "openalex:W4281669563:c1",
+      "paper_id": "openalex:W4281669563",
+      "text": "Opt-out (pre-scheduled appointment) group showed a 3.2 percentage point higher COVID-19 vaccination rate than the opt-in group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281669563:c2",
+      "paper_id": "openalex:W4281669563",
+      "text": "Switching the default option yielded a 32% relative increase in vaccination (13.1% vs. 9.9%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281669563:c3",
+      "paper_id": "openalex:W4281669563",
+      "text": "A significant portion of unvaccinated adults may not hold strong beliefs against vaccination but rather tend to inaction.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4281669563:e1",
+      "claim_id": "openalex:W4281669563:c1",
+      "description": "RCT in northern Italy with 2000 adults aged 50-59; difference of 3.2 percentage points between opt-out and opt-in groups.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4281669563:e2",
+      "claim_id": "openalex:W4281669563:c2",
+      "description": "Highlights report a 32% relative increase (13.1% vs. 9.9%) in vaccination for the opt-out group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4281669563:e3",
+      "claim_id": "openalex:W4281669563:c3",
+      "description": "Conclusions state that remaining unvaccinated adults may be nudged toward vaccination with reduced action required, interpreted as inaction rather than strong beliefs.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4281669563:m1",
+      "paper_id": "openalex:W4281669563",
+      "name": "Randomized controlled trial of default-option nudge for COVID-19 vaccination",
+      "description": "Adults aged 50-59 were randomly assigned to an opt-in group (invited to set an appointment) or an opt-out group (assigned an individual appointment) to test vaccine uptake.",
+      "datasets": [
+        "2000 adults aged 50-59 in northern Italy"
+      ],
+      "conditions": [
+        "opt-in default (invited to schedule)",
+        "opt-out default (pre-scheduled appointment)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.537595Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

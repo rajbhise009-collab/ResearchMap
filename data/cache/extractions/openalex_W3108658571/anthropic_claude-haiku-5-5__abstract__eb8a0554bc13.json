@@ -1,0 +1,78 @@
+{
+  "paper_id": "openalex:W3108658571",
+  "claims": [
+    {
+      "id": "openalex:W3108658571:c1",
+      "paper_id": "openalex:W3108658571",
+      "text": "Fair ranking algorithms generally improve the selection rates of underrepresented minorities in online hiring.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3108658571:c2",
+      "paper_id": "openalex:W3108658571",
+      "text": "The effectiveness of fair ranking algorithms relies heavily on job contexts and candidate profiles.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3108658571:c3",
+      "paper_id": "openalex:W3108658571",
+      "text": "The study carries out a large-scale user study simulating online hiring scenarios with data from TaskRabbit.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3108658571:e1",
+      "claim_id": "openalex:W3108658571:c1",
+      "description": "Abstract: \"Our results demonstrate that while fair ranking algorithms generally improve the selection rates of underrepresented minorities, their effectiveness relies heavily on the job contexts and candidate profiles.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3108658571:e2",
+      "claim_id": "openalex:W3108658571:c2",
+      "description": "Abstract: \"their effectiveness relies heavily on the job contexts and candidate profiles.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3108658571:e3",
+      "claim_id": "openalex:W3108658571:c3",
+      "description": "Abstract: \"We carry out a large-scale user study simulating online hiring scenarios with data from TaskRabbit, a popular online freelancing site.\"",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3108658571:m1",
+      "paper_id": "openalex:W3108658571",
+      "name": "Large-scale user study simulating online hiring",
+      "description": "A large-scale user study that simulates online hiring scenarios using TaskRabbit data to examine how fair ranking, job context, and employer biases affect hiring decisions.",
+      "datasets": [
+        "TaskRabbit"
+      ],
+      "conditions": [
+        "Fair ranking algorithms (e.g., Det-Greedy)",
+        "Job context",
+        "Inherent biases of employers",
+        "Candidate profiles"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3108658571:l1",
+      "paper_id": "openalex:W3108658571",
+      "text": "There is little to no prior work exploring whether fair ranking algorithms actually improve real-world outcomes (e.g., hiring decisions) for underrepresented groups.",
+      "normalized_category": "unvalidated-real-world-outcomes",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.673137Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

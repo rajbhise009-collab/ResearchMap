@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W4224758975",
+  "claims": [
+    {
+      "id": "openalex:W4224758975:c1",
+      "paper_id": "openalex:W4224758975",
+      "text": "All behavioural interventions (nudge, think, boost, nudge+) increase intentions for climate-friendly diets.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224758975:c2",
+      "paper_id": "openalex:W4224758975",
+      "text": "Encouraging reflection prior to nudging (nudge+) strengthens the treatment effects on intentions for climate-friendly diets.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224758975:c3",
+      "paper_id": "openalex:W4224758975",
+      "text": "There is no evidence of negative behavioural spillovers, as measured by participants' donations to pro-social charities.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224758975:c4",
+      "paper_id": "openalex:W4224758975",
+      "text": "Nudges are hard to scale up, according to recent evidence.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4224758975:e1",
+      "claim_id": "openalex:W4224758975:c1",
+      "description": "Online experiment with 3,074 participants in the United Kingdom comparing nudges to reflective interventions over orders of low-carbon meals; all behavioural interventions increased intentions.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4224758975:e2",
+      "claim_id": "openalex:W4224758975:c2",
+      "description": "Abstract reports that encouraging reflection prior to nudging (nudge+) strengthens these treatment effects.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4224758975:e3",
+      "claim_id": "openalex:W4224758975:c3",
+      "description": "Abstract reports no evidence of negative behavioural spillovers as measured by participants' donations to pro-social charities.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4224758975:e4",
+      "claim_id": "openalex:W4224758975:c4",
+      "description": "Abstract states that recent evidence shows nudges are hard to scale up, cited as motivation.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4224758975:m1",
+      "paper_id": "openalex:W4224758975",
+      "name": "Online randomised experiment comparing nudge, think, boost and nudge+",
+      "description": "Systematically compares nudges with reflective interventions (think, boost, nudge+) over orders of low-carbon meals in an online experiment.",
+      "datasets": [
+        "Online experiment sample of 3,074 participants in the United Kingdom"
+      ],
+      "conditions": [
+        "nudge",
+        "think",
+        "boost",
+        "nudge+"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.536166Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

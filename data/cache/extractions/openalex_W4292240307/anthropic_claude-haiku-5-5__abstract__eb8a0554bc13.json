@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W4292240307",
+  "claims": [
+    {
+      "id": "openalex:W4292240307:c1",
+      "paper_id": "openalex:W4292240307",
+      "text": "Maternal ultra-processed food consumption during pregnancy was associated with lower child Verbal Scale score on the McCarthy Scales (B = -2.29 [95% CI -4.13; -0.46], p-for-trend = 0.02) when comparing highest vs lowest tertile of UPF consumption",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4292240307:c2",
+      "paper_id": "openalex:W4292240307",
+      "text": "No associations were observed between maternal UPF consumption during pregnancy and the other McCarthy Scales cognitive domains or the Bayley Scales",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4292240307:c3",
+      "paper_id": "openalex:W4292240307",
+      "text": "UPF consumption among pregnant women represented an average of 17% of the total diet",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4292240307:c4",
+      "paper_id": "openalex:W4292240307",
+      "text": "Sugar-sweetened beverages were the most commonly consumed type of UPF among pregnant women (40%)",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4292240307:e1",
+      "claim_id": "openalex:W4292240307:c1",
+      "description": "Children born to mothers in the highest tertile of UPF consumption (28.9% or more of the total diet) vs the lowest tertile (7.2% or less) showed a lower score (B = -2.29 [95% CI -4.13; -0.46]) in the Verbal Scale of the McCarthy Scales (p-for-trend = 0.02)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4292240307:e2",
+      "claim_id": "openalex:W4292240307:c2",
+      "description": "No associations were observed with the McCarthy Scales assessing other cognitive domains or with the Bayley Scales",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4292240307:e3",
+      "claim_id": "openalex:W4292240307:c3",
+      "description": "UPF consumption among pregnant women represented an average of 17% of the total diet, with sugar-sweetened beverages being the most commonly consumed type of UPF (40%)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4292240307:e4",
+      "claim_id": "openalex:W4292240307:c4",
+      "description": "with sugar-sweetened beverages being the most commonly consumed type of UPF (40%)",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4292240307:m1",
+      "paper_id": "openalex:W4292240307",
+      "name": "INMA birth cohort prospective analysis of maternal UPF intake and child neurodevelopment",
+      "description": "Multivariate linear regression of child neuropsychological scores on tertiles of maternal pregnancy UPF consumption, with dietary intake assessed by 101-item FFQ and UPFs classified by NOVA.",
+      "datasets": [
+        "INMA project Spanish birth cohort (2377 mother-offspring pairs, recruited 2004-2008)"
+      ],
+      "conditions": [
+        "third trimester dietary assessment via 101-item food frequency questionnaire",
+        "NOVA classification of UPFs",
+        "Bayley Scales at 1 year (n=1929)",
+        "McCarthy Scales at 4-5 years (n=1679)",
+        "adjusted for family and child characteristics"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4292240307:l1",
+      "paper_id": "openalex:W4292240307",
+      "text": "Only the Verbal Scale of the McCarthy Scales showed an association; no associations were observed with other McCarthy domains or the Bayley Scales, so the overall association is limited to one cognitive domain",
+      "normalized_category": "limited-outcome-domain-association",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.908216Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

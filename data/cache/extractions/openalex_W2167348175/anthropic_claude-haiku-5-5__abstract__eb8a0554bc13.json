@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2167348175",
+  "claims": [
+    {
+      "id": "openalex:W2167348175:c1",
+      "paper_id": "openalex:W2167348175",
+      "text": "Men outperformed women on a novel visuospatial test when told men outperform women (explicit stereotype threat condition).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2167348175:c2",
+      "paper_id": "openalex:W2167348175",
+      "text": "Men outperformed women on a novel visuospatial test when given no gender-relevant information (implicit stereotype threat condition).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2167348175:c3",
+      "paper_id": "openalex:W2167348175",
+      "text": "Women's performance did not differ significantly from men's when told there is no gender difference (nullified stereotype condition).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2167348175:c4",
+      "paper_id": "openalex:W2167348175",
+      "text": "The gender-difference effect under stereotype threat was most pronounced for difficult line judgments.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2167348175:c5",
+      "paper_id": "openalex:W2167348175",
+      "text": "Stereotypes regarding visuospatial ability influence performance despite being less culturally salient than stereotypes of other cognitive abilities.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2167348175:e1",
+      "claim_id": "openalex:W2167348175:c1",
+      "description": "Undergraduates (N = 194) were told that men outperform women on the test (explicit threat); men outperformed women in the explicit threat group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2167348175:e2",
+      "claim_id": "openalex:W2167348175:c2",
+      "description": "Men outperformed women in the implicit stereotype threat group, which received no gender-relevant information.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2167348175:e3",
+      "claim_id": "openalex:W2167348175:c3",
+      "description": "Women's performance did not differ significantly from men's when told men and women do not differ (nullified stereotype).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2167348175:e4",
+      "claim_id": "openalex:W2167348175:c4",
+      "description": "The effect was most pronounced for difficult line judgments.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2167348175:e5",
+      "claim_id": "openalex:W2167348175:c5",
+      "description": "Authors state that these findings suggest stereotypes influence performance nonetheless, despite lower cultural salience.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2167348175:m1",
+      "paper_id": "openalex:W2167348175",
+      "name": "Three-condition stereotype threat experiment on a novel visuospatial test",
+      "description": "Undergraduates were randomly exposed to explicit threat, implicit threat, or nullified stereotype framing before completing a novel visuospatial ability test, and gender performance differences were compared across conditions.",
+      "datasets": [
+        "Novel visuospatial ability test with line judgments (N = 194 undergraduates)"
+      ],
+      "conditions": [
+        "explicit stereotype threat",
+        "implicit stereotype threat",
+        "nullified stereotype (no gender difference)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.556858Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W1967078177",
+  "claims": [
+    {
+      "id": "openalex:W1967078177:c1",
+      "paper_id": "openalex:W1967078177",
+      "text": "Women consuming 5 or more drinks per week during pregnancy had a stillbirth risk ratio of 2.96 (95% CI 1.37-6.41) compared with women consuming less than 1 drink per week.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1967078177:c2",
+      "paper_id": "openalex:W1967078177",
+      "text": "Adjustment for smoking, caffeine intake, age, prepregnancy BMI, marital status, occupational status, education, parity, and sex of the child did not change the stillbirth association conclusions.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1967078177:c3",
+      "paper_id": "openalex:W1967078177",
+      "text": "Restricting the highest intake group to women consuming 5-14 drinks per week yielded a stillbirth risk ratio of 3.13 (95% CI 1.45-6.77).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1967078177:c4",
+      "paper_id": "openalex:W1967078177",
+      "text": "The rate of stillbirth due to fetoplacental dysfunction increased across alcohol intake categories, from 1.37 per 1,000 births (<1 drink/week) to 8.83 per 1,000 births (5 or more drinks/week).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1967078177:c5",
+      "paper_id": "openalex:W1967078177",
+      "text": "The increased stillbirth risk could not be attributed to effects of alcohol on low birth weight, preterm delivery, or malformations.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1967078177:c6",
+      "paper_id": "openalex:W1967078177",
+      "text": "There was little if any association between alcohol intake during pregnancy and infant death.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1967078177:e1",
+      "claim_id": "openalex:W1967078177:c1",
+      "description": "Risk ratio for stillbirth among women consuming >=5 drinks/week was 2.96 (95% CI 1.37, 6.41) versus <1 drink/week; 116 stillbirths among 24,768 singleton pregnancies.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W1967078177:e2",
+      "claim_id": "openalex:W1967078177:c2",
+      "description": "Adjustment for listed covariates did not change the conclusions.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1967078177:e3",
+      "claim_id": "openalex:W1967078177:c3",
+      "description": "Risk ratio = 3.13, 95% CI 1.45, 6.77 when highest group restricted to 5-14 drinks/week.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W1967078177:e4",
+      "claim_id": "openalex:W1967078177:c4",
+      "description": "Stillbirth rate due to fetoplacental dysfunction rose from 1.37 to 8.83 per 1,000 births across alcohol categories.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W1967078177:e5",
+      "claim_id": "openalex:W1967078177:c5",
+      "description": "Increased risk could not be attributed to low birth weight, preterm delivery, or malformations.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1967078177:e6",
+      "claim_id": "openalex:W1967078177:c6",
+      "description": "Little if any association between alcohol intake and infant death (119 infant deaths).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1967078177:m1",
+      "paper_id": "openalex:W1967078177",
+      "name": "Prospective cohort study with questionnaires and hospital files",
+      "description": "Prospective cohort of pregnant women receiving routine antenatal care, with alcohol intake and covariates from self-administered questionnaires and hospital records, analyzed with risk ratios.",
+      "datasets": [
+        "Aarhus University Hospital antenatal cohort, Denmark, 1989-1996 (24,768 singleton pregnancies)"
+      ],
+      "conditions": [
+        "Routine antenatal care",
+        "Singleton pregnancies",
+        "Alcohol intake categories during pregnancy"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.066015Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

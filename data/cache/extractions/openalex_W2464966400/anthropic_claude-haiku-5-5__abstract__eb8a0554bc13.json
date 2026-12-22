@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W2464966400",
+  "claims": [
+    {
+      "id": "openalex:W2464966400:c1",
+      "paper_id": "openalex:W2464966400",
+      "text": "The article draws on data and findings from a recent study examining mathematics learning and identity in non-credit-bearing remedial math courses.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2464966400:c2",
+      "paper_id": "openalex:W2464966400",
+      "text": "The article centers on three vignettes that highlight features of identity threat in situ.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2464966400:c3",
+      "paper_id": "openalex:W2464966400",
+      "text": "Threatening stereotypes unfold in an institutional context in which African Americans are overrepresented.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2464966400:e1",
+      "claim_id": "openalex:W2464966400:c1",
+      "description": "Drawing on data and findings from a recent study examining mathematics learning and identity in non-credit-bearing remedial math courses, the article centers on three vignettes.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2464966400:e2",
+      "claim_id": "openalex:W2464966400:c2",
+      "description": "The article centers on three vignettes that highlight features of identity threat in situ: identity contingency detection, threat susceptibility, stereotype cues, transmission of stereotypes, and pedagogical implications.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2464966400:e3",
+      "claim_id": "openalex:W2464966400:c3",
+      "description": "The purpose of this article is to shed light on scenarios in which threatening stereotypes unfold, specifically in an institutional context in which African Americans are overrepresented.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2464966400:m1",
+      "paper_id": "openalex:W2464966400",
+      "name": "Vignette-based analysis of identity threat in remedial math learning",
+      "description": "The authors examine three vignettes drawn from a recent study of mathematics learning in non-credit-bearing remedial math courses to illustrate identity threat in situ.",
+      "datasets": [
+        "Data from a recent study of mathematics learning and identity in non-credit-bearing remedial math courses"
+      ],
+      "conditions": [
+        "Institutional context in which African Americans are overrepresented",
+        "Non-credit-bearing remedial math courses"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2464966400:l1",
+      "paper_id": "openalex:W2464966400",
+      "text": "The influence of stereotypes on learning beyond testing situations has been largely unexplored, with only a few notable exceptions.",
+      "normalized_category": "unexplored-scope-beyond-testing",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2464966400:f1",
+      "paper_id": "openalex:W2464966400",
+      "text": "Implications for studying the intersection of stereotypes and learning experiences.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:12.575140Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

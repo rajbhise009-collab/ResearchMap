@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W4386492609",
+  "claims": [
+    {
+      "id": "openalex:W4386492609:c1",
+      "paper_id": "openalex:W4386492609",
+      "text": "Red 40 damages DNA both in vitro and in vivo",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386492609:c2",
+      "paper_id": "openalex:W4386492609",
+      "text": "Consumption of Red 40 in the presence of a high-fat diet for 10 months leads to dysbiosis in mice",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386492609:c3",
+      "paper_id": "openalex:W4386492609",
+      "text": "Consumption of Red 40 in the presence of a high-fat diet for 10 months leads to low-grade colonic inflammation in mice",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386492609:c4",
+      "paper_id": "openalex:W4386492609",
+      "text": "Red 40 is a dangerous compound that dysregulates key players involved in the development of early-onset colorectal cancer",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4386492609:e1",
+      "claim_id": "openalex:W4386492609:c1",
+      "description": "Abstract: 'Our results show that Red 40 damages DNA both in vitro and in vivo'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4386492609:e2",
+      "claim_id": "openalex:W4386492609:c2",
+      "description": "Abstract: 'consumption of Red 40 in the presence of a high-fat diet for 10 months leads to dysbiosis and low-grade colonic inflammation in mice'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4386492609:e3",
+      "claim_id": "openalex:W4386492609:c3",
+      "description": "Abstract: 'consumption of Red 40 in the presence of a high-fat diet for 10 months leads to dysbiosis and low-grade colonic inflammation in mice'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4386492609:e4",
+      "claim_id": "openalex:W4386492609:c4",
+      "description": "Abstract: 'This evidence supports the hypothesis that Red 40 is a dangerous compound that dysregulates key players involved in the development of EOCRC'",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4386492609:m1",
+      "paper_id": "openalex:W4386492609",
+      "name": "In vitro and in vivo Red 40 exposure with high-fat diet in mice",
+      "description": "Mice consumed Red 40 with a high-fat diet for 10 months, and DNA damage, microbiome, and colonic inflammation were assessed.",
+      "datasets": [],
+      "conditions": [
+        "high-fat diet",
+        "10 months exposure"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.951513Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

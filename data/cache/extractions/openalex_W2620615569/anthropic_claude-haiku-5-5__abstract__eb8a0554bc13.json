@@ -1,0 +1,66 @@
+{
+  "paper_id": "openalex:W2620615569",
+  "claims": [
+    {
+      "id": "openalex:W2620615569:c1",
+      "paper_id": "openalex:W2620615569",
+      "text": "Under a state of no ego-depletion, specific mental accounting is effective on self-control",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2620615569:c2",
+      "paper_id": "openalex:W2620615569",
+      "text": "Under an ego-depletion state, general mental accounting is more effective on self-control than specific mental accounting",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2620615569:c3",
+      "paper_id": "openalex:W2620615569",
+      "text": "General mental accounting triggers less anticipated self-control perception than specific mental accounting",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2620615569:e1",
+      "claim_id": "openalex:W2620615569:c2",
+      "description": "The study used a 2 (ego depletion existence or not) x 2 (mental accounting: general or specific) design measuring self-control intention of each group; the authors state the hypothesis was verified.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2620615569:e2",
+      "claim_id": "openalex:W2620615569:c1",
+      "description": "The 2x2 design measured self-control intention in the no-depletion condition; the authors state the hypothesis was verified.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2620615569:e3",
+      "claim_id": "openalex:W2620615569:c3",
+      "description": "The abstract reasons that general mental accounting triggers less anticipated self-control perception, so it does not add pressure when resources are impaired; no direct measurement is reported in the abstract.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2620615569:m1",
+      "paper_id": "openalex:W2620615569",
+      "name": "2x2 ego-depletion by mental-accounting experimental design",
+      "description": "Participants were assigned to ego-depletion present or absent crossed with general or specific mental accounting, and self-control intention was measured in each group.",
+      "datasets": [],
+      "conditions": [
+        "ego depletion present vs absent",
+        "general vs specific mental accounting"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.718775Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

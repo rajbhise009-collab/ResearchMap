@@ -1,0 +1,59 @@
+{
+  "paper_id": "openalex:W2788284633",
+  "claims": [
+    {
+      "id": "openalex:W2788284633:c1",
+      "paper_id": "openalex:W2788284633",
+      "text": "The paper introduces a novel technique to achieve non-discrimination in machine learning without sacrificing convexity.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2788284633:c2",
+      "paper_id": "openalex:W2788284633",
+      "text": "The paper's technique preserves probabilistic interpretation in machine learning non-discrimination.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2788284633:c3",
+      "paper_id": "openalex:W2788284633",
+      "text": "The paper proposes a new notion of fairness for machine learning called weighted proportional fairness.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2788284633:c4",
+      "paper_id": "openalex:W2788284633",
+      "text": "The paper's technique satisfies the weighted proportional fairness criterion.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2788284633:e1",
+      "claim_id": "openalex:W2788284633:c4",
+      "description": "Abstract: \"show that our technique satisfies this subjective fairness criterion.\"",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2788284633:m1",
+      "paper_id": "openalex:W2788284633",
+      "name": "Convex fairness criteria for non-discriminatory machine learning",
+      "description": "A technique achieving non-discrimination in machine learning while retaining convexity and probabilistic interpretation.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.661086Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

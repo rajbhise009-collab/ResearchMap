@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W2070126906",
+  "claims": [
+    {
+      "id": "openalex:W2070126906:c1",
+      "paper_id": "openalex:W2070126906",
+      "text": "Crude odds ratios suggested a U-shaped pattern between alcohol intake and suboptimal health.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2070126906:c2",
+      "paper_id": "openalex:W2070126906",
+      "text": "The alcohol-suboptimal health pattern took more of a J-shape after adjustment for sex, age, education, marital status, lack of close friends, disability pension, smoking, ex-drinker status, and alcohol decrease due to health problems.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2070126906:c3",
+      "paper_id": "openalex:W2070126906",
+      "text": "An interaction was found between alcohol intake and smoking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2070126906:c4",
+      "paper_id": "openalex:W2070126906",
+      "text": "Among never smokers, the lowest risk was found at alcohol consumption of 100-199 g/week (OR = 0.58, 95% CI 0.38-0.89).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2070126906:c5",
+      "paper_id": "openalex:W2070126906",
+      "text": "The highest risk was found among persons who regularly smoked 20 or more cigarettes per day and drank 300 g/week or more (OR = 4.44, 95% CI 2.36-8.36).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2070126906:c6",
+      "paper_id": "openalex:W2070126906",
+      "text": "The risk for ex-drinkers did not differ from that for lifelong abstainers (OR = 0.89, 95% CI 0.62-1.28).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2070126906:c7",
+      "paper_id": "openalex:W2070126906",
+      "text": "Persons who decreased alcohol intake during the past 12 months because of health problems had a higher risk of suboptimal health (OR = 1.21, 95% CI 1.05-1.39).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2070126906:c8",
+      "paper_id": "openalex:W2070126906",
+      "text": "Moderate alcohol intake is related to a self-perception of good health.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2070126906:e1",
+      "claim_id": "openalex:W2070126906:c1",
+      "description": "Crude odds ratios suggested a U-shaped pattern between alcohol intake and suboptimal health in a random sample of 6,040 Finns aged 25-64 (1992).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2070126906:e2",
+      "claim_id": "openalex:W2070126906:c2",
+      "description": "The pattern took more of a J-shape after data were controlled for sex, age, education, marital status, lack of close friends, being on a disability pension, smoking, being an ex-drinker, and having decreased alcohol intake because of health problems.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2070126906:e3",
+      "claim_id": "openalex:W2070126906:c3",
+      "description": "An interaction was found between alcohol and smoking.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2070126906:e4",
+      "claim_id": "openalex:W2070126906:c4",
+      "description": "Among never smokers, the lowest risk was found at 100-199 g/week (OR = 0.58, 95% CI 0.38-0.89).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2070126906:e5",
+      "claim_id": "openalex:W2070126906:c5",
+      "description": "The highest risk was found among persons who regularly smoked 20 or more cigarettes per day and drank 300 g/week or more (OR = 4.44, 95% CI 2.36-8.36).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2070126906:e6",
+      "claim_id": "openalex:W2070126906:c6",
+      "description": "Ex-drinkers did not differ from lifelong abstainers (OR = 0.89, 95% CI 0.62-1.28).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2070126906:e7",
+      "claim_id": "openalex:W2070126906:c7",
+      "description": "Persons who decreased alcohol intake because of health problems had a higher risk (OR = 1.21, 95% CI 1.05-1.39).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2070126906:e8",
+      "claim_id": "openalex:W2070126906:c8",
+      "description": "The authors conclude that moderate alcohol intake is related to a self-perception of good health.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2070126906:m1",
+      "paper_id": "openalex:W2070126906",
+      "name": "Cross-sectional analysis of alcohol intake and subjective health",
+      "description": "Cross-sectional odds ratio analysis of alcohol intake against self-reported suboptimal health, with adjustment for sociodemographic, health, and smoking covariates and a smoking interaction term.",
+      "datasets": [
+        "Random general-population sample of Finns aged 25-64 years (n = 6,040), 1992"
+      ],
+      "conditions": [
+        "Self-reported health rated good versus average or poor",
+        "Alcohol intake in g/week",
+        "Smoking status and cigarettes per day"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.137437Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

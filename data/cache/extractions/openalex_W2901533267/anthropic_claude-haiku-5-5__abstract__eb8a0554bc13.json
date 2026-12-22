@@ -1,0 +1,108 @@
+{
+  "paper_id": "openalex:W2901533267",
+  "claims": [
+    {
+      "id": "openalex:W2901533267:c1",
+      "paper_id": "openalex:W2901533267",
+      "text": "Asking introductory physics students to indicate their gender immediately before taking the CSEM did not increase the gender gap compared to students not asked for this information.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2901533267:c2",
+      "paper_id": "openalex:W2901533267",
+      "text": "No difference in performance between male and female students was found in the two conditions of the first study.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2901533267:c3",
+      "paper_id": "openalex:W2901533267",
+      "text": "At the end of the year-long calculus-based introductory physics sequence, agreeing with a gender stereotype was correlated negatively with the performance of female students on the conceptual physics surveys.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2901533267:c4",
+      "paper_id": "openalex:W2901533267",
+      "text": "Female students who agreed with the gender stereotype performed worse than female students who disagreed with it at the end of the year-long calculus-based physics course.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2901533267:c5",
+      "paper_id": "openalex:W2901533267",
+      "text": "The performance difference among female students by stereotype agreement may partly be due to increased stereotype threat in a course where female students are severely underrepresented.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2901533267:e1",
+      "claim_id": "openalex:W2901533267:c1",
+      "description": "In the first study, asking students to indicate gender before the CSEM did not increase the gender gap compared to students who were not asked.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2901533267:e2",
+      "claim_id": "openalex:W2901533267:c2",
+      "description": "We found no difference in performance between male and female students in the two conditions.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2901533267:e3",
+      "claim_id": "openalex:W2901533267:c3",
+      "description": "We found that at the end of the year-long calculus-based introductory physics sequence, agreeing with a gender stereotype was correlated negatively with the performance of female students on the conceptual physics surveys.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2901533267:e4",
+      "claim_id": "openalex:W2901533267:c4",
+      "description": "Female students who agreed with the gender stereotype performed worse than female students who disagreed with it at the end of the year-long calculus-based physics course.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2901533267:e5",
+      "claim_id": "openalex:W2901533267:c5",
+      "description": "The fact that female students who agreed with the stereotype performed worse ... may partly be due to an increased stereotype threat that female students who agree with the stereotype may experience in this course in which they are severely underrepresented.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2901533267:m1",
+      "paper_id": "openalex:W2901533267",
+      "name": "Stereotype-priming gender-identification intervention on CSEM",
+      "description": "Students in one condition were asked to indicate their gender immediately before taking the CSEM and compared with students not asked, to test whether this increases the gender gap.",
+      "datasets": [
+        "CSEM responses from large introductory physics courses at a large research university"
+      ],
+      "conditions": [
+        "Gender identification asked immediately before CSEM vs. not asked"
+      ]
+    },
+    {
+      "id": "openalex:W2901533267:m2",
+      "paper_id": "openalex:W2901533267",
+      "name": "Survey of gender-stereotype belief correlated with FCI and CSEM performance",
+      "description": "Measured prevalence of the belief that men perform better in physics than women and correlated stereotype agreement with FCI and CSEM performance of female and male students in algebra-based and calculus-based courses.",
+      "datasets": [
+        "FCI and CSEM data from several thousand introductory physics students"
+      ],
+      "conditions": [
+        "Algebra-based and calculus-based introductory physics courses",
+        "Year-long calculus-based sequence end-of-year testing"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.604489Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

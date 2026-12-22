@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W1503379447",
+  "claims": [
+    {
+      "id": "openalex:W1503379447:c1",
+      "paper_id": "openalex:W1503379447",
+      "text": "All parents increase participation in ways that support the teachers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1503379447:c2",
+      "paper_id": "openalex:W1503379447",
+      "text": "Only educated parents increase monitoring of teacher attendance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1503379447:c3",
+      "paper_id": "openalex:W1503379447",
+      "text": "Participation can act as a 'nudge' to increased service demand.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1503379447:c4",
+      "paper_id": "openalex:W1503379447",
+      "text": "Improving service quality via beneficiary participation may be unrealistic if a community with low authority must act in opposition to a high authority service provider.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1503379447:c5",
+      "paper_id": "openalex:W1503379447",
+      "text": "Community characteristics change the effectiveness of different types of participation.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1503379447:e1",
+      "claim_id": "openalex:W1503379447:c1",
+      "description": "Results from a randomized pilot project on participation in school management in Niger.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1503379447:e2",
+      "claim_id": "openalex:W1503379447:c2",
+      "description": "Results from a randomized pilot project on participation in school management in Niger.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1503379447:e3",
+      "claim_id": "openalex:W1503379447:c3",
+      "description": "Results from a randomized pilot project on participation in school management in Niger.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1503379447:m1",
+      "paper_id": "openalex:W1503379447",
+      "name": "Randomized pilot project on school management participation",
+      "description": "A randomized pilot project on parental participation in school management in Niger used to test the framework's predictions.",
+      "datasets": [
+        "Niger school management pilot project data"
+      ],
+      "conditions": [
+        "Randomized pilot",
+        "Niger",
+        "Parental participation in school management"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.503565Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

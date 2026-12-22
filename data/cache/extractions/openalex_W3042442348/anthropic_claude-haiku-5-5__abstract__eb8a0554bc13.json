@@ -1,0 +1,123 @@
+{
+  "paper_id": "openalex:W3042442348",
+  "claims": [
+    {
+      "id": "openalex:W3042442348:c1",
+      "paper_id": "openalex:W3042442348",
+      "text": "Growth mindset showed no association with self-reported university grades in a cross-sectional design (study 1).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3042442348:c2",
+      "paper_id": "openalex:W3042442348",
+      "text": "Mindset was not associated with grades across the transition from high school to the first year of university.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3042442348:c3",
+      "paper_id": "openalex:W3042442348",
+      "text": "Mindset was unrelated to entry grades.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3042442348:c4",
+      "paper_id": "openalex:W3042442348",
+      "text": "No support was found for a predicted interaction of mindset with academic disadvantage across the transition.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3042442348:c5",
+      "paper_id": "openalex:W3042442348",
+      "text": "Mindset showed no association with improvement in grades at any subsequent year of the degree.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3042442348:c6",
+      "paper_id": "openalex:W3042442348",
+      "text": "Growth mindset is either unrelated to educational attainment or has a very small negative influence, even across challenging transitions.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3042442348:e1",
+      "claim_id": "openalex:W3042442348:c1",
+      "description": "Study 1 cross-sectional self-reported grades for 246 undergraduates: β = −0.02 CI95 [−0.16, 0.12], t = −0.26, p = .792.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3042442348:e2",
+      "claim_id": "openalex:W3042442348:c2",
+      "description": "Study 2 longitudinal transcript scores (n = 586): β = −0.05 CI95 [−0.14, 0.05], t = −0.95, p = .345.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3042442348:e3",
+      "claim_id": "openalex:W3042442348:c3",
+      "description": "Study 2 entry grades: mindset unrelated to entry grades (p = .808).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3042442348:e4",
+      "claim_id": "openalex:W3042442348:c4",
+      "description": "Predicted mindset by academic disadvantage interaction: β = −0.03 CI95 [−0.12, 0.07], t = −0.54, p = .592.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3042442348:e5",
+      "claim_id": "openalex:W3042442348:c5",
+      "description": "Follow-up analyses of grade improvement across subsequent degree years: minimum p-value 0.591.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3042442348:e6",
+      "claim_id": "openalex:W3042442348:c6",
+      "description": "Joint conclusion of two near-replication studies (total n = 832) suggesting mindset is unrelated to attainment or has a very small negative influence.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3042442348:m1",
+      "paper_id": "openalex:W3042442348",
+      "name": "Study 1 cross-sectional survey design",
+      "description": "Cross-sectional design relating self-reported growth mindset to self-reported university grades.",
+      "datasets": [
+        "Self-reported grades from 246 undergraduates"
+      ],
+      "conditions": [
+        "Cross-sectional design"
+      ]
+    },
+    {
+      "id": "openalex:W3042442348:m2",
+      "paper_id": "openalex:W3042442348",
+      "name": "Study 2 longitudinal transcript analysis",
+      "description": "Longitudinal design relating mindset to grade transcript scores across high school to university entry and all undergraduate years.",
+      "datasets": [
+        "Grade transcript scores from 586 students"
+      ],
+      "conditions": [
+        "Longitudinal design",
+        "Transition from high school to university",
+        "Academic disadvantage moderator"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.675435Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,148 @@
+{
+  "paper_id": "openalex:W2108088034",
+  "claims": [
+    {
+      "id": "openalex:W2108088034:c1",
+      "paper_id": "openalex:W2108088034",
+      "text": "Participants in the healthiest tertile of modified Alternate Healthy Eating Index score had lower odds of CKD compared with the least healthy tertile (adjusted OR 0.74; 95% CI 0.64-0.84)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108088034:c2",
+      "paper_id": "openalex:W2108088034",
+      "text": "Participants in the healthiest tertile of modified Alternate Healthy Eating Index score had lower odds of mortality compared with the least healthy tertile (OR 0.61; 95% CI 0.48-0.78)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108088034:c3",
+      "paper_id": "openalex:W2108088034",
+      "text": "Participants consuming more than 3 servings of fruits per week had a lower risk of CKD compared with those consuming these food items less frequently",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108088034:c4",
+      "paper_id": "openalex:W2108088034",
+      "text": "Participants in the lowest tertile of total protein intake had an increased risk of CKD compared with the highest tertile (total protein OR 1.16; 95% CI 1.05-1.30)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108088034:c5",
+      "paper_id": "openalex:W2108088034",
+      "text": "Participants in the lowest tertile of animal protein intake had an increased risk of CKD compared with the highest tertile",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108088034:c6",
+      "paper_id": "openalex:W2108088034",
+      "text": "Sodium intake was not associated with CKD",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108088034:c7",
+      "paper_id": "openalex:W2108088034",
+      "text": "Moderate alcohol intake reduced the risk of CKD (OR 0.75; 95% CI 0.65-0.87)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108088034:c8",
+      "paper_id": "openalex:W2108088034",
+      "text": "Moderate alcohol intake reduced the risk of mortality (OR 0.69; 95% CI 0.53-0.89)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2108088034:e1",
+      "claim_id": "openalex:W2108088034:c1",
+      "description": "Compared with the least healthy tertile of mAHEI score, the healthiest tertile had a lower risk of CKD (adjusted OR 0.74; 95% CI 0.64-0.84) in 6213 individuals with type 2 diabetes from ONTARGET",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2108088034:e2",
+      "claim_id": "openalex:W2108088034:c2",
+      "description": "Participants in the healthiest tertile had lower risk of mortality (OR 0.61; 95% CI 0.48-0.78)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2108088034:e3",
+      "claim_id": "openalex:W2108088034:c3",
+      "description": "Participants consuming more than 3 servings of fruits per week had a lower risk of CKD compared with participants consuming these food items less frequently",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2108088034:e4",
+      "claim_id": "openalex:W2108088034:c4",
+      "description": "Lowest tertile of total protein intake had increased CKD risk (OR 1.16; 95% CI 1.05-1.30)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2108088034:e5",
+      "claim_id": "openalex:W2108088034:c5",
+      "description": "Participants in the lowest tertile of total and animal protein intake had an increased risk of CKD compared with the highest tertile",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2108088034:e6",
+      "claim_id": "openalex:W2108088034:c6",
+      "description": "Sodium intake was not associated with CKD across a wide range",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2108088034:e7",
+      "claim_id": "openalex:W2108088034:c7",
+      "description": "Moderate alcohol intake reduced the risk of CKD (OR 0.75; 95% CI 0.65-0.87)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2108088034:e8",
+      "claim_id": "openalex:W2108088034:c8",
+      "description": "Moderate alcohol intake reduced the risk of mortality (OR 0.69; 95% CI 0.53-0.89)",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2108088034:m1",
+      "paper_id": "openalex:W2108088034",
+      "name": "Observational cohort analysis of diet and CKD using ONTARGET data",
+      "description": "Prospective observational analysis of diet (modified Alternate Healthy Eating Index, alcohol, protein, sodium) and incident or progressive CKD among individuals with type 2 diabetes, adjusted for risk factors with competing risk of death.",
+      "datasets": [
+        "ONTARGET trial population (6213 individuals with type 2 diabetes without macroalbuminuria)"
+      ],
+      "conditions": [
+        "Recruitment January 2002 to July 2003",
+        "Prospective follow-up through January 2008",
+        "Mean follow-up 5.5 years",
+        "CKD defined as new microalbuminuria or macroalbuminuria or GFR decline >5% per year"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2108088034:l1",
+      "paper_id": "openalex:W2108088034",
+      "text": "Observational design, so associations cannot establish causation of diet effects on CKD",
+      "normalized_category": "observational-design-causality",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.995069Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

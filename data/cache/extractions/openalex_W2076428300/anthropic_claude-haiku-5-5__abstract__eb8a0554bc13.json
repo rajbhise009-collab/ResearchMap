@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W2076428300",
+  "claims": [
+    {
+      "id": "openalex:W2076428300:c1",
+      "paper_id": "openalex:W2076428300",
+      "text": "The number of recently resisted temptations predicted a lower risk of lapsing in both samples.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2076428300:c2",
+      "paper_id": "openalex:W2076428300",
+      "text": "Duration of resisted temptations had no significant effect on lapsing in either sample.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2076428300:c3",
+      "paper_id": "openalex:W2076428300",
+      "text": "Intensity of the most recently reported urge predicted lapsing in one data set but not in the other.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2076428300:c4",
+      "paper_id": "openalex:W2076428300",
+      "text": "There was little support for the resource depletion model of self-control.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2076428300:e1",
+      "claim_id": "openalex:W2076428300:c1",
+      "description": "Survival and multilevel regression modeling showed that, contrary to the hypothesis, the number of recently resisted temptations predicted a lower risk of lapsing in both samples (1,660 episodes from 61 individuals; 9,516 episodes from 248 individuals).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2076428300:e2",
+      "claim_id": "openalex:W2076428300:c2",
+      "description": "Duration of resisted temptations had no significant effect in either sample.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2076428300:e3",
+      "claim_id": "openalex:W2076428300:c3",
+      "description": "Intensity of most recently reported urge predicted lapsing in 1 data set but not in the other.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2076428300:e4",
+      "claim_id": "openalex:W2076428300:c4",
+      "description": "Overall, there was little support for the resource depletion model.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2076428300:m1",
+      "paper_id": "openalex:W2076428300",
+      "name": "Real-time temptation tracking with survival and multilevel regression modeling",
+      "description": "Temptation episodes were collected in real time from smokers attempting to quit and analyzed with survival and multilevel regression models to test resource depletion hypotheses.",
+      "datasets": [
+        "Real-time temptation episodes from 61 individuals (1,660 episodes)",
+        "Real-time temptation episodes from 248 individuals (9,516 episodes)"
+      ],
+      "conditions": [
+        "Individuals trying to quit smoking",
+        "Prior 4-hour window for resisted temptations and most recent urge intensity"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.687039Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,123 @@
+{
+  "paper_id": "openalex:W2787991113",
+  "claims": [
+    {
+      "id": "openalex:W2787991113:c1",
+      "paper_id": "openalex:W2787991113",
+      "text": "The paper proposes a conceptual and computational framework that allows formulation of fairness constraints on rankings in terms of exposure allocation.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787991113:c2",
+      "paper_id": "openalex:W2787991113",
+      "text": "The paper develops efficient algorithms for finding rankings that maximize utility for the user.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787991113:c3",
+      "paper_id": "openalex:W2787991113",
+      "text": "The algorithms provably satisfy a specifiable notion of fairness.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787991113:c4",
+      "paper_id": "openalex:W2787991113",
+      "text": "The framework can implement demographic parity fairness constraints.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787991113:c5",
+      "paper_id": "openalex:W2787991113",
+      "text": "The framework can implement disparate treatment fairness constraints.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787991113:c6",
+      "paper_id": "openalex:W2787991113",
+      "text": "The framework can implement disparate impact fairness constraints.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787991113:c7",
+      "paper_id": "openalex:W2787991113",
+      "text": "The paper provides empirical results on two ranking problems illustrating the effect of the fairness constraints.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2787991113:e1",
+      "claim_id": "openalex:W2787991113:c1",
+      "description": "Abstract: 'we propose a conceptual and computational framework that allows the formulation of fairness constraints on rankings in terms of exposure allocation.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2787991113:e2",
+      "claim_id": "openalex:W2787991113:c2",
+      "description": "Abstract: 'we develop efficient algorithms for finding rankings that maximize the utility for the user while provably satisfying a specifiable notion of fairness.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2787991113:e3",
+      "claim_id": "openalex:W2787991113:c3",
+      "description": "Abstract: 'while provably satisfying a specifiable notion of fairness.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2787991113:e4",
+      "claim_id": "openalex:W2787991113:c4",
+      "description": "Abstract: 'we show how a broad range of fairness constraints can be implemented using our framework, including forms of demographic parity.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2787991113:e5",
+      "claim_id": "openalex:W2787991113:c5",
+      "description": "Abstract: 'including forms of ... disparate treatment ... constraints.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2787991113:e6",
+      "claim_id": "openalex:W2787991113:c6",
+      "description": "Abstract: 'including forms of ... disparate impact constraints.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2787991113:e7",
+      "claim_id": "openalex:W2787991113:c7",
+      "description": "Abstract: 'We illustrate the effect of these constraints by providing empirical results on two ranking problems.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2787991113:m1",
+      "paper_id": "openalex:W2787991113",
+      "name": "Exposure-based fairness-constrained ranking framework",
+      "description": "A conceptual and computational framework formulating fairness constraints on rankings as exposure allocation, with efficient utility-maximizing algorithms that provably satisfy the constraints.",
+      "datasets": [],
+      "conditions": [
+        "fairness constraints expressed in terms of exposure allocation",
+        "demographic parity, disparate treatment, and disparate impact constraints",
+        "evaluated on two ranking problems"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.660782Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

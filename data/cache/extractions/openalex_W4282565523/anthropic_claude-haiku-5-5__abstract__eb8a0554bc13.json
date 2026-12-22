@@ -1,0 +1,118 @@
+{
+  "paper_id": "openalex:W4282565523",
+  "claims": [
+    {
+      "id": "openalex:W4282565523:c1",
+      "paper_id": "openalex:W4282565523",
+      "text": "Online teaching negatively impacts faculty productivity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4282565523:c2",
+      "paper_id": "openalex:W4282565523",
+      "text": "Lack of technology acceptance negatively impacts faculty productivity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4282565523:c3",
+      "paper_id": "openalex:W4282565523",
+      "text": "Poor working environment negatively impacts faculty productivity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4282565523:c4",
+      "paper_id": "openalex:W4282565523",
+      "text": "Work-life conflict negatively impacts faculty productivity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4282565523:c5",
+      "paper_id": "openalex:W4282565523",
+      "text": "IT training moderates the relationship between WFH issues (online teaching, lack of technology acceptance, poor working environment) and faculty productivity by reducing these issues and increasing faculty productivity.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4282565523:c6",
+      "paper_id": "openalex:W4282565523",
+      "text": "IT training does not moderate the relationship between work-life conflict and faculty productivity.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4282565523:e1",
+      "claim_id": "openalex:W4282565523:c1",
+      "description": "Analysis of data from 215 faculty members using correlation and hierarchical regression revealed that online teaching negatively impacts faculty productivity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4282565523:e2",
+      "claim_id": "openalex:W4282565523:c2",
+      "description": "Analysis of data from 215 faculty members using correlation and hierarchical regression revealed that lack of technology acceptance negatively impacts faculty productivity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4282565523:e3",
+      "claim_id": "openalex:W4282565523:c3",
+      "description": "Analysis of data from 215 faculty members using correlation and hierarchical regression revealed that poor working environment negatively impacts faculty productivity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4282565523:e4",
+      "claim_id": "openalex:W4282565523:c4",
+      "description": "Analysis of data from 215 faculty members using correlation and hierarchical regression revealed that work-life conflict negatively impacts faculty productivity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4282565523:e5",
+      "claim_id": "openalex:W4282565523:c5",
+      "description": "Hierarchical regression analysis indicated IT training works as a moderator reducing WFH issues mainly online teaching, lack of technology acceptance and poor working environment by increasing faculty productivity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4282565523:e6",
+      "claim_id": "openalex:W4282565523:c6",
+      "description": "Hierarchical regression analysis indicated IT training does not moderate the relationship between work-life conflict and faculty productivity.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4282565523:m1",
+      "paper_id": "openalex:W4282565523",
+      "name": "Quantitative survey with correlation and hierarchical regression analysis",
+      "description": "Survey data from 215 faculty members in Indian higher education institutes were analyzed using correlation and hierarchical regression to test WFH issues, IT training moderation, and faculty productivity.",
+      "datasets": [
+        "Survey responses from 215 faculty members in Indian higher education institutes"
+      ],
+      "conditions": [
+        "WFH during COVID-19 lockdown",
+        "Higher education sector in India"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4282565523:l1",
+      "paper_id": "openalex:W4282565523",
+      "text": "This research is limited to the higher education sector, which limits generalization of findings to other sectors.",
+      "normalized_category": "limited-sector-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.428928Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

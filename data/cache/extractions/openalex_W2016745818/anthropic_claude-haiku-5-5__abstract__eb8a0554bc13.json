@@ -1,0 +1,135 @@
+{
+  "paper_id": "openalex:W2016745818",
+  "claims": [
+    {
+      "id": "openalex:W2016745818:c1",
+      "paper_id": "openalex:W2016745818",
+      "text": "Girls from age 4 years and boys from age 7 years believed that boys are academically inferior to girls.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2016745818:c2",
+      "paper_id": "openalex:W2016745818",
+      "text": "Girls from age 4 years and boys from age 7 years thought adults believed that boys are academically inferior to girls.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2016745818:c3",
+      "paper_id": "openalex:W2016745818",
+      "text": "Informing children aged 7-8 years that boys tend to do worse than girls at school hindered boys' performance on a reading, writing, and math test.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2016745818:c4",
+      "paper_id": "openalex:W2016745818",
+      "text": "Informing children aged 7-8 years that boys tend to do worse than girls at school did not affect girls' performance on a reading, writing, and math test.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2016745818:c5",
+      "paper_id": "openalex:W2016745818",
+      "text": "Informing children aged 6-9 years that boys and girls were expected to perform similarly improved the performance of boys.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2016745818:c6",
+      "paper_id": "openalex:W2016745818",
+      "text": "Informing children aged 6-9 years that boys and girls were expected to perform similarly did not affect the performance of girls.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2016745818:e1",
+      "claim_id": "openalex:W2016745818:c1",
+      "description": "Study 1 (children aged 4-10, n = 238) showed that girls from age 4 years and boys from age 7 years believed boys are academically inferior to girls.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2016745818:e2",
+      "claim_id": "openalex:W2016745818:c2",
+      "description": "Study 1 (children aged 4-10, n = 238) showed that girls from age 4 years and boys from age 7 years thought adults believed boys are academically inferior to girls.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2016745818:e3",
+      "claim_id": "openalex:W2016745818:c3",
+      "description": "Study 2 (children aged 7-8 years, n = 162) manipulated stereotype threat; this manipulation hindered boys' performance on a reading, writing, and math test.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2016745818:e4",
+      "claim_id": "openalex:W2016745818:c4",
+      "description": "Study 2 (children aged 7-8 years, n = 162): the manipulation did not affect girls' performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2016745818:e5",
+      "claim_id": "openalex:W2016745818:c5",
+      "description": "Study 3 (children aged 6-9 years, n = 184) counteracted stereotype threat; this improved the performance of boys.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2016745818:e6",
+      "claim_id": "openalex:W2016745818:c6",
+      "description": "Study 3 (children aged 6-9 years, n = 184): the counteracting manipulation did not affect the performance of girls.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2016745818:m1",
+      "paper_id": "openalex:W2016745818",
+      "name": "Study 1 belief assessment",
+      "description": "Assessed children's and their beliefs about, and beliefs attributed to adults regarding, boys' academic inferiority across ages 4-10.",
+      "datasets": [
+        "children aged 4-10 (n = 238)"
+      ],
+      "conditions": [
+        "age groups 4-10",
+        "beliefs about self and adult beliefs"
+      ]
+    },
+    {
+      "id": "openalex:W2016745818:m2",
+      "paper_id": "openalex:W2016745818",
+      "name": "Study 2 stereotype threat manipulation",
+      "description": "Children were informed that boys tend to do worse than girls at school, and performance on a reading, writing, and math test was measured.",
+      "datasets": [
+        "children aged 7-8 years (n = 162)"
+      ],
+      "conditions": [
+        "stereotype threat induced",
+        "reading, writing, and math test"
+      ]
+    },
+    {
+      "id": "openalex:W2016745818:m3",
+      "paper_id": "openalex:W2016745818",
+      "name": "Study 3 stereotype threat counteraction manipulation",
+      "description": "Children were informed that boys and girls were expected to perform similarly, and performance was measured.",
+      "datasets": [
+        "children aged 6-9 years (n = 184)"
+      ],
+      "conditions": [
+        "stereotype threat counteracted"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.477041Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

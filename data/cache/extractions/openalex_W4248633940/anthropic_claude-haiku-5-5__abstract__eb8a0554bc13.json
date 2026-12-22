@@ -1,0 +1,87 @@
+{
+  "paper_id": "openalex:W4248633940",
+  "claims": [
+    {
+      "id": "openalex:W4248633940:c1",
+      "paper_id": "openalex:W4248633940",
+      "text": "A preference for fairness should not change the choice of estimator.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4248633940:c2",
+      "paper_id": "openalex:W4248633940",
+      "text": "Equity preferences can change how the estimated prediction function is used, such as applying different thresholds for different groups.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4248633940:c3",
+      "paper_id": "openalex:W4248633940",
+      "text": "Equity preferences should not change the estimated prediction function itself.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4248633940:c4",
+      "paper_id": "openalex:W4248633940",
+      "text": "Blinding the algorithm to race is a misleading perspective that may do harm.",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4248633940:c5",
+      "paper_id": "openalex:W4248633940",
+      "text": "In an empirical college admissions example, including variables such as race can increase equity.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4248633940:c6",
+      "paper_id": "openalex:W4248633940",
+      "text": "In an empirical college admissions example, including variables such as race can increase efficiency.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4248633940:e1",
+      "claim_id": "openalex:W4248633940:c1",
+      "description": "Abstract: 'Our primary result is exceedingly simple, yet often overlooked. A preference for fairness should not change the choice of estimator.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4248633940:e2",
+      "claim_id": "openalex:W4248633940:c5",
+      "description": "Abstract: 'We show in an empirical example for college admissions that the inclusion of variables such as race can increase both equity and efficiency.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4248633940:e3",
+      "claim_id": "openalex:W4248633940:c6",
+      "description": "Abstract: 'We show in an empirical example for college admissions that the inclusion of variables such as race can increase both equity and efficiency.'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4248633940:m1",
+      "paper_id": "openalex:W4248633940",
+      "name": "College admissions empirical example",
+      "description": "An empirical college admissions example used to show that including variables such as race can increase both equity and efficiency.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.674436Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

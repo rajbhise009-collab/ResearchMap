@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W7171460011",
+  "claims": [
+    {
+      "id": "openalex:W7171460011:c1",
+      "paper_id": "openalex:W7171460011",
+      "text": "The AI system achieved 93% accuracy for HISS category classification.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7171460011:c2",
+      "paper_id": "openalex:W7171460011",
+      "text": "Secondary students and health coaches reported high usability and usefulness of the app.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7171460011:c3",
+      "paper_id": "openalex:W7171460011",
+      "text": "Tertiary students expressed more mixed intentions regarding ongoing use of the app.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7171460011:c4",
+      "paper_id": "openalex:W7171460011",
+      "text": "App engagement was greatest on meal logging and AI interaction screens.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7171460011:e1",
+      "claim_id": "openalex:W7171460011:c1",
+      "description": "AI classification accuracy was assessed against expert ratings of food images; the AI system achieved 93% accuracy for HISS category classification.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7171460011:e2",
+      "claim_id": "openalex:W7171460011:c2",
+      "description": "Usability and perceived impact were assessed via surveys; secondary students and health coaches reported high usability and usefulness.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7171460011:e3",
+      "claim_id": "openalex:W7171460011:c3",
+      "description": "Tertiary students expressed more mixed intentions regarding ongoing use.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7171460011:e4",
+      "claim_id": "openalex:W7171460011:c4",
+      "description": "App engagement was measured using in-app metrics; most time was spent on meal logging and AI interaction screens (data for the results page were incomplete).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7171460011:m1",
+      "paper_id": "openalex:W7171460011",
+      "name": "3-day quantitative usability study of HISS-based mobile app",
+      "description": "Participants logged all meals, snacks and beverages with a HISS-based app over 3 days, with AI classification checked against expert ratings, in-app engagement metrics, and surveys.",
+      "datasets": [
+        "Expert ratings of food images",
+        "In-app engagement metrics",
+        "Participant surveys"
+      ],
+      "conditions": [
+        "New Zealand",
+        "31 participants: 14 secondary students aged 12-18, 8 tertiary students aged 19-25, 9 Māori and Pacific health coaches"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7171460011:l1",
+      "paper_id": "openalex:W7171460011",
+      "text": "Effects on dietary behaviour were not assessed and require further evaluation.",
+      "normalized_category": "outcome-not-measured",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7171460011:l2",
+      "paper_id": "openalex:W7171460011",
+      "text": "Data for the results page were incomplete.",
+      "normalized_category": "incomplete-data",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7171460011:f1",
+      "paper_id": "openalex:W7171460011",
+      "text": "Further development and evaluation of AI food classification tools, including trials of dietary outcomes, to support nutrition education in community and clinical settings.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.994263Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

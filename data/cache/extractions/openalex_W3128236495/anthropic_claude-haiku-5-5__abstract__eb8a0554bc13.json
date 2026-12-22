@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W3128236495",
+  "claims": [
+    {
+      "id": "openalex:W3128236495:c1",
+      "paper_id": "openalex:W3128236495",
+      "text": "Most participants are fairly satisfied with working from home during the COVID-19 pandemic.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128236495:c2",
+      "paper_id": "openalex:W3128236495",
+      "text": "Work flexibility is the main factor contributing to satisfaction with working from home.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128236495:c3",
+      "paper_id": "openalex:W3128236495",
+      "text": "The majority of respondents cited internet connectivity as a challenge of telecommuting.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128236495:c4",
+      "paper_id": "openalex:W3128236495",
+      "text": "The majority of respondents cited maintaining the regular schedule as a challenge of telecommuting.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128236495:c5",
+      "paper_id": "openalex:W3128236495",
+      "text": "Most participants felt they were getting more work done at home compared to onsite locations.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3128236495:e1",
+      "claim_id": "openalex:W3128236495:c1",
+      "description": "Results showed most participants are fairly satisfied with WFH during COVID-19 (online survey, n=100, convenience sample).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3128236495:e2",
+      "claim_id": "openalex:W3128236495:c2",
+      "description": "Abstract reports work flexibility as the main factor contributing to satisfaction.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3128236495:e3",
+      "claim_id": "openalex:W3128236495:c3",
+      "description": "Abstract reports majority of respondents cited internet connectivity as biggest challenge of telecommuting.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3128236495:e4",
+      "claim_id": "openalex:W3128236495:c4",
+      "description": "Abstract reports majority of respondents cited maintaining regular schedule as biggest challenge of telecommuting.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3128236495:e5",
+      "claim_id": "openalex:W3128236495:c5",
+      "description": "Abstract reports most participants felt they got more work done at home than onsite.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3128236495:m1",
+      "paper_id": "openalex:W3128236495",
+      "name": "Exploratory online survey of WFH professionals",
+      "description": "Exploratory design using a semi-structured online questionnaire distributed via social media messaging, combined with secondary literature and news sources.",
+      "datasets": [
+        "Primary online survey data (n=100 professionals in Bangladesh)",
+        "Secondary data from journal articles, conference proceedings, books, news media, and websites"
+      ],
+      "conditions": [
+        "COVID-19 pandemic lockdown in Bangladesh",
+        "Convenience sampling",
+        "Survey administered via social media messaging services"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3128236495:l1",
+      "paper_id": "openalex:W3128236495",
+      "text": "Convenience sampling was used with a small sample (n=100), limiting generalizability.",
+      "normalized_category": "sampling-convenience-small-sample",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3128236495:l2",
+      "paper_id": "openalex:W3128236495",
+      "text": "Sample selection and survey administration were conducted through social media messaging owing to lockdown measures, constraining the data collection method.",
+      "normalized_category": "data-collection-constraint-online-only",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.384783Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

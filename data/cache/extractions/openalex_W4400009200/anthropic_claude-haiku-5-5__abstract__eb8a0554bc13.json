@@ -1,0 +1,53 @@
+{
+  "paper_id": "openalex:W4400009200",
+  "claims": [
+    {
+      "id": "openalex:W4400009200:c1",
+      "paper_id": "openalex:W4400009200",
+      "text": "There is a significant negative correlation between a growth mindset and loneliness among college students.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400009200:c2",
+      "paper_id": "openalex:W4400009200",
+      "text": "A growth mindset negatively predicts loneliness through the chain-mediated effects of interpersonal distress and well-being.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4400009200:e1",
+      "claim_id": "openalex:W4400009200:c1",
+      "description": "Results and discussion: The results found a significant negative correlation between a growth mindset and loneliness.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4400009200:e2",
+      "claim_id": "openalex:W4400009200:c2",
+      "description": "A growth mindset negatively predicted loneliness through the chain-mediated effects of interpersonal distress and well-being.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4400009200:m1",
+      "paper_id": "openalex:W4400009200",
+      "name": "Self-report questionnaire survey with chain-mediation analysis",
+      "description": "560 college students completed the Growth Mindset Scale, UCLA Loneliness Scale, Interpersonal Relationships Assessment Scale, Satisfaction with Life Scale, and revised PANAS, and mediation effects were analyzed.",
+      "datasets": [
+        "Survey responses from 560 college students"
+      ],
+      "conditions": [
+        "Self-report questionnaires"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.765475Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

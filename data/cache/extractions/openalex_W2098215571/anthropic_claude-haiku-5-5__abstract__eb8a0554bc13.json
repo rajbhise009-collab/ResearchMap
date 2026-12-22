@@ -1,0 +1,134 @@
+{
+  "paper_id": "openalex:W2098215571",
+  "claims": [
+    {
+      "id": "openalex:W2098215571:c1",
+      "paper_id": "openalex:W2098215571",
+      "text": "A U-shaped association between BMI and all-cause mortality was observed among Chinese adults after adjustment for confounders.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098215571:c2",
+      "paper_id": "openalex:W2098215571",
+      "text": "Using BMI 24.0-24.9 as the reference, the relative risk of all-cause mortality was 1.65 (95% CI 1.54-1.77) for BMI less than 18.5.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098215571:c3",
+      "paper_id": "openalex:W2098215571",
+      "text": "Using BMI 24.0-24.9 as the reference, the relative risk of all-cause mortality was 1.29 (95% CI 1.16-1.42) for BMI 30.0 or more.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098215571:c4",
+      "paper_id": "openalex:W2098215571",
+      "text": "The U-shaped association between BMI and all-cause mortality persisted after excluding smokers, heavy drinkers, participants with prevalent chronic illness, and deaths in the first 3 years of follow-up.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098215571:c5",
+      "paper_id": "openalex:W2098215571",
+      "text": "A similar association between BMI and mortality was observed for cardiovascular disease, cancer, and other causes.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098215571:c6",
+      "paper_id": "openalex:W2098215571",
+      "text": "Both underweight and obesity were associated with increased mortality in the Chinese adult population.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098215571:c7",
+      "paper_id": "openalex:W2098215571",
+      "text": "The findings support the use of a single common recommendation for defining overweight and obesity among all racial and ethnic groups.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2098215571:e1",
+      "claim_id": "openalex:W2098215571:c1",
+      "description": "A U-shaped association between BMI and all-cause mortality was observed (P<.001) after adjustment for age, sex, smoking, alcohol, physical activity, education, region, and urbanization.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2098215571:e2",
+      "claim_id": "openalex:W2098215571:c2",
+      "description": "Relative risks across BMI categories with reference BMI 24.0 to 24.9; BMI less than 18.5 RR 1.65 (95% CI, 1.54-1.77).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2098215571:e3",
+      "claim_id": "openalex:W2098215571:c3",
+      "description": "BMI 30.0 or more RR 1.29 (95% CI, 1.16-1.42) relative to reference group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2098215571:e4",
+      "claim_id": "openalex:W2098215571:c4",
+      "description": "The U-shaped association existed even after excluding current or former smokers, heavy alcohol drinkers, participants with prevalent chronic illness, or those who died during the first 3 years of follow-up.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2098215571:e5",
+      "claim_id": "openalex:W2098215571:c5",
+      "description": "A similar association was observed between BMI and mortality from cardiovascular disease, cancer, and other causes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2098215571:e6",
+      "claim_id": "openalex:W2098215571:c6",
+      "description": "Conclusions state that both underweight and obesity were associated with increased mortality in Chinese adults.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2098215571:e7",
+      "claim_id": "openalex:W2098215571:c7",
+      "description": "Conclusions state the findings support a single common recommendation for defining overweight and obesity across racial and ethnic groups; this is an interpretive statement without a direct measured comparison.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2098215571:m1",
+      "paper_id": "openalex:W2098215571",
+      "name": "Prospective cohort study of BMI and all-cause mortality",
+      "description": "Nationally representative prospective cohort with baseline examination in 1991 and follow-up in 1999-2000 analyzing BMI categories against all-cause, cardiovascular, and cancer mortality.",
+      "datasets": [
+        "Nationally representative sample of 169,871 Chinese men and women aged 40 years or older"
+      ],
+      "conditions": [
+        "Baseline examination in 1991",
+        "Follow-up in 1999-2000 with 93.4% response rate (n = 158,666)",
+        "Analysis of 154,736 adults after excluding missing body weight or height",
+        "Adjustment for age, sex, smoking, alcohol, physical activity, education, region, urbanization"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2098215571:l1",
+      "paper_id": "openalex:W2098215571",
+      "text": "Existing evidence on the effect of underweight and obesity on mortality has not been well characterized in Asian populations.",
+      "normalized_category": "limited-asian-population-evidence",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.988528Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

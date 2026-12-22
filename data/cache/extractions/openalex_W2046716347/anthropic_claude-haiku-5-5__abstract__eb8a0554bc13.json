@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W2046716347",
+  "claims": [
+    {
+      "id": "openalex:W2046716347:c1",
+      "paper_id": "openalex:W2046716347",
+      "text": "Moderate alcohol consumption (0.5 g/kg body weight, mean BAC 0.07 g/dL at lights out) increased the mean apnoea/hypopnoea index from 7.1 to 9.7 events/h (p=0.017) in men with mild-to-moderate OSA.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2046716347:c2",
+      "paper_id": "openalex:W2046716347",
+      "text": "Moderate alcohol did not significantly change minimum arterial oxygen saturation (Sp,O2), apnoea length, or snoring intensity.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2046716347:c3",
+      "paper_id": "openalex:W2046716347",
+      "text": "Moderate alcohol did not significantly alter the distribution of time across sleep stages.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2046716347:c4",
+      "paper_id": "openalex:W2046716347",
+      "text": "Mean sleep cardiac frequency rose from 53.9 to 59.9 beats/min (P<0.001) on the alcohol night compared with the nonalcohol night.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2046716347:c5",
+      "paper_id": "openalex:W2046716347",
+      "text": "Overnight urinary noradrenalin rose from 14.9 to 18.8 nmol/mmol creatinine on the alcohol night, a non-significant trend (p=0.061).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2046716347:e1",
+      "claim_id": "openalex:W2046716347:c1",
+      "description": "The mean apnoea/hypopnoea index rose from 7.1+/-1.9 to 9.7+/-2.1 events x h(-1) (mean+/-SEM, p=0.017) in a crossover polysomnography study of 21 male volunteers.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2046716347:e2",
+      "claim_id": "openalex:W2046716347:c2",
+      "description": "There was no significant change in the minimum arterial oxygen saturation measured by pulse oximetry, apnoea length or snoring intensity.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2046716347:e3",
+      "claim_id": "openalex:W2046716347:c3",
+      "description": "The distribution amongst the various sleep stages was not significantly altered by alcohol.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2046716347:e4",
+      "claim_id": "openalex:W2046716347:c4",
+      "description": "Mean sleep cardiac frequency rose significantly from 53.9+/-1.4 to 59.9+/-1.9 beats x min(-1) (P<0.001) on the alcohol night.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2046716347:e5",
+      "claim_id": "openalex:W2046716347:c5",
+      "description": "Overnight urinary noradrenalin increased from 14.9+/-2.3 to 18.8+/-2.3 nmol x mmol creatinine(-1) (p=0.061) on the alcohol night.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2046716347:m1",
+      "paper_id": "openalex:W2046716347",
+      "name": "Randomized-order alcohol versus nonalcohol polysomnography",
+      "description": "Overnight polysomnography was recorded in habitual snorers with mild-to-moderate OSA on an alcohol night (0.5 g/kg body weight consumed 90 min before sleep) and a nonalcohol night, in random order.",
+      "datasets": [
+        "21 male habitual snorers with mild-to-moderate OSA"
+      ],
+      "conditions": [
+        "0.5 g alcohol per kg body weight consumed 90 min before sleep",
+        "Mean blood alcohol concentration 0.07 g/dL at lights out",
+        "Nonalcohol control night",
+        "Random order of nights"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2046716347:l1",
+      "paper_id": "openalex:W2046716347",
+      "text": "Reported effects of moderate alcohol consumption on mild-to-moderate OSA are inconsistent across prior studies, which makes management recommendations difficult to formulate.",
+      "normalized_category": "inconsistent-prior-findings",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.128441Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

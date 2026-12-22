@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2983845817",
+  "claims": [
+    {
+      "id": "openalex:W2983845817:c1",
+      "paper_id": "openalex:W2983845817",
+      "text": "A student with growth mindset learns 0.066 SD more annually in English language arts than a student with a fixed mindset, holding school, grade level, background and achievement characteristics constant.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2983845817:c2",
+      "paper_id": "openalex:W2983845817",
+      "text": "The English language arts growth mindset estimate of 0.066 SD annually is approximately 18% of average annual growth, or 33 days of learning.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2983845817:c3",
+      "paper_id": "openalex:W2983845817",
+      "text": "A student with growth mindset learns 0.039 SD more annually in mathematics than a student with a fixed mindset, holding school, grade level, background and achievement characteristics constant.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2983845817:c4",
+      "paper_id": "openalex:W2983845817",
+      "text": "The mathematics growth mindset estimate of 0.039 SD annually is approximately 17% of average annual growth, or 31 days of learning.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2983845817:c5",
+      "paper_id": "openalex:W2983845817",
+      "text": "Growth mindset gaps exist across student groups in a representative sample of students in Grades 4 through 7 in California.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2983845817:e1",
+      "claim_id": "openalex:W2983845817:c1",
+      "description": "We estimate that a student with growth mindset who is in the same school and grade level and has the same background and achievement characteristics as a student with a fixed mindset learns 0.066 SD more annually in English language arts.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2983845817:e2",
+      "claim_id": "openalex:W2983845817:c2",
+      "description": "approximately 18% of the average annual growth or 33 days of learning if we assume learning growth as uniform across the 180 days of the academic year.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2983845817:e3",
+      "claim_id": "openalex:W2983845817:c3",
+      "description": "For mathematics, the corresponding estimates are 0.039 SD.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2983845817:e4",
+      "claim_id": "openalex:W2983845817:c4",
+      "description": "For mathematics, the corresponding estimates are approximately 17% of average annual growth or 31 days of learning.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2983845817:e5",
+      "claim_id": "openalex:W2983845817:c5",
+      "description": "this article describes growth mindset gaps across student groups",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2983845817:m1",
+      "paper_id": "openalex:W2983845817",
+      "name": "Longitudinal analysis of growth mindset and achievement gains",
+      "description": "Uses a longitudinal dataset of more than 200,000 California students in Grades 4-7, followed for one year, to estimate the association between growth mindset and achievement gains in ELA and mathematics.",
+      "datasets": [
+        "California CORE school districts longitudinal student data"
+      ],
+      "conditions": [
+        "Grades 4 through 7 followed until Grades 5 through 8",
+        "Standardized assessment achievement measures",
+        "Comparison within same school, grade level, and background and achievement characteristics"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.664726Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

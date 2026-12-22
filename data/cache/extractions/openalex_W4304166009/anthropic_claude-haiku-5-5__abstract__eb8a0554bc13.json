@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W4304166009",
+  "claims": [
+    {
+      "id": "openalex:W4304166009:c1",
+      "paper_id": "openalex:W4304166009",
+      "text": "Four latent profiles of students emerged: High in grit, Moderate, High in intrinsic motivation, and Low in grit.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4304166009:c2",
+      "paper_id": "openalex:W4304166009",
+      "text": "Students' gender, race, maternal education level, and social-economic ranking predicted the latent profiles.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4304166009:c3",
+      "paper_id": "openalex:W4304166009",
+      "text": "The four latent profiles had a significant predictive effect on mathematics, science, and English scores in both 9th grade and 12th grade.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4304166009:e1",
+      "claim_id": "openalex:W4304166009:c1",
+      "description": "Four latent profiles emerged: High in grit students (n = 997, 43.2%), Moderate students (n = 905, 38.3%), High in intrinsic motivation students (n = 252, 11.8%), Low in grit students (n = 154, 6.7%) from 2,308 high school students in Boston.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4304166009:e2",
+      "claim_id": "openalex:W4304166009:c2",
+      "description": "Abstract reports that gender, race, maternal education level, and social-economic ranking predicted the profiles.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4304166009:e3",
+      "claim_id": "openalex:W4304166009:c3",
+      "description": "Abstract reports four profiles had a significant predictive effect on Mathematics, Science and English scores in both 9th and 12th grade.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4304166009:m1",
+      "paper_id": "openalex:W4304166009",
+      "name": "Person-centered latent profile analysis",
+      "description": "Takes a person-centered approach to identify latent profiles of students based on intrinsic motivation, need for cognition, grit, and growth mindset, then tests their predictive effects on academic grades.",
+      "datasets": [
+        "Boston high school student sample (n = 2,308, grades 9-12)"
+      ],
+      "conditions": [
+        "Grades 9th through 12th",
+        "Mathematics, English, and science grades"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.727585Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

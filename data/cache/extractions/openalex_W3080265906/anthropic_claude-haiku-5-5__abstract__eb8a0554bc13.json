@@ -1,0 +1,56 @@
+{
+  "paper_id": "openalex:W3080265906",
+  "claims": [
+    {
+      "id": "openalex:W3080265906:c4",
+      "paper_id": "openalex:W3080265906",
+      "text": "Consumption of ultra-processed foods is associated with early childhood caries",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3080265906:e4",
+      "claim_id": "openalex:W3080265906:c4",
+      "description": "Cross-sectional analysis of baseline data from a cluster randomised controlled study; Poisson regression with robust variance adjustment; 24.4% non-cavitated and 12.0% cavitated caries prevalence in 309 children aged 0-3 years",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3080265906:m1",
+      "paper_id": "openalex:W3080265906",
+      "name": "Cross-sectional analysis with Poisson regression using robust variance adjustment",
+      "description": "Baseline cross-sectional analysis of a cluster randomised study estimating prevalence ratios of early childhood caries by ultra-processed food consumption, assessed via FFQ and adjusted for socio-demographic, breast-feeding, oral hygiene and dental service covariates.",
+      "datasets": [
+        "Baseline data from cluster randomised controlled study in Primary Healthcare Centers, Pelotas, Southern Brazil (n=309)"
+      ],
+      "conditions": [
+        "Children aged 0-3 years",
+        "Urban area of Pelotas, Southern Brazil",
+        "Ultra-processed food intake measured by FFQ (up to three times vs four times or more daily)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3080265906:l1",
+      "paper_id": "openalex:W3080265906",
+      "text": "The study is a cross-sectional analysis, so the associations cannot establish causality",
+      "normalized_category": "cross-sectional-design-causality",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3080265906:f1",
+      "paper_id": "openalex:W3080265906",
+      "text": "Interventions aiming at reducing ultra-processed food consumption should be implemented to improve children's oral health",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.844334Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

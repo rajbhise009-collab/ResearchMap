@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W2039005378",
+  "claims": [
+    {
+      "id": "openalex:W2039005378:c1",
+      "paper_id": "openalex:W2039005378",
+      "text": "Alcohol consumption in 1970 shows a U-shaped relation with 20-year chronic obstructive pulmonary disease mortality among middle-aged men.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2039005378:c2",
+      "paper_id": "openalex:W2039005378",
+      "text": "Compared with non-drinkers and occasional drinkers, the relative risk of COPD mortality was 0.60 (95% CI 0.33-1.09) in light drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2039005378:c3",
+      "paper_id": "openalex:W2039005378",
+      "text": "Compared with non-drinkers and occasional drinkers, the relative risk of COPD mortality was 1.25 (95% CI 0.47-3.31) in moderate-to-heavy drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2039005378:c4",
+      "paper_id": "openalex:W2039005378",
+      "text": "Pulmonary function was lower in non-drinkers compared with occasional and light drinkers in Finland (75 ml, 95% CI -2 to 151).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2039005378:c5",
+      "paper_id": "openalex:W2039005378",
+      "text": "Pulmonary function was lower in non-drinkers compared with occasional and light drinkers in the Netherlands (93 ml, 95% CI 0-186).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2039005378:c6",
+      "paper_id": "openalex:W2039005378",
+      "text": "Pulmonary function was lower in very heavy drinkers (>12 drinks per day) compared with moderate-to-heavy drinkers in Italy (99 ml, 95% CI 9-189).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2039005378:c7",
+      "paper_id": "openalex:W2039005378",
+      "text": "The observed U-shaped curve between alcohol consumption and 20-year COPD mortality was supported by cross-sectional data on alcohol and pulmonary function.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2039005378:e1",
+      "claim_id": "openalex:W2039005378:c1",
+      "description": "A smoothed spline-plot showed a U-shaped relation between alcohol and chronic obstructive pulmonary disease mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2039005378:e2",
+      "claim_id": "openalex:W2039005378:c2",
+      "description": "Light drinkers (>1 drink per week, <=3 drinks per day) had RR 0.60 (95% CI = 0.33-1.09) for COPD mortality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2039005378:e3",
+      "claim_id": "openalex:W2039005378:c3",
+      "description": "Moderate-to-heavy drinkers had RR 1.25 (95% CI = 0.47-3.31) for COPD mortality.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2039005378:e4",
+      "claim_id": "openalex:W2039005378:c4",
+      "description": "Non-drinkers had lower FEV1 or FEV0.75 than occasional and light drinkers in Finland (75 ml, 95% CI = -2 to 151).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2039005378:e5",
+      "claim_id": "openalex:W2039005378:c5",
+      "description": "Non-drinkers had lower pulmonary function than occasional and light drinkers in the Netherlands (93 ml, 95% CI = 0-186).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2039005378:e6",
+      "claim_id": "openalex:W2039005378:c6",
+      "description": "Very heavy drinkers had lower pulmonary function than moderate-to-heavy drinkers in Italy (99 ml, 95% CI = 9-189).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2039005378:e7",
+      "claim_id": "openalex:W2039005378:c7",
+      "description": "Cross-sectional pulmonary function data were described as supporting the U-shaped mortality curve.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2039005378:m1",
+      "paper_id": "openalex:W2039005378",
+      "name": "Regression models with smoothed spline analysis of alcohol and COPD mortality",
+      "description": "Regression models adjusted for age, height (pulmonary function only), body mass index, smoking, energy intake, and country, with a smoothed spline plot, applied to 2,953 middle-aged men in Finland, Italy, and the Netherlands.",
+      "datasets": [
+        "Seven Countries-type cohort of middle-aged men from Finland, Italy, and the Netherlands (2,953 men)"
+      ],
+      "conditions": [
+        "Alcohol consumption measured in 1970",
+        "20-year COPD mortality follow-up",
+        "Baseline pulmonary function (FEV1 or FEV0.75)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.118705Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W4220899774",
+  "claims": [
+    {
+      "id": "openalex:W4220899774:c1",
+      "paper_id": "openalex:W4220899774",
+      "text": "Principals' instructional self-efficacy reports are positively associated with their overall performance evaluation on the Pennsylvania Framework for Leadership.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220899774:c2",
+      "paper_id": "openalex:W4220899774",
+      "text": "Growth mindset is negatively associated with principals' performance evaluation on the Pennsylvania Framework for Leadership.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220899774:c3",
+      "paper_id": "openalex:W4220899774",
+      "text": "Moral leadership self-efficacy is negatively associated with principals' performance evaluation on the Pennsylvania Framework for Leadership.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220899774:c4",
+      "paper_id": "openalex:W4220899774",
+      "text": "There is no association between growth mindset and either the overall self-efficacy measure or the sub-scale self-efficacy measures.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220899774:c5",
+      "paper_id": "openalex:W4220899774",
+      "text": "School performance profile is negatively associated with growth mindset.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4220899774:e1",
+      "claim_id": "openalex:W4220899774:c1",
+      "description": "Linear regression of principal performance on mindset, moral leadership self-efficacy and instructional self-efficacy scores; results demonstrated a positive association between instructional self-efficacy and overall performance evaluation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4220899774:e2",
+      "claim_id": "openalex:W4220899774:c2",
+      "description": "Findings report a negative association between growth mindset and performance evaluation, based on linear regression and correlation matrices.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4220899774:e3",
+      "claim_id": "openalex:W4220899774:c3",
+      "description": "Findings report that moral leadership self-efficacy evidenced a negative association with performance evaluation.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4220899774:e4",
+      "claim_id": "openalex:W4220899774:c4",
+      "description": "Correlation matrices showed no association between growth mindset and either the overall or sub-scale self-efficacy measures.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4220899774:e5",
+      "claim_id": "openalex:W4220899774:c5",
+      "description": "A secondary relationship revealed a negative association between school performance profile and growth mindset, holding in subsequent regression analyses.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4220899774:m1",
+      "paper_id": "openalex:W4220899774",
+      "name": "Linear regression and correlation matrix analysis of principal self-efficacy and mindset against performance evaluation",
+      "description": "Linear regression of principal performance on mindset and self-efficacy scores, with correlation matrices examining relationships between self-efficacy levels and growth mindset.",
+      "datasets": [
+        "Pennsylvania Framework for Leadership principal evaluation scores",
+        "Principal self-reported self-efficacy and growth mindset survey data"
+      ],
+      "conditions": [
+        "Principals evaluated on the Pennsylvania Framework for Leadership tool"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.714827Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W2159041079",
+  "claims": [
+    {
+      "id": "openalex:W2159041079:c1",
+      "paper_id": "openalex:W2159041079",
+      "text": "Univariate analysis showed an inverse U-shaped relationship between insulin sensitivity (SI) and alcohol intake, with a peak at the 0.5-0.99 drinks/day category.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2159041079:c2",
+      "paper_id": "openalex:W2159041079",
+      "text": "A U-shaped relationship was observed between fasting insulin and the lipid and blood pressure measures.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2159041079:c3",
+      "paper_id": "openalex:W2159041079",
+      "text": "After adjustment for demographic, lifestyle, and physical variables, the alcohol/insulin association was attenuated.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2159041079:c4",
+      "paper_id": "openalex:W2159041079",
+      "text": "After adjustment for demographic, lifestyle, and physical variables, the association between alcohol and lipids and blood pressure remained for high-intake categories.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2159041079:c5",
+      "paper_id": "openalex:W2159041079",
+      "text": "The enhanced SI associated with light-to-moderate alcohol consumption may be a function solely of a BMI and central adiposity profile more favorable to higher SI.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2159041079:e1",
+      "claim_id": "openalex:W2159041079:c1",
+      "description": "Univariate analysis showed an inverse U-shaped relationship between SI and alcohol intake, with a peak at the 0.5-0.99 drinks/day category.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2159041079:e2",
+      "claim_id": "openalex:W2159041079:c2",
+      "description": "A U-shaped relationship was observed between fasting insulin and the lipid and blood pressure measures.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2159041079:e3",
+      "claim_id": "openalex:W2159041079:c3",
+      "description": "After adjustment for demographic (clinic, sex, ethnicity, age), lifestyle, and physical (BMI, waist circumference) variables, the alcohol/insulin association was attenuated.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2159041079:e4",
+      "claim_id": "openalex:W2159041079:c4",
+      "description": "After adjustment, the association with lipids and blood pressure remained for high-intake categories.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2159041079:e5",
+      "claim_id": "openalex:W2159041079:c5",
+      "description": "Conclusion: the data suggest the enhanced SI associated with light-to-moderate alcohol consumption may be a function solely of a BMI and central adiposity profile more favorable to higher SI.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2159041079:m1",
+      "paper_id": "openalex:W2159041079",
+      "name": "Cross-sectional analysis of alcohol use, insulin sensitivity, and CVD risk factors in IRAS",
+      "description": "Cross-sectional analysis using analysis of variance to relate five categories of previous-year alcohol use to SI (frequently sampled IVGTT with Bergman minimal model), fasting insulin, triglycerides, HDL cholesterol, and blood pressure, with adjustment for demographic, lifestyle, and physical variables.",
+      "datasets": [
+        "Insulin Resistance and Atherosclerosis Study (IRAS) cohort of 1,196 white, African-American, and Hispanic men and women"
+      ],
+      "conditions": [
+        "Five categories of previous-year alcohol use",
+        "Frequently sampled intravenous glucose tolerance test with Bergman minimal model analysis",
+        "Analysis of variance",
+        "Adjustment for clinic, sex, ethnicity, age, smoking, dietary energy/fat intake, physical activity, BMI, and waist circumference"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2159041079:l1",
+      "paper_id": "openalex:W2159041079",
+      "text": "The analysis is cross-sectional, so the associations reported cannot establish the direction of effect between alcohol intake and insulin sensitivity.",
+      "normalized_category": "cross-sectional-design",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2159041079:l2",
+      "paper_id": "openalex:W2159041079",
+      "text": "Prior research showed improved SI with light-to-moderate alcohol intake, but used somewhat imprecise measures of SI.",
+      "normalized_category": "imprecise-si-measurement",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.235984Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

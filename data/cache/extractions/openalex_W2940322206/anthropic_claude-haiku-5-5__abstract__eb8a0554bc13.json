@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2940322206",
+  "claims": [
+    {
+      "id": "openalex:W2940322206:c1",
+      "paper_id": "openalex:W2940322206",
+      "text": "The growth mindset intervention did not have a significant total effect on academic performance in introductory computer science classes.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2940322206:c2",
+      "paper_id": "openalex:W2940322206",
+      "text": "The growth mindset intervention indirectly improved grades via intrinsic value.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2940322206:c3",
+      "paper_id": "openalex:W2940322206",
+      "text": "The growth mindset intervention, relative to control, improved interest in the field of computer science.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2940322206:c4",
+      "paper_id": "openalex:W2940322206",
+      "text": "Intrinsic value mediated the effect of the intervention on interest in the field.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2940322206:c5",
+      "paper_id": "openalex:W2940322206",
+      "text": "The intervention worked equally well for women and men.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2940322206:e1",
+      "claim_id": "openalex:W2940322206:c1",
+      "description": "The intervention did not have a significant total effect on academic performance (N = 491, 16 introductory computer science classes at 7 universities).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2940322206:e2",
+      "claim_id": "openalex:W2940322206:c2",
+      "description": "The intervention indirectly improved grades via value.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2940322206:e3",
+      "claim_id": "openalex:W2940322206:c3",
+      "description": "Additionally, the intervention, relative to the control, improved interest in the field.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2940322206:e4",
+      "claim_id": "openalex:W2940322206:c4",
+      "description": "Value also mediated this effect.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2940322206:e5",
+      "claim_id": "openalex:W2940322206:c5",
+      "description": "Counter to expectations, the intervention worked equally well for women and men.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2940322206:m1",
+      "paper_id": "openalex:W2940322206",
+      "name": "Scalable online 4-session growth mindset intervention",
+      "description": "A scalable, online, 4-session growth mindset intervention compared against a control condition across introductory computer science classes, with mediation analysis of value and interest outcomes.",
+      "datasets": [
+        "Introductory computer science students at 7 universities (16 classes, N = 491)"
+      ],
+      "conditions": [
+        "Growth mindset intervention vs. control",
+        "Analysis by gender (women vs. men)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.655843Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

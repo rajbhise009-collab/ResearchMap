@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W1575144558",
+  "claims": [
+    {
+      "id": "openalex:W1575144558:c1",
+      "paper_id": "openalex:W1575144558",
+      "text": "Similarity of an in-group role model moderated the effect of job candidate math competence on female participants' math performance under stereotype threat.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1575144558:c2",
+      "paper_id": "openalex:W1575144558",
+      "text": "Female participants' math performance improved more after exposure to a more similar compared with a less similar, high math-competent candidate.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1575144558:c3",
+      "paper_id": "openalex:W1575144558",
+      "text": "No effects of similarity occurred for low math-competent candidates.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1575144558:c4",
+      "paper_id": "openalex:W1575144558",
+      "text": "Feelings of intimidation partially mediated the performance effects.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1575144558:e1",
+      "claim_id": "openalex:W1575144558:c1",
+      "description": "Results revealed that similarity moderated the effect of job candidate math competence.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1575144558:e2",
+      "claim_id": "openalex:W1575144558:c2",
+      "description": "Female participants' math performance improved more after exposure to a more similar compared with a less similar, high math-competent candidate.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1575144558:e3",
+      "claim_id": "openalex:W1575144558:c3",
+      "description": "No effects of similarity occurred for the low math-competent candidates.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1575144558:e4",
+      "claim_id": "openalex:W1575144558:c4",
+      "description": "We further found that feelings of intimidation partially mediated the performance effects.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1575144558:m1",
+      "paper_id": "openalex:W1575144558",
+      "name": "Role model similarity manipulation under stereotype threat",
+      "description": "Female participants viewed a more or less similar female job candidate who was high or low in math competence, then took a math exam under stereotype threat conditions.",
+      "datasets": [],
+      "conditions": [
+        "more similar vs less similar in-group role model",
+        "high vs low math competence candidate",
+        "stereotype threat exam condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.444985Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

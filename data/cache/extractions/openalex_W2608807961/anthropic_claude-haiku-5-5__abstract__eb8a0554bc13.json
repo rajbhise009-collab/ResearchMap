@@ -1,0 +1,165 @@
+{
+  "paper_id": "openalex:W2608807961",
+  "claims": [
+    {
+      "id": "openalex:W2608807961:c1",
+      "paper_id": "openalex:W2608807961",
+      "text": "The paper studies a constrained ranking maximization problem: output a ranking that maximizes the placement value under per-k bounds on the number of items with each sensitive attribute in the top k positions.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2608807961:c2",
+      "paper_id": "openalex:W2608807961",
+      "text": "The constrained ranking maximization problem encapsulates bipartite matching and hypergraph matching as special cases.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2608807961:c3",
+      "paper_id": "openalex:W2608807961",
+      "text": "The constrained ranking maximization problem is hard to approximate even with simple constraints.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2608807961:c4",
+      "paper_id": "openalex:W2608807961",
+      "text": "The paper provides fast exact algorithms and approximation algorithms for constrained ranking maximization.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2608807961:c5",
+      "paper_id": "openalex:W2608807961",
+      "text": "Complementary hardness results come close to settling the approximability of constrained ranking maximization.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2608807961:c6",
+      "paper_id": "openalex:W2608807961",
+      "text": "The proposed algorithm runs in linear time, even when the number of constraints is large.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2608807961:c7",
+      "paper_id": "openalex:W2608807961",
+      "text": "The approximation ratio of the proposed algorithm does not depend on the number of constraints.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2608807961:c8",
+      "paper_id": "openalex:W2608807961",
+      "text": "The proposed algorithm produces solutions with small constraint violations.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2608807961:c9",
+      "paper_id": "openalex:W2608807961",
+      "text": "The results rely on insights about constrained matching when the objective has properties appearing in DCG, Spearman's rho, or Bradley-Terry ranking metrics.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2608807961:e1",
+      "claim_id": "openalex:W2608807961:c1",
+      "description": "Given items with placement values, sensitive attributes, and per-k constraints bounding attribute counts in the top k positions, the goal is to output a ranking that maximizes value while respecting the constraints.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2608807961:e2",
+      "claim_id": "openalex:W2608807961:c2",
+      "description": "This problem encapsulates various well-studied problems related to bipartite and hypergraph matching as special cases.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2608807961:e3",
+      "claim_id": "openalex:W2608807961:c3",
+      "description": "Turns out to be hard to approximate even with simple constraints.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2608807961:e4",
+      "claim_id": "openalex:W2608807961:c4",
+      "description": "Main technical contributions are fast exact and approximation algorithms.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2608807961:e5",
+      "claim_id": "openalex:W2608807961:c5",
+      "description": "Together with complementary hardness results, the contributions come close to settling the approximability of this problem.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2608807961:e6",
+      "claim_id": "openalex:W2608807961:c6",
+      "description": "Unlike prior work on constrained matching problems, the algorithm runs in linear time, even when the number of constraints is large.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2608807961:e7",
+      "claim_id": "openalex:W2608807961:c7",
+      "description": "Its approximation ratio does not depend on the number of constraints.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2608807961:e8",
+      "claim_id": "openalex:W2608807961:c8",
+      "description": "Produces solutions with small constraint violations.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2608807961:e9",
+      "claim_id": "openalex:W2608807961:c9",
+      "description": "Results rely on insights about the constrained matching problem when the objective satisfies properties in DCG, Spearman's rho or Bradley-Terry.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2608807961:m1",
+      "paper_id": "openalex:W2608807961",
+      "name": "Fast exact and approximation algorithms for constrained ranking maximization",
+      "description": "Linear-time algorithms for maximizing ranking value subject to per-position attribute count constraints, with complementary hardness results.",
+      "datasets": [],
+      "conditions": [
+        "Objective has properties found in DCG, Spearman's rho, or Bradley-Terry ranking metrics",
+        "Constraints bound the number of items with each sensitive attribute in the top k positions"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2608807961:l1",
+      "paper_id": "openalex:W2608807961",
+      "text": "The proposed algorithm produces solutions with small constraint violations.",
+      "normalized_category": "constraint-violations",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2608807961:l2",
+      "paper_id": "openalex:W2608807961",
+      "text": "Hardness and approximation results come close to, but do not fully settle, the approximability of the constrained ranking maximization problem.",
+      "normalized_category": "open-approximability-gap",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.658948Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

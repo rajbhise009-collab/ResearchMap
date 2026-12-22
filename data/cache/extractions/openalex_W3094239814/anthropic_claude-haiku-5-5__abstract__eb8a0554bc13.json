@@ -1,0 +1,57 @@
+{
+  "paper_id": "openalex:W3094239814",
+  "claims": [
+    {
+      "id": "openalex:W3094239814:c1",
+      "paper_id": "openalex:W3094239814",
+      "text": "Common balancing techniques exacerbate unfairness in real-world data.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3094239814:c2",
+      "paper_id": "openalex:W3094239814",
+      "text": "The paper proposes a fair class balancing method that enhances model fairness without using information about sensitive attributes.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3094239814:c3",
+      "paper_id": "openalex:W3094239814",
+      "text": "Fair class balancing improves model fairness while maintaining accurate prediction performance.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3094239814:e1",
+      "claim_id": "openalex:W3094239814:c1",
+      "description": "Abstract: 'we first illustrate the extent to which common balancing techniques exacerbate unfairness in real-world data.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3094239814:e2",
+      "claim_id": "openalex:W3094239814:c3",
+      "description": "Abstract: 'We show that our method can achieve accurate prediction performance while concurrently improving fairness.' No quantitative result is given in the abstract.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3094239814:m1",
+      "paper_id": "openalex:W3094239814",
+      "name": "Fair class balancing",
+      "description": "A class balancing method that aims to improve model fairness without access to sensitive attribute information.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.672264Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

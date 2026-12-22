@@ -1,0 +1,151 @@
+{
+  "paper_id": "openalex:W7241645202",
+  "claims": [
+    {
+      "id": "openalex:W7241645202:c1",
+      "paper_id": "openalex:W7241645202",
+      "text": "Each 10% increase in energy from UPF was associated with a reduction of 0.63-1.00 GDQS points",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241645202:c2",
+      "paper_id": "openalex:W7241645202",
+      "text": "Each 10% increase in energy from UPF was associated with a reduction of 0.42-2.6 PANDiet points",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241645202:c3",
+      "paper_id": "openalex:W7241645202",
+      "text": "Each 10% increase in energy from UPF was associated with a reduction of 0.25-1.01 ELI points",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241645202:c4",
+      "paper_id": "openalex:W7241645202",
+      "text": "UPF red and processed meat accounted for the greatest proportion of explained variance in diet quality (19.5-32.5% of R2)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241645202:c5",
+      "paper_id": "openalex:W7241645202",
+      "text": "Sugar-sweetened beverages, juices, and sweets accounted for 7.9-28.5% of R2",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241645202:c6",
+      "paper_id": "openalex:W7241645202",
+      "text": "Sensitivity analyses yielded results consistent with the main analyses",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241645202:c7",
+      "paper_id": "openalex:W7241645202",
+      "text": "Total UPF consumption was inversely associated with diet quality across the four countries assessed",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241645202:c8",
+      "paper_id": "openalex:W7241645202",
+      "text": "The association between total UPF consumption and diet quality was primarily driven by red and processed meats and by SSB, juices, and sweets",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7241645202:e1",
+      "claim_id": "openalex:W7241645202:c1",
+      "description": "RESULTS: Each 10% increase in energy from UPF was associated with a reduction of 0.63-1.00 GDQS points",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7241645202:e2",
+      "claim_id": "openalex:W7241645202:c2",
+      "description": "RESULTS: Each 10% increase in energy from UPF was associated with a reduction of 0.42-2.6 PANDiet points",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7241645202:e3",
+      "claim_id": "openalex:W7241645202:c3",
+      "description": "RESULTS: Each 10% increase in energy from UPF was associated with a reduction of 0.25-1.01 ELI points",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7241645202:e4",
+      "claim_id": "openalex:W7241645202:c4",
+      "description": "RESULTS: UPF red and processed meat accounted for the greatest proportion of explained variance (19.5-32.5% of R2)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7241645202:e5",
+      "claim_id": "openalex:W7241645202:c5",
+      "description": "RESULTS: followed by sugar-sweetened beverages (SSB), juices, and sweets (7.9-28.5% of R2)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7241645202:e6",
+      "claim_id": "openalex:W7241645202:c6",
+      "description": "RESULTS: Sensitivity analyses yielded consistent results, supporting the robustness of the findings",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7241645202:e7",
+      "claim_id": "openalex:W7241645202:c7",
+      "description": "CONCLUSION: Total UPF consumption was inversely associated with diet quality across the four countries assessed",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7241645202:e8",
+      "claim_id": "openalex:W7241645202:c8",
+      "description": "CONCLUSION: dominance analyses showed that this association was primarily driven by red and processed meats, and SSB, juices, and sweets",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7241645202:m1",
+      "paper_id": "openalex:W7241645202",
+      "name": "Adjusted multivariable linear regression",
+      "description": "Associations between total UPF energy share and diet quality (GDQS, PANDiet, ELI) were estimated with adjusted linear regression models.",
+      "datasets": [
+        "National dietary surveys from Finland, Italy, the Netherlands, and Romania"
+      ],
+      "conditions": [
+        "Foods classified by the Nova framework",
+        "Energy share of UPF calculated per participant"
+      ]
+    },
+    {
+      "id": "openalex:W7241645202:m2",
+      "paper_id": "openalex:W7241645202",
+      "name": "Dominance analysis on country-pooled models",
+      "description": "Dominance analysis was used to quantify each UPF subgroup's relative contribution to explained variance in diet quality.",
+      "datasets": [
+        "National dietary surveys from Finland, Italy, the Netherlands, and Romania (country-pooled)"
+      ],
+      "conditions": [
+        "Country-pooled models",
+        "UPF subgroups defined by Nova framework"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:26.003041Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

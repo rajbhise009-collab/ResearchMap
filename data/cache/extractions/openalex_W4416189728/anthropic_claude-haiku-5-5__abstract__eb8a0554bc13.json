@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W4416189728",
+  "claims": [
+    {
+      "id": "openalex:W4416189728:c1",
+      "paper_id": "openalex:W4416189728",
+      "text": "Higher ultraprocessed food intake was associated with increased risk of early-onset conventional adenomas (highest vs lowest intake: AOR 1.45; 95% CI 1.19-1.77; overall P < .001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4416189728:c2",
+      "paper_id": "openalex:W4416189728",
+      "text": "Ultraprocessed food intake was not associated with early-onset serrated lesions (AOR 1.04; 95% CI 0.89-1.22; P = .48 for trend).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4416189728:c3",
+      "paper_id": "openalex:W4416189728",
+      "text": "The association between higher ultraprocessed food intake and early-onset conventional adenomas was consistent after further adjustment for body mass index, type 2 diabetes, dietary factors, and Alternative Healthy Eating Index-2010 score.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4416189728:c4",
+      "paper_id": "openalex:W4416189728",
+      "text": "Ultraprocessed foods provided 34.8% of total daily calories among participants (median 5.7 servings per day).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4416189728:e1",
+      "claim_id": "openalex:W4416189728:c1",
+      "description": "Nurses' Health Study II prospective cohort of 29,105 women followed 1991-2015; 1189 early-onset conventional adenoma cases; UPF intake modeled as quintiles of energy-adjusted servings per day with multivariable GEE logistic regression.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4416189728:e2",
+      "claim_id": "openalex:W4416189728:c2",
+      "description": "Serrated lesions (1598 cases) showed AOR 1.04 (95% CI 0.89-1.22), P = .48 for trend in the same cohort.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4416189728:e3",
+      "claim_id": "openalex:W4416189728:c3",
+      "description": "Findings were consistent after further adjustment for body mass index, type 2 diabetes, dietary factors (fiber, folate, calcium, vitamin D), and AHEI-2010 score.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4416189728:e4",
+      "claim_id": "openalex:W4416189728:c4",
+      "description": "UPFs provided 34.8% of total daily calories (median 5.7 [IQR 4.5-7.4] servings per day) in the study population.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4416189728:m1",
+      "paper_id": "openalex:W4416189728",
+      "name": "Prospective cohort analysis of UPF intake and early-onset colorectal neoplasia",
+      "description": "Nurses' Health Study II cohort analysis relating Nova-classified ultraprocessed food intake from food-frequency questionnaires to early-onset adenomas and serrated lesions using multivariable GEE logistic regression.",
+      "datasets": [
+        "Nurses' Health Study II"
+      ],
+      "conditions": [
+        "Participants who completed 1991 FFQ",
+        "at least one lower endoscopy before age 50 after baseline",
+        "no prior cancer except nonmelanoma skin cancer",
+        "no colorectal polyp or IBD before endoscopy"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.993049Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

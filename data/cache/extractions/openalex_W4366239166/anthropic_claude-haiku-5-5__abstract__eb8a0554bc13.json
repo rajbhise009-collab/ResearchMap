@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W4366239166",
+  "claims": [
+    {
+      "id": "openalex:W4366239166:c1",
+      "paper_id": "openalex:W4366239166",
+      "text": "Among 595 children, high ultra-processed food intake at baseline (1300 kcals/day) was associated with a 1.2 higher BMI-Z at 36 months for 3-year-olds (95% CI 0.5, 1.9; p < 0.001) compared with low intake (300 kcals/day).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4366239166:c2",
+      "paper_id": "openalex:W4366239166",
+      "text": "High ultra-processed food intake at baseline was associated with a 0.6 higher BMI-Z at 36 months for 4-year-olds (95% CI 0.2, 1.0; p = 0.007).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4366239166:c3",
+      "paper_id": "openalex:W4366239166",
+      "text": "The association between baseline ultra-processed food intake and BMI-Z at 36 months was not statistically significant for 5-year-olds.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4366239166:c4",
+      "paper_id": "openalex:W4366239166",
+      "text": "The association between baseline ultra-processed food intake and BMI-Z at 36 months was not statistically significant overall.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4366239166:c5",
+      "paper_id": "openalex:W4366239166",
+      "text": "The association between ultra-processed food intake and child weight status persisted after adjusting for total daily kcals.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4366239166:c6",
+      "paper_id": "openalex:W4366239166",
+      "text": "The number of calories from ultra-processed foods, not only total calorie intake, may influence child weight status.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4366239166:e1",
+      "claim_id": "openalex:W4366239166:c1",
+      "description": "Model-based estimates: high ultra-processed intake (1300 kcals/day) associated with 1.2 higher BMI-Z at 36 months for 3-year-olds (95% CI = 0.5, 1.9; p < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4366239166:e2",
+      "claim_id": "openalex:W4366239166:c2",
+      "description": "Model-based estimates: 0.6 higher BMI-Z for 4-year-olds (95% CI = 0.2, 1.0; p = 0.007).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4366239166:e3",
+      "claim_id": "openalex:W4366239166:c3",
+      "description": "The difference was not statistically significant for 5-year-olds or overall.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4366239166:e4",
+      "claim_id": "openalex:W4366239166:c4",
+      "description": "The difference was not statistically significant for 5-year-olds or overall.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4366239166:e5",
+      "claim_id": "openalex:W4366239166:c5",
+      "description": "High ultra-processed food intake at baseline was significantly associated with higher BMI-Z at 36-month follow-up, adjusting for total daily kcals.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4366239166:e6",
+      "claim_id": "openalex:W4366239166:c6",
+      "description": "This suggests that it might not be only the total number of calories in a child's daily intake that influences child weight status, but also the number of calories from ultra-processed foods.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4366239166:m1",
+      "paper_id": "openalex:W4366239166",
+      "name": "Prospective cohort analysis (secondary analysis of Growing Right Onto Wellness randomised trial) with longitudinal mixed-effects model",
+      "description": "Secondary data analysis of a randomised trial using 24-h diet recalls and a longitudinal mixed-effects model of child BMI-Z stratified by age.",
+      "datasets": [
+        "Growing Right Onto Wellness randomised trial data"
+      ],
+      "conditions": [
+        "Children at risk for obesity from low-income households",
+        "Baseline age median 4.3 years",
+        "Measurements at baseline, 3, 9, 12, 24, and 36 months",
+        "Adjusted for covariates and total daily kcals"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.936394Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

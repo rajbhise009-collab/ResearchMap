@@ -1,0 +1,49 @@
+{
+  "paper_id": "openalex:W3135684776",
+  "claims": [
+    {
+      "id": "openalex:W3135684776:c1",
+      "paper_id": "openalex:W3135684776",
+      "text": "No significant difference in work productivity was found between WFH and WFO among lecturers and education staff at FKM Universitas Mulawarman during the pandemic (Wilcoxon signed rank test, sig = 0.219 > 0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3135684776:c2",
+      "paper_id": "openalex:W3135684776",
+      "text": "The study used a cross-sectional quantitative design with total sampling of 31 education staff and lecturers, analyzed with the Wilcoxon signed rank test at a 95% confidence level.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3135684776:e1",
+      "claim_id": "openalex:W3135684776:c1",
+      "description": "Results of the Wilcoxon signed rank test reported a sig value of 0.219 > 0.05 for the WFH versus WFO productivity comparison.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3135684776:m1",
+      "paper_id": "openalex:W3135684776",
+      "name": "Cross-sectional quantitative study with Wilcoxon signed rank test",
+      "description": "A cross-sectional quantitative design compared work productivity during WFH and WFO using univariate and bivariate analysis with the Wilcoxon signed rank test.",
+      "datasets": [],
+      "conditions": [
+        "WFH",
+        "WFO",
+        "Covid-19 pandemic",
+        "total sampling of 31 education staff and lecturers",
+        "95% confidence level"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.386135Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

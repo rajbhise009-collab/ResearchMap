@@ -1,0 +1,121 @@
+{
+  "paper_id": "openalex:W2092111350",
+  "claims": [
+    {
+      "id": "openalex:W2092111350:c1",
+      "paper_id": "openalex:W2092111350",
+      "text": "Light and moderate drinkers exhibited a reduced risk of mortality relative to past-year abstainers when dependence was not considered (HR 0.76 for light, 0.84 for moderate).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092111350:c2",
+      "paper_id": "openalex:W2092111350",
+      "text": "Heavy drinkers had about the same risk of dying as past-year abstainers when dependence was not considered.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092111350:c3",
+      "paper_id": "openalex:W2092111350",
+      "text": "When lifetime abstainers were used as the reference category, the protective effect of moderate drinking fell short of significance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092111350:c4",
+      "paper_id": "openalex:W2092111350",
+      "text": "Among dependent drinkers, there was no protective effect of light or moderate drinking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092111350:c5",
+      "paper_id": "openalex:W2092111350",
+      "text": "Very heavy drinkers with alcohol dependence had a significantly increased mortality risk (OR 1.56 relative to past-year abstainers and 1.65 relative to lifetime abstainers).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092111350:c6",
+      "paper_id": "openalex:W2092111350",
+      "text": "Alcohol dependence nullifies the protective effect of light and moderate drinking on mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2092111350:e1",
+      "claim_id": "openalex:W2092111350:c1",
+      "description": "Light and moderate drinkers exhibited a reduced risk of mortality, with hazards ratios of 0.76 (0.68-0.84) and 0.84 (0.74-0.96), when dependence was not considered and past-year abstainers were the reference.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2092111350:e2",
+      "claim_id": "openalex:W2092111350:c2",
+      "description": "Heavy drinkers had about the same risk of dying as did past-year abstainers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2092111350:e3",
+      "claim_id": "openalex:W2092111350:c3",
+      "description": "When lifetime abstainers were used as the reference category, the protective effect of moderate drinking fell short of significance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2092111350:e4",
+      "claim_id": "openalex:W2092111350:c4",
+      "description": "Among dependent drinkers, there was no protective effect of light or moderate drinking.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2092111350:e5",
+      "claim_id": "openalex:W2092111350:c5",
+      "description": "Very heavy drinkers had a significantly increased risk (OR = 1.56 relative to past-year abstainers and 1.65 relative to lifetime abstainers).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2092111350:e6",
+      "claim_id": "openalex:W2092111350:c6",
+      "description": "Because alcohol dependence nullifies the protective effect of light and moderate drinking, it is important to understand its role as an independent risk factor for mortality.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2092111350:m1",
+      "paper_id": "openalex:W2092111350",
+      "name": "Proportional hazards mortality analysis of NHIS Alcohol Supplement linked to National Death Index",
+      "description": "Cohort study matching 1988 NHIS Alcohol Supplement respondents to National Death Index deaths 1988-1995 and estimating hazard ratios with proportional hazards models.",
+      "datasets": [
+        "1988 National Health Interview Survey Alcohol Supplement",
+        "National Death Index 1988-1995"
+      ],
+      "conditions": [
+        "U.S. adults age 25 or older",
+        "baseline n = 37,682",
+        "3,586 deaths",
+        "adjusted for age, sex, race/ethnicity, marital status, education, income, labor force status, BMI, smoking status, and poor health indicators"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2092111350:l1",
+      "paper_id": "openalex:W2092111350",
+      "text": "Differences between dependent and nondependent drinkers who drank comparable amounts may reflect longer and heavier drinking histories, more severe baseline health problems, more heavy episodic drinking, or beverage preference, which were not resolved by the analysis.",
+      "normalized_category": "unmeasured-confounding-drinking-history",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.986758Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

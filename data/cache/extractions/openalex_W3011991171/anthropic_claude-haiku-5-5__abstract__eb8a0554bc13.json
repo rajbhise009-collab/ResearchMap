@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W3011991171",
+  "claims": [
+    {
+      "id": "openalex:W3011991171:c1",
+      "paper_id": "openalex:W3011991171",
+      "text": "IGDS9-SF scores are associated with depression (standardized β = 0.295, p < 0.001), anxiety (β = 0.325, p < 0.001), and stress (β = 0.339, p < 0.001) measures of psychological distress.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3011991171:c2",
+      "paper_id": "openalex:W3011991171",
+      "text": "BSMAS scores are associated with depression (β = 0.235, p < 0.001) psychological distress.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3011991171:c3",
+      "paper_id": "openalex:W3011991171",
+      "text": "BSMAS scores are associated with anxiety (β = 0.219, p = 0.001) psychological distress.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3011991171:c4",
+      "paper_id": "openalex:W3011991171",
+      "text": "BSMAS scores are associated with stress (β = 0.262, p < 0.001) psychological distress.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3011991171:c5",
+      "paper_id": "openalex:W3011991171",
+      "text": "BSMAS scores are associated with poorer sleep quality (β = 0.292, p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3011991171:c6",
+      "paper_id": "openalex:W3011991171",
+      "text": "The association between BSMAS scores and sleep quality is significantly stronger than the association between IGDS9-SF scores and sleep quality (IGDS9-SF β = 0.157, p = 0.024; difference p = 0.01).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3011991171:c7",
+      "paper_id": "openalex:W3011991171",
+      "text": "Both severities of IGD and SMA associate with more psychological distress and poorer sleep quality, although the strengths of associations may differ.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3011991171:e1",
+      "claim_id": "openalex:W3011991171:c1",
+      "description": "Multiple linear regressions: IGDS-SF9 standardized coefficients 0.295 (depression), 0.325 (anxiety), 0.339 (stress), all p < 0.001.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3011991171:e2",
+      "claim_id": "openalex:W3011991171:c2",
+      "description": "BSMAS β = 0.235 for depression, p < 0.001 in multiple linear regression.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3011991171:e3",
+      "claim_id": "openalex:W3011991171:c3",
+      "description": "BSMAS β = 0.219 for anxiety, p = 0.001 in multiple linear regression.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3011991171:e4",
+      "claim_id": "openalex:W3011991171:c4",
+      "description": "BSMAS β = 0.262 for stress, p < 0.001 in multiple linear regression.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3011991171:e5",
+      "claim_id": "openalex:W3011991171:c5",
+      "description": "BSMAS β = 0.292, p < 0.001 for association with poorer sleep quality.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W3011991171:e6",
+      "claim_id": "openalex:W3011991171:c6",
+      "description": "IGDS9-SF β = 0.157, p = 0.024; comparison of the two βs yielded p = 0.01.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3011991171:e7",
+      "claim_id": "openalex:W3011991171:c7",
+      "description": "Summary of cross-sectional regression results among 300 Hong Kong university students.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3011991171:m1",
+      "paper_id": "openalex:W3011991171",
+      "name": "Cross-sectional online survey with multiple linear regression",
+      "description": "Cross-sectional study using snowball sampling and an online survey with Chinese versions of IGDS9-SF, BSMAS, PSQI, and DASS-21, analyzed by multiple linear regression.",
+      "datasets": [
+        "Hong Kong university student survey (n = 300, 2019)"
+      ],
+      "conditions": [
+        "Snowball sampling",
+        "Young adults (mean age 20.89)",
+        "Chinese-language instruments"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T14:08:15.679926Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

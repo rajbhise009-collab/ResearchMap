@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W3180008214",
+  "claims": [
+    {
+      "id": "openalex:W3180008214:c1",
+      "paper_id": "openalex:W3180008214",
+      "text": "Work motivation has a positive influence on job performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3180008214:c2",
+      "paper_id": "openalex:W3180008214",
+      "text": "Job satisfaction has a positive influence on job performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3180008214:c3",
+      "paper_id": "openalex:W3180008214",
+      "text": "Work environment affects job performance among employees in Batam city.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3180008214:e1",
+      "claim_id": "openalex:W3180008214:c1",
+      "description": "Abstract: \"This study proves that work motivation and job satisfaction have positive influence on job performance.\" Regression analysis in SPSS on 150 respondents.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3180008214:e2",
+      "claim_id": "openalex:W3180008214:c2",
+      "description": "Abstract: \"This study proves that work motivation and job satisfaction have positive influence on job performance.\" Regression analysis in SPSS on 150 respondents.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3180008214:e3",
+      "claim_id": "openalex:W3180008214:c3",
+      "description": "Abstract: \"The three supporting factors, work environment, job satisfaction, and job motivation affect the job performance in Batam city.\"",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3180008214:m1",
+      "paper_id": "openalex:W3180008214",
+      "name": "Quantitative survey with regression analysis",
+      "description": "Questionnaire-based quantitative study of 150 college students who worked under a work-from-home system in Batam, analyzed by regression in SPSS.",
+      "datasets": [
+        "150 respondents: college students who worked under a work-from-home system in Batam city"
+      ],
+      "conditions": [
+        "Stratified Disproportionate Random Sampling",
+        "Regression analysis using SPSS"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.396362Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

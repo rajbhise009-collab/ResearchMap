@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2587941444",
+  "claims": [
+    {
+      "id": "openalex:W2587941444:c1",
+      "paper_id": "openalex:W2587941444",
+      "text": "Of 57 second-year veterinary students, 70% had a strong growth mindset or a growth mindset with some fixed ideas.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2587941444:c2",
+      "paper_id": "openalex:W2587941444",
+      "text": "No students had a strong fixed mindset.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2587941444:c3",
+      "paper_id": "openalex:W2587941444",
+      "text": "Mindset was not correlated with GPA.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2587941444:c4",
+      "paper_id": "openalex:W2587941444",
+      "text": "Mindset was not correlated with perceived stress level.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2587941444:e1",
+      "claim_id": "openalex:W2587941444:c1",
+      "description": "Second-year veterinary students completed three surveys; of 57 students, 70% had a strong growth mindset or a growth mindset with some fixed ideas.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2587941444:e2",
+      "claim_id": "openalex:W2587941444:c2",
+      "description": "No students had a strong fixed mindset.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2587941444:e3",
+      "claim_id": "openalex:W2587941444:c3",
+      "description": "Mindset was not correlated with GPA or perceived stress level.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2587941444:e4",
+      "claim_id": "openalex:W2587941444:c4",
+      "description": "Mindset was not correlated with GPA or perceived stress level.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2587941444:m1",
+      "paper_id": "openalex:W2587941444",
+      "name": "Three-survey pilot study of veterinary student mindset",
+      "description": "Second-year veterinary students completed three surveys measuring mindset, perceived stress, and life change score, analyzed against GPA.",
+      "datasets": [
+        "Second-year veterinary students (n=57)"
+      ],
+      "conditions": [
+        "Pilot study",
+        "Single cohort of second-year veterinary students"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2587941444:l1",
+      "paper_id": "openalex:W2587941444",
+      "text": "Small pilot sample of 57 students from a single cohort.",
+      "normalized_category": "small-sample-single-cohort",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2587941444:f1",
+      "paper_id": "openalex:W2587941444",
+      "text": "Colleges of veterinary medicine could provide resources and training for stress management, including training to further develop a growth mindset.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:15.631829Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

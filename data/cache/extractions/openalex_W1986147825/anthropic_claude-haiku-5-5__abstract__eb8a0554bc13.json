@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W1986147825",
+  "claims": [
+    {
+      "id": "openalex:W1986147825:c1",
+      "paper_id": "openalex:W1986147825",
+      "text": "No stereotype threat effect was found on the balance task.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1986147825:c2",
+      "paper_id": "openalex:W1986147825",
+      "text": "Participants performed significantly better after negative outgroup stereotypes were explicitly linked to performance on the balance task compared to the control condition (stereotype lift effect).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1986147825:c3",
+      "paper_id": "openalex:W1986147825",
+      "text": "For males, the stereotype lift effect was mediated by higher self-confidence.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1986147825:c4",
+      "paper_id": "openalex:W1986147825",
+      "text": "For males, the stereotype lift effect was mediated by higher task involvement.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1986147825:e1",
+      "claim_id": "openalex:W1986147825:c1",
+      "description": "Results showed no stereotype threat but a stereotype lift effect across males and females performing a balance task.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1986147825:e2",
+      "claim_id": "openalex:W1986147825:c2",
+      "description": "Results showed a stereotype lift effect, participants performing significantly better after negative outgroup stereotypes were explicitly linked to performance on the balance task compared to the control condition.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1986147825:e3",
+      "claim_id": "openalex:W1986147825:c3",
+      "description": "Concerning males, this effect was mediated by higher self-confidence and task involvement, measured by self-reported indices.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1986147825:e4",
+      "claim_id": "openalex:W1986147825:c4",
+      "description": "Concerning males, this effect was mediated by higher self-confidence and task involvement, measured by heart rate reactivity.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1986147825:m1",
+      "paper_id": "openalex:W1986147825",
+      "name": "Balance task with explicit outgroup stereotype manipulation",
+      "description": "Males and females performed a balance task after negative stereotypes about either males or females were given, with a control condition receiving no gender information, measuring heart rate reactivity and self-reported task involvement and self-confidence.",
+      "datasets": [],
+      "conditions": [
+        "negative stereotype about males",
+        "negative stereotype about females",
+        "control condition with no gender information"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.461791Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

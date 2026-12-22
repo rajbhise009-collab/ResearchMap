@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W4297994922",
+  "claims": [
+    {
+      "id": "openalex:W4297994922:c1",
+      "paper_id": "openalex:W4297994922",
+      "text": "Trust in management significantly impacts employee performance while teleworking.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4297994922:c2",
+      "paper_id": "openalex:W4297994922",
+      "text": "Psychological well-being is a significant mediator of the trust-performance relationship among teleworking employees.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4297994922:c3",
+      "paper_id": "openalex:W4297994922",
+      "text": "Technostress moderates the trust-performance relationship.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4297994922:c4",
+      "paper_id": "openalex:W4297994922",
+      "text": "The moderated-mediation effect of psychological well-being in the trust-performance relationship is stronger when technostress is low and weaker when technostress is high.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4297994922:c5",
+      "paper_id": "openalex:W4297994922",
+      "text": "The study extends person-environment misfit theory to the context of telework by highlighting the role of technostress in the trust-wellbeing-performance relationship.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4297994922:e1",
+      "claim_id": "openalex:W4297994922:c1",
+      "description": "Structural equation modeling results indicate that trust in management significantly impacts employee performance while teleworking (survey of 511 full-time service sector employees across Indian organizations).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4297994922:e2",
+      "claim_id": "openalex:W4297994922:c2",
+      "description": "While psychological well-being was observed as a significant mediator, technostress played the moderator role in the trust-performance relationship.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4297994922:e3",
+      "claim_id": "openalex:W4297994922:c3",
+      "description": "Technostress played the moderator role in the trust-performance relationship, per structural equation modeling and bootstrapping.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4297994922:e4",
+      "claim_id": "openalex:W4297994922:c4",
+      "description": "The moderated-mediation effect of psychological well-being in the trust-performance relationship was stronger when technostress was low and weaker when technostress was high.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4297994922:e5",
+      "claim_id": "openalex:W4297994922:c5",
+      "description": "The authors extend the person-environment misfit theory in the context of telework, highlighting the role of technostress that may impact the trust-wellbeing-performance relationship.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4297994922:m1",
+      "paper_id": "openalex:W4297994922",
+      "name": "Structural equation modeling with bootstrapping for moderated-mediation analysis",
+      "description": "A structured survey of employees tested a proposed moderation-mediation model linking trust in management, psychological well-being, technostress, and performance during telework.",
+      "datasets": [
+        "Structured survey questionnaire completed by 511 full-time service sector employees across Indian organizations"
+      ],
+      "conditions": [
+        "Employees teleworking during the COVID-19 pandemic",
+        "Service sector organizations in India"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.444416Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

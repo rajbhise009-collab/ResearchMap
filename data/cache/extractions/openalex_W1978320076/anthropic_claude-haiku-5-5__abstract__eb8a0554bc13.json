@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W1978320076",
+  "claims": [
+    {
+      "id": "openalex:W1978320076:c1",
+      "paper_id": "openalex:W1978320076",
+      "text": "Women with a pre-pregnancy intake of >900 mg caffeine per day had an adjusted odds ratio of 1.72 (95% CI 1.00-2.96) for spontaneous abortion compared with women consuming <75 mg per day.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1978320076:c2",
+      "paper_id": "openalex:W1978320076",
+      "text": "The association between pre-pregnancy caffeine intake and spontaneous abortion showed a trend across intake categories with P = 0.05.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1978320076:c3",
+      "paper_id": "openalex:W1978320076",
+      "text": "Pre-pregnancy alcohol intake was not a predictor of spontaneous abortion.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1978320076:c4",
+      "paper_id": "openalex:W1978320076",
+      "text": "A high intake of caffeine prior to pregnancy seems to be associated with an increased risk of spontaneous abortion.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1978320076:e1",
+      "claim_id": "openalex:W1978320076:c1",
+      "description": "RESULTS: Compared with women with a pre-pregnancy intake of <75 mg caffeine per day, the adjusted odds ratio (95% confidence interval) for spontaneous abortion was 1.72 (1.00-2.96) for a pre-pregnancy intake of >900 mg caffeine per day.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1978320076:e2",
+      "claim_id": "openalex:W1978320076:c2",
+      "description": "RESULTS: P = 0.05 for trend across the caffeine intake categories.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W1978320076:e3",
+      "claim_id": "openalex:W1978320076:c3",
+      "description": "RESULTS: A pre-pregnancy intake of alcohol was not a predictor for spontaneous abortion.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1978320076:e4",
+      "claim_id": "openalex:W1978320076:c4",
+      "description": "CONCLUSIONS: A high intake of caffeine prior to pregnancy seems to be associated with an increased risk of spontaneous abortion.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1978320076:m1",
+      "paper_id": "openalex:W1978320076",
+      "name": "Nested case-control study with logistic regression",
+      "description": "Nested case-control analysis of prospective population-based cohort data relating self-reported pre-pregnancy caffeine and alcohol intake to spontaneous abortion using logistic regression.",
+      "datasets": [
+        "Population-based prospective cohort of 11088 women aged 20-29 years"
+      ],
+      "conditions": [
+        "Cases: spontaneous abortion (n = 303)",
+        "Controls: women who gave birth (n = 1381)",
+        "Mean follow-up 2.1 years (range 1.6-3.4)",
+        "Exposures self-reported at enrolment"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.074869Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

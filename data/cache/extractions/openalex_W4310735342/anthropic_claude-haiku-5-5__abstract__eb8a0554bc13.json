@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W4310735342",
+  "claims": [
+    {
+      "id": "openalex:W4310735342:c1",
+      "paper_id": "openalex:W4310735342",
+      "text": "There is a positive relationship between ICT anxiety and interruption.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4310735342:c2",
+      "paper_id": "openalex:W4310735342",
+      "text": "Interruption has a negative influence on job efficacy.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4310735342:c3",
+      "paper_id": "openalex:W4310735342",
+      "text": "Interruption has a negative influence on job performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4310735342:e1",
+      "claim_id": "openalex:W4310735342:c1",
+      "description": "Abstract: \"The findings show that there is a positive relationship between ICT anxiety and interruption while interruption has negative influences on job efficacy and job performance.\" Study used PLS-SEM on a survey of 135 respondents.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4310735342:e2",
+      "claim_id": "openalex:W4310735342:c2",
+      "description": "Abstract: \"interruption has negative influences on job efficacy and job performance.\" Based on PLS-SEM analysis of seven hypotheses from a 135-respondent survey.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4310735342:e3",
+      "claim_id": "openalex:W4310735342:c3",
+      "description": "Abstract: \"interruption has negative influences on job efficacy and job performance.\" Based on PLS-SEM analysis of seven hypotheses from a 135-respondent survey.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4310735342:m1",
+      "paper_id": "openalex:W4310735342",
+      "name": "PLS-SEM survey study grounded in job demands-resources theory",
+      "description": "Quantitative online questionnaire survey of all NIPA lecturers analyzed with PLS-SEM to test seven hypotheses about ICT anxiety, smartphone addiction, interruption, job efficacy, and job performance.",
+      "datasets": [
+        "Online questionnaire responses from 135 NIPA School of Administration lecturers"
+      ],
+      "conditions": [
+        "Total sampling of all lecturers",
+        "Campuses in Jakarta, Bandung, and Makassar",
+        "Work-from-home context during COVID-19"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.452677Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

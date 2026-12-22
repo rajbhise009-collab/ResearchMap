@@ -1,0 +1,141 @@
+{
+  "paper_id": "openalex:W2886980341",
+  "claims": [
+    {
+      "id": "openalex:W2886980341:c1",
+      "paper_id": "openalex:W2886980341",
+      "text": "Light drinkers (≥1.43 but <20 g/day for men, ≥1.43 but <10 g/day for women) had a hazard ratio of mortality of 1.05 (95% CI 0.71-1.56) compared with never-drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2886980341:c2",
+      "paper_id": "openalex:W2886980341",
+      "text": "Moderate drinkers had a hazard ratio of mortality of 1.28 (95% CI 0.81-2.02) compared with never-drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2886980341:c3",
+      "paper_id": "openalex:W2886980341",
+      "text": "Heavy/binge drinkers had a hazard ratio of mortality of 1.85 (95% CI 1.07-3.23) compared with never-drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2886980341:c4",
+      "paper_id": "openalex:W2886980341",
+      "text": "Among drinkers without functional limitations, the hazard ratio of mortality per 10 g/day of alcohol was 1.12 (95% CI 1.02-1.23).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2886980341:c5",
+      "paper_id": "openalex:W2886980341",
+      "text": "Results were consistent when occasional drinkers were used as the reference group.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2886980341:c6",
+      "paper_id": "openalex:W2886980341",
+      "text": "After accounting for potential biases, light-to-moderate drinking among people aged 60+ shows no statistically significant mortality benefit compared with abstention.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2886980341:c7",
+      "paper_id": "openalex:W2886980341",
+      "text": "Heavy/binge drinking shows a higher death risk compared with abstention from alcohol.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2886980341:c8",
+      "paper_id": "openalex:W2886980341",
+      "text": "Alcohol intake shows a positive dose-response with mortality among drinkers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2886980341:e1",
+      "claim_id": "openalex:W2886980341:c1",
+      "description": "Results: light drinkers HR 1.05 (0.71-1.56) vs never-drinkers, and 1.20 (0.72-2.02) in those without functional limitations.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2886980341:e2",
+      "claim_id": "openalex:W2886980341:c2",
+      "description": "Results: moderate drinkers HR 1.28 (0.81-2.02), and 1.55 (0.87-2.75) in those without functional limitations.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2886980341:e3",
+      "claim_id": "openalex:W2886980341:c3",
+      "description": "Results: heavy/binge drinkers HR 1.85 (1.07-3.23), and 2.15 (1.09-4.22) in those without functional limitations.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2886980341:e4",
+      "claim_id": "openalex:W2886980341:c4",
+      "description": "Results: among drinkers without functional limitations, HR per 10 g/day of alcohol was 1.12 (1.02-1.23).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2886980341:e5",
+      "claim_id": "openalex:W2886980341:c5",
+      "description": "Results: 'Results were consistent when occasional drinkers were used as reference.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2886980341:e6",
+      "claim_id": "openalex:W2886980341:c6",
+      "description": "Conclusion: light-to-moderate drinking appears to have no statistically significant benefit on mortality compared with abstention from alcohol.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2886980341:e7",
+      "claim_id": "openalex:W2886980341:c7",
+      "description": "Conclusion: heavy/binge drinking shows a higher death risk compared with abstention from alcohol.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2886980341:e8",
+      "claim_id": "openalex:W2886980341:c8",
+      "description": "Conclusion: alcohol intake appears to have a positive dose-response with mortality among drinkers.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2886980341:m1",
+      "paper_id": "openalex:W2886980341",
+      "name": "Follow-up cohort analysis of alcohol intake and all-cause mortality with methodological bias adjustments",
+      "description": "Analyzes 3045 Spanish adults aged 60+ recruited in 2008-10 and followed to 2017, reclassifying ex-drinkers, excluding first-year deaths, stratifying by functional limitations, using occasional drinkers as reference, and adjusting for covariates.",
+      "datasets": [
+        "Spanish representative non-institutionalized population sample aged 60+ (n=3045)"
+      ],
+      "conditions": [
+        "Participants recruited 2008-10 and followed to 2017",
+        "Ex-drinkers reclassified by lifetime intake",
+        "Analyses replicated in individuals without functional limitations",
+        "Deaths in first year of follow-up excluded",
+        "Occasional drinkers used as reference in some analyses"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.273819Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

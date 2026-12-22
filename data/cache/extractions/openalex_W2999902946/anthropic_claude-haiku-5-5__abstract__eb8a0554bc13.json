@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W2999902946",
+  "claims": [
+    {
+      "id": "openalex:W2999902946:c1",
+      "paper_id": "openalex:W2999902946",
+      "text": "56.5% of 34,080 survey participants with a known cancer diagnosis self-reported as current drinkers in the National Health Interview Survey 2000-2017",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2999902946:c2",
+      "paper_id": "openalex:W2999902946",
+      "text": "34.9% of participants with a cancer diagnosis exceeded moderate drinking limits",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2999902946:c3",
+      "paper_id": "openalex:W2999902946",
+      "text": "21.0% of participants with a cancer diagnosis engaged in binge drinking",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2999902946:c4",
+      "paper_id": "openalex:W2999902946",
+      "text": "Younger age, smoking history, and more recent survey period were associated with higher odds of current, exceeding moderate, and binge drinking",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2999902946:c5",
+      "paper_id": "openalex:W2999902946",
+      "text": "Similar associations persisted when the cohort was limited to 20,828 cancer survivors diagnosed 5 or more years before survey administration",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2999902946:c6",
+      "paper_id": "openalex:W2999902946",
+      "text": "Diagnoses of melanoma and cervical, head and neck, and testicular cancers were associated with higher odds of binge drinking compared with other cancer diagnoses",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2999902946:c7",
+      "paper_id": "openalex:W2999902946",
+      "text": "Most cancer survivors self-report as current alcohol drinkers, including a subset who engage in excessive drinking behaviors",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2999902946:e1",
+      "claim_id": "openalex:W2999902946:c1",
+      "description": "RESULTS: Among 34,080 survey participants with a known cancer diagnosis, 56.5% self-reported as current drinkers",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2999902946:e2",
+      "claim_id": "openalex:W2999902946:c2",
+      "description": "including 34.9% who exceeded moderate drinking limits",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2999902946:e3",
+      "claim_id": "openalex:W2999902946:c3",
+      "description": "and 21.0% who engaged in binge drinking",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2999902946:e4",
+      "claim_id": "openalex:W2999902946:c4",
+      "description": "Younger age, smoking history, and more recent survey period were associated with higher odds of current, exceeding moderate, and binge drinking (P<.001 for all, except P=.008 for excess drinking)",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2999902946:e5",
+      "claim_id": "openalex:W2999902946:c5",
+      "description": "Similar associations persisted when the cohort was limited to 20,828 cancer survivors diagnosed ≥5 years before survey administration",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2999902946:e6",
+      "claim_id": "openalex:W2999902946:c6",
+      "description": "Diagnoses of melanoma and cervical, head and neck, and testicular cancers were associated with higher odds of binge drinking (P<.05 for all) compared with other cancer diagnoses",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2999902946:e7",
+      "claim_id": "openalex:W2999902946:c7",
+      "description": "Most cancer survivors self-report as current alcohol drinkers, including a subset who seem to engage in excessive drinking behaviors",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2999902946:m1",
+      "paper_id": "openalex:W2999902946",
+      "name": "National Health Interview Survey analysis with multivariable logistic regression",
+      "description": "Cross-sectional analysis of NHIS 2000-2017 adults reporting cancer diagnosis, using multivariable logistic regression to assess demographic, socioeconomic, and cancer-type associations with current, excess, and binge drinking.",
+      "datasets": [
+        "National Health Interview Survey 2000-2017"
+      ],
+      "conditions": [
+        "adults reporting a cancer diagnosis",
+        "cohort limited to survivors diagnosed 5 or more years before survey"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.280349Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

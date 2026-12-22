@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W2068141314",
+  "claims": [
+    {
+      "id": "openalex:W2068141314:c1",
+      "paper_id": "openalex:W2068141314",
+      "text": "Men who usually drank 6 or more bottles of beer per session had increased all-cause mortality compared with men who usually drank fewer than 3 bottles (relative risk 3.01, 95% CI 1.54 to 5.90), after adjustment for age and total alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2068141314:c2",
+      "paper_id": "openalex:W2068141314",
+      "text": "Men who usually drank 6 or more bottles of beer per session had increased death from external causes compared with men who usually drank fewer than 3 bottles (relative risk 7.10, 95% CI 2.01 to 25.12), after adjustment for age and total alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2068141314:c3",
+      "paper_id": "openalex:W2068141314",
+      "text": "Men who usually drank 6 or more bottles of beer per session had increased fatal myocardial infarction compared with men who usually drank fewer than 3 bottles (relative risk 6.50, 95% CI 2.05 to 20.61), after adjustment for age and total alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2068141314:c4",
+      "paper_id": "openalex:W2068141314",
+      "text": "The association between beer binging and mortality changed only slightly after controlling for smoking, occupational status, previous diseases, systolic blood pressure, lipid concentrations, plasma fibrinogen, body mass index, marital status, leisure time physical activity, and involvement in organisations.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2068141314:c5",
+      "paper_id": "openalex:W2068141314",
+      "text": "The association of beer binging with increased risk of death is independent of total average alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2068141314:e1",
+      "claim_id": "openalex:W2068141314:c1",
+      "description": "Results: relative risk 3.01 (95% confidence interval 1.54 to 5.90) for all deaths in men with usual dose of 6 or more bottles per session compared with men who usually consumed less than 3 bottles, after adjustment for age and total alcohol consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2068141314:e2",
+      "claim_id": "openalex:W2068141314:c2",
+      "description": "Results: 7.10 (2.01 to 25.12) for external deaths, after adjustment for age and total alcohol consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2068141314:e3",
+      "claim_id": "openalex:W2068141314:c3",
+      "description": "Results: 6.50 (2.05 to 20.61) for fatal myocardial infarction, after adjustment for age and total alcohol consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2068141314:e4",
+      "claim_id": "openalex:W2068141314:c4",
+      "description": "Results: the association changed only slightly when smoking, occupational status, previous diseases, systolic blood pressure, LDL and HDL cholesterol, plasma fibrinogen, body mass index, marital status, leisure time physical activity, and involvement in organisations were controlled for.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2068141314:e5",
+      "claim_id": "openalex:W2068141314:c5",
+      "description": "Conclusion: the pattern of beer binging is associated with increased risk of death, independently of the total average consumption of alcoholic drinks.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2068141314:m1",
+      "paper_id": "openalex:W2068141314",
+      "name": "Prospective population-based cohort study (Kuopio Ischaemic Heart Disease Risk Factor Study)",
+      "description": "Baseline assessment of alcohol intake pattern and covariates in a Finnish male beer-drinking population sample, followed for mortality over an average of 7.7 years.",
+      "datasets": [
+        "Kuopio Ischaemic Heart Disease Risk Factor Study population sample"
+      ],
+      "conditions": [
+        "Men who consumed beer, aged 42, 48, 54, or 60 years at baseline",
+        "n=1641",
+        "Finland",
+        "Average follow-up 7.7 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.977446Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

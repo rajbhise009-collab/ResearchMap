@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W3178761451",
+  "claims": [
+    {
+      "id": "openalex:W3178761451:c1",
+      "paper_id": "openalex:W3178761451",
+      "text": "Work from Home positively affects work productivity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3178761451:c2",
+      "paper_id": "openalex:W3178761451",
+      "text": "Digital Platform positively affects work productivity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3178761451:c3",
+      "paper_id": "openalex:W3178761451",
+      "text": "Online Meeting Applications positively affect work productivity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3178761451:e1",
+      "claim_id": "openalex:W3178761451:c1",
+      "description": "Abstract: 'the study shows that Work from Home positively affects work productivity' (questionnaire survey of 100 respondents at PT Telkom Akses West Jakarta, analyzed with SmartPLS 3.0).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3178761451:e2",
+      "claim_id": "openalex:W3178761451:c2",
+      "description": "Abstract: 'the Digital Platform positively affects work productivity' (questionnaire survey of 100 respondents at PT Telkom Akses West Jakarta, analyzed with SmartPLS 3.0).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3178761451:e3",
+      "claim_id": "openalex:W3178761451:c3",
+      "description": "Abstract: 'the Online Meeting Applications positively affects Work Productivity' (questionnaire survey of 100 respondents at PT Telkom Akses West Jakarta, analyzed with SmartPLS 3.0).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3178761451:m1",
+      "paper_id": "openalex:W3178761451",
+      "name": "Questionnaire survey analyzed with SmartPLS 3.0",
+      "description": "Random-sampling questionnaire survey of 100 PT Telkom Akses (West Jakarta) employees, analyzed with SmartPLS 3.0 to test the effects of work from home, digital platform, and online meeting applications on work productivity.",
+      "datasets": [
+        "Questionnaire responses from 100 respondents drawn from a population of 984 PT Telkom Akses West Jakarta employees"
+      ],
+      "conditions": [
+        "Random sampling",
+        "Single company (PT Telkom Akses, West Jakarta)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.395729Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

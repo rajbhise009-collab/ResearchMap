@@ -1,0 +1,94 @@
+{
+  "paper_id": "openalex:W3134277863",
+  "claims": [
+    {
+      "id": "openalex:W3134277863:c1",
+      "paper_id": "openalex:W3134277863",
+      "text": "The growth mindset scale was successfully constructed, developed and validated by SEM.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3134277863:c2",
+      "paper_id": "openalex:W3134277863",
+      "text": "Measurement model, direct and indirect effects were confirmed.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3134277863:c3",
+      "paper_id": "openalex:W3134277863",
+      "text": "Growth mindset is positively correlated with age (and learning stage).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3134277863:c4",
+      "paper_id": "openalex:W3134277863",
+      "text": "Challenge, adversity, attitude, motivation, grit and a positive mindset are all important to the growth mindset.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3134277863:e1",
+      "claim_id": "openalex:W3134277863:c1",
+      "description": "Study of 654 participants (321 students, 266 teachers) using EFA, CFA and SEM in SPSS 25.0 and Amos 24.0.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3134277863:e2",
+      "claim_id": "openalex:W3134277863:c2",
+      "description": "Mediation analysis and SEM reported in the abstract as confirming measurement model and direct and indirect effects.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3134277863:e3",
+      "claim_id": "openalex:W3134277863:c3",
+      "description": "One-way ANOVA with Welch's test used to assess group differences across learning stages.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3134277863:e4",
+      "claim_id": "openalex:W3134277863:c4",
+      "description": "Analysis of effect reported in the abstract identifying these factors as important to growth mindset.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3134277863:m1",
+      "paper_id": "openalex:W3134277863",
+      "name": "Growth mindset scale development with EFA, CFA and SEM",
+      "description": "Exploratory and confirmatory factor analysis followed by structural equation modelling to validate a growth mindset scale.",
+      "datasets": [
+        "Survey data from 321 students and 266 teachers in Chinese primary and secondary schools"
+      ],
+      "conditions": [
+        "Chinese samples",
+        "SPSS 25.0 and Amos 24.0"
+      ]
+    },
+    {
+      "id": "openalex:W3134277863:m2",
+      "paper_id": "openalex:W3134277863",
+      "name": "Mediation analysis and one-way ANOVA with Welch's test",
+      "description": "Mediation analysis of direct and indirect effects plus one-way ANOVA with Welch's test for group comparisons.",
+      "datasets": [
+        "Survey data from 654 participants"
+      ],
+      "conditions": [
+        "Chinese samples"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.693133Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

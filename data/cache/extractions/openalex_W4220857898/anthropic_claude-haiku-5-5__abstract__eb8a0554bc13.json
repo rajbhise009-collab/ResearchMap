@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W4220857898",
+  "claims": [
+    {
+      "id": "openalex:W4220857898:c1",
+      "paper_id": "openalex:W4220857898",
+      "text": "Four longitudinal studies in children with a follow-up longer than 4 years found a positive association between consumption of ultra-processed food and obesity and adiposity parameters.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220857898:c2",
+      "paper_id": "openalex:W4220857898",
+      "text": "Cross-sectional studies included in the review failed to find an association between consumption of ultra-processed food and obesity and adiposity parameters in children and adolescents.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220857898:c3",
+      "paper_id": "openalex:W4220857898",
+      "text": "A consistent intake of ultra-processed foods over time is needed to impact nutritional status and body composition of children and adolescents.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4220857898:e1",
+      "claim_id": "openalex:W4220857898:c1",
+      "description": "RESULTS: Four longitudinal studies in children with a follow-up longer than 4 years found a positive association between the consumption of ultra-processed food and obesity and adiposity parameters, whereas cross-sectional studies failed to find an association.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4220857898:e2",
+      "claim_id": "openalex:W4220857898:c2",
+      "description": "RESULTS: ...cross-sectional studies failed to find an association.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4220857898:e3",
+      "claim_id": "openalex:W4220857898:c3",
+      "description": "CONCLUSION: These data suggest that a consistent intake of ultra-processed foods over time is needed to impact nutritional status and body composition of children and adolescents.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4220857898:m1",
+      "paper_id": "openalex:W4220857898",
+      "name": "Systematic review of observational studies",
+      "description": "Literature search of PubMed and Web of Science for articles published before May 2021 summarizing observational studies of NOVA-defined ultra-processed food consumption and obesity/adiposity in children and adolescents.",
+      "datasets": [
+        "PubMed",
+        "Web of Science"
+      ],
+      "conditions": [
+        "Articles published prior to May 2021",
+        "Observational studies (five longitudinal, five cross-sectional)",
+        "Studies mainly conducted in Brazil"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4220857898:l1",
+      "paper_id": "openalex:W4220857898",
+      "text": "Further well-designed prospective studies worldwide are needed to confirm these findings considering country-related differences in dietary habits and food production technologies.",
+      "normalized_category": "limited-geographic-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4220857898:f1",
+      "paper_id": "openalex:W4220857898",
+      "text": "Further well-designed prospective studies worldwide are needed to confirm these findings considering country-related differences in dietary habits and food production technologies.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.898033Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

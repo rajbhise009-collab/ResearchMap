@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2121718083",
+  "claims": [
+    {
+      "id": "openalex:W2121718083:c1",
+      "paper_id": "openalex:W2121718083",
+      "text": "Moderate drinking (vs no drinking) was strongly associated with less mortality after adjusting for demographic factors (OR=0.50, 95% CI=0.40-0.62).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2121718083:c2",
+      "paper_id": "openalex:W2121718083",
+      "text": "After adjusting for traditional risk factors (smoking, obesity, and comorbidities), the protective effect of moderate drinking was slightly attenuated (OR=0.57, 95% CI=0.46-0.72).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2121718083:c3",
+      "paper_id": "openalex:W2121718083",
+      "text": "After adjusting for all risk factors including functional status and SES, the protective effect of moderate drinking was markedly attenuated but remained statistically significant (OR=0.72, 95% CI=0.57-0.91).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2121718083:c4",
+      "paper_id": "openalex:W2121718083",
+      "text": "Moderate drinkers have a more favorable risk factor profile than nondrinkers, including higher SES and fewer functional limitations.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2121718083:c5",
+      "paper_id": "openalex:W2121718083",
+      "text": "Factors including higher SES and fewer functional limitations explain much of the survival advantage associated with moderate alcohol use.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2121718083:c6",
+      "paper_id": "openalex:W2121718083",
+      "text": "Moderate drinkers maintain a survival advantage even after adjustment for SES and functional limitations.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2121718083:e1",
+      "claim_id": "openalex:W2121718083:c1",
+      "description": "After adjusting for demographic factors, moderate drinking (vs no drinking) was strongly associated with less mortality (OR=0.50, 95% CI=0.40-0.62).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2121718083:e2",
+      "claim_id": "openalex:W2121718083:c2",
+      "description": "When traditional risk factors (smoking, obesity, and comorbidities) were also adjusted for, the protective effect was slightly attenuated (OR=0.57, 95% CI=0.46-0.72).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2121718083:e3",
+      "claim_id": "openalex:W2121718083:c3",
+      "description": "When all risk factors including functional status and SES were adjusted for, the protective effect was markedly attenuated but still statistically significant (OR=0.72, 95% CI=0.57-0.91).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2121718083:e4",
+      "claim_id": "openalex:W2121718083:c4",
+      "description": "Moderate drinkers (1 drink/d) had a markedly more-favorable risk factor profile, with higher SES and fewer functional limitations.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2121718083:e5",
+      "claim_id": "openalex:W2121718083:c5",
+      "description": "Although these factors explain much of the survival advantage associated with moderate alcohol use, moderate drinkers maintain their survival advantage even after adjustment for these factors.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2121718083:e6",
+      "claim_id": "openalex:W2121718083:c6",
+      "description": "Moderate drinkers maintain their survival advantage even after adjustment for these factors.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2121718083:m1",
+      "paper_id": "openalex:W2121718083",
+      "name": "Prospective cohort analysis of Health and Retirement Study",
+      "description": "Prospective cohort study using 2002 HRS wave participants followed for death through December 31, 2006, with adjusted odds ratios for alcohol use and mortality.",
+      "datasets": [
+        "Health and Retirement Study (HRS) 2002 wave"
+      ],
+      "conditions": [
+        "U.S. adults aged 55 and older",
+        "Death by December 31, 2006 as outcome",
+        "Stepwise adjustment for demographics, traditional risk factors, functional status and SES"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.181804Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

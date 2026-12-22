@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W7240264115",
+  "claims": [
+    {
+      "id": "openalex:W7240264115:c1",
+      "paper_id": "openalex:W7240264115",
+      "text": "Higher screen time is associated with greater perceived stress among rural middle school students.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240264115:c2",
+      "paper_id": "openalex:W7240264115",
+      "text": "Higher screen time is associated with lower academic performance among rural middle school students.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240264115:c3",
+      "paper_id": "openalex:W7240264115",
+      "text": "Sleep, physical activity, and dietary behaviors serve as pathways linking screen time to well-being outcomes.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240264115:c4",
+      "paper_id": "openalex:W7240264115",
+      "text": "BMI Z-score functions as a downstream mediator between screen time and well-being outcomes.",
+      "type": "finding",
+      "confidence": 0.55,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7240264115:e1",
+      "claim_id": "openalex:W7240264115:c1",
+      "description": "Mixed-effects and path analyses using 2022–2023 MATCH program data from rural North Carolina middle school students; abstract reports higher screen time associated with greater perceived stress.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7240264115:e2",
+      "claim_id": "openalex:W7240264115:c2",
+      "description": "Mixed-effects and path analyses using 2022–2023 MATCH program data; abstract reports higher screen time associated with lower academic performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7240264115:e3",
+      "claim_id": "openalex:W7240264115:c3",
+      "description": "Path analyses; abstract states sleep, physical activity, and dietary behaviors emerged as important pathways linking screen time to well-being outcomes.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7240264115:e4",
+      "claim_id": "openalex:W7240264115:c4",
+      "description": "Path analyses; abstract states BMI Z-score functions as a downstream mediator.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7240264115:m1",
+      "paper_id": "openalex:W7240264115",
+      "name": "Mixed-effects and path analysis of screen time and well-being",
+      "description": "Mixed-effects and path analyses examining relationships among screen time, perceived stress, academic performance, and health-related behaviors.",
+      "datasets": [
+        "2022–2023 MATCH (Motivating Adolescents with Technology to Choose Health) program data, North Carolina rural middle school students"
+      ],
+      "conditions": [
+        "rural middle school students",
+        "early adolescence"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.300750Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

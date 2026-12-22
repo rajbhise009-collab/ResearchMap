@@ -1,0 +1,153 @@
+{
+  "paper_id": "openalex:W4286433287",
+  "claims": [
+    {
+      "id": "openalex:W4286433287:c1",
+      "paper_id": "openalex:W4286433287",
+      "text": "Ultra-processed food (NOVA) contributed 27.99% of total energy intake among pregnant women in the OBESO cohort",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4286433287:c2",
+      "paper_id": "openalex:W4286433287",
+      "text": "Women with lower UPF consumption (<75th percentile) had higher fiber intake",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4286433287:c3",
+      "paper_id": "openalex:W4286433287",
+      "text": "Women with lower UPF consumption (<75th percentile) had higher omega-3 intake",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4286433287:c4",
+      "paper_id": "openalex:W4286433287",
+      "text": "Women with lower UPF consumption (<75th percentile) had higher omega-6 intake",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4286433287:c5",
+      "paper_id": "openalex:W4286433287",
+      "text": "Women with lower UPF consumption (<75th percentile) had a lower omega-6/omega-3 ratio",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4286433287:c6",
+      "paper_id": "openalex:W4286433287",
+      "text": "UPF consumption was inversely associated with total antioxidant capacity (TAC)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4286433287:c7",
+      "paper_id": "openalex:W4286433287",
+      "text": "UPF consumption was inversely associated with malondialdehyde (MDA)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4286433287:c8",
+      "paper_id": "openalex:W4286433287",
+      "text": "Fiber intake was associated with protein carbonylation (PC)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4286433287:c9",
+      "paper_id": "openalex:W4286433287",
+      "text": "UPF intake during pregnancy may result in an increase in oxidative stress",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4286433287:e1",
+      "claim_id": "openalex:W4286433287:c1",
+      "description": "UPFs represented 27.99% of the total energy intake.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4286433287:e2",
+      "claim_id": "openalex:W4286433287:c2",
+      "description": "Women with a lower UPF consumption (<75 percentile) presented a higher intake of fiber, omega-3, omega-6, and a lower omega-6/3 ratio.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4286433287:e3",
+      "claim_id": "openalex:W4286433287:c3",
+      "description": "Women with a lower UPF consumption (<75 percentile) presented a higher intake of fiber, omega-3, omega-6, and a lower omega-6/3 ratio.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4286433287:e4",
+      "claim_id": "openalex:W4286433287:c4",
+      "description": "Women with a lower UPF consumption (<75 percentile) presented a higher intake of fiber, omega-3, omega-6, and a lower omega-6/3 ratio.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4286433287:e5",
+      "claim_id": "openalex:W4286433287:c5",
+      "description": "Women with a lower UPF consumption (<75 percentile) presented a higher intake of fiber, omega-3, omega-6, and a lower omega-6/3 ratio.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4286433287:e6",
+      "claim_id": "openalex:W4286433287:c6",
+      "description": "Linear regression models showed that UPFs were inversely associated with TAC and MDA.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4286433287:e7",
+      "claim_id": "openalex:W4286433287:c7",
+      "description": "Linear regression models showed that UPFs were inversely associated with TAC and MDA.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4286433287:e8",
+      "claim_id": "openalex:W4286433287:c8",
+      "description": "Fiber intake was associated with PC.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4286433287:e9",
+      "claim_id": "openalex:W4286433287:c9",
+      "description": "UPF intake during pregnancy may result in an increase in oxidative stress.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4286433287:m1",
+      "paper_id": "openalex:W4286433287",
+      "name": "Diet assessment (NOVA UPF classification) with adjusted linear regression against maternal OS markers",
+      "description": "Diet was assessed as the average of three assessments in pregnant women and associated with third-trimester MDA, protein carbonylation, and TAC using adjusted linear regression models.",
+      "datasets": [
+        "OBESO perinatal cohort (Mexico)"
+      ],
+      "conditions": [
+        "119 pregnant women",
+        "average of three diet assessments",
+        "third-trimester circulating OS markers"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.905946Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

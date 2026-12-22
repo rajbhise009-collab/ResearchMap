@@ -1,0 +1,133 @@
+{
+  "paper_id": "openalex:W2041605809",
+  "claims": [
+    {
+      "id": "openalex:W2041605809:c1",
+      "paper_id": "openalex:W2041605809",
+      "text": "Bone mineral density at the trochanter and total hip was positively correlated with level of alcohol consumption in postmenopausal women.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2041605809:c2",
+      "paper_id": "openalex:W2041605809",
+      "text": "Serum osteocalcin and CTx increased after 14 days of alcohol abstinence (4.1 ± 1.6%, P = 0.01 and 5.8 ± 2.6%, P = 0.02 compared with baseline, respectively).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2041605809:c3",
+      "paper_id": "openalex:W2041605809",
+      "text": "Osteocalcin decreased after alcohol readministration compared with the previous day (-3.4 ± 1.4%, P = 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2041605809:c4",
+      "paper_id": "openalex:W2041605809",
+      "text": "CTx decreased after alcohol readministration compared with the previous day (-3.5 ± 2.1%, P = 0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2041605809:c5",
+      "paper_id": "openalex:W2041605809",
+      "text": "Osteocalcin and CTx values after alcohol readministration did not differ from baseline (P > 0.05).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2041605809:c6",
+      "paper_id": "openalex:W2041605809",
+      "text": "Abstinence from alcohol results in increased markers of bone turnover, whereas resumption of alcohol reduces bone turnover markers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2041605809:c7",
+      "paper_id": "openalex:W2041605809",
+      "text": "Moderate alcohol intake attenuates bone turnover after menopause.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2041605809:e1",
+      "claim_id": "openalex:W2041605809:c1",
+      "description": "Bone mineral density determined by DXA in 40 healthy postmenopausal women consuming alcohol at 19 ± 1 g/day showed positive correlation at trochanter and total hip.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2041605809:e2",
+      "claim_id": "openalex:W2041605809:c2",
+      "description": "Serum osteocalcin and CTx measured by immunoassay at baseline and after 14 days of alcohol withdrawal increased (4.1 ± 1.6%, P = 0.01; 5.8 ± 2.6%, P = 0.02).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2041605809:e3",
+      "claim_id": "openalex:W2041605809:c3",
+      "description": "Osteocalcin decreased by -3.4 ± 1.4% (P = 0.01) after alcohol readministration compared with the previous day.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2041605809:e4",
+      "claim_id": "openalex:W2041605809:c4",
+      "description": "CTx decreased by -3.5 ± 2.1% (P = 0.05) after alcohol readministration compared with the previous day.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2041605809:e5",
+      "claim_id": "openalex:W2041605809:c5",
+      "description": "Post-readministration values did not differ from baseline (P > 0.05).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2041605809:e6",
+      "claim_id": "openalex:W2041605809:c6",
+      "description": "Conclusions state abstinence increases and resumption reduces bone turnover markers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2041605809:e7",
+      "claim_id": "openalex:W2041605809:c7",
+      "description": "Conclusions state the inhibitory effect of alcohol on bone turnover attenuates excessive turnover associated with menopause; inferred from a small within-subject study of 40 women.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2041605809:m1",
+      "paper_id": "openalex:W2041605809",
+      "name": "Within-subject alcohol withdrawal and readministration study with biochemical bone turnover markers",
+      "description": "Forty healthy postmenopausal women had BMD measured by DXA and serum osteocalcin and CTx measured at baseline, after 14 days of abstinence, and after alcohol readministration.",
+      "datasets": [],
+      "conditions": [
+        "healthy postmenopausal women",
+        "mean age 56.3 years",
+        "habitual alcohol intake 19 ± 1 g/day",
+        "14-day alcohol withdrawal",
+        "next-morning assay after readministration"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2041605809:l1",
+      "paper_id": "openalex:W2041605809",
+      "text": "Underlying cellular mechanisms of alcohol's effect on bone are unknown prior to this study, motivating the investigation.",
+      "normalized_category": "unknown-mechanism",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.119604Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

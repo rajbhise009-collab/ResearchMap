@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2793708983",
+  "claims": [
+    {
+      "id": "openalex:W2793708983:c1",
+      "paper_id": "openalex:W2793708983",
+      "text": "Exposure to reminders of the stereotype about women's communality (compared to a control/no-stereotype condition) impaired women's math performance in Study 1 (N = 116 female participants).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2793708983:c2",
+      "paper_id": "openalex:W2793708983",
+      "text": "Exposure to reminders of the stereotype about women's beauty did not impair women's math performance.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2793708983:c3",
+      "paper_id": "openalex:W2793708983",
+      "text": "Reminders of the stereotype about men's agency (compared to a control/no-stereotype condition) impaired men's performance in a test of socio-emotional abilities in Study 2 (N = 86 male participants).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2793708983:c4",
+      "paper_id": "openalex:W2793708983",
+      "text": "In both studies, the performance-impairing effect was evident among participants with high domain identification, consistent with prior stereotype threat research.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2793708983:e1",
+      "claim_id": "openalex:W2793708983:c1",
+      "description": "Study 1 (N = 116 female participants) revealed that compared to a control/no-stereotype condition, exposure to reminders of the stereotype about women's communality impaired women's math performance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2793708983:e2",
+      "claim_id": "openalex:W2793708983:c2",
+      "description": "Study 1: reminders of the stereotype about women's beauty (but not communality) did not impair women's math performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2793708983:e3",
+      "claim_id": "openalex:W2793708983:c3",
+      "description": "Study 2 (N = 86 male participants): reminders of the stereotype about men's agency (vs. a control/no-stereotype condition) impaired men's performance in a test of socio-emotional abilities.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2793708983:e4",
+      "claim_id": "openalex:W2793708983:c4",
+      "description": "In both studies the effect was evident among participants with high domain identification.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2793708983:m1",
+      "paper_id": "openalex:W2793708983",
+      "name": "Stereotype reminder experimental paradigm",
+      "description": "Participants are exposed to reminders of positive complementary gender stereotypes versus a control/no-stereotype condition, then tested on counter-stereotypical performance tasks, with domain identification as a moderator.",
+      "datasets": [],
+      "conditions": [
+        "Study 1: female participants (N = 116), math performance, beauty and communality reminders",
+        "Study 2: male participants (N = 86), socio-emotional ability test, agency reminder",
+        "Moderation by high domain identification"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.597933Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

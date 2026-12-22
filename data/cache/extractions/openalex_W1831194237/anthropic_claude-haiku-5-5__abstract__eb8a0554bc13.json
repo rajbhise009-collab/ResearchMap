@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W1831194237",
+  "claims": [
+    {
+      "id": "openalex:W1831194237:c1",
+      "paper_id": "openalex:W1831194237",
+      "text": "In Experiment 1 (N = 22), 4-year-old girls whose gender identity was activated were significantly slower on the LEGO block-construction task than girls whose gender identity was not activated.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1831194237:c2",
+      "paper_id": "openalex:W1831194237",
+      "text": "In Experiment 2 (N = 160), boys and girls in kindergarten through third grade did not perform differently in stereotype-threat conditions or in a condition where gender was not activated.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1831194237:c3",
+      "paper_id": "openalex:W1831194237",
+      "text": "In Experiment 2, girls were consistently slower at the block-construction task than boys.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1831194237:c4",
+      "paper_id": "openalex:W1831194237",
+      "text": "In Experiment 2, older children's speed on the block-construction task was predicted by their stereotypical attitudes towards LEGO blocks.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1831194237:c5",
+      "paper_id": "openalex:W1831194237",
+      "text": "In Experiment 2, older children's speed on the block-construction task was predicted by whether their favorite toy was LEGO blocks.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1831194237:c6",
+      "paper_id": "openalex:W1831194237",
+      "text": "In Experiment 2, older children's speed on the block-construction task was predicted by how frequently they played with blocks at home.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1831194237:c7",
+      "paper_id": "openalex:W1831194237",
+      "text": "Gender stereotypes affect children's performance on a gendered activity as early as age 4.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1831194237:c8",
+      "paper_id": "openalex:W1831194237",
+      "text": "Gender stereotypes may be continuously affecting older girls' performance on a gendered activity.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1831194237:e1",
+      "claim_id": "openalex:W1831194237:c1",
+      "description": "Experiment 1 (N = 22): 4-year-old girls whose gender identity was activated were significantly slower than girls whose gender identity was not activated.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1831194237:e2",
+      "claim_id": "openalex:W1831194237:c2",
+      "description": "Experiment 2 (N = 160): boys and girls in kindergarten through third grade did not perform differently in stereotype-threat conditions or a condition where gender was not activated.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1831194237:e3",
+      "claim_id": "openalex:W1831194237:c3",
+      "description": "Experiment 2: girls were consistently slower at the block-construction task than boys.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1831194237:e4",
+      "claim_id": "openalex:W1831194237:c4",
+      "description": "Experiment 2: older children's speed was predicted by their stereotypical attitudes towards LEGO blocks.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1831194237:e5",
+      "claim_id": "openalex:W1831194237:c5",
+      "description": "Experiment 2: older children's speed was predicted by whether their favorite toy was LEGO blocks.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1831194237:e6",
+      "claim_id": "openalex:W1831194237:c6",
+      "description": "Experiment 2: older children's speed was predicted by how frequently they played with blocks at home.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1831194237:e7",
+      "claim_id": "openalex:W1831194237:c7",
+      "description": "Results suggest gender stereotypes affect children's performance on a gendered activity as early as age 4.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1831194237:e8",
+      "claim_id": "openalex:W1831194237:c8",
+      "description": "Results suggest gender stereotypes may be continuously affecting older girls' performance.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1831194237:m1",
+      "paper_id": "openalex:W1831194237",
+      "name": "Gender identity activation manipulation with LEGO block replication task",
+      "description": "After a gender identity activation manipulation, children replicated a series of LEGO block designs, and speed was compared across stereotype-threat and non-activated conditions in two experiments.",
+      "datasets": [
+        "Experiment 1 sample (N = 22, 4-year-old girls)",
+        "Experiment 2 sample (N = 160, kindergarten through third grade)"
+      ],
+      "conditions": [
+        "gender identity activated",
+        "gender identity not activated",
+        "stereotype-threat conditions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.446342Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

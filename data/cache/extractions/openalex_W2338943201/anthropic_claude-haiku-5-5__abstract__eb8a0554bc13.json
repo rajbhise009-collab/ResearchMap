@@ -1,0 +1,148 @@
+{
+  "paper_id": "openalex:W2338943201",
+  "claims": [
+    {
+      "id": "openalex:W2338943201:c1",
+      "paper_id": "openalex:W2338943201",
+      "text": "Among men, the relative risk of stroke (adjusted for hypertension, cigarette smoking, and medication) was lower in light drinkers (10 to 90 g alcohol weekly) than in nondrinkers (relative risk 0.5).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2338943201:c2",
+      "paper_id": "openalex:W2338943201",
+      "text": "Among men, heavy drinkers (300 g or more alcohol weekly) had a four times higher relative risk of stroke than nondrinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2338943201:c3",
+      "paper_id": "openalex:W2338943201",
+      "text": "The study could not determine whether heavy alcohol intake influences stroke risk in women because very few women drank heavily.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2338943201:c4",
+      "paper_id": "openalex:W2338943201",
+      "text": "Increasing serum concentrations of aspartate aminotransferase, uric acid, and gamma-glutamyl transferase were associated with similar trends in the relative risk of stroke.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2338943201:c5",
+      "paper_id": "openalex:W2338943201",
+      "text": "Erythrocyte mean cell volume did not follow the same trend in relative risk of stroke as the other biochemical markers.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2338943201:c6",
+      "paper_id": "openalex:W2338943201",
+      "text": "Heavy alcohol consumption is an independent risk factor for stroke in men.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2338943201:c7",
+      "paper_id": "openalex:W2338943201",
+      "text": "The data are not adequate to settle whether alcohol is a risk factor for stroke in women.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2338943201:e1",
+      "claim_id": "openalex:W2338943201:c1",
+      "description": "Among men, relative risk of stroke (adjusted for hypertension, cigarette smoking, and medication) was lower in light drinkers than in nondrinkers (relative risk, 0.5).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2338943201:e2",
+      "claim_id": "openalex:W2338943201:c2",
+      "description": "Heavy drinkers (consuming greater than or equal to 300 g weekly) were four times higher in relative risk of stroke than nondrinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2338943201:e3",
+      "claim_id": "openalex:W2338943201:c3",
+      "description": "Because very few women in our study drank heavily, we were unable to determine whether heavy alcohol intake influenced the risk of stroke in women.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2338943201:e4",
+      "claim_id": "openalex:W2338943201:c4",
+      "description": "With increasing serum concentrations of the biochemical markers of alcohol intake (aspartate aminotransferase, uric acid, and gamma-glutamyl transferase), we observed similar trends in the relative risk of stroke.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2338943201:e5",
+      "claim_id": "openalex:W2338943201:c5",
+      "description": "Only the erythrocyte mean cell volume did not follow this pattern.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2338943201:e6",
+      "claim_id": "openalex:W2338943201:c6",
+      "description": "We conclude that heavy alcohol consumption is an important and underrecognized independent risk factor for stroke in men.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2338943201:e7",
+      "claim_id": "openalex:W2338943201:c7",
+      "description": "Our data are not adequate to settle the issue for women.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2338943201:m1",
+      "paper_id": "openalex:W2338943201",
+      "name": "Retrospective case-control study of alcohol intake and stroke",
+      "description": "Compared reported recent alcohol consumption and biochemical and hematologic markers of alcohol intake between stroke patients and age-, sex-, and race-matched concurrent controls.",
+      "datasets": [
+        "230 patients with stroke (20 to 70 years old)",
+        "concurrently collected data on matched controls"
+      ],
+      "conditions": [
+        "single estimate of current alcohol intake",
+        "relative risk adjusted for hypertension, cigarette smoking, and medication",
+        "matched on age, sex, and race"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2338943201:l1",
+      "paper_id": "openalex:W2338943201",
+      "text": "Conclusions are qualified by reliance on reported recent alcohol consumption as the primary measure of intake.",
+      "normalized_category": "self-reported-exposure-measure",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2338943201:l2",
+      "paper_id": "openalex:W2338943201",
+      "text": "A single estimate of current intake was used as a measure of alcohol consumption.",
+      "normalized_category": "single-exposure-estimate",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2338943201:l3",
+      "paper_id": "openalex:W2338943201",
+      "text": "Very few women in the study drank heavily, so the effect of heavy intake on stroke risk in women could not be determined.",
+      "normalized_category": "sparse-heavy-drinker-sample-women",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.260736Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

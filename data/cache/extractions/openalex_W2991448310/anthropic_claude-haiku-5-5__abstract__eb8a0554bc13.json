@@ -1,0 +1,131 @@
+{
+  "paper_id": "openalex:W2991448310",
+  "claims": [
+    {
+      "id": "openalex:W2991448310:c1",
+      "paper_id": "openalex:W2991448310",
+      "text": "No evidence of a causal association between alcohol consumption and late-onset Alzheimer's disease (LOAD) risk.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2991448310:c2",
+      "paper_id": "openalex:W2991448310",
+      "text": "Alcohol consumption is associated with an earlier Alzheimer's disease age of onset survival (AAOS).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2991448310:c3",
+      "paper_id": "openalex:W2991448310",
+      "text": "Alcohol consumption is associated with increased gamma-glutamyltransferase blood concentrations.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2991448310:c4",
+      "paper_id": "openalex:W2991448310",
+      "text": "Alcohol dependence is associated with a delayed Alzheimer's disease age of onset survival (AAOS).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2991448310:c5",
+      "paper_id": "openalex:W2991448310",
+      "text": "No evidence of a causal association between alcohol dependence and late-onset Alzheimer's disease (LOAD) risk.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2991448310:c6",
+      "paper_id": "openalex:W2991448310",
+      "text": "No evidence of a causal association between Alcohol Use Disorder Identification Test (AUDIT) scores and late-onset Alzheimer's disease (LOAD) risk.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2991448310:c7",
+      "paper_id": "openalex:W2991448310",
+      "text": "The protective effect of alcohol dependence is potentially due to survivor bias.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2991448310:e1",
+      "claim_id": "openalex:W2991448310:c1",
+      "description": "RESULTS: There was no evidence of a causal association between alcohol consumption, alcohol dependence, or AUDIT, and LOAD.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2991448310:e2",
+      "claim_id": "openalex:W2991448310:c2",
+      "description": "RESULTS: Alcohol consumption was associated with an earlier AAOS. DISCUSSION: MR found robust evidence of a causal association between alcohol consumption and an earlier AAOS.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2991448310:e3",
+      "claim_id": "openalex:W2991448310:c3",
+      "description": "RESULTS: Alcohol consumption was associated with increased gamma-glutamyltransferase blood concentrations (included as a positive control).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2991448310:e4",
+      "claim_id": "openalex:W2991448310:c4",
+      "description": "RESULTS: Alcohol dependence was associated with a delayed AAOS.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2991448310:e5",
+      "claim_id": "openalex:W2991448310:c5",
+      "description": "RESULTS: There was no evidence of a causal association between alcohol consumption, alcohol dependence, or AUDIT, and LOAD.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2991448310:e6",
+      "claim_id": "openalex:W2991448310:c6",
+      "description": "RESULTS: There was no evidence of a causal association between alcohol consumption, alcohol dependence, or AUDIT, and LOAD.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2991448310:e7",
+      "claim_id": "openalex:W2991448310:c7",
+      "description": "DISCUSSION: The protective effect of alcohol dependence is potentially due to survivor bias.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2991448310:m1",
+      "paper_id": "openalex:W2991448310",
+      "name": "Two-sample Mendelian randomization (MR)",
+      "description": "Two-sample MR analysis testing whether alcohol consumption, alcohol dependence, or AUDIT scores causally relate to LOAD risk or AAOS, with gamma-glutamyltransferase as a positive control.",
+      "datasets": [],
+      "conditions": [
+        "exposures: alcohol consumption, alcohol dependence, AUDIT scores",
+        "outcomes: LOAD risk, AAOS",
+        "positive control: gamma-glutamyltransferase levels"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2991448310:l1",
+      "paper_id": "openalex:W2991448310",
+      "text": "The protective effect of alcohol dependence is potentially due to survivor bias.",
+      "normalized_category": "survivor-bias",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.279457Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

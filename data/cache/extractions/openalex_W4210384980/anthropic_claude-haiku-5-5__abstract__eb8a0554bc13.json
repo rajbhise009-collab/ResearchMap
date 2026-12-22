@@ -1,0 +1,41 @@
+{
+  "paper_id": "openalex:W4210384980",
+  "claims": [
+    {
+      "id": "openalex:W4210384980:c2",
+      "paper_id": "openalex:W4210384980",
+      "text": "Flexibility of working hours has no significant partial effect on employee performance at the Directorate General of Taxes at KPP Pratama Lubuk Pakam (t-count 0.428 vs t-table 2.003).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4210384980:e2",
+      "claim_id": "openalex:W4210384980:c2",
+      "description": "Hypothesis test for the working hours flexibility variable: t-count 0.428 is below t-table 2.003 (n-k=56); H0 accepted and H1 rejected.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4210384980:m1",
+      "paper_id": "openalex:W4210384980",
+      "name": "Quantitative survey with simple random sampling and hypothesis testing",
+      "description": "Questionnaire, documentation study, and observation data from 58 respondents were analyzed using data quality tests, classical assumption tests, and hypothesis testing (t and F tests).",
+      "datasets": [
+        "Questionnaire data from 58 employees of the Directorate General of Taxes at KPP Pratama Lubuk Pakam"
+      ],
+      "conditions": [
+        "Simple random sampling",
+        "n=58 respondents, residual degrees of freedom n-k=56",
+        "Quantitative numeric data"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.416886Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,134 @@
+{
+  "paper_id": "openalex:W2053999166",
+  "claims": [
+    {
+      "id": "openalex:W2053999166:c1",
+      "paper_id": "openalex:W2053999166",
+      "text": "The overall low-carbohydrate score was associated with a modest increase in overall mortality in a pooled analysis (HR comparing extreme deciles 1.12, 95% CI 1.01 to 1.24; P for trend = 0.136).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2053999166:c2",
+      "paper_id": "openalex:W2053999166",
+      "text": "The animal low-carbohydrate score was associated with higher all-cause mortality (pooled HR comparing extreme deciles 1.23, CI 1.11 to 1.37; P for trend = 0.051).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2053999166:c3",
+      "paper_id": "openalex:W2053999166",
+      "text": "The animal low-carbohydrate score was associated with higher cardiovascular mortality (HR 1.14, CI 1.01 to 1.29; P for trend = 0.029).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2053999166:c4",
+      "paper_id": "openalex:W2053999166",
+      "text": "The animal low-carbohydrate score was associated with higher cancer mortality (HR 1.28, CI 1.02 to 1.60; P for trend = 0.089).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2053999166:c5",
+      "paper_id": "openalex:W2053999166",
+      "text": "A higher vegetable low-carbohydrate score was associated with lower all-cause mortality (HR 0.80, CI 0.75 to 0.85; P for trend <= 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2053999166:c6",
+      "paper_id": "openalex:W2053999166",
+      "text": "A higher vegetable low-carbohydrate score was associated with lower cardiovascular mortality (HR 0.77, CI 0.68 to 0.87; P for trend < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2053999166:e1",
+      "claim_id": "openalex:W2053999166:c1",
+      "description": "RESULTS: overall low-carbohydrate score associated with modest increase in overall mortality in pooled analysis (HR 1.12 [95% CI, 1.01 to 1.24]; P for trend = 0.136).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2053999166:e2",
+      "claim_id": "openalex:W2053999166:c2",
+      "description": "RESULTS: animal low-carbohydrate score associated with higher all-cause mortality (pooled HR 1.23 [CI, 1.11 to 1.37]; P for trend = 0.051).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2053999166:e3",
+      "claim_id": "openalex:W2053999166:c3",
+      "description": "RESULTS: animal low-carbohydrate score cardiovascular mortality HR 1.14 [CI, 1.01 to 1.29]; P for trend = 0.029.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2053999166:e4",
+      "claim_id": "openalex:W2053999166:c4",
+      "description": "RESULTS: animal low-carbohydrate score cancer mortality HR 1.28 [CI, 1.02 to 1.60]; P for trend = 0.089.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2053999166:e5",
+      "claim_id": "openalex:W2053999166:c5",
+      "description": "RESULTS: higher vegetable low-carbohydrate score associated with lower all-cause mortality (HR 0.80 [CI, 0.75 to 0.85]; P for trend <= 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2053999166:e6",
+      "claim_id": "openalex:W2053999166:c6",
+      "description": "RESULTS: higher vegetable low-carbohydrate score cardiovascular mortality HR 0.77 [CI, 0.68 to 0.87]; P for trend < 0.001.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2053999166:m1",
+      "paper_id": "openalex:W2053999166",
+      "name": "Prospective cohort study of low-carbohydrate diet scores",
+      "description": "Animal- and vegetable-based low-carbohydrate diet scores computed from validated food-frequency questionnaires during follow-up and related to mortality over 20 to 26 years.",
+      "datasets": [
+        "Nurses' Health Study",
+        "Health Professionals' Follow-up Study"
+      ],
+      "conditions": [
+        "85168 women aged 34-59 at baseline followed 1980-2006",
+        "44548 men aged 40-75 at baseline followed 1986-2006",
+        "Participants free of heart disease, cancer, or diabetes at baseline"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2053999166:l1",
+      "paper_id": "openalex:W2053999166",
+      "text": "Diet and lifestyle characteristics were assessed with some degree of error.",
+      "normalized_category": "measurement-error",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2053999166:l2",
+      "paper_id": "openalex:W2053999166",
+      "text": "Sensitivity analyses indicated results were probably not substantively affected by residual confounding or an unmeasured confounder.",
+      "normalized_category": "residual-confounding",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2053999166:l3",
+      "paper_id": "openalex:W2053999166",
+      "text": "Participants were not a representative sample of the U.S. population.",
+      "normalized_category": "sample-representativeness",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.974238Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

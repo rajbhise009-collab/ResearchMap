@@ -1,0 +1,78 @@
+{
+  "paper_id": "openalex:W2957383075",
+  "claims": [
+    {
+      "id": "openalex:W2957383075:c1",
+      "paper_id": "openalex:W2957383075",
+      "text": "Light (1-9.9 g/day) and moderate (10-29.9 g/day) alcohol consumption were associated with lower hazard of incident hepatic steatosis compared with nondrinkers (HR 0.93 and 0.90, respectively).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2957383075:c2",
+      "paper_id": "openalex:W2957383075",
+      "text": "Light and moderate alcohol consumption were associated with higher hazard of developing hepatic steatosis with intermediate/high FIB-4 fibrosis score compared with nondrinkers (HR 1.15 and 1.49, respectively).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2957383075:c3",
+      "paper_id": "openalex:W2957383075",
+      "text": "The association between alcohol consumption and incident hepatic steatosis plus intermediate/high FIB-4 was observed in both nonobese and obese individuals but was stronger in nonobese individuals (P for interaction by obesity = 0.017).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2957383075:c4",
+      "paper_id": "openalex:W2957383075",
+      "text": "Light/moderate alcohol consumption has differential effects on the development of different stages of fatty liver disease, and this effect is modified by the presence of obesity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2957383075:e1",
+      "claim_id": "openalex:W2957383075:c1",
+      "description": "Comparing light and moderate drinkers with nondrinkers, multivariable-adjusted HRs (95% CI) for incident HS were 0.93 (0.90-0.95) and 0.90 (0.87-0.92).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2957383075:e2",
+      "claim_id": "openalex:W2957383075:c2",
+      "description": "Multivariable-adjusted HRs (95% CI) for developing HS plus intermediate/high FIB-4 were 1.15 (1.04-1.27) for light drinkers and 1.49 (1.33-1.66) for moderate drinkers versus nondrinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2957383075:e3",
+      "claim_id": "openalex:W2957383075:c3",
+      "description": "The association was observed in both nonobese and obese individuals, although stronger in nonobese individuals (P for interaction by obesity = 0.017).",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2957383075:m1",
+      "paper_id": "openalex:W2957383075",
+      "name": "Parametric proportional hazards cohort analysis of alcohol consumption and incident hepatic steatosis with fibrosis progression",
+      "description": "A cohort of 190,048 adults without hepatic steatosis and low fibrosis probability was followed up to 15.7 years, with HS diagnosed by ultrasonography and fibrosis estimated by FIB-4, using multivariable-adjusted parametric proportional hazards models.",
+      "datasets": [
+        "190,048 adults without HS and low fibrosis probability (cohort)"
+      ],
+      "conditions": [
+        "alcohol consumption <30 g/day (men) and <20 g/day (women)",
+        "follow-up up to 15.7 years",
+        "HS diagnosed by ultrasonography",
+        "fibrosis estimated by FIB-4 index"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.278557Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

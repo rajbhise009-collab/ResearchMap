@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W2760799729",
+  "claims": [
+    {
+      "id": "openalex:W2760799729:c1",
+      "paper_id": "openalex:W2760799729",
+      "text": "Performance declines over time on a task that depletes self-regulatory resources, as shown by increasing performance deficits (errors) with time spent on letter-crossing tasks.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2760799729:c2",
+      "paper_id": "openalex:W2760799729",
+      "text": "Depletion effects occurred in real time on letter-crossing tasks that did not invoke habit-forming and breaking.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2760799729:c3",
+      "paper_id": "openalex:W2760799729",
+      "text": "In the fifth study, the strength of negative transfer effects to a working memory task was related to individual differences in depletion.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2760799729:c4",
+      "paper_id": "openalex:W2760799729",
+      "text": "Some form of depletion occurs on letter-crossing tasks.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2760799729:c5",
+      "paper_id": "openalex:W2760799729",
+      "text": "Whether an internal regulatory resource reservoir or some other factor changes across time during depletion tasks remains unresolved.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2760799729:e1",
+      "claim_id": "openalex:W2760799729:c1",
+      "description": "Five studies yielded a clear and consistent pattern of increasing performance deficits (errors) as a function of time spent on task with generally large effects.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2760799729:e2",
+      "claim_id": "openalex:W2760799729:c2",
+      "description": "The current studies examined whether depletion effects would occur in real time using letter-crossing tasks that did not invoke habit-forming and breaking.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2760799729:e3",
+      "claim_id": "openalex:W2760799729:c3",
+      "description": "In the fifth study the strength of negative transfer effects to a working memory task were related to individual differences in depletion.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2760799729:e4",
+      "claim_id": "openalex:W2760799729:c4",
+      "description": "These results demonstrate that some form of depletion is occurring on letter-crossing tasks.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2760799729:e5",
+      "claim_id": "openalex:W2760799729:c5",
+      "description": "Whether an internal regulatory resource reservoir or some other factor is changing across time remains an important question for future research.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2760799729:m1",
+      "paper_id": "openalex:W2760799729",
+      "name": "Real-time letter-crossing sequential-task depletion paradigm",
+      "description": "Five studies measured performance errors over time on letter-crossing tasks that did not invoke habit-forming and breaking, varying administration type (paper and pencil vs. computer), sample makeup and sizes, and response formats.",
+      "datasets": [],
+      "conditions": [
+        "paper and pencil administration",
+        "computer administration",
+        "varied sample makeup and sizes",
+        "varied response formats"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2760799729:l1",
+      "paper_id": "openalex:W2760799729",
+      "text": "The lack of empirical research testing explicit assumptions regarding the initial task of the sequential task methodology has left the research at an impasse.",
+      "normalized_category": "untested-assumptions-in-prior-paradigm",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2760799729:l2",
+      "paper_id": "openalex:W2760799729",
+      "text": "High profile replication failures and subsequent criticisms of the popular letter-crossing task, which invokes habit-forming and breaking.",
+      "normalized_category": "replication-failure-of-prior-task",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2760799729:l3",
+      "paper_id": "openalex:W2760799729",
+      "text": "The studies do not establish whether an internal regulatory resource reservoir or some other factor explains the depletion effect over time.",
+      "normalized_category": "mechanism-unresolved",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2760799729:f1",
+      "paper_id": "openalex:W2760799729",
+      "text": "Determine whether an internal regulatory resource reservoir or some other factor is changing across time during depletion.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:02.722680Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

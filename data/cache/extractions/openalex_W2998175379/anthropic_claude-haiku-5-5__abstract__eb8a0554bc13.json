@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W2998175379",
+  "claims": [
+    {
+      "id": "openalex:W2998175379:c1",
+      "paper_id": "openalex:W2998175379",
+      "text": "An inverse association was found between the price of ultra-processed foods (per kg) and the prevalence of overweight (BMI ≥25 kg/m2) in Brazil.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2998175379:c2",
+      "paper_id": "openalex:W2998175379",
+      "text": "An inverse association was found between the price of ultra-processed foods (per kg) and the prevalence of obesity (BMI ≥30 kg/m2) in Brazil.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2998175379:c3",
+      "paper_id": "openalex:W2998175379",
+      "text": "The price elasticity for ultra-processed foods was -0.33 (95% CI: -0.46; -0.20) for overweight.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2998175379:c4",
+      "paper_id": "openalex:W2998175379",
+      "text": "The price elasticity for ultra-processed foods was -0.59 (95% CI: -0.83; -0.36) for obesity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2998175379:c5",
+      "paper_id": "openalex:W2998175379",
+      "text": "For the lower income group, the price elasticity for ultra-processed foods was -0.34 (95% CI: -0.50; -0.18) for overweight.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2998175379:c6",
+      "paper_id": "openalex:W2998175379",
+      "text": "For the lower income group, the price elasticity for ultra-processed foods was -0.63 (95% CI: -0.91; -0.36) for obesity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2998175379:c7",
+      "paper_id": "openalex:W2998175379",
+      "text": "The inverse association between price of ultra-processed foods and overweight and obesity was mainly observed in the lowest socioeconomic status population.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2998175379:e1",
+      "claim_id": "openalex:W2998175379:c1",
+      "description": "Multivariate log-log regression on the 2008/09 Household Budget Survey (n = 55 570 households, 550 strata) reported an inverse association with overweight prevalence.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2998175379:e2",
+      "claim_id": "openalex:W2998175379:c2",
+      "description": "Multivariate log-log regression on the 2008/09 Household Budget Survey (n = 55 570 households, 550 strata) reported an inverse association with obesity prevalence.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2998175379:e3",
+      "claim_id": "openalex:W2998175379:c3",
+      "description": "Abstract reports price elasticity -0.33 (95% CI: -0.46; -0.20) for overweight.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2998175379:e4",
+      "claim_id": "openalex:W2998175379:c4",
+      "description": "Abstract reports price elasticity -0.59 (95% CI: -0.83; -0.36) for obesity.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2998175379:e5",
+      "claim_id": "openalex:W2998175379:c5",
+      "description": "Abstract reports lower income group price elasticity -0.34 (95% CI: -0.50; -0.18) for overweight.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2998175379:e6",
+      "claim_id": "openalex:W2998175379:c6",
+      "description": "Abstract reports lower income group price elasticity -0.63 (95% CI: -0.91; -0.36) for obesity.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2998175379:e7",
+      "claim_id": "openalex:W2998175379:c7",
+      "description": "Conclusion states the association was mainly in the lowest socioeconomic status population.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2998175379:m1",
+      "paper_id": "openalex:W2998175379",
+      "name": "Multivariate log-log regression price elasticity estimation",
+      "description": "Estimates price elasticity of ultra-processed food prices with respect to the prevalence of overweight and obesity using multivariate log-log regression models.",
+      "datasets": [
+        "Brazil National Household Budget Survey 2008/09"
+      ],
+      "conditions": [
+        "n = 55 570 households",
+        "550 strata",
+        "Weight and height measured with portable scales and stadiometers or infant anthropometers",
+        "Stratified by socioeconomic status / income group"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.827871Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

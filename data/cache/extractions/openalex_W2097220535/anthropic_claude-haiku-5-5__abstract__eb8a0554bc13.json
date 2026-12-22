@@ -1,0 +1,53 @@
+{
+  "paper_id": "openalex:W2097220535",
+  "claims": [
+    {
+      "id": "openalex:W2097220535:c1",
+      "paper_id": "openalex:W2097220535",
+      "text": "Ethnic identity interacted with stereotype threat to predict academic achievement, such that participants with high ethnic identity and low stereotype threat scores reported higher grade point averages.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097220535:c2",
+      "paper_id": "openalex:W2097220535",
+      "text": "Ethnic identity interacted with perceived discrimination to predict hopelessness, such that participants with low ethnic identity and high perceived discrimination scores were higher in hopelessness.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2097220535:e1",
+      "claim_id": "openalex:W2097220535:c1",
+      "description": "Regression analyses with self-reported data from 129 Native American adolescents aged 14-19 indicated that participants with high ethnic identity and low stereotype threat scores reported higher grade point averages.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2097220535:e2",
+      "claim_id": "openalex:W2097220535:c2",
+      "description": "Regression analyses with self-reported data from 129 Native American adolescents aged 14-19 indicated that participants with low ethnic identity and high perceived discrimination scores were higher in hopelessness.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2097220535:m1",
+      "paper_id": "openalex:W2097220535",
+      "name": "Regression analyses of self-reported data",
+      "description": "Regression analyses of self-reported measures of ethnic identity, stereotype threat, and perceived discrimination in relation to academic achievement and hopelessness.",
+      "datasets": [
+        "Sample of 129 Native American adolescents aged 14-19"
+      ],
+      "conditions": [
+        "Self-reported data"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.508990Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

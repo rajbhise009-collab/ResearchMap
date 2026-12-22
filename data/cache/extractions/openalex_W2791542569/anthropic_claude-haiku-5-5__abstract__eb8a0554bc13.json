@@ -1,0 +1,62 @@
+{
+  "paper_id": "openalex:W2791542569",
+  "claims": [
+    {
+      "id": "openalex:W2791542569:c1",
+      "paper_id": "openalex:W2791542569",
+      "text": "The one-shot growth mindset intervention can promote incremental views of intelligence among ninth-graders.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2791542569:c2",
+      "paper_id": "openalex:W2791542569",
+      "text": "The one-shot growth mindset intervention can reduce the prevalence of performance goals when used at scale.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2791542569:e1",
+      "claim_id": "openalex:W2791542569:c1",
+      "description": "Abstract: longitudinal design across four samples of ninth-graders; incremental beliefs measured before and at several points after the intervention; results 'provide modest evidence that the one-shot intervention can promote incremental views of intelligence'.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2791542569:e2",
+      "claim_id": "openalex:W2791542569:c2",
+      "description": "Abstract: achievement goals measured before and after the intervention across four samples; results 'provide modest evidence that the one-shot intervention can ... reduce the prevalence of performance goals when used at scale'.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2791542569:m1",
+      "paper_id": "openalex:W2791542569",
+      "name": "One-shot growth mindset intervention with longitudinal measurement",
+      "description": "A one-shot growth mindset intervention, conforming to wise-intervention characteristics, evaluated with a longitudinal design measuring implicit beliefs about intelligence and achievement goals before and after the intervention.",
+      "datasets": [
+        "Four samples of ninth-graders"
+      ],
+      "conditions": [
+        "Incremental beliefs and achievement goals measured before the intervention",
+        "Measurements at several subsequent points in time after the intervention"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2791542569:l1",
+      "paper_id": "openalex:W2791542569",
+      "text": "The paper states its results provide only modest evidence that the one-shot intervention promotes incremental views and reduces performance goals.",
+      "normalized_category": "modest-effect-evidence",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.643303Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

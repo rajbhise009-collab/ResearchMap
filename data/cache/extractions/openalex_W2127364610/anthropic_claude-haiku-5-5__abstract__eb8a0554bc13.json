@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2127364610",
+  "claims": [
+    {
+      "id": "openalex:W2127364610:c1",
+      "paper_id": "openalex:W2127364610",
+      "text": "Current smoking, past smoking, and pack-years were not significantly related to 3-year change in immediate memory.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127364610:c2",
+      "paper_id": "openalex:W2127364610",
+      "text": "No smoking variable was significantly related to 3-year change in orientation.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127364610:c3",
+      "paper_id": "openalex:W2127364610",
+      "text": "Pack-years was significantly related to normal change score in digit span (0.001 per unit, 95% CI 0.0003-0.002).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127364610:c4",
+      "paper_id": "openalex:W2127364610",
+      "text": "Low-to-moderate alcohol consumption before baseline was not significantly related to 3-year change in performance in two of the three cognitive tests.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127364610:c5",
+      "paper_id": "openalex:W2127364610",
+      "text": "Persons who consumed a very small amount of alcohol had a normal change score for digit span 0.088 better (95% CI 0.015-0.160) than nondrinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127364610:c6",
+      "paper_id": "openalex:W2127364610",
+      "text": "Reported levels of smoking and alcohol use are not consistent or substantial predictors of longitudinal change in cognitive function in this community.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2127364610:e1",
+      "claim_id": "openalex:W2127364610:c1",
+      "description": "Relative to nonsmoking, current smoking, past smoking, and pack-years were not significantly related to change in immediate memory.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2127364610:e2",
+      "claim_id": "openalex:W2127364610:c2",
+      "description": "None was significantly related to change in orientation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2127364610:e3",
+      "claim_id": "openalex:W2127364610:c3",
+      "description": "Only pack-years was significantly related to normal change score in digit span (normal change score change per unit of predictor = 0.001, 95% confidence interval 0.0003-0.002).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2127364610:e4",
+      "claim_id": "openalex:W2127364610:c4",
+      "description": "Low-to-moderate alcohol consumption during the month preceding baseline testing was not significantly related to a subsequent 3-year change in performance in two of the three tests.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2127364610:e5",
+      "claim_id": "openalex:W2127364610:c5",
+      "description": "People who consumed a very small amount of alcohol had a normal change score that was 0.088 (95% confidence interval 0.015-0.160) better for digit span than did nondrinkers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2127364610:e6",
+      "claim_id": "openalex:W2127364610:c6",
+      "description": "This study provides evidence that the reported levels of smoking and alcohol use among older persons are not consistent or substantial predictors of the longitudinal change in cognitive function observed in a community.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2127364610:m1",
+      "paper_id": "openalex:W2127364610",
+      "name": "Prospective community-based cohort with linear regression of 3-year cognitive change",
+      "description": "Persons aged 65 and over in East Boston were tested in 1982 and 1985 with three brief cognitive tests and analyzed using linear regression adjusted for age, sex, education, and income.",
+      "datasets": [
+        "East Boston community cohort of persons aged 65 years and over (1982 and 1985 testing)"
+      ],
+      "conditions": [
+        "Included only individuals who performed well in 1982 (n=1,201)",
+        "Adjusted for age, sex, education, and income"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.190176Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

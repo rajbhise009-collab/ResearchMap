@@ -1,0 +1,169 @@
+{
+  "paper_id": "openalex:W7172335253",
+  "claims": [
+    {
+      "id": "openalex:W7172335253:c1",
+      "paper_id": "openalex:W7172335253",
+      "text": "Under the natural course, the estimated prevalence of moderate-to-severe depressive symptoms (PHQ-8 ≥10) was 12.67% (95% CI: 12.17, 13.23).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7172335253:c2",
+      "paper_id": "openalex:W7172335253",
+      "text": "Under the hypothetical intervention reducing alcohol consumption to low-risk levels, the estimated prevalence of moderate-to-severe depressive symptoms was 12.77% (95% CI: 12.26, 13.29).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7172335253:c3",
+      "paper_id": "openalex:W7172335253",
+      "text": "The risk difference for moderate-to-severe depressive symptoms under the alcohol reduction intervention was 0.10 percentage points (95% CI: -0.22, 0.50).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7172335253:c4",
+      "paper_id": "openalex:W7172335253",
+      "text": "Under the natural course, the estimated prevalence of moderate-to-severe anxiety symptoms (GAD-7 ≥10) was 10.40% (95% CI: 8.89, 11.89).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7172335253:c5",
+      "paper_id": "openalex:W7172335253",
+      "text": "Under the hypothetical intervention reducing alcohol consumption to low-risk levels, the estimated prevalence of moderate-to-severe anxiety symptoms was 10.25% (95% CI: 8.76, 11.98).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7172335253:c6",
+      "paper_id": "openalex:W7172335253",
+      "text": "The risk difference for moderate-to-severe anxiety symptoms under the alcohol reduction intervention was -0.15 percentage points (95% CI: -0.68, 0.35).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7172335253:c7",
+      "paper_id": "openalex:W7172335253",
+      "text": "Under a hypothetical population-wide intervention reducing alcohol consumption to low-risk levels, differences in the prevalence of moderate or severe anxiety and depression symptoms were near null.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7172335253:c8",
+      "paper_id": "openalex:W7172335253",
+      "text": "Reducing alcohol use alone may be insufficient to meaningfully shift the population-wide burden of common mental health disorders.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7172335253:e1",
+      "claim_id": "openalex:W7172335253:c1",
+      "description": "Results: Under the natural course, the estimated prevalence of moderate-to-severe depressive symptoms was 12.67% (95% CI: 12.17, 13.23).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7172335253:e2",
+      "claim_id": "openalex:W7172335253:c2",
+      "description": "compared to 12.77% (95% CI: 12.26, 13.29) under the intervention",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7172335253:e3",
+      "claim_id": "openalex:W7172335253:c3",
+      "description": "(risk difference: 0.10 percentage points; 95% CI: -0.22, 0.50)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7172335253:e4",
+      "claim_id": "openalex:W7172335253:c4",
+      "description": "For anxiety symptoms, prevalence was 10.40% (95% CI: 8.89, 11.89) under the natural course",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7172335253:e5",
+      "claim_id": "openalex:W7172335253:c5",
+      "description": "and 10.25% (95% CI: 8.76, 11.98) under the intervention",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7172335253:e6",
+      "claim_id": "openalex:W7172335253:c6",
+      "description": "(risk difference: -0.15 percentage points; 95% CI: -0.68, 0.35)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7172335253:e7",
+      "claim_id": "openalex:W7172335253:c7",
+      "description": "Conclusions: Under a hypothetical population-wide intervention reducing alcohol consumption to low-risk levels, differences in the prevalence of moderate or severe anxiety and depression symptoms were near null.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7172335253:e8",
+      "claim_id": "openalex:W7172335253:c8",
+      "description": "These findings suggest that reducing alcohol use alone may be insufficient to meaningfully shift the population-wide burden of common mental health disorders.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7172335253:m1",
+      "paper_id": "openalex:W7172335253",
+      "name": "Parametric g-formula within target trial emulation",
+      "description": "Parametric g-computation estimating prevalence of moderate-to-severe anxiety and depression under a hypothetical intervention reducing moderate- and high-risk drinking to low-risk levels, adjusting for time-varying and baseline covariates with bootstrap uncertainty.",
+      "datasets": [
+        "U.S. nationwide longitudinal cohort (September 2021-December 2023)"
+      ],
+      "conditions": [
+        "2,813 participants without documented underlying health conditions",
+        "Intervention sets moderate- and high-risk drinking to low-risk at each follow-up; abstinent and low-risk drinking unchanged",
+        "Bootstrap resampling for uncertainty",
+        "Adjustment for time-varying and baseline covariates"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7172335253:l1",
+      "paper_id": "openalex:W7172335253",
+      "text": "Prior studies are limited by health-related selection into abstinence.",
+      "normalized_category": "selection-bias-abstinence",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7172335253:l2",
+      "paper_id": "openalex:W7172335253",
+      "text": "Prior studies are limited by time-varying confounding.",
+      "normalized_category": "time-varying-confounding",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7172335253:l3",
+      "paper_id": "openalex:W7172335253",
+      "text": "Prior studies are limited by reverse causation.",
+      "normalized_category": "reverse-causation",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7172335253:l4",
+      "paper_id": "openalex:W7172335253",
+      "text": "The analysis includes only participants without documented underlying health conditions.",
+      "normalized_category": "restricted-sample-population",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.297740Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

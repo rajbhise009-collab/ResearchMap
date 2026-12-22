@@ -1,0 +1,118 @@
+{
+  "paper_id": "openalex:W2058841902",
+  "claims": [
+    {
+      "id": "openalex:W2058841902:c1",
+      "paper_id": "openalex:W2058841902",
+      "text": "The majority of prospective studies on alcohol use and mortality risk indicate that abstainers are at increased risk of all-cause mortality and coronary heart disease mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2058841902:c2",
+      "paper_id": "openalex:W2058841902",
+      "text": "The meta-analysis tested the extent to which a systematic misclassification error arose from including as abstainers people who had reduced or stopped drinking.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2058841902:c3",
+      "paper_id": "openalex:W2058841902",
+      "text": "The studies judged to be error free found no significant all-cause mortality protection from alcohol.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2058841902:c4",
+      "paper_id": "openalex:W2058841902",
+      "text": "The studies judged to be error free found no significant cardiac protection from alcohol.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2058841902:c5",
+      "paper_id": "openalex:W2058841902",
+      "text": "The cardiac protection afforded by alcohol may have been over-estimated.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2058841902:c6",
+      "paper_id": "openalex:W2058841902",
+      "text": "Estimates of mortality from heavier drinking may also be higher than previously estimated.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2058841902:e1",
+      "claim_id": "openalex:W2058841902:c1",
+      "description": "The majority of prospective studies on alcohol use and mortality risk indicates that abstainers are at increased risk of mortality from both all causes and coronary heart disease (CHD).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2058841902:e2",
+      "claim_id": "openalex:W2058841902:c2",
+      "description": "This meta-analysis of 54 published studies tested the extent to which a systematic misclassification error was committed by including as 'abstainers' many people who had reduced or stopped drinking.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2058841902:e3",
+      "claim_id": "openalex:W2058841902:c3",
+      "description": "The studies judged to be error free found no significant all-cause or cardiac protection.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2058841902:e4",
+      "claim_id": "openalex:W2058841902:c4",
+      "description": "The studies judged to be error free found no significant all-cause or cardiac protection.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2058841902:e5",
+      "claim_id": "openalex:W2058841902:c5",
+      "description": "suggesting that the cardiac protection afforded by alcohol may have been over-estimated.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2058841902:e6",
+      "claim_id": "openalex:W2058841902:c6",
+      "description": "Estimates of mortality from heavier drinking may also be higher than previously estimated.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2058841902:m1",
+      "paper_id": "openalex:W2058841902",
+      "name": "Meta-analysis of prospective alcohol-mortality studies with misclassification error assessment",
+      "description": "A meta-analysis of 54 published prospective studies that assesses whether former or reduced drinkers were misclassified as abstainers and re-estimates alcohol-related mortality using only error-free studies.",
+      "datasets": [
+        "54 published prospective studies on alcohol use and mortality"
+      ],
+      "conditions": [
+        "Studies judged to be error free",
+        "Inclusion of former or reduced drinkers in the abstainer category"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2058841902:l1",
+      "paper_id": "openalex:W2058841902",
+      "text": "Prior prospective studies included as abstainers many people who had reduced or stopped drinking, a systematic misclassification error associated with ageing and ill health.",
+      "normalized_category": "abstainer-misclassification",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.132078Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

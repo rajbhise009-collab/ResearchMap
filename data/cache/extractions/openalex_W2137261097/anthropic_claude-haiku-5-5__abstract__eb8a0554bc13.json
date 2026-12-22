@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W2137261097",
+  "claims": [
+    {
+      "id": "openalex:W2137261097:c1",
+      "paper_id": "openalex:W2137261097",
+      "text": "Among light drinkers or never smokers, HPV16 seropositivity was associated with a 30-fold increased risk of pharyngeal cancer.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2137261097:c2",
+      "paper_id": "openalex:W2137261097",
+      "text": "For pharyngeal cancer among HPV16-seronegative subjects, risk increased with alcohol consumption (OR 5.1, 95% CI 2.4 to 11.0 for 25 or more versus fewer than 3 drinks per week).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2137261097:c3",
+      "paper_id": "openalex:W2137261097",
+      "text": "For pharyngeal cancer among HPV16-seronegative subjects, risk increased with smoking (OR 6.9, 95% CI 3.1 to 15.1 for 45 or more pack-years versus never smoker).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2137261097:c4",
+      "paper_id": "openalex:W2137261097",
+      "text": "The increase in pharyngeal cancer risk with alcohol consumption and smoking was not observed among HPV16-seropositive subjects.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2137261097:c5",
+      "paper_id": "openalex:W2137261097",
+      "text": "Alcohol or tobacco use does not further increase risk of HPV16-associated pharyngeal cancer.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2137261097:c6",
+      "paper_id": "openalex:W2137261097",
+      "text": "The strongest risk factor for laryngeal cancer was smoking.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2137261097:c7",
+      "paper_id": "openalex:W2137261097",
+      "text": "The strongest risk factor for oral cavity cancer was alcohol.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2137261097:c8",
+      "paper_id": "openalex:W2137261097",
+      "text": "HNSCC risk associated with smoking, alcohol, and HPV16 differs by tumor site.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2137261097:e1",
+      "claim_id": "openalex:W2137261097:c1",
+      "description": "Among light drinkers or never smokers, HPV16 seropositivity was associated with a 30-fold increased risk of pharyngeal cancer.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2137261097:e2",
+      "claim_id": "openalex:W2137261097:c2",
+      "description": "Risk increased with increasing alcohol consumption (OR(>= 25 versus < 3 drinks per week) = 5.1, 95% CI = 2.4 to 11.0) among HPV16-seronegative subjects.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2137261097:e3",
+      "claim_id": "openalex:W2137261097:c3",
+      "description": "Risk increased with smoking (OR(>= 45 pack-years versus never smoker) = 6.9, 95% CI = 3.1 to 15.1) among HPV16-seronegative subjects.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2137261097:e4",
+      "claim_id": "openalex:W2137261097:c4",
+      "description": "Increased risk with alcohol and smoking was present among HPV16-seronegative but not HPV16-seropositive subjects (P interaction = .002 and .007).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2137261097:e5",
+      "claim_id": "openalex:W2137261097:c5",
+      "description": "Conclusion: Alcohol or tobacco use does not further increase risk of HPV16-associated pharyngeal cancer.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2137261097:e6",
+      "claim_id": "openalex:W2137261097:c6",
+      "description": "The strongest risk factors by tumor site were smoking for laryngeal cancer.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2137261097:e7",
+      "claim_id": "openalex:W2137261097:c7",
+      "description": "The strongest risk factors by tumor site were alcohol for cancer of the oral cavity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2137261097:e8",
+      "claim_id": "openalex:W2137261097:c8",
+      "description": "Conclusion: HNSCC risk associated with smoking, alcohol, and HPV16 differs by tumor site.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2137261097:m1",
+      "paper_id": "openalex:W2137261097",
+      "name": "Incident case-control study with unconditional and polytomous logistic regression",
+      "description": "Incident HNSCC cases and frequency-matched controls from Greater Boston hospitals were compared for alcohol, smoking, and HPV16 antibody serology using logistic regression.",
+      "datasets": [
+        "Incident HNSCC cases (485) and control subjects (549) from nine medical facilities in Greater Boston, MA, diagnosed December 1999 to December 2003"
+      ],
+      "conditions": [
+        "Frequency matched on age, sex, and town of residence",
+        "Adjusted for age, sex, race, education, and HPV16 serology",
+        "Two-sided statistical tests"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.202803Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

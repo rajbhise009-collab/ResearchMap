@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W2006417217",
+  "claims": [
+    {
+      "id": "openalex:W2006417217:c1",
+      "paper_id": "openalex:W2006417217",
+      "text": "Approximately 175,000 cardiovascular disease deaths might be expected in 2030 if current mortality patterns persist.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006417217:c2",
+      "paper_id": "openalex:W2006417217",
+      "text": "Halving the intake of Group 3 (processed) foods could result in approximately 22,055 fewer CVD related deaths in 2030 (minimum estimate 10,705, maximum estimate 34,625).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006417217:c3",
+      "paper_id": "openalex:W2006417217",
+      "text": "An ideal scenario in which salt and fat intakes are reduced to the low levels observed in Group 1 and 2 could lead to approximately 14,235 (minimum estimate 6,680, maximum estimate 22,525) fewer coronary deaths.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006417217:c4",
+      "paper_id": "openalex:W2006417217",
+      "text": "The same ideal scenario could lead to approximately 7,820 (minimum estimate 4,025, maximum estimate 12,100) fewer stroke deaths, comprising almost 13% mortality reduction.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2006417217:e1",
+      "claim_id": "openalex:W2006417217:c1",
+      "description": "RESULTS: Approximately 175,000 cardiovascular disease (CVD) deaths might be expected in 2030 if current mortality patterns persist.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2006417217:e2",
+      "claim_id": "openalex:W2006417217:c2",
+      "description": "halving the intake of Group 3 (processed) foods could result in approximately 22,055 fewer CVD related deaths in 2030 (minimum estimate 10,705, maximum estimate 34,625).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2006417217:e3",
+      "claim_id": "openalex:W2006417217:c3",
+      "description": "An ideal scenario in which salt and fat intakes are reduced to the low levels observed in Group 1 and 2 could lead to approximately 14,235 (minimum estimate 6,680, maximum estimate 22,525) fewer coronary deaths.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2006417217:e4",
+      "claim_id": "openalex:W2006417217:c4",
+      "description": "approximately 7,820 (minimum estimate 4,025, maximum estimate 12,100) fewer stroke deaths, comprising almost 13% mortality reduction.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2006417217:m1",
+      "paper_id": "openalex:W2006417217",
+      "name": "IMPACT Food Policy model with probabilistic sensitivity analysis",
+      "description": "Modelling approach estimating cardiovascular mortality reductions from shifts in UK food processing groups using nutrient profiles, with Monte Carlo sensitivity analyses.",
+      "datasets": [
+        "UK Living Cost and Food Survey",
+        "National Diet and Nutrition Survey"
+      ],
+      "conditions": [
+        "Current mortality patterns persisting to 2030",
+        "Halving intake of Group 3 processed foods",
+        "Salt and fat reduced to Group 1 and 2 levels"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.781406Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

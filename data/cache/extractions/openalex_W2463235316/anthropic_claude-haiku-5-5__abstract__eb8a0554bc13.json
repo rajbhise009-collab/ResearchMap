@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W2463235316",
+  "claims": [
+    {
+      "id": "openalex:W2463235316:c1",
+      "paper_id": "openalex:W2463235316",
+      "text": "A stereotype lift effect on boys' motor task performance is moderated by domain identification.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2463235316:c2",
+      "paper_id": "openalex:W2463235316",
+      "text": "A stereotype threat effect on girls' perceived ability is moderated by domain identification and stereotype endorsement.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2463235316:c3",
+      "paper_id": "openalex:W2463235316",
+      "text": "Perceived ability does not mediate the effects of stereotype threat or stereotype lift on motor performance.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2463235316:e1",
+      "claim_id": "openalex:W2463235316:c1",
+      "description": "Abstract reports a stereotype lift effect on boys' performance moderated by domain identification.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2463235316:e2",
+      "claim_id": "openalex:W2463235316:c2",
+      "description": "Abstract reports a stereotype threat effect on girls' perceived ability moderated by domain identification and stereotype endorsement.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2463235316:e3",
+      "claim_id": "openalex:W2463235316:c3",
+      "description": "Abstract states perceived ability does not mediate threat or lift effects on performance.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2463235316:m1",
+      "paper_id": "openalex:W2463235316",
+      "name": "Randomized 3x2 experimental design",
+      "description": "Random assignment of 120 French high school physical education students to control, stereotype threat, or stereotype lift conditions crossed with sex.",
+      "datasets": [],
+      "conditions": [
+        "control",
+        "stereotype threat",
+        "stereotype lift"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.574784Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

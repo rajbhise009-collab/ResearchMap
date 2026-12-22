@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W7242835707",
+  "claims": [
+    {
+      "id": "openalex:W7242835707:c1",
+      "paper_id": "openalex:W7242835707",
+      "text": "Female adolescents reported significantly higher emotional sensitivity to digital interactions.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242835707:c2",
+      "paper_id": "openalex:W7242835707",
+      "text": "Female adolescents reported heightened social comparison related to digital interactions.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242835707:c3",
+      "paper_id": "openalex:W7242835707",
+      "text": "Female adolescents reported sleep disturbances related to digital interactions.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242835707:c4",
+      "paper_id": "openalex:W7242835707",
+      "text": "Male adolescents demonstrated a stronger tendency to manage FOMO-related stress through physical and external coping strategies.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242835707:c5",
+      "paper_id": "openalex:W7242835707",
+      "text": "Both genders reported academic distraction.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242835707:c6",
+      "paper_id": "openalex:W7242835707",
+      "text": "No statistically significant gender differences were observed in the academic indicators examined.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7242835707:e1",
+      "claim_id": "openalex:W7242835707:c1",
+      "description": "The findings revealed that female adolescents reported significantly higher emotional sensitivity to digital interactions, including social comparison and sleep disturbances.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7242835707:e2",
+      "claim_id": "openalex:W7242835707:c2",
+      "description": "Female adolescents reported significantly higher emotional sensitivity to digital interactions, including social comparison and sleep disturbances.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7242835707:e3",
+      "claim_id": "openalex:W7242835707:c3",
+      "description": "Female adolescents reported significantly higher emotional sensitivity to digital interactions, including social comparison and sleep disturbances.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7242835707:e4",
+      "claim_id": "openalex:W7242835707:c4",
+      "description": "Male adolescents demonstrated a stronger tendency to manage FOMO-related stress through physical and external coping strategies, such as sports, family interaction, meditation and traditional media consumption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7242835707:e5",
+      "claim_id": "openalex:W7242835707:c5",
+      "description": "Although both genders reported academic distraction, no statistically significant gender differences were observed in the academic indicators examined.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7242835707:e6",
+      "claim_id": "openalex:W7242835707:c6",
+      "description": "No statistically significant gender differences were observed in the academic indicators examined.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7242835707:m1",
+      "paper_id": "openalex:W7242835707",
+      "name": "Quantitative survey with descriptive statistics and independent samples t-tests",
+      "description": "Survey of school-going adolescents analyzed with descriptive statistics and independent samples t-tests to compare gender differences in FOMO and social media use.",
+      "datasets": [
+        "Survey data from 400 students aged 13-18 in Amritsar, India"
+      ],
+      "conditions": [
+        "School-going adolescents aged 13-18",
+        "Amritsar, India"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.309259Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

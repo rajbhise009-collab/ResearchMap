@@ -1,0 +1,88 @@
+{
+  "paper_id": "openalex:W2731390139",
+  "claims": [
+    {
+      "id": "openalex:W2731390139:c1",
+      "paper_id": "openalex:W2731390139",
+      "text": "The intervention increased growth mindset scores of students in the treatment group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2731390139:c2",
+      "paper_id": "openalex:W2731390139",
+      "text": "The intervention did not improve core grade point average.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2731390139:c3",
+      "paper_id": "openalex:W2731390139",
+      "text": "Developing a growth mindset has been shown to improve academic performance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2731390139:c4",
+      "paper_id": "openalex:W2731390139",
+      "text": "The study was a practitioner research study with N = 69 urban high school students challenged by poor grades, poor attendance, and poor graduation rates.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2731390139:e1",
+      "claim_id": "openalex:W2731390139:c1",
+      "description": "Results indicated that the intervention increased growth mindset scores of students in the treatment group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2731390139:e2",
+      "claim_id": "openalex:W2731390139:c2",
+      "description": "...but did not improve core grade point average.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2731390139:e3",
+      "claim_id": "openalex:W2731390139:c3",
+      "description": "Developing a growth mindset has been shown to improve academic performance.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2731390139:e4",
+      "claim_id": "openalex:W2731390139:c4",
+      "description": "The goal of this practitioner research study was to help urban high school students (N = 69) challenged by poor grades, poor attendance, and poor graduation rates change their beliefs about their own potential.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2731390139:m1",
+      "paper_id": "openalex:W2731390139",
+      "name": "Growth mindset intervention with practitioner research design",
+      "description": "A growth mindset intervention delivered to urban high school students with a treatment group, measuring growth mindset scores and core grade point average.",
+      "datasets": [],
+      "conditions": [
+        "Urban high school students (N = 69)",
+        "Students challenged by poor grades, poor attendance, and poor graduation rates",
+        "Treatment group comparison"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2731390139:f1",
+      "paper_id": "openalex:W2731390139",
+      "text": "Recommendations for future research (unspecified in abstract).",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:15.634897Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

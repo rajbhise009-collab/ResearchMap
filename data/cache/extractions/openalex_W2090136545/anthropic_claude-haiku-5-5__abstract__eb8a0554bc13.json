@@ -1,0 +1,79 @@
+{
+  "paper_id": "openalex:W2090136545",
+  "claims": [
+    {
+      "id": "openalex:W2090136545:c1",
+      "paper_id": "openalex:W2090136545",
+      "text": "The authors developed models of the pattern of relationships between cognitive test scores and outcome criteria expected if test scores of women and minority group members were affected by stereotype threat.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2090136545:c2",
+      "paper_id": "openalex:W2090136545",
+      "text": "One large data set in an education setting examined SAT-grade relationships by race and gender to test the models.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2090136545:c3",
+      "paper_id": "openalex:W2090136545",
+      "text": "A second large data set in a military job setting examined Armed Services Vocational Aptitude Battery-job performance relationships by race to test the models.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2090136545:c4",
+      "paper_id": "openalex:W2090136545",
+      "text": "Findings were not supportive of the predictions arising from stereotype threat theory.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2090136545:c5",
+      "paper_id": "openalex:W2090136545",
+      "text": "Caution is warranted in positing stereotype threat as a key determinant of subgroup mean test score differences in applied settings.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2090136545:e1",
+      "claim_id": "openalex:W2090136545:c4",
+      "description": "Abstract: \"Findings were not supportive of the predictions arising from stereotype threat theory, suggesting caution in positing threat as a key determinant of subgroup mean test score differences in applied settings.\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2090136545:e2",
+      "claim_id": "openalex:W2090136545:c5",
+      "description": "Abstract: \"suggesting caution in positing threat as a key determinant of subgroup mean test score differences in applied settings.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2090136545:m1",
+      "paper_id": "openalex:W2090136545",
+      "name": "Stereotype threat prediction models tested on SAT-grade and ASVAB-job performance relationships",
+      "description": "Models of expected test score-outcome relationships under stereotype threat are tested against two large applied data sets.",
+      "datasets": [
+        "SAT-grade data set (education setting)",
+        "ASVAB-job performance data set (military job setting)"
+      ],
+      "conditions": [
+        "race",
+        "gender"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.505727Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

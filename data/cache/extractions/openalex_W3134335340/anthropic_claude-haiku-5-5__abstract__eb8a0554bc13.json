@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W3134335340",
+  "claims": [
+    {
+      "id": "openalex:W3134335340:c1",
+      "paper_id": "openalex:W3134335340",
+      "text": "Consumption of ultra-processed foods and drinks was associated with higher risk of colorectal cancer (OR for an increment of 10% in consumption: 1.11; 95% CI 1.04 to 1.18)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3134335340:c2",
+      "paper_id": "openalex:W3134335340",
+      "text": "Consumption of ultra-processed foods and drinks showed no association with breast cancer (OR 1.03; 95% CI 0.96 to 1.11)",
+      "type": "negative",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3134335340:c3",
+      "paper_id": "openalex:W3134335340",
+      "text": "Consumption of ultra-processed foods and drinks showed no association with prostate cancer (OR 1.02; 95% CI 0.93 to 1.12)",
+      "type": "negative",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3134335340:e1",
+      "claim_id": "openalex:W3134335340:c1",
+      "description": "Multiple adjusted models in a population-based case-control study (MCC-Spain) with 1852 colorectal cancer cases and 3543 controls: OR for 10% increment 1.11; 95% CI 1.04 to 1.18",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3134335340:e2",
+      "claim_id": "openalex:W3134335340:c2",
+      "description": "Breast cancer (n=1486) association in MCC-Spain case-control study: OR 1.03; 95% CI 0.96 to 1.11, reported as indicative of no association",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3134335340:e3",
+      "claim_id": "openalex:W3134335340:c3",
+      "description": "Prostate cancer (n=953) association in MCC-Spain case-control study: OR 1.02; 95% CI 0.93 to 1.12, reported as indicative of no association",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3134335340:m1",
+      "paper_id": "openalex:W3134335340",
+      "name": "MCC-Spain multicentric population-based case-control study with NOVA-based ultra-processed food classification",
+      "description": "Unconditional multivariable logistic regression of ultra-processed food and drink intake, assessed by a validated food frequency questionnaire and classified by NOVA, against colorectal, breast, and prostate cancer.",
+      "datasets": [
+        "MCC-Spain case-control data: colorectal (n=1852), breast (n=1486), prostate (n=953) cancer cases; population-based controls (n=3543)"
+      ],
+      "conditions": [
+        "Participants aged 20-85 years, frequency-matched by age, sex and region",
+        "Conducted in 12 Spanish provinces",
+        "Dietary intake assessed by validated food frequency questionnaire"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.863673Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

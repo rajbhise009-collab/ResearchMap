@@ -1,0 +1,122 @@
+{
+  "paper_id": "openalex:W3112792954",
+  "claims": [
+    {
+      "id": "openalex:W3112792954:c1",
+      "paper_id": "openalex:W3112792954",
+      "text": "Most of the reviewed studies demonstrated adverse associations between high ultra-processed food consumption and metabolic health.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3112792954:c2",
+      "paper_id": "openalex:W3112792954",
+      "text": "Associations between high ultra-processed food consumption and adverse metabolic health were mainly observed in studies with robust design and involving adults.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3112792954:c3",
+      "paper_id": "openalex:W3112792954",
+      "text": "Latest findings reveal an adverse impact of high ultra-processed food consumption on metabolic health, including cardiovascular diseases and mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3112792954:c4",
+      "paper_id": "openalex:W3112792954",
+      "text": "The review organized thirty recent studies on ultra-processed food consumption and metabolic health into five outcome categories.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3112792954:c5",
+      "paper_id": "openalex:W3112792954",
+      "text": "Causality between ultra-processed food consumption and metabolic health has not yet been confirmed.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3112792954:e1",
+      "claim_id": "openalex:W3112792954:c1",
+      "description": "Summary states most studies demonstrated adverse associations between high UPF consumption and metabolic health.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3112792954:e2",
+      "claim_id": "openalex:W3112792954:c2",
+      "description": "Abstract notes the adverse associations were mainly those with robust design and involving adults.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3112792954:e3",
+      "claim_id": "openalex:W3112792954:c3",
+      "description": "Summary: most of the latest findings reveal an adverse impact of high UPF consumption on metabolic health, including cardiovascular diseases and mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3112792954:e4",
+      "claim_id": "openalex:W3112792954:c4",
+      "description": "Recent findings section: thirty recent studies were organized into metabolic syndrome; body weight change and obesity indicators; blood pressure and hypertension; glucose profile, insulin resistance and type 2 diabetes; other metabolic risks and cardiovascular diseases and mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3112792954:e5",
+      "claim_id": "openalex:W3112792954:c5",
+      "description": "Summary: further studies are needed to confirm the causality between UPF consumption and metabolic health.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3112792954:m1",
+      "paper_id": "openalex:W3112792954",
+      "name": "Narrative review of recent studies on NOVA-classified ultra-processed food consumption",
+      "description": "Review summarizing thirty recent studies that assessed UPF consumption, classified by the NOVA system, on metabolic health outcomes.",
+      "datasets": [],
+      "conditions": [
+        "NOVA classification of ultra-processed foods",
+        "Studies with differing design, quality and target population"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3112792954:l1",
+      "paper_id": "openalex:W3112792954",
+      "text": "The thirty reviewed studies differ in design, quality and target population.",
+      "normalized_category": "heterogeneous-study-design-and-quality",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3112792954:l2",
+      "paper_id": "openalex:W3112792954",
+      "text": "Existing studies have not established causality between ultra-processed food consumption and metabolic health.",
+      "normalized_category": "causality-not-established",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3112792954:f1",
+      "paper_id": "openalex:W3112792954",
+      "text": "Confirm the causality between UPF consumption and metabolic health in diverse scenarios.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W3112792954:f2",
+      "paper_id": "openalex:W3112792954",
+      "text": "Better elucidate all likely mechanisms involved in the relationship between UPF consumption and metabolic health.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.858424Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

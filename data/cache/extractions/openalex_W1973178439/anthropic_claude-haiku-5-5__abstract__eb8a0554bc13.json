@@ -1,0 +1,116 @@
+{
+  "paper_id": "openalex:W1973178439",
+  "claims": [
+    {
+      "id": "openalex:W1973178439:c1",
+      "paper_id": "openalex:W1973178439",
+      "text": "Women low in coping sense of humor assessed their performance on standardized math tests lower than men did.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1973178439:c2",
+      "paper_id": "openalex:W1973178439",
+      "text": "Women low in coping sense of humor assessed their performance on standardized math tests lower than women high in coping sense of humor did.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1973178439:c3",
+      "paper_id": "openalex:W1973178439",
+      "text": "Under conditions of stereotype threat, coping sense of humor was positively related to women's performance on a math test.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1973178439:c4",
+      "paper_id": "openalex:W1973178439",
+      "text": "Coping sense of humor was not related to women's math test performance under conditions of no stereotype threat.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1973178439:c5",
+      "paper_id": "openalex:W1973178439",
+      "text": "In the stereotype-threat condition, state anxiety mediated the relationship between coping sense of humor and test performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1973178439:c6",
+      "paper_id": "openalex:W1973178439",
+      "text": "Women higher in coping sense of humor performed better because they felt less anxiety while taking the test.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1973178439:e1",
+      "claim_id": "openalex:W1973178439:c1",
+      "description": "Study 1 (correlational design): women low in coping sense of humor assessed their performance on standardized math tests lower than did men.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1973178439:e2",
+      "claim_id": "openalex:W1973178439:c2",
+      "description": "Study 1 (correlational design): women low in coping sense of humor assessed their performance on standardized math tests lower than did women high in coping sense of humor.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1973178439:e3",
+      "claim_id": "openalex:W1973178439:c3",
+      "description": "Study 2 (experimental design): coping sense of humor was positively related to women's performance on a math test taken under stereotype threat.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1973178439:e4",
+      "claim_id": "openalex:W1973178439:c4",
+      "description": "Study 2 (experimental design): coping sense of humor was positively related to performance under stereotype threat but not under conditions of no stereotype threat.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1973178439:e5",
+      "claim_id": "openalex:W1973178439:c5",
+      "description": "Mediation analyses suggest that in the stereotype-threat condition, state anxiety mediated the relationship between coping sense of humor and test performance.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1973178439:e6",
+      "claim_id": "openalex:W1973178439:c6",
+      "description": "Women higher in coping sense of humor performed better because they felt less anxiety while taking the test (mediation analyses).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1973178439:m1",
+      "paper_id": "openalex:W1973178439",
+      "name": "Correlational study of coping sense of humor and standardized math test performance",
+      "description": "Study 1 assessed women's and men's coping sense of humor and their performance on standardized math tests using a correlational design.",
+      "datasets": [],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W1973178439:m2",
+      "paper_id": "openalex:W1973178439",
+      "name": "Experimental study of coping sense of humor under stereotype threat with mediation analysis",
+      "description": "Study 2 used an experimental design comparing women's math test performance under stereotype threat and no stereotype threat, with mediation analyses on state anxiety.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat",
+        "no stereotype threat"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.455918Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,100 @@
+{
+  "paper_id": "openalex:W2155768639",
+  "claims": [
+    {
+      "id": "openalex:W2155768639:c1",
+      "paper_id": "openalex:W2155768639",
+      "text": "Among drinkers, there was a small but significant dose effect in which subjects in the heaviest drinking category (more than 10 drinks per week) scored poorest on cognitive tests and highest on daily functioning impairment scales.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2155768639:c2",
+      "paper_id": "openalex:W2155768639",
+      "text": "The scores of lifetime abstainers were worse than those of subjects in the lightest drinking category (regular drinkers less than 4 drinks per week).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2155768639:c3",
+      "paper_id": "openalex:W2155768639",
+      "text": "The pattern of cognitive and daily functioning scores was similar between current and past drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2155768639:c4",
+      "paper_id": "openalex:W2155768639",
+      "text": "The drinking-related score patterns remained the same after potential confounders were included in the models.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2155768639:c5",
+      "paper_id": "openalex:W2155768639",
+      "text": "The study provides some support for a J-shaped relationship between cognitive performance and alcohol consumption, although differences between drinking categories were modest.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2155768639:e1",
+      "claim_id": "openalex:W2155768639:c1",
+      "description": "Heaviest drinking category scored poorest in cognitive tests and highest in daily functioning impairment scales; described as a small but significant dose effect.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2155768639:e2",
+      "claim_id": "openalex:W2155768639:c2",
+      "description": "The scores of abstainers were worse than those of subjects in the lightest drinking category.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2155768639:e3",
+      "claim_id": "openalex:W2155768639:c3",
+      "description": "In all analyses there was a very consistent pattern for both current and past drinkers, similar between groups.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2155768639:e4",
+      "claim_id": "openalex:W2155768639:c4",
+      "description": "These patterns remained the same even after potential confounders (age, gender, education, stroke, hypertension, depression treatment, family history of dementia) were included.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2155768639:m1",
+      "paper_id": "openalex:W2155768639",
+      "name": "Community prevalence study with multiple regression analysis of alcohol consumption and cognitive/functional measures",
+      "description": "Cross-sectional analysis of 2040 randomly selected older Black adults in Indianapolis, using multiple regression with drinking category as the main predictor and cognitive and daily functioning outcomes.",
+      "datasets": [
+        "Indianapolis community prevalence study of dementia (2040 randomly selected Black subjects)"
+      ],
+      "conditions": [
+        "Alcohol consumption grouped as lifetime abstainers, <4 drinks/week, 4-10 drinks/week, >10 drinks/week",
+        "Current and past drinkers analyzed separately",
+        "Outcomes: total cognitive score, East Boston Memory Test delayed recall, informant-based daily functioning score",
+        "Covariates: age, gender, education, history of stroke, hypertension, depression treatment, family history of dementia"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2155768639:l1",
+      "paper_id": "openalex:W2155768639",
+      "text": "The differences between drinking categories were modest and the clinical significance of the findings is uncertain.",
+      "normalized_category": "small-effect-size-clinical-significance-uncertain",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.232668Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

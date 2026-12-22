@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W2083977784",
+  "claims": [
+    {
+      "id": "openalex:W2083977784:c1",
+      "paper_id": "openalex:W2083977784",
+      "text": "Middle school girls exhibit a performance deficit in quasi-ordinary classroom circumstances when led to believe the task measures mathematical skills.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083977784:c2",
+      "paper_id": "openalex:W2083977784",
+      "text": "The performance deficit occurred for girls working alone.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083977784:c3",
+      "paper_id": "openalex:W2083977784",
+      "text": "The performance deficit occurred for girls working in mixed-gender groups.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083977784:c4",
+      "paper_id": "openalex:W2083977784",
+      "text": "The performance deficit did not occur for girls working in same-gender groups.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083977784:c5",
+      "paper_id": "openalex:W2083977784",
+      "text": "Girls in the stereotype threat condition in same-gender groups had greater accessibility of positive role models compared with mixed-gender groups.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083977784:c6",
+      "paper_id": "openalex:W2083977784",
+      "text": "Accessibility of positive role models mediated the impact of the activated stereotype on girls' performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083977784:c7",
+      "paper_id": "openalex:W2083977784",
+      "text": "Reducing stereotype threat in the classroom is a crucial challenge for scientists and teachers.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2083977784:e1",
+      "claim_id": "openalex:W2083977784:c1",
+      "description": "The present studies offer the 1st evidence to date indicating that middle school girls exhibit a performance deficit in quasi-ordinary classroom circumstances when they are simply led to believe that the task at hand measures mathematical skills.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2083977784:e2",
+      "claim_id": "openalex:W2083977784:c2",
+      "description": "This deficit occurred in girls working alone or in mixed-gender groups (i.e., presence of regular classmates).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2083977784:e3",
+      "claim_id": "openalex:W2083977784:c3",
+      "description": "This deficit occurred in girls working alone or in mixed-gender groups (i.e., presence of regular classmates).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2083977784:e4",
+      "claim_id": "openalex:W2083977784:c4",
+      "description": "This deficit occurred ... but not in same-gender groups (i.e., presence of only same-gender classmates).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2083977784:e5",
+      "claim_id": "openalex:W2083977784:c5",
+      "description": "Compared with the mixed-gender groups, the same-gender groups were also associated for girls in the stereotype threat condition with greater accessibility of positive role models (i.e., female classmates who excel in math).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2083977784:e6",
+      "claim_id": "openalex:W2083977784:c6",
+      "description": "The greater accessibility of positive role models mediated the impact of the activated stereotype on girls' performance, exactly as one would expect from C. M. Steele's (1997) stereotype threat theory.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2083977784:e7",
+      "claim_id": "openalex:W2083977784:c7",
+      "description": "Taken together, these findings clearly show that reducing stereotype threat in the classroom is a crucial challenge for both scientists and teachers.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2083977784:m1",
+      "paper_id": "openalex:W2083977784",
+      "name": "Quasi-ordinary classroom stereotype threat manipulation with middle school girls",
+      "description": "Middle school girls are led to believe a math task measures mathematical skills while working alone or in same-gender or mixed-gender groups, and performance and role model accessibility are measured.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat condition",
+        "alone",
+        "mixed-gender groups",
+        "same-gender groups"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.504710Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W7236579359",
+  "claims": [
+    {
+      "id": "openalex:W7236579359:c1",
+      "paper_id": "openalex:W7236579359",
+      "text": "Information nudges significantly increase urban residents' willingness to participate in forest recreation relative to the active control group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7236579359:c2",
+      "paper_id": "openalex:W7236579359",
+      "text": "The four nudge conditions do not differ significantly from one another in their effect on willingness to participate in forest recreation.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7236579359:c3",
+      "paper_id": "openalex:W7236579359",
+      "text": "Protection motivation is significantly associated with the effect of information nudges, consistent with a partial mediating role.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7236579359:c4",
+      "paper_id": "openalex:W7236579359",
+      "text": "Information literacy exhibits a positive moderation pattern, with stronger associations between information nudges and willingness to participate among residents with higher information literacy.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7236579359:e1",
+      "claim_id": "openalex:W7236579359:c1",
+      "description": "Based on a 2 (gain/loss) x 2 (text/video) randomized controlled experiment involving 1245 urban residents; Logit models applied.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7236579359:e2",
+      "claim_id": "openalex:W7236579359:c2",
+      "description": "Abstract reports the four nudge conditions do not differ significantly from one another.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7236579359:e3",
+      "claim_id": "openalex:W7236579359:c3",
+      "description": "Mediation analysis reports protection motivation significantly associated with the effect, consistent with a partial mediating role.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7236579359:e4",
+      "claim_id": "openalex:W7236579359:c4",
+      "description": "Moderation analysis reports information literacy exhibits a positive moderation pattern.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7236579359:m1",
+      "paper_id": "openalex:W7236579359",
+      "name": "2x2 randomized controlled experiment with Logit, mediation and moderation analyses",
+      "description": "A 2 (gain/loss) x 2 (text/video) randomized controlled experiment analyzed with Logit models, mediation and moderation analyses, and robustness tests.",
+      "datasets": [
+        "Survey data from 1245 urban residents in Shenyang, Benxi, and Fuxin, Liaoning Province"
+      ],
+      "conditions": [
+        "Gain vs loss framing",
+        "Text vs video presentation format",
+        "Active control group"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.561802Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

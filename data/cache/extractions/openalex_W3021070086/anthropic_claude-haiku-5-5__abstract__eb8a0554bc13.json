@@ -1,0 +1,58 @@
+{
+  "paper_id": "openalex:W3021070086",
+  "claims": [
+    {
+      "id": "openalex:W3021070086:c1",
+      "paper_id": "openalex:W3021070086",
+      "text": "Students reported self-perceived improvements in work-related skills after the integrated work study program (IWSP).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3021070086:c2",
+      "paper_id": "openalex:W3021070086",
+      "text": "The study investigates the impact of the IWSP on students' self-perceived growth in comparison to their work supervisors' perception of them.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3021070086:c3",
+      "paper_id": "openalex:W3021070086",
+      "text": "Students' mindset (fixed or growth) was analyzed against work supervisors' ratings to determine whether mindset has implications for how work-related skills are perceived.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3021070086:e1",
+      "claim_id": "openalex:W3021070086:c1",
+      "description": "Abstract: 368 students across six programs took part in an IWSP lasting six to twelve months; students reported self-perceived improvements after IWSP in six domains (learning & work integration; professionalism; communication; problem solving and decision-making; teamwork; adaptability).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3021070086:m1",
+      "paper_id": "openalex:W3021070086",
+      "name": "Integrated work study program (IWSP) self-perception survey",
+      "description": "Students' self-perceived growth in work-related skills after an IWSP was compared with work supervisors' ratings, with mindset analyzed as a moderating factor.",
+      "datasets": [
+        "Students from six programs at Singapore Institute of Technology (n=368)"
+      ],
+      "conditions": [
+        "IWSP lasting six to twelve months",
+        "Self-reported ratings across six work-related skill domains",
+        "Comparison with work supervisor ratings",
+        "Fixed vs growth mindset classification"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.670943Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

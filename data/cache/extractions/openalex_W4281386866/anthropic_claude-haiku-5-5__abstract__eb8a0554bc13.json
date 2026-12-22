@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W4281386866",
+  "claims": [
+    {
+      "id": "openalex:W4281386866:c1",
+      "paper_id": "openalex:W4281386866",
+      "text": "Participants in the highest ultra-processed food consumption category had an increased likelihood of reduced quality of life (OR 1.87, 95% CI 1.13-3.11) after adjustment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281386866:c2",
+      "paper_id": "openalex:W4281386866",
+      "text": "Participants in the highest ultra-processed food consumption category had a greater chance of insomnia (OR 4.04, 95% CI 1.83-8.94) across all models.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281386866:c3",
+      "paper_id": "openalex:W4281386866",
+      "text": "No significant association was observed between ultra-processed food consumption and daytime sleepiness.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281386866:c4",
+      "paper_id": "openalex:W4281386866",
+      "text": "No significant differences in weight, waist-hip ratio, or waist circumference were found across quartiles of ultra-processed food intake.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281386866:c5",
+      "paper_id": "openalex:W4281386866",
+      "text": "No significant differences in depression were found across quartiles of ultra-processed food intake.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281386866:c6",
+      "paper_id": "openalex:W4281386866",
+      "text": "No significant differences in cardiometabolic markers related to cardiovascular disease risk were found across quartiles of ultra-processed food intake.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4281386866:e1",
+      "claim_id": "openalex:W4281386866:c1",
+      "description": "Adjusted logistic regression showed participants in the highest category of ultra-processed food consumption had an increased likelihood of reduced quality of life (OR: 1.87, 95% CI: 1.13-3.11).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4281386866:e2",
+      "claim_id": "openalex:W4281386866:c2",
+      "description": "Participants in the highest category had a greater chance for insomnia (OR: 4.04, 95% CI: 1.83-8.94) across all models.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4281386866:e3",
+      "claim_id": "openalex:W4281386866:c3",
+      "description": "No significant associations were observed between consumption of ultra-processed foods and daytime sleepiness.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4281386866:e4",
+      "claim_id": "openalex:W4281386866:c4",
+      "description": "There were no significant differences in participant demographics for the quartiles of ultra-processed food intake including weight, waist-hip ratio, waist circumference.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4281386866:e5",
+      "claim_id": "openalex:W4281386866:c5",
+      "description": "There were no significant differences in participant demographics for the quartiles of ultra-processed food intake including depression.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4281386866:e6",
+      "claim_id": "openalex:W4281386866:c6",
+      "description": "There were no significant differences in participant demographics for the quartiles of ultra-processed food intake including cardiometabolic markers related to cardiovascular disease risk.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4281386866:m1",
+      "paper_id": "openalex:W4281386866",
+      "name": "Interdisciplinary cross-sectional study with multivariable logistic regression",
+      "description": "Cross-sectional study of adolescent girls recruited by random cluster sampling, with dietary ultra-processed food intake categorized into quartiles and analyzed by multivariable logistic regression across several models.",
+      "datasets": [
+        "Adolescent girls from northeastern Iran (n = 733)"
+      ],
+      "conditions": [
+        "Mean participant age 14 years",
+        "Assessments of demographics, physical activity, anthropometrics, biochemical parameters, psychological health, and dietary intake"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4281386866:l1",
+      "paper_id": "openalex:W4281386866",
+      "text": "The cross-sectional design and single-region, single-ethnicity sample mean the associations need confirmation in larger longitudinal studies across different ethnicities.",
+      "normalized_category": "cross-sectional-design-and-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4281386866:f1",
+      "paper_id": "openalex:W4281386866",
+      "text": "Large longitudinal integrated public health studies in different ethnicities are needed to confirm these associations and evaluate their possible impact for optimizing health promotion programs.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.901905Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,169 @@
+{
+  "paper_id": "openalex:W2928401928",
+  "claims": [
+    {
+      "id": "openalex:W2928401928:c1",
+      "paper_id": "openalex:W2928401928",
+      "text": "Among men, self-reported alcohol intake has U-shaped associations with the incidence of ischaemic stroke, intracerebral haemorrhage, and acute myocardial infarction.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2928401928:c2",
+      "paper_id": "openalex:W2928401928",
+      "text": "Men who reported drinking about 100 g of alcohol per week had lower risks of ischaemic stroke, intracerebral haemorrhage, and acute myocardial infarction than non-drinkers or heavier drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2928401928:c3",
+      "paper_id": "openalex:W2928401928",
+      "text": "Genotype-predicted mean male alcohol intake did not have U-shaped associations with cardiovascular risk.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2928401928:c4",
+      "paper_id": "openalex:W2928401928",
+      "text": "Genotype-predicted mean alcohol intake had a continuously positive log-linear association with stroke risk.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2928401928:c9",
+      "paper_id": "openalex:W2928401928",
+      "text": "Among women, the studied genotypes did not predict high mean alcohol intake.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2928401928:c10",
+      "paper_id": "openalex:W2928401928",
+      "text": "Among women, the studied genotypes were not positively associated with blood pressure, stroke, or myocardial infarction.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2928401928:c11",
+      "paper_id": "openalex:W2928401928",
+      "text": "The apparently protective effects of moderate alcohol intake against stroke are largely non-causal.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2928401928:c12",
+      "paper_id": "openalex:W2928401928",
+      "text": "Alcohol consumption uniformly increases blood pressure and stroke risk.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2928401928:c13",
+      "paper_id": "openalex:W2928401928",
+      "text": "Alcohol consumption appears in this one study to have little net effect on myocardial infarction risk.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2928401928:e1",
+      "claim_id": "openalex:W2928401928:c1",
+      "description": "Conventional epidemiology in men: U-shaped associations of self-reported intake with ischaemic stroke (n=14 930), intracerebral haemorrhage (n=3496), and acute MI (n=2958).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2928401928:e2",
+      "claim_id": "openalex:W2928401928:c2",
+      "description": "Men drinking about 100 g/week (one to two drinks per day) had lower risks of all three diseases than non-drinkers or heavier drinkers.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2928401928:e3",
+      "claim_id": "openalex:W2928401928:c3",
+      "description": "Genotype-predicted mean male intake varied from 4 to 256 g per week yet showed no U-shaped association with risk.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2928401928:e4",
+      "claim_id": "openalex:W2928401928:c4",
+      "description": "For stroke, genotype-predicted intake had a continuously positive log-linear association with risk.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2928401928:e9",
+      "claim_id": "openalex:W2928401928:c9",
+      "description": "Among women, few drank and the studied genotypes did not predict high mean alcohol intake.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2928401928:e10",
+      "claim_id": "openalex:W2928401928:c10",
+      "description": "Among women, genotypes were not positively associated with blood pressure, stroke, or myocardial infarction.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2928401928:e11",
+      "claim_id": "openalex:W2928401928:c11",
+      "description": "Genetic epidemiology interpretation: apparently protective effects against stroke are largely non-causal.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2928401928:e12",
+      "claim_id": "openalex:W2928401928:c12",
+      "description": "Interpretation: alcohol consumption uniformly increases blood pressure and stroke risk.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2928401928:e13",
+      "claim_id": "openalex:W2928401928:c13",
+      "description": "Interpretation: in this one study alcohol appears to have little net effect on myocardial infarction risk.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2928401928:m1",
+      "paper_id": "openalex:W2928401928",
+      "name": "Conventional and Mendelian randomisation prospective cohort analysis in China Kadoorie Biobank",
+      "description": "Adjusted Cox regression compared self-reported drinking patterns (conventional epidemiology) with genotype-predicted mean male alcohol intake from ALDH2-rs671 and ADH1B-rs1229984 (genetic epidemiology), stratified by study area.",
+      "datasets": [
+        "China Kadoorie Biobank"
+      ],
+      "conditions": [
+        "512 715 adults enrolled 2004-2008 across ten areas of China",
+        "161 498 participants genotyped",
+        "follow-up about 10 years until Jan 1, 2017",
+        "cardiovascular outcomes via registry and hospital record linkage"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2928401928:l1",
+      "paper_id": "openalex:W2928401928",
+      "text": "Genotype-predicted intake in women was not informative because few women drank, so the genetic analysis in women is limited.",
+      "normalized_category": "low-exposure-prevalence-in-women",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2928401928:l2",
+      "paper_id": "openalex:W2928401928",
+      "text": "The conclusions rest on one study, so the myocardial infarction finding is uncertain.",
+      "normalized_category": "single-study-evidence",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.277088Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

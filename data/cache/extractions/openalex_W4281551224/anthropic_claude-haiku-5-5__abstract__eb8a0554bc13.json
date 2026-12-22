@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W4281551224",
+  "claims": [
+    {
+      "id": "openalex:W4281551224:c1",
+      "paper_id": "openalex:W4281551224",
+      "text": "Ego depletion scores differed significantly by age among university students, favoring the 19-21 age group.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281551224:c2",
+      "paper_id": "openalex:W4281551224",
+      "text": "Ego depletion scores differed significantly between male and female students, favoring males.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281551224:c3",
+      "paper_id": "openalex:W4281551224",
+      "text": "Ego depletion is significantly correlated with self-control, self-regulation, and procrastination.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281551224:c4",
+      "paper_id": "openalex:W4281551224",
+      "text": "Multiple linear regression was used to assess the contribution of self-control, self-regulation, and procrastination in predicting ego depletion.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4281551224:e1",
+      "claim_id": "openalex:W4281551224:c1",
+      "description": "The abstract reports a statistically significant relationship between the demographic variable age and ego depletion scores in favor of ages 19-21.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4281551224:e2",
+      "claim_id": "openalex:W4281551224:c2",
+      "description": "The abstract reports statistically significant differences between male and female mean ego depletion scores in favor of males.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4281551224:e3",
+      "claim_id": "openalex:W4281551224:c3",
+      "description": "The abstract reports statistically significant correlations between ego depletion and the independent variables self-control, self-regulation, and procrastination.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4281551224:e4",
+      "claim_id": "openalex:W4281551224:c4",
+      "description": "The abstract states that multiple linear regression was applied to examine the contribution and predictive capacity of the independent variables on ego depletion.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4281551224:m1",
+      "paper_id": "openalex:W4281551224",
+      "name": "Descriptive diagnostic survey with multiple linear regression",
+      "description": "A descriptive study using researcher-developed scales to measure ego depletion, self-control, self-regulation, and procrastination, analyzed with multiple linear regression.",
+      "datasets": [
+        "Sample of 400 university students (diagnostic descriptive sample)"
+      ],
+      "conditions": [
+        "University students aged 18-21",
+        "Researcher-developed measurement scales"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.758837Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,147 @@
+{
+  "paper_id": "openalex:W3136329781",
+  "claims": [
+    {
+      "id": "openalex:W3136329781:c1",
+      "paper_id": "openalex:W3136329781",
+      "text": "The Covid-19 crisis increased the proportion of e-working.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3136329781:c2",
+      "paper_id": "openalex:W3136329781",
+      "text": "After the end of the lockdown, there was a significant increase in the number of employees who had started working at home, to more than one half.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3136329781:c3",
+      "paper_id": "openalex:W3136329781",
+      "text": "More than one fifth of employees want to continue working from home permanently.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3136329781:c4",
+      "paper_id": "openalex:W3136329781",
+      "text": "Providing childcare, home schooling, pet sitting and/or care for others while working is a reason for the fall in productivity related to e-working, cited by more than one-fourth of respondents.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3136329781:c5",
+      "paper_id": "openalex:W3136329781",
+      "text": "Work-from-home routine is a reason for the fall in productivity related to e-working, cited by more than one-fourth of respondents.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3136329781:c6",
+      "paper_id": "openalex:W3136329781",
+      "text": "Having less work to do is a reason for the fall in productivity related to e-working, cited by more than one-fifth of respondents.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3136329781:c7",
+      "paper_id": "openalex:W3136329781",
+      "text": "The study findings do not follow all academic standards and are almost impossible to replicate due to the specific coincidence of the first survey occurring shortly before the epidemic.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3136329781:e1",
+      "claim_id": "openalex:W3136329781:c1",
+      "description": "The Covid-19 crisis across the world has increased the proportion of e-working.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3136329781:e2",
+      "claim_id": "openalex:W3136329781:c2",
+      "description": "There was a significant increase after its end in the number of those who had started working at home, more than one half.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3136329781:e3",
+      "claim_id": "openalex:W3136329781:c3",
+      "description": "The results suggest that more than one fifth want to continue working from home permanently.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3136329781:e4",
+      "claim_id": "openalex:W3136329781:c4",
+      "description": "Three important reasons for the fall in productivity related to e-working: (1) Providing childcare/home schooling, pet sitting and/or care for others while working (>one-fourth).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3136329781:e5",
+      "claim_id": "openalex:W3136329781:c5",
+      "description": "(2) Work-from-home routine (>one-fourth).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3136329781:e6",
+      "claim_id": "openalex:W3136329781:c6",
+      "description": "(3) Having less work to do (>one-fifth).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3136329781:e7",
+      "claim_id": "openalex:W3136329781:c7",
+      "description": "First, they are almost impossible to replicate due to the specific coincidence. Our findings do not follow all the academic standards.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3136329781:m1",
+      "paper_id": "openalex:W3136329781",
+      "name": "Online employee surveys at an Austrian sports and leisure product company",
+      "description": "Online surveys of 154 service employees on their opinions on e-working, conducted at multiple Covid-19 stages including one shortly before the epidemic.",
+      "datasets": [
+        "Survey responses from 154 service employees of an Austrian sports and leisure product company"
+      ],
+      "conditions": [
+        "Pre-Covid-19 baseline survey",
+        "During lockdown",
+        "After easing of lockdown"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3136329781:l1",
+      "paper_id": "openalex:W3136329781",
+      "text": "The findings are almost impossible to replicate due to the specific coincidence that the first survey was conducted shortly before the epidemic.",
+      "normalized_category": "replicability",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3136329781:l2",
+      "paper_id": "openalex:W3136329781",
+      "text": "The shift in research aims led to minor changes in the content of the questionnaire.",
+      "normalized_category": "questionnaire-changes-mid-study",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3136329781:l3",
+      "paper_id": "openalex:W3136329781",
+      "text": "The findings do not follow all academic standards.",
+      "normalized_category": "methodological-rigor",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.386437Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

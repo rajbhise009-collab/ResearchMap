@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W2738615383",
+  "claims": [
+    {
+      "id": "openalex:W2738615383:c2",
+      "paper_id": "openalex:W2738615383",
+      "text": "The top five advertised food categories were desserts, dairy products, non-alcoholic sugary beverages, fast-food restaurants, and salty snacks",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2738615383:c3",
+      "paper_id": "openalex:W2738615383",
+      "text": "Special promotions and cartoon characters were much more frequent in ads targeting children",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2738615383:c4",
+      "paper_id": "openalex:W2738615383",
+      "text": "Argentinean children are estimated to be exposed to sixty-one ads for unhealthy PUPF products per week",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2738615383:c5",
+      "paper_id": "openalex:W2738615383",
+      "text": "Argentinean children are exposed to a high number of unhealthy PUPF ads on TV",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2738615383:c6",
+      "paper_id": "openalex:W2738615383",
+      "text": "The Argentinean Government should design and implement a comprehensive policy to reduce exposure to unhealthy food marketing that includes TV and other communication channels and places",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2738615383:e2",
+      "claim_id": "openalex:W2738615383:c2",
+      "description": "RESULTS: The top five food categories were desserts, dairy products, non-alcoholic sugary beverages, fast-food restaurants, and salty snacks.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2738615383:e3",
+      "claim_id": "openalex:W2738615383:c3",
+      "description": "RESULTS: Special promotions and the appearance of cartoon characters were much more frequent in ads targeting children.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2738615383:e4",
+      "claim_id": "openalex:W2738615383:c4",
+      "description": "RESULTS: Argentinean children are estimated to be exposed to sixty-one ads for unhealthy PUPF products per week.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2738615383:e5",
+      "claim_id": "openalex:W2738615383:c5",
+      "description": "CONCLUSIONS: Our study showed that Argentinean children are exposed to a high number of unhealthy PUPF ads on TV.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2738615383:m1",
+      "paper_id": "openalex:W2738615383",
+      "name": "TV advertisement recording and content analysis",
+      "description": "Five free-to-air and three children's cable channels were recorded from 07.00 to 22.00 hours for 6 weeks and ads were classified by audience, product type, food category and advertising strategy.",
+      "datasets": [
+        "Argentinean free-to-air TV channels",
+        "Three most popular children's cable networks"
+      ],
+      "conditions": [
+        "Buenos Aires, Argentina",
+        "6 weeks of recording",
+        "07.00 to 22.00 hours"
+      ]
+    },
+    {
+      "id": "openalex:W2738615383:m2",
+      "paper_id": "openalex:W2738615383",
+      "name": "NOVA food classification and PAHO nutrient profile model",
+      "description": "Foods were classified by industrial processing level using the NOVA system and nutritional quality was assessed with the Pan American Health Organization nutrient profile model.",
+      "datasets": [
+        "Food products advertised on TV"
+      ],
+      "conditions": [
+        "NOVA system",
+        "PAHO nutrient profile model"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2738615383:l1",
+      "paper_id": "openalex:W2738615383",
+      "text": "Study was conducted in Buenos Aires and results are considered applicable to most of the country",
+      "normalized_category": "geographic-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.796526Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

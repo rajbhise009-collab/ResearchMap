@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2017374649",
+  "claims": [
+    {
+      "id": "openalex:W2017374649:c1",
+      "paper_id": "openalex:W2017374649",
+      "text": "Maternal alcohol consumption of 1.0 g or more per day during pregnancy was significantly associated with an increased risk of preterm birth (adjusted OR 2.58, 95% CI 1.004-5.80).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2017374649:c2",
+      "paper_id": "openalex:W2017374649",
+      "text": "The association between maternal alcohol consumption of 1.0 g or more per day and preterm birth showed a significant positive linear trend (P for trend = 0.03).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2017374649:c3",
+      "paper_id": "openalex:W2017374649",
+      "text": "Maternal alcohol consumption during pregnancy was not significantly associated with risk of low birth weight.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2017374649:c4",
+      "paper_id": "openalex:W2017374649",
+      "text": "Maternal alcohol consumption during pregnancy was not significantly associated with risk of small-for-gestational-age births.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2017374649:c5",
+      "paper_id": "openalex:W2017374649",
+      "text": "There was no material association between maternal alcohol consumption during pregnancy and birth weight.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2017374649:e1",
+      "claim_id": "openalex:W2017374649:c1",
+      "description": "Compared with abstinence, alcohol consumption of 1.0 g or more per day during pregnancy was significantly associated with an increased risk of PTB; adjusted OR 2.58 (95% CI: 1.004 - 5.80, P for trend = 0.03) in 1565 Japanese mothers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2017374649:e2",
+      "claim_id": "openalex:W2017374649:c2",
+      "description": "Significant positive linear trend reported for PTB association with maternal alcohol consumption; P for trend = 0.03.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2017374649:e3",
+      "claim_id": "openalex:W2017374649:c3",
+      "description": "No significant relationships were observed between maternal alcohol consumption during pregnancy and the risk of LBW.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2017374649:e4",
+      "claim_id": "openalex:W2017374649:c4",
+      "description": "No significant relationships were observed between maternal alcohol consumption during pregnancy and the risk of SGA.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2017374649:e5",
+      "claim_id": "openalex:W2017374649:c5",
+      "description": "There was no material association between maternal alcohol consumption during pregnancy and birth weight.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2017374649:m1",
+      "paper_id": "openalex:W2017374649",
+      "name": "Kyushu Okinawa Maternal and Child Health Study (KOMCHS) cohort analysis",
+      "description": "Epidemiological study of alcohol consumption during pregnancy assessed by self-administered diet history questionnaire and related to birth outcomes in Japanese singleton pregnancies.",
+      "datasets": [
+        "KOMCHS cohort of 1565 Japanese mothers and their singleton babies"
+      ],
+      "conditions": [
+        "Alcohol consumption classified as none, <1 g/day, and >=1 g/day",
+        "Outcomes: low birth weight, preterm birth, small-for-gestational-age, birth weight"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.098454Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

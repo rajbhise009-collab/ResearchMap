@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2049497783",
+  "claims": [
+    {
+      "id": "openalex:W2049497783:c1",
+      "paper_id": "openalex:W2049497783",
+      "text": "Shortage of cognitive control (ego depletion) led ultimatum-game proposers to propose significantly more equal split offers than non-depleted proposers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2049497783:c2",
+      "paper_id": "openalex:W2049497783",
+      "text": "Depleted dictator-game allocators chose the equal split significantly less often than non-depleted allocators.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2049497783:c3",
+      "paper_id": "openalex:W2049497783",
+      "text": "Fairness preferences are automatically driven among ultimatum-game proposers.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2049497783:c4",
+      "paper_id": "openalex:W2049497783",
+      "text": "The automatic fair behavior at least partially reflects concern about self-interest gain.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2049497783:e1",
+      "claim_id": "openalex:W2049497783:c1",
+      "description": "In two experiments, ego-depleted proposers in the ultimatum game proposed significantly more equal split offers than non-depleted proposers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2049497783:e2",
+      "claim_id": "openalex:W2049497783:c2",
+      "description": "In Experiment 2, depleted dictator-game allocators chose the equal split significantly less often than non-depleted allocators.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2049497783:e3",
+      "claim_id": "openalex:W2049497783:c3",
+      "description": "Increased fairness behavior of depleted UG proposers contrasted with reduced fairness in depleted dictator-game allocators, indicating automatic fairness preferences among UG proposers.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2049497783:e4",
+      "claim_id": "openalex:W2049497783:c4",
+      "description": "Authors state the automatic fair behavior at least partially reflects concern about self-interest gain and discuss alternative explanations such as fear of rejection.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2049497783:m1",
+      "paper_id": "openalex:W2049497783",
+      "name": "Ego-depletion manipulation with ultimatum game and dictator game",
+      "description": "Cognitive-control resources of proposers were manipulated via ego depletion, then split offers were compared in an ultimatum game (Experiment 1) and a dictator game in which the responder cannot reject (Experiment 2).",
+      "datasets": [],
+      "conditions": [
+        "depleted versus non-depleted participants",
+        "ultimatum game proposers",
+        "dictator game allocators"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.684495Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

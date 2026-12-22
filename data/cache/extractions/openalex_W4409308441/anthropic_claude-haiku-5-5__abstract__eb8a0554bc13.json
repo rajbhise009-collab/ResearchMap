@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W4409308441",
+  "claims": [
+    {
+      "id": "openalex:W4409308441:c1",
+      "paper_id": "openalex:W4409308441",
+      "text": "Sports atmosphere, growth mindset, and psychological resilience are significantly positively correlated among college students.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409308441:c2",
+      "paper_id": "openalex:W4409308441",
+      "text": "A positive sports atmosphere significantly predicts psychological resilience among college students (β = 0.371, t = 8.648, p < 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409308441:c3",
+      "paper_id": "openalex:W4409308441",
+      "text": "A positive sports atmosphere significantly predicts growth mindset among college students (β = 0.462, t = 10.227, p < 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409308441:c4",
+      "paper_id": "openalex:W4409308441",
+      "text": "Growth mindset significantly mediates the relationship between sports atmosphere and psychological resilience (β = 0.182, 95% CI (0.036, 0.189), p < 0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4409308441:e1",
+      "claim_id": "openalex:W4409308441:c1",
+      "description": "Results revealed significant positive correlations between sports atmosphere, growth mindset, and psychological resilience in a questionnaire survey of 315 college students.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4409308441:e2",
+      "claim_id": "openalex:W4409308441:c2",
+      "description": "Regression analysis showed that a positive sports atmosphere significantly predicted psychological resilience (β = 0.371, t = 8.648, p < 0.01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4409308441:e3",
+      "claim_id": "openalex:W4409308441:c3",
+      "description": "Regression analysis showed that a positive sports atmosphere significantly predicted growth mindset (β = 0.462, t = 10.227, p < 0.01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4409308441:e4",
+      "claim_id": "openalex:W4409308441:c4",
+      "description": "Structural equation modeling confirmed that growth mindset played a significant mediating role [β = 0.182, 95% CI (0.036, 0.189), p < 0.05].",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4409308441:m1",
+      "paper_id": "openalex:W4409308441",
+      "name": "Questionnaire survey with structural equation modeling and regression analysis",
+      "description": "Cross-sectional questionnaire survey of 315 college students using the Outdoor Sports Atmosphere Scale, Growth Mindset Scale, and Brief Resilience Scale, analyzed with regression and structural equation modeling to test a mediation model.",
+      "datasets": [
+        "Questionnaire responses from 315 college students"
+      ],
+      "conditions": [
+        "Cross-sectional survey design",
+        "Self-report scales"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.785386Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

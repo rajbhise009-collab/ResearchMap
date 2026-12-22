@@ -1,0 +1,180 @@
+{
+  "paper_id": "openalex:W2589841225",
+  "claims": [
+    {
+      "id": "openalex:W2589841225:c1",
+      "paper_id": "openalex:W2589841225",
+      "text": "Alcohol use is a major contributor to injuries, mortality and the burden of disease.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2589841225:c2",
+      "paper_id": "openalex:W2589841225",
+      "text": "The systematic review identified 255 reviews and meta-analyses on alcohol consumption and health outcomes.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2589841225:c3",
+      "paper_id": "openalex:W2589841225",
+      "text": "Alcohol use is linked causally to many disease and injury categories.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2589841225:c4",
+      "paper_id": "openalex:W2589841225",
+      "text": "More than 40 ICD-10 three-digit disease or injury categories are fully attributable to alcohol use.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2589841225:c5",
+      "paper_id": "openalex:W2589841225",
+      "text": "Most partially attributable disease categories show monotonic relationships with volume of alcohol use, so the more alcohol consumed the higher the risk of disease or death.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2589841225:c6",
+      "paper_id": "openalex:W2589841225",
+      "text": "Ischaemic diseases and diabetes show curvilinear relationships with volume of alcohol use.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2589841225:c7",
+      "paper_id": "openalex:W2589841225",
+      "text": "Light to moderate drinking has beneficial effects in people without heavy irregular drinking occasions.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2589841225:c8",
+      "paper_id": "openalex:W2589841225",
+      "text": "Biological pathways suggest that heavy drinking occasions impact additional diseases.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2589841225:c9",
+      "paper_id": "openalex:W2589841225",
+      "text": "For injuries except suicide, blood alcohol concentration is the most important dimension of alcohol use.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2589841225:c10",
+      "paper_id": "openalex:W2589841225",
+      "text": "Alcohol use causes marked harm to others.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2589841225:c11",
+      "paper_id": "openalex:W2589841225",
+      "text": "The lack of medical epidemiological studies measuring heavy drinking occasions precluded an in-depth analysis of that dimension.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2589841225:e1",
+      "claim_id": "openalex:W2589841225:c2",
+      "description": "In total, 255 reviews and meta-analyses were identified.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2589841225:e2",
+      "claim_id": "openalex:W2589841225:c4",
+      "description": "with more than 40 ICD-10 three-digit categories being fully attributable to alcohol",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2589841225:e3",
+      "claim_id": "openalex:W2589841225:c5",
+      "description": "Most partially attributable disease categories showed monotonic relationships with volume of alcohol use",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2589841225:e4",
+      "claim_id": "openalex:W2589841225:c6",
+      "description": "Exceptions were ischaemic diseases and diabetes, with curvilinear relationships",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2589841225:e5",
+      "claim_id": "openalex:W2589841225:c9",
+      "description": "For injuries, except suicide, blood alcohol concentration was the most important dimension of alcohol use.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2589841225:e6",
+      "claim_id": "openalex:W2589841225:c11",
+      "description": "the lack of medical epidemiological studies measuring this dimension of alcohol use precluded an in-depth analysis",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2589841225:m1",
+      "paper_id": "openalex:W2589841225",
+      "name": "Systematic review of reviews and meta-analyses",
+      "description": "Systematic review of reviews and meta-analyses on alcohol consumption and attributable health outcomes, organized by exposure dimensions and ICD-based outcome categories.",
+      "datasets": [],
+      "conditions": [
+        "volume of alcohol use",
+        "blood alcohol concentration",
+        "patterns of drinking including heavy drinking occasions",
+        "quality of alcohol for liver cirrhosis",
+        "cause of death and disease/injury categories based on ICD codes",
+        "harm to others"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2589841225:l1",
+      "paper_id": "openalex:W2589841225",
+      "text": "The lack of medical epidemiological studies measuring heavy drinking occasions precluded an in-depth analysis of that dimension of alcohol use.",
+      "normalized_category": "insufficient-exposure-measurement-studies",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2589841225:l2",
+      "paper_id": "openalex:W2589841225",
+      "text": "Harm to others from alcohol use has not yet been researched sufficiently.",
+      "normalized_category": "insufficient-research-harm-to-others",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2589841225:f1",
+      "paper_id": "openalex:W2589841225",
+      "text": "Epidemiological studies should include measurement of heavy drinking occasions in line with biological knowledge.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2589841225:f2",
+      "paper_id": "openalex:W2589841225",
+      "text": "Harm to others from alcohol use needs further research.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.267707Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

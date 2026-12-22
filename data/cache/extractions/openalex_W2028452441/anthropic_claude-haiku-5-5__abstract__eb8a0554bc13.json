@@ -1,0 +1,58 @@
+{
+  "paper_id": "openalex:W2028452441",
+  "claims": [
+    {
+      "id": "openalex:W2028452441:c1",
+      "paper_id": "openalex:W2028452441",
+      "text": "When targets are forced to contend with the threat of being negatively stereotyped, their academic performance suffers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2028452441:c2",
+      "paper_id": "openalex:W2028452441",
+      "text": "Across 5 experiments, the authors manipulated both the possibility and probability that Black and female students would be stereotyped as unintelligent prior to taking an analytical test.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2028452441:c3",
+      "paper_id": "openalex:W2028452441",
+      "text": "Students contended with stereotype threat only when they perceived that it was both possible and probable that they would be negatively stereotyped.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2028452441:e1",
+      "claim_id": "openalex:W2028452441:c3",
+      "description": "Collectively, these experiments showed that these students contended with stereotype threat only when they perceived that it was both possible and probable that they would be negatively stereotyped.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2028452441:m1",
+      "paper_id": "openalex:W2028452441",
+      "name": "Manipulation of possibility and probability of negative stereotyping across 5 experiments",
+      "description": "Experiments manipulated whether Black and female students perceived negative stereotyping as possible and probable before an analytical test, and measured whether they contended with stereotype threat.",
+      "datasets": [
+        "Black students",
+        "female students"
+      ],
+      "conditions": [
+        "possibility of being negatively stereotyped as unintelligent manipulated",
+        "probability of being negatively stereotyped as unintelligent manipulated",
+        "administered prior to an analytical test"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.482964Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

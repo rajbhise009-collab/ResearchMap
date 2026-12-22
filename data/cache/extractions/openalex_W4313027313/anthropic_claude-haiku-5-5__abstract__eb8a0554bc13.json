@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W4313027313",
+  "claims": [
+    {
+      "id": "openalex:W4313027313:c1",
+      "paper_id": "openalex:W4313027313",
+      "text": "Growth mindset was prospectively predictive of mental conditions among Chinese university students.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4313027313:c2",
+      "paper_id": "openalex:W4313027313",
+      "text": "The positive effect of growth mindset on mental conditions was more salient among students endorsing lower collectivistic cultural values.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4313027313:c3",
+      "paper_id": "openalex:W4313027313",
+      "text": "The positive effect of growth mindset on mental conditions was more salient among students endorsing higher modern cultural values.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4313027313:e1",
+      "claim_id": "openalex:W4313027313:c1",
+      "description": "Abstract: \"We found that growth mindset was prospectively predictive of mental conditions\" (prospective study of early growth mindset and later mental distress).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4313027313:e2",
+      "claim_id": "openalex:W4313027313:c2",
+      "description": "Abstract: \"the positive effect of growth mindset was more salient among students endorsing lower collectivistic and higher modern cultural values\" (moderation by individualism-collectivism).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4313027313:e3",
+      "claim_id": "openalex:W4313027313:c3",
+      "description": "Abstract: \"the positive effect of growth mindset was more salient among students endorsing lower collectivistic and higher modern cultural values\" (moderation by traditionality-modernity).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4313027313:m1",
+      "paper_id": "openalex:W4313027313",
+      "name": "Prospective study of growth mindset and mental distress",
+      "description": "Tests whether early growth mindset of Chinese university students predicts later mental distress and whether cultural values moderate this process.",
+      "datasets": [],
+      "conditions": [
+        "Chinese university students",
+        "Prospective (longitudinal) design",
+        "Cultural values assessed as moderators: individualism-collectivism and traditionality-modernity"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.730788Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

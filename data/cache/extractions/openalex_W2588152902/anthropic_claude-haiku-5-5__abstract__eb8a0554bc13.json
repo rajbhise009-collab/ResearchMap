@@ -1,0 +1,86 @@
+{
+  "paper_id": "openalex:W2588152902",
+  "claims": [
+    {
+      "id": "openalex:W2588152902:c1",
+      "paper_id": "openalex:W2588152902",
+      "text": "Students who believed their intelligence was fixed had significantly lower scores on five out of six areas of psychological well-being compared to students who believed their intelligence was malleable.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588152902:c2",
+      "paper_id": "openalex:W2588152902",
+      "text": "An association links veterinary students' mindset about intelligence to their intelligence beliefs and psychological well-being.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588152902:c3",
+      "paper_id": "openalex:W2588152902",
+      "text": "Giving process rather than person feedback could increase the proportion of students with a growth mindset.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588152902:c4",
+      "paper_id": "openalex:W2588152902",
+      "text": "Reducing assessment methods that encourage comparison with other students could increase the proportion of students with a growth mindset.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588152902:c5",
+      "paper_id": "openalex:W2588152902",
+      "text": "If the observed association is causal, changing mindset could improve psychological well-being of veterinary students.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2588152902:e1",
+      "claim_id": "openalex:W2588152902:c1",
+      "description": "Paper-based questionnaire of veterinary students (n=148) assessing mindset and psychological well-being; fixed-mindset students had significantly lower scores on five of six well-being areas.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2588152902:e2",
+      "claim_id": "openalex:W2588152902:c2",
+      "description": "Questionnaire data (n=148) identified an association between students' mindset and their intelligence beliefs and psychological well-being.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2588152902:m1",
+      "paper_id": "openalex:W2588152902",
+      "name": "Paper-based questionnaire assessing mindset and psychological well-being",
+      "description": "A cross-sectional questionnaire administered to veterinary students to measure mindset about intelligence and six areas of psychological well-being.",
+      "datasets": [
+        "Veterinary student questionnaire responses (n=148)"
+      ],
+      "conditions": [
+        "Veterinary students",
+        "Single questionnaire administration"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2588152902:l1",
+      "paper_id": "openalex:W2588152902",
+      "text": "The identified association may not be causal, so the link between mindset and well-being cannot be confirmed as causal.",
+      "normalized_category": "correlational-not-causal",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.632130Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

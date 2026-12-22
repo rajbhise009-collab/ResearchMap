@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W4283765084",
+  "claims": [
+    {
+      "id": "openalex:W4283765084:c1",
+      "paper_id": "openalex:W4283765084",
+      "text": "Ultra-processed food accounted for 53% of total energy intake among older US adults, ranging from 33% to 70% across extreme tertiles.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283765084:c2",
+      "paper_id": "openalex:W4283765084",
+      "text": "An inverted U-shape association between UPF consumption and Animal Fluency performance was observed.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283765084:c3",
+      "paper_id": "openalex:W4283765084",
+      "text": "An inverted U-shape association between UPF consumption and Digit Symbol Substitution test performance was observed.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283765084:c4",
+      "paper_id": "openalex:W4283765084",
+      "text": "No significant associations were observed between UPF intake tertiles and the cognitive test results.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283765084:c5",
+      "paper_id": "openalex:W4283765084",
+      "text": "UPF consumption was significantly associated with worse Animal Fluency performance in older adults without pre-existing diseases (P < 0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283765084:c6",
+      "paper_id": "openalex:W4283765084",
+      "text": "Decreasing UPF consumption may be a way to improve impaired cognition among older adults.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4283765084:e1",
+      "claim_id": "openalex:W4283765084:c1",
+      "description": "On average, UPF accounted for 53% of total energy intake, ranging from 33 to 70% across extreme tertiles.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4283765084:e2",
+      "claim_id": "openalex:W4283765084:c2",
+      "description": "Inverted U-shape association between UPF consumption and Animal fluency and DSST was observed.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4283765084:e3",
+      "claim_id": "openalex:W4283765084:c3",
+      "description": "Inverted U-shape association between UPF consumption and Animal fluency and DSST was observed.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4283765084:e4",
+      "claim_id": "openalex:W4283765084:c4",
+      "description": "No significant associations were observed between the UPF intake tertiles and the cognitive test results.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4283765084:e5",
+      "claim_id": "openalex:W4283765084:c5",
+      "description": "UPF consumption was significantly associated with worse performance in Animal Fluency in older adults without pre-existing diseases (P < 0.05).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4283765084:m1",
+      "paper_id": "openalex:W4283765084",
+      "name": "Cross-sectional linear regression analysis of NHANES 2011-2014 with NOVA food classification",
+      "description": "Linear regression of cognitive test scores on tertiles of dietary UPF energy share, adjusted for socio-demographics, physical activity, smoking, and chronic diseases, with exclusion of participants with pre-existing diseases to address reverse causality.",
+      "datasets": [
+        "NHANES 2011-2014"
+      ],
+      "conditions": [
+        "adults aged 60 years and older",
+        "two 24-hour diet recalls",
+        "UPF share of daily energy intake categorized as tertiles",
+        "cognitive tests: CERAD Word Learning, Animal Fluency, DSST"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.904335Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

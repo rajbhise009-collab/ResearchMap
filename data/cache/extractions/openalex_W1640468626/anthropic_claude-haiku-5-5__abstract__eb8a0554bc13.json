@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W1640468626",
+  "claims": [
+    {
+      "id": "openalex:W1640468626:c1",
+      "paper_id": "openalex:W1640468626",
+      "text": "Unidimensional smartphone interventions have been ineffective at sustaining behavioural change",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1640468626:c2",
+      "paper_id": "openalex:W1640468626",
+      "text": "The SmartAPPetite app and messaging service uses validated behaviour change techniques and a behavioural economic nudge approach to promote healthy dietary behaviours",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1640468626:c3",
+      "paper_id": "openalex:W1640468626",
+      "text": "SmartAPPetite was effective at creating a sense of improved awareness of healthy foods",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1640468626:c4",
+      "paper_id": "openalex:W1640468626",
+      "text": "SmartAPPetite was effective at creating a sense of improved consumption of healthy foods",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1640468626:c5",
+      "paper_id": "openalex:W1640468626",
+      "text": "SmartAPPetite drew people to local food vendors with greater frequency",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1640468626:e1",
+      "claim_id": "openalex:W1640468626:c1",
+      "description": "Abstract states that unidimensional interventions have been ineffective at sustaining behavioural change, motivating a multidimensional approach",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1640468626:e2",
+      "claim_id": "openalex:W1640468626:c2",
+      "description": "Abstract describes the app as using validated behaviour change techniques and a behavioural economic approach to nudge users",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1640468626:e3",
+      "claim_id": "openalex:W1640468626:c3",
+      "description": "Abstract reports data collected via upfront food survey, message uptake tracking, experience sampling interviews, and follow-up survey, with effectiveness described qualitatively",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W1640468626:e4",
+      "claim_id": "openalex:W1640468626:c4",
+      "description": "Abstract reports effectiveness in consumption of healthy foods without a stated numeric measure",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W1640468626:e5",
+      "claim_id": "openalex:W1640468626:c5",
+      "description": "Abstract reports increased frequency of visits to local food vendors without a stated numeric measure",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1640468626:m1",
+      "paper_id": "openalex:W1640468626",
+      "name": "SmartAPPetite smartphone application and messaging service evaluation",
+      "description": "Deploys a behaviour-change smartphone app with nudge-based messaging and evaluates it using food surveys, message uptake tracking, experience sampling interviews, and a follow-up survey.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1640468626:l1",
+      "paper_id": "openalex:W1640468626",
+      "text": "Ensuring continued participation in the program was a challenge in deploying the messaging service",
+      "normalized_category": "sustained-participation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W1640468626:l2",
+      "paper_id": "openalex:W1640468626",
+      "text": "Creating relevant food goal categories for participants was a logistical and content challenge",
+      "normalized_category": "content-relevance",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W1640468626:l3",
+      "paper_id": "openalex:W1640468626",
+      "text": "Providing messaging appropriate to self-reported food literacy was a challenge",
+      "normalized_category": "audience-food-literacy",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.504563Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

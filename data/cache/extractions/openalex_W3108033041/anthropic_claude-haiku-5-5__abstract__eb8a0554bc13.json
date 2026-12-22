@@ -1,0 +1,109 @@
+{
+  "paper_id": "openalex:W3108033041",
+  "claims": [
+    {
+      "id": "openalex:W3108033041:c1",
+      "paper_id": "openalex:W3108033041",
+      "text": "Social isolation is positively associated with stress among remote-working employees during the COVID-19 lockdown.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3108033041:c2",
+      "paper_id": "openalex:W3108033041",
+      "text": "Stress is associated with decreased perceived remote work productivity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3108033041:c3",
+      "paper_id": "openalex:W3108033041",
+      "text": "Perceived remote work productivity is related to remote work satisfaction.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3108033041:c4",
+      "paper_id": "openalex:W3108033041",
+      "text": "Concern about the virus moderates the relationships between social isolation and remote work satisfaction.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3108033041:c5",
+      "paper_id": "openalex:W3108033041",
+      "text": "Concern about the virus moderates the relationship between perceived remote work productivity and remote work satisfaction.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3108033041:c6",
+      "paper_id": "openalex:W3108033041",
+      "text": "The indirect sequential effect of social isolation on remote work satisfaction, via stress and perceived productivity, is conditional on concern about the virus.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3108033041:e1",
+      "claim_id": "openalex:W3108033041:c1",
+      "description": "Online survey of 265 employees showed the deleterious role of social isolation in stress.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3108033041:e2",
+      "claim_id": "openalex:W3108033041:c2",
+      "description": "Survey results showed stress leads to decreased perceived remote work productivity in the sequential mediation model.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3108033041:e3",
+      "claim_id": "openalex:W3108033041:c3",
+      "description": "Survey results showed perceived productivity is in turn related to remote work satisfaction.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3108033041:e4",
+      "claim_id": "openalex:W3108033041:c4",
+      "description": "Results suggest concern about the virus moderates the social isolation to remote work satisfaction relationship.",
+      "strength": 0.55
+    },
+    {
+      "id": "openalex:W3108033041:e5",
+      "claim_id": "openalex:W3108033041:c5",
+      "description": "Results suggest concern about the virus moderates the perceived productivity to remote work satisfaction relationship.",
+      "strength": 0.55
+    },
+    {
+      "id": "openalex:W3108033041:e6",
+      "claim_id": "openalex:W3108033041:c6",
+      "description": "The latter result suggests the indirect sequential effect of social isolation on remote work satisfaction is conditional on concern about the virus.",
+      "strength": 0.55
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3108033041:m1",
+      "paper_id": "openalex:W3108033041",
+      "name": "Online survey with moderated double mediation analysis",
+      "description": "An online survey of 265 Italian employees who worked from home during the 2020 lockdown, testing a sequential mediation model with a moderating role of concern about the virus.",
+      "datasets": [
+        "Online survey responses from 265 employees"
+      ],
+      "conditions": [
+        "Italian employees working remotely from mid-March to end of May 2020 during COVID-19 lockdown"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.377327Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

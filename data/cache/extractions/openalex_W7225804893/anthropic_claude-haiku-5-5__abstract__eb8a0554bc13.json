@@ -1,0 +1,133 @@
+{
+  "paper_id": "openalex:W7225804893",
+  "claims": [
+    {
+      "id": "openalex:W7225804893:c1",
+      "paper_id": "openalex:W7225804893",
+      "text": "All three hypotheses of the sequential model (personalized framing through self-efficacy and action planning to healthy eating behaviour) were supported.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225804893:c2",
+      "paper_id": "openalex:W7225804893",
+      "text": "The structural path coefficients were β = 0.320, 0.286 and 0.354 at p < 0.001.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225804893:c3",
+      "paper_id": "openalex:W7225804893",
+      "text": "Explained variance was modest (R² = 0.102, 0.082 and 0.126).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225804893:c4",
+      "paper_id": "openalex:W7225804893",
+      "text": "After removing one healthy eating behaviour indicator with a loading of 0.426, 21 indicators met the reliability and validity criteria.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225804893:c5",
+      "paper_id": "openalex:W7225804893",
+      "text": "The findings are consistent with a capability-then-planning account of digital nudging.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225804893:c6",
+      "paper_id": "openalex:W7225804893",
+      "text": "The sequential model was estimated with PLS-SEM on cross-sectional data from 432 food-delivery application users in urban West Java.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7225804893:e1",
+      "claim_id": "openalex:W7225804893:c1",
+      "description": "Abstract: \"All three hypotheses were supported (β = 0.320, 0.286 and 0.354; p < 0.001)\".",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7225804893:e2",
+      "claim_id": "openalex:W7225804893:c2",
+      "description": "Abstract: \"All three hypotheses were supported (β = 0.320, 0.286 and 0.354; p < 0.001)\".",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7225804893:e3",
+      "claim_id": "openalex:W7225804893:c3",
+      "description": "Abstract: \"modest explained variance (R 2 = 0.102, 0.082 and 0.126)\".",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7225804893:e4",
+      "claim_id": "openalex:W7225804893:c4",
+      "description": "Abstract: \"After one healthy eating behaviour indicator loading 0.426 was removed, 21 indicators met the reliability and validity criteria.\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7225804893:e5",
+      "claim_id": "openalex:W7225804893:c5",
+      "description": "Abstract: \"The findings are consistent with a capability-then-planning account of digital nudging\".",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7225804893:e6",
+      "claim_id": "openalex:W7225804893:c6",
+      "description": "Abstract: \"Cross-sectional data from 432 food-delivery application users in urban West Java were analysed with PLS-SEM (5,000 bootstrap resamples, two-tailed, α = 0.05).\"",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7225804893:m1",
+      "paper_id": "openalex:W7225804893",
+      "name": "PLS-SEM sequential mediation model",
+      "description": "A theoretically specified sequential model from personalized digital nudging through self-efficacy and action planning to healthy eating behaviour, estimated with PLS-SEM grounded in Social Cognitive Theory.",
+      "datasets": [
+        "Cross-sectional survey of 432 food-delivery application users in urban West Java"
+      ],
+      "conditions": [
+        "5,000 bootstrap resamples",
+        "two-tailed tests",
+        "alpha = 0.05"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7225804893:l1",
+      "paper_id": "openalex:W7225804893",
+      "text": "The data are cross-sectional, and the findings call for experimental evaluation of platform features before causal interpretation.",
+      "normalized_category": "cross-sectional-design",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7225804893:l2",
+      "paper_id": "openalex:W7225804893",
+      "text": "Explained variance is modest (R² = 0.082 to 0.126), so the model accounts for a limited share of variation in the outcomes.",
+      "normalized_category": "modest-explained-variance",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7225804893:f1",
+      "paper_id": "openalex:W7225804893",
+      "text": "Platform features supporting users' confidence and concrete planning merit experimental evaluation.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:07.560477Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

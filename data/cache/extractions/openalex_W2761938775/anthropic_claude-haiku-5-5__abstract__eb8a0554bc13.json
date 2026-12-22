@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W2761938775",
+  "claims": [
+    {
+      "id": "openalex:W2761938775:c1",
+      "paper_id": "openalex:W2761938775",
+      "text": "Consumption of ultra-processed foods is strongly inversely related to dietary protein density.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2761938775:c3",
+      "paper_id": "openalex:W2761938775",
+      "text": "Increased dietary contribution of ultra-processed foods is associated with a rise in total energy intake.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2761938775:c4",
+      "paper_id": "openalex:W2761938775",
+      "text": "Absolute protein intake remained relatively constant as dietary contribution of ultra-processed foods increased.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2761938775:c5",
+      "paper_id": "openalex:W2761938775",
+      "text": "The protein-diluting effect of ultra-processed foods might be one mechanism accounting for their association with excess energy intake.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2761938775:c6",
+      "paper_id": "openalex:W2761938775",
+      "text": "Reducing ultra-processed food contribution in the US diet may be an effective way to increase dietary protein concentration and prevent excessive energy intake.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2761938775:e1",
+      "claim_id": "openalex:W2761938775:c1",
+      "description": "RESULTS: We found a strong inverse relationship between consumption of UPF and dietary protein density.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2761938775:e3",
+      "claim_id": "openalex:W2761938775:c3",
+      "description": "Consistent with the PLH, increase in the dietary contribution of UPF was also associated with a rise in total energy intake.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2761938775:e4",
+      "claim_id": "openalex:W2761938775:c4",
+      "description": "while absolute protein intake remained relatively constant.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2761938775:m1",
+      "paper_id": "openalex:W2761938775",
+      "name": "National cross-sectional analysis of NHANES 2009-2010 dietary recall data",
+      "description": "Cross-sectional analysis relating dietary ultra-processed food contribution to dietary protein density and absolute protein and energy intake in a nationally representative sample.",
+      "datasets": [
+        "National Health and Nutrition Examination Survey 2009-2010"
+      ],
+      "conditions": [
+        "Participants aged 2 years or older with at least one day of 24 h dietary recall data",
+        "n 9042"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.799168Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

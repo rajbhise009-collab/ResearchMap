@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W1972913439",
+  "claims": [
+    {
+      "id": "openalex:W1972913439:c1",
+      "paper_id": "openalex:W1972913439",
+      "text": "Paracetamol and placebo groups had no change from baseline serum ALT at day 4.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1972913439:c2",
+      "paper_id": "openalex:W1972913439",
+      "text": "The paracetamol group had a mean increase in serum ALT of 8.7 IU/L at day 11.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1972913439:c3",
+      "paper_id": "openalex:W1972913439",
+      "text": "No subject developed symptoms of liver injury during 10 days of paracetamol administration.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1972913439:c4",
+      "paper_id": "openalex:W1972913439",
+      "text": "No subject met predefined criteria for hepatotoxicity or liver failure.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1972913439:c5",
+      "paper_id": "openalex:W1972913439",
+      "text": "Therapeutic dosing of paracetamol administered for 10 days appears to elevate serum ALT in moderate drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1972913439:c6",
+      "paper_id": "openalex:W1972913439",
+      "text": "Therapeutic dosing of paracetamol administered for 10 days does not produce clinically evident liver injury in moderate drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1972913439:e1",
+      "claim_id": "openalex:W1972913439:c1",
+      "description": "RESULTS: Paracetamol and placebo groups had no change from baseline values at day 4.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1972913439:e2",
+      "claim_id": "openalex:W1972913439:c2",
+      "description": "RESULTS: the paracetamol group had an increase in mean ALT at day 11 of 8.7 IU/L.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W1972913439:e3",
+      "claim_id": "openalex:W1972913439:c3",
+      "description": "RESULTS: No subject developed symptoms of liver injury.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1972913439:e4",
+      "claim_id": "openalex:W1972913439:c4",
+      "description": "RESULTS: No subject met predefined criteria for hepatotoxicity or liver failure.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1972913439:e5",
+      "claim_id": "openalex:W1972913439:c5",
+      "description": "CONCLUSION: Therapeutic dosing of paracetamol administered for 10 days appears to elevate serum ALT in moderate drinkers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1972913439:e6",
+      "claim_id": "openalex:W1972913439:c6",
+      "description": "CONCLUSION: but does not produce clinically evident liver injury.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1972913439:m1",
+      "paper_id": "openalex:W1972913439",
+      "name": "Randomized double-blind placebo-controlled trial of paracetamol",
+      "description": "Subjects who consume 1 to 3 alcoholic beverages per day took 4 g paracetamol or placebo daily for 10 days, with AST, ALT, bilirubin and INR measured at baseline, day 4 and day 11.",
+      "datasets": [],
+      "conditions": [
+        "4 g daily paracetamol for 10 days",
+        "placebo control",
+        "1 to 3 alcoholic beverages per day",
+        "measurements at baseline, day 4 and day 11"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.071186Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

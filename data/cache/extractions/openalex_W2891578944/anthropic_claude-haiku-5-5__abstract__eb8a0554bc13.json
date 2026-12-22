@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W2891578944",
+  "claims": [
+    {
+      "id": "openalex:W2891578944:c1",
+      "paper_id": "openalex:W2891578944",
+      "text": "Participants reliably reported lower energy and mood after depleting manipulations compared to after recovery manipulations across 12 studies (N = 754).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2891578944:c2",
+      "paper_id": "openalex:W2891578944",
+      "text": "Depletion manipulations did not consistently affect behavioral self-control.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2891578944:c3",
+      "paper_id": "openalex:W2891578944",
+      "text": "The depletion effect on behavioral self-control was meta-analytically significant (d = .045).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2891578944:c4",
+      "paper_id": "openalex:W2891578944",
+      "text": "Unintended fatigue and practice effects occurred over the course of the paradigm.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2891578944:c5",
+      "paper_id": "openalex:W2891578944",
+      "text": "Unintended fatigue and practice effects systematically interfered with the intended depletion effects.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2891578944:c6",
+      "paper_id": "openalex:W2891578944",
+      "text": "Ego depletion is under scrutiny for low replicability, possibly reflecting limited statistical power in between-subject designs.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2891578944:c7",
+      "paper_id": "openalex:W2891578944",
+      "text": "Depletion research should take advantage of within-subject designs across multiple sessions to avoid spillover effects between measurements.",
+      "type": "method",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2891578944:e1",
+      "claim_id": "openalex:W2891578944:c1",
+      "description": "Each manipulation was followed by measuring subjective fatigue and mood; participants reliably reported lower energy and mood after depletion than after recovery.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2891578944:e2",
+      "claim_id": "openalex:W2891578944:c2",
+      "description": "Depletion manipulations did not consistently affect behavioral self-control across the 12 studies.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2891578944:e3",
+      "claim_id": "openalex:W2891578944:c3",
+      "description": "The depletion effect was meta-analytically significant (d = .045).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2891578944:e4",
+      "claim_id": "openalex:W2891578944:c4",
+      "description": "Unintended fatigue and practice effects occurred over the course of the paradigm.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2891578944:e5",
+      "claim_id": "openalex:W2891578944:c5",
+      "description": "Unintended fatigue and practice effects systematically interfered with the intended depletion effects.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2891578944:m1",
+      "paper_id": "openalex:W2891578944",
+      "name": "Within-subject, repeated-measures ego-depletion paradigm",
+      "description": "Repeatedly alternates depletion and recovery manipulations, measuring subjective fatigue, mood, and self-control performance after each manipulation.",
+      "datasets": [],
+      "conditions": [
+        "Repeated alternation of depletion and recovery manipulations",
+        "Measurement of subjective fatigue, mood, and self-control after each manipulation",
+        "Across 12 studies with N = 754 participants"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2891578944:l1",
+      "paper_id": "openalex:W2891578944",
+      "text": "Unintended fatigue and practice effects occurred over the course of the paradigm and systematically interfered with the intended depletion effects.",
+      "normalized_category": "order-and-practice-confounds",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2891578944:l2",
+      "paper_id": "openalex:W2891578944",
+      "text": "Depletion manipulations did not consistently affect behavioral self-control, so the behavioral effect was inconsistent across studies.",
+      "normalized_category": "inconsistent-behavioral-effects",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2891578944:l3",
+      "paper_id": "openalex:W2891578944",
+      "text": "Between-subject designs have limited statistical power, which contributes to low replicability in ego-depletion research.",
+      "normalized_category": "low-statistical-power",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2891578944:f1",
+      "paper_id": "openalex:W2891578944",
+      "text": "Depletion research should adopt within-subject designs across multiple sessions to avoid spillover effects between measurements.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:02.730134Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

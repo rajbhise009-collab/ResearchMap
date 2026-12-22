@@ -1,0 +1,92 @@
+{
+  "paper_id": "openalex:W2775780063",
+  "claims": [
+    {
+      "id": "openalex:W2775780063:c1",
+      "paper_id": "openalex:W2775780063",
+      "text": "Consumption of minimally processed foods was inversely associated with excess weight in adolescents (Adjusted Prevalence Ratio 0.61, 95% CI 0.39-0.96, P = 0.03).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2775780063:c2",
+      "paper_id": "openalex:W2775780063",
+      "text": "Consumption of ultra-processed foods was not associated with excess weight.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2775780063:c3",
+      "paper_id": "openalex:W2775780063",
+      "text": "Consumption of ultra-processed foods was not associated with high blood pressure.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2775780063:c4",
+      "paper_id": "openalex:W2775780063",
+      "text": "Consumption of ultra-processed foods was not associated with high waist circumference.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2775780063:c5",
+      "paper_id": "openalex:W2775780063",
+      "text": "46.2% of the sample reported eating ultra-processed products more than weekly.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2775780063:c6",
+      "paper_id": "openalex:W2775780063",
+      "text": "Investments in nutritional education aimed at preventing chronic diseases associated with consumption of these foods are necessary.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2775780063:e1",
+      "claim_id": "openalex:W2775780063:c1",
+      "description": "Cross-sectional study of 249 adolescents; associations calculated using Poisson regression adjusted by sex and age: Adjusted Prevalence Ratio 0.61, 95% CI [0.39-0.96], P = 0.03.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2775780063:e2",
+      "claim_id": "openalex:W2775780063:c2",
+      "description": "The consumption of ultra-processed foods was not associated with excess weight, high blood pressure and high waist circumference.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2775780063:e3",
+      "claim_id": "openalex:W2775780063:c5",
+      "description": "Although the consumption of ultra-processed foods was not associated with excess weight, high blood pressure and high waist circumference, 46.2% of the sample reported eating these products more than weekly.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2775780063:m1",
+      "paper_id": "openalex:W2775780063",
+      "name": "Cross-sectional study with Poisson regression",
+      "description": "Cross-sectional survey of anthropometrics, blood pressure and dietary intake in adolescents at a public federal school in Murici, Brazil, with Poisson regression adjusted by sex and age.",
+      "datasets": [
+        "Adolescents aged 14-19 at a public federal school in Murici (n=249)"
+      ],
+      "conditions": [
+        "Adjusted by sex and age",
+        "Excess weight, high waist circumference and high blood pressure as outcomes"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.800770Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

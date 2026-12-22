@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W1875997827",
+  "claims": [
+    {
+      "id": "openalex:W1875997827:c1",
+      "paper_id": "openalex:W1875997827",
+      "text": "Use of social networking sites is associated with psychological distress in adolescents (adjusted OR 2.03, 95% CI 1.22-3.37).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1875997827:c2",
+      "paper_id": "openalex:W1875997827",
+      "text": "Use of social networking sites is associated with suicidal ideation in adolescents (adjusted OR 3.44, 95% CI 1.54-7.66).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1875997827:c3",
+      "paper_id": "openalex:W1875997827",
+      "text": "Use of social networking sites is associated with suicide attempts in adolescents (adjusted OR 5.10, 95% CI 1.45-17.88).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1875997827:c4",
+      "paper_id": "openalex:W1875997827",
+      "text": "Cyberbullying victimization fully mediates the relationships between social networking site use and psychological distress.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1875997827:c5",
+      "paper_id": "openalex:W1875997827",
+      "text": "Cyberbullying victimization fully mediates the relationship between social networking site use and suicide attempts.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1875997827:c6",
+      "paper_id": "openalex:W1875997827",
+      "text": "Cyberbullying victimization partially mediates the relationship between social networking site use and suicidal ideation.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1875997827:e1",
+      "claim_id": "openalex:W1875997827:c1",
+      "description": "After adjustment for age, sex, ethnicity, subjective SES, and parental education, use of SNSs was associated with psychological distress (adjusted odds ratio, 95% confidence interval=2.03, 1.22-3.37).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1875997827:e2",
+      "claim_id": "openalex:W1875997827:c2",
+      "description": "Use of SNSs was associated with suicidal ideation (3.44, 1.54-7.66) after adjustment for covariates.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1875997827:e3",
+      "claim_id": "openalex:W1875997827:c3",
+      "description": "Use of SNSs was associated with suicidal attempts (5.10, 1.45-17.88) after adjustment for covariates.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1875997827:e4",
+      "claim_id": "openalex:W1875997827:c4",
+      "description": "Cyberbullying victimization was found to fully mediate the relationships between the use of SNSs with psychological distress and attempts.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1875997827:e5",
+      "claim_id": "openalex:W1875997827:c5",
+      "description": "Cyberbullying victimization was found to fully mediate the relationships between the use of SNSs with psychological distress and attempts.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1875997827:e6",
+      "claim_id": "openalex:W1875997827:c6",
+      "description": "Whereas, it partially mediated the link between the use of SNSs and suicidal ideation.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1875997827:m1",
+      "paper_id": "openalex:W1875997827",
+      "name": "Multiple logistic regression mediation analysis",
+      "description": "Multiple logistic regression models testing whether cyberbullying victimization mediates associations between social networking site use and mental health outcomes in adolescents.",
+      "datasets": [
+        "Ontario Student Drug Use and Health Survey (OSDUHS) 2013 mental health portion (n=5126)"
+      ],
+      "conditions": [
+        "Adjusted for age, sex, ethnicity, subjective socioeconomic status, and parental education",
+        "Sample aged 11 to 20 years (mean age 15.2 years)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.227299Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

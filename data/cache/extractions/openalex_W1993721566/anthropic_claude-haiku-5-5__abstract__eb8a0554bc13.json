@@ -1,0 +1,133 @@
+{
+  "paper_id": "openalex:W1993721566",
+  "claims": [
+    {
+      "id": "openalex:W1993721566:c1",
+      "paper_id": "openalex:W1993721566",
+      "text": "About half of the observed protection against CHD afforded by moderate alcohol consumption is mediated by an increase in HDL cholesterol.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1993721566:c2",
+      "paper_id": "openalex:W1993721566",
+      "text": "An additional 18% of the protection against CHD from moderate alcohol consumption is attributable to a decrease in LDL cholesterol.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1993721566:c3",
+      "paper_id": "openalex:W1993721566",
+      "text": "Increased systolic blood pressure accounts for a 17% increase in CHD risk associated with moderate alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1993721566:c4",
+      "paper_id": "openalex:W1993721566",
+      "text": "The residual 50% of the alcohol-associated benefit is unexplained and may include interference with thrombosis.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1993721566:c5",
+      "paper_id": "openalex:W1993721566",
+      "text": "The results in the Honolulu Heart Program cohort replicate those previously found in the Lipid Research Clinics cohort using the same analytic technique.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1993721566:c6",
+      "paper_id": "openalex:W1993721566",
+      "text": "The findings are consistent across populations.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1993721566:c7",
+      "paper_id": "openalex:W1993721566",
+      "text": "Reasonable biological pathways exist for the effect of alcohol on heart disease, supporting the hypothesis that light-to-moderate alcohol intake is protective against heart disease in men.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1993721566:e1",
+      "claim_id": "openalex:W1993721566:c1",
+      "description": "Modeling in a Honolulu Heart Program cohort of Japanese-descent men indicates about half of the observed protection is mediated by increased HDL cholesterol.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1993721566:e2",
+      "claim_id": "openalex:W1993721566:c2",
+      "description": "Modeling indicates an additional 18% of protection is attributable to decreased LDL cholesterol, counterbalanced by increased blood pressure risk.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1993721566:e3",
+      "claim_id": "openalex:W1993721566:c3",
+      "description": "Modeling indicates a 17% increase in risk due to increased systolic blood pressure.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1993721566:e4",
+      "claim_id": "openalex:W1993721566:c4",
+      "description": "The explanation for the residual 50% benefit attributable to alcohol is unknown but may include interference with thrombosis.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W1993721566:e5",
+      "claim_id": "openalex:W1993721566:c5",
+      "description": "The results in this population replicate those in the Lipid Research Clinics cohort studied earlier with the same analytic technique.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1993721566:e6",
+      "claim_id": "openalex:W1993721566:c6",
+      "description": "The consistency of these findings across populations is noted in the conclusions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1993721566:e7",
+      "claim_id": "openalex:W1993721566:c7",
+      "description": "The demonstration of reasonable biological pathways for the effect of alcohol provides support for the hypothesis that light-to-moderate alcohol intake is protective against heart disease in men.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1993721566:m1",
+      "paper_id": "openalex:W1993721566",
+      "name": "Mediation modeling of alcohol effect on CHD via intermediate variables",
+      "description": "Models including alcohol and mediating variables (HDL, LDL, systolic blood pressure) are used to partition the protective effect of alcohol on coronary heart disease.",
+      "datasets": [
+        "Honolulu Heart Program cohort of men of Japanese descent",
+        "Lipid Research Clinics cohort (prior replication)"
+      ],
+      "conditions": [
+        "Men of Japanese descent",
+        "Moderate alcohol consumption"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1993721566:l1",
+      "paper_id": "openalex:W1993721566",
+      "text": "The explanation for the residual 50% of the alcohol-associated benefit is unknown.",
+      "normalized_category": "unexplained-residual-effect",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.083561Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,123 @@
+{
+  "paper_id": "openalex:W3087897235",
+  "claims": [
+    {
+      "id": "openalex:W3087897235:c1",
+      "paper_id": "openalex:W3087897235",
+      "text": "Microbial diversity was higher in individuals with increased intake of nutrients obtained from plant-food sources.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3087897235:c2",
+      "paper_id": "openalex:W3087897235",
+      "text": "The intake of food groups and nutrients correlated with gut microbiota structure.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3087897235:c3",
+      "paper_id": "openalex:W3087897235",
+      "text": "Random-forest regressions identified microbial communities associated with different diet components.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3087897235:c4",
+      "paper_id": "openalex:W3087897235",
+      "text": "Communities composed of short-chain fatty acid (SCFA) producers were more prevalent in the microbiota of individuals consuming diets rich in fiber and plant-food sources such as fruits, vegetables and beans.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3087897235:c5",
+      "paper_id": "openalex:W3087897235",
+      "text": "An inflammatory microbiota composed of bile-tolerant and putrefactive microorganisms along with opportunistic pathogens thrived in individuals consuming diets enriched in animal-food sources and of low quality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3087897235:c6",
+      "paper_id": "openalex:W3087897235",
+      "text": "The inflammatory microbiota was associated with diets enriched in ultraprocessed foods and depleted in dietary fiber.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3087897235:c7",
+      "paper_id": "openalex:W3087897235",
+      "text": "Diet is strongly associated with the gut microbial community.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3087897235:e1",
+      "claim_id": "openalex:W3087897235:c1",
+      "description": "Microbial diversity was higher in individuals with increased intake of nutrients obtained from plant-food sources (abstract; linear regressions in a cohort of 441 Colombians).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3087897235:e2",
+      "claim_id": "openalex:W3087897235:c2",
+      "description": "Intake of food groups and nutrients correlated with microbiota structure, analyzed with Procrustes analyses (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3087897235:e3",
+      "claim_id": "openalex:W3087897235:c3",
+      "description": "Random-forest machine-learning regressions identified microbial communities associated with different diet components (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3087897235:e4",
+      "claim_id": "openalex:W3087897235:c4",
+      "description": "SCFA-producing communities were more prevalent in individuals consuming diets rich in fiber and plant-food sources (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3087897235:e5",
+      "claim_id": "openalex:W3087897235:c5",
+      "description": "An inflammatory microbiota of bile-tolerant, putrefactive and opportunistic pathogen taxa thrived in individuals consuming animal-food-enriched, low-quality diets (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3087897235:e6",
+      "claim_id": "openalex:W3087897235:c6",
+      "description": "The inflammatory microbiota co-occurred with diets enriched in ultraprocessed foods and depleted in dietary fiber (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3087897235:e7",
+      "claim_id": "openalex:W3087897235:c7",
+      "description": "Diet was associated with gut microbial community composition across analyses after adjustment for confounders (abstract).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3087897235:m1",
+      "paper_id": "openalex:W3087897235",
+      "name": "Linear regressions, Procrustes analyses and random-forest machine learning of diet and gut microbiota",
+      "description": "Paired dietary intake (diet quality, food groups, nutrients) with microbial diversity and composition using linear regressions, Procrustes analyses and a random-forest algorithm.",
+      "datasets": [
+        "Community-dwelling cohort of 441 Colombians"
+      ],
+      "conditions": [
+        "Adjusted for five cities of origin, sex, age group (18-40 and 41-62 years), BMI (lean, overweight, obese) and socioeconomic status"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.849434Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W4395479310",
+  "claims": [
+    {
+      "id": "openalex:W4395479310:c1",
+      "paper_id": "openalex:W4395479310",
+      "text": "The hedonic label nudge increases vegetarian meal choices in restaurant menus.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4395479310:c2",
+      "paper_id": "openalex:W4395479310",
+      "text": "The chef's recommendation nudge increases vegetarian meal choices in restaurant menus.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4395479310:c3",
+      "paper_id": "openalex:W4395479310",
+      "text": "The salience nudge (a box around the vegetarian option) does not increase vegetarian meal choices.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4395479310:c4",
+      "paper_id": "openalex:W4395479310",
+      "text": "The hedonic label increased participants' attributions of indulgence of the vegetarian meal.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4395479310:c5",
+      "paper_id": "openalex:W4395479310",
+      "text": "The hedonic label did not increase participants' attributions of tastiness of the meal.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4395479310:c6",
+      "paper_id": "openalex:W4395479310",
+      "text": "The nudges were generally well accepted by participants.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4395479310:c7",
+      "paper_id": "openalex:W4395479310",
+      "text": "Participants' intention to return to the virtual restaurant was high.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4395479310:c8",
+      "paper_id": "openalex:W4395479310",
+      "text": "Customers expected the hedonic label nudge to be more effective in promoting vegetarian food choices than the other two nudges.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4395479310:e1",
+      "claim_id": "openalex:W4395479310:c1",
+      "description": "Results show that the hedonic label and chef's recommendation nudge (but not the salience nudge) both increase vegetarian meal choices.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4395479310:e2",
+      "claim_id": "openalex:W4395479310:c2",
+      "description": "Results show that the hedonic label and chef's recommendation nudge (but not the salience nudge) both increase vegetarian meal choices.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4395479310:e3",
+      "claim_id": "openalex:W4395479310:c3",
+      "description": "Results show that the hedonic label and chef's recommendation nudge (but not the salience nudge) both increase vegetarian meal choices.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4395479310:e4",
+      "claim_id": "openalex:W4395479310:c4",
+      "description": "The hedonic label increased participants' attributions of indulgence of the meal, but not of tastiness.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4395479310:e5",
+      "claim_id": "openalex:W4395479310:c5",
+      "description": "The hedonic label increased participants' attributions of indulgence of the meal, but not of tastiness.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4395479310:e6",
+      "claim_id": "openalex:W4395479310:c6",
+      "description": "Furthermore, the nudges were generally well accepted and participants' intention to return to the (virtual) restaurant was high.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4395479310:e7",
+      "claim_id": "openalex:W4395479310:c7",
+      "description": "Furthermore, the nudges were generally well accepted and participants' intention to return to the (virtual) restaurant was high.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4395479310:e8",
+      "claim_id": "openalex:W4395479310:c8",
+      "description": "Customers expected the hedonic label nudge to be more effective in promoting vegetarian food choices than the other two nudges, partially corresponding with our findings of actual effectiveness.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4395479310:m1",
+      "paper_id": "openalex:W4395479310",
+      "name": "Online menu-choice experiment with nudge conditions",
+      "description": "Participants (n = 513) viewed five restaurant menus with four meal options each, one vegetarian, chose a meal, rated taste and indulgence, and were then told which nudge was used and asked how they received it.",
+      "datasets": [],
+      "conditions": [
+        "no nudge",
+        "hedonic label",
+        "chef's recommendation",
+        "salience nudge"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.548787Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

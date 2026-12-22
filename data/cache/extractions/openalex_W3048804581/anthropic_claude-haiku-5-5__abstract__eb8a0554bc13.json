@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W3048804581",
+  "claims": [
+    {
+      "id": "openalex:W3048804581:c1",
+      "paper_id": "openalex:W3048804581",
+      "text": "Energy-adjusted ultra-processed food consumption is associated with a significant dose-response increase in the risk of having a Coronary Calcium Agatston Score of 100 or more in middle-aged men.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3048804581:c2",
+      "paper_id": "openalex:W3048804581",
+      "text": "Across quartiles of energy-adjusted UPF consumption, the fully adjusted OR for CACS >= 100 was 1.00 (ref.), 1.50 (0.93, 2.42), 1.56 (0.96, 2.52), and 2.00 (1.26, 3.16) in the highest quartile, with p trend .005.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3048804581:c3",
+      "paper_id": "openalex:W3048804581",
+      "text": "Approximately 500 g/day of UPF consumption was associated with a 2-fold greater prevalence of subclinical coronary atherosclerosis than consuming approximately 100 g/day, independently of total energy intake and other cardiovascular risk factors.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3048804581:c4",
+      "paper_id": "openalex:W3048804581",
+      "text": "Coronary calcium was not detected in 60.2% of participants, and 10.2% had a CACS >= 100.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3048804581:e1",
+      "claim_id": "openalex:W3048804581:c1",
+      "description": "A significant dose-response association was observed between energy-adjusted UPF consumption and the risk of having a CACS >= 100 compared with the lowest CACS categories.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3048804581:e2",
+      "claim_id": "openalex:W3048804581:c2",
+      "description": "The fully adjusted ORs (95% CI) of having a CACS >= 100 across quartiles were 1.00 (ref.), 1.50 (0.93, 2.42), 1.56 (0.96, 2.52), and 2.00 (1.26, 3.16), p trend .005.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3048804581:e3",
+      "claim_id": "openalex:W3048804581:c3",
+      "description": "Approximately 500 g/day in the highest quartile was associated with a 2-fold greater prevalence of subclinical coronary atherosclerosis than approximately 100 g/day in the lowest quartile, independently of total energy intake and other well-established cardiovascular risk factors.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3048804581:e4",
+      "claim_id": "openalex:W3048804581:c4",
+      "description": "Results: no coronary calcium was detected in 60.2% of the 1876 participants, whereas 10.2% had a CACS >= 100.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3048804581:m1",
+      "paper_id": "openalex:W3048804581",
+      "name": "Cross-sectional generalized ordered logistic regression of UPF intake and coronary calcium",
+      "description": "Cross-sectional assessment of energy-adjusted ultra-processed food intake (NOVA classification, 136-item FFQ) against CT-measured Agatston coronary calcium categories in middle-aged men.",
+      "datasets": [
+        "Aragon Workers' Health Study (AWHS), 1876 men recruited 2011-2014"
+      ],
+      "conditions": [
+        "Participants free of coronary heart disease",
+        "Energy-adjusted UPF quartiles",
+        "Adjusted for main confounders and well-established cardiovascular risk factors"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3048804581:l1",
+      "paper_id": "openalex:W3048804581",
+      "text": "The study is cross-sectional and was restricted to middle-aged male workers, limiting generalizability.",
+      "normalized_category": "cross-sectional-design-and-sample-restriction",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.841418Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

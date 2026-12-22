@@ -1,0 +1,99 @@
+{
+  "paper_id": "openalex:W1984920882",
+  "claims": [
+    {
+      "id": "openalex:W1984920882:c1",
+      "paper_id": "openalex:W1984920882",
+      "text": "The association between alcohol consumption and risk of hypertension among young women followed a J-shaped curve after multivariable adjustment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1984920882:c2",
+      "paper_id": "openalex:W1984920882",
+      "text": "Women drinking more than 2.0 drinks per day had a relative risk of hypertension of 1.31 (95% CI, 1.02-1.68) compared with nondrinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1984920882:c3",
+      "paper_id": "openalex:W1984920882",
+      "text": "Women consuming 0.26 to 0.50 drinks per day had a relative risk of hypertension of 0.86 (95% CI, 0.75-0.98) compared with nondrinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1984920882:c4",
+      "paper_id": "openalex:W1984920882",
+      "text": "Episodic drinking was not associated with increased risk of hypertension (relative risk, 0.80; 95% CI, 0.51-1.23).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1984920882:c5",
+      "paper_id": "openalex:W1984920882",
+      "text": "Among women in the highest alcohol consumption category, increased hypertension risk appeared regardless of beverage type (beer, wine, or liquor).",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1984920882:e1",
+      "claim_id": "openalex:W1984920882:c1",
+      "description": "Among 70,891 women aged 25 to 42 followed for 8 years (4188 incident cases), risk ratios by drinks per day rose from 0.86-0.96 at light intake to 1.31 above 2.0 drinks per day, described as a J-shaped curve.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W1984920882:e2",
+      "claim_id": "openalex:W1984920882:c2",
+      "description": "Risk of developing hypertension for more than 2.0 drinks per day: 1.31 (95% CI, 1.02-1.68) versus nondrinkers.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W1984920882:e3",
+      "claim_id": "openalex:W1984920882:c3",
+      "description": "Risk of developing hypertension for 0.26 to 0.50 drinks per day: 0.86 (95% CI, 0.75-0.98) versus nondrinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1984920882:e4",
+      "claim_id": "openalex:W1984920882:c4",
+      "description": "Episodic drinking, defined as more than 10.5 drinks over 3 or fewer days per week, showed relative risk 0.80 (95% CI, 0.51-1.23).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W1984920882:e5",
+      "claim_id": "openalex:W1984920882:c5",
+      "description": "Abstract states there was a suggestion that increased risk was present regardless of specific beverage among women in the highest category; described as a suggestion, not a formal result.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1984920882:m1",
+      "paper_id": "openalex:W1984920882",
+      "name": "Prospective cohort study of young women with incident hypertension",
+      "description": "Women aged 25 to 42 were followed prospectively for 8 years, with alcohol intake related to incident hypertension after multivariable adjustment.",
+      "datasets": [
+        "70,891 women aged 25 to 42 years"
+      ],
+      "conditions": [
+        "8 years of follow-up",
+        "incident hypertension",
+        "adjustment for multiple covariates",
+        "comparison against nondrinkers",
+        "analysis excluding past drinkers"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.077233Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

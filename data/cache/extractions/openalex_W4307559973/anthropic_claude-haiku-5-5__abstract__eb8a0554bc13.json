@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W4307559973",
+  "claims": [
+    {
+      "id": "openalex:W4307559973:c1",
+      "paper_id": "openalex:W4307559973",
+      "text": "The rollout of Facebook at a college had a negative impact on student mental health.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4307559973:c2",
+      "paper_id": "openalex:W4307559973",
+      "text": "The rollout of Facebook at a college increased the likelihood that students reported experiencing impairments to academic performance due to poor mental health.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4307559973:c3",
+      "paper_id": "openalex:W4307559973",
+      "text": "The mental health results are due to Facebook fostering unfavorable social comparisons.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4307559973:e1",
+      "claim_id": "openalex:W4307559973:c1",
+      "description": "Abstract: \"We find that the rollout of Facebook at a college had a negative impact on student mental health.\" Based on a generalized difference-in-differences strategy exploiting the staggered introduction of Facebook across US colleges.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4307559973:e2",
+      "claim_id": "openalex:W4307559973:c2",
+      "description": "Abstract: \"It also increased the likelihood with which students reported experiencing impairments to academic performance due to poor mental health.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4307559973:e3",
+      "claim_id": "openalex:W4307559973:c3",
+      "description": "Abstract: \"Additional evidence on mechanisms suggests the results are due to Facebook fostering unfavorable social comparisons.\"",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4307559973:m1",
+      "paper_id": "openalex:W4307559973",
+      "name": "Generalized difference-in-differences using staggered Facebook introduction",
+      "description": "Quasi-experimental design that couples student mental health data around Facebook's expansion with a generalized difference-in-differences strategy, exploiting the staggered rollout of Facebook across US colleges.",
+      "datasets": [
+        "Student mental health data around the years of Facebook's expansion across US colleges"
+      ],
+      "conditions": [
+        "Staggered introduction of Facebook across US colleges (natural experiment)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.242127Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W4283795906",
+  "claims": [
+    {
+      "id": "openalex:W4283795906:c1",
+      "paper_id": "openalex:W4283795906",
+      "text": "Teleworkers who owned pets reported higher levels of positive affect than teleworkers who did not own pets.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283795906:c2",
+      "paper_id": "openalex:W4283795906",
+      "text": "Teleworkers who owned pets reported higher self-reported performance than teleworkers who did not own pets.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283795906:c3",
+      "paper_id": "openalex:W4283795906",
+      "text": "Teleworkers who owned pets perceived telework more positively than teleworkers who did not own pets.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283795906:c4",
+      "paper_id": "openalex:W4283795906",
+      "text": "Positive affect mediated the relationship between telework and self-reported job performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283795906:c5",
+      "paper_id": "openalex:W4283795906",
+      "text": "Emotional and physical closeness to the pet moderated the mediating effect of positive affect.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283795906:c6",
+      "paper_id": "openalex:W4283795906",
+      "text": "Telework may be a suitable organizational strategy for pet-owners.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4283795906:e1",
+      "claim_id": "openalex:W4283795906:c1",
+      "description": "Results showed significant differences between pet owners and non-owners regarding positive affect and performance, with pet owners reporting higher positive affect.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4283795906:e2",
+      "claim_id": "openalex:W4283795906:c2",
+      "description": "Results showed significant differences between pet owners and non-owners regarding positive affect and performance, with pet owners reporting higher self-reported performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4283795906:e3",
+      "claim_id": "openalex:W4283795906:c3",
+      "description": "Pet owners perceived telework more positively than non-owners, per the reported group differences.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4283795906:e4",
+      "claim_id": "openalex:W4283795906:c4",
+      "description": "Results from the study showed positive affect mediated the relationship between telework and self-reported job performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4283795906:e5",
+      "claim_id": "openalex:W4283795906:c5",
+      "description": "Emotional and physical closeness moderated the mediating effect.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4283795906:m1",
+      "paper_id": "openalex:W4283795906",
+      "name": "Moderated moderated mediation analysis of teleworker survey data",
+      "description": "Online questionnaire survey of teleworkers comparing pet owners (n=320) and non-owners (n=81) to test positive affect as mediator and pet closeness as moderator.",
+      "datasets": [
+        "Online questionnaire responses from 81 non-pet-owning teleworkers and 320 pet-owning teleworkers"
+      ],
+      "conditions": [
+        "Telework during the COVID-19 pandemic",
+        "Self-reported job performance",
+        "Psychological and physical closeness to pet"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4283795906:l1",
+      "paper_id": "openalex:W4283795906",
+      "text": "Data were self-reported via an online questionnaire, and job performance was self-reported rather than objectively measured.",
+      "normalized_category": "self-report-measurement",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4283795906:l2",
+      "paper_id": "openalex:W4283795906",
+      "text": "The comparison groups were unbalanced in size (81 non-owners versus 320 owners).",
+      "normalized_category": "sample-imbalance",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.430488Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

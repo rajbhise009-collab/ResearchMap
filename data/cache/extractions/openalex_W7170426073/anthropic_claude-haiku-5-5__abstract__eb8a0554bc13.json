@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W7170426073",
+  "claims": [
+    {
+      "id": "openalex:W7170426073:c1",
+      "paper_id": "openalex:W7170426073",
+      "text": "Higher ultra-processed food exposure is associated with adverse health outcomes including overweight and obesity, type 2 diabetes, cardiovascular disease, selected cancers, depression, and increased all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7170426073:c2",
+      "paper_id": "openalex:W7170426073",
+      "text": "Short-term experimental studies indicate that diets rich in ultra-processed foods can promote excess energy intake and weight gain.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7170426073:c3",
+      "paper_id": "openalex:W7170426073",
+      "text": "Several mechanisms have been proposed for UPF-related harm, including poor nutrient quality, high glycemic load, altered food structure and satiety signaling, additive and contaminant exposure, gut microbiome perturbations, and displacement of minimally processed foods.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7170426073:c4",
+      "paper_id": "openalex:W7170426073",
+      "text": "The field remains debated over whether UPFs act as independent etiological factors or function as markers of unhealthy diets.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7170426073:c5",
+      "paper_id": "openalex:W7170426073",
+      "text": "Major controversies concern the Nova classification system.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7170426073:c6",
+      "paper_id": "openalex:W7170426073",
+      "text": "There is substantial heterogeneity within the UPF category and challenges in reproducible classification.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7170426073:e1",
+      "claim_id": "openalex:W7170426073:c1",
+      "description": "Abstract: Evidence from large prospective cohort studies suggests that higher UPF exposure is associated with adverse health outcomes, including overweight and obesity, type 2 diabetes, cardiovascular disease, selected cancers, depression, and increased all-cause mortality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7170426073:e2",
+      "claim_id": "openalex:W7170426073:c2",
+      "description": "Abstract: Short-term experimental studies further indicate that diets rich in UPFs can promote excess energy intake and weight gain, supporting biological plausibility.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7170426073:e3",
+      "claim_id": "openalex:W7170426073:c3",
+      "description": "Abstract: Several mechanisms have been proposed, including poor nutrient quality, high glycemic load, altered food structure and satiety signaling, exposure to additives and contaminants, gut microbiome perturbations, and displacement of minimally processed foods.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W7170426073:e4",
+      "claim_id": "openalex:W7170426073:c4",
+      "description": "Abstract: Nevertheless, the field remains debated... These issues hinder causal inference and sustain ongoing debate over whether UPFs act as independent etiological factors or function as markers of unhealthy diets.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7170426073:e5",
+      "claim_id": "openalex:W7170426073:c5",
+      "description": "Abstract: Major controversies concern the Nova classification system, substantial heterogeneity within the UPF category, challenges in reproducible classification.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7170426073:e6",
+      "claim_id": "openalex:W7170426073:c6",
+      "description": "Abstract: Major controversies concern the Nova classification system, substantial heterogeneity within the UPF category, challenges in reproducible classification, and the extent to which observed associations reflect processing itself rather than nutrient profile, dietary patterns, or broader food environments.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7170426073:m1",
+      "paper_id": "openalex:W7170426073",
+      "name": "Narrative review",
+      "description": "The paper summarizes current evidence linking UPF exposure to health outcomes and critically examines methodological and conceptual limitations.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7170426073:l1",
+      "paper_id": "openalex:W7170426073",
+      "text": "Observed associations may reflect processing itself rather than nutrient profile, dietary patterns, or broader food environments, which hinders causal inference.",
+      "normalized_category": "confounding-and-causal-inference",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7170426073:l2",
+      "paper_id": "openalex:W7170426073",
+      "text": "The Nova classification system is controversial and UPF classification is difficult to reproduce, with substantial heterogeneity within the category.",
+      "normalized_category": "exposure-classification-reliability",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.045995Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

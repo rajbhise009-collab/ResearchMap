@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W4220682142",
+  "claims": [
+    {
+      "id": "openalex:W4220682142:c1",
+      "paper_id": "openalex:W4220682142",
+      "text": "On average 37.7% of total food intake came from ultraprocessed foods in the cohort",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220682142:c2",
+      "paper_id": "openalex:W4220682142",
+      "text": "Participants in the highest quartile of UPF consumption had a higher risk of the composite kidney outcome (OR 1.27; 95% CI 1.09-1.47; P = 0.003) compared with the lowest quartile",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220682142:c3",
+      "paper_id": "openalex:W4220682142",
+      "text": "Participants in the highest quartile of UPF consumption had a more rapid eGFR decline (beta -0.17; 95% CI -0.23 to -0.11; P < 0.001) compared with the lowest quartile",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220682142:c4",
+      "paper_id": "openalex:W4220682142",
+      "text": "The association between higher UPF consumption and the composite kidney outcome was generally consistent across subgroups",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220682142:c5",
+      "paper_id": "openalex:W4220682142",
+      "text": "Higher UPF consumption was associated with a higher risk of the composite kidney outcome independent of confounders and other dietary indices",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4220682142:e1",
+      "claim_id": "openalex:W4220682142:c1",
+      "description": "On average, 37.7% of total food intake came from UPFs.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220682142:e2",
+      "claim_id": "openalex:W4220682142:c2",
+      "description": "Participants in the highest quartile of UPF consumption were associated with a higher risk of the composite kidney outcome (OR, 1.27; 95% CI, 1.09-1.47; P = 0.003) compared with those in the lowest quartile, regardless of their macro- or micronutrient intake or diet quality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220682142:e3",
+      "claim_id": "openalex:W4220682142:c3",
+      "description": "Participants in the highest quartile had a more rapid eGFR decline (β, -0.17; 95% CI, -0.23 to -0.11; P < 0.001) compared with those in the lowest quartile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220682142:e4",
+      "claim_id": "openalex:W4220682142:c4",
+      "description": "Associations were generally consistent across different subgroups.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4220682142:e5",
+      "claim_id": "openalex:W4220682142:c5",
+      "description": "Higher UPF consumption was associated with a higher risk of a composite kidney outcome and a more rapid eGFR decline in the general population, independent of confounders and other dietary indices.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4220682142:m1",
+      "paper_id": "openalex:W4220682142",
+      "name": "Prospective population-based cohort analysis of UPF intake and kidney function decline",
+      "description": "Multivariable regression of UPF proportion in total diet (g/day) from a 110-item FFQ against a composite kidney outcome and annual eGFR change in the Lifelines cohort.",
+      "datasets": [
+        "Lifelines cohort (Northern Netherlands)"
+      ],
+      "conditions": [
+        "78,346 participants free of CKD at baseline",
+        "mean follow-up 3.6 ± 0.9 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.896733Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

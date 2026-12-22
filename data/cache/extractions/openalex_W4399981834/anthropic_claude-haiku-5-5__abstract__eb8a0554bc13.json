@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W4399981834",
+  "claims": [
+    {
+      "id": "openalex:W4399981834:c1",
+      "paper_id": "openalex:W4399981834",
+      "text": "Students' growth mindset did not directly predict their math achievement.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399981834:c2",
+      "paper_id": "openalex:W4399981834",
+      "text": "Self-efficacy mediated the relationship between students' growth mindset and their math achievement.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399981834:c3",
+      "paper_id": "openalex:W4399981834",
+      "text": "Growth mindset affected students' math achievement through the chain-mediation of self-efficacy and reasoning ability.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399981834:c4",
+      "paper_id": "openalex:W4399981834",
+      "text": "Growth mindset indirectly benefits Chinese college students' math achievement.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4399981834:e1",
+      "claim_id": "openalex:W4399981834:c1",
+      "description": "Abstract: \"students' growth mindset did not directly predict their math achievement\" (result 1 of survey of 576 undergraduates).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4399981834:e2",
+      "claim_id": "openalex:W4399981834:c2",
+      "description": "Abstract: \"self-efficacy mediated the relationship between students' growth mindset and their math achievement\" (result 2).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4399981834:e3",
+      "claim_id": "openalex:W4399981834:c3",
+      "description": "Abstract: \"the growth mindset affected students' math achievement through the chain-mediation of self-efficacy and reasoning ability\" (result 3).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4399981834:e4",
+      "claim_id": "openalex:W4399981834:c4",
+      "description": "Abstract: \"the finding that the growth mindset indirectly benefits Chinese college students' math achievement\" (summary of results 2 and 3).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4399981834:m1",
+      "paper_id": "openalex:W4399981834",
+      "name": "Survey-based mediation analysis with chain mediation",
+      "description": "Surveyed undergraduates and tested whether self-efficacy and reasoning ability mediate the link between growth mindset and math achievement.",
+      "datasets": [
+        "Survey data from 576 undergraduates at a Chinese university"
+      ],
+      "conditions": [
+        "Undergraduates enrolled in various undergraduate programs at a Chinese university"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.765089Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

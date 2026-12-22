@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2010059316",
+  "claims": [
+    {
+      "id": "openalex:W2010059316:c1",
+      "paper_id": "openalex:W2010059316",
+      "text": "Light alcohol consumption (40-140 g/week) significantly and independently reduced the likelihood of fatty liver in asymptomatic Japanese men (odds ratio=0.824, 95% CI 0.683-0.994, P=0.044) after multivariate adjustment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2010059316:c2",
+      "paper_id": "openalex:W2010059316",
+      "text": "Moderate alcohol consumption (140-280 g/week) significantly and independently reduced the likelihood of fatty liver in asymptomatic Japanese men (odds ratio=0.754, 95% CI 0.612-0.928, P=0.008) after multivariate adjustment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2010059316:c3",
+      "paper_id": "openalex:W2010059316",
+      "text": "Visceral adipose tissue, subcutaneous adipose tissue, low-density lipoprotein, triglycerides, and fasting blood glucose were significant predictors of increased prevalence of fatty liver.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2010059316:c4",
+      "paper_id": "openalex:W2010059316",
+      "text": "Age was a predictor of decreased prevalence of fatty liver.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2010059316:e1",
+      "claim_id": "openalex:W2010059316:c1",
+      "description": "Light (40-140 g/week) alcohol consumption significantly and independently reduced the likelihood of FL (odds ratio=0.824, 95% CI 0.683-0.994, P=0.044) by multivariate analysis among 5,599 men.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2010059316:e2",
+      "claim_id": "openalex:W2010059316:c2",
+      "description": "Moderate (140-280 g/week) alcohol consumption significantly and independently reduced the likelihood of FL (odds ratio=0.754, 95% CI 0.612-0.928, P=0.008) by multivariate analysis among 5,599 men.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2010059316:e3",
+      "claim_id": "openalex:W2010059316:c3",
+      "description": "VAT, SAT, LDL, triglycerides, and fasting blood glucose were significant predictors of increased prevalence of FL in multiple logistic regression.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2010059316:e4",
+      "claim_id": "openalex:W2010059316:c4",
+      "description": "Age was a predictor of decreased prevalence of FL in multiple logistic regression.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2010059316:m1",
+      "paper_id": "openalex:W2010059316",
+      "name": "Cross-sectional multiple logistic regression of alcohol consumption and fatty liver",
+      "description": "Cross-sectional study of asymptomatic Japanese men using ultrasonography-defined fatty liver, CT-measured visceral and subcutaneous adipose tissue, and multiple logistic regression adjusted for confounders.",
+      "datasets": [
+        "7,431 asymptomatic male subjects medically surveyed May 2007-July 2008 (5,599 analyzed)"
+      ],
+      "conditions": [
+        "Japanese male population",
+        "Exclusion of hepatitis B/C positive, hepatotoxic drug users, and those treated for metabolic disorders"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2010059316:l1",
+      "paper_id": "openalex:W2010059316",
+      "text": "The study is cross-sectional, so it cannot establish causal direction between alcohol consumption and fatty liver.",
+      "normalized_category": "cross-sectional-design",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2010059316:l2",
+      "paper_id": "openalex:W2010059316",
+      "text": "The population was limited to asymptomatic Japanese men from a single institute, limiting generalizability.",
+      "normalized_category": "population-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.092802Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

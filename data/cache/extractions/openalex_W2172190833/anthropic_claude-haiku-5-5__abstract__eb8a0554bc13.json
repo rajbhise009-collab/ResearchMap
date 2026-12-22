@@ -1,0 +1,154 @@
+{
+  "paper_id": "openalex:W2172190833",
+  "claims": [
+    {
+      "id": "openalex:W2172190833:c1",
+      "paper_id": "openalex:W2172190833",
+      "text": "After adjustment for age, education, and alcohol intake, current smokers made 20% more errors on the MMSE than never smokers in cross-sectional analyses.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172190833:c2",
+      "paper_id": "openalex:W2172190833",
+      "text": "Cognitive decline was greatest in men with CVD/diabetes who currently smoked (-1.9 MMSE points) and those who never smoked (-1.3 MMSE points).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172190833:c3",
+      "paper_id": "openalex:W2172190833",
+      "text": "After adjustment for age, education, and smoking status, men with CVD/diabetes and low-to-moderate alcohol intake had a significantly lower risk for poor cognitive function (MMSE <= 25) than abstainers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172190833:c4",
+      "paper_id": "openalex:W2172190833",
+      "text": "Among men with CVD/diabetes, odds ratios for poor cognitive function were 0.3 for less than one drink per day and 0.2 for one to two drinks per day, relative to abstainers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172190833:c5",
+      "paper_id": "openalex:W2172190833",
+      "text": "Alcohol intake was not associated with cognitive decline.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172190833:c6",
+      "paper_id": "openalex:W2172190833",
+      "text": "The findings do not support the hypothesis of a protective effect of smoking on cognitive function.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172190833:c7",
+      "paper_id": "openalex:W2172190833",
+      "text": "Smoking may be harmful among those with CVD/diabetes.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172190833:c8",
+      "paper_id": "openalex:W2172190833",
+      "text": "Alcohol may result in an acute beneficial effect on cognitive function among those with CVD/diabetes.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2172190833:e1",
+      "claim_id": "openalex:W2172190833:c1",
+      "description": "Cross-sectional analysis adjusted for age, education, and alcohol intake, Zutphen Elderly Study 1990 (n = 489), MMSE 30-point scale.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2172190833:e2",
+      "claim_id": "openalex:W2172190833:c2",
+      "description": "Longitudinal MMSE change 1990 to 1993 (n = 333) stratified by CVD/diabetes and smoking status.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2172190833:e3",
+      "claim_id": "openalex:W2172190833:c3",
+      "description": "Logistic analysis of poor cognitive function (MMSE <= 25) adjusted for age, education, and smoking status.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2172190833:e4",
+      "claim_id": "openalex:W2172190833:c4",
+      "description": "Odds ratios of 0.3 (less than one drink per day) and 0.2 (one to two drinks per day) versus abstainers among men with CVD/diabetes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2172190833:e5",
+      "claim_id": "openalex:W2172190833:c5",
+      "description": "Alcohol intake was not associated with cognitive decline in the longitudinal analysis.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2172190833:e6",
+      "claim_id": "openalex:W2172190833:c6",
+      "description": "Cross-sectional and longitudinal results on smoking and cognition did not show a protective effect.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2172190833:e7",
+      "claim_id": "openalex:W2172190833:c7",
+      "description": "Greater cognitive decline among current and never smokers with CVD/diabetes; authors suggest smoking may be harmful in this subgroup.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2172190833:e8",
+      "claim_id": "openalex:W2172190833:c8",
+      "description": "Authors suggest an acute beneficial alcohol effect among those with CVD/diabetes, noting selection bias and unmeasured confounding.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2172190833:m1",
+      "paper_id": "openalex:W2172190833",
+      "name": "Longitudinal cohort analysis of cognition, smoking, and alcohol in Zutphen Elderly Study",
+      "description": "Cross-sectional and longitudinal analysis of MMSE cognitive scores against smoking habits, alcohol intake, and CVD/diabetes status in older men.",
+      "datasets": [
+        "Zutphen Elderly Study cohort (1990, n=489; 1993, n=333)"
+      ],
+      "conditions": [
+        "Men in the Zutphen Elderly Study",
+        "Cognitive function measured by 30-point MMSE",
+        "Adjusted for age, education, alcohol intake, and smoking status"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2172190833:l1",
+      "paper_id": "openalex:W2172190833",
+      "text": "Selection bias and unmeasured confounding should be of concern when evaluating these results.",
+      "normalized_category": "selection-bias-and-unmeasured-confounding",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2172190833:l2",
+      "paper_id": "openalex:W2172190833",
+      "text": "Cohort consists only of men, and longitudinal sample shrank from 489 to 333 between 1990 and 1993.",
+      "normalized_category": "sample-size-and-attrition",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.252372Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W2037916633",
+  "claims": [
+    {
+      "id": "openalex:W2037916633:c1",
+      "paper_id": "openalex:W2037916633",
+      "text": "Any alcohol drinking relative to no drinking is associated with an estimated relative risk of 1.5 (95% CI 1.1 to 2.2) for breast cancer.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037916633:c2",
+      "paper_id": "openalex:W2037916633",
+      "text": "For three increasing levels of alcohol consumption, relative-risk estimates versus no drinking were 1.4 (CI 0.9 to 2.3), 1.5 (CI 0.9 to 2.6), and 1.6 (CI 1.0 to 2.7).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037916633:c3",
+      "paper_id": "openalex:W2037916633",
+      "text": "The relative-risk estimates were not materially affected by adjustment for known breast cancer risk factors.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037916633:c4",
+      "paper_id": "openalex:W2037916633",
+      "text": "The relative-risk estimates were not materially affected by adjustment for several dietary factors.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037916633:c5",
+      "paper_id": "openalex:W2037916633",
+      "text": "The results are consistent with two other cohort studies of alcohol and breast cancer.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037916633:c6",
+      "paper_id": "openalex:W2037916633",
+      "text": "The results are consistent with a number of case-control studies of alcohol and breast cancer.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037916633:c7",
+      "paper_id": "openalex:W2037916633",
+      "text": "Moderate alcohol consumption is associated with an elevation in breast cancer risk of 50 to 100 percent.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2037916633:e1",
+      "claim_id": "openalex:W2037916633:c1",
+      "description": "Relative-risk estimate for any amount of drinking relative to no drinking was 1.5 (95 percent CI 1.1 to 2.2) in a cohort of 7188 women with 121 incident breast cancer cases.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2037916633:e2",
+      "claim_id": "openalex:W2037916633:c2",
+      "description": "The estimates for three levels of consumption, from lowest to highest, were 1.4 (0.9 to 2.3), 1.5 (0.9 to 2.6), and 1.6 (1.0 to 2.7), compared with no drinking.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2037916633:e3",
+      "claim_id": "openalex:W2037916633:c3",
+      "description": "These relative-risk estimates were not materially affected by adjustment for known risk factors for breast cancer.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2037916633:e4",
+      "claim_id": "openalex:W2037916633:c4",
+      "description": "These relative-risk estimates were not materially affected by adjustment for several dietary factors.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2037916633:e5",
+      "claim_id": "openalex:W2037916633:c5",
+      "description": "The results of this study, consistent with those of two other cohort studies and a number of case-control studies.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2037916633:e6",
+      "claim_id": "openalex:W2037916633:c6",
+      "description": "The results of this study, consistent with those of two other cohort studies and a number of case-control studies.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2037916633:e7",
+      "claim_id": "openalex:W2037916633:c7",
+      "description": "The results suggest that moderate alcohol consumption is associated with an elevation in the risk of breast cancer of 50 to 100 percent.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2037916633:m1",
+      "paper_id": "openalex:W2037916633",
+      "name": "Cohort study within the Epidemiologic Follow-up Study of the First National Health and Nutrition Examination Survey",
+      "description": "Prospective cohort analysis relating baseline self-reported alcohol consumption to incident breast cancer identified via hospital records or death certificates, with relative-risk estimates and adjustment for risk and dietary factors.",
+      "datasets": [
+        "Epidemiologic Follow-up Study of NHANES I (7188 women aged 25 to 74)"
+      ],
+      "conditions": [
+        "Baseline examination 1971 through 1975",
+        "Median follow-up of 10 years",
+        "121 incident breast cancer cases"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.117961Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

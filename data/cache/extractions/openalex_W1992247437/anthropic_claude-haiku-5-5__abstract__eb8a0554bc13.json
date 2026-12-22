@@ -1,0 +1,60 @@
+{
+  "paper_id": "openalex:W1992247437",
+  "claims": [
+    {
+      "id": "openalex:W1992247437:c1",
+      "paper_id": "openalex:W1992247437",
+      "text": "Female psychology majors showed lowered math performance when compared with men (negative gender comparison).",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1992247437:c2",
+      "paper_id": "openalex:W1992247437",
+      "text": "Female engineering majors showed a performance boost under negative gender comparisons on a math test.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1992247437:e1",
+      "claim_id": "openalex:W1992247437:c1",
+      "description": "In two experiments that compared reactions to negative gender comparisons we observed lowered math performance for female psychology majors.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1992247437:e2",
+      "claim_id": "openalex:W1992247437:c2",
+      "description": "In two experiments that compared reactions to negative gender comparisons we observed a performance boost for female engineering majors.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1992247437:m1",
+      "paper_id": "openalex:W1992247437",
+      "name": "Negative gender comparison experiments on math performance",
+      "description": "Two experiments comparing women's math test performance under explicit negative gender comparisons with men, across psychology and engineering majors.",
+      "datasets": [],
+      "conditions": [
+        "explicit negative gender comparison with men",
+        "female psychology majors",
+        "female engineering majors"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W1992247437:f1",
+      "paper_id": "openalex:W1992247437",
+      "text": "Findings may inform the development of intervention strategies to combat the pernicious effects of negative stereotypes on performance.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:12.466868Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

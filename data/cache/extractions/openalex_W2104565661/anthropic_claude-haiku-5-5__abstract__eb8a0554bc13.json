@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W2104565661",
+  "claims": [
+    {
+      "id": "openalex:W2104565661:c1",
+      "paper_id": "openalex:W2104565661",
+      "text": "Fewer women than men reported consumption of alcohol at any frequency.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2104565661:c2",
+      "paper_id": "openalex:W2104565661",
+      "text": "Similar percentages of Whites and Blacks reported alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2104565661:c3",
+      "paper_id": "openalex:W2104565661",
+      "text": "Age-adjusted mean HDL cholesterol levels were higher among alcohol drinkers than among nondrinkers in all sex-race strata.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2104565661:c4",
+      "paper_id": "openalex:W2104565661",
+      "text": "Mean HDL cholesterol levels of Whites and Blacks of both sexes increased consistently with increased frequency of consumption of beer, wine, and liquor.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2104565661:c5",
+      "paper_id": "openalex:W2104565661",
+      "text": "With age, education, body mass index, smoking, and physical activity controlled for, there were higher age-adjusted HDL cholesterol levels with increasing reported quantities of alcohol consumed.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2104565661:c6",
+      "paper_id": "openalex:W2104565661",
+      "text": "Daily or weekly use of alcohol led to an increase of 5.1 mg/dL in mean HDL cholesterol level.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2104565661:c7",
+      "paper_id": "openalex:W2104565661",
+      "text": "Consumption of 1 g of alcohol led to an increase of 0.87 mg/dL in mean HDL cholesterol level.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2104565661:c8",
+      "paper_id": "openalex:W2104565661",
+      "text": "Even if there is a causal association between alcohol consumption and higher HDL cholesterol levels, efforts to reduce coronary heart disease risks should concentrate on the cessation of smoking and weight control.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2104565661:e1",
+      "claim_id": "openalex:W2104565661:c1",
+      "description": "RESULTS: Fewer women than men reported consumption of alcohol at any frequency.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2104565661:e2",
+      "claim_id": "openalex:W2104565661:c2",
+      "description": "RESULTS: Similar percentages of Whites and Blacks reported alcohol consumption.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2104565661:e3",
+      "claim_id": "openalex:W2104565661:c3",
+      "description": "RESULTS: Age-adjusted mean HDL cholesterol levels were higher among alcohol drinkers than among nondrinkers in all sex-race strata.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2104565661:e4",
+      "claim_id": "openalex:W2104565661:c4",
+      "description": "RESULTS: Mean HDL cholesterol levels of Whites and Blacks of both sexes increased consistently with increased frequency of consumption of beer, wine, and liquor.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2104565661:e5",
+      "claim_id": "openalex:W2104565661:c5",
+      "description": "RESULTS: With age, education, body mass index, smoking, and physical activity controlled for, there were higher age-adjusted HDL cholesterol levels with increasing reported quantities of alcohol consumed.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2104565661:e6",
+      "claim_id": "openalex:W2104565661:c6",
+      "description": "RESULTS: Daily or weekly use of alcohol led to an increase of 5.1 mg/dL in mean HDL cholesterol level.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2104565661:e7",
+      "claim_id": "openalex:W2104565661:c7",
+      "description": "RESULTS: Consumption of 1 g of alcohol led to an increase of 0.87 mg/dL in mean HDL cholesterol level.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2104565661:e8",
+      "claim_id": "openalex:W2104565661:c8",
+      "description": "CONCLUSION: Even if there is a causal association between alcohol consumption and higher HDL cholesterol levels, it is suggested that efforts to reduce coronary heart disease risks concentrate on the cessation of smoking and weight control.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2104565661:m1",
+      "paper_id": "openalex:W2104565661",
+      "name": "Stratification and multivariate regression analysis of NHANES II data",
+      "description": "Stratified and multivariate regression analyses examined HDL cholesterol levels in relation to alcohol consumption in a representative US adult sample.",
+      "datasets": [
+        "NHANES II"
+      ],
+      "conditions": [
+        "Stratified by sex and race (White and Black adults)",
+        "Controlled for age, education, body mass index, smoking, and physical activity"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.165047Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W4410037146",
+  "claims": [
+    {
+      "id": "openalex:W4410037146:c1",
+      "paper_id": "openalex:W4410037146",
+      "text": "The strongest studies (larger sample sizes, minimal missing data, high data quality) exhibit null or very small effect sizes of growth mindset interventions, ranging from Cohen's d = -0.01 to +0.065.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410037146:c2",
+      "paper_id": "openalex:W4410037146",
+      "text": "Among four evaluations with high trustworthiness and no conflict of interest, two show no discernible impact of growth mindset interventions.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410037146:c3",
+      "paper_id": "openalex:W4410037146",
+      "text": "Among four evaluations with high trustworthiness and no conflict of interest, two show a very small impact of growth mindset interventions.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410037146:c4",
+      "paper_id": "openalex:W4410037146",
+      "text": "Some findings in the reviewed literature raise concerns about conflict-of-interest bias, suggesting that some negative or null results may remain unpublished.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410037146:c5",
+      "paper_id": "openalex:W4410037146",
+      "text": "Growth mindset interventions targeted at school-age students do not have much or any relevant impact on academic achievement.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410037146:c6",
+      "paper_id": "openalex:W4410037146",
+      "text": "The review identified 24 studies, all randomised controlled trials of growth mindset of intelligence interventions for school-age children with academic performance outcomes, after a structured search, screening and evaluation.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4410037146:e1",
+      "claim_id": "openalex:W4410037146:c1",
+      "description": "The strongest studies, characterised by larger sample sizes, minimal missing data and high data quality, exhibit null or very small effect sizes, ranging from Cohen's d = -0.01 to +0.065.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4410037146:e2",
+      "claim_id": "openalex:W4410037146:c2",
+      "description": "The review identifies four evaluations with a high degree of trustworthiness and non-conflict of interest. Among these, two studies indicate no discernible impact.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4410037146:e3",
+      "claim_id": "openalex:W4410037146:c3",
+      "description": "Among these four evaluations, the other two show a very small impact.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4410037146:e4",
+      "claim_id": "openalex:W4410037146:c4",
+      "description": "Certain findings raise concerns about a potential conflict-of-interest bias, suggesting that some negative or null results may remain unpublished.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4410037146:e5",
+      "claim_id": "openalex:W4410037146:c5",
+      "description": "Given these findings, the authors found evidence that growth mindset interventions for school-age students do not have much or any relevant impact in academic achievement.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4410037146:e6",
+      "claim_id": "openalex:W4410037146:c6",
+      "description": "After a rigorous search, screening and evaluation, the inclusion criteria led to 24 studies, all RCTs focused on growth mindset of intelligence interventions for school-age children with output measures for academic performance.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4410037146:m1",
+      "paper_id": "openalex:W4410037146",
+      "name": "Structured systematic review of growth mindset RCTs",
+      "description": "A rigorous search, screening and quality evaluation of randomised controlled trials on growth mindset interventions and academic achievement in school-age children, synthesising effect sizes while weighting for data quality and conflict-of-interest risk.",
+      "datasets": [],
+      "conditions": [
+        "Included studies must be RCTs",
+        "Focus on growth mindset of intelligence interventions",
+        "School-age children",
+        "Academic performance outcome measures"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4410037146:l1",
+      "paper_id": "openalex:W4410037146",
+      "text": "Conclusions rest on a small number of evaluations (four) judged both highly trustworthy and free of conflict of interest.",
+      "normalized_category": "small-trustworthy-evidence-base",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4410037146:l2",
+      "paper_id": "openalex:W4410037146",
+      "text": "Some included findings raise concerns about conflict-of-interest bias, and some negative or null results may remain unpublished.",
+      "normalized_category": "publication-bias",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.787445Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

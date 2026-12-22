@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2600853029",
+  "claims": [
+    {
+      "id": "openalex:W2600853029:c1",
+      "paper_id": "openalex:W2600853029",
+      "text": "Applying the proposed method to the criminal-history data removes racial disparities from predictions with minimal impact on predictive accuracy.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2600853029:c2",
+      "paper_id": "openalex:W2600853029",
+      "text": "Omitting race as a covariate, a common approach to creating race-neutral models, still results in racially disparate predictions.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2600853029:c3",
+      "paper_id": "openalex:W2600853029",
+      "text": "The paper provides a probabilistic notion of algorithmic bias.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2600853029:c4",
+      "paper_id": "openalex:W2600853029",
+      "text": "The paper proposes a method to eliminate bias from predictive models by removing all information regarding protected variables from the training data.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2600853029:c5",
+      "paper_id": "openalex:W2600853029",
+      "text": "The proposed procedure accommodates data on any measurement scale.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2600853029:c6",
+      "paper_id": "openalex:W2600853029",
+      "text": "The method was applied to a dataset on criminal histories at sentencing to produce race-neutral predictions of re-arrest.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2600853029:e1",
+      "claim_id": "openalex:W2600853029:c1",
+      "description": "Abstract: 'We then demonstrate that the application of our proposed method to these data removes racial disparities from predictions with minimal impact on predictive accuracy.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2600853029:e2",
+      "claim_id": "openalex:W2600853029:c2",
+      "description": "Abstract: 'In the process, we demonstrate that a common approach to creating race-neutral models—omitting race as a covariate—still results in racially disparate predictions.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2600853029:e3",
+      "claim_id": "openalex:W2600853029:c3",
+      "description": "Abstract: 'In this paper, we provide a probabilistic notion of algorithmic bias.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2600853029:e4",
+      "claim_id": "openalex:W2600853029:c4",
+      "description": "Abstract: 'We propose a method to eliminate bias from predictive models by removing all information regarding protected variables from the data to which the models will ultimately be trained.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2600853029:e5",
+      "claim_id": "openalex:W2600853029:c5",
+      "description": "Abstract: 'Unlike previous work in this area, our procedure accommodates data on any measurement scale.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2600853029:e6",
+      "claim_id": "openalex:W2600853029:c6",
+      "description": "Abstract: 'we apply our proposed method to a dataset on the criminal histories of individuals at the time of sentencing to produce race-neutral predictions of re-arrest.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2600853029:m1",
+      "paper_id": "openalex:W2600853029",
+      "name": "Removal of protected-variable information from training data",
+      "description": "A procedure that removes all information about protected variables from the data used to train predictive models, applicable to data on any measurement scale.",
+      "datasets": [
+        "Criminal history dataset of individuals at sentencing (re-arrest prediction)"
+      ],
+      "conditions": [
+        "Protected variable (race) information removed from training data",
+        "Data on any measurement scale"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.658589Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

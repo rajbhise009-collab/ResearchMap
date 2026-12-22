@@ -1,0 +1,60 @@
+{
+  "paper_id": "openalex:W3215088990",
+  "claims": [
+    {
+      "id": "openalex:W3215088990:c1",
+      "paper_id": "openalex:W3215088990",
+      "text": "Depleting students' self-control with a cognitively demanding task causes subsequent cheating to increase on an incentivized dice-roll task.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3215088990:c2",
+      "paper_id": "openalex:W3215088990",
+      "text": "The data provides causal evidence of the ego-depletion effect in primary school students.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3215088990:c3",
+      "paper_id": "openalex:W3215088990",
+      "text": "The study tested ego-depletion in a large-scale preregistered field experiment similar to real-life situations.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3215088990:e1",
+      "claim_id": "openalex:W3215088990:c1",
+      "description": "In a randomized experiment, treated students were hypothesized to cheat more; the data confirms the hypothesis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3215088990:e2",
+      "claim_id": "openalex:W3215088990:c2",
+      "description": "The data confirms the hypothesis and provides causal evidence of the ego-depletion effect.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3215088990:m1",
+      "paper_id": "openalex:W3215088990",
+      "name": "Randomized field experiment with ego-depletion manipulation and incentivized dice-roll task",
+      "description": "Students were randomly assigned to a cognitively demanding depletion task, then completed a preregistered incentivized dice-roll cheating task in a large-scale field setting.",
+      "datasets": [],
+      "conditions": [
+        "primary school students",
+        "preregistered large-scale field experiment"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.754031Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

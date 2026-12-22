@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W1989053650",
+  "claims": [
+    {
+      "id": "openalex:W1989053650:c1",
+      "paper_id": "openalex:W1989053650",
+      "text": "In men, the adjusted hazard rate ratio of CHD events for drinkers compared with nondrinkers was 0.51 (95% CI 0.27-0.95).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989053650:c2",
+      "paper_id": "openalex:W1989053650",
+      "text": "The protective effect against CHD in men starts with the 0.1-19.9 gm per day alcohol category and does not change much with higher intake.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989053650:c3",
+      "paper_id": "openalex:W1989053650",
+      "text": "In men, the adjusted total mortality hazard rate ratio for drinkers compared with nondrinkers was 0.59 (95% CI 0.36-0.97).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989053650:c4",
+      "paper_id": "openalex:W1989053650",
+      "text": "In men, total mortality hazard rate ratios across alcohol groups show a U-shaped curve, with the lowest HRR of 0.46 (95% CI 0.20-0.80) for the 20-39.9 gm per day group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989053650:c5",
+      "paper_id": "openalex:W1989053650",
+      "text": "In men, the total mortality HRR for the 80 gm per day or more alcohol group was 1.04 (95% CI 0.54-2.00).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989053650:c6",
+      "paper_id": "openalex:W1989053650",
+      "text": "In women, the total mortality hazard rate ratio for those drinking up to 19.9 gm per day compared with nondrinkers was 0.46 (95% CI 0.22-0.96).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1989053650:e1",
+      "claim_id": "openalex:W1989053650:c1",
+      "description": "Adjusting for a number of potential confounders, in men the adjusted hazard rate ratio (HRR) of CHD events for drinkers as compared with nondrinkers was 0.51 [95% CI = 0.27-0.95].",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1989053650:e2",
+      "claim_id": "openalex:W1989053650:c2",
+      "description": "This protective effect starts with the 0.1-19.9 gm per day alcohol category and does not change much with higher intake.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1989053650:e3",
+      "claim_id": "openalex:W1989053650:c3",
+      "description": "In men, the adjusted total mortality HRR for drinkers as compared with nondrinkers was 0.59 (95% CI = 0.36-0.97).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1989053650:e4",
+      "claim_id": "openalex:W1989053650:c4",
+      "description": "The total mortality HRRs for the different alcohol groups compared with nondrinkers show a U-shaped curve, with the lowest HRR of 0.46 (95% CI = 0.20-0.80) for the 20-39.9 gm per day alcohol group.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1989053650:e5",
+      "claim_id": "openalex:W1989053650:c5",
+      "description": "An HRR of 1.04 (95% CI = 0.54-2.00) for the > or = 80 gm per day alcohol group.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1989053650:e6",
+      "claim_id": "openalex:W1989053650:c6",
+      "description": "In women, the total mortality HRR for those drinking up to 19.9 gm per day as compared with nondrinkers was 0.46 (95% CI = 0.22-0.96).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1989053650:m1",
+      "paper_id": "openalex:W1989053650",
+      "name": "Prospective cohort study in the Augsburg region",
+      "description": "Prospective cohort of 1,071 men and 1,013 women aged 45-64 at baseline, followed 1984-1992, relating alcohol intake to CHD events and all-cause mortality with adjusted hazard rate ratios.",
+      "datasets": [
+        "Augsburg region cohort (southern Germany)"
+      ],
+      "conditions": [
+        "Age 45-64 years at baseline",
+        "8 years of follow-up",
+        "Adjusted for potential confounders"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.079480Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

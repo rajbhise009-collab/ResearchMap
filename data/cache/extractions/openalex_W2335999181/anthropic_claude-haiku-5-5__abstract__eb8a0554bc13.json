@@ -1,0 +1,103 @@
+{
+  "paper_id": "openalex:W2335999181",
+  "claims": [
+    {
+      "id": "openalex:W2335999181:c1",
+      "paper_id": "openalex:W2335999181",
+      "text": "Pain tolerance decreased significantly from session 1 to session 2 in the control group",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2335999181:c2",
+      "paper_id": "openalex:W2335999181",
+      "text": "No such decline in pain tolerance was found in the experimental (aerobic exercise) group",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2335999181:c3",
+      "paper_id": "openalex:W2335999181",
+      "text": "The improvement of pain tolerance in the experimental group was not statistically significant",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2335999181:c4",
+      "paper_id": "openalex:W2335999181",
+      "text": "Five weeks of aerobic exercise increased self-control after ego depletion in terms of pain tolerance",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2335999181:c5",
+      "paper_id": "openalex:W2335999181",
+      "text": "Aerobic exercise may serve as a potential effective intervention for enhancing self-control in a college female population",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2335999181:e1",
+      "claim_id": "openalex:W2335999181:c1",
+      "description": "RESULTS: There was significant decrease of pain tolerance in session 2 relative to session 1 in the control group",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2335999181:e2",
+      "claim_id": "openalex:W2335999181:c2",
+      "description": "no such decline was found in the experimental group (though the improvement of pain tolerance was not significant)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2335999181:e3",
+      "claim_id": "openalex:W2335999181:c3",
+      "description": "though the improvement of pain tolerance was not significant",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2335999181:e4",
+      "claim_id": "openalex:W2335999181:c4",
+      "description": "CONCLUSIONS: Five weeks of aerobic exercise increased self-control after ego depletion in terms of pain tolerance",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2335999181:e5",
+      "claim_id": "openalex:W2335999181:c5",
+      "description": "These findings suggest that aerobic exercise may serve as a potential effective intervention for enhancing self-control in a college female population",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2335999181:m1",
+      "paper_id": "openalex:W2335999181",
+      "name": "Randomized controlled 5-week aerobic exercise intervention with ego-depletion pain tolerance testing",
+      "description": "Forty-five healthy undergraduate women were randomized to a 30-min/session campus running group or a daily self-control diary control group for 5 weeks, with pre- and post-intervention pain threshold, Stroop, and Cold Pressor Task (with and without distraction) assessments.",
+      "datasets": [],
+      "conditions": [
+        "healthy female undergraduate students",
+        "5-week intervention period",
+        "pre- and post-intervention sessions"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2335999181:l1",
+      "paper_id": "openalex:W2335999181",
+      "text": "The improvement in pain tolerance in the experimental group was not significant, so the self-control benefit is only suggestive",
+      "normalized_category": "non-significant-effect",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.705318Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

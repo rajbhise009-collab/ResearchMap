@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W2911872206",
+  "claims": [
+    {
+      "id": "openalex:W2911872206:c1",
+      "paper_id": "openalex:W2911872206",
+      "text": "Higher proportion of ultraprocessed foods in the diet is associated with higher risk of all-cause mortality among adults 45 years or older",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2911872206:c2",
+      "paper_id": "openalex:W2911872206",
+      "text": "Each 10% increment in the proportion of ultraprocessed foods is associated with a hazard ratio of 1.14 for all-cause mortality (95% CI 1.04-1.27; P = .008)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2911872206:c3",
+      "paper_id": "openalex:W2911872206",
+      "text": "Ultraprocessed foods accounted for a mean of 14.4% of the weight of total food consumed among participants",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2911872206:c4",
+      "paper_id": "openalex:W2911872206",
+      "text": "Higher ultraprocessed food consumption was associated with younger age, lower income, lower educational level, living alone, higher body mass index, and lower physical activity level",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2911872206:c5",
+      "paper_id": "openalex:W2911872206",
+      "text": "Further prospective studies are needed to confirm these findings",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2911872206:e1",
+      "claim_id": "openalex:W2911872206:c1",
+      "description": "After adjustment for confounding factors, an increase in the proportion of ultraprocessed foods consumed was associated with a higher risk of all-cause mortality (HR per 10% increment, 1.14; 95% CI, 1.04-1.27; P = .008)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2911872206:e2",
+      "claim_id": "openalex:W2911872206:c2",
+      "description": "HR per 10% increment, 1.14; 95% CI, 1.04-1.27; P = .008, from multivariable Cox proportional hazards regression in 44,551 participants with 602 deaths",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2911872206:e3",
+      "claim_id": "openalex:W2911872206:c3",
+      "description": "Ultraprocessed foods accounted for a mean (SD) proportion of 14.4% (7.6%) of the weight of total food consumed",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2911872206:e4",
+      "claim_id": "openalex:W2911872206:c4",
+      "description": "Ultraprocessed foods consumption was associated with younger age (14.50%), lower income (15.58%), lower educational level (15.50%), living alone (15.02%), higher BMI (15.98%), and lower physical activity (15.56%), all P < .001",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2911872206:m1",
+      "paper_id": "openalex:W2911872206",
+      "name": "Prospective cohort analysis of NutriNet-Santé with multivariable Cox proportional hazards regression",
+      "description": "Observational prospective cohort study relating the NOVA-based proportion of ultraprocessed foods in diet, from 24-hour dietary records, to all-cause mortality using age as the time metric.",
+      "datasets": [
+        "French NutriNet-Santé Study"
+      ],
+      "conditions": [
+        "Adults aged 45 years or older",
+        "Follow-up through December 15, 2017 (median 7.1 years)",
+        "Mortality ascertained via CépiDC national registry"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2911872206:l1",
+      "paper_id": "openalex:W2911872206",
+      "text": "Further prospective studies are needed to confirm these findings and to disentangle the mechanisms by which ultraprocessed foods may affect health",
+      "normalized_category": "needs-confirmation-and-mechanism-study",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2911872206:f1",
+      "paper_id": "openalex:W2911872206",
+      "text": "Further prospective studies to confirm findings and disentangle the various mechanisms by which ultraprocessed foods may affect health",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.811858Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

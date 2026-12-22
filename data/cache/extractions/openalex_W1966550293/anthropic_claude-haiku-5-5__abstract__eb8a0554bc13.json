@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W1966550293",
+  "claims": [
+    {
+      "id": "openalex:W1966550293:c1",
+      "paper_id": "openalex:W1966550293",
+      "text": "Performance decrements in a second physical self-control task can be overcome by attentional strategies.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1966550293:c2",
+      "paper_id": "openalex:W1966550293",
+      "text": "Participants who performed a calculation task as distraction during the second self-control measurement did not show a decline in performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1966550293:c3",
+      "paper_id": "openalex:W1966550293",
+      "text": "Participants who did not distract themselves, and those who focused on their muscles, performed significantly worse on the second self-control measurement.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1966550293:c4",
+      "paper_id": "openalex:W1966550293",
+      "text": "When the distraction task was performed before the second measurement, it reduced regulatory performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1966550293:e1",
+      "claim_id": "openalex:W1966550293:c1",
+      "description": "Abstract: The results showed that performance decrements can be overcome by attentional strategies.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1966550293:e2",
+      "claim_id": "openalex:W1966550293:c2",
+      "description": "Abstract: When participants distracted themselves by performing a calculation task during the second self-control measurement, they did not show a decline in performance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1966550293:e3",
+      "claim_id": "openalex:W1966550293:c3",
+      "description": "Abstract: In contrast, participants who did not distract themselves and those who instead focused on their muscles while holding up the weight, performed significantly worse on the second measurement.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1966550293:e4",
+      "claim_id": "openalex:W1966550293:c4",
+      "description": "Abstract: Interestingly, the distraction task reduced regulatory performance when it was performed before the second measurement.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1966550293:m1",
+      "paper_id": "openalex:W1966550293",
+      "name": "Two-trial physical self-control task with attentional manipulation",
+      "description": "Participants held up a weight across two identical self-control measurements under varying attentional conditions (calculation distraction, muscle focus, or no distraction).",
+      "datasets": [],
+      "conditions": [
+        "calculation task distraction during second measurement",
+        "focus on muscles during second measurement",
+        "no distraction",
+        "calculation task distraction before second measurement"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.678025Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

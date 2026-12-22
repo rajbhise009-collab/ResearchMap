@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W4398132537",
+  "claims": [
+    {
+      "id": "openalex:W4398132537:c1",
+      "paper_id": "openalex:W4398132537",
+      "text": "The overall relationship between WBHRM and employee happiness (engagement, job satisfaction) is not weakened in the telework context",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4398132537:c2",
+      "paper_id": "openalex:W4398132537",
+      "text": "The overall relationship between WBHRM and employee health (strain) is not weakened in the telework context",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4398132537:c3",
+      "paper_id": "openalex:W4398132537",
+      "text": "Specific WBHRM domains differ in their importance for fostering happiness and health well-being",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4398132537:c4",
+      "paper_id": "openalex:W4398132537",
+      "text": "WBHRM is positively related to social isolation in both the telework and non-telework contexts",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4398132537:c5",
+      "paper_id": "openalex:W4398132537",
+      "text": "No moderating effect of telework intensity was found",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4398132537:e1",
+      "claim_id": "openalex:W4398132537:c1",
+      "description": "Abstract: findings from data of 1,980 German employees at two consecutive points in time reveal that the overall WBHRM-well-being relationship in terms of happiness is not weakened in telework.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4398132537:e2",
+      "claim_id": "openalex:W4398132537:c2",
+      "description": "Abstract: the overall relationship between WBHRM and health (strain) is not weakened in the context of telework, based on two-wave data from 1,980 German employees.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4398132537:e3",
+      "claim_id": "openalex:W4398132537:c3",
+      "description": "Abstract: nevertheless, differences were found in the importance of specific domains to foster happiness and health well-being.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4398132537:e4",
+      "claim_id": "openalex:W4398132537:c4",
+      "description": "Abstract: in terms of relational well-being, WBHRM is positively related to social isolation in the telework and non-telework context, described as counterintuitive.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4398132537:e5",
+      "claim_id": "openalex:W4398132537:c5",
+      "description": "Abstract: the authors did not find support for any moderating effect through telework intensity.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4398132537:m1",
+      "paper_id": "openalex:W4398132537",
+      "name": "Two-wave survey analysis of WBHRM and employee well-being",
+      "description": "Analyzes how domains of well-being-oriented HRM relate to happiness, health, and relational well-being in telework and non-telework contexts, including a test of telework intensity as a moderator.",
+      "datasets": [
+        "Survey data from 1,980 German employees at two consecutive points in time"
+      ],
+      "conditions": [
+        "Non-telework context",
+        "Telework context",
+        "Varying telework intensity"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.486961Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

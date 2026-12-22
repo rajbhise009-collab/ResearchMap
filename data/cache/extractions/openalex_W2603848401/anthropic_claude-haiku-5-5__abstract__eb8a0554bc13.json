@@ -1,0 +1,50 @@
+{
+  "paper_id": "openalex:W2603848401",
+  "claims": [
+    {
+      "id": "openalex:W2603848401:c1",
+      "paper_id": "openalex:W2603848401",
+      "text": "Depleted participants were more aggressive than non-depleted participants.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2603848401:c2",
+      "paper_id": "openalex:W2603848401",
+      "text": "Self-control helps people hold back their punches and avoid social conflicts.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2603848401:e1",
+      "claim_id": "openalex:W2603848401:c1",
+      "description": "Results revealed that depleted participants were more aggressive than non-depleted participants (N=179 college students randomly assigned to letter crossing depletion task, violent or nonviolent video game, sugar or artificial sweetener lemonade, and chili powder retaliation measure).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2603848401:m1",
+      "paper_id": "openalex:W2603848401",
+      "name": "Ego depletion, violent video game, and glucose restoration aggression paradigm",
+      "description": "College students were randomly assigned to a depleting or non-depleting letter crossing task, played a violent or nonviolent video game for 15 minutes, drank sugar or artificial sweetener lemonade, and then could retaliate by adding chili powder to tomato juice.",
+      "datasets": [
+        "College student sample (N=179)"
+      ],
+      "conditions": [
+        "Ego depletion vs non-depletion",
+        "Violent vs nonviolent video game",
+        "Sugar vs artificial sweetener lemonade",
+        "Ostensible feedback"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.715909Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

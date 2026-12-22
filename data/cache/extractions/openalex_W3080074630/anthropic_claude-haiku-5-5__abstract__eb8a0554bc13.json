@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W3080074630",
+  "claims": [
+    {
+      "id": "openalex:W3080074630:c1",
+      "paper_id": "openalex:W3080074630",
+      "text": "Biracial Black/White students reported a similar amount of threat across school contexts.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3080074630:c2",
+      "paper_id": "openalex:W3080074630",
+      "text": "Monoracial students' threat was differentially context dependent.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3080074630:c3",
+      "paper_id": "openalex:W3080074630",
+      "text": "Biracial students may face unique identity-related threats in school.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3080074630:e1",
+      "claim_id": "openalex:W3080074630:c1",
+      "description": "Abstract: \"Biracial students reported a similar amount of threat across school contexts, whereas monoracial students' threat was differentially context dependent.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3080074630:e2",
+      "claim_id": "openalex:W3080074630:c2",
+      "description": "Abstract: \"Biracial students reported a similar amount of threat across school contexts, whereas monoracial students' threat was differentially context dependent.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3080074630:e3",
+      "claim_id": "openalex:W3080074630:c3",
+      "description": "Abstract: \"These findings suggest biracial students may face unique identity-related threats in school and point to a need to develop supports specific to their experiences.\"",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3080074630:m1",
+      "paper_id": "openalex:W3080074630",
+      "name": "School-context comparison of threat and belonging perceptions",
+      "description": "Assessed perceptions of threat and belonging in school among biracial Black/White, monoracial Black, and monoracial White middle school students across racially diverse and racially homogeneous schools.",
+      "datasets": [
+        "Student perception data from 1,399 biracial Black/White, monoracial Black, and monoracial White middle school students"
+      ],
+      "conditions": [
+        "Four lower-stereotype-salient (racially diverse) schools",
+        "Seven higher-stereotype-salient (racially homogeneous) schools"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.622611Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

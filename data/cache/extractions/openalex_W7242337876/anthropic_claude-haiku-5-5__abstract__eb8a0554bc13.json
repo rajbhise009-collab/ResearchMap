@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W7242337876",
+  "claims": [
+    {
+      "id": "openalex:W7242337876:c1",
+      "paper_id": "openalex:W7242337876",
+      "text": "Scopus-indexed telework literature shows a strong concentration of scholarship around well-being, work-life balance, and organizational culture.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242337876:c2",
+      "paper_id": "openalex:W7242337876",
+      "text": "Productivity remains underexplored in telework research, often treated as a peripheral or assumed construct rather than rigorously measured.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242337876:c3",
+      "paper_id": "openalex:W7242337876",
+      "text": "The telework literature lacks integrative models that articulate the dual well-being and productivity outcomes at both human and organizational levels.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7242337876:e1",
+      "claim_id": "openalex:W7242337876:c1",
+      "description": "Findings reveal a strong concentration of scholarship around well-being, work-life balance, and organizational culture, whereas productivity remains underexplored.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7242337876:e2",
+      "claim_id": "openalex:W7242337876:c2",
+      "description": "Productivity remains underexplored, often treated as a peripheral or assumed construct rather than rigorously measured.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7242337876:e3",
+      "claim_id": "openalex:W7242337876:c3",
+      "description": "This asymmetry underscores the absence of integrative models that articulate the dual outcomes of telework at both the human and organizational levels.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7242337876:m1",
+      "paper_id": "openalex:W7242337876",
+      "name": "Bibliometric analysis with keyword co-occurrence mapping and network visualization",
+      "description": "Bibliometric review of Scopus-indexed telework literature using keyword co-occurrence mapping and network visualization in VOSviewer and Gephi.",
+      "datasets": [
+        "Scopus-indexed literature"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7242337876:l1",
+      "paper_id": "openalex:W7242337876",
+      "text": "Productivity is treated as a peripheral or assumed construct rather than rigorously measured in prior telework research.",
+      "normalized_category": "unmeasured-outcome-construct",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7242337876:l2",
+      "paper_id": "openalex:W7242337876",
+      "text": "The COVID-19 pandemic exposed significant theoretical and empirical blind spots regarding the long-term implications of remote work.",
+      "normalized_category": "long-term-effects-gap",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7242337876:f1",
+      "paper_id": "openalex:W7242337876",
+      "text": "More context-sensitive studies examining how telework configurations such as autonomy, digital tools, organizational support, managerial practices, and performance evaluation systems shape well-being and productivity in service-based organizations.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7242337876:f2",
+      "paper_id": "openalex:W7242337876",
+      "text": "Development of a more integrated analytical framework connecting human experience, organizational conditions, and performance-related outcomes.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.521855Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

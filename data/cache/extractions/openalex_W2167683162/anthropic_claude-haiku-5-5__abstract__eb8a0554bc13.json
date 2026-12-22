@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2167683162",
+  "claims": [
+    {
+      "id": "openalex:W2167683162:c1",
+      "paper_id": "openalex:W2167683162",
+      "text": "Life events are more strongly related to depressive symptomatology in abstainers and heavy drinkers than in moderate drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2167683162:c2",
+      "paper_id": "openalex:W2167683162",
+      "text": "Financial and calamitous events were minimally related to symptomatology among both moderate and heavy drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2167683162:c3",
+      "paper_id": "openalex:W2167683162",
+      "text": "Relational and health events were unrelated to symptomatology only among moderate drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2167683162:e1",
+      "claim_id": "openalex:W2167683162:c1",
+      "description": "Results show that life events are more strongly related to depressive symptomatology in abstainers and heavy drinkers than in moderate drinkers (cross-sectional sample of 713 rural residents).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2167683162:e2",
+      "claim_id": "openalex:W2167683162:c2",
+      "description": "The interaction profiles suggested that financial and calamitous events were but minimally related to symptomatology among both moderate and heavy drinkers, suggesting stress-buffering functions for these events.",
+      "strength": 0.55
+    },
+    {
+      "id": "openalex:W2167683162:e3",
+      "claim_id": "openalex:W2167683162:c3",
+      "description": "In contrast, relational and health events were unrelated to symptomatology only among moderate drinkers.",
+      "strength": 0.55
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2167683162:m1",
+      "paper_id": "openalex:W2167683162",
+      "name": "Cross-sectional interaction analysis of life events, drinking pattern, and depressive symptomatology",
+      "description": "Examines whether the life event-depressive symptomatology relationship varies by typical drinking pattern, and by stressor category, using cross-sectional survey data.",
+      "datasets": [
+        "Cross-sectional sample of 713 rural residents"
+      ],
+      "conditions": [
+        "Drinking pattern categories: abstainers, moderate drinkers, heavy drinkers",
+        "Stressor categories: e.g., marital, job-related, financial, calamitous, relational, health"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.247873Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

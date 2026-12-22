@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W4285406601",
+  "claims": [
+    {
+      "id": "openalex:W4285406601:c1",
+      "paper_id": "openalex:W4285406601",
+      "text": "Remote working has a strong positive relation to employees' productivity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4285406601:c2",
+      "paper_id": "openalex:W4285406601",
+      "text": "Remote working has no significant impact on employees' work-life balance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4285406601:c3",
+      "paper_id": "openalex:W4285406601",
+      "text": "The study is quantitative, using descriptive and correlation research designs employing regression analysis.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4285406601:e1",
+      "claim_id": "openalex:W4285406601:c1",
+      "description": "Analysis of responses from 96 employees in administration and office roles, sampled by purposive sampling, demonstrated a strong positive relation between remote working and productivity.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4285406601:e2",
+      "claim_id": "openalex:W4285406601:c2",
+      "description": "Regression-based analysis of responses from 96 employees showed no significant impact of remote working on work-life balance.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4285406601:m1",
+      "paper_id": "openalex:W4285406601",
+      "name": "Quantitative descriptive and correlation design with regression analysis",
+      "description": "A quantitative survey study examining the impact of remote working on productivity and work-life balance using regression analysis.",
+      "datasets": [
+        "Survey responses from 96 administration and office employees in business consultancy organizations in Dubai, UAE"
+      ],
+      "conditions": [
+        "Purposive sampling",
+        "Business setup division of the business consultancy industry in Dubai, UAE"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4285406601:f1",
+      "paper_id": "openalex:W4285406601",
+      "text": "Further research is needed to identify other factors or variables that could bring fresh perspectives to elucidate the impact of remote working further.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.431817Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

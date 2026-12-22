@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W2083155742",
+  "claims": [
+    {
+      "id": "openalex:W2083155742:c1",
+      "paper_id": "openalex:W2083155742",
+      "text": "Among men with hypertension, consuming 50 or more grams of alcohol per day was associated with a lower hazard of myocardial infarction than abstaining (HR 0.41, 95% CI 0.22 to 0.77).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083155742:c2",
+      "paper_id": "openalex:W2083155742",
+      "text": "Among men with hypertension, consuming 0.1 to 4.9 grams of alcohol per day was not associated with myocardial infarction compared with abstaining (HR 1.09, 95% CI 0.86 to 1.37).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083155742:c3",
+      "paper_id": "openalex:W2083155742",
+      "text": "After correction for measurement error in alcohol consumption, dietary variables, and body mass index, the hazard ratio for myocardial infarction per 12.5 grams per day increment of alcohol intake was 0.68 (95% CI 0.46 to 1.00).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083155742:c4",
+      "paper_id": "openalex:W2083155742",
+      "text": "Alcohol consumption was not associated with total death or death due to cardiovascular disease among men with hypertension.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083155742:c6",
+      "paper_id": "openalex:W2083155742",
+      "text": "Associations between alcohol consumption and myocardial infarction were similar for fatal and nonfatal events.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2083155742:e1",
+      "claim_id": "openalex:W2083155742:c1",
+      "description": "RESULTS: consuming 50 or more grams of alcohol per day was 0.41 (CI, 0.22 to 0.77 g/d) compared with patients abstaining from alcohol.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2083155742:e2",
+      "claim_id": "openalex:W2083155742:c2",
+      "description": "RESULTS: consuming 0.1 to 4.9 grams of alcohol per day was 1.09 (95% CI, 0.86 to 1.37).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2083155742:e3",
+      "claim_id": "openalex:W2083155742:c3",
+      "description": "When corrected for measurement error in alcohol consumption, dietary variables, and body mass index, the hazard ratio for participants with MI per 12.5 grams per day increment of alcohol intake was 0.68 (CI, 0.46 to 1.00).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2083155742:e4",
+      "claim_id": "openalex:W2083155742:c4",
+      "description": "Alcohol consumption was not associated with total death or death due to CVD.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2083155742:e6",
+      "claim_id": "openalex:W2083155742:c6",
+      "description": "Associations were similar for fatal and nonfatal MI.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2083155742:m1",
+      "paper_id": "openalex:W2083155742",
+      "name": "Prospective cohort analysis of alcohol consumption and cardiovascular events",
+      "description": "Hazard ratios for MI, fatal CHD, and stroke by alcohol intake category were estimated in men with hypertension from the Health Professionals Follow-Up Study, with a measurement-error correction applied.",
+      "datasets": [
+        "Health Professionals Follow-Up Study"
+      ],
+      "conditions": [
+        "11,711 men with hypertension",
+        "alcohol assessed every 4 years by food-frequency questionnaire",
+        "incident events documented 1986 to 2002",
+        "United States setting"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2083155742:l1",
+      "paper_id": "openalex:W2083155742",
+      "text": "Hypertension, alcohol consumption, and CVD risk factors were assessed by self-report.",
+      "normalized_category": "self-report-measurement",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2083155742:l2",
+      "paper_id": "openalex:W2083155742",
+      "text": "Available data used to correct for measurement error were primarily restricted to dietary variables.",
+      "normalized_category": "measurement-error-correction-scope",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.144564Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

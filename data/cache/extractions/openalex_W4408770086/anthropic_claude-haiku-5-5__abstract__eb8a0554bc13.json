@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W4408770086",
+  "claims": [
+    {
+      "id": "openalex:W4408770086:c1",
+      "paper_id": "openalex:W4408770086",
+      "text": "The prevalence of excessive digital screen time (EDST) among participating students was 48.4%.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408770086:c2",
+      "paper_id": "openalex:W4408770086",
+      "text": "EDST prevalence on tablets was 29.4%.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408770086:c3",
+      "paper_id": "openalex:W4408770086",
+      "text": "EDST prevalence on smartphones was 22.9%.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408770086:c4",
+      "paper_id": "openalex:W4408770086",
+      "text": "EDST prevalence on computers was 7.6%.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408770086:c5",
+      "paper_id": "openalex:W4408770086",
+      "text": "EDST was significantly associated with younger age (AOR 0.79; 95% CI 0.66-0.94).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408770086:c6",
+      "paper_id": "openalex:W4408770086",
+      "text": "EDST was significantly associated with enrollment in health science faculties (AOR 1.7; 95% CI 1.01-2.86).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408770086:c7",
+      "paper_id": "openalex:W4408770086",
+      "text": "Smartphones were primarily used for social media (73.1% of participants).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4408770086:e1",
+      "claim_id": "openalex:W4408770086:c1",
+      "description": "Abstract Results: The prevalence of EDST was 48.4%, including 29.4% on tablets, 22.9% on smartphones, and 7.6% on computers.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4408770086:e2",
+      "claim_id": "openalex:W4408770086:c2",
+      "description": "Abstract Results: The prevalence of EDST was 48.4%, including 29.4% on tablets, 22.9% on smartphones, and 7.6% on computers.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4408770086:e3",
+      "claim_id": "openalex:W4408770086:c3",
+      "description": "Abstract Results: The prevalence of EDST was 48.4%, including 29.4% on tablets, 22.9% on smartphones, and 7.6% on computers.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4408770086:e4",
+      "claim_id": "openalex:W4408770086:c4",
+      "description": "Abstract Results: The prevalence of EDST was 48.4%, including 29.4% on tablets, 22.9% on smartphones, and 7.6% on computers.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4408770086:e5",
+      "claim_id": "openalex:W4408770086:c5",
+      "description": "Abstract Results: EDST was significantly associated with younger age (AOR 0.79; 95% CI 0.66-0.94).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4408770086:e6",
+      "claim_id": "openalex:W4408770086:c6",
+      "description": "Abstract Results: EDST was significantly associated with enrollment in health science faculties (AOR 1.7; 95% CI 1.01-2.86).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4408770086:e7",
+      "claim_id": "openalex:W4408770086:c7",
+      "description": "Abstract Results: Smartphones were primarily used for social media (73.1%), while tablets (28.4%) and computers (19.3%) were used for educational purposes.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4408770086:m1",
+      "paper_id": "openalex:W4408770086",
+      "name": "Cross-sectional questionnaire survey with quota sampling",
+      "description": "Cross-sectional study at Southern University, Thailand, using self-administered questionnaires (DASS, Rosenberg Self-Esteem Scale, UCLA Loneliness Scale, PSQI) and analysis via chi-square, rank sum tests, and logistic regression.",
+      "datasets": [
+        "Self-administered questionnaire responses from 446 Southern University students"
+      ],
+      "conditions": [
+        "Data collected December 2023 to January 2024",
+        "Quota sampling across faculties",
+        "EDST defined as daily use exceeding 8 h (smartphone), 6 h (tablet), or 5 h (computer)",
+        "Significance set at P<0.05"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.264596Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

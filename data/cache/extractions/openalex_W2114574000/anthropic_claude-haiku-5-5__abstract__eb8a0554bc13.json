@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W2114574000",
+  "claims": [
+    {
+      "id": "openalex:W2114574000:c1",
+      "paper_id": "openalex:W2114574000",
+      "text": "In men, consuming up to 7 drinks/week was associated with reduced risk of heart failure relative to abstainers (HR 0.80, 95% CI 0.68-0.94, P = 0.006).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2114574000:c2",
+      "paper_id": "openalex:W2114574000",
+      "text": "In women, consuming up to 7 drinks/week was associated with a less robust reduction in heart failure risk relative to abstainers (HR 0.84, 95% CI 0.71-1.00, P = 0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2114574000:c3",
+      "paper_id": "openalex:W2114574000",
+      "text": "In higher drinking categories, the risk of heart failure was not significantly different from abstainers in either men or women.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2114574000:c4",
+      "paper_id": "openalex:W2114574000",
+      "text": "Moderate alcohol consumption up to 7 drinks/week in early-middle age is associated with lower risk for future heart failure, with a similar but less definite association in women than in men.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2114574000:e1",
+      "claim_id": "openalex:W2114574000:c1",
+      "description": "Men consuming up to 7 drinks/week had reduced risk of HF relative to abstainers (HR 0.80, 95% CI 0.68-0.94, P = 0.006) in 14,629 ARIC participants followed for 24 ± 1 years.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2114574000:e2",
+      "claim_id": "openalex:W2114574000:c2",
+      "description": "This effect was less robust in women (HR 0.84, 95% CI 0.71-1.00, P = 0.05).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2114574000:e3",
+      "claim_id": "openalex:W2114574000:c3",
+      "description": "In the higher drinking categories, the risk of HF was not significantly different from abstainers, either in men or in women.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2114574000:e4",
+      "claim_id": "openalex:W2114574000:c4",
+      "description": "In the community, alcohol consumption of up to 7 drinks/week at early-middle age is associated with lower risk for future HF, with a similar but less definite association in women than in men.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2114574000:m1",
+      "paper_id": "openalex:W2114574000",
+      "name": "ARIC prospective cohort analysis with multivariable Cox proportional hazards models",
+      "description": "Prospective cohort study examining alcohol intake (drinks/week, cumulative average updated over time) and incident heart failure, with effects assessed by sex.",
+      "datasets": [
+        "Atherosclerosis Risk in Communities (ARIC) study cohort"
+      ],
+      "conditions": [
+        "14,629 participants without prevalent HF at baseline (1987-89)",
+        "Followed for 24 ± 1 years",
+        "Self-reported alcohol intake, 1 drink = 14 g alcohol"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2114574000:l1",
+      "paper_id": "openalex:W2114574000",
+      "text": "The association in women was less definite; the lower bound of the CI for women's HR for up to 7 drinks/week was 0.71 and P = 0.05, so the effect was less robust than in men.",
+      "normalized_category": "weaker-evidence-in-women",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2114574000:l2",
+      "paper_id": "openalex:W2114574000",
+      "text": "Alcohol intake was self-reported, which may introduce measurement error.",
+      "normalized_category": "self-reported-exposure",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.176445Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

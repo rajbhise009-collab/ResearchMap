@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W3041107652",
+  "claims": [
+    {
+      "id": "openalex:W3041107652:c1",
+      "paper_id": "openalex:W3041107652",
+      "text": "In the general case, robustness to backdoors in federated learning implies model robustness to adversarial examples.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3041107652:c2",
+      "paper_id": "openalex:W3041107652",
+      "text": "Detecting the presence of a backdoor in a federated learning model is unlikely when assuming first-order oracles or polynomial time.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3041107652:c3",
+      "paper_id": "openalex:W3041107652",
+      "text": "Edge-case backdoors force a model to misclassify seemingly easy inputs that are unlikely to be part of the training or test data, lying on the tail of the input distribution.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3041107652:c4",
+      "paper_id": "openalex:W3041107652",
+      "text": "With careful tuning by the adversary, edge-case backdoors can be inserted across a range of machine learning tasks including image classification, OCR, text prediction, and sentiment analysis.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3041107652:c5",
+      "paper_id": "openalex:W3041107652",
+      "text": "Edge-case backdoors can lead to unsavory failures and may have serious repercussions on fairness.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3041107652:e1",
+      "claim_id": "openalex:W3041107652:c1",
+      "description": "We first establish that, in the general case, robustness to backdoors implies model robustness to adversarial examples, a major open problem in itself.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3041107652:e2",
+      "claim_id": "openalex:W3041107652:c2",
+      "description": "Furthermore, detecting the presence of a backdoor in a FL model is unlikely assuming first order oracles or polynomial time.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3041107652:e3",
+      "claim_id": "openalex:W3041107652:c3",
+      "description": "An edge-case backdoor forces a model to misclassify on seemingly easy inputs that are however unlikely to be part of the training, or test data, i.e., they live on the tail of the input distribution.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3041107652:e4",
+      "claim_id": "openalex:W3041107652:c4",
+      "description": "Exhibit that with careful tuning at the side of the adversary, one can insert them across a range of machine learning tasks (e.g., image classification, OCR, text prediction, sentiment analysis).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3041107652:e5",
+      "claim_id": "openalex:W3041107652:c5",
+      "description": "We explain how these edge-case backdoors can lead to unsavory failures and may have serious repercussions on fairness.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3041107652:m1",
+      "paper_id": "openalex:W3041107652",
+      "name": "Edge-case backdoor attacks",
+      "description": "A new family of federated learning backdoor attacks that forces misclassification on tail-of-distribution inputs, tuned carefully by the adversary.",
+      "datasets": [],
+      "conditions": [
+        "Careful tuning at the side of the adversary"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T14:08:19.789322Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

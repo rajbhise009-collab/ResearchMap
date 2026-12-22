@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W2171466718",
+  "claims": [
+    {
+      "id": "openalex:W2171466718:c4",
+      "paper_id": "openalex:W2171466718",
+      "text": "The overall Canadian diet exceeded WHO upper limits for fat, saturated fat, free sugars and Na density.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171466718:c5",
+      "paper_id": "openalex:W2171466718",
+      "text": "The overall Canadian diet provided less fibre than recommended.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171466718:c6",
+      "paper_id": "openalex:W2171466718",
+      "text": "The overall Canadian diet exceeded the average energy density target of the World Cancer Research Fund/American Institute for Cancer Research.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171466718:c7",
+      "paper_id": "openalex:W2171466718",
+      "text": "Group 3 ultra-processed products taken together are more fatty, sugary, salty and energy-dense than a combination of Group 1 and Group 2 items.",
+      "type": "finding",
+      "confidence": 0.88,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171466718:c9",
+      "paper_id": "openalex:W2171466718",
+      "text": "Ultra-processed products are unhealthy as a group.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171466718:c10",
+      "paper_id": "openalex:W2171466718",
+      "text": "Substantial improvement of the diet would involve much lower consumption of ultra-processed products.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171466718:c11",
+      "paper_id": "openalex:W2171466718",
+      "text": "Substantial improvement of the diet would involve much higher consumption of meals and dishes prepared from minimally processed foods and processed culinary ingredients.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2171466718:e4",
+      "claim_id": "openalex:W2171466718:c4",
+      "description": "RESULTS: The overall diet exceeded WHO upper limits for fat, saturated fat, free sugars and Na density, with less fibre than recommended.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2171466718:e5",
+      "claim_id": "openalex:W2171466718:c5",
+      "description": "RESULTS: The overall diet exceeded WHO upper limits for fat, saturated fat, free sugars and Na density, with less fibre than recommended.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2171466718:e6",
+      "claim_id": "openalex:W2171466718:c6",
+      "description": "RESULTS: It also exceeded the average energy density target of the World Cancer Research Fund/American Institute for Cancer Research.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2171466718:e7",
+      "claim_id": "openalex:W2171466718:c7",
+      "description": "RESULTS: Group 3 products taken together are more fatty, sugary, salty and energy-dense than a combination of Group 1 and Group 2 items.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2171466718:e9",
+      "claim_id": "openalex:W2171466718:c9",
+      "description": "CONCLUSIONS: As a group, these products are unhealthy.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2171466718:e10",
+      "claim_id": "openalex:W2171466718:c10",
+      "description": "CONCLUSIONS: The present analysis indicates that any substantial improvement of the diet would involve much lower consumption of ultra-processed products and much higher consumption of meals and dishes prepared from minimally processed foods and processed culinary ingredients.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2171466718:e11",
+      "claim_id": "openalex:W2171466718:c11",
+      "description": "CONCLUSIONS: The present analysis indicates that any substantial improvement of the diet would involve much lower consumption of ultra-processed products and much higher consumption of meals and dishes prepared from minimally processed foods and processed culinary ingredients.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2171466718:m1",
+      "paper_id": "openalex:W2171466718",
+      "name": "Food processing-based dietary classification of household food budget survey data",
+      "description": "Foods are classified by nature, extent and purpose of processing into Group 1 (unprocessed/minimally processed), Group 2 (processed culinary ingredients) or Group 3 (ultra-processed products) and applied to national household food budget survey data.",
+      "datasets": [
+        "National household food budget survey, Canada, 2001 (n=5643 households)"
+      ],
+      "conditions": [
+        "All provinces and territories of Canada",
+        "Year 2001"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.785144Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

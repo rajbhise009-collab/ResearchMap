@@ -1,0 +1,108 @@
+{
+  "paper_id": "openalex:W2617218937",
+  "claims": [
+    {
+      "id": "openalex:W2617218937:c1",
+      "paper_id": "openalex:W2617218937",
+      "text": "Depleted participants were less likely to resist food temptation than non-depleted participants.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2617218937:c2",
+      "paper_id": "openalex:W2617218937",
+      "text": "Depressive symptoms and self-depletion have a significant interactive effect on temptation resistance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2617218937:c3",
+      "paper_id": "openalex:W2617218937",
+      "text": "Under the self-depleted condition, depressed participants were less likely to resist food temptation than normal participants (M = 16.58 ± 5.40 vs. 13.35 ± 4.76).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2617218937:c4",
+      "paper_id": "openalex:W2617218937",
+      "text": "Under the non-depleted condition, there was no significant difference between depressed and normal participants (M = 12.00 ± 3.14 vs. 13.19 ± 4.50).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2617218937:c5",
+      "paper_id": "openalex:W2617218937",
+      "text": "The differential effect of self-depletion between depressed and normal populations could be explained by a lowered inhibition threshold in depressed individuals.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2617218937:c6",
+      "paper_id": "openalex:W2617218937",
+      "text": "Depression could be viewed as a self-regulatory disorder.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2617218937:e1",
+      "claim_id": "openalex:W2617218937:c1",
+      "description": "Results: compared with non-depleted participants, depleted participants were less likely to resist food temptation (F(1) = 5.60, P = 0.020).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2617218937:e2",
+      "claim_id": "openalex:W2617218937:c2",
+      "description": "Results: depressive symptoms and self-depletion have significant interactive effect on temptation resistance (F(1) = 4.88, P = 0.030).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2617218937:e3",
+      "claim_id": "openalex:W2617218937:c3",
+      "description": "Compared with normal participants, depressed participants were less likely to resist food temptation under self-depleted condition (MDepressed = 16.58 ± 5.40, MNormal = 13.35 ± 4.76).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2617218937:e4",
+      "claim_id": "openalex:W2617218937:c4",
+      "description": "No significant difference between normal and depressed participants under non-depleted condition (MDepressed = 12.00 ± 3.14, MNormal = 13.19 ± 4.50).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2617218937:e5",
+      "claim_id": "openalex:W2617218937:c5",
+      "description": "The differential effects of self-depletion between normal and depressed populations could be explained by the lowered inhibition threshold in depressed participants.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2617218937:e6",
+      "claim_id": "openalex:W2617218937:c6",
+      "description": "Conclusion: Depression could be viewed as a self-regulatory disorder; self-regulatory resource depletion significantly reduced the likelihood of temptation resistance among depressed population.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2617218937:m1",
+      "paper_id": "openalex:W2617218937",
+      "name": "Classic self-depletion experimental paradigm with depressive symptom measurement",
+      "description": "Depressive symptoms were measured and a classic self-depletion paradigm was used to examine how depletion affects temptation resistance across depressed and normal participants.",
+      "datasets": [],
+      "conditions": [
+        "self-depleted vs. non-depleted",
+        "depressed vs. normal (by depressive symptom level)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.717559Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

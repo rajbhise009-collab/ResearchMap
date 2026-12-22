@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2804339626",
+  "claims": [
+    {
+      "id": "openalex:W2804339626:c1",
+      "paper_id": "openalex:W2804339626",
+      "text": "Stereotype threat about cognitive decline impaired memory performance of Chinese older adults residing in the United States.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2804339626:c2",
+      "paper_id": "openalex:W2804339626",
+      "text": "Reminding Chinese older adults of Confucian filial piety eliminated the stereotype threat memory deficit.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2804339626:c3",
+      "paper_id": "openalex:W2804339626",
+      "text": "Confirming that younger adults have an obligation to respect their elders can eliminate the social-evaluative pressure of stereotype threat for Chinese older adults.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2804339626:e1",
+      "claim_id": "openalex:W2804339626:c1",
+      "description": "Stereotype threat impaired Chinese older adults' memory performance (RESULTS).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2804339626:e2",
+      "claim_id": "openalex:W2804339626:c2",
+      "description": "When Chinese participants were reminded of the Confucian principle of filial piety they did not exhibit stereotype threat effects (RESULTS).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2804339626:e3",
+      "claim_id": "openalex:W2804339626:c3",
+      "description": "Discussion states confirming younger adults' obligation to respect elders can eliminate social-evaluative pressure of stereotype threat (DISCUSSION).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2804339626:m1",
+      "paper_id": "openalex:W2804339626",
+      "name": "Stereotype threat memory test with Confucian filial piety priming",
+      "description": "Culturally-Chinese older adults in the US completed a memory test under age-based cognitive decline stereotype threat or not, with some first reminded of Confucian filial piety and assured these values were transmitted to younger generations.",
+      "datasets": [],
+      "conditions": [
+        "age-based stereotype threat about cognitive decline",
+        "control (no threat)",
+        "Confucian filial piety reminder",
+        "no Confucian reminder"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.598932Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

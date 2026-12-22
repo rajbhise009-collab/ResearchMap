@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W2024351077",
+  "claims": [
+    {
+      "id": "openalex:W2024351077:c1",
+      "paper_id": "openalex:W2024351077",
+      "text": "In Experiment 1, when depleted participants received a 10-minute period between regulatory tasks, their subsequent performance equaled that of non-depleted participants.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2024351077:c2",
+      "paper_id": "openalex:W2024351077",
+      "text": "In Experiment 2, inducing participants to relax between self-regulation tasks reduced the typical depletion effects.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2024351077:c3",
+      "paper_id": "openalex:W2024351077",
+      "text": "Replenishment of the self's depleted regulatory resources occurs given the occurrence of favorable conditions.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2024351077:e1",
+      "claim_id": "openalex:W2024351077:c1",
+      "description": "Experiment 1: when depleted participants received a 10-minute period between regulatory tasks, their subsequent performance equaled non-depleted participants.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2024351077:e2",
+      "claim_id": "openalex:W2024351077:c2",
+      "description": "Experiment 2: inducing participants to relax between self-regulation tasks reduced the typical depletion effects.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2024351077:e3",
+      "claim_id": "openalex:W2024351077:c3",
+      "description": "Thus, these findings suggest that replenishment of the self's depleted resources occurs given the occurrence of favorable conditions.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2024351077:m1",
+      "paper_id": "openalex:W2024351077",
+      "name": "Post-depletion rest-period paradigm",
+      "description": "Depleted and non-depleted participants completed regulatory tasks with a 10-minute interval between them, and subsequent performance was compared.",
+      "datasets": [],
+      "conditions": [
+        "depletion versus non-depletion",
+        "10-minute period between regulatory tasks"
+      ]
+    },
+    {
+      "id": "openalex:W2024351077:m2",
+      "paper_id": "openalex:W2024351077",
+      "name": "Relaxation induction between self-regulation tasks",
+      "description": "Participants were induced to relax between self-regulation tasks and depletion effects were compared to the typical depletion effect.",
+      "datasets": [],
+      "conditions": [
+        "relaxation between self-regulation tasks"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.681605Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

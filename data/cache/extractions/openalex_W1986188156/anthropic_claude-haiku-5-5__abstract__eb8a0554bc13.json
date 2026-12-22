@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W1986188156",
+  "claims": [
+    {
+      "id": "openalex:W1986188156:c1",
+      "paper_id": "openalex:W1986188156",
+      "text": "Inquiring about gender and ethnicity did not affect test performance of women or Black students.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1986188156:c2",
+      "paper_id": "openalex:W1986188156",
+      "text": "The article reports 2 field experiments concerning the effects of inquiring about gender and ethnicity on the performance of women and Black students taking operational tests.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1986188156:c3",
+      "paper_id": "openalex:W1986188156",
+      "text": "The rejoinder's conclusion that several thousand more young women would pass the AP calculus test if they were not asked about their gender is unwarranted because of flawed estimates and extrapolations.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1986188156:c4",
+      "paper_id": "openalex:W1986188156",
+      "text": "Criticisms of the statistical analyses are debatable or incorrect.",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1986188156:e1",
+      "claim_id": "openalex:W1986188156:c1",
+      "description": "Original conclusion appears justified: Inquiring about gender and ethnicity did not affect test performance of women or Black students.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1986188156:e2",
+      "claim_id": "openalex:W1986188156:c2",
+      "description": "The article reports 2 field experiments concerning the effects of inquiring about gender and ethnicity on the performance of women and Black students taking operational tests.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1986188156:e3",
+      "claim_id": "openalex:W1986188156:c3",
+      "description": "The rejoinder's conclusion (after reanalyzing our data) that several thousand more young women would pass the AP calculus test if they were not asked about their gender, thereby reducing stereotype threat, is unwarranted because of flawed estimates and extrapolations.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1986188156:e4",
+      "claim_id": "openalex:W1986188156:c4",
+      "description": "Criticisms of our statistical analyses are debatable or incorrect.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1986188156:m1",
+      "paper_id": "openalex:W1986188156",
+      "name": "Field experiments on inquiry about gender and ethnicity",
+      "description": "Two field experiments examining whether asking students about gender and ethnicity before operational tests affects performance of women and Black students.",
+      "datasets": [
+        "AP calculus test takers",
+        "operational tests taken by Black students"
+      ],
+      "conditions": [
+        "Inquiry about gender and ethnicity before testing",
+        "Control condition without inquiry"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1986188156:l1",
+      "paper_id": "openalex:W1986188156",
+      "text": "The rejoinder's extrapolations from the data are flawed, and the paper argues its findings are selectively described by the rejoinder.",
+      "normalized_category": "prior-work-extrapolation-flaws",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.462152Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

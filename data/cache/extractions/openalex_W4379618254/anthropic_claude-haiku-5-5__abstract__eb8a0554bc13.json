@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W4379618254",
+  "claims": [
+    {
+      "id": "openalex:W4379618254:c1",
+      "paper_id": "openalex:W4379618254",
+      "text": "For the same individual, increasing the share of working hours spent remotely is associated with more trust in the organization at large.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4379618254:c2",
+      "paper_id": "openalex:W4379618254",
+      "text": "Increasing the share of remote work is not associated with trust in the supervisor or trust in co-workers.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4379618254:c3",
+      "paper_id": "openalex:W4379618254",
+      "text": "During months with more time spent working remotely, individuals experienced lower turnover intentions compared to months with less remote work.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4379618254:c4",
+      "paper_id": "openalex:W4379618254",
+      "text": "Remote work share is not associated with less burnout.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4379618254:c5",
+      "paper_id": "openalex:W4379618254",
+      "text": "Remote work share is not associated with more work engagement.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4379618254:c6",
+      "paper_id": "openalex:W4379618254",
+      "text": "Remote work share is not associated with more productivity.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4379618254:c7",
+      "paper_id": "openalex:W4379618254",
+      "text": "Remote work share is not associated with more satisfaction.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4379618254:e1",
+      "claim_id": "openalex:W4379618254:c1",
+      "description": "In a four-wave longitudinal survey of remote workers (N ~ 1000) in the UK, the results showed that for the same individual, increasing the share of working hours spent remotely was associated with more trust in the organization at large (but not in the supervisor and co-workers).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4379618254:e2",
+      "claim_id": "openalex:W4379618254:c2",
+      "description": "The results showed that for the same individual, increasing the share of working hours spent remotely was associated with more trust in the organization at large (but not in the supervisor and co-workers).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4379618254:e3",
+      "claim_id": "openalex:W4379618254:c3",
+      "description": "During the months where individuals spent more time working remotely, they experienced lower turnover intentions compared to the months where they spent less time working remotely.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4379618254:e4",
+      "claim_id": "openalex:W4379618254:c4",
+      "description": "Increasing remote work share was not associated with less burnout (but not less burnout or more work engagement, productivity, and satisfaction).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4379618254:e5",
+      "claim_id": "openalex:W4379618254:c5",
+      "description": "Increasing remote work share was not associated with more work engagement (but not less burnout or more work engagement, productivity, and satisfaction).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4379618254:e6",
+      "claim_id": "openalex:W4379618254:c6",
+      "description": "Increasing remote work share was not associated with more productivity (but not less burnout or more work engagement, productivity, and satisfaction).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4379618254:e7",
+      "claim_id": "openalex:W4379618254:c7",
+      "description": "Increasing remote work share was not associated with more satisfaction (but not less burnout or more work engagement, productivity, and satisfaction).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4379618254:m1",
+      "paper_id": "openalex:W4379618254",
+      "name": "Four-wave longitudinal survey of remote workers",
+      "description": "Within-person longitudinal survey of about 1000 UK remote workers, conducted May to August 2020 during the first COVID-19 wave, relating the share of remote working hours to trust and other work outcomes.",
+      "datasets": [
+        "UK remote worker longitudinal survey (N ~ 1000)"
+      ],
+      "conditions": [
+        "First COVID-19 wave, May to August 2020",
+        "UK workers",
+        "Within-person comparison across months"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.467870Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

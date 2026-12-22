@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W2062112003",
+  "claims": [
+    {
+      "id": "openalex:W2062112003:c1",
+      "paper_id": "openalex:W2062112003",
+      "text": "Increasing alcohol consumption was associated with increased breast cancer risk that was statistically significant at levels as low as 5.0 to 9.9 g per day.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2062112003:c2",
+      "paper_id": "openalex:W2062112003",
+      "text": "Alcohol consumption at 5.0 to 9.9 g per day was associated with a relative risk of breast cancer of 1.15 (95% CI, 1.06-1.24).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2062112003:c3",
+      "paper_id": "openalex:W2062112003",
+      "text": "Binge drinking was associated with breast cancer risk after controlling for cumulative alcohol intake.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2062112003:c4",
+      "paper_id": "openalex:W2062112003",
+      "text": "Frequency of drinking was not associated with breast cancer risk after controlling for cumulative alcohol intake.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2062112003:c5",
+      "paper_id": "openalex:W2062112003",
+      "text": "Alcohol intake earlier in adult life was independently associated with breast cancer risk.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2062112003:c6",
+      "paper_id": "openalex:W2062112003",
+      "text": "Alcohol intake later in adult life was independently associated with breast cancer risk.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2062112003:c7",
+      "paper_id": "openalex:W2062112003",
+      "text": "Low levels of alcohol consumption were associated with a small increase in breast cancer risk.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2062112003:c8",
+      "paper_id": "openalex:W2062112003",
+      "text": "The most consistent measure of alcohol exposure for breast cancer risk was cumulative alcohol intake throughout adult life.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2062112003:e1",
+      "claim_id": "openalex:W2062112003:c1",
+      "description": "Prospective Nurses' Health Study of 105,986 women followed 1980-2008; increasing alcohol associated with increased risk statistically significant at 5.0 to 9.9 g per day.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2062112003:e2",
+      "claim_id": "openalex:W2062112003:c2",
+      "description": "RESULTS: relative risk 1.15; 95% CI, 1.06-1.24; 333 cases/100,000 person-years at 5.0 to 9.9 g per day.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2062112003:e3",
+      "claim_id": "openalex:W2062112003:c3",
+      "description": "Binge drinking, but not frequency of drinking, was associated with breast cancer risk after controlling for cumulative alcohol intake.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2062112003:e4",
+      "claim_id": "openalex:W2062112003:c4",
+      "description": "Binge drinking, but not frequency of drinking, was associated with breast cancer risk after controlling for cumulative alcohol intake.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2062112003:e5",
+      "claim_id": "openalex:W2062112003:c5",
+      "description": "Alcohol intake both earlier and later in adult life was independently associated with risk.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2062112003:e6",
+      "claim_id": "openalex:W2062112003:c6",
+      "description": "Alcohol intake both earlier and later in adult life was independently associated with risk.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2062112003:e7",
+      "claim_id": "openalex:W2062112003:c7",
+      "description": "CONCLUSIONS: Low levels of alcohol consumption were associated with a small increase in breast cancer risk.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2062112003:e8",
+      "claim_id": "openalex:W2062112003:c8",
+      "description": "CONCLUSIONS: the most consistent measure being cumulative alcohol intake throughout adult life.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2062112003:m1",
+      "paper_id": "openalex:W2062112003",
+      "name": "Prospective cohort analysis of alcohol intake and breast cancer incidence in the Nurses' Health Study",
+      "description": "Prospective observational study following 105,986 women from 1980 to 2008 with an early adult alcohol assessment and 8 updated assessments, estimating relative risks of invasive breast cancer.",
+      "datasets": [
+        "Nurses' Health Study"
+      ],
+      "conditions": [
+        "1980-2008 follow-up",
+        "early adult and 8 updated alcohol assessments",
+        "7690 invasive breast cancer cases over 2.4 million person-years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.133592Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

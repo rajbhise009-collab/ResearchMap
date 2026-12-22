@@ -1,0 +1,89 @@
+{
+  "paper_id": "openalex:W4225000189",
+  "claims": [
+    {
+      "id": "openalex:W4225000189:c1",
+      "paper_id": "openalex:W4225000189",
+      "text": "7.80% of companies wanted to maintain the conditions implemented for telework during the pandemic.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4225000189:c2",
+      "paper_id": "openalex:W4225000189",
+      "text": "12.30% of companies wanted to expand flexible practices to promote telework.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4225000189:c3",
+      "paper_id": "openalex:W4225000189",
+      "text": "27.60% of companies would not make any changes in terms of telework methods.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4225000189:c4",
+      "paper_id": "openalex:W4225000189",
+      "text": "81.10% of employees preferred office work rather than teleworking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4225000189:c5",
+      "paper_id": "openalex:W4225000189",
+      "text": "Successful implementation of the telework system involves efficient management that coordinates and motivates the performance of remote employees.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4225000189:e1",
+      "claim_id": "openalex:W4225000189:c1",
+      "description": "Results showed that 7.80% of companies wanted to maintain the conditions implemented for telework (online opinion poll, 438 respondents).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4225000189:e2",
+      "claim_id": "openalex:W4225000189:c2",
+      "description": "Results showed that 12.30% of companies wanted to expand flexible practices to promote telework (online opinion poll, 438 respondents).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4225000189:e3",
+      "claim_id": "openalex:W4225000189:c3",
+      "description": "Results showed that 27.60% would not make any changes in terms of telework methods (online opinion poll, 438 respondents).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4225000189:e4",
+      "claim_id": "openalex:W4225000189:c4",
+      "description": "At the same time, 81.10% of employees preferred office work rather than teleworking (online opinion poll, 438 respondents).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4225000189:m1",
+      "paper_id": "openalex:W4225000189",
+      "name": "Online opinion poll of employees and employers on Romanian telework",
+      "description": "An online questionnaire collecting socio-demographic data, telework implementation methods, and advantages and limits of telework from 438 respondents in Romania.",
+      "datasets": [
+        "Online opinion poll responses from 438 respondents (Romanian employees and employers)"
+      ],
+      "conditions": [
+        "Telework implemented during the COVID-19 pandemic in Romania"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.421723Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

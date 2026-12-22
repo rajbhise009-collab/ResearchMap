@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W3185071467",
+  "claims": [
+    {
+      "id": "openalex:W3185071467:c1",
+      "paper_id": "openalex:W3185071467",
+      "text": "The paper develops an equilibrium model in which people choose where to live, how to allocate time between working at home and at the office, and how much space to use in production.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3185071467:c2",
+      "paper_id": "openalex:W3185071467",
+      "text": "WFH is modeled as a complement to work at the office.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3185071467:c3",
+      "paper_id": "openalex:W3185071467",
+      "text": "Simulations of the model indicate that the pandemic induced a large change to the relative productivity of WFH.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3185071467:c4",
+      "paper_id": "openalex:W3185071467",
+      "text": "The pandemic-induced change in the relative productivity of WFH substantially increased home prices.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3185071467:c5",
+      "paper_id": "openalex:W3185071467",
+      "text": "The pandemic-induced change in the relative productivity of WFH will permanently affect incomes.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3185071467:c6",
+      "paper_id": "openalex:W3185071467",
+      "text": "The pandemic-induced change in the relative productivity of WFH will permanently affect income inequality.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3185071467:c7",
+      "paper_id": "openalex:W3185071467",
+      "text": "The pandemic-induced change in the relative productivity of WFH will permanently affect city structure.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3185071467:e1",
+      "claim_id": "openalex:W3185071467:c3",
+      "description": "Abstract: \"Simulations of the model indicate that the pandemic induced a large change to the relative productivity of WFH...\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3185071467:e2",
+      "claim_id": "openalex:W3185071467:c4",
+      "description": "Abstract: \"...induced a large change to the relative productivity of WFH that substantially increased home prices...\" (model simulation result)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3185071467:e3",
+      "claim_id": "openalex:W3185071467:c5",
+      "description": "Abstract: \"...will permanently affect incomes, income inequality, and city structure.\" (model simulation projection)",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3185071467:e4",
+      "claim_id": "openalex:W3185071467:c6",
+      "description": "Abstract: \"...will permanently affect incomes, income inequality, and city structure.\" (model simulation projection)",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3185071467:e5",
+      "claim_id": "openalex:W3185071467:c7",
+      "description": "Abstract: \"...will permanently affect incomes, income inequality, and city structure.\" (model simulation projection)",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3185071467:m1",
+      "paper_id": "openalex:W3185071467",
+      "name": "Equilibrium model of work-from-home adoption",
+      "description": "An equilibrium model with WFH as a complement to office work, simulated to assess pandemic-induced changes in WFH productivity.",
+      "datasets": [],
+      "conditions": [
+        "widespread adoption of WFH technology",
+        "pandemic-induced change in relative WFH productivity"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.396627Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

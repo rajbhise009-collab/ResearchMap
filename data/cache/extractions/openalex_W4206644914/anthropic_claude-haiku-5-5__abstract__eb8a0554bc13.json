@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W4206644914",
+  "claims": [
+    {
+      "id": "openalex:W4206644914:c1",
+      "paper_id": "openalex:W4206644914",
+      "text": "Cereal bars were nutritionally better than chocolate bars, as measured by the Nutri-Score.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4206644914:c2",
+      "paper_id": "openalex:W4206644914",
+      "text": "Cereal bars were slightly more natural than chocolate bars, as measured by the Food Naturalness Index.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4206644914:c3",
+      "paper_id": "openalex:W4206644914",
+      "text": "Cereal bars had longer ingredient lists than chocolate bars.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4206644914:c4",
+      "paper_id": "openalex:W4206644914",
+      "text": "Nutritional quality and food naturalness were only weakly correlated across the bars.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4206644914:c5",
+      "paper_id": "openalex:W4206644914",
+      "text": "Not all ultra-processed foods are necessarily unhealthy.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4206644914:e1",
+      "claim_id": "openalex:W4206644914:c1",
+      "description": "Abstract: 'Cereal bars were nutritionally better and slightly more natural, but had longer ingredient lists, as compared to chocolate bars.' Nutritional quality measured with the Nutri-Score on n = 100 bars.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4206644914:e2",
+      "claim_id": "openalex:W4206644914:c2",
+      "description": "Abstract: 'Cereal bars were nutritionally better and slightly more natural, but had longer ingredient lists, as compared to chocolate bars.' Naturalness measured with the Food Naturalness Index.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4206644914:e3",
+      "claim_id": "openalex:W4206644914:c3",
+      "description": "Abstract: 'Cereal bars were nutritionally better and slightly more natural, but had longer ingredient lists, as compared to chocolate bars.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4206644914:e4",
+      "claim_id": "openalex:W4206644914:c4",
+      "description": "Abstract: 'Nutritional quality and food naturalness were only weakly correlated, which suggests that they are two distinct food characteristics.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4206644914:e5",
+      "claim_id": "openalex:W4206644914:c5",
+      "description": "Abstract: 'Despite increased criticism regarding the effects of ultra-processed foods on health, our results suggest that not all ultra-processed foods are necessarily unhealthy.'",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4206644914:m1",
+      "paper_id": "openalex:W4206644914",
+      "name": "Nutri-Score and Food Naturalness Index comparison of chocolate and cereal bars",
+      "description": "Calculates the Nutri-Score (nutritional quality) and the Food Naturalness Index (naturalness) for a dataset of commonly consumed chocolate and cereal bars and compares the two categories.",
+      "datasets": [
+        "Most consumed chocolate and cereal bars in Germany in 2019 (n = 100)"
+      ],
+      "conditions": [
+        "German market only",
+        "Single year of sales data (2019)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4206644914:l1",
+      "paper_id": "openalex:W4206644914",
+      "text": "The study is described as a preliminary assessment restricted to the German market and to the most consumed bars in 2019 (n = 100).",
+      "normalized_category": "limited-scope-sample",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.893321Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

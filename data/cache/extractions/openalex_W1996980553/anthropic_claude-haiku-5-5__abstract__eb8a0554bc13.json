@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W1996980553",
+  "claims": [
+    {
+      "id": "openalex:W1996980553:c1",
+      "paper_id": "openalex:W1996980553",
+      "text": "Light-to-moderate alcohol consumption was associated with a lower risk of total stroke among women in the Nurses' Health Study.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1996980553:c2",
+      "paper_id": "openalex:W1996980553",
+      "text": "Compared to abstainers, the relative risk of stroke was 0.83 (95% CI, 0.75-0.92) for <5 g/d alcohol intake.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1996980553:c3",
+      "paper_id": "openalex:W1996980553",
+      "text": "Compared to abstainers, the relative risk of stroke was 0.79 (95% CI, 0.70-0.90) for 5 to 14.9 g/d alcohol intake.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1996980553:c4",
+      "paper_id": "openalex:W1996980553",
+      "text": "Compared to abstainers, the relative risk of stroke was 0.87 (95% CI, 0.72-1.05) for 15 to 29.9 g/d alcohol intake.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1996980553:c5",
+      "paper_id": "openalex:W1996980553",
+      "text": "Compared to abstainers, the relative risk of stroke was 1.06 (95% CI, 0.86-1.30) for 30 to 45 g/d alcohol intake.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1996980553:c6",
+      "paper_id": "openalex:W1996980553",
+      "text": "Results for alcohol consumption and stroke were similar for ischemic and hemorrhagic stroke.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1996980553:c7",
+      "paper_id": "openalex:W1996980553",
+      "text": "An elevated risk of total stroke related to alcohol was not observed in this population of women with modest alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1996980553:e1",
+      "claim_id": "openalex:W1996980553:c1",
+      "description": "CONCLUSIONS: Light-to-moderate alcohol consumption was associated with a lower risk of total stroke.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1996980553:e2",
+      "claim_id": "openalex:W1996980553:c2",
+      "description": "RESULTS: the relative risks of stroke were 0.83 (95% CI, 0.75-0.92) for <5 g/d",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W1996980553:e3",
+      "claim_id": "openalex:W1996980553:c3",
+      "description": "RESULTS: the relative risks of stroke were 0.79 (95% CI, 0.70-0.90) for 5 to 14.9 g/d",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W1996980553:e4",
+      "claim_id": "openalex:W1996980553:c4",
+      "description": "RESULTS: the relative risks of stroke were 0.87 (0.72-1.05) for 15 to 29.9 g/d",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1996980553:e5",
+      "claim_id": "openalex:W1996980553:c5",
+      "description": "RESULTS: the relative risks of stroke were 1.06 (95% CI, 0.86-1.30) for 30 to 45 g/d",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1996980553:e6",
+      "claim_id": "openalex:W1996980553:c6",
+      "description": "RESULTS: Results were similar for ischemic and hemorrhagic stroke.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1996980553:e7",
+      "claim_id": "openalex:W1996980553:c7",
+      "description": "CONCLUSIONS: In this population of women with modest alcohol consumption, an elevated risk of total stroke related to alcohol was not observed.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1996980553:m1",
+      "paper_id": "openalex:W1996980553",
+      "name": "Nurses' Health Study prospective cohort analysis",
+      "description": "Prospective cohort of 83,578 women free of cardiovascular disease and cancer at baseline, followed 1980-2006 with self-reported alcohol intake and multivariable-adjusted relative risk estimates for stroke.",
+      "datasets": [
+        "Nurses' Health Study"
+      ],
+      "conditions": [
+        "Women free of diagnosed cardiovascular disease and cancer at baseline",
+        "Follow-up 1980 to 2006",
+        "Strokes classified by National Survey of Stroke criteria"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.086017Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

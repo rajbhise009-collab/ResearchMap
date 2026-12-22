@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W2243197105",
+  "claims": [
+    {
+      "id": "openalex:W2243197105:c1",
+      "paper_id": "openalex:W2243197105",
+      "text": "Individuals low in trait self-control are more likely to take excessive risks than individuals high in trait self-control.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2243197105:c2",
+      "paper_id": "openalex:W2243197105",
+      "text": "Depleted individuals take more risks than individuals who did not exert self-control initially.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2243197105:c3",
+      "paper_id": "openalex:W2243197105",
+      "text": "In both experiments, greater risk taking by depleted participants was related only to the amount of self-control previously exerted.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2243197105:c4",
+      "paper_id": "openalex:W2243197105",
+      "text": "Situational decrements in self-control strength lead to greater risk taking.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2243197105:c5",
+      "paper_id": "openalex:W2243197105",
+      "text": "The effects of depletion on taking chances are above and beyond the effects of trait self-control.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2243197105:c6",
+      "paper_id": "openalex:W2243197105",
+      "text": "The authors predicted, using the self-control strength model, that depleted individuals would take more risks than individuals who did not exert self-control initially.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2243197105:e1",
+      "claim_id": "openalex:W2243197105:c2",
+      "description": "Tested in two experiments using both self-reports and performance on the Balloon Analogue Risk Task.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2243197105:e2",
+      "claim_id": "openalex:W2243197105:c3",
+      "description": "In both experiments, greater risk taking by depleted participants was related only to the amount of self-control previously exerted.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2243197105:e3",
+      "claim_id": "openalex:W2243197105:c5",
+      "description": "Additional data suggest that the effects of depletion on taking chances are above and beyond the effects of trait self-control.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2243197105:m1",
+      "paper_id": "openalex:W2243197105",
+      "name": "Self-control depletion paradigm with Balloon Analogue Risk Task",
+      "description": "Participants are depleted or not depleted of self-control, then risk taking is measured via self-reports and the Balloon Analogue Risk Task across two experiments.",
+      "datasets": [],
+      "conditions": [
+        "depleted (prior self-control exertion)",
+        "non-depleted (no prior self-control exertion)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.701489Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,130 @@
+{
+  "paper_id": "openalex:W2147795343",
+  "claims": [
+    {
+      "id": "openalex:W2147795343:c1",
+      "paper_id": "openalex:W2147795343",
+      "text": "Daily moderate alcohol intake (150 ml wine, 13 g alcohol) reduced fasting plasma glucose in patients with type 2 diabetes who previously abstained from alcohol (139.6 to 118.0 mg/dl vs 136.7 to 138.6 mg/dl in controls, P=0.015).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147795343:c2",
+      "paper_id": "openalex:W2147795343",
+      "text": "Moderate alcohol intake had no effect on 2-hour postprandial glucose levels (difference of 17.7 mg/dl in the alcohol group vs 18.5 mg/dl in the control group, P=0.97).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147795343:c3",
+      "paper_id": "openalex:W2147795343",
+      "text": "Among alcohol-consuming participants, higher baseline A1C was correlated with greater reductions in fasting plasma glucose (age-adjusted correlation -0.57, P<0.001).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147795343:c4",
+      "paper_id": "openalex:W2147795343",
+      "text": "No significant changes were observed in bilirubin, alkaline phosphatase, alanine aminotransferase, or aspartate aminotransferase levels in the alcohol group, and no notable adverse effects were reported.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147795343:c5",
+      "paper_id": "openalex:W2147795343",
+      "text": "Participants in the alcohol group reported an improvement in the ability to fall asleep (P<0.001).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147795343:c6",
+      "paper_id": "openalex:W2147795343",
+      "text": "A total of 17% of participants (12% from the alcohol group) dropped out during the 3-month trial, leaving 91 who completed it.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2147795343:e1",
+      "claim_id": "openalex:W2147795343:c1",
+      "description": "Within the alcohol group, FPG decreased from 139.6 +/- 41 to 118.0 +/- 32.5 mg/dl after 3 months compared with 136.7 +/- 15.4 to 138.6 +/- 27.8 mg/dl in control subjects (P(v) = 0.015).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2147795343:e2",
+      "claim_id": "openalex:W2147795343:c2",
+      "description": "Alcohol consumption had no effect on 2-h postprandial glucose levels (difference of 18.5 mg/dl in the control group vs. 17.7 mg/dl in the alcohol group, P(v) = 0.97).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2147795343:e3",
+      "claim_id": "openalex:W2147795343:c3",
+      "description": "Patients in the alcohol group with higher baseline A1C levels had greater reductions in FPG (age-adjusted correlation -0.57, P(v) < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2147795343:e4",
+      "claim_id": "openalex:W2147795343:c4",
+      "description": "No significant changes were observed in the levels of bilirubin, alkaline phosphatase, alanine aminotransferase, or aspartate aminotransferase, and no notable adverse effects were reported.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2147795343:e5",
+      "claim_id": "openalex:W2147795343:c5",
+      "description": "Participants in the alcohol group reported an improvement in the ability to fall asleep (P(v) < 0.001).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2147795343:e6",
+      "claim_id": "openalex:W2147795343:c6",
+      "description": "During the intervention, 17% of participants (12% from the alcohol group) dropped out, leaving 91 who completed the trial.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2147795343:m1",
+      "paper_id": "openalex:W2147795343",
+      "name": "Randomized controlled trial of daily moderate alcohol intake",
+      "description": "Patients with type 2 diabetes who abstained from alcohol were randomly assigned to 150 ml wine (13 g alcohol) or nonalcoholic diet beer daily for 3 months during dinner in a multicenter trial.",
+      "datasets": [],
+      "conditions": [
+        "Type 2 diabetes patients aged 41-74 years who previously abstained from alcohol",
+        "Daily wine (13 g alcohol) during dinner vs nonalcoholic diet beer control for 3 months"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2147795343:l1",
+      "paper_id": "openalex:W2147795343",
+      "text": "Further intervention studies are needed to confirm the long-term effect of moderate alcohol intake.",
+      "normalized_category": "long-term-effects-unconfirmed",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2147795343:l2",
+      "paper_id": "openalex:W2147795343",
+      "text": "Attrition was substantial, with 17% of participants dropping out (12% from the alcohol group).",
+      "normalized_category": "sample-attrition",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2147795343:f1",
+      "paper_id": "openalex:W2147795343",
+      "text": "Further intervention studies to confirm the long-term effect of moderate alcohol intake on glycemic control.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.222292Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W2136975483",
+  "claims": [
+    {
+      "id": "openalex:W2136975483:c1",
+      "paper_id": "openalex:W2136975483",
+      "text": "Current alcohol consumption is significantly associated with lower incident overall dementia (adjusted HR 0.71, 95% CI 0.53-0.96) among primary care attendees aged 75 and older.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2136975483:c2",
+      "paper_id": "openalex:W2136975483",
+      "text": "Current alcohol consumption is significantly associated with lower incident Alzheimer dementia (adjusted HR 0.58, 95% CI 0.38-0.89) among primary care attendees aged 75 and older.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2136975483:c3",
+      "paper_id": "openalex:W2136975483",
+      "text": "All hazard ratios for alcohol quantity and alcohol type (wine, beer, mixed beverages) with incident dementia were lower than 1.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2136975483:c4",
+      "paper_id": "openalex:W2136975483",
+      "text": "Light-to-moderate alcohol consumption is inversely related to incident dementia, including among individuals aged 75 years and older.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2136975483:e1",
+      "claim_id": "openalex:W2136975483:c1",
+      "description": "Cox proportional hazard models controlling for confounders; incident overall dementia in 217 of 3,202 participants over mean 3-year follow-up; adjusted HR 0.71, 95% CI 0.53-0.96.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2136975483:e2",
+      "claim_id": "openalex:W2136975483:c2",
+      "description": "Cox proportional hazard models controlling for confounders; adjusted HR for incident Alzheimer dementia 0.58, 95% CI 0.38-0.89.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2136975483:e3",
+      "claim_id": "openalex:W2136975483:c3",
+      "description": "Reported that all hazard ratios for quantity and type of alcohol were found to be lower than 1.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2136975483:e4",
+      "claim_id": "openalex:W2136975483:c4",
+      "description": "Conclusion of the study based on the adjusted hazard ratios for overall and Alzheimer dementia in the 75+ cohort.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2136975483:m1",
+      "paper_id": "openalex:W2136975483",
+      "name": "Prospective cohort study with Cox proportional hazard models",
+      "description": "Three-wave prospective follow-up (baseline, 1.5 and 3 years) of dementia-free adults aged 75+ attending German general practitioners, using structured clinical interviews and DSM-IV dementia diagnoses to relate current alcohol consumption to incident dementia.",
+      "datasets": [
+        "German primary care attendees aged 75+ (n=3,202 dementia-free at baseline)"
+      ],
+      "conditions": [
+        "Structured clinical interviews",
+        "DSM-IV dementia diagnoses",
+        "Baseline, 1.5-year and 3-year follow-up",
+        "Alcohol quantity in grams of ethanol and type (wine, beer, mixed beverages)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.202419Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

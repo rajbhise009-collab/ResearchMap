@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W3208225695",
+  "claims": [
+    {
+      "id": "openalex:W3208225695:c1",
+      "paper_id": "openalex:W3208225695",
+      "text": "Public health messages increased COVID-19 vaccination intentions among unvaccinated Medicaid managed care members.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3208225695:c2",
+      "paper_id": "openalex:W3208225695",
+      "text": "None of the randomized treatments (financial incentives, public health messages, appointment scheduler) increased overall SARS-CoV-2 vaccination rates within 30 days.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3208225695:c3",
+      "paper_id": "openalex:W3208225695",
+      "text": "Financial incentives and negative messages decreased vaccination rates for some subgroups.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3208225695:c4",
+      "paper_id": "openalex:W3208225695",
+      "text": "Financial incentives and other behavioral nudges do not meaningfully increase SARS-CoV-2 vaccination rates among the vaccine hesitant.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3208225695:e1",
+      "claim_id": "openalex:W3208225695:c1",
+      "description": "While messages increased vaccination intentions, none of the treatments increased overall vaccination rates.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3208225695:e2",
+      "claim_id": "openalex:W3208225695:c2",
+      "description": "None of the treatments increased overall vaccination rates.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3208225695:e3",
+      "claim_id": "openalex:W3208225695:c3",
+      "description": "Consistent with backlash concerns, financial incentives and negative messages decreased vaccination rates for some subgroups.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3208225695:e4",
+      "claim_id": "openalex:W3208225695:c4",
+      "description": "Financial incentives and other behavioral nudges do not meaningfully increase SARS-CoV-2 vaccination rates amongst the vaccine hesitant.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3208225695:m1",
+      "paper_id": "openalex:W3208225695",
+      "name": "Randomized controlled trial of financial incentives, public health messages, and behavioral nudges",
+      "description": "Unvaccinated Medicaid managed care members were randomly assigned to $10 or $50 incentives, different public health messages, a simple appointment scheduler, or control, with outcomes measured as vaccination intentions and uptake within 30 days.",
+      "datasets": [
+        "Medicaid managed care health plan members"
+      ],
+      "conditions": [
+        "unvaccinated",
+        "mid-2021 intervention period",
+        "30-day follow-up window"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.532726Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,142 @@
+{
+  "paper_id": "openalex:W2147665626",
+  "claims": [
+    {
+      "id": "openalex:W2147665626:c1",
+      "paper_id": "openalex:W2147665626",
+      "text": "Most ecological studies suggested that wine was more effective in reducing risk of mortality from heart disease than beer or spirits.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147665626:c2",
+      "paper_id": "openalex:W2147665626",
+      "text": "The three case-control studies, taken together, did not suggest that one type of drink was more cardioprotective than the others.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147665626:c3",
+      "paper_id": "openalex:W2147665626",
+      "text": "Of the 10 prospective cohort studies, four found a significant inverse association between risk of heart disease and moderate wine drinking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147665626:c4",
+      "paper_id": "openalex:W2147665626",
+      "text": "Of the 10 prospective cohort studies, four found a significant inverse association between risk of heart disease and moderate beer drinking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147665626:c5",
+      "paper_id": "openalex:W2147665626",
+      "text": "Of the 10 prospective cohort studies, four found a significant inverse association between risk of heart disease and moderate spirits drinking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147665626:c6",
+      "paper_id": "openalex:W2147665626",
+      "text": "All alcoholic drinks are linked with lower risk of coronary heart disease.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147665626:c7",
+      "paper_id": "openalex:W2147665626",
+      "text": "A substantial portion of the cardioprotective benefit is from alcohol rather than other components of each type of drink.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2147665626:e1",
+      "claim_id": "openalex:W2147665626:c1",
+      "description": "Results: Most ecological studies suggested that wine was more effective in reducing risk of mortality from heart disease than beer or spirits.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2147665626:e2",
+      "claim_id": "openalex:W2147665626:c2",
+      "description": "Taken together, the three case-control studies did not suggest that one type of drink was more cardioprotective than the others.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2147665626:e3",
+      "claim_id": "openalex:W2147665626:c3",
+      "description": "Of the 10 prospective cohort studies, four found a significant inverse association between risk of heart disease and moderate wine drinking.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2147665626:e4",
+      "claim_id": "openalex:W2147665626:c4",
+      "description": "Of the 10 prospective cohort studies, four found a significant inverse association between risk of heart disease and moderate beer drinking.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2147665626:e5",
+      "claim_id": "openalex:W2147665626:c5",
+      "description": "Of the 10 prospective cohort studies, four found a significant inverse association between risk of heart disease and moderate spirits drinking.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2147665626:e6",
+      "claim_id": "openalex:W2147665626:c6",
+      "description": "Conclusions: Results from observational studies provide strong evidence that all alcoholic drinks are linked with lower risk.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2147665626:e7",
+      "claim_id": "openalex:W2147665626:c7",
+      "description": "Thus, a substantial portion of the benefit is from alcohol rather than other components of each type of drink.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2147665626:m1",
+      "paper_id": "openalex:W2147665626",
+      "name": "Systematic review of ecological, case-control, and cohort studies",
+      "description": "Systematic review summarising published ecological, case-control, and prospective cohort studies on specific alcoholic drink types and coronary heart disease risk.",
+      "datasets": [
+        "12 ecological studies",
+        "3 case-control studies",
+        "10 prospective cohort studies"
+      ],
+      "conditions": [
+        "moderate alcohol consumption",
+        "consumption of beer, wine, and spirits",
+        "coronary heart disease morbidity and mortality"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2147665626:l1",
+      "paper_id": "openalex:W2147665626",
+      "text": "Ecological studies are the basis for the wine-superiority suggestion, and ecological designs cannot link consumption to individual risk.",
+      "normalized_category": "ecological-study-design",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2147665626:l2",
+      "paper_id": "openalex:W2147665626",
+      "text": "Only three case-control studies were available, limiting the evidence base for drink-type comparisons.",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.220919Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

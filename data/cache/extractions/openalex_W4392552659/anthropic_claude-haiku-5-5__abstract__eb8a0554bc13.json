@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W4392552659",
+  "claims": [
+    {
+      "id": "openalex:W4392552659:c1",
+      "paper_id": "openalex:W4392552659",
+      "text": "Growth mindset has a direct and significant effect on the academic performance of students.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392552659:c2",
+      "paper_id": "openalex:W4392552659",
+      "text": "Grit has a direct and significant effect on the academic performance of students.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392552659:c3",
+      "paper_id": "openalex:W4392552659",
+      "text": "Self-efficacy has a direct and significant effect on the academic performance of students.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392552659:c4",
+      "paper_id": "openalex:W4392552659",
+      "text": "The set of non-cognitive variables (growth mindset, grit, and self-efficacy) successfully explains the academic performance of the study participants.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4392552659:e1",
+      "claim_id": "openalex:W4392552659:c1",
+      "description": "Structural equation modeling with 305 university students; growth mindset measured with ITIS and performance measured with grades from the two last semesters.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4392552659:e2",
+      "claim_id": "openalex:W4392552659:c2",
+      "description": "Structural equation modeling with 305 university students; grit measured with Grit-S and performance measured with grades from the two last semesters.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4392552659:e3",
+      "claim_id": "openalex:W4392552659:c3",
+      "description": "Structural equation modeling with 305 university students; academic self-efficacy measured with EPAESA and performance measured with grades from the two last semesters.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4392552659:e4",
+      "claim_id": "openalex:W4392552659:c4",
+      "description": "Abstract states the set of non-cognitive variables successfully explains academic performance of the study participants.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4392552659:m1",
+      "paper_id": "openalex:W4392552659",
+      "name": "Structural equation modeling of latent variables",
+      "description": "Explanatory design using structural equation modeling to test direct effects of growth mindset, self-efficacy, and grit on academic performance.",
+      "datasets": [
+        "Convenience sample of 305 Peruvian university students (58.2% women, mean age 22.8)"
+      ],
+      "conditions": [
+        "Independent variables measured with ITIS (growth mindset), Grit-S (grit), and EPAESA (academic self-efficacy)",
+        "Dependent variable measured by grades from the two last semesters"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4392552659:l1",
+      "paper_id": "openalex:W4392552659",
+      "text": "Participants were included due to convenience, i.e., a convenience sample.",
+      "normalized_category": "convenience-sampling",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.756390Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

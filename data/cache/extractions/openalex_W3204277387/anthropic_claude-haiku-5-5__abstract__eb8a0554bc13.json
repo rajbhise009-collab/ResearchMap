@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W3204277387",
+  "claims": [
+    {
+      "id": "openalex:W3204277387:c1",
+      "paper_id": "openalex:W3204277387",
+      "text": "Remote work was associated with a reduction of psychological stress responses independently of changes in job stressors, social support, sleep disturbance, and total sleep time on workdays.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3204277387:c2",
+      "paper_id": "openalex:W3204277387",
+      "text": "Remote work was associated with a reduction of physical stress responses independently of changes in job stressors, social support, sleep disturbance, and total sleep time on workdays.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3204277387:c3",
+      "paper_id": "openalex:W3204277387",
+      "text": "Full-remote work (5 days a week) was associated with a reduction of work productivity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3204277387:e1",
+      "claim_id": "openalex:W3204277387:c1",
+      "description": "Multivariate logistic regression analysis demonstrated that remote work was associated with the reduction of psychological and physical stress responses independently of changes of job stressors, social support, sleep disturbance, and total sleep time on workdays.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3204277387:e2",
+      "claim_id": "openalex:W3204277387:c2",
+      "description": "Multivariate logistic regression analysis demonstrated that remote work was associated with the reduction of psychological and physical stress responses independently of changes of job stressors, social support, sleep disturbance, and total sleep time on workdays.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3204277387:e3",
+      "claim_id": "openalex:W3204277387:c3",
+      "description": "Remote work of 5 days a week (full-remote) was associated with the reduction of work productivity.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3204277387:m1",
+      "paper_id": "openalex:W3204277387",
+      "name": "Two-wave panel survey with multivariate logistic regression",
+      "description": "A questionnaire-based two-wave panel survey (2019 and 2020) of office workers analyzed with multivariate logistic regression adjusting for age, gender, overtime, job stressors, social support, and sleep status.",
+      "datasets": [
+        "Questionnaire survey of 3,123 office workers from 23 tertiary industries (2019 and 2020)"
+      ],
+      "conditions": [
+        "Before and after the COVID-19 pandemic",
+        "Workers who had not done remote work as of 2019",
+        "Adjustment for age, gender, overtime, job stressors, social support, and sleep status"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.403178Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,55 @@
+{
+  "paper_id": "openalex:W7250267819",
+  "claims": [
+    {
+      "id": "openalex:W7250267819:c1",
+      "paper_id": "openalex:W7250267819",
+      "text": "Karl Pearson's correlation coefficients between the four survey sections were more than 50%.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250267819:c2",
+      "paper_id": "openalex:W7250267819",
+      "text": "The correlation coefficients suggest a strong impact of excessive screen time on mental and physical health.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250267819:e1",
+      "claim_id": "openalex:W7250267819:c1",
+      "description": "Analysis of 134 respondents' 5-point Likert-scale data across four sections (screen time habits, physical health and well-being, academic and cognitive function, social and emotional impact) reported Karl Pearson's correlation coefficient between all sections as more than 50%.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250267819:e2",
+      "claim_id": "openalex:W7250267819:c2",
+      "description": "The paper states the correlation coefficients are significantly suggestive of a strong impact on mental and physical health.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250267819:m1",
+      "paper_id": "openalex:W7250267819",
+      "name": "Quantitative online survey with Pearson correlation analysis",
+      "description": "A quantitative online survey of 134 rural and urban respondents on 30-day recent data, using 5-point Likert scales across four sections, analysed with Karl Pearson's correlation coefficient.",
+      "datasets": [
+        "Online survey responses from 134 respondents (rural and urban)"
+      ],
+      "conditions": [
+        "Recent 30 days of data",
+        "5-point Likert scale",
+        "Online data collection"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.316068Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

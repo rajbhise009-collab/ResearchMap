@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W2171612522",
+  "claims": [
+    {
+      "id": "openalex:W2171612522:c1",
+      "paper_id": "openalex:W2171612522",
+      "text": "Moderate alcohol consumption before breast cancer diagnosis was modestly associated with disease-specific survival (HR 0.85, 95% CI 0.75 to 0.95, for three to six drinks/wk vs nondrinkers).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171612522:c2",
+      "paper_id": "openalex:W2171612522",
+      "text": "Overall pre-diagnosis alcohol consumption was not associated with breast cancer disease-specific survival.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171612522:c3",
+      "paper_id": "openalex:W2171612522",
+      "text": "Alcohol consumption after breast cancer diagnosis was not associated with disease-specific survival (HR 0.80, 95% CI 0.49 to 1.32, for three to six drinks/wk vs nondrinkers).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171612522:c4",
+      "paper_id": "openalex:W2171612522",
+      "text": "Women consuming moderate alcohol levels before or after diagnosis had better cardiovascular survival than nondrinkers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171612522:c5",
+      "paper_id": "openalex:W2171612522",
+      "text": "Women consuming moderate alcohol levels before or after diagnosis had better overall survival than nondrinkers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171612522:c6",
+      "paper_id": "openalex:W2171612522",
+      "text": "Survival associations did not vary by beverage type.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2171612522:e1",
+      "claim_id": "openalex:W2171612522:c1",
+      "description": "Based on a quadratic analysis, moderate alcohol consumption before diagnosis was modestly associated with disease-specific survival (HR = 0.85 [95% CI, 0.75 to 0.95] for three to six drinks/wk).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2171612522:e2",
+      "claim_id": "openalex:W2171612522:c2",
+      "description": "Overall alcohol consumption before diagnosis was not associated with disease-specific survival, but a suggestion favoring moderate consumption was found.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2171612522:e3",
+      "claim_id": "openalex:W2171612522:c3",
+      "description": "Alcohol consumption after diagnosis was not associated with disease-specific survival (HR = 0.80 [95% CI, 0.49 to 1.32] for three to six drinks/wk); subsample of 4,881 women.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2171612522:e4",
+      "claim_id": "openalex:W2171612522:c4",
+      "description": "Women consuming moderate levels of alcohol, either before or after diagnosis, experienced better cardiovascular and overall survival than nondrinkers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2171612522:e5",
+      "claim_id": "openalex:W2171612522:c5",
+      "description": "Women consuming moderate levels of alcohol, either before or after diagnosis, experienced better cardiovascular and overall survival than nondrinkers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2171612522:e6",
+      "claim_id": "openalex:W2171612522:c6",
+      "description": "Results did not vary by beverage type.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2171612522:m1",
+      "paper_id": "openalex:W2171612522",
+      "name": "Prospective cohort analysis of pre- and postdiagnostic alcohol intake with hazard ratio estimation",
+      "description": "Cohort study estimating hazard ratios for disease-specific, cardiovascular, and overall survival by pre- and postdiagnostic alcohol intake using a quadratic analysis.",
+      "datasets": [
+        "Cohort of 22,890 women with incident invasive breast cancer from Wisconsin, Massachusetts, and New Hampshire"
+      ],
+      "conditions": [
+        "Women diagnosed at ages 20 to 79 (diagnosis years printed as 198 to 200)",
+        "Median follow-up of 11.3 years",
+        "Postdiagnostic intake reported by a subsample of 4,881 women"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2171612522:l1",
+      "paper_id": "openalex:W2171612522",
+      "text": "Postdiagnostic alcohol intake was reported only by a subsample of 4,881 women, and the resulting confidence intervals are wide.",
+      "normalized_category": "small-subsample-wide-ci",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.251407Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

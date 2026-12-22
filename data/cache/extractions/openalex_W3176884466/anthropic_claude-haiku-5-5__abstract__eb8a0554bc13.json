@@ -1,0 +1,77 @@
+{
+  "paper_id": "openalex:W3176884466",
+  "claims": [
+    {
+      "id": "openalex:W3176884466:c1",
+      "paper_id": "openalex:W3176884466",
+      "text": "Varying seemingly irrelevant contextual features increased hand hygiene compliance among hospital visitors from a baseline of 0.4%-19.7%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3176884466:c2",
+      "paper_id": "openalex:W3176884466",
+      "text": "Varying seemingly irrelevant contextual features increased hand hygiene compliance to 47.6% during COVID-19.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3176884466:c3",
+      "paper_id": "openalex:W3176884466",
+      "text": "The national hand hygiene compliance campaign had no direct statistically significant effect on hand hygiene compliance.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3176884466:c4",
+      "paper_id": "openalex:W3176884466",
+      "text": "A field experiment observed 46,435 hospital visitors over 50 days across eight variations in the salience, placement and assertion of hand sanitizer in the hospital foyer.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3176884466:e1",
+      "claim_id": "openalex:W3176884466:c1",
+      "description": "Our experiment found that varying seemingly irrelevant features increased HHC from a baseline of 0.4%-19.7% (47.6% during COVID-19).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3176884466:e2",
+      "claim_id": "openalex:W3176884466:c2",
+      "description": "Our experiment found that varying seemingly irrelevant features increased HHC from a baseline of 0.4%-19.7% (47.6% during COVID-19).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3176884466:e3",
+      "claim_id": "openalex:W3176884466:c3",
+      "description": "The experiment also found that the national HHC-campaign had no direct statistically significant effect on HHC.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3176884466:m1",
+      "paper_id": "openalex:W3176884466",
+      "name": "Field experiment on hand sanitizer salience, placement and assertion in hospital foyer",
+      "description": "Field experimental design observing hand hygiene compliance of hospital visitors upon hospital entry across eight variations of hand sanitizer salience, placement and assertion, including a national campaign period and a COVID-19 follow-up.",
+      "datasets": [
+        "Observed hand hygiene compliance of 46,435 hospital visitors over 50 days"
+      ],
+      "conditions": [
+        "Eight variations of hand sanitizer salience, placement and assertion in the hospital foyer",
+        "Presence of the yearly national hand hygiene compliance campaign",
+        "Follow-up during the COVID-19 pandemic"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.531221Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

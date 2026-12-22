@@ -1,0 +1,103 @@
+{
+  "paper_id": "openalex:W1966703276",
+  "claims": [
+    {
+      "id": "openalex:W1966703276:c1",
+      "paper_id": "openalex:W1966703276",
+      "text": "Alcohol consumption is associated with poorer adherence to diabetes self-care behaviours in adults with diabetes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1966703276:c2",
+      "paper_id": "openalex:W1966703276",
+      "text": "In adjusted models, there is a gradient of increasing risk for poor adherence to diabetes self-care behaviours with increasing alcohol consumption, starting with those who consume even one drink a day.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1966703276:c3",
+      "paper_id": "openalex:W1966703276",
+      "text": "Former drinkers had the greatest compliance with each self-care behaviour, except for current smoking.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1966703276:c4",
+      "paper_id": "openalex:W1966703276",
+      "text": "Current alcohol consumption was reported by 50.8% of adults with diabetes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1966703276:c5",
+      "paper_id": "openalex:W1966703276",
+      "text": "Alcohol consumption is a marker for poorer adherence to diabetes self-care behaviours.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1966703276:e1",
+      "claim_id": "openalex:W1966703276:c1",
+      "description": "Multiple logistic regression of alcohol consumption against six self-care behaviours in 65,996 adults with diabetes from Kaiser Permanente Northern California (1994-1997 survey).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1966703276:e2",
+      "claim_id": "openalex:W1966703276:c2",
+      "description": "In adjusted models, we observed a gradient of increasing risk for poor adherence to diabetes self-care behaviours with increasing alcohol consumption, starting with those who consume even one drink a day.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1966703276:e3",
+      "claim_id": "openalex:W1966703276:c3",
+      "description": "Former drinkers had the greatest compliance with each self-care behaviour, except for current smoking.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1966703276:e4",
+      "claim_id": "openalex:W1966703276:c4",
+      "description": "Current alcohol consumption was reported by 50.8% of adults with diabetes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1966703276:e5",
+      "claim_id": "openalex:W1966703276:c5",
+      "description": "Alcohol consumption is a marker for poorer adherence to diabetes self-care behaviours.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1966703276:m1",
+      "paper_id": "openalex:W1966703276",
+      "name": "Multiple logistic regression of alcohol consumption and diabetes self-care adherence",
+      "description": "Electronic-record and survey-based cohort analysis associating average daily alcohol intake with adherence to self-monitoring of blood glucose, HbA1c testing, diabetes medications, smoking, and diet/exercise.",
+      "datasets": [
+        "Kaiser Permanente Northern California 1994-1997 survey responders with diabetes (n=65,996)"
+      ],
+      "conditions": [
+        "Average number of drinks/day in the past year",
+        "Adjusted models"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W1966703276:f1",
+      "paper_id": "openalex:W1966703276",
+      "text": "Examine the trade-offs between cardiovascular benefits of moderate alcohol intake and potential risk of lower adherence to self-care behaviours in patients with diabetes.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.065378Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

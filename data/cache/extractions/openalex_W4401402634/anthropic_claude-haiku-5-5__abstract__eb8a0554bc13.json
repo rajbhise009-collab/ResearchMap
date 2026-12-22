@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W4401402634",
+  "claims": [
+    {
+      "id": "openalex:W4401402634:c1",
+      "paper_id": "openalex:W4401402634",
+      "text": "Remote work resulted in increased enjoyment, satisfaction, and motivation among employees.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401402634:c2",
+      "paper_id": "openalex:W4401402634",
+      "text": "Remote work improved job performance through the mediating variables of work environment, employee productivity, and work-life balance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401402634:c3",
+      "paper_id": "openalex:W4401402634",
+      "text": "The findings have potential external validity among other countries affected by the COVID-19 pandemic.",
+      "type": "finding",
+      "confidence": 0.4,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4401402634:e1",
+      "claim_id": "openalex:W4401402634:c1",
+      "description": "Data from an online Likert-scale survey of 300 respondents in Syria analyzed with structural equation modelling; results indicated increased enjoyment, satisfaction, and motivation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4401402634:e2",
+      "claim_id": "openalex:W4401402634:c2",
+      "description": "Structural equation modelling of 300 survey respondents in Syria indicated that remote work improved job performance via the mediating variables.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4401402634:e3",
+      "claim_id": "openalex:W4401402634:c3",
+      "description": "The abstract notes the research focuses on Syria, with potential for external validity among other COVID-19-affected countries; no cross-country data reported.",
+      "strength": 0.2
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4401402634:m1",
+      "paper_id": "openalex:W4401402634",
+      "name": "Online Likert-scale survey with structural equation modelling",
+      "description": "Questionnaire designed to capture COVID-19 effects, distributed online to workers, analyzed with structural equation modelling.",
+      "datasets": [
+        "Online survey responses from 300 respondents in Syria (survey emailed to about 2650 employees and shared on social media)"
+      ],
+      "conditions": [
+        "COVID-19 pandemic context",
+        "Workers in Syria"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4401402634:l1",
+      "paper_id": "openalex:W4401402634",
+      "text": "The research focuses on examining benefits within the context of Syria, so generalizability to other settings is not directly established.",
+      "normalized_category": "geographic-scope-limited",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.493490Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

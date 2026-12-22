@@ -1,0 +1,148 @@
+{
+  "paper_id": "openalex:W3127234215",
+  "claims": [
+    {
+      "id": "openalex:W3127234215:c1",
+      "paper_id": "openalex:W3127234215",
+      "text": "A six-session intervention program was designed to enhance children's math motivation by simultaneously strengthening growth mindsets and weakening gender stereotypes.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127234215:c2",
+      "paper_id": "openalex:W3127234215",
+      "text": "Repeated measures ANOVA revealed significant Group × Time interactions for all outcomes except test anxiety.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127234215:c3",
+      "paper_id": "openalex:W3127234215",
+      "text": "Growth mindset, perceived competence, persistence, and achievement of the intervention group increased from pretest to posttest.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127234215:c4",
+      "paper_id": "openalex:W3127234215",
+      "text": "Growth mindset, perceived competence, persistence, and achievement of the control group decreased from pretest to posttest.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127234215:c5",
+      "paper_id": "openalex:W3127234215",
+      "text": "Gender stereotypic beliefs exhibited the opposite pattern to the outcome measures from pretest to posttest.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127234215:c6",
+      "paper_id": "openalex:W3127234215",
+      "text": "Growth mindset and gender stereotypes correlated negatively only for the intervention group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127234215:c7",
+      "paper_id": "openalex:W3127234215",
+      "text": "Path analysis showed that students' growth mindset after the intervention directly predicted their math persistence and achievement.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127234215:c8",
+      "paper_id": "openalex:W3127234215",
+      "text": "Path analysis showed that students' growth mindset after the intervention indirectly predicted math persistence and achievement via perceived competence in math.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3127234215:e1",
+      "claim_id": "openalex:W3127234215:c1",
+      "description": "We tested the effectiveness of the intervention program designed to enhance children's math motivation by simultaneously strengthening their growth mindsets and weakening their gender stereotypes. Both the intervention and control programs consisted of six bi-weekly 40-min sessions.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3127234215:e2",
+      "claim_id": "openalex:W3127234215:c2",
+      "description": "Repeated measures analyses of variance with group (intervention vs. control) and time (pretest vs. posttest) revealed significant Group × Time interactions for all outcomes but test anxiety.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W3127234215:e3",
+      "claim_id": "openalex:W3127234215:c3",
+      "description": "Growth mindset, perceived competence, persistence, and achievement of the intervention group increased, while those of the control group decreased.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W3127234215:e4",
+      "claim_id": "openalex:W3127234215:c4",
+      "description": "Growth mindset, perceived competence, persistence, and achievement of the control group decreased, while those of the intervention group increased.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W3127234215:e5",
+      "claim_id": "openalex:W3127234215:c5",
+      "description": "Gender stereotypic beliefs exhibited the opposite pattern.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3127234215:e6",
+      "claim_id": "openalex:W3127234215:c6",
+      "description": "Growth mindset and gender stereotypes correlated negatively only for the intervention group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3127234215:e7",
+      "claim_id": "openalex:W3127234215:c7",
+      "description": "Path analysis demonstrated that the growth mindset of students after the intervention predicted their math persistence and achievement directly.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3127234215:e8",
+      "claim_id": "openalex:W3127234215:c8",
+      "description": "Path analysis demonstrated that the growth mindset of students after the intervention predicted their math persistence and achievement indirectly via their perceived competence in math.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3127234215:m1",
+      "paper_id": "openalex:W3127234215",
+      "name": "Mindset and gender-stereotype intervention with repeated-measures ANOVA",
+      "description": "Six bi-weekly 40-minute school-hour sessions over three months compared an intervention program against a control program using pretest/posttest repeated-measures ANOVA with group and time factors.",
+      "datasets": [],
+      "conditions": [
+        "intervention vs. control group",
+        "pretest vs. posttest",
+        "administered during regular school hours",
+        "six bi-weekly 40-min sessions over three months"
+      ]
+    },
+    {
+      "id": "openalex:W3127234215:m2",
+      "paper_id": "openalex:W3127234215",
+      "name": "Path analysis",
+      "description": "Path analysis was used to model relations among post-intervention growth mindset, perceived competence, math persistence, and achievement.",
+      "datasets": [],
+      "conditions": [
+        "post-intervention measures"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.690669Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,133 @@
+{
+  "paper_id": "openalex:W2807956541",
+  "claims": [
+    {
+      "id": "openalex:W2807956541:c1",
+      "paper_id": "openalex:W2807956541",
+      "text": "In a large field experiment, the most effective intervention increased average savings deposits by about 50%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2807956541:c2",
+      "paper_id": "openalex:W2807956541",
+      "text": "The most effective intervention combined a choice architecture intervention with a message highlighting the need to save for emergencies.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2807956541:c3",
+      "paper_id": "openalex:W2807956541",
+      "text": "The choice architecture intervention increased savings deposits independently of messaging.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2807956541:c4",
+      "paper_id": "openalex:W2807956541",
+      "text": "The messaging intervention increased savings deposits independently of choice architecture.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2807956541:c5",
+      "paper_id": "openalex:W2807956541",
+      "text": "Mention of a savings option did not increase allocations by itself.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2807956541:c6",
+      "paper_id": "openalex:W2807956541",
+      "text": "A heavy emphasis on savings increased allocations to savings.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2807956541:c7",
+      "paper_id": "openalex:W2807956541",
+      "text": "The ability to easily put money into savings increased allocations to savings.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2807956541:e1",
+      "claim_id": "openalex:W2807956541:c1",
+      "description": "Abstract: the most effective intervention increased the average savings deposits by about 50% in a large field experiment.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2807956541:e2",
+      "claim_id": "openalex:W2807956541:c2",
+      "description": "Abstract: the most effective treatment consisted of a choice architecture intervention combined with a message highlighting the need to save for emergencies, delivered as people filed taxes online.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2807956541:e3",
+      "claim_id": "openalex:W2807956541:c3",
+      "description": "Abstract: the first follow-up experiment showed that the choice architecture and messaging interventions increased savings deposits independently.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2807956541:e4",
+      "claim_id": "openalex:W2807956541:c4",
+      "description": "Abstract: the first follow-up experiment showed that the choice architecture and messaging interventions increased savings deposits independently.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2807956541:e5",
+      "claim_id": "openalex:W2807956541:c5",
+      "description": "Abstract: the mention of a savings option did not increase allocations by itself in the component experiment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2807956541:e6",
+      "claim_id": "openalex:W2807956541:c6",
+      "description": "Abstract: a heavy emphasis on savings increased allocations in the component experiment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2807956541:e7",
+      "claim_id": "openalex:W2807956541:c7",
+      "description": "Abstract: the ability to easily put money into savings increased allocations in the component experiment.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2807956541:m1",
+      "paper_id": "openalex:W2807956541",
+      "name": "Large-scale field experiment with choice architecture and savings messaging at online tax filing",
+      "description": "Randomized field intervention delivered during online tax filing to increase tax-refund savings deposits.",
+      "datasets": [],
+      "conditions": [
+        "low- and moderate-income consumers filing taxes online",
+        "tax-refund savings context"
+      ]
+    },
+    {
+      "id": "openalex:W2807956541:m2",
+      "paper_id": "openalex:W2807956541",
+      "name": "Simulated tax-time follow-up experiments",
+      "description": "Two follow-up experiments that simulated the tax-time situation and parsed intervention components.",
+      "datasets": [],
+      "conditions": [
+        "simulated tax-time situation",
+        "individual intervention elements tested separately"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.518664Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

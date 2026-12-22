@@ -1,0 +1,151 @@
+{
+  "paper_id": "openalex:W2022184380",
+  "claims": [
+    {
+      "id": "openalex:W2022184380:c1",
+      "paper_id": "openalex:W2022184380",
+      "text": "An extensive search of the English-language literature identified 62 epidemiologic studies that examined the relation between moderate alcohol consumption and risk of stroke.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2022184380:c2",
+      "paper_id": "openalex:W2022184380",
+      "text": "A J-shaped association between moderate drinking and ischemic stroke has been found in predominantly white populations.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2022184380:c3",
+      "paper_id": "openalex:W2022184380",
+      "text": "Little (if any) association between moderate drinking and ischemic stroke has been found among Japanese populations.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2022184380:c4",
+      "paper_id": "openalex:W2022184380",
+      "text": "Moderate drinking increases risk of intracerebral hemorrhage in diverse populations.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2022184380:c5",
+      "paper_id": "openalex:W2022184380",
+      "text": "Moderate drinking increases risk of subarachnoid hemorrhage in diverse populations.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2022184380:c6",
+      "paper_id": "openalex:W2022184380",
+      "text": "There is insufficient epidemiologic evidence to conclude whether recent alcohol use affects risk of ischemic stroke.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2022184380:c7",
+      "paper_id": "openalex:W2022184380",
+      "text": "There is insufficient epidemiologic evidence to conclude whether recent alcohol use affects risk of hemorrhagic stroke.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2022184380:c8",
+      "paper_id": "openalex:W2022184380",
+      "text": "The distinctive associations by stroke subtype and population help explain contradictory reports on the relation between moderate alcohol consumption and risk of stroke.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2022184380:e1",
+      "claim_id": "openalex:W2022184380:c1",
+      "description": "An extensive search of the English-language literature identified 62 epidemiologic studies that examined the relation between moderate alcohol consumption and risk of stroke.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2022184380:e2",
+      "claim_id": "openalex:W2022184380:c2",
+      "description": "a J-shaped association has been found in predominantly white populations",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2022184380:e3",
+      "claim_id": "openalex:W2022184380:c3",
+      "description": "while little (if any) association has been found among Japanese",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2022184380:e4",
+      "claim_id": "openalex:W2022184380:c4",
+      "description": "moderate drinking increases risk of both intracerebral and subarachnoid hemorrhage in diverse populations",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2022184380:e5",
+      "claim_id": "openalex:W2022184380:c5",
+      "description": "moderate drinking increases risk of both intracerebral and subarachnoid hemorrhage in diverse populations",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2022184380:e6",
+      "claim_id": "openalex:W2022184380:c6",
+      "description": "There is insufficient epidemiologic evidence to conclude whether recent alcohol use affects risk of either ischemic or hemorrhagic stroke.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2022184380:e7",
+      "claim_id": "openalex:W2022184380:c7",
+      "description": "There is insufficient epidemiologic evidence to conclude whether recent alcohol use affects risk of either ischemic or hemorrhagic stroke.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2022184380:e8",
+      "claim_id": "openalex:W2022184380:c8",
+      "description": "These distinctive associations help explain contradictory reports on the relation between moderate alcohol consumption and risk of stroke.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2022184380:m1",
+      "paper_id": "openalex:W2022184380",
+      "name": "Systematic literature review of epidemiologic studies",
+      "description": "An extensive English-language literature search identifying 62 epidemiologic studies on moderate alcohol consumption and stroke risk, synthesized narratively.",
+      "datasets": [],
+      "conditions": [
+        "English-language literature only",
+        "moderate drinking defined as less than 60 g ethanol/day"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2022184380:l1",
+      "paper_id": "openalex:W2022184380",
+      "text": "There is insufficient epidemiologic evidence to conclude whether recent alcohol use affects risk of either ischemic or hemorrhagic stroke.",
+      "normalized_category": "insufficient-evidence-recent-use",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2022184380:f1",
+      "paper_id": "openalex:W2022184380",
+      "text": "The importance of continued research in this area is emphasized, given the high prevalence of alcohol use worldwide and opportunities for primary prevention.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.101830Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

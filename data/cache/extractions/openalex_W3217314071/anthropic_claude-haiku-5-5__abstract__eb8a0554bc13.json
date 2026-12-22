@@ -1,0 +1,75 @@
+{
+  "paper_id": "openalex:W3217314071",
+  "claims": [
+    {
+      "id": "openalex:W3217314071:c1",
+      "paper_id": "openalex:W3217314071",
+      "text": "Competing remotely versus offline in a face-to-face setting is associated with a statistically and economically significant decrease in individual cognitive (chess) performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3217314071:c2",
+      "paper_id": "openalex:W3217314071",
+      "text": "The remote-versus-offline performance effect size decreases over time.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3217314071:c3",
+      "paper_id": "openalex:W3217314071",
+      "text": "The decreasing effect size suggests individuals adapt to the new remote setting.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3217314071:c4",
+      "paper_id": "openalex:W3217314071",
+      "text": "Chess move quality and associated errors are assessed using a powerful chess engine based on artificial intelligence.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3217314071:e1",
+      "claim_id": "openalex:W3217314071:c1",
+      "description": "Abstract: 'we find a statistically and economically significant decrease in performance when an individual competes remotely versus offline in a face-to-face setting.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3217314071:e2",
+      "claim_id": "openalex:W3217314071:c2",
+      "description": "Abstract: 'The effect size decreases over time, suggesting an adaptation to the new remote setting.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3217314071:e3",
+      "claim_id": "openalex:W3217314071:c4",
+      "description": "Abstract: 'Using the artificial intelligence embodied in a powerful chess engine to assess the quality of chess moves and associated errors.'",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3217314071:m1",
+      "paper_id": "openalex:W3217314071",
+      "name": "Chess-engine move-quality analysis of online versus offline tournaments",
+      "description": "Uses an AI chess engine to score the quality of players' moves and errors, compared across remote (online) and offline tournament settings during COVID-19.",
+      "datasets": [],
+      "conditions": [
+        "remote (online) competition",
+        "offline face-to-face competition",
+        "COVID-19 pandemic period"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.408329Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

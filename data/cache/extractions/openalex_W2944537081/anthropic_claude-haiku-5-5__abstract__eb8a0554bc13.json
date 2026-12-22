@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W2944537081",
+  "claims": [
+    {
+      "id": "openalex:W2944537081:c1",
+      "paper_id": "openalex:W2944537081",
+      "text": "Brazilian adolescents who attended schools without meals offered through the PNAE had a higher probability of regularly (≥5 times/week) consuming ultra-processed salty foods (PR = 1.06, CI = 1.01-1.11) compared to those who attended schools that offered PNAE meals.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2944537081:c2",
+      "paper_id": "openalex:W2944537081",
+      "text": "Brazilian adolescents who attended schools without meals offered through the PNAE had a higher probability of regularly (≥5 times/week) consuming soft drinks (PR = 1.08, CI = 1.03-1.14) compared to those who attended schools that offered PNAE meals.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2944537081:c3",
+      "paper_id": "openalex:W2944537081",
+      "text": "The presence of a school cafeteria was associated with a higher probability of consuming industrialized/ultra-processed salty foods (PR = 1.05, CI = 1.02-1.08).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2944537081:c4",
+      "paper_id": "openalex:W2944537081",
+      "text": "The presence of a school cafeteria was associated with a higher probability of consuming industrialized/ultra-processed sweets (PR = 1.09, CI = 1.07-1.11).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2944537081:c5",
+      "paper_id": "openalex:W2944537081",
+      "text": "The presence of a school cafeteria was associated with a higher probability of consuming soft drinks (PR = 1.10, CI = 1.07-1.13).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2944537081:c6",
+      "paper_id": "openalex:W2944537081",
+      "text": "School meals appear to be associated with the consumption of ultra-processed foods by Brazilian adolescents.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2944537081:e1",
+      "claim_id": "openalex:W2944537081:c1",
+      "description": "Poisson regression multivariate analysis on 102,072 adolescents from the National School Health Survey 2015; PR = 1.06, CI = 1.01-1.11 for regular consumption of ultra-processed salty foods.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2944537081:e2",
+      "claim_id": "openalex:W2944537081:c2",
+      "description": "Poisson regression multivariate analysis on 102,072 adolescents from the National School Health Survey 2015; PR = 1.08, CI = 1.03-1.14 for regular soft drink consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2944537081:e3",
+      "claim_id": "openalex:W2944537081:c3",
+      "description": "Poisson regression multivariate analysis; PR = 1.05, CI = 1.02-1.08 for salty foods associated with school cafeteria presence.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2944537081:e4",
+      "claim_id": "openalex:W2944537081:c4",
+      "description": "Poisson regression multivariate analysis; PR = 1.09, CI = 1.07-1.11 for sweets associated with school cafeteria presence.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2944537081:e5",
+      "claim_id": "openalex:W2944537081:c5",
+      "description": "Poisson regression multivariate analysis; PR = 1.10, CI = 1.07-1.13 for soft drinks associated with school cafeteria presence.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2944537081:m1",
+      "paper_id": "openalex:W2944537081",
+      "name": "Cross-sectional analysis with Poisson regression",
+      "description": "Cross-sectional study using Poisson regression multivariate analysis to estimate prevalence ratios for school cafeteria and PNAE meal exposure and ultra-processed food consumption.",
+      "datasets": [
+        "National School Health Survey 2015 (PeNSE) database"
+      ],
+      "conditions": [
+        "Adolescents aged 11-19 years enrolled in 9th grade",
+        "n = 102,072",
+        "Regular consumption defined as ≥5 times/week"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.815853Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

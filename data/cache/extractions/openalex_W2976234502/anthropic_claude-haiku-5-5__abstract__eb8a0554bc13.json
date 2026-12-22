@@ -1,0 +1,100 @@
+{
+  "paper_id": "openalex:W2976234502",
+  "claims": [
+    {
+      "id": "openalex:W2976234502:c1",
+      "paper_id": "openalex:W2976234502",
+      "text": "High reports of health-related stereotype threats significantly predicted high reports of fear of the physician",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2976234502:c2",
+      "paper_id": "openalex:W2976234502",
+      "text": "High reports of health-related stereotype threats slightly but significantly predicted reported delays in seeking mental health services",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2976234502:c3",
+      "paper_id": "openalex:W2976234502",
+      "text": "Health-related stereotype threats significantly predicted self-reported poor mental health outcomes",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2976234502:c4",
+      "paper_id": "openalex:W2976234502",
+      "text": "Health-related stereotype threats significantly predicted high rates of negative affect scores (anxiety, depression)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2976234502:c5",
+      "paper_id": "openalex:W2976234502",
+      "text": "Health-related stereotype threats did not significantly predict positive affect scores",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2976234502:e1",
+      "claim_id": "openalex:W2976234502:c1",
+      "description": "F (1,91) = 9.844, p < .005",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2976234502:e2",
+      "claim_id": "openalex:W2976234502:c2",
+      "description": "χ2(1) = 4.220, p < .05",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2976234502:e3",
+      "claim_id": "openalex:W2976234502:c3",
+      "description": "F (1,90) = 4.545, p < .05",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2976234502:e4",
+      "claim_id": "openalex:W2976234502:c4",
+      "description": "F (1,89) = 4.933, p < .05",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2976234502:e5",
+      "claim_id": "openalex:W2976234502:c5",
+      "description": "although there was no significance related to positive affect scores",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2976234502:m1",
+      "paper_id": "openalex:W2976234502",
+      "name": "Online survey with series of regressions",
+      "description": "An online survey of an LGBT sample analyzed with a series of regressions to test whether health-related stereotype threats predict fear of physician, delayed mental health services, and poor mental health outcomes.",
+      "datasets": [
+        "LGBT sample online survey"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2976234502:f1",
+      "paper_id": "openalex:W2976234502",
+      "text": "Recommendations and future study will also be discussed",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:12.612805Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W1973760475",
+  "claims": [
+    {
+      "id": "openalex:W1973760475:c1",
+      "paper_id": "openalex:W1973760475",
+      "text": "Men achieve higher response accuracy than women on surveys of political knowledge.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1973760475:c2",
+      "paper_id": "openalex:W1973760475",
+      "text": "The gender difference in political knowledge scores is reliably moderated by the alleged diagnosticity of the question set and by the gender of the interviewer.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1973760475:c3",
+      "paper_id": "openalex:W1973760475",
+      "text": "Women's political knowledge scores were not reliably different from men's when the survey was portrayed as nondiagnostic and when women were interviewed by female interviewers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1973760475:c4",
+      "paper_id": "openalex:W1973760475",
+      "text": "Diagnosticity and interviewer gender had no effects on men's scores.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1973760475:c5",
+      "paper_id": "openalex:W1973760475",
+      "text": "Explicit and implicit cues reminding women of the possibility that they might confirm a negative gender stereotype can impair their retrieval of political knowledge.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1973760475:e1",
+      "claim_id": "openalex:W1973760475:c1",
+      "description": "Consistent with previous studies of political knowledge, men scored higher than women overall.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1973760475:e2",
+      "claim_id": "openalex:W1973760475:c2",
+      "description": "However, as predicted, this difference was reliably moderated by the manipulated factors.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1973760475:e3",
+      "claim_id": "openalex:W1973760475:c3",
+      "description": "Women's scores were not reliably different from men's when the survey was portrayed as nondiagnostic and when women were interviewed by female interviewers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1973760475:e4",
+      "claim_id": "openalex:W1973760475:c4",
+      "description": "Diagnosticity and interviewer gender had no effects on men's scores.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1973760475:e5",
+      "claim_id": "openalex:W1973760475:c5",
+      "description": "Consistent with previous research on stereotype threat, these results suggest that explicit and implicit cues reminding women of the possibility that they might confirm a negative gender stereotype can impair their retrieval of political knowledge.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1973760475:m1",
+      "paper_id": "openalex:W1973760475",
+      "name": "Telephone survey with manipulated survey context",
+      "description": "A telephone survey of college students' political knowledge manipulating the alleged diagnosticity of the question set and the gender of the interviewer.",
+      "datasets": [
+        "college students' responses to a telephone political knowledge survey"
+      ],
+      "conditions": [
+        "diagnostic vs. nondiagnostic framing of question set",
+        "male vs. female interviewer"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.456287Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

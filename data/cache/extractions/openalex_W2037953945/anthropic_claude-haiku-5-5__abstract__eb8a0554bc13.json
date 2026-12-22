@@ -1,0 +1,117 @@
+{
+  "paper_id": "openalex:W2037953945",
+  "claims": [
+    {
+      "id": "openalex:W2037953945:c1",
+      "paper_id": "openalex:W2037953945",
+      "text": "International statistics show a close correlation between consumption of saturated fats (dairy fats and meat fats) and mortality from coronary heart disease (CHD).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037953945:c2",
+      "paper_id": "openalex:W2037953945",
+      "text": "Epidemiological studies alone cannot prove a cause-and-effect relationship between saturated fat consumption and CHD mortality; dietary intervention trials are needed.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037953945:c3",
+      "paper_id": "openalex:W2037953945",
+      "text": "In the Finnish Mental Hospital Study, practically total replacement of dairy fats by vegetable oils in hospital diets was followed by a substantial reduction in CHD mortality in men.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037953945:c4",
+      "paper_id": "openalex:W2037953945",
+      "text": "Total mortality appeared to be reduced in the Finnish Mental Hospital Study following dietary change.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037953945:c5",
+      "paper_id": "openalex:W2037953945",
+      "text": "No causes of death other than CHD were significantly influenced by the dietary change.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037953945:c6",
+      "paper_id": "openalex:W2037953945",
+      "text": "Malignant neoplasms were not significantly influenced by the dietary change.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2037953945:e1",
+      "claim_id": "openalex:W2037953945:c1",
+      "description": "Abstract: 'International statistics indicate that there is a close correlation between the consumption of saturated fats (dairy fats and meat fats) and the mortality from coronary heart disease (CHD), and this conception has been confirmed by many epidemiological studies.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2037953945:e2",
+      "claim_id": "openalex:W2037953945:c2",
+      "description": "Abstract: 'Such studies alone, however, cannot prove the existence of a cause-and-effect relationship between these two variables; dietary intervention trials are needed.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2037953945:e3",
+      "claim_id": "openalex:W2037953945:c3",
+      "description": "Abstract: 'Practically total replacement of dairy fats by vegetable oils in the diets of these hospitals was followed by a substantial reduction in the mortality of men from CHD.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2037953945:e4",
+      "claim_id": "openalex:W2037953945:c4",
+      "description": "Abstract: 'Total mortality also appeared to be reduced.'",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2037953945:e5",
+      "claim_id": "openalex:W2037953945:c5",
+      "description": "Abstract: 'As to the causes of death other than CHD, none was significantly influenced by dietary change.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2037953945:e6",
+      "claim_id": "openalex:W2037953945:c6",
+      "description": "Abstract: 'This was also true for malignant neoplasms.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2037953945:m1",
+      "paper_id": "openalex:W2037953945",
+      "name": "Finnish Mental Hospital Study",
+      "description": "A dietary intervention trial in which dairy fats were largely replaced by vegetable oils in two hospitals near Helsinki, 1959-1971, with mortality outcomes compared.",
+      "datasets": [
+        "Patients and staff of two mental hospitals near Helsinki (1959-1971)"
+      ],
+      "conditions": [
+        "Practically total replacement of dairy fats by vegetable oils in hospital diets"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2037953945:l1",
+      "paper_id": "openalex:W2037953945",
+      "text": "Epidemiological studies alone cannot prove a cause-and-effect relationship between saturated fat consumption and mortality, so dietary intervention trials are needed.",
+      "normalized_category": "observational-evidence-not-causal",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.969647Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

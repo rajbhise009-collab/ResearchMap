@@ -1,0 +1,46 @@
+{
+  "paper_id": "openalex:W2169183312",
+  "claims": [
+    {
+      "id": "openalex:W2169183312:c1",
+      "paper_id": "openalex:W2169183312",
+      "text": "Racial stereotypes inside the classroom have a negative influence on the academic performance of Hispanic college students on standardized exams.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2169183312:c2",
+      "paper_id": "openalex:W2169183312",
+      "text": "Stereotype threat has been examined predominately between African American and White students, with limited research on how Hispanic students respond to negative racial stereotypes.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2169183312:e1",
+      "claim_id": "openalex:W2169183312:c1",
+      "description": "Data from the study suggest that racial stereotypes inside the classroom have a negative influence on the academic performance of Hispanic college students on standardized exams; the study uses a t test.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2169183312:m1",
+      "paper_id": "openalex:W2169183312",
+      "name": "t test analysis of stereotype threat on standardized test performance",
+      "description": "A t test is used to explore whether the presence of negative racial stereotypes influences the academic performance of Hispanic students on standardized tests.",
+      "datasets": [],
+      "conditions": [
+        "presence of negative racial stereotypes",
+        "absence of negative racial stereotypes"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.557824Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

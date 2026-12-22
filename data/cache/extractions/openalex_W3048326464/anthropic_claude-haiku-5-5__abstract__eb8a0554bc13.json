@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W3048326464",
+  "claims": [
+    {
+      "id": "openalex:W3048326464:c1",
+      "paper_id": "openalex:W3048326464",
+      "text": "Higher ultra-processed food consumption is positively associated with incident abdominal obesity in older adults in Spain.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3048326464:c2",
+      "paper_id": "openalex:W3048326464",
+      "text": "The odds ratio for incident abdominal obesity in the third tertile of UPF consumption compared with the lowest tertile was 1.62 (95% CI 1.04-2.54).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3048326464:c3",
+      "paper_id": "openalex:W3048326464",
+      "text": "The odds ratio for incident abdominal obesity in the second tertile of UPF consumption compared with the lowest tertile was 1.55 (95% CI 0.99-2.44).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3048326464:c4",
+      "paper_id": "openalex:W3048326464",
+      "text": "The p-value for linear trend across UPF consumption tertiles with incident abdominal obesity was 0.037.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3048326464:c5",
+      "paper_id": "openalex:W3048326464",
+      "text": "The association between UPF consumption and incident abdominal obesity remained statistically significant after adjustment for fiber consumption, very long chain omega-3 fatty acid intake, and adherence to the Mediterranean diet.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3048326464:c6",
+      "paper_id": "openalex:W3048326464",
+      "text": "Among participants without abdominal obesity at baseline, 177 developed abdominal obesity during a median follow-up of six years.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3048326464:c7",
+      "paper_id": "openalex:W3048326464",
+      "text": "The average ultra-processed food consumption in the cohort was 17% of total energy intake.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3048326464:e1",
+      "claim_id": "openalex:W3048326464:c1",
+      "description": "Results: the odds ratio for incident AO risk was 1.55 (0.99-2.44) for the second tertile and 1.62 (1.04-2.54) for the third tertile of UPF consumption, with p for linear trend 0.037; conclusion states higher UPF consumption is positively associated with incident AO in older adults in Spain.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3048326464:e2",
+      "claim_id": "openalex:W3048326464:c2",
+      "description": "Results: OR 1.62 (1.04-2.54) for the third tertile when compared to the lowest tertile of UPF consumption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3048326464:e3",
+      "claim_id": "openalex:W3048326464:c3",
+      "description": "Results: OR 1.55 (0.99-2.44) for the second tertile when compared to the lowest tertile of UPF consumption.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3048326464:e4",
+      "claim_id": "openalex:W3048326464:c4",
+      "description": "Results: p for linear trend: 0.037.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3048326464:e5",
+      "claim_id": "openalex:W3048326464:c5",
+      "description": "Results: results remained statistically significant after adjusting for potential dietary confounding factors such as fiber consumption, the intake of very long chain omega-3 fatty acids and adherence to the Mediterranean diet.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3048326464:e6",
+      "claim_id": "openalex:W3048326464:c6",
+      "description": "Results: among those participants without AO at baseline, 177 developed AO during follow-up.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3048326464:e7",
+      "claim_id": "openalex:W3048326464:c7",
+      "description": "Results: the average consumption of UPF was 17% of total energy (7% in the first tertile; 29% in the third tertile).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3048326464:m1",
+      "paper_id": "openalex:W3048326464",
+      "name": "Prospective cohort analysis with logistic regression",
+      "description": "Prospective association between UPF consumption tertiles and incident abdominal obesity over a median six-year follow-up in the Seniors-ENRICA-1 cohort, using logistic regression adjusted for sociodemographic, lifestyle, morbidity, and drug treatment variables.",
+      "datasets": [
+        "Seniors-ENRICA-1 study cohort (652 participants, mean age 67, 44% women)"
+      ],
+      "conditions": [
+        "Participants without abdominal obesity at baseline",
+        "Median follow-up of six years",
+        "Abdominal obesity defined as waist circumference ≥102 cm in men and ≥88 cm in women"
+      ]
+    },
+    {
+      "id": "openalex:W3048326464:m2",
+      "paper_id": "openalex:W3048326464",
+      "name": "NOVA-based food processing classification of dietary history",
+      "description": "Computerized validated dietary history classifying 880 foods by degree of processing under the NOVA scheme, with UPF expressed as percentage of energy and sex-specific tertiles.",
+      "datasets": [
+        "Dietary history data from Seniors-ENRICA-1 study"
+      ],
+      "conditions": [
+        "Usual diet in the previous year",
+        "Foods classified as UPF if formulated mostly or entirely from food-derived substances with little or no unaltered original food"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.840912Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

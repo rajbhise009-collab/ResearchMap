@@ -1,0 +1,61 @@
+{
+  "paper_id": "openalex:W4402461705",
+  "claims": [
+    {
+      "id": "openalex:W4402461705:c1",
+      "paper_id": "openalex:W4402461705",
+      "text": "Individuals with low growth mindset (lowest 5% on the TIS) have significantly lower passion scores than individuals with high growth mindset (highest 5% on the TIS).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402461705:c2",
+      "paper_id": "openalex:W4402461705",
+      "text": "Individuals with low growth mindset (lowest 5% on the TIS) have significantly lower grit scores than individuals with high growth mindset (highest 5% on the TIS).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402461705:c3",
+      "paper_id": "openalex:W4402461705",
+      "text": "Growth mindset should be all-encompassing in society, including in schools, sports, working life and the family.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4402461705:e1",
+      "claim_id": "openalex:W4402461705:c1",
+      "description": "Two groups with the 5% highest and 5% lowest scoring on growth mindset from 1548 participants (ages 13 to 77) were compared on passion scores measured with the eight-item Passion Scale.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4402461705:e2",
+      "claim_id": "openalex:W4402461705:c2",
+      "description": "Two groups with the 5% highest and 5% lowest scoring on growth mindset from 1548 participants (ages 13 to 77) were compared on grit scores measured with the Grit-S scale.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4402461705:m1",
+      "paper_id": "openalex:W4402461705",
+      "name": "Extreme-group comparison on Theories of Intelligence Scale",
+      "description": "Participants in the top and bottom 5% on growth mindset (TIS) were compared on passion (eight-item Passion Scale) and grit (Grit-S).",
+      "datasets": [
+        "original sample of 1548 participants aged 13 to 77"
+      ],
+      "conditions": [
+        "top 5% versus bottom 5% on growth mindset scores"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.770391Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

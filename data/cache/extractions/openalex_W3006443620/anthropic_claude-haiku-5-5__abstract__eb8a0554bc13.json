@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W3006443620",
+  "claims": [
+    {
+      "id": "openalex:W3006443620:c1",
+      "paper_id": "openalex:W3006443620",
+      "text": "Studies have shown a positive association of ultra-processed food consumption with excess body weight.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3006443620:c2",
+      "paper_id": "openalex:W3006443620",
+      "text": "Studies have shown a positive association of ultra-processed food consumption with hypertension.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3006443620:c3",
+      "paper_id": "openalex:W3006443620",
+      "text": "Studies have shown a positive association of ultra-processed food consumption with dyslipidemia.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3006443620:c4",
+      "paper_id": "openalex:W3006443620",
+      "text": "Studies have shown a positive association of ultra-processed food consumption with metabolic syndrome features.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3006443620:c5",
+      "paper_id": "openalex:W3006443620",
+      "text": "Disparities across studies in dietary assessment, confounding factors, and food classifications make comparisons between studies difficult.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3006443620:c6",
+      "paper_id": "openalex:W3006443620",
+      "text": "More longitudinal studies are needed to establish cause-effect relationships between ultra-processed food intake and cardiometabolic risk.",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3006443620:e1",
+      "claim_id": "openalex:W3006443620:c1",
+      "description": "Systematic review of studies (PubMed, Bireme, Science Direct, searched until July 2018) reporting positive association of UPF consumption with excess body weight.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3006443620:e2",
+      "claim_id": "openalex:W3006443620:c2",
+      "description": "Systematic review of studies reporting positive association of UPF consumption with hypertension.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3006443620:e3",
+      "claim_id": "openalex:W3006443620:c3",
+      "description": "Systematic review of studies reporting positive association of UPF consumption with dyslipidemia.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3006443620:e4",
+      "claim_id": "openalex:W3006443620:c4",
+      "description": "Systematic review of studies reporting positive association of UPF consumption with metabolic syndrome features.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3006443620:e5",
+      "claim_id": "openalex:W3006443620:c5",
+      "description": "Abstract notes disparities in dietary assessment, confounding factors and food classifications across analysed studies.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3006443620:m1",
+      "paper_id": "openalex:W3006443620",
+      "name": "Systematic review of literature on food processing degree and cardiometabolic risk",
+      "description": "Literature search of PubMed, Bireme and Science Direct up to July 2018 summarising studies linking food consumption by degree of processing to cardiometabolic outcomes.",
+      "datasets": [
+        "PubMed",
+        "Bireme",
+        "Science Direct"
+      ],
+      "conditions": [
+        "Literature search until July 2018"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3006443620:l1",
+      "paper_id": "openalex:W3006443620",
+      "text": "Disparities in dietary assessment, confounding factors and differences in food classifications across the analysed studies make comparisons between studies difficult.",
+      "normalized_category": "heterogeneous-measurement-and-confounding",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3006443620:l2",
+      "paper_id": "openalex:W3006443620",
+      "text": "Studies analysed use different methodologies, limiting interpretation of associations.",
+      "normalized_category": "methodological-heterogeneity",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3006443620:f1",
+      "paper_id": "openalex:W3006443620",
+      "text": "Conduct more studies using similar methodologies to better interpret associations between UPF intake and cardiometabolic risk.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W3006443620:f2",
+      "paper_id": "openalex:W3006443620",
+      "text": "Use longitudinal analyses to improve comparisons between outcomes and establish cause-effect relationship between UPF intake and cardiometabolic risk.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W3006443620:f3",
+      "paper_id": "openalex:W3006443620",
+      "text": "Monitor UPF intake in global population.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.830453Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

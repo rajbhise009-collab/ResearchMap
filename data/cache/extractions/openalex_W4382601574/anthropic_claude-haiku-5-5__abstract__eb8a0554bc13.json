@@ -1,0 +1,75 @@
+{
+  "paper_id": "openalex:W4382601574",
+  "claims": [
+    {
+      "id": "openalex:W4382601574:c1",
+      "paper_id": "openalex:W4382601574",
+      "text": "There was no significant main effect of ego depletion on Stroop performance in the preregistered replication.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4382601574:c2",
+      "paper_id": "openalex:W4382601574",
+      "text": "There was no significant moderation of the ego-depletion effect by individual differences in willpower mindset.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4382601574:c3",
+      "paper_id": "openalex:W4382601574",
+      "text": "The replication results cast doubt on the claim that an individual's view of whether willpower is limited affects susceptibility to the ego-depletion effect.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4382601574:e1",
+      "claim_id": "openalex:W4382601574:c1",
+      "description": "Preregistered replication (N = 187) of Job, Dweck, and Walton (2010) in which participants performed a Stroop color-word task after a control or depletion letter cancelation task; the paper reports failure to replicate the main effect.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4382601574:e2",
+      "claim_id": "openalex:W4382601574:c2",
+      "description": "Despite extensive analyses, the replication failed to find a significant moderation of the ego-depletion effect by willpower mindset.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4382601574:e3",
+      "claim_id": "openalex:W4382601574:c3",
+      "description": "Together with other recent failures to replicate the original moderation effect, the authors' results cast doubts on the willpower-mindset claim.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4382601574:m1",
+      "paper_id": "openalex:W4382601574",
+      "name": "Preregistered replication of Job, Dweck, and Walton (2010) ego-depletion study",
+      "description": "Participants (N = 187) completed a letter cancelation task (control or depletion version) followed by a Stroop color-word interference task, with individual willpower mindset measured as a moderator, using methodological improvements over the original study.",
+      "datasets": [],
+      "conditions": [
+        "control letter cancelation task",
+        "depletion letter cancelation task",
+        "limited vs. nonlimited willpower mindset"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4382601574:l1",
+      "paper_id": "openalex:W4382601574",
+      "text": "The statistical evidence of the original Job et al. (2010) study was on shaky ground (original Study 1, N = 60).",
+      "normalized_category": "weak-original-statistical-evidence",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.762952Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

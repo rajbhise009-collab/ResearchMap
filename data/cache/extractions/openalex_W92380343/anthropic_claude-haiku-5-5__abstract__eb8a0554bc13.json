@@ -1,0 +1,144 @@
+{
+  "paper_id": "openalex:W92380343",
+  "claims": [
+    {
+      "id": "openalex:W92380343:c1",
+      "paper_id": "openalex:W92380343",
+      "text": "Self-control depletion (SCD) produced by emotional suppression increased smoking lapse behavior (p = .04).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W92380343:c2",
+      "paper_id": "openalex:W92380343",
+      "text": "Nicotine deprivation significantly increased craving.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W92380343:c3",
+      "paper_id": "openalex:W92380343",
+      "text": "Nicotine deprivation significantly increased cigarette demand.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W92380343:c4",
+      "paper_id": "openalex:W92380343",
+      "text": "Nicotine deprivation significantly increased delay discounting.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W92380343:c5",
+      "paper_id": "openalex:W92380343",
+      "text": "Nicotine deprivation significantly increased lapse behavior.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W92380343:c6",
+      "paper_id": "openalex:W92380343",
+      "text": "SCD had no main effects on craving, demand, or discounting.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W92380343:c7",
+      "paper_id": "openalex:W92380343",
+      "text": "SCD and nicotine deprivation manipulations interacted upon craving (p = .04).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W92380343:c8",
+      "paper_id": "openalex:W92380343",
+      "text": "The moderated mediation model was significant: SCD increased craving among nicotine deprived smokers, which mediated effects on lapse behavior.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W92380343:c9",
+      "paper_id": "openalex:W92380343",
+      "text": "SCD appears to play an important role in smoking relapse and may be a viable target for intervention.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W92380343:e1",
+      "claim_id": "openalex:W92380343:c1",
+      "description": "SCD increased lapse behavior (p = .04) in a 2 x 2 factorial design (N = 128 smokers).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W92380343:e2",
+      "claim_id": "openalex:W92380343:c2",
+      "description": "Nicotine deprivation significantly increased craving in the 2 x 2 factorial design (N = 128 smokers).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W92380343:e3",
+      "claim_id": "openalex:W92380343:c3",
+      "description": "Nicotine deprivation significantly increased cigarette demand in the 2 x 2 factorial design.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W92380343:e4",
+      "claim_id": "openalex:W92380343:c4",
+      "description": "Nicotine deprivation significantly increased delay discounting in the 2 x 2 factorial design.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W92380343:e5",
+      "claim_id": "openalex:W92380343:c5",
+      "description": "Nicotine deprivation significantly increased lapse behavior in the 2 x 2 factorial design.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W92380343:e6",
+      "claim_id": "openalex:W92380343:c6",
+      "description": "No main effects were found for SCD on putative mediators (craving, demand, and discounting).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W92380343:e7",
+      "claim_id": "openalex:W92380343:c7",
+      "description": "The SCD and deprivation manipulations interacted upon craving (p = .04).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W92380343:e8",
+      "claim_id": "openalex:W92380343:c8",
+      "description": "The moderated mediation model was significant.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W92380343:m1",
+      "paper_id": "openalex:W92380343",
+      "name": "2 x 2 factorial between-subjects laboratory design with nicotine deprivation and self-control depletion manipulations",
+      "description": "Smokers were randomized to 12-hr deprivation or no deprivation crossed with SCD (emotional suppression) or no SCD, with a laboratory analogue of smoking lapse and relapse as the outcome.",
+      "datasets": [],
+      "conditions": [
+        "12-hr nicotine deprivation vs. no deprivation",
+        "SCD vs. no SCD"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.773112Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

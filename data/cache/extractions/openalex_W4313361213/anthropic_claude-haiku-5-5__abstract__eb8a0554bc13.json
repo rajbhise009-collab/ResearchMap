@@ -1,0 +1,78 @@
+{
+  "paper_id": "openalex:W4313361213",
+  "claims": [
+    {
+      "id": "openalex:W4313361213:c1",
+      "paper_id": "openalex:W4313361213",
+      "text": "Epidemiological and clinical evidence points to a protective role of moderate quantities of alcohol, and in particular of wine, on health.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4313361213:c2",
+      "paper_id": "openalex:W4313361213",
+      "text": "Moderate alcohol/wine consumption does not increase the risk of chronic degenerative diseases.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4313361213:c3",
+      "paper_id": "openalex:W4313361213",
+      "text": "Moderate wine consumption is associated with health benefits, particularly when included in a Mediterranean diet model.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4313361213:c4",
+      "paper_id": "openalex:W4313361213",
+      "text": "It is clearly established that the abuse of alcohol is seriously harmful to health.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4313361213:e1",
+      "claim_id": "openalex:W4313361213:c1",
+      "description": "Narrative review of 24 selected studies: eight on cardiovascular diseases, three on type 2 diabetes, four on neurodegenerative diseases, five on cancer, and four on longevity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4313361213:e2",
+      "claim_id": "openalex:W4313361213:c2",
+      "description": "Abstract states the analysis clearly indicates moderate wine consumption does not increase the risk of chronic degenerative diseases.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4313361213:e3",
+      "claim_id": "openalex:W4313361213:c3",
+      "description": "Abstract states moderate wine consumption is associated with health benefits particularly when included in a Mediterranean diet model.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4313361213:m1",
+      "paper_id": "openalex:W4313361213",
+      "name": "Narrative review of PubMed, Scopus and Google Scholar literature",
+      "description": "Narrative review that selected 24 studies from PubMed, Scopus and Google Scholar searches on moderate alcohol/wine consumption and health effects, with an in vitro review of wine bioactive components.",
+      "datasets": [
+        "PubMed",
+        "Scopus",
+        "Google Scholar"
+      ],
+      "conditions": [
+        "Moderate alcohol/wine consumption and health effects",
+        "Studies selected from database searches"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T14:08:26.045141Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

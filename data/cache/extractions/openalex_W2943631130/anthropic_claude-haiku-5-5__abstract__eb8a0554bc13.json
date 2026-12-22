@@ -1,0 +1,99 @@
+{
+  "paper_id": "openalex:W2943631130",
+  "claims": [
+    {
+      "id": "openalex:W2943631130:c1",
+      "paper_id": "openalex:W2943631130",
+      "text": "Light/moderate drinking (up to 2 drinks/day) compared to non-/occasional drinking (≤1 g/day) was associated with a decreased risk of colorectal cancer (OR 0.92, 95% CI 0.88-0.98, p = 0.005)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2943631130:c2",
+      "paper_id": "openalex:W2943631130",
+      "text": "Heavy drinking (2-3 drinks/day) was not significantly associated with colorectal cancer risk (OR 1.11, 95% CI 0.99-1.24, p = 0.08)",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2943631130:c3",
+      "paper_id": "openalex:W2943631130,",
+      "text": "Very heavy drinking (more than 3 drinks/day) was associated with a significantly increased risk of colorectal cancer (OR 1.25, 95% CI 1.11-1.40, p < 0.001)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2943631130:c4",
+      "paper_id": "openalex:W2943631130",
+      "text": "No evidence of interactions between alcohol consumption and lifestyle risk factors was observed",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2943631130:c5",
+      "paper_id": "openalex:W2943631130",
+      "text": "No evidence of differences in the alcohol-colorectal cancer association by cancer anatomic site or stage was observed",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2943631130:c6",
+      "paper_id": "openalex:W2943631130",
+      "text": "The alcohol-colorectal cancer association follows a J-shaped pattern",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2943631130:e1",
+      "claim_id": "openalex:W2943631130:c1",
+      "description": "Pooled fixed-effects meta-analysis of 16 studies (14,276 cases, 15,802 controls): light/moderate drinking OR 0.92, 95% CI 0.88-0.98, p = 0.005",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2943631130:e2",
+      "claim_id": "openalex:W2943631130:c2",
+      "description": "Heavy drinking (2-3 drinks/day) OR 1.11, 95% CI 0.99-1.24, p = 0.08",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2943631130:e3",
+      "claim_id": "openalex:W2943631130:c3",
+      "description": "Very heavy drinking (more than 3 drinks/day) OR 1.25, 95% CI 1.11-1.40, p < 0.001",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2943631130:e4",
+      "claim_id": "openalex:W2943631130:c6",
+      "description": "Combined analysis of 16 studies showing decreased risk at light/moderate levels and increased risk at very heavy levels",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2943631130:m1",
+      "paper_id": "openalex:W2943631130",
+      "name": "Combined analysis of case-control and nested case-control studies with restricted cubic splines and fixed-effects meta-analysis",
+      "description": "Pooled study-specific adjusted logistic regression results from 16 CRC studies, comparing linear and restricted cubic spline models to characterize the alcohol-CRC dose-response shape.",
+      "datasets": [
+        "14,276 CRC cases and 15,802 controls from 5 case-control and 11 nested case-control studies"
+      ],
+      "conditions": [
+        "Adjusted logistic regression",
+        "Linear and restricted cubic spline models",
+        "Fixed-effects meta-analysis"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.278153Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

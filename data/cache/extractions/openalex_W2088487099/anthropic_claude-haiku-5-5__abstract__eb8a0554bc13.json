@@ -1,0 +1,141 @@
+{
+  "paper_id": "openalex:W2088487099",
+  "claims": [
+    {
+      "id": "openalex:W2088487099:c1",
+      "paper_id": "openalex:W2088487099",
+      "text": "Consumption of 30 g/d of alcohol compared with 0 g/d reduced fasting insulin concentration by 19.2%",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088487099:c2",
+      "paper_id": "openalex:W2088487099",
+      "text": "Consumption of 30 g/d of alcohol compared with 0 g/d reduced fasting triglyceride concentration by 10.3%",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088487099:c3",
+      "paper_id": "openalex:W2088487099",
+      "text": "Consumption of 30 g/d of alcohol compared with 0 g/d increased insulin sensitivity by 7.2%",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088487099:c4",
+      "paper_id": "openalex:W2088487099",
+      "text": "Normal-weight, overweight, and obese individuals responded similarly to alcohol consumption",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088487099:c5",
+      "paper_id": "openalex:W2088487099",
+      "text": "Only fasting triglyceride concentration was significantly reduced when comparing 0 and 15 g/d of alcohol (7.8%)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088487099:c6",
+      "paper_id": "openalex:W2088487099",
+      "text": "No difference was found between consumption of 15 and 30 g/d of alcohol",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088487099:c7",
+      "paper_id": "openalex:W2088487099",
+      "text": "There was a significant linear trend across 0, 15, and 30 g/d of alcohol for fasting triglyceride concentration",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088487099:c8",
+      "paper_id": "openalex:W2088487099",
+      "text": "Fasting glucose concentrations were not different across alcohol treatments",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2088487099:e1",
+      "claim_id": "openalex:W2088487099:c1",
+      "description": "RESULTS: Consumption of 30 g/d of alcohol compared with 0 g/d reduced fasting insulin concentration by 19.2% (P=.004).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2088487099:e2",
+      "claim_id": "openalex:W2088487099:c2",
+      "description": "RESULTS: ...reduced fasting insulin concentration by 19.2% (P=.004) and triglyceride concentration by 10.3% (P=.001).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2088487099:e3",
+      "claim_id": "openalex:W2088487099:c3",
+      "description": "RESULTS: ...and increased insulin sensitivity by 7.2% (P=.002).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2088487099:e4",
+      "claim_id": "openalex:W2088487099:c4",
+      "description": "RESULTS: Normal-weight, overweight, and obese individuals responded similarly.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2088487099:e5",
+      "claim_id": "openalex:W2088487099:c5",
+      "description": "RESULTS: Only fasting triglyceride concentration was significantly reduced when comparing 0 and 15 g/d of alcohol (7.8%; P=.03).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2088487099:e6",
+      "claim_id": "openalex:W2088487099:c6",
+      "description": "RESULTS: no difference was found between consumption of 15 and 30 g/d of alcohol",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2088487099:e7",
+      "claim_id": "openalex:W2088487099:c7",
+      "description": "RESULTS: however, there was a significant linear trend (P=.001).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2088487099:e8",
+      "claim_id": "openalex:W2088487099:c8",
+      "description": "RESULTS: Fasting glucose concentrations were not different across treatments.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2088487099:m1",
+      "paper_id": "openalex:W2088487099",
+      "name": "Randomized controlled crossover diet trial",
+      "description": "Healthy postmenopausal women were randomly assigned to 0, 15, or 30 g/d alcohol for 8 weeks each within a controlled diet, with insulin sensitivity estimated from a glucose disposal index corrected for fat-free mass.",
+      "datasets": [
+        "63 healthy nondiabetic postmenopausal women (51 completed all diet treatments)"
+      ],
+      "conditions": [
+        "0, 15, or 30 g/d alcohol for 8 weeks per arm",
+        "All foods and beverages provided",
+        "Isocaloric beverage in the 0 g/d arm",
+        "Energy intake adjusted to maintain constant body weight",
+        "Mixed-model analysis of variance"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.149601Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

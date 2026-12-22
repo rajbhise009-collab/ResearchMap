@@ -1,0 +1,89 @@
+{
+  "paper_id": "openalex:W2600836121",
+  "claims": [
+    {
+      "id": "openalex:W2600836121:c1",
+      "paper_id": "openalex:W2600836121",
+      "text": "A general depletion effect was demonstrated in Experiment 1 of the dual phase depletion paradigm.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2600836121:c2",
+      "paper_id": "openalex:W2600836121",
+      "text": "The depletion effect in Experiment 1 was significantly eliminated by anodal transcranial Direct Current Stimulation to the right DLPFC.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2600836121:c3",
+      "paper_id": "openalex:W2600836121",
+      "text": "The basic psychological depletion effect was not replicated in Experiment 2 within a second independent sample.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2600836121:e1",
+      "claim_id": "openalex:W2600836121:c1",
+      "description": "In Experiment 1 we demonstrated a general depletion effect (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2600836121:e2",
+      "claim_id": "openalex:W2600836121:c2",
+      "description": "In Experiment 1 ... significantly eliminated by anodal transcranial Direct Current Stimulation to the right DLPFC (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2600836121:e3",
+      "claim_id": "openalex:W2600836121:c3",
+      "description": "In Experiment 2, however, we failed to replicate the basic psychological depletion effect within a second independent sample (abstract).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2600836121:m1",
+      "paper_id": "openalex:W2600836121",
+      "name": "Dual phase depletion paradigm with anodal tDCS over right DLPFC",
+      "description": "Two independent intra-lab experiments testing whether anodal tDCS to the right dorsolateral prefrontal cortex eliminates a resource depletion effect in a classic dual phase depletion paradigm.",
+      "datasets": [],
+      "conditions": [
+        "anodal tDCS to right DLPFC",
+        "sham/control stimulation comparison",
+        "two independent samples tested within one research group"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2600836121:l1",
+      "paper_id": "openalex:W2600836121",
+      "text": "While our current results do not allow us to firmly argue for or against the existence of resource depletion, the paper states it cannot firmly settle the question.",
+      "normalized_category": "inconclusive-results",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2600836121:l2",
+      "paper_id": "openalex:W2600836121",
+      "text": "The study is an intra-lab replication based on two samples tested within one research group, limiting inter-lab generalizability.",
+      "normalized_category": "intra-lab-replication",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2600836121:f1",
+      "paper_id": "openalex:W2600836121",
+      "text": "Further clarify which specific external and internal circumstances lead to limited replicability of the described depletion effect.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:02.715618Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W2085865778",
+  "claims": [
+    {
+      "id": "openalex:W2085865778:c1",
+      "paper_id": "openalex:W2085865778",
+      "text": "Men and women with low alcohol intake (1-7 drinks per week) experienced a 20% reduction in total mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085865778:c2",
+      "paper_id": "openalex:W2085865778",
+      "text": "At higher levels of alcohol intake, women experienced no mortality benefit.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085865778:c3",
+      "paper_id": "openalex:W2085865778",
+      "text": "At higher levels of alcohol intake, Asian men experienced no mortality benefit.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085865778:c4",
+      "paper_id": "openalex:W2085865778",
+      "text": "The protective effect of alcohol consumption was limited to coronary heart disease mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085865778:c5",
+      "paper_id": "openalex:W2085865778",
+      "text": "The relation between body mass index and total mortality was J-shaped for all groups.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085865778:c6",
+      "paper_id": "openalex:W2085865778",
+      "text": "Persons with moderate alcohol intake appear to have a lower risk of dying than nondrinkers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085865778:c7",
+      "paper_id": "openalex:W2085865778",
+      "text": "The possible protective levels of alcohol for women and Asian men appear to be lower than for Caucasian men.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2085865778:e1",
+      "claim_id": "openalex:W2085865778:c1",
+      "description": "Men and women with low alcohol intake (1-7 drinks per week) experienced a 20% reduction in total mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2085865778:e2",
+      "claim_id": "openalex:W2085865778:c2",
+      "description": "At higher levels of alcohol intake, women and Asian men experienced no mortality benefit.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2085865778:e3",
+      "claim_id": "openalex:W2085865778:c3",
+      "description": "At higher levels of alcohol intake, women and Asian men experienced no mortality benefit.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2085865778:e4",
+      "claim_id": "openalex:W2085865778:c4",
+      "description": "The protective effect of alcohol consumption was limited to coronary heart disease mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2085865778:e5",
+      "claim_id": "openalex:W2085865778:c5",
+      "description": "The relation between body mass index and total mortality was J-shaped for all groups.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2085865778:e6",
+      "claim_id": "openalex:W2085865778:c6",
+      "description": "Persons with moderate alcohol intake appear to have a lower risk of dying than nondrinkers, in agreement with previous reports.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2085865778:e7",
+      "claim_id": "openalex:W2085865778:c7",
+      "description": "The possible protective levels of alcohol for women and Asian men appear to be lower than for Caucasian men.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2085865778:m1",
+      "paper_id": "openalex:W2085865778",
+      "name": "Prospective cohort analysis with proportional hazards regression",
+      "description": "Mortality rates were computed from person-years at risk by gender and ethnic group, and proportional hazards regression adjusted for confounders to estimate relative risks.",
+      "datasets": [
+        "Multiethnic prospective cohort of more than 40,000 persons (Caucasian, Chinese, Filipino, Japanese, native Hawaiian), followed for close to 20 years"
+      ],
+      "conditions": [
+        "Stratified by gender and ethnicity",
+        "Alcohol intake categories including low intake (1-7 drinks per week)",
+        "Outcomes: all-cause, cancer, cerebrovascular and coronary heart disease mortality"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.146464Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

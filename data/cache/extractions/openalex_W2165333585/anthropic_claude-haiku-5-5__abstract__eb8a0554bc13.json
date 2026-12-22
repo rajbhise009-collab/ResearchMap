@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W2165333585",
+  "claims": [
+    {
+      "id": "openalex:W2165333585:c1",
+      "paper_id": "openalex:W2165333585",
+      "text": "Alcohol use of 5.0-9.9 gm/day is associated with a lower pooled multivariable adjusted hazard ratio for incident rheumatoid arthritis compared to no use (HR 0.78, 95% CI 0.61-1.00).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2165333585:c2",
+      "paper_id": "openalex:W2165333585",
+      "text": "The association between alcohol use and reduced rheumatoid arthritis risk appears stronger for seropositive RA cases (HR 0.69, 95% CI 0.50-0.95).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2165333585:c3",
+      "paper_id": "openalex:W2165333585",
+      "text": "Women who drank beer 2-4 times a week had a 31% decreased risk of rheumatoid arthritis compared to women who never drank beer.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2165333585:c4",
+      "paper_id": "openalex:W2165333585",
+      "text": "Long-term moderate alcohol drinking is associated with a modest reduction in risk of rheumatoid arthritis.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2165333585:e1",
+      "claim_id": "openalex:W2165333585:c1",
+      "description": "Pooled multivariable adjusted HR for alcohol use of 5.0-9.9 gm/day vs no use was 0.78 (95% CI 0.61-1.00) across NHS and NHSII using DerSimonian and Laird random-effects model.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2165333585:e2",
+      "claim_id": "openalex:W2165333585:c2",
+      "description": "For seropositive RA cases, HR 0.69 (95% CI 0.50-0.95).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2165333585:e3",
+      "claim_id": "openalex:W2165333585:c3",
+      "description": "In the results, women who drank beer 2-4 times a week had a 31% decreased risk compared to women who never drank beer.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2165333585:e4",
+      "claim_id": "openalex:W2165333585:c4",
+      "description": "Conclusion states a modest association between long-term moderate alcohol drinking and reduced risk of RA.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2165333585:m1",
+      "paper_id": "openalex:W2165333585",
+      "name": "Prospective cohort analysis with Cox proportional hazards and random-effects pooling",
+      "description": "Cox proportional hazards models estimated hazard ratios in the NHS and NHSII cohorts, pooled with a DerSimonian and Laird random-effects model.",
+      "datasets": [
+        "Nurses' Health Study (NHS)",
+        "Nurses' Health Study II (NHSII)"
+      ],
+      "conditions": [
+        "Alcohol consumption assessed by food frequency questionnaire every 4 years",
+        "Incident RA identified by connective tissue disease screening questionnaire and medical record review"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2165333585:f1",
+      "paper_id": "openalex:W2165333585",
+      "text": "Future studies are needed to confirm the findings in other populations.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.244252Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

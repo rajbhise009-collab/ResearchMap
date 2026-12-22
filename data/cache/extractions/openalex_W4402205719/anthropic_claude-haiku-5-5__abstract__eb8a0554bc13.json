@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W4402205719",
+  "claims": [
+    {
+      "id": "openalex:W4402205719:c1",
+      "paper_id": "openalex:W4402205719",
+      "text": "Growth mindset at T1 positively predicted self-control at T2 (β = 0.11, p = 0.04) in cross-lagged analysis.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402205719:c2",
+      "paper_id": "openalex:W4402205719",
+      "text": "Self-control at T1 did not significantly predict growth mindset at T2 in cross-lagged analysis.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402205719:c3",
+      "paper_id": "openalex:W4402205719",
+      "text": "Growth mindset at T1 was significantly correlated with self-control at T2 (r = 0.23 to 0.25, ps < 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402205719:c4",
+      "paper_id": "openalex:W4402205719",
+      "text": "Self-control at T1 was significantly correlated with growth mindset at T2 (r = 0.23 to 0.25, ps < 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4402205719:e1",
+      "claim_id": "openalex:W4402205719:c1",
+      "description": "Cross-lagged analysis found that growth mindset at T1 positively predicted self-control at T2 (β = 0.11, p = 0.04).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4402205719:e2",
+      "claim_id": "openalex:W4402205719:c2",
+      "description": "While self-control at T1 did not significantly predict growth mindset at T2.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4402205719:e3",
+      "claim_id": "openalex:W4402205719:c3",
+      "description": "The correlation analysis revealed significant associations between growth mindset at T1 and self-control at T2 (r = 0.23 to 0.25, ps < 0.01).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4402205719:e4",
+      "claim_id": "openalex:W4402205719:c4",
+      "description": "The correlation analysis revealed significant associations between self-control at T1 and growth mindset at T2 (r = 0.23 to 0.25, ps < 0.01).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4402205719:m1",
+      "paper_id": "openalex:W4402205719",
+      "name": "Longitudinal cross-lagged panel study",
+      "description": "Two-wave longitudinal design measuring growth mindset and self-control at T1 and T2 with correlation and cross-lagged analyses.",
+      "datasets": [
+        "428 Chinese primary school students aged 9-12 (214 female, mean age 9.64 ± 1.21)"
+      ],
+      "conditions": [
+        "Two follow-up assessments over a six-month period"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.768854Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

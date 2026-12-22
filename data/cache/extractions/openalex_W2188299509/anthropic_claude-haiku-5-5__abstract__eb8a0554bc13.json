@@ -1,0 +1,152 @@
+{
+  "paper_id": "openalex:W2188299509",
+  "claims": [
+    {
+      "id": "openalex:W2188299509:c1",
+      "paper_id": "openalex:W2188299509",
+      "text": "Disclosing information on the level of compliance had a large positive impact on property tax compliance (20% relative to the control group).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2188299509:c2",
+      "paper_id": "openalex:W2188299509",
+      "text": "The payment reminder raised property tax compliance by 10%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2188299509:c3",
+      "paper_id": "openalex:W2188299509",
+      "text": "The payment reminder effect persisted even after the municipality initiated legal proceedings against delinquents.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2188299509:c4",
+      "paper_id": "openalex:W2188299509",
+      "text": "The enforcement treatment did not have a significant effect on compliance net of the reminder effect.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2188299509:c5",
+      "paper_id": "openalex:W2188299509",
+      "text": "Both the norms and the enforcement treatments raised beliefs about compliance and about enforcement.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2188299509:c6",
+      "paper_id": "openalex:W2188299509",
+      "text": "The reminder letter also raised beliefs about compliance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2188299509:c7",
+      "paper_id": "openalex:W2188299509",
+      "text": "The norm intervention acts by changing beliefs about both compliance and enforcement.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2188299509:c8",
+      "paper_id": "openalex:W2188299509",
+      "text": "There is a large residual effect of the norm intervention that is interpreted as a strengthening of the social norm.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2188299509:e1",
+      "claim_id": "openalex:W2188299509:c1",
+      "description": "Analysis of the administrative data reveals that disclosing information on the level of compliance had a large positive impact on compliance (20% relative to the control group).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2188299509:e2",
+      "claim_id": "openalex:W2188299509:c2",
+      "description": "The payment reminder also raised compliance by 10%, however, an effect that persisted even after the municipality initiated legal proceeding against delinquents.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2188299509:e3",
+      "claim_id": "openalex:W2188299509:c3",
+      "description": "The payment reminder also raised compliance by 10%, however, an effect that persisted even after the municipality initiated legal proceeding against delinquents.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2188299509:e4",
+      "claim_id": "openalex:W2188299509:c4",
+      "description": "The enforcement treatment did not have a significant effect on compliance net of the reminder effect.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2188299509:e5",
+      "claim_id": "openalex:W2188299509:c5",
+      "description": "The study design included surveys before and after the intervention in which a subsample of taxpayers was asked about beliefs concerning levels of compliance and enforcement; both norms and enforcement treatments raised these beliefs.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2188299509:e6",
+      "claim_id": "openalex:W2188299509:c6",
+      "description": "Interestingly, the reminder letter also raised beliefs about compliance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2188299509:e7",
+      "claim_id": "openalex:W2188299509:c7",
+      "description": "The estimated model shows that the norm intervention acts by changing beliefs about both compliance and enforcement.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2188299509:e8",
+      "claim_id": "openalex:W2188299509:c8",
+      "description": "There is also a large residual effect that I interpret as a strengthening of the social norm.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2188299509:m1",
+      "paper_id": "openalex:W2188299509",
+      "name": "Randomized field experiment on property tax norms and enforcement in Peru",
+      "description": "Randomly chosen resident subsets in two Lima municipalities received official letters about average compliance, average enforcement, both, or only a payment deadline reminder, with administrative data and pre/post surveys.",
+      "datasets": [
+        "Administrative property tax payment data from two Lima province municipalities",
+        "Pre- and post-intervention taxpayer surveys"
+      ],
+      "conditions": [
+        "Randomized assignment to norm, enforcement, combined, or reminder-only letter treatments",
+        "Control group receiving no information beyond the payment deadline reminder"
+      ]
+    },
+    {
+      "id": "openalex:W2188299509:m2",
+      "paper_id": "openalex:W2188299509",
+      "name": "Structural model of tax compliance with subjective beliefs",
+      "description": "A model where residents weigh expected monetary penalties, disutility of evasion rising with the fraction complying, and subjective beliefs about detection and compliance probabilities, estimated to decompose treatment effects by channel.",
+      "datasets": [
+        "Administrative compliance data and survey belief data from the field experiment"
+      ],
+      "conditions": [
+        "Subjective probabilities of detection and compliance",
+        "Disutility of evasion increasing in share of compliers"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.511062Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

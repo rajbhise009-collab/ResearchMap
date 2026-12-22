@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W2074581135",
+  "claims": [
+    {
+      "id": "openalex:W2074581135:c1",
+      "paper_id": "openalex:W2074581135",
+      "text": "Average intake of antioxidant flavonoids was inversely associated with mortality from coronary heart disease across 16 Seven Countries Study cohorts.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2074581135:c2",
+      "paper_id": "openalex:W2074581135",
+      "text": "Average flavonoid intake explained about 25% of the variance in coronary heart disease rates in the 16 cohorts.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2074581135:c3",
+      "paper_id": "openalex:W2074581135",
+      "text": "In multivariate analysis, saturated fat intake, flavonoid intake, and percentage of smokers per cohort together explained 90% of the variance in coronary heart disease rates, independent of alcohol and antioxidant vitamin intake.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2074581135:c4",
+      "paper_id": "openalex:W2074581135",
+      "text": "In multivariate analysis, flavonoid intake independently explained 8% of the variance in coronary heart disease rates (P = .01).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2074581135:c5",
+      "paper_id": "openalex:W2074581135",
+      "text": "Flavonoid intake was not independently associated with mortality from causes other than coronary heart disease and cancer.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2074581135:c6",
+      "paper_id": "openalex:W2074581135",
+      "text": "Flavonoid intake does not seem to be an important determinant of cancer mortality.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2074581135:c7",
+      "paper_id": "openalex:W2074581135",
+      "text": "Average flavonoid intake may partly contribute to differences in coronary heart disease mortality across populations.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2074581135:e1",
+      "claim_id": "openalex:W2074581135:c1",
+      "description": "Results: average intake of antioxidant flavonoids was inversely associated with mortality from coronary heart disease in 16 cohorts after 25 years of follow-up.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2074581135:e2",
+      "claim_id": "openalex:W2074581135:c2",
+      "description": "Results: average intake of antioxidant flavonoids explained about 25% of the variance in coronary heart disease rates in the 16 cohorts.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2074581135:e3",
+      "claim_id": "openalex:W2074581135:c3",
+      "description": "Results: intake of saturated fat (73%; P = 0.0001), flavonoid intake (8%, P = .01), and percentage of smokers per cohort (9%; P = .03) explained together, independent of alcohol and antioxidant vitamins, 90% of the variance in coronary heart disease rates.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2074581135:e4",
+      "claim_id": "openalex:W2074581135:c4",
+      "description": "Results: flavonoid intake (8%, P = .01) in multivariate analysis explained variance in coronary heart disease rates.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2074581135:e5",
+      "claim_id": "openalex:W2074581135:c5",
+      "description": "Results: flavonoid intake was not independently associated with mortality from other causes.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2074581135:e6",
+      "claim_id": "openalex:W2074581135:c6",
+      "description": "Conclusions: flavonoid intake does not seem to be an important determinant of cancer mortality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2074581135:e7",
+      "claim_id": "openalex:W2074581135:c7",
+      "description": "Conclusions: average flavonoid intake may partly contribute to differences in coronary heart disease mortality across populations, but it does not seem to be an important determinant of cancer mortality.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2074581135:m1",
+      "paper_id": "openalex:W2074581135",
+      "name": "Cross-cultural correlation study of flavonoid intake and chronic disease mortality",
+      "description": "Baseline flavonoid intake from flavonoid analysis of food composites representing average diets in 16 Seven Countries Study cohorts was correlated with 25-year mortality from coronary heart disease, cancer, and all causes.",
+      "datasets": [
+        "Seven Countries Study cohorts (16 cohorts)"
+      ],
+      "conditions": [
+        "Baseline flavonoid intake estimated around 1960",
+        "25 years of follow-up",
+        "Multivariate analysis adjusted for alcohol and antioxidant vitamin intake"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.980418Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W2588919095",
+  "claims": [
+    {
+      "id": "openalex:W2588919095:c1",
+      "paper_id": "openalex:W2588919095",
+      "text": "The average dietary content of protein, fiber, vitamins A, C, D, and E, zinc, potassium, phosphorus, magnesium, and calcium in the US diet decreased significantly across quintiles of the energy contribution of ultra-processed foods.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588919095:c2",
+      "paper_id": "openalex:W2588919095",
+      "text": "The average dietary content of carbohydrate in the US diet increased significantly across quintiles of the energy contribution of ultra-processed foods.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588919095:c3",
+      "paper_id": "openalex:W2588919095",
+      "text": "The average dietary content of added sugar in the US diet increased significantly across quintiles of the energy contribution of ultra-processed foods.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588919095:c4",
+      "paper_id": "openalex:W2588919095",
+      "text": "The average dietary content of saturated fat in the US diet increased significantly across quintiles of the energy contribution of ultra-processed foods.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588919095:c5",
+      "paper_id": "openalex:W2588919095",
+      "text": "An inverse dose-response association was found between ultra-processed food quintiles and overall dietary quality measured through a nutrient-balanced-pattern PCA-derived factor score.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588919095:c6",
+      "paper_id": "openalex:W2588919095",
+      "text": "The nutrient-balanced-pattern PCA-derived factor score is characterized by being richer in fiber, potassium, magnesium and vitamin C, and having less saturated fat and added sugars.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588919095:c7",
+      "paper_id": "openalex:W2588919095",
+      "text": "Decreasing the dietary share of ultra-processed foods is a rational and effective way to improve the nutritional quality of US diets.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2588919095:e1",
+      "claim_id": "openalex:W2588919095:c1",
+      "description": "RESULTS: The average content of protein, fiber, vitamins A, C, D, and E, zinc, potassium, phosphorus, magnesium, and calcium in the US diet decreased significantly across quintiles of the energy contribution of ultra-processed foods.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2588919095:e2",
+      "claim_id": "openalex:W2588919095:c2",
+      "description": "RESULTS: ...while carbohydrate, added sugar, and saturated fat contents increased.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2588919095:e3",
+      "claim_id": "openalex:W2588919095:c3",
+      "description": "RESULTS: ...while carbohydrate, added sugar, and saturated fat contents increased.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2588919095:e4",
+      "claim_id": "openalex:W2588919095:c4",
+      "description": "RESULTS: ...while carbohydrate, added sugar, and saturated fat contents increased.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2588919095:e5",
+      "claim_id": "openalex:W2588919095:c5",
+      "description": "RESULTS: An inverse dose-response association was found between ultra-processed food quintiles and overall dietary quality measured through a nutrient-balanced-pattern PCA-derived factor score.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2588919095:e6",
+      "claim_id": "openalex:W2588919095:c6",
+      "description": "RESULTS: ...characterized by being richer in fiber, potassium, magnesium and vitamin C, and having less saturated fat and added sugars.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2588919095:m1",
+      "paper_id": "openalex:W2588919095",
+      "name": "Cross-sectional analysis of NHANES 2009-2010 dietary intake with PCA and linear regression",
+      "description": "Classifies foods by NOVA-style processing levels, examines nutrient content across ultra-processed food energy quintiles, and uses PCA-derived nutrient-balanced dietary pattern scores with survey-weighted linear regression.",
+      "datasets": [
+        "NHANES 2009-2010"
+      ],
+      "conditions": [
+        "Participants aged 1+ years (n=9,317)",
+        "Survey sample weights applied",
+        "Adjusted for age, sex, race/ethnicity, family income, and educational attainment"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.788961Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

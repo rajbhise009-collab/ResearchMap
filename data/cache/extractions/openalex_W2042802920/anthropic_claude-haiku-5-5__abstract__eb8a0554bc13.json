@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W2042802920",
+  "claims": [
+    {
+      "id": "openalex:W2042802920:c1",
+      "paper_id": "openalex:W2042802920",
+      "text": "The majority of infants of mothers who consumed more alcohol prior to and during pregnancy were insecurely attached at one year.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2042802920:c2",
+      "paper_id": "openalex:W2042802920",
+      "text": "Insecure infants of mothers who were abstinent or light drinkers during those periods were a minority.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2042802920:c3",
+      "paper_id": "openalex:W2042802920",
+      "text": "The disorganized/disoriented attachment classification (group D) identified a large number of insecure infants in the heavy-drinking mother group.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2042802920:e1",
+      "claim_id": "openalex:W2042802920:c1",
+      "description": "Abstract: findings were that the majority of infants of mothers who consumed more alcohol prior to pregnancy and during pregnancy were insecure in comparison to a minority of insecure infants of mothers who were abstinent or light drinkers.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2042802920:e2",
+      "claim_id": "openalex:W2042802920:c2",
+      "description": "Abstract: a minority of insecure infants of mothers who were abstinent or light drinkers during those time periods.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2042802920:e3",
+      "claim_id": "openalex:W2042802920:c3",
+      "description": "Abstract: classification of infants as insecure-disorganized/disoriented (group D, Main and Solomon) helped identify a large number of insecure infants in the group of heavy drinking mothers.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2042802920:m1",
+      "paper_id": "openalex:W2042802920",
+      "name": "Ainsworth Strange Situation Procedure with Main and Solomon disorganized classification",
+      "description": "Infant attachment at one year was observed using the Strange Situation and classified into groups A, B, C, and the disorganized group D.",
+      "datasets": [],
+      "conditions": [
+        "infant attachment observed at one year of age"
+      ]
+    },
+    {
+      "id": "openalex:W2042802920:m2",
+      "paper_id": "openalex:W2042802920",
+      "name": "Maternal self-report alcohol consumption questionnaire with Jessor AA score",
+      "description": "Mothers over 30 years of age self-reported alcohol intake before, during, and after pregnancy, converted to absolute alcohol per day using the Jessor, Graves, Hanson and Jessor AA score.",
+      "datasets": [],
+      "conditions": [
+        "mothers over 30 years of age",
+        "alcohol intake before, during, and after pregnancy"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.123144Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

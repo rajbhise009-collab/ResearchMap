@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W2143193265",
+  "claims": [
+    {
+      "id": "openalex:W2143193265:c1",
+      "paper_id": "openalex:W2143193265",
+      "text": "Four latent classes were identified among first-year college students based on alcohol consumption, alcohol-related behaviors, and past-year illegal drug and nonmedical prescription medication use.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2143193265:c2",
+      "paper_id": "openalex:W2143193265",
+      "text": "Class 2 is composed primarily of females with relatively low alcohol intake but a high probability of past-year other substance use.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2143193265:c3",
+      "paper_id": "openalex:W2143193265",
+      "text": "Students in Class 2 reported negative alcohol-related consequences despite their relatively low alcohol intake.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2143193265:c4",
+      "paper_id": "openalex:W2143193265",
+      "text": "Classes differed in self-reported typical week drinking, estimated peak blood alcohol content over the past 2 weeks, high-risk alcohol use, negative alcohol-related consequences, driving under the influence or riding with drinking drivers, alcohol-related protective behaviors, and past-year substance use.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2143193265:e1",
+      "claim_id": "openalex:W2143193265:c1",
+      "description": "Latent class analysis of alcohol and drug use database of first-year college students at 89 U.S. colleges and universities (N = 21,945) identified four classes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2143193265:e2",
+      "claim_id": "openalex:W2143193265:c2",
+      "description": "Class 2 described as composed primarily of females with a relatively low alcohol intake, but with a high probability of past-year other substance use.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2143193265:e3",
+      "claim_id": "openalex:W2143193265:c3",
+      "description": "This group reported negative alcohol-related consequences despite their relatively low intake.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2143193265:e4",
+      "claim_id": "openalex:W2143193265:c4",
+      "description": "Classes differed in self-reported typical week drinking, estimated peak blood alcohol content over the past 2 weeks, high-risk alcohol use, negative alcohol-related consequences, driving under the influence or riding with drinking drivers, alcohol-related protective behaviors, and past-year substance use.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2143193265:m1",
+      "paper_id": "openalex:W2143193265",
+      "name": "Latent class analysis",
+      "description": "Latent class analysis of an alcohol and drug use database to identify classes of first-year college student alcohol and drug use and their covariates.",
+      "datasets": [
+        "Alcohol and drug use database of first-year college students at 89 U.S. colleges and universities (N = 21,945), collected December 2010 to September 2011"
+      ],
+      "conditions": [
+        "First-year college students",
+        "Data collected December 2010 to September 2011"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.215642Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

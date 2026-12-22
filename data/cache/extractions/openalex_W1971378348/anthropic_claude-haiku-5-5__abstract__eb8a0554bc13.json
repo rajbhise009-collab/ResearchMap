@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W1971378348",
+  "claims": [
+    {
+      "id": "openalex:W1971378348:c1",
+      "paper_id": "openalex:W1971378348",
+      "text": "The dose-response relationship between alcohol consumption and type 2 diabetes is U-shaped for both sexes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1971378348:c2",
+      "paper_id": "openalex:W1971378348",
+      "text": "Among men, the relative risk for type 2 diabetes is most protective at 22 g/day alcohol compared with lifetime abstainers (RR 0.87, 95% CI 0.76-1.00).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1971378348:c3",
+      "paper_id": "openalex:W1971378348",
+      "text": "Among men, alcohol consumption becomes deleterious for type 2 diabetes at just over 60 g/day (RR 1.01, 95% CI 0.71-1.44).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1971378348:c4",
+      "paper_id": "openalex:W1971378348",
+      "text": "Among women, alcohol consumption of 24 g/day is most protective for type 2 diabetes (RR 0.60, 95% CI 0.52-0.69).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1971378348:c5",
+      "paper_id": "openalex:W1971378348",
+      "text": "Among women, alcohol consumption becomes deleterious for type 2 diabetes at about 50 g/day (RR 1.02, 95% CI 0.83-1.26).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1971378348:c6",
+      "paper_id": "openalex:W1971378348",
+      "text": "Moderate alcohol consumption is protective for type 2 diabetes in men and women.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1971378348:e1",
+      "claim_id": "openalex:W1971378348:c1",
+      "description": "A U-shaped relationship was found for both sexes across 20 cohort studies meta-analyzed with fractional polynomial meta-regression.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1971378348:e2",
+      "claim_id": "openalex:W1971378348:c2",
+      "description": "Men: most protective at 22 g/day alcohol, RR 0.87 [95% CI 0.76-1.00] compared with lifetime abstainers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1971378348:e3",
+      "claim_id": "openalex:W1971378348:c3",
+      "description": "Men: deleterious at just over 60 g/day alcohol, RR 1.01 [0.71-1.44].",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1971378348:e4",
+      "claim_id": "openalex:W1971378348:c4",
+      "description": "Women: most protective at 24 g/day alcohol, RR 0.60 [0.52-0.69].",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1971378348:e5",
+      "claim_id": "openalex:W1971378348:c5",
+      "description": "Women: deleterious at about 50 g/day alcohol, RR 1.02 [0.83-1.26].",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1971378348:e6",
+      "claim_id": "openalex:W1971378348:c6",
+      "description": "Conclusion states that moderate alcohol consumption is protective for type 2 diabetes in men and women, based on the adjusted meta-analysis of 20 cohort studies.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1971378348:m1",
+      "paper_id": "openalex:W1971378348",
+      "name": "Systematic review and fractional polynomial meta-regression of longitudinal cohort studies",
+      "description": "Systematic computer-assisted and hand search of longitudinal studies with quantitative alcohol measurement, adjusted for the sick-quitter effect, with fractional polynomial meta-regression to estimate dose-response by sex and end point.",
+      "datasets": [
+        "20 cohort studies meeting inclusion criteria"
+      ],
+      "conditions": [
+        "Lifetime abstainers as reference group",
+        "Stratified by sex",
+        "Stratified by end point",
+        "Adjusted for sick-quitter effect"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.069365Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

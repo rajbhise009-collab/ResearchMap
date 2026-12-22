@@ -1,0 +1,89 @@
+{
+  "paper_id": "openalex:W2116511981",
+  "claims": [
+    {
+      "id": "openalex:W2116511981:c1",
+      "paper_id": "openalex:W2116511981",
+      "text": "Work experience impacts telecommuting success.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2116511981:c2",
+      "paper_id": "openalex:W2116511981",
+      "text": "Communication skills impact telecommuting success.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2116511981:c3",
+      "paper_id": "openalex:W2116511981",
+      "text": "Task interdependence impacts telecommuting success.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2116511981:c4",
+      "paper_id": "openalex:W2116511981",
+      "text": "Richness of the media impacts telecommuting success.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2116511981:c5",
+      "paper_id": "openalex:W2116511981",
+      "text": "The study examined how employee tenure, work experience, communication skills, task interdependence, work output measurability, and task variety impact telecommuter productivity, performance, and satisfaction, after accounting for the impact of communication technologies.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2116511981:e1",
+      "claim_id": "openalex:W2116511981:c1",
+      "description": "Data collected from 89 North American telecommuters suggest that work experience impacts telecommuting success.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2116511981:e2",
+      "claim_id": "openalex:W2116511981:c2",
+      "description": "Data collected from 89 North American telecommuters suggest that communication skills impact telecommuting success.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2116511981:e3",
+      "claim_id": "openalex:W2116511981:c3",
+      "description": "Data collected from 89 North American telecommuters suggest that task interdependence impacts telecommuting success.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2116511981:e4",
+      "claim_id": "openalex:W2116511981:c4",
+      "description": "Abstract states that, in addition to the richness of the media, work experience, communication skills, and task interdependence impact telecommuting success; richness of media is implied as a factor.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2116511981:m1",
+      "paper_id": "openalex:W2116511981",
+      "name": "Empirical investigation of telecommuter characteristics",
+      "description": "Empirical study of how individual and work characteristics affect telecommuter productivity, performance, and satisfaction, after accounting for communication technologies.",
+      "datasets": [
+        "Data collected from 89 North American telecommuters"
+      ],
+      "conditions": [
+        "Impact of communication technologies taken into account"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.356042Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

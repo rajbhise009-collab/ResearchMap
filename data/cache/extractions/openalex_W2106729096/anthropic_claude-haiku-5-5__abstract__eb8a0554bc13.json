@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W2106729096",
+  "claims": [
+    {
+      "id": "openalex:W2106729096:c1",
+      "paper_id": "openalex:W2106729096",
+      "text": "Women who drank moderately (2-4 drinks/day) showed superior performance in many cognitive domains relative to abstainers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2106729096:c2",
+      "paper_id": "openalex:W2106729096",
+      "text": "For men, superior performance was found within the range of 4-8 drinks/day, although fewer significant relations were observed.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2106729096:c3",
+      "paper_id": "openalex:W2106729096",
+      "text": "Results were confirmed by prospective analyses of 24-year drinking history.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2106729096:e1",
+      "claim_id": "openalex:W2106729096:c1",
+      "description": "Women who drank moderately (2-4 drinks/day) showed superior performance in many cognitive domains relative to abstainers; analysis of 1,053 women aged 55-88 with multivariate linear regression adjusted for age, education, occupation, cardiovascular disease, and risk factors.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2106729096:e2",
+      "claim_id": "openalex:W2106729096:c2",
+      "description": "For men, superior performance was found within the range of 4-8 drinks/day, although fewer significant relations were observed; analysis of 733 men.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2106729096:e3",
+      "claim_id": "openalex:W2106729096:c3",
+      "description": "These results were confirmed by prospective analyses of 24-year drinking history.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2106729096:m1",
+      "paper_id": "openalex:W2106729096",
+      "name": "Multivariate linear regression on Framingham Heart Study cognitive and alcohol intake data",
+      "description": "Cross-sectional regression of eight cognitive tests on weekly alcohol intake categories, adjusted for age, education, occupation, cardiovascular disease, and risk factors, with prospective drinking-history analyses.",
+      "datasets": [
+        "Framingham Heart Study"
+      ],
+      "conditions": [
+        "men aged 55-88 (n=733)",
+        "women aged 55-88 (n=1,053)",
+        "abstainers, very light, light, moderate, and heavy drinker groups",
+        "24-year drinking history"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.167940Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

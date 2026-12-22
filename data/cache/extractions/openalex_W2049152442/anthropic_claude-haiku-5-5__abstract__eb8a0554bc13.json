@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W2049152442",
+  "claims": [
+    {
+      "id": "openalex:W2049152442:c1",
+      "paper_id": "openalex:W2049152442",
+      "text": "Black students who studied rare words in a threatening environment performed worse on the nonthreatening warm-up recall than Black students who studied in a nonthreatening environment.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2049152442:c2",
+      "paper_id": "openalex:W2049152442",
+      "text": "Black students performed worse on the threatening test than on the nonthreatening warm-up.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2049152442:c3",
+      "paper_id": "openalex:W2049152442",
+      "text": "White students were unaffected by whether they studied in a threatening or nonthreatening environment.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2049152442:c4",
+      "paper_id": "openalex:W2049152442",
+      "text": "In Experiment 2, a value affirmation eliminated the learning-threat effect.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2049152442:c5",
+      "paper_id": "openalex:W2049152442",
+      "text": "Stereotype threat causes a form of double jeopardy whereby threat can undermine both learning and performance.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2049152442:e1",
+      "claim_id": "openalex:W2049152442:c1",
+      "description": "Black students who had studied in the threatening rather than nonthreatening environment performed worse even on the warm-up.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2049152442:e2",
+      "claim_id": "openalex:W2049152442:c2",
+      "description": "Replicating past research, Black students performed worse on the test than on the warm-up.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2049152442:e3",
+      "claim_id": "openalex:W2049152442:c3",
+      "description": "White students were unaffected.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2049152442:e4",
+      "claim_id": "openalex:W2049152442:c4",
+      "description": "In Experiment 2, a value affirmation eliminated the learning-threat effect and provided evidence of psychological process.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2049152442:e5",
+      "claim_id": "openalex:W2049152442:c5",
+      "description": "The results suggest that stereotype threat causes a form of double jeopardy whereby threat can undermine both learning and performance.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2049152442:m1",
+      "paper_id": "openalex:W2049152442",
+      "name": "Rare-word learning with threat manipulation (Experiment 1)",
+      "description": "Black and White students studied rare words in threatening or nonthreatening conditions, then recalled definitions one to two weeks later in a nonthreatening warm-up and a threatening test.",
+      "datasets": [],
+      "conditions": [
+        "threatening vs nonthreatening study environment",
+        "nonthreatening warm-up vs threatening test recall",
+        "one to two week retention interval"
+      ]
+    },
+    {
+      "id": "openalex:W2049152442:m2",
+      "paper_id": "openalex:W2049152442",
+      "name": "Value affirmation intervention (Experiment 2)",
+      "description": "A value affirmation manipulation was used to test whether it eliminates the learning-threat effect and to probe psychological process.",
+      "datasets": [],
+      "conditions": [
+        "value affirmation vs no affirmation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.489370Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

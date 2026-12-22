@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W4237573807",
+  "claims": [
+    {
+      "id": "openalex:W4237573807:c1",
+      "paper_id": "openalex:W4237573807",
+      "text": "Abstaining from alcohol for six weeks significantly decreased serum apo A-I and apo A-II concentrations compared with controls who continued usual drinking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4237573807:c2",
+      "paper_id": "openalex:W4237573807",
+      "text": "Resuming usual alcohol intake significantly increased serum apo A-I and apo A-II concentrations in the treatment group compared with the control group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4237573807:c3",
+      "paper_id": "openalex:W4237573807",
+      "text": "The association between moderate alcohol intake and reduced coronary heart disease risk may be mediated in part by increased serum apo A-I or apo A-II levels.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4237573807:e1",
+      "claim_id": "openalex:W4237573807:c1",
+      "description": "The concentrations of apo A-I and apo A-II of abstainers decreased significantly compared with the corresponding changes in controls.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4237573807:e2",
+      "claim_id": "openalex:W4237573807:c2",
+      "description": "After drinking was resumed, apo A-I and apo A-II concentrations were significantly increased in the treatment group compared with the corresponding changes in the control group.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4237573807:e3",
+      "claim_id": "openalex:W4237573807:c3",
+      "description": "These results suggest that the association between moderate alcohol intake and reduced risk of coronary heart disease may be mediated in part by increased levels of serum apo A-I or apo A-II, or both.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4237573807:m1",
+      "paper_id": "openalex:W4237573807",
+      "name": "Randomized controlled alcohol abstinence trial",
+      "description": "24 healthy male drinkers were randomized to an abstinence treatment group or a control group continuing usual drinking, with a three-week baseline, six-week abstinence, and five-week resumption period.",
+      "datasets": [],
+      "conditions": [
+        "24 healthy male drinkers",
+        "mean intake 37.8 mL ethanol per day",
+        "three-week baseline period",
+        "six-week abstinence phase",
+        "five-week resumption phase"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.287618Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

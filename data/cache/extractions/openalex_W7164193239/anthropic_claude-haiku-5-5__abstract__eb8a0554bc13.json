@@ -1,0 +1,54 @@
+{
+  "paper_id": "openalex:W7164193239",
+  "claims": [
+    {
+      "id": "openalex:W7164193239:c1",
+      "paper_id": "openalex:W7164193239",
+      "text": "Students favorably perceived that the growth mindset planning and reflection assignments increased their learning.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7164193239:c2",
+      "paper_id": "openalex:W7164193239",
+      "text": "Faculty at three universities conducted a study examining reflection and planning activities with a growth-mindset focus using SMART goals.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7164193239:e1",
+      "claim_id": "openalex:W7164193239:c1",
+      "description": "Results from a voluntary end-of-course student survey on perceptions of the activities revealed that students favorably perceived the assignments increased their learning.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7164193239:e2",
+      "claim_id": "openalex:W7164193239:c2",
+      "description": "Students engaged in the reflection and planning activities throughout the semester and completed a voluntary survey at the end of each course.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7164193239:m1",
+      "paper_id": "openalex:W7164193239",
+      "name": "Growth-mindset reflection and planning assignments with SMART goals",
+      "description": "Students completed reflection and planning activities focused on a growth mindset through setting SMART goals across a semester, then rated their perceptions in a voluntary end-of-course survey.",
+      "datasets": [
+        "End-of-course voluntary student survey"
+      ],
+      "conditions": [
+        "Conducted across three universities",
+        "Activities engaged throughout the semester"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.797156Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

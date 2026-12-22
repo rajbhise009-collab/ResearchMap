@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W4311456722",
+  "claims": [
+    {
+      "id": "openalex:W4311456722:c1",
+      "paper_id": "openalex:W4311456722",
+      "text": "Each 150 g/day increase in ultra-processed food consumption is associated with a 7% higher risk of incident metabolic syndrome (RR 1.07; 95% CI 1.05-1.08) after adjustment for sociodemographics, behavioral factors, and energy intake.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4311456722:c2",
+      "paper_id": "openalex:W4311456722",
+      "text": "Participants in the fourth quartile of ultra-processed food consumption, compared with the first quartile, had a 33% increased risk of incident metabolic syndrome (RR 1.33; 95% CI 1.20-1.47).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4311456722:c3",
+      "paper_id": "openalex:W4311456722",
+      "text": "Further adjustment for BMI attenuated the associations for the 150 g/day increment (RR 1.04; 95% CI 1.02-1.06) and for the fourth versus first quartile (RR 1.19; 95% CI 1.07-1.32).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4311456722:c4",
+      "paper_id": "openalex:W4311456722",
+      "text": "Greater consumption of ultra-processed foods is associated with an increased risk of metabolic syndrome.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4311456722:e1",
+      "claim_id": "openalex:W4311456722:c1",
+      "description": "In robust Poisson regression adjusted for sociodemographics, behavioral factors, and energy intake, a 150 g/day increase in UPF consumption gave RR 1.07 (95% CI 1.05-1.08) for incident MetS.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4311456722:e2",
+      "claim_id": "openalex:W4311456722:c2",
+      "description": "Fourth quartile compared with first quartile had RR 1.33 (95% CI 1.20-1.47) for incident MetS.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4311456722:e3",
+      "claim_id": "openalex:W4311456722:c3",
+      "description": "Further adjustment for BMI attenuated the associations to RR 1.04 (95% CI 1.02-1.06) per 150 g/day and RR 1.19 (95% CI 1.07-1.32) for the fourth versus first quartile.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4311456722:e4",
+      "claim_id": "openalex:W4311456722:c4",
+      "description": "Summary conclusion of the cohort analysis of 8,065 ELSA-Brasil participants followed for about 8 years, with 2,508 incident MetS cases.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4311456722:m1",
+      "paper_id": "openalex:W4311456722",
+      "name": "Prospective cohort analysis with robust Poisson regression",
+      "description": "Baseline food frequency questionnaire measured UPF intake in grams per day, and incident metabolic syndrome was assessed at follow-up visits in the ELSA-Brasil cohort.",
+      "datasets": [
+        "ELSA-Brasil"
+      ],
+      "conditions": [
+        "Adults aged 35-74 years",
+        "8,065 participants after exclusions",
+        "About 8 years of follow-up",
+        "Incident MetS defined as at least three of five abnormalities",
+        "Adjustment for sociodemographics, behavioral factors, energy intake, and BMI in a secondary model"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.919453Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

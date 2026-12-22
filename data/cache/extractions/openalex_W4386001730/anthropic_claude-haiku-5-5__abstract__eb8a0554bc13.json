@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W4386001730",
+  "claims": [
+    {
+      "id": "openalex:W4386001730:c1",
+      "paper_id": "openalex:W4386001730",
+      "text": "Interventions were implemented by 17 teachers and their 512 students in 21 classes in 10 different secondary schools.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386001730:c2",
+      "paper_id": "openalex:W4386001730",
+      "text": "The change in average mindset scores of students showed a tendency to a more growth mindset after the interventions.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386001730:c3",
+      "paper_id": "openalex:W4386001730",
+      "text": "Students and teachers indicated in interviews and questionnaires right after the interventions that their attitudes in the classroom with respect to mathematics changed.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386001730:c4",
+      "paper_id": "openalex:W4386001730",
+      "text": "The findings indicate the importance of fostering growth mindsets to make mathematics accessible for all students.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4386001730:e1",
+      "claim_id": "openalex:W4386001730:c2",
+      "description": "Change in average mindset scores of students measured through a mindset questionnaire for students, reported as showing a tendency toward a more growth mindset after the interventions.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4386001730:e2",
+      "claim_id": "openalex:W4386001730:c3",
+      "description": "Interviews with students and teachers and mindset questionnaires right after the interventions; changes evidenced by language use and working with more trust and care.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4386001730:e3",
+      "claim_id": "openalex:W4386001730:c1",
+      "description": "Study design reports 17 teachers, 512 students, 21 classes, and 10 secondary schools.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4386001730:m1",
+      "paper_id": "openalex:W4386001730",
+      "name": "Growth mindset classroom intervention",
+      "description": "Classroom interventions combining material on neuroplasticity and mindset theory, specific teaching methods, and student activities, evaluated with questionnaires, interviews, and lesson observations.",
+      "datasets": [
+        "Mindset questionnaire for students",
+        "Interviews with students and teachers",
+        "Lesson observations"
+      ],
+      "conditions": [
+        "17 teachers",
+        "512 students",
+        "21 classes",
+        "10 secondary schools in the Netherlands"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.745457Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

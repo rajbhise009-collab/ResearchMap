@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W2747119625",
+  "claims": [
+    {
+      "id": "openalex:W2747119625:c1",
+      "paper_id": "openalex:W2747119625",
+      "text": "Rats showed more self-control depletion when food deprived compared to when not food deprived.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2747119625:c2",
+      "paper_id": "openalex:W2747119625",
+      "text": "Performance across different conditions was more consistent when rats were food deprived compared to when not food deprived.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2747119625:c3",
+      "paper_id": "openalex:W2747119625",
+      "text": "There was a marginal effect of awareness of the deprivation.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2747119625:c4",
+      "paper_id": "openalex:W2747119625",
+      "text": "Energy deprivation is a prerequisite condition for self-control depletion under the imposition theory.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2747119625:c5",
+      "paper_id": "openalex:W2747119625",
+      "text": "Awareness of deprivation modulates the extent of self-control depletion under the imposition theory.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2747119625:e1",
+      "claim_id": "openalex:W2747119625:c1",
+      "description": "The results suggested that rats showed more self-control depletion when food deprived compared to when not.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2747119625:e2",
+      "claim_id": "openalex:W2747119625:c2",
+      "description": "Performance across different conditions was more consistent when food deprived compared to when not.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2747119625:e3",
+      "claim_id": "openalex:W2747119625:c3",
+      "description": "There was also a marginal effect of awareness of the deprivation.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2747119625:m1",
+      "paper_id": "openalex:W2747119625",
+      "name": "Food deprivation manipulation in rat self-control depletion study",
+      "description": "Rats were tested for self-control depletion and performance under food deprivation versus non-deprivation conditions, with awareness of deprivation considered as a modulating factor.",
+      "datasets": [],
+      "conditions": [
+        "food deprived",
+        "not food deprived",
+        "awareness of deprivation"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2747119625:l1",
+      "paper_id": "openalex:W2747119625",
+      "text": "Past research is equivocal whether self-control depletion happens and whether glucose can reverse it.",
+      "normalized_category": "inconsistent-prior-findings",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.721814Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

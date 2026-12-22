@@ -1,0 +1,122 @@
+{
+  "paper_id": "openalex:W4220730518",
+  "claims": [
+    {
+      "id": "openalex:W4220730518:c1",
+      "paper_id": "openalex:W4220730518",
+      "text": "On a per 100 kcal basis, ultra-processed and processed foods had lower nutritional quality (NRF8.3) than minimally processed foods.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220730518:c2",
+      "paper_id": "openalex:W4220730518",
+      "text": "On a per 100 kcal basis, ultra-processed and processed foods had lower greenhouse gas emissions than minimally processed foods.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220730518:c3",
+      "paper_id": "openalex:W4220730518",
+      "text": "On a per 100 kcal basis, ultra-processed and processed foods were cheaper than minimally processed foods.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220730518:c4",
+      "paper_id": "openalex:W4220730518",
+      "text": "The nutritional quality, greenhouse gas emission, and cost differences between processing categories held regardless of total fat, salt and/or sugar content.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220730518:c5",
+      "paper_id": "openalex:W4220730518",
+      "text": "The most nutritious, environmentally friendly, and affordable foods were generally lower in total fat, salt, and sugar, irrespective of processing level.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220730518:c6",
+      "paper_id": "openalex:W4220730518",
+      "text": "There is high variability in greenhouse gas emissions and cost across food groups and processing levels.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4220730518:e1",
+      "claim_id": "openalex:W4220730518:c1",
+      "description": "Abstract: median and bootstrapped medians of nutritional quality (NRF8.3 index) were compared across processing categories; ultra-processed and processed foods had lower nutritional quality than minimally processed foods on a per 100 kcal basis.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4220730518:e2",
+      "claim_id": "openalex:W4220730518:c2",
+      "description": "Abstract: median and bootstrapped medians of greenhouse gas emissions (gCO2-equivalents) were compared across processing categories; ultra-processed and processed foods had lower emissions than minimally processed foods.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4220730518:e3",
+      "claim_id": "openalex:W4220730518:c3",
+      "description": "Abstract: median and bootstrapped medians of cost (GBP) were compared across processing categories; ultra-processed and processed foods were cheaper than minimally processed foods.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4220730518:e4",
+      "claim_id": "openalex:W4220730518:c4",
+      "description": "Abstract: the differences were reported as holding regardless of total fat, salt and/or sugar content.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4220730518:e5",
+      "claim_id": "openalex:W4220730518:c5",
+      "description": "Abstract: the most nutritious, environmentally friendly, and affordable foods were generally lower in total fat, salt, and sugar, irrespective of processing level.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4220730518:e6",
+      "claim_id": "openalex:W4220730518:c6",
+      "description": "Abstract: high variability in greenhouse gas emissions and cost across food groups and processing levels was reported.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4220730518:m1",
+      "paper_id": "openalex:W4220730518",
+      "name": "Food-based comparison of medians and bootstrapped medians across processing categories",
+      "description": "Compares nutritional quality (NRF8.3), greenhouse gas emissions, and cost of foods across processing categories using medians and bootstrapped medians.",
+      "datasets": [
+        "National Diet and Nutrition Survey nutrient databank year 11 (2018/2019)"
+      ],
+      "conditions": [
+        "Per 100 kcal basis",
+        "Food and food group level"
+      ]
+    },
+    {
+      "id": "openalex:W4220730518:m2",
+      "paper_id": "openalex:W4220730518",
+      "name": "Optimal score based on medians",
+      "description": "Creates an optimal score from the medians to identify the most nutritional, sustainable, and affordable options across processing categories.",
+      "datasets": [
+        "National Diet and Nutrition Survey nutrient databank year 11 (2018/2019)"
+      ],
+      "conditions": [
+        "Per 100 kcal basis"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.897686Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

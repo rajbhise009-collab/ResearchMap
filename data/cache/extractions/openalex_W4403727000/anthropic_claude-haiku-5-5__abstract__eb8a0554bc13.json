@@ -1,0 +1,99 @@
+{
+  "paper_id": "openalex:W4403727000",
+  "claims": [
+    {
+      "id": "openalex:W4403727000:c1",
+      "paper_id": "openalex:W4403727000",
+      "text": "Problematic social media use is associated with depressive and anxiety symptoms among children and adolescents.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403727000:c2",
+      "paper_id": "openalex:W4403727000",
+      "text": "Duration of social media use was more consistently linked with anxiety and depression in girls compared with boys.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403727000:c3",
+      "paper_id": "openalex:W4403727000",
+      "text": "Sleep deprivation, social comparison, and feedback-seeking behaviors, exercise, social support, and type of social media use are mediating and moderating mechanisms in the relationship between social media use and depression and anxiety in children and adolescents.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4403727000:e1",
+      "claim_id": "openalex:W4403727000:c1",
+      "description": "Systematic review of 67 included studies (from 4850 retrieved) of children and adolescents aged 5-18; abstract states problematic social media use is associated with depressive and anxiety symptoms.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4403727000:e2",
+      "claim_id": "openalex:W4403727000:c2",
+      "description": "Abstract reports duration of social media use was more consistently linked with anxiety and depression in girls compared with boys.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4403727000:e3",
+      "claim_id": "openalex:W4403727000:c3",
+      "description": "Abstract lists sleep deprivation, social comparison, feedback-seeking behaviors, exercise, social support, and type of social media use as mediating and moderating mechanisms.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4403727000:m1",
+      "paper_id": "openalex:W4403727000",
+      "name": "Systematic narrative review following PRISMA framework",
+      "description": "Systematic search of Medline, EMBASE, CINAHL, and PsycINFO from inception to February 2024 for quantitative studies of social media use and depressive/anxiety symptoms in children and adolescents aged 5-18.",
+      "datasets": [
+        "Medline",
+        "EMBASE",
+        "CINAHL",
+        "PsycINFO"
+      ],
+      "conditions": [
+        "Quantitative studies with social media as exposure and anxiety/depressive symptoms as outcomes",
+        "Children and adolescents 5-18 years of age"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4403727000:l1",
+      "paper_id": "openalex:W4403727000",
+      "text": "A meta-analysis was not possible due to study heterogeneity.",
+      "normalized_category": "study-heterogeneity-precludes-meta-analysis",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W4403727000:l2",
+      "paper_id": "openalex:W4403727000",
+      "text": "Most studies were of fair quality (n = 53).",
+      "normalized_category": "low-study-quality",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4403727000:f1",
+      "paper_id": "openalex:W4403727000",
+      "text": "Qualitative work is needed to further understanding of the impact of social media use on depression and anxiety in children and adolescents.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4403727000:f2",
+      "paper_id": "openalex:W4403727000",
+      "text": "Robust large-scale longitudinal observations using a person-specific approach are needed to further understanding of the impact of social media use on depression and anxiety in children and adolescents.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:05.258510Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,172 @@
+{
+  "paper_id": "openalex:W2126891625",
+  "claims": [
+    {
+      "id": "openalex:W2126891625:c1",
+      "paper_id": "openalex:W2126891625",
+      "text": "Energy content of 1 gram of alcohol is 29 kJ or 7.1 kcal",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2126891625:c2",
+      "paper_id": "openalex:W2126891625",
+      "text": "The overall results do not conclusively confirm a positive association between alcohol consumption and weight gain",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2126891625:c3",
+      "paper_id": "openalex:W2126891625",
+      "text": "Findings from large cross-sectional studies and well-powered prospective cohort studies with long follow-up were contradictory",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2126891625:c4",
+      "paper_id": "openalex:W2126891625",
+      "text": "Findings from short-term experimental trials did not show a clear trend",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2126891625:c5",
+      "paper_id": "openalex:W2126891625",
+      "text": "Positive findings between alcohol intake and weight gain have been reported, mainly from studies with data on higher levels of drinking",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2126891625:c6",
+      "paper_id": "openalex:W2126891625",
+      "text": "Heavy drinkers may experience a weight gain effect of alcohol more commonly than light drinkers",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2126891625:c7",
+      "paper_id": "openalex:W2126891625",
+      "text": "Light-to-moderate alcohol intake, especially wine intake, may be more likely to protect against weight gain",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2126891625:c8",
+      "paper_id": "openalex:W2126891625",
+      "text": "Consumption of spirits has been positively associated with weight gain",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2126891625:e1",
+      "claim_id": "openalex:W2126891625:c1",
+      "description": "Based on the fact that energy content in 1 gram of alcohol is 29 kJ or 7.1 kcal, alcohol consumption can lead to weight gain.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2126891625:e2",
+      "claim_id": "openalex:W2126891625:c2",
+      "description": "Thirty-one publications were selected and the overall results do not conclusively confirm a positive association between alcohol consumption and weight gain.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2126891625:e3",
+      "claim_id": "openalex:W2126891625:c3",
+      "description": "The findings from large cross-sectional studies as well as from well-powered, prospective, cohort studies with long periods of follow-up were contradictory.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2126891625:e4",
+      "claim_id": "openalex:W2126891625:c4",
+      "description": "Findings from short-term experimental trials also did not show a clear trend.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2126891625:e5",
+      "claim_id": "openalex:W2126891625:c5",
+      "description": "positive findings between alcohol intake and weight gain have been reported, mainly from studies with data on higher levels of drinking.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2126891625:e6",
+      "claim_id": "openalex:W2126891625:c6",
+      "description": "It is, therefore, possible that heavy drinkers may experience such an effect more commonly than light drinkers.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2126891625:e7",
+      "claim_id": "openalex:W2126891625:c7",
+      "description": "light-to-moderate alcohol intake, especially wine intake, may be more likely to protect against weight gain.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2126891625:e8",
+      "claim_id": "openalex:W2126891625:c8",
+      "description": "consumption of spirits has been positively associated with weight gain.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2126891625:m1",
+      "paper_id": "openalex:W2126891625",
+      "name": "Systematic review of Medline literature",
+      "description": "Medline search (1984 to March 2010) for cross-sectional, prospective cohort studies and intervention trials on alcohol consumption and weight gain, with 31 publications selected on relevance and design quality.",
+      "datasets": [
+        "Medline database"
+      ],
+      "conditions": [
+        "Publications from 1984 to March 2010",
+        "Selected for relevance and quality of design and methods"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2126891625:l1",
+      "paper_id": "openalex:W2126891625",
+      "text": "Findings across study designs are contradictory and the overall results do not conclusively confirm an association",
+      "normalized_category": "inconsistent-evidence",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2126891625:l2",
+      "paper_id": "openalex:W2126891625",
+      "text": "Positive findings have mainly come from studies with data on higher levels of drinking",
+      "normalized_category": "confounded-by-drinking-level",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2126891625:f1",
+      "paper_id": "openalex:W2126891625",
+      "text": "Assess the specific roles of different types of alcoholic beverages",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2126891625:f2",
+      "paper_id": "openalex:W2126891625",
+      "text": "Take the effect of consumption patterns into account in studies",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2126891625:f3",
+      "paper_id": "openalex:W2126891625",
+      "text": "Evaluate the subjects' previous tendency to gain weight as a potential effect modifier",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T14:08:26.043425Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2924888469",
+  "claims": [
+    {
+      "id": "openalex:W2924888469:c1",
+      "paper_id": "openalex:W2924888469",
+      "text": "One bottle of wine per week is associated with an increased absolute lifetime cancer risk for non-smokers of 1.0% (men) and 1.4% (women).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2924888469:c2",
+      "paper_id": "openalex:W2924888469",
+      "text": "The overall absolute increase in cancer risk for one bottle of wine per week equals that of five cigarettes per week (men).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2924888469:c3",
+      "paper_id": "openalex:W2924888469",
+      "text": "The overall absolute increase in cancer risk for one bottle of wine per week equals that of ten cigarettes per week (women).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2924888469:c4",
+      "paper_id": "openalex:W2924888469",
+      "text": "Gender differences result from moderate drinking leading to a 0.8% absolute risk of breast cancer in female non-smokers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2924888469:e1",
+      "claim_id": "openalex:W2924888469:c1",
+      "description": "RESULTS: One bottle of wine per week is associated with an increased absolute lifetime cancer risk for non-smokers of 1.0% (men) and 1.4% (women).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2924888469:e2",
+      "claim_id": "openalex:W2924888469:c2",
+      "description": "RESULTS: The overall absolute increase in cancer risk for one bottle of wine per week equals that of five (men) or ten cigarettes per week (women).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2924888469:e3",
+      "claim_id": "openalex:W2924888469:c3",
+      "description": "RESULTS: The overall absolute increase in cancer risk for one bottle of wine per week equals that of five (men) or ten cigarettes per week (women).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2924888469:e4",
+      "claim_id": "openalex:W2924888469:c4",
+      "description": "RESULTS: Gender differences result from levels of moderate drinking leading to a 0.8% absolute risk of breast cancer in female non-smokers.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2924888469:m1",
+      "paper_id": "openalex:W2924888469",
+      "name": "Attributable-fraction risk subtraction and relative-risk cigarette-equivalent comparison",
+      "description": "Alcohol and tobacco attributable fractions are subtracted from lifetime general population cancer risks to estimate risk in alcohol-abstaining non-smokers, then multiplied by relative risks of moderate drinking or smoking to compare absolute risks.",
+      "datasets": [],
+      "conditions": [
+        "alcohol-abstaining non-smokers",
+        "ten units of alcohol or ten cigarettes per week",
+        "increasing levels of consumption"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.276560Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

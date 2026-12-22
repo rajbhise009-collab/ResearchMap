@@ -1,0 +1,94 @@
+{
+  "paper_id": "openalex:W1720333833",
+  "claims": [
+    {
+      "id": "openalex:W1720333833:c1",
+      "paper_id": "openalex:W1720333833",
+      "text": "In the depletion group, the number of false starts significantly increased from T1 (before ego depletion manipulation) to T2 (after manipulation).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1720333833:c2",
+      "paper_id": "openalex:W1720333833",
+      "text": "In the non-depletion group, the number of false starts did not significantly increase from T1 to T2.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1720333833:c3",
+      "paper_id": "openalex:W1720333833",
+      "text": "A significant interaction between condition (depletion vs. non-depletion) and time (T1 vs. T2) was found for false starts.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1720333833:c4",
+      "paper_id": "openalex:W1720333833",
+      "text": "Ego depletion has a detrimental influence on the sprint start in athletes without track and field experience.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1720333833:c5",
+      "paper_id": "openalex:W1720333833",
+      "text": "Ego depletion was hypothesized to increase false starts because regulating the impulse to start sprinting too early requires self-control.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1720333833:e1",
+      "claim_id": "openalex:W1720333833:c1",
+      "description": "Only a significant increase in the number of false starts from T1 to T2 for the depletion group was observed.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1720333833:e2",
+      "claim_id": "openalex:W1720333833:c2",
+      "description": "The increase in false starts from T1 to T2 was not significant for the non-depletion group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1720333833:e3",
+      "claim_id": "openalex:W1720333833:c3",
+      "description": "Significant interaction found in the mixed between- (depletion vs. non-depletion) within- (T1 vs. T2) subjects design with N = 38 athletes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1720333833:e4",
+      "claim_id": "openalex:W1720333833:c4",
+      "description": "Authors conclude that ego depletion has a detrimental influence on the sprint start in athletes without track and field experience, based on the interaction result.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1720333833:e5",
+      "claim_id": "openalex:W1720333833:c5",
+      "description": "Authors assumed ego depletion would increase false starts because regulating the impulse to initiate sprinting too soon requires self-control.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1720333833:m1",
+      "paper_id": "openalex:W1720333833",
+      "name": "Mixed between-within subjects experimental design",
+      "description": "Experiment with N = 38 athletes without track and field experience, comparing depletion vs. non-depletion groups before (T1) and after (T2) an ego depletion manipulation, measuring false starts in sprint start.",
+      "datasets": [],
+      "conditions": [
+        "depletion vs. non-depletion (between-subjects)",
+        "T1 before manipulation vs. T2 after manipulation (within-subjects)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.675098Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

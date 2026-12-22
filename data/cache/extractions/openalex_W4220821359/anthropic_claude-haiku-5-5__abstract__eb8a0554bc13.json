@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W4220821359",
+  "claims": [
+    {
+      "id": "openalex:W4220821359:c1",
+      "paper_id": "openalex:W4220821359",
+      "text": "Emphasizing only the payment deadline in cover letters is not effective at increasing timely payments.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220821359:c2",
+      "paper_id": "openalex:W4220821359",
+      "text": "Stressing the late penalty in cover letters significantly and persistently increases payment rates.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220821359:c3",
+      "paper_id": "openalex:W4220821359",
+      "text": "The effect of salience nudges on payment rates is largest when both the payment deadline and the late penalty are made salient.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220821359:c4",
+      "paper_id": "openalex:W4220821359",
+      "text": "The most effective treatment yields a net revenue gain that covers approximately 25 percent of the labor costs of the ticket administration personnel.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220821359:c5",
+      "paper_id": "openalex:W4220821359",
+      "text": "A survey experiment documents that the salience nudges alter prior (mis)perceptions about the communicated parameters.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220821359:c6",
+      "paper_id": "openalex:W4220821359",
+      "text": "The survey results rationalize the differential effects of the treatments in combination with the RCT evidence.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4220821359:e1",
+      "claim_id": "openalex:W4220821359:c1",
+      "description": "Abstract: 'In a randomized controlled trial, we add cover letters to 80,000 payment notifications for speeding... Emphasizing only the deadline is not effective.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220821359:e2",
+      "claim_id": "openalex:W4220821359:c2",
+      "description": "Abstract: 'Stressing the late penalty significantly and persistently increases payment rates.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220821359:e3",
+      "claim_id": "openalex:W4220821359:c3",
+      "description": "Abstract: 'The effect is largest if both parameters are made salient.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220821359:e4",
+      "claim_id": "openalex:W4220821359:c4",
+      "description": "Abstract: 'The most effective treatment yields a net revenue gain that covers approximately 25 percent of the labor costs of the ticket administration personnel.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220821359:e5",
+      "claim_id": "openalex:W4220821359:c5",
+      "description": "Abstract: 'A survey experiment documents how the salience nudges alter prior (mis)perceptions about the communicated parameters.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4220821359:e6",
+      "claim_id": "openalex:W4220821359:c6",
+      "description": "Abstract: 'The survey results rationalize the differential effects of the treatments and, together with the evidence from the RCT, offer a broader framework...'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4220821359:m1",
+      "paper_id": "openalex:W4220821359",
+      "name": "Randomized controlled trial with salience cover letters",
+      "description": "Cover letters emphasizing the payment deadline, the late penalty, or both are added to speeding payment notifications and payment rates are compared.",
+      "datasets": [
+        "80,000 speeding ticket payment notifications"
+      ],
+      "conditions": [
+        "Deadline salience only",
+        "Late penalty salience",
+        "Both deadline and penalty salience"
+      ]
+    },
+    {
+      "id": "openalex:W4220821359:m2",
+      "paper_id": "openalex:W4220821359",
+      "name": "Survey experiment on perceptions of communicated parameters",
+      "description": "A survey experiment measures how salience nudges alter prior perceptions about the deadline and late penalty.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.535171Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

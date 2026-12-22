@@ -1,0 +1,71 @@
+{
+  "paper_id": "openalex:W7160845657",
+  "claims": [
+    {
+      "id": "openalex:W7160845657:c1",
+      "paper_id": "openalex:W7160845657",
+      "text": "The effects of school smartphone bans on screen time outside of school indicate no substitution of lost screen time during school hours to after school hours.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7160845657:c2",
+      "paper_id": "openalex:W7160845657",
+      "text": "Early results provide no evidence that school smartphone bans improved student mental health.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7160845657:e1",
+      "claim_id": "openalex:W7160845657:c1",
+      "description": "Abstract: 'The effects of bans on screen time outside of school indicate that there is no substitution of lost screen time during school hours to after school hours.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7160845657:e2",
+      "claim_id": "openalex:W7160845657:c2",
+      "description": "Abstract: 'These early results provide no evidence that the school ban policy improved student mental health.' Results are described as preliminary given limited post-period data.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7160845657:m1",
+      "paper_id": "openalex:W7160845657",
+      "name": "Synthetic difference-in-differences",
+      "description": "Causal estimation of school smartphone ban effects on youth mental health using synthetic difference-in-differences models.",
+      "datasets": [
+        "National Survey of Children's Health (NSCH), 2016-2025"
+      ],
+      "conditions": [
+        "Children aged 14 to 17 (about 11,500 annually)",
+        "Bell-to-bell bans",
+        "Instructional-time-only bans",
+        "21 states enforcing a ban in fall 2025"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7160845657:l1",
+      "paper_id": "openalex:W7160845657",
+      "text": "Because there is limited post-period data, the results are preliminary evidence only.",
+      "normalized_category": "limited-post-period-data",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7160845657:f1",
+      "paper_id": "openalex:W7160845657",
+      "text": "Future studies with additional years of data are needed to increase power and to estimate longer-term effects of school bans on youth mental health.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:05.286084Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

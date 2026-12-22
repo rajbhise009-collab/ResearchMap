@@ -1,0 +1,143 @@
+{
+  "paper_id": "openalex:W4388880188",
+  "claims": [
+    {
+      "id": "openalex:W4388880188:c1",
+      "paper_id": "openalex:W4388880188",
+      "text": "A 10% g/d higher consumption of ultra-processed foods is associated with increased risk of head and neck cancer (HR 1.23, 95% CI 1.14-1.34)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388880188:c2",
+      "paper_id": "openalex:W4388880188",
+      "text": "A 10% g/d higher consumption of ultra-processed foods is associated with increased risk of oesophageal adenocarcinoma (HR 1.24, 95% CI 1.05-1.47)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388880188:c3",
+      "paper_id": "openalex:W4388880188",
+      "text": "Waist-to-hip ratio mediated 5% (95% CI 3-10%) of the association between ultra-processed food consumption and head and neck cancer risk",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388880188:c4",
+      "paper_id": "openalex:W4388880188",
+      "text": "Body mass index mediated 13% (95% CI 6-53%) of the association between ultra-processed food consumption and oesophageal adenocarcinoma risk",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388880188:c5",
+      "paper_id": "openalex:W4388880188",
+      "text": "Waist-to-hip ratio mediated 15% (95% CI 8-72%) of the association between ultra-processed food consumption and oesophageal adenocarcinoma risk",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388880188:c6",
+      "paper_id": "openalex:W4388880188",
+      "text": "Ultra-processed food consumption is positively associated with accidental death in the negative control analysis",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388880188:c7",
+      "paper_id": "openalex:W4388880188",
+      "text": "The proportion of the ultra-processed food association mediated via adiposity was small",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4388880188:e1",
+      "claim_id": "openalex:W4388880188:c1",
+      "description": "RESULTS: A 10% g/d higher consumption of UPFs was associated with an increased risk of HNC (hazard ratio [HR] = 1.23, 95% confidence interval [CI] 1.14-1.34)",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4388880188:e2",
+      "claim_id": "openalex:W4388880188:c2",
+      "description": "RESULTS: A 10% g/d higher consumption of UPFs was associated with an increased risk of OAC (HR = 1.24, 95% CI 1.05-1.47)",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4388880188:e3",
+      "claim_id": "openalex:W4388880188:c3",
+      "description": "RESULTS: WHR mediated 5% (95% CI 3-10%) of the association between the consumption of UPFs and HNC risk",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4388880188:e4",
+      "claim_id": "openalex:W4388880188:c4",
+      "description": "RESULTS: BMI and WHR, respectively, mediated 13% (95% CI 6-53%) and 15% (95% CI 8-72%) of the association between the consumption of UPFs and OAC risk",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4388880188:e5",
+      "claim_id": "openalex:W4388880188:c5",
+      "description": "RESULTS: BMI and WHR, respectively, mediated 13% (95% CI 6-53%) and 15% (95% CI 8-72%) of the association between the consumption of UPFs and OAC risk",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4388880188:e6",
+      "claim_id": "openalex:W4388880188:c6",
+      "description": "RESULTS: UPF consumption was positively associated with accidental death in the negative control analysis",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4388880188:e7",
+      "claim_id": "openalex:W4388880188:c7",
+      "description": "CONCLUSIONS: The proportion mediated via adiposity was small.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4388880188:m1",
+      "paper_id": "openalex:W4388880188",
+      "name": "Cox regression with mediation analysis in the EPIC cohort",
+      "description": "Cox regressions estimated associations of ultra-processed food intake with head and neck cancer and oesophageal adenocarcinoma, and a mediation analysis assessed the role of BMI and waist-to-hip ratio.",
+      "datasets": [
+        "European Prospective Investigation into Cancer and Nutrition (EPIC) cohort, 450,111 participants"
+      ],
+      "conditions": [
+        "Mean follow-up of 14.13 ± 3.98 years",
+        "910 head and neck cancer cases and 215 oesophageal adenocarcinoma cases"
+      ]
+    },
+    {
+      "id": "openalex:W4388880188:m2",
+      "paper_id": "openalex:W4388880188",
+      "name": "Negative control outcome analysis using accidental death",
+      "description": "Accidental death was used as a negative control outcome in sensitivity analyses of the ultra-processed food associations.",
+      "datasets": [
+        "European Prospective Investigation into Cancer and Nutrition (EPIC) cohort, 450,111 participants"
+      ],
+      "conditions": [
+        "Accidental death as negative control outcome"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4388880188:f1",
+      "paper_id": "openalex:W4388880188",
+      "text": "Further research is required to investigate other mechanisms that may be at play, including whether there is indeed any causal effect of ultra-processed food consumption on these cancers",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.963212Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

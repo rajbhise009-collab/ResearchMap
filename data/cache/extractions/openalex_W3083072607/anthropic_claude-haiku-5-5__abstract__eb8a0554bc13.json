@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W3083072607",
+  "claims": [
+    {
+      "id": "openalex:W3083072607:c1",
+      "paper_id": "openalex:W3083072607",
+      "text": "An increase of 100 g in contribution from ultra-processed food to daily food intake between 6 and 11 years of age was associated with a gain of 0.14 kg/m² in fat mass index in the same period.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3083072607:c2",
+      "paper_id": "openalex:W3083072607",
+      "text": "58% of the total effect of ultra-processed food intake at 6 years (in grams) on the change in fat mass index from 6 to 11 years was mediated by its calorie content.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3083072607:c3",
+      "paper_id": "openalex:W3083072607",
+      "text": "Ultra-processed food consumption was associated with an increase in body fat from childhood to early adolescence.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3083072607:c4",
+      "paper_id": "openalex:W3083072607",
+      "text": "The association between ultra-processed food consumption and increased body fat was not solely due to the effect of ultra-processed food on calorie content.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3083072607:e1",
+      "claim_id": "openalex:W3083072607:c1",
+      "description": "At fully adjusted analysis, an increase of 100 g in contribution from ultra-processed food to daily food intake at between 6 and 11 years of age was associated with a gain of 0.14 kg/m² in FMI in the same period.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3083072607:e2",
+      "claim_id": "openalex:W3083072607:c2",
+      "description": "58% of the total effect of ultra-processed food intake at 6 years (in grams) over the change in FMI from 6 to 11 years was mediated by its calorie content (mediation analyses).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3083072607:e3",
+      "claim_id": "openalex:W3083072607:c3",
+      "description": "Ultra-processed food consumption was associated with an increase in body fat from childhood to early adolescence.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3083072607:e4",
+      "claim_id": "openalex:W3083072607:c4",
+      "description": "Mediation analyses assessed the direct and indirect effect of ultra-processed food on body fat; the association was not just due to the effect of ultra-processed food on calorie content.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3083072607:m1",
+      "paper_id": "openalex:W3083072607",
+      "name": "Generalized estimating equations",
+      "description": "GEE analysis of the association between ultra-processed food consumption (food frequency questionnaires, NOVA classification) and fat mass index between 6 and 11 years.",
+      "datasets": [
+        "Pelotas-Brazil 2004 Birth Cohort"
+      ],
+      "conditions": [
+        "Ages 6 to 11 years",
+        "Food frequency questionnaires",
+        "NOVA food processing classification",
+        "Body fat measured by air displacement plethysmography",
+        "Fat mass index relative to height"
+      ]
+    },
+    {
+      "id": "openalex:W3083072607:m2",
+      "paper_id": "openalex:W3083072607",
+      "name": "Mediation analysis",
+      "description": "Mediation analyses estimating direct and indirect effects of ultra-processed food intake on change in fat mass index, with calorie content as the mediator.",
+      "datasets": [
+        "Pelotas-Brazil 2004 Birth Cohort"
+      ],
+      "conditions": [
+        "Ultra-processed food intake at 6 years (grams)",
+        "Calorie content as mediator"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.847441Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

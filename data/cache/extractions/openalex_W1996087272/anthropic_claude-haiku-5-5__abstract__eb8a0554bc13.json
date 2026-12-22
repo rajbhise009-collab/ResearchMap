@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W1996087272",
+  "claims": [
+    {
+      "id": "openalex:W1996087272:c1",
+      "paper_id": "openalex:W1996087272",
+      "text": "Light or moderate drinkers had lower mortality than abstainers or heavier drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1996087272:c2",
+      "paper_id": "openalex:W1996087272",
+      "text": "Light or moderate drinkers had lower other health burdens than abstainers or heavier drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1996087272:c3",
+      "paper_id": "openalex:W1996087272",
+      "text": "Frequent heavy-drinking episodes were directly related to increased mortality rates, although not significantly.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1996087272:c4",
+      "paper_id": "openalex:W1996087272",
+      "text": "Drinkers reporting seldom heavy-drinking episodes (once or twice in the previous 6 months) tended to report fewer health burdens and to have lower mortality rates than those reporting no heavy-drinking episodes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1996087272:c5",
+      "paper_id": "openalex:W1996087272",
+      "text": "A U-shaped pattern was observed for mortality as well as for several other health measures.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1996087272:c6",
+      "paper_id": "openalex:W1996087272",
+      "text": "Frequent heavy-drinking episodes were not related to other health measures.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1996087272:e1",
+      "claim_id": "openalex:W1996087272:c1",
+      "description": "RESULTS: Light or moderate drinkers had not only lower mortality but other health burdens were lower than for either abstainers or heavier drinkers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1996087272:e2",
+      "claim_id": "openalex:W1996087272:c2",
+      "description": "RESULTS: Light or moderate drinkers had not only lower mortality but other health burdens were lower than for either abstainers or heavier drinkers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1996087272:e3",
+      "claim_id": "openalex:W1996087272:c3",
+      "description": "RESULTS: Frequent heavy-drinking episodes were observed to be directly related to increased mortality rates, although not significantly.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1996087272:e4",
+      "claim_id": "openalex:W1996087272:c4",
+      "description": "RESULTS: A trend was observed for drinkers reporting seldom heavy-drinking episodes (once or twice in the previous 6 months) to report less health burdens and to have lower mortality rates than those reporting no heavy drinking episodes.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W1996087272:e5",
+      "claim_id": "openalex:W1996087272:c5",
+      "description": "CONCLUSIONS: A U-shaped pattern was observed for mortality as well as for several other health measures.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1996087272:e6",
+      "claim_id": "openalex:W1996087272:c6",
+      "description": "CONCLUSIONS: Frequent heavy-drinking episodes were related to an increased likelihood of mortality (not significant but suggesting a J-shaped pattern) and were not related to other health measures.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1996087272:m1",
+      "paper_id": "openalex:W1996087272",
+      "name": "General population survey with mortality follow-up and drinking-pattern categorization",
+      "description": "Survey of a general population in Eindhoven, The Netherlands (N = 18,973) relating alcohol drinking categories and heavy-drinking episode frequency to mortality and self-assessed, chronic-condition, and complaint-based health measures.",
+      "datasets": [
+        "Eindhoven, The Netherlands general population survey (N = 18,973)"
+      ],
+      "conditions": [
+        "Drinker categories: abstainers, light (1-14 units/week), moderate (15-28 units/week), excessive (>=29 units/week)",
+        "Frequency of heavy-drinking episodes, including seldom (once or twice in previous 6 months) versus none"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.084950Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

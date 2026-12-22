@@ -1,0 +1,99 @@
+{
+  "paper_id": "openalex:W2341718226",
+  "claims": [
+    {
+      "id": "openalex:W2341718226:c1",
+      "paper_id": "openalex:W2341718226",
+      "text": "There was a positive association between coffee intake and risk of coronary heart disease.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2341718226:c2",
+      "paper_id": "openalex:W2341718226",
+      "text": "The association between coffee intake and coronary heart disease risk became statistically insignificant when cigarette smoking was taken into account.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2341718226:c3",
+      "paper_id": "openalex:W2341718226",
+      "text": "There was a strong negative association between moderate alcohol consumption (up to 60 ml per day, mainly from beer) and the risk of nonfatal myocardial infarction and death from coronary heart disease.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2341718226:c4",
+      "paper_id": "openalex:W2341718226",
+      "text": "The negative association between alcohol consumption and coronary heart disease remained significant in multivariate analysis taking into account smoking and other risk factors.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2341718226:c5",
+      "paper_id": "openalex:W2341718226",
+      "text": "Alcohol consumption was positively correlated with the level of alpha cholesterol and negatively correlated with the level of beta cholesterol.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2341718226:c6",
+      "paper_id": "openalex:W2341718226",
+      "text": "The correlation of alcohol consumption with alpha and beta cholesterol may partly account for the observed negative association between alcohol and coronary heart disease.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2341718226:e1",
+      "claim_id": "openalex:W2341718226:c1",
+      "description": "Abstract reports a positive association between coffee intake and risk based on 294 new cases of coronary heart disease in a cohort of 7705 Japanese men in Hawaii over six years.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2341718226:e2",
+      "claim_id": "openalex:W2341718226:c3",
+      "description": "Abstract reports a strong negative association between moderate alcohol consumption (up to 60 ml per day, mainly beer) and nonfatal MI and CHD death in the six-year cohort analysis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2341718226:e3",
+      "claim_id": "openalex:W2341718226:c4",
+      "description": "Abstract states the alcohol association remained significant in multivariate analysis accounting for smoking and other risk factors.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2341718226:e4",
+      "claim_id": "openalex:W2341718226:c5",
+      "description": "Abstract reports correlation of alcohol consumption with alpha cholesterol (positive) and beta cholesterol (negative).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2341718226:m1",
+      "paper_id": "openalex:W2341718226",
+      "name": "Prospective cohort analysis of coffee and alcohol consumption and coronary heart disease",
+      "description": "Six-year cohort study relating coffee and alcohol consumption to incident coronary heart disease, with multivariate adjustment for smoking and other risk factors.",
+      "datasets": [
+        "Cohort of 7705 Japanese men living in Hawaii (294 new coronary heart disease cases)"
+      ],
+      "conditions": [
+        "Six-year follow-up period",
+        "Moderate alcohol consumption up to 60 ml per day, mainly beer",
+        "Adjustment for cigarette smoking and other risk factors"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.262407Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

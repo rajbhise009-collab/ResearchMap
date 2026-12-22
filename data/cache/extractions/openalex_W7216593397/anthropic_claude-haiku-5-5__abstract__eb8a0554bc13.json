@@ -1,0 +1,54 @@
+{
+  "paper_id": "openalex:W7216593397",
+  "claims": [
+    {
+      "id": "openalex:W7216593397:c1",
+      "paper_id": "openalex:W7216593397",
+      "text": "High levels of stress due to technology use while working from home decrease the balance between personal life and work life of employees.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7216593397:c2",
+      "paper_id": "openalex:W7216593397",
+      "text": "The decrease in work-life balance caused by technostress can reduce the work productivity of remote working employees.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7216593397:e1",
+      "claim_id": "openalex:W7216593397:c1",
+      "description": "Survey of 213 employees who work remotely at least 2 days a week, analyzed with PLS-SEM; abstract reports that high technostress lowers work-life balance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7216593397:e2",
+      "claim_id": "openalex:W7216593397:c2",
+      "description": "Same survey and PLS-SEM analysis (n=213); abstract reports that this condition can reduce work productivity.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7216593397:m1",
+      "paper_id": "openalex:W7216593397",
+      "name": "PLS-SEM survey of remote working employees",
+      "description": "Field survey using a questionnaire, analyzed with Partial Least Squares Structural Equation Modeling to test the effect of technostress on work-life balance and productivity.",
+      "datasets": [
+        "Questionnaire responses from 213 employees who work remotely or from home"
+      ],
+      "conditions": [
+        "Employees who are or have been working from home at least 2 days a week",
+        "Covid-19 pandemic remote working context"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.514531Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

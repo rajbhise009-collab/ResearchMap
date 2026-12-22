@@ -1,0 +1,78 @@
+{
+  "paper_id": "openalex:W3014032765",
+  "claims": [
+    {
+      "id": "openalex:W3014032765:c1",
+      "paper_id": "openalex:W3014032765",
+      "text": "The compound behavioral intervention significantly increased declared payroll taxes by 5.1% to 6.1% on average across the two treated groups over a 3-month follow-up period (p<.0001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3014032765:c2",
+      "paper_id": "openalex:W3014032765",
+      "text": "The tailored compound intervention approach may be a feasible avenue for designing effective interventions in under-studied contexts.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3014032765:c3",
+      "paper_id": "openalex:W3014032765",
+      "text": "It remains unclear which constituent nudges of the compound intervention were crucial for the observed effect.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3014032765:e1",
+      "claim_id": "openalex:W3014032765:c1",
+      "description": "Three-armed non-blinded randomized controlled trial (Study 2, N=4770) with all employers whose declared wages were below 70% of the industry average; intervention significantly increased declared payroll taxes by 5.1% to 6.1% over a 3-month follow-up.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3014032765:e2",
+      "claim_id": "openalex:W3014032765:c3",
+      "description": "Abstract states that it remains unclear which constituent nudges of the compound intervention were crucial for the effect.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3014032765:m1",
+      "paper_id": "openalex:W3014032765",
+      "name": "Fieldwork-informed compound nudge intervention with three-armed randomised controlled trial",
+      "description": "Anthropological methods (Study 1, N=16) informed a compound intervention e-mail testing perceived risk, descriptive norms, and tax authority construal, evaluated in a three-armed non-blinded RCT (Study 2, N=4770).",
+      "datasets": [
+        "Estonian construction industry employer payroll tax records"
+      ],
+      "conditions": [
+        "Employers with declared wages below 70% of industry average",
+        "Three-armed non-blinded randomized design",
+        "3-month follow-up period"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3014032765:l1",
+      "paper_id": "openalex:W3014032765",
+      "text": "It remains unclear which constituent nudges of the compound intervention were crucial for the effect.",
+      "normalized_category": "unidentified-active-components",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3014032765:l2",
+      "paper_id": "openalex:W3014032765",
+      "text": "The RCT was non-blinded.",
+      "normalized_category": "non-blinded-design",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.525130Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

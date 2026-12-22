@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W4200292999",
+  "claims": [
+    {
+      "id": "openalex:W4200292999:c1",
+      "paper_id": "openalex:W4200292999",
+      "text": "Students' growth-mindset intervention effects are moderated by teachers' mindsets, such that students benefit when their teacher also holds growth mindsets (mindset-plus-supportive-context hypothesis).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200292999:c2",
+      "paper_id": "openalex:W4200292999",
+      "text": "The mindset-plus-supportive-context hypothesis result held after controlling for potentially confounding teacher factors.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200292999:c3",
+      "paper_id": "openalex:W4200292999",
+      "text": "The moderation result held under a conservative Bayesian analysis.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4200292999:e1",
+      "claim_id": "openalex:W4200292999:c1",
+      "description": "Analysis of 9,167 student records matched with 223 math teachers from the National Study of Learning Mindsets supported the mindset-plus-supportive-context hypothesis.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4200292999:e2",
+      "claim_id": "openalex:W4200292999:c2",
+      "description": "The result 'stood up to potentially confounding teacher factors' per the abstract.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4200292999:e3",
+      "claim_id": "openalex:W4200292999:c3",
+      "description": "The result 'stood up to ... a conservative Bayesian analysis' per the abstract.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4200292999:m1",
+      "paper_id": "openalex:W4200292999",
+      "name": "Teacher-mindset moderation analysis on National Study of Learning Mindsets data",
+      "description": "Secondary analysis of NSLM student records matched to math teachers' mindsets to test moderation of a growth-mindset intervention effect.",
+      "datasets": [
+        "National Study of Learning Mindsets (NSLM)"
+      ],
+      "conditions": [
+        "9,167 student records matched with 223 math teachers",
+        "first year of high school",
+        "conservative Bayesian analysis as robustness check"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4200292999:f1",
+      "paper_id": "openalex:W4200292999",
+      "text": "Sustaining growth-mindset effects may require contextual supports that allow the proffered beliefs to take root and flourish; the abstract suggests this as an implication rather than a tested direction.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:15.711089Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

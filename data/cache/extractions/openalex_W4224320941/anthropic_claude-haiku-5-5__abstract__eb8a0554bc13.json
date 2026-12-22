@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W4224320941",
+  "claims": [
+    {
+      "id": "openalex:W4224320941:c1",
+      "paper_id": "openalex:W4224320941",
+      "text": "We present an agent-based model in which taxpayers live in a network and decide whether to pay or evade taxes based on expected economic net benefit and reputational cost from evasion.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224320941:c2",
+      "paper_id": "openalex:W4224320941",
+      "text": "In an integrated society, network conformity is reached and all individuals either evade or pay their taxes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224320941:c3",
+      "paper_id": "openalex:W4224320941",
+      "text": "A segregated society might generate obstacles to the diffusion of opinions, so tax evasion and tax compliance might coexist.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224320941:c4",
+      "paper_id": "openalex:W4224320941",
+      "text": "In an integrated society, especially if income inequality is low, a celebrity's endorsement of tax compliance might nudge widespread socially responsible tax behaviour.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4224320941:e1",
+      "claim_id": "openalex:W4224320941:c1",
+      "description": "Abstract: individuals decide whether to pay or evade taxes considering the expected economic net benefit and the reputational cost from tax evasion; reputation is updated by assessing opinions shared in the reference group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4224320941:e2",
+      "claim_id": "openalex:W4224320941:c2",
+      "description": "Abstract: the results indicate that, in an integrated society, network conformity is reached and all individuals either evade or pay their taxes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4224320941:e3",
+      "claim_id": "openalex:W4224320941:c3",
+      "description": "Abstract: a segregated society might generate obstacles to the diffusion of opinions and, as a result, tax evasion and tax compliance might coexist.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4224320941:e4",
+      "claim_id": "openalex:W4224320941:c4",
+      "description": "Abstract: a celebrity's endorsement of tax compliance might nudge widespread socially responsible tax behaviour in an integrated society, especially if income inequality is low.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4224320941:m1",
+      "paper_id": "openalex:W4224320941",
+      "name": "Agent-based model of tax compliance with social reputation",
+      "description": "Taxpayers in a network choose to pay or evade based on economic net benefit and reputational cost, with reputation updated from opinions in their reference group.",
+      "datasets": [
+        "dataset of random networks"
+      ],
+      "conditions": [
+        "integrated society (reference group irrespective of income)",
+        "segregated society (reference group of same income group)",
+        "celebrity social media campaign financed by a fiscal authority",
+        "varying income inequality"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.535866Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

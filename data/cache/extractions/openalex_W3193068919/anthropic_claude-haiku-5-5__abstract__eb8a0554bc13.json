@@ -1,0 +1,153 @@
+{
+  "paper_id": "openalex:W3193068919",
+  "claims": [
+    {
+      "id": "openalex:W3193068919:c1",
+      "paper_id": "openalex:W3193068919",
+      "text": "One additional drink of alcohol per day was positively associated with systolic blood pressure (beta = 2.65 mmHg [1.40, 3.89]) in UK Biobank inverse variance weighted analyses",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193068919:c2",
+      "paper_id": "openalex:W3193068919",
+      "text": "One additional drink of alcohol per day was positively associated with hemorrhagic stroke (OR = 2.25 [1.41, 3.60]) in UK Biobank inverse variance weighted analyses",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193068919:c3",
+      "paper_id": "openalex:W3193068919",
+      "text": "One additional drink of alcohol per day was positively associated with atrial fibrillation (OR = 1.26 [1.07, 1.48]) in UK Biobank inverse variance weighted analyses",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193068919:c4",
+      "paper_id": "openalex:W3193068919",
+      "text": "The systolic blood pressure, hemorrhagic stroke, and atrial fibrillation associations were replicated in multivariable analyses",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193068919:c5",
+      "paper_id": "openalex:W3193068919",
+      "text": "Alcohol was associated with all cardiovascular disease and all-cause death",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193068919:c6",
+      "paper_id": "openalex:W3193068919",
+      "text": "A positive association between alcohol and myocardial infarction did not replicate in multivariable analysis",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193068919:c7",
+      "paper_id": "openalex:W3193068919",
+      "text": "A positive association between alcohol use and type 2 diabetes was mitigated by BMI in multivariable analysis",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193068919:c8",
+      "paper_id": "openalex:W3193068919",
+      "text": "Findings were generally null in replication with two-sample analyses",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193068919:c9",
+      "paper_id": "openalex:W3193068919",
+      "text": "Alcohol was not protective for any disease outcome with any analysis method, dataset, or strata",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193068919:c10",
+      "paper_id": "openalex:W3193068919",
+      "text": "Stratifications by sex and smoking revealed no statistically significant heterogeneity in the UK Biobank",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193068919:c11",
+      "paper_id": "openalex:W3193068919",
+      "text": "Alcohol has an overall harmful and/or null effect on cardiometabolic health at all levels of use",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193068919:c12",
+      "paper_id": "openalex:W3193068919",
+      "text": "Even moderate alcohol use should not be promoted as part of a healthy diet and lifestyle",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3193068919:e1",
+      "claim_id": "openalex:W3193068919:c1",
+      "description": "Inverse variance weighted MR analysis in UK Biobank using ADH1B Arg47His and additional SNPs as instruments: beta = 2.65 mmHg [1.40, 3.89]",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3193068919:e2",
+      "claim_id": "openalex:W3193068919:c2",
+      "description": "Inverse variance weighted MR analysis in UK Biobank: OR = 2.25 [1.41, 3.60]",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3193068919:e3",
+      "claim_id": "openalex:W3193068919:c3",
+      "description": "Inverse variance weighted MR analysis in UK Biobank: OR = 1.26 [1.07, 1.48]",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3193068919:e4",
+      "claim_id": "openalex:W3193068919:c4",
+      "description": "Replication reported in multivariable analyses for systolic blood pressure, hemorrhagic stroke, and atrial fibrillation",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3193068919:e5",
+      "claim_id": "openalex:W3193068919:c8",
+      "description": "Two-sample analyses in external consortia were generally null in replication",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3193068919:m1",
+      "paper_id": "openalex:W3193068919",
+      "name": "Two-sample and one-sample Mendelian randomization",
+      "description": "Two-stage least squares and inverse variance weighted MR using ADH1B Arg47His (rs1229984) and up to 24 additional alcohol-associated SNPs as instruments, in UK Biobank and external consortia.",
+      "datasets": [
+        "UK Biobank",
+        "external consortia"
+      ],
+      "conditions": [
+        "stratified by sex and smoking",
+        "multivariable adjustment for BMI and blood pressure"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.285257Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

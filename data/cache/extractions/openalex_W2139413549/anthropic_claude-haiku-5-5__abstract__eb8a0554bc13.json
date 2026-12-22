@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2139413549",
+  "claims": [
+    {
+      "id": "openalex:W2139413549:c1",
+      "paper_id": "openalex:W2139413549",
+      "text": "Stereotype threat was associated with poor performance on mental status examinations when they had a gains-based reward structure.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2139413549:c2",
+      "paper_id": "openalex:W2139413549",
+      "text": "Stereotype threat was not associated with poor performance on mental status examinations when they had a losses-based reward structure.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2139413549:c3",
+      "paper_id": "openalex:W2139413549",
+      "text": "Healthy older adults completed mental status examinations under stereotype threat about their cognitive abilities, with monetary incentives manipulated as gains or losses.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2139413549:c4",
+      "paper_id": "openalex:W2139413549",
+      "text": "Older adults respond to stereotype threat by becoming vigilant to avoid the losses that will make them their worst.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2139413549:e1",
+      "claim_id": "openalex:W2139413549:c1",
+      "description": "RESULTS: Consistent with the regulatory focus account, stereotype threat was associated with poor performance when the mental status examinations had a gains-based structure, but not when they had a losses-based structure.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2139413549:e2",
+      "claim_id": "openalex:W2139413549:c2",
+      "description": "RESULTS: Consistent with the regulatory focus account, stereotype threat was associated with poor performance when the mental status examinations had a gains-based structure, but not when they had a losses-based structure.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2139413549:e3",
+      "claim_id": "openalex:W2139413549:c3",
+      "description": "METHOD: Healthy older adults completed a series of mental status examinations. Half of the participants completed these examinations under stereotype threat about their cognitive abilities. Monetary incentives were also manipulated.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2139413549:e4",
+      "claim_id": "openalex:W2139413549:c4",
+      "description": "DISCUSSION: Older adults respond to stereotype threat by becoming vigilant to avoid the losses that will make them their worst.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2139413549:m1",
+      "paper_id": "openalex:W2139413549",
+      "name": "Stereotype threat by monetary incentive experimental manipulation on mental status examinations",
+      "description": "Healthy older adults completed mental status examinations under stereotype threat or control, with gains-based or losses-based monetary incentives.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat vs. no stereotype threat about cognitive abilities",
+        "gains-based incentive (correct responding leads to gains)",
+        "losses-based incentive (incorrect responding or forgetting leads to losses)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.541365Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

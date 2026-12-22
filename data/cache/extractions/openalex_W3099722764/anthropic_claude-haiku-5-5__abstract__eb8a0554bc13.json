@@ -1,0 +1,130 @@
+{
+  "paper_id": "openalex:W3099722764",
+  "claims": [
+    {
+      "id": "openalex:W3099722764:c1",
+      "paper_id": "openalex:W3099722764",
+      "text": "Increased genetic liability to type 2 diabetes mellitus is significantly associated with worse breast cancer-specific survival",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3099722764:c2",
+      "paper_id": "openalex:W3099722764",
+      "text": "Increased genetic liability to type 2 diabetes mellitus is associated with breast cancer-specific survival with hazard ratio 1.10 (95% CI 1.03-1.17, P=0.003)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3099722764:c3",
+      "paper_id": "openalex:W3099722764",
+      "text": "No risk factors showed significant associations with breast cancer-specific survival after multiple testing correction in ER-status subtypes",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3099722764:c4",
+      "paper_id": "openalex:W3099722764",
+      "text": "The association between type 2 diabetes and breast cancer survival is not explained by increased BMI, as sensitivity analyses showed no evidence of MR assumption violation",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3099722764:c5",
+      "paper_id": "openalex:W3099722764",
+      "text": "The association between type 2 diabetes and breast cancer-specific survival remains significant after adjusting for other prognostic factors",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3099722764:c6",
+      "paper_id": "openalex:W3099722764",
+      "text": "Type 2 diabetes may be causally associated with worse breast cancer-specific survival",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3099722764:e1",
+      "claim_id": "openalex:W3099722764:c1",
+      "description": "Two-sample MR analysis of BCAC data (86,627 female patients, 7054 breast cancer-specific deaths) showed increased genetic liability to T2DM significantly associated with worse survival",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3099722764:e2",
+      "claim_id": "openalex:W3099722764:c2",
+      "description": "RESULTS: HR = 1.10, 95% CI = 1.03-1.17, P = 0.003 for T2DM genetic liability and breast cancer-specific survival",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3099722764:e3",
+      "claim_id": "openalex:W3099722764:c3",
+      "description": "RESULTS: There were no significant associations after multiple testing correction for any of the risk factors in the ER-status subtypes",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3099722764:e4",
+      "claim_id": "openalex:W3099722764:c4",
+      "description": "Sensitivity analyses did not show evidence for violation of the MR assumptions nor that the association was due to increased BMI",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3099722764:e5",
+      "claim_id": "openalex:W3099722764:c5",
+      "description": "The association remained significant when adjusting by other prognostic factors",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3099722764:e6",
+      "claim_id": "openalex:W3099722764:c6",
+      "description": "CONCLUSIONS: This extensive MR analysis suggests that T2DM may be causally associated with worse breast cancer-specific survival and therefore that treating T2DM may improve prognosis",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3099722764:m1",
+      "paper_id": "openalex:W3099722764",
+      "name": "Two-sample Mendelian randomisation analysis of breast cancer survival",
+      "description": "Two-sample MR using BCAC survival data and risk factor GWAS Catalog summary estimates to assess causal association of nine risk factors with breast cancer-specific survival.",
+      "datasets": [
+        "Breast Cancer Association Consortium (BCAC) survival data",
+        "GWAS Catalog risk factor summary estimates"
+      ],
+      "conditions": [
+        "European ancestry female patients",
+        "15 years of follow-up",
+        "ER-positive and ER-negative subtypes",
+        "sensitivity analyses",
+        "multivariable MR model",
+        "adjustment for other prognostic factors"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3099722764:l1",
+      "paper_id": "openalex:W3099722764",
+      "text": "Observational studies have produced conflicting results and causality is hard to establish due to potential residual confounding",
+      "normalized_category": "residual-confounding-observational-studies",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3099722764:l2",
+      "paper_id": "openalex:W3099722764",
+      "text": "No significant associations were found after multiple testing correction for risk factors in ER-status subtypes",
+      "normalized_category": "no-significance-after-multiple-testing-correction",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.036532Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

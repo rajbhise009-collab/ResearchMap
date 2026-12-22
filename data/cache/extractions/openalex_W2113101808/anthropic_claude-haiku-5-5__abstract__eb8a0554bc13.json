@@ -1,0 +1,108 @@
+{
+  "paper_id": "openalex:W2113101808",
+  "claims": [
+    {
+      "id": "openalex:W2113101808:c1",
+      "paper_id": "openalex:W2113101808",
+      "text": "Belief that intelligence is malleable (incremental theory) predicted an upward trajectory in grades over the two years of junior high school among 373 7th graders",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113101808:c2",
+      "paper_id": "openalex:W2113101808",
+      "text": "Belief that intelligence is fixed (entity theory) predicted a flat trajectory in grades over the two years of junior high school",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113101808:c3",
+      "paper_id": "openalex:W2113101808",
+      "text": "An intervention teaching an incremental theory to 7th graders (N=48) promoted positive change in classroom motivation compared with a control group (N=43)",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113101808:c4",
+      "paper_id": "openalex:W2113101808",
+      "text": "Students in the control group displayed a continuing downward trajectory in grades",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113101808:c5",
+      "paper_id": "openalex:W2113101808",
+      "text": "The decline in grades was reversed for students in the incremental-theory intervention group",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2113101808:e1",
+      "claim_id": "openalex:W2113101808:c1",
+      "description": "Study 1 with 373 7th graders: incremental theory predicted an upward trajectory in grades over two years of junior high school",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2113101808:e2",
+      "claim_id": "openalex:W2113101808:c2",
+      "description": "Study 1: entity theory predicted a flat trajectory in grades over two years of junior high school",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2113101808:e3",
+      "claim_id": "openalex:W2113101808:c3",
+      "description": "Study 2: intervention teaching incremental theory (N=48) vs control group (N=43) promoted positive change in classroom motivation",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2113101808:e4",
+      "claim_id": "openalex:W2113101808:c4",
+      "description": "Study 2: students in the control group displayed a continuing downward trajectory in grades",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2113101808:e5",
+      "claim_id": "openalex:W2113101808:c5",
+      "description": "Study 2: decline in grades was reversed for students in the experimental group",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2113101808:m1",
+      "paper_id": "openalex:W2113101808",
+      "name": "Longitudinal survey study of implicit theories and grade trajectories",
+      "description": "Study 1 tracks implicit theories of intelligence and grades across two years of junior high and tests a mediational model including learning goals, positive beliefs about effort, and causal attributions and strategies.",
+      "datasets": [
+        "373 7th graders' mathematics grades over two years"
+      ],
+      "conditions": [
+        "Adolescent transition from elementary to junior high school"
+      ]
+    },
+    {
+      "id": "openalex:W2113101808:m2",
+      "paper_id": "openalex:W2113101808",
+      "name": "Intervention with control group",
+      "description": "Study 2 teaches an incremental theory of intelligence to 7th graders and compares classroom motivation and grade trajectories against a control group.",
+      "datasets": [
+        "Experimental group (N=48)",
+        "Control group (N=43)"
+      ],
+      "conditions": [
+        "Classroom intervention teaching incremental theory"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.619907Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

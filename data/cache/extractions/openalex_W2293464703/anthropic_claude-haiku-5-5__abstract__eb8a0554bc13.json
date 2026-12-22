@@ -1,0 +1,154 @@
+{
+  "paper_id": "openalex:W2293464703",
+  "claims": [
+    {
+      "id": "openalex:W2293464703:c1",
+      "paper_id": "openalex:W2293464703",
+      "text": "Long-term consumption of increasing amounts of red meat and particularly processed meat is associated with increased risk of total mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2293464703:c2",
+      "paper_id": "openalex:W2293464703",
+      "text": "Long-term consumption of increasing amounts of red meat and particularly processed meat is associated with increased risk of cardiovascular disease.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2293464703:c3",
+      "paper_id": "openalex:W2293464703",
+      "text": "Long-term consumption of increasing amounts of red meat and particularly processed meat is associated with increased risk of colorectal cancer.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2293464703:c4",
+      "paper_id": "openalex:W2293464703",
+      "text": "Long-term consumption of increasing amounts of red meat and particularly processed meat is associated with increased risk of type 2 diabetes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2293464703:c5",
+      "paper_id": "openalex:W2293464703",
+      "text": "The association between meat consumption and adverse outcomes persists after adjustment for known confounders such as age, race, BMI, smoking, blood pressure, lipids, physical activity and multiple nutritional parameters.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2293464703:c6",
+      "paper_id": "openalex:W2293464703",
+      "text": "The association has not always been noted with red meat and has been absent with white meat.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2293464703:c7",
+      "paper_id": "openalex:W2293464703",
+      "text": "Recommendations for consumption of unprocessed red meat and particularly processed red meat should be more restrictive than existing recommendations.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2293464703:c8",
+      "paper_id": "openalex:W2293464703",
+      "text": "Restrictive meat consumption recommendations should not be applied to subjects above about 70 years of age, because the reviewed studies did not examine that age group.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2293464703:e1",
+      "claim_id": "openalex:W2293464703:c1",
+      "description": "Recent evidence from large prospective US and European cohort studies and meta-analyses indicates long-term consumption of increasing amounts of red meat and particularly processed meat is associated with increased risk of total mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2293464703:e2",
+      "claim_id": "openalex:W2293464703:c2",
+      "description": "Abstract states the association with cardiovascular disease in both men and women across large prospective cohorts and meta-analyses.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2293464703:e3",
+      "claim_id": "openalex:W2293464703:c3",
+      "description": "Abstract states the association with colorectal cancer in both men and women across large prospective cohorts and meta-analyses.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2293464703:e4",
+      "claim_id": "openalex:W2293464703:c4",
+      "description": "Abstract states the association with type 2 diabetes in both men and women across large prospective cohorts and meta-analyses.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2293464703:e5",
+      "claim_id": "openalex:W2293464703:c5",
+      "description": "The association persists after inclusion of known confounding factors in multivariate analysis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2293464703:e6",
+      "claim_id": "openalex:W2293464703:c6",
+      "description": "The association has not always been noted with red meat, and it has been absent with white meat.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2293464703:e7",
+      "claim_id": "openalex:W2293464703:c7",
+      "description": "It is concluded that recommendations for unprocessed red meat and particularly processed red meat should be more restrictive than existing recommendations.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2293464703:e8",
+      "claim_id": "openalex:W2293464703:c8",
+      "description": "The studies quoted herein did not examine subjects above about 70 years of age, and protein supply from meat is particularly important in the elderly.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2293464703:m1",
+      "paper_id": "openalex:W2293464703",
+      "name": "Narrative review of epidemiological studies on meat consumption",
+      "description": "Review synthesizing large prospective US and European cohort studies and meta-analyses of meat consumption and chronic disease outcomes.",
+      "datasets": [
+        "large prospective US cohort studies",
+        "large prospective European cohort studies",
+        "meta-analyses of epidemiological studies"
+      ],
+      "conditions": [
+        "multivariate adjustment for age, race, BMI, smoking, blood pressure, lipids, physical activity and multiple nutritional parameters"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2293464703:l1",
+      "paper_id": "openalex:W2293464703",
+      "text": "The reviewed studies did not examine subjects above about 70 years of age.",
+      "normalized_category": "age-coverage-gap",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2293464703:l2",
+      "paper_id": "openalex:W2293464703",
+      "text": "The individual role of the proposed mechanisms of adverse effects of meat consumption is not defined at present.",
+      "normalized_category": "mechanism-uncertainty",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.027262Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W3159280702",
+  "claims": [
+    {
+      "id": "openalex:W3159280702:c1",
+      "paper_id": "openalex:W3159280702",
+      "text": "Students' gender is a statistically significant predictor of students' mathematics achievement in Indonesia.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3159280702:c2",
+      "paper_id": "openalex:W3159280702",
+      "text": "Students' growth mindset is a statistically significant predictor of students' mathematics achievement in Indonesia.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3159280702:c3",
+      "paper_id": "openalex:W3159280702",
+      "text": "Index of economic, social, and cultural status is a statistically significant predictor of students' mathematics achievement in Indonesia.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3159280702:c4",
+      "paper_id": "openalex:W3159280702",
+      "text": "Girls have a higher mathematics achievement than boys in Indonesia.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3159280702:c5",
+      "paper_id": "openalex:W3159280702",
+      "text": "As students' growth mindset increases, their mathematics achievement increases.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3159280702:e1",
+      "claim_id": "openalex:W3159280702:c1",
+      "description": "The multilevel analysis showed that students' gender ... were statistically significant predictors of students' mathematics achievement (PISA 2018 data).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3159280702:e2",
+      "claim_id": "openalex:W3159280702:c2",
+      "description": "The multilevel analysis showed that ... growth mindset ... were statistically significant predictors of students' mathematics achievement.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3159280702:e3",
+      "claim_id": "openalex:W3159280702:c3",
+      "description": "The multilevel analysis showed that ... index of economic social, and cultural status were statistically significant predictors of students' mathematics achievement.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3159280702:e4",
+      "claim_id": "openalex:W3159280702:c4",
+      "description": "Girls have been reported to have a higher mathematics achievement than boys in Indonesia.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3159280702:e5",
+      "claim_id": "openalex:W3159280702:c5",
+      "description": "As the students' growth mindset increases, so do their mathematics achievement.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3159280702:m1",
+      "paper_id": "openalex:W3159280702",
+      "name": "Multilevel model on PISA 2018 data",
+      "description": "A multilevel regression model applied to PISA 2018 Indonesian student data to examine predictors of mathematics achievement.",
+      "datasets": [
+        "PISA 2018 Indonesia"
+      ],
+      "conditions": [
+        "Indonesia",
+        "developing country context"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.696073Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

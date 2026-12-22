@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W2914535606",
+  "claims": [
+    {
+      "id": "openalex:W2914535606:c1",
+      "paper_id": "openalex:W2914535606",
+      "text": "Alcohol use has been identified as a risk factor for dementia and cognitive decline.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914535606:c2",
+      "paper_id": "openalex:W2914535606",
+      "text": "Some patterns of drinking have been associated with beneficial effects.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914535606:c3",
+      "paper_id": "openalex:W2914535606",
+      "text": "The authors conducted a scoping review of systematic reviews published from January 2000 to October 2017, identifying 28 systematic reviews.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914535606:c4",
+      "paper_id": "openalex:W2914535606",
+      "text": "Light to moderate alcohol use in middle to late adulthood was associated with a decreased risk of cognitive impairment and dementia.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914535606:c5",
+      "paper_id": "openalex:W2914535606",
+      "text": "Causality between alcohol use and dementia could not be established.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914535606:c6",
+      "paper_id": "openalex:W2914535606:c6",
+      "text": "Heavy alcohol use was associated with changes in brain structures.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914535606:c7",
+      "paper_id": "openalex:W2914535606",
+      "text": "Heavy alcohol use was associated with cognitive impairments.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914535606:c8",
+      "paper_id": "openalex:W2914535606",
+      "text": "Heavy alcohol use was associated with an increased risk of all types of dementia.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914535606:c9",
+      "paper_id": "openalex:W2914535606",
+      "text": "Reducing heavy alcohol use may be an effective dementia prevention strategy.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2914535606:e1",
+      "claim_id": "openalex:W2914535606:c3",
+      "description": "Scoping review based on a systematic search of systematic reviews using Medline, Embase, and PsycINFO; 28 reviews identified (20 on alcohol level and cognitive impairment/dementia incidence, six on dimensions of alcohol use and brain functions, two on induced dementias).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2914535606:e2",
+      "claim_id": "openalex:W2914535606:c4",
+      "description": "Abstract reports light to moderate alcohol use in middle to late adulthood was associated with a decreased risk of cognitive impairment and dementia.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2914535606:e3",
+      "claim_id": "openalex:W2914535606:c8",
+      "description": "Abstract reports heavy alcohol use was associated with an increased risk of all types of dementia.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2914535606:m1",
+      "paper_id": "openalex:W2914535606",
+      "name": "Scoping review of systematic reviews",
+      "description": "Systematic search of Medline, Embase, and PsycINFO for systematic reviews on alcohol use and dementia published January 2000 to October 2017, synthesized in a scoping review.",
+      "datasets": [
+        "Medline",
+        "Embase",
+        "PsycINFO"
+      ],
+      "conditions": [
+        "Systematic reviews published January 2000 to October 2017"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2914535606:l1",
+      "paper_id": "openalex:W2914535606",
+      "text": "Although causality could not be established, the review's associations are not causal.",
+      "normalized_category": "causality-not-established",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T14:08:26.044499Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

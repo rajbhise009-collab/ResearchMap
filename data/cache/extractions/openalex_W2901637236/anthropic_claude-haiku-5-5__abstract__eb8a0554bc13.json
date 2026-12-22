@@ -1,0 +1,63 @@
+{
+  "paper_id": "openalex:W2901637236",
+  "claims": [
+    {
+      "id": "openalex:W2901637236:c1",
+      "paper_id": "openalex:W2901637236",
+      "text": "There is no difference in ego depletion between teachers classified as introvert and extrovert personality types (t = -0.917, p > 0.05).",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2901637236:c2",
+      "paper_id": "openalex:W2901637236",
+      "text": "There is no difference in self-regulation between teachers classified as extrovert and introvert personality types (t = -0.032, p > 0.975).",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2901637236:c3",
+      "paper_id": "openalex:W2901637236",
+      "text": "The study used a quantitative comparative approach to compare ego depletion and self-regulation across personality types of teachers of children with special needs.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2901637236:e1",
+      "claim_id": "openalex:W2901637236:c1",
+      "description": "The result showed that t = -0.917 (p> 0.05), which means there was no difference between ego depletion with measuring personality type (introvert and extrovert) of teachers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2901637236:e2",
+      "claim_id": "openalex:W2901637236:c2",
+      "description": "Subsequent analysis was known that score t = -0.032 (p> 0.975), it means that there was no difference between selfregulation and personality type (extrovert and introvert) of teachers.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2901637236:m1",
+      "paper_id": "openalex:W2901637236",
+      "name": "Quantitative comparative approach",
+      "description": "Compares ego depletion and self-regulation scores of teachers grouped by introvert-extrovert personality type using ego depletion, self-regulation, and personality type scales.",
+      "datasets": [
+        "Teachers working in public schools for students with special needs in Semarang and Ungaran city"
+      ],
+      "conditions": [
+        "Ego depletion scale",
+        "Self-regulation scale",
+        "Introverted-extroverted personality type scale"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.731945Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

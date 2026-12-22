@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W4300485711",
+  "claims": [
+    {
+      "id": "openalex:W4300485711:c1",
+      "paper_id": "openalex:W4300485711",
+      "text": "Working from home has a significant influence on employee productivity, either directly or indirectly.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4300485711:c2",
+      "paper_id": "openalex:W4300485711",
+      "text": "Work-life balance has a significant influence on employee productivity, either directly or indirectly.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4300485711:c3",
+      "paper_id": "openalex:W4300485711",
+      "text": "Work stress has a significant influence on employee productivity, either directly or indirectly.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4300485711:e1",
+      "claim_id": "openalex:W4300485711:c1",
+      "description": "Results of SEM analysis with 360 respondents at OJK report that working from home has a significant direct or indirect influence on productivity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4300485711:e2",
+      "claim_id": "openalex:W4300485711:c2",
+      "description": "Results of SEM analysis with 360 respondents at OJK report that work-life balance has a significant direct or indirect influence on productivity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4300485711:e3",
+      "claim_id": "openalex:W4300485711:c3",
+      "description": "Results of SEM analysis with 360 respondents at OJK report that work stress has a significant direct or indirect influence on productivity.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4300485711:m1",
+      "paper_id": "openalex:W4300485711",
+      "name": "Structural Equation Modelling (SEM) survey study",
+      "description": "Quantitative SEM analysis using AMOS on survey responses from 360 employees of the Financial Services Authority (OJK RI) to test work-from-home, work-life balance, work stress, and productivity relationships.",
+      "datasets": [
+        "Survey responses from 360 OJK employees"
+      ],
+      "conditions": [
+        "Employees ranging from administrative level to Deputy Director across all OJK work units",
+        "Covid-19 work-from-home period"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.444831Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

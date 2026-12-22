@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W4291965964",
+  "claims": [
+    {
+      "id": "openalex:W4291965964:c1",
+      "paper_id": "openalex:W4291965964",
+      "text": "Survey of Irish office workers in summer 2021 found high levels of desire to work from home, either full time or partially.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4291965964:c2",
+      "paper_id": "openalex:W4291965964",
+      "text": "Increased desire to work from home is positively correlated with pre-pandemic commute length.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4291965964:c3",
+      "paper_id": "openalex:W4291965964",
+      "text": "Increased desire to work from home is positively correlated with perceived increase in work productivity as a result of time spent working from home.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4291965964:c4",
+      "paper_id": "openalex:W4291965964",
+      "text": "Increased desire to work from home is positively correlated with perceived increase in quality of non-work life as a result of time spent working from home.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4291965964:c5",
+      "paper_id": "openalex:W4291965964",
+      "text": "A number of workers state that they may consider home relocation based upon the ability to work from home.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4291965964:c6",
+      "paper_id": "openalex:W4291965964",
+      "text": "Reported desire to work from home should be interpreted as total addressable market rather than likely post-Covid levels of working from home.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4291965964:e1",
+      "claim_id": "openalex:W4291965964:c1",
+      "description": "Results indicate high levels of desire to WfH, either full time or partially, from a survey undertaken in Ireland in summer 2021.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4291965964:e2",
+      "claim_id": "openalex:W4291965964:c2",
+      "description": "Increased desire to WfH positively correlated to pre-pandemic commute length.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4291965964:e3",
+      "claim_id": "openalex:W4291965964:c3",
+      "description": "Increased desire to WfH positively correlated to a perceived increase in work productivity as a result of time spent WfH.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4291965964:e4",
+      "claim_id": "openalex:W4291965964:c4",
+      "description": "Increased desire to WfH positively correlated to a perceived increase in quality of non-work life as a result of time spent WfH.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4291965964:e5",
+      "claim_id": "openalex:W4291965964:c5",
+      "description": "A number of workers state that they may consider home relocation based upon the ability to WfH.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4291965964:e6",
+      "claim_id": "openalex:W4291965964:c6",
+      "description": "These results should be interpreted as the desire to WfH or total addressable market that exists, rather than the likely levels of WfH that will be observed post-Covid.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4291965964:m1",
+      "paper_id": "openalex:W4291965964",
+      "name": "Survey of white-collar office workers in Ireland",
+      "description": "Survey conducted in Ireland in summer 2021 gauging desire to work from home, preferred format, home relocation consideration, and explanatory factors.",
+      "datasets": [
+        "Irish office worker survey (summer 2021)"
+      ],
+      "conditions": [
+        "Summer 2021",
+        "Ireland",
+        "White-collar office workers"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4291965964:l1",
+      "paper_id": "openalex:W4291965964",
+      "text": "Reported desire to WfH reflects total addressable market rather than likely observed post-Covid WfH levels, so the results are not direct predictions of post-pandemic behavior.",
+      "normalized_category": "stated-preference-not-behavior",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.435777Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

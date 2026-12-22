@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W1990251931",
+  "claims": [
+    {
+      "id": "openalex:W1990251931:c1",
+      "paper_id": "openalex:W1990251931",
+      "text": "Ego depletion was manipulated by having participants watch a video requiring visual attention (Experiment 1) or complete an incongruent Stroop task (Experiment 2).",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1990251931:c2",
+      "paper_id": "openalex:W1990251931",
+      "text": "After ruling out intervening variables, participants in the high-depletion condition performed significantly worse on event-based prospective memory than those in the low-depletion condition.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1990251931:c3",
+      "paper_id": "openalex:W1990251931",
+      "text": "The effect of ego depletion on event-based prospective memory was mainly due to an impaired prospective component rather than a retrospective component.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1990251931:c4",
+      "paper_id": "openalex:W1990251931",
+      "text": "Initial actions of self-control may undermine subsequent event-based prospective memory, drawing on the self-control strength model and the relationship between self-control resources and executive control.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1990251931:e1",
+      "claim_id": "openalex:W1990251931:c1",
+      "description": "Ego depletion was manipulated through watching a video requiring visual attention (Experiment 1) or completing an incongruent Stroop task (Experiment 2).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1990251931:e2",
+      "claim_id": "openalex:W1990251931:c2",
+      "description": "Participants in the high-depletion condition performed significantly worse on EBPM than those in the low-depletion condition, after ruling out possible intervening variables.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1990251931:e3",
+      "claim_id": "openalex:W1990251931:c3",
+      "description": "The results suggested that the effect of ego depletion on EBPM was mainly due to an impaired prospective component rather than to a retrospective component.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1990251931:m1",
+      "paper_id": "openalex:W1990251931",
+      "name": "Ego depletion manipulation via visual attention video or incongruent Stroop task",
+      "description": "Participants' self-control resources were depleted by either a visual attention video task (Experiment 1) or an incongruent Stroop task (Experiment 2), then compared across high- and low-depletion conditions.",
+      "datasets": [],
+      "conditions": [
+        "high-depletion",
+        "low-depletion"
+      ]
+    },
+    {
+      "id": "openalex:W1990251931:m2",
+      "paper_id": "openalex:W1990251931",
+      "name": "Event-based prospective memory test embedded in an ongoing task",
+      "description": "Event-based prospective memory was tested with a task embedded in an ongoing task following the ego depletion manipulation.",
+      "datasets": [],
+      "conditions": [
+        "focal cues",
+        "nonfocal cues"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.679898Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

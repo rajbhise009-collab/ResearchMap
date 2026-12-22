@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W4220838837",
+  "claims": [
+    {
+      "id": "openalex:W4220838837:c1",
+      "paper_id": "openalex:W4220838837",
+      "text": "Students endorsed more of a growth mindset in classrooms where teachers used guided inquiry.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220838837:c2",
+      "paper_id": "openalex:W4220838837",
+      "text": "Students endorsed more of a growth mindset in schools that emphasized students' social-emotional development.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220838837:c3",
+      "paper_id": "openalex:W4220838837",
+      "text": "Students endorsed more of a fixed mindset when teachers assigned different tasks to different students based on ability.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4220838837:e1",
+      "claim_id": "openalex:W4220838837:c1",
+      "description": "Multilevel analyses show that students endorsed more of a growth mindset in classrooms where teachers used guided inquiry (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4220838837:e2",
+      "claim_id": "openalex:W4220838837:c2",
+      "description": "Multilevel analyses show that students endorsed more of a growth mindset in schools that emphasized students' social-emotional development (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4220838837:e3",
+      "claim_id": "openalex:W4220838837:c3",
+      "description": "In contrast, students endorsed more of a fixed mindset when teachers assigned different tasks to different students based on ability (abstract).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4220838837:m1",
+      "paper_id": "openalex:W4220838837",
+      "name": "Multilevel analyses of OECD Survey on Social and Emotional Skills data",
+      "description": "Multilevel analyses linking students' growth mindset to teacher beliefs, teaching practices, and school climate in Finnish elementary schools.",
+      "datasets": [
+        "OECD Survey on Social and Emotional Skills"
+      ],
+      "conditions": [
+        "2200 ten-year-old students",
+        "358 teachers",
+        "65 principals",
+        "Finnish elementary schools"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.714501Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

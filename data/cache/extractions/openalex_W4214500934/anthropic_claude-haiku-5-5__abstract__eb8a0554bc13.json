@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W4214500934",
+  "claims": [
+    {
+      "id": "openalex:W4214500934:c1",
+      "paper_id": "openalex:W4214500934",
+      "text": "Highest consumption of ultra-processed foods is associated with increased risk of all-cause mortality compared with low consumption (RR = 1.29, 95% CI 1.17-1.42).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214500934:c2",
+      "paper_id": "openalex:W4214500934",
+      "text": "Highest consumption of sugar-sweetened beverages is associated with increased risk of all-cause mortality compared with low consumption (RR = 1.11, 95% CI 1.04-1.18).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214500934:c3",
+      "paper_id": "openalex:W4214500934",
+      "text": "Highest consumption of artificially sweetened beverages is associated with increased risk of all-cause mortality compared with low consumption (RR = 1.14, 95% CI 1.05-1.22).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214500934:c4",
+      "paper_id": "openalex:W4214500934",
+      "text": "Highest consumption of processed meat/red meat is associated with increased risk of all-cause mortality compared with low consumption (RR = 1.15, 95% CI 1.10-1.21).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214500934:c5",
+      "paper_id": "openalex:W4214500934",
+      "text": "Breakfast cereals are associated with lower risk of all-cause mortality (RR = 0.85, 95% CI 0.79-0.92).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4214500934:e1",
+      "claim_id": "openalex:W4214500934:c1",
+      "description": "Abstract: pooled RRs from random effects models across 40 prospective cohort studies (5,750,133 individuals); highest UPF consumption RR = 1.29, 95% CI 1.17, 1.42.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214500934:e2",
+      "claim_id": "openalex:W4214500934:c2",
+      "description": "Abstract: pooled RRs from random effects models across 40 prospective cohort studies; sugar-sweetened beverages RR = 1.11, 95% CI 1.04, 1.18.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214500934:e3",
+      "claim_id": "openalex:W4214500934:c3",
+      "description": "Abstract: pooled RRs from random effects models across 40 prospective cohort studies; artificially sweetened beverages RR = 1.14, 95% CI 1.05, 1.22.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214500934:e4",
+      "claim_id": "openalex:W4214500934:c4",
+      "description": "Abstract: pooled RRs from random effects models across 40 prospective cohort studies; processed meat/red meat RR = 1.15, 95% CI 1.10, 1.21.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214500934:e5",
+      "claim_id": "openalex:W4214500934:c5",
+      "description": "Abstract: pooled RRs from random effects models across 40 prospective cohort studies; breakfast cereals RR = 0.85, 95% CI 0.79, 0.92.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4214500934:m1",
+      "paper_id": "openalex:W4214500934",
+      "name": "Systematic review and random effects meta-analysis",
+      "description": "Five bibliographic databases were searched and pooled relative risks with 95% CIs were calculated using random effects models across prospective cohort studies.",
+      "datasets": [
+        "Five bibliographic databases (6,951 unique citations)",
+        "40 prospective cohort studies (5,750,133 individuals)"
+      ],
+      "conditions": [
+        "Prospective cohort studies only",
+        "Publication dates ranging from 1984 to 2021",
+        "Comparison of highest versus low consumption"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4214500934:l1",
+      "paper_id": "openalex:W4214500934",
+      "text": "Lack of standardized methods in UPF categorization across studies.",
+      "normalized_category": "inconsistent-upf-categorization",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4214500934:f1",
+      "paper_id": "openalex:W4214500934",
+      "text": "Future studies are needed to address the lack of standardized methods in UPF categorization.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T14:08:28.747764Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

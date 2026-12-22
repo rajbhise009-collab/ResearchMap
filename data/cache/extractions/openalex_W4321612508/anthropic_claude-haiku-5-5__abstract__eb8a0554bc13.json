@@ -1,0 +1,117 @@
+{
+  "paper_id": "openalex:W4321612508",
+  "claims": [
+    {
+      "id": "openalex:W4321612508:c1",
+      "paper_id": "openalex:W4321612508",
+      "text": "A single day of HFHS diet consumption impaired oral glucose tolerance test performance compared with the control group in mice.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4321612508:c2",
+      "paper_id": "openalex:W4321612508",
+      "text": "The oGTT impairment induced by a single HFHS day was reversed after 24 h of regular diet.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4321612508:c3",
+      "paper_id": "openalex:W4321612508",
+      "text": "Once-a-week HFHS consumption over 12 weeks produced oGTT impairment that was not reversed after 6 days on control diet.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4321612508:c4",
+      "paper_id": "openalex:W4321612508",
+      "text": "Liver steatosis, inflammation, impaired insulin signaling and endoplasmic reticulum stress were similar in mice fed HFHS once-a-week and mice fed HFHS continuously.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4321612508:c5",
+      "paper_id": "openalex:W4321612508",
+      "text": "Weekly-fed HFHS animals gained less weight than continuously fed HFHS animals.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4321612508:c6",
+      "paper_id": "openalex:W4321612508",
+      "text": "One day of HFHS plus six days of normal diet over 12 weeks is sufficient to induce insulin resistance and NAFLD in mice.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4321612508:e1",
+      "claim_id": "openalex:W4321612508:c1",
+      "description": "Abstract: after a single day of consuming HFHS, animals presented impaired oGTT as compared to control group.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4321612508:e2",
+      "claim_id": "openalex:W4321612508:c2",
+      "description": "Abstract: this impairment was reversed after 24 h consuming regular diet.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4321612508:e3",
+      "claim_id": "openalex:W4321612508:c3",
+      "description": "Abstract: after 12-weeks, oGTT impairment was not reversed after 6 days under control diet.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4321612508:e4",
+      "claim_id": "openalex:W4321612508:c4",
+      "description": "Abstract: liver steatosis, inflammation, impaired insulin signaling pathway and ER stress are similar comparing weekly HFHS with continuous HFHS.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4321612508:e5",
+      "claim_id": "openalex:W4321612508:c5",
+      "description": "Abstract: though weekly-fed animals did not gain as much weight.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4321612508:e6",
+      "claim_id": "openalex:W4321612508:c6",
+      "description": "Abstract: conclusion that regimen of one day HFHS plus 6 days normal diet over 12 weeks is sufficient to induce insulin resistance and NAFLD in mice.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4321612508:m1",
+      "paper_id": "openalex:W4321612508",
+      "name": "Once-a-week HFHS feeding regimen in C57BL/6J mice",
+      "description": "Mice were fed a high fat, high sucrose diet once a week over 12 weeks, with normal diet on other days, and compared with continuous HFHS and standard diet groups.",
+      "datasets": [],
+      "conditions": [
+        "Western diet (HFHS) once a week for 12 weeks",
+        "Continuous HFHS feeding comparator",
+        "Standard diet control"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4321612508:l1",
+      "paper_id": "openalex:W4321612508",
+      "text": "Prior molecular studies fed mice continuously with Western diets, which is not compatible with occasional real-life consumption.",
+      "normalized_category": "unrealistic-continuous-feeding-paradigm",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.930135Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

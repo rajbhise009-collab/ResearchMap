@@ -1,0 +1,89 @@
+{
+  "paper_id": "openalex:W2959197226",
+  "claims": [
+    {
+      "id": "openalex:W2959197226:c1",
+      "paper_id": "openalex:W2959197226",
+      "text": "Machine learning models used for risk assessment may propagate and scale biases present in training data.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2959197226:c2",
+      "paper_id": "openalex:W2959197226",
+      "text": "The paper provides a precise formulation of the machine learning with covariate shift and score parity problem.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2959197226:c3",
+      "paper_id": "openalex:W2959197226",
+      "text": "The paper proposes prevalence-constrained covariate shift (PCCS), a weighting method that does not require protected attributes in the target domain.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2959197226:c4",
+      "paper_id": "openalex:W2959197226",
+      "text": "The paper proposes target-fair covariate shift (TFCS), a weighting method that does not require protected attributes in the source domain.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2959197226:c5",
+      "paper_id": "openalex:W2959197226",
+      "text": "The proposed weighting methods are empirically demonstrated to be efficacious in two applications.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2959197226:e1",
+      "claim_id": "openalex:W2959197226:c5",
+      "description": "Abstract: 'We empirically demonstrate their efficacy in two applications.' No numeric results are given in the provided text.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2959197226:m1",
+      "paper_id": "openalex:W2959197226",
+      "name": "Prevalence-constrained covariate shift (PCCS)",
+      "description": "A weighting method for covariate shift adaptation that does not require protected attributes in the target domain.",
+      "datasets": [
+        "Health insurance risk assessment data (United States new markets)",
+        "Mobile money-based loan data (East Africa)"
+      ],
+      "conditions": [
+        "Protected attributes unavailable in source and target domains",
+        "Unsupervised domain adaptation under covariate shift",
+        "Score parity fairness constraint"
+      ]
+    },
+    {
+      "id": "openalex:W2959197226:m2",
+      "paper_id": "openalex:W2959197226",
+      "name": "Target-fair covariate shift (TFCS)",
+      "description": "A weighting method for covariate shift adaptation that does not require protected attributes in the source domain.",
+      "datasets": [
+        "Health insurance risk assessment data (United States new markets)",
+        "Mobile money-based loan data (East Africa)"
+      ],
+      "conditions": [
+        "Protected attributes unavailable in source and target domains",
+        "Unsupervised domain adaptation under covariate shift",
+        "Score parity fairness constraint"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.667687Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

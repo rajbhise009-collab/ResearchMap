@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W2535741930",
+  "claims": [
+    {
+      "id": "openalex:W2535741930:c1",
+      "paper_id": "openalex:W2535741930",
+      "text": "Men express significantly higher levels of political ambition than women.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2535741930:c2",
+      "paper_id": "openalex:W2535741930",
+      "text": "Men exhibited higher levels of political ambition in both the threat and nonthreat conditions.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2535741930:c3",
+      "paper_id": "openalex:W2535741930",
+      "text": "Women in the nonthreat condition expressed significantly higher levels of political ambition than women exposed to negative stereotypes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2535741930:c4",
+      "paper_id": "openalex:W2535741930",
+      "text": "The gender gap in political ambition may be partly explained by negative stereotypes about women in politics.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2535741930:e1",
+      "claim_id": "openalex:W2535741930:c1",
+      "description": "Among the most well-documented gender gaps in political behavior are those relating to political ambition, as men have consistently been shown to express significantly higher political ambition than women.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2535741930:e2",
+      "claim_id": "openalex:W2535741930:c2",
+      "description": "While men exhibited higher levels of political ambition in both conditions, women in the nonthreat condition expressed significantly higher levels of political ambition than those women who were exposed to negative stereotypes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2535741930:e3",
+      "claim_id": "openalex:W2535741930:c3",
+      "description": "Women in the nonthreat condition expressed significantly higher levels of political ambition than those women who were exposed to negative stereotypes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2535741930:e4",
+      "claim_id": "openalex:W2535741930:c4",
+      "description": "Experimental design randomly assigning 501 undergraduate students into threat and nonthreat conditions; results suggest the gender gap may be partly explained by negative stereotypes.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2535741930:m1",
+      "paper_id": "openalex:W2535741930",
+      "name": "Randomized stereotype threat experiment",
+      "description": "Randomly assigned 501 undergraduate students to threat and nonthreat conditions and measured political ambition.",
+      "datasets": [
+        "501 undergraduate students"
+      ],
+      "conditions": [
+        "stereotype threat condition",
+        "nonthreat condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.582264Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

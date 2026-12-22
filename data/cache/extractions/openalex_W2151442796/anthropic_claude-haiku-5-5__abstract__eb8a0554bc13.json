@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2151442796",
+  "claims": [
+    {
+      "id": "openalex:W2151442796:c1",
+      "paper_id": "openalex:W2151442796",
+      "text": "The healthy food index was associated with reduced all-cause mortality in men and women before adjustment for confounders.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151442796:c2",
+      "paper_id": "openalex:W2151442796",
+      "text": "The association of the healthy food index with all-cause mortality was attenuated after adjustment for smoking, physical activity, educational level, BMI, and alcohol intake.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151442796:c3",
+      "paper_id": "openalex:W2151442796",
+      "text": "The prudent dietary pattern was inversely associated with all-cause mortality after controlling for confounding variables.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151442796:c4",
+      "paper_id": "openalex:W2151442796",
+      "text": "The prudent dietary pattern was inversely associated with cardiovascular mortality after controlling for confounding variables.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151442796:c5",
+      "paper_id": "openalex:W2151442796",
+      "text": "The Western dietary pattern was not significantly associated with mortality.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151442796:c6",
+      "paper_id": "openalex:W2151442796",
+      "text": "The study partly supports the assumption that overall dietary patterns can predict mortality.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2151442796:e1",
+      "claim_id": "openalex:W2151442796:c1",
+      "description": "The healthy food index was associated with reduced all-cause mortality in both men and women, but the relations were attenuated after adjustment.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2151442796:e2",
+      "claim_id": "openalex:W2151442796:c2",
+      "description": "The relations were attenuated after adjustment for smoking, physical activity, educational level, BMI, and alcohol intake.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2151442796:e3",
+      "claim_id": "openalex:W2151442796:c3",
+      "description": "The prudent pattern was inversely associated with all-cause and cardiovascular mortality after controlling for confounding variables.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2151442796:e4",
+      "claim_id": "openalex:W2151442796:c4",
+      "description": "The prudent pattern was inversely associated with all-cause and cardiovascular mortality after controlling for confounding variables.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2151442796:e5",
+      "claim_id": "openalex:W2151442796:c5",
+      "description": "The Western pattern was not significantly associated with mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2151442796:e6",
+      "claim_id": "openalex:W2151442796:c6",
+      "description": "This study partly supports the assumption that overall dietary patterns can predict mortality.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2151442796:m1",
+      "paper_id": "openalex:W2151442796",
+      "name": "Prospective cohort study with dietary pattern analysis",
+      "description": "Three dietary patterns (healthy food index, prudent, Western) derived from a 28-item food frequency questionnaire and principal component analysis, related to all-cause and cardiovascular mortality with confounder adjustment.",
+      "datasets": [
+        "Random sample of 3698 men and 3618 women aged 30-70 years in Copenhagen County, Denmark, followed 1982-1998"
+      ],
+      "conditions": [
+        "Median follow-up 15 years",
+        "Adjustment for smoking, physical activity, educational level, BMI, and alcohol intake"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.014633Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

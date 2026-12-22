@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W4380052729",
+  "claims": [
+    {
+      "id": "openalex:W4380052729:c1",
+      "paper_id": "openalex:W4380052729",
+      "text": "The Nutri-Score V.2.0 increased the objective understanding of the nutrient profile dimension of foods compared with a no-label situation (OR highest vs lowest score category=29.0 (23.4-35.9), p<0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380052729:c2",
+      "paper_id": "openalex:W4380052729",
+      "text": "The Nutri-Score V.2.0 increased the objective understanding of the ultraprocessing dimension of foods compared with a no-label situation (OR=174.3 (151.4-200.5), p<0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380052729:c3",
+      "paper_id": "openalex:W4380052729",
+      "text": "The Nutri-Score V.2.0 had a positive effect on purchasing intentions.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380052729:c4",
+      "paper_id": "openalex:W4380052729",
+      "text": "The Nutri-Score V.2.0 had a positive effect on the products perceived as the healthiest.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380052729:c5",
+      "paper_id": "openalex:W4380052729",
+      "text": "Trends in objective understanding improvements were similar for cookies, breakfast cereals and ready-to-eat meals.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380052729:c6",
+      "paper_id": "openalex:W4380052729",
+      "text": "A combined label enabled participants to independently understand the nutrient profile and ultraprocessing dimensions of foods.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4380052729:e1",
+      "claim_id": "openalex:W4380052729:c1",
+      "description": "Randomised controlled trial with 21,159 NutriNet-Santé participants randomly assigned to control (no front-of-pack label) or experimental (Nutri-Score 2.0) arm; primary outcome was score of correct answers; multinomial logistic regression.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4380052729:e2",
+      "claim_id": "openalex:W4380052729:c2",
+      "description": "Same randomised controlled trial; the Nutri-Score V.2.0 with black 'ultraprocessed' banner was tested for identifying ultraprocessed foods versus no label.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4380052729:e3",
+      "claim_id": "openalex:W4380052729:c3",
+      "description": "Secondary outcome of purchasing intentions reported in the randomised controlled trial abstract as positive effect of Nutri-Score V.2.0.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4380052729:e4",
+      "claim_id": "openalex:W4380052729:c4",
+      "description": "Secondary outcome of healthiest-perceived product reported in the randomised controlled trial abstract as positive effect of Nutri-Score V.2.0.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4380052729:e5",
+      "claim_id": "openalex:W4380052729:c5",
+      "description": "Abstract states trends were similar for cookies, breakfast cereals and ready-to-eat meals; no numeric per-category values given in abstract.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4380052729:e6",
+      "claim_id": "openalex:W4380052729:c6",
+      "description": "Conclusion of the randomised controlled trial: combined label enabled participants to independently understand these two complementary dimensions.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4380052729:m1",
+      "paper_id": "openalex:W4380052729",
+      "name": "Randomised controlled trial of graphically modified Nutri-Score V.2.0 with ultraprocessed banner",
+      "description": "Online randomised controlled trial within the NutriNet-Santé web-cohort comparing a Nutri-Score 2.0 front-of-pack label against no label on ranking and identifying ultraprocessed foods.",
+      "datasets": [
+        "NutriNet-Santé web-cohort"
+      ],
+      "conditions": [
+        "Control arm: no front-of-pack label",
+        "Experimental arm: Nutri-Score 2.0 with black ultraprocessed banner",
+        "Three product sets: cookies, breakfast cereals, ready-to-eat meals"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.944430Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

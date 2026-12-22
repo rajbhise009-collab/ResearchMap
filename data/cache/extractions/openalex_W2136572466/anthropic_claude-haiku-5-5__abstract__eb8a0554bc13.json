@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W2136572466",
+  "claims": [
+    {
+      "id": "openalex:W2136572466:c1",
+      "paper_id": "openalex:W2136572466",
+      "text": "After adjustment for other AAA risk factors, baseline alcohol consumption was independently associated with AAA diagnosis (p for trend = 0.03).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2136572466:c2",
+      "paper_id": "openalex:W2136572466",
+      "text": "The maximum hazard ratio for baseline alcohol consumption was 1.21 (95% CI 0.78, 1.87) at 30.0 g/day or more of daily alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2136572466:c3",
+      "paper_id": "openalex:W2136572466",
+      "text": "The association between alcohol consumption and AAA was stronger when updated alcohol consumption data were used rather than baseline exposure alone (p for trend = 0.02).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2136572466:c4",
+      "paper_id": "openalex:W2136572466",
+      "text": "The hazard ratio for the highest level of updated intake (30.0 g/day or more) was 1.65 (95% CI 1.03, 2.64).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2136572466:c5",
+      "paper_id": "openalex:W2136572466",
+      "text": "Liquor demonstrated the strongest positive association with AAA among beverage types.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2136572466:e1",
+      "claim_id": "openalex:W2136572466:c1",
+      "description": "Alcohol consumption at baseline was independently associated with AAA diagnosis (p for trend = 0.03) after adjustment for smoking, hypertension, and body mass index.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2136572466:e2",
+      "claim_id": "openalex:W2136572466:c2",
+      "description": "Maximum hazard ratio of 1.21 (95% confidence interval: 0.78, 1.87) for >=30.0 g daily alcohol consumption.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2136572466:e3",
+      "claim_id": "openalex:W2136572466:c3",
+      "description": "This association was stronger when the updated alcohol consumption data were assessed rather than simply baseline exposure (p for trend = 0.02).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2136572466:e4",
+      "claim_id": "openalex:W2136572466:c4",
+      "description": "The hazard ratio for the highest level of intake (>=30.0 g/day) was 1.65 (95% confidence interval: 1.03, 2.64).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2136572466:e5",
+      "claim_id": "openalex:W2136572466:c5",
+      "description": "Small numbers limited analyses by beverage type, but liquor demonstrated the strongest positive association with AAA.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2136572466:m1",
+      "paper_id": "openalex:W2136572466",
+      "name": "Prospective cohort analysis of alcohol consumption and incident abdominal aortic aneurysm",
+      "description": "Hazard-ratio analysis of incident AAA diagnoses in a prospective cohort of US men, using baseline and periodically updated alcohol consumption data with adjustment for cardiovascular risk factors.",
+      "datasets": [
+        "Prospective cohort of 39,352 US men followed 1986 to 2002 (576,374 person-years, 376 incident AAA cases)"
+      ],
+      "conditions": [
+        "Alcohol consumption in grams per day assessed at baseline",
+        "Alcohol consumption updated every 4 years",
+        "Adjusted for smoking, hypertension, and body mass index"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2136572466:l1",
+      "paper_id": "openalex:W2136572466",
+      "text": "Small numbers limited analyses by beverage type.",
+      "normalized_category": "small-sample-size-subgroup",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.201792Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

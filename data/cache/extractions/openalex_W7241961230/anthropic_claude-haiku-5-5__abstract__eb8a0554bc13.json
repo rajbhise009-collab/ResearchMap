@@ -1,0 +1,94 @@
+{
+  "paper_id": "openalex:W7241961230",
+  "claims": [
+    {
+      "id": "openalex:W7241961230:c1",
+      "paper_id": "openalex:W7241961230",
+      "text": "The instrument's Cronbach's Alpha reliability coefficient was 0.926, indicating high internal consistency.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241961230:c2",
+      "paper_id": "openalex:W7241961230",
+      "text": "The study used a cross-sectional quantitative approach with a frequency Likert-type questionnaire measuring anxiety, self-esteem, time spent on social media, and activities on digital platforms.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241961230:c3",
+      "paper_id": "openalex:W7241961230",
+      "text": "Non-probabilistic snowball sampling contacted 100 students, yielding 59 valid responses from 16 educational centers.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241961230:c4",
+      "paper_id": "openalex:W7241961230",
+      "text": "A statistically significant relationship was found between social media use and mental health in students.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241961230:c5",
+      "paper_id": "openalex:W7241961230",
+      "text": "Sociodemographic factors such as sex and age do not significantly predict problematic social media use.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241961230:c6",
+      "paper_id": "openalex:W7241961230",
+      "text": "Other individual and contextual psychosocial factors modulate how digital platforms impact emotional and psychological well-being in this population.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7241961230:e1",
+      "claim_id": "openalex:W7241961230:c1",
+      "description": "Cronbach's Alpha coefficient obtained a value of 0.926 to validate instrument reliability.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7241961230:e2",
+      "claim_id": "openalex:W7241961230:c4",
+      "description": "ANOVA conducted in Excel compared means of social media and mental health variables across exposure levels, with the relationship described as statistically significant.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7241961230:e3",
+      "claim_id": "openalex:W7241961230:c5",
+      "description": "Sociodemographic factors sex and age were examined and reported as not significant predictors of problematic social media use.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7241961230:m1",
+      "paper_id": "openalex:W7241961230",
+      "name": "Cross-sectional quantitative survey with ANOVA",
+      "description": "A frequency Likert-type questionnaire was administered to students, with normality tests followed by ANOVA in Excel to compare groups by exposure level.",
+      "datasets": [
+        "Questionnaire responses from 59 valid students across 16 educational centers in Veraguas, Panama (100 contacted)"
+      ],
+      "conditions": [
+        "Non-probabilistic snowball sampling",
+        "Kolmogorov-Smirnov and Shapiro-Wilk normality tests",
+        "Analysis performed in Excel",
+        "Pre-secondary and secondary education students"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.302941Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

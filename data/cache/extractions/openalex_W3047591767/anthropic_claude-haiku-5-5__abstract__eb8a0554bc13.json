@@ -1,0 +1,118 @@
+{
+  "paper_id": "openalex:W3047591767",
+  "claims": [
+    {
+      "id": "openalex:W3047591767:c1",
+      "paper_id": "openalex:W3047591767",
+      "text": "Confirmatory factor analysis revealed that a three-factor model provided the most parsimonious fit to the MAP item data.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3047591767:c2",
+      "paper_id": "openalex:W3047591767",
+      "text": "Exploratory finite mixture model analysis with auxiliary regression suggested five classes of students.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3047591767:c3",
+      "paper_id": "openalex:W3047591767",
+      "text": "Students in the Growth Mindset - High Effort profile had the highest observed reading comprehension scores (M = 451.98, SD = 38.88).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3047591767:c4",
+      "paper_id": "openalex:W3047591767",
+      "text": "Students in the Growth Mindset - High Effort profile had the highest observed vocabulary scores (M = 454.37, SD = 34.74).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3047591767:c5",
+      "paper_id": "openalex:W3047591767",
+      "text": "Students in the Fixed Mindset - Higher Effort profile had the lowest observed reading comprehension scores.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3047591767:c6",
+      "paper_id": "openalex:W3047591767",
+      "text": "Students in the Fixed Mindset - Higher Effort profile had the lowest observed vocabulary scores.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3047591767:e1",
+      "claim_id": "openalex:W3047591767:c1",
+      "description": "Abstract: 'Confirmatory factor analysis revealed that a three-factor model provided the most parsimonious fit to the data.' Sample of 431 fourth grade students.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3047591767:e2",
+      "claim_id": "openalex:W3047591767:c2",
+      "description": "Abstract: 'Results of exploratory finite mixture model analysis with auxiliary regression suggested five classes of students.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3047591767:e3",
+      "claim_id": "openalex:W3047591767:c3",
+      "description": "Abstract: Growth Mindset - High Effort profile 'having the highest, observed reading comprehension (M = 451.98, SD = 38.88)'.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3047591767:e4",
+      "claim_id": "openalex:W3047591767:c4",
+      "description": "Abstract: Growth Mindset - High Effort profile 'vocabulary (M = 454.37, SD = 34.74)' scores, stated as highest.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3047591767:e5",
+      "claim_id": "openalex:W3047591767:c5",
+      "description": "Abstract: Fixed Mindset - Higher Effort students 'had the lowest observed reading comprehension and vocabulary scores'.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3047591767:e6",
+      "claim_id": "openalex:W3047591767:c6",
+      "description": "Abstract: Fixed Mindset - Higher Effort students 'had the lowest observed reading comprehension and vocabulary scores'.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3047591767:m1",
+      "paper_id": "openalex:W3047591767",
+      "name": "Confirmatory factor analysis of MAP items",
+      "description": "Confirmatory factor analysis used to test the latent factor structure of Mindset Assessment Profile items.",
+      "datasets": [
+        "Mindset Assessment Profile (MAP) item responses from 431 fourth grade students"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W3047591767:m2",
+      "paper_id": "openalex:W3047591767",
+      "name": "Exploratory finite mixture model with auxiliary regression",
+      "description": "Finite mixture modeling used to identify latent subgroups of students based on MAP item structure, with auxiliary regression on standardized reading comprehension and vocabulary measures.",
+      "datasets": [
+        "Mindset Assessment Profile (MAP) item responses from 431 fourth grade students",
+        "Standardized reading comprehension, vocabulary, and word reading measures"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.678114Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

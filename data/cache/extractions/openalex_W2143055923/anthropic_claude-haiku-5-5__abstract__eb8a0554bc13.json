@@ -1,0 +1,75 @@
+{
+  "paper_id": "openalex:W2143055923",
+  "claims": [
+    {
+      "id": "openalex:W2143055923:c1",
+      "paper_id": "openalex:W2143055923",
+      "text": "Stereotype threat effects may be viewed as a source of measurement bias.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2143055923:c2",
+      "paper_id": "openalex:W2143055923",
+      "text": "Stereotype threat effects are detectable by means of multi-group confirmatory factor analysis.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2143055923:c3",
+      "paper_id": "openalex:W2143055923",
+      "text": "Stereotype threat results in measurement bias of intelligence tests.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2143055923:c4",
+      "paper_id": "openalex:W2143055923",
+      "text": "Stereotype threat results in measurement bias of mathematics tests.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2143055923:e1",
+      "claim_id": "openalex:W2143055923:c3",
+      "description": "Applied to 3 experiments in which the amount of stereotype threat for minorities and women was manipulated; results indicate that stereotype threat results in measurement bias of intelligence and mathematics tests.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2143055923:e2",
+      "claim_id": "openalex:W2143055923:c4",
+      "description": "Applied to 3 experiments in which the amount of stereotype threat for minorities and women was manipulated; results indicate that stereotype threat results in measurement bias of intelligence and mathematics tests.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2143055923:m1",
+      "paper_id": "openalex:W2143055923",
+      "name": "Multi-group confirmatory factor analysis for measurement invariance",
+      "description": "Applies multi-group confirmatory factor analysis to detect stereotype threat effects as measurement bias across groups in test performance.",
+      "datasets": [],
+      "conditions": [
+        "Manipulated amount of stereotype threat for minorities and women",
+        "3 experiments"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2143055923:f1",
+      "paper_id": "openalex:W2143055923",
+      "text": "Research into the generalizability of stereotype threat effects to real-life or high-stakes testing.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:12.542749Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

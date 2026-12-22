@@ -1,0 +1,123 @@
+{
+  "paper_id": "openalex:W7248836773",
+  "claims": [
+    {
+      "id": "openalex:W7248836773:c1",
+      "paper_id": "openalex:W7248836773",
+      "text": "Three distinct trajectories emerged for each behavior (internet use duration and problematic internet use symptoms) among Chinese adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7248836773:c2",
+      "paper_id": "openalex:W7248836773",
+      "text": "Most students followed low-level trajectories, whereas 2.5-7.9% followed medium-peaking or high/increasing trajectories.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7248836773:c3",
+      "paper_id": "openalex:W7248836773",
+      "text": "Elevated trajectories of internet use duration were associated with higher depressive and anxiety symptom scores compared with low trajectories.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7248836773:c4",
+      "paper_id": "openalex:W7248836773",
+      "text": "Elevated trajectories of problematic internet use symptoms were associated with higher depressive and anxiety symptom scores compared with low trajectories.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7248836773:c5",
+      "paper_id": "openalex:W7248836773",
+      "text": "High problematic internet use symptom trajectories were associated with 6.46 points higher depressive symptom scores and 2.18 points higher anxiety symptom scores.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7248836773:c6",
+      "paper_id": "openalex:W7248836773",
+      "text": "Trajectory information combined with prior mental health status provided additional risk-discrimination information compared with single-wave digital behavior measures.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7248836773:e1",
+      "claim_id": "openalex:W7248836773:c1",
+      "description": "Latent class linear mixed models identified three distinct trajectories for each behavior across three waves (T0: 2022; T1: 2023; T2: 2024) of data from 6,105 adolescents.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7248836773:e2",
+      "claim_id": "openalex:W7248836773:c2",
+      "description": "Most students followed low-level patterns, whereas 2.5-7.9% followed medium-peaking or high/increasing trajectories.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7248836773:e3",
+      "claim_id": "openalex:W7248836773:c3",
+      "description": "Compared with low trajectories, elevated internet use duration trajectories were associated with higher depressive and anxiety symptom scores in linear mixed-effects models.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7248836773:e4",
+      "claim_id": "openalex:W7248836773:c4",
+      "description": "Compared with low trajectories, elevated problematic internet use symptom trajectories were associated with higher depressive and anxiety symptom scores.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7248836773:e5",
+      "claim_id": "openalex:W7248836773:c5",
+      "description": "Strongest differences were observed for high problematic internet use symptoms (6.46 points higher depressive and 2.18 points higher anxiety symptom scores).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7248836773:e6",
+      "claim_id": "openalex:W7248836773:c6",
+      "description": "Supplementary model-performance analyses suggested trajectory information, particularly combined with prior mental health status, provided additional risk-discrimination information compared with single-wave digital behavior measures.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7248836773:m1",
+      "paper_id": "openalex:W7248836773",
+      "name": "Latent class linear mixed models for longitudinal trajectories",
+      "description": "Latent class linear mixed models identified multi-year trajectories of internet use duration and problematic internet use symptoms from three waves of school-based surveillance data.",
+      "datasets": [
+        "School-based surveillance data from 6,105 Chinese adolescents aged 11-18 (T0 2022, T1 2023, T2 2024)"
+      ],
+      "conditions": [
+        "Three waves of data (2022-2024)",
+        "Adolescents aged 11-18 years in China"
+      ]
+    },
+    {
+      "id": "openalex:W7248836773:m2",
+      "paper_id": "openalex:W7248836773",
+      "name": "Linear mixed-effects and robust Poisson regression for symptom associations",
+      "description": "Linear mixed-effects models assessed continuous depressive and anxiety scores and robust Poisson regression assessed binary outcomes in 2024 as a function of trajectory class.",
+      "datasets": [
+        "School-based surveillance data from 6,105 Chinese adolescents aged 11-18 (T0 2022, T1 2023, T2 2024)"
+      ],
+      "conditions": [
+        "Outcomes measured in 2024",
+        "Secondary binary analyses and posterior-probability weighted analyses"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.312775Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

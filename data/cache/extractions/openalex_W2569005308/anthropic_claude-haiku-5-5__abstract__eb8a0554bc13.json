@@ -1,0 +1,117 @@
+{
+  "paper_id": "openalex:W2569005308",
+  "claims": [
+    {
+      "id": "openalex:W2569005308:c1",
+      "paper_id": "openalex:W2569005308",
+      "text": "The more food is processed, the lower its satiety potential.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2569005308:c2",
+      "paper_id": "openalex:W2569005308",
+      "text": "The more food is processed, the lower its nutrient density.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2569005308:c3",
+      "paper_id": "openalex:W2569005308",
+      "text": "The more food is processed, the higher its glycemic impact, especially when comparing G1 and G3.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2569005308:c4",
+      "paper_id": "openalex:W2569005308",
+      "text": "The foods consumed in the greatest quantity daily tend to be the most satiating.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2569005308:c5",
+      "paper_id": "openalex:W2569005308",
+      "text": "Ultra-processed foods were among the less frequently consumed foods in terms of percentage of consumers and daily quantity.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2569005308:c6",
+      "paper_id": "openalex:W2569005308",
+      "text": "There is around a two-fold difference in consumption between minimally-processed and ultra-processed foods.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2569005308:c7",
+      "paper_id": "openalex:W2569005308",
+      "text": "The degree of processing, especially for ultra-processed products, should be taken into consideration more when evaluating consumption profiles of different populations.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2569005308:e1",
+      "claim_id": "openalex:W2569005308:c1",
+      "description": "ANOVA and correlation analyses showed that the more food is processed, the lower its satiety potential and nutrient density and the higher its glycemic impact, especially when comparing G1 and G3.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2569005308:e2",
+      "claim_id": "openalex:W2569005308:c2",
+      "description": "ANOVA and correlation analyses showed that the more food is processed, the lower its satiety potential and nutrient density and the higher its glycemic impact, especially when comparing G1 and G3.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2569005308:e3",
+      "claim_id": "openalex:W2569005308:c3",
+      "description": "ANOVA and correlation analyses showed that the more food is processed, the lower its satiety potential and nutrient density and the higher its glycemic impact, especially when comparing G1 and G3.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2569005308:e4",
+      "claim_id": "openalex:W2569005308:c4",
+      "description": "The foods consumed in the greatest quantity daily tend to be the most satiating.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2569005308:e5",
+      "claim_id": "openalex:W2569005308:c5",
+      "description": "Ultra-processed foods were among the less frequently consumed both in terms of percentage and daily quantity.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2569005308:e6",
+      "claim_id": "openalex:W2569005308:c6",
+      "description": "Around two-fold difference between minimally- and ultra-processed foods.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2569005308:m1",
+      "paper_id": "openalex:W2569005308",
+      "name": "NOVA-based degree-of-processing classification with satiety and glycemic potential analysis",
+      "description": "Foods from a web-based 24 h dietary record of French elderly were ranked by adapted NOVA classification (G1, G2, G3) and analyzed for Fullness Factor satiety, glycemic index and glucose glycemic equivalent, and nutrient density using ANOVA and correlation analyses.",
+      "datasets": [
+        "Web-based 24 h dietary records of 6686 French elderly people (≥65 years)"
+      ],
+      "conditions": [
+        "Foods aggregated to 280 generic foods with consumption threshold of at least 5% of population"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.788025Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,130 @@
+{
+  "paper_id": "openalex:W2124399206",
+  "claims": [
+    {
+      "id": "openalex:W2124399206:c1",
+      "paper_id": "openalex:W2124399206",
+      "text": "Cross-sectional analysis indicated an apparent inverse association between alcohol consumption and risk of frequent falls (adjusted odds ratio in consumers of 14 or more drinks per week=0.41; 95% CI=0.14-1.17; P for trend=.06).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2124399206:c2",
+      "paper_id": "openalex:W2124399206",
+      "text": "Longitudinal analysis indicated a similar 4-year risk of falls in abstainers and light to moderate drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2124399206:c3",
+      "paper_id": "openalex:W2124399206",
+      "text": "Consumers of 14 or more drinks per week had a 25% higher 4-year risk of falls (95% CI=3-52%; P for trend=.07) in longitudinal analysis.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2124399206:c4",
+      "paper_id": "openalex:W2124399206",
+      "text": "Similar results were found in analyses stratified by age, sex, race, and physical activity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2124399206:c5",
+      "paper_id": "openalex:W2124399206",
+      "text": "Consumption of 14 or more drinks per week is associated with an increased risk of subsequent falls in older adults.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2124399206:c6",
+      "paper_id": "openalex:W2124399206",
+      "text": "Cross-sectional studies may fail to identify the risk of heavier drinking, perhaps because older adults at risk for falls decrease their alcohol use over time.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2124399206:c7",
+      "paper_id": "openalex:W2124399206",
+      "text": "Heavier drinkers at risk for falls may tend not to enroll in cohort studies, which may contribute to cross-sectional studies failing to identify this risk.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2124399206:e1",
+      "claim_id": "openalex:W2124399206:c1",
+      "description": "Cross-sectional analysis: adjusted OR=0.41 (95% CI=0.14-1.17; P for trend=.06) for consumers of 14 or more drinks per week and frequent falls.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2124399206:e2",
+      "claim_id": "openalex:W2124399206:c2",
+      "description": "Longitudinal analysis indicated a similar 4-year risk of falls in abstainers and light to moderate drinkers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2124399206:e3",
+      "claim_id": "openalex:W2124399206:c3",
+      "description": "A 25% higher risk in consumers of 14 or more drinks per week (95% CI=3-52%; P for trend=.07).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2124399206:e4",
+      "claim_id": "openalex:W2124399206:c4",
+      "description": "Similar results were found in analyses stratified by age, sex, race, and physical activity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2124399206:e5",
+      "claim_id": "openalex:W2124399206:c5",
+      "description": "CONCLUSION: Consumption of 14 or more drinks per week is associated with an increased risk of subsequent falls in older adults.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2124399206:m1",
+      "paper_id": "openalex:W2124399206",
+      "name": "Cross-sectional and longitudinal analysis of the Cardiovascular Health Study",
+      "description": "Cross-sectional and longitudinal analyses of self-reported alcohol consumption and self-reported falls in a population-based prospective cohort across four US communities.",
+      "datasets": [
+        "Cardiovascular Health Study"
+      ],
+      "conditions": [
+        "5,841 older adults",
+        "four U.S. communities",
+        "self-reported alcohol consumption at baseline",
+        "self-reported frequent falls at baseline",
+        "4-year risk of falls among participants denying frequent falls at baseline"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2124399206:l1",
+      "paper_id": "openalex:W2124399206",
+      "text": "Because this study relied upon annual reporting of falls, further prospective studies should be conducted to confirm these findings.",
+      "normalized_category": "self-reported-outcome-measurement",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2124399206:f1",
+      "paper_id": "openalex:W2124399206",
+      "text": "Further prospective studies should be conducted to confirm these findings.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.185436Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

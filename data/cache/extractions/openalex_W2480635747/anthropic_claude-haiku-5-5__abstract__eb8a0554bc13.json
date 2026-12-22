@@ -1,0 +1,89 @@
+{
+  "paper_id": "openalex:W2480635747",
+  "claims": [
+    {
+      "id": "openalex:W2480635747:c1",
+      "paper_id": "openalex:W2480635747",
+      "text": "Stereotype threat significantly impaired older adults' performance on the MMSE and the MoCA.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2480635747:c2",
+      "paper_id": "openalex:W2480635747",
+      "text": "40% of older adults under threat condition met the screening criteria for predementia, compared with 10% in the reduced-threat condition (MMSE and MoCA averaged).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2480635747:c3",
+      "paper_id": "openalex:W2480635747",
+      "text": "Negative aging stereotypes decrease performance during predementia screening on short cognitive tests used in primary care.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2480635747:c4",
+      "paper_id": "openalex:W2480635747",
+      "text": "Physicians should provide a threat-free testing environment when administering short cognitive screening tests.",
+      "type": "method",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2480635747:e1",
+      "claim_id": "openalex:W2480635747:c1",
+      "description": "An experiment on 80 healthy older adults taking the MMSE and MoCA under Threat or Reduced-threat condition; stereotype threat significantly impaired performance on both tests.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2480635747:e2",
+      "claim_id": "openalex:W2480635747:c2",
+      "description": "Results: 40% of older adults meeting screening criteria for predementia versus 10% in Reduced-threat condition (MMSE and MoCA averaged).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2480635747:e3",
+      "claim_id": "openalex:W2480635747:c3",
+      "description": "Discussion: research highlights influence of aging stereotypes on short cognitive tests used to screen for predementia.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2480635747:m1",
+      "paper_id": "openalex:W2480635747",
+      "name": "Stereotype threat experiment on short cognitive screening tests",
+      "description": "Experimental manipulation of threat versus reduced-threat testing conditions in healthy older adults taking the MMSE and MoCA.",
+      "datasets": [],
+      "conditions": [
+        "Threat condition",
+        "Reduced-threat condition"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2480635747:l1",
+      "paper_id": "openalex:W2480635747",
+      "text": "The effect has not been tested in secondary care settings, where the socially induced bias may generate false positives.",
+      "normalized_category": "untested-clinical-setting",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2480635747:f1",
+      "paper_id": "openalex:W2480635747",
+      "text": "Further research should clarify whether this socially induced bias may also operate in secondary care by generating false positives.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:12.575472Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

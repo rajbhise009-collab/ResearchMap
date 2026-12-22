@@ -1,0 +1,94 @@
+{
+  "paper_id": "openalex:W3192650500",
+  "claims": [
+    {
+      "id": "openalex:W3192650500:c1",
+      "paper_id": "openalex:W3192650500",
+      "text": "Data from 670 non-managerial employees analysed provided support for a bi-factor model of the e-Work Self-Efficacy Scale.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3192650500:c2",
+      "paper_id": "openalex:W3192650500",
+      "text": "Latent Profile Analysis identified three clusters of remote workers: the Well-adjusted, the Unhealthily dedicated, and the Distrustful self-shielding.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3192650500:c3",
+      "paper_id": "openalex:W3192650500",
+      "text": "The e-Work Self-Efficacy Scale assesses e-skills, trust building, self-care, remote social skills, and remote emotional self-efficacy beliefs.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3192650500:e1",
+      "claim_id": "openalex:W3192650500:c1",
+      "description": "Data from 670 non-managerial employees (54.0% males) from a telecommunications company based in the Czech Republic were analysed, providing support for a bi-factor model.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3192650500:e2",
+      "claim_id": "openalex:W3192650500:c2",
+      "description": "Latent Profile Analysis identified three clusters, characterised by different profiles: the Well-adjusted, the Unhealthily dedicated, and the Distrustful self-shielding (the most compromised) remote workers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3192650500:e3",
+      "claim_id": "openalex:W3192650500:c3",
+      "description": "This contribution presents a multifaceted e-Work Self-Efficacy Scale, which supports a recently developed Digital Resilience Competency Framework (DRCF), assessing e-skills, trust building, self-care, remote social skills, and remote emotional self-efficacy beliefs.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3192650500:m1",
+      "paper_id": "openalex:W3192650500",
+      "name": "e-Work Self-Efficacy Scale",
+      "description": "A multifaceted scale assessing digital resilience competencies for remote working across five dimensions, supporting the Digital Resilience Competency Framework.",
+      "datasets": [
+        "Survey data from 670 non-managerial employees (54.0% male) at a telecommunications company in the Czech Republic"
+      ],
+      "conditions": [
+        "Non-managerial employees",
+        "Telecommunications company in the Czech Republic"
+      ]
+    },
+    {
+      "id": "openalex:W3192650500:m2",
+      "paper_id": "openalex:W3192650500",
+      "name": "Latent Profile Analysis",
+      "description": "A clustering approach used to identify profiles of remote workers based on their scale responses.",
+      "datasets": [
+        "Survey data from 670 non-managerial employees (54.0% male) at a telecommunications company in the Czech Republic"
+      ],
+      "conditions": [
+        "Non-managerial employees",
+        "Telecommunications company in the Czech Republic"
+      ]
+    },
+    {
+      "id": "openalex:W3192650500:m3",
+      "paper_id": "openalex:W3192650500",
+      "name": "Bi-factor model analysis",
+      "description": "A factor-analytic model applied to the scale data to support the structure of the e-Work Self-Efficacy Scale.",
+      "datasets": [
+        "Survey data from 670 non-managerial employees (54.0% male) at a telecommunications company in the Czech Republic"
+      ],
+      "conditions": [
+        "Non-managerial employees",
+        "Telecommunications company in the Czech Republic"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.398171Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

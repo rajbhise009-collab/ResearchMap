@@ -1,0 +1,133 @@
+{
+  "paper_id": "openalex:W2156749796",
+  "claims": [
+    {
+      "id": "openalex:W2156749796:c1",
+      "paper_id": "openalex:W2156749796",
+      "text": "Having a limiting long-standing illness during early adulthood increased the odds of being a non-drinker 1.74 times for men (P < 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2156749796:c2",
+      "paper_id": "openalex:W2156749796",
+      "text": "Having a limiting long-standing illness during early adulthood increased the odds of being a non-drinker 1.45 times for women (P < 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2156749796:c3",
+      "paper_id": "openalex:W2156749796",
+      "text": "Belonging to the lowest income quintile was associated with increased odds of being a non-drinker in both men and women (P < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2156749796:c4",
+      "paper_id": "openalex:W2156749796",
+      "text": "Having no qualifications was associated with increased odds of being a non-drinker in both men and women (P < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2156749796:c5",
+      "paper_id": "openalex:W2156749796",
+      "text": "Men aged 18-34 years with the lowest activity levels were more likely to be non-drinkers (P < 0.01).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2156749796:c6",
+      "paper_id": "openalex:W2156749796",
+      "text": "Women aged 18-34 years with the lowest activity levels were more likely to be non-drinkers (P < 0.01).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2156749796:c7",
+      "paper_id": "openalex:W2156749796",
+      "text": "Young adults who have a limiting long-standing illness are more likely not to drink alcohol even after adjusting for a range of social and demographic measures.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2156749796:e1",
+      "claim_id": "openalex:W2156749796:c1",
+      "description": "FINDINGS: Having a limiting long-standing illness during early adulthood increased the odds of being a non-drinker 1.74 times for men (P < 0.01) and 1.45 times for women (P < 0.01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2156749796:e2",
+      "claim_id": "openalex:W2156749796:c2",
+      "description": "FINDINGS: Having a limiting long-standing illness during early adulthood increased the odds of being a non-drinker 1.74 times for men (P < 0.01) and 1.45 times for women (P < 0.01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2156749796:e3",
+      "claim_id": "openalex:W2156749796:c3",
+      "description": "FINDINGS: In both men and women belonging to the lowest income quintile or having no qualifications was associated with increased odds of being a non-drinker (P < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2156749796:e4",
+      "claim_id": "openalex:W2156749796:c4",
+      "description": "FINDINGS: In both men and women belonging to the lowest income quintile or having no qualifications was associated with increased odds of being a non-drinker (P < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2156749796:e5",
+      "claim_id": "openalex:W2156749796:c5",
+      "description": "FINDINGS: Men and women aged 18-34 years with the lowest activity levels were also more likely to be non-drinkers (P < 0.01).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2156749796:e6",
+      "claim_id": "openalex:W2156749796:c6",
+      "description": "FINDINGS: Men and women aged 18-34 years with the lowest activity levels were also more likely to be non-drinkers (P < 0.01).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2156749796:e7",
+      "claim_id": "openalex:W2156749796:c7",
+      "description": "CONCLUSION: Young adults who have a limiting long-standing illness are more likely not to drink alcohol even after adjusting for a range of social and demographic measures.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2156749796:m1",
+      "paper_id": "openalex:W2156749796",
+      "name": "Logistic regression analysis of cross-sectional national survey data",
+      "description": "Logistic regression on face-to-face, self-reported Health Survey for England data to estimate associations between illness, social factors, health behaviours and non-drinking.",
+      "datasets": [
+        "Health Survey for England 2006",
+        "Health Survey for England 2008"
+      ],
+      "conditions": [
+        "Participants aged 18-34 years in England",
+        "Nationally representative multi-stage stratified probability sample",
+        "Adjusted for ethnicity, income, education, general physical activity and other factors"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2156749796:f1",
+      "paper_id": "openalex:W2156749796",
+      "text": "Studies on the putative health benefits of moderate alcohol consumption later in life need to take account of early life history.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.233839Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

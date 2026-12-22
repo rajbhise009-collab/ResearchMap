@@ -1,0 +1,71 @@
+{
+  "paper_id": "openalex:W3193898834",
+  "claims": [
+    {
+      "id": "openalex:W3193898834:c1",
+      "paper_id": "openalex:W3193898834",
+      "text": "Males performed better than females in the mathematics tests.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193898834:c2",
+      "paper_id": "openalex:W3193898834",
+      "text": "The probability of a stereotype threat effect on Italian adolescents' mathematics performance was infinitesimal.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193898834:c3",
+      "paper_id": "openalex:W3193898834",
+      "text": "Italian adolescent gender differences in mathematics may not be explained by stereotype threat effects.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193898834:c4",
+      "paper_id": "openalex:W3193898834",
+      "text": "The present study replicated a highly cited study of stereotype threat among Italian adolescents using a much larger sample.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3193898834:e1",
+      "claim_id": "openalex:W3193898834:c1",
+      "description": "Model comparisons confirmed that males performed better than females (abstract), based on logistic mixed-effects models of tests administered before and after the experimental manipulations.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3193898834:e2",
+      "claim_id": "openalex:W3193898834:c2",
+      "description": "Model comparisons confirmed that males performed better than females, but the probability of a stereotype threat effect was infinitesimal (abstract).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3193898834:m1",
+      "paper_id": "openalex:W3193898834",
+      "name": "Replication of a stereotype threat experiment with logistic mixed-effects models",
+      "description": "A replication of a highly cited stereotype threat study, analyzing pre- and post-manipulation math tests with a series of logistic mixed-effects models.",
+      "datasets": [
+        "Italian ninth grade public high school students (89 male, 75 female, mean age 14.2)",
+        "Italian eleventh grade public high school students (84 male, 80 female, mean age 16.2)"
+      ],
+      "conditions": [
+        "Stereotype threat experimental manipulation reminding females of the negative stereotype about female mathematical ability",
+        "Tests administered before and after the experimental manipulation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.633418Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,146 @@
+{
+  "paper_id": "openalex:W4206793787",
+  "claims": [
+    {
+      "id": "openalex:W4206793787:c1",
+      "paper_id": "openalex:W4206793787",
+      "text": "UPF consumption is associated with enhanced risk of all-cause mortality (HR = 1.21; 95% CI 1.13-1.30)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4206793787:c2",
+      "paper_id": "openalex:W4206793787",
+      "text": "UPF consumption is associated with enhanced risk of cardiovascular disease-cause mortality (HR = 1.50; 95% CI 1.37-1.63)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4206793787:c3",
+      "paper_id": "openalex:W4206793787",
+      "text": "UPF consumption is associated with enhanced risk of heart-cause mortality (HR = 1.66; 95% CI 1.50-1.85)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4206793787:c4",
+      "paper_id": "openalex:W4206793787",
+      "text": "UPF consumption was not associated with cancer-cause mortality",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4206793787:c5",
+      "paper_id": "openalex:W4206793787",
+      "text": "Each 10% increase in UPF consumption in daily calorie intake is associated with a 15% higher risk of all-cause mortality (OR = 1.15; 95% CI 1.09-1.21)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4206793787:c6",
+      "paper_id": "openalex:W4206793787",
+      "text": "The dose-response analysis shows a positive linear association between UPF consumption and all-cause mortality",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4206793787:c7",
+      "paper_id": "openalex:W4206793787",
+      "text": "The dose-response analysis shows a positive linear association between UPF consumption and cardiovascular disease-cause mortality",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4206793787:c8",
+      "paper_id": "openalex:W4206793787",
+      "text": "The dose-response analysis shows a positive linear association between UPF consumption and heart-cause mortality",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4206793787:e1",
+      "claim_id": "openalex:W4206793787:c1",
+      "description": "Abstract: UPF consumption was related to an enhanced risk of all-cause mortality (HR = 1.21; 95% CI: 1.13, 1.30; I2 = 21.9%; p < 0.001), pooled via random-effects model across seven cohort studies",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4206793787:e2",
+      "claim_id": "openalex:W4206793787:c2",
+      "description": "Abstract: enhanced risk of CVDs-cause mortality (HR = 1.50; 95% CI: 1.37, 1.63; I2 = 0.0%; p < 0.001)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4206793787:e3",
+      "claim_id": "openalex:W4206793787:c3",
+      "description": "Abstract: enhanced risk of heart-cause mortality (HR = 1.66; 95% CI: 1.50, 1.85; I2 = 0.0%; p = 0.022)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4206793787:e4",
+      "claim_id": "openalex:W4206793787:c4",
+      "description": "Abstract: enhanced risk of all-cause, CVDs-cause and heart-cause mortality, but not cancer-cause mortality",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4206793787:e5",
+      "claim_id": "openalex:W4206793787:c5",
+      "description": "Abstract: each 10% increase in UPF consumption in daily calorie intake was associated with a 15% higher risk of all-cause mortality (OR = 1.15; 95% CI: 1.09, 1.21; I2 = 0.0%; p < 0.001)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4206793787:e6",
+      "claim_id": "openalex:W4206793787:c6",
+      "description": "Abstract: positive linear association between UPF consumption and all-cause mortality (Pnonlinearity = 0.879, Pdose-response < 0.001)",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4206793787:e7",
+      "claim_id": "openalex:W4206793787:c7",
+      "description": "Abstract: positive linear association with CVDs-cause mortality (Pnonlinearity = 0.868, Pdose-response < 0.001)",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4206793787:e8",
+      "claim_id": "openalex:W4206793787:c8",
+      "description": "Abstract: positive linear association with heart-cause mortality (Pnonlinearity = 0.774, Pdose-response < 0.001)",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4206793787:m1",
+      "paper_id": "openalex:W4206793787",
+      "name": "Systematic review and dose-response meta-analysis",
+      "description": "Systematic search of ISI Web of Science, PubMed/MEDLINE, and Scopus, pooling hazard ratios from observational cohort studies with a random-effects model and dose-response analysis.",
+      "datasets": [
+        "Seven cohort studies totaling 207,291 adults from four countries"
+      ],
+      "conditions": [
+        "Observational studies assessing UPF consumption and adult mortality",
+        "Literature searched from database inception to August 2021",
+        "Random-effects model"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4206793787:f1",
+      "paper_id": "openalex:W4206793787",
+      "text": "Further experimental studies are necessary to draw a more definite conclusion on the UPF-mortality association",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.893705Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

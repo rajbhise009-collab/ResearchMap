@@ -1,0 +1,86 @@
+{
+  "paper_id": "openalex:W7253244600",
+  "claims": [
+    {
+      "id": "openalex:W7253244600:c1",
+      "paper_id": "openalex:W7253244600",
+      "text": "The paper proposes PERFCT AI, a unified framework integrating six pillars: Privacy, Explainability, Robustness, Fairness, Compliance, and Transparency.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253244600:c2",
+      "paper_id": "openalex:W7253244600",
+      "text": "Measurable metrics and key performance indicators were defined for each pillar and integrated into a multidimensional evaluation model.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253244600:c3",
+      "paper_id": "openalex:W7253244600",
+      "text": "The multidimensional evaluation model is designed to generate pillar-specific scores and an overall trustworthiness index.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253244600:c4",
+      "paper_id": "openalex:W7253244600",
+      "text": "The proposed metrics require further empirical validation across diverse application domains and organizational contexts.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7253244600:e1",
+      "claim_id": "openalex:W7253244600:c1",
+      "description": "The framework was developed through a review and synthesis of trustworthy AI literature, ethical guidelines, regulatory requirements, and industry best practices.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7253244600:e2",
+      "claim_id": "openalex:W7253244600:c4",
+      "description": "However, the proposed metrics require further empirical validation across diverse application domains and organizational contexts.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7253244600:m1",
+      "paper_id": "openalex:W7253244600",
+      "name": "PERFCT AI six-pillar evaluation framework",
+      "description": "A unified framework combining Privacy, Explainability, Robustness, Fairness, Compliance, and Transparency pillars with measurable KPIs to produce pillar-specific scores and an overall trustworthiness index.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7253244600:l1",
+      "paper_id": "openalex:W7253244600",
+      "text": "The proposed metrics require further empirical validation across diverse application domains and organizational contexts.",
+      "normalized_category": "lack-of-empirical-validation",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7253244600:f1",
+      "paper_id": "openalex:W7253244600",
+      "text": "Further empirical validation of the proposed metrics across diverse application domains and organizational contexts.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7253244600:f2",
+      "paper_id": "openalex:W7253244600",
+      "text": "Future standardization and certification mechanisms for AI trustworthiness assessment.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:09.682661Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

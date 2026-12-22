@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W2164703521",
+  "claims": [
+    {
+      "id": "openalex:W2164703521:c1",
+      "paper_id": "openalex:W2164703521",
+      "text": "Women who had smoked were at increased risk of breast cancer (HR = 1.3 for 15-35 years smoking, HR = 1.6 for 35 or more years) versus never-smokers",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2164703521:c2",
+      "paper_id": "openalex:W2164703521",
+      "text": "Women who had smoked were at increased risk of lung cancer (HR = 3.9 for 15-35 years smoking, HR = 18.4 for 35 or more years) versus never-smokers",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2164703521:c3",
+      "paper_id": "openalex:W2164703521",
+      "text": "Women who had smoked were at increased risk of colon cancer (HR = 5.1 for 35 or more years smoking) versus never-smokers",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2164703521:c4",
+      "paper_id": "openalex:W2164703521",
+      "text": "Low physical activity predicted increased breast cancer risk only among women assigned to placebo (activity-treatment interaction P = 0.013; HR = 1.4 for the placebo group)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2164703521:c5",
+      "paper_id": "openalex:W2164703521",
+      "text": "Low physical activity predicted increased endometrial cancer risk among all women (P = 0.026, HR = 1.7)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2164703521:c6",
+      "paper_id": "openalex:W2164703521",
+      "text": "Moderate alcohol consumption (>0-1 drink/day) was associated with decreased colon cancer risk (P = 0.019; HR = 0.35) versus no alcohol",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2164703521:c7",
+      "paper_id": "openalex:W2164703521",
+      "text": "There were no other significant associations between the studied behaviors (smoking, physical activity, alcohol consumption) and cancer risk",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2164703521:e1",
+      "claim_id": "openalex:W2164703521:c1",
+      "description": "Abstract RESULTS: Women who had smoked were at increased risk of breast cancer (P = 0.007; HR = 1.3 for 15-35 years smoking, HR = 1.6 for ≥ 35 years)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2164703521:e2",
+      "claim_id": "openalex:W2164703521:c2",
+      "description": "Abstract RESULTS: lung cancer (P < 0.001; HR = 3.9 for 15-35 years, HR = 18.4 for ≥ 35 years)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2164703521:e3",
+      "claim_id": "openalex:W2164703521:c3",
+      "description": "Abstract RESULTS: colon cancer (P < 0.001; HR = 5.1 for ≥ 35 years) versus never-smokers",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2164703521:e4",
+      "claim_id": "openalex:W2164703521:c4",
+      "description": "Abstract RESULTS: Low activity predicted increased breast cancer risk only among women assigned to placebo (P = 0.021 activity main effect, P = 0.013 activity-treatment interaction; HR = 1.4 for the placebo group)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2164703521:e5",
+      "claim_id": "openalex:W2164703521:c5",
+      "description": "Abstract RESULTS: endometrial cancer among all women (P = 0.026, HR = 1.7)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2164703521:e6",
+      "claim_id": "openalex:W2164703521:c6",
+      "description": "Abstract RESULTS: Moderate alcohol (>0-1 drink/day) was associated with decreased risk of colon cancer (P = 0.019; HR = 0.35) versus no alcohol",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2164703521:e7",
+      "claim_id": "openalex:W2164703521:c7",
+      "description": "Abstract RESULTS: There were no other significant associations between these behaviors and cancer risk",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2164703521:m1",
+      "paper_id": "openalex:W2164703521",
+      "name": "NSABP P-1 randomized tamoxifen vs placebo trial with Cox regression analysis of behavioral predictors",
+      "description": "Women at elevated breast cancer risk were randomized to tamoxifen or placebo and followed prospectively; baseline smoking, leisure-time physical activity, and alcohol consumption were analyzed as predictors of cancer incidence using Cox regression.",
+      "datasets": [
+        "NSABP P-1 trial cohort (13,388 women, 1992-1997 enrollment)"
+      ],
+      "conditions": [
+        "Estimated 5-year breast cancer risk greater than 1.66% or history of lobular carcinoma in situ",
+        "Median 7 years follow-up",
+        "Outcomes: invasive breast, lung, colon, and endometrial cancer"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.243683Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

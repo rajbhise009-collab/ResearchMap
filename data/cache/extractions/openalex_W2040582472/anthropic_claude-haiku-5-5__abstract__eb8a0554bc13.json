@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W2040582472",
+  "claims": [
+    {
+      "id": "openalex:W2040582472:c1",
+      "paper_id": "openalex:W2040582472",
+      "text": "Higher whole grain intake is associated with lower total mortality (top vs bottom quintile pooled HR 0.91, 95% CI 0.88-0.95).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2040582472:c2",
+      "paper_id": "openalex:W2040582472",
+      "text": "Higher whole grain intake is associated with lower CVD mortality (top vs bottom quintile pooled HR 0.85, 95% CI 0.78-0.92).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2040582472:c3",
+      "paper_id": "openalex:W2040582472",
+      "text": "Whole grain intake is not associated with cancer mortality (top vs bottom quintile HR 0.97, 95% CI 0.91-1.04; P for trend = .43).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2040582472:c4",
+      "paper_id": "openalex:W2040582472",
+      "text": "Every 28 g/d serving of whole grain consumption is associated with 5% lower total mortality (95% CI 2%-7%).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2040582472:c5",
+      "paper_id": "openalex:W2040582472",
+      "text": "Every 28 g/d serving of whole grain consumption is associated with 9% lower CVD mortality (95% CI 4%-13%).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2040582472:c6",
+      "paper_id": "openalex:W2040582472",
+      "text": "Bran intake is associated with lower CVD mortality (pooled HR 0.80, 95% CI 0.73-0.87).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2040582472:c7",
+      "paper_id": "openalex:W2040582472",
+      "text": "Germ intake is not associated with CVD mortality after adjustment for bran intake.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2040582472:e1",
+      "claim_id": "openalex:W2040582472:c1",
+      "description": "Pooled HRs across quintiles 1 through 5 for total mortality were 1 (reference), 0.99, 0.98, 0.97, and 0.91 (P for trend < .001), in NHS and HPFS pooled cohorts after multivariate adjustment.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2040582472:e2",
+      "claim_id": "openalex:W2040582472:c2",
+      "description": "Pooled HRs across quintiles for CVD mortality were 1 (reference), 0.94, 0.94, 0.87, and 0.85 (P for trend < .001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2040582472:e3",
+      "claim_id": "openalex:W2040582472:c3",
+      "description": "Pooled HRs across quintiles for cancer mortality were 1 (reference), 1.02, 1.05, 1.04, and 0.97 (P for trend = .43).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2040582472:e4",
+      "claim_id": "openalex:W2040582472:c4",
+      "description": "Every serving (28 g/d) was associated with a 5% (95% CI 2%-7%) lower total mortality.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2040582472:e5",
+      "claim_id": "openalex:W2040582472:c5",
+      "description": "Every serving (28 g/d) was associated with a 9% (95% CI 4%-13%) lower CVD mortality.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2040582472:e6",
+      "claim_id": "openalex:W2040582472:c6",
+      "description": "Similar inverse associations were observed between bran intake and CVD mortality, with pooled HR 0.80 (95% CI 0.73-0.87; P for trend < .001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2040582472:e7",
+      "claim_id": "openalex:W2040582472:c7",
+      "description": "Germ intake was not associated with CVD mortality after adjustment for bran intake.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2040582472:m1",
+      "paper_id": "openalex:W2040582472",
+      "name": "Pooled prospective cohort analysis of whole grain intake and mortality",
+      "description": "Pooled analysis of two prospective US cohorts estimating hazard ratios for total, CVD, and cancer mortality across quintiles of whole grain intake updated every 2 or 4 years via validated food frequency questionnaires.",
+      "datasets": [
+        "Nurses' Health Study (1984-2010, 74 341 women)",
+        "Health Professionals Follow-Up Study (1986-2010, 43 744 men)"
+      ],
+      "conditions": [
+        "Participants free of CVD and cancer at baseline",
+        "Multivariate adjustment for age, smoking, body mass index, physical activity, and modified Alternate Healthy Eating Index score"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.970033Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

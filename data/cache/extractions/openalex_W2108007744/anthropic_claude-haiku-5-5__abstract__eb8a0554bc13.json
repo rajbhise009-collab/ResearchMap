@@ -1,0 +1,99 @@
+{
+  "paper_id": "openalex:W2108007744",
+  "claims": [
+    {
+      "id": "openalex:W2108007744:c1",
+      "paper_id": "openalex:W2108007744",
+      "text": "Increased frequency of nut consumption was associated with a significantly reduced risk of all-cause mortality in a Mediterranean population at high cardiovascular risk.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108007744:c2",
+      "paper_id": "openalex:W2108007744",
+      "text": "Participants consuming nuts >3 servings/week had a 39% lower mortality risk compared to non-consumers (HR 0.61; 95% CI 0.45 to 0.83).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108007744:c3",
+      "paper_id": "openalex:W2108007744",
+      "text": "A similar protective effect of nut consumption against cardiovascular mortality was observed.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108007744:c4",
+      "paper_id": "openalex:W2108007744",
+      "text": "A similar protective effect of nut consumption against cancer mortality was observed.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108007744:c5",
+      "paper_id": "openalex:W2108007744",
+      "text": "Participants allocated to the Mediterranean diet with nuts group who consumed nuts >3 servings/week at baseline had the lowest total mortality risk (HR 0.37; 95% CI 0.22 to 0.66).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2108007744:e1",
+      "claim_id": "openalex:W2108007744:c1",
+      "description": "Nut consumption was associated with a significantly reduced risk of all-cause mortality (P for trend<0.05, all) in 7,216 participants over median follow-up of 4.8 years.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2108007744:e2",
+      "claim_id": "openalex:W2108007744:c2",
+      "description": "Compared to non-consumers, subjects consuming nuts>3 servings/week (32% of the cohort) had a 39% lower mortality risk (HR 0.61; 95% CI 0.45 to 0.83).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2108007744:e3",
+      "claim_id": "openalex:W2108007744:c3",
+      "description": "A similar protective effect against cardiovascular and cancer mortality was observed.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2108007744:e4",
+      "claim_id": "openalex:W2108007744:c4",
+      "description": "A similar protective effect against cardiovascular and cancer mortality was observed.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2108007744:e5",
+      "claim_id": "openalex:W2108007744:c5",
+      "description": "Participants allocated to the Mediterranean diet with nuts group who consumed nuts>3 servings/week at baseline had the lowest total mortality risk (HR 0.37; 95% CI 0.22 to 0.66).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2108007744:m1",
+      "paper_id": "openalex:W2108007744",
+      "name": "PREDIMED randomized controlled trial with Cox regression and GEE analysis",
+      "description": "Prospective analysis of nut consumption frequency and mortality within the PREDIMED trial using multivariable Cox regression and generalized estimating equations on yearly repeated measurements.",
+      "datasets": [
+        "PREDIMED study cohort of 7,216 men and women aged 55 to 80 years",
+        "National Death Index linkage"
+      ],
+      "conditions": [
+        "Mediterranean diet supplemented with nuts",
+        "Mediterranean diet supplemented with olive oil",
+        "control diet",
+        "high cardiovascular risk"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.994716Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

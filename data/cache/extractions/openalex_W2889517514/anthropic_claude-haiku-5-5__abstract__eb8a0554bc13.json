@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W2889517514",
+  "claims": [
+    {
+      "id": "openalex:W2889517514:c1",
+      "paper_id": "openalex:W2889517514",
+      "text": "Alcohol use was the seventh leading risk factor for both deaths and DALYs globally in 2016.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2889517514:c4",
+      "paper_id": "openalex:W2889517514",
+      "text": "Among the population aged 15-49 years, alcohol use was the leading risk factor globally in 2016.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2889517514:c15",
+      "paper_id": "openalex:W2889517514",
+      "text": "The risk of all-cause mortality rises with increasing levels of alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2889517514:c16",
+      "paper_id": "openalex:W2889517514",
+      "text": "The risk of cancers specifically rises with increasing levels of alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2889517514:c17",
+      "paper_id": "openalex:W2889517514",
+      "text": "Alcohol control policies might need to be revised worldwide, refocusing on lowering overall population-level consumption.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2889517514:e1",
+      "claim_id": "openalex:W2889517514:c1",
+      "description": "Globally, alcohol use was the seventh leading risk factor for both deaths and DALYs in 2016.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2889517514:e4",
+      "claim_id": "openalex:W2889517514:c4",
+      "description": "Among the population aged 15-49 years, alcohol use was the leading risk factor globally in 2016",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2889517514:e15",
+      "claim_id": "openalex:W2889517514:c15",
+      "description": "We found that the risk of all-cause mortality... rises with increasing levels of consumption",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2889517514:e16",
+      "claim_id": "openalex:W2889517514:c16",
+      "description": "and of cancers specifically, rises with increasing levels of consumption",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2889517514:e17",
+      "claim_id": "openalex:W2889517514:c17",
+      "description": "These results suggest that alcohol control policies might need to be revised worldwide, refocusing on efforts to lower overall population-level consumption.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2889517514:m1",
+      "paper_id": "openalex:W2889517514",
+      "name": "GBD 2016 alcohol use and burden estimation with tourist and unrecorded consumption adjustment",
+      "description": "Estimates alcohol consumption prevalence, drinking distribution, and attributable deaths and DALYs by adjusting alcohol sales for tourist and unrecorded consumption.",
+      "datasets": [
+        "694 individual and population-level alcohol consumption data sources"
+      ],
+      "conditions": [
+        "195 locations",
+        "1990-2016",
+        "both sexes",
+        "5-year age groups from 15 years to 95 years and older"
+      ]
+    },
+    {
+      "id": "openalex:W2889517514:m2",
+      "paper_id": "openalex:W2889517514",
+      "name": "New meta-analysis of relative risks for 23 alcohol-associated health outcomes",
+      "description": "Pools prospective and retrospective studies to estimate relative risks of alcohol use for 23 health outcomes.",
+      "datasets": [
+        "592 prospective and retrospective studies on alcohol-related risk"
+      ],
+      "conditions": [
+        "23 health outcomes"
+      ]
+    },
+    {
+      "id": "openalex:W2889517514:m3",
+      "paper_id": "openalex:W2889517514",
+      "name": "Minimum-harm alcohol consumption level estimation",
+      "description": "Quantifies the level of alcohol consumption that minimises overall risk to individual health across outcomes.",
+      "datasets": [],
+      "conditions": [
+        "across health outcomes"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.274498Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W4402923134",
+  "claims": [
+    {
+      "id": "openalex:W4402923134:c1",
+      "paper_id": "openalex:W4402923134",
+      "text": "A strong emphasis on self-presentation on social media is linked to increased levels of depression and anxiety in both males and females compared with those with lower or intermediate self-presentation focus.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402923134:c2",
+      "paper_id": "openalex:W4402923134",
+      "text": "A strong emphasis on self-presentation on social media is linked to reduced well-being in females compared with those with lower or intermediate self-presentation focus.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402923134:c3",
+      "paper_id": "openalex:W4402923134",
+      "text": "The effect sizes of the associations between self-presentation focus and mental health ranged from small to medium.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402923134:c4",
+      "paper_id": "openalex:W4402923134",
+      "text": "An escalation in self-presentation focus over time is associated with a slight increase in symptoms of anxiety.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402923134:c5",
+      "paper_id": "openalex:W4402923134",
+      "text": "An escalation in self-presentation focus over time is associated with a slight increase in symptoms of depression.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402923134:c6",
+      "paper_id": "openalex:W4402923134",
+      "text": "The longitudinal association between escalation in self-presentation focus and well-being did not reach statistical significance.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402923134:c7",
+      "paper_id": "openalex:W4402923134",
+      "text": "A heightened focus on self-presentation is associated with an elevated risk of reduced mental health.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4402923134:e1",
+      "claim_id": "openalex:W4402923134:c1",
+      "description": "RESULTS: A strong emphasis on self-presentation was linked to increased levels of depression and anxiety in both males and females, and reduced well-being in females when compared to those with lower or intermediate self-presentation focus.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4402923134:e2",
+      "claim_id": "openalex:W4402923134:c2",
+      "description": "RESULTS: A strong emphasis on self-presentation was linked to reduced well-being in females when compared to those with lower or intermediate self-presentation focus.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4402923134:e3",
+      "claim_id": "openalex:W4402923134:c3",
+      "description": "RESULTS: The effect sizes ranged from small to medium.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4402923134:e4",
+      "claim_id": "openalex:W4402923134:c4",
+      "description": "RESULTS: An escalation in self-presentation focus over time was associated with a slight increase in symptoms of anxiety and depression.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4402923134:e5",
+      "claim_id": "openalex:W4402923134:c5",
+      "description": "RESULTS: An escalation in self-presentation focus over time was associated with a slight increase in symptoms of anxiety and depression.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4402923134:e6",
+      "claim_id": "openalex:W4402923134:c6",
+      "description": "RESULTS: The association with well-being did not reach statistical significance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4402923134:e7",
+      "claim_id": "openalex:W4402923134:c7",
+      "description": "CONCLUSION: The results suggest that a heightened focus on self-presentation, which includes behaviours such as seeking feedback, employing strategic self-presentation tactics, and engaging in upward social comparisons, is associated with an elevated risk of reduced mental health.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4402923134:m1",
+      "paper_id": "openalex:W4402923134",
+      "name": "Latent Class Analysis of the Self-Presentation and Upwards Social Comparison Inclination Scale (SPAUSCIS)",
+      "description": "Latent Class Analysis identified similar response patterns within the SPAUSCIS to classify self-presentation focus levels.",
+      "datasets": [
+        "LifeOnSoMe-study cross-sectional dataset (n=3,424)",
+        "LifeOnSoMe-study longitudinal dataset (n=439)"
+      ],
+      "conditions": [
+        "adolescents",
+        "cross-sectional and longitudinal analyses"
+      ]
+    },
+    {
+      "id": "openalex:W4402923134:m2",
+      "paper_id": "openalex:W4402923134",
+      "name": "Regression models and first differencing methods",
+      "description": "Regression and first differencing were used to evaluate cross-sectional and longitudinal associations between self-presentation focus and depression, anxiety, and well-being.",
+      "datasets": [
+        "LifeOnSoMe-study cross-sectional dataset (n=3,424)",
+        "LifeOnSoMe-study longitudinal dataset (n=439)"
+      ],
+      "conditions": [
+        "adolescents",
+        "cross-sectional and longitudinal analyses"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.257385Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

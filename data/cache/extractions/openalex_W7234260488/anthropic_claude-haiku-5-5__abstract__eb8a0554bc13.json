@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W7234260488",
+  "claims": [
+    {
+      "id": "openalex:W7234260488:c1",
+      "paper_id": "openalex:W7234260488",
+      "text": "Higher macronutrient quality index (MQI) is associated with lower renal cancer incidence in the PLCO cohort (HR Q4 vs. Q1: 0.72; 95% CI 0.54-0.96; P-trend = 0.032)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7234260488:c2",
+      "paper_id": "openalex:W7234260488",
+      "text": "The association between MQI and renal cancer mortality was not statistically significant (HR Q4 vs. Q1: 0.70; 95% CI 0.38-1.29; P-trend = 0.422)",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7234260488:c3",
+      "paper_id": "openalex:W7234260488",
+      "text": "Sensitivity and subgroup analyses confirmed the robustness of the inverse association between MQI and renal cancer incidence",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7234260488:e1",
+      "claim_id": "openalex:W7234260488:c1",
+      "description": "In the fully adjusted Cox model, participants in the highest MQI quartile had a significantly lower risk of renal cancer incidence compared with the lowest quartile (HR Q4 vs. Q1: 0.72; 95% CI: 0.54-0.96; P-trend = 0.032) among 101,755 participants with 446 incident cases.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7234260488:e2",
+      "claim_id": "openalex:W7234260488:c2",
+      "description": "For renal cancer mortality (113 deaths), the association did not reach statistical significance (HR Q4 vs. Q1: 0.70; 95% CI: 0.38-1.29; P-trend = 0.422); authors attribute this to few fatal events and low power.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7234260488:e3",
+      "claim_id": "openalex:W7234260488:c3",
+      "description": "Sensitivity and subgroup analyses were performed and reported to confirm robustness of the inverse association.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7234260488:m1",
+      "paper_id": "openalex:W7234260488",
+      "name": "Prospective cohort analysis with Cox proportional hazards regression",
+      "description": "Prospective cohort study using PLCO trial data, relating MQI quartiles derived from a validated dietary history questionnaire to renal cancer incidence and mortality via Cox models.",
+      "datasets": [
+        "Prostate, Lung, Colorectal, and Ovarian (PLCO) Cancer Screening Trial cohort"
+      ],
+      "conditions": [
+        "Participants aged 55-74 years from 10 U.S. screening centers",
+        "Mean follow-up 8.82 ± 1.95 years",
+        "Fully adjusted model across MQI quartiles"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7234260488:l1",
+      "paper_id": "openalex:W7234260488",
+      "text": "The association with renal cancer mortality was not statistically significant, possibly due to the limited number of fatal events (113 deaths) and low statistical power.",
+      "normalized_category": "low-statistical-power",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7234260488:l2",
+      "paper_id": "openalex:W7234260488",
+      "text": "Study population is predominantly White participants of the PLCO trial, limiting generalizability.",
+      "normalized_category": "population-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7234260488:f1",
+      "paper_id": "openalex:W7234260488",
+      "text": "Further investigation in larger cohorts is warranted.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:00.047689Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

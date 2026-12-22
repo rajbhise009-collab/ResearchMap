@@ -1,0 +1,129 @@
+{
+  "paper_id": "openalex:W4381930313",
+  "claims": [
+    {
+      "id": "openalex:W4381930313:c1",
+      "paper_id": "openalex:W4381930313",
+      "text": "In the ultra-processed DGA menu created, 91% of kcal were from UPF (NOVA category 4).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4381930313:c2",
+      "paper_id": "openalex:W4381930313",
+      "text": "The sample menu achieved a HEI-2015 diet quality score of 86 out of a possible 100 points.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4381930313:c3",
+      "paper_id": "openalex:W4381930313",
+      "text": "The sample menu did not achieve a perfect HEI-2015 score, due primarily to excess sodium and an insufficient amount of whole grains.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4381930313:c4",
+      "paper_id": "openalex:W4381930313",
+      "text": "The sample menu provided adequate amounts of all macro- and micronutrients except vitamin D, vitamin E, and choline.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4381930313:c5",
+      "paper_id": "openalex:W4381930313",
+      "text": "Healthy dietary patterns can include most of their energy from UPF.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4381930313:c6",
+      "paper_id": "openalex:W4381930313",
+      "text": "Healthy dietary patterns can still receive a high diet quality score while including most energy from UPF.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4381930313:c7",
+      "paper_id": "openalex:W4381930313",
+      "text": "Healthy dietary patterns can contain adequate amounts of most macro- and micronutrients while including most energy from UPF.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4381930313:e1",
+      "claim_id": "openalex:W4381930313:c1",
+      "description": "RESULTS: In the ultra-processed DGA menu that was created, 91% of kcal were from UPF, or NOVA category 4.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4381930313:e2",
+      "claim_id": "openalex:W4381930313:c2",
+      "description": "The HEI-2015 score was 86 out of a possible 100 points.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4381930313:e3",
+      "claim_id": "openalex:W4381930313:c3",
+      "description": "This sample menu did not achieve a perfect score due primarily to excess sodium and an insufficient amount of whole grains.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4381930313:e4",
+      "claim_id": "openalex:W4381930313:c4",
+      "description": "This menu provided adequate amounts of all macro- and micronutrients except vitamin D, vitamin E, and choline.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4381930313:m1",
+      "paper_id": "openalex:W4381930313",
+      "name": "Ultra-processed 2020 DGA menu construction and HEI-2015 assessment",
+      "description": "A list of NOVA-defined UPFs consistent with 2020 DGA patterns was used to build a 7-day, 2000 kcal menu modeled on MyPyramid sample menus, then assessed for nutrient content and HEI-2015 diet quality.",
+      "datasets": [],
+      "conditions": [
+        "7-day, 2000 kcal menu",
+        "Foods meeting NOVA UPF criteria",
+        "Foods consistent with 2020 DGA healthy dietary pattern",
+        "Foods commonly consumed by Americans",
+        "Assessment with Healthy Eating Index-2015"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4381930313:l1",
+      "paper_id": "openalex:W4381930313",
+      "text": "This is a proof-of-concept study based on a single sample menu.",
+      "normalized_category": "single-menu-proof-of-concept",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4381930313:l2",
+      "paper_id": "openalex:W4381930313",
+      "text": "The sample menu did not achieve a perfect HEI-2015 score due primarily to excess sodium and insufficient whole grains.",
+      "normalized_category": "diet-quality-shortfalls",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4381930313:l3",
+      "paper_id": "openalex:W4381930313",
+      "text": "The sample menu did not provide adequate amounts of vitamin D, vitamin E, or choline.",
+      "normalized_category": "micronutrient-inadequacy",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.946986Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

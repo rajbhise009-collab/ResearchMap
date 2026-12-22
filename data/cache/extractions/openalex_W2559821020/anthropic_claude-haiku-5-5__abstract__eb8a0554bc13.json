@@ -1,0 +1,136 @@
+{
+  "paper_id": "openalex:W2559821020",
+  "claims": [
+    {
+      "id": "openalex:W2559821020:c1",
+      "paper_id": "openalex:W2559821020",
+      "text": "472 (88.0%) of the 535 packaged foods directed at children were classified as ultra-processed.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2559821020:c2",
+      "paper_id": "openalex:W2559821020",
+      "text": "220 (46.6%) of the ultra-processed foods had one or more nutrient claims on their front-of-pack label.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2559821020:c3",
+      "paper_id": "openalex:W2559821020",
+      "text": "Of 321 nutrient claims on front-of-pack labels of ultra-processed foods, 236 (73.5%) claimed presence or increased quantities of vitamins and minerals.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2559821020:c4",
+      "paper_id": "openalex:W2559821020",
+      "text": "The most common 'free/reduced' content claim regarded trans fat content (n=48).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2559821020:c5",
+      "paper_id": "openalex:W2559821020",
+      "text": "Children aged 8-10 years considered the emphasis of nutrition claims important.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2559821020:c6",
+      "paper_id": "openalex:W2559821020",
+      "text": "Children aged 8-10 years were confused by the meaning and focus of nutrition claims.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2559821020:c7",
+      "paper_id": "openalex:W2559821020",
+      "text": "Nutrient claims on ultra-processed food packages seemed to influence children's perception of the products' quality as a whole.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2559821020:e1",
+      "claim_id": "openalex:W2559821020:c1",
+      "description": "Audit-type survey of labels from 535 packaged foods with marketing strategies directed at children; 472 (88.0%) classified as ultra-processed.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2559821020:e2",
+      "claim_id": "openalex:W2559821020:c2",
+      "description": "Analysis of front-of-pack label images; 220 (46.6%) of ultra-processed foods had one or more nutrient claims (n=321 claims).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2559821020:e3",
+      "claim_id": "openalex:W2559821020:c3",
+      "description": "Quantification of nutrient claims: 236 (73.5%) of 321 claimed presence or increased quantities of vitamins and minerals.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2559821020:e4",
+      "claim_id": "openalex:W2559821020:c4",
+      "description": "Quantification of free/reduced content claims identified trans fat as the most common (n=48).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2559821020:e5",
+      "claim_id": "openalex:W2559821020:c5",
+      "description": "Focus groups with children aged 8-10 years identified that children considered the emphasis of nutrition claims important.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2559821020:e6",
+      "claim_id": "openalex:W2559821020:c6",
+      "description": "Focus groups with children aged 8-10 years identified confusion about the meaning and focus of nutrition claims.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2559821020:e7",
+      "claim_id": "openalex:W2559821020:c7",
+      "description": "Focus groups identified a noticeable influence of nutrition claims on children; the conclusion states claims seemed to influence perception of product quality.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2559821020:m1",
+      "paper_id": "openalex:W2559821020",
+      "name": "Audit-type label survey",
+      "description": "Image analysis of front panel, nutrition facts table, and ingredients list of 535 packaged foods with marketing directed at children, collected at a Brazilian supermarket, with ultra-processed classification and nutrient claim quantification.",
+      "datasets": [
+        "535 packaged foods directed at children, Brazilian supermarket"
+      ],
+      "conditions": [
+        "Brazilian large supermarket store",
+        "Packaged foods with marketing strategies directed at children"
+      ]
+    },
+    {
+      "id": "openalex:W2559821020:m2",
+      "paper_id": "openalex:W2559821020",
+      "name": "Focus groups with children",
+      "description": "Focus groups with children aged 8-10 years to gain insight into their views on marketing strategies and nutrient claims on ultra-processed food labels.",
+      "datasets": [
+        "Focus group responses from children aged 8-10 years"
+      ],
+      "conditions": [
+        "Children aged 8-10 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.787325Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

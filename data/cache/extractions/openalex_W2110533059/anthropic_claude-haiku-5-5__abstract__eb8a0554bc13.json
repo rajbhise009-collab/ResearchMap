@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2110533059",
+  "claims": [
+    {
+      "id": "openalex:W2110533059:c1",
+      "paper_id": "openalex:W2110533059",
+      "text": "Moderate liquor consumption was associated with a 61-67% increased risk of prostate cancer",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2110533059:c2",
+      "paper_id": "openalex:W2110533059",
+      "text": "Wine or beer consumption was unassociated with prostate cancer",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2110533059:c3",
+      "paper_id": "openalex:W2110533059",
+      "text": "Men initiating alcohol consumption between 1977 and 1988 had a twofold increased risk of prostate cancer compared to men with almost no alcohol consumption at both times",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2110533059:c4",
+      "paper_id": "openalex:W2110533059",
+      "text": "A positive association was found between moderate alcohol consumption and the risk of prostate cancer",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2110533059:c5",
+      "paper_id": "openalex:W2110533059",
+      "text": "Liquor consumption was positively associated with prostate cancer",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2110533059:e1",
+      "claim_id": "openalex:W2110533059:c1",
+      "description": "Moderate liquor consumption was associated with a significant 61-67% increased risk of prostate cancer (P, non-linear trend < 0.001); relative risks 1.65 (1.12-2.44) and 1.85 (1.29-2.64) for 3 drinks/week to <1 drink/day and 1 to <3 drinks/day",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2110533059:e2",
+      "claim_id": "openalex:W2110533059:c2",
+      "description": "Wine or beer consumption was unassociated with prostate cancer",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2110533059:e3",
+      "claim_id": "openalex:W2110533059:c3",
+      "description": "Men initiating alcohol consumption between 1977 and 1988 had a twofold increased risk of prostate cancer compared to men with almost no alcohol consumption at both times",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2110533059:e4",
+      "claim_id": "openalex:W2110533059:c4",
+      "description": "In contrast to the majority of previous studies, a positive association was found between moderate alcohol consumption and the risk of prostate cancer",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2110533059:e5",
+      "claim_id": "openalex:W2110533059:c5",
+      "description": "Liquor, but not wine or beer, consumption was positively associated with prostate cancer",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2110533059:m1",
+      "paper_id": "openalex:W2110533059",
+      "name": "Prospective cohort study of Harvard alumni",
+      "description": "Prospectively followed 7612 Harvard alumni (mean age 66.6 years) from 1988 through 1993 with self-reported alcohol consumption assessed at baseline and previously in college and 1977, estimating multivariate relative risks of incident prostate cancer.",
+      "datasets": [
+        "Harvard Alumni Health Study"
+      ],
+      "conditions": [
+        "Mean age 66.6 years",
+        "1988-1993 follow-up",
+        "366 incident prostate cancer cases"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.170811Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

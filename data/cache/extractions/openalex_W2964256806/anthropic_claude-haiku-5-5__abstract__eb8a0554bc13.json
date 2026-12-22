@@ -1,0 +1,63 @@
+{
+  "paper_id": "openalex:W2964256806",
+  "claims": [
+    {
+      "id": "openalex:W2964256806:c1",
+      "paper_id": "openalex:W2964256806",
+      "text": "The fairness of predictions should be evaluated in the context of the data.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964256806:c2",
+      "paper_id": "openalex:W2964256806",
+      "text": "Unfairness induced by inadequate sample sizes or unmeasured predictive variables should be addressed through data collection rather than by constraining the model.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964256806:c3",
+      "paper_id": "openalex:W2964256806",
+      "text": "Cost-based metrics of discrimination can be decomposed into bias, variance, and noise terms.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964256806:c4",
+      "paper_id": "openalex:W2964256806",
+      "text": "Data collection is often a means to reduce discrimination without sacrificing accuracy.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2964256806:e1",
+      "claim_id": "openalex:W2964256806:c4",
+      "description": "The paper performs case studies on prediction of income, mortality, and review ratings, which the authors report as confirming the value of the bias-variance-noise analysis.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2964256806:m1",
+      "paper_id": "openalex:W2964256806",
+      "name": "Bias-variance-noise decomposition of cost-based discrimination metrics",
+      "description": "Decomposes cost-based discrimination metrics into bias, variance, and noise, and proposes data-collection actions to estimate and reduce each term.",
+      "datasets": [
+        "income prediction",
+        "mortality prediction",
+        "review ratings prediction"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.669936Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

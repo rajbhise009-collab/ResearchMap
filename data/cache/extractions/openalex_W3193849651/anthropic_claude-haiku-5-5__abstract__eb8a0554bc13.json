@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W3193849651",
+  "claims": [
+    {
+      "id": "openalex:W3193849651:c1",
+      "paper_id": "openalex:W3193849651",
+      "text": "The ability to adapt to telework has a moderator effect between the independent variables and organizational performance.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193849651:c2",
+      "paper_id": "openalex:W3193849651",
+      "text": "The performance of employees working in the remote system is the direct and intrinsic result of the collaboration of several factors, including personal psychological, economic, and professional needs, system variables, and regulation.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193849651:c3",
+      "paper_id": "openalex:W3193849651",
+      "text": "The authors develop an econometric model of the impact of professional telework activities on employee performance based on the ability to adapt to the new labor system.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3193849651:e1",
+      "claim_id": "openalex:W3193849651:c1",
+      "description": "Abstract: 'the ability to adapt to telework has a moderator effect between independent variables and the organizational performance.' The abstract states the results confirm the hypotheses presented in the article.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3193849651:e2",
+      "claim_id": "openalex:W3193849651:c2",
+      "description": "Abstract: 'the performance indicator of employees working in the remote system is the direct and intrinsic result of the collaboration of several factors, such as personal psychological, economic, and professional needs, system variables and regulation.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3193849651:e3",
+      "claim_id": "openalex:W3193849651:c3",
+      "description": "Abstract: 'the authors develop an econometric model to determine the impact of professional telework activities on the degree of employees' performance, based on the ability to adapt to the new labor system.'",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3193849651:m1",
+      "paper_id": "openalex:W3193849651",
+      "name": "Questionnaire-based econometric model analyzed with Smart-PLS",
+      "description": "Data were collected by questionnaire from employees of financial consultancy companies in Romania and analyzed with Smart-PLS 3.3.2 to model telework's impact on organizational performance.",
+      "datasets": [
+        "Questionnaire responses from employees of companies providing financial consultancy in Romania"
+      ],
+      "conditions": [
+        "Professional activities in the telework (remote working) system",
+        "Ability to adapt to telework as a moderator"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.399035Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

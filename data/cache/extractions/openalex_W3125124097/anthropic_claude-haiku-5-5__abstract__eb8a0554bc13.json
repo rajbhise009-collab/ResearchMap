@@ -1,0 +1,102 @@
+{
+  "paper_id": "openalex:W3125124097",
+  "claims": [
+    {
+      "id": "openalex:W3125124097:c1",
+      "paper_id": "openalex:W3125124097",
+      "text": "A substantive amount of variability in stereotype threat effects cannot be explained by extant research.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3125124097:c2",
+      "paper_id": "openalex:W3125124097",
+      "text": "Stereotype threat theory is often misspecified in experimental research design, which introduces experimental noise and variability in stereotype threat effects.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3125124097:c3",
+      "paper_id": "openalex:W3125124097",
+      "text": "The study used multilevel meta-analysis to examine the impact of stereotype threat misspecification in research design on stereotype threat outcomes.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3125124097:c4",
+      "paper_id": "openalex:W3125124097",
+      "text": "Stereotype threat effects were artificially inflated in studies that failed to include essential conditions necessary for its occurrence.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3125124097:c5",
+      "paper_id": "openalex:W3125124097",
+      "text": "Stereotype threat effects on women's performance might be smaller than previously reported in primary and secondary (meta-analytic) studies.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3125124097:e1",
+      "claim_id": "openalex:W3125124097:c1",
+      "description": "Despite the explosive growth in stereotype threat (ST) research over the decades, a substantive amount of variability in ST effects still cannot be explained by extant research.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3125124097:e2",
+      "claim_id": "openalex:W3125124097:c2",
+      "description": "We explored an alternate hypothesis that ST theory is often misspecified in experimental research design, which introduces experimental noise (and hence variability) in stereotype threat effects unlikely to be explained by extant moderators.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W3125124097:e3",
+      "claim_id": "openalex:W3125124097:c3",
+      "description": "This study used multilevel meta-analysis to examine the impact of ST misspecification in research design on ST outcomes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3125124097:e4",
+      "claim_id": "openalex:W3125124097:c4",
+      "description": "Results revealed that ST effects were artificially inflated in studies that failed to include essential conditions necessary for its occurrence.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3125124097:e5",
+      "claim_id": "openalex:W3125124097:c5",
+      "description": "Because most studies in the meta-analysis had either excluded or partially included these conditions, findings from this study suggest that ST effects on women's performance might be smaller than previously reported.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3125124097:m1",
+      "paper_id": "openalex:W3125124097",
+      "name": "Multilevel meta-analysis of stereotype threat misspecification",
+      "description": "Multilevel meta-analysis examining whether failure to include essential ST conditions in research design inflates ST effects.",
+      "datasets": [],
+      "conditions": [
+        "Studies that excluded or partially included essential conditions necessary for stereotype threat to occur",
+        "Studies that included essential conditions"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3125124097:l1",
+      "paper_id": "openalex:W3125124097",
+      "text": "Most primary and secondary studies in the meta-analysis had either excluded or partially included the essential conditions necessary for stereotype threat, which inflated reported ST effects.",
+      "normalized_category": "misspecified-experimental-conditions",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.627353Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

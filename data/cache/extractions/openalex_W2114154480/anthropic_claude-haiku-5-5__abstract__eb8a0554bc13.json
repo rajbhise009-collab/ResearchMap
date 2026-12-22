@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2114154480",
+  "claims": [
+    {
+      "id": "openalex:W2114154480:c1",
+      "paper_id": "openalex:W2114154480",
+      "text": "Heavy drinkers were 2.67 times as likely to be shot in an assault compared with nondrinkers (p < 0.10) after adjustment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2114154480:c2",
+      "paper_id": "openalex:W2114154480",
+      "text": "Light drinkers were not at significantly greater risk of being shot in an assault compared with nondrinkers.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2114154480:c3",
+      "paper_id": "openalex:W2114154480",
+      "text": "Being in an area of high off-premise alcohol outlet availability significantly increased the risk of being shot in an assault by 2.00 times (p < 0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2114154480:c4",
+      "paper_id": "openalex:W2114154480",
+      "text": "Being in an area of high on-premise alcohol outlet availability did not significantly change the risk of being shot in an assault.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2114154480:c5",
+      "paper_id": "openalex:W2114154480",
+      "text": "Heavy drinkers in areas of high off-premise alcohol outlet availability were 9.34 times as likely to be shot in an assault (p < 0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2114154480:c6",
+      "paper_id": "openalex:W2114154480",
+      "text": "The combination of heavy drinking and proximity to off-premise outlets resulted in greater risk of gun assault than either factor alone.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2114154480:e1",
+      "claim_id": "openalex:W2114154480:c1",
+      "description": "After adjustment, heavy drinkers were 2.67 times as likely to be shot in an assault when compared with nondrinkers (p < 0.10).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2114154480:e2",
+      "claim_id": "openalex:W2114154480:c2",
+      "description": "Light drinkers were not at significantly greater risk of being shot in an assault when compared with nondrinkers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2114154480:e3",
+      "claim_id": "openalex:W2114154480:c3",
+      "description": "Regression-adjusted analyses demonstrated that high off-premise alcohol outlet availability significantly increased the risk of being shot in an assault by 2.00 times (p < 0.05).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2114154480:e4",
+      "claim_id": "openalex:W2114154480:c4",
+      "description": "High on-premise alcohol outlet availability did not significantly change this risk.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2114154480:e5",
+      "claim_id": "openalex:W2114154480:c5",
+      "description": "Heavy drinkers in areas of high off-premise alcohol outlet availability were 9.34 times (p < 0.05) as likely to be shot in an assault.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2114154480:e6",
+      "claim_id": "openalex:W2114154480:c6",
+      "description": "The combination of heavy drinking and being near off-premise outlets resulted in greater risk than either factor alone.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2114154480:m1",
+      "paper_id": "openalex:W2114154480",
+      "name": "Incidence density sampled case-control study",
+      "description": "Population-based case-control study of gun assault victims and controls analyzed with conditional logistic regression to adjust for confounders.",
+      "datasets": [
+        "Philadelphia case-control sample, 2003-2006 (677 cases shot in assault, 684 population-based controls)"
+      ],
+      "conditions": [
+        "Entire city of Philadelphia",
+        "Adjusted for numerous confounding variables"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.175182Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

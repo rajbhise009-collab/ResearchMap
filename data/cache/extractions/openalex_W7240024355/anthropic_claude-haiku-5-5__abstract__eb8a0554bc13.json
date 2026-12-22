@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W7240024355",
+  "claims": [
+    {
+      "id": "openalex:W7240024355:c1",
+      "paper_id": "openalex:W7240024355",
+      "text": "Higher ultra-processed food intake is associated with a higher risk of Helicobacter pylori infection in females.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240024355:c2",
+      "paper_id": "openalex:W7240024355",
+      "text": "No association between ultra-processed food intake and Helicobacter pylori infection risk was found in males.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240024355:c3",
+      "paper_id": "openalex:W7240024355",
+      "text": "The incidence rate of Helicobacter pylori infection during a median follow-up of 2.0 years was 20.92%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240024355:c4",
+      "paper_id": "openalex:W7240024355",
+      "text": "In females, the multivariable-adjusted HR for H. pylori infection in the highest quartile of ultra-processed food intake versus the lowest was 2.72 (95% CI 1.39, 5.33) (P for trend < 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240024355:c5",
+      "paper_id": "openalex:W7240024355",
+      "text": "In males, the multivariable-adjusted HR for H. pylori infection in the highest quartile of ultra-processed food intake versus the lowest was 0.86 (95% CI 0.57, 1.29) (P for trend = 0.24).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240024355:c6",
+      "paper_id": "openalex:W7240024355",
+      "text": "Further studies are needed to confirm these findings.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7240024355:e1",
+      "claim_id": "openalex:W7240024355:c1",
+      "description": "In females, HRs across increasing quartiles of UPF intake were 1.00 (reference), 1.41 (0.74, 2.69), 1.49 (0.77, 2.88) and 2.72 (1.39, 5.33) (P for trend < 0.01); 1,769 participants in the TCLSIH Cohort Study, Cox proportional hazards models.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7240024355:e2",
+      "claim_id": "openalex:W7240024355:c2",
+      "description": "In males, HRs across increasing quartiles were 1.00 (reference), 1.12 (0.79, 1.58), 0.84 (0.57, 1.23) and 0.86 (0.57, 1.29) (P for trend = 0.24).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7240024355:e3",
+      "claim_id": "openalex:W7240024355:c3",
+      "description": "Median follow-up of 2.0 years; H. pylori infection diagnosed by 13C-urea breath test.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7240024355:e4",
+      "claim_id": "openalex:W7240024355:c4",
+      "description": "Multivariable-adjusted HR 2.72 (1.39, 5.33) in the highest female quartile of UPF intake, P for trend < 0.01.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7240024355:e5",
+      "claim_id": "openalex:W7240024355:c5",
+      "description": "Multivariable-adjusted HR 0.86 (0.57, 1.29) in the highest male quartile of UPF intake, P for trend = 0.24.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7240024355:e6",
+      "claim_id": "openalex:W7240024355:c6",
+      "description": "Abstract states further studies are needed to confirm these findings.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7240024355:m1",
+      "paper_id": "openalex:W7240024355",
+      "name": "Prospective cohort with multivariable Cox proportional hazards regression",
+      "description": "Prospective cohort in the TCLSIH Cohort Study examining UPF intake (validated food frequency questionnaire) and incident H. pylori infection (13C-urea breath test) with sex-stratified quartile analyses.",
+      "datasets": [
+        "TCLSIH Cohort Study"
+      ],
+      "conditions": [
+        "Participants without baseline H. pylori infection",
+        "Median follow-up 2.0 years",
+        "Quartiles of UPF intake",
+        "Stratified by sex"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W7240024355:f1",
+      "paper_id": "openalex:W7240024355",
+      "text": "Further studies are needed to confirm the sex-specific association between ultra-processed food intake and H. pylori infection.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:26.000186Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

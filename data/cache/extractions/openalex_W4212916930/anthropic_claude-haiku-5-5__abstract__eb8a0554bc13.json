@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W4212916930",
+  "claims": [
+    {
+      "id": "openalex:W4212916930:c1",
+      "paper_id": "openalex:W4212916930",
+      "text": "Highly nontraditional students in the growth mindset condition showed improved exam performance compared with the control condition.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4212916930:c2",
+      "paper_id": "openalex:W4212916930",
+      "text": "Students who were not highly nontraditional showed no benefit from the growth mindset intervention.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4212916930:c3",
+      "paper_id": "openalex:W4212916930",
+      "text": "Highly nontraditional students showed pre-intervention performance similar to peers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4212916930:c4",
+      "paper_id": "openalex:W4212916930",
+      "text": "Highly nontraditional students' exam scores declined more over the semester than did control peers' scores.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4212916930:e1",
+      "claim_id": "openalex:W4212916930:c1",
+      "description": "Results showed improved exam performance among highly nontraditional students in the mindset (vs. control) condition.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4212916930:e2",
+      "claim_id": "openalex:W4212916930:c2",
+      "description": "Results showed no benefit among other students.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4212916930:e3",
+      "claim_id": "openalex:W4212916930:c3",
+      "description": "Highly nontraditional students showed similar pre-intervention performance to peers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4212916930:e4",
+      "claim_id": "openalex:W4212916930:c4",
+      "description": "Their exam scores declined more over the semester than did control peers.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4212916930:m1",
+      "paper_id": "openalex:W4212916930",
+      "name": "Randomized experimental growth mindset intervention",
+      "description": "Students were randomly assigned to a growth mindset or control intervention and completed an extensive background survey.",
+      "datasets": [
+        "Introductory psychology exam scores at a 2-year community college (n=155)"
+      ],
+      "conditions": [
+        "Random assignment to growth mindset or control",
+        "Students grouped by degree of nontraditional status (highly, moderately, minimally)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.713914Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

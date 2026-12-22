@@ -1,0 +1,129 @@
+{
+  "paper_id": "openalex:W4388625661",
+  "claims": [
+    {
+      "id": "openalex:W4388625661:c1",
+      "paper_id": "openalex:W4388625661",
+      "text": "Since the 1980s, corporations that depend heavily on manufacturing and marketing UPFs have been increasingly transferring money to shareholders relative to total revenue.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388625661:c2",
+      "paper_id": "openalex:W4388625661",
+      "text": "The level of money transferred to shareholders by UPF corporations is considerably higher than in other food and agricultural sectors.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388625661:c3",
+      "paper_id": "openalex:W4388625661",
+      "text": "In recent years, large hedge fund managers have had a substantial influence on the governance of major UPF corporations.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388625661:c4",
+      "paper_id": "openalex:W4388625661",
+      "text": "Shareholders seeking to improve population diets have had limited influence on UPF corporations.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388625661:c5",
+      "paper_id": "openalex:W4388625661",
+      "text": "Large asset managers mostly oppose public health-related shareholder proposals.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388625661:c6",
+      "paper_id": "openalex:W4388625661",
+      "text": "The operationalisation of 'shareholder primacy' by major UPF corporations has driven inequity.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388625661:c7",
+      "paper_id": "openalex:W4388625661",
+      "text": "Measures that protect population diets and food systems from the extractive forces of financialisation are likely needed to improve the healthiness of population diets.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4388625661:e1",
+      "claim_id": "openalex:W4388625661:c1",
+      "description": "Quantitative analysis of financial data of U.S. listed food and agricultural corporations between 1962 and 2021.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4388625661:e2",
+      "claim_id": "openalex:W4388625661:c2",
+      "description": "Quantitative analysis of financial data of U.S. listed food and agricultural corporations between 1962 and 2021.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4388625661:e3",
+      "claim_id": "openalex:W4388625661:c3",
+      "description": "Proxy voting data of a selection of investors between 2012 and 2022.",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W4388625661:e4",
+      "claim_id": "openalex:W4388625661:c4",
+      "description": "Share ownership data of a selection of UPF corporations and proxy voting data of selected investors.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4388625661:e5",
+      "claim_id": "openalex:W4388625661:c5",
+      "description": "Proxy voting data of selected investors; large asset managers mostly oppose public health-related shareholder proposals.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4388625661:m1",
+      "paper_id": "openalex:W4388625661",
+      "name": "Exploratory multi-method research design",
+      "description": "Combines quantitative financial data analysis, share ownership and proxy voting data analysis, and targeted narrative reviews of academic and grey literature.",
+      "datasets": [
+        "Financial data of U.S. listed food and agricultural corporations (1962-2021)",
+        "Share ownership data of selected UPF corporations",
+        "Proxy voting data of selected investors (2012-2022)",
+        "Academic and grey literature"
+      ],
+      "conditions": [
+        "Targeted narrative reviews using structured and branching searches"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4388625661:l1",
+      "paper_id": "openalex:W4388625661",
+      "text": "The analysis uses a selection of UPF corporations and a selection of investors rather than the full population of firms and investors.",
+      "normalized_category": "sample-selection",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4388625661:l2",
+      "paper_id": "openalex:W4388625661",
+      "text": "The study adopts an exploratory design, so its findings are not intended as definitive causal or comprehensive conclusions.",
+      "normalized_category": "exploratory-design-scope",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.960258Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

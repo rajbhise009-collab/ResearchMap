@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W4327719884",
+  "claims": [
+    {
+      "id": "openalex:W4327719884:c1",
+      "paper_id": "openalex:W4327719884",
+      "text": "English teleworkers have significantly higher domestic building emissions than non-teleworkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4327719884:c2",
+      "paper_id": "openalex:W4327719884",
+      "text": "Considering both transport and domestic building emissions, working from home 3-5 days/week leads to 3% less to 17% more carbon emissions than conventional work patterns depending on heating area, heating system heating time and required temperature.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4327719884:c3",
+      "paper_id": "openalex:W4327719884",
+      "text": "Heating area has the biggest influence on building emissions.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4327719884:c4",
+      "paper_id": "openalex:W4327719884",
+      "text": "The number of heating hours is the second most influential variable on building emissions, followed by wall insulation and the efficiency performance and carbon intensity of the heating system.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4327719884:e1",
+      "claim_id": "openalex:W4327719884:c1",
+      "description": "We find that English teleworkers have significantly higher emissions than non-teleworkers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4327719884:e2",
+      "claim_id": "openalex:W4327719884:c2",
+      "description": "Considering both transport and domestic building emissions, working from home 3–5 days/week leads to 3% less to 17% more carbon emissions than conventional work patterns depending on the heating area, heating system heating time and required temperature.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4327719884:e3",
+      "claim_id": "openalex:W4327719884:c3",
+      "description": "We find that heating area has the biggest influence on building emissions, identified via global sensitivity analysis.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4327719884:e4",
+      "claim_id": "openalex:W4327719884:c4",
+      "description": "Followed by the number of heating hours, wall insulation and the efficiency performance and carbon intensity of the heating system.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4327719884:m1",
+      "paper_id": "openalex:W4327719884",
+      "name": "Building energy model with global sensitivity analysis on EPC data",
+      "description": "Uses a building energy model to estimate additional emissions from teleworking patterns, combined with transport emissions estimates and global sensitivity analysis to rank variable influence.",
+      "datasets": [
+        "UK Energy Performance Certificate (EPC) database, 2008-2022"
+      ],
+      "conditions": [
+        "England",
+        "variations in heated area and internal temperature",
+        "3-5 days/week teleworking"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.459912Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W4312452342",
+  "claims": [
+    {
+      "id": "openalex:W4312452342:c1",
+      "paper_id": "openalex:W4312452342",
+      "text": "The expected Ego Depletion x Veracity interaction was not significant for any of the 15 behavioral cues coded in the videotaped interviews.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4312452342:c2",
+      "paper_id": "openalex:W4312452342",
+      "text": "The main effect of ego depletion was significant at the multivariate level for the first of two parts of the interview.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4312452342:c3",
+      "paper_id": "openalex:W4312452342",
+      "text": "None of the univariate main effects of ego depletion reached the significance level corrected for multiple testing.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4312452342:c4",
+      "paper_id": "openalex:W4312452342",
+      "text": "Bayesian analyses rendered moderate to strong evidence in favor of the null hypothesis.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4312452342:e1",
+      "claim_id": "openalex:W4312452342:c1",
+      "description": "In the sample of 164 participants, there was no evidence to support the hypothesis; the expected Ego Depletion x Veracity interaction was not significant for any of the 15 behavioral cues coded in the videotaped interviews.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4312452342:e2",
+      "claim_id": "openalex:W4312452342:c2",
+      "description": "Although the main effect of ego depletion was significant at the multivariate level for the first of two parts of the interview, none of the univariate main effects reached the significance level corrected for multiple testing.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4312452342:e3",
+      "claim_id": "openalex:W4312452342:c3",
+      "description": "None of the univariate main effects reached the significance level corrected for multiple testing.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4312452342:e4",
+      "claim_id": "openalex:W4312452342:c4",
+      "description": "Bayesian analyses rendered moderate to strong evidence in favor of the null hypothesis.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4312452342:m1",
+      "paper_id": "openalex:W4312452342",
+      "name": "Ego depletion manipulation with simulated job interview deception paradigm",
+      "description": "Participants completed a dominant-response suppression copying task (ego depletion manipulation) before a simulated job interview about a real or fabricated previous job, with videotaped behavioral cues coded for lying versus truth-telling.",
+      "datasets": [],
+      "conditions": [
+        "ego depletion (work vs. no work)",
+        "veracity (lie vs. truth)",
+        "n=164 participants"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.761669Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

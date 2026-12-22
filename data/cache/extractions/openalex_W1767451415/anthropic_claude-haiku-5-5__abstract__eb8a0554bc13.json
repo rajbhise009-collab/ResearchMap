@@ -1,0 +1,153 @@
+{
+  "paper_id": "openalex:W1767451415",
+  "claims": [
+    {
+      "id": "openalex:W1767451415:c1",
+      "paper_id": "openalex:W1767451415",
+      "text": "There is evidence of a non-linear association between processed meat consumption and risk of all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1767451415:c2",
+      "paper_id": "openalex:W1767451415",
+      "text": "There is evidence of a non-linear association between processed meat consumption and risk of cardiovascular mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1767451415:c3",
+      "paper_id": "openalex:W1767451415",
+      "text": "No non-linear association between processed meat consumption and cancer mortality was found.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1767451415:c7",
+      "paper_id": "openalex:W1767451415",
+      "text": "Similar associations were found between total meat intake and mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1767451415:c8",
+      "paper_id": "openalex:W1767451415",
+      "text": "The association between unprocessed red meat consumption and mortality risk was found in US populations.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1767451415:c9",
+      "paper_id": "openalex:W1767451415",
+      "text": "The association between unprocessed red meat consumption and mortality risk was not found in European or Asian populations.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1767451415:c10",
+      "paper_id": "openalex:W1767451415",
+      "text": "Higher consumption of total red meat and processed meat is associated with increased risk of total mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1767451415:c11",
+      "paper_id": "openalex:W1767451415",
+      "text": "Higher consumption of total red meat and processed meat is associated with increased risk of cardiovascular mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1767451415:c12",
+      "paper_id": "openalex:W1767451415",
+      "text": "Higher consumption of total red meat and processed meat is associated with increased risk of cancer mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1767451415:e1",
+      "claim_id": "openalex:W1767451415:c1",
+      "description": "Nine articles with seventeen prospective cohorts were pooled; evidence of non-linear association for processed meat with all-cause and cardiovascular mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1767451415:e2",
+      "claim_id": "openalex:W1767451415:c2",
+      "description": "Nine articles with seventeen prospective cohorts were pooled; evidence of non-linear association for processed meat with all-cause and cardiovascular mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1767451415:e3",
+      "claim_id": "openalex:W1767451415:c3",
+      "description": "No evidence of non-linear association for cancer mortality in the pooled cohorts.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1767451415:e7",
+      "claim_id": "openalex:W1767451415:c7",
+      "description": "Similar associations were found with total meat intake.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1767451415:e8",
+      "claim_id": "openalex:W1767451415:c8",
+      "description": "Association for unprocessed red meat found in US populations.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1767451415:e9",
+      "claim_id": "openalex:W1767451415:c9",
+      "description": "Association for unprocessed red meat not found in European or Asian populations.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1767451415:e10",
+      "claim_id": "openalex:W1767451415:c10",
+      "description": "Conclusion: higher consumption of total red and processed meat associated with increased total mortality risk.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W1767451415:e11",
+      "claim_id": "openalex:W1767451415:c11",
+      "description": "Conclusion: higher consumption of total red and processed meat associated with increased cardiovascular mortality risk.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W1767451415:e12",
+      "claim_id": "openalex:W1767451415:c12",
+      "description": "Conclusion: higher consumption of total red and processed meat associated with increased cancer mortality risk.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1767451415:m1",
+      "paper_id": "openalex:W1767451415",
+      "name": "Dose-response meta-analysis of prospective cohort studies",
+      "description": "Systematic literature search and random-effects dose-response meta-analysis of prospective cohorts relating red and processed meat intake categories to all-cause, cardiovascular and cancer mortality.",
+      "datasets": [
+        "Nine articles with seventeen prospective cohorts, 150 328 deaths"
+      ],
+      "conditions": [
+        "Random-effects model",
+        "Non-linear dose-response estimation",
+        "Searches up to 30 November 2014 without language restrictions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.943992Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

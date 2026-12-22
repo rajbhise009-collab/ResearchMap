@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W3125384181",
+  "claims": [
+    {
+      "id": "openalex:W3125384181:c1",
+      "paper_id": "openalex:W3125384181",
+      "text": "Four years after hire, automatic enrollment increases cumulative contributions to the Thrift Savings Plan by 4.1% of annual salary.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3125384181:c2",
+      "paper_id": "openalex:W3125384181",
+      "text": "Automatic enrollment causes no significant change in credit scores.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3125384181:c3",
+      "paper_id": "openalex:W3125384181",
+      "text": "Automatic enrollment causes no significant change in debt balances excluding auto debt and first mortgages.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3125384181:c4",
+      "paper_id": "openalex:W3125384181",
+      "text": "Automatic enrollment causes no significant change in adverse credit outcomes.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3125384181:c5",
+      "paper_id": "openalex:W3125384181",
+      "text": "Automatic enrollment possibly increases first-mortgage balances in foreclosure.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3125384181:e1",
+      "claim_id": "openalex:W3125384181:c1",
+      "description": "Four years after hire, automatic enrollment increases cumulative contributions to the plan by 4.1% of annual salary.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3125384181:e2",
+      "claim_id": "openalex:W3125384181:c2",
+      "description": "Automatic enrollment causes no significant change in credit scores, debt balances excluding auto debt and first mortgages, or adverse credit outcomes, with the possible exception of increased first-mortgage balances in foreclosure.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3125384181:e3",
+      "claim_id": "openalex:W3125384181:c3",
+      "description": "Automatic enrollment causes no significant change in credit scores, debt balances excluding auto debt and first mortgages, or adverse credit outcomes, with the possible exception of increased first-mortgage balances in foreclosure.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3125384181:e4",
+      "claim_id": "openalex:W3125384181:c4",
+      "description": "Automatic enrollment causes no significant change in credit scores, debt balances excluding auto debt and first mortgages, or adverse credit outcomes, with the possible exception of increased first-mortgage balances in foreclosure.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3125384181:e5",
+      "claim_id": "openalex:W3125384181:c5",
+      "description": "with the possible exception of increased first-mortgage balances in foreclosure.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3125384181:m1",
+      "paper_id": "openalex:W3125384181",
+      "name": "Natural experiment exploiting U.S. Army automatic enrollment of newly hired civilian employees into the Thrift Savings Plan",
+      "description": "Uses the Army's switch to automatic enrollment for new civilian hires as a natural experiment to estimate effects on plan contributions and household credit outcomes.",
+      "datasets": [
+        "U.S. Army civilian employee Thrift Savings Plan records",
+        "Credit bureau data on credit scores and debt balances"
+      ],
+      "conditions": [
+        "Four years after hire"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.527733Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

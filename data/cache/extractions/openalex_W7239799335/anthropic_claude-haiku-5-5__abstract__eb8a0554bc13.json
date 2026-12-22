@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W7239799335",
+  "claims": [
+    {
+      "id": "openalex:W7239799335:c1",
+      "paper_id": "openalex:W7239799335",
+      "text": "Problematic social media use was negatively associated with life satisfaction among adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239799335:c2",
+      "paper_id": "openalex:W7239799335",
+      "text": "Adolescents with sleep difficulties reported lower life satisfaction than those who did not experience these difficulties.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239799335:c3",
+      "paper_id": "openalex:W7239799335",
+      "text": "Engagement in physical activity on more days of the week was associated with higher life satisfaction.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239799335:c4",
+      "paper_id": "openalex:W7239799335",
+      "text": "The hierarchical linear regression model was statistically significant.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239799335:c5",
+      "paper_id": "openalex:W7239799335",
+      "text": "The regression model explained 9.0% of the variance in life satisfaction.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7239799335:e1",
+      "claim_id": "openalex:W7239799335:c1",
+      "description": "Abstract: 'Problematic social media use was negatively associated with life satisfaction.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7239799335:e2",
+      "claim_id": "openalex:W7239799335:c2",
+      "description": "Abstract: 'participants with sleep difficulties reported lower life satisfaction than those who did not experience these difficulties.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7239799335:e3",
+      "claim_id": "openalex:W7239799335:c3",
+      "description": "Abstract: 'engagement in physical activity on more days of the week was associated with higher life satisfaction.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7239799335:e4",
+      "claim_id": "openalex:W7239799335:c4",
+      "description": "Abstract: 'The results of the regression model were statistically significant.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7239799335:e5",
+      "claim_id": "openalex:W7239799335:c5",
+      "description": "Abstract: 'explained 9.0% of the variance in life satisfaction.'",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7239799335:m1",
+      "paper_id": "openalex:W7239799335",
+      "name": "Hierarchical linear regression on HBSC 2022 cross-sectional data",
+      "description": "Hierarchical linear regression examining problematic social media use, sleep quality, and physical activity as predictors of life satisfaction in a cross-sectional sample of adolescents.",
+      "datasets": [
+        "2022 Health Behaviour in School-aged Children (HBSC) study, North Macedonia (n=5,144)"
+      ],
+      "conditions": [
+        "Controlled for gender",
+        "Controlled for language of instruction at school",
+        "Controlled for age (11, 13, and 15 years)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.298803Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

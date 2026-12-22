@@ -1,0 +1,118 @@
+{
+  "paper_id": "openalex:W4402239776",
+  "claims": [
+    {
+      "id": "openalex:W4402239776:c1",
+      "paper_id": "openalex:W4402239776",
+      "text": "Remote work may increase worker productivity.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402239776:c2",
+      "paper_id": "openalex:W4402239776",
+      "text": "Remote work may increase worker motivation.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402239776:c3",
+      "paper_id": "openalex:W4402239776",
+      "text": "Remote work may increase savings by lowering daily burden costs.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402239776:c4",
+      "paper_id": "openalex:W4402239776",
+      "text": "A suitable workload enhances mental health of remote workers.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402239776:c5",
+      "paper_id": "openalex:W4402239776",
+      "text": "A well-organized workplace lessens the strain on physical health.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402239776:c6",
+      "paper_id": "openalex:W4402239776",
+      "text": "Employees choose remote employment since it enhances work-life balance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402239776:c7",
+      "paper_id": "openalex:W4402239776",
+      "text": "The study demonstrates a strong correlation between worker productivity and motivation.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402239776:c8",
+      "paper_id": "openalex:W4402239776",
+      "text": "Remote workers face technological challenges, including unstable cybersecurity, background noise, internet outages, and power outages.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402239776:c9",
+      "paper_id": "openalex:W4402239776",
+      "text": "Remote working has both advantages and disadvantages.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4402239776:e1",
+      "claim_id": "openalex:W4402239776:c7",
+      "description": "Abstract states the study demonstrates a strong correlation between worker productivity and motivation; no numeric value given in abstract.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4402239776:e2",
+      "claim_id": "openalex:W4402239776:c9",
+      "description": "Abstract states the result indicates that there are advantages and disadvantages to working remotely.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W4402239776:l1",
+      "paper_id": "openalex:W4402239776",
+      "text": "The study exposes restrictions on data insights related to time.",
+      "normalized_category": "data-insight-time-restriction",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4402239776:l2",
+      "paper_id": "openalex:W4402239776",
+      "text": "The study exposes restrictions on data insights related to flexibility.",
+      "normalized_category": "data-insight-flexibility-restriction",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4402239776:l3",
+      "paper_id": "openalex:W4402239776",
+      "text": "The study exposes restrictions on data insights related to potential bias.",
+      "normalized_category": "potential-bias",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.495981Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

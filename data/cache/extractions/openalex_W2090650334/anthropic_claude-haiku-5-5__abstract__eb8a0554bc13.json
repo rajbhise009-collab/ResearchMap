@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W2090650334",
+  "claims": [
+    {
+      "id": "openalex:W2090650334:c1",
+      "paper_id": "openalex:W2090650334",
+      "text": "High muscle strength in adolescent men is associated with a decreased risk of later cardiovascular disease events (HR 0.88, 95% CI 0.77 to 0.99)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2090650334:c2",
+      "paper_id": "openalex:W2090650334",
+      "text": "Low muscle strength in adolescent men is not associated with an increased risk of later cardiovascular disease events (HR 0.99, 95% CI 0.86 to 1.13)",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2090650334:c3",
+      "paper_id": "openalex:W2090650334",
+      "text": "Low muscle strength in adolescent men is associated with increased risk of cardiovascular disease mortality during middle age (HR 1.31, 95% CI 1.02 to 1.67)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2090650334:c4",
+      "paper_id": "openalex:W2090650334",
+      "text": "Muscle strength in adolescent men is inversely associated with later cardiovascular disease events and cardiovascular disease mortality in middle age, independently of cardiorespiratory fitness and other confounders",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2090650334:e1",
+      "claim_id": "openalex:W2090650334:c1",
+      "description": "Men with high muscle strength in adolescence had a decreased risk of later CVD events (HR 0.88, 95% confidence interval 0.77 to 0.99) in a cohort of 38,588 Swedish men followed to 2012 with Cox models adjusted for BMI, smoking, alcohol, cardiorespiratory fitness and socioeconomic status.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2090650334:e2",
+      "claim_id": "openalex:W2090650334:c2",
+      "description": "Men with low muscle strength showed no increased risk of CVD events (0.99, 0.86 to 1.13).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2090650334:e3",
+      "claim_id": "openalex:W2090650334:c3",
+      "description": "Low muscle strength was associated with increased risk of CVD mortality during middle age (1.31, 1.02 to 1.67).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2090650334:e4",
+      "claim_id": "openalex:W2090650334:c4",
+      "description": "Conclusions state muscle strength in adolescent men is inversely associated with later CVD events and CVD mortality in middle age, independently of cardiorespiratory fitness and other important confounders.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2090650334:m1",
+      "paper_id": "openalex:W2090650334",
+      "name": "Prospective cohort with Cox proportional hazard models",
+      "description": "Conscription muscle strength (mean standardized score of hand grip, elbow flexion, knee extension) was tested against later CVD events and mortality in a Swedish male cohort followed via national registers, adjusting for BMI, smoking, alcohol, cardiorespiratory fitness and socioeconomic status.",
+      "datasets": [
+        "Swedish male conscripts cohort (38,588 men, 1969-1970 conscription), followed to 2012 via national health care and cause of death registers"
+      ],
+      "conditions": [
+        "Muscle strength categorized into three groups with 25th-75th percentile as reference",
+        "Adjusted for body mass index, smoking, alcohol consumption, cardiorespiratory fitness and socioeconomic status"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2090650334:l1",
+      "paper_id": "openalex:W2090650334",
+      "text": "Muscle strength was measured only once at conscription (typically age 18), so later changes in strength are not captured.",
+      "normalized_category": "single-baseline-measurement",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2090650334:l2",
+      "paper_id": "openalex:W2090650334",
+      "text": "The cohort consists only of men, so findings may not generalize to women.",
+      "normalized_category": "single-sex-population",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2090650334:f1",
+      "paper_id": "openalex:W2090650334",
+      "text": "The role of muscle fitness in the prevention and pathogenesis of CVD warrants increased attention.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:50:59.986362Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

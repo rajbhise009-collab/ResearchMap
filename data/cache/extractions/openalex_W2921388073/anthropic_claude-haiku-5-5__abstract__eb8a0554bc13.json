@@ -1,0 +1,123 @@
+{
+  "paper_id": "openalex:W2921388073",
+  "claims": [
+    {
+      "id": "openalex:W2921388073:c1",
+      "paper_id": "openalex:W2921388073",
+      "text": "In Study 1 (between-subjects, N = 82), the high inhibition demands condition showed a greater Simon interference effect than the control condition.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2921388073:c2",
+      "paper_id": "openalex:W2921388073",
+      "text": "In Study 1, the high inhibition demands condition showed a greater accuracy decline than the control condition.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2921388073:c3",
+      "paper_id": "openalex:W2921388073",
+      "text": "No significant ego-depletion effect was found in Study 2 (within-subjects, N = 52).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2921388073:c4",
+      "paper_id": "openalex:W2921388073",
+      "text": "It is difficult to explain the difference in results between Study 1 and Study 2.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2921388073:c5",
+      "paper_id": "openalex:W2921388073",
+      "text": "Even under an optimized protocol, it is difficult to be conclusive about the existence of the ego-depletion effect.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2921388073:e1",
+      "claim_id": "openalex:W2921388073:c1",
+      "description": "A significant ego-depletion effect was found in Study 1 (greater interference effect and accuracy decline in high inhibition demands than in control condition).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2921388073:e2",
+      "claim_id": "openalex:W2921388073:c2",
+      "description": "A significant ego-depletion effect was found in Study 1 (greater interference effect and accuracy decline in high inhibition demands than in control condition).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2921388073:e3",
+      "claim_id": "openalex:W2921388073:c3",
+      "description": "A significant ego-depletion effect was found in Study 1 but not in Study 2.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2921388073:e4",
+      "claim_id": "openalex:W2921388073:c4",
+      "description": "Because it is difficult to explain this difference in results, the findings suggest that...",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2921388073:e5",
+      "claim_id": "openalex:W2921388073:c5",
+      "description": "Because it is difficult to explain this difference in results, the findings suggest that, even in a context chosen to optimize the observation of an ego-depletion effect, it seems difficult to be conclusive about the existence of this effect.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2921388073:m1",
+      "paper_id": "openalex:W2921388073",
+      "name": "Optimized ego-depletion protocol with Simon and Stroop tasks",
+      "description": "A pre-tested, learned Simon task is administered before and after one hour of Stroop practice under high inhibition or control conditions, analyzed with generalized linear mixed models.",
+      "datasets": [
+        "Study 1 (between-subjects, N = 82)",
+        "Study 2 (within-subjects, N = 52)"
+      ],
+      "conditions": [
+        "Pre-test measurement",
+        "Learning period",
+        "Prolonged (1h) depleting Stroop task",
+        "High inhibition demands (75% incongruent trials)",
+        "Control condition (0% incongruent trials)",
+        "Valid self-control indexes"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2921388073:l1",
+      "paper_id": "openalex:W2921388073",
+      "text": "The difference in results between Study 1 and Study 2 is difficult to explain.",
+      "normalized_category": "inconsistent-results-across-studies",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2921388073:l2",
+      "paper_id": "openalex:W2921388073",
+      "text": "Recent meta-analyses indicated that the ego-depletion effect was sensitive to publication bias and greatly reduced after control for this bias.",
+      "normalized_category": "publication-bias",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2921388073:l3",
+      "paper_id": "openalex:W2921388073",
+      "text": "In a pre-registered multi-laboratory replication attempt, the ego-depletion effect was not distinguishable from zero.",
+      "normalized_category": "failed-replication",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.734628Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

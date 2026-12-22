@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W2127740581",
+  "claims": [
+    {
+      "id": "openalex:W2127740581:c1",
+      "paper_id": "openalex:W2127740581",
+      "text": "The adjusted relative risk of subarachnoid hemorrhage was 1.0 in light drinkers, 1.3 in moderate drinkers, and 1.6 in heavy drinkers compared with nondrinkers.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127740581:c2",
+      "paper_id": "openalex:W2127740581",
+      "text": "The relative risk of intracerebral hemorrhage was 0.8 in light drinkers, 0.6 in moderate drinkers, and 1.8 in heavy drinkers compared with nondrinkers.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127740581:c3",
+      "paper_id": "openalex:W2127740581",
+      "text": "The relative risk of cerebral infarction was 0.9 in light drinkers, 1.2 in moderate drinkers, and 1.5 in heavy drinkers compared with nondrinkers.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127740581:c4",
+      "paper_id": "openalex:W2127740581",
+      "text": "Systolic blood pressure attenuated the effect of alcohol consumption in all subtypes of stroke.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127740581:c5",
+      "paper_id": "openalex:W2127740581",
+      "text": "HDL cholesterol strengthened the effect of alcohol consumption in subarachnoid hemorrhage and cerebral infarction.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127740581:c6",
+      "paper_id": "openalex:W2127740581",
+      "text": "HDL cholesterol attenuated the effect of alcohol consumption in intracerebral hemorrhage.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127740581:c7",
+      "paper_id": "openalex:W2127740581",
+      "text": "Alcohol consumption may have a linear dose-response relationship with subarachnoid hemorrhage, a U-shaped relationship with intracerebral hemorrhage, and a J-shaped relationship with cerebral infarction.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127740581:c8",
+      "paper_id": "openalex:W2127740581",
+      "text": "Systolic blood pressure and HDL cholesterol seem to mediate the effect of alcohol on stroke incidence, but additional mechanisms are evidently involved.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2127740581:e1",
+      "claim_id": "openalex:W2127740581:c1",
+      "description": "Study of 26,556 male cigarette smokers aged 50 to 69 with 83 subarachnoid hemorrhage cases; relative risks reported by drinking category.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2127740581:e2",
+      "claim_id": "openalex:W2127740581:c2",
+      "description": "Study of 26,556 male cigarette smokers with 95 intracerebral hemorrhage cases; relative risks reported by drinking category.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2127740581:e3",
+      "claim_id": "openalex:W2127740581:c3",
+      "description": "Study of 26,556 male cigarette smokers with 733 cerebral infarction cases; relative risks reported by drinking category.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2127740581:e4",
+      "claim_id": "openalex:W2127740581:c4",
+      "description": "Reported as attenuation of alcohol effect on stroke risk after adjustment for systolic blood pressure across all stroke subtypes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2127740581:e5",
+      "claim_id": "openalex:W2127740581:c5",
+      "description": "Reported as HDL cholesterol strengthening the alcohol effect in subarachnoid hemorrhage and cerebral infarction.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2127740581:e6",
+      "claim_id": "openalex:W2127740581:c6",
+      "description": "Reported as HDL cholesterol attenuating the alcohol effect in intracerebral hemorrhage.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2127740581:m1",
+      "paper_id": "openalex:W2127740581",
+      "name": "Prospective cohort study of stroke incidence by alcohol consumption category",
+      "description": "Male cigarette smokers aged 50 to 69 without prior stroke were categorized by alcohol intake and followed for incident stroke subtypes, with adjusted relative risks estimated.",
+      "datasets": [
+        "26556 male cigarette smokers aged 50-69 without history of stroke"
+      ],
+      "conditions": [
+        "Alcohol intake categorized as nondrinker, light (<=24 g/d), moderate (25-60 g/d), or heavy (>60 g/d)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2127740581:f1",
+      "paper_id": "openalex:W2127740581",
+      "text": "Further studies are warranted to confirm the distinct dose-response relationships within each stroke subtype.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2127740581:f2",
+      "paper_id": "openalex:W2127740581",
+      "text": "Additional mechanisms beyond systolic blood pressure and HDL cholesterol involved in the alcohol-stroke effect remain to be identified.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.190734Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

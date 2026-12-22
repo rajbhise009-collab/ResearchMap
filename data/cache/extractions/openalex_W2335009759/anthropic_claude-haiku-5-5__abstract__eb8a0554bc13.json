@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W2335009759",
+  "claims": [
+    {
+      "id": "openalex:W2335009759:c1",
+      "paper_id": "openalex:W2335009759",
+      "text": "Social media use is an important part of adolescents' lives whose mental health impact is largely unknown to practitioners",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2335009759:c2",
+      "paper_id": "openalex:W2335009759",
+      "text": "Social media use among adolescents has many benefits and plays an important role in their social lives",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2335009759:c3",
+      "paper_id": "openalex:W2335009759",
+      "text": "Social media use among adolescents carries several potential risks that can be detrimental to their mental health and well-being",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2335009759:c4",
+      "paper_id": "openalex:W2335009759",
+      "text": "Child psychiatrists and other mental health providers should be informed of the potential risks of adolescent social media use so they can more effectively educate and treat adolescent patients and their families",
+      "type": "method",
+      "confidence": 0.4,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2335009759:e1",
+      "claim_id": "openalex:W2335009759:c1",
+      "description": "Background states that social media use is an important part of adolescents' lives and its mental health impact is largely unknown to practitioners.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2335009759:e2",
+      "claim_id": "openalex:W2335009759:c2",
+      "description": "Results state the newer form of communication has many benefits to adolescents and plays an important role in their social lives.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2335009759:e3",
+      "claim_id": "openalex:W2335009759:c3",
+      "description": "Results state there are several potential risks that can be detrimental to the mental health and well-being of adolescents.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2335009759:e4",
+      "claim_id": "openalex:W2335009759:c4",
+      "description": "Conclusions state it is critical that child psychiatrists and other mental health providers be informed of these potential risks so they can more effectively educate and treat adolescent patients and their families.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2335009759:m1",
+      "paper_id": "openalex:W2335009759",
+      "name": "Narrative literature review via PubMed search",
+      "description": "Extensive literature search on adolescent social media use, benefits, and risks using PubMed terms plus examination of Pew Internet and American Life Project reports.",
+      "datasets": [
+        "PubMed articles",
+        "Pew Internet and American Life Project reports"
+      ],
+      "conditions": [
+        "Search terms: social media and teens, social media and suicide, facebook and suicide, sexting, cyberbullying, facebook and teens, social media and self-injury"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.229956Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

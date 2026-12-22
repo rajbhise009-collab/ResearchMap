@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W4413079129",
+  "claims": [
+    {
+      "id": "openalex:W4413079129:c1",
+      "paper_id": "openalex:W4413079129",
+      "text": "The study identifies a hybrid work 'sweet spot' of 6-10 office days per month.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413079129:c2",
+      "paper_id": "openalex:W4413079129",
+      "text": "Employees in the 6-10 office-day window report significantly higher perceived efficiency (OR approx. 2.12).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413079129:c3",
+      "paper_id": "openalex:W4413079129",
+      "text": "Employees in the 6-10 office-day window report marginally lower office-related stress.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413079129:c4",
+      "paper_id": "openalex:W4413079129",
+      "text": "Managers are nearly twice as likely as employees to rate hybrid work as most efficient (OR approx. 1.95).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413079129:c5",
+      "paper_id": "openalex:W4413079129",
+      "text": "Managers consistently evaluate remote-work resources more favourably than employees (OR approx. 2.64).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413079129:c6",
+      "paper_id": "openalex:W4413079129",
+      "text": "The manager-employee perception gap suggests a 'supervisor-optimism bias' and a disconnect between policy design and frontline experience.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4413079129:e1",
+      "claim_id": "openalex:W4413079129:c1",
+      "description": "Abstract: 'The findings identify a hybrid sweet spot of 6-10 office days per month.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4413079129:e2",
+      "claim_id": "openalex:W4413079129:c2",
+      "description": "Abstract: 'Employees in this window report significantly higher perceived efficiency (Odds Ratio (OR) approx. 2.12).'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4413079129:e3",
+      "claim_id": "openalex:W4413079129:c3",
+      "description": "Abstract: 'Employees in this window report significantly higher perceived efficiency ... and marginally lower office-related stress.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4413079129:e4",
+      "claim_id": "openalex:W4413079129:c4",
+      "description": "Abstract: 'managers are nearly twice as likely as employees to rate hybrid work as most efficient (OR approx. 1.95).'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4413079129:e5",
+      "claim_id": "openalex:W4413079129:c5",
+      "description": "Abstract: 'consistently evaluate remote-work resources more favourably (OR approx. 2.64).'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4413079129:e6",
+      "claim_id": "openalex:W4413079129:c6",
+      "description": "Abstract: 'This supervisor-optimism bias suggests a disconnect between policy design and frontline experience.'",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4413079129:m1",
+      "paper_id": "openalex:W4413079129",
+      "name": "Survey-based analysis grounded in Self-Determination Theory and the Job Demands-Resources model",
+      "description": "Analyzes survey data from 1003 employees and 252 managers across 46 countries in the IT sector to identify optimal hybrid work structure and perception gaps.",
+      "datasets": [
+        "Survey data from 1003 employees and 252 managers across 46 countries"
+      ],
+      "conditions": [
+        "Post-pandemic IT sector",
+        "Hybrid work arrangements measured as office days per month"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.509002Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,53 @@
+{
+  "paper_id": "openalex:W2166501074",
+  "claims": [
+    {
+      "id": "openalex:W2166501074:c1",
+      "paper_id": "openalex:W2166501074",
+      "text": "African Americans under stereotype threat exhibited larger increases in mean arterial blood pressure during an academic test than European Americans and than African Americans under little or no stereotype threat.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2166501074:c2",
+      "paper_id": "openalex:W2166501074",
+      "text": "African Americans under stereotype threat performed more poorly on difficult test items.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2166501074:e1",
+      "claim_id": "openalex:W2166501074:c1",
+      "description": "Abstract: compared with European Americans, and African Americans under little or no stereotype threat, African Americans under stereotype threat exhibited larger increases in mean arterial blood pressure during an academic test.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2166501074:e2",
+      "claim_id": "openalex:W2166501074:c2",
+      "description": "Abstract: African Americans under stereotype threat ... performed more poorly on difficult test items.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2166501074:m1",
+      "paper_id": "openalex:W2166501074",
+      "name": "Stereotype threat manipulation with blood pressure reactivity measurement during an academic test",
+      "description": "Experimental comparison of African American and European American participants under stereotype threat versus little or no threat, measuring mean arterial blood pressure reactivity and test performance on difficult items.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat",
+        "little or no stereotype threat",
+        "academic test"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.556239Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

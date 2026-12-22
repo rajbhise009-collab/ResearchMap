@@ -1,0 +1,134 @@
+{
+  "paper_id": "openalex:W3082803067",
+  "claims": [
+    {
+      "id": "openalex:W3082803067:c1",
+      "paper_id": "openalex:W3082803067",
+      "text": "Among all participants, there was a modest but statistically significant increase in consumption of healthy eating markers (vegetables, fruits and legumes) during the pandemic compared with before it.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3082803067:c2",
+      "paper_id": "openalex:W3082803067",
+      "text": "Among all participants, consumption of unhealthy food markers (ultra-processed foods) remained stable during the pandemic compared with before it.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3082803067:c3",
+      "paper_id": "openalex:W3082803067",
+      "text": "The favorable pattern of dietary change during the pandemic occurred in most sociodemographic strata.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3082803067:c4",
+      "paper_id": "openalex:W3082803067",
+      "text": "In the Northeast and North macro-regions and among people with less schooling, a less favorable pattern was observed, with a tendency toward increased consumption of both healthy and unhealthy food markers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3082803067:c5",
+      "paper_id": "openalex:W3082803067",
+      "text": "The results suggest social inequalities in the dietary response to the pandemic.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3082803067:c6",
+      "paper_id": "openalex:W3082803067",
+      "text": "If confirmed, the increased consumption of ultra-processed foods in underdeveloped regions and among people with less schooling is concerning.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3082803067:c7",
+      "paper_id": "openalex:W3082803067",
+      "text": "Ultra-processed food consumption increases the risk of obesity, hypertension and diabetes, which in turn increase the severity and lethality of covid-19.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3082803067:e1",
+      "claim_id": "openalex:W3082803067:c1",
+      "description": "RESULTS: For all participants, we found a modest but statistically significant increase in the consumption of healthy eating markers and stability in the consumption of unhealthy food markers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3082803067:e2",
+      "claim_id": "openalex:W3082803067:c2",
+      "description": "RESULTS: For all participants, we found a modest but statistically significant increase in the consumption of healthy eating markers and stability in the consumption of unhealthy food markers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3082803067:e3",
+      "claim_id": "openalex:W3082803067:c3",
+      "description": "This favorable pattern of dietary changes during the pandemic occurred in most sociodemographic strata.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3082803067:e4",
+      "claim_id": "openalex:W3082803067:c4",
+      "description": "We observed a less favorable changing pattern, with a tendency to increasing consumption of healthy and unhealthy food markers, in the Northeast and North macro-regions and among people with less schooling.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3082803067:e5",
+      "claim_id": "openalex:W3082803067:c5",
+      "description": "suggesting social inequalities in the response to the pandemic.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3082803067:e6",
+      "claim_id": "openalex:W3082803067:c6",
+      "description": "CONCLUSIONS: If confirmed, the trend of increased consumption of ultra-processed foods in underdeveloped regions and by people with less schooling is concerning.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3082803067:e7",
+      "claim_id": "openalex:W3082803067:c7",
+      "description": "as eating these foods increases the risk of obesity, hypertension and diabetes, whose presence increases the severity and lethality of covid-19.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3082803067:m1",
+      "paper_id": "openalex:W3082803067",
+      "name": "Pre- and during-pandemic comparison of dietary markers in NutriNet Brasil cohort using simplified questionnaire",
+      "description": "Two administrations of a simplified diet questionnaire (January-February 2020 and May 2020) were compared using chi-square tests for proportions and t-tests for means, overall and by gender, age group, macro-region and schooling.",
+      "datasets": [
+        "NutriNet Brasil cohort (first 10,116 participants who answered both questionnaires)"
+      ],
+      "conditions": [
+        "Pre-pandemic period: January 26 to February 15, 2020",
+        "During-pandemic period: May 10 to 19, 2020",
+        "Significance threshold p < 0.05",
+        "Dietary markers: healthy (vegetables, fruits, legumes) and unhealthy (ultra-processed foods)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3082803067:l1",
+      "paper_id": "openalex:W3082803067",
+      "text": "The authors frame the trend of increased ultra-processed food consumption as conditional ('If confirmed'), so the reported pattern is presented as tentative pending confirmation.",
+      "normalized_category": "tentative-findings-pending-confirmation",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.847006Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

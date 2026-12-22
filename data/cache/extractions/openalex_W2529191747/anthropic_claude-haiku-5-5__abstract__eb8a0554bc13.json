@@ -1,0 +1,75 @@
+{
+  "paper_id": "openalex:W2529191747",
+  "claims": [
+    {
+      "id": "openalex:W2529191747:c1",
+      "paper_id": "openalex:W2529191747",
+      "text": "African American students confronted with more threatening educational contexts are burdened by a less favorable self-image using data from the Equality of Educational Opportunity Study",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2529191747:c2",
+      "paper_id": "openalex:W2529191747",
+      "text": "Internalization of racial stereotypes by students partially explains how it depresses their test scores",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2529191747:c3",
+      "paper_id": "openalex:W2529191747",
+      "text": "Stereotype threat theory is useful for studying educational inequality in the years to come",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2529191747:e1",
+      "claim_id": "openalex:W2529191747:c1",
+      "description": "Using data from the original Equality of Educational Opportunity Study, the paper finds that African American students confronted with more threatening educational contexts are burdened by a less favorable self-image.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2529191747:e2",
+      "claim_id": "openalex:W2529191747:c2",
+      "description": "The finding partially explains how students' internalization of racial stereotypes depresses their test scores.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2529191747:e3",
+      "claim_id": "openalex:W2529191747:c3",
+      "description": "Based on these findings and on results from numerous laboratory and field experiments documenting the impact of stereotype threat and how to mitigate it, the authors explore its usefulness for studying educational inequality.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2529191747:m1",
+      "paper_id": "openalex:W2529191747",
+      "name": "Secondary analysis of Equality of Educational Opportunity Study data",
+      "description": "Analysis of original EEOS (Coleman Report) data to test whether stereotype threat-related contexts relate to African American students' self-image and test scores.",
+      "datasets": [
+        "Equality of Educational Opportunity Study (EEOS)"
+      ],
+      "conditions": [
+        "African American students",
+        "educational contexts varying in threat"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2529191747:f1",
+      "paper_id": "openalex:W2529191747",
+      "text": "Explore the usefulness of stereotype threat theory and mitigation interventions for studying educational inequality in the years to come.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:12.580886Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

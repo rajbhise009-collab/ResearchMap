@@ -1,0 +1,77 @@
+{
+  "paper_id": "openalex:W2154366826",
+  "claims": [
+    {
+      "id": "openalex:W2154366826:c1",
+      "paper_id": "openalex:W2154366826",
+      "text": "The treatment diet (38% fat, 9% saturated fat, 166 mg dietary cholesterol per day) lowered mean serum cholesterol to 175 mg/dl in the treatment group versus 203 mg/dl in the control group, from a pre-admission mean of 207 mg/dl.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154366826:c2",
+      "paper_id": "openalex:W2154366826",
+      "text": "For the entire study population, no differences between the treatment and control diet groups were observed for cardiovascular events, cardiovascular deaths, or total mortality.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154366826:c3",
+      "paper_id": "openalex:W2154366826",
+      "text": "A favorable trend for cardiovascular events, cardiovascular deaths, and total mortality occurred in some younger age groups.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154366826:c4",
+      "paper_id": "openalex:W2154366826",
+      "text": "The Minnesota Coronary Survey was a 4.5-year, open enrollment, single end-time double-blind randomized clinical trial comparing a 39% fat control diet with a 38% fat treatment diet.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2154366826:e1",
+      "claim_id": "openalex:W2154366826:c1",
+      "description": "Abstract reports mean serum cholesterol of 207 mg/dl pre-admission, falling to 175 mg/dl in the treatment group and 203 mg/dl in the control group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2154366826:e2",
+      "claim_id": "openalex:W2154366826:c2",
+      "description": "Abstract states that for the entire study population, no differences between treatment and control groups were observed for cardiovascular events, cardiovascular deaths, or total mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2154366826:e3",
+      "claim_id": "openalex:W2154366826:c3",
+      "description": "Abstract states a favorable trend for these end-points occurred in some younger age groups.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2154366826:m1",
+      "paper_id": "openalex:W2154366826",
+      "name": "Minnesota Coronary Survey randomized diet trial",
+      "description": "A 4.5-year open-enrollment, single end-time double-blind randomized trial comparing a 39% fat control diet with a 38% fat treatment diet on serum cholesterol and cardiovascular outcomes.",
+      "datasets": [
+        "institutionalized men (n=4393) and women (n=4664) in six Minnesota state mental hospitals and one nursing home"
+      ],
+      "conditions": [
+        "39% fat control diet (18% saturated fat, 5% polyunsaturated, 16% monounsaturated, 446 mg cholesterol/day)",
+        "38% fat treatment diet (9% saturated fat, 15% polyunsaturated, 14% monounsaturated, 166 mg cholesterol/day)",
+        "mean diet duration 384 days; 1568 subjects on diet over 2 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.015307Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

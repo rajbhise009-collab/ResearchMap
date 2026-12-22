@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W4392380358",
+  "claims": [
+    {
+      "id": "openalex:W4392380358:c1",
+      "paper_id": "openalex:W4392380358",
+      "text": "Increases in children's screen time are associated with decreases in measures of parent-child talk when children are 12 to 36 months of age.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392380358:c2",
+      "paper_id": "openalex:W4392380358",
+      "text": "At 36 months, an additional minute of screen time is associated with a reduction of 6.6 adult words (95% CI, -11.7 to -1.5).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392380358:c3",
+      "paper_id": "openalex:W4392380358",
+      "text": "At 36 months, an additional minute of screen time is associated with a reduction of 4.9 child vocalizations (95% CI, -6.1 to -3.7).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392380358:c4",
+      "paper_id": "openalex:W4392380358",
+      "text": "At 36 months, an additional minute of screen time is associated with a reduction of 1.1 conversational turns (95% CI, -1.4 to -0.8).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392380358:c5",
+      "paper_id": "openalex:W4392380358",
+      "text": "The findings support the notion of technoference for Australian families, whereby young children's screen time interferes with opportunities to talk and interact at home.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4392380358:e1",
+      "claim_id": "openalex:W4392380358:c1",
+      "description": "Adjusted linear mixed-effect models in a prospective cohort of 220 families measured every 6 months at 12, 18, 24, 30, and 36 months, with screen time captured by LENA electronic noise audio segments.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4392380358:e2",
+      "claim_id": "openalex:W4392380358:c2",
+      "description": "Reported adjusted linear mixed-effect model estimate for adult words at 36 months, with 95% CI -11.7 to -1.5.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4392380358:e3",
+      "claim_id": "openalex:W4392380358:c3",
+      "description": "Reported adjusted linear mixed-effect model estimate for child vocalizations at 36 months, with 95% CI -6.1 to -3.7.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4392380358:e4",
+      "claim_id": "openalex:W4392380358:c4",
+      "description": "Reported adjusted linear mixed-effect model estimate for conversational turns at 36 months, with 95% CI -1.4 to -0.8.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4392380358:e5",
+      "claim_id": "openalex:W4392380358:c5",
+      "description": "Conclusion section interprets the observed associations as supporting technoference in Australian families.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4392380358:m1",
+      "paper_id": "openalex:W4392380358",
+      "name": "Australian prospective cohort with LENA automated language environment analysis and linear mixed-effect models",
+      "description": "Longitudinal cohort using LENA speech recognition technology to capture screen time and home language environment over an average 16-hour day, analyzed with adjusted linear mixed-effect models.",
+      "datasets": [
+        "Australian prospective cohort of 220 families"
+      ],
+      "conditions": [
+        "Data collected in the family home every 6 months at 12, 18, 24, 30, and 36 months of age",
+        "Adjusted for child sex, child age, maternal educational level, number of children at home, number of home activities, and primary caregiver psychological distress",
+        "Data collected January 1, 2018 to December 31, 2021"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T14:08:15.682657Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

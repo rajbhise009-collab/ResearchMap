@@ -1,0 +1,170 @@
+{
+  "paper_id": "openalex:W7160231540",
+  "claims": [
+    {
+      "id": "openalex:W7160231540:c1",
+      "paper_id": "openalex:W7160231540",
+      "text": "Consuming 1.0 to 1.2 grams of protein per kilogram of body weight per day is sufficient, and Americans on average already eat more protein than needed.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7160231540:c2",
+      "paper_id": "openalex:W7160231540",
+      "text": "Plant-protein-rich diets have a significant effect on improving total cholesterol, triglyceride, and HDL cholesterol concentrations compared with animal-protein-rich diets.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7160231540:c3",
+      "paper_id": "openalex:W7160231540",
+      "text": "Yogurt consumption has been associated with less abdominal obesity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7160231540:c4",
+      "paper_id": "openalex:W7160231540",
+      "text": "Yogurt, fermented milk, probiotic-fermented milk, and kefir consumption can reduce inflammatory markers, particularly TNF-alpha levels.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7160231540:c5",
+      "paper_id": "openalex:W7160231540",
+      "text": "Palmitic acid accounts for about 27% of the total fatty acid composition in red meat foods.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7160231540:c6",
+      "paper_id": "openalex:W7160231540",
+      "text": "Consumption of 5 or more servings per week of cruciferous vegetables is associated with a lower risk of several cancers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7160231540:c7",
+      "paper_id": "openalex:W7160231540",
+      "text": "Moderate wine consumption may decrease systolic blood pressure.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7160231540:c8",
+      "paper_id": "openalex:W7160231540",
+      "text": "A controlled trial of ad libitum intake of highly processed foods led to excess energy intake and weight gain.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7160231540:c9",
+      "paper_id": "openalex:W7160231540",
+      "text": "The 2025-2030 Dietary Guidelines recommend red meat and beef tallow while also limiting saturated fat to less than 10% of energy intake.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7160231540:c10",
+      "paper_id": "openalex:W7160231540",
+      "text": "It is not possible to regularly consume red meat, full-fat dairy, butter, and beef tallow while achieving saturated fat intake below 10% of total dietary energy.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7160231540:e1",
+      "claim_id": "openalex:W7160231540:c2",
+      "description": "Plant-protein-rich diets have a significant effect on improving total cholesterol, triglyceride, and high-density-lipoprotein cholesterol concentrations compared with animal protein-rich diets (cited as ref 15).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7160231540:e2",
+      "claim_id": "openalex:W7160231540:c3",
+      "description": "Yogurt consumption has been associated with less abdominal obesity (cited as ref 21).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7160231540:e3",
+      "claim_id": "openalex:W7160231540:c5",
+      "description": "Palmitic acid which accounts for about 27% of the total fatty acid composition in red meat foods (cited as ref 34).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7160231540:e4",
+      "claim_id": "openalex:W7160231540:c8",
+      "description": "A controlled trial testing of ad libitum intake of highly processed foods was shown to lead to excess energy intake and weight gain (cited as ref 54).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7160231540:e5",
+      "claim_id": "openalex:W7160231540:c9",
+      "description": "The US Dietary Guidelines for Americans 2025-2030 contain contradictions such as recommending the consumption of red meat, while at the same time recommending limiting the intake of saturated fats to less than 10% of energy intake.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W7160231540:l1",
+      "paper_id": "openalex:W7160231540",
+      "text": "There is inadequate data available on personalized nutrition for making dietary recommendations for the entire American population.",
+      "normalized_category": "insufficient-personalized-nutrition-data",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7160231540:l2",
+      "paper_id": "openalex:W7160231540",
+      "text": "The guidelines lack specific guidance on the amount of alcohol to consume, a shortcoming compared with specific amounts recommended for sugar, saturated fats, grains, and fruits and vegetables.",
+      "normalized_category": "missing-alcohol-guidance",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7160231540:l3",
+      "paper_id": "openalex:W7160231540",
+      "text": "The guideline on dietary fats is scientifically conservative and states that more high-quality research is needed to determine which types of dietary fats best support long-term health.",
+      "normalized_category": "insufficient-fat-type-evidence",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7160231540:l4",
+      "paper_id": "openalex:W7160231540",
+      "text": "The guidelines do not adequately address how to optimize micronutrient intake among the aging population or provide dietary guidance for people with special needs and disabilities.",
+      "normalized_category": "missing-special-population-guidance",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7160231540:f1",
+      "paper_id": "openalex:W7160231540",
+      "text": "There is a need for more research to craft an achievable added sugar guideline for children under the age of 11.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7160231540:f2",
+      "paper_id": "openalex:W7160231540",
+      "text": "There is a need to strengthen ongoing data collection about the dietary patterns of Americans.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7160231540:f3",
+      "paper_id": "openalex:W7160231540",
+      "text": "The impact of dietary recommendations on sustainability and planetary health should be considered.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:00.045262Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

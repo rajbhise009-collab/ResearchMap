@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W2783207206",
+  "claims": [
+    {
+      "id": "openalex:W2783207206:c1",
+      "paper_id": "openalex:W2783207206",
+      "text": "For each of the three ego-depletion methods, effect sizes were not significantly different from zero.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2783207206:c2",
+      "paper_id": "openalex:W2783207206",
+      "text": "When data were aggregated across the three methods and examined meta-analytically, the pooled effect size was not significantly different from zero (Hedges' g = 0.10, 95% credibility interval [-0.05, 0.24]).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2783207206:c3",
+      "paper_id": "openalex:W2783207206",
+      "text": "Bayes factors reflected strong support for the null hypothesis (Bayes factor > 25 for all priors evaluated).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2783207206:e1",
+      "claim_id": "openalex:W2783207206:c1",
+      "description": "Total n = 840 across three depletion protocols; for each method effect sizes were not significantly different from zero.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2783207206:e2",
+      "claim_id": "openalex:W2783207206:c2",
+      "description": "Pooled meta-analytic Hedges' g = 0.10 with 95% credibility interval of [-0.05, 0.24] across all priors evaluated.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2783207206:e3",
+      "claim_id": "openalex:W2783207206:c3",
+      "description": "Bayes factor > 25 for all priors evaluated, reflecting strong support for the null hypothesis.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2783207206:m1",
+      "paper_id": "openalex:W2783207206",
+      "name": "Multimethod ego-depletion replication with Bayesian meta-analysis",
+      "description": "Three depletion protocols, each pairing a different depleting initial task with a different self-control task, with effects pooled meta-analytically and evaluated with Bayes factors across multiple priors.",
+      "datasets": [],
+      "conditions": [
+        "Three distinct depletion protocols",
+        "Three distinct self-control dependent measures",
+        "Total n = 840",
+        "Multiple priors evaluated in Bayesian analysis"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2783207206:l1",
+      "paper_id": "openalex:W2783207206",
+      "text": "Recurrent null findings within the authors' laboratory and indications of publication bias have called into question the validity of the depletion effect in prior literature.",
+      "normalized_category": "publication-bias",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.724535Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

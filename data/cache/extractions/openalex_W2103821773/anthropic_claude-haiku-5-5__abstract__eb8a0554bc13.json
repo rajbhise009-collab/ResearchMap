@@ -1,0 +1,89 @@
+{
+  "paper_id": "openalex:W2103821773",
+  "claims": [
+    {
+      "id": "openalex:W2103821773:c1",
+      "paper_id": "openalex:W2103821773",
+      "text": "For both men and women, a significant curvilinear trend was found between level of average weekly alcohol consumption and sickness absence.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103821773:c2",
+      "paper_id": "openalex:W2103821773",
+      "text": "The rates of medically certified sickness absence were 1.2-fold higher (95% CI: 1.1, 1.3) for never, former, and heavy drinkers compared with light drinkers.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103821773:c3",
+      "paper_id": "openalex:W2103821773",
+      "text": "The U-shaped relation between alcohol intake and health is not likely to be explained by confounding due to psychosocial differences.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103821773:c4",
+      "paper_id": "openalex:W2103821773",
+      "text": "The U-shaped relation between alcohol intake and health is not likely to be explained by inclusion of former drinkers in the nondrinkers category.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103821773:c5",
+      "paper_id": "openalex:W2103821773",
+      "text": "Moderate alcohol consumption may reduce health problems other than cardiovascular disease.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2103821773:e1",
+      "claim_id": "openalex:W2103821773:c1",
+      "description": "Hierarchical Poisson regression in a cohort of 1,490 men and 4,952 women with medically certified sick leave records over 1997-2000, adjusted for behavioral, biologic, psychosocial and cardiovascular risk factors.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2103821773:e2",
+      "claim_id": "openalex:W2103821773:c2",
+      "description": "Rate ratios with 95% confidence intervals relating sickness absence to each level of alcohol consumption; rates 1.2-fold higher (95% CI 1.1, 1.3) for never, former, and heavy drinkers versus light drinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2103821773:e3",
+      "claim_id": "openalex:W2103821773:c3",
+      "description": "Adjustment for psychosocial risk factors in the regression models; the authors conclude confounding by psychosocial differences is unlikely.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2103821773:e4",
+      "claim_id": "openalex:W2103821773:c4",
+      "description": "Analysis addresses inclusion of former drinkers in the nondrinkers category; the authors conclude this does not explain the U-shaped relation.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2103821773:m1",
+      "paper_id": "openalex:W2103821773",
+      "name": "Hierarchical Poisson regression of medically certified sickness absence on alcohol intake",
+      "description": "Cohort study of Finnish municipal employees estimating rate ratios for sickness absence by alcohol consumption level, adjusted for behavioral, biologic, psychosocial and cardiovascular risk factors.",
+      "datasets": [
+        "Finnish municipal employee cohort (1,490 men, 4,952 women), medically certified sick leave records 1997-2000"
+      ],
+      "conditions": [
+        "Average weekly alcohol consumption levels (never, former, light, heavy drinkers)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.163869Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,56 @@
+{
+  "paper_id": "openalex:W2770064782",
+  "claims": [
+    {
+      "id": "openalex:W2770064782:c1",
+      "paper_id": "openalex:W2770064782",
+      "text": "Experimental psychology and behavioral economics have cast doubt on the quality and reliability of individual decision making, especially in complicated choice contexts involving risk and time.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2770064782:c2",
+      "paper_id": "openalex:W2770064782",
+      "text": "Behavioral-science-based regulatory interventions to help people avoid imprudent borrowing decisions are fraught with ethical problems.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2770064782:c3",
+      "paper_id": "openalex:W2770064782",
+      "text": "The article recommends alternative approaches to helping people make better borrowing decisions while respecting their personal interests.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2770064782:e1",
+      "claim_id": "openalex:W2770064782:c1",
+      "description": "Abstract: 'experimental psychology and behavioral economics have cast doubt on the quality and reliability of individual decision making, especially in complicated choice contexts involving risk and time.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2770064782:e2",
+      "claim_id": "openalex:W2770064782:c2",
+      "description": "Abstract: 'This article argues that such interventions are fraught with ethical problems based on the regulators' inability to appreciate the complex, multifaceted, and subjective interests of borrowers.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W2770064782:l1",
+      "paper_id": "openalex:W2770064782",
+      "text": "Regulators are unable to appreciate the complex, multifaceted, and subjective interests of borrowers when designing behavioral interventions for borrowing decisions.",
+      "normalized_category": "regulator-insensitivity-to-borrower-interests",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.516431Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

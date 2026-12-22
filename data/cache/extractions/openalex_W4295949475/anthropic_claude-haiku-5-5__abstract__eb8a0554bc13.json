@@ -1,0 +1,75 @@
+{
+  "paper_id": "openalex:W4295949475",
+  "claims": [
+    {
+      "id": "openalex:W4295949475:c1",
+      "paper_id": "openalex:W4295949475",
+      "text": "Telework had not improved the efficiency of public service work performance.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4295949475:c2",
+      "paper_id": "openalex:W4295949475",
+      "text": "The implementation of flexible work schedules owing to teleworking improved the work performance of public services.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4295949475:c3",
+      "paper_id": "openalex:W4295949475",
+      "text": "Telework affected work performance in public services in different ways.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4295949475:e1",
+      "claim_id": "openalex:W4295949475:c1",
+      "description": "Findings revealed that telework had not improved the efficiency of public service work performance; sample of 178 managers and employees analysed with linear regression.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4295949475:e2",
+      "claim_id": "openalex:W4295949475:c2",
+      "description": "Findings revealed that the implementation of flexible work schedules owing to teleworking has improved the work performance of public services.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4295949475:e3",
+      "claim_id": "openalex:W4295949475:c3",
+      "description": "The findings indicated that telework affected work performance in public services in different ways.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4295949475:m1",
+      "paper_id": "openalex:W4295949475",
+      "name": "Linear regression analysis of telework and work performance",
+      "description": "Relationships between telework, work performance and work flexibility were evaluated using linear regression.",
+      "datasets": [
+        "Sample of 178 managers and employees in public services in Greece"
+      ],
+      "conditions": [
+        "During the COVID-19 pandemic"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4295949475:l1",
+      "paper_id": "openalex:W4295949475",
+      "text": "This study only focussed on organisations operating in the public services in Greece.",
+      "normalized_category": "geographic-scope",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.440707Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

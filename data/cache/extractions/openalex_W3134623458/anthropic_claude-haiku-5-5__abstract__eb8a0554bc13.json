@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W3134623458",
+  "claims": [
+    {
+      "id": "openalex:W3134623458:c3",
+      "paper_id": "openalex:W3134623458",
+      "text": "No association was found between UPF consumption and changes in blood pressure over time.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3134623458:c4",
+      "paper_id": "openalex:W3134623458",
+      "text": "The higher the UPF consumption, the higher the risk of hypertension in adults.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3134623458:c5",
+      "paper_id": "openalex:W3134623458",
+      "text": "Reducing UPF consumption is important to promote health and prevent hypertension.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3134623458:e3",
+      "claim_id": "openalex:W3134623458:c3",
+      "description": "We did not find association between UPF consumption and changes in blood pressure over time (RESULTS).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3134623458:e4",
+      "claim_id": "openalex:W3134623458:c4",
+      "description": "Stated as the paper's CONCLUSION, based on the adjusted OR for high versus low UPF consumption (RESULTS).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3134623458:e5",
+      "claim_id": "openalex:W3134623458:c5",
+      "description": "Stated in CONCLUSIONS as a recommendation; not directly tested in the study.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3134623458:m1",
+      "paper_id": "openalex:W3134623458",
+      "name": "Longitudinal analysis of ELSA-Brasil with FFQ and NOVA classification",
+      "description": "Baseline FFQ categorised energy intake by degree of processing (NOVA); blood pressure and hypertension incidence assessed at follow-up using mixed-effect linear and logistic regression.",
+      "datasets": [
+        "ELSA-Brasil"
+      ],
+      "conditions": [
+        "Non-hypertensive civil servants aged 35-74 at baseline (2008-2010)",
+        "Four-year follow-up (2012-2014)",
+        "n = 8754 participants across six cities"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.864185Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

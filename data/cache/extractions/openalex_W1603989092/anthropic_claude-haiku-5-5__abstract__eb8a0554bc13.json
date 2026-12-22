@@ -1,0 +1,56 @@
+{
+  "paper_id": "openalex:W1603989092",
+  "claims": [
+    {
+      "id": "openalex:W1603989092:c1",
+      "paper_id": "openalex:W1603989092",
+      "text": "For untreated farmers, the effect of having an additional treated friend on insurance take-up is equivalent to granting a 13 percent reduction in the insurance premium.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1603989092:c2",
+      "paper_id": "openalex:W1603989092",
+      "text": "The network effect on weather insurance adoption is driven by the diffusion of insurance knowledge rather than purchase decisions.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1603989092:e1",
+      "claim_id": "openalex:W1603989092:c1",
+      "description": "Randomized experiment in rural China with intensive information sessions provided to a random subset of farmers; effect of an additional treated friend on take-up for untreated farmers is equivalent to a 13 percent premium reduction.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1603989092:e2",
+      "claim_id": "openalex:W1603989092:c2",
+      "description": "By varying information about peers' decisions and randomizing default options, the paper shows the network effect operates through diffusion of insurance knowledge rather than purchase decisions.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1603989092:m1",
+      "paper_id": "openalex:W1603989092",
+      "name": "Randomized field experiment with information sessions and default-option randomization",
+      "description": "Random subset of farmers in rural China receive intensive insurance information sessions, with variation in peer-decision information and randomized default options to identify network effects on weather insurance adoption.",
+      "datasets": [
+        "Rural China farmer weather insurance experiment data"
+      ],
+      "conditions": [
+        "Rural China",
+        "Random assignment of information sessions",
+        "Randomized default options",
+        "Varied information about peers' decisions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.504247Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

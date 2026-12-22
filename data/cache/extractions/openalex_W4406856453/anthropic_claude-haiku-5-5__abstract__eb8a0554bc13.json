@@ -1,0 +1,109 @@
+{
+  "paper_id": "openalex:W4406856453",
+  "claims": [
+    {
+      "id": "openalex:W4406856453:c1",
+      "paper_id": "openalex:W4406856453",
+      "text": "Three distinct latent classes were identified among Filipino learners: Limitation Acceptors (50%), Optimistic Learners (17%), and Mindset Explorers (33%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406856453:c2",
+      "paper_id": "openalex:W4406856453",
+      "text": "Optimistic Learners, who exhibited a strong growth mindset and disagreed with statements endorsing fixed intelligence, achieved the highest average scores in mathematics.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406856453:c3",
+      "paper_id": "openalex:W4406856453",
+      "text": "ANOVA results confirmed significant differences in mathematics performance among the three latent class groups.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406856453:c4",
+      "paper_id": "openalex:W4406856453",
+      "text": "Optimistic Learners significantly outperformed Limitation Acceptors in mathematics performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406856453:c5",
+      "paper_id": "openalex:W4406856453",
+      "text": "Optimistic Learners significantly outperformed Mindset Explorers in mathematics performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406856453:c6",
+      "paper_id": "openalex:W4406856453",
+      "text": "No significant performance difference was found between Limitation Acceptors and Mindset Explorers.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4406856453:e1",
+      "claim_id": "openalex:W4406856453:c1",
+      "description": "Latent Class Analysis of data from 6,791 Filipino students in PISA 2022 classified students into three mindset profiles.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4406856453:e2",
+      "claim_id": "openalex:W4406856453:c2",
+      "description": "Tukey's post hoc analysis and group means showed Optimistic Learners with the highest average mathematics scores.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4406856453:e3",
+      "claim_id": "openalex:W4406856453:c3",
+      "description": "ANOVA assessed differences in mathematics performance across the latent class groups and reported significant results.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4406856453:e4",
+      "claim_id": "openalex:W4406856453:c4",
+      "description": "Tukey's post hoc analysis revealed Optimistic Learners significantly outperformed Limitation Acceptors.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4406856453:e5",
+      "claim_id": "openalex:W4406856453:c5",
+      "description": "Tukey's post hoc analysis revealed Optimistic Learners significantly outperformed Mindset Explorers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4406856453:e6",
+      "claim_id": "openalex:W4406856453:c6",
+      "description": "Tukey's post hoc analysis found no significant performance difference between Limitation Acceptors and Mindset Explorers.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4406856453:m1",
+      "paper_id": "openalex:W4406856453",
+      "name": "Latent Class Analysis with ANOVA and Tukey post hoc analysis",
+      "description": "Latent Class Analysis classifies students by growth mindset indicators, and ANOVA with Tukey's post hoc tests compares mathematics performance across classes.",
+      "datasets": [
+        "PISA 2022 Filipino student data (n=6,791)"
+      ],
+      "conditions": [
+        "Filipino students participating in PISA 2022"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.779079Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

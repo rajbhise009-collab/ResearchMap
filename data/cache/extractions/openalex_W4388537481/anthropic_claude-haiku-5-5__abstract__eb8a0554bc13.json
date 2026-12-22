@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W4388537481",
+  "claims": [
+    {
+      "id": "openalex:W4388537481:c1",
+      "paper_id": "openalex:W4388537481",
+      "text": "Growth mindset predicts academic achievement in a variety of student populations.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388537481:c2",
+      "paper_id": "openalex:W4388537481",
+      "text": "Mindset is most predictive of academic achievement in students with two academic risk factors.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388537481:c3",
+      "paper_id": "openalex:W4388537481",
+      "text": "The strength of the relationship between mindset and academic achievement can vary depending on student characteristics.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4388537481:e1",
+      "claim_id": "openalex:W4388537481:c2",
+      "description": "Abstract: 'We show that mindset is most predictive of academic achievement in students with two academic risk factors.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4388537481:e2",
+      "claim_id": "openalex:W4388537481:c1",
+      "description": "Abstract: 'Growth mindset has been shown to predict academic achievement in a variety of student populations.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4388537481:e3",
+      "claim_id": "openalex:W4388537481:c3",
+      "description": "Abstract: 'the strength of the relationship can vary depending on the characteristics of the students examined.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4388537481:m1",
+      "paper_id": "openalex:W4388537481",
+      "name": "Large-scale middle school sample analysis of mindset-achievement interactions",
+      "description": "Examines interactions of socioeconomic status (including daily experience of status) and recent school transition with mindset in predicting academic achievement using a large-scale sample from a diverse US district.",
+      "datasets": [
+        "Large-scale sample of middle school students from a diverse United States district"
+      ],
+      "conditions": [
+        "Socioeconomic status including daily experience of status",
+        "Recent school transition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.750186Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

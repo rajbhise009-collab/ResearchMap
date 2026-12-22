@@ -1,0 +1,108 @@
+{
+  "paper_id": "openalex:W1993039343",
+  "claims": [
+    {
+      "id": "openalex:W1993039343:c1",
+      "paper_id": "openalex:W1993039343",
+      "text": "The PREDIMED randomized trial (7447 high-risk participants) published final results in 2013 supporting a beneficial role of a traditional Mediterranean diet for primary cardiovascular prevention.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1993039343:c2:s1",
+      "paper_id": "openalex:W1993039343",
+      "text": "An intervention with a Mediterranean diet was associated with a 38% relative reduction in the risk of cardiovascular disease clinical events (pooled random-effects risk ratio 0.62",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": "openalex:W1993039343:c2"
+    },
+    {
+      "id": "openalex:W1993039343:c2:s2",
+      "paper_id": "openalex:W1993039343",
+      "text": "95% CI 0.45-0.85) when PREDIMED and the Lyon Diet Heart Study were combined.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": "openalex:W1993039343:c2"
+    },
+    {
+      "id": "openalex:W1993039343:c3",
+      "paper_id": "openalex:W1993039343",
+      "text": "Seven new cohort studies assessing clinical end-points were identified after the last available meta-analysis.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1993039343:c4",
+      "paper_id": "openalex:W1993039343",
+      "text": "After removing studies that assessed only fatal outcomes, a two-point increase in Mediterranean diet adherence (0-9 score) was associated with a significant reduction in cardiovascular events (pooled risk ratio 0.87; 95% CI 0.85-0.90) with no evidence of heterogeneity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1993039343:c5",
+      "paper_id": "openalex:W1993039343",
+      "text": "Consistent evidence suggests that promotion of the Mediterranean dietary pattern is a tool for the prevention of cardiovascular disease.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1993039343:e1",
+      "claim_id": "openalex:W1993039343:c1",
+      "description": "Abstract: 'In 2013, a landmark study in the field, the PREvención con DIeta MEDiterránea randomized trial, with 7447 high-risk participants, published its final results. They provided a strong support to the beneficial role of a traditional MeDiet for primary cardiovascular prevention.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1993039343:e2",
+      "claim_id": "openalex:W1993039343:c2",
+      "description": "Abstract: 'an intervention with a MeDiet was associated with a 38% relative reduction in the risk of CVD clinical events (pooled random-effects risk ratio: 0.62; 95% confidence interval, CI: 0.45-0.85)' when combined with the Lyon Diet Heart Study.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1993039343:e3",
+      "claim_id": "openalex:W1993039343:c3",
+      "description": "Abstract: 'Regarding observational studies assessing clinical end-points as outcome, we identified seven new cohort studies published after the last meta-analysis.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1993039343:e4",
+      "claim_id": "openalex:W1993039343:c4",
+      "description": "Abstract: 'After removing studies that only assessed fatal outcomes, a two-point increase in adherence to the MeDiet (0-9 score) was associated with a significant reduction in cardiovascular events (pooled risk ratio: 0.87; 95% CI: 0.85-0.90) with no evidence of heterogeneity.'",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W1993039343:e5",
+      "claim_id": "openalex:W1993039343:c5",
+      "description": "Abstract summary: 'Consistent evidence suggests that the promotion of the Mediterranean dietary pattern is an effective and feasible tool for the prevention of CVD.' Supported by the trial and meta-analytic results above.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1993039343:m1",
+      "paper_id": "openalex:W1993039343",
+      "name": "Narrative review with updated random-effects meta-analysis of Mediterranean diet and CVD",
+      "description": "Reviews evidence on Mediterranean diet adherence and cardiovascular disease risk and updates the last available meta-analysis using pooled random-effects risk ratios.",
+      "datasets": [
+        "PREDIMED randomized trial",
+        "Lyon Diet Heart Study",
+        "Seven new cohort studies with clinical end-points"
+      ],
+      "conditions": [
+        "High-risk participants for primary prevention",
+        "Secondary prevention",
+        "Observational cohorts with clinical end-points",
+        "Fatal-only outcome studies removed"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.951484Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

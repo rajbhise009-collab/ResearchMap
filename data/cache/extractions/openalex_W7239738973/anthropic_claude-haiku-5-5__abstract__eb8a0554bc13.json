@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W7239738973",
+  "claims": [
+    {
+      "id": "openalex:W7239738973:c1",
+      "paper_id": "openalex:W7239738973",
+      "text": "Growth mindset was significantly and positively related to academic resilience (β = 0.484; p < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239738973:c2",
+      "paper_id": "openalex:W7239738973",
+      "text": "Academic resilience was significantly and negatively related to academic burnout (β = −0.351; p < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239738973:c3",
+      "paper_id": "openalex:W7239738973",
+      "text": "The direct relationship between growth mindset and academic burnout was not significant (β = −0.123; p = 0.096).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239738973:c4",
+      "paper_id": "openalex:W7239738973",
+      "text": "The indirect effect of growth mindset on academic burnout through academic resilience was significant (β = −0.170; 95% CI [−0.249, −0.103]).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239738973:c5",
+      "paper_id": "openalex:W7239738973",
+      "text": "The total effect of growth mindset on academic burnout was significant (β = −0.293; p < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239738973:c6",
+      "paper_id": "openalex:W7239738973",
+      "text": "The model explained 18.0% of the variance in academic burnout.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239738973:c7",
+      "paper_id": "openalex:W7239738973",
+      "text": "The pattern is consistent with full mediation of the growth mindset and academic burnout association by academic resilience.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7239738973:e1",
+      "claim_id": "openalex:W7239738973:c1",
+      "description": "Growth mindset was significantly and positively related to academic resilience (β = 0.484; p < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7239738973:e2",
+      "claim_id": "openalex:W7239738973:c2",
+      "description": "Academic resilience was significantly and negatively related to academic burnout (β = −0.351; p < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7239738973:e3",
+      "claim_id": "openalex:W7239738973:c3",
+      "description": "The direct relationship between growth mindset and academic burnout was not significant (β = −0.123; p = 0.096).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7239738973:e4",
+      "claim_id": "openalex:W7239738973:c4",
+      "description": "The indirect effect through academic resilience was significant (β = −0.170; 95% CI [−0.249, −0.103]).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7239738973:e5",
+      "claim_id": "openalex:W7239738973:c5",
+      "description": "The total effect was also significant (β = −0.293; p < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7239738973:e6",
+      "claim_id": "openalex:W7239738973:c6",
+      "description": "The model explained 18.0% of the variance in academic burnout.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7239738973:e7",
+      "claim_id": "openalex:W7239738973:c7",
+      "description": "This pattern is consistent with full mediation, suggesting that the association between growth mindset and academic burnout appears to operate through academic resilience.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7239738973:m1",
+      "paper_id": "openalex:W7239738973",
+      "name": "Cross-sectional survey with bias-corrected bootstrap mediation analysis",
+      "description": "Online cross-sectional survey of 256 students from ten Surabaya universities, with mediation tested by bias-corrected bootstrapping (5,000 resamples) in JASP and cross-verified in R (lavaan).",
+      "datasets": [
+        "Survey responses from 256 active students in ten Surabaya universities"
+      ],
+      "conditions": [
+        "Purposive sampling",
+        "Online data collection",
+        "Three Indonesian-adapted scales"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7239738973:l1",
+      "paper_id": "openalex:W7239738973",
+      "text": "Given the cross-sectional design, the findings cannot be interpreted causally.",
+      "normalized_category": "cross-sectional-design-no-causal-inference",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7239738973:f1",
+      "paper_id": "openalex:W7239738973",
+      "text": "Growth mindset and academic resilience should be studied further as candidate targets, and intervention effectiveness should be tested in intervention or longitudinal studies.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:15.801972Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

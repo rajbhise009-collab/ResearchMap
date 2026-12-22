@@ -1,0 +1,109 @@
+{
+  "paper_id": "openalex:W2920998680",
+  "claims": [
+    {
+      "id": "openalex:W2920998680:c1",
+      "paper_id": "openalex:W2920998680",
+      "text": "The prevalence of excess weight in Brazil was 34.2% (95% CI 33.8-34.6%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2920998680:c2",
+      "paper_id": "openalex:W2920998680",
+      "text": "Excess weight showed a moderate and significant spatial autocorrelation (0.581; p = 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2920998680:c3",
+      "paper_id": "openalex:W2920998680",
+      "text": "Higher prevalence of excess weight was found in states in the South, Southeast and Center-West regions.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2920998680:c4",
+      "paper_id": "openalex:W2920998680",
+      "text": "A positive moderate spatial correlation exists between the prevalence of excess weight and HDI (0.605; p < 0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2920998680:c5",
+      "paper_id": "openalex:W2920998680",
+      "text": "A positive moderate spatial correlation exists between the prevalence of excess weight and purchase of ultra-processed foods (0.559; p < 0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2920998680:c6",
+      "paper_id": "openalex:W2920998680",
+      "text": "A negative moderate spatial correlation exists between the prevalence of excess weight and household food insecurity (-0.561; p < 0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2920998680:e1",
+      "claim_id": "openalex:W2920998680:c1",
+      "description": "The prevalence of excess weight was 34.2% (CI 95% 33.8-34.6%), from an ecological study using three surveys by the Brazilian Institute of Geography and Statistics.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2920998680:e2",
+      "claim_id": "openalex:W2920998680:c2",
+      "description": "Excess weight showed a moderate and significant spatial autocorrelation (0.581; p = 0.01) using spatial analysis techniques.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2920998680:e3",
+      "claim_id": "openalex:W2920998680:c3",
+      "description": "Higher prevalence in states in the South, Southeast and Center-West regions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2920998680:e4",
+      "claim_id": "openalex:W2920998680:c4",
+      "description": "Positive moderate spatial correlation between excess weight prevalence and HDI (0.605; p < 0.05).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2920998680:e5",
+      "claim_id": "openalex:W2920998680:c5",
+      "description": "Positive moderate spatial correlation between excess weight prevalence and ultra-processed food purchase (0.559; p < 0.05).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2920998680:e6",
+      "claim_id": "openalex:W2920998680:c6",
+      "description": "Negative moderate spatial correlation between excess weight prevalence and household food insecurity (-0.561; p < 0.05).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2920998680:m1",
+      "paper_id": "openalex:W2920998680",
+      "name": "Ecological study with spatial analysis",
+      "description": "Ecological study using data from three Brazilian Institute of Geography and Statistics surveys, applying spatial univariate and bivariate analysis of excess weight against food insecurity, ultra-processed food purchase, and HDI.",
+      "datasets": [
+        "three surveys conducted by the Brazilian Institute of Geography and Statistics"
+      ],
+      "conditions": [
+        "state-level analysis across Brazil"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.812531Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

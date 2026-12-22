@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W2018628397",
+  "claims": [
+    {
+      "id": "openalex:W2018628397:c1",
+      "paper_id": "openalex:W2018628397",
+      "text": "Erectile dysfunction was associated with all-cause mortality, HR 1.26 (95% CI 1.01-1.57) after adjustment.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2018628397:c2",
+      "paper_id": "openalex:W2018628397",
+      "text": "Erectile dysfunction was associated with cardiovascular disease mortality, HR 1.43 (95% CI 1.00-2.05) after adjustment.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2018628397:c3",
+      "paper_id": "openalex:W2018628397",
+      "text": "The HR for CVD mortality associated with erectile dysfunction is of comparable magnitude to the HRs of some conventional CVD risk factors.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2018628397:c4",
+      "paper_id": "openalex:W2018628397",
+      "text": "The association of erectile dysfunction with all-cause mortality is primarily through its association with CVD mortality.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2018628397:e1",
+      "claim_id": "openalex:W2018628397:c1",
+      "description": "Prospective population-based study of 1,709 men aged 40-70 followed for a mean of 15 years; Cox model adjusted for age, BMI, alcohol, physical activity, smoking, self-assessed health, and self-reported heart disease, hypertension, and diabetes gave HR 1.26 (95% CI 1.01-1.57) for all-cause mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2018628397:e2",
+      "claim_id": "openalex:W2018628397:c2",
+      "description": "Same cohort and adjusted Cox model gave HR 1.43 (95% CI 1.00-2.05) for CVD mortality associated with ED.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2018628397:e3",
+      "claim_id": "openalex:W2018628397:c3",
+      "description": "Paper states the HR for CVD mortality associated with ED is of comparable magnitude to HRs of some conventional CVD risk factors; no comparison values given in abstract.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2018628397:e4",
+      "claim_id": "openalex:W2018628397:c4",
+      "description": "Conclusion states ED is significantly associated with increased all-cause mortality, primarily through its association with CVD mortality.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2018628397:m1",
+      "paper_id": "openalex:W2018628397",
+      "name": "Prospective population-based cohort study with Cox proportional hazards regression",
+      "description": "Men aged 40-70 were followed prospectively for a mean of 15 years, with ED measured by self-report and hazard ratios estimated by Cox regression for all-cause and cause-specific mortality.",
+      "datasets": [
+        "Prospective population-based cohort of 1,709 men (of 3,258 eligible) aged 40-70 years"
+      ],
+      "conditions": [
+        "Mean follow-up of 15 years",
+        "ED measured by self-report",
+        "Adjusted for age, body mass index, alcohol consumption, physical activity, cigarette smoking, self-assessed health, self-reported heart disease, hypertension, and diabetes"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.961380Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

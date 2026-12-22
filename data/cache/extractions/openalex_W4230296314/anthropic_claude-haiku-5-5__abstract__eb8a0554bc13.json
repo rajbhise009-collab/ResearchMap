@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W4230296314",
+  "claims": [
+    {
+      "id": "openalex:W4230296314:c1",
+      "paper_id": "openalex:W4230296314",
+      "text": "The paper assesses the effect on savings behavior of several 401(k) plan features, including automatic enrollment, automatic cash distributions, employer matching provisions, eligibility requirements, investment options, and financial education.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4230296314:c2",
+      "paper_id": "openalex:W4230296314",
+      "text": "The paper presents new survey evidence on individual savings adequacy.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4230296314:c3",
+      "paper_id": "openalex:W4230296314",
+      "text": "Employees often follow the path of least resistance in their 401(k) savings and investment choices.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4230296314:c4",
+      "paper_id": "openalex:W4230296314",
+      "text": "Plan administrators can manipulate the path of least resistance to influence the savings and investment choices of their employees.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4230296314:e1",
+      "claim_id": "openalex:W4230296314:c3",
+      "description": "The analysis identifies a key behavioral principle, that employees often follow the path of least resistance, based on micro-level administrative data on 401(k) savings behavior of employees in several large corporations that changed plan design.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4230296314:e2",
+      "claim_id": "openalex:W4230296314:c4",
+      "description": "Conclusions are based on analysis of micro-level administrative data from several large corporations that implemented changes in their 401(k) plan design, from which the abstract states plan administrators can manipulate the path of least resistance.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4230296314:e3",
+      "claim_id": "openalex:W4230296314:c2",
+      "description": "The abstract states the paper presents new survey evidence on individual savings adequacy.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4230296314:m1",
+      "paper_id": "openalex:W4230296314",
+      "name": "Micro-level administrative data analysis of 401(k) plan design changes",
+      "description": "Analyzes micro-level administrative data on 401(k) savings behavior of employees in several large corporations that changed their plan design.",
+      "datasets": [
+        "Micro-level administrative data on 401(k) savings behavior from several large corporations"
+      ],
+      "conditions": [
+        "Changes in 401(k) plan design at implementing corporations"
+      ]
+    },
+    {
+      "id": "openalex:W4230296314:m2",
+      "paper_id": "openalex:W4230296314",
+      "name": "New survey on individual savings adequacy",
+      "description": "Presents new survey evidence on individual savings adequacy.",
+      "datasets": [
+        "New survey of individuals on savings adequacy"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.536876Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

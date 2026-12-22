@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W3006205446",
+  "claims": [
+    {
+      "id": "openalex:W3006205446:c1",
+      "paper_id": "openalex:W3006205446",
+      "text": "Average energy intake rate increases from unprocessed foods (35.5 ± 4.4 kcal/min) to processed foods (53.7 ± 4.3 kcal/min) to ultra-processed foods (69.4 ± 3.1 kcal/min) (P < 0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3006205446:c2",
+      "paper_id": "openalex:W3006205446",
+      "text": "Within each processing category there is wide variability in energy intake rate.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3006205446:c3",
+      "paper_id": "openalex:W3006205446",
+      "text": "Reported relations between UPF consumption and obesity should account for differences in energy intake rates when comparing unprocessed and ultra-processed diets.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3006205446:c4",
+      "paper_id": "openalex:W3006205446",
+      "text": "In a prior study by Hall, the energy intake rate in the UPF condition (48 kcal/min) was more than 50% higher than in the unprocessed condition (31 kcal/min).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3006205446:c5",
+      "paper_id": "openalex:W3006205446",
+      "text": "Energy intake rate measured in kcal/min was compared across 327 foods pooled from 5 published studies, classified by NOVA processing level.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3006205446:e1",
+      "claim_id": "openalex:W3006205446:c1",
+      "description": "Results: going from unprocessed, to processed, to UPFs the average energy intake rate increases from 35.5 ± 4.4, to 53.7 ± 4.3, to 69.4 ± 3.1 kcal/min (P < 0.05).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3006205446:e2",
+      "claim_id": "openalex:W3006205446:c2",
+      "description": "Results: within each processing category there is wide variability in the energy intake rate.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3006205446:e3",
+      "claim_id": "openalex:W3006205446:c4",
+      "description": "Introduction: in a recent study by Hall the energy intake rate in the UPF condition (48 kcal/min) was >50% higher than in the unprocessed condition (31 kcal/min).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3006205446:m1",
+      "paper_id": "openalex:W3006205446",
+      "name": "Pooled analysis of energy intake rates across NOVA processing categories",
+      "description": "Data from 5 previously published studies measuring energy intake rates (kcal/min) for 327 foods were pooled and compared by NOVA processing level.",
+      "datasets": [
+        "Energy intake rate data pooled from 5 published studies covering 327 foods"
+      ],
+      "conditions": [
+        "Foods categorized as unprocessed, processed, or ultra-processed per NOVA classification"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3006205446:l1",
+      "paper_id": "openalex:W3006205446",
+      "text": "The NOVA classification lacks evidence supporting a causal mechanism for why UPFs lead to overconsumption of energy.",
+      "normalized_category": "lack-of-causal-mechanism-evidence",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3006205446:l2",
+      "paper_id": "openalex:W3006205446",
+      "text": "The analysis pools published studies and does not establish the causal mechanisms by which certain UPFs promote higher energy intake; the authors state that well-controlled human feeding trials are required.",
+      "normalized_category": "no-causal-establishment-observational-pooling",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3006205446:f1",
+      "paper_id": "openalex:W3006205446",
+      "text": "Well-controlled human feeding trials are needed to establish the causal mechanisms for why certain ultra-processed foods promote higher energy intake.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.829091Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

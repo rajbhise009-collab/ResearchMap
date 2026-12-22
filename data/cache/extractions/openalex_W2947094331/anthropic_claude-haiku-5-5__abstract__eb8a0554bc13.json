@@ -1,0 +1,135 @@
+{
+  "paper_id": "openalex:W2947094331",
+  "claims": [
+    {
+      "id": "openalex:W2947094331:c1",
+      "paper_id": "openalex:W2947094331",
+      "text": "SSB affordability showed a large variability across countries",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2947094331:c2",
+      "paper_id": "openalex:W2947094331",
+      "text": "SSB affordability tends to increase substantially with the level of economic development",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2947094331:c3",
+      "paper_id": "openalex:W2947094331",
+      "text": "SSB affordability played a key role in determining cross-country differences in the amount of soft drink consumed per capita",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2947094331:c4",
+      "paper_id": "openalex:W2947094331",
+      "text": "SSB affordability was significantly associated with the prevalence rates of overweight and obesity",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2947094331:c5",
+      "paper_id": "openalex:W2947094331",
+      "text": "A 10 % increase in SSB affordability was associated, on average, with approximately 0.4 more overweight/obese adults per 100 inhabitants",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2947094331:c6",
+      "paper_id": "openalex:W2947094331",
+      "text": "Affordability is a major driver of purchasing behaviours after controlling for main possible confounding factors",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2947094331:c7",
+      "paper_id": "openalex:W2947094331",
+      "text": "A fiscal approach to curb SSB consumption based on soda taxes may affect the long-term dynamic of SSB affordability",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2947094331:e1",
+      "claim_id": "openalex:W2947094331:c1",
+      "description": "Results: the analysis reveals that SSB affordability showed both a large variability across countries",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2947094331:e2",
+      "claim_id": "openalex:W2947094331:c2",
+      "description": "Results: SSB affordability showed a clear tendency to increase substantially with the level of economic development",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2947094331:e3",
+      "claim_id": "openalex:W2947094331:c3",
+      "description": "Results: SSB affordability played a key role in determining cross-country differences in the amount of soft drink consumed per capita (demand function analysis)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2947094331:e4",
+      "claim_id": "openalex:W2947094331:c4",
+      "description": "Results: SSB affordability was significantly associated with the prevalence rates of both overweight and obesity (multivariate regression on country data)",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2947094331:e5",
+      "claim_id": "openalex:W2947094331:c5",
+      "description": "Results: we show that a 10 % increase in SSB affordability was associated, on average, with approximately 0.4 more overweight/obese adults per 100 inhabitants",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2947094331:e6",
+      "claim_id": "openalex:W2947094331:c6",
+      "description": "Conclusions: by controlling for the main possible confounding factors, results clearly indicate that affordability is a major driver of purchasing behaviours and is significantly associated with overweight and obesity prevalence",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2947094331:e7",
+      "claim_id": "openalex:W2947094331:c7",
+      "description": "Conclusions: the authors suggest a fiscal approach to curb SSB consumption based on the effectiveness of soda taxes to affect the long-term dynamic of SSB affordability",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2947094331:m1",
+      "paper_id": "openalex:W2947094331",
+      "name": "SSB affordability computation and demand function estimation",
+      "description": "Computes SSB consumption and affordability (price relative to disposable income) for about 150 countries and estimates a country-level demand function for SSBs.",
+      "datasets": [
+        "Country-level SSB consumption, prices and disposable income data for approximately 150 countries"
+      ],
+      "conditions": [
+        "Approximately 150 countries worldwide"
+      ]
+    },
+    {
+      "id": "openalex:W2947094331:m2",
+      "paper_id": "openalex:W2947094331",
+      "name": "Multivariate regression of obesity prevalence on SSB affordability",
+      "description": "Uses a multivariate regression model with country data on overweight and obesity prevalence to test the role of SSB affordability, controlling for possible confounders.",
+      "datasets": [
+        "Country data on prevalence of overweight and obesity"
+      ],
+      "conditions": [
+        "Controls for main possible confounding factors"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.817588Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

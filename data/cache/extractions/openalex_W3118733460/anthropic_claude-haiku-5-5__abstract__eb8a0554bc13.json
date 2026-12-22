@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W3118733460",
+  "claims": [
+    {
+      "id": "openalex:W3118733460:c1",
+      "paper_id": "openalex:W3118733460",
+      "text": "Work effectiveness does not have a significant individual impact on implementation of the WFH policy (t = 0.647, sig = 0.519 > 0.05).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3118733460:c2",
+      "paper_id": "openalex:W3118733460",
+      "text": "Work productivity has a significant individual impact on implementation of the WFH policy (t = 6.103, sig = 0.000 < 0.05).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3118733460:c3",
+      "paper_id": "openalex:W3118733460",
+      "text": "Work effectiveness and work productivity simultaneously have a significant impact on implementation of the WFH policy (F = 19.504, sig = 0.000 < 0.05).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3118733460:c4",
+      "paper_id": "openalex:W3118733460",
+      "text": "Work effectiveness and work productivity explain 23.6% of the variation in WFH policy implementation (R square = 0.236), with the remaining 76.4% influenced by other variables.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3118733460:e1",
+      "claim_id": "openalex:W3118733460:c1",
+      "description": "SPSS t-test result for work effectiveness variable: t value 0.647 with sig 0.519, greater than 0.05.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3118733460:e2",
+      "claim_id": "openalex:W3118733460:c2",
+      "description": "SPSS t-test result for work productivity variable: t value 6.103 with sig 0.000, smaller than 0.05.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3118733460:e3",
+      "claim_id": "openalex:W3118733460:c3",
+      "description": "SPSS F-test result: F count 19.504 with F sig 0.000 smaller than 0.05, so Ho rejected; equation Y = 9.112 + 0.108 X1 + 0.681 X2 + e.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3118733460:e4",
+      "claim_id": "openalex:W3118733460:c4",
+      "description": "SPSS calculation yields R square value of 0.236 (23.6%).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3118733460:m1",
+      "paper_id": "openalex:W3118733460",
+      "name": "SPSS multiple regression analysis of WFH policy on work effectiveness and productivity",
+      "description": "Regression analysis using SPSS with WFH policy as dependent variable (Y) and work effectiveness (X1) and work productivity (X2) as independent variables, assessed via t-test, F-test, and R square.",
+      "datasets": [
+        "Workers in the Tangerang area"
+      ],
+      "conditions": [
+        "Tangerang City workers",
+        "SPSS calculation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.379809Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

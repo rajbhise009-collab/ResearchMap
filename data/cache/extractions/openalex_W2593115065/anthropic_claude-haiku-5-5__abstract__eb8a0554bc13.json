@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W2593115065",
+  "claims": [
+    {
+      "id": "openalex:W2593115065:c1",
+      "paper_id": "openalex:W2593115065",
+      "text": "Adjusted enterodiol geometric means decreased monotonically from 60.6 in the lowest quintile to 35.1 µg/g creatinine in the highest quintile of energy share of ultra-processed foods.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2593115065:c2",
+      "paper_id": "openalex:W2593115065",
+      "text": "Adjusted enterolactone geometric means dropped from 281.1 to 200.1 across quintiles of energy share of ultra-processed foods.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2593115065:c3",
+      "paper_id": "openalex:W2593115065",
+      "text": "No significant linear trend was observed between quintiles of ultra-processed food energy share and isoflavone concentrations.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2593115065:e1",
+      "claim_id": "openalex:W2593115065:c1",
+      "description": "Gaussian regression of creatinine-normalized urinary enterodiol across quintiles of UPF energy share, adjusted for age, sex, race/ethnicity, family income, education, with survey weights, in 2009-2010 NHANES participants aged 6+ (n=2692).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2593115065:e2",
+      "claim_id": "openalex:W2593115065:c2",
+      "description": "Gaussian regression of creatinine-normalized urinary enterolactone across quintiles of UPF energy share, adjusted for the same covariates and survey weights.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2593115065:e3",
+      "claim_id": "openalex:W2593115065:c3",
+      "description": "Gaussian regression comparing urinary isoflavones (genistein, daidzein, O-desmethylangolensin, equol) across UPF energy share quintiles showed no significant linear trend.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2593115065:m1",
+      "paper_id": "openalex:W2593115065",
+      "name": "Gaussian regression of urinary phytoestrogens across ultra-processed food energy-share quintiles",
+      "description": "Cross-sectional analysis comparing creatinine-normalized urinary lignan and isoflavone concentrations across quintiles of dietary energy share from NOVA-classified ultra-processed foods, using survey-weighted Gaussian regression.",
+      "datasets": [
+        "NHANES 2009-2010"
+      ],
+      "conditions": [
+        "Participants aged 6+ years",
+        "Single 24-hour dietary recall",
+        "n=2692",
+        "Models adjusted for age, sex, race/ethnicity, family income, and education, among other factors"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.789364Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

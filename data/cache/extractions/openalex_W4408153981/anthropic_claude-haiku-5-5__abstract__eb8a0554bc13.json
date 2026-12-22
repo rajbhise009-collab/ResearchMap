@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W4408153981",
+  "claims": [
+    {
+      "id": "openalex:W4408153981:c1",
+      "paper_id": "openalex:W4408153981",
+      "text": "70% of respondents agree or strongly agree with the statement 'My home environment enables me to work productively' when working from home.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408153981:c2",
+      "paper_id": "openalex:W4408153981",
+      "text": "Most respondents are satisfied with their productivity when working from home.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408153981:c3",
+      "paper_id": "openalex:W4408153981",
+      "text": "Socio-demographic factors, social settings at home, and physical settings at home are associated with perceptions of productivity when working from home.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408153981:c4",
+      "paper_id": "openalex:W4408153981",
+      "text": "Being younger decreases the probability of being satisfied with productivity when working from home.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408153981:c5",
+      "paper_id": "openalex:W4408153981",
+      "text": "Being dissatisfied with the physical setting at home decreases the probability of being satisfied with productivity when working from home.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408153981:c6",
+      "paper_id": "openalex:W4408153981",
+      "text": "The presence of others at home decreases the probability of being satisfied with productivity when working from home.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408153981:c7",
+      "paper_id": "openalex:W4408153981",
+      "text": "Being female increases the probability of being satisfied with productivity when working from home.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408153981:c8",
+      "paper_id": "openalex:W4408153981",
+      "text": "Some differences between countries exist in perceived productivity when working from home after controlling for socio-demographic factors, presence of others, and physical setting at home.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4408153981:e1",
+      "claim_id": "openalex:W4408153981:c1",
+      "description": "Abstract: 70% agree or strongly agree with 'My home environment enables me to work productively'.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4408153981:e2",
+      "claim_id": "openalex:W4408153981:c2",
+      "description": "Abstract: most respondents are satisfied with their productivity when WFH, based on multivariate analysis of approximately 137,500 respondents from 88 countries.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4408153981:e3",
+      "claim_id": "openalex:W4408153981:c3",
+      "description": "Abstract: socio-demographic factors and social and physical settings at home are associated with perceptions of productivity.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4408153981:e4",
+      "claim_id": "openalex:W4408153981:c4",
+      "description": "Abstract: being younger seems to decrease the probability of being satisfied with productivity.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4408153981:e5",
+      "claim_id": "openalex:W4408153981:c5",
+      "description": "Abstract: dissatisfaction with the physical setting seems to decrease the probability of being satisfied with productivity.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4408153981:e6",
+      "claim_id": "openalex:W4408153981:c6",
+      "description": "Abstract: presence of others at home seems to decrease the probability of being satisfied with productivity.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4408153981:e7",
+      "claim_id": "openalex:W4408153981:c7",
+      "description": "Abstract: being female seems to increase the probability of being satisfied with productivity.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4408153981:e8",
+      "claim_id": "openalex:W4408153981:c8",
+      "description": "Abstract: some differences between countries exist when controlling for socio-demographic factors, presence of others and physical setting at home.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4408153981:m1",
+      "paper_id": "openalex:W4408153981",
+      "name": "Multivariate analysis of global WFH survey data",
+      "description": "Multivariate analysis of a survey dataset of almost 137,500 respondents from 88 countries examining perceived productivity when working from home.",
+      "datasets": [
+        "Global WFH survey data (approx. 137,500 respondents, 88 countries)"
+      ],
+      "conditions": [
+        "Cross-country comparison",
+        "Controls for socio-demographic factors, presence of others, and physical home setting"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.504514Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

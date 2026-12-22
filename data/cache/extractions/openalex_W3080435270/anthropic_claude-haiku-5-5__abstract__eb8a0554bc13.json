@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W3080435270",
+  "claims": [
+    {
+      "id": "openalex:W3080435270:c1",
+      "paper_id": "openalex:W3080435270",
+      "text": "Higher UPF intake is positively associated with gain in BMI over follow-up (β Time × UPF = 0.02 per absolute 10% increment in dietary UPF percentage, P < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3080435270:c2",
+      "paper_id": "openalex:W3080435270",
+      "text": "UPF intake is associated with a higher risk of overweight (HR per 10% increase in dietary UPF = 1.11, 95% CI 1.08-1.14; P < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3080435270:c3",
+      "paper_id": "openalex:W3080435270",
+      "text": "UPF intake is associated with a higher risk of obesity (HR per 10% increase in dietary UPF = 1.09, 95% CI 1.05-1.13; P < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3080435270:c4",
+      "paper_id": "openalex:W3080435270",
+      "text": "The associations of UPF intake with overweight and obesity remained statistically significant after adjustment for nutritional quality of the diet and energy intake.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3080435270:e1",
+      "claim_id": "openalex:W3080435270:c1",
+      "description": "Associations between the proportion of UPF in the diet and BMI change during follow-up were assessed using linear mixed models; positive association reported with β Time × UPF = 0.02 per absolute increment of 10 in percentage of UPF.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3080435270:e2",
+      "claim_id": "openalex:W3080435270:c2",
+      "description": "Cox proportional hazard models in 110,260 adults; n = 7,063 incident overweight participants; HR10% = 1.11 (1.08-1.14).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W3080435270:e3",
+      "claim_id": "openalex:W3080435270:c3",
+      "description": "Cox proportional hazard models; n = 3,066 incident obese participants; HR10% = 1.09 (1.05-1.13).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W3080435270:e4",
+      "claim_id": "openalex:W3080435270:c4",
+      "description": "Results remained statistically significant after adjusting for nutritional quality of the diet and energy intake.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3080435270:m1",
+      "paper_id": "openalex:W3080435270",
+      "name": "Prospective cohort analysis with linear mixed models and Cox proportional hazards models",
+      "description": "Prospective analysis relating UPF share of diet from repeated 24-hour dietary records to BMI change (linear mixed models) and incident overweight/obesity (Cox models).",
+      "datasets": [
+        "NutriNet-Santé cohort (French, 2009-2019, 110,260 adults)"
+      ],
+      "conditions": [
+        "Repeated validated 24-hour dietary records",
+        "Food composition database with >3,500 food items classified by NOVA",
+        "Adjustment for age, sex, education, marital status, physical activity, smoking, alcohol, number of records, energy intake"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3080435270:l1",
+      "paper_id": "openalex:W3080435270",
+      "text": "Study limitations include possible selection bias.",
+      "normalized_category": "selection-bias",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3080435270:l2",
+      "paper_id": "openalex:W3080435270",
+      "text": "Potential residual confounding due to the observational design.",
+      "normalized_category": "residual-confounding",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3080435270:l3",
+      "paper_id": "openalex:W3080435270",
+      "text": "Possible item misclassification according to the level of food processing.",
+      "normalized_category": "exposure-misclassification",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.844954Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

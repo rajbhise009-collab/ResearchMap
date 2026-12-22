@@ -1,0 +1,94 @@
+{
+  "paper_id": "openalex:W2895547899",
+  "claims": [
+    {
+      "id": "openalex:W2895547899:c1",
+      "paper_id": "openalex:W2895547899",
+      "text": "The MOTIVES pilot examines the feasibility and acceptability of a text-message plus behavioral economics incentive HIV prevention intervention among Latino/a MSM and transgender women.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2895547899:c2",
+      "paper_id": "openalex:W2895547899",
+      "text": "Participants will be randomized into an information-only control group or an information-plus intervention group that additionally receives quiz questions offering the possibility of winning prizes.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2895547899:c3",
+      "paper_id": "openalex:W2895547899",
+      "text": "Survey data will be collected from participants at 0, 6, and 12 months to provide an initial assessment of whether incentives affect HIV knowledge and testing frequency.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2895547899:c4",
+      "paper_id": "openalex:W2895547899",
+      "text": "The pilot will estimate design parameters with point and confidence interval estimates to inform a future, fully powered effectiveness study.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2895547899:e1",
+      "claim_id": "openalex:W2895547899:c1",
+      "description": "The pilot will test intervention feasibility and acceptability among 200 Latino/a MSM and TGW from Bienestar's HIV testing sites; feasibility includes recruitment, refusal, retention, and message sending success rates.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2895547899:e2",
+      "claim_id": "openalex:W2895547899:c2",
+      "description": "Participants will be randomized into either the information only control group or the information plus intervention group.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2895547899:e3",
+      "claim_id": "openalex:W2895547899:c3",
+      "description": "In addition to routine data, survey data (blinded outcome assessment) will be collected at 0, 6, and 12 months.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2895547899:m1",
+      "paper_id": "openalex:W2895547899",
+      "name": "MOTIVES randomized pilot study",
+      "description": "A small randomized controlled pilot comparing information-only text messages with text messages plus behavioral economics quiz incentives for HIV prevention among Latino/a MSM and TGW.",
+      "datasets": [
+        "Bienestar routine data collection",
+        "Participant survey data at 0, 6, and 12 months"
+      ],
+      "conditions": [
+        "Latino/a MSM and TGW recruited from Bienestar HIV testing sites",
+        "Sample of 200 participants",
+        "12-month follow-up from enrollment",
+        "Randomized into information-only or information-plus arms"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2895547899:l1",
+      "paper_id": "openalex:W2895547899",
+      "text": "The pilot is a small, randomized trial of 200 participants and is not fully powered, so it is designed to estimate parameters rather than establish effectiveness.",
+      "normalized_category": "small-pilot-sample",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2895547899:f1",
+      "paper_id": "openalex:W2895547899",
+      "text": "A future, fully powered effectiveness study informed by the pilot's design parameters.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:07.520575Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

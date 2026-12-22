@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2797368473",
+  "claims": [
+    {
+      "id": "openalex:W2797368473:c1",
+      "paper_id": "openalex:W2797368473",
+      "text": "There was no evidence of ego depletion interfering with working memory performance.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2797368473:c2",
+      "paper_id": "openalex:W2797368473",
+      "text": "The study had a large and heterogeneous sample of N = 1,385.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2797368473:c3",
+      "paper_id": "openalex:W2797368473",
+      "text": "Ego depletion was induced using an e-crossing task.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2797368473:c4",
+      "paper_id": "openalex:W2797368473",
+      "text": "Ego depletion was induced using a Stroop task.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2797368473:c5",
+      "paper_id": "openalex:W2797368473",
+      "text": "Working memory performance was measured using the letter-number sequencing task.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2797368473:c6",
+      "paper_id": "openalex:W2797368473",
+      "text": "The implicit theories about willpower and dispositional self-control capacity were controlled as potential moderators.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2797368473:e1",
+      "claim_id": "openalex:W2797368473:c1",
+      "description": "\"There was no evidence of ego depletion interfering with working memory performance.\" The abstract describes this as a robust null finding.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2797368473:e2",
+      "claim_id": "openalex:W2797368473:c2",
+      "description": "\"We had a large and heterogeneous sample of N = 1,385, which provided sufficient power.\"",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2797368473:e3",
+      "claim_id": "openalex:W2797368473:c3",
+      "description": "\"We induced ego depletion in two ways: using an e-crossing task and using a Stroop task.\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2797368473:e4",
+      "claim_id": "openalex:W2797368473:c4",
+      "description": "\"We induced ego depletion in two ways: using an e-crossing task and using a Stroop task.\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2797368473:e5",
+      "claim_id": "openalex:W2797368473:c5",
+      "description": "\"We then measured working memory performance using the letter-number sequencing task.\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2797368473:e6",
+      "claim_id": "openalex:W2797368473:c6",
+      "description": "\"Lastly, we controlled for two potential moderators, the implicit theories about willpower and dispositional self-control capacity.\"",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2797368473:m1",
+      "paper_id": "openalex:W2797368473",
+      "name": "Ego depletion induction with working memory measurement",
+      "description": "Ego depletion was induced with an e-crossing task or a Stroop task, and working memory was measured with the letter-number sequencing task in a large heterogeneous sample.",
+      "datasets": [],
+      "conditions": [
+        "e-crossing task depletion",
+        "Stroop task depletion",
+        "letter-number sequencing working memory measure",
+        "implicit theories about willpower and dispositional self-control as moderators"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.727268Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

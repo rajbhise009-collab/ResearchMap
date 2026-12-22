@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W1985701917",
+  "claims": [
+    {
+      "id": "openalex:W1985701917:c1",
+      "paper_id": "openalex:W1985701917",
+      "text": "Standard measures of academic performance are biased against non-Asian ethnic minorities.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1985701917:c2",
+      "paper_id": "openalex:W1985701917",
+      "text": "Standard measures of academic performance are biased against women in quantitative fields.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1985701917:c3",
+      "paper_id": "openalex:W1985701917",
+      "text": "The bias in academic performance measures results from the context in which they are assessed rather than from the content of the measures.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1985701917:c4",
+      "paper_id": "openalex:W1985701917",
+      "text": "Psychological threats in common academic environments depress the performance of students targeted by negative intellectual stereotypes.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1985701917:c5",
+      "paper_id": "openalex:W1985701917",
+      "text": "Under conditions that reduce psychological threat, stereotyped students performed better than nonstereotyped students at the same level of past performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1985701917:c6",
+      "paper_id": "openalex:W1985701917",
+      "text": "Two meta-analyses combining data from 18,976 students in five countries tested the latent-ability hypothesis.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1985701917:e1",
+      "claim_id": "openalex:W1985701917:c5",
+      "description": "Both meta-analyses found that, under conditions that reduce psychological threat, stereotyped students performed better than nonstereotyped students at the same level of past performance.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1985701917:m1",
+      "paper_id": "openalex:W1985701917",
+      "name": "Two meta-analyses of latent-ability hypothesis",
+      "description": "Two meta-analyses combining data from 18,976 students in five countries compared stereotyped and nonstereotyped students at equal past performance.",
+      "datasets": [
+        "data from 18,976 students in five countries"
+      ],
+      "conditions": [
+        "conditions that reduce psychological threat",
+        "conditions with psychological threat"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.461396Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W2105490456",
+  "claims": [
+    {
+      "id": "openalex:W2105490456:c1",
+      "paper_id": "openalex:W2105490456",
+      "text": "Nondrinkers of alcohol among women aged 70 and older had a higher hazard of death than women in the low-intake reference category (HR 1.94, 95% CI 1.4-2.6).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105490456:c2",
+      "paper_id": "openalex:W2105490456",
+      "text": "Rare drinkers among women aged 70 and older had a higher hazard of death than women in the low-intake reference category (HR 1.58, 95% CI 1.2-2.1).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105490456:c3",
+      "paper_id": "openalex:W2105490456",
+      "text": "Nondrinkers who survived had lower General Health and Physical Functioning subscale scores on the SF-36 after adjustment for confounders.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105490456:c4",
+      "paper_id": "openalex:W2105490456",
+      "text": "Nondrinkers scored lower on the Mental Health and Social Functioning subscales of the SF-36.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105490456:c5",
+      "paper_id": "openalex:W2105490456",
+      "text": "Being a nondrinker of alcohol was associated with greater risk of death and poorer health-related quality of life.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105490456:c6",
+      "paper_id": "openalex:W2105490456",
+      "text": "Moderate alcohol intake may carry some health benefits for older women in terms of survival and quality of life.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2105490456:e1",
+      "claim_id": "openalex:W2105490456:c1",
+      "description": "Nondrinkers' hazard ratio = 1.94, 95% CI = 1.4-2.6, relative to low-intake reference category (1-2 drinks per day, 3-6 days per week), adjusted for confounders.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2105490456:e2",
+      "claim_id": "openalex:W2105490456:c2",
+      "description": "Rare drinkers' HR = 1.58, 95% CI = 1.2-2.1 relative to low-intake reference category.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2105490456:e3",
+      "claim_id": "openalex:W2105490456:c3",
+      "description": "Among survivors, nondrinkers had lower General Health and Physical Functioning scores on the SF-36 after adjustment for smoking, comorbidity, education, BMI, and area of residence.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2105490456:e4",
+      "claim_id": "openalex:W2105490456:c4",
+      "description": "Nondrinkers also scored lower on the Mental Health and Social Functioning subscales.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2105490456:e5",
+      "claim_id": "openalex:W2105490456:c6",
+      "description": "Results for other intake levels were consistent with Australian alcohol consumption recommendations and indicated that moderate intake may carry some health benefits for older women in survival and quality of life.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2105490456:m1",
+      "paper_id": "openalex:W2105490456",
+      "name": "National longitudinal survey cohort analysis of alcohol intake and survival/HRQoL",
+      "description": "Longitudinal analysis of a national random sample of Australian women aged 70-75 at baseline, relating alcohol consumption to mortality and SF-36 health-related quality of life with confounder adjustment.",
+      "datasets": [
+        "National longitudinal surveys 1996-2002 (Australia)"
+      ],
+      "conditions": [
+        "Women aged 70 to 75 at baseline",
+        "Community based setting",
+        "Adjustment for smoking, comorbidity, education, body mass index, and area of residence"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.165886Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

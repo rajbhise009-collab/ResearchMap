@@ -1,0 +1,79 @@
+{
+  "paper_id": "openalex:W2789606400",
+  "claims": [
+    {
+      "id": "openalex:W2789606400:c1",
+      "paper_id": "openalex:W2789606400",
+      "text": "Social influence can influence pro-environmental decisions.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2789606400:c2",
+      "paper_id": "openalex:W2789606400",
+      "text": "Simple adjustments to decision settings can influence pro-environmental decisions.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2789606400:e1",
+      "claim_id": "openalex:W2789606400:c1",
+      "description": "Abstract: \"The evidence suggests that social influence and simple adjustments to decision settings can influence pro-environmental decisions.\" Based on a review of 160 experimental interventions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2789606400:e2",
+      "claim_id": "openalex:W2789606400:c2",
+      "description": "Abstract: \"The evidence suggests that social influence and simple adjustments to decision settings can influence pro-environmental decisions.\" Based on a review of 160 experimental interventions.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2789606400:m1",
+      "paper_id": "openalex:W2789606400",
+      "name": "Literature review of experimental behavioral interventions",
+      "description": "Review of 160 experimental interventions that attempt to alter pro-environmental behavior across six domains.",
+      "datasets": [
+        "160 experimental interventions"
+      ],
+      "conditions": [
+        "family planning",
+        "land management",
+        "meat consumption",
+        "transportation choices",
+        "waste production",
+        "water use"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2789606400:l1",
+      "paper_id": "openalex:W2789606400",
+      "text": "Less is known about whether and how behavioral insights can encourage choices that are better for the environment.",
+      "normalized_category": "evidence-gap",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2789606400:f1",
+      "paper_id": "openalex:W2789606400",
+      "text": "Address four important gaps in the evidence on behavioral interventions for pro-environmental behavior.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2789606400:f2",
+      "paper_id": "openalex:W2789606400",
+      "text": "Encourage collaborations between researchers and practitioners to test behavior-change interventions embedded within environmental programs.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:07.517073Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

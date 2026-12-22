@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W4388656872",
+  "claims": [
+    {
+      "id": "openalex:W4388656872:c1",
+      "paper_id": "openalex:W4388656872",
+      "text": "Higher UPF consumption (per 1 SD increment, about 260 g/day without alcoholic drinks) is associated with increased risk of multimorbidity of cancer and cardiometabolic diseases (HR 1.09, 95% CI 1.05-1.12).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388656872:c2",
+      "paper_id": "openalex:W4388656872",
+      "text": "Associations with multimorbidity risk were most notable for animal-based UPF products (HR 1.09, 95% CI 1.05-1.12).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388656872:c3",
+      "paper_id": "openalex:W4388656872",
+      "text": "Artificially and sugar-sweetened beverages are associated with multimorbidity risk (HR 1.09, 95% CI 1.06-1.12).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388656872:c4",
+      "paper_id": "openalex:W4388656872",
+      "text": "Ultra-processed breads and cereals are not associated with multimorbidity risk (HR 0.97, 95% CI 0.94-1.00).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388656872:c5",
+      "paper_id": "openalex:W4388656872",
+      "text": "Plant-based alternatives are not associated with multimorbidity risk (HR 0.97, 95% CI 0.91-1.02).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388656872:c6",
+      "paper_id": "openalex:W4388656872",
+      "text": "4461 participants developed multimorbidity of cancer and cardiometabolic diseases after a median of 11.2 years of follow-up.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4388656872:e1",
+      "claim_id": "openalex:W4388656872:c1",
+      "description": "Abstract: Higher UPF consumption (per 1 standard deviation increment, ~260 g/day without alcoholic drinks) was associated with an increased risk of multimorbidity of cancer and cardiometabolic diseases (HR: 1.09, 95% CI: 1.05, 1.12).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4388656872:e2",
+      "claim_id": "openalex:W4388656872:c2",
+      "description": "Abstract: Among UPF subgroups, associations were most notable for animal-based products (HR: 1.09, 95% CI: 1.05, 1.12).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4388656872:e3",
+      "claim_id": "openalex:W4388656872:c3",
+      "description": "Abstract: artificially and sugar-sweetened beverages (HR: 1.09, 95% CI: 1.06, 1.12).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4388656872:e4",
+      "claim_id": "openalex:W4388656872:c4",
+      "description": "Abstract: Other subgroups such as ultra-processed breads and cereals (HR: 0.97, 95% CI: 0.94, 1.00) ... were not associated with risk.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4388656872:e5",
+      "claim_id": "openalex:W4388656872:c5",
+      "description": "Abstract: ... plant-based alternatives (HR: 0.97, 95% CI: 0.91, 1.02) were not associated with risk.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4388656872:e6",
+      "claim_id": "openalex:W4388656872:c6",
+      "description": "Abstract: After a median of 11.2 years of follow-up, 4461 participants (39% women) developed multimorbidity of cancer and cardiometabolic diseases.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4388656872:m1",
+      "paper_id": "openalex:W4388656872",
+      "name": "Multistate modelling based on Cox regression in the EPIC prospective cohort",
+      "description": "Prospective cohort analysis using multistate Cox regression to estimate cause-specific hazard ratios for UPF consumption and multimorbidity, with diet assessed by food-frequency questionnaire and classified by Nova.",
+      "datasets": [
+        "European Prospective Investigation into Cancer and Nutrition (EPIC) cohort, 266,666 participants from seven European countries"
+      ],
+      "conditions": [
+        "Participants free of cancer, cardiovascular disease, and type 2 diabetes at recruitment",
+        "Food and drink intake over previous 12 months assessed by food-frequency questionnaire",
+        "Foods classified by degree of processing using Nova classification",
+        "Median follow-up of 11.2 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.960818Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

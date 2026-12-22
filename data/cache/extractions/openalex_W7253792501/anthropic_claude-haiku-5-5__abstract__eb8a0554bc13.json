@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W7253792501",
+  "claims": [
+    {
+      "id": "openalex:W7253792501:c1",
+      "paper_id": "openalex:W7253792501",
+      "text": "The message-based social norm nudge intervention reduced edible food waste by approximately 21 grams per person in a university dining facility in China.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253792501:c2",
+      "paper_id": "openalex:W7253792501",
+      "text": "The intervention effect was statistically and practically significant.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253792501:c3",
+      "paper_id": "openalex:W7253792501",
+      "text": "The redesigned messages produced additional food waste reductions despite the presence of existing food-saving campaigns.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253792501:c4",
+      "paper_id": "openalex:W7253792501",
+      "text": "Salient and periodically refreshed messages can enhance the effectiveness of behavioral interventions.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7253792501:e1",
+      "claim_id": "openalex:W7253792501:c1",
+      "description": "A paired-site field experiment in two comparable dining facilities with a difference-in-differences model estimated the intervention effect at approximately 21 grams per person.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7253792501:e2",
+      "claim_id": "openalex:W7253792501:c2",
+      "description": "Abstract states the results indicate both statistical and practical significance of the intervention effect.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7253792501:e3",
+      "claim_id": "openalex:W7253792501:c3",
+      "description": "Abstract notes that despite existing food-saving campaigns, the redesigned messages produced additional reductions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7253792501:e4",
+      "claim_id": "openalex:W7253792501:c4",
+      "description": "Abstract suggests salient and periodically refreshed messages can enhance behavioral intervention effectiveness.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7253792501:m1",
+      "paper_id": "openalex:W7253792501",
+      "name": "Paired-site field experiment with difference-in-differences estimation",
+      "description": "Message-based social norm nudges were tested in two comparable university dining facilities in China, with a DiD model estimating the effect on edible food waste.",
+      "datasets": [],
+      "conditions": [
+        "Real-world university dining setting in China",
+        "Two comparable dining facilities (paired-site design)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.565909Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

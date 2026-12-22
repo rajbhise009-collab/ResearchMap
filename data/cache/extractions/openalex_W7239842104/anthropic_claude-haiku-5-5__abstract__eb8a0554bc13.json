@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W7239842104",
+  "claims": [
+    {
+      "id": "openalex:W7239842104:c1",
+      "paper_id": "openalex:W7239842104",
+      "text": "ScanSafe uses a computer vision OCR and text-normalization pipeline that maps unstandardized, curved, multilingual packaging typography into a factual nutrient schema.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239842104:c2",
+      "paper_id": "openalex:W7239842104",
+      "text": "A deterministic Combinatorial Chemical Synergy Graph cross-references peer-reviewed clinical studies to evaluate multi-agent reaction risks.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239842104:c3",
+      "paper_id": "openalex:W7239842104",
+      "text": "A Discrepancy Marketing Engine cross-examines front-of-pack claims against declared back-of-pack chemistry.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239842104:c4",
+      "paper_id": "openalex:W7239842104",
+      "text": "The system achieved 100% precision in flagging documented combinatorial synergies on the SCFBS-100 benchmark suite.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239842104:c5",
+      "paper_id": "openalex:W7239842104",
+      "text": "The system achieved a 0% false discovery rate on pristine baseline fixtures.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7239842104:e1",
+      "claim_id": "openalex:W7239842104:c4",
+      "description": "Evaluated across a verified benchmark suite of commercial foods and whole-food controls (SCFBS-100), the system achieved 100% precision in flagging documented combinatorial synergies.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7239842104:e2",
+      "claim_id": "openalex:W7239842104:c5",
+      "description": "The system achieved a 0% false discovery rate on pristine baseline fixtures.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7239842104:m1",
+      "paper_id": "openalex:W7239842104",
+      "name": "ScanSafe",
+      "description": "End-to-end multimodal framework that detects combinatorial chemical interaction hazards and audits front-of-pack claims from smartphone packaging photographs.",
+      "datasets": [
+        "SCFBS-100"
+      ],
+      "conditions": [
+        "commodity smartphone packaging photographs",
+        "commercial foods and whole-food controls"
+      ]
+    },
+    {
+      "id": "openalex:W7239842104:m2",
+      "paper_id": "openalex:W7239842104",
+      "name": "Combinatorial Chemical Synergy Graph (CSG)",
+      "description": "Deterministic knowledge graph cross-referencing peer-reviewed clinical studies to evaluate multi-agent reaction risks.",
+      "datasets": [],
+      "conditions": [
+        "peer-reviewed clinical studies"
+      ]
+    },
+    {
+      "id": "openalex:W7239842104:m3",
+      "paper_id": "openalex:W7239842104",
+      "name": "Discrepancy Marketing Engine (DME)",
+      "description": "Algorithm that cross-examines front-of-pack marketing claims against declared back-of-pack ingredient chemistry.",
+      "datasets": [],
+      "conditions": [
+        "declared back-of-pack chemistry"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.999698Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

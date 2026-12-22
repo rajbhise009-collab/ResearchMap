@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W4404449456",
+  "claims": [
+    {
+      "id": "openalex:W4404449456:c1",
+      "paper_id": "openalex:W4404449456",
+      "text": "Letter-based behavioral nudges improved influenza vaccine uptake similarly in patients with vs without a history of AMI (+1.81 vs +1.32 percentage points; P for interaction = .09)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404449456:c2",
+      "paper_id": "openalex:W4404449456",
+      "text": "The cardiovascular-gain frame letter produced larger improvements in vaccine uptake among patients with a history of AMI than without (+3.91 vs +2.03 percentage points; P for interaction = .002)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404449456:c3",
+      "paper_id": "openalex:W4404449456",
+      "text": "Among patients with AMI, the cardiovascular-gain frame letter's benefits were more pronounced in those not vaccinated in the prior season (+13.7 vs +1.48 percentage points; P for interaction less than .001)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404449456:c4",
+      "paper_id": "openalex:W4404449456",
+      "text": "Among younger participants with chronic disease, the cardiovascular-gain frame letter was particularly effective in patients with more recent AMI (P for interaction by continuous recency of AMI less than .001)",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404449456:c5",
+      "paper_id": "openalex:W4404449456",
+      "text": "Messaging emphasizing the cardiovascular benefits of vaccination improved influenza vaccination uptake across 3 nationwide RCTs in Denmark",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4404449456:e1",
+      "claim_id": "openalex:W4404449456:c1",
+      "description": "Pooled participant-level meta-analysis of 2,146,124 randomizations across 3 trials; interaction of AMI status on nudge effects examined with binomial regression (identity link) adjusted for trial",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4404449456:e2",
+      "claim_id": "openalex:W4404449456:c2",
+      "description": "Results report +3.91 vs +2.03 percentage points by AMI status for the cardiovascular-gain frame letter, P for interaction = .002",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4404449456:e3",
+      "claim_id": "openalex:W4404449456:c3",
+      "description": "Subgroup result among AMI patients by prior-season vaccination status: +13.7 vs +1.48 percentage points, P for interaction less than .001",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4404449456:e4",
+      "claim_id": "openalex:W4404449456:c4",
+      "description": "Restricted cubic spline modeling of recency of AMI in NUDGE-FLU-CHRONIC; P for interaction by continuous recency less than .001",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4404449456:e5",
+      "claim_id": "openalex:W4404449456:c5",
+      "description": "Pooled results across 3 nationwide RCTs (NUDGE-FLU, NUDGE-FLU-2, NUDGE-FLU-CHRONIC) with cardiovascular-benefit messaging showing improved vaccination uptake",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4404449456:m1",
+      "paper_id": "openalex:W4404449456",
+      "name": "Prespecified participant-level pooled meta-analysis of electronically delivered letter-based behavioral nudge RCTs",
+      "description": "Pooled binomial regression with identity link, adjusted for trial, with 2-way clustered SEs at household and participant levels, examining AMI status interaction with nudge effects.",
+      "datasets": [
+        "NUDGE-FLU",
+        "NUDGE-FLU-2",
+        "NUDGE-FLU-CHRONIC"
+      ],
+      "conditions": [
+        "Denmark 2022-2023 and 2023-2024 influenza seasons",
+        "Usual care comparator",
+        "Any nudge letter or cardiovascular-gain frame letter"
+      ]
+    },
+    {
+      "id": "openalex:W4404449456:m2",
+      "paper_id": "openalex:W4404449456",
+      "name": "Restricted cubic spline modeling of recency of AMI",
+      "description": "Assessed effect modification by continuous recency of AMI in the NUDGE-FLU-CHRONIC trial.",
+      "datasets": [
+        "NUDGE-FLU-CHRONIC"
+      ],
+      "conditions": [
+        "Younger participants with chronic disease"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.550603Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

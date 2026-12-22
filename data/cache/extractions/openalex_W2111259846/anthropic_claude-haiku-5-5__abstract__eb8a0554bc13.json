@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W2111259846",
+  "claims": [
+    {
+      "id": "openalex:W2111259846:c1",
+      "paper_id": "openalex:W2111259846",
+      "text": "Alcohol drinking has a significant influence on all-cause mortality, with a J-shaped association for males.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2111259846:c2",
+      "paper_id": "openalex:W2111259846",
+      "text": "For females, the association between alcohol drinking and mortality is insignificant, although of the same J-shaped form.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2111259846:c3",
+      "paper_id": "openalex:W2111259846",
+      "text": "Light to moderate drinkers who reported heavy drinking occasions had higher mortality risks.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2111259846:c4",
+      "paper_id": "openalex:W2111259846",
+      "text": "Former drinkers who reported heavy drinking occasions in the past had a higher mortality risk.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2111259846:c5",
+      "paper_id": "openalex:W2111259846",
+      "text": "Reporting alcohol problems in the past was related to higher mortality risk.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2111259846:e1",
+      "claim_id": "openalex:W2111259846:c1",
+      "description": "Abstract reports a significant influence of drinking alcohol on mortality with a J-shaped association for males (n = 5,072; 532 deaths through end of 1995).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2111259846:e2",
+      "claim_id": "openalex:W2111259846:c2",
+      "description": "Abstract reports an insignificant relation of the same shape for females.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2111259846:e3",
+      "claim_id": "openalex:W2111259846:c3",
+      "description": "Abstract reports that light to moderate drinkers had higher mortality risks when they reported heavy drinking occasions (eight or more drinks per occasion, or getting drunk at least monthly).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2111259846:e4",
+      "claim_id": "openalex:W2111259846:c4",
+      "description": "Abstract reports that ex-drinkers divided by past heavy drinking occasions showed higher mortality risk for those with heavy drinking occasions.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2111259846:e5",
+      "claim_id": "openalex:W2111259846:c5",
+      "description": "Abstract reports that indicating alcohol problems in the past was related to higher mortality risk.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2111259846:m1",
+      "paper_id": "openalex:W2111259846",
+      "name": "Prospective mortality analysis of a US household survey cohort",
+      "description": "Associates average alcohol volume and drinking patterns from the 1984 National Alcohol Survey with all-cause mortality through end of 1995.",
+      "datasets": [
+        "1984 National Alcohol Survey"
+      ],
+      "conditions": [
+        "US population living in households",
+        "Follow-up until end of 1995",
+        "532 deaths among 5,072 respondents"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2111259846:f1",
+      "paper_id": "openalex:W2111259846",
+      "text": "Routinely include measures of drinking patterns in future epidemiologic studies of alcohol-related mortality.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.172472Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

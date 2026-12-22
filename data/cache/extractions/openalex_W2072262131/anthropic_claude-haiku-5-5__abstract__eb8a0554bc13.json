@@ -1,0 +1,95 @@
+{
+  "paper_id": "openalex:W2072262131",
+  "claims": [
+    {
+      "id": "openalex:W2072262131:c1",
+      "paper_id": "openalex:W2072262131",
+      "text": "Stereotype threat improves performance on GRE quantitative solve problems relative to controls where the prepotent response is correct.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2072262131:c2",
+      "paper_id": "openalex:W2072262131",
+      "text": "Stereotype threat impairs performance on GRE quantitative comparison problems relative to controls where the prepotent response is incorrect.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2072262131:c3",
+      "paper_id": "openalex:W2072262131",
+      "text": "A simple instruction about the correct solution approach eliminates the performance deficit on comparison problems under stereotype threat.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2072262131:c4",
+      "paper_id": "openalex:W2072262131",
+      "text": "The mere effort account explains stereotype threat effects as motivation potentiating prepotent responses.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2072262131:e1",
+      "claim_id": "openalex:W2072262131:c1",
+      "description": "Experiment 1 demonstrates that threatened participants perform better than controls on solve problems (prepotent response correct).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2072262131:e2",
+      "claim_id": "openalex:W2072262131:c2",
+      "description": "Experiment 1 demonstrates that threatened participants perform worse than controls on comparison problems (prepotent response incorrect).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2072262131:e3",
+      "claim_id": "openalex:W2072262131:c3",
+      "description": "Experiment 2 shows that a simple instruction as to the correct solution approach eliminates the performance deficit on comparison problems.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2072262131:e4",
+      "claim_id": "openalex:W2072262131:c4",
+      "description": "The mere effort account argues that stereotype threat motivates participants to want to perform well, which potentiates prepotent responses.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2072262131:m1",
+      "paper_id": "openalex:W2072262131",
+      "name": "Experiment 1: GRE quantitative solve vs. comparison problem performance under stereotype threat",
+      "description": "Threatened and control participants solve GRE quantitative solve and comparison problems to test mere effort predictions.",
+      "datasets": [
+        "GRE quantitative test problems (solve and comparison types)"
+      ],
+      "conditions": [
+        "stereotype threat",
+        "control"
+      ]
+    },
+    {
+      "id": "openalex:W2072262131:m2",
+      "paper_id": "openalex:W2072262131",
+      "name": "Experiment 2: Solution-approach instruction on comparison problems",
+      "description": "A simple instruction about the correct solution approach is given to test whether it eliminates the comparison-problem deficit.",
+      "datasets": [
+        "GRE quantitative comparison problems"
+      ],
+      "conditions": [
+        "stereotype threat",
+        "solution-approach instruction"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.500876Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

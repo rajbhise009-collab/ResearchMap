@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W7123791431",
+  "claims": [
+    {
+      "id": "openalex:W7123791431:c1",
+      "paper_id": "openalex:W7123791431",
+      "text": "More frequent gaming at T2 predicted less time spent on social media use at T3 in girls (but not boys).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7123791431:c2",
+      "paper_id": "openalex:W7123791431",
+      "text": "More frequent internalizing symptoms at T2 predicted reductions in gaming frequency at T3 in boys (but not girls).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7123791431:c3",
+      "paper_id": "openalex:W7123791431",
+      "text": "There was no evidence that time spent on social media predicted later internalizing symptoms among girls or boys.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7123791431:c4",
+      "paper_id": "openalex:W7123791431",
+      "text": "There was no evidence that gaming frequency predicted later internalizing symptoms among girls or boys.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7123791431:c5",
+      "paper_id": "openalex:W7123791431",
+      "text": "Sensitivity analyses distinguishing active versus passive social media use replicated these findings.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7123791431:c6",
+      "paper_id": "openalex:W7123791431",
+      "text": "The findings do not support the widely held view that adolescent technology use is a major causal factor in their mental health difficulties.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7123791431:e1",
+      "claim_id": "openalex:W7123791431:c1",
+      "description": "RESULTS: Longitudinal relationships varied by gender, such that more frequent gaming at T2 predicted less time spent on social media use at T3 in girls (but not boys).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7123791431:e2",
+      "claim_id": "openalex:W7123791431:c2",
+      "description": "RESULTS: more frequent internalizing symptoms at T2 predicted reductions in gaming frequency at T3 in boys (but not girls).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7123791431:e3",
+      "claim_id": "openalex:W7123791431:c3",
+      "description": "RESULTS: There was no evidence that time spent on social media or gaming frequency predicted later internalizing symptoms among girls or boys.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7123791431:e4",
+      "claim_id": "openalex:W7123791431:c4",
+      "description": "RESULTS: There was no evidence that time spent on social media or gaming frequency predicted later internalizing symptoms among girls or boys.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7123791431:e5",
+      "claim_id": "openalex:W7123791431:c5",
+      "description": "RESULTS: Sensitivity analyses that distinguished active versus passive social media use replicated these findings.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7123791431:e6",
+      "claim_id": "openalex:W7123791431:c6",
+      "description": "CONCLUSIONS: The findings of this study do not support the widely held view that adolescent technology use is a major causal factor in their mental health difficulties.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7123791431:m1",
+      "paper_id": "openalex:W7123791431",
+      "name": "Random-intercept cross-lagged panel model",
+      "description": "Separates within-person from between-person effects in a random-intercept cross-lagged panel model applied to three annual waves of social media use, gaming, and internalizing symptoms.",
+      "datasets": [
+        "Adolescent cohort in Greater Manchester, England (N = 25,629; three annual waves T1-T3)"
+      ],
+      "conditions": [
+        "Three annual waves (T1, T2, T3)",
+        "Analyses stratified by gender",
+        "Sensitivity analysis distinguishing active versus passive social media use"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7123791431:l1",
+      "paper_id": "openalex:W7123791431",
+      "text": "Existing evidence on adolescent digital technology use and mental health is of mixed quality and findings have been inconclusive.",
+      "normalized_category": "mixed-quality-prior-evidence",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.282198Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

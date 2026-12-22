@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W2114175968",
+  "claims": [
+    {
+      "id": "openalex:W2114175968:c1",
+      "paper_id": "openalex:W2114175968",
+      "text": "Moderate alcohol drinking (2-30 drinks/month for women and 2-60 drinks/month for men, with no monthly 5-drink days) has a protective effect on all-cause mortality relative to lifetime abstention, for white respondents only.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2114175968:c2",
+      "paper_id": "openalex:W2114175968",
+      "text": "Former drinkers with lifetime alcohol problems have elevated mortality risk relative to moderate drinkers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2114175968:c3",
+      "paper_id": "openalex:W2114175968",
+      "text": "Moderate drinkers who consumed 5 or more drinks in one day at least monthly have increased mortality risk.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2114175968:c4",
+      "paper_id": "openalex:W2114175968",
+      "text": "The differential results for lifetime abstainers may reflect bias from differential unmeasured confounding or unmeasured aspects of alcohol consumption pattern.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2114175968:c5",
+      "paper_id": "openalex:W2114175968",
+      "text": "Cox proportional hazards models controlling for demographic, socioeconomic, mental health, and drug- and tobacco-use measures were used to estimate all-cause mortality risk.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2114175968:e1",
+      "claim_id": "openalex:W2114175968:c1",
+      "description": "Findings indicated a protective effect of moderate alcohol drinking (2-30 drinks/month for women and 2-60 drinks/month for men with no monthly 5-drink days) relative to lifetime abstention for whites only.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2114175968:e2",
+      "claim_id": "openalex:W2114175968:c2",
+      "description": "Elevated mortality risk relative to moderate drinking was found in former drinkers with lifetime alcohol problems.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2114175968:e3",
+      "claim_id": "openalex:W2114175968:c3",
+      "description": "Moderate drinkers who consumed 5 or more drinks in 1 day at least monthly were also found to have increased risk.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2114175968:e4",
+      "claim_id": "openalex:W2114175968:c4",
+      "description": "These differential results regarding lifetime abstainers may suggest bias from differential unmeasured confounding or unmeasured aspects of alcohol consumption pattern or may be due to genetic differences in the health impact of alcohol metabolism.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2114175968:e5",
+      "claim_id": "openalex:W2114175968:c5",
+      "description": "Cox proportional hazards models controlling for demographic, socioeconomic, mental health, and drug- and tobacco-use measures were used to estimate mortality risk from all causes.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2114175968:m1",
+      "paper_id": "openalex:W2114175968",
+      "name": "Cox proportional hazards mortality analysis in race/ethnicity-stratified National Alcohol Survey cohort",
+      "description": "Race/ethnicity-specific Cox proportional hazards models of all-cause mortality using follow-up data from the 1984 and 1995 National Alcohol Surveys, with covariates for demographics, socioeconomic status, mental health, and drug and tobacco use.",
+      "datasets": [
+        "1984 National Alcohol Survey",
+        "1995 National Alcohol Survey"
+      ],
+      "conditions": [
+        "mortality follow-up through 2006",
+        "black, white, and Hispanic subgroups with similar sample sizes via minority oversampling",
+        "separate comparable models per race/ethnicity subgroup"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2114175968:l1",
+      "paper_id": "openalex:W2114175968",
+      "text": "Differential results for lifetime abstainers may reflect bias from differential unmeasured confounding or unmeasured aspects of alcohol consumption pattern.",
+      "normalized_category": "unmeasured-confounding",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.175973Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

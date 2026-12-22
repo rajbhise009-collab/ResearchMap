@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W4388701100",
+  "claims": [
+    {
+      "id": "openalex:W4388701100:c1",
+      "paper_id": "openalex:W4388701100",
+      "text": "Employee well-being has a significant positive impact on employee performance when employees work remotely.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388701100:c2",
+      "paper_id": "openalex:W4388701100",
+      "text": "Professional isolation moderates the link between well-being and performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388701100:c3",
+      "paper_id": "openalex:W4388701100",
+      "text": "Boundary control moderates the link between well-being and performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388701100:c4",
+      "paper_id": "openalex:W4388701100",
+      "text": "The well-being and performance relationship strengthens when boundary control is high and professional isolation is low, and weakens in the opposite case.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388701100:c5",
+      "paper_id": "openalex:W4388701100",
+      "text": "Boundary theory is extended to account for alternating boundary management styles in crisis-induced remote work.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4388701100:e1",
+      "claim_id": "openalex:W4388701100:c1",
+      "description": "Results from regression analysis on 218 full-time employees at large Indian IT organisations indicate that well-being has a significant positive impact on performance as they worked remotely.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4388701100:e2",
+      "claim_id": "openalex:W4388701100:c2",
+      "description": "Double moderation analysis using the PROCESS macro found professional isolation moderated the well-being-performance link.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4388701100:e3",
+      "claim_id": "openalex:W4388701100:c3",
+      "description": "Double moderation analysis using the PROCESS macro found boundary control moderated the well-being-performance link.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4388701100:e4",
+      "claim_id": "openalex:W4388701100:c4",
+      "description": "The abstract reports that when boundary control is high and professional isolation is low, the relationship strengthened, and vice versa.",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W4388701100:e5",
+      "claim_id": "openalex:W4388701100:c5",
+      "description": "The authors state they extend boundary theory because crisis-induced remote work highlighted the need for alternating boundary management styles.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4388701100:m1",
+      "paper_id": "openalex:W4388701100",
+      "name": "Regression and double moderation analysis using the PROCESS macro",
+      "description": "Survey of 218 full-time employees in Indian IT organisations tested well-being, performance, professional isolation, and boundary control relationships via regression and double moderation.",
+      "datasets": [
+        "Survey responses from 218 full-time employees at large Indian information technology organisations"
+      ],
+      "conditions": [
+        "Remote work during COVID-19 crisis",
+        "Employees in large Indian IT organisations"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.477496Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

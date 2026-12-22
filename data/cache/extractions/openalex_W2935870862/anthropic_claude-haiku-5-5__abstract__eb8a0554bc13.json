@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W2935870862",
+  "claims": [
+    {
+      "id": "openalex:W2935870862:c1",
+      "paper_id": "openalex:W2935870862",
+      "text": "An increased proportion of ultra-processed food in the diet is associated with increased risk of incident depressive symptoms in the NutriNet-Santé cohort.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2935870862:c2",
+      "paper_id": "openalex:W2935870862",
+      "text": "The estimated hazard ratio for a 10% increase in the proportion of ultra-processed food in the diet was 1.21 (95% CI 1.15-1.27) in the main model adjusted for sociodemographic characteristics, body mass index, and lifestyle factors.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2935870862:c3",
+      "paper_id": "openalex:W2935870862",
+      "text": "When the proportion of ultra-processed food was considered by food group, the association with incident depressive symptoms was significant only for beverages and sauces or added fats.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2935870862:e1",
+      "claim_id": "openalex:W2935870862:c1",
+      "description": "Over a mean follow-up of 5.4 years, 2221 incident cases of depressive symptoms were identified; after accounting for a wide range of potential confounders, an increased risk of depressive symptoms was observed with an increased %UPF in the diet.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2935870862:e2",
+      "claim_id": "openalex:W2935870862:c2",
+      "description": "In the main model adjusted for sociodemographic characteristics, body mass index, and lifestyle factors, the estimated hazard ratio for a 10% increase in UPF was 1.21 (95% confidence interval = 1.15-1.27).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2935870862:e3",
+      "claim_id": "openalex:W2935870862:c3",
+      "description": "Considering %UPF in food groups, the association was significant only for beverages and sauces or added fats.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2935870862:m1",
+      "paper_id": "openalex:W2935870862",
+      "name": "Multivariable Cox proportional hazards analysis of prospective UPF proportion and incident depressive symptoms",
+      "description": "Prospective cohort analysis of the proportion of ultra-processed food (NOVA classification from repeated 24-h records) and incident depressive symptoms (CES-D) using multivariable Cox models.",
+      "datasets": [
+        "NutriNet-Santé cohort"
+      ],
+      "conditions": [
+        "Participants aged 18-86 years without depressive symptoms at baseline (CES-D ≥17 men, ≥23 women cut-offs)",
+        "Mean follow-up 5.4 years",
+        "Mean of 8 repeated 24-h records (SD 2.3)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.814614Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

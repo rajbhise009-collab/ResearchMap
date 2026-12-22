@@ -1,0 +1,100 @@
+{
+  "paper_id": "openalex:W4408026256",
+  "claims": [
+    {
+      "id": "openalex:W4408026256:c1",
+      "paper_id": "openalex:W4408026256",
+      "text": "The prevalence of overweight/obesity among children and mothers is increasing rapidly while stunting rates decline slowly in low- and middle-income countries.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408026256:c2",
+      "paper_id": "openalex:W4408026256",
+      "text": "There is a significant increase in consumption of ultra-processed foods, especially among preschool-aged children in low- and middle-income countries.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408026256:c3",
+      "paper_id": "openalex:W4408026256",
+      "text": "Poorer households are experiencing faster rates of increase in overweight and obesity prevalence compared to wealthier households.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408026256:c4",
+      "paper_id": "openalex:W4408026256",
+      "text": "Early socialization of infants and toddlers to unhealthy discretionary foods including ultra-processed foods may set the stage for long-term dietary preferences favouring high sugar or excess sodium foods.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4408026256:e1",
+      "claim_id": "openalex:W4408026256:c1",
+      "description": "Analysis of Demographic and Health Surveys, other national surveys, and NCD-RisC data examining stunting and overweight/obesity prevalence trends.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4408026256:e2",
+      "claim_id": "openalex:W4408026256:c2",
+      "description": "Analysis of latest UPF consumption trends using Euromonitor sales data and national surveys.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4408026256:e3",
+      "claim_id": "openalex:W4408026256:c3",
+      "description": "Comparison of overweight and obesity prevalence changes across household wealth strata in survey data.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4408026256:e4",
+      "claim_id": "openalex:W4408026256:c4",
+      "description": "Results highlight early socialization to unhealthy discretionary foods; the paper describes this as potentially setting the stage for long-term preferences.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4408026256:m1",
+      "paper_id": "openalex:W4408026256",
+      "name": "Secondary analysis of national survey and sales data on nutrition trends",
+      "description": "Examines changes in stunting and overweight/obesity prevalence alongside UPF consumption trends using existing national and market datasets.",
+      "datasets": [
+        "Demographic and Health Surveys",
+        "other national surveys",
+        "NCD-RisC data",
+        "Euromonitor sales data"
+      ],
+      "conditions": [
+        "low- and middle-income countries",
+        "infants and toddlers",
+        "preschool-aged children",
+        "mothers"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4408026256:f1",
+      "paper_id": "openalex:W4408026256",
+      "text": "Expanding the WHO Code on marketing to protect 0-3-year-olds from unhealthy food marketing.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4408026256:f2",
+      "paper_id": "openalex:W4408026256",
+      "text": "Creating front-of-package warning labels focusing on products for children ages 0-3 years, to remove all added sugar and limit sodium in foods and beverages they consume.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.987163Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

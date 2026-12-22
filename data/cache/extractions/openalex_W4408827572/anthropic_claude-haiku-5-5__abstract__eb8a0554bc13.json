@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W4408827572",
+  "claims": [
+    {
+      "id": "openalex:W4408827572:c1",
+      "paper_id": "openalex:W4408827572",
+      "text": "Only flexible work has a significant positive effect on job performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408827572:c2",
+      "paper_id": "openalex:W4408827572",
+      "text": "Telework does not have a significant positive effect on job performance.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408827572:c3",
+      "paper_id": "openalex:W4408827572",
+      "text": "Task variety has a significant negative moderating effect on the impact of both telework and flexible work on job performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408827572:c4",
+      "paper_id": "openalex:W4408827572",
+      "text": "Self-control positively moderates the impact of flexible work on job performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4408827572:e1",
+      "claim_id": "openalex:W4408827572:c1",
+      "description": "Findings: \"only flexible work has a significant positive effect on job performance\" (CB-SEM, n=277).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4408827572:e2",
+      "claim_id": "openalex:W4408827572:c2",
+      "description": "Findings: \"only flexible work has a significant positive effect on job performance,\" implying telework lacked a significant positive effect.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4408827572:e3",
+      "claim_id": "openalex:W4408827572:c3",
+      "description": "Findings: \"a negative moderating effect of task variety on the impact of both telework and flexible work on job performance was observed.\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4408827572:e4",
+      "claim_id": "openalex:W4408827572:c4",
+      "description": "Findings: \"only the impact of flexible work on job performance was moderated positively by self-control.\"",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4408827572:m1",
+      "paper_id": "openalex:W4408827572",
+      "name": "Covariance-based structural equation modelling (CB-SEM) on self-administered online survey data",
+      "description": "Survey of 277 university staff tested six hypothesized associations between hybrid work arrangements, task variety, self-control, and job performance using CB-SEM.",
+      "datasets": [
+        "Self-administered online survey of 277 staff across 36 Nigerian universities"
+      ],
+      "conditions": [
+        "146 academic staff and 131 non-academic staff"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.504884Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

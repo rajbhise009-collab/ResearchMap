@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W3164503288",
+  "claims": [
+    {
+      "id": "openalex:W3164503288:c1",
+      "paper_id": "openalex:W3164503288",
+      "text": "Bayesian inference provides insufficient support for the effectiveness of the two nudges to increase lanyard compliance.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164503288:c2",
+      "paper_id": "openalex:W3164503288",
+      "text": "More respondents judged the nudges and the lanyard policy positively than negatively.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164503288:c3",
+      "paper_id": "openalex:W3164503288",
+      "text": "There was substantial negative judgment and incomprehension for both the nudges and the lanyard policy.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164503288:c4",
+      "paper_id": "openalex:W3164503288",
+      "text": "Some employees found the nudges paternalistic.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164503288:c5",
+      "paper_id": "openalex:W3164503288",
+      "text": "The nudges were ineffective because they failed to change attitudes about the policy.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164503288:c6",
+      "paper_id": "openalex:W3164503288",
+      "text": "The nudges were ineffective because they led to reactance among some employees.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3164503288:e1",
+      "claim_id": "openalex:W3164503288:c1",
+      "description": "Pre-registered natural field experiment with pre-post design; Bayesian inference provides insufficient support for the effectiveness of the nudges.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3164503288:e2",
+      "claim_id": "openalex:W3164503288:c2",
+      "description": "Qualitative survey: more respondents judged the nudges and the lanyard policy positively than negatively.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3164503288:e3",
+      "claim_id": "openalex:W3164503288:c3",
+      "description": "Qualitative survey reporting substantial negative judgment and incomprehension for both nudges and the policy.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3164503288:e4",
+      "claim_id": "openalex:W3164503288:c4",
+      "description": "Qualitative survey: some employees found the nudges paternalistic.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3164503288:e5",
+      "claim_id": "openalex:W3164503288:c5",
+      "description": "Authors hypothesize the nudges failed to change attitudes about the policy.",
+      "strength": 0.3
+    },
+    {
+      "id": "openalex:W3164503288:e6",
+      "claim_id": "openalex:W3164503288:c6",
+      "description": "Authors hypothesize the nudges led to reactance among some employees.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3164503288:m1",
+      "paper_id": "openalex:W3164503288",
+      "name": "Pre-registered natural field experiment with pre-post design and qualitative survey",
+      "description": "Two nudges to increase lanyard compliance among employees of a Dutch local government department were evaluated with a pre-post design, Bayesian inference, and a qualitative survey.",
+      "datasets": [
+        "Employee lanyard compliance observations at a Dutch local government department",
+        "Employee qualitative survey responses"
+      ],
+      "conditions": [
+        "Natural field setting within an organization",
+        "Pre-registered design",
+        "Two nudge conditions compared against pre-period baseline"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3164503288:l1",
+      "paper_id": "openalex:W3164503288",
+      "text": "Hypothesized mechanisms (failure to change attitudes and reactance) are proposed as explanations rather than directly tested.",
+      "normalized_category": "untested-mechanism-hypotheses",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.530329Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

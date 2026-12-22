@@ -1,0 +1,114 @@
+{
+  "paper_id": "openalex:W4391873360",
+  "claims": [
+    {
+      "id": "openalex:W4391873360:c1",
+      "paper_id": "openalex:W4391873360",
+      "text": "UPF consumption has a positive linear relationship with CVEs risk.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391873360:c2",
+      "paper_id": "openalex:W4391873360",
+      "text": "A 10% increase of UPF by daily weight proportion is associated with a 1.9% increase in CVEs risk (RR = 1.019; 95% CI 1.007-1.031; P = 0.002).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391873360:c3",
+      "paper_id": "openalex:W4391873360",
+      "text": "Each additional daily serving of UPF corresponds to a 2.2% increase in CVEs risk (RR = 1.022; 95% CI 1.013-1.031; P < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391873360:c4",
+      "paper_id": "openalex:W4391873360",
+      "text": "A 10% increase of UPF by daily energy proportion corresponds to a 1.6% increase in CVEs risk (RR = 1.016; 95% CI 1.002-1.030; P = 0.022).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391873360:c5",
+      "paper_id": "openalex:W4391873360",
+      "text": "A positive correlation exists between coronary heart disease and UPF consumption in terms of daily serving and daily energy proportion.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391873360:c6",
+      "paper_id": "openalex:W4391873360",
+      "text": "No significant association of UPF consumption with cerebrovascular disease risk was observed.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4391873360:e1",
+      "claim_id": "openalex:W4391873360:c1",
+      "description": "Twenty studies with 1,101,073 participants and 58,201 CVEs cases were included; a positive linear relationship between UPF intake and CVEs risk was identified.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4391873360:e2",
+      "claim_id": "openalex:W4391873360:c2",
+      "description": "10% increase of UPF by daily weight proportion was associated with a 1.9% increase of CVEs risk (RR = 1.019; 95% CI, 1.007-1.031; P = 0.002).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4391873360:e3",
+      "claim_id": "openalex:W4391873360:c3",
+      "description": "An additional daily serving corresponding to 2.2% CVEs risk increase (RR = 1.022; 95% CI, 1.013-1.031; P < 0.001).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4391873360:e4",
+      "claim_id": "openalex:W4391873360:c4",
+      "description": "10% increase by daily energy proportion corresponding to 1.6% CVEs risk increase (RR = 1.016; 95% CI, 1.002-1.030; P = 0.022).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4391873360:e5",
+      "claim_id": "openalex:W4391873360:c5",
+      "description": "Positive correlation between coronary heart disease and UPF consumption in terms of daily serving and daily energy proportion.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4391873360:e6",
+      "claim_id": "openalex:W4391873360:c6",
+      "description": "No significant association of UPF consumption with the risk of cerebrovascular disease was observed.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4391873360:m1",
+      "paper_id": "openalex:W4391873360",
+      "name": "Systematic review and dose-response meta-analysis",
+      "description": "Meta-analysis of observational studies using generalized least squares regression and restricted cubic splines to estimate linear and nonlinear UPF-CVE dose-response relationships.",
+      "datasets": [
+        "PubMed",
+        "EMBASE",
+        "Cochrane Library",
+        "Web of Science"
+      ],
+      "conditions": [
+        "Observational studies published in English up to October 24, 2023",
+        "Median follow-up of 12.2 years",
+        "PROSPERO CRD 42023391122"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.040527Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

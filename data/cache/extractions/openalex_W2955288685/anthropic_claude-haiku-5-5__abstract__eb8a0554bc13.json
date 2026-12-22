@@ -1,0 +1,108 @@
+{
+  "paper_id": "openalex:W2955288685",
+  "claims": [
+    {
+      "id": "openalex:W2955288685:c1",
+      "paper_id": "openalex:W2955288685",
+      "text": "Only marginal ego-depletion effects were found in both studies",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2955288685:c2",
+      "paper_id": "openalex:W2955288685",
+      "text": "Ego-depletion effects varied considerably between individuals, indicating some individuals experience self-control decrements after initial self-control exertion and others do not",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2955288685:c3",
+      "paper_id": "openalex:W2955288685",
+      "text": "Neither motivation, affect, nor personality traits such as trait self-control could consistently explain the between-individual variability in ego depletion when models controlled for targets, the depletion manipulation or days, and multiple testing",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2955288685:c4",
+      "paper_id": "openalex:W2955288685",
+      "text": "The operationalization and reliability of the key measures may explain the null effects",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2955288685:c5",
+      "paper_id": "openalex:W2955288685",
+      "text": "Alternative metrics may be required to study the consequences of consecutive exertion of self-control",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2955288685:e1",
+      "claim_id": "openalex:W2955288685:c1",
+      "description": "Abstract: Although only marginal ego-depletion effects were found in both studies (Study 1: 187 participants; Study 2: 125 participants)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2955288685:e2",
+      "claim_id": "openalex:W2955288685:c2",
+      "description": "Abstract: these effects varied considerably between individuals, indicating that some individuals experience self-control decrements after initial self-control exertion and others not",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2955288685:e3",
+      "claim_id": "openalex:W2955288685:c3",
+      "description": "Abstract: neither motivation nor affect nor personality traits such as trait self-control could consistently explain this variability when models were applied that controlled for variance due to targets and the depletion manipulation (Study 1) or days (Study 2) as well as for multiple testing",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2955288685:m1",
+      "paper_id": "openalex:W2955288685",
+      "name": "Laboratory within-person ego-depletion design",
+      "description": "Within-person laboratory design examining consecutive self-control exertion and depletion effects (Study 1, 187 participants).",
+      "datasets": [],
+      "conditions": [
+        "depletion manipulation",
+        "consecutive self-control exertion"
+      ]
+    },
+    {
+      "id": "openalex:W2955288685:m2",
+      "paper_id": "openalex:W2955288685",
+      "name": "Ambulatory assessment within-person design",
+      "description": "Within-person ambulatory assessment of daily self-control and affect/motivation variables across days (Study 2, 125 participants).",
+      "datasets": [],
+      "conditions": [
+        "daily life",
+        "multiple days"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2955288685:l1",
+      "paper_id": "openalex:W2955288685",
+      "text": "The operationalization and reliability of the key measures may explain the null effects",
+      "normalized_category": "measurement-reliability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2955288685:f1",
+      "paper_id": "openalex:W2955288685",
+      "text": "Alternative metrics may be required to study the consequences of the consecutive exertion of self-control",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:02.740099Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

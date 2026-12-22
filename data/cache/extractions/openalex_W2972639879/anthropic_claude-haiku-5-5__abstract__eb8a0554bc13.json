@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W2972639879",
+  "claims": [
+    {
+      "id": "openalex:W2972639879:c1",
+      "paper_id": "openalex:W2972639879",
+      "text": "The intervention group showed an overall gain in positive responses across the three measured survey categories.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2972639879:c2",
+      "paper_id": "openalex:W2972639879",
+      "text": "The control group showed a smaller positive gain than the intervention group.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2972639879:c3",
+      "paper_id": "openalex:W2972639879",
+      "text": "In some cases, the control group's positive responses went down.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2972639879:c4",
+      "paper_id": "openalex:W2972639879",
+      "text": "The intervention included mathematical movement lessons on Mondays.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2972639879:c5",
+      "paper_id": "openalex:W2972639879",
+      "text": "The intervention included growth mindset journaling and discussions on Tuesdays.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2972639879:c6",
+      "paper_id": "openalex:W2972639879",
+      "text": "The intervention included mental math number talks on Wednesdays.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2972639879:e1",
+      "claim_id": "openalex:W2972639879:c1",
+      "description": "Abstract: after the four-week study, the results showed an overall gain in positive responses for the three categories measured in the intervention group.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2972639879:e2",
+      "claim_id": "openalex:W2972639879:c2",
+      "description": "Abstract: the control group did not show as much of a positive gain as the intervention group did.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2972639879:e3",
+      "claim_id": "openalex:W2972639879:c3",
+      "description": "Abstract: in some cases the control group actually went down in positive responses.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2972639879:m1",
+      "paper_id": "openalex:W2972639879",
+      "name": "Movement, growth mindset, and math talks classroom intervention",
+      "description": "Three second-grade classrooms received movement lessons, growth mindset journaling and discussions, and mental math number talks over a four-week period, compared with two control classrooms.",
+      "datasets": [
+        "Pre- and post-intervention mathematical self-concept survey"
+      ],
+      "conditions": [
+        "Second-grade classrooms at an economically disadvantaged school in rural North Texas",
+        "Four-week study",
+        "Three intervention classrooms and two control classrooms"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.663118Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

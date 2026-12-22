@@ -1,0 +1,74 @@
+{
+  "paper_id": "openalex:W4321231138",
+  "claims": [
+    {
+      "id": "openalex:W4321231138:c1",
+      "paper_id": "openalex:W4321231138",
+      "text": "A non-representative survey of 451 scientists was conducted on work dynamics, leadership, and well-being in hybrid work settings at universities and research institutes.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4321231138:c2",
+      "paper_id": "openalex:W4321231138",
+      "text": "The leader figure that emerges from the survey is communicative, collaborative, and helpful to colleagues and their professional development.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4321231138:c3",
+      "paper_id": "openalex:W4321231138",
+      "text": "A tightrope-walker leader who balances individual needs and collective interests could be key to ensuring scientists' well-being.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4321231138:e1",
+      "claim_id": "openalex:W4321231138:c1",
+      "description": "We will show the results from a non-representative survey comprising 451 scientists.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4321231138:e2",
+      "claim_id": "openalex:W4321231138:c2",
+      "description": "The figure of a leader emerges as someone who is communicative, collaborative, and that helps colleagues and their professional development.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4321231138:e3",
+      "claim_id": "openalex:W4321231138:c3",
+      "description": "We suggest that a tightrope walker leader, that is, one who knows how to strike a balance between individual needs and collective interests, could be the key to ensuring the well-being of scientists.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4321231138:m1",
+      "paper_id": "openalex:W4321231138",
+      "name": "Non-representative survey of scientists",
+      "description": "Survey of 451 scientists at universities and research institutes about management, leadership, innovation purpose, and well-being in hybrid work.",
+      "datasets": [],
+      "conditions": [
+        "hybrid work era after COVID-19",
+        "universities and research institutes"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4321231138:l1",
+      "paper_id": "openalex:W4321231138",
+      "text": "The survey is non-representative of the scientist population.",
+      "normalized_category": "non-representative-sample",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.458152Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

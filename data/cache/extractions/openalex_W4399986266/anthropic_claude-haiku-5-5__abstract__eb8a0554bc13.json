@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W4399986266",
+  "claims": [
+    {
+      "id": "openalex:W4399986266:c1",
+      "paper_id": "openalex:W4399986266",
+      "text": "Dog caregiving moderates the relationship between a teleworking day and daily physical activity (two-way interaction).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399986266:c2",
+      "paper_id": "openalex:W4399986266",
+      "text": "Outdoor access moderates the relationship between a teleworking day and daily physical activity (two-way interaction).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399986266:c3",
+      "paper_id": "openalex:W4399986266",
+      "text": "Dog caregiving moderates the relationship between a teleworking day and daily loneliness (two-way interaction).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399986266:c4",
+      "paper_id": "openalex:W4399986266",
+      "text": "Outdoor access moderates the relationship between a teleworking day and daily loneliness (two-way interaction).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399986266:c5",
+      "paper_id": "openalex:W4399986266",
+      "text": "Dog caregiving moderates the relationship between a teleworking day and daily job performance (two-way interaction).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399986266:c6",
+      "paper_id": "openalex:W4399986266",
+      "text": "Outdoor access moderates the relationship between a teleworking day and daily job performance (two-way interaction).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4399986266:e1",
+      "claim_id": "openalex:W4399986266:c1",
+      "description": "Mixed coefficient modeling in a Belgian daily diary data set (Npersons = 360, Ndatapoints = 3,809) showed a two-way interaction between teleworking day and dog caregiving on daily physical activity; employees with a dog showed a smaller decrease in physical activity on teleworking days.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4399986266:e2",
+      "claim_id": "openalex:W4399986266:c2",
+      "description": "Mixed coefficient modeling showed a two-way interaction between teleworking day and outdoor access on daily physical activity; employees with outdoor access showed a smaller decrease in physical activity on teleworking days.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4399986266:e3",
+      "claim_id": "openalex:W4399986266:c3",
+      "description": "Mixed coefficient modeling showed a two-way interaction between teleworking day and dog caregiving on daily loneliness; employees with a dog showed a less steep increase in loneliness on teleworking days.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4399986266:e4",
+      "claim_id": "openalex:W4399986266:c4",
+      "description": "Mixed coefficient modeling showed a two-way interaction between teleworking day and outdoor access on daily loneliness; employees with outdoor access showed a less steep increase in loneliness on teleworking days.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4399986266:e5",
+      "claim_id": "openalex:W4399986266:c5",
+      "description": "Mixed coefficient modeling showed a two-way interaction between teleworking day and dog caregiving on daily job performance; employees with a dog showed a smaller decrease in job performance on teleworking days.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4399986266:e6",
+      "claim_id": "openalex:W4399986266:c6",
+      "description": "Mixed coefficient modeling showed a two-way interaction between teleworking day and outdoor access on daily job performance; employees with outdoor access showed a smaller decrease in job performance on teleworking days.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4399986266:m1",
+      "paper_id": "openalex:W4399986266",
+      "name": "Cross-level moderation analysis with mixed coefficient modeling on daily diary data",
+      "description": "Cross-level moderation hypotheses were tested with mixed coefficient models on daily diary data from teleworking employees across two seasons in 2021.",
+      "datasets": [
+        "Belgian daily diary data set combining two data collections (spring 2021: 284 employees; autumn 2021: 151 employees, 75 of whom also participated in spring)"
+      ],
+      "conditions": [
+        "10 workdays per participant",
+        "two seasons in 2021 during the pandemic",
+        "teleworking employees",
+        "Npersons = 360, Ndatapoints = 3,809"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.490012Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

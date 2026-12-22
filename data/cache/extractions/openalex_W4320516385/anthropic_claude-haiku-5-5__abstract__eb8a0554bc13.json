@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W4320516385",
+  "claims": [
+    {
+      "id": "openalex:W4320516385:c1",
+      "paper_id": "openalex:W4320516385",
+      "text": "Fatigue is the factor that most affects telework performance, and it does so negatively.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4320516385:c2",
+      "paper_id": "openalex:W4320516385",
+      "text": "Trust has a positive direct effect on telework performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4320516385:c3",
+      "paper_id": "openalex:W4320516385",
+      "text": "Social isolation has a negative effect on telework performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4320516385:c4",
+      "paper_id": "openalex:W4320516385",
+      "text": "Social isolation and fatigue mediate the relationship between trust and telework performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4320516385:c5",
+      "paper_id": "openalex:W4320516385",
+      "text": "A theoretical model with three main hypotheses is proposed and tested using partial least squares structural equation modeling.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4320516385:e1",
+      "claim_id": "openalex:W4320516385:c1",
+      "description": "Findings state that FA is found to be the factor that most affects (negatively) PER, followed by TR (positively) and SI (negatively).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4320516385:e2",
+      "claim_id": "openalex:W4320516385:c2",
+      "description": "Findings state that TR has a positive effect on PER, and that the study examines the direct relationship between trust and telework performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4320516385:e3",
+      "claim_id": "openalex:W4320516385:c3",
+      "description": "Findings state that SI negatively affects PER.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4320516385:e4",
+      "claim_id": "openalex:W4320516385:c4",
+      "description": "Results provide support for the role of SI and FA in mediating the relationship between TR and PER beyond the direct effects.",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W4320516385:e5",
+      "claim_id": "openalex:W4320516385:c5",
+      "description": "Design section states the theoretical model with three main hypotheses is proposed and tested using PLS-SEM on 201 teleworkers.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4320516385:m1",
+      "paper_id": "openalex:W4320516385",
+      "name": "Partial least squares structural equation modeling (PLS-SEM)",
+      "description": "A theoretical model with three hypotheses on trust, social isolation, fatigue and telework performance is tested with PLS-SEM.",
+      "datasets": [
+        "Dataset of 201 teleworkers working in Spanish companies"
+      ],
+      "conditions": [
+        "Exploratory study sample",
+        "Telework adopted during the COVID-19 pandemic"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4320516385:l1",
+      "paper_id": "openalex:W4320516385",
+      "text": "The study sample is of an exploratory nature, consisting of 201 teleworkers working in Spanish companies.",
+      "normalized_category": "sample-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4320516385:f1",
+      "paper_id": "openalex:W4320516385",
+      "text": "The proposed background model may be useful for future research on telework performance.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.457086Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

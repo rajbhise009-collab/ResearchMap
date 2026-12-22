@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W3134276549",
+  "claims": [
+    {
+      "id": "openalex:W3134276549:c1",
+      "paper_id": "openalex:W3134276549",
+      "text": "At lunch, there was no significant association between any of the three eating context patterns and ultraprocessed food consumption among UK adolescents.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3134276549:c4",
+      "paper_id": "openalex:W3134276549",
+      "text": "Ultraprocessed foods contributed about 67% of energy intake among the sampled UK adolescents.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3134276549:c5",
+      "paper_id": "openalex:W3134276549",
+      "text": "The immediate eating context is potentially related to ultraprocessed food consumption by UK adolescents.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3134276549:e1",
+      "claim_id": "openalex:W3134276549:c1",
+      "description": "At lunch, there was no significant association between any of the three patterns and ultraprocessed food consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3134276549:e4",
+      "claim_id": "openalex:W3134276549:c4",
+      "description": "Their contribution was about 67 % to energy intake.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3134276549:e5",
+      "claim_id": "openalex:W3134276549:c5",
+      "description": "Our findings suggest a potential relationship between the immediate eating context and ultraprocessed food consumption by UK adolescents.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3134276549:m1",
+      "paper_id": "openalex:W3134276549",
+      "name": "Exploratory factor analysis with linear regression of eating context patterns on ultraprocessed food energy proportion",
+      "description": "Eating context patterns for lunch and dinner were identified by exploratory factor analysis and tested for association with the proportion of daily energy from NOVA-classified ultraprocessed foods using covariate-adjusted linear regression.",
+      "datasets": [
+        "UK National Diet and Nutrition Survey 2014-2016 (4-day food records, adolescents aged 11-18, n=542)"
+      ],
+      "conditions": [
+        "Lunch and dinner meal occasions",
+        "Adjusted for covariates"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.863353Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

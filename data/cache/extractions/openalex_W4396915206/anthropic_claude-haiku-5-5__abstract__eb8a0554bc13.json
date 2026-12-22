@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W4396915206",
+  "claims": [
+    {
+      "id": "openalex:W4396915206:c1",
+      "paper_id": "openalex:W4396915206",
+      "text": "The percentage of time people work from home has nonlinear associations with a variety of work-related outcomes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4396915206:c2",
+      "paper_id": "openalex:W4396915206",
+      "text": "Nonlinear relations between percentage of time working from home and professional isolation, work from home satisfaction, work from home self-efficacy, work performance, and job satisfaction were proposed and tested.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4396915206:c3",
+      "paper_id": "openalex:W4396915206",
+      "text": "Only for work performance and job satisfaction do the relations take the form of inverse U-shapes indicative of 'too much of a good thing'.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4396915206:c4",
+      "paper_id": "openalex:W4396915206",
+      "text": "In several cases, work from home resources can buffer the nonlinear associations between percentage of time working from home and work-related outcomes.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4396915206:e1",
+      "claim_id": "openalex:W4396915206:c1",
+      "description": "Results support the general idea that the percentage of time people work from home has nonlinear associations with a variety of important work-related outcomes (n = 994 employees in Germany, 32 monthly measurement waves, April 2020 to December 2022).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4396915206:e2",
+      "claim_id": "openalex:W4396915206:c3",
+      "description": "Only in a few cases (i.e., work performance, job satisfaction) do these relations take the form of inverse U-shapes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4396915206:e3",
+      "claim_id": "openalex:W4396915206:c4",
+      "description": "Exploratory analysis suggests that, in several cases, work from home resources can buffer these nonlinear associations.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4396915206:m1",
+      "paper_id": "openalex:W4396915206",
+      "name": "Nonlinear longitudinal analysis of work-from-home percentage",
+      "description": "Tests nonlinear relations between percentage of time working from home and work outcomes, and exploratory buffering by work-from-home resources, using monthly panel data.",
+      "datasets": [
+        "Panel survey of n = 994 employees in Germany, 32 monthly waves, April 2020 to December 2022"
+      ],
+      "conditions": [
+        "Employees in Germany",
+        "Monthly measurement waves between April 2020 and December 2022"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.486417Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

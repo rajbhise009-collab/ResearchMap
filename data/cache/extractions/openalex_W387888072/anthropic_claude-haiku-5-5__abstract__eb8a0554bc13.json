@@ -1,0 +1,53 @@
+{
+  "paper_id": "openalex:W387888072",
+  "claims": [
+    {
+      "id": "openalex:W387888072:c1",
+      "paper_id": "openalex:W387888072",
+      "text": "Simultaneous activation of a positive (member of a soccer team) and a negative (woman) social identity led to better performance than activation of only the negative social identity for female soccer players.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W387888072:c2",
+      "paper_id": "openalex:W387888072",
+      "text": "Identity condition moderated the effect of cognitive anxiety on performance for female basketball players.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W387888072:e1",
+      "claim_id": "openalex:W387888072:c1",
+      "description": "Experiment 1 (N = 83) field study with female soccer players comparing dual-identity versus single negative-identity activation conditions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W387888072:e2",
+      "claim_id": "openalex:W387888072:c2",
+      "description": "Experiment 2 (N = 46) field study with female basketball players showing identity condition moderated the cognitive anxiety-performance relationship.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W387888072:m1",
+      "paper_id": "openalex:W387888072",
+      "name": "Two field experiments on identity activation and cognitive anxiety",
+      "description": "Field experiments manipulating activation of positive (team member) and negative (woman) social identities and measuring cognitive anxiety and sensorimotor performance in female athletes.",
+      "datasets": [],
+      "conditions": [
+        "field settings",
+        "female soccer players (Experiment 1, N = 83)",
+        "female basketball players (Experiment 2, N = 46)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.634942Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

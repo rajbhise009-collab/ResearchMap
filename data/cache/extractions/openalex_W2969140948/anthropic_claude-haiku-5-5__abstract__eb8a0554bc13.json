@@ -1,0 +1,86 @@
+{
+  "paper_id": "openalex:W2969140948",
+  "claims": [
+    {
+      "id": "openalex:W2969140948:c1",
+      "paper_id": "openalex:W2969140948",
+      "text": "No reliable effect of ego depletion was found on insight problem-solving, subjective insight ratings, analytical problems, or executive control tests",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2969140948:c2",
+      "paper_id": "openalex:W2969140948",
+      "text": "The DeCaro and Van Stockum ego-depletion manipulation and matchstick problems were administered to a total of 316 people in two replication studies",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2969140948:c3",
+      "paper_id": "openalex:W2969140948",
+      "text": "Experiment 2 of DeCaro and Van Stockum yielded a surprisingly low solution rate",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2969140948:e1",
+      "claim_id": "openalex:W2969140948:c1",
+      "description": "The key result was that no reliable effect of ego depletion could be found for any of these measures.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2969140948:e2",
+      "claim_id": "openalex:W2969140948:c2",
+      "description": "In the two present studies, the DeCaro and Van Stockum ego-depletion manipulation and their matchstick problems were administered to a total of 316 people.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2969140948:e3",
+      "claim_id": "openalex:W2969140948:c3",
+      "description": "The more powered Experiment 2 yielded a surprisingly low solution rate.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2969140948:m1",
+      "paper_id": "openalex:W2969140948",
+      "name": "Replication of ego depletion and insight problem-solving study",
+      "description": "Two replication studies administering the DeCaro and Van Stockum ego-depletion manipulation and single matchstick arithmetic problems, plus other insight, analytical, and executive control measures.",
+      "datasets": [
+        "single matchstick arithmetic problems",
+        "various other insight problems",
+        "analytical problems",
+        "executive control tests"
+      ],
+      "conditions": [
+        "ego depletion following intensive self-control",
+        "subjective ratings of insight experience"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2969140948:l1",
+      "paper_id": "openalex:W2969140948",
+      "text": "Experiment 1 of DeCaro and Van Stockum involved a low sample and non-standard problem application",
+      "normalized_category": "small-sample-nonstandard-procedure",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2969140948:l2",
+      "paper_id": "openalex:W2969140948",
+      "text": "Experiment 2 of DeCaro and Van Stockum yielded a surprisingly low solution rate, making the studies problematic",
+      "normalized_category": "low-solution-rate",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.741547Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

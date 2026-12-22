@@ -1,0 +1,162 @@
+{
+  "paper_id": "openalex:W7252560017",
+  "claims": [
+    {
+      "id": "openalex:W7252560017:c1",
+      "paper_id": "openalex:W7252560017",
+      "text": "Ultra-processed food consumption has been associated with depressive symptoms and depression in observational research.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252560017:c2",
+      "paper_id": "openalex:W7252560017",
+      "text": "Reviews report associations between ultra-processed food consumption and anxiety and common mental disorder outcomes.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252560017:c3",
+      "paper_id": "openalex:W7252560017",
+      "text": "Newer prospective work includes an Australian target-trial emulation of ultra-processed food and mental health.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252560017:c4",
+      "paper_id": "openalex:W7252560017",
+      "text": "A UK Biobank analysis used 39 markers of ultra-processing as exposure measures.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252560017:c5",
+      "paper_id": "openalex:W7252560017",
+      "text": "The current findings do not establish that food processing itself causes depression.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252560017:c6",
+      "paper_id": "openalex:W7252560017",
+      "text": "The current findings do not establish that individual ingredients cause depression.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252560017:c7",
+      "paper_id": "openalex:W7252560017",
+      "text": "Exposure metrics differ: a weight-based proportion, percentage of energy, and servings per day have distinct denominators.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252560017:c8",
+      "paper_id": "openalex:W7252560017",
+      "text": "Evidence that improving overall diet benefits depression must remain distinct from preliminary evidence on targeted ultra-processed food reduction.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252560017:c9",
+      "paper_id": "openalex:W7252560017",
+      "text": "Food processing and formulation offer an additional descriptive lens for nutritional psychiatry, alongside diet quality, dietary patterns and food access.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252560017:e1",
+      "claim_id": "openalex:W7252560017:c1",
+      "description": "Abstract: Ultra-processed food (UPF) consumption has been associated with depressive symptoms and depression in observational research.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252560017:e2",
+      "claim_id": "openalex:W7252560017:c2",
+      "description": "Abstract: Reviews report associations with anxiety and common mental disorder outcomes.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252560017:e3",
+      "claim_id": "openalex:W7252560017:c5",
+      "description": "Abstract: These findings add methodological and exposure-specific detail, but do not establish that processing itself or individual ingredients cause depression.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252560017:e4",
+      "claim_id": "openalex:W7252560017:c7",
+      "description": "Abstract: Exposure metrics also differ: a weight-based proportion, percentage of energy and servings per day have distinct denominators.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252560017:m1",
+      "paper_id": "openalex:W7252560017",
+      "name": "Australian target-trial emulation",
+      "description": "Prospective target-trial emulation analysing ultra-processed food exposure and mental health outcomes in an Australian cohort.",
+      "datasets": [],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W7252560017:m2",
+      "paper_id": "openalex:W7252560017",
+      "name": "UK Biobank analysis of ultra-processing markers",
+      "description": "Analysis of 39 markers of ultra-processing in relation to mental health outcomes using UK Biobank data.",
+      "datasets": [
+        "UK Biobank"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252560017:l1",
+      "paper_id": "openalex:W7252560017",
+      "text": "Observational research on ultra-processed food and depression does not establish causation for processing itself or individual ingredients.",
+      "normalized_category": "observational-design-causal-inference",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7252560017:l2",
+      "paper_id": "openalex:W7252560017",
+      "text": "Evidence on targeted ultra-processed food reduction is preliminary.",
+      "normalized_category": "limited-intervention-evidence",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7252560017:l3",
+      "paper_id": "openalex:W7252560017",
+      "text": "Exposure metrics for ultra-processed food differ in denominators, so results are not directly comparable across studies.",
+      "normalized_category": "exposure-measurement-heterogeneity",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7252560017:f1",
+      "paper_id": "openalex:W7252560017",
+      "text": "Research should distinguish total dietary effects from processing-specific effects.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7252560017:f2",
+      "paper_id": "openalex:W7252560017",
+      "text": "Research should investigate biological and behavioural pathways linking food processing to mental health.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:26.027154Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

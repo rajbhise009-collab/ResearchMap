@@ -1,0 +1,151 @@
+{
+  "paper_id": "openalex:W4362475462",
+  "claims": [
+    {
+      "id": "openalex:W4362475462:c1",
+      "paper_id": "openalex:W4362475462",
+      "text": "Occasional drinkers (>0 to <1.3 g ethanol per day) showed no significantly reduced risk of all-cause mortality compared with lifetime nondrinkers (RR 0.96; 95% CI 0.86-1.06; P=.41).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362475462:c2",
+      "paper_id": "openalex:W4362475462",
+      "text": "Low-volume drinkers (1.3-24.0 g per day) showed no significantly reduced risk of all-cause mortality compared with lifetime nondrinkers (RR 0.93; P=.07).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362475462:c3",
+      "paper_id": "openalex:W4362475462",
+      "text": "In the fully adjusted model, drinkers consuming 25 to 44 g per day had a nonsignificantly increased risk of all-cause mortality (RR 1.05; P=.28).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362475462:c4",
+      "paper_id": "openalex:W4362475462",
+      "text": "Drinkers consuming 45 to 64 g per day had a significantly increased risk of all-cause mortality (RR 1.19; P<.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362475462:c5",
+      "paper_id": "openalex:W4362475462",
+      "text": "Drinkers consuming 65 or more g per day had a significantly increased risk of all-cause mortality (RR 1.35; P<.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362475462:c6",
+      "paper_id": "openalex:W4362475462",
+      "text": "Female drinkers had significantly larger mortality risk than female lifetime nondrinkers (RR 1.22; P=.03).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362475462:c7",
+      "paper_id": "openalex:W4362475462",
+      "text": "Daily low or moderate alcohol intake was not significantly associated with all-cause mortality risk.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362475462:c8",
+      "paper_id": "openalex:W4362475462",
+      "text": "Increased mortality risk at higher alcohol consumption levels begins at lower consumption levels for women than for men.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4362475462:e1",
+      "claim_id": "openalex:W4362475462:c1",
+      "description": "Meta-analysis of all 107 included studies, adjusted for sampling variation, former drinker bias, and study-level quality: occasional drinkers RR 0.96; 95% CI 0.86-1.06; P=.41.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4362475462:e2",
+      "claim_id": "openalex:W4362475462:c2",
+      "description": "Meta-analysis of all 107 included studies: low-volume drinkers RR 0.93; P=.07.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4362475462:e3",
+      "claim_id": "openalex:W4362475462:c3",
+      "description": "Fully adjusted model: drinkers at 25 to 44 g per day RR 1.05; P=.28.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4362475462:e4",
+      "claim_id": "openalex:W4362475462:c4",
+      "description": "Fully adjusted model: drinkers at 45 to 64 g per day RR 1.19; P<.001.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4362475462:e5",
+      "claim_id": "openalex:W4362475462:c5",
+      "description": "Fully adjusted model: drinkers at 65 or more g per day RR 1.35; P<.001.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4362475462:e6",
+      "claim_id": "openalex:W4362475462:c6",
+      "description": "Sex-stratified mixed linear regression: female drinkers vs female lifetime nondrinkers RR 1.22; P=.03.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4362475462:e7",
+      "claim_id": "openalex:W4362475462:c7",
+      "description": "Conclusions state daily low or moderate alcohol intake was not significantly associated with all-cause mortality risk in the updated systematic review and meta-analysis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4362475462:e8",
+      "claim_id": "openalex:W4362475462:c8",
+      "description": "Conclusions state increased risk appears at higher consumption levels, starting at lower levels for women than men.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4362475462:m1",
+      "paper_id": "openalex:W4362475462",
+      "name": "Systematic review and mixed linear regression meta-analysis of cohort studies",
+      "description": "Systematic search of PubMed and Web of Science pooling relative risks of all-cause mortality by mean daily alcohol intake, stratified by cohort median age and sex.",
+      "datasets": [
+        "PubMed",
+        "Web of Science",
+        "107 cohort studies published 1980 to July 2021 (4,838,825 participants; 425,564 deaths)"
+      ],
+      "conditions": [
+        "Adjustment for sampling variation",
+        "Adjustment for former drinker bias",
+        "Adjustment for prespecified study-level quality criteria",
+        "Stratification by cohort median age (<56 vs >=56 years)",
+        "Stratification by sex"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4362475462:l1",
+      "paper_id": "openalex:W4362475462",
+      "text": "A previous meta-analysis of alcohol use and all-cause mortality found no significant reductions at low consumption levels, but its risk estimates may have been affected by the number and quality of studies then available, especially for women and younger cohorts.",
+      "normalized_category": "insufficient-study-number-and-quality",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.292149Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

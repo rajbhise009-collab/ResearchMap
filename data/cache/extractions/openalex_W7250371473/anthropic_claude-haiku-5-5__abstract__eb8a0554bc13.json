@@ -1,0 +1,89 @@
+{
+  "paper_id": "openalex:W7250371473",
+  "claims": [
+    {
+      "id": "openalex:W7250371473:c1",
+      "paper_id": "openalex:W7250371473",
+      "text": "Retailer's recommendation of Click & Collect based on its lower transportation-related CO2 emissions increases consumers' likelihood of choosing this delivery mode",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250371473:c2",
+      "paper_id": "openalex:W7250371473",
+      "text": "The effect of transportation-related environmental nudges on choosing Click & Collect varies according to perceived consumer effectiveness",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250371473:c3",
+      "paper_id": "openalex:W7250371473",
+      "text": "Combining transportation-related and packaging-based nudges does not increase Click & Collect adoption",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250371473:c4",
+      "paper_id": "openalex:W7250371473",
+      "text": "Combining transportation-related and packaging-based nudges reduces consumers' perceptions of the retailer's environmental concern",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250371473:c5",
+      "paper_id": "openalex:W7250371473",
+      "text": "Sustainability nudges are not necessarily additive and combining multiple environmental signals may diminish their persuasive impact",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250371473:e1",
+      "claim_id": "openalex:W7250371473:c1",
+      "description": "An online survey-based experiment found that the retailer's recommendation of C&C based on lower transportation-related CO2 emissions increases consumers' likelihood of choosing this delivery mode.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7250371473:e2",
+      "claim_id": "openalex:W7250371473:c2",
+      "description": "Results show the effect of the transportation-related nudge varies according to perceived consumer effectiveness in an online survey-based experiment.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250371473:e3",
+      "claim_id": "openalex:W7250371473:c3",
+      "description": "In an online survey-based experiment, combining transportation-related and packaging-based nudges did not increase C&C adoption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7250371473:e4",
+      "claim_id": "openalex:W7250371473:c4",
+      "description": "In an online survey-based experiment, combining nudges unexpectedly reduced consumers' perceptions of the retailer's environmental concern.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250371473:m1",
+      "paper_id": "openalex:W7250371473",
+      "name": "Online survey-based experiment on environmental nudges",
+      "description": "Consumers were exposed to transportation-related and packaging-based environmental nudges framed within the nudging framework, with signalling theory and value-belief-norm explaining decision processes.",
+      "datasets": [],
+      "conditions": [
+        "transportation-related nudge",
+        "packaging-based nudge",
+        "combined nudges"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.564255Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

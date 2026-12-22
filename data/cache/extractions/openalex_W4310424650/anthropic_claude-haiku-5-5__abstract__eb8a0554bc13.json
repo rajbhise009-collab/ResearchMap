@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W4310424650",
+  "claims": [
+    {
+      "id": "openalex:W4310424650:c1",
+      "paper_id": "openalex:W4310424650",
+      "text": "Older age is associated with lower job performance when teleworking",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4310424650:c2",
+      "paper_id": "openalex:W4310424650",
+      "text": "Younger age is associated with higher job performance when teleworking",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4310424650:c3",
+      "paper_id": "openalex:W4310424650",
+      "text": "When working on-site, older age is associated with higher job performance",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4310424650:c4",
+      "paper_id": "openalex:W4310424650",
+      "text": "When working on-site, younger age is associated with lower job performance",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4310424650:e1",
+      "claim_id": "openalex:W4310424650:c1",
+      "description": "Results revealed that when teleworking, older age is associated with lower job performance and younger age is associated with higher job performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4310424650:e2",
+      "claim_id": "openalex:W4310424650:c2",
+      "description": "Results revealed that when teleworking, older age is associated with lower job performance and younger age is associated with higher job performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4310424650:e3",
+      "claim_id": "openalex:W4310424650:c3",
+      "description": "Conversely, when working on-site, older age is associated with higher job performance, whereas younger age is associated with lower job performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4310424650:e4",
+      "claim_id": "openalex:W4310424650:c4",
+      "description": "Conversely, when working on-site, older age is associated with higher job performance, whereas younger age is associated with lower job performance.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4310424650:m1",
+      "paper_id": "openalex:W4310424650",
+      "name": "Multivariate regression and moderation regression analysis",
+      "description": "Survey data from 272 employees across 18 Canadian companies analyzed with multivariate and moderation regression in Stata 13 to test direct and moderating effects of teleworking and age on in-role job performance.",
+      "datasets": [
+        "Survey sample of 272 employees from 18 companies in Canada"
+      ],
+      "conditions": [
+        "Data collected during the COVID-19 crisis"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.452392Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

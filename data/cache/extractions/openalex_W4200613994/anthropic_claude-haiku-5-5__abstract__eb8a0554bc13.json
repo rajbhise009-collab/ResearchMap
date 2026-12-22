@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W4200613994",
+  "claims": [
+    {
+      "id": "openalex:W4200613994:c1",
+      "paper_id": "openalex:W4200613994",
+      "text": "Workers who worked from home experienced productivity declines more than those who did not.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200613994:c2",
+      "paper_id": "openalex:W4200613994",
+      "text": "Poor WFH setups are a major reason for productivity losses.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200613994:c3",
+      "paper_id": "openalex:W4200613994",
+      "text": "Communication difficulties are a major reason for productivity losses.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200613994:c4",
+      "paper_id": "openalex:W4200613994",
+      "text": "The mental health of workers who work from home is better than that of workers who are unable to work from home.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200613994:c5",
+      "paper_id": "openalex:W4200613994",
+      "text": "The analysis rules out the time-invariant component of individual productivity and separate trends specific to employee attributes.",
+      "type": "method",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4200613994:e1",
+      "claim_id": "openalex:W4200613994:c1",
+      "description": "Within-company comparison after ruling out time-invariant individual productivity and employee-attribute-specific trends: workers who worked from home experienced productivity declines more than those who did not.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4200613994:e2",
+      "claim_id": "openalex:W4200613994:c2",
+      "description": "Abstract states that poor WFH setups and communication difficulties are the major reasons for productivity losses, from the survey analysis.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4200613994:e3",
+      "claim_id": "openalex:W4200613994:c3",
+      "description": "Abstract states that poor WFH setups and communication difficulties are the major reasons for productivity losses, from the survey analysis.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4200613994:e4",
+      "claim_id": "openalex:W4200613994:c4",
+      "description": "Abstract reports that the mental health of workers who work from home is better than that of workers unable to work from home.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4200613994:e5",
+      "claim_id": "openalex:W4200613994:c5",
+      "description": "Abstract states the analysis rules out the time-invariant component of individual productivity and separate trends specific to employee attributes.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4200613994:m1",
+      "paper_id": "openalex:W4200613994",
+      "name": "Within-company survey-based productivity comparison of WFH and non-WFH workers",
+      "description": "Compares productivity between employees who work from home and those who do not within four manufacturing firms in Japan, controlling for time-invariant individual effects and attribute-specific trends.",
+      "datasets": [
+        "Unique surveys conducted at four manufacturing firms in Japan"
+      ],
+      "conditions": [
+        "COVID-19 pandemic period",
+        "Work from home versus not working from home"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.412875Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

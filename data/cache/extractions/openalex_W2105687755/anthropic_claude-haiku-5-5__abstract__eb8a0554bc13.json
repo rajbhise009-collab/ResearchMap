@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2105687755",
+  "claims": [
+    {
+      "id": "openalex:W2105687755:c1",
+      "paper_id": "openalex:W2105687755",
+      "text": "Participants with depleted self-control strength performed worse in the specific sports tasks as their state anxiety increased.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105687755:c2",
+      "paper_id": "openalex:W2105687755",
+      "text": "There was no significant relation between state anxiety and sports performance for participants with fully available self-control strength.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105687755:c3",
+      "paper_id": "openalex:W2105687755",
+      "text": "Different degrees of available self-control strength did not predict performance in participants low in state anxiety.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105687755:c4",
+      "paper_id": "openalex:W2105687755",
+      "text": "Different degrees of available self-control strength did predict performance in participants high in state anxiety.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105687755:c5",
+      "paper_id": "openalex:W2105687755",
+      "text": "Increasing self-control strength could reduce the negative anxiety effects in sports and improve athletes' performance under pressure.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2105687755:e1",
+      "claim_id": "openalex:W2105687755:c1",
+      "description": "Study 1 (basketball free throw, N = 64) and Study 2 (dart task, N = 79) both showed the expected pattern of worse performance with increasing anxiety under depleted self-control strength.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2105687755:e2",
+      "claim_id": "openalex:W2105687755:c2",
+      "description": "Reported in both studies: no significant relation for participants with fully available self-control strength.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2105687755:e3",
+      "claim_id": "openalex:W2105687755:c3",
+      "description": "Reported as a moderation pattern: self-control strength did not predict performance in participants low in state anxiety.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2105687755:e4",
+      "claim_id": "openalex:W2105687755:c4",
+      "description": "Reported as a moderation pattern: self-control strength predicted performance in participants high in state anxiety.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2105687755:e5",
+      "claim_id": "openalex:W2105687755:c5",
+      "description": "Authors conclude from the interaction pattern that increasing self-control strength could reduce negative anxiety effects; stated as a possibility in the abstract.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2105687755:m1",
+      "paper_id": "openalex:W2105687755",
+      "name": "Two-study ego depletion and state anxiety interaction design",
+      "description": "Tests whether self-control strength and state anxiety interact in predicting performance on two sports tasks.",
+      "datasets": [
+        "Study 1: basketball free throw task (N = 64)",
+        "Study 2: dart task (N = 79)"
+      ],
+      "conditions": [
+        "depleted versus fully available self-control strength",
+        "low versus high state anxiety"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.689630Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W2080524419",
+  "claims": [
+    {
+      "id": "openalex:W2080524419:c1",
+      "paper_id": "openalex:W2080524419",
+      "text": "The relative risk of ischemic stroke in the hour after consuming alcohol was 2.3 (95% CI 1.4 to 4.0; P=0.002).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2080524419:c2",
+      "paper_id": "openalex:W2080524419",
+      "text": "The relative risks were similar for different types of alcoholic beverages.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2080524419:c3",
+      "paper_id": "openalex:W2080524419",
+      "text": "The relative risks were similar when the sample was restricted to patients not simultaneously exposed to other potential triggers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2080524419:c4",
+      "paper_id": "openalex:W2080524419",
+      "text": "The risk of stroke onset is transiently elevated in the hour after alcohol ingestion.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2080524419:c5",
+      "paper_id": "openalex:W2080524419",
+      "text": "Of 390 patients, 14 reported alcohol consumption within 1 hour of stroke onset.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2080524419:c6",
+      "paper_id": "openalex:W2080524419",
+      "text": "Alcohol consumption affects the acute risk of ischemic stroke.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2080524419:e1",
+      "claim_id": "openalex:W2080524419:c1",
+      "description": "RESULTS: The relative risk of stroke in the hour after consuming alcohol was 2.3 (95% CI, 1.4 to 4.0; P=0.002).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2080524419:e2",
+      "claim_id": "openalex:W2080524419:c2",
+      "description": "The relative risks were similar for different types of alcoholic beverages.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2080524419:e3",
+      "claim_id": "openalex:W2080524419:c3",
+      "description": "The relative risks were similar when the sample was restricted to those who were not simultaneously exposed to other potential triggers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2080524419:e4",
+      "claim_id": "openalex:W2080524419:c4",
+      "description": "CONCLUSIONS: The risk of stroke onset is transiently elevated in the hour after alcohol ingestion.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2080524419:e5",
+      "claim_id": "openalex:W2080524419:c5",
+      "description": "Of the 390 patients, 248 (64%) reported alcohol consumption in the prior year, 104 within 24 hours and 14 within 1 hour of stroke onset.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2080524419:m1",
+      "paper_id": "openalex:W2080524419",
+      "name": "Case-crossover study of alcohol intake and acute ischemic stroke",
+      "description": "Multicenter case-crossover design comparing alcohol consumption in the hour before symptom onset with expected frequency based on prior-year usual consumption.",
+      "datasets": [
+        "390 ischemic stroke patients (209 men, 181 women) interviewed January 2001 to November 2006, median 3 days after stroke"
+      ],
+      "conditions": [
+        "Interviews conducted median 3 days after stroke",
+        "Alcohol consumption in the hour before symptoms compared with prior-year baseline frequency"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.143010Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

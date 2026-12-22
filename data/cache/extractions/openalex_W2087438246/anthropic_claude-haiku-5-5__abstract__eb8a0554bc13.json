@@ -1,0 +1,123 @@
+{
+  "paper_id": "openalex:W2087438246",
+  "claims": [
+    {
+      "id": "openalex:W2087438246:c1",
+      "paper_id": "openalex:W2087438246",
+      "text": "Daily consumption of small to moderate amounts of alcohol (2 oz or less daily) was inversely related to coronary death.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2087438246:c2",
+      "paper_id": "openalex:W2087438246",
+      "text": "The inverse relation between moderate alcohol consumption and coronary death was present in both crude and adjusted matched-pair analyses.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2087438246:c3",
+      "paper_id": "openalex:W2087438246",
+      "text": "The inverse relation between moderate alcohol consumption and coronary death was similar for each type of alcohol (beer, wine, liquor).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2087438246:c4",
+      "paper_id": "openalex:W2087438246",
+      "text": "The adjusted relative risk of coronary death was 0.3 for beer.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2087438246:c5",
+      "paper_id": "openalex:W2087438246",
+      "text": "The adjusted relative risk of coronary death was 0.3 for wine.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2087438246:c6",
+      "paper_id": "openalex:W2087438246",
+      "text": "The adjusted relative risk of coronary death was 0.2 for liquor.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2087438246:c7",
+      "paper_id": "openalex:W2087438246",
+      "text": "For heavy drinking, there was no association with coronary death in either crude or adjusted analyses.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2087438246:e1",
+      "claim_id": "openalex:W2087438246:c1",
+      "description": "Abstract: for a series of 568 married men who died of coronary heart disease and an equal number of matched control subjects, daily consumption of 2 oz or less of alcohol was inversely related to coronary death.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2087438246:e2",
+      "claim_id": "openalex:W2087438246:c2",
+      "description": "Abstract: this inverse relation was present in both crude and adjusted matched-pair analyses.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2087438246:e3",
+      "claim_id": "openalex:W2087438246:c3",
+      "description": "Abstract: the inverse relation was similar for each type of alcohol, as indicated by adjusted relative risks across beer, wine, and liquor.",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W2087438246:e4",
+      "claim_id": "openalex:W2087438246:c4",
+      "description": "Abstract: adjusted relative risks of 0.3 for beer.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2087438246:e5",
+      "claim_id": "openalex:W2087438246:c5",
+      "description": "Abstract: adjusted relative risks of 0.3 for wine.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2087438246:e6",
+      "claim_id": "openalex:W2087438246:c6",
+      "description": "Abstract: adjusted relative risks of 0.2 for liquor.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2087438246:e7",
+      "claim_id": "openalex:W2087438246:c7",
+      "description": "Abstract: in contrast, for heavy drinking there was no association with coronary death in either crude or adjusted analyses.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2087438246:m1",
+      "paper_id": "openalex:W2087438246",
+      "name": "Matched case-control analysis of alcohol consumption and coronary death",
+      "description": "Matched-pair case-control comparison of 568 married men who died of coronary heart disease with an equal number of matched controls, using crude and adjusted analyses of daily alcohol intake by beverage type.",
+      "datasets": [],
+      "conditions": [
+        "Married men who died of coronary heart disease",
+        "Matched control subjects",
+        "Daily alcohol consumption classified as beer, wine, or liquor"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.984564Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

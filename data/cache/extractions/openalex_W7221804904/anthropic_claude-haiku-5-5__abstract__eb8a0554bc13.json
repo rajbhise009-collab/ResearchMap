@@ -1,0 +1,142 @@
+{
+  "paper_id": "openalex:W7221804904",
+  "claims": [
+    {
+      "id": "openalex:W7221804904:c1",
+      "paper_id": "openalex:W7221804904",
+      "text": "Carbon-related information can influence specific travel choices toward more climate-friendly alternatives",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7221804904:c2",
+      "paper_id": "openalex:W7221804904",
+      "text": "Effects of carbon-related information nudges were not consistently observed across all contexts and nudges",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7221804904:c3",
+      "paper_id": "openalex:W7221804904",
+      "text": "Significant effects were found for transport choices in Mediterranean travel",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7221804904:c4",
+      "paper_id": "openalex:W7221804904",
+      "text": "Significant effects were found for accommodation choices in the Mediterranean travel segment",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7221804904:c5",
+      "paper_id": "openalex:W7221804904",
+      "text": "Communicating carbon emissions can contribute to narrowing the gap between environmental attitudes and sustainable travel intentions",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7221804904:c6",
+      "paper_id": "openalex:W7221804904",
+      "text": "The effect is particularly pronounced among travelers who value ecological responsibility",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7221804904:c7",
+      "paper_id": "openalex:W7221804904",
+      "text": "The effectiveness of information nudges depends on the specific travel decision and choice context",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7221804904:e1",
+      "claim_id": "openalex:W7221804904:c1",
+      "description": "Results indicate that carbon-related information can influence specific travel choices toward more climate-friendly alternatives (randomized choice experiment, n = 2,186 German holidaymakers).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7221804904:e2",
+      "claim_id": "openalex:W7221804904:c2",
+      "description": "Results: effects were not consistently observed across all contexts and nudges.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7221804904:e3",
+      "claim_id": "openalex:W7221804904:c3",
+      "description": "Significant effects were found particularly for transport choices in Mediterranean travel.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7221804904:e4",
+      "claim_id": "openalex:W7221804904:c4",
+      "description": "Significant effects were found particularly for accommodation choices in this segment (Mediterranean travel).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7221804904:e5",
+      "claim_id": "openalex:W7221804904:c5",
+      "description": "Discussion: the findings suggest that communicating carbon emissions can contribute to narrowing the gap between environmental attitudes and sustainable travel intentions.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W7221804904:e6",
+      "claim_id": "openalex:W7221804904:c6",
+      "description": "Discussion: the findings suggest the gap-narrowing effect is particularly among travelers who value ecological responsibility.",
+      "strength": 0.3
+    },
+    {
+      "id": "openalex:W7221804904:e7",
+      "claim_id": "openalex:W7221804904:c7",
+      "description": "Discussion: heterogeneous effects across travel contexts indicate that effectiveness depends on the specific travel decision and choice context.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7221804904:m1",
+      "paper_id": "openalex:W7221804904",
+      "name": "Randomized choice experiments with carbon-related information nudges",
+      "description": "Participants self-selected a travel segment and were randomly assigned to one of three carbon-related information nudges or a baseline condition without additional information, with transport and accommodation choices as outcomes.",
+      "datasets": [
+        "Large sample of German holidaymakers (n = 2,186)"
+      ],
+      "conditions": [
+        "Domestic/proximity tourism segment",
+        "Mid-range Mediterranean travel segment",
+        "Long-haul travel segment",
+        "Three carbon-related information nudges",
+        "Baseline condition without additional information"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7221804904:l1",
+      "paper_id": "openalex:W7221804904",
+      "text": "Effects were not consistently observed across all contexts and nudges.",
+      "normalized_category": "inconsistent-effects-across-contexts",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7221804904:l2",
+      "paper_id": "openalex:W7221804904",
+      "text": "Effectiveness varies across different market segments and depends on the specific travel decision and choice context.",
+      "normalized_category": "context-and-segment-heterogeneity",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.557483Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

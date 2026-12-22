@@ -1,0 +1,155 @@
+{
+  "paper_id": "openalex:W2098538096",
+  "claims": [
+    {
+      "id": "openalex:W2098538096:c1",
+      "paper_id": "openalex:W2098538096",
+      "text": "Twenty different predefined diet quality indexes were reviewed, four of which gained most attention.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098538096:c2",
+      "paper_id": "openalex:W2098538096",
+      "text": "The diet quality scores differ in the items included, the cut-off values used, and the exact method of scoring.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098538096:c3",
+      "paper_id": "openalex:W2098538096",
+      "text": "Many arbitrary choices have been made in constructing the predefined diet quality scores.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098538096:c4",
+      "paper_id": "openalex:W2098538096",
+      "text": "Correlations in intake between dietary components may not be adequately addressed by existing diet quality scores.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098538096:c5",
+      "paper_id": "openalex:W2098538096",
+      "text": "Diet quality scores show an association with mortality or disease risk.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098538096:c6",
+      "paper_id": "openalex:W2098538096",
+      "text": "The associations between diet quality scores and mortality or disease risk are generally modest.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098538096:c7",
+      "paper_id": "openalex:W2098538096",
+      "text": "Existing diet quality indexes do not predict morbidity or mortality significantly better than individual dietary factors.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098538096:c8",
+      "paper_id": "openalex:W2098538096",
+      "text": "It is questionable whether a dietary score can be obtained that is a much better predictor of health outcome.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2098538096:e1",
+      "claim_id": "openalex:W2098538096:c1",
+      "description": "In total, twenty different indexes have been reviewed, four of which have gained most attention, and many others were based on those four.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2098538096:e2",
+      "claim_id": "openalex:W2098538096:c2",
+      "description": "The various scores differ in many respects, such as the items included, the cut-off values used, and the exact method of scoring.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2098538096:e3",
+      "claim_id": "openalex:W2098538096:c3",
+      "description": "The various scores differ in many respects, indicating that many arbitrary choices have been made.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2098538096:e4",
+      "claim_id": "openalex:W2098538096:c4",
+      "description": "Correlations in intake between dietary components may not be adequately addressed.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2098538096:e5",
+      "claim_id": "openalex:W2098538096:c5",
+      "description": "In general, diet quality scores show an association with mortality or disease risk.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2098538096:e6",
+      "claim_id": "openalex:W2098538096:c6",
+      "description": "These relations are generally modest.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2098538096:e7",
+      "claim_id": "openalex:W2098538096:c7",
+      "description": "Existing indexes do not predict morbidity or mortality significantly better than individual dietary factors.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2098538096:e8",
+      "claim_id": "openalex:W2098538096:c8",
+      "description": "It is questionable whether a dietary score can be obtained that is a much better predictor of health outcome.",
+      "strength": 0.65
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2098538096:m1",
+      "paper_id": "openalex:W2098538096",
+      "name": "Critical literature review of predefined diet quality scores",
+      "description": "Reviews twenty predefined diet quality indexes, focusing on their composition and their association with nutrient adequacy and health outcomes.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2098538096:l1",
+      "paper_id": "openalex:W2098538096",
+      "text": "Correlations in intake between dietary components may not be adequately addressed in existing diet quality scores.",
+      "normalized_category": "unaddressed-dietary-intake-correlation",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2098538096:l2",
+      "paper_id": "openalex:W2098538096",
+      "text": "Many arbitrary choices in items, cut-off values, and scoring methods have been made in existing diet quality scores.",
+      "normalized_category": "arbitrary-score-construction-choices",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2098538096:f1",
+      "paper_id": "openalex:W2098538096",
+      "text": "The review's conclusions may guide the construction of a diet quality score.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T14:08:11.568907Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

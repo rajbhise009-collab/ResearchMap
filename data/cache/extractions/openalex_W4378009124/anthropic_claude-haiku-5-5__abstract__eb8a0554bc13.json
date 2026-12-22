@@ -1,0 +1,92 @@
+{
+  "paper_id": "openalex:W4378009124",
+  "claims": [
+    {
+      "id": "openalex:W4378009124:c1",
+      "paper_id": "openalex:W4378009124",
+      "text": "Allowing for working from home changes modal activity and transport network performance compared with the situation before it is allowed for.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4378009124:c2",
+      "paper_id": "openalex:W4378009124",
+      "text": "The differences in travel behaviour and network performance from allowing for working from home are significant.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4378009124:c3",
+      "paper_id": "openalex:W4378009124",
+      "text": "Working from home should be allowed for in integrated strategic transport and location model systems.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4378009124:c4",
+      "paper_id": "openalex:W4378009124",
+      "text": "Pre-COVID-19 modelling frameworks need adjustments to modal activity overall when working from home is considered.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4378009124:c5",
+      "paper_id": "openalex:W4378009124",
+      "text": "Pre-COVID-19 modelling frameworks need adjustments to modal activity by location when working from home is considered.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4378009124:c6",
+      "paper_id": "openalex:W4378009124",
+      "text": "The study presents outputs on modal activity, emissions, government revenues, and generalised cost of travel using the MetroScan platform.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4378009124:e1",
+      "claim_id": "openalex:W4378009124:c1",
+      "description": "Abstract: we show the extent of changes in travel behaviour and the performance of the transport network before and after allowing for working from home.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4378009124:e2",
+      "claim_id": "openalex:W4378009124:c2",
+      "description": "Abstract: The differences are significant and suggest that even within the existing modelling frameworks used pre-COVID-19, we need to make adjustments.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W4378009124:e3",
+      "claim_id": "openalex:W4378009124:c6",
+      "description": "Abstract: Using the MetroScan platform in the Greater Sydney Metropolitan area, we present a number of outputs including modal activity, emissions, government revenues, and generalised cost of travel.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4378009124:m1",
+      "paper_id": "openalex:W4378009124",
+      "name": "MetroScan integrated transport and land model",
+      "description": "An integrated strategic transport and location model applied to Greater Sydney to compare travel behaviour and network performance before and after allowing for working from home.",
+      "datasets": [
+        "Greater Sydney Metropolitan area"
+      ],
+      "conditions": [
+        "Before allowing for working from home",
+        "After allowing for working from home"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.467545Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

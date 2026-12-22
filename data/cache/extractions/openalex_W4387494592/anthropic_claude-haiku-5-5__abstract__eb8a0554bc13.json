@@ -1,0 +1,86 @@
+{
+  "paper_id": "openalex:W4387494592",
+  "claims": [
+    {
+      "id": "openalex:W4387494592:c1",
+      "paper_id": "openalex:W4387494592",
+      "text": "Work context at home is often not suitable for teleworking because environmental conditions are usually not adequate for good performance and worker wellness",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387494592:c2",
+      "paper_id": "openalex:W4387494592",
+      "text": "Received light in quantity and spectrum affects visual comfort and performance of the worker through regulation of the circadian stimulus",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387494592:c3",
+      "paper_id": "openalex:W4387494592",
+      "text": "The impact of natural light on health was assessed using Circadian Stimulus Autonomy (CSA) produced by daylight during the morning",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387494592:c4",
+      "paper_id": "openalex:W4387494592",
+      "text": "The illuminance requirement was defined in accordance with Daylight Autonomy (DA)",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387494592:c5",
+      "paper_id": "openalex:W4387494592",
+      "text": "The conclusions serve to determine suitable windowed areas of the analyzed room where teleworkers obtain appropriate lighting performance and well-being",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4387494592:e1",
+      "claim_id": "openalex:W4387494592:c3",
+      "description": "Impact of natural light on health assessed using CSA produced by daylight during the morning, for a room at home analyzed in three locations, two orientations, two time schedules, and two window shapes",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4387494592:e2",
+      "claim_id": "openalex:W4387494592:c4",
+      "description": "Illuminance requirement defined in accordance with Daylight Autonomy (DA)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4387494592:e3",
+      "claim_id": "openalex:W4387494592:c5",
+      "description": "Results were contrasted with a real test cell under real daylight conditions",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4387494592:m1",
+      "paper_id": "openalex:W4387494592",
+      "name": "Circadian Stimulus Autonomy (CSA) and Daylight Autonomy (DA) daylight simulation of a home teleworking room",
+      "description": "Assesses circadian health impact (CSA, morning daylight) and illuminance requirement (DA) for a residential room across locations, orientations, time schedules, and window shapes, contrasted with a real test cell.",
+      "datasets": [
+        "real test cell under real daylight conditions"
+      ],
+      "conditions": [
+        "three locations",
+        "two orientations",
+        "two time schedules",
+        "two window shapes"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.475823Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

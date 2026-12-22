@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W4223486058",
+  "claims": [
+    {
+      "id": "openalex:W4223486058:c1",
+      "paper_id": "openalex:W4223486058",
+      "text": "The GMII intervention had a positive effect on participants' mindset (fostering a growth mindset) compared to the other conditions.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4223486058:c2",
+      "paper_id": "openalex:W4223486058",
+      "text": "No link was found between growth mindset and learning performance.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4223486058:c3",
+      "paper_id": "openalex:W4223486058",
+      "text": "Participants were assigned to three conditions (GMII vs. GM vs. control) and mindset was self-reported at three stages (pre-intervention questionnaire, experimental session, post-intervention questionnaire).",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4223486058:e1",
+      "claim_id": "openalex:W4223486058:c1",
+      "description": "Abstract: 'We found a positive effect of the GMII on participants' mindset (fostering a GM) compared to the other conditions.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4223486058:e2",
+      "claim_id": "openalex:W4223486058:c2",
+      "description": "Abstract: 'However, we did not find any link between GM and learning performance.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4223486058:e3",
+      "claim_id": "openalex:W4223486058:c3",
+      "description": "Abstract: 'We exposed participants to 3 intervention conditions (GMII vs. GM vs. control), measured mindset via self-reported measures during 3 stages.'",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4223486058:m1",
+      "paper_id": "openalex:W4223486058",
+      "name": "Growth mindset intervention with implementation intentions (GMII)",
+      "description": "A short computerized growth mindset intervention with an added implementation intentions protocol, tested against a growth mindset-only condition and a control condition among French first-year university students.",
+      "datasets": [],
+      "conditions": [
+        "GMII vs. GM vs. control",
+        "Mindset measured at 3 stages: pre-intervention online questionnaire, experimental session, post-intervention online questionnaire (2 weeks before and after)",
+        "Learning performance tested on a subject learned during the experimental session"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.716208Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

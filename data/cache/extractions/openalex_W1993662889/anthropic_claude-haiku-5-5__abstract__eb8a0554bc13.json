@@ -1,0 +1,115 @@
+{
+  "paper_id": "openalex:W1993662889",
+  "claims": [
+    {
+      "id": "openalex:W1993662889:c1",
+      "paper_id": "openalex:W1993662889",
+      "text": "No achievement gap between women and men was found in the sampled introductory science courses, based on final grades and normalized learning gains.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1993662889:c2",
+      "paper_id": "openalex:W1993662889",
+      "text": "Little stereotype threat endorsement was found in the sampled introductory science courses.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1993662889:c3",
+      "paper_id": "openalex:W1993662889",
+      "text": "The values-affirmation writing task had no impact on student performance.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1993662889:c4",
+      "paper_id": "openalex:W1993662889",
+      "text": "Methodologies developed in physics education research and cognitive psychology were used to compare the performance of women and men across biology, biochemistry, and physics introductory science sequences.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1993662889:c5",
+      "paper_id": "openalex:W1993662889",
+      "text": "Achievement gaps and stereotype threat are context-dependent.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1993662889:e1",
+      "claim_id": "openalex:W1993662889:c1",
+      "description": "Abstract: analysis of final grades and normalized learning gains on content-specific concept inventories reveals no achievement gap in the courses sampled.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1993662889:e2",
+      "claim_id": "openalex:W1993662889:c2",
+      "description": "Abstract: analysis reveals little stereotype threat endorsement in the courses sampled.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1993662889:e3",
+      "claim_id": "openalex:W1993662889:c3",
+      "description": "Abstract: no impact of the values-affirmation writing task on student performance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1993662889:e4",
+      "claim_id": "openalex:W1993662889:c4",
+      "description": "Abstract: the authors used methodologies developed in physics education research and cognitive psychology to investigate and compare performance across three introductory science sequences.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1993662889:e5",
+      "claim_id": "openalex:W1993662889:c5",
+      "description": "Abstract: results underscore the context-dependent nature of achievement gaps and stereotype threat.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1993662889:m1",
+      "paper_id": "openalex:W1993662889",
+      "name": "Introductory course performance comparison with concept inventories",
+      "description": "Compares final grades and normalized learning gains on content-specific concept inventories for women and men across three introductory science sequences.",
+      "datasets": [
+        "final grades",
+        "normalized learning gains on content-specific concept inventories"
+      ],
+      "conditions": [
+        "biology introductory sequence",
+        "biochemistry introductory sequence",
+        "physics introductory sequence"
+      ]
+    },
+    {
+      "id": "openalex:W1993662889:m2",
+      "paper_id": "openalex:W1993662889",
+      "name": "Values-affirmation writing task",
+      "description": "A short values-affirmation writing exercise used to test whether it reduces achievement gaps.",
+      "datasets": [],
+      "conditions": [
+        "comparison of student performance with and without the writing task"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W1993662889:f1",
+      "paper_id": "openalex:W1993662889",
+      "text": "Replicate education research across a range of student populations.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:12.467653Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

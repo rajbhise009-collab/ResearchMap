@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W2605677750",
+  "claims": [
+    {
+      "id": "openalex:W2605677750:c1",
+      "paper_id": "openalex:W2605677750",
+      "text": "Low socioeconomic status was associated consistently with raised alcohol-attributable harms, including after adjustment for weekly consumption, binge drinking, BMI, and smoking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2605677750:c4",
+      "paper_id": "openalex:W2605677750",
+      "text": "The study found little support for reverse causation.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2605677750:c5",
+      "paper_id": "openalex:W2605677750",
+      "text": "Disadvantaged social groups have greater alcohol-attributable harms than individuals from advantaged areas for given levels of alcohol consumption, even after accounting for different drinking patterns, obesity, and smoking status.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2605677750:e1",
+      "claim_id": "openalex:W2605677750:c1",
+      "description": "Low socioeconomic status was associated consistently with strikingly raised alcohol-attributable harms, including after adjustment for weekly consumption, binge drinking, BMI, and smoking.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2605677750:e4",
+      "claim_id": "openalex:W2605677750:c4",
+      "description": "We found little support for reverse causation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2605677750:e5",
+      "claim_id": "openalex:W2605677750:c5",
+      "description": "Disadvantaged social groups have greater alcohol-attributable harms compared with individuals from advantaged areas for given levels of alcohol consumption, even after accounting for different drinking patterns, obesity, and smoking status at the individual level.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2605677750:m1",
+      "paper_id": "openalex:W2605677750",
+      "name": "Record-linked cross-sectional survey analysis with Cox proportional hazards models",
+      "description": "Scottish Health Surveys linked to deaths, admissions, and prescriptions records, analysed with Cox proportional hazards models across four socioeconomic measures.",
+      "datasets": [
+        "Scottish Health Surveys 1995, 1998, 2003, 2008, 2009, 2010, 2011, 2012 (linked to death, admission, and prescription records)"
+      ],
+      "conditions": [
+        "Four socioeconomic measures: education level, social class, household income, area-based deprivation",
+        "Mediation explored with alcohol consumption, smoking, and BMI in separate regression models",
+        "Reverse causation tested by comparing change in area deprivation over time"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.268372Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

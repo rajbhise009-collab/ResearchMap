@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W4415266584",
+  "claims": [
+    {
+      "id": "openalex:W4415266584:c1",
+      "paper_id": "openalex:W4415266584",
+      "text": "The digital food environment is dominated by nutritionally unbalanced, calorie-dense options.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415266584:c2",
+      "paper_id": "openalex:W4415266584",
+      "text": "The digital food environment is dominated by carbon-intensive options.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415266584:c3",
+      "paper_id": "openalex:W4415266584",
+      "text": "When choice architecture constrains available options, even individuals with strong health and sustainability preferences are unable to make choices aligned with their dietary goals.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415266584:c4",
+      "paper_id": "openalex:W4415266584",
+      "text": "Dual policy strategies are needed to reform what is offered, promoted and priced.",
+      "type": "method",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4415266584:e1",
+      "claim_id": "openalex:W4415266584:c1",
+      "description": "Web-scraped data on food-away-from-home offerings from Uber Eats in Michigan, linked to nutritional profiles, show the digital food environment is dominated by nutritionally unbalanced, calorie-dense options.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4415266584:e2",
+      "claim_id": "openalex:W4415266584:c2",
+      "description": "Web-scraped Uber Eats data in Michigan linked to carbon emissions indicate the digital food environment is dominated by carbon-intensive options.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4415266584:e3",
+      "claim_id": "openalex:W4415266584:c3",
+      "description": "Analysis of choice architecture in the Uber Eats Michigan food environment indicates constrained options prevent individuals with strong health and sustainability preferences from aligning choices with goals.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4415266584:m1",
+      "paper_id": "openalex:W4415266584",
+      "name": "Web-scraped digital food environment mapping",
+      "description": "Maps retailer presence, product offerings and prices from web-scraped Uber Eats food-away-from-home data in Michigan, linked to nutritional profiles and carbon emissions.",
+      "datasets": [
+        "Uber Eats food-away-from-home offerings, Michigan (web-scraped)"
+      ],
+      "conditions": [
+        "Michigan",
+        "Uber Eats platform"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.553220Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

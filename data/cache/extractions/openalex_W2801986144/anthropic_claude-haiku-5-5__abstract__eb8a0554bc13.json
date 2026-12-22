@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W2801986144",
+  "claims": [
+    {
+      "id": "openalex:W2801986144:c1",
+      "paper_id": "openalex:W2801986144",
+      "text": "A quick and easy mindset intervention produces some gains in academic performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2801986144:c2",
+      "paper_id": "openalex:W2801986144",
+      "text": "Among participants who passed the manipulation check (N = 86), those in the growth mindset condition outperformed fixed mindset counterparts by as much as 9%.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2801986144:c3",
+      "paper_id": "openalex:W2801986144",
+      "text": "Participants (N = 278) were randomly assigned to receive a growth mindset, fixed mindset, or control letter from their instructor after their first midterm exam.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2801986144:e1",
+      "claim_id": "openalex:W2801986144:c1",
+      "description": "The abstract states that the intervention can produce some gains in academic performance, with the measured effect reported as up to 9% in the manipulation-checked subsample.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2801986144:e2",
+      "claim_id": "openalex:W2801986144:c2",
+      "description": "Of participants who passed the manipulation check (N = 86), those in the growth mindset condition outperform their fixed mindset counterparts by as much as 9%.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2801986144:e3",
+      "claim_id": "openalex:W2801986144:c3",
+      "description": "Participants (N = 278) were randomly assigned to receive a growth mindset, fixed mindset, or control letter from their instructor after their first midterm exam.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2801986144:m1",
+      "paper_id": "openalex:W2801986144",
+      "name": "Randomized growth mindset letter intervention with manipulation check",
+      "description": "Students in a large introductory psychology lecture were randomly sent a growth mindset, fixed mindset, or control letter from their instructor after the first midterm, and a manipulation check nine weeks later assessed who read the letter.",
+      "datasets": [],
+      "conditions": [
+        "growth mindset letter",
+        "fixed mindset letter",
+        "control letter",
+        "manipulation check passed (N = 86)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2801986144:l1",
+      "paper_id": "openalex:W2801986144",
+      "text": "The reported performance difference is based only on participants who passed the manipulation check (N = 86 of N = 278), so the effect estimate is restricted to a subsample.",
+      "normalized_category": "small-subsample-analysis",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2801986144:l2",
+      "paper_id": "openalex:W2801986144",
+      "text": "The abstract describes the intervention as producing only 'some gains' in academic performance, indicating a modest and inconsistently established effect.",
+      "normalized_category": "modest-effect-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.645001Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

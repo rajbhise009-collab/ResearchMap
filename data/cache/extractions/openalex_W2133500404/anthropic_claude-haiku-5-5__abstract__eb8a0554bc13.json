@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2133500404",
+  "claims": [
+    {
+      "id": "openalex:W2133500404:c1",
+      "paper_id": "openalex:W2133500404",
+      "text": "Men's verbal fluency scores were higher under gender difference instructions than in the control condition.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2133500404:c2",
+      "paper_id": "openalex:W2133500404",
+      "text": "Women showed a similar pattern to men and had generally higher verbal fluency scores, so the gender difference remained stable across conditions.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2133500404:c3",
+      "paper_id": "openalex:W2133500404",
+      "text": "Cognitive performance changes significantly if participants are aware that cognitive gender differences are being investigated.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2133500404:e1",
+      "claim_id": "openalex:W2133500404:c1",
+      "description": "Men's verbal fluency scores were higher under gender difference instructions than in the control condition, contrary to the stereotype threat hypothesis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2133500404:e2",
+      "claim_id": "openalex:W2133500404:c2",
+      "description": "Since women showed a similar pattern and had generally higher scores, the gender difference remained stable across conditions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2133500404:e3",
+      "claim_id": "openalex:W2133500404:c3",
+      "description": "The findings imply that cognitive performance changes significantly if participants are aware that cognitive gender differences are investigated.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2133500404:m1",
+      "paper_id": "openalex:W2133500404",
+      "name": "Gender difference instruction manipulation with verbal fluency tests",
+      "description": "36 men and 39 women completed word fluency and four-word sentence verbal fluency tests after either gender-difference instructions or gender-neutral instructions.",
+      "datasets": [
+        "Verbal fluency tests (word fluency, four-word sentences)"
+      ],
+      "conditions": [
+        "Gender difference instructions",
+        "Gender-neutral control instructions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.532008Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

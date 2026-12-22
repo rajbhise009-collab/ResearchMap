@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W4401109037",
+  "claims": [
+    {
+      "id": "openalex:W4401109037:c1",
+      "paper_id": "openalex:W4401109037",
+      "text": "A brief virtual reality-based mindfulness breathing meditation with integrated biofeedback can counteract the detrimental effects of ego-depletion on motor skill performance under pressure (Experiment 2, penalty kicks).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401109037:c2",
+      "paper_id": "openalex:W4401109037",
+      "text": "A brief virtual reality-based mindfulness breathing meditation with integrated biofeedback enhances motor skill performance under pressure (Experiments 1 and 2, basketball free throws and penalty kicks).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401109037:c3",
+      "paper_id": "openalex:W4401109037",
+      "text": "The study used two counterbalanced cross-over experiments, each based on an a priori sample-size calculation.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4401109037:e1",
+      "claim_id": "openalex:W4401109037:c1",
+      "description": "Results indicate that, in comparison to a resting break, a brief virtual reality-based mindfulness meditation with integrated biofeedback can counteract the detrimental effects of ego-depletion (Experiment 2).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4401109037:e2",
+      "claim_id": "openalex:W4401109037:c2",
+      "description": "Results indicate that a brief virtual reality-based mindfulness meditation with integrated biofeedback enhances motor skill performance under pressure (Experiment 1, 2).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4401109037:e3",
+      "claim_id": "openalex:W4401109037:c3",
+      "description": "The study included two experiments, each designed as counterbalanced cross-over trials and based on an a priori sample-size calculation, with 20 basketball free throws (N = 18; Experiment 1) or 20 penalty kicks (N = 16; Experiment 2).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4401109037:m1",
+      "paper_id": "openalex:W4401109037",
+      "name": "Counterbalanced cross-over trials with Stroop-induced ego depletion and VR mindfulness breathing meditation with biofeedback",
+      "description": "Participants completed two appointments in random order, performing pressured motor tasks after Stroop-induced ego depletion followed either by a 15 min resting break or a 15 min VR-based mindfulness breathing meditation with integrated biofeedback.",
+      "datasets": [
+        "basketball free throws (N = 18, Experiment 1)",
+        "penalty kicks at a football goal in four target squares (N = 16, Experiment 2)"
+      ],
+      "conditions": [
+        "Stroop-induced ego depletion followed by a 15 min resting break",
+        "Stroop-induced ego depletion followed by a 15 min VR-based mindfulness breathing meditation with integrated biofeedback"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.765052Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

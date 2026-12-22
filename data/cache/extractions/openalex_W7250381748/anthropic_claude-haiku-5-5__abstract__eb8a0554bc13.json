@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W7250381748",
+  "claims": [
+    {
+      "id": "openalex:W7250381748:c1",
+      "paper_id": "openalex:W7250381748",
+      "text": "79.6% of participants with valid SQ-HPF category data were classified as having high UPF consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250381748:c2",
+      "paper_id": "openalex:W7250381748",
+      "text": "Higher SQ-HPF scores were associated with greater gastrointestinal symptom severity (ρ = 0.243; qBH < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250381748:c3",
+      "paper_id": "openalex:W7250381748",
+      "text": "Higher SQ-HPF scores were associated with greater depressive symptom severity (ρ = 0.200; qBH < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250381748:c4",
+      "paper_id": "openalex:W7250381748",
+      "text": "Gastrointestinal symptoms were moderately associated with depressive symptoms (ρ = 0.534; qBH < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250381748:c5",
+      "paper_id": "openalex:W7250381748",
+      "text": "In the primary fully adjusted model using the continuous SQ-HPF score, the direct association between SQ-HPF and BDI-II after adjustment for GSRS was not statistically significant (B = 0.184; 95% CI: −0.143 to 0.511; p = 0.268).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250381748:c6",
+      "paper_id": "openalex:W7250381748",
+      "text": "The cross-sectional indirect association between SQ-HPF and BDI-II through gastrointestinal symptoms remained significant (B = 0.352; 95% bootstrap CI: 0.184–0.552).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250381748:e1",
+      "claim_id": "openalex:W7250381748:c1",
+      "description": "Among participants with valid SQ-HPF category data, 79.6% were classified as having high UPF consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250381748:e2",
+      "claim_id": "openalex:W7250381748:c2",
+      "description": "Higher SQ-HPF scores were associated with greater gastrointestinal and depressive symptoms (ρ = 0.243 and ρ = 0.200, respectively; both qBH < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250381748:e3",
+      "claim_id": "openalex:W7250381748:c3",
+      "description": "Higher SQ-HPF scores were associated with greater gastrointestinal and depressive symptoms (ρ = 0.243 and ρ = 0.200, respectively; both qBH < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250381748:e4",
+      "claim_id": "openalex:W7250381748:c4",
+      "description": "Gastrointestinal symptoms were moderately associated with depressive symptoms (ρ = 0.534; qBH < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250381748:e5",
+      "claim_id": "openalex:W7250381748:c5",
+      "description": "In the primary fully adjusted model using the continuous SQ-HPF score, the direct association between SQ-HPF and BDI-II after adjustment for GSRS was not statistically significant (B = 0.184; 95% CI: −0.143 to 0.511; p = 0.268).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250381748:e6",
+      "claim_id": "openalex:W7250381748:c6",
+      "description": "The cross-sectional indirect association through gastrointestinal symptoms remained significant (B = 0.352; 95% bootstrap CI: 0.184–0.552).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250381748:m1",
+      "paper_id": "openalex:W7250381748",
+      "name": "Cross-sectional questionnaire study with mediation analysis",
+      "description": "Face-to-face questionnaires (SQ-HPF, GSRS, BDI-II, IPAQ-SF) and a 3-day food record were used to examine UPF consumption, gastrointestinal symptoms, and depressive symptoms, with an indirect-effect bootstrap analysis.",
+      "datasets": [
+        "400 adults aged 18–65 years recruited March–June 2026"
+      ],
+      "conditions": [
+        "Face-to-face questionnaire administration",
+        "Continuous SQ-HPF score in primary fully adjusted model",
+        "Bootstrap confidence intervals for indirect association"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7250381748:l1",
+      "paper_id": "openalex:W7250381748",
+      "text": "The observed cross-sectional indirect association through gastrointestinal symptoms does not establish causality.",
+      "normalized_category": "cross-sectional-design-no-causality",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7250381748:f1",
+      "paper_id": "openalex:W7250381748",
+      "text": "The SQ-HPF score may be considered a dietary correlate of gastrointestinal and psychological health, warranting further investigation.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:26.019158Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2153630975",
+  "claims": [
+    {
+      "id": "openalex:W2153630975:c1",
+      "paper_id": "openalex:W2153630975",
+      "text": "Women in both stereotype threat conditions attempted fewer problems than men.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153630975:c2",
+      "paper_id": "openalex:W2153630975",
+      "text": "Women in both stereotype threat conditions attempted fewer problems than women in the problem solving condition.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153630975:c3",
+      "paper_id": "openalex:W2153630975",
+      "text": "Women in the stereotype threat conditions held their performance accuracy (number correct divided by number attempted) at the level of men.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153630975:c4",
+      "paper_id": "openalex:W2153630975",
+      "text": "No evidence was found for the arousal hypothesis of stereotype threat.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153630975:c5",
+      "paper_id": "openalex:W2153630975",
+      "text": "No evidence was found for the effectiveness of the simple instructional intervention (alternate attribution instructions) in alleviating the effect.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2153630975:e1",
+      "claim_id": "openalex:W2153630975:c1",
+      "description": "Women in both stereotype threat conditions attempted fewer problems than men and fewer problems than women in the problem solving condition.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153630975:e2",
+      "claim_id": "openalex:W2153630975:c2",
+      "description": "Women in both stereotype threat conditions attempted fewer problems than men and fewer problems than women in the problem solving condition.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153630975:e3",
+      "claim_id": "openalex:W2153630975:c3",
+      "description": "By employing this strategy, women in the stereotype threat conditions were able to hold their performance accuracy (number correct divided by number attempted) at the level of men.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153630975:e4",
+      "claim_id": "openalex:W2153630975:c4",
+      "description": "No evidence for the arousal hypothesis or for the effectiveness of intervention was found.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2153630975:e5",
+      "claim_id": "openalex:W2153630975:c5",
+      "description": "No evidence for the arousal hypothesis or for the effectiveness of intervention was found.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2153630975:m1",
+      "paper_id": "openalex:W2153630975",
+      "name": "Stereotype threat manipulation with salivary cortisol measurement and GRE-Math problem attempts",
+      "description": "148 college students (69 women) gave salivary cortisol samples before and after completing GRE-Math items under stereotype threat activation, stereotype threat activation with alternate attribution instructions, or problem solving conditions.",
+      "datasets": [
+        "GRE-Math items"
+      ],
+      "conditions": [
+        "stereotype threat activating",
+        "stereotype threat activating with alternate attribution instructions",
+        "problem solving"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.549646Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,79 @@
+{
+  "paper_id": "openalex:W2964023221",
+  "claims": [
+    {
+      "id": "openalex:W2964023221:c1",
+      "paper_id": "openalex:W2964023221",
+      "text": "The paper provides a case study on applying fairness in machine learning research to a production classification system.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964023221:c2",
+      "paper_id": "openalex:W2964023221",
+      "text": "The paper proposes a fairness metric called conditional equality that takes into account distributional differences.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964023221:c3",
+      "paper_id": "openalex:W2964023221",
+      "text": "The paper provides a new approach to improve the fairness metric during model training.",
+      "type": "method",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964023221:c4",
+      "paper_id": "openalex:W2964023221",
+      "text": "The proposed approach to improve the fairness metric during training improves performance for a real-world product.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964023221:c5",
+      "paper_id": "openalex:W2964023221",
+      "text": "The paper discusses open questions in implementing equality of opportunity.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2964023221:e1",
+      "claim_id": "openalex:W2964023221:c4",
+      "description": "Abstract states the approach is demonstrated for its efficacy in improving performance for a real-world product; no numeric result given in the provided text.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2964023221:m1",
+      "paper_id": "openalex:W2964023221",
+      "name": "Conditional equality fairness metric",
+      "description": "A fairness metric that accounts for distributional differences, applied within a case study of a production classification system.",
+      "datasets": [],
+      "conditions": [
+        "production classification system"
+      ]
+    },
+    {
+      "id": "openalex:W2964023221:m2",
+      "paper_id": "openalex:W2964023221",
+      "name": "Fairness-improving model training approach",
+      "description": "A new approach that improves the conditional equality fairness metric during model training.",
+      "datasets": [],
+      "conditions": [
+        "real-world product"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.669673Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

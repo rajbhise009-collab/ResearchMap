@@ -1,0 +1,135 @@
+{
+  "paper_id": "openalex:W2394803986",
+  "claims": [
+    {
+      "id": "openalex:W2394803986:c1",
+      "paper_id": "openalex:W2394803986",
+      "text": "No relationship was found between alcohol use during pregnancy and major congenital malformations.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2394803986:c2",
+      "paper_id": "openalex:W2394803986",
+      "text": "There was an excess of stillbirths associated with maternal alcohol use during pregnancy.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2394803986:c3",
+      "paper_id": "openalex:W2394803986",
+      "text": "The excess of stillbirths was significant only in the first study.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2394803986:c4",
+      "paper_id": "openalex:W2394803986",
+      "text": "Placental weight decreased among women drinking more than 40 cl of wine or its equivalent in other alcoholic beverages per day.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2394803986:c5",
+      "paper_id": "openalex:W2394803986",
+      "text": "The national survey showed a higher pre-term delivery rate associated with alcohol use.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2394803986:c6",
+      "paper_id": "openalex:W2394803986",
+      "text": "A decrease in birthweight was observed mainly for moderate or heavy beer drinkers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2394803986:c7",
+      "paper_id": "openalex:W2394803986",
+      "text": "The relationships observed remained after adjusting for confounding factors.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2394803986:e1",
+      "claim_id": "openalex:W2394803986:c1",
+      "description": "These studies have not shown any relationship between alcohol use during pregnancy and major congenital malformations.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2394803986:e2",
+      "claim_id": "openalex:W2394803986:c2",
+      "description": "There was an excess of stillbirths, significant only in the first study.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2394803986:e3",
+      "claim_id": "openalex:W2394803986:c3",
+      "description": "There was an excess of stillbirths, significant only in the first study.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2394803986:e4",
+      "claim_id": "openalex:W2394803986:c4",
+      "description": "A decrease in placental weight among women drinking more than 40 cl of wine or its equivalent in other alcoholic beverages per day.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2394803986:e5",
+      "claim_id": "openalex:W2394803986:c5",
+      "description": "The national survey also showed a higher pre-term delivery rate.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2394803986:e6",
+      "claim_id": "openalex:W2394803986:c6",
+      "description": "A decrease in birthweight was observed mainly for moderate or heavy beer drinker.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2394803986:e7",
+      "claim_id": "openalex:W2394803986:c7",
+      "description": "These relationships remained after adjusting for confounding factors.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2394803986:m1",
+      "paper_id": "openalex:W2394803986",
+      "name": "Prospective surveys in public hospitals in Paris",
+      "description": "Two prospective surveys of pregnancy outcome in relation to maternal alcohol consumption conducted in public hospitals in Paris.",
+      "datasets": [
+        "Paris public hospital prospective survey data"
+      ],
+      "conditions": [
+        "Maternal alcohol consumption during pregnancy"
+      ]
+    },
+    {
+      "id": "openalex:W2394803986:m2",
+      "paper_id": "openalex:W2394803986",
+      "name": "Retrospective national sample survey",
+      "description": "A retrospective survey on a national sample examining pregnancy outcome in relation to maternal alcohol consumption.",
+      "datasets": [
+        "National sample survey data"
+      ],
+      "conditions": [
+        "Maternal alcohol consumption during pregnancy"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.263772Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

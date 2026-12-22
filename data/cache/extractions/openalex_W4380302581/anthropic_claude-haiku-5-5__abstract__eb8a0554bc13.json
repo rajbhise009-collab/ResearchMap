@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W4380302581",
+  "claims": [
+    {
+      "id": "openalex:W4380302581:c1",
+      "paper_id": "openalex:W4380302581",
+      "text": "Group-based educational disparities are smaller in classrooms where teachers express a belief that students can improve their abilities.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380302581:c2",
+      "paper_id": "openalex:W4380302581",
+      "text": "The growth mindset-supportive teaching intervention successfully promoted teachers' adoption of the suggested practices.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380302581:c3",
+      "paper_id": "openalex:W4380302581",
+      "text": "The intervention overcame major barriers to changing teachers' classroom practices that other scalable approaches have failed to surmount.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380302581:c4",
+      "paper_id": "openalex:W4380302581",
+      "text": "The intervention substantially improved student achievement in socioeconomically disadvantaged classes.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380302581:c5",
+      "paper_id": "openalex:W4380302581",
+      "text": "The intervention reduced inequality in educational outcomes.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4380302581:e1",
+      "claim_id": "openalex:W4380302581:c1",
+      "description": "Abstract states group-based educational disparities are smaller in classrooms where teachers express a growth mindset belief.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4380302581:e2",
+      "claim_id": "openalex:W4380302581:c2",
+      "description": "Abstract: the growth mindset-supportive teaching intervention successfully promoted teachers' adoption of the suggested practices; 155 teachers randomly assigned to intervention and 164 to control.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4380302581:e3",
+      "claim_id": "openalex:W4380302581:c3",
+      "description": "Abstract: overcoming major barriers to changing teachers' classroom practices that other scalable approaches have failed to surmount.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4380302581:e4",
+      "claim_id": "openalex:W4380302581:c4",
+      "description": "Abstract: intervention substantially improved student achievement in socioeconomically disadvantaged classes; 5,393 students in intervention and 6,167 in control.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4380302581:e5",
+      "claim_id": "openalex:W4380302581:c5",
+      "description": "Abstract: the intervention also substantially improved student achievement in socioeconomically disadvantaged classes, reducing inequality in educational outcomes.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4380302581:m1",
+      "paper_id": "openalex:W4380302581",
+      "name": "Values-alignment intervention",
+      "description": "A ~45-minute self-administered online intervention framing growth mindset-supportive practices as aligned with the core value of inspiring student engagement, delivered to high-school teachers in a randomized design.",
+      "datasets": [
+        "Qualitative interviews with teachers",
+        "Nationally representative survey of teachers",
+        "Student achievement data from 5,393 students in intervention classes and 6,167 students in control classes"
+      ],
+      "conditions": [
+        "Randomized assignment of 155 teachers to intervention and 164 teachers to control module",
+        "High-school teachers"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.741459Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

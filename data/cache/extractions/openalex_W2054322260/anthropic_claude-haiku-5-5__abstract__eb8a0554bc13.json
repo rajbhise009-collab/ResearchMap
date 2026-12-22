@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2054322260",
+  "claims": [
+    {
+      "id": "openalex:W2054322260:c1",
+      "paper_id": "openalex:W2054322260",
+      "text": "African American participants underperformed Whites on the APM under standard APM instructions (standard threat condition).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2054322260:c2",
+      "paper_id": "openalex:W2054322260",
+      "text": "African American participants underperformed Whites on the APM when told the APM was an IQ test (high threat condition).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2054322260:c3",
+      "paper_id": "openalex:W2054322260",
+      "text": "African American participants performed just as well as Whites on the APM under low threat instructions (told the APM was a set of puzzles and that researchers wanted their opinions).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2054322260:c4",
+      "paper_id": "openalex:W2054322260",
+      "text": "The results support the stereotype threat interpretation of race differences in cognitive ability test scores.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2054322260:e1",
+      "claim_id": "openalex:W2054322260:c1",
+      "description": "African American and White undergraduates completed the APM under three conditions; African American participants underperformed Whites under both standard and high threat instructions.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2054322260:e2",
+      "claim_id": "openalex:W2054322260:c2",
+      "description": "In the high threat condition participants were told the APM was an IQ test; African American participants underperformed Whites under high threat instructions.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2054322260:e3",
+      "claim_id": "openalex:W2054322260:c3",
+      "description": "In the low threat condition participants were told the APM was a set of puzzles and that researchers wanted their opinions; African American participants performed just as well as Whites.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2054322260:e4",
+      "claim_id": "openalex:W2054322260:c4",
+      "description": "Results supported the stereotype threat interpretation of race differences in cognitive ability test scores, as shown by the threat versus low threat pattern across conditions.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2054322260:m1",
+      "paper_id": "openalex:W2054322260",
+      "name": "Three-condition APM experiment comparing African American and White undergraduates",
+      "description": "African American and White undergraduates completed Raven's Advanced Progressive Matrices under standard threat, high threat, and low threat instructions.",
+      "datasets": [],
+      "conditions": [
+        "standard threat",
+        "high threat",
+        "low threat"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2054322260:l1",
+      "paper_id": "openalex:W2054322260",
+      "text": "Recent criticisms aimed at the interpretation of stereotype threat research.",
+      "normalized_category": "interpretation-of-stereotype-threat-research",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2054322260:l2",
+      "paper_id": "openalex:W2054322260",
+      "text": "Methodological weaknesses of previous studies that have examined race differences on Raven's Advanced Progressive Matrices.",
+      "normalized_category": "methodological-weaknesses-prior-studies",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.493719Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

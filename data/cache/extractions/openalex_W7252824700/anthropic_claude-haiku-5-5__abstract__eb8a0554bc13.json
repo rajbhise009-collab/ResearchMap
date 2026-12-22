@@ -1,0 +1,121 @@
+{
+  "paper_id": "openalex:W7252824700",
+  "claims": [
+    {
+      "id": "openalex:W7252824700:c1",
+      "paper_id": "openalex:W7252824700",
+      "text": "Hybrid and remote work expose a category error in conventional control architectures, which equate visibility with performance.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252824700:c2",
+      "paper_id": "openalex:W7252824700",
+      "text": "Conventional control architectures rely on jobs rather than processes as units of analysis.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252824700:c3",
+      "paper_id": "openalex:W7252824700",
+      "text": "Activities are proposed as the foundational unit for performance governance.",
+      "type": "method",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252824700:c4",
+      "paper_id": "openalex:W7252824700",
+      "text": "The Activity Multidimensional Performance (AMP) methodology integrates efficiency, quality, time, and stakeholder satisfaction into a coherent activity-level framework.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252824700:c5",
+      "paper_id": "openalex:W7252824700",
+      "text": "AMP enables commensurable comparisons between on-site and remote execution of activities.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252824700:c6",
+      "paper_id": "openalex:W7252824700",
+      "text": "The AMP Dashboard illustrates how multidimensional evidence can inform decisions.",
+      "type": "method",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252824700:c7",
+      "paper_id": "openalex:W7252824700",
+      "text": "The AMP Dashboard illustrates how multidimensional evidence can reveal trade-offs.",
+      "type": "method",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252824700:c8",
+      "paper_id": "openalex:W7252824700",
+      "text": "The AMP Dashboard illustrates how multidimensional evidence can support learning-oriented rather than surveillance-based control.",
+      "type": "method",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252824700:e1",
+      "claim_id": "openalex:W7252824700:c1",
+      "description": "Abstract: hybrid work exposes a category error in conventional control architectures, which equate visibility with performance and rely on jobs rather than processes as units of analysis.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W7252824700:e2",
+      "claim_id": "openalex:W7252824700:c4",
+      "description": "Abstract: AMP integrates efficiency, quality, time, and stakeholder satisfaction into a coherent activity-level framework.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W7252824700:e3",
+      "claim_id": "openalex:W7252824700:c6",
+      "description": "Abstract: through the AMP Dashboard, the chapter illustrates how multidimensional evidence can inform decisions, reveal trade-offs, and support learning-oriented rather than surveillance-based control.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252824700:m1",
+      "paper_id": "openalex:W7252824700",
+      "name": "Activity Multidimensional Performance (AMP) methodology",
+      "description": "An activity-level framework integrating efficiency, quality, time, and stakeholder satisfaction, with an AMP Dashboard for multidimensional evidence, to compare on-site and remote execution.",
+      "datasets": [],
+      "conditions": [
+        "hybrid and remote work settings",
+        "on-site versus remote execution of activities"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252824700:l1",
+      "paper_id": "openalex:W7252824700",
+      "text": "Conventional control architectures equate visibility with performance, a category error exposed by hybrid work.",
+      "normalized_category": "visibility-as-performance-proxy",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7252824700:l2",
+      "paper_id": "openalex:W7252824700",
+      "text": "Conventional control architectures rely on jobs rather than processes as units of analysis.",
+      "normalized_category": "job-as-unit-of-analysis",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.527575Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

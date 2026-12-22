@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W3195321",
+  "claims": [
+    {
+      "id": "openalex:W3195321:c1",
+      "paper_id": "openalex:W3195321",
+      "text": "A German version of the implicit theories questionnaire was applied and tested for its psychometric properties.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3195321:c2",
+      "paper_id": "openalex:W3195321",
+      "text": "Internal consistency of the intelligence implicit theory scale was alpha=.94 and above.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3195321:c3",
+      "paper_id": "openalex:W3195321",
+      "text": "The test-retest reliability of the implicit theory questionnaire over a two-week interval was .80.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3195321:c4",
+      "paper_id": "openalex:W3195321",
+      "text": "Theories of intelligence, morality and the world's global principles proved empirically independent in factor analysis.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3195321:c5",
+      "paper_id": "openalex:W3195321",
+      "text": "Entity theorists blamed a lack of ability for their failures and tended to question their abilities after failures more than incremental theorists.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3195321:c6",
+      "paper_id": "openalex:W3195321",
+      "text": "Implicit theories showed no significant correlations to age or gender.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3195321:e1",
+      "claim_id": "openalex:W3195321:c2",
+      "description": "Very high internal consistencies were obtained despite the scales' conciseness (for intelligence alpha=.94 and above).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3195321:e2",
+      "claim_id": "openalex:W3195321:c3",
+      "description": "The test-retest-reliability with an interval of two weeks was .80.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3195321:e3",
+      "claim_id": "openalex:W3195321:c4",
+      "description": "In a factor analysis, a tendency-for-acquiescence factor appeared, but the factors clearly separated the three domains.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3195321:e4",
+      "claim_id": "openalex:W3195321:c5",
+      "description": "As predicted, entity theorists blamed a lack of ability for their failures and tended to question their abilities after failures more than incremental theorists.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3195321:e5",
+      "claim_id": "openalex:W3195321:c6",
+      "description": "Additionally, implicit theories showed no significant correlations to age or gender, social political attitudes or self-presentational concerns.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3195321:m1",
+      "paper_id": "openalex:W3195321",
+      "name": "German version of the Dweck, Chiu and Hong implicit theories questionnaire",
+      "description": "A three-items-per-domain questionnaire on a 1-to-6 entity-position scale that classifies subjects as entity or incremental theorists of intelligence, morality and world theories.",
+      "datasets": [],
+      "conditions": [
+        "1-to-6 point entity-position scale",
+        "Mean value of 4 and above classified as entity theorist",
+        "Mean value of 3 and below classified as incremental theorist",
+        "About 15% of subjects without a clear preference excluded from analyses"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3195321:l1",
+      "paper_id": "openalex:W3195321",
+      "text": "All questionnaire items are one-sided entity-position formulations, which could make subjects' agreement reflect acquiescence rather than actual implicit theories.",
+      "normalized_category": "one-sided-item-formulation",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3195321:l2",
+      "paper_id": "openalex:W3195321",
+      "text": "Typically about 15% of subjects are excluded from analyses because they do not show a preference for either theory.",
+      "normalized_category": "subject-exclusion",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.704588Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

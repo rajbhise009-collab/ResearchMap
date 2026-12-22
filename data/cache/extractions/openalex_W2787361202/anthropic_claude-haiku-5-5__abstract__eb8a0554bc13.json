@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W2787361202",
+  "claims": [
+    {
+      "id": "openalex:W2787361202:c1",
+      "paper_id": "openalex:W2787361202",
+      "text": "Persistence on an anagram-solving task was not significantly affected by previous completion of a Stroop task in a reanalysis of Many Labs 3 data.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787361202:c2",
+      "paper_id": "openalex:W2787361202",
+      "text": "The analysis used a sample of more than 2000 participants.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787361202:c3",
+      "paper_id": "openalex:W2787361202",
+      "text": "Ego depletion may not be a real effect.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787361202:c4",
+      "paper_id": "openalex:W2787361202",
+      "text": "Persistence in anagram solving may not be an optimal measure to test ego depletion.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2787361202:e1",
+      "claim_id": "openalex:W2787361202:c1",
+      "description": "Although we used a large sample of more than 2000 participants for our analyses, we did not find any significant evidence of ego depletion: persistence on an anagram-solving task was not affected by previous completion of a Stroop task.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2787361202:e2",
+      "claim_id": "openalex:W2787361202:c2",
+      "description": "we reanalysed data from a large-scale study-Many Labs 3; Although we used a large sample of more than 2000 participants for our analyses",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2787361202:e3",
+      "claim_id": "openalex:W2787361202:c3",
+      "description": "Our results suggest that either ego depletion is not a real effect or, alternatively, persistence in anagram solving may not be an optimal measure to test it.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2787361202:e4",
+      "claim_id": "openalex:W2787361202:c4",
+      "description": "Our results suggest that either ego depletion is not a real effect or, alternatively, persistence in anagram solving may not be an optimal measure to test it.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2787361202:m1",
+      "paper_id": "openalex:W2787361202",
+      "name": "Reanalysis of Many Labs 3 ego depletion data",
+      "description": "Secondary reanalysis of the Many Labs 3 dataset testing whether a Stroop depleting task affects subsequent anagram persistence.",
+      "datasets": [
+        "Many Labs 3"
+      ],
+      "conditions": [
+        "Stroop task as depleting task",
+        "Anagram-solving task as persistence measure",
+        "More than 2000 participants"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2787361202:l1",
+      "paper_id": "openalex:W2787361202",
+      "text": "Persistence in anagram solving may not be an optimal measure to test ego depletion.",
+      "normalized_category": "outcome-measure-validity",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.726015Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W2799455061",
+  "claims": [
+    {
+      "id": "openalex:W2799455061:c1",
+      "paper_id": "openalex:W2799455061",
+      "text": "30.1% of calories in the UK diet came from unprocessed or minimally processed foods.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2799455061:c2",
+      "paper_id": "openalex:W2799455061",
+      "text": "56.8% of calories in the UK diet came from ultra-processed foods.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2799455061:c3",
+      "paper_id": "openalex:W2799455061",
+      "text": "As ultra-processed food consumption increased, the dietary content of carbohydrates, free sugars, total fats, saturated fats, and sodium increased significantly.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2799455061:c4",
+      "paper_id": "openalex:W2799455061",
+      "text": "As ultra-processed food consumption increased, the dietary content of protein, fibre, and potassium decreased.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2799455061:c5",
+      "paper_id": "openalex:W2799455061",
+      "text": "Free sugars increased from 9.9% to 15.4% of total energy from the first to the last ultra-processed food quintile.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2799455061:c6",
+      "paper_id": "openalex:W2799455061",
+      "text": "The prevalence of people exceeding the upper limit recommended for free sugars increased by 85% from the lowest to the highest ultra-processed food quintile.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2799455061:c7",
+      "paper_id": "openalex:W2799455061",
+      "text": "The prevalence of people exceeding the upper limit recommended for sodium increased by 55% from the lowest to the highest ultra-processed food quintile.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2799455061:c8",
+      "paper_id": "openalex:W2799455061",
+      "text": "Decreasing the dietary share of ultra-processed foods may substantially improve the nutritional quality of diets and contribute to the prevention of diet-related non-communicable diseases.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2799455061:e1",
+      "claim_id": "openalex:W2799455061:c1",
+      "description": "Average energy intake was 1764 kcal/day, with 30.1% of calories coming from unprocessed or minimally processed foods (NOVA classification of four-day food diary data, UK NDNS 2008-2014).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2799455061:e2",
+      "claim_id": "openalex:W2799455061:c2",
+      "description": "56.8% of calories from ultra-processed foods, per NOVA classification of four-day food diary data from UK NDNS 2008-2014.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2799455061:e3",
+      "claim_id": "openalex:W2799455061:c3",
+      "description": "Cross-sectional analysis: as ultra-processed food consumption increased, carbohydrates, free sugars, total fats, saturated fats, and sodium content increased significantly.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2799455061:e4",
+      "claim_id": "openalex:W2799455061:c4",
+      "description": "Cross-sectional analysis: as ultra-processed food consumption increased, protein, fibre, and potassium content decreased.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2799455061:e5",
+      "claim_id": "openalex:W2799455061:c5",
+      "description": "Increased ultra-processed food consumption had a remarkable effect on average free sugars content, increasing from 9.9% to 15.4% of total energy from the first to the last quintile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2799455061:e6",
+      "claim_id": "openalex:W2799455061:c6",
+      "description": "The prevalence of people exceeding the upper limits recommended for free sugars increased by 85% from the lowest to the highest ultra-processed food quintile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2799455061:e7",
+      "claim_id": "openalex:W2799455061:c7",
+      "description": "The prevalence of people exceeding the upper limits recommended for sodium increased by 55% from the lowest to the highest ultra-processed food quintile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2799455061:e8",
+      "claim_id": "openalex:W2799455061:c8",
+      "description": "Authors conclude that decreasing the dietary share of ultra-processed foods may substantially improve diet quality and contribute to NCD prevention; this is a projection from cross-sectional associations rather than a tested intervention.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2799455061:m1",
+      "paper_id": "openalex:W2799455061",
+      "name": "NOVA-classified cross-sectional dietary nutrient profiling",
+      "description": "Cross-sectional analysis of four-day food diary data from the UK National Diet and Nutrition Survey, with foods classified by the NOVA system and nutrient content compared across ultra-processed food quintiles.",
+      "datasets": [
+        "UK National Diet and Nutrition Survey (2008-2014)"
+      ],
+      "conditions": [
+        "cross-sectional design",
+        "four-day food diary",
+        "NOVA food classification",
+        "quintiles of ultra-processed food consumption"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.805753Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

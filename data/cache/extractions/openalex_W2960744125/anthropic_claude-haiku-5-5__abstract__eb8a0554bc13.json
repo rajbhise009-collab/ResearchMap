@@ -1,0 +1,147 @@
+{
+  "paper_id": "openalex:W2960744125",
+  "claims": [
+    {
+      "id": "openalex:W2960744125:c1",
+      "paper_id": "openalex:W2960744125",
+      "text": "Equal predictive accuracy ensures that a score means the same thing for each group at issue.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2960744125:c2",
+      "paper_id": "openalex:W2960744125",
+      "text": "Equal predictive accuracy is ill-suited as a measure of fairness because fairness questions usually concern action rather than belief.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2960744125:c3",
+      "paper_id": "openalex:W2960744125",
+      "text": "Parity in the ratio of false positives to false negatives is a normatively significant measure.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2960744125:c4",
+      "paper_id": "openalex:W2960744125",
+      "text": "A lack of parity in the ratio of false positives to false negatives is not constitutive of unfairness.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2960744125:c5",
+      "paper_id": "openalex:W2960744125",
+      "text": "A lack of parity in the ratio of false positives to false negatives provides important reasons to suspect that unfairness exists.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2960744125:c6",
+      "paper_id": "openalex:W2960744125",
+      "text": "Improving the overall accuracy of algorithms will lessen the unfairness associated with lack of false positive to false negative ratio parity.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2960744125:c7",
+      "paper_id": "openalex:W2960744125",
+      "text": "Parity in both predictive accuracy and false positive or false negative rates is often impossible to achieve simultaneously.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2960744125:c8",
+      "paper_id": "openalex:W2960744125",
+      "text": "A common assumption that antidiscrimination law prohibits racial and other protected classifications in all contexts inhibits algorithm designers from making algorithms as fair and accurate as possible.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2960744125:c9",
+      "paper_id": "openalex:W2960744125",
+      "text": "Antidiscrimination law poses less of a barrier to the use of protected classifications in algorithm design than many assume.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2960744125:e1",
+      "claim_id": "openalex:W2960744125:c1",
+      "description": "Abstract: \"Equal predictive accuracy ensures that a score means the same thing for each group at issue.\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2960744125:e2",
+      "claim_id": "openalex:W2960744125:c2",
+      "description": "Abstract: \"Because questions of fairness usually relate to action not belief, this measure is ill-suited as a measure of fairness.\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2960744125:e3",
+      "claim_id": "openalex:W2960744125:c3",
+      "description": "Abstract: \"Second, this Article argues that parity in the ratio of false positives to false negatives is a normatively significant measure.\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2960744125:e4",
+      "claim_id": "openalex:W2960744125:c4",
+      "description": "Abstract: \"While a lack of parity in this dimension is not constitutive of unfairness...\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2960744125:e5",
+      "claim_id": "openalex:W2960744125:c5",
+      "description": "Abstract: \"...this measure provides important reasons to suspect that unfairness exists.\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2960744125:e6",
+      "claim_id": "openalex:W2960744125:c6",
+      "description": "Abstract: \"Interestingly, improving the accuracy of algorithms overall will lessen this unfairness.\"",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2960744125:e7",
+      "claim_id": "openalex:W2960744125:c7",
+      "description": "Abstract: \"Unfortunately, there is often no way to achieve parity in both these dimensions.\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2960744125:e8",
+      "claim_id": "openalex:W2960744125:c8",
+      "description": "Abstract: \"a common assumption that antidiscrimination law prohibits the use of racial and other protected classifications in all contexts is inhibiting those who design algorithms from making them as fair and accurate as possible.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2960744125:e9",
+      "claim_id": "openalex:W2960744125:c9",
+      "description": "Abstract: \"This Article's third contribution is to show that the law poses less of a barrier than many assume.\"",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2960744125:m1",
+      "paper_id": "openalex:W2960744125",
+      "name": "Conceptual, normative, and legal analysis",
+      "description": "Analytic argument comparing predictive-accuracy and error-rate fairness measures on conceptual, normative, and legal grounds; no empirical dataset is described in the abstract.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.668037Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

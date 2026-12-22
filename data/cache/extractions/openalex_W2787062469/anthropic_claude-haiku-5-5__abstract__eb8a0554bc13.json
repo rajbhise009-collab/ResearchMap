@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W2787062469",
+  "claims": [
+    {
+      "id": "openalex:W2787062469:c1",
+      "paper_id": "openalex:W2787062469",
+      "text": "Solution rates on the triangle of coins problem were determined by level of interactivity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787062469:c2",
+      "paper_id": "openalex:W2787062469",
+      "text": "The preceding ego depletion experience did not impact performance on the triangle of coins problem.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2787062469:c3",
+      "paper_id": "openalex:W2787062469",
+      "text": "Problem solving draws more on working memory the lower the degree of physical interaction with the task.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2787062469:e1",
+      "claim_id": "openalex:W2787062469:c1",
+      "description": "Solution rates were determined by level of interactivity (low vs. high interactivity environment).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2787062469:e2",
+      "claim_id": "openalex:W2787062469:c2",
+      "description": "Participants first engaged in a writing task inducing ego depletion; the preceding depletion experience did not impact performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2787062469:e3",
+      "claim_id": "openalex:W2787062469:c3",
+      "description": "Task ecologies involve working memory to a different degree: problem solving draws more on working memory the lower the degree of physical interaction.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2787062469:m1",
+      "paper_id": "openalex:W2787062469",
+      "name": "Ego depletion writing task followed by triangle of coins problem in low vs. high interactivity environments",
+      "description": "Participants completed a vigilance-based writing task to induce ego depletion, then solved the triangle of coins insight problem either with low interactivity (mental simulation) or high interactivity (physical model).",
+      "datasets": [],
+      "conditions": [
+        "low interactivity environment",
+        "high interactivity environment",
+        "ego depletion induced via writing task"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.725738Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

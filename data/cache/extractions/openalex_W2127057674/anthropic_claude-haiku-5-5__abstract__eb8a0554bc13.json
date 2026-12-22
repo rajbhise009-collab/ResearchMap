@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2127057674",
+  "claims": [
+    {
+      "id": "openalex:W2127057674:c1",
+      "paper_id": "openalex:W2127057674",
+      "text": "A gender-based stereotype-threat effect was found to influence performance on a test of mathematical and spatial ability among Latino and White college students.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127057674:c2",
+      "paper_id": "openalex:W2127057674",
+      "text": "An ethnicity-based stereotype-threat effect was found to influence performance on a test of mathematical and spatial ability.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127057674:c3",
+      "paper_id": "openalex:W2127057674",
+      "text": "The gender effect on test performance was qualified by ethnicity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127057674:c4",
+      "paper_id": "openalex:W2127057674",
+      "text": "The ethnicity effect on test performance was not qualified by gender.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127057674:c5",
+      "paper_id": "openalex:W2127057674",
+      "text": "The ethnicity of Latino women sensitized them to negative stereotypes about their gender, leading to a performance decrement when stereotype threat was activated.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127057674:c6",
+      "paper_id": "openalex:W2127057674",
+      "text": "The gender of Latino women did not sensitize them to negative stereotypes about their ethnicity, because both male and female Latinos evidenced ethnicity-based stereotype threat.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2127057674:e1",
+      "claim_id": "openalex:W2127057674:c1",
+      "description": "Laboratory experiment of 120 male and female, Latino and White college students; gender-based stereotype-threat effect found on a test of mathematical and spatial ability.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2127057674:e2",
+      "claim_id": "openalex:W2127057674:c2",
+      "description": "Both a gender-based and an ethnicity-based stereotype-threat effect were found in the 120-participant laboratory experiment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2127057674:e3",
+      "claim_id": "openalex:W2127057674:c3",
+      "description": "Closer inspection revealed that the gender effect was qualified by ethnicity.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2127057674:e4",
+      "claim_id": "openalex:W2127057674:c4",
+      "description": "The ethnicity effect was not qualified by gender.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2127057674:e5",
+      "claim_id": "openalex:W2127057674:c5",
+      "description": "Paper states the ethnicity of Latino women sensitized them to negative gender stereotypes, leading to a performance decrement in a stereotype-threat-activated context.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2127057674:e6",
+      "claim_id": "openalex:W2127057674:c6",
+      "description": "Both male and female Latinos evidenced ethnicity-based stereotype threat, indicating gender did not sensitize them to ethnicity stereotypes.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2127057674:m1",
+      "paper_id": "openalex:W2127057674",
+      "name": "Laboratory stereotype-threat experiment with diagnosticity instructions",
+      "description": "Laboratory experiment manipulating diagnosticity instructions, gender, and ethnicity, measuring performance on a math and spatial ability test.",
+      "datasets": [],
+      "conditions": [
+        "diagnosticity instructions",
+        "gender",
+        "ethnicity",
+        "120 male and female Latino and White college students"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.526144Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

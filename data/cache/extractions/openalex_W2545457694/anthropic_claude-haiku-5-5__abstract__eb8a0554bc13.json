@@ -1,0 +1,78 @@
+{
+  "paper_id": "openalex:W2545457694",
+  "claims": [
+    {
+      "id": "openalex:W2545457694:c1",
+      "paper_id": "openalex:W2545457694",
+      "text": "The article provides a multi-disciplinary assessment of the literature on privacy and security decision making.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2545457694:c2",
+      "paper_id": "openalex:W2545457694",
+      "text": "Soft paternalistic interventions that nudge users toward more beneficial privacy and security choices have potential benefits.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2545457694:c3",
+      "paper_id": "openalex:W2545457694",
+      "text": "Soft paternalistic nudge interventions for privacy and security have shortcomings.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2545457694:e1",
+      "claim_id": "openalex:W2545457694:c1",
+      "description": "Abstract: 'This article provides a multi-disciplinary assessment of the literature pertaining to privacy and security decision making.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2545457694:e2",
+      "claim_id": "openalex:W2545457694:c2",
+      "description": "Abstract: 'The article discusses potential benefits of those interventions...'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2545457694:e3",
+      "claim_id": "openalex:W2545457694:c3",
+      "description": "Abstract: '...highlights their shortcomings...'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2545457694:m1",
+      "paper_id": "openalex:W2545457694",
+      "name": "Multi-disciplinary literature assessment",
+      "description": "Survey-style review of research on privacy and security decision making and soft paternalistic nudge interventions.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2545457694:l1",
+      "paper_id": "openalex:W2545457694",
+      "text": "Nudge interventions for privacy and security have shortcomings as highlighted in the literature.",
+      "normalized_category": "intervention-shortcomings",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2545457694:f1",
+      "paper_id": "openalex:W2545457694",
+      "text": "Identify and address key ethical, design, and research challenges for nudges supporting privacy and security choices.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:07.513848Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

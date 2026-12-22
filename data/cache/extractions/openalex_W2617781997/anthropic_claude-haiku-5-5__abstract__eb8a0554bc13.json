@@ -1,0 +1,52 @@
+{
+  "paper_id": "openalex:W2617781997",
+  "claims": [
+    {
+      "id": "openalex:W2617781997:c1",
+      "paper_id": "openalex:W2617781997",
+      "text": "Discrimination can be formalized as the presence of an effect of a sensitive covariate on the outcome along certain causal pathways.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2617781997:c2",
+      "paper_id": "openalex:W2617781997",
+      "text": "The causal fairness formalization generalizes Pearl (2009).",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2617781997:c3",
+      "paper_id": "openalex:W2617781997",
+      "text": "A fair outcome model can be learned by solving a constrained optimization problem.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2617781997:c4",
+      "paper_id": "openalex:W2617781997",
+      "text": "Classical statistical inference encounters complications under the causal fairness view that require workarounds.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [],
+  "methodologies": [
+    {
+      "id": "openalex:W2617781997:m1",
+      "paper_id": "openalex:W2617781997",
+      "name": "Constrained optimization for fair outcome models",
+      "description": "Learns a fair outcome model by solving a constrained optimization problem grounded in causal pathway effects of sensitive covariates.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.659303Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

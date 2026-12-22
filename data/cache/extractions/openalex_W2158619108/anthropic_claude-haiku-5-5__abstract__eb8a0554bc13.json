@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2158619108",
+  "claims": [
+    {
+      "id": "openalex:W2158619108:c2",
+      "paper_id": "openalex:W2158619108",
+      "text": "The inverse association of Score 2 with total mortality was confirmed for total cardiovascular incidence and mortality",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2158619108:c3",
+      "paper_id": "openalex:W2158619108",
+      "text": "The inverse association of Score 2 with total mortality was confirmed for myocardial infarction incidence and mortality",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2158619108:c4",
+      "paper_id": "openalex:W2158619108",
+      "text": "Score 2 was not associated with stroke incidence or mortality",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2158619108:c5",
+      "paper_id": "openalex:W2158619108",
+      "text": "Generally, all three Mediterranean Diet Scores were inversely associated with the endpoints",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2158619108:c6",
+      "paper_id": "openalex:W2158619108",
+      "text": "Associations with Score 1 did not reach statistical significance",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2158619108:c7",
+      "paper_id": "openalex:W2158619108",
+      "text": "Score 3 was slightly more associated with the same outcomes than Score 2",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2158619108:c8",
+      "paper_id": "openalex:W2158619108",
+      "text": "All associations were resistant to adjustment for covariates related to potential CVD pathways, including blood lipids, blood pressure and weight change after 11 years of follow-up",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2158619108:e2",
+      "claim_id": "openalex:W2158619108:c8",
+      "description": "All associations were also resistant to adjustment for covariates related to potential CVD pathways, such as blood lipids, blood pressure and weight change after 11 years of follow-up",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2158619108:m1",
+      "paper_id": "openalex:W2158619108",
+      "name": "Mediterranean Diet Score cohort analysis with Cox proportional hazards model",
+      "description": "Adherence to a Mediterranean dietary pattern, scored three ways from 7-day food records, was tested against total mortality, cardiovascular incidence and mortality using Cox proportional hazards models adjusted for confounders.",
+      "datasets": [
+        "Danish MONICA 1982-83 population study (n=1849)"
+      ],
+      "conditions": [
+        "7-day food record diet assessment",
+        "follow-up of approximately 11 years",
+        "adjustment for confounders and CVD-pathway covariates"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2158619108:l1",
+      "paper_id": "openalex:W2158619108",
+      "text": "Associations with Score 1 did not reach statistical significance",
+      "normalized_category": "non-significant-association",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.017274Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

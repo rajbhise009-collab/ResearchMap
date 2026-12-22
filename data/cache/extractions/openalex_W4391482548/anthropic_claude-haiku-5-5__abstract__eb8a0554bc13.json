@@ -1,0 +1,127 @@
+{
+  "paper_id": "openalex:W4391482548",
+  "claims": [
+    {
+      "id": "openalex:W4391482548:c1",
+      "paper_id": "openalex:W4391482548",
+      "text": "Co-created supermarket nudging and pricing strategies did not produce a statistically significant average change in diet quality compared to control (β -1.1, 95% CI -3.8 to 1.7).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391482548:c2",
+      "paper_id": "openalex:W4391482548",
+      "text": "Co-created supermarket nudging and pricing strategies did not produce a statistically significant change in percentage healthy purchasing compared to control (β 0.7, 95% CI -2.7 to 4.0).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391482548:c3",
+      "paper_id": "openalex:W4391482548",
+      "text": "The mobile coaching intervention did not produce a statistically significant change in daily step count compared to control (β -124.0, 95% CI -723.1 to 475.1).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391482548:c4",
+      "paper_id": "openalex:W4391482548",
+      "text": "The intervention did not produce statistically significant average changes in any of the cardiometabolic risk markers compared to control.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391482548:c5",
+      "paper_id": "openalex:W4391482548",
+      "text": "Intervention-arm participants scored 0.3 points higher on supermarket customer satisfaction on average over time (95% CI 0.1 to 0.5).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391482548:c6",
+      "paper_id": "openalex:W4391482548",
+      "text": "Supermarket-level sales were unaffected by the intervention (β -0.0, 95% CI -0.0 to 0.0).",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4391482548:e1",
+      "claim_id": "openalex:W4391482548:c1",
+      "description": "Compared to the control arm, the intervention arm showed no statistically significant average changes over time in diet quality (β - 1.1 (95% CI - 3.8 to 1.7)).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4391482548:e2",
+      "claim_id": "openalex:W4391482548:c2",
+      "description": "no statistically significant average changes over time in ... percentage healthy purchasing (β 0.7 ( - 2.7 to 4.0)).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4391482548:e3",
+      "claim_id": "openalex:W4391482548:c3",
+      "description": "step count (β - 124.0 (- 723.1 to 475.1)) showed no statistically significant change; the mobile coaching intervention did not affect step count.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4391482548:e4",
+      "claim_id": "openalex:W4391482548:c4",
+      "description": "no statistically significant average changes over time in ... any of the cardiometabolic risk markers (lipid profile, HbA1c, waist circumference).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4391482548:e5",
+      "claim_id": "openalex:W4391482548:c5",
+      "description": "Participants in the intervention arm scored 0.3 points (0.1 to 0.5) higher on customer satisfaction on average over time.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4391482548:e6",
+      "claim_id": "openalex:W4391482548:c6",
+      "description": "Supermarket-level sales were unaffected (β - 0.0 (- 0.0 to 0.0)).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4391482548:m1",
+      "paper_id": "openalex:W4391482548",
+      "name": "Parallel cluster-randomised controlled supermarket trial with individual randomisation for walking coaching",
+      "description": "Supermarkets were cluster-randomised to co-created nudging and pricing strategies or none, and participants were then individually randomised to a step counter app control or step counter plus mobile coaching app arm, with outcomes analysed by linear mixed models and controlled interrupted time series.",
+      "datasets": [
+        "Regular shoppers aged 30-80 years in socially disadvantaged Netherlands neighbourhoods (N=361)"
+      ],
+      "conditions": [
+        "Nudges targeting 9% of supermarket products",
+        "Pricing strategies targeting 3% of products",
+        "Step counter app control versus step counter plus mobile coaching app",
+        "Follow-up at 3, 6, and 12 months"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4391482548:l1",
+      "paper_id": "openalex:W4391482548",
+      "text": "Nudges targeted only 9% of supermarket products and pricing strategies 3%, and predominantly targeted healthy products via nudges.",
+      "normalized_category": "limited-intervention-scope",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4391482548:f1",
+      "paper_id": "openalex:W4391482548",
+      "text": "Governmental policy measures are needed to ensure more impactful supermarket modifications that promote healthier purchases.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:07.546790Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

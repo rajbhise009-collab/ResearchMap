@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W1826201103",
+  "claims": [
+    {
+      "id": "openalex:W1826201103:c1",
+      "paper_id": "openalex:W1826201103",
+      "text": "The crude matched pair ratio estimate for any versus no daily alcohol drinking is 0.6 (95% confidence limits 0.4 to 0.7).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1826201103:c2",
+      "paper_id": "openalex:W1826201103",
+      "text": "After controlling for additional confounding variables, the risk ratio for any versus no daily alcohol consumption is 0.6 (0.5-0.8).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1826201103:c3",
+      "paper_id": "openalex:W1826201103",
+      "text": "The preventive effect of daily alcohol consumption on CHD is restricted to light drinkers, defined as those drinking less than or equal to 59.2 ml (2 oz) of alcohol daily.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1826201103:c4",
+      "paper_id": "openalex:W1826201103",
+      "text": "The data provide strong evidence against a causal role of daily alcohol consumption in fatal CHD.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1826201103:c5",
+      "paper_id": "openalex:W1826201103",
+      "text": "The data are consistent with a small preventive effect of any versus no daily drinking that is attributable only to light drinkers and not heavy drinkers.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1826201103:e1",
+      "claim_id": "openalex:W1826201103:c1",
+      "description": "Crude matched pair ratio estimate for any versus no daily drinking: 0.6 (95% confidence limits 0.4 to 0.7) across 568 CHD deaths and matched controls.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1826201103:e2",
+      "claim_id": "openalex:W1826201103:c2",
+      "description": "Risk ratio after controlling for additional confounding variables: 0.6 (0.5-0.8).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1826201103:e3",
+      "claim_id": "openalex:W1826201103:c3",
+      "description": "The preventive effect was restricted to light drinkers, defined as those who drank less than or equal to 59.2 ml (2 oz) of alcohol daily.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1826201103:e4",
+      "claim_id": "openalex:W1826201103:c4",
+      "description": "Abstract states: 'These data provide strong evidence against a causal role of daily alcohol consumption in fatal CHD.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1826201103:e5",
+      "claim_id": "openalex:W1826201103:c5",
+      "description": "Abstract states the data are 'consistent with a small preventive effect of any versus no daily drinking which is attributable only to light but not heavy drinkers.'",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1826201103:m1",
+      "paper_id": "openalex:W1826201103",
+      "name": "Matched case-control design with multivariable adjustment for confounders",
+      "description": "568 married white men who died from CHD were compared with an equal number of matched controls on daily alcohol consumption, with risk ratios estimated before and after controlling for additional confounders.",
+      "datasets": [
+        "568 married white men who died from coronary heart disease and an equal number of matched controls"
+      ],
+      "conditions": [
+        "Fatal coronary heart disease as outcome",
+        "Daily alcohol consumption as exposure",
+        "Light drinkers defined as <=59.2 ml (2 oz) alcohol daily"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.944431Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

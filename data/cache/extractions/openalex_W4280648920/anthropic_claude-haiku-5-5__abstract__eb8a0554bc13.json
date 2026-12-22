@@ -1,0 +1,123 @@
+{
+  "paper_id": "openalex:W4280648920",
+  "claims": [
+    {
+      "id": "openalex:W4280648920:c1",
+      "paper_id": "openalex:W4280648920",
+      "text": "Self-control motivation at the beginning of work predicted afternoon task performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4280648920:c2",
+      "paper_id": "openalex:W4280648920",
+      "text": "Depletion at midday predicted afternoon task performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4280648920:c3",
+      "paper_id": "openalex:W4280648920",
+      "text": "Self-reward in the afternoon counteracts the negative relationship between depletion and task performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4280648920:c4",
+      "paper_id": "openalex:W4280648920",
+      "text": "Morning aversive tasks had an indirect effect on task performance via depletion at noon, buffered by afternoon self-reward.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4280648920:c5",
+      "paper_id": "openalex:W4280648920",
+      "text": "Organizing in the afternoon was positively related to afternoon task performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4280648920:c6",
+      "paper_id": "openalex:W4280648920",
+      "text": "Meaning-related strategies in the afternoon were positively related to afternoon task performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4280648920:c7",
+      "paper_id": "openalex:W4280648920",
+      "text": "Self-control motivation is important for task performance, in addition to low depletion.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4280648920:e1",
+      "claim_id": "openalex:W4280648920:c1",
+      "description": "Multilevel path modeling of a 2-week diary study (N = 135 employees; n = 991 days) showed that self-control motivation at the beginning of work predicted afternoon task performance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4280648920:e2",
+      "claim_id": "openalex:W4280648920:c2",
+      "description": "Multilevel path modeling showed that depletion at midday predicted afternoon task performance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4280648920:e3",
+      "claim_id": "openalex:W4280648920:c3",
+      "description": "Multilevel path modeling showed that self-reward in the afternoon counteracts the negative relationship between depletion and task performance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4280648920:e4",
+      "claim_id": "openalex:W4280648920:c4",
+      "description": "Multilevel path modeling found an indirect effect from morning aversive tasks on task performance via depletion at noon, buffered by afternoon self-reward.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4280648920:e5",
+      "claim_id": "openalex:W4280648920:c5",
+      "description": "Multilevel path modeling showed that organizing in the afternoon was positively related to afternoon task performance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4280648920:e6",
+      "claim_id": "openalex:W4280648920:c6",
+      "description": "Multilevel path modeling showed that meaning-related strategies in the afternoon were positively related to afternoon task performance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4280648920:e7",
+      "claim_id": "openalex:W4280648920:c7",
+      "description": "Findings suggest that self-control motivation is important for task performance in addition to low depletion.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4280648920:m1",
+      "paper_id": "openalex:W4280648920",
+      "name": "Diary study with multilevel path modeling",
+      "description": "A 2-week diary study with three daily measurements analyzed using multilevel path modeling to test predictors of afternoon task performance.",
+      "datasets": [
+        "Diary data from 135 employees (991 days)"
+      ],
+      "conditions": [
+        "Three daily measurements over 2 weeks"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.758537Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

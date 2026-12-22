@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W7250201567",
+  "claims": [
+    {
+      "id": "openalex:W7250201567:c1",
+      "paper_id": "openalex:W7250201567",
+      "text": "The objective screen-time measurement path cuts the clear gap about three and a half times in the simulation.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250201567:c2",
+      "paper_id": "openalex:W7250201567",
+      "text": "The learned deep Q-network router does not outperform a tuned cascade baseline.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250201567:c3",
+      "paper_id": "openalex:W7250201567",
+      "text": "The objective measurement path's advantage over self-report widens as self-report miscalibrates.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250201567:c4",
+      "paper_id": "openalex:W7250201567",
+      "text": "Self-reported screen time correlates only moderately with device-logged screen time.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250201567:e1",
+      "claim_id": "openalex:W7250201567:c1",
+      "description": "Abstract reports the objective path cuts the clear gap about three and a half times, in a simulation study.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250201567:e2",
+      "claim_id": "openalex:W7250201567:c2",
+      "description": "Abstract states the learned router does not beat a tuned cascade, reported as a null result.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7250201567:e3",
+      "claim_id": "openalex:W7250201567:c3",
+      "description": "Abstract states the objective path's advantage over self-report widens sharply as self-report miscalibrates.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7250201567:e4",
+      "claim_id": "openalex:W7250201567:c4",
+      "description": "Abstract states self-reported screen time correlates only moderately with what devices log, with non-random error.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250201567:m1",
+      "paper_id": "openalex:W7250201567",
+      "name": "Deep Q-network screening simulation",
+      "description": "A deep Q-network learns whether a cheap self-report estimate suffices or an expensive objective measurement is needed under a fixed budget, within a simulated Markov decision process.",
+      "datasets": [],
+      "conditions": [
+        "simulation only",
+        "no real adolescent data",
+        "fixed generative model, MDP, reward, and baselines defined before training"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7250201567:l1",
+      "paper_id": "openalex:W7250201567",
+      "text": "The study is a simulation and no real adolescent data are claimed.",
+      "normalized_category": "simulation-only-no-real-data",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7250201567:l2",
+      "paper_id": "openalex:W7250201567",
+      "text": "The learned router does not beat a tuned cascade baseline.",
+      "normalized_category": "learned-router-no-advantage-over-baseline",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.314720Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

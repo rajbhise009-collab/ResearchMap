@@ -1,0 +1,75 @@
+{
+  "paper_id": "openalex:W3044211235",
+  "claims": [
+    {
+      "id": "openalex:W3044211235:c1",
+      "paper_id": "openalex:W3044211235",
+      "text": "FedML is an open research library and benchmark to facilitate federated learning algorithm development and fair performance comparison.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3044211235:c2",
+      "paper_id": "openalex:W3044211235",
+      "text": "FedML supports on-device training for edge devices.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3044211235:c3",
+      "paper_id": "openalex:W3044211235",
+      "text": "FedML supports distributed computing.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3044211235:c4",
+      "paper_id": "openalex:W3044211235",
+      "text": "FedML supports single-machine simulation.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3044211235:c5",
+      "paper_id": "openalex:W3044211235",
+      "text": "FedML provides reference baseline implementations of optimizers, models, and datasets.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [],
+  "methodologies": [
+    {
+      "id": "openalex:W3044211235:m1",
+      "paper_id": "openalex:W3044211235",
+      "name": "FedML",
+      "description": "An open federated learning research library and benchmark supporting on-device, distributed, and single-machine simulation computing paradigms with reference baseline implementations.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3044211235:l1",
+      "paper_id": "openalex:W3044211235",
+      "text": "Existing federated learning libraries cannot adequately support diverse algorithmic development.",
+      "normalized_category": "insufficient-algorithmic-diversity-support",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3044211235:l2",
+      "paper_id": "openalex:W3044211235",
+      "text": "Inconsistent dataset and model usage makes fair algorithm comparison challenging.",
+      "normalized_category": "inconsistent-benchmarking",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.671999Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W4323045140",
+  "claims": [
+    {
+      "id": "openalex:W4323045140:c1",
+      "paper_id": "openalex:W4323045140",
+      "text": "Perceived organizational support directly affected job performance when employees work in office.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4323045140:c2",
+      "paper_id": "openalex:W4323045140",
+      "text": "When employees work from home, perceived organizational support could not affect job performance directly.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4323045140:c3",
+      "paper_id": "openalex:W4323045140",
+      "text": "When employees work from home, perceived organizational support influences job performance indirectly through the separate mediating effects of job satisfaction and work engagement.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4323045140:e1",
+      "claim_id": "openalex:W4323045140:c1",
+      "description": "Study 1 was a questionnaire survey of 162 employees who work in office.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4323045140:e2",
+      "claim_id": "openalex:W4323045140:c2",
+      "description": "Study 2 was a questionnaire survey of 180 employees who work from home; perceived organizational support could not affect job performance directly.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4323045140:e3",
+      "claim_id": "openalex:W4323045140:c3",
+      "description": "Perceived organizational support could influence job performance indirectly through the separate mediating effects of job satisfaction and work engagement.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4323045140:m1",
+      "paper_id": "openalex:W4323045140",
+      "name": "Two-study questionnaire survey with chain mediation models",
+      "description": "Questionnaire surveys of office workers (n=162) and work-from-home employees (n=180) testing mediation of perceived organizational support effects on job performance via job satisfaction and work engagement.",
+      "datasets": [
+        "questionnaire survey of 162 office employees",
+        "questionnaire survey of 180 work-from-home employees"
+      ],
+      "conditions": [
+        "work in office",
+        "work from home",
+        "COVID-19 pandemic"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.458534Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

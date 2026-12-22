@@ -1,0 +1,148 @@
+{
+  "paper_id": "openalex:W2254685320",
+  "claims": [
+    {
+      "id": "openalex:W2254685320:c1",
+      "paper_id": "openalex:W2254685320",
+      "text": "Men who drank alcohol had lower mortality than men who did not drink.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2254685320:c2",
+      "paper_id": "openalex:W2254685320",
+      "text": "The lowest mortality among men was observed for light drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2254685320:c3",
+      "paper_id": "openalex:W2254685320",
+      "text": "Men drinking 60 ounces of alcohol per month or more had no greater mortality than nondrinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2254685320:c4",
+      "paper_id": "openalex:W2254685320",
+      "text": "Drinking by women was unrelated to subsequent mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2254685320:c5",
+      "paper_id": "openalex:W2254685320",
+      "text": "Liver cirrhosis accounted for 24 deaths that were related to alcohol use.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2254685320:c6",
+      "paper_id": "openalex:W2254685320",
+      "text": "More than half of the persons dying from liver cirrhosis reported drinking less than 60 ounces of alcohol per month at baseline.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2254685320:c7",
+      "paper_id": "openalex:W2254685320",
+      "text": "There was a very strong association of heavy alcohol consumption with stomach cancer.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2254685320:c8",
+      "paper_id": "openalex:W2254685320",
+      "text": "Heavy alcohol consumption was not associated with any cancer other than stomach cancer.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2254685320:e1",
+      "claim_id": "openalex:W2254685320:c1",
+      "description": "Men who drank had lower mortality than men who did not, unlike most other prospective studies (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2254685320:e2",
+      "claim_id": "openalex:W2254685320:c2",
+      "description": "The lowest mortality being for light drinkers (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2254685320:e3",
+      "claim_id": "openalex:W2254685320:c3",
+      "description": "Even men drinking 60 ounces of alcohol per month or more had no greater mortality than nondrinkers (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2254685320:e4",
+      "claim_id": "openalex:W2254685320:c4",
+      "description": "Drinking by women was unrelated to subsequent mortality (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2254685320:e5",
+      "claim_id": "openalex:W2254685320:c5",
+      "description": "Liver cirrhosis accounted for 24 deaths; although these were related to alcohol use (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2254685320:e6",
+      "claim_id": "openalex:W2254685320:c6",
+      "description": "More than half of the persons dying from this cause reported drinking less than 60 ounces of alcohol per month at baseline (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2254685320:e7",
+      "claim_id": "openalex:W2254685320:c7",
+      "description": "There was a very strong association of heavy alcohol consumption with stomach cancer (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2254685320:e8",
+      "claim_id": "openalex:W2254685320:c8",
+      "description": "But not with any other cancer (abstract).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2254685320:m1",
+      "paper_id": "openalex:W2254685320",
+      "name": "Prospective cohort study of alcohol consumption and mortality",
+      "description": "Alcohol histories collected at the second biennial examination (1950-1954) were followed for deaths over the next 22 years.",
+      "datasets": [
+        "Framingham, Massachusetts cohort (5,209 men and women)"
+      ],
+      "conditions": [
+        "Alcohol histories obtained at second biennial examination (1950-1954)",
+        "22-year mortality follow-up",
+        "Men: 2,106 with alcohol histories, 646 deaths",
+        "Women: 2,641 with alcohol histories, 521 deaths"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2254685320:l1",
+      "paper_id": "openalex:W2254685320",
+      "text": "For most alcohol-related causes, there were too few deaths to analyze.",
+      "normalized_category": "insufficient-statistical-power",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.254616Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

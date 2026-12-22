@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2004767797",
+  "claims": [
+    {
+      "id": "openalex:W2004767797:c1",
+      "paper_id": "openalex:W2004767797",
+      "text": "African Americans experienced significantly greater stereotype threat than Whites during an IQ testing situation.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2004767797:c2",
+      "paper_id": "openalex:W2004767797",
+      "text": "A marginally significant Race x Test Diagnosticity Condition interaction was obtained on Raven scores.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2004767797:c3",
+      "paper_id": "openalex:W2004767797",
+      "text": "The Race x Test Diagnosticity Condition interaction failed to reach conventional levels of statistical significance.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2004767797:c4",
+      "paper_id": "openalex:W2004767797",
+      "text": "The findings provide some support for the notion that stereotype threat compromises the intelligence test performance of African Americans.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2004767797:e1",
+      "claim_id": "openalex:W2004767797:c1",
+      "description": "Abstract reports support for Hypothesis 1, which stated that African Americans would experience significantly greater stereotype threat than Whites during an IQ testing situation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2004767797:e2",
+      "claim_id": "openalex:W2004767797:c2",
+      "description": "Abstract reports limited support for Hypothesis 2, in that a marginally significant Race x Test Diagnosticity Condition interaction was obtained.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2004767797:e3",
+      "claim_id": "openalex:W2004767797:c3",
+      "description": "Abstract states the interaction failed to reach conventional levels of statistical significance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2004767797:e4",
+      "claim_id": "openalex:W2004767797:c4",
+      "description": "Abstract describes the present findings as preliminary but providing some support for the notion that stereotype threat compromises intelligence test performance of African Americans.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2004767797:m1",
+      "paper_id": "openalex:W2004767797",
+      "name": "Stereotype threat experiment on Raven Advanced Progressive Matrices",
+      "description": "A single experiment comparing Raven APM scores of African Americans and Whites under test framings that were diagnostic or nondiagnostic of intelligence.",
+      "datasets": [],
+      "conditions": [
+        "African American vs White participants",
+        "Test framed as a measure of intelligence",
+        "Test framed as nonindicative of intelligence"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2004767797:l1",
+      "paper_id": "openalex:W2004767797",
+      "text": "Although preliminary, the present findings provide some support for the stereotype threat notion.",
+      "normalized_category": "preliminary-evidence",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2004767797:l2",
+      "paper_id": "openalex:W2004767797",
+      "text": "Support for Hypothesis 2 was limited: the Race x Test Diagnosticity Condition interaction was only marginally significant and did not reach conventional significance levels.",
+      "normalized_category": "weak-interaction-support",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.471957Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

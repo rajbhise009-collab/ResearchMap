@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W2129031886",
+  "claims": [
+    {
+      "id": "openalex:W2129031886:c1",
+      "paper_id": "openalex:W2129031886",
+      "text": "No consistent association was found between any semen variable and alcohol consumption in healthy men.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2129031886:c2",
+      "paper_id": "openalex:W2129031886",
+      "text": "A linear association was found between total alcohol consumption and total or free testosterone in both groups of men.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2129031886:c3",
+      "paper_id": "openalex:W2129031886",
+      "text": "Young and fertile men who consumed >20 units of alcohol per week had 24.6 pmol/l (95% CI 16.3-32.9) and 19.7 pmol/l (7.1-32.2) higher free testosterone, respectively, than men with a weekly intake between 1 and 10 units.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2129031886:c4",
+      "paper_id": "openalex:W2129031886",
+      "text": "Alcohol intake was not significantly associated with serum inhibin B, FSH or LH levels in either group of men.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2129031886:e1",
+      "claim_id": "openalex:W2129031886:c1",
+      "description": "We found no consistent association between any semen variable and alcohol consumption, which was low/moderate in this group (median weekly intake 8 units), either for total consumption or consumption by type of alcohol.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2129031886:e2",
+      "claim_id": "openalex:W2129031886:c2",
+      "description": "we found a linear association between total alcohol consumption and total or free testosterone in both groups of men.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2129031886:e3",
+      "claim_id": "openalex:W2129031886:c3",
+      "description": "Young and fertile men who consumed >20 units of alcohol per week had, respectively, 24.6 pmol/l (95% confidence interval 16.3-32.9) and 19.7 pmol/l (7.1-32.2) higher free testosterone than men with a weekly intake between 1 and 10 units.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2129031886:e4",
+      "claim_id": "openalex:W2129031886:c4",
+      "description": "Alcohol intake was not significantly associated with serum inhibin B, FSH or LH levels in either group of men.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2129031886:m1",
+      "paper_id": "openalex:W2129031886",
+      "name": "Coordinated international cross-sectional study with semen analysis and serum hormone assays",
+      "description": "Standardized-protocol cross-sectional study of 8344 men combining semen analysis, serum reproductive hormone measurement, and a questionnaire on weekly alcohol intake.",
+      "datasets": [
+        "1872 fertile men aged 18-45 from four European cities and four US states",
+        "6472 young men aged 18-28 from six European countries"
+      ],
+      "conditions": [
+        "Alcohol intake recalled for the week prior to visit",
+        "Semen quality and serum reproductive hormones measured"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2129031886:l1",
+      "paper_id": "openalex:W2129031886",
+      "text": "The participation rate was low (20-30%), although higher than in most previous semen quality studies.",
+      "normalized_category": "low-participation-rate",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2129031886:l2",
+      "paper_id": "openalex:W2129031886",
+      "text": "The cross-sectional design and recall of alcohol intake in the previous week, used as a marker of intake up to 3 months before, may have caused misclassification of exposure.",
+      "normalized_category": "cross-sectional-design-exposure-misclassification",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2129031886:l3",
+      "paper_id": "openalex:W2129031886",
+      "text": "Unmeasured confounders, including diet, exercise, stress, occupation and risk-taking behavior, cannot be excluded.",
+      "normalized_category": "unmeasured-confounding",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2129031886:l4",
+      "paper_id": "openalex:W2129031886",
+      "text": "The authors cannot address the risk of high alcohol consumption of longer duration or binge drinking on semen quality and male reproductive hormones.",
+      "normalized_category": "untested-heavy-and-binge-drinking",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.193222Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

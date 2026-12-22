@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W4399293749",
+  "claims": [
+    {
+      "id": "openalex:W4399293749:c1",
+      "paper_id": "openalex:W4399293749",
+      "text": "UPF consumption is associated with a number of negative health consequences",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399293749:c2",
+      "paper_id": "openalex:W4399293749",
+      "text": "UPFs are proposed to contribute to non-communicable diseases such as obesity and cardiovascular disease",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399293749:c3",
+      "paper_id": "openalex:W4399293749",
+      "text": "UPFs are hypothesized to affect the body in multiple ways, including by inducing changes in the gut microbiome",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399293749:c4",
+      "paper_id": "openalex:W4399293749",
+      "text": "Reaching and implementing a consensus on a UPF classification system is difficult",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4399293749:e1",
+      "claim_id": "openalex:W4399293749:c1",
+      "description": "Despite some differences in methodology between studies, results often associate UPF consumption with a number of negative health consequences.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4399293749:e2",
+      "claim_id": "openalex:W4399293749:c2",
+      "description": "Their proposed contribution to non-communicable diseases such as obesity and cardiovascular disease is supported by numerous studies.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4399293749:e3",
+      "claim_id": "openalex:W4399293749:c4",
+      "description": "There are attempts to standardize a UPF classification system; however, reaching and implementing a consensus is difficult.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4399293749:m1",
+      "paper_id": "openalex:W4399293749",
+      "name": "Narrative review",
+      "description": "Narrative review of research on UPF effects on the gut microbiome and of NOVA classification use in RCTs and observational studies.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4399293749:l1",
+      "paper_id": "openalex:W4399293749",
+      "text": "Despite some differences in methodology between studies, results often associate UPF consumption with negative health consequences",
+      "normalized_category": "methodological-heterogeneity-across-studies",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W4399293749:l2",
+      "paper_id": "openalex:W4399293749",
+      "text": "Reaching and implementing a consensus on a UPF classification system is difficult",
+      "normalized_category": "lack-of-classification-consensus",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4399293749:f1",
+      "paper_id": "openalex:W4399293749",
+      "text": "Future studies focusing on the mechanisms by which UPFs affect the body, including through the microbiome and metabolome, will be essential to refine understanding of UPF effects on human health",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.974599Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,107 @@
+{
+  "paper_id": "openalex:W2056244142",
+  "claims": [
+    {
+      "id": "openalex:W2056244142:c1",
+      "paper_id": "openalex:W2056244142",
+      "text": "A high consumption of green and yellow vegetables is associated with a significant decline in stomach cancer risk (RR=0.4, 95% CI 0.2-0.9).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2056244142:c2",
+      "paper_id": "openalex:W2056244142",
+      "text": "A high consumption of fresh foods (fruit, cuttle fish, tofu, and potatoes) is associated with reductions in stomach cancer risk of between 40 and 50%, but these associations were not statistically significant.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2056244142:c3",
+      "paper_id": "openalex:W2056244142",
+      "text": "A high consumption of processed meat significantly increases stomach cancer risk (RR=2.7, 95% CI 1.0-7.4).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2056244142:c4",
+      "paper_id": "openalex:W2056244142",
+      "text": "Frequent use of cooking oil significantly increases stomach cancer risk (RR=4.0, 95% CI 1.3-11.8).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2056244142:c5",
+      "paper_id": "openalex:W2056244142",
+      "text": "A high consumption of pickled food and traditional soups increases stomach cancer risk, but not significantly.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2056244142:c6",
+      "paper_id": "openalex:W2056244142",
+      "text": "A diet high in salt and low in vitamins may be associated with an increase in stomach cancer.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2056244142:e1",
+      "claim_id": "openalex:W2056244142:c1",
+      "description": "Cox proportional hazards regression controlling for age, sex, smoking and other dietary factors: RR=0.4, 95% CI=0.2-0.9 for high green and yellow vegetable consumption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2056244142:e2",
+      "claim_id": "openalex:W2056244142:c2",
+      "description": "Reductions of between 40 and 50% were observed with high consumption of fresh foods (fruit, cuttle fish, tofu, and potatoes), but these associations were not statistically significant.",
+      "strength": 0.3
+    },
+    {
+      "id": "openalex:W2056244142:e3",
+      "claim_id": "openalex:W2056244142:c3",
+      "description": "Cox proportional hazards regression: RR=2.7, 95% CI=1.0-7.4 for high processed meat consumption.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2056244142:e4",
+      "claim_id": "openalex:W2056244142:c4",
+      "description": "Cox proportional hazards regression: RR=4.0, 95% CI=1.3-11.8 for frequent cooking oil use.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2056244142:e5",
+      "claim_id": "openalex:W2056244142:c5",
+      "description": "High consumption of pickled food and traditional soups increased risk, but not significantly.",
+      "strength": 0.3
+    },
+    {
+      "id": "openalex:W2056244142:e6",
+      "claim_id": "openalex:W2056244142:c6",
+      "description": "The findings suggest that a diet high in salt and low in vitamins may be associated with an increase in stomach cancer.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2056244142:m1",
+      "paper_id": "openalex:W2056244142",
+      "name": "Cox proportional hazards regression cohort analysis",
+      "description": "Prospective cohort follow-up of over 13,000 subjects (139,390 person-years, 116 stomach cancer deaths) using Cox proportional hazards regression to estimate relative risks of dietary factors.",
+      "datasets": [],
+      "conditions": [
+        "Adjusted for age, sex, smoking and other dietary factors"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.975341Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

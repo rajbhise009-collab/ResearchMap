@@ -1,0 +1,41 @@
+{
+  "paper_id": "openalex:W2023523906",
+  "claims": [
+    {
+      "id": "openalex:W2023523906:c1",
+      "paper_id": "openalex:W2023523906",
+      "text": "Inquiring about ethnicity and gender did not have statistically and practically significant effects on test performance of Black, female, or other subgroups of students taking standardized tests in actual test administrations.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2023523906:e1",
+      "claim_id": "openalex:W2023523906:c1",
+      "description": "This inquiry did not have any effects on the test performance of Black, female, or other subgroups of students that were both statistically and practically significant.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2023523906:m1",
+      "paper_id": "openalex:W2023523906",
+      "name": "Field experiments on operational standardized tests",
+      "description": "Field experiments asking students about ethnicity and gender before taking operational tests, comparing performance across subgroups.",
+      "datasets": [
+        "Advanced Placement Calculus AB Examination",
+        "Computerized Placement Tests"
+      ],
+      "conditions": [
+        "actual test administrations",
+        "ethnicity and gender inquiry versus no inquiry"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.481673Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

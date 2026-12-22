@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W3084116308",
+  "claims": [
+    {
+      "id": "openalex:W3084116308:c1",
+      "paper_id": "openalex:W3084116308",
+      "text": "Before the Covid-19 pandemic there were no gender differences in self-rated work productivity and job satisfaction among dual-career parents working from home.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3084116308:c2",
+      "paper_id": "openalex:W3084116308",
+      "text": "During the Covid-19 lockdown, women reported lower work productivity than men.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3084116308:c3",
+      "paper_id": "openalex:W3084116308",
+      "text": "During the Covid-19 lockdown, women reported lower job satisfaction than men.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3084116308:c4",
+      "paper_id": "openalex:W3084116308",
+      "text": "The Covid-19 pandemic increased women's housework and childcare beyond a threshold, thereby creating a gender gap in work productivity and job satisfaction.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3084116308:e1",
+      "claim_id": "openalex:W3084116308:c1",
+      "description": "Findings: before the Covid-19 pandemic, there were no gender differences in self-rated work productivity and job satisfaction (sample of 286 US-resident full-time employees from dual-career families).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3084116308:e2",
+      "claim_id": "openalex:W3084116308:c2",
+      "description": "Findings: during the lockdown, women reported lower work productivity and job satisfaction than men.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3084116308:e3",
+      "claim_id": "openalex:W3084116308:c3",
+      "description": "Findings: during the lockdown, women reported lower work productivity and job satisfaction than men.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3084116308:e4",
+      "claim_id": "openalex:W3084116308:c4",
+      "description": "Originality/value: the Covid-19 pandemic increased women's housework and childcare beyond a threshold, thereby creating a gender gap in work productivity and job satisfaction.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3084116308:m1",
+      "paper_id": "openalex:W3084116308",
+      "name": "Retrospective self-report survey of dual-career couples working from home",
+      "description": "Participants reported work productivity and job satisfaction before and since Covid-19 lockdowns, with gender comparisons among 286 US-resident full-time employees.",
+      "datasets": [
+        "Sample of 286 US-resident full-time employees from opposite-sex dual-career families"
+      ],
+      "conditions": [
+        "Working from home since Covid-19 lockdowns started",
+        "Opposite-sex dual-career households",
+        "Retrospective reporting of pre-Covid measures"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3084116308:l1",
+      "paper_id": "openalex:W3084116308",
+      "text": "Participants retrospectively reported their work productivity and job satisfaction before Covid-19, although systematic gender differences in retrospective reports are unlikely.",
+      "normalized_category": "retrospective-self-report",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3084116308:l2",
+      "paper_id": "openalex:W3084116308",
+      "text": "The authors only sampled opposite-sex dual career parents.",
+      "normalized_category": "sample-restricted-to-opposite-sex-dual-career",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3084116308:f1",
+      "paper_id": "openalex:W3084116308",
+      "text": "Future research needs to examine the effects of lockdowns on women and men in other types of households.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.372113Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

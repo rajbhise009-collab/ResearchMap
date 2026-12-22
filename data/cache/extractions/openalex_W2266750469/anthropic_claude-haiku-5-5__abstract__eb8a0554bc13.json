@@ -1,0 +1,145 @@
+{
+  "paper_id": "openalex:W2266750469",
+  "claims": [
+    {
+      "id": "openalex:W2266750469:c1",
+      "paper_id": "openalex:W2266750469",
+      "text": "In both follow-up periods, there was a positive relation between rate of alcohol consumption and noncoronary heart disease death not assignable to any specific cause.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2266750469:c2",
+      "paper_id": "openalex:W2266750469",
+      "text": "Coronary heart disease death was not associated with drinking during the initial follow-up.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2266750469:c3",
+      "paper_id": "openalex:W2266750469",
+      "text": "Coronary heart disease death was negatively associated with drinking in the later follow-up.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2266750469:c4",
+      "paper_id": "openalex:W2266750469",
+      "text": "All-cause mortality was positively associated with alcohol consumption in the earlier follow-up, because of greater cigarette use among drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2266750469:c5",
+      "paper_id": "openalex:W2266750469",
+      "text": "All-cause mortality was not positively associated with alcohol consumption in the later follow-up.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2266750469:c6",
+      "paper_id": "openalex:W2266750469",
+      "text": "There was a significant positive relation of drinking to deaths from liver cirrhosis.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2266750469:c7",
+      "paper_id": "openalex:W2266750469",
+      "text": "There was a significant positive relation of drinking to deaths from diabetes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2266750469:c8",
+      "paper_id": "openalex:W2266750469",
+      "text": "There was no significant relation of drinking to deaths from motor vehicle accidents.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2266750469:e1",
+      "claim_id": "openalex:W2266750469:c1",
+      "description": "Abstract: In both periods, there was a positive relation between the rate of alcohol consumption and noncoronary heart disease death, not assignable to any specific cause.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2266750469:e2",
+      "claim_id": "openalex:W2266750469:c2",
+      "description": "Abstract: Coronary heart disease death was not associated with drinking during the initial follow-up but was negatively associated with drinking in the later follow-up.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2266750469:e3",
+      "claim_id": "openalex:W2266750469:c3",
+      "description": "Abstract: Coronary heart disease death was ... negatively associated with drinking in the later follow-up.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2266750469:e4",
+      "claim_id": "openalex:W2266750469:c4",
+      "description": "Abstract: All-cause mortality was positively associated with alcohol consumption in the earlier follow-up, because of the greater cigarette use among drinkers, but not in the later follow-up.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2266750469:e5",
+      "claim_id": "openalex:W2266750469:c5",
+      "description": "Abstract: All-cause mortality was ... not positively associated with alcohol consumption in the later follow-up.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2266750469:e6",
+      "claim_id": "openalex:W2266750469:c6",
+      "description": "Abstract: There was a significant positive relation of drinking to deaths from liver cirrhosis and diabetes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2266750469:e7",
+      "claim_id": "openalex:W2266750469:c7",
+      "description": "Abstract: There was a significant positive relation of drinking to deaths from liver cirrhosis and diabetes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2266750469:e8",
+      "claim_id": "openalex:W2266750469:c8",
+      "description": "Abstract: There was a significant positive relation of drinking to deaths from liver cirrhosis and diabetes but not to deaths from motor vehicle accidents.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2266750469:m1",
+      "paper_id": "openalex:W2266750469",
+      "name": "Albany Study prospective cohort analysis",
+      "description": "Prospective cohort of 1,910 employed men aged 38-55 followed in two periods (1953-1954 to 1971-1972, and after 1971-1972) to relate alcohol consumption to cause-specific mortality.",
+      "datasets": [
+        "Albany Study cohort (1,910 employed men aged 38-55)"
+      ],
+      "conditions": [
+        "Two follow-up periods: 1953-1954 to 1971-1972 and after 1971-1972"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2266750469:l1",
+      "paper_id": "openalex:W2266750469",
+      "text": "Cigarette use among drinkers confounds the earlier all-cause mortality association with alcohol consumption.",
+      "normalized_category": "confounding-by-smoking",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.026203Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

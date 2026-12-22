@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W4402864109",
+  "claims": [
+    {
+      "id": "openalex:W4402864109:c1",
+      "paper_id": "openalex:W4402864109",
+      "text": "Before COVID-19, remote workers answered 12 percent fewer calls per hour than on-site workers.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402864109:c2",
+      "paper_id": "openalex:W4402864109",
+      "text": "After offices closed, the productivity gap between remote and on-site workers narrowed by 4 percent.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402864109:c3",
+      "paper_id": "openalex:W4402864109",
+      "text": "Formerly on-site workers' call quality declined after offices closed.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402864109:c4",
+      "paper_id": "openalex:W4402864109",
+      "text": "Formerly on-site workers' promotion rates declined after offices closed.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402864109:c5",
+      "paper_id": "openalex:W4402864109",
+      "text": "Even with everyone remote, an 8 percent productivity gap persisted, indicating negative selection into remote jobs.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402864109:c6",
+      "paper_id": "openalex:W4402864109",
+      "text": "Savings in reduced turnover and office rents could outweigh remote work's negative productivity impact.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402864109:c7",
+      "paper_id": "openalex:W4402864109",
+      "text": "Savings from reduced turnover and office rents would not outweigh the costs of attracting less productive workers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4402864109:e1",
+      "claim_id": "openalex:W4402864109:c1",
+      "description": "Abstract: Before COVID-19, remote workers answered 12 percent fewer calls per hour than on-site workers.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4402864109:e2",
+      "claim_id": "openalex:W4402864109:c2",
+      "description": "Abstract: After offices closed, the productivity gap narrowed by 4 percent.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4402864109:e3",
+      "claim_id": "openalex:W4402864109:c3",
+      "description": "Abstract: formerly on-site workers' call quality and promotion rates declined.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4402864109:e4",
+      "claim_id": "openalex:W4402864109:c4",
+      "description": "Abstract: formerly on-site workers' call quality and promotion rates declined.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4402864109:e5",
+      "claim_id": "openalex:W4402864109:c5",
+      "description": "Abstract: Even with everyone remote, an 8 percent productivity gap persisted, indicating negative selection into remote jobs.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4402864109:e6",
+      "claim_id": "openalex:W4402864109:c6",
+      "description": "Abstract: A cost-benefit analysis indicates savings in reduced turnover and office rents could outweigh remote work's negative productivity impact but not the costs of attracting less productive workers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4402864109:e7",
+      "claim_id": "openalex:W4402864109:c7",
+      "description": "Abstract: A cost-benefit analysis indicates savings ... could outweigh remote work's negative productivity impact but not the costs of attracting less productive workers.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4402864109:m1",
+      "paper_id": "openalex:W4402864109",
+      "name": "Within-firm productivity decomposition of remote work",
+      "description": "Decomposes remote-work productivity effects and selection in a Fortune 500 firm's call-center setting before and after office closures, plus a cost-benefit analysis.",
+      "datasets": [
+        "Fortune 500 firm call-center worker records"
+      ],
+      "conditions": [
+        "Pre-COVID-19 period",
+        "Post-office-closure period",
+        "All-remote condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.497266Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

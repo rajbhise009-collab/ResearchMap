@@ -1,0 +1,166 @@
+{
+  "paper_id": "openalex:W2067949126",
+  "claims": [
+    {
+      "id": "openalex:W2067949126:c1",
+      "paper_id": "openalex:W2067949126",
+      "text": "Urinary sodium excretion was nonlinearly associated with all-cause mortality in patients with type 1 diabetes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2067949126:c2",
+      "paper_id": "openalex:W2067949126",
+      "text": "Individuals with the highest daily urinary sodium excretion had reduced survival.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2067949126:c3",
+      "paper_id": "openalex:W2067949126",
+      "text": "Individuals with the lowest daily urinary sodium excretion had reduced survival.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2067949126:c4",
+      "paper_id": "openalex:W2067949126",
+      "text": "The association between urinary sodium excretion and all-cause mortality was independent of age, sex, diabetes duration, CKD severity, established cardiovascular disease, and systolic blood pressure.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2067949126:c5",
+      "paper_id": "openalex:W2067949126",
+      "text": "126 patients (4.5%) developed ESRD during follow-up.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2067949126:c6",
+      "paper_id": "openalex:W2067949126",
+      "text": "Urinary sodium excretion was inversely associated with the cumulative incidence of ESRD.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2067949126:c7",
+      "paper_id": "openalex:W2067949126",
+      "text": "Individuals with the lowest sodium excretion had the highest cumulative incidence of ESRD.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2067949126:c8",
+      "paper_id": "openalex:W2067949126",
+      "text": "Causality between sodium intake and mortality or ESRD has not been demonstrated.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2067949126:e1",
+      "claim_id": "openalex:W2067949126:c1",
+      "description": "Urinary sodium excretion was nonlinearly associated with all-cause mortality, determined by Cox regression in 2,807 adults followed for median 10 years with 217 deaths (7.7%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2067949126:e2",
+      "claim_id": "openalex:W2067949126:c2",
+      "description": "Individuals with the highest daily urinary sodium excretion, as well as the lowest, had reduced survival.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2067949126:e3",
+      "claim_id": "openalex:W2067949126:c3",
+      "description": "Individuals with the highest daily urinary sodium excretion, as well as the lowest, had reduced survival.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2067949126:e4",
+      "claim_id": "openalex:W2067949126:c4",
+      "description": "This association was independent age, sex, duration of diabetes, the presence and severity of chronic kidney disease (eGFR and log albumin excretion rate), the presence of established cardiovascular disease, and systolic blood pressure.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2067949126:e5",
+      "claim_id": "openalex:W2067949126:c5",
+      "description": "During follow-up, 126 patients developed ESRD (4.5%).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2067949126:e6",
+      "claim_id": "openalex:W2067949126:c6",
+      "description": "Urinary sodium excretion was inversely associated with the cumulative incidence of ESRD, analyzed by competing risk modeling.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2067949126:e7",
+      "claim_id": "openalex:W2067949126:c7",
+      "description": "Individuals with the lowest sodium excretion had the highest cumulative incidence of ESRD.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2067949126:e8",
+      "claim_id": "openalex:W2067949126:c8",
+      "description": "Although we have not demonstrated causality, these findings support the calls for caution before applying salt restriction universally.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2067949126:m1",
+      "paper_id": "openalex:W2067949126",
+      "name": "FinnDiane nationwide multicenter prospective cohort with 24-h urinary sodium",
+      "description": "Adults with type 1 diabetes without ESRD were enrolled and prospectively followed, with baseline sodium estimated from a 24-hour urine collection.",
+      "datasets": [
+        "FinnDiane Study"
+      ],
+      "conditions": [
+        "Enrollment 1998-2002",
+        "Adults with type 1 diabetes without ESRD at baseline",
+        "Median follow-up 10 years"
+      ]
+    },
+    {
+      "id": "openalex:W2067949126:m2",
+      "paper_id": "openalex:W2067949126",
+      "name": "Cox regression and competing risk modeling",
+      "description": "All-cause mortality predictors were assessed by Cox regression and ESRD by competing risk modeling.",
+      "datasets": [
+        "FinnDiane Study"
+      ],
+      "conditions": [
+        "Adjusted for age, sex, diabetes duration, CKD, cardiovascular disease, and systolic blood pressure"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2067949126:l1",
+      "paper_id": "openalex:W2067949126",
+      "text": "Although we have not demonstrated causality, the findings are associational.",
+      "normalized_category": "observational-causality",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2067949126:f1",
+      "paper_id": "openalex:W2067949126",
+      "text": "Clinical trials must be performed in diabetic patients to formally test the utility and risk of sodium restriction in this setting.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:50:59.977112Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

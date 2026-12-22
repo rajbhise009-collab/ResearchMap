@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W2792720753",
+  "claims": [
+    {
+      "id": "openalex:W2792720753:c1",
+      "paper_id": "openalex:W2792720753",
+      "text": "Ultra-processed food intake was associated with higher overall cancer risk (hazard ratio 1.12 per 10% increment in proportion of ultra-processed food in the diet, 95% CI 1.06 to 1.18; P for trend<0.001)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792720753:c2",
+      "paper_id": "openalex:W2792720753",
+      "text": "Ultra-processed food intake was associated with higher breast cancer risk (hazard ratio 1.11 per 10% increment, 95% CI 1.02 to 1.22; P for trend=0.02)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792720753:c3",
+      "paper_id": "openalex:W2792720753",
+      "text": "The overall and breast cancer associations with ultra-processed food intake remained statistically significant after adjustment for markers of dietary nutritional quality (lipid, sodium, and carbohydrate intakes and/or a Western pattern derived by principal component analysis)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792720753:c4",
+      "paper_id": "openalex:W2792720753",
+      "text": "A 10% increase in the proportion of ultra-processed foods in the diet was associated with a significant increase of greater than 10% in risks of overall and breast cancer",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792720753:c5",
+      "paper_id": "openalex:W2792720753",
+      "text": "Further studies are needed to better understand the relative effect of the various dimensions of processing (nutritional composition, food additives, contact materials, and neoformed contaminants) in these associations",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2792720753:e1",
+      "claim_id": "openalex:W2792720753:c1",
+      "description": "Results: n=2228 cases; hazard ratio for a 10% increment in the proportion of ultra-processed food in the diet 1.12 (95% CI 1.06 to 1.18); P for trend<0.001, from a multivariable Cox model in 104 980 NutriNet-Santé participants",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2792720753:e2",
+      "claim_id": "openalex:W2792720753:c2",
+      "description": "Results: n=739 breast cancer cases; hazard ratio 1.11 (1.02 to 1.22); P for trend=0.02",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2792720753:e3",
+      "claim_id": "openalex:W2792720753:c3",
+      "description": "Results: these results remained statistically significant after adjustment for several markers of the nutritional quality of the diet (lipid, sodium, and carbohydrate intakes and/or a Western pattern derived by principal component analysis)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2792720753:e4",
+      "claim_id": "openalex:W2792720753:c4",
+      "description": "Conclusions: a 10% increase in the proportion of ultra-processed foods in the diet was associated with a significant increase of greater than 10% in risks of overall and breast cancer",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2792720753:m1",
+      "paper_id": "openalex:W2792720753",
+      "name": "Prospective population-based cohort with multivariable Cox proportional hazard models",
+      "description": "Dietary intake from repeated 24-hour dietary records, categorised by NOVA classification, related to overall, breast, prostate, and colorectal cancer risk in the NutriNet-Santé cohort.",
+      "datasets": [
+        "NutriNet-Santé cohort (French, 104 980 participants, 2009-17)"
+      ],
+      "conditions": [
+        "Participants aged at least 18 years (median age 42.8 years)",
+        "Adjusted for known cancer risk factors",
+        "Adjusted for markers of nutritional quality (lipid, sodium, carbohydrate intakes and/or Western dietary pattern)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2792720753:l1",
+      "paper_id": "openalex:W2792720753",
+      "text": "Relative effects of the various dimensions of processing (nutritional composition, food additives, contact materials, neoformed contaminants) on these associations are not yet understood",
+      "normalized_category": "processing-dimension-confounding",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2792720753:f1",
+      "paper_id": "openalex:W2792720753",
+      "text": "Further studies to better understand the relative effect of nutritional composition, food additives, contact materials, and neoformed contaminants in the ultra-processed food and cancer associations",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.804071Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

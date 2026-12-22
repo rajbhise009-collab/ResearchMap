@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W2131478479",
+  "claims": [
+    {
+      "id": "openalex:W2131478479:c1",
+      "paper_id": "openalex:W2131478479",
+      "text": "Highest consumers of the Southern dietary pattern experienced a 56% higher hazard of acute coronary heart disease compared with lowest quartile (HR 1.56; 95% CI 1.17-2.08; P for trend=0.003) after adjustment for sociodemographics, lifestyle factors, and energy intake",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2131478479:c2",
+      "paper_id": "openalex:W2131478479",
+      "text": "The association of the Southern dietary pattern with acute CHD was attenuated after adding anthropometric and medical history variables (HR 1.37; 95% CI 1.01-1.85; P=0.036)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2131478479:c4",
+      "paper_id": "openalex:W2131478479",
+      "text": "A dietary pattern characteristic of the southern United States was associated with greater hazard of CHD in a sample of white and black adults in diverse regions of the United States",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2131478479:e1",
+      "claim_id": "openalex:W2131478479:c1",
+      "description": "After adjustment for sociodemographics, lifestyle factors, and energy intake, highest consumers of the Southern pattern experienced a 56% higher hazard of acute CHD (comparing quartile 4 with quartile 1: hazard ratio, 1.56; 95% confidence interval, 1.17-2.08; P for trend across quartiles=0.003)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2131478479:e2",
+      "claim_id": "openalex:W2131478479:c2",
+      "description": "Adding anthropometric and medical history variables to the model attenuated the association somewhat (hazard ratio, 1.37; 95% confidence interval, 1.01-1.85; P=0.036)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2131478479:e4",
+      "claim_id": "openalex:W2131478479:c4",
+      "description": "A dietary pattern characteristic of the southern United States was associated with greater hazard of CHD in this sample of white and black adults in diverse regions of the United States",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2131478479:m1",
+      "paper_id": "openalex:W2131478479",
+      "name": "Factor analysis with Cox proportional hazards regression in REGARDS",
+      "description": "Dietary patterns were derived by factor analysis and their quartile consumption was related to hazard of incident acute CHD (nonfatal MI and acute CHD death) using Cox regression with varying covariate adjustment.",
+      "datasets": [
+        "Reasons for Geographic and Racial Differences in Stroke (REGARDS) study"
+      ],
+      "conditions": [
+        "White and black adults aged 45 years or older",
+        "Enrolled 2003-2007",
+        "Median follow-up 5.8 years",
+        "536 acute CHD events"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.006037Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

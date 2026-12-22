@@ -1,0 +1,55 @@
+{
+  "paper_id": "openalex:W2735927922",
+  "claims": [
+    {
+      "id": "openalex:W2735927922:c4",
+      "paper_id": "openalex:W2735927922",
+      "text": "National household availability of ultra-processed foods was significantly positively associated with national prevalence of obesity among adults.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2735927922:c6",
+      "paper_id": "openalex:W2735927922",
+      "text": "The study used an ecological, cross-sectional design based on national household budget surveys conducted between 1991 and 2008 and national obesity surveys undertaken near the budget survey time.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2735927922:e4",
+      "claim_id": "openalex:W2735927922:c4",
+      "description": "A significant positive association was found between national household availability of ultra-processed foods and national prevalence of obesity among adults.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2735927922:e6",
+      "claim_id": "openalex:W2735927922:c6",
+      "description": "DESIGN: Ecological, cross-sectional study. SUBJECTS: Estimates of ultra-processed foods calculated from national household budget surveys conducted between 1991 and 2008. Estimates of obesity prevalence obtained from national surveys undertaken near the budget survey time.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2735927922:m1",
+      "paper_id": "openalex:W2735927922",
+      "name": "Ecological cross-sectional analysis of NOVA food group household availability and national obesity prevalence",
+      "description": "National household budget survey estimates of NOVA food group availability were analysed against national obesity prevalence estimates using an ecological cross-sectional design with adjustment for national covariates.",
+      "datasets": [
+        "National household budget surveys (1991-2008)",
+        "National obesity prevalence surveys"
+      ],
+      "conditions": [
+        "Nineteen European countries",
+        "Adjustment for national income, physical inactivity, smoking, obesity measure type, and time lag"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.795656Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

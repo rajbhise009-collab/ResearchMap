@@ -1,0 +1,127 @@
+{
+  "paper_id": "openalex:W7249806554",
+  "claims": [
+    {
+      "id": "openalex:W7249806554:c1",
+      "paper_id": "openalex:W7249806554",
+      "text": "The share of paid days worked at home reached 25.97% in June 2026, compared with 7.15% in December 2019.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249806554:c2",
+      "paper_id": "openalex:W7249806554",
+      "text": "The baseline association between changes in the work-from-home share and quarterly productivity growth is positive but imprecise.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249806554:c3",
+      "paper_id": "openalex:W7249806554",
+      "text": "The post-2022Q1 subsample estimate of the association between work-from-home share changes and productivity growth is close to zero.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249806554:c4",
+      "paper_id": "openalex:W7249806554",
+      "text": "Interaction tests across six candidate break dates give no clear evidence of a change in slope.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249806554:c5",
+      "paper_id": "openalex:W7249806554",
+      "text": "Work location has persisted after the pandemic.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249806554:c6",
+      "paper_id": "openalex:W7249806554",
+      "text": "Quarterly national data have limits for establishing a stable productivity relationship.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7249806554:e1",
+      "claim_id": "openalex:W7249806554:c1",
+      "description": "The share of paid days worked at home reached 25.97% in June 2026, compared with 7.15% in December 2019.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7249806554:e2",
+      "claim_id": "openalex:W7249806554:c2",
+      "description": "The baseline association between changes in the work-from-home share and quarterly productivity growth is positive but imprecise.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7249806554:e3",
+      "claim_id": "openalex:W7249806554:c3",
+      "description": "The post-2022Q1 subsample estimate is close to zero.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7249806554:e4",
+      "claim_id": "openalex:W7249806554:c4",
+      "description": "Interaction tests across six candidate break dates give no clear evidence of a change in slope.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7249806554:e5",
+      "claim_id": "openalex:W7249806554:c5",
+      "description": "These findings document persistence in work location.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7249806554:e6",
+      "claim_id": "openalex:W7249806554:c6",
+      "description": "These findings show the limits of quarterly national data for establishing a stable productivity relationship.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7249806554:m1",
+      "paper_id": "openalex:W7249806554",
+      "name": "Quarterly regression with calendar-aware HAC covariance and Student-t inference",
+      "description": "Regresses quarterly U.S. nonfarm business labor productivity growth on changes in the work-from-home share of paid days, using comparable quarters from 2020Q4 to 2026Q1 with HAC standard errors and Student-t reference inference, plus subsample and structural break interaction tests.",
+      "datasets": [
+        "Public survey estimates of work-from-home share",
+        "Bureau of Labor Statistics productivity, hours and unemployment series"
+      ],
+      "conditions": [
+        "Comparable quarters 2020Q4 to 2026Q1",
+        "Post-2022Q1 subsample",
+        "Six candidate break dates"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7249806554:l1",
+      "paper_id": "openalex:W7249806554",
+      "text": "The baseline association is imprecise.",
+      "normalized_category": "imprecise-estimates",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7249806554:l2",
+      "paper_id": "openalex:W7249806554",
+      "text": "Quarterly national data show limits for establishing a stable productivity relationship.",
+      "normalized_category": "limits-of-quarterly-national-data",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.524289Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

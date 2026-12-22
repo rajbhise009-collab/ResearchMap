@@ -1,5 +1,5 @@
 {
-  "n": 19419,
+  "n": 19424,
   "items": [
     {
       "from_claim_id": "openalex:W2109129984:c7",
@@ -232884,6 +232884,66 @@
       "b_text": "Highest versus lowest dietary fiber intake was associated with statistically significant reductions in relative risk of stroke (RR = 0.83-0.93)",
       "source": "bulk_grow",
       "explanation": "Claim A concerns myristic acid intake and coronary heart disease risk, while Claim B concerns dietary fiber intake and stroke risk, so they address different exposures and outcomes and neither contradicts nor supports the other."
+    },
+    {
+      "from_claim_id": "openalex:W2119546263:c3",
+      "to_claim_id": "openalex:W4409952720:c3",
+      "similarity": null,
+      "shared_terms": 3,
+      "a_paper_id": "openalex:W2119546263",
+      "a_text": "Intake of dietary fiber is inversely related to cancer.",
+      "b_paper_id": "openalex:W4409952720",
+      "b_text": "Spline regression indicated a stable linear negative relationship between dietary fiber intake and stroke risk (nonlinear P=0.566).",
+      "source": "bulk_grow",
+      "explanation": "Claim A concerns dietary fiber and cancer incidence, while Claim B concerns dietary fiber and stroke risk, so they address different outcomes and do not contradict or support each other."
+    },
+    {
+      "from_claim_id": "openalex:W2127287605:c3",
+      "to_claim_id": "openalex:W2553787900:c14",
+      "similarity": null,
+      "shared_terms": 5,
+      "a_paper_id": "openalex:W2127287605",
+      "a_text": "A 5% of energy increment in linoleic acid intake replacing energy from saturated fat is associated with a 9% lower risk of coronary heart disease events (RR 0.91; 95% CI 0.87-0.96).",
+      "b_paper_id": "openalex:W2553787900",
+      "b_text": "Replacing 1% energy from 16:0 with whole grain carbohydrates was associated with a hazard ratio of coronary heart disease of 0.90 (95% CI 0.83 to 0.97; P=0.01).",
+      "source": "bulk_grow",
+      "explanation": "Both claims concern coronary heart disease and dietary fat substitution, but they address different exposures (linoleic acid replacing saturated fat versus 16:0 palmitic acid replacing whole grain carbohydrates) with different comparators, so they neither contradict nor support each other."
+    },
+    {
+      "from_claim_id": "openalex:W2127427274:c6",
+      "to_claim_id": "openalex:W2610334342:c1",
+      "similarity": null,
+      "shared_terms": 5,
+      "a_paper_id": "openalex:W2127427274",
+      "a_text": "The apo B/apo AI ratio shows a coronary heart disease hazard ratio (1.49) similar to the non-HDL-C/HDL-C ratio (1.50).",
+      "b_paper_id": "openalex:W2610334342",
+      "b_text": "After adjustment for known risk factors, the highest fifth of estimated gluten intake had a multivariable hazard ratio for coronary heart disease of 0.95 (95% CI 0.88 to 1.02; P for trend=0.29).",
+      "source": "bulk_grow",
+      "explanation": "Claim A concerns apolipoprotein and lipid ratios predicting coronary heart disease, while Claim B concerns dietary gluten intake and coronary heart disease; both involve CHD but address different exposures and do not assert the same or conflicting findings about the same construct."
+    },
+    {
+      "from_claim_id": "openalex:W2609639720:c1",
+      "to_claim_id": "openalex:W4206571140:c4",
+      "similarity": null,
+      "shared_terms": 3,
+      "a_paper_id": "openalex:W2609639720",
+      "a_text": "A prudent dietary pattern is significantly associated with decreased risk of all-cause mortality in Japanese adults (HR 0.82, 95% CI 0.77 to 0.86, highest vs lowest quartile).",
+      "b_paper_id": "openalex:W4206571140",
+      "b_text": "Overall PDI was not significantly associated with all-cause mortality (HR 0.96, 95% CI 0.78-1.18).",
+      "source": "bulk_grow",
+      "explanation": "Claim A concerns a prudent dietary pattern in Japanese adults showing a significant inverse association, while Claim B concerns the Plant-based Diet Index (PDI) with a non-significant association; these are different dietary exposures from different papers, so they neither contradict nor support each other."
+    },
+    {
+      "from_claim_id": "openalex:W3112509457:c7",
+      "to_claim_id": "openalex:W7242642669:c5",
+      "similarity": null,
+      "shared_terms": 2,
+      "a_paper_id": "openalex:W3112509457",
+      "a_text": "Beer/cider drinkers had higher liver cirrhosis risk (HR 1.36; 95% CI 1.06-1.74) compared to red wine drinkers.",
+      "b_paper_id": "openalex:W7242642669",
+      "b_text": "Among males, low drinkers with RSOD showed no statistically significant increase in risk of cardiovascular disease or stroke mortality compared to never drinkers.",
+      "source": "bulk_grow",
+      "explanation": "Claim A compares beer/cider drinkers to red wine drinkers for liver cirrhosis risk, while Claim B addresses cardiovascular and stroke mortality in low drinkers with RSOD versus never drinkers, so they concern different exposures, comparators, and outcomes and neither contradicts nor supports the other."
     }
   ]
 }

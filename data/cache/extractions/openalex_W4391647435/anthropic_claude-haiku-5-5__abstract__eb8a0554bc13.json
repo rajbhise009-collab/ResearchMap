@@ -1,0 +1,114 @@
+{
+  "paper_id": "openalex:W4391647435",
+  "claims": [
+    {
+      "id": "openalex:W4391647435:c1",
+      "paper_id": "openalex:W4391647435",
+      "text": "Social media use is associated with poor sleep and mental health issues in youth",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391647435:c2",
+      "paper_id": "openalex:W4391647435",
+      "text": "Cross-sectional and longitudinal cohort studies demonstrated negative impacts of social media use on sleep and mental health",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391647435:c3",
+      "paper_id": "openalex:W4391647435",
+      "text": "There is preliminary evidence of potential benefits of social media use, especially during the COVID period with social restrictions",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391647435:c4",
+      "paper_id": "openalex:W4391647435",
+      "text": "Limited longitudinal research has hindered establishing directionality and causality among social media use, sleep, and mental health",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4391647435:e1",
+      "claim_id": "openalex:W4391647435:c1",
+      "description": "Previous literature tends to support that SMU is associated with poor sleep and mental health issues in youth, despite some conflicting findings.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4391647435:e2",
+      "claim_id": "openalex:W4391647435:c2",
+      "description": "Both cross-sectional and longitudinal cohort studies demonstrated the negative impacts of SMU on sleep and mental health.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4391647435:e3",
+      "claim_id": "openalex:W4391647435:c3",
+      "description": "with preliminary evidence indicating potential benefits especially during the COVID period at which social restriction was common.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W4391647435:e4",
+      "claim_id": "openalex:W4391647435:c4",
+      "description": "However, the limited longitudinal research has hindered the establishment of directionality and causality in the association among SMU, sleep, and mental health.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4391647435:m1",
+      "paper_id": "openalex:W4391647435",
+      "name": "Scoping review",
+      "description": "Scoping review summarizing studies published within the past 3 years on social media use and sleep and mental health in youth, including underlying mechanisms.",
+      "datasets": [],
+      "conditions": [
+        "studies published within the past 3 years",
+        "youth population"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4391647435:l1",
+      "paper_id": "openalex:W4391647435",
+      "text": "The limited longitudinal research has hindered the establishment of directionality and causality in the association among SMU, sleep, and mental health",
+      "normalized_category": "lack-of-longitudinal-evidence",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W4391647435:l2",
+      "paper_id": "openalex:W4391647435",
+      "text": "Conflicting findings exist in previous literature on SMU and youth sleep and mental health",
+      "normalized_category": "conflicting-prior-findings",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4391647435:f1",
+      "paper_id": "openalex:W4391647435",
+      "text": "Implement cohort studies with representative samples to investigate directionality and causality among SMU, sleep, and mental health",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4391647435:f2",
+      "paper_id": "openalex:W4391647435",
+      "text": "Use validated questionnaires and objective measurements in future research",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4391647435:f3",
+      "paper_id": "openalex:W4391647435",
+      "text": "Design randomized controlled interventional trials to reduce overall and problematic SMU and enhance sleep and mental health outcomes in youth",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:05.251065Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

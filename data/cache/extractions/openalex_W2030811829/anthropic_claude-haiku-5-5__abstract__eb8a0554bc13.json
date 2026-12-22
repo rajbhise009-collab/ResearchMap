@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W2030811829",
+  "claims": [
+    {
+      "id": "openalex:W2030811829:c1",
+      "paper_id": "openalex:W2030811829",
+      "text": "Current cigarette smoking was significantly associated with increased risk of systemic lupus erythematosus compared with nonsmoking (OR 3.06, 95% CI 1.86-5.03).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030811829:c2",
+      "paper_id": "openalex:W2030811829",
+      "text": "Higher level of exposure to cigarette smoke was associated with higher risk of systemic lupus erythematosus.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030811829:c3",
+      "paper_id": "openalex:W2030811829",
+      "text": "Inhalation of cigarette smoke was associated with increased systemic lupus erythematosus risk (OR 3.73, 95% CI 1.46-9.94 for moderate inhalation).",
+      "type": "finding",
+      "confidence": 0.92,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030811829:c4",
+      "paper_id": "openalex:W2030811829",
+      "text": "Deep inhalation of cigarette smoke was associated with increased systemic lupus erythematosus risk (OR 3.06, 95% CI 1.81-5.15).",
+      "type": "finding",
+      "confidence": 0.92,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030811829:c5",
+      "paper_id": "openalex:W2030811829",
+      "text": "Light/moderate alcohol consumption was associated with a protective effect on systemic lupus erythematosus risk (OR 0.38, 95% CI 0.19-0.76).",
+      "type": "finding",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030811829:c6",
+      "paper_id": "openalex:W2030811829",
+      "text": "The risks of systemic lupus erythematosus were similar for non-beer drinkers and beer drinkers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030811829:c7",
+      "paper_id": "openalex:W2030811829",
+      "text": "Light/moderate alcohol consumption was inversely associated with systemic lupus erythematosus risk irrespective of the type of alcoholic beverage.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2030811829:e1",
+      "claim_id": "openalex:W2030811829:c1",
+      "description": "Compared with nonsmoking, current smoking was significantly associated with increased risk of SLE (OR 3.06, 95% CI 1.86-5.03) among 171 SLE cases and 492 female Japanese controls, using unconditional logistic regression with covariate adjustment.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2030811829:e2",
+      "claim_id": "openalex:W2030811829:c2",
+      "description": "The higher the level of exposure to cigarette smoke, the higher the risk of SLE.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2030811829:e3",
+      "claim_id": "openalex:W2030811829:c3",
+      "description": "Inhalation was associated with increased SLE risk (OR 3.73, 95% CI 1.46-9.94 for moderate inhalation).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2030811829:e4",
+      "claim_id": "openalex:W2030811829:c4",
+      "description": "Inhalation was associated with increased SLE risk (OR 3.06, 95% CI 1.81-5.15 for deep inhalation).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2030811829:e5",
+      "claim_id": "openalex:W2030811829:c5",
+      "description": "Light/moderate alcohol consumption had a protective effect on SLE risk (OR 0.38, 95% CI 0.19-0.76).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2030811829:e6",
+      "claim_id": "openalex:W2030811829:c6",
+      "description": "As for beer, the risks for non-beer drinkers and beer drinkers were similar.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2030811829:e7",
+      "claim_id": "openalex:W2030811829:c7",
+      "description": "Conclusion: light/moderate alcohol consumption was inversely associated with SLE risk, irrespective of the type of alcoholic beverage.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2030811829:m1",
+      "paper_id": "openalex:W2030811829",
+      "name": "Case-control study with unconditional logistic regression",
+      "description": "Case-control study comparing smoking and drinking exposures between SLE cases and healthy controls, with ORs computed by unconditional logistic regression adjusted for covariates.",
+      "datasets": [
+        "171 SLE cases and 492 healthy controls, female Japanese subjects"
+      ],
+      "conditions": [
+        "Adjusted for several covariates"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2030811829:l1",
+      "paper_id": "openalex:W2030811829",
+      "text": "Additional studies are warranted to confirm these findings.",
+      "normalized_category": "needs-replication",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2030811829:f1",
+      "paper_id": "openalex:W2030811829",
+      "text": "Additional studies are warranted to confirm these findings.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.114374Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

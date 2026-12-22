@@ -1,0 +1,117 @@
+{
+  "paper_id": "openalex:W7238777468",
+  "claims": [
+    {
+      "id": "openalex:W7238777468:c1",
+      "paper_id": "openalex:W7238777468",
+      "text": "The bifactor model provided the strongest overall fit among one-factor, two-factor, and bifactor CFA models of the MSGMS.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238777468:c2",
+      "paper_id": "openalex:W7238777468",
+      "text": "The bifactor diagnostic indices provided mixed evidence regarding the strength of the general mathematics-specific mindset factor.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238777468:c3",
+      "paper_id": "openalex:W7238777468",
+      "text": "The MSGMS showed theoretically consistent associations with motivation-related constructs.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238777468:c4",
+      "paper_id": "openalex:W7238777468",
+      "text": "The MSGMS was significantly associated with expected course grades after accounting for the domain-general growth mindset measure, providing preliminary evidence of incremental validity.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7238777468:e1",
+      "claim_id": "openalex:W7238777468:c1",
+      "description": "Dimensional structure evaluated by comparing one-factor, two-factor, and bifactor CFA models using the pooled sample (n = 383); the bifactor model provided the strongest overall fit.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7238777468:e2",
+      "claim_id": "openalex:W7238777468:c2",
+      "description": "Abstract states the bifactor diagnostic indices provided mixed evidence regarding the strength of the general factor.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7238777468:e3",
+      "claim_id": "openalex:W7238777468:c3",
+      "description": "Correlation analyses restricted to the developmental mathematics subsample (n = 277) showed theoretically consistent associations with motivation-related constructs.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7238777468:e4",
+      "claim_id": "openalex:W7238777468:c4",
+      "description": "Regression analyses in the developmental mathematics subsample (n = 277) showed significant association with expected course grades after accounting for the domain-general growth mindset measure.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7238777468:m1",
+      "paper_id": "openalex:W7238777468",
+      "name": "Comparative confirmatory factor analysis (one-factor, two-factor, bifactor)",
+      "description": "Compares one-factor, two-factor, and bifactor CFA models of the adapted Mathematics-Specific Growth Mindset Scale to determine dimensional structure.",
+      "datasets": [
+        "Pooled undergraduate sample (n = 383) at a Midwestern university"
+      ],
+      "conditions": [
+        "Pooled sample with available MSGMS data",
+        "Heterogeneous CFA sample"
+      ]
+    },
+    {
+      "id": "openalex:W7238777468:m2",
+      "paper_id": "openalex:W7238777468",
+      "name": "Correlation and regression analyses of MSGMS validity",
+      "description": "Examines associations of the MSGMS with motivation-related constructs and expected course grades, controlling for the domain-general growth mindset measure, to assess incremental validity.",
+      "datasets": [
+        "Developmental mathematics subsample (n = 277) of undergraduate students"
+      ],
+      "conditions": [
+        "Restricted to developmental mathematics subsample",
+        "Cross-sectional self-report design"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7238777468:l1",
+      "paper_id": "openalex:W7238777468",
+      "text": "The CFA sample is heterogeneous, combining developmental mathematics students with educational psychology and upper-level mathematics students.",
+      "normalized_category": "sample-heterogeneity",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7238777468:l2",
+      "paper_id": "openalex:W7238777468",
+      "text": "The study uses a cross-sectional, self-report design, which constrains the preliminary evidence on measurement properties.",
+      "normalized_category": "cross-sectional-self-report-design",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7238777468:l3",
+      "paper_id": "openalex:W7238777468",
+      "text": "The bifactor diagnostic indices provide mixed evidence regarding the strength of the general factor.",
+      "normalized_category": "ambiguous-general-factor-evidence",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.801110Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

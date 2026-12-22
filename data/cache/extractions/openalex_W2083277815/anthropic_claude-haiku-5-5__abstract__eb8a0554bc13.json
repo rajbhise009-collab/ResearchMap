@@ -1,0 +1,56 @@
+{
+  "paper_id": "openalex:W2083277815",
+  "claims": [
+    {
+      "id": "openalex:W2083277815:c1",
+      "paper_id": "openalex:W2083277815",
+      "text": "Athletes in a state of ego depletion do not perform up to their capabilities.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083277815:c2",
+      "paper_id": "openalex:W2083277815",
+      "text": "Autonomously exerted self-control is less detrimental for subsequent self-control performance in sports than forced self-control exertion.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083277815:c3",
+      "paper_id": "openalex:W2083277815",
+      "text": "Participants in the autonomy-supportive condition performed significantly better under pressure than participants in the controlling condition on tennis serve accuracy.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2083277815:e1",
+      "claim_id": "openalex:W2083277815:c3",
+      "description": "A one-way between-groups ANOVA revealed that participants from the autonomy-supportive condition performed significantly better under pressure than did participants from the controlling condition (n = 19 per group).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2083277815:m1",
+      "paper_id": "openalex:W2083277815",
+      "name": "Between-subjects autonomy manipulation with tennis serve pressure task",
+      "description": "Autonomy was manipulated via instructions in a primary self-control task across autonomy-supportive, neutral, and controlling conditions, followed by tennis serves under high-pressure conditions measured for accuracy.",
+      "datasets": [],
+      "conditions": [
+        "autonomy-supportive instructions",
+        "neutral instructions",
+        "controlling instructions",
+        "high-pressure serving"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.687323Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

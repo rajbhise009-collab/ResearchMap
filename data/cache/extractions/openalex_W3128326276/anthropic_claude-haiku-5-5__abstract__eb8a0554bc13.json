@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W3128326276",
+  "claims": [
+    {
+      "id": "openalex:W3128326276:c1",
+      "paper_id": "openalex:W3128326276",
+      "text": "Resource depletion slowed comprehension of unfamiliar metaphors and similes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128326276:c2",
+      "paper_id": "openalex:W3128326276",
+      "text": "Resource depletion had little or no impact on comprehension of highly familiar metaphors and similes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128326276:c3",
+      "paper_id": "openalex:W3128326276",
+      "text": "Comprehension of both similes and metaphors shifts from automatic to controlled processing as familiarity decreases.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128326276:c4",
+      "paper_id": "openalex:W3128326276",
+      "text": "The Categorization model proposes that metaphor comprehension relies on an automatic categorization process regardless of familiarity.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128326276:c5",
+      "paper_id": "openalex:W3128326276",
+      "text": "The Career of Metaphor model proposes that as familiarity declines, metaphor comprehension shifts from categorization to comparison, a controlled effortful process.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128326276:c6",
+      "paper_id": "openalex:W3128326276",
+      "text": "Both the Categorization and Career of Metaphor models assume that similes, regardless of familiarity, are understood through controlled comparison processes.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3128326276:e1",
+      "claim_id": "openalex:W3128326276:c1",
+      "description": "Abstract: 'For both tropes, resource depletion slowed comprehension of unfamiliar expressions' across two experiments using a Stroop-based depletion manipulation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3128326276:e2",
+      "claim_id": "openalex:W3128326276:c2",
+      "description": "Abstract: resource depletion 'had no little-or-no impact on highly familiar expressions' for both metaphors and similes.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3128326276:e3",
+      "claim_id": "openalex:W3128326276:c3",
+      "description": "Abstract: 'Our results suggest that comprehension of both similes and metaphors shifts from automatic to controlled processing as familiarity decreases.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3128326276:e4",
+      "claim_id": "openalex:W3128326276:c4",
+      "description": "Abstract describes the Categorization model (Glucksberg, 2003) as proposing automatic categorization regardless of familiarity.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W3128326276:e5",
+      "claim_id": "openalex:W3128326276:c5",
+      "description": "Abstract describes the Career of Metaphor model (Bowdle & Gentner, 2005) as proposing a shift from categorization to comparison as familiarity declines.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W3128326276:e6",
+      "claim_id": "openalex:W3128326276:c6",
+      "description": "Abstract states that both models assume similes, regardless of familiarity, are understood through controlled comparison processes.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3128326276:m1",
+      "paper_id": "openalex:W3128326276",
+      "name": "Stroop-based resource depletion paradigm",
+      "description": "Resource depletion was induced with a Stroop task before measuring metaphor and simile comprehension across familiar and unfamiliar expressions in two experiments.",
+      "datasets": [
+        "Katz et al. (1988) normed metaphor database"
+      ],
+      "conditions": [
+        "resource depletion",
+        "no depletion comparison",
+        "familiar expressions",
+        "unfamiliar expressions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.750617Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

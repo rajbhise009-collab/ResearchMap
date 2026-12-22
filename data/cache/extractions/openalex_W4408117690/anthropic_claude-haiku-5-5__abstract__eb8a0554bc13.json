@@ -1,0 +1,128 @@
+{
+  "paper_id": "openalex:W4408117690",
+  "claims": [
+    {
+      "id": "openalex:W4408117690:c1",
+      "paper_id": "openalex:W4408117690",
+      "text": "Highest versus lowest UPF consumption is associated with a 15% increased risk of all-cause mortality (HR = 1.15, 95% CI 1.09-1.22; I2 = 83.0%)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408117690:c2",
+      "paper_id": "openalex:W4408117690",
+      "text": "Each 10% increment in UPF consumption is associated with a 10% higher risk of all-cause mortality (HR = 1.10, 95% CI 1.04-1.16; I2 = 91.0%)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408117690:c3",
+      "paper_id": "openalex:W4408117690",
+      "text": "Dose-response analysis shows a positive linear association between UPF consumption and all-cause mortality (Pdose-response < 0.001)",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408117690:c4",
+      "paper_id": "openalex:W4408117690",
+      "text": "Sex distribution partially explains heterogeneity in the association, with a higher risk of all-cause mortality in males",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408117690:c5",
+      "paper_id": "openalex:W4408117690",
+      "text": "Subgroup and sensitivity analyses indicate findings consistent with the main results",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408117690:c6",
+      "paper_id": "openalex:W4408117690",
+      "text": "Evidence strengthens the link between higher UPF consumption and increased all-cause mortality risk",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4408117690:e1",
+      "claim_id": "openalex:W4408117690:c1",
+      "description": "RESULTS: Compared to the lowest, participants with the highest UPF consumption had a 15% increased risk of all-cause mortality (HR = 1.15, 95% CI 1.09-1.22; I2 = 83.0%).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4408117690:e2",
+      "claim_id": "openalex:W4408117690:c2",
+      "description": "a 10% higher risk of all-cause mortality was detected with each 10% increment in UPF consumption (HR = 1.10, 95% CI 1.04-1.16; I2 = 91.0%).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4408117690:e3",
+      "claim_id": "openalex:W4408117690:c3",
+      "description": "Dose-response analysis showed a positive linear association (Pdose-response < 0.001).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4408117690:e4",
+      "claim_id": "openalex:W4408117690:c4",
+      "description": "meta-regression analyses suggested sex distributions partially explained heterogeneity, with a higher risk of all-cause mortality in males.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4408117690:e5",
+      "claim_id": "openalex:W4408117690:c5",
+      "description": "subgroups and sensitivity analyses indicated consistent findings.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4408117690:e6",
+      "claim_id": "openalex:W4408117690:c6",
+      "description": "incorporating a greater number of newly published cohort studies using NOVA classification with the largest sample size to date, strengthens the evidence linking higher UPF consumption to increased all-cause mortality risk.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4408117690:m1",
+      "paper_id": "openalex:W4408117690",
+      "name": "Updated systematic review and dose-response meta-analysis of prospective cohort studies",
+      "description": "Random-effect dose-response meta-analysis of prospective cohorts assessing NOVA-defined UPF consumption and all-cause mortality, using hazard ratios.",
+      "datasets": [
+        "PubMed",
+        "Embase",
+        "Cochrane Library"
+      ],
+      "conditions": [
+        "Studies published until July 2, 2024",
+        "Prospective cohort studies using NOVA classification",
+        "18 studies with 1,148,387 participants (173,107 deaths)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4408117690:l1",
+      "paper_id": "openalex:W4408117690",
+      "text": "Substantial heterogeneity across included studies (I2 = 83.0% and 91.0%)",
+      "normalized_category": "heterogeneity",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4408117690:f1",
+      "paper_id": "openalex:W4408117690",
+      "text": "Dietary guidelines and policies for limiting UPF consumption worldwide should be encouraged",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:00.042707Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

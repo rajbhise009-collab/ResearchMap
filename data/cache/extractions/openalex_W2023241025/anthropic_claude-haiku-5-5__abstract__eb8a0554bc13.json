@@ -1,0 +1,66 @@
+{
+  "paper_id": "openalex:W2023241025",
+  "claims": [
+    {
+      "id": "openalex:W2023241025:c1",
+      "paper_id": "openalex:W2023241025",
+      "text": "Women underperformed men on a managerial in-basket task in the masculine sex role-typed condition.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2023241025:c2",
+      "paper_id": "openalex:W2023241025",
+      "text": "Women did not underperform men on a managerial in-basket task in the feminine sex role-typed condition.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2023241025:c3",
+      "paper_id": "openalex:W2023241025",
+      "text": "The stereotype threat effect on women's managerial task performance was moderated by masculine gender role identification.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2023241025:e1",
+      "claim_id": "openalex:W2023241025:c1",
+      "description": "As hypothesized, women underperformed men in the masculine sex role-typed condition, but not in the feminine sex role-typed condition.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2023241025:e2",
+      "claim_id": "openalex:W2023241025:c2",
+      "description": "As hypothesized, women underperformed men in the masculine sex role-typed condition, but not in the feminine sex role-typed condition.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2023241025:e3",
+      "claim_id": "openalex:W2023241025:c3",
+      "description": "These effects were moderated by masculine gender role identification, thus establishing a boundary condition for the stereotype threat effect.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2023241025:m1",
+      "paper_id": "openalex:W2023241025",
+      "name": "Laboratory simulation with managerial in-basket task",
+      "description": "Male and female participants performed a managerial in-basket task under a stereotypically masculine or feminine sex role-typed condition, with gender role identification examined as a moderator.",
+      "datasets": [],
+      "conditions": [
+        "masculine sex role-typed condition",
+        "feminine sex role-typed condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.480924Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

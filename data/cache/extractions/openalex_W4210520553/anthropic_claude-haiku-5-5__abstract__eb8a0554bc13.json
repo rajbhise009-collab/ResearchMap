@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W4210520553",
+  "claims": [
+    {
+      "id": "openalex:W4210520553:c1",
+      "paper_id": "openalex:W4210520553",
+      "text": "The organizational climate has a negative and significant effect on job stress.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210520553:c2",
+      "paper_id": "openalex:W4210520553",
+      "text": "Job stress has a negative impact on employee performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210520553:c3",
+      "paper_id": "openalex:W4210520553",
+      "text": "Organizational climate has a favorable and considerable impact on employee performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4210520553:e1",
+      "claim_id": "openalex:W4210520553:c1",
+      "description": "RESULTS: The results revealed that the organizational environment has a negative and significant effect on job stress.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4210520553:e2",
+      "claim_id": "openalex:W4210520553:c2",
+      "description": "RESULTS: Furthermore, job stress had a negative impact on employee performance. CONCLUSION: The lower the level of work stress, the higher the employee performance, and vice versa.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4210520553:e3",
+      "claim_id": "openalex:W4210520553:c3",
+      "description": "RESULTS: The organizational climate had a favorable and considerable impact on employee performance. CONCLUSION: Organizational climate has a positive and significant effect on employee performance.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4210520553:m1",
+      "paper_id": "openalex:W4210520553",
+      "name": "Partial Least Squares structural equation modeling (PLS-SEM) with purposive sampling",
+      "description": "A survey of employees working from home was analyzed with PLS-SEM in SmartPLS 3.0 to test hypotheses on work stress, organizational climate, and employee performance.",
+      "datasets": [
+        "Survey data from 95 employees in marketing, business restructuring and finance in micro, small and medium enterprises (MSMEs), sampled using the Slovin equation"
+      ],
+      "conditions": [
+        "Work from home (WFH) during the COVID-19 pandemic"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.417217Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

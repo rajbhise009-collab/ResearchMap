@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W2037130126",
+  "claims": [
+    {
+      "id": "openalex:W2037130126:c2",
+      "paper_id": "openalex:W2037130126",
+      "text": "Moderate alcohol consumption was inversely associated with moderate hearing loss (PTA(.5,1,2,4) > 40 dB HL), OR = 0.49, 95% CI 0.32-0.74.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037130126:c3",
+      "paper_id": "openalex:W2037130126",
+      "text": "Alcohol consumption was associated inversely with the odds of low frequency hearing loss (OR = 0.61).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037130126:c4",
+      "paper_id": "openalex:W2037130126",
+      "text": "Alcohol consumption was associated inversely with the odds of high frequency hearing loss (OR = 0.60).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037130126:c5",
+      "paper_id": "openalex:W2037130126",
+      "text": "The inverse association between alcohol consumption and hearing loss did not vary significantly by age or gender.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037130126:c6",
+      "paper_id": "openalex:W2037130126",
+      "text": "Heavy drinking (>=4 drinks/day, ever) was associated with increased odds of high frequency hearing loss, OR = 1.35, 95% CI 1.04-1.75.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037130126:c7",
+      "paper_id": "openalex:W2037130126",
+      "text": "Including cardiovascular disease or its related factors did not significantly attenuate the protective effect of alcohol consumption on hearing loss.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037130126:c8",
+      "paper_id": "openalex:W2037130126",
+      "text": "The cross-sectional data show a modest protective association between alcohol consumption and hearing loss.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2037130126:e2",
+      "claim_id": "openalex:W2037130126:c2",
+      "description": "Similar association for moderate hearing loss (PTA > 40 dB HL): OR = 0.49, 95% CI = 0.32, 0.74.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2037130126:e3",
+      "claim_id": "openalex:W2037130126:c3",
+      "description": "Reported odds ratio for low frequency hearing loss: OR = 0.61.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2037130126:e4",
+      "claim_id": "openalex:W2037130126:c4",
+      "description": "Reported odds ratio for high frequency hearing loss: OR = 0.60.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2037130126:e5",
+      "claim_id": "openalex:W2037130126:c5",
+      "description": "Abstract states findings did not vary significantly by age or gender.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2037130126:e6",
+      "claim_id": "openalex:W2037130126:c6",
+      "description": "Increase in odds of high frequency hearing loss with history of heavy drinking: OR = 1.35, 95% CI = 1.04, 1.75.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2037130126:e7",
+      "claim_id": "openalex:W2037130126:c7",
+      "description": "Including cardiovascular disease or related factors did not significantly attenuate the protective effect.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2037130126:e8",
+      "claim_id": "openalex:W2037130126:c8",
+      "description": "Conclusion: evidence of a modest protective association of alcohol consumption and hearing loss in these cross-sectional data.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2037130126:m1",
+      "paper_id": "openalex:W2037130126",
+      "name": "Cross-sectional population-based analysis with multiple logistic regression",
+      "description": "Cross-sectional analysis of pure tone audiometry and questionnaire-based alcohol consumption data from the EHLS and BDES cohorts, using multiple logistic regression controlling for confounders.",
+      "datasets": [
+        "Epidemiology of Hearing Loss Study (EHLS)",
+        "Beaver Dam Eye Study (BDES)"
+      ],
+      "conditions": [
+        "Residents of Beaver Dam, Wisconsin aged 43 to 84",
+        "Pure tone air and bone conduction audiometry (250-8000 Hz)",
+        "Alcohol consumption measured by interview questionnaire"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.117451Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

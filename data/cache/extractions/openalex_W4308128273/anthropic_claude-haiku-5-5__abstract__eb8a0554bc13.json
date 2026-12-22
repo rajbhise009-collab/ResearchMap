@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W4308128273",
+  "claims": [
+    {
+      "id": "openalex:W4308128273:c1",
+      "paper_id": "openalex:W4308128273",
+      "text": "Differences in the use of devices and in the time spent using them during and after teleworking were found between men and women",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4308128273:c2",
+      "paper_id": "openalex:W4308128273",
+      "text": "Device use during teleworking showed an impact on sleep quality that differed between men and women",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4308128273:c3",
+      "paper_id": "openalex:W4308128273",
+      "text": "Differences in device use and its impact on sleep quality were found across age groups",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4308128273:e1",
+      "claim_id": "openalex:W4308128273:c1",
+      "description": "The results showed differences between men and women regarding the use of devices and its impact on sleep quality, as well as differences in terms of age.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4308128273:e2",
+      "claim_id": "openalex:W4308128273:c2",
+      "description": "The results showed differences between men and women regarding the use of devices and its impact on sleep quality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4308128273:e3",
+      "claim_id": "openalex:W4308128273:c3",
+      "description": "The results showed differences in terms of age, with 127 Portuguese participants answering the Pittsburgh Sleep Quality Index and a telework habits questionnaire.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4308128273:m1",
+      "paper_id": "openalex:W4308128273",
+      "name": "Pittsburgh Sleep Quality Index and custom teleworking habits questionnaire",
+      "description": "A survey of 127 Portuguese adults using the Pittsburgh Sleep Quality Index and a questionnaire developed to characterize teleworking habits, analyzed by gender and age group.",
+      "datasets": [
+        "127 Portuguese participants"
+      ],
+      "conditions": [
+        "COVID-19 mandatory home isolation telework"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.447257Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

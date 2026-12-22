@@ -1,0 +1,56 @@
+{
+  "paper_id": "openalex:W3138013635",
+  "claims": [
+    {
+      "id": "openalex:W3138013635:c1",
+      "paper_id": "openalex:W3138013635",
+      "text": "The efficiency index of work-from-home mode in the assessed software organisation case project is 4.92, which falls within the range (4.01-6) specified as 'Efficient'.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3138013635:c2",
+      "paper_id": "openalex:W3138013635",
+      "text": "The paper develops a framework for computing a WFH efficiency index by evaluating efficiency levels using a multi-grade fuzzy approach.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3138013635:c3",
+      "paper_id": "openalex:W3138013635",
+      "text": "The framework uses importance-performance analysis to determine the crucial attributes that require improvement to increase employee efficiency levels.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3138013635:e1",
+      "claim_id": "openalex:W3138013635:c1",
+      "description": "In this study, a case project has been assessed and it was observed that the efficiency index of WFH accounts to 4.92, which is in between the range of (4.01-6) specified as 'Efficient'.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3138013635:m1",
+      "paper_id": "openalex:W3138013635",
+      "name": "Multi-grade fuzzy assessment framework with importance-performance analysis",
+      "description": "A framework that computes a WFH efficiency index for software organisations using a multi-grade fuzzy approach and importance-performance analysis.",
+      "datasets": [
+        "Case project in a software organisation"
+      ],
+      "conditions": [
+        "Work-from-home mode",
+        "During and post-COVID-19 era"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.386782Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

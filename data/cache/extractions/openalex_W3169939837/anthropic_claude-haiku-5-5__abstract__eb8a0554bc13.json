@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W3169939837",
+  "claims": [
+    {
+      "id": "openalex:W3169939837:c1",
+      "paper_id": "openalex:W3169939837",
+      "text": "Reducing ultra-processed food consumption to levels observed in the first quintile would produce significant relative reductions in the percentage of excessive saturated fatty acid intakes (>10% of total energy) in all eight countries studied.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3169939837:c4",
+      "paper_id": "openalex:W3169939837",
+      "text": "In all eight studied countries, more than 30% of intakes were excessive in saturated fatty acids.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3169939837:c5",
+      "paper_id": "openalex:W3169939837",
+      "text": "Population attributable fractions were used to estimate the impact of reducing ultra-processed food consumption on excessive saturated fatty acid intakes.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3169939837:c6",
+      "paper_id": "openalex:W3169939837",
+      "text": "Saturated fatty acid intakes were estimated by secondary analysis of 24 h dietary recall or food diary/record data from the most recent nationally representative cross-sectional surveys in eight countries.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3169939837:c7",
+      "paper_id": "openalex:W3169939837",
+      "text": "Lowering the dietary contribution of ultra-processed foods to attainable, context-specific levels may be a potentially effective way to reduce the percentage of intakes with excessive saturated fatty acids.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3169939837:c8",
+      "paper_id": "openalex:W3169939837",
+      "text": "Reducing excessive saturated fatty acid intakes may play an important role in the prevention of non-communicable diseases, particularly cardiovascular diseases.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3169939837:e1",
+      "claim_id": "openalex:W3169939837:c1",
+      "description": "Significant relative reductions in the percentage of excessive saturated fatty acid intakes would be observed in all countries if ultra-processed food consumption was reduced to first-quintile levels (abstract).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3169939837:e4",
+      "claim_id": "openalex:W3169939837:c4",
+      "description": "In all eight studied countries, all presenting more than 30% of intakes with excessive saturated fatty acids (abstract).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3169939837:e5",
+      "claim_id": "openalex:W3169939837:c5",
+      "description": "Population attributable fractions estimated the impact of reducing ultra-processed food consumption on excessive saturated fatty acid intakes in each country (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3169939837:e6",
+      "claim_id": "openalex:W3169939837:c6",
+      "description": "Secondary analysis was performed of 24 h dietary recall or food diary/record data from nationally representative cross-sectional surveys in Brazil, Chile, Colombia, Mexico, Australia, the UK, Canada and the US (abstract).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3169939837:e7",
+      "claim_id": "openalex:W3169939837:c7",
+      "description": "Lowering the dietary contribution of ultra-processed foods to attainable, context-specific levels was shown to be a potentially effective way to reduce the percentage of intakes with excessive saturated fatty acids (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3169939837:e8",
+      "claim_id": "openalex:W3169939837:c8",
+      "description": "Excessive saturated fatty acid intakes may play an important role in the prevention of non-communicable diseases, particularly cardiovascular diseases (abstract).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3169939837:m1",
+      "paper_id": "openalex:W3169939837",
+      "name": "Population attributable fraction analysis of ultra-processed food reduction",
+      "description": "Estimates the proportion of excessive saturated fatty acid intakes (>10% of total energy) avoidable if ultra-processed food consumption were reduced to first-quintile levels, using secondary analysis of national dietary surveys.",
+      "datasets": [
+        "Brazil 2008-9 national survey",
+        "Chile 2010 national survey",
+        "Colombia 2005 national survey",
+        "Mexico 2012 national survey",
+        "Australia 2011-12 national survey",
+        "UK 2008-16 national survey",
+        "Canada 2015 national survey",
+        "US 2015-16 national survey"
+      ],
+      "conditions": [
+        "24 h dietary recall or food diary/record data",
+        "nationally representative cross-sectional surveys",
+        "excessive intake defined as >10% of total energy intake",
+        "reduction to first-quintile ultra-processed food consumption levels"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.870130Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

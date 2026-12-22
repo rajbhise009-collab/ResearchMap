@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W4297254261",
+  "claims": [
+    {
+      "id": "openalex:W4297254261:c1",
+      "paper_id": "openalex:W4297254261",
+      "text": "Taste is the most important consideration for consumers when making eating decisions, followed by cost, then nutrition and convenience, with weight control rated lowest of the five goals from Glanz et al.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4297254261:c2",
+      "paper_id": "openalex:W4297254261",
+      "text": "Consumers rated the type path as the most important path to healthy eating when allocating 100 points across type, quantity, and balance (M=40.9%).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4297254261:c3",
+      "paper_id": "openalex:W4297254261",
+      "text": "Consumers rated quantity (M=30.8%) and balance (M=28.3%) as similarly important paths to healthy eating.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4297254261:c4",
+      "paper_id": "openalex:W4297254261",
+      "text": "The survey's open-ended responses on the meaning of healthy eating included themes of food type, quantity, and balance, supporting the three-path framework.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4297254261:c5",
+      "paper_id": "openalex:W4297254261",
+      "text": "Healthy eating is a framework with three main paths: type, quantity, and balance.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4297254261:e1",
+      "claim_id": "openalex:W4297254261:c1",
+      "description": "Survey of 499 US participants (2022) rating importance of considerations; taste most important, cost next, nutrition and convenience equal, weight control last of the five goals.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4297254261:e2",
+      "claim_id": "openalex:W4297254261:c2",
+      "description": "Participants allocated 100 points across type, quantity, and balance; type rated top (M=40.9%, SD=15.8).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4297254261:e3",
+      "claim_id": "openalex:W4297254261:c3",
+      "description": "Quantity M=30.8% (SD=13.2) and balance M=28.3% (SD=15.2) in the same point allocation task.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4297254261:e4",
+      "claim_id": "openalex:W4297254261:c4",
+      "description": "Word cloud analysis of open-ended responses on what healthy eating means showed type, quantity, and balance themes.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4297254261:m1",
+      "paper_id": "openalex:W4297254261",
+      "name": "Healthy eating consumer survey",
+      "description": "Online survey of 499 US consumers recruited via Prolific in 2022 measuring importance of eating considerations, open-ended meanings, point allocation across three paths, and subpath importance.",
+      "datasets": [
+        "Prolific Academic US sample (N=499)"
+      ],
+      "conditions": [
+        "Ratings on 1-7 importance scales",
+        "Open-ended responses",
+        "100-point allocation across paths"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4297254261:l1",
+      "paper_id": "openalex:W4297254261",
+      "text": "The three-path framework is acknowledged as nonexhaustive and not all possible paths are captured.",
+      "normalized_category": "framework-nonexhaustive",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4297254261:l2",
+      "paper_id": "openalex:W4297254261",
+      "text": "Interventions tested in the special issue are often limited to a particular set of consumers, settings, and outcomes, making generalization difficult.",
+      "normalized_category": "generalizability-of-interventions",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4297254261:f1",
+      "paper_id": "openalex:W4297254261",
+      "text": "Researchers should consider testing how interventions target multiple healthy eating paths across multiple outcomes and contexts.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4297254261:f2",
+      "paper_id": "openalex:W4297254261",
+      "text": "Researchers should examine how the importance of healthy eating varies across contexts and relative to other eating considerations such as taste.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:07.539567Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

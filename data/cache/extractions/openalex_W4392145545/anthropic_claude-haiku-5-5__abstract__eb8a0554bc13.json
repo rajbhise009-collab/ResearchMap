@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W4392145545",
+  "claims": [
+    {
+      "id": "openalex:W4392145545:c1",
+      "paper_id": "openalex:W4392145545",
+      "text": "Additional savings generated through automatic enrollment are partially offset by increases in unsecured debt.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392145545:c2",
+      "paper_id": "openalex:W4392145545",
+      "text": "Over the first 41 months after enrollment, each additional month increases the average automatically enrolled employee's pension savings by £33-£39.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392145545:c3",
+      "paper_id": "openalex:W4392145545",
+      "text": "Over the first 41 months after enrollment, each additional month increases unsecured debt (such as personal loans and bank overdrafts) by £7.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392145545:c4",
+      "paper_id": "openalex:W4392145545",
+      "text": "Over the first 41 months after enrollment, each additional month increases the likelihood of having a mortgage by 0.05 percentage points.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392145545:c5",
+      "paper_id": "openalex:W4392145545",
+      "text": "Over the first 41 months after enrollment, each additional month increases mortgage balances by £120.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392145545:c6",
+      "paper_id": "openalex:W4392145545",
+      "text": "Automatic enrollment causes loan defaults to fall.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392145545:c7",
+      "paper_id": "openalex:W4392145545",
+      "text": "Automatic enrollment causes credit scores to rise modestly.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4392145545:e1",
+      "claim_id": "openalex:W4392145545:c1",
+      "description": "Abstract: 'We find that the additional savings generated through automatic enrollment are partially offset by increases in unsecured debt.' Study uses randomized roll-out to ~160,000 UK employers with 2-29 employees.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4392145545:e2",
+      "claim_id": "openalex:W4392145545:c2",
+      "description": "Abstract: 'each additional month increases the average automatically enrolled employee's pension savings by £33-£39.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4392145545:e3",
+      "claim_id": "openalex:W4392145545:c3",
+      "description": "Abstract: 'unsecured debt (such as personal loans and bank overdrafts) by £7.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4392145545:e4",
+      "claim_id": "openalex:W4392145545:c4",
+      "description": "Abstract: 'the likelihood of having a mortgage by 0.05 percentage points.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4392145545:e5",
+      "claim_id": "openalex:W4392145545:c5",
+      "description": "Abstract: 'mortgage balances by £120.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4392145545:e6",
+      "claim_id": "openalex:W4392145545:c6",
+      "description": "Abstract: 'Automatic enrollment causes loan defaults to fall and credit scores to rise modestly.'",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4392145545:e7",
+      "claim_id": "openalex:W4392145545:c7",
+      "description": "Abstract: 'Automatic enrollment causes loan defaults to fall and credit scores to rise modestly.'",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4392145545:m1",
+      "paper_id": "openalex:W4392145545",
+      "name": "Randomized roll-out natural experiment",
+      "description": "Exploits the randomized roll-out of automatic enrollment pensions to ~160,000 UK employers with 2-29 employees to estimate effects on savings and debt.",
+      "datasets": [
+        "UK automatic enrollment pension roll-out employer and employee records"
+      ],
+      "conditions": [
+        "Employers with 2-29 employees",
+        "First 41 months after enrollment"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.547227Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

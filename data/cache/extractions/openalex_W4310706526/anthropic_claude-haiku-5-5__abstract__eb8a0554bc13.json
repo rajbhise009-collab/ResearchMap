@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W4310706526",
+  "claims": [
+    {
+      "id": "openalex:W4310706526:c1",
+      "paper_id": "openalex:W4310706526",
+      "text": "Individuals with ultraprocessed food consumption above the first quartile showed a 28% faster rate of global cognitive decline compared with those in the first quartile.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4310706526:c2",
+      "paper_id": "openalex:W4310706526",
+      "text": "Individuals with ultraprocessed food consumption above the first quartile showed a 25% faster rate of executive function decline compared with those in the first quartile.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4310706526:c3",
+      "paper_id": "openalex:W4310706526",
+      "text": "A higher percentage of daily energy consumption from ultraprocessed foods was associated with cognitive decline among adults from an ethnically diverse sample.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4310706526:e1",
+      "claim_id": "openalex:W4310706526:c1",
+      "description": "Global cognitive decline: β = -0.004; 95% CI, -0.006 to -0.001; P = .003 over median follow-up of 8 years in 10 775 participants.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4310706526:e2",
+      "claim_id": "openalex:W4310706526:c2",
+      "description": "Executive function decline: β = -0.003, 95% CI, -0.005 to 0.000; P = .01 compared with first quartile.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4310706526:e3",
+      "claim_id": "openalex:W4310706526:c3",
+      "description": "Conclusions and Relevance: A higher percentage of daily energy consumption of ultraprocessed foods was associated with cognitive decline among adults from an ethnically diverse sample.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4310706526:m1",
+      "paper_id": "openalex:W4310706526",
+      "name": "Multicenter prospective cohort study (Brazilian Longitudinal Study of Adult Health)",
+      "description": "Three-wave prospective cohort of public servants aged 35 to 74 recruited in 6 Brazilian cities, with ultraprocessed food intake quartiles related to changes in cognitive test performance over time.",
+      "datasets": [
+        "Brazilian Longitudinal Study of Adult Health"
+      ],
+      "conditions": [
+        "Waves approximately 4 years apart from 2008 to 2017",
+        "Exposure: daily ultraprocessed food consumption as percentage of total energy, divided into quartiles",
+        "Outcomes: immediate and delayed word recall, word recognition, phonemic and semantic verbal fluency, Trail-Making Test B",
+        "Exclusions: incomplete FFQ, cognitive, or covariate data; extreme calorie intake (<600 or >6000 kcal/day); medications interfering with cognition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.918359Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

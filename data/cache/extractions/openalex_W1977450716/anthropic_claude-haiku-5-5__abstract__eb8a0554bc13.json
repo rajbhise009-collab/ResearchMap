@@ -1,0 +1,107 @@
+{
+  "paper_id": "openalex:W1977450716",
+  "claims": [
+    {
+      "id": "openalex:W1977450716:c1",
+      "paper_id": "openalex:W1977450716",
+      "text": "Moderate alcohol consumption significantly increased serum apo A-I level after 5 days (3.7%, p < 0.05) compared with no alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1977450716:c2",
+      "paper_id": "openalex:W1977450716",
+      "text": "Moderate alcohol consumption increased serum HDL cholesterol level after 10 days (6.8%, p < 0.001) compared with no alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1977450716:c3",
+      "paper_id": "openalex:W1977450716",
+      "text": "Moderate alcohol consumption increased serum PON activity after 15 days (3.7%, p < 0.05) compared with no alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1977450716:c4",
+      "paper_id": "openalex:W1977450716",
+      "text": "Gene polymorphisms did not modulate the alcohol effect on PON.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1977450716:c5",
+      "paper_id": "openalex:W1977450716",
+      "text": "The increase in apo A-I preceded the increase in HDL cholesterol, which preceded the increase in PON activity during moderate alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1977450716:c6",
+      "paper_id": "openalex:W1977450716",
+      "text": "Increased serum HDL cholesterol and PON activity may be a mechanism underlying reduced coronary heart disease risk in moderate drinkers in both middle-aged men and postmenopausal women.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1977450716:e1",
+      "claim_id": "openalex:W1977450716:c1",
+      "description": "Randomized, diet-controlled crossover study of 10 middle-aged men and 9 postmenopausal women consuming beer or no-alcohol beer over two 3-week periods; apo A-I increased 3.7% (p < 0.05) after 5 days.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1977450716:e2",
+      "claim_id": "openalex:W1977450716:c2",
+      "description": "Serum HDL cholesterol increased 6.8% (p < 0.001) after 10 days of moderate alcohol consumption versus no alcohol in the same crossover study.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1977450716:e3",
+      "claim_id": "openalex:W1977450716:c3",
+      "description": "Serum PON activity increased 3.7% (p < 0.05) after 15 days of moderate alcohol consumption versus no alcohol.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1977450716:e4",
+      "claim_id": "openalex:W1977450716:c4",
+      "description": "Results reported: gene polymorphisms did not modulate the alcohol effect on PON activity.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1977450716:m1",
+      "paper_id": "openalex:W1977450716",
+      "name": "Randomized diet-controlled crossover beer intervention study",
+      "description": "Apparently healthy nonsmoking moderate drinkers consumed beer or no-alcohol beer with evening dinner over two successive 3-week periods with 1-week washouts, with alcohol at 40 g/day for men and 30 g/day for women.",
+      "datasets": [],
+      "conditions": [
+        "Middle-aged men (n=10)",
+        "Postmenopausal women (n=9)",
+        "Beer with 40 g/day alcohol (men) or 30 g/day (women) versus no-alcohol beer control",
+        "Total diet supplied to subjects with same composition",
+        "1-week washout before each treatment"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1977450716:l1",
+      "paper_id": "openalex:W1977450716",
+      "text": "The study sample was small (10 middle-aged men and 9 postmenopausal women).",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.073360Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

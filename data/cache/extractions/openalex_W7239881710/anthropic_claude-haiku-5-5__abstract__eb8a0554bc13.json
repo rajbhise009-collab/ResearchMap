@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W7239881710",
+  "claims": [
+    {
+      "id": "openalex:W7239881710:c1",
+      "paper_id": "openalex:W7239881710",
+      "text": "Growth mindset is positively and significantly associated with academic resilience among master's students (r = 0.539; p < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239881710:c2",
+      "paper_id": "openalex:W7239881710",
+      "text": "Self-efficacy is positively and significantly associated with academic resilience among master's students (r = 0.469; p < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239881710:c3",
+      "paper_id": "openalex:W7239881710",
+      "text": "Growth mindset and self-efficacy together are significantly associated with academic resilience (F = 46.250; p < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239881710:c4",
+      "paper_id": "openalex:W7239881710",
+      "text": "Growth mindset and self-efficacy together explained 38.3% of the variance in academic resilience.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239881710:c5",
+      "paper_id": "openalex:W7239881710",
+      "text": "Self-efficacy partially mediates the association between growth mindset and academic resilience (indirect effect = 0.093; 95% CI [0.036, 0.173]).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7239881710:e1",
+      "claim_id": "openalex:W7239881710:c1",
+      "description": "Pearson's correlation analysis reported r = 0.539; p < 0.001, indicating a moderate association (abstract).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7239881710:e2",
+      "claim_id": "openalex:W7239881710:c2",
+      "description": "Pearson's correlation analysis reported r = 0.469; p < 0.001, indicating a moderate association (abstract).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7239881710:e3",
+      "claim_id": "openalex:W7239881710:c3",
+      "description": "Multiple linear regression reported F = 46.250; p < 0.001 (abstract).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7239881710:e4",
+      "claim_id": "openalex:W7239881710:c4",
+      "description": "Regression results indicate the two predictors together explained 38.3% of variance in academic resilience (abstract).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7239881710:e5",
+      "claim_id": "openalex:W7239881710:c5",
+      "description": "Mediation analysis with 5,000 bootstrap samples yielded indirect effect = 0.093; 95% CI [0.036, 0.173] (abstract).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7239881710:m1",
+      "paper_id": "openalex:W7239881710",
+      "name": "Quantitative correlational survey with EFA, Pearson correlation, multiple regression, and bootstrapped mediation analysis",
+      "description": "Self-developed five-point Likert questionnaires were validated via exploratory factor analysis and analyzed with Pearson correlation, multiple linear regression with relative weight analysis, and mediation analysis using 5,000 bootstrap samples.",
+      "datasets": [
+        "Questionnaire responses from 152 UPI master's students recruited by convenience sampling"
+      ],
+      "conditions": [
+        "Convenience sampling",
+        "Items with factor loadings below 0.50 or communalities below 0.30 removed"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7239881710:l1",
+      "paper_id": "openalex:W7239881710",
+      "text": "Participants were recruited through convenience sampling, which limits generalizability.",
+      "normalized_category": "sampling-convenience-sample",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.802853Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

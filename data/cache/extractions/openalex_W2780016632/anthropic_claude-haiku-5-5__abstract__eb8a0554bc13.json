@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W2780016632",
+  "claims": [
+    {
+      "id": "openalex:W2780016632:c1",
+      "paper_id": "openalex:W2780016632",
+      "text": "Mindset theory predicts that children's IQ and school grades are positively linked to their belief that basic ability is malleable rather than fixed.",
+      "type": "theoretical",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2780016632:c2",
+      "paper_id": "openalex:W2780016632",
+      "text": "Praise for intelligence had no significant effect on cognitive performance.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2780016632:c3",
+      "paper_id": "openalex:W2780016632",
+      "text": "No effects of mindset were found for challenging material.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2780016632:c4",
+      "paper_id": "openalex:W2780016632",
+      "text": "Apparent effects of praise for hard work on easy outcome measures reflected motivational confounds rather than effects of implicit beliefs about the malleability of intelligence (study 3, active control condition).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2780016632:c5",
+      "paper_id": "openalex:W2780016632",
+      "text": "Children's own mindsets showed no relationship to IQ, school grades, or change in grades across the school year.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2780016632:c6",
+      "paper_id": "openalex:W2780016632",
+      "text": "The only significant result for children's own mindsets was in the reverse direction to prediction, with better performance in children holding a fixed mindset.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2780016632:c7",
+      "paper_id": "openalex:W2780016632",
+      "text": "Fixed beliefs about basic ability appear to be unrelated to ability.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2780016632:c8",
+      "paper_id": "openalex:W2780016632",
+      "text": "No support was found for mindset effects on cognitive ability, response to challenge, or educational progress.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2780016632:e1",
+      "claim_id": "openalex:W2780016632:c2",
+      "description": "Praise for intelligence had no significant effect on cognitive performance across three experimental studies (total n = 624 10-12-year-olds).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2780016632:e2",
+      "claim_id": "openalex:W2780016632:c3",
+      "description": "Abstract reports that no mindset effects were found for challenging material.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2780016632:e3",
+      "claim_id": "openalex:W2780016632:c4",
+      "description": "Active-control data in study 3 showed apparent praise-for-hard-work effects on easy outcomes reflected motivational confounds.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2780016632:e4",
+      "claim_id": "openalex:W2780016632:c5",
+      "description": "Longitudinal analyses of children's own mindsets showed no relationship to IQ, school grades, or change in grades across the school year.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2780016632:e5",
+      "claim_id": "openalex:W2780016632:c6",
+      "description": "The only significant result for children's own mindsets was in the reverse direction to prediction.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2780016632:e6",
+      "claim_id": "openalex:W2780016632:c8",
+      "description": "Overall conclusion that no support was found for mindset effects on cognitive ability, response to challenge, or educational progress.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2780016632:m1",
+      "paper_id": "openalex:W2780016632",
+      "name": "Three experimental studies with active-control conditions",
+      "description": "Three experimental studies of 10-12-year-olds (total n = 624) testing praise and mindset effects on cognitive performance, with active-control conditions in two studies to separate fixed-ability beliefs from motivation.",
+      "datasets": [],
+      "conditions": [
+        "praise for intelligence",
+        "praise for hard work",
+        "challenging material",
+        "active-control condition"
+      ]
+    },
+    {
+      "id": "openalex:W2780016632:m2",
+      "paper_id": "openalex:W2780016632",
+      "name": "Longitudinal analysis of children's own mindsets and school grades",
+      "description": "Longitudinal analyses relating children's own mindsets to real-life IQ and changes in school grades across a school year.",
+      "datasets": [
+        "school grades"
+      ],
+      "conditions": [
+        "across the school year"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.639863Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,103 @@
+{
+  "paper_id": "openalex:W2939313453",
+  "claims": [
+    {
+      "id": "openalex:W2939313453:c1",
+      "paper_id": "openalex:W2939313453",
+      "text": "A descriptive social norm intervention using neighborhood comparisons reduces average water consumption in the first two postintervention months by 4.9 percent relative to the control group",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2939313453:c2",
+      "paper_id": "openalex:W2939313453",
+      "text": "A planning postcard intervention reduces water consumption by 4.8 percent",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2939313453:c3",
+      "paper_id": "openalex:W2939313453",
+      "text": "A descriptive social norm intervention using a town-level comparison reduces water consumption by 3.2 percent",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2939313453:c4",
+      "paper_id": "openalex:W2939313453",
+      "text": "The town-level comparison effect on water consumption is not statistically significant",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2939313453:c5",
+      "paper_id": "openalex:W2939313453",
+      "text": "The one-time interventions continue to generate statistically significant reductions in water use for up to four months after they are implemented",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2939313453:e1",
+      "claim_id": "openalex:W2939313453:c1",
+      "description": "Randomized controlled trial; neighborhood comparison reduces average water consumption in first two postintervention months by 4.9 percent relative to control (abstract).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2939313453:e2",
+      "claim_id": "openalex:W2939313453:c2",
+      "description": "Randomized controlled trial; planning postcard reduces consumption by 4.8 percent (abstract).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2939313453:e3",
+      "claim_id": "openalex:W2939313453:c3",
+      "description": "Town-level comparison reduces water consumption by 3.2 percent but this effect is not statistically significant (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2939313453:e4",
+      "claim_id": "openalex:W2939313453:c4",
+      "description": "Abstract states the town-level comparison effect is not statistically significant.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2939313453:e5",
+      "claim_id": "openalex:W2939313453:c5",
+      "description": "One-time interventions yield statistically significant reductions in water use for up to four months after implementation (abstract).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2939313453:m1",
+      "paper_id": "openalex:W2939313453",
+      "name": "Randomized controlled trial of low-cost nonpersonalized nudges",
+      "description": "Randomized controlled trial testing simple, inexpensive, nonpersonalized behavioral interventions (descriptive social norm comparisons and planning postcards) on household water consumption in Costa Rica.",
+      "datasets": [],
+      "conditions": [
+        "developing country context",
+        "one-time interventions",
+        "postintervention periods up to four months"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2939313453:l1",
+      "paper_id": "openalex:W2939313453",
+      "text": "The town-level comparison intervention's effect on water consumption is not statistically significant",
+      "normalized_category": "statistical-insignificance-town-comparison",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.522032Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

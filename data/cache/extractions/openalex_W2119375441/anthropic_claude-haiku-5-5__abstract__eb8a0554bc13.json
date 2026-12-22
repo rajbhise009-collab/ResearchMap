@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2119375441",
+  "claims": [
+    {
+      "id": "openalex:W2119375441:c1",
+      "paper_id": "openalex:W2119375441",
+      "text": "Seniors were affected by the stereotype intervention.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2119375441:c2",
+      "paper_id": "openalex:W2119375441",
+      "text": "Seniors suffered no performance decrements on the main dependent measures.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2119375441:c3",
+      "paper_id": "openalex:W2119375441",
+      "text": "Previous research suggests that seniors' short-term performance is affected by stereotype threat.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2119375441:c4",
+      "paper_id": "openalex:W2119375441",
+      "text": "A certain segment of seniors may be immune to popular stereotypes of aging.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2119375441:e1",
+      "claim_id": "openalex:W2119375441:c1",
+      "description": "While seniors were affected by the stereotype intervention, they suffered no performance decrements on the main dependent measures.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2119375441:e2",
+      "claim_id": "openalex:W2119375441:c2",
+      "description": "In total, 99 seniors were tested on six dependent measures: recall performance, reaction time, grip strength, flexibility, walking speed, and self-concept. Seniors suffered no performance decrements on the main dependent measures.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2119375441:e3",
+      "claim_id": "openalex:W2119375441:c3",
+      "description": "Previous research suggests that seniors' short-term performance is affected by stereotype threat, defined as a situation in which an individual is at risk of confirming a negative characterization about one's group.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2119375441:e4",
+      "claim_id": "openalex:W2119375441:c4",
+      "description": "This raises the intriguing possibility that a certain segment of seniors may be immune to popular stereotypes of aging.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2119375441:m1",
+      "paper_id": "openalex:W2119375441",
+      "name": "Stereotype threat intervention experiment with seniors",
+      "description": "Seniors were exposed to a stereotype intervention and tested on cognitive and physical functioning measures to replicate and extend prior stereotype threat findings.",
+      "datasets": [],
+      "conditions": [
+        "stereotype intervention",
+        "99 seniors tested",
+        "six dependent measures: recall performance, reaction time, grip strength, flexibility, walking speed, self-concept"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.522117Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

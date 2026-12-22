@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W4221079159",
+  "claims": [
+    {
+      "id": "openalex:W4221079159:c1",
+      "paper_id": "openalex:W4221079159",
+      "text": "Greater intake of ultra-processed meat is associated with faster decline in executive functions (β = -0.041 ± 0.013; p = .002)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4221079159:c2",
+      "paper_id": "openalex:W4221079159",
+      "text": "Greater intake of ultra-processed meat is associated with faster decline in global cognition (β = -0.026 ± 0.010; p = .011)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4221079159:c3",
+      "paper_id": "openalex:W4221079159",
+      "text": "Consumption of ultra-processed oils/spreads is associated with faster decline in executive functions (β = -0.037 ± 0.014; p = .006)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4221079159:c4",
+      "paper_id": "openalex:W4221079159",
+      "text": "Consumption of ultra-processed oils/spreads is associated with faster decline in global cognition (β = -0.028 ± 0.010; p = .009)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4221079159:c5",
+      "paper_id": "openalex:W4221079159",
+      "text": "Total ultra-processed food consumption is not associated with cognitive change",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4221079159:c6",
+      "paper_id": "openalex:W4221079159",
+      "text": "Ultra-processed food derived from dairy products is not associated with cognitive change",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4221079159:c7",
+      "paper_id": "openalex:W4221079159",
+      "text": "Ultra-processed food derived from bread/pastries/starch is not associated with cognitive change",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4221079159:e1",
+      "claim_id": "openalex:W4221079159:c1",
+      "description": "Greater intake of ultra-processed meat was associated with a faster decline in executive functions and global cognition (β = -0.041 ± 0.013; p = .002 and β = -0.026 ± 0.010; p = .011, respectively).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4221079159:e2",
+      "claim_id": "openalex:W4221079159:c2",
+      "description": "Greater intake of ultra-processed meat was associated with a faster decline in executive functions and global cognition (β = -0.041 ± 0.013; p = .002 and β = -0.026 ± 0.010; p = .011, respectively).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4221079159:e3",
+      "claim_id": "openalex:W4221079159:c3",
+      "description": "Consumption of ultra-processed oils/spreads was associated with faster decline in executive functions and global cognition (β = -0.037 ± 0.014; p = .006 and β = -0.028 ± 0.010; p = .009, respectively).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4221079159:e4",
+      "claim_id": "openalex:W4221079159:c4",
+      "description": "Consumption of ultra-processed oils/spreads was associated with faster decline in executive functions and global cognition (β = -0.037 ± 0.014; p = .006 and β = -0.028 ± 0.010; p = .009, respectively).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4221079159:e5",
+      "claim_id": "openalex:W4221079159:c5",
+      "description": "Total UPF consumption and UPF-derived from dairy products and bread/pastries/starch were not associated with cognitive change.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4221079159:e6",
+      "claim_id": "openalex:W4221079159:c6",
+      "description": "Total UPF consumption and UPF-derived from dairy products and bread/pastries/starch were not associated with cognitive change.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4221079159:e7",
+      "claim_id": "openalex:W4221079159:c7",
+      "description": "Total UPF consumption and UPF-derived from dairy products and bread/pastries/starch were not associated with cognitive change.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4221079159:m1",
+      "paper_id": "openalex:W4221079159",
+      "name": "Longitudinal mixed-effects analysis of UPF intake and cognitive change",
+      "description": "Mixed effect models examined the association between UPF intake (top vs bottom quartiles, classified by NOVA from a validated food-frequency questionnaire) and change in overall and domain-specific cognitive function, adjusting for confounders.",
+      "datasets": [
+        "Israel Diabetes and Cognitive Decline study"
+      ],
+      "conditions": [
+        "Nondemented older adults aged 65 years or older with type-2 diabetes",
+        "Complete baseline nutrition data and at least 3 cognitive assessments",
+        "Mean follow-up 5.3 ± 1.5 years",
+        "Top vs bottom quartiles of UPF intake"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.899631Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

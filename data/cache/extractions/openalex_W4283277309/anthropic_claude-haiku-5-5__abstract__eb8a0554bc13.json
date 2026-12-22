@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W4283277309",
+  "claims": [
+    {
+      "id": "openalex:W4283277309:c1",
+      "paper_id": "openalex:W4283277309",
+      "text": "Greater ultra-processed food consumption was cross-sectionally associated with increased odds of common mental disorder symptoms (odds ratio 1.53, 95% CI 1.43 to 1.63).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283277309:c2",
+      "paper_id": "openalex:W4283277309",
+      "text": "Greater ultra-processed food consumption was cross-sectionally associated with increased odds of depressive symptoms (odds ratio 1.44, 95% CI 1.14 to 1.82).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283277309:c3",
+      "paper_id": "openalex:W4283277309",
+      "text": "Greater ultra-processed food consumption was cross-sectionally associated with increased odds of anxiety symptoms (odds ratio 1.48, 95% CI 1.37 to 1.59).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283277309:c4",
+      "paper_id": "openalex:W4283277309",
+      "text": "In a meta-analysis of prospective studies, greater ultra-processed food intake was associated with increased risk of subsequent depression (hazard ratio 1.22, 95% CI 1.16 to 1.28).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4283277309:e1",
+      "claim_id": "openalex:W4283277309:c1",
+      "description": "Meta-analysis of 17 observational studies (n = 385,541; 15 cross-sectional, 2 prospective): common mental disorder symptoms odds ratio 1.53, 95%CI 1.43 to 1.63.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4283277309:e2",
+      "claim_id": "openalex:W4283277309:c2",
+      "description": "Cross-sectional studies in the meta-analysis: depressive symptoms odds ratio 1.44, 95%CI 1.14 to 1.82.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4283277309:e3",
+      "claim_id": "openalex:W4283277309:c3",
+      "description": "Cross-sectional studies in the meta-analysis: anxiety symptoms odds ratio 1.48, 95%CI 1.37 to 1.59.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4283277309:e4",
+      "claim_id": "openalex:W4283277309:c4",
+      "description": "Meta-analysis of prospective studies: hazard ratio 1.22, 95%CI 1.16 to 1.28.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4283277309:m1",
+      "paper_id": "openalex:W4283277309",
+      "name": "Systematic review and meta-analysis of observational studies",
+      "description": "Synthesizes contemporary observational evidence on ultra-processed food consumption and mental disorders via meta-analysis of cross-sectional and prospective studies.",
+      "datasets": [
+        "17 observational studies (n = 385,541)"
+      ],
+      "conditions": [
+        "Cross-sectional studies (15)",
+        "Prospective studies (2)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4283277309:l1",
+      "paper_id": "openalex:W4283277309",
+      "text": "The evidence base is predominantly cross-sectional (15 of 17 studies), and the authors state that further rigorously designed prospective and experimental studies are needed to better understand causal pathways.",
+      "normalized_category": "causal-inference-limitation",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4283277309:f1",
+      "paper_id": "openalex:W4283277309",
+      "text": "Further rigorously designed prospective and experimental studies are needed to better understand causal pathways between ultra-processed food consumption and adverse mental health.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.903616Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

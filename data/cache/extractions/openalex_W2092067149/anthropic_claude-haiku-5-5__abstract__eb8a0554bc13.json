@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W2092067149",
+  "claims": [
+    {
+      "id": "openalex:W2092067149:c1",
+      "paper_id": "openalex:W2092067149",
+      "text": "Reducing test difficulty did not have differential effects on test performance for White and Black students, or for men and women, that were statistically and practically significant.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092067149:c2",
+      "paper_id": "openalex:W2092067149",
+      "text": "Reducing test difficulty did not have differential effects on explicit indexes of stereotype threat for White and Black students, or for men and women, that were statistically and practically significant.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092067149:c3",
+      "paper_id": "openalex:W2092067149",
+      "text": "Reducing test difficulty produced effects on some symptoms or sequelae of stereotype threat, mainly for White students and women.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2092067149:e1",
+      "claim_id": "openalex:W2092067149:c1",
+      "description": "Abstract: \"Reducing test difficulty did not have any differential effects on test performance or on explicit indexes of stereotype threat for White and Black students, and for men and women, that were statistically and practically significant.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2092067149:e2",
+      "claim_id": "openalex:W2092067149:c2",
+      "description": "Abstract: \"Reducing test difficulty did not have any differential effects on test performance or on explicit indexes of stereotype threat for White and Black students, and for men and women, that were statistically and practically significant.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2092067149:e3",
+      "claim_id": "openalex:W2092067149:c3",
+      "description": "Abstract: \"However, such effects did occur for some symptoms or sequelae, mainly for White students and women.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2092067149:m1",
+      "paper_id": "openalex:W2092067149",
+      "name": "Computer-adaptive GRE General Test with standard and easier item versions",
+      "description": "Students bound for or already in graduate school took standard and easier versions of a computer-adaptive GRE General Test, along with measures of stereotype threat and its possible symptoms or sequelae.",
+      "datasets": [
+        "GRE General Test items"
+      ],
+      "conditions": [
+        "Standard versus reduced-difficulty test versions",
+        "Black and White students",
+        "Women and men",
+        "Verbal and quantitative sections"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.506059Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

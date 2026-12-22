@@ -1,0 +1,136 @@
+{
+  "paper_id": "openalex:W4214912846",
+  "claims": [
+    {
+      "id": "openalex:W4214912846:c1",
+      "paper_id": "openalex:W4214912846",
+      "text": "Among employees with low trait self-control, higher levels of daily depletion are associated with lower levels of daily voice impulse control.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214912846:c2",
+      "paper_id": "openalex:W4214912846",
+      "text": "Lower levels of daily voice impulse control are associated with higher levels of daily prohibitive voice.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214912846:c3",
+      "paper_id": "openalex:W4214912846",
+      "text": "Lower levels of daily voice impulse control are associated with lower levels of daily voice endorsement by managers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214912846:c4",
+      "paper_id": "openalex:W4214912846",
+      "text": "In a 10-day daily study with 697 daily observations from 88 employees working for 50 managers (Study 1), the results supported the hypotheses.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214912846:c5",
+      "paper_id": "openalex:W4214912846",
+      "text": "In an experimental recall task with 136 full-time employees (Study 2), the results supported the hypotheses.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214912846:c6",
+      "paper_id": "openalex:W4214912846",
+      "text": "The study integrates research on the strength model of self-control with the resource distinction between promotive and prohibitive voice.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214912846:c7",
+      "paper_id": "openalex:W4214912846",
+      "text": "Extant work has found that employee depletion is associated with less voice behavior.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4214912846:e1",
+      "claim_id": "openalex:W4214912846:c1",
+      "description": "Abstract: among employees with low levels of trait self-control, higher levels of daily depletion will be associated with lower levels of daily voice impulse control (hypothesis supported by Study 1 and Study 2 results).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214912846:e2",
+      "claim_id": "openalex:W4214912846:c2",
+      "description": "Abstract: lower levels of daily voice impulse control will be associated with higher levels of daily prohibitive voice (hypothesis reported as supported).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214912846:e3",
+      "claim_id": "openalex:W4214912846:c3",
+      "description": "Abstract: lower levels of daily voice impulse control will be associated with lower levels of daily voice endorsement (hypothesis reported as supported).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214912846:e4",
+      "claim_id": "openalex:W4214912846:c4",
+      "description": "Abstract: results from a 10-day daily study with 697 daily observations from 88 employees working for 50 managers (Study 1) supported our hypotheses.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214912846:e5",
+      "claim_id": "openalex:W4214912846:c5",
+      "description": "Abstract: an experimental recall task with 136 full-time employees (Study 2) supported our hypotheses.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214912846:e6",
+      "claim_id": "openalex:W4214912846:c6",
+      "description": "Abstract: integrating research on the strength model of self-control and the resource distinction between promotive and prohibitive voice.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4214912846:e7",
+      "claim_id": "openalex:W4214912846:c7",
+      "description": "Abstract: although extant work has found that employee depletion is associated with less voice behavior.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4214912846:m1",
+      "paper_id": "openalex:W4214912846",
+      "name": "10-day daily study",
+      "description": "Daily diary study of employees nested under managers, with 697 daily observations from 88 employees working for 50 managers.",
+      "datasets": [
+        "Daily observations from 88 employees working for 50 managers (697 observations)"
+      ],
+      "conditions": [
+        "Daily measures of depletion, voice impulse control, prohibitive voice, and voice endorsement",
+        "Employees with low trait self-control"
+      ]
+    },
+    {
+      "id": "openalex:W4214912846:m2",
+      "paper_id": "openalex:W4214912846",
+      "name": "Experimental recall task",
+      "description": "Experimental recall task administered to 136 full-time employees to test the hypothesized relationships.",
+      "datasets": [
+        "136 full-time employees"
+      ],
+      "conditions": [
+        "Experimental recall task"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.755600Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

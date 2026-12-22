@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W3179615210",
+  "claims": [
+    {
+      "id": "openalex:W3179615210:c1",
+      "paper_id": "openalex:W3179615210",
+      "text": "Both nudges increase the level of support for a COVID pass for international traveling.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3179615210:c2",
+      "paper_id": "openalex:W3179615210",
+      "text": "The impact of the two nudges on support for the COVID pass is stronger when they are used together.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3179615210:c3",
+      "paper_id": "openalex:W3179615210",
+      "text": "The two nudges do not negatively affect intentions to get vaccinated.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3179615210:e1",
+      "claim_id": "openalex:W3179615210:c1",
+      "description": "Abstract: \"We find that both nudges increase the support for the COVID pass\" (double blind randomized online experiment, N=4000 Americans).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3179615210:e2",
+      "claim_id": "openalex:W3179615210:c2",
+      "description": "Abstract: \"their impact is stronger when they are used together\".",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3179615210:e3",
+      "claim_id": "openalex:W3179615210:c3",
+      "description": "Abstract: \"we find that the two nudges do not negatively affect intentions to get vaccinated\" (tested for negative spillover in the same experiment).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3179615210:m1",
+      "paper_id": "openalex:W3179615210",
+      "name": "Double blind randomized online experiment with two nudges",
+      "description": "Randomized online experiment with N=4000 Americans testing two nudges on support for a COVID pass and spillover on vaccination intention.",
+      "datasets": [
+        "Online sample of N=4000 Americans"
+      ],
+      "conditions": [
+        "Nudge 1 alone",
+        "Nudge 2 alone",
+        "Both nudges combined",
+        "Control"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.531825Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

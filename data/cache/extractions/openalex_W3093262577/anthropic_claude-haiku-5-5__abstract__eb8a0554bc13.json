@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W3093262577",
+  "claims": [
+    {
+      "id": "openalex:W3093262577:c1",
+      "paper_id": "openalex:W3093262577",
+      "text": "Participants in the highest quartile of ultra-processed food consumption had significantly higher risk of developing overall obesity (HR 1.79; 95% CI 1.06-3.03) than those in the lowest quartile.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3093262577:c2",
+      "paper_id": "openalex:W3093262577",
+      "text": "Participants in the highest quartile of ultra-processed food consumption had significantly higher risk of developing abdominal obesity (HR 1.30; 95% CI 1.14-1.48) than those in the lowest quartile.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3093262577:c3",
+      "paper_id": "openalex:W3093262577",
+      "text": "Participants in the highest quartile of ultra-processed food consumption had higher risk of a 5% or greater increase in BMI (HR 1.31; 95% CI 1.20-1.43) than those in the lowest quartile.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3093262577:c4",
+      "paper_id": "openalex:W3093262577",
+      "text": "Participants in the highest quartile of ultra-processed food consumption had higher risk of a 5% or greater increase in waist circumference (HR 1.35; 95% CI 1.25-1.45) than those in the lowest quartile.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3093262577:c5",
+      "paper_id": "openalex:W3093262577",
+      "text": "Participants in the highest quartile of ultra-processed food consumption had higher risk of a 5% or greater increase in percentage of body fat (HR 1.14; 95% CI 1.03-1.25) than those in the lowest quartile.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3093262577:c6",
+      "paper_id": "openalex:W3093262577",
+      "text": "Higher consumption of ultra-processed food is associated with higher risk of multiple indicators of obesity in UK adults.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3093262577:c7",
+      "paper_id": "openalex:W3093262577",
+      "text": "Ultra-processed foods were identified using the NOVA classification and their consumption was expressed as a percentage of total energy intake.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3093262577:e1",
+      "claim_id": "openalex:W3093262577:c1",
+      "description": "RESULTS: Participants in the highest quartile of ultra-processed food consumption had significantly higher risk of developing overall obesity (HR 1.79; 95% CI 1.06-3.03).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3093262577:e2",
+      "claim_id": "openalex:W3093262577:c2",
+      "description": "RESULTS: Participants in the highest quartile had significantly higher risk of developing abdominal obesity (HR 1.30; 95% CI 1.14-1.48).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3093262577:e3",
+      "claim_id": "openalex:W3093262577:c3",
+      "description": "RESULTS: Participants in the highest quartile had higher risk of experiencing a 5% or greater increase in BMI (HR 1.31; 95% CI 1.20-1.43).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3093262577:e4",
+      "claim_id": "openalex:W3093262577:c4",
+      "description": "RESULTS: Participants in the highest quartile had higher risk of experiencing a 5% or greater increase in WC (HR 1.35; 95% CI 1.25-1.45).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3093262577:e5",
+      "claim_id": "openalex:W3093262577:c5",
+      "description": "RESULTS: Participants in the highest quartile had higher risk of experiencing a 5% or greater increase in %BF (HR 1.14; 95% CI 1.03-1.25).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3093262577:e6",
+      "claim_id": "openalex:W3093262577:c6",
+      "description": "CONCLUSIONS: Higher consumption of ultra-processed food is strongly associated with a higher risk of multiple indicators of obesity in the UK adult population.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3093262577:e7",
+      "claim_id": "openalex:W3093262577:c7",
+      "description": "METHODS: Ultra-processed foods were identified using the NOVA classification and their consumption was expressed as a percentage of total energy intake.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3093262577:m1",
+      "paper_id": "openalex:W3093262577",
+      "name": "Multivariable Cox proportional hazards regression in UK Biobank prospective cohort",
+      "description": "Cox models estimated hazard ratios for obesity indicators by ultra-processed food consumption quartile, adjusted for sociodemographic and lifestyle characteristics.",
+      "datasets": [
+        "UK Biobank"
+      ],
+      "conditions": [
+        "Participants aged 40-69 years at recruitment",
+        "Dietary intake assessed by 24-h recall with repeated measures",
+        "Median follow-up of 5 years",
+        "N = 22,659 participants"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.851883Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

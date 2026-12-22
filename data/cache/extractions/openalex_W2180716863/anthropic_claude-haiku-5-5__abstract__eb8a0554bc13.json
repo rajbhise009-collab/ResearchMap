@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2180716863",
+  "claims": [
+    {
+      "id": "openalex:W2180716863:c1",
+      "paper_id": "openalex:W2180716863",
+      "text": "Children's genotype scores were associated with early-onset-persistent conduct problems (OR = 1.29, 95% CI 1.04-1.60, p = .020) when mothers drank moderately in pregnancy.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2180716863:c2",
+      "paper_id": "openalex:W2180716863",
+      "text": "Children's genotype scores were not associated with early-onset-persistent conduct problems when mothers abstained from drinking in pregnancy (OR = 0.94, CI 0.72-1.25, p = .688).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2180716863:c3",
+      "paper_id": "openalex:W2180716863",
+      "text": "Children's genotype scores did not predict childhood-limited conduct problems.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2180716863:c4",
+      "paper_id": "openalex:W2180716863",
+      "text": "Children's genotype scores did not predict adolescence-onset conduct problems.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2180716863:c5",
+      "paper_id": "openalex:W2180716863",
+      "text": "Moderate alcohol drinking in pregnancy contributes to increased risk for children's early-onset-persistent conduct problems.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2180716863:e1",
+      "claim_id": "openalex:W2180716863:c1",
+      "description": "RESULTS: Children's genotype scores were associated with early-onset-persistent conduct problems (OR = 1.29, 95% CI = 1.04-1.60, p = .020) if mothers drank moderately in pregnancy.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2180716863:e2",
+      "claim_id": "openalex:W2180716863:c2",
+      "description": "RESULTS: ...but not if mothers abstained from drinking (OR = 0.94, CI = 0.72-1.25, p = .688).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2180716863:e3",
+      "claim_id": "openalex:W2180716863:c3",
+      "description": "RESULTS: Children's genotype scores did not predict childhood-limited or adolescence-onset conduct problems.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2180716863:e4",
+      "claim_id": "openalex:W2180716863:c4",
+      "description": "RESULTS: Children's genotype scores did not predict childhood-limited or adolescence-onset conduct problems.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2180716863:e5",
+      "claim_id": "openalex:W2180716863:c5",
+      "description": "CONCLUSIONS: This quasi-experimental study suggests that moderate alcohol drinking in pregnancy contributes to increased risk for children's early-onset-persistent conduct problems, but not childhood-limited or adolescence-onset conduct problems.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2180716863:m1",
+      "paper_id": "openalex:W2180716863",
+      "name": "Mendelian randomisation using alcohol-metabolising gene variants in children as an instrumental variable",
+      "description": "Children's genotype scores from alcohol-metabolising gene variants serve as an instrumental variable to test effects of maternal moderate drinking in pregnancy on children's conduct problem trajectories.",
+      "datasets": [
+        "ALSPAC (Avon Longitudinal Study of Parents and Children)"
+      ],
+      "conditions": [
+        "Mothers self-reported no alcohol in pregnancy or up to six units per week without binge drinking",
+        "Conduct problem trajectories classified from six Strengths and Difficulties Questionnaire measures at ages 4-13 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.252766Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

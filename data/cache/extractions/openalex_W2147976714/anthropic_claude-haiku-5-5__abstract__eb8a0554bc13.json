@@ -1,0 +1,123 @@
+{
+  "paper_id": "openalex:W2147976714",
+  "claims": [
+    {
+      "id": "openalex:W2147976714:c1",
+      "paper_id": "openalex:W2147976714",
+      "text": "For men, there is a U-shaped relationship between alcohol consumption and anxiety/depression.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147976714:c2",
+      "paper_id": "openalex:W2147976714",
+      "text": "For men, there is a linear association between smoking and anxiety.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147976714:c3",
+      "paper_id": "openalex:W2147976714",
+      "text": "For women, alcohol consumption and anxiety/depression showed a more linear relationship.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147976714:c4",
+      "paper_id": "openalex:W2147976714",
+      "text": "For women, there was no significant relationship between tobacco use and anxiety/depression.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147976714:c5",
+      "paper_id": "openalex:W2147976714",
+      "text": "The mental health status of non-drinkers is worse than that of moderate drinkers, but only among males.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147976714:c6",
+      "paper_id": "openalex:W2147976714",
+      "text": "The study supports previous evidence that the mental health status of non-drinkers is worse than that of moderate drinkers.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147976714:c7",
+      "paper_id": "openalex:W2147976714",
+      "text": "Gender differences were evident in the results.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2147976714:e1",
+      "claim_id": "openalex:W2147976714:c1",
+      "description": "For men, there was a U-shaped relationship between alcohol consumption and anxiety/depression (abstract RESULTS).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2147976714:e2",
+      "claim_id": "openalex:W2147976714:c2",
+      "description": "For men, there was a linear association between smoking and anxiety (abstract RESULTS).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2147976714:e3",
+      "claim_id": "openalex:W2147976714:c3",
+      "description": "For women, alcohol consumption and anxiety/depression showed a more linear relationship (abstract RESULTS).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2147976714:e4",
+      "claim_id": "openalex:W2147976714:c4",
+      "description": "For women, there was no significant relationship between tobacco use and anxiety/depression (abstract RESULTS).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2147976714:e5",
+      "claim_id": "openalex:W2147976714:c5",
+      "description": "This study supports previous evidence that mental health status of non-drinkers is worse than that of moderate drinkers, but only among males (abstract CONCLUSIONS).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2147976714:e6",
+      "claim_id": "openalex:W2147976714:c6",
+      "description": "This study supports previous evidence that mental health status of non-drinkers is worse than that of moderate drinkers (abstract CONCLUSIONS).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2147976714:e7",
+      "claim_id": "openalex:W2147976714:c7",
+      "description": "There may be important gender differences in the relationships between alcohol consumption, tobacco use and mental health status (abstract CONCLUSIONS).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2147976714:m1",
+      "paper_id": "openalex:W2147976714",
+      "name": "Cross-sectional survey of Emergency Department patients",
+      "description": "Cross-sectional survey of 812 patients aged 16-84 presenting over 14 days, using socio-demographics, AUDIT, and HADS to assess alcohol use and anxiety/depression.",
+      "datasets": [
+        "Gold Coast Hospital Emergency Department patients, Queensland, Australia (n=812)"
+      ],
+      "conditions": [
+        "Patients aged 16-84 presenting for treatment over a 14-day period"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.222662Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

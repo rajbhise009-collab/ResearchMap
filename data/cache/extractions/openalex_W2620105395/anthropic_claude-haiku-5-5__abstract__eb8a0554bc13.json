@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2620105395",
+  "claims": [
+    {
+      "id": "openalex:W2620105395:c1",
+      "paper_id": "openalex:W2620105395",
+      "text": "Individuals confident with all 10 foods consumed a lower percentage of dietary energy from ultra-processed foods (adjusted beta -3.76, 95% CI -6.02 to -1.50).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2620105395:c2",
+      "paper_id": "openalex:W2620105395",
+      "text": "Individuals able to bake cakes or biscuits without help consumed a lower percentage of dietary energy from ultra-processed foods (adjusted beta -3.87, 95% CI -6.62 to -1.12).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2620105395:c3",
+      "paper_id": "openalex:W2620105395",
+      "text": "Individuals who cooked a main meal at least five days a week consumed a lower percentage of dietary energy from ultra-processed foods (adjusted beta -2.84, 95% CI -5.43 to -0.24).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2620105395:c4",
+      "paper_id": "openalex:W2620105395",
+      "text": "Better home food preparation skills and more frequent use of these skills tended to be cross-sectionally associated with lower ultra-processed food consumption in UK adults.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2620105395:e1",
+      "claim_id": "openalex:W2620105395:c1",
+      "description": "In fully adjusted models, individuals who were confident with all 10 foods (adjusted beta (95% CI) = -3.76 (-6.02 to -1.50)) consumed a lower percentage of dietary energy from UPF.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2620105395:e2",
+      "claim_id": "openalex:W2620105395:c2",
+      "description": "Able to bake cakes or biscuits without help (-3.87 (-6.62 to -1.12)) consumed a lower percentage of dietary energy from UPF in fully adjusted models.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2620105395:e3",
+      "claim_id": "openalex:W2620105395:c3",
+      "description": "Cooked a main meal at least five days a week (-2.84 (-5.43 to -0.24)) consumed a lower percentage of dietary energy from UPF in fully adjusted models.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2620105395:e4",
+      "claim_id": "openalex:W2620105395:c4",
+      "description": "CONCLUSIONS: In UK adults better home food preparation skills and more frequent use of these skills tended to be cross-sectionally associated with lower UPF consumption.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2620105395:m1",
+      "paper_id": "openalex:W2620105395",
+      "name": "Cross-sectional analysis of UK National Diet and Nutrition Survey 2008-09",
+      "description": "Cross-sectional regression analysis of home food preparation skills and behaviours against percentage of dietary energy from ultra-processed foods, adjusted for age, gender, occupational social class and household composition.",
+      "datasets": [
+        "UK National Diet & Nutrition Survey 2008-09 (n = 509 adults)"
+      ],
+      "conditions": [
+        "Four-day estimated diet diaries used to determine UPF consumption",
+        "Adjusted for age, gender, occupational social class and household composition"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2620105395:l1",
+      "paper_id": "openalex:W2620105395",
+      "text": "The association is cross-sectional, so causal direction between food preparation skills and UPF consumption cannot be established.",
+      "normalized_category": "cross-sectional-design",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2620105395:f1",
+      "paper_id": "openalex:W2620105395",
+      "text": "Greater encouragement of home food preparation skills may help reduce reliance on ultra-processed foods.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.792117Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

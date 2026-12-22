@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W2552941551",
+  "claims": [
+    {
+      "id": "openalex:W2552941551:c1",
+      "paper_id": "openalex:W2552941551",
+      "text": "Women spent more time on career magazines when under gender-math stereotype threat.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2552941551:c2",
+      "paper_id": "openalex:W2552941551",
+      "text": "The effect of selective exposure on women's math performance was moderated by their assimilation to the role models.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2552941551:c3",
+      "paper_id": "openalex:W2552941551",
+      "text": "Female college students were randomly assigned to the stereotype threat condition or the control condition before selectively browsing magazine pages.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2552941551:e1",
+      "claim_id": "openalex:W2552941551:c1",
+      "description": "The results show that women spent more time on career magazines when under threat.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2552941551:e2",
+      "claim_id": "openalex:W2552941551:c2",
+      "description": "This selective exposure's effect on their math performance was moderated by their assimilation to the role models.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2552941551:e3",
+      "claim_id": "openalex:W2552941551:c3",
+      "description": "Female college students were randomly assigned to the stereotype threat condition or the control condition; then, they selectively browsed magazine pages showing female role models in stereotypical domains (beauty or family) and counterstereotypical domains (career or science) before taking the math test.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2552941551:m1",
+      "paper_id": "openalex:W2552941551",
+      "name": "Randomized experiment on selective magazine exposure under stereotype threat",
+      "description": "Female college students were randomly assigned to stereotype threat or control, browsed role-model magazine pages, and then took a math test.",
+      "datasets": [
+        "female college student participants"
+      ],
+      "conditions": [
+        "gender-math stereotype threat condition",
+        "control condition",
+        "stereotypical role-model domains (beauty or family)",
+        "counterstereotypical role-model domains (career or science)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.583202Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

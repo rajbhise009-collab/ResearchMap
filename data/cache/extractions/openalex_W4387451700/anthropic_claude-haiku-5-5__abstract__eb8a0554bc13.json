@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W4387451700",
+  "claims": [
+    {
+      "id": "openalex:W4387451700:c1",
+      "paper_id": "openalex:W4387451700",
+      "text": "The frequency of work-related electronic communication (WREC) during non-working hours was significantly higher when working mostly from home than when working in the office.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387451700:c2",
+      "paper_id": "openalex:W4387451700",
+      "text": "The duration of work-related electronic communication (WREC) during non-working hours was longer when working mostly from home than when working in the office.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387451700:c3",
+      "paper_id": "openalex:W4387451700",
+      "text": "Linear or generalised linear mixed models revealed significant interaction effects between work style and WREC for fatigue, depression, and PVT lapse.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387451700:c4",
+      "paper_id": "openalex:W4387451700",
+      "text": "For workers mostly working in the office, longer WREC was associated with worse fatigue and depression before bedtime.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387451700:c5",
+      "paper_id": "openalex:W4387451700",
+      "text": "For workers mostly working in the office, longer WREC was associated with lower PVT lapse (higher alertness) before bedtime.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4387451700:e1",
+      "claim_id": "openalex:W4387451700:c1",
+      "description": "RESULTS: The frequency of WREC was significantly higher when working mostly from home than in the office (p<0.01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4387451700:e2",
+      "claim_id": "openalex:W4387451700:c2",
+      "description": "In addition, the duration of WREC was longer when working mostly from home than in the office (p<0.001).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4387451700:e3",
+      "claim_id": "openalex:W4387451700:c3",
+      "description": "Linear or generalised linear mixed model analysis for fatigue, depression and PVT lapse revealed significant interaction effects between work style and WREC (all p<0.05).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4387451700:e4",
+      "claim_id": "openalex:W4387451700:c4",
+      "description": "Post hoc analysis showed that the longer the WREC, the worse the fatigue and depression and the lower the lapse on working mostly from the office (all p<0.05).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4387451700:e5",
+      "claim_id": "openalex:W4387451700:c5",
+      "description": "Post hoc analysis showed that the longer the WREC, the worse the fatigue and depression and the lower the lapse on working mostly from the office (all p<0.05).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4387451700:m1",
+      "paper_id": "openalex:W4387451700",
+      "name": "9-day observational study with event logging, actigraphy and Brief Psychomotor Vigilance Test (PVT-B)",
+      "description": "Observational study of 98 information technology workers who logged work-life events and WREC daily, wore sleep actigraphs, and completed PVT-B before bedtime for 4 days, analysed with mixed models.",
+      "datasets": [
+        "98 information technology workers (9-day observational study)"
+      ],
+      "conditions": [
+        "working mostly from home",
+        "working mostly from the office",
+        "WREC during non-working hours"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.475523Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

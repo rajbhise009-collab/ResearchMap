@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W2028261749",
+  "claims": [
+    {
+      "id": "openalex:W2028261749:c1",
+      "paper_id": "openalex:W2028261749",
+      "text": "Steele and Aronson (1995) showed that making race salient when taking a difficult test affected the performance of high-ability African American students, a phenomenon they termed stereotype threat.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2028261749:c2",
+      "paper_id": "openalex:W2028261749",
+      "text": "Research on Steele and Aronson (1995) is widely misinterpreted in popular and scholarly publications as showing that eliminating stereotype threat eliminates the African American-White difference in test performance.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2028261749:c3",
+      "paper_id": "openalex:W2028261749",
+      "text": "In the Steele and Aronson (1995) analysis, scores were statistically adjusted for differences in students' prior SAT performance.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2028261749:c4",
+      "paper_id": "openalex:W2028261749",
+      "text": "Absent stereotype threat, the African American and White groups in Steele and Aronson's findings differ to the degree expected based on differences in prior SAT scores.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2028261749:c5",
+      "paper_id": "openalex:W2028261749",
+      "text": "Steele and Aronson's experiment should not be interpreted as evidence that stereotype threat is the primary cause of African American-White differences in test performance.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2028261749:e1",
+      "claim_id": "openalex:W2028261749:c1",
+      "description": "Abstract: 'C. M. Steele and J. Aronson (1995) showed that making race salient when taking a difficult test affected the performance of high-ability African American students, a phenomenon they termed stereotype threat.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2028261749:e2",
+      "claim_id": "openalex:W2028261749:c2",
+      "description": "Abstract: 'The authors document that this research is widely misinterpreted in both popular and scholarly publications as showing that eliminating stereotype threat eliminates the African American-White difference in test performance.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2028261749:e3",
+      "claim_id": "openalex:W2028261749:c3",
+      "description": "Abstract: 'In fact, scores were statistically adjusted for differences in students' prior SAT performance.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2028261749:e4",
+      "claim_id": "openalex:W2028261749:c4",
+      "description": "Abstract: 'Steele and Aronson's findings actually showed that absent stereotype threat, the two groups differ to the degree that would be expected based on differences in prior SAT scores.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2028261749:e5",
+      "claim_id": "openalex:W2028261749:c5",
+      "description": "Abstract: 'The authors caution against interpreting the Steele and Aronson experiment as evidence that stereotype threat is the primary cause of African American-White differences in test performance.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2028261749:m1",
+      "paper_id": "openalex:W2028261749",
+      "name": "Reanalysis of Steele and Aronson (1995) experiment with prior SAT adjustment",
+      "description": "The authors reinterpret the Steele and Aronson (1995) stereotype threat experiment by statistically adjusting test scores for students' prior SAT performance.",
+      "datasets": [
+        "Steele and Aronson (1995) experimental test-performance data"
+      ],
+      "conditions": [
+        "Difficult test with race made salient",
+        "High-ability African American and White students",
+        "Statistical adjustment for prior SAT scores"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2028261749:l1",
+      "paper_id": "openalex:W2028261749",
+      "text": "The Steele and Aronson (1995) experiment is widely misinterpreted as showing that eliminating stereotype threat eliminates the African American-White test difference.",
+      "normalized_category": "misinterpretation-of-prior-findings",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2028261749:l2",
+      "paper_id": "openalex:W2028261749",
+      "text": "The Steele and Aronson (1995) experiment does not establish stereotype threat as the primary cause of African American-White differences in test performance.",
+      "normalized_category": "causal-attribution-unsupported",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.482531Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

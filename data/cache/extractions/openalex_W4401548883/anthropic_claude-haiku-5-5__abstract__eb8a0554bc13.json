@@ -1,0 +1,94 @@
+{
+  "paper_id": "openalex:W4401548883",
+  "claims": [
+    {
+      "id": "openalex:W4401548883:c1",
+      "paper_id": "openalex:W4401548883",
+      "text": "Student perceptions of instructor mindset did not directly predict chemistry course grades.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401548883:c2",
+      "paper_id": "openalex:W4401548883",
+      "text": "A significant indirect effect of student perceptions of instructor mindset on chemistry grades was detected, mediated by students' sense of academic misfit.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401548883:c3",
+      "paper_id": "openalex:W4401548883",
+      "text": "The more students perceived instructors to endorse a fixed mindset, the more academic misfits they reported, which led to lower chemistry grades.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401548883:c4",
+      "paper_id": "openalex:W4401548883",
+      "text": "ACT math scores had significant direct and indirect impact on chemistry course grades.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401548883:c5",
+      "paper_id": "openalex:W4401548883",
+      "text": "Multigroup moderation analysis revealed that regression pathways did not differ based on race, gender, or age group.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4401548883:e1",
+      "claim_id": "openalex:W4401548883:c1",
+      "description": "Structural Equation Modeling (SEM) path analysis revealed that student perceptions of the instructor mindset did not directly predict chemistry course grades.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4401548883:e2",
+      "claim_id": "openalex:W4401548883:c2",
+      "description": "However, a significant indirect effect, mediated by students' sense of academic misfit, was detected.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4401548883:e3",
+      "claim_id": "openalex:W4401548883:c3",
+      "description": "The more students perceived instructors to endorse a fixed mindset, the more academic misfits they reported in their courses, which led to lower chemistry grades.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4401548883:e4",
+      "claim_id": "openalex:W4401548883:c4",
+      "description": "ACT math scores (indicators of prior preparation) unsurprisingly had significant direct and indirect impact on chemistry course grades.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4401548883:e5",
+      "claim_id": "openalex:W4401548883:c5",
+      "description": "Additionally, multigroup moderation analysis revealed that regression pathways did not differ based on race, gender, or age group.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4401548883:m1",
+      "paper_id": "openalex:W4401548883",
+      "name": "Structural Equation Modeling (SEM) path analysis with multigroup moderation analysis",
+      "description": "SEM path analysis within a Social Cognitive Theory framework, with multigroup moderation tests by race, gender, and age group, examining perceived instructor mindset, belonging, self-efficacy, utility value, academic misfit, ACT math scores, and chemistry course grades.",
+      "datasets": [],
+      "conditions": [
+        "Chemistry courses at a demographically diverse institution",
+        "DEI lens"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.767915Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

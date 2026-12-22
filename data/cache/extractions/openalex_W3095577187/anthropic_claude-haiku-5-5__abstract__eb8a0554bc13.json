@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W3095577187",
+  "claims": [
+    {
+      "id": "openalex:W3095577187:c1",
+      "paper_id": "openalex:W3095577187",
+      "text": "A fully positive or negative conclusion about working from home could not be drawn from the survey responses.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3095577187:c2",
+      "paper_id": "openalex:W3095577187",
+      "text": "Respondents formed different but numerically similar groups: those not satisfied at all, those very satisfied, and those who were undecided.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3095577187:c3",
+      "paper_id": "openalex:W3095577187",
+      "text": "Respondents underlined the importance and the difficulty of maintaining working contacts and the intense use of communication systems for this purpose.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3095577187:c4",
+      "paper_id": "openalex:W3095577187",
+      "text": "The study indicates a potential impact of working from home on socialization among colleagues, with consequent implications for knowledge sharing and knowledge management.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3095577187:e1",
+      "claim_id": "openalex:W3095577187:c1",
+      "description": "From the collected responses, a fully positive or negative conclusion about working from home was not possible, nor a clear indication about the efficiency and effectiveness of this working modality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3095577187:e2",
+      "claim_id": "openalex:W3095577187:c2",
+      "description": "The analysis highlighted the presence of different but numerically similar groups of people, i.e. those who were not satisfied at all, those very satisfied, and those who were undecided.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3095577187:e3",
+      "claim_id": "openalex:W3095577187:c3",
+      "description": "Furthermore, respondents underlined the importance and the difficulty to maintain working contacts and the intense use of communication systems made for this purpose.",
+      "strength": 0.55
+    },
+    {
+      "id": "openalex:W3095577187:e4",
+      "claim_id": "openalex:W3095577187:c4",
+      "description": "The paper points out the potential impact on socialization among colleagues, and the consequent implications for knowledge sharing and knowledge management.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3095577187:m1",
+      "paper_id": "openalex:W3095577187",
+      "name": "Online survey of smart workers in Italy during COVID-19",
+      "description": "An online survey of employees working from home (smart working) in Italy during the COVID pandemic, analyzed to identify attitude-based employee categories.",
+      "datasets": [
+        "Survey responses from smart workers in Italy"
+      ],
+      "conditions": [
+        "COVID-19 pandemic",
+        "Sudden shift to working from home with no or little preparation"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3095577187:l1",
+      "paper_id": "openalex:W3095577187",
+      "text": "The study was conducted during the sudden COVID-19 shift to home working with no or little preparation, so the findings may not generalize to planned smart working.",
+      "normalized_category": "context-specific-sample",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T14:09:33.021002Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

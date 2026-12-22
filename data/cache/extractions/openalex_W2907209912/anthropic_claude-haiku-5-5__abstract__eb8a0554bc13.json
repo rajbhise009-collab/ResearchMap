@@ -1,0 +1,65 @@
+{
+  "paper_id": "openalex:W2907209912",
+  "claims": [
+    {
+      "id": "openalex:W2907209912:c1",
+      "paper_id": "openalex:W2907209912",
+      "text": "The study designed a proposed employee KPI framework to accommodate telework at PT. Mitra Integrasi Informatika.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2907209912:c2",
+      "paper_id": "openalex:W2907209912",
+      "text": "Employee KPI test results showed an increase in the average value of employee KPI of 0.295 points (9.47%) relative to the old KPI.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2907209912:c3",
+      "paper_id": "openalex:W2907209912",
+      "text": "The study recommends that the company implement the employee KPI.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2907209912:e1",
+      "claim_id": "openalex:W2907209912:c1",
+      "description": "This research uses balanced scorecard method approach that takes into account financial, customer, internal business process, and learning and growth perspectives; the results are the design proposal KPI employees to accommodate telework at the company.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2907209912:e2",
+      "claim_id": "openalex:W2907209912:c2",
+      "description": "KPI employee test results showed an increase in the average value of the employee KPI of 0.295 points (9.47%) of the old KPI.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2907209912:e3",
+      "claim_id": "openalex:W2907209912:c3",
+      "description": "Thus, it is recommended to the company to implement the employee KPI.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2907209912:m1",
+      "paper_id": "openalex:W2907209912",
+      "name": "Balanced Scorecard KPI design for teleworking employees",
+      "description": "Applies the balanced scorecard approach across financial, customer, internal business process, and learning and growth perspectives to design employee KPIs for telework and tests the resulting KPIs against old KPIs.",
+      "datasets": [],
+      "conditions": [
+        "Employees of PT. Mitra Integrasi Informatika (MII) transitioning from traditional work to telework"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.366669Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

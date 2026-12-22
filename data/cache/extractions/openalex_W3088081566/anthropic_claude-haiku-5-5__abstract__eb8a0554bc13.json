@@ -1,0 +1,55 @@
+{
+  "paper_id": "openalex:W3088081566",
+  "claims": [
+    {
+      "id": "openalex:W3088081566:c5",
+      "paper_id": "openalex:W3088081566",
+      "text": "Ultra-processed food consumption at 4 years was associated with BMI at 10 years",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3088081566:c6",
+      "paper_id": "openalex:W3088081566",
+      "text": "Appetitive behaviours were not powerful mediators of the association between ultra-processed food consumption at 4 years and BMI at 10 years",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3088081566:e5",
+      "claim_id": "openalex:W3088081566:c5",
+      "description": "Ultra-processed consumption at 4 years old was associated with BMI at 10 years old",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3088081566:e6",
+      "claim_id": "openalex:W3088081566:c6",
+      "description": "appetitive behaviours were not powerful mediators of this association",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3088081566:m1",
+      "paper_id": "openalex:W3088081566",
+      "name": "Prospective birth cohort analysis with generalised linear models",
+      "description": "Food diaries at ages 4 and 7 classified by NOVA, linked to P-CEBQ appetitive traits at 7 years and BMI at 10 years in Generation XXI cohort.",
+      "datasets": [
+        "Generation XXI birth cohort (n=1175)"
+      ],
+      "conditions": [
+        "Ages 4 and 7 years food intake",
+        "Adjustment for maternal and child characteristics",
+        "Energy intake as mediator"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.849904Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

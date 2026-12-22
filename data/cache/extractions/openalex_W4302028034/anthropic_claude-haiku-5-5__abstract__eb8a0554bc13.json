@@ -1,0 +1,161 @@
+{
+  "paper_id": "openalex:W4302028034",
+  "claims": [
+    {
+      "id": "openalex:W4302028034:c1",
+      "paper_id": "openalex:W4302028034",
+      "text": "Maternal consumption of ultra-processed foods during the child rearing period is associated with overweight or obesity in offspring.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4302028034:c2:s1",
+      "paper_id": "openalex:W4302028034",
+      "text": "had a 26% higher relative risk of offspring overweight or obesity versus the lowest group (group",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": "openalex:W4302028034:c2"
+    },
+    {
+      "id": "openalex:W4302028034:c2:s2",
+      "paper_id": "openalex:W4302028034",
+      "text": "(RR 1.26, 95% CI 1.08 to 1.47, P for trend<0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": "openalex:W4302028034:c2"
+    },
+    {
+      "id": "openalex:W4302028034:c3",
+      "paper_id": "openalex:W4302028034",
+      "text": "Peripregnancy maternal ultra-processed food intake was not significantly associated with offspring overweight or obesity (group 5 v group 1: RR 1.17, 95% CI 0.89 to 1.53).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4302028034:c4",
+      "paper_id": "openalex:W4302028034",
+      "text": "The association between maternal ultra-processed food consumption and offspring overweight or obesity was not modified by age, sex, birth weight, gestational age of offspring, or maternal body weight.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4302028034:c5",
+      "paper_id": "openalex:W4302028034",
+      "text": "The association persisted after adjusting for established maternal risk factors and offspring's ultra-processed food intake, physical activity, and sedentary time, and is independent of maternal and offspring lifestyle risk factors.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4302028034:c6",
+      "paper_id": "openalex:W4302028034",
+      "text": "Among 19 958 mother-child pairs followed for a median of 4 years, 2471 (12.4%) offspring developed overweight or obesity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4302028034:c7",
+      "paper_id": "openalex:W4302028034",
+      "text": "Further study is needed to confirm these findings.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4302028034:e1",
+      "claim_id": "openalex:W4302028034:c1",
+      "description": "Population based prospective cohort study (NHSII and GUTS I and II) with log binomial models using GEE and exchangeable correlation structure; maternal consumption during child rearing period associated with offspring overweight or obesity.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4302028034:e2",
+      "claim_id": "openalex:W4302028034:c2",
+      "description": "Relative risk 1.26, 95% confidence interval 1.08 to 1.47, P for trend<0.001 for group 5 versus group 1.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4302028034:e3",
+      "claim_id": "openalex:W4302028034:c3",
+      "description": "In the subsample of 2925 mother-child pairs with peripregnancy diet information, group 5 v group 1 relative risk 1.17, 95% CI 0.89 to 1.53, P for trend=0.07.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4302028034:e4",
+      "claim_id": "openalex:W4302028034:c4",
+      "description": "These associations were not modified by age, sex, birth weight, and gestational age of offspring or maternal body weight.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4302028034:e5",
+      "claim_id": "openalex:W4302028034:c5",
+      "description": "After adjusting for established maternal risk factors and offspring's ultra-processed food intake, physical activity, and sedentary time, the association was maintained.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4302028034:e6",
+      "claim_id": "openalex:W4302028034:c6",
+      "description": "2471 (12.4%) offspring developed overweight or obesity in the full analytic cohort of 19 958 pairs with median follow-up of 4 years.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4302028034:e7",
+      "claim_id": "openalex:W4302028034:c7",
+      "description": "Conclusions state further study is needed to confirm these findings and understand underlying biological mechanisms and environmental determinants.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4302028034:m1",
+      "paper_id": "openalex:W4302028034",
+      "name": "Multivariable log binomial prospective cohort analysis with generalized estimating equations",
+      "description": "Population-based prospective cohort analysis estimating relative risk of offspring overweight or obesity (IOTF definition) by maternal ultra-processed food intake quintile, using exchangeable correlation structure to account for sibling correlation.",
+      "datasets": [
+        "Nurses' Health Study II (NHSII)",
+        "Growing Up Today Study (GUTS I and II)"
+      ],
+      "conditions": [
+        "Full analytic cohort of 19 958 mother-child pairs, aged 7-17 years at enrollment, median follow-up 4 years",
+        "Subsample of 2925 mother-child pairs with peripregnancy diet information"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4302028034:l1",
+      "paper_id": "openalex:W4302028034",
+      "text": "Further study is needed to confirm these findings and to understand the underlying biological mechanisms and environmental determinants.",
+      "normalized_category": "need-for-confirmation-and-mechanism-study",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4302028034:l2",
+      "paper_id": "openalex:W4302028034",
+      "text": "The peripregnancy diet association was not statistically significant in the subsample, with wide confidence intervals (0.89 to 1.53).",
+      "normalized_category": "non-significant-subsample-association",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4302028034:f1",
+      "paper_id": "openalex:W4302028034",
+      "text": "Further study to confirm the findings and to understand the underlying biological mechanisms and environmental determinants of the association.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4302028034:f2",
+      "paper_id": "openalex:W4302028034",
+      "text": "Refining dietary recommendations and developing programs to improve nutrition for women of reproductive age to promote offspring health.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.912372Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,107 @@
+{
+  "paper_id": "openalex:W4317617479",
+  "claims": [
+    {
+      "id": "openalex:W4317617479:c1",
+      "paper_id": "openalex:W4317617479",
+      "text": "Twelve serum metabolites were significantly associated with ultra-processed food consumption after controlling for false discovery rate <0.05 and adjusting for sociodemographic factors, health behaviors, eGFR, and total energy intake",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4317617479:c2",
+      "paper_id": "openalex:W4317617479",
+      "text": "The 12 ultra-processed food-related metabolites improved prediction of ultra-processed food consumption (difference in C statistics: 0.069, P <1×10^-16)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4317617479:c3",
+      "paper_id": "openalex:W4317617479",
+      "text": "Higher levels of mannose were associated with higher risk of incident CKD after a median follow-up of 23 years",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4317617479:c4",
+      "paper_id": "openalex:W4317617479",
+      "text": "Higher levels of glucose were associated with higher risk of incident CKD after a median follow-up of 23 years",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4317617479:c5",
+      "paper_id": "openalex:W4317617479",
+      "text": "Higher levels of N2, N2-dimethylguanosine were associated with higher risk of incident CKD after a median follow-up of 23 years",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4317617479:c6",
+      "paper_id": "openalex:W4317617479",
+      "text": "Mannose and N2, N2-dimethylguanosine are novel markers of CKD that may explain observed associations between ultra-processed food and CKD",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4317617479:e1",
+      "claim_id": "openalex:W4317617479:c1",
+      "description": "RESULTS: Twelve metabolites (saccharine, homostachydrine, stachydrine, N2, N2-dimethylguanosine, catechol sulfate, caffeine, 3-methyl-2-oxovalerate, theobromine, docosahexaenoate, glucose, mannose, and bradykinin) were significantly associated with ultra-processed food consumption after controlling for false discovery rate <0.05",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4317617479:e2",
+      "claim_id": "openalex:W4317617479:c2",
+      "description": "The 12 ultra-processed food-related metabolites significantly improved the prediction of ultra-processed food consumption (difference in C statistics: 0.069, P <1×10 -16)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4317617479:e3",
+      "claim_id": "openalex:W4317617479:c3",
+      "description": "Higher levels of mannose, glucose, and N2, N2-dimethylguanosine were associated with higher risk of incident CKD after a median follow-up of 23 years",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4317617479:e4",
+      "claim_id": "openalex:W4317617479:c4",
+      "description": "Higher levels of mannose, glucose, and N2, N2-dimethylguanosine were associated with higher risk of incident CKD after a median follow-up of 23 years",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4317617479:e5",
+      "claim_id": "openalex:W4317617479:c5",
+      "description": "Higher levels of mannose, glucose, and N2, N2-dimethylguanosine were associated with higher risk of incident CKD after a median follow-up of 23 years",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4317617479:m1",
+      "paper_id": "openalex:W4317617479",
+      "name": "Metabolomic association analysis of ultra-processed food with prospective incident CKD in ARIC",
+      "description": "Multivariable linear regression screened 359 serum metabolites against NOVA-classified ultra-processed food intake, and Cox models tested prospective association of UPF-associated metabolites with incident CKD.",
+      "datasets": [
+        "Atherosclerosis Risk in Communities (ARIC) study cohort of 3751 Black and White men and women aged 45-64"
+      ],
+      "conditions": [
+        "Semiquantitative 66-item food frequency questionnaire",
+        "NOVA classification of ultra-processed food",
+        "False discovery rate <0.05",
+        "Adjustment for sociodemographic factors, health behaviors, eGFR, and total energy intake",
+        "Median follow-up of 23 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.925746Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

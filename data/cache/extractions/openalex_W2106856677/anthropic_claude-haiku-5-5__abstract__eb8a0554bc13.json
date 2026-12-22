@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W2106856677",
+  "claims": [
+    {
+      "id": "openalex:W2106856677:c1",
+      "paper_id": "openalex:W2106856677",
+      "text": "Among women less than 40 years old at enrollment, there was no association of the Mediterranean diet score with total or cancer mortality.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2106856677:c2",
+      "paper_id": "openalex:W2106856677",
+      "text": "Among women 40-49 years old at enrollment, a 2-point increase in the Mediterranean diet score was associated with a 13% reduction in overall mortality (95% CI 1%, 23%; P approximately 0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2106856677:c3",
+      "paper_id": "openalex:W2106856677",
+      "text": "Among women 40-49 years old at enrollment, a 2-point increase in the Mediterranean diet score was associated with a 16% reduction in cancer mortality (95% CI -1%, 29%; P approximately 0.06).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2106856677:e1",
+      "claim_id": "openalex:W2106856677:c1",
+      "description": "Among women less than 40 years old at enrollment--whose causes of death are mainly cancer with probable genetic influences, injuries or suicide--there was no association of the Mediterranean diet score with total or cancer mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2106856677:e2",
+      "claim_id": "openalex:W2106856677:c2",
+      "description": "Among women 40-49 years old at enrollment, a 2-point increase in the score was associated with considerable reductions in overall mortality (13%; 95% CI 1%, 23%; P approximately 0.05).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2106856677:e3",
+      "claim_id": "openalex:W2106856677:c3",
+      "description": "Among women 40-49 years old at enrollment, a 2-point increase in the score was associated with cancer mortality reduction (16%; 95% CI -1%, 29%; P approximately 0.06).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2106856677:m1",
+      "paper_id": "openalex:W2106856677",
+      "name": "Prospective cohort study of Mediterranean diet score and mortality",
+      "description": "Cohort of 42,237 Swedish women aged 30-49 at enrollment in 1991-2, with diet assessed by a 10-point Mediterranean diet score and mortality followed for about 12 years.",
+      "datasets": [
+        "Uppsala Health Care Region cohort, Sweden"
+      ],
+      "conditions": [
+        "Women aged 30-49 years at enrollment",
+        "Followed up for about 12 years, almost complete follow-up"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2106856677:l1",
+      "paper_id": "openalex:W2106856677",
+      "text": "Few cardiovascular deaths occurred in this cohort of young women.",
+      "normalized_category": "low-event-count-outcome",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.994036Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

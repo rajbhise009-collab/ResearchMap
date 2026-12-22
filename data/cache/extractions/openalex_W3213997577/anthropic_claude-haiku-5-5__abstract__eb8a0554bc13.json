@@ -1,0 +1,66 @@
+{
+  "paper_id": "openalex:W3213997577",
+  "claims": [
+    {
+      "id": "openalex:W3213997577:c1",
+      "paper_id": "openalex:W3213997577",
+      "text": "WFH has a positive and significant effect on employee performance at the Medan City Research and Development Agency (partial test t count 2.754, significance 0.007 < 0.05)",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3213997577:c2",
+      "paper_id": "openalex:W3213997577",
+      "text": "WFH, work stress, and competence have a positive and significant simultaneous impact on employee performance (F count 4.028 with significance 0.010 < 0.05)",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3213997577:c3",
+      "paper_id": "openalex:W3213997577",
+      "text": "WFH, work stress, and competence together explain 8.8% of the variation in employee performance (adjusted R square 0.088)",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3213997577:e1",
+      "claim_id": "openalex:W3213997577:c1",
+      "description": "Partial hypothesis testing obtained t count 2.754 with significant value 0.007 < 0.05, and 2.754 > t table 1.661, so the first hypothesis is accepted",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3213997577:e2",
+      "claim_id": "openalex:W3213997577:c2",
+      "description": "Simultaneous test results obtained F count 4.028 > F table 2.70 with significant number 0.010 < 0.05",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3213997577:e3",
+      "claim_id": "openalex:W3213997577:c3",
+      "description": "Determination test obtained an adjusted R square value of 0.088, which means 8.8% described the variation of the independent variables WFH, Work Stress, and Competence",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3213997577:m1",
+      "paper_id": "openalex:W3213997577",
+      "name": "Descriptive quantitative analysis of WFH, job stress, and competence effects on employee performance",
+      "description": "The study uses a descriptive quantitative method with partial, simultaneous, and determination tests to analyze the effect of WFH, job stress, and competence on employee performance.",
+      "datasets": [],
+      "conditions": [
+        "Research and Development Agency of Medan City",
+        "Employees during the Covid-19 pandemic"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.406247Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

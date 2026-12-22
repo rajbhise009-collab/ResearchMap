@@ -1,0 +1,103 @@
+{
+  "paper_id": "openalex:W3007348132",
+  "claims": [
+    {
+      "id": "openalex:W3007348132:c1",
+      "paper_id": "openalex:W3007348132",
+      "text": "The incremental mindset intervention shifted the experimental group significantly more toward an incremental mindset than the control group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3007348132:c2",
+      "paper_id": "openalex:W3007348132",
+      "text": "The intervention resulted in higher time on task for the experimental group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3007348132:c3",
+      "paper_id": "openalex:W3007348132",
+      "text": "The intervention resulted in more program creation and modification actions.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3007348132:c4",
+      "paper_id": "openalex:W3007348132",
+      "text": "The increased effort behaviors did not translate into improvements in programming performance.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3007348132:c5",
+      "paper_id": "openalex:W3007348132",
+      "text": "The authors speculate the lack of performance improvement may be related to the need for additional domain-based support.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3007348132:e1",
+      "claim_id": "openalex:W3007348132:c1",
+      "description": "Compared to the control group, the experimental group shifted significantly more toward an incremental mindset (N = 47 experimental study).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3007348132:e2",
+      "claim_id": "openalex:W3007348132:c2",
+      "description": "The positive effort-related behaviors included higher time on task in the experimental group.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3007348132:e3",
+      "claim_id": "openalex:W3007348132:c3",
+      "description": "The positive effort-related behaviors included more program creation and modification actions.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3007348132:e4",
+      "claim_id": "openalex:W3007348132:c4",
+      "description": "These positive behaviors, however, did not translate to improvements in programming performance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3007348132:e5",
+      "claim_id": "openalex:W3007348132:c5",
+      "description": "We speculate the reason for this latter finding may be related to the need for additional domain-based support.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3007348132:m1",
+      "paper_id": "openalex:W3007348132",
+      "name": "Programming-activity incremental mindset intervention experiment",
+      "description": "Experimental study using a programming activity to test an incremental mindset intervention against a control group on beliefs, effort, programming behaviors, and performance.",
+      "datasets": [],
+      "conditions": [
+        "Experimental versus control group",
+        "N = 47 participants",
+        "Programming activity"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3007348132:l1",
+      "paper_id": "openalex:W3007348132",
+      "text": "The intervention did not improve programming performance despite increased effort behaviors; the authors speculate this may reflect a need for additional domain-based support.",
+      "normalized_category": "no-performance-gain",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.667224Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

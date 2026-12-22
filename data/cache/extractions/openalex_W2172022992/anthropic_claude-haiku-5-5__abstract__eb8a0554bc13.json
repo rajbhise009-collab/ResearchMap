@@ -1,0 +1,122 @@
+{
+  "paper_id": "openalex:W2172022992",
+  "claims": [
+    {
+      "id": "openalex:W2172022992:c1",
+      "paper_id": "openalex:W2172022992",
+      "text": "Women in the gender-differences condition scored better on the easy math test than women in the no-differences condition.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172022992:c2",
+      "paper_id": "openalex:W2172022992",
+      "text": "Women in the gender-differences condition scored worse on the difficult math test than women in the no-differences condition.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172022992:c3",
+      "paper_id": "openalex:W2172022992",
+      "text": "Men's performance was unaffected by the gender-differences manipulation.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172022992:c4",
+      "paper_id": "openalex:W2172022992",
+      "text": "The data are consistent with an arousal-based explanation of stereotype threat effects.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172022992:c5",
+      "paper_id": "openalex:W2172022992",
+      "text": "The data were inconsistent with expectancy explanations of the stereotype threat phenomenon.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172022992:c6",
+      "paper_id": "openalex:W2172022992",
+      "text": "The data were inconsistent with evaluation apprehension explanations of the stereotype threat phenomenon.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2172022992:c7",
+      "paper_id": "openalex:W2172022992",
+      "text": "The data were inconsistent with persistence explanations of the stereotype threat phenomenon.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2172022992:e1",
+      "claim_id": "openalex:W2172022992:c1",
+      "description": "Compared to women in a \"no differences\" condition, women in the \"gender differences\" condition scored better on the easy math test.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2172022992:e2",
+      "claim_id": "openalex:W2172022992:c2",
+      "description": "Compared to women in a \"no differences\" condition, women in the \"gender differences\" condition scored worse on the difficult math test.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2172022992:e3",
+      "claim_id": "openalex:W2172022992:c3",
+      "description": "Men's performance was unaffected by the manipulation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2172022992:e4",
+      "claim_id": "openalex:W2172022992:c4",
+      "description": "These data are consistent with an arousal-based explanation of stereotype threat effects.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2172022992:e5",
+      "claim_id": "openalex:W2172022992:c5",
+      "description": "Data were inconsistent with expectancy explanations of the stereotype threat phenomenon.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2172022992:e6",
+      "claim_id": "openalex:W2172022992:c6",
+      "description": "Data were inconsistent with evaluation apprehension explanations of the stereotype threat phenomenon.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2172022992:e7",
+      "claim_id": "openalex:W2172022992:c7",
+      "description": "Data were inconsistent with persistence explanations of the stereotype threat phenomenon.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2172022992:m1",
+      "paper_id": "openalex:W2172022992",
+      "name": "Stereotype threat arousal experiment with easy and difficult math tests",
+      "description": "Participants took a difficult and an easy math test after being told either that the test has gender differences or that it has no differences, comparing women and men across conditions.",
+      "datasets": [],
+      "conditions": [
+        "gender differences instruction",
+        "no differences instruction"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.560238Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

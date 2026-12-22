@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W2165980097",
+  "claims": [
+    {
+      "id": "openalex:W2165980097:c1",
+      "paper_id": "openalex:W2165980097",
+      "text": "African Americans in the stereotype threat condition performed significantly worse on global neuropsychological performance than African Americans in the non-threat condition (Mz = -.30 vs 0.09).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2165980097:c2",
+      "paper_id": "openalex:W2165980097",
+      "text": "African Americans who reported high levels of perceived discrimination performed significantly worse on memory tests when tested by an examiner of a different race (Mz = -1.19) than those tested by an examiner of the same race (Mz = 0.24).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2165980097:c3",
+      "paper_id": "openalex:W2165980097",
+      "text": "Contextual variables may obscure the validity of neuropsychological results among certain racial/ethnic groups.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2165980097:e1",
+      "claim_id": "openalex:W2165980097:c1",
+      "description": "Randomized assignment of 92 African American (n = 45) and Caucasian (n = 47) adults to stereotype threat or non-threat condition; African Americans in the threat condition showed Mz = -.30 (95% CI [-0.07, -0.67]) versus Mz = 0.09 in the non-threat condition.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2165980097:e2",
+      "claim_id": "openalex:W2165980097:c2",
+      "description": "Among African Americans reporting high perceived discrimination, memory performance with a different-race examiner was Mz = -1.19 (95% CI [-1.78, -.54]) versus Mz = 0.24 (95% CI [-0.24, 0.72]) with a same-race examiner.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2165980097:e3",
+      "claim_id": "openalex:W2165980097:c3",
+      "description": "Authors state the study underscores the importance of contextual variables, which may obscure validity of results among certain racial/ethnic groups.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2165980097:m1",
+      "paper_id": "openalex:W2165980097",
+      "name": "Randomized 2x2 experimental design crossing stereotype threat condition with examiner race",
+      "description": "Participants were randomly assigned to stereotype threat or non-threat conditions and, within each, to same-race or different-race examiners before neuropsychological testing and a perceived discrimination measure.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat vs non-threat",
+        "same-race vs different-race examiner",
+        "non-clinical sample of African American and Caucasian adults (N = 92)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.555964Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

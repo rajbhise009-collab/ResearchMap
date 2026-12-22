@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W2111509737",
+  "claims": [
+    {
+      "id": "openalex:W2111509737:c1",
+      "paper_id": "openalex:W2111509737",
+      "text": "In Study 1, low SES students underperformed on a verbal test in the diagnostic framing condition.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2111509737:c2",
+      "paper_id": "openalex:W2111509737",
+      "text": "In Study 1, low SES students exhibited greater IL-6 production in the diagnostic framing condition.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2111509737:c3",
+      "paper_id": "openalex:W2111509737",
+      "text": "In Study 2, low SES students in the upward comparison condition displayed the greatest inflammatory response.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2111509737:c4",
+      "paper_id": "openalex:W2111509737",
+      "text": "In Study 2, low SES students in the upward comparison condition showed the worst test performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2111509737:c5",
+      "paper_id": "openalex:W2111509737",
+      "text": "Low early life SES predicted heightened inflammation responses.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2111509737:c6",
+      "paper_id": "openalex:W2111509737",
+      "text": "Low current SES predicted impaired academic performance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2111509737:e1",
+      "claim_id": "openalex:W2111509737:c1",
+      "description": "Abstract: verbal test performance varied as a function of SES and test framing, with low SES students underperforming in the diagnostic condition.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2111509737:e2",
+      "claim_id": "openalex:W2111509737:c2",
+      "description": "Abstract: low SES students showed greater IL-6 production in the diagnostic condition.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2111509737:e3",
+      "claim_id": "openalex:W2111509737:c3",
+      "description": "Abstract: low SES students in the upward comparison condition displayed the greatest inflammatory response.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2111509737:e4",
+      "claim_id": "openalex:W2111509737:c4",
+      "description": "Abstract: low SES students in the upward comparison condition displayed the worst test performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2111509737:e5",
+      "claim_id": "openalex:W2111509737:c5",
+      "description": "Abstract: across both studies, low early life SES predicted heightened inflammation responses.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2111509737:e6",
+      "claim_id": "openalex:W2111509737:c6",
+      "description": "Abstract: across both studies, low current SES predicted impaired academic performance.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2111509737:m1",
+      "paper_id": "openalex:W2111509737",
+      "name": "Study 1 experimental stereotype threat manipulation",
+      "description": "Experimentally varied SES and test framing (diagnostic vs. nondiagnostic of intellectual ability) and measured verbal test performance and IL-6 levels.",
+      "datasets": [],
+      "conditions": [
+        "diagnostic vs. nondiagnostic test framing",
+        "low vs. higher SES"
+      ]
+    },
+    {
+      "id": "openalex:W2111509737:m2",
+      "paper_id": "openalex:W2111509737",
+      "name": "Study 2 expected peer comparison manipulation",
+      "description": "Students expected their verbal exam performance to be compared to peers of higher or lower SES, with inflammation and performance outcomes measured.",
+      "datasets": [],
+      "conditions": [
+        "upward vs. downward SES peer comparison",
+        "low vs. higher SES"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.517269Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2312580705",
+  "claims": [
+    {
+      "id": "openalex:W2312580705:c1",
+      "paper_id": "openalex:W2312580705",
+      "text": "Preservice teachers are perceived as having a low level of competence (Studies 1 and 2).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2312580705:c2",
+      "paper_id": "openalex:W2312580705",
+      "text": "Preservice teachers are perceived as having a high level of warmth (Studies 1 and 2).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2312580705:c3",
+      "paper_id": "openalex:W2312580705",
+      "text": "A negative stereotype exists that attributes lower competence to prospective teachers, consistent with the paternalistic stereotype.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2312580705:c4",
+      "paper_id": "openalex:W2312580705",
+      "text": "Preservice teachers under stereotype threat performed worse on a cognitive test than similar students not under stereotype threat (Study 3, N = 262).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2312580705:c5",
+      "paper_id": "openalex:W2312580705",
+      "text": "The performance of psychology students did not differ in response to the stereotype threat condition.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2312580705:e1",
+      "claim_id": "openalex:W2312580705:c1",
+      "description": "Responses to open-ended questions (Study 1, N = 82) and comparisons in closed-ended response format (Study 2, N = 120) showed that preservice teachers are perceived as having a low level of competence.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2312580705:e2",
+      "claim_id": "openalex:W2312580705:c2",
+      "description": "Responses to open-ended questions (Study 1, N = 82) and comparisons in closed-ended response format (Study 2, N = 120) showed that preservice teachers are perceived as having a high level of warmth.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2312580705:e3",
+      "claim_id": "openalex:W2312580705:c3",
+      "description": "The authors conclude that a stereotype does indeed exist that attributes lower competence to prospective teachers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2312580705:e4",
+      "claim_id": "openalex:W2312580705:c4",
+      "description": "In Study 3 (N = 262), the stereotype threat group performed worse on a cognitive test than the group of similar students who were not under stereotype threat.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2312580705:e5",
+      "claim_id": "openalex:W2312580705:c5",
+      "description": "The performance of students in the field psychology did not differ in response to the threat condition.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2312580705:m1",
+      "paper_id": "openalex:W2312580705",
+      "name": "Open-ended and closed-ended stereotype perception survey",
+      "description": "Participants responded to open-ended questions (Study 1) and closed-ended comparisons (Study 2) to assess perceived competence and warmth of preservice teachers.",
+      "datasets": [
+        "Study 1 responses (N = 82)",
+        "Study 2 responses (N = 120)"
+      ],
+      "conditions": [
+        "Perception of preservice teachers versus comparison groups"
+      ]
+    },
+    {
+      "id": "openalex:W2312580705:m2",
+      "paper_id": "openalex:W2312580705",
+      "name": "Stereotype threat manipulation with cognitive test",
+      "description": "Preservice teachers under a stereotype threat condition were compared with non-threat students on a cognitive test, with psychology students as a comparison field.",
+      "datasets": [
+        "Study 3 sample (N = 262)"
+      ],
+      "conditions": [
+        "Stereotype threat condition",
+        "No threat condition",
+        "Psychology students as comparison field"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.570223Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

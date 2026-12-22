@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W4396582738",
+  "claims": [
+    {
+      "id": "openalex:W4396582738:c1",
+      "paper_id": "openalex:W4396582738",
+      "text": "Increased stress decreases self-control among adolescents.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4396582738:c2",
+      "paper_id": "openalex:W4396582738",
+      "text": "Reduced self-control increases procrastination among adolescents.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4396582738:c3",
+      "paper_id": "openalex:W4396582738",
+      "text": "The mediation model explained 39% of the variance in procrastination scores.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4396582738:c4",
+      "paper_id": "openalex:W4396582738",
+      "text": "61.30% of the stress-procrastination relationship was explained by the indirect effect through self-control.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4396582738:c5",
+      "paper_id": "openalex:W4396582738",
+      "text": "The results support the existence of ego-depletion theory in the context of procrastination and self-control.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4396582738:e1",
+      "claim_id": "openalex:W4396582738:c1",
+      "description": "The mediation analysis supported the hypothesis that increased stress would decrease self-control, which in turn would increase procrastination.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4396582738:e2",
+      "claim_id": "openalex:W4396582738:c2",
+      "description": "The mediation analysis supported the hypothesis that reduced self-control would increase procrastination, in data from 616 adolescents.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4396582738:e3",
+      "claim_id": "openalex:W4396582738:c3",
+      "description": "The model explained 39% of the variance in procrastination scores.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4396582738:e4",
+      "claim_id": "openalex:W4396582738:c4",
+      "description": "61.30% of this relationship was explained by the indirect effect (i.e., stress increases procrastination through reduced self-control).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4396582738:e5",
+      "claim_id": "openalex:W4396582738:c5",
+      "description": "Our results support the existence of the debated ego-depletion theory in the context of procrastination and self-control.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4396582738:m1",
+      "paper_id": "openalex:W4396582738",
+      "name": "Mediation analysis of stress, self-control, and procrastination",
+      "description": "Survey data from 616 adolescents were analyzed with a mediation model testing whether stress increases procrastination via reduced self-control.",
+      "datasets": [
+        "Survey data from 616 adolescents"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.764767Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

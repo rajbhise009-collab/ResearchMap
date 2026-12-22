@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W4368364663",
+  "claims": [
+    {
+      "id": "openalex:W4368364663:c1",
+      "paper_id": "openalex:W4368364663",
+      "text": "Higher ultra-processed food intake was associated with increased odds of triglyceride abnormality in the crude model (OR 3.41; 95% CI 1.58, 7.34; P-trend 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4368364663:c2",
+      "paper_id": "openalex:W4368364663",
+      "text": "Higher ultra-processed food intake was associated with increased odds of HDL abnormality in the crude model (OR 2.99; 95% CI 1.31, 6.82; P-trend 0.010).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4368364663:c3",
+      "paper_id": "openalex:W4368364663",
+      "text": "Higher ultra-processed food intake was associated with increased odds of triglyceride abnormality in the adjusted model (OR 3.69; 95% CI 1.67, 8.16; P-trend 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4368364663:c4",
+      "paper_id": "openalex:W4368364663",
+      "text": "Higher ultra-processed food intake was associated with increased odds of HDL abnormality in the adjusted model (OR 3.38; 95% CI 1.42, 8.07; P-trend 0.009).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4368364663:c5",
+      "paper_id": "openalex:W4368364663",
+      "text": "There was no association between ultra-processed food intake and the other indices of lipid profile.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4368364663:c6",
+      "paper_id": "openalex:W4368364663",
+      "text": "Ultra-processed food intake was significantly associated with dietary nutrient profiles.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4368364663:c7",
+      "paper_id": "openalex:W4368364663",
+      "text": "Ultra-processed food consumption could worsen the nutritional profile of the diet.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4368364663:c8",
+      "paper_id": "openalex:W4368364663",
+      "text": "Ultra-processed food consumption could lead to negative changes in some indices of the lipid profile.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4368364663:e1",
+      "claim_id": "openalex:W4368364663:c1",
+      "description": "Crude logistic regression: OR 3.41; 95% CI 1.58, 7.34; P-trend = 0.001 for TG abnormality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4368364663:e2",
+      "claim_id": "openalex:W4368364663:c2",
+      "description": "Crude logistic regression: OR 2.99; 95% CI 1.31, 6.82; P-trend = 0.010 for HDL abnormality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4368364663:e3",
+      "claim_id": "openalex:W4368364663:c3",
+      "description": "Adjusted logistic regression: OR 3.69; 95% CI 1.67, 8.16; P-trend = 0.001 for TG abnormality.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4368364663:e4",
+      "claim_id": "openalex:W4368364663:c4",
+      "description": "Adjusted logistic regression: OR 3.38; 95% CI 1.42, 8.07; P-trend = 0.009 for HDL abnormality.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4368364663:e5",
+      "claim_id": "openalex:W4368364663:c5",
+      "description": "Abstract reports no association between UPF intake and other lipid indices.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4368364663:e6",
+      "claim_id": "openalex:W4368364663:c6",
+      "description": "Abstract reports significant associations between UPF intake and dietary nutrient profiles, without listed statistics.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W4368364663:e7",
+      "claim_id": "openalex:W4368364663:c7",
+      "description": "Conclusion in abstract, hedged with could; based on nutrient profile associations.",
+      "strength": 0.3
+    },
+    {
+      "id": "openalex:W4368364663:e8",
+      "claim_id": "openalex:W4368364663:c8",
+      "description": "Conclusion in abstract, hedged with could; based on lipid associations in some indices.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4368364663:m1",
+      "paper_id": "openalex:W4368364663",
+      "name": "Cross-sectional study with 168-item food frequency questionnaire and NOVA classification",
+      "description": "Cross-sectional design linking UPF intake (NOVA classification from a validated 168-item FFQ) to serum lipids via logistic regression.",
+      "datasets": [
+        "Cross-sectional sample of 236 individuals in Shiraz, Iran"
+      ],
+      "conditions": [
+        "Age range 20-50 years",
+        "Shiraz, Iran",
+        "Serum TC, TG, HDL-C and LDL-C measured"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.940733Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

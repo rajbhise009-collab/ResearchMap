@@ -1,0 +1,54 @@
+{
+  "paper_id": "openalex:W4413771726",
+  "claims": [
+    {
+      "id": "openalex:W4413771726:c1",
+      "paper_id": "openalex:W4413771726",
+      "text": "No statistically significant differences in psychological safety levels were found between monitored and unmonitored remote workers.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413771726:c2",
+      "paper_id": "openalex:W4413771726",
+      "text": "How electronic monitoring is implemented can be key to maintaining psychological safety levels among teleworkers.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4413771726:e1",
+      "claim_id": "openalex:W4413771726:c1",
+      "description": "Quantitative online survey with 382 hybrid and remote workers; results indicate no statistically significant differences in psychological safety between monitored and unmonitored groups.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4413771726:e2",
+      "claim_id": "openalex:W4413771726:c2",
+      "description": "Additional analyses suggest that how monitoring is implemented can be key to keeping psychological safety levels.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4413771726:m1",
+      "paper_id": "openalex:W4413771726",
+      "name": "Online survey of hybrid and remote workers",
+      "description": "Quantitative online survey of 382 hybrid and remote workers analyzing the relationship between electronic monitoring in telework and psychological safety.",
+      "datasets": [
+        "Online survey responses from 382 hybrid and remote workers"
+      ],
+      "conditions": [
+        "Post-pandemic telework",
+        "Electronic monitoring including organizational clarification and employee data access"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.509560Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

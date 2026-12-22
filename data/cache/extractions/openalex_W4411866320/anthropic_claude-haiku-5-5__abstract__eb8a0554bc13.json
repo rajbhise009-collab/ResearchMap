@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W4411866320",
+  "claims": [
+    {
+      "id": "openalex:W4411866320:c1",
+      "paper_id": "openalex:W4411866320",
+      "text": "Analysis identified four distinct profiles of growth mindset and Grit: Fixed-Oriented Mindset, Lower Tendency Toward Growth, Tendency Toward Growth, and Growth-Oriented Mindset.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411866320:c2",
+      "paper_id": "openalex:W4411866320",
+      "text": "There was no significant difference in students' mathematics motivation between the Lower Tendency Toward Growth, Tendency Toward Growth, and Growth Mindset profiles.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411866320:c3",
+      "paper_id": "openalex:W4411866320",
+      "text": "Increases in mindset are associated with increased math anxiety among rural students.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4411866320:e1",
+      "claim_id": "openalex:W4411866320:c1",
+      "description": "Abstract: 'Our analysis identified four distinct profiles: Fixed-Oriented Mindset, Lower Tendency Toward Growth, Tendency Toward Growth, and Growth-Oriented Mindset.' Based on 1495 rural Chinese students from three secondary schools.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4411866320:e2",
+      "claim_id": "openalex:W4411866320:c2",
+      "description": "Abstract: 'there was no significant difference in students' mathematics motivation between the Lower Tendency Toward Growth, Tendency Toward Growth, and Growth Mindset profiles.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4411866320:e3",
+      "claim_id": "openalex:W4411866320:c3",
+      "description": "Abstract: 'increases in mindset are associated with increased math anxiety among rural students.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4411866320:m1",
+      "paper_id": "openalex:W4411866320",
+      "name": "Profile analysis of growth mindset and grit",
+      "description": "Identifies profiles of growth mindset and Grit and examines their relationships with math anxiety, motivation, and self-efficacy in mathematics lessons.",
+      "datasets": [
+        "Data from 1495 rural Chinese students from three secondary schools"
+      ],
+      "conditions": [
+        "Rural Chinese secondary school students",
+        "Mathematics lessons"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.789667Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

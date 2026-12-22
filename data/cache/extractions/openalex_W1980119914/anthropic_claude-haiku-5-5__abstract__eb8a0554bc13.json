@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W1980119914",
+  "claims": [
+    {
+      "id": "openalex:W1980119914:c1",
+      "paper_id": "openalex:W1980119914",
+      "text": "Students who believed that intelligence could be developed earned higher grades.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1980119914:c2",
+      "paper_id": "openalex:W1980119914",
+      "text": "Students who believed that intelligence could be developed were more likely to move to advanced math courses over time.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1980119914:c3",
+      "paper_id": "openalex:W1980119914",
+      "text": "Students who believed that emotions could be controlled reported fewer depressive symptoms.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1980119914:c4",
+      "paper_id": "openalex:W1980119914",
+      "text": "Students who believed that emotions could be controlled and began middle school with lower well-being were more likely to feel better over time.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1980119914:e1",
+      "claim_id": "openalex:W1980119914:c1",
+      "description": "One hundred fifteen students completed surveys throughout middle school, and their grades were obtained from school records; students who believed intelligence could be developed earned higher grades.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1980119914:e2",
+      "claim_id": "openalex:W1980119914:c2",
+      "description": "Grades and course selections were obtained from school records; students who believed intelligence could be developed were more likely to move to advanced math courses over time.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1980119914:e3",
+      "claim_id": "openalex:W1980119914:c3",
+      "description": "Students completed surveys throughout middle school; students who believed emotions could be controlled reported fewer depressive symptoms.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1980119914:e4",
+      "claim_id": "openalex:W1980119914:c4",
+      "description": "Students completed surveys throughout middle school; students who believed emotions could be controlled and began with lower well-being were more likely to feel better over time.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1980119914:m1",
+      "paper_id": "openalex:W1980119914",
+      "name": "Longitudinal survey study with school records",
+      "description": "One hundred fifteen middle school students completed surveys about implicit theories throughout middle school, and their grades and course selections were drawn from school records.",
+      "datasets": [
+        "School records of grades and course selections",
+        "Student survey responses across middle school"
+      ],
+      "conditions": [
+        "Middle school students",
+        "Repeated measures across middle school"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.613307Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

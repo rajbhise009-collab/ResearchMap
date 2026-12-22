@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W2091583610",
+  "claims": [
+    {
+      "id": "openalex:W2091583610:c1",
+      "paper_id": "openalex:W2091583610",
+      "text": "Men who smoked 25 or more cigarettes daily had a relative risk of diabetes of 1.94 (95% CI 1.25 to 3.03) compared with non-smokers after controlling for known risk factors",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2091583610:c2",
+      "paper_id": "openalex:W2091583610",
+      "text": "Men who drank 30.0-49.9 g of alcohol daily had a relative risk of diabetes of 0.61 (95% CI 0.44 to 0.91) compared with abstainers",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2091583610:c3",
+      "paper_id": "openalex:W2091583610",
+      "text": "Higher alcohol consumption was associated with a reduced risk of diabetes (P for trend <0.001)",
+      "type": "finding",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2091583610:c4",
+      "paper_id": "openalex:W2091583610",
+      "text": "Cigarette smoking may be an independent, modifiable risk factor for non-insulin dependent diabetes mellitus",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2091583610:c5",
+      "paper_id": "openalex:W2091583610",
+      "text": "Moderate alcohol consumption among healthy people may be associated with increased insulin sensitivity and a reduced risk of diabetes",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2091583610:e1",
+      "claim_id": "openalex:W2091583610:c1",
+      "description": "Results: after controlling for known risk factors men who smoked 25 or more cigarettes daily had a relative risk of diabetes of 1.94 (95% confidence interval 1.25 to 3.03) compared with non-smokers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2091583610:e2",
+      "claim_id": "openalex:W2091583610:c2",
+      "description": "Compared with abstainers men who drank 30.0-49.9 g of alcohol daily had a relative risk of diabetes of 0.61 (95% confidence interval 0.44 to 0.91).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2091583610:e3",
+      "claim_id": "openalex:W2091583610:c3",
+      "description": "Men who consumed higher amounts of alcohol had a reduced risk of diabetes (P for trend <0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2091583610:e4",
+      "claim_id": "openalex:W2091583610:c4",
+      "description": "Conclusions: Cigarette smoking may be an independent, modifiable risk factor for non-insulin dependent diabetes mellitus.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2091583610:e5",
+      "claim_id": "openalex:W2091583610:c5",
+      "description": "Conclusions: Moderate alcohol consumption among healthy people may be associated with increased insulin sensitivity and a reduced risk of diabetes.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2091583610:m1",
+      "paper_id": "openalex:W2091583610",
+      "name": "Prospective cohort questionnaire study (Health Professionals Follow-up Study)",
+      "description": "Six-year prospective cohort of 41810 male health professionals aged 40-75 free of diabetes, cardiovascular disease, and cancer at baseline in 1986, with incident non-insulin dependent diabetes as outcome.",
+      "datasets": [
+        "Health Professionals Follow-up Study"
+      ],
+      "conditions": [
+        "men aged 40-75",
+        "free of diabetes, cardiovascular disease, and cancer in 1986",
+        "230769 person years of follow-up",
+        "509 incident diabetes cases"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.154127Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

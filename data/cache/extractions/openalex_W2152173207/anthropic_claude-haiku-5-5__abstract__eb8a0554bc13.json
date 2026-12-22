@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W2152173207",
+  "claims": [
+    {
+      "id": "openalex:W2152173207:c1",
+      "paper_id": "openalex:W2152173207",
+      "text": "Participants who were ego-depleted were significantly less receptive to cute opening gambits relative to the non-depletion group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152173207:c2",
+      "paper_id": "openalex:W2152173207",
+      "text": "There was a trend of ego-depleted participants being more receptive to innocuous opening gambits relative to the non-depletion group.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152173207:c3",
+      "paper_id": "openalex:W2152173207",
+      "text": "Ego depletion did not influence receptivity to direct opening gambits.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2152173207:e1",
+      "claim_id": "openalex:W2152173207:c1",
+      "description": "Analyses revealed that those who participated in the ego-depletion task were significantly less receptive to cute opening gambits relative to the non-depletion group (99 currently single participants).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2152173207:e2",
+      "claim_id": "openalex:W2152173207:c2",
+      "description": "There was a trend of being more receptive to innocuous opening gambits, relative to the non-depletion group.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2152173207:e3",
+      "claim_id": "openalex:W2152173207:c3",
+      "description": "Ego depletion did not influence direct gambits.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2152173207:m1",
+      "paper_id": "openalex:W2152173207",
+      "name": "Ego-depletion story-writing manipulation with opening gambit receptivity ratings",
+      "description": "Participants wrote a story with restrictions (ego-depletion) or without (non-depletion), then read direct, innocuous, or cute opening gambits and rated receptivity.",
+      "datasets": [],
+      "conditions": [
+        "ego-depletion group",
+        "non-depletion group",
+        "direct gambits",
+        "innocuous gambits",
+        "cute gambits"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.696383Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

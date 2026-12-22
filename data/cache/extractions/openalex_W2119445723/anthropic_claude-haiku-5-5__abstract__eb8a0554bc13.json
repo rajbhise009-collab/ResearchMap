@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W2119445723",
+  "claims": [
+    {
+      "id": "openalex:W2119445723:c1",
+      "paper_id": "openalex:W2119445723",
+      "text": "Fractional polynomials can represent smooth dose-response relations in summarizing meta-analytical aggregate data.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2119445723:c2",
+      "paper_id": "openalex:W2119445723",
+      "text": "Cubic splines can represent smooth dose-response relations in summarizing meta-analytical aggregate data.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2119445723:c3",
+      "paper_id": "openalex:W2119445723",
+      "text": "Use of these curve-fitting families can help prevent problems arising from inappropriate linearity assumptions.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2119445723:c4",
+      "paper_id": "openalex:W2119445723",
+      "text": "Alcohol-mortality dose-response curves with a nadir at approximately 5-7 g/day of alcohol consumption were consistently obtained from fractional polynomials and cubic splines.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2119445723:c5",
+      "paper_id": "openalex:W2119445723",
+      "text": "A last protective dose of 47-60 g/day of alcohol was consistently obtained from fractional polynomials and cubic splines.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2119445723:c6",
+      "paper_id": "openalex:W2119445723",
+      "text": "J-shaped alcohol-mortality dose-response curves were consistently obtained from fractional polynomials and cubic splines.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2119445723:c7",
+      "paper_id": "openalex:W2119445723",
+      "text": "Aggregate data from 29 cohort studies (1966-2000) investigating alcohol consumption and all-cause mortality were analyzed.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2119445723:e1",
+      "claim_id": "openalex:W2119445723:c4",
+      "description": "J-shaped curves with a nadir at approximately 5-7 g/day of alcohol consumption ... were consistently obtained from fractional polynomials and cubic splines.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2119445723:e2",
+      "claim_id": "openalex:W2119445723:c5",
+      "description": "... and a last protective dose of 47-60 g/day were consistently obtained from fractional polynomials and cubic splines.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2119445723:e3",
+      "claim_id": "openalex:W2119445723:c6",
+      "description": "J-shaped curves ... were consistently obtained from fractional polynomials and cubic splines.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2119445723:e4",
+      "claim_id": "openalex:W2119445723:c7",
+      "description": "The authors considered aggregate data from 29 cohort studies investigating this issue (1966-2000).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2119445723:m1",
+      "paper_id": "openalex:W2119445723",
+      "name": "Fractional polynomials",
+      "description": "Curve-fitting family used to represent smooth dose-response relations in meta-analytical aggregate data.",
+      "datasets": [
+        "Aggregate data from 29 cohort studies (1966-2000) on alcohol consumption and all-cause mortality"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W2119445723:m2",
+      "paper_id": "openalex:W2119445723",
+      "name": "Cubic splines",
+      "description": "Curve-fitting family used to represent smooth dose-response relations in meta-analytical aggregate data.",
+      "datasets": [
+        "Aggregate data from 29 cohort studies (1966-2000) on alcohol consumption and all-cause mortality"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.999797Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

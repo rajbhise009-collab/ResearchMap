@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W4386289768",
+  "claims": [
+    {
+      "id": "openalex:W4386289768:c1",
+      "paper_id": "openalex:W4386289768",
+      "text": "For UPF, 82.1% of products had some cosmetic additive.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386289768:c2",
+      "paper_id": "openalex:W4386289768",
+      "text": "For UPF, 98.8% of products had some cosmetic additive or a critical nutrient in excess.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386289768:c3",
+      "paper_id": "openalex:W4386289768",
+      "text": "The combined criterion of cosmetic additives or critical nutrients in excess identified 100.0% of sweet cookies, salted biscuits, margarine, cakes and sweet pies, chocolate, dairy beverages, and ice cream.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386289768:c4",
+      "paper_id": "openalex:W4386289768",
+      "text": "Combining the presence of cosmetic additives and the PAHO nutrient profile model contributes to the identification of ultra-processed food products.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4386289768:e1",
+      "claim_id": "openalex:W4386289768:c1",
+      "description": "For UPF, 82.1% had some cosmetic additive, among 9851 items from Brazilian supermarkets.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4386289768:e2",
+      "claim_id": "openalex:W4386289768:c2",
+      "description": "For UPF, 98.8% had some cosmetic additive or a nutrient in excess.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4386289768:e3",
+      "claim_id": "openalex:W4386289768:c3",
+      "description": "This combined criterion allowed the identification of 100.0% of sweet cookies, salted biscuits, margarine, cakes and sweet pies, chocolate, dairy beverages, and ice cream.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4386289768:e4",
+      "claim_id": "openalex:W4386289768:c4",
+      "description": "Combining cosmetic additives and the PAHO nutrient profile model contributes to the identification of UPF, as stated in the abstract.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4386289768:m1",
+      "paper_id": "openalex:W4386289768",
+      "name": "Cross-sectional analysis of packaged food labels using NOVA classification and PAHO nutrient profile model",
+      "description": "Analyzed ingredient lists and nutrition facts panels of 9851 packaged food and beverage items from Brazilian supermarkets, assessing cosmetic additives and critical nutrients in excess.",
+      "datasets": [
+        "9851 packaged food and beverage items from Brazilian supermarkets"
+      ],
+      "conditions": [
+        "Classification into NOVA groups",
+        "PAHO nutrient profile model thresholds for critical nutrients in excess"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.950433Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

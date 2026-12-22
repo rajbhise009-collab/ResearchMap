@@ -1,0 +1,128 @@
+{
+  "paper_id": "openalex:W7242393716",
+  "claims": [
+    {
+      "id": "openalex:W7242393716:c1",
+      "paper_id": "openalex:W7242393716",
+      "text": "Higher ultra-processed food consumption is associated with a 22% increased risk of MASLD/NAFLD (RR=1.22; 95% CI: 1.14–1.31; p<0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242393716:c2",
+      "paper_id": "openalex:W7242393716",
+      "text": "Substantial heterogeneity was observed across the included studies (I²=78.5%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242393716:c3",
+      "paper_id": "openalex:W7242393716",
+      "text": "Each 10% increase in ultra-processed food consumption is associated with an approximately 6% increase in risk (RR=1.06; 95% CI: 1.04–1.09).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242393716:c4",
+      "paper_id": "openalex:W7242393716",
+      "text": "The formal dose-response analysis did not reach statistical significance and showed no evidence of nonlinearity.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242393716:c5",
+      "paper_id": "openalex:W7242393716",
+      "text": "The observational nature of the evidence precludes causal inference between ultra-processed food intake and MASLD/NAFLD.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242393716:c6",
+      "paper_id": "openalex:W7242393716",
+      "text": "Limited evidence regarding MASH and fibrosis precludes causal inference.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7242393716:e1",
+      "claim_id": "openalex:W7242393716:c1",
+      "description": "Abstract reports that higher UPF consumption was significantly associated with a 22% increased risk of MASLD/NAFLD (RR=1.22; 95% CI: 1.14–1.31; p<0.001) across ten observational studies.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242393716:e2",
+      "claim_id": "openalex:W7242393716:c2",
+      "description": "Abstract states that substantial heterogeneity was observed (I²=78.5%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242393716:e3",
+      "claim_id": "openalex:W7242393716:c3",
+      "description": "Abstract reports each 10% increase in UPF consumption associated with approximately 6% increase in risk (RR=1.06; 95% CI: 1.04–1.09).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7242393716:e4",
+      "claim_id": "openalex:W7242393716:c4",
+      "description": "Abstract states the formal dose-response analysis did not reach statistical significance and showed no evidence of nonlinearity.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7242393716:m1",
+      "paper_id": "openalex:W7242393716",
+      "name": "Systematic review and dose-response meta-analysis",
+      "description": "Systematic review and meta-analysis of observational studies following PRISMA 2020 and MOOSE guidelines, searching PubMed and SciELO for 2020–2025 publications.",
+      "datasets": [
+        "PubMed",
+        "SciELO"
+      ],
+      "conditions": [
+        "Studies published between 2020 and 2025",
+        "Ten observational studies with 513,440 participants and 20,637 cases of liver disease"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7242393716:l1",
+      "paper_id": "openalex:W7242393716",
+      "text": "The observational nature of the evidence, methodological heterogeneity, and limited evidence regarding MASH and fibrosis preclude causal inference.",
+      "normalized_category": "observational-design-no-causal-inference",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242393716:l2",
+      "paper_id": "openalex:W7242393716",
+      "text": "Substantial heterogeneity was observed (I²=78.5%).",
+      "normalized_category": "high-heterogeneity",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242393716:l3",
+      "paper_id": "openalex:W7242393716",
+      "text": "Limited evidence regarding MASH and fibrosis.",
+      "normalized_category": "limited-outcome-coverage-mash-fibrosis",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7242393716:f1",
+      "paper_id": "openalex:W7242393716",
+      "text": "Further prospective studies and intervention trials are needed.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:26.006070Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

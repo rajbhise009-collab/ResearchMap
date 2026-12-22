@@ -1,0 +1,88 @@
+{
+  "paper_id": "openalex:W4399578421",
+  "claims": [
+    {
+      "id": "openalex:W4399578421:c1",
+      "paper_id": "openalex:W4399578421",
+      "text": "Quantitative synthesis of cross-sectional studies showed that junk food consumption increases the odds of having stress and depression (OR = 1.15, 95% CI: 1.06 to 1.23).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399578421:c2",
+      "paper_id": "openalex:W4399578421",
+      "text": "Pooled cohort studies showed that junk food consumption is associated with a 16% increment in the odds of developing mental health problems (OR = 1.16, 95% CI: 1.07 to 1.24).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399578421:c3",
+      "paper_id": "openalex:W4399578421",
+      "text": "Junk food consumption is associated with an increased hazard of developing depression.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399578421:c4",
+      "paper_id": "openalex:W4399578421",
+      "text": "A systematic search of 1745 retrieved articles yielded 17 studies with 159,885 participants (seven longitudinal, nine cross-sectional, one case-control) suitable for systematic review and meta-analysis.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4399578421:e1",
+      "claim_id": "openalex:W4399578421:c1",
+      "description": "Cross-sectional studies pooled via meta-analysis: OR = 1.15, 95% CI 1.06 to 1.23 for junk food consumption and stress/depression.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4399578421:e2",
+      "claim_id": "openalex:W4399578421:c2",
+      "description": "Cohort studies pooled via meta-analysis: OR = 1.16, 95% CI 1.07 to 1.24 for junk food consumption and developing mental health problems.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4399578421:e3",
+      "claim_id": "openalex:W4399578421:c3",
+      "description": "Conclusion states meta-analysis found junk food consumption associated with increased hazard of developing depression; no hazard ratio value given in the abstract.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4399578421:e4",
+      "claim_id": "openalex:W4399578421:c4",
+      "description": "Abstract reports search of PubMed/Medline, Web of Science, Scopus, Cochrane, Google Scholar, and EMBASE up to July 2023, with 17 studies included.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4399578421:m1",
+      "paper_id": "openalex:W4399578421",
+      "name": "Systematic review and random/fixed effect meta-analysis",
+      "description": "Systematic literature search with two independent reviewers, heterogeneity assessed by I2 and chi-square Q-test, and pooled odds ratios and hazard ratios.",
+      "datasets": [
+        "PubMed/Medline",
+        "ISI Web of Science",
+        "Scopus",
+        "Cochrane",
+        "Google Scholar",
+        "EMBASE"
+      ],
+      "conditions": [
+        "Adult populations",
+        "Search up to July 2023",
+        "Heterogeneity assessed with I2 and chi-square-based Q-test"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.974950Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

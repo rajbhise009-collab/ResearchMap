@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2129650435",
+  "claims": [
+    {
+      "id": "openalex:W2129650435:c1",
+      "paper_id": "openalex:W2129650435",
+      "text": "Participants on the low-carbohydrate Mediterranean diet had a median survival time of 4.8 years (95% CI 4.3-5.2) before needing a diabetes drug, versus 2.8 years (95% CI 2.4-3.2) in the low-fat group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2129650435:c2",
+      "paper_id": "openalex:W2129650435",
+      "text": "The unadjusted hazard ratio for need of diabetes medication over the overall follow-up was 0.68 (95% CI 0.50-0.89; P < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2129650435:c3",
+      "paper_id": "openalex:W2129650435",
+      "text": "Diabetes remission (partial or complete) prevalence was 14.7% (13.0-16.5%) during the first year in the low-carbohydrate Mediterranean diet group, compared with 4.1% (3.1-5.0%) at year 1 in the low-fat group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2129650435:c4",
+      "paper_id": "openalex:W2129650435",
+      "text": "Remission prevalence at year 6 was 5.0% (4.4-5.6%) in the low-carbohydrate Mediterranean diet group versus 0% in the low-fat diet group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2129650435:c5",
+      "paper_id": "openalex:W2129650435",
+      "text": "The low-carbohydrate Mediterranean diet resulted in a greater reduction of HbA1c levels compared with a low-fat diet in newly diagnosed type 2 diabetes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2129650435:e1",
+      "claim_id": "openalex:W2129650435:c1",
+      "description": "The primary end point was reached after a total follow-up of 6.1 years in the low-fat group and 8.1 years in the LCMD group; median survival time was 2.8 years (95% CI 2.4-3.2) and 4.8 years (4.3-5.2), respectively.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2129650435:e2",
+      "claim_id": "openalex:W2129650435:c2",
+      "description": "The unadjusted hazard ratio for the overall follow-up was 0.68 (0.50-0.89; P < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2129650435:e3",
+      "claim_id": "openalex:W2129650435:c3",
+      "description": "LCMD participants were more likely to experience any remission (partial or complete), with a prevalence of 14.7% (13.0-16.5%) during the first year and 5.0% (4.4-5.6%) during year 6 compared with 4.1% (3.1-5.0%) at year 1 and 0% at year 6 in the low-fat diet group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2129650435:e4",
+      "claim_id": "openalex:W2129650435:c4",
+      "description": "Prevalence of remission at year 6 was 5.0% (4.4-5.6%) in LCMD versus 0% in the low-fat group.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2129650435:e5",
+      "claim_id": "openalex:W2129650435:c5",
+      "description": "CONCLUSIONS: an LCMD resulted in a greater reduction of HbA1c levels, higher rate of diabetes remission, and delayed need for diabetes medication compared with a low-fat diet.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2129650435:m1",
+      "paper_id": "openalex:W2129650435",
+      "name": "Two-arm randomized trial follow-up of low-carbohydrate Mediterranean diet vs low-fat diet",
+      "description": "Long-term follow-up of a randomized trial comparing a low-carbohydrate Mediterranean diet with a low-fat diet in overweight adults with newly diagnosed type 2 diabetes, assessing time to diabetes medication need, remission, and glycemic control.",
+      "datasets": [],
+      "conditions": [
+        "overweight, middle-aged adults with newly diagnosed type 2 diabetes",
+        "LCMD n=108",
+        "low-fat diet n=107",
+        "follow-up until primary end point (need for diabetic drug)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.004305Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

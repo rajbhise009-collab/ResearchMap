@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W4308071599",
+  "claims": [
+    {
+      "id": "openalex:W4308071599:c1",
+      "paper_id": "openalex:W4308071599",
+      "text": "Self-control performance was impaired after a high- versus a low-demand first task in the no-incentive conditions (standard ego depletion effect).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4308071599:c2",
+      "paper_id": "openalex:W4308071599",
+      "text": "Participants in the monetary incentive conditions showed higher intrinsic, autonomous motivation.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4308071599:c3",
+      "paper_id": "openalex:W4308071599",
+      "text": "Participants in the incentive conditions did not exert greater effort despite higher autonomous motivation.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4308071599:e1",
+      "claim_id": "openalex:W4308071599:c1",
+      "description": "We found evidence of the standard ego depletion effect-self-control performance was impaired after a high- versus a low-demand task in the no-incentive conditions (N = 560).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4308071599:e2",
+      "claim_id": "openalex:W4308071599:c2",
+      "description": "Incentives had an unexpected effect: Whereas participants in the incentive conditions showed higher intrinsic, autonomous motivation, they did not exert greater effort.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4308071599:e3",
+      "claim_id": "openalex:W4308071599:c3",
+      "description": "Whereas participants in the incentive conditions showed higher intrinsic, autonomous motivation, they did not exert greater effort.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4308071599:m1",
+      "paper_id": "openalex:W4308071599",
+      "name": "Monetary incentive manipulation in ego depletion paradigm",
+      "description": "Contrasts strength and process model predictions by manipulating monetary incentives donated to charity in the first of two tasks, with registered predictions (N = 560).",
+      "datasets": [],
+      "conditions": [
+        "no-incentive condition",
+        "incentive condition",
+        "high-demand first task",
+        "low-demand first task"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4308071599:l1",
+      "paper_id": "openalex:W4308071599",
+      "text": "The unexpected incentive finding limited the applicability of the registered predictions, so the authors opted to test updated predictions.",
+      "normalized_category": "unexpected-results-limit-preregistered-predictions",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.760678Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

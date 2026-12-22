@@ -1,0 +1,127 @@
+{
+  "paper_id": "openalex:W3177911292",
+  "claims": [
+    {
+      "id": "openalex:W3177911292:c1",
+      "paper_id": "openalex:W3177911292",
+      "text": "Higher intake of ultra-processed food is associated with higher risk of incident inflammatory bowel disease.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3177911292:c2",
+      "paper_id": "openalex:W3177911292",
+      "text": "Intake of ≥5 servings/day of ultra-processed food is associated with hazard ratio 1.82 (95% CI 1.22 to 2.72) for IBD compared with <1 serving/day.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3177911292:c3",
+      "paper_id": "openalex:W3177911292",
+      "text": "Intake of 1-4 servings/day of ultra-processed food is associated with hazard ratio 1.67 (95% CI 1.18 to 2.37) for IBD compared with <1 serving/day.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3177911292:c4",
+      "paper_id": "openalex:W3177911292",
+      "text": "Subgroups of ultra-processed food including soft drinks, refined sweetened foods, salty snacks, and processed meat are each associated with higher hazard ratios for IBD.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3177911292:c5",
+      "paper_id": "openalex:W3177911292",
+      "text": "Associations between ultra-processed food intake and IBD were consistent for Crohn's disease and ulcerative colitis with low heterogeneity.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3177911292:c6",
+      "paper_id": "openalex:W3177911292",
+      "text": "Intakes of white meat, red meat, dairy, starch, and fruit, vegetables, and legumes are not associated with incident IBD.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3177911292:e1",
+      "claim_id": "openalex:W3177911292:c1",
+      "description": "After adjustment for potential confounding factors, higher intake of ultra-processed food was associated with a higher risk of incident IBD (467 incident cases over median follow-up of 9.7 years in 116 087 adults).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3177911292:e2",
+      "claim_id": "openalex:W3177911292:c2",
+      "description": "Hazard ratio 1.82, 95% confidence interval 1.22 to 2.72 for ≥5 servings/day compared with <1 serving/day, Cox proportional hazard models.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3177911292:e3",
+      "claim_id": "openalex:W3177911292:c3",
+      "description": "Hazard ratio 1.67, 95% confidence interval 1.18 to 2.37 for 1-4 servings/day compared with <1 serving/day; P=0.006 for trend.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3177911292:e4",
+      "claim_id": "openalex:W3177911292:c4",
+      "description": "Different subgroups of ultra-processed food, including soft drinks, refined sweetened foods, salty snacks, and processed meat, each were associated with higher hazard ratios for IBD.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3177911292:e5",
+      "claim_id": "openalex:W3177911292:c5",
+      "description": "Results were consistent for Crohn's disease and ulcerative colitis with low heterogeneity.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3177911292:e6",
+      "claim_id": "openalex:W3177911292:c6",
+      "description": "Intakes of white meat, red meat, dairy, starch, and fruit, vegetables, and legumes were not associated with incident IBD.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3177911292:m1",
+      "paper_id": "openalex:W3177911292",
+      "name": "Prospective multinational cohort with Cox proportional hazards models",
+      "description": "Prospective cohort across 21 countries assessing baseline ultra-processed food intake via country-specific validated FFQs and incident IBD using Cox proportional hazard multivariable models.",
+      "datasets": [
+        "PURE cohort (116 087 adults aged 35-70 years)"
+      ],
+      "conditions": [
+        "At least one cycle of follow-up",
+        "Complete baseline FFQ data",
+        "Follow-up at least every three years",
+        "Median follow-up 9.7 years"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3177911292:l1",
+      "paper_id": "openalex:W3177911292",
+      "text": "Further studies are needed to identify the contributory factors within ultra-processed foods.",
+      "normalized_category": "unresolved-contributory-factors",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3177911292:f1",
+      "paper_id": "openalex:W3177911292",
+      "text": "Further studies are needed to identify the contributory factors within ultra-processed foods.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.873162Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

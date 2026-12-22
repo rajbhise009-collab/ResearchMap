@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W1542585780",
+  "claims": [
+    {
+      "id": "openalex:W1542585780:c1",
+      "paper_id": "openalex:W1542585780",
+      "text": "Among girls, there was an interaction effect between the stereotype condition and the goal context on performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1542585780:c2",
+      "paper_id": "openalex:W1542585780",
+      "text": "Inducing a performance-avoidance goal context impaired performance in the control condition.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1542585780:c3",
+      "paper_id": "openalex:W1542585780",
+      "text": "Inducing a performance-avoidance goal context increased performance in the stereotype condition.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1542585780:c4",
+      "paper_id": "openalex:W1542585780",
+      "text": "Inducing a performance-avoidance goal context decreased controlled motivation in the stereotype condition.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1542585780:c5",
+      "paper_id": "openalex:W1542585780",
+      "text": "No significant interaction effect between stereotype condition and goal context was observed among boys.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1542585780:c6",
+      "paper_id": "openalex:W1542585780",
+      "text": "The results are in line with regulatory fit theory.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1542585780:e1",
+      "claim_id": "openalex:W1542585780:c1",
+      "description": "Results showed an interaction effect between the stereotype condition and the goal context among girls.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1542585780:e2",
+      "claim_id": "openalex:W1542585780:c2",
+      "description": "While inducing a performance-avoidance goal context impaired performance in the control condition, it led to increased performance and to decreased controlled motivation in the stereotype condition.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1542585780:e3",
+      "claim_id": "openalex:W1542585780:c3",
+      "description": "Inducing a performance-avoidance goal context led to increased performance in the stereotype condition.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1542585780:e4",
+      "claim_id": "openalex:W1542585780:c4",
+      "description": "Inducing a performance-avoidance goal context led to decreased controlled motivation in the stereotype condition.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1542585780:e5",
+      "claim_id": "openalex:W1542585780:c5",
+      "description": "No significant interaction effect was observed among boys.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1542585780:e6",
+      "claim_id": "openalex:W1542585780:c6",
+      "description": "Overall, the results are in line with regulatory fit theory.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1542585780:m1",
+      "paper_id": "openalex:W1542585780",
+      "name": "2x2x2 factorial design",
+      "description": "Eighty junior high school students in physical education classes were assigned to a factorial design crossing sex, stereotype versus control condition, and performance-avoidance versus performance-approach goal context.",
+      "datasets": [
+        "80 junior high school students in physical education classes"
+      ],
+      "conditions": [
+        "girls or boys",
+        "stereotype or control condition",
+        "performance-avoidance or performance-approach goal context"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.442899Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

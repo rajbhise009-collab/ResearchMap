@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W4220653976",
+  "claims": [
+    {
+      "id": "openalex:W4220653976:c1",
+      "paper_id": "openalex:W4220653976",
+      "text": "Suppressing emotions while watching the surgery video did not lead to worse performance on a cognitive interference task.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220653976:c2",
+      "paper_id": "openalex:W4220653976",
+      "text": "Suppressing emotions while watching the surgery video did not lead to more aggressive cognition in two implicit aggression measures assessed afterwards.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220653976:c3",
+      "paper_id": "openalex:W4220653976",
+      "text": "Bayesian statistics indicated that the null hypothesis was at least 4 times more likely than the alternative given the observed data.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220653976:c4",
+      "paper_id": "openalex:W4220653976",
+      "text": "Emotion suppression during videos could not be shown to be a valid inducer of ego depletion.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4220653976:e1",
+      "claim_id": "openalex:W4220653976:c1",
+      "description": "In our preregistered online study, 60 healthy participants were randomly assigned to suppress emotions while watching an emotional video (surgery) or to watch the same video without instructions; the abstract reports no evidence of worse cognitive interference task performance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220653976:e2",
+      "claim_id": "openalex:W4220653976:c2",
+      "description": "We found no evidence that suppressing emotions while watching the surgery video led to more aggressive cognition in two implicit aggression measures assessed afterwards.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220653976:e3",
+      "claim_id": "openalex:W4220653976:c3",
+      "description": "Moreover, Bayesian statistics indicated that the null hypothesis was at least 4 times more likely given the observed data.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4220653976:e4",
+      "claim_id": "openalex:W4220653976:c4",
+      "description": "Thus, the present study adds to the critical voices concerning the ego depletion effect and could not show emotion suppression during videos to be a valid inducer of ego depletion.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4220653976:m1",
+      "paper_id": "openalex:W4220653976",
+      "name": "Preregistered online emotion suppression experiment",
+      "description": "Participants were randomly assigned to suppress emotions while watching an emotional surgery video or to watch the same video without instructions, followed by a cognitive interference task and two implicit aggression measures.",
+      "datasets": [
+        "emotional surgery video"
+      ],
+      "conditions": [
+        "emotion suppression instructions during video",
+        "no-instruction control viewing",
+        "online administration",
+        "preregistered",
+        "60 healthy participants"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.755946Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

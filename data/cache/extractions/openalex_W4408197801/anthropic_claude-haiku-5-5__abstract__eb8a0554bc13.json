@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W4408197801",
+  "claims": [
+    {
+      "id": "openalex:W4408197801:c1",
+      "paper_id": "openalex:W4408197801",
+      "text": "A growth mindset reading and writing assignment produced a positive effect on growth mindset beliefs among primary school children.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408197801:c2",
+      "paper_id": "openalex:W4408197801",
+      "text": "Neither the growth mindset reading and writing assignment nor effort-based praise individually significantly influenced learning performance in retention and transfer within the probability calculation domain.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408197801:c3",
+      "paper_id": "openalex:W4408197801",
+      "text": "The combination of the growth mindset reading and writing assignment and effort-based praise did not significantly influence learning performance in retention and transfer within the probability calculation domain.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4408197801:e1",
+      "claim_id": "openalex:W4408197801:c1",
+      "description": "Two-by-two between-subjects experimental study with 161 Dutch primary school children aged 10 to 12 years; a positive effect on growth mindset beliefs was observed.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4408197801:e2",
+      "claim_id": "openalex:W4408197801:c2",
+      "description": "Main effects of the two interventions on learning performance (retention and transfer) were not significant in the two-by-two experimental design.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4408197801:e3",
+      "claim_id": "openalex:W4408197801:c3",
+      "description": "The interaction effect of the two interventions on learning performance was not significant.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4408197801:m1",
+      "paper_id": "openalex:W4408197801",
+      "name": "Two-by-two between-subjects experimental study",
+      "description": "Primary school children were randomly assigned to combinations of a growth mindset reading and writing assignment and effort-based praise, measuring mindset beliefs and learning performance in probability calculation.",
+      "datasets": [
+        "161 Dutch primary school children aged 10 to 12 years"
+      ],
+      "conditions": [
+        "growth mindset reading and writing assignment vs. control",
+        "effort-based praise vs. control"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4408197801:l1",
+      "paper_id": "openalex:W4408197801",
+      "text": "Previous studies have predominantly focused on secondary and undergraduate students, leaving primary school children less studied.",
+      "normalized_category": "population-scope-prior-work",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.781775Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

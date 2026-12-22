@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W7241956364",
+  "claims": [
+    {
+      "id": "openalex:W7241956364:c1",
+      "paper_id": "openalex:W7241956364",
+      "text": "Hybrid work methods have a positive effect on employee performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241956364:c2",
+      "paper_id": "openalex:W7241956364",
+      "text": "Innovative behavior has a positive effect on employee performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241956364:c3",
+      "paper_id": "openalex:W7241956364",
+      "text": "Regular monitoring of hybrid work methods moderates employee performance improvement.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241956364:c4",
+      "paper_id": "openalex:W7241956364",
+      "text": "Regular monitoring of innovative behavior moderates employee performance improvement.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241956364:c5",
+      "paper_id": "openalex:W7241956364",
+      "text": "In 2023, out of 80 employees in the Internal Audit Division, 15 were categorized as On Target Low, 42 as On Target Medium, and 23 as On Target High.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241956364:c6",
+      "paper_id": "openalex:W7241956364",
+      "text": "Between 2023 and 2025, employee performance in the Internal Audit Division showed an improving trend.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241956364:c7",
+      "paper_id": "openalex:W7241956364",
+      "text": "Data were analyzed using Partial Least Squares Structural Equation Modeling (PLS-SEM) with SmartPLS 4.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7241956364:e1",
+      "claim_id": "openalex:W7241956364:c1",
+      "description": "The results of the study indicate that hybrid work methods have a positive effect on employee performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7241956364:e2",
+      "claim_id": "openalex:W7241956364:c2",
+      "description": "The results of the study indicate that innovative behavior has a positive effect on employee performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7241956364:e3",
+      "claim_id": "openalex:W7241956364:c3",
+      "description": "Regular monitoring of hybrid work methods moderates employee performance improvement.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7241956364:e4",
+      "claim_id": "openalex:W7241956364:c4",
+      "description": "Regular monitoring of innovative behavior moderates employee performance improvement.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7241956364:e5",
+      "claim_id": "openalex:W7241956364:c5",
+      "description": "In 2023, out of 80 employees, 15 were categorized as On Target Low, 42 as On Target Medium, and 23 as On Target High.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7241956364:e6",
+      "claim_id": "openalex:W7241956364:c6",
+      "description": "Between 2023 and 2025, the performance of employees in the Internal Audit Division has shown an improving trend.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7241956364:e7",
+      "claim_id": "openalex:W7241956364:c7",
+      "description": "Data analysis was performed using Partial Least Squares Structural Equation Modeling (PLS-SEM) with the help of SmartPLS 4.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7241956364:m1",
+      "paper_id": "openalex:W7241956364",
+      "name": "PLS-SEM",
+      "description": "Partial Least Squares Structural Equation Modeling analysis in SmartPLS 4 testing direct effects of hybrid work and innovative behavior on employee performance, moderated by periodic monitoring.",
+      "datasets": [
+        "Employee data from the Internal Audit Division of PT Wahana Ottomitra Multiartha Finance Tbk (n=80)"
+      ],
+      "conditions": [
+        "Hybrid working methods",
+        "Innovative behavior",
+        "Periodic monitoring"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.521227Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

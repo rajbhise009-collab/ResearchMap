@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W4388871514",
+  "claims": [
+    {
+      "id": "openalex:W4388871514:c7",
+      "paper_id": "openalex:W4388871514",
+      "text": "ALDH2-rs671 and ADH1B-rs1229984 genotypes predicted a 60-fold difference in mean alcohol intake in men (4 g/week in the lowest group vs 255 g/week in the highest).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388871514:c8",
+      "paper_id": "openalex:W4388871514",
+      "text": "There was no genetic evidence of protection from moderate drinking for all-cause and cause-specific mortality, including cardiovascular disease.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4388871514:e7",
+      "claim_id": "openalex:W4388871514:c7",
+      "description": "Genotype-predicted mean intake ranged from 4 g/week to 255 g/week across genotype groups in men.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4388871514:e8",
+      "claim_id": "openalex:W4388871514:c8",
+      "description": "Interpretation statement: no genetic evidence of protection from moderate drinking for all-cause and cause-specific mortality, including CVD.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4388871514:m1",
+      "paper_id": "openalex:W4388871514",
+      "name": "Conventional and genetic (genotype-predicted alcohol intake) cohort analysis with Cox regression",
+      "description": "Cause-specific mortality associations with self-reported and ALDH2/ADH1B genotype-predicted alcohol intake estimated by adjusted Cox regression in China Kadoorie Biobank.",
+      "datasets": [
+        "China Kadoorie Biobank (512724 adults, 2004-08 enrolment, 12 years follow-up)"
+      ],
+      "conditions": [
+        "Participants aged 30-79 years from ten urban and rural areas of China",
+        "Genotyped subset of 168050 participants for ALDH2-rs671 and ADH1B-rs1229984",
+        "Analyses in men; approximately 2% of women were current drinkers"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4388871514:l1",
+      "paper_id": "openalex:W4388871514",
+      "text": "Power was low to assess observational associations of alcohol with mortality in women, as approximately 2% of women were current drinkers.",
+      "normalized_category": "low-power-female-subgroup",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4388871514:l2",
+      "paper_id": "openalex:W4388871514",
+      "text": "Cohort recruited residents with no major disabilities, which may limit representativeness.",
+      "normalized_category": "selection-bias-healthy-participants",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.294672Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

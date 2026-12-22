@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W2010508441",
+  "claims": [
+    {
+      "id": "openalex:W2010508441:c1",
+      "paper_id": "openalex:W2010508441",
+      "text": "Mortality rates were lower among light-to-moderate alcohol drinkers than among nondrinkers in patients with LV systolic dysfunction (7.2 vs. 9.4 deaths/100 person-years).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2010508441:c2",
+      "paper_id": "openalex:W2010508441",
+      "text": "Among patients with ischemic LV dysfunction, light-to-moderate alcohol consumption was independently associated with reduced risk of all-cause mortality (RR 0.85, p = 0.01).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2010508441:c3",
+      "paper_id": "openalex:W2010508441",
+      "text": "Among patients with ischemic LV dysfunction, light-to-moderate alcohol consumption was associated with reduced risk of death from myocardial infarction (RR 0.55, p < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2010508441:c4",
+      "paper_id": "openalex:W2010508441",
+      "text": "Among patients with ischemic LV dysfunction, the risks of cardiovascular death, death from progressive heart failure, arrhythmic death, and hospitalization for heart failure were similar for light-to-moderate drinkers and nondrinkers.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2010508441:c5",
+      "paper_id": "openalex:W2010508441",
+      "text": "Among patients with nonischemic LV dysfunction, light-to-moderate alcohol consumption had no significant effect on mortality (RR 0.93, p = 0.5).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2010508441:c6",
+      "paper_id": "openalex:W2010508441",
+      "text": "Light-to-moderate alcohol consumption is not associated with an adverse prognosis in patients with LV systolic dysfunction.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2010508441:c7",
+      "paper_id": "openalex:W2010508441",
+      "text": "Light-to-moderate alcohol consumption may reduce the risk of fatal myocardial infarction in patients with ischemic LV dysfunction.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2010508441:e1",
+      "claim_id": "openalex:W2010508441:c1",
+      "description": "Mortality rates were lower among light-to-moderate drinkers than among nondrinkers (7.2 vs. 9.4 deaths/100 person-years, p < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2010508441:e2",
+      "claim_id": "openalex:W2010508441:c2",
+      "description": "Among patients with ischemic LV dysfunction, light-to-moderate alcohol consumption was independently associated with a reduced risk of all-cause mortality (RR 0.85, p = 0.01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2010508441:e3",
+      "claim_id": "openalex:W2010508441:c3",
+      "description": "particularly for death from myocardial infarction (RR 0.55, p < 0.001).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2010508441:e4",
+      "claim_id": "openalex:W2010508441:c4",
+      "description": "The risks of cardiovascular death, death from progressive heart failure, arrhythmic death, and hospitalization for heart failure were similar for light-to-moderate drinkers and nondrinkers in this group.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2010508441:e5",
+      "claim_id": "openalex:W2010508441:c5",
+      "description": "Among patients with nonischemic LV dysfunction, light-to-moderate alcohol consumption had no significant effect on mortality (RR 0.93, p = 0.5).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2010508441:e6",
+      "claim_id": "openalex:W2010508441:c6",
+      "description": "CONCLUSIONS: Light-to-moderate alcohol consumption is not associated with an adverse prognosis in patients with LV systolic dysfunction.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2010508441:e7",
+      "claim_id": "openalex:W2010508441:c7",
+      "description": "it may reduce the risk of fatal myocardial infarction in patients with ischemic LV dysfunction.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2010508441:m1",
+      "paper_id": "openalex:W2010508441",
+      "name": "Cox proportional hazards analysis of SOLVD cohort",
+      "description": "Retrospective comparison of light-to-moderate drinkers (1 to 14 drinks per week) with nondrinkers in SOLVD participants, using Cox proportional hazards analysis controlling for baseline differences and covariates.",
+      "datasets": [
+        "Studies of Left Ventricular Dysfunction (SOLVD)"
+      ],
+      "conditions": [
+        "ejection fraction <= 0.35",
+        "1 to 14 drinks per week (n = 2,594)",
+        "no alcohol consumption (n = 3,719)",
+        "stratified by ischemic vs nonischemic LV dysfunction"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.093565Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

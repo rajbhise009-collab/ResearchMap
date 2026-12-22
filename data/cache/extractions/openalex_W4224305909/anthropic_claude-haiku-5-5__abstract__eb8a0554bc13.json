@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W4224305909",
+  "claims": [
+    {
+      "id": "openalex:W4224305909:c1",
+      "paper_id": "openalex:W4224305909",
+      "text": "Growth mindset has received more focus in schools in the past fifteen years as a possible way to improve various educational outcomes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224305909:c2",
+      "paper_id": "openalex:W4224305909",
+      "text": "Growth mindset research has most often concentrated on students beyond middle school.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224305909:c3",
+      "paper_id": "openalex:W4224305909",
+      "text": "The article reviews research on growth mindset in K-8 STEM education, science education, and mathematics education since 2007.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4224305909:e1",
+      "claim_id": "openalex:W4224305909:c2",
+      "description": "Abstract: \"Growth mindset research has most often concentrated on students beyond middle school. Given the possible benefits of a growth mindset, the elementary and middle grades should receive more focus.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4224305909:e2",
+      "claim_id": "openalex:W4224305909:c3",
+      "description": "Abstract: \"The purpose of this article to review the research on growth mindset in K-8 STEM education, science education, and mathematics education since 2007.\"",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4224305909:m1",
+      "paper_id": "openalex:W4224305909",
+      "name": "Literature review",
+      "description": "Narrative review of growth mindset research in K-8 STEM, science, and mathematics education published since 2007.",
+      "datasets": [],
+      "conditions": [
+        "Studies published since 2007",
+        "K-8 STEM, science, and mathematics education"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4224305909:l1",
+      "paper_id": "openalex:W4224305909",
+      "text": "Growth mindset research has most often concentrated on students beyond middle school.",
+      "normalized_category": "population-coverage-gap",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4224305909:f1",
+      "paper_id": "openalex:W4224305909",
+      "text": "Future research on the importance of teachers in growth mindset interventions.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4224305909:f2",
+      "paper_id": "openalex:W4224305909",
+      "text": "Future research on integrated STEM education lessons as a method for students to develop and internalize growth mindset orientations.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:15.717611Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

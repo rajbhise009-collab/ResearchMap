@@ -1,0 +1,146 @@
+{
+  "paper_id": "openalex:W2111092733",
+  "claims": [
+    {
+      "id": "openalex:W2111092733:c1",
+      "paper_id": "openalex:W2111092733",
+      "text": "Human studies have found alcoholics to have a smaller brain size than moderate drinkers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2111092733:c2",
+      "paper_id": "openalex:W2111092733",
+      "text": "Animal experiments have established that alcohol can damage neurons, resulting in neurodegeneration in multiple brain regions similar to damage found in human alcoholics.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2111092733:c3",
+      "paper_id": "openalex:W2111092733",
+      "text": "Animal studies indicate that inhibition of neurogenesis and other brain-cell genesis contributes to alcoholic neurodegeneration.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2111092733:c4",
+      "paper_id": "openalex:W2111092733",
+      "text": "Animal studies suggest that neurodegeneration changes cognition, contributing to alcohol use disorders.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2111092733:c5",
+      "paper_id": "openalex:W2111092733",
+      "text": "Risk factors such as adolescent age worsen alcohol-related neurodegeneration.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2111092733:c6",
+      "paper_id": "openalex:W2111092733",
+      "text": "Genetic predisposition toward alcohol consumption worsens alcohol-related neurodegeneration.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2111092733:c7",
+      "paper_id": "openalex:W2111092733",
+      "text": "Mild impairment of executive functions similar to that found in humans occurs in animals following binge alcohol treatment.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2111092733:c8",
+      "paper_id": "openalex:W2111092733",
+      "text": "In animal models, abstinence can result in neural stem-cell proliferation and the formation of new neurons and other brain cells.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2111092733:e1",
+      "claim_id": "openalex:W2111092733:c1",
+      "description": "Abstract: Human studies have found alcoholics to have a smaller brain size than moderate drinkers; however, these studies are complicated by many uncontrollable factors.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2111092733:e2",
+      "claim_id": "openalex:W2111092733:c2",
+      "description": "Abstract: Animal experiments, which can control many factors, have established that alcohol can cause damage to brain cells, resulting in neurodegeneration in multiple brain regions.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2111092733:e3",
+      "claim_id": "openalex:W2111092733:c3",
+      "description": "Abstract: animal studies indicate that inhibition of the creation of neurons and other brain-cell genesis contributes to alcoholic neurodegeneration.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2111092733:e4",
+      "claim_id": "openalex:W2111092733:c4",
+      "description": "Abstract: Animal studies also suggest that neurodegeneration changes cognition, contributing to alcohol use disorders.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2111092733:e5",
+      "claim_id": "openalex:W2111092733:c5",
+      "description": "Abstract: Risk factors such as adolescent age and genetic predisposition toward alcohol consumption worsen neurodegeneration.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2111092733:e6",
+      "claim_id": "openalex:W2111092733:c6",
+      "description": "Abstract: Risk factors such as adolescent age and genetic predisposition toward alcohol consumption worsen neurodegeneration.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2111092733:e7",
+      "claim_id": "openalex:W2111092733:c7",
+      "description": "Abstract: Mild impairment of executive functions similar to that found in humans occurs in animals following binge alcohol treatment.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2111092733:e8",
+      "claim_id": "openalex:W2111092733:c8",
+      "description": "Abstract: in animal models, abstinence can result in neural stem-cell proliferation and the formation of new neurons and other brain cells, indicative of brain growth.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2111092733:m1",
+      "paper_id": "openalex:W2111092733",
+      "name": "Animal model experiments on alcohol-induced neurodegeneration",
+      "description": "Review of animal studies using controlled alcohol exposure (including binge treatment, adolescent exposure, and genetic predisposition models) to assess neurodegeneration, cognition, and recovery with abstinence.",
+      "datasets": [],
+      "conditions": [
+        "binge alcohol treatment",
+        "adolescent age exposure",
+        "genetic predisposition toward alcohol consumption",
+        "abstinence recovery"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2111092733:l1",
+      "paper_id": "openalex:W2111092733",
+      "text": "Human studies of alcoholics' brain size are complicated by many uncontrollable factors, including timing and amount of alcohol use.",
+      "normalized_category": "confounded-human-studies",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.172096Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

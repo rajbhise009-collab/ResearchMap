@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W154455252",
+  "claims": [
+    {
+      "id": "openalex:W154455252:c1",
+      "paper_id": "openalex:W154455252",
+      "text": "In Experiment 1, with Chinese students tested under an added test-importance variable, stereotype threat effects were only marginally significant.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W154455252:c2",
+      "paper_id": "openalex:W154455252",
+      "text": "Experiment 2, a replication of Experiment 1, yielded no stereotype threat effects at all.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W154455252:c3",
+      "paper_id": "openalex:W154455252",
+      "text": "Math-test scores were significantly higher in the threat condition for both men and women.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W154455252:c4",
+      "paper_id": "openalex:W154455252",
+      "text": "Experiment 3, which did not include the test-important variable, yielded no significant effects.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W154455252:c5",
+      "paper_id": "openalex:W154455252",
+      "text": "Stereotype threat in the mathematics domain does not seem to be a problem for women in China.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W154455252:e1",
+      "claim_id": "openalex:W154455252:c1",
+      "description": "Experiment 1: Chinese students tested with added independent variable of test importance; results produced only marginally significant stereotype threat effects.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W154455252:e2",
+      "claim_id": "openalex:W154455252:c2",
+      "description": "Experiment 2, a replication of experiment 1, yielded completely different results, with no threat effects at all.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W154455252:e3",
+      "claim_id": "openalex:W154455252:c3",
+      "description": "Math-test scores were significantly higher in the threat condition for both men and women, consistent with stereotype lift and stereotype reactance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W154455252:e4",
+      "claim_id": "openalex:W154455252:c4",
+      "description": "Experiment 3, which did not include the test-important variable, yielded no significant effects.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W154455252:e5",
+      "claim_id": "openalex:W154455252:c5",
+      "description": "Conclusion: stereotype threat, in the mathematics domain, does not seem to be a problem for women in China.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W154455252:m1",
+      "paper_id": "openalex:W154455252",
+      "name": "Three-experiment stereotype threat math test study with test-importance manipulation",
+      "description": "Three experiments testing whether personal test importance moderates stereotype threat effects on difficult math test scores, including a replication (Experiment 2) and a condition without the test-importance variable (Experiment 3).",
+      "datasets": [
+        "Chinese student participants"
+      ],
+      "conditions": [
+        "stereotype threat condition",
+        "test importance manipulation",
+        "no test importance variable (Experiment 3)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.443267Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W2970229995",
+  "claims": [
+    {
+      "id": "openalex:W2970229995:c1",
+      "paper_id": "openalex:W2970229995",
+      "text": "Fruits, vegetables and ultra-processed foods were available in almost all establishments.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2970229995:c3",
+      "paper_id": "openalex:W2970229995",
+      "text": "Most establishments were concentrated in low vulnerability areas.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2970229995:c6",
+      "paper_id": "openalex:W2970229995",
+      "text": "Supermarkets and similar establishments are less dense in areas of greater social deprivation.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2970229995:c7",
+      "paper_id": "openalex:W2970229995",
+      "text": "Supermarkets in areas of greater social deprivation have lower prices of healthy foods.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2970229995:c8",
+      "paper_id": "openalex:W2970229995",
+      "text": "The variety of healthy foods is worse in areas of greater social deprivation compared with areas of low vulnerability.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2970229995:c9",
+      "paper_id": "openalex:W2970229995",
+      "text": "The quality of healthy foods is worse in areas of greater social deprivation compared with areas of low vulnerability.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2970229995:c10",
+      "paper_id": "openalex:W2970229995",
+      "text": "The Food Store Observation Tool of the Obesogenic Environment Study in Sao Paulo (ESAO-S) was applied in thirty-three supermarket chains, wholesale and retail supermarkets.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2970229995:e1",
+      "claim_id": "openalex:W2970229995:c1",
+      "description": "RESULTS: Fruits, vegetables and ultra-processed foods were available in almost all establishments.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2970229995:e3",
+      "claim_id": "openalex:W2970229995:c3",
+      "description": "Most establishments were concentrated in low vulnerability areas.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2970229995:e6",
+      "claim_id": "openalex:W2970229995:c6",
+      "description": "Supermarkets and similar establishments are less dense in areas of greater social deprivation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2970229995:e7",
+      "claim_id": "openalex:W2970229995:c7",
+      "description": "have lower prices of healthy foods, but the variety and quality of those foods are worse, compared with areas of low vulnerability.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2970229995:e8",
+      "claim_id": "openalex:W2970229995:c8",
+      "description": "the variety and quality of those foods are worse, compared with areas of low vulnerability.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2970229995:e9",
+      "claim_id": "openalex:W2970229995:c9",
+      "description": "the variety and quality of those foods are worse, compared with areas of low vulnerability.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2970229995:e10",
+      "claim_id": "openalex:W2970229995:c10",
+      "description": "SETTING: The Obesogenic Environment Study in São Paulo's Food Store Observation Tool (ESAO-S) was applied in thirty-three supermarket chains, wholesale and retail supermarkets.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2970229995:m1",
+      "paper_id": "openalex:W2970229995",
+      "name": "ESAO-S Food Store Observation Tool cross-sectional store audit",
+      "description": "Cross-sectional observation of food availability, variety, quality and price in supermarkets and similar establishments, scored with the Healthy Food Store Index and stratified by Health Vulnerability Index.",
+      "datasets": [
+        "Supermarkets, wholesale and retail establishments in Juiz de Fora, Minas Gerais, Brazil (thirty-three supermarket chains)"
+      ],
+      "conditions": [
+        "Neighbourhood Health Vulnerability Index (0 to 1, higher is worse)",
+        "Healthy Food Store Index (0 to 16, higher is better)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.822106Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

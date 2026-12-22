@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W1593806347",
+  "claims": [
+    {
+      "id": "openalex:W1593806347:c1",
+      "paper_id": "openalex:W1593806347",
+      "text": "A collection of quantitative measures of discrimination is introduced on the basis of existing norms and regulations, defined as functions of the contingency table of a classification rule.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1593806347:c2",
+      "paper_id": "openalex:W1593806347",
+      "text": "The statistical significance of discrimination measures is assessed using statistical inference methods for proportions.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1593806347:c3",
+      "paper_id": "openalex:W1593806347",
+      "text": "The approach can unveil discriminatory decision patterns hidden in historical data by combining discrimination analysis with association rule mining.",
+      "type": "method",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1593806347:c4",
+      "paper_id": "openalex:W1593806347",
+      "text": "The approach can unveil discrimination in classifiers that learn over training data biased by discriminatory decisions.",
+      "type": "method",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1593806347:c5",
+      "paper_id": "openalex:W1593806347",
+      "text": "For rule-based classifiers, discriminatory rules can be sanitized by correcting their confidence.",
+      "type": "method",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1593806347:c6",
+      "paper_id": "openalex:W1593806347",
+      "text": "The approach is validated on the German credit dataset and on the CPAR classifier.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1593806347:e1",
+      "claim_id": "openalex:W1593806347:c6",
+      "description": "Abstract: 'Our approach is validated on the German credit dataset and on the CPAR classifier.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1593806347:m1",
+      "paper_id": "openalex:W1593806347",
+      "name": "Classification-rule-based discrimination measurement",
+      "description": "Quantitative discrimination measures defined over contingency tables of classification rules, with significance assessed via statistical inference for proportions.",
+      "datasets": [
+        "German credit dataset"
+      ],
+      "conditions": [
+        "Historical decision records",
+        "Classification rule based setting"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.656620Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

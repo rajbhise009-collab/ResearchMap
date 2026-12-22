@@ -1,0 +1,100 @@
+{
+  "paper_id": "openalex:W7251817370",
+  "claims": [
+    {
+      "id": "openalex:W7251817370:c1",
+      "paper_id": "openalex:W7251817370",
+      "text": "Frequent consumption of free sugars and ultra-processed foods is a major modifiable driver of oral dysbiosis.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251817370:c2",
+      "paper_id": "openalex:W7251817370",
+      "text": "Experimental studies demonstrate that even short-term sugar challenges can rapidly alter salivary microbiota composition.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251817370:c3",
+      "paper_id": "openalex:W7251817370",
+      "text": "Regular xylitol exposure reduces cariogenic pressure, based on Turku Sugar Studies and subsequent school, maternal, and microbiome-based investigations.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251817370:c4",
+      "paper_id": "openalex:W7251817370",
+      "text": "Probiotics, synbiotics, and combined xylitol-probiotic interventions may favorably modify oral microbial composition and improve caries and periodontal outcomes.",
+      "type": "finding",
+      "confidence": 0.65,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251817370:c5",
+      "paper_id": "openalex:W7251817370",
+      "text": "The commercial determinants of health, including the historical separation of oral health from general healthcare systems, may have slowed the adoption of diet- and microbiome-centered prevention approaches.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251817370:c6",
+      "paper_id": "openalex:W7251817370",
+      "text": "Effective public health prevention should focus on maintaining and restoring microbial ecology before disease develops.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7251817370:e1",
+      "claim_id": "openalex:W7251817370:c2",
+      "description": "Abstract states that experimental studies demonstrate short-term sugar challenges can rapidly alter salivary microbiota composition; no specific study or measured effect size is given in the abstract.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7251817370:e2",
+      "claim_id": "openalex:W7251817370:c3",
+      "description": "Abstract cites evidence from the Turku Sugar Studies and subsequent school, maternal, and microbiome-based investigations indicating regular xylitol exposure reduces cariogenic pressure.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7251817370:e3",
+      "claim_id": "openalex:W7251817370:c4",
+      "description": "Abstract cites randomized controlled trials and reviews suggesting these interventions may modify oral microbial composition and improve caries and periodontal outcomes, with certainty of evidence described as low to moderate.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W7251817370:l1",
+      "paper_id": "openalex:W7251817370",
+      "text": "The certainty of evidence for probiotic, synbiotic, and combined xylitol-probiotic interventions remains low to moderate.",
+      "normalized_category": "low-certainty-evidence",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7251817370:l2",
+      "paper_id": "openalex:W7251817370",
+      "text": "Recent concerns exist regarding circulating xylitol and platelet responsiveness, which the paper notes need further investigation to distinguish customary dietary exposure from endogenous metabolite production.",
+      "normalized_category": "unresolved-xylitol-safety-concern",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7251817370:f1",
+      "paper_id": "openalex:W7251817370",
+      "text": "Research agenda incorporating Finnish registry data and biomarker studies to distinguish customary dietary exposure from endogenous metabolite production.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:26.022043Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

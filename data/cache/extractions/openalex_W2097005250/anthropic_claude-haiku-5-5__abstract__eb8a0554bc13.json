@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W2097005250",
+  "claims": [
+    {
+      "id": "openalex:W2097005250:c1",
+      "paper_id": "openalex:W2097005250",
+      "text": "Current smoking status predicted incident cognitive impairment (RR 3.7; 95% CI 1.1-12.3) independently of sex, age, alcohol, occupational class, education, handicap, depression, and baseline cognitive function.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097005250:c2",
+      "paper_id": "openalex:W2097005250",
+      "text": "Cognitive impairment was not associated with alcohol use.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097005250:c3",
+      "paper_id": "openalex:W2097005250",
+      "text": "Moderate drinkers showed a non-significant association in the direction of a protective effect against onset of cognitive impairment compared with non-drinkers and heavy drinkers.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097005250:c4",
+      "paper_id": "openalex:W2097005250",
+      "text": "The prevalence of OBS cognitive impairment was 10.4% at index assessment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097005250:c5",
+      "paper_id": "openalex:W2097005250",
+      "text": "The 1 year cumulative incidence of cognitive impairment was 5.7%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097005250:c6",
+      "paper_id": "openalex:W2097005250",
+      "text": "Smoking seems to be a prospective risk factor for incident cognitive impairment.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2097005250:e1",
+      "claim_id": "openalex:W2097005250:c1",
+      "description": "Current smoking status predicted cognitive impairment (risk ratio (RR) 3.7; (95% confidence interval (95% CI)=1.1-12.3) independently from sex, age, alcohol, occupational class, education, handicap, depression, and baseline cognitive function.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2097005250:e2",
+      "claim_id": "openalex:W2097005250:c2",
+      "description": "Cognitive impairment was not associated with use of alcohol.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2097005250:e3",
+      "claim_id": "openalex:W2097005250:c3",
+      "description": "There was a non-significant association in the direction of a protective effect against onset of cognitive impairment for moderate drinkers compared with non-drinkers and heavy drinkers.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2097005250:e4",
+      "claim_id": "openalex:W2097005250:c4",
+      "description": "The prevalence of OBS cognitive impairment was 10.4% at index assessment.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2097005250:e5",
+      "claim_id": "openalex:W2097005250:c5",
+      "description": "The 1 year cumulative incidence of cognitive impairment was 5.7%.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2097005250:e6",
+      "claim_id": "openalex:W2097005250:c6",
+      "description": "Smoking seems to be a prospective risk factor for incident cognitive impairment; thus encouragement of older people to stop smoking could be considered as part of a strategy to reduce the incidence of cognitive impairment.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2097005250:m1",
+      "paper_id": "openalex:W2097005250",
+      "name": "1-year prospective population-based cohort study",
+      "description": "Prospective cohort of all residents aged 65 or over in the Gospel Oak electoral ward, London, assessed for cognitive impairment at baseline and 1 year later.",
+      "datasets": [
+        "Gospel Oak electoral ward residents aged 65 or over (n=889)"
+      ],
+      "conditions": [
+        "Aged 65 or over",
+        "Cognitively impaired at baseline excluded from incidence analysis",
+        "1-year follow-up"
+      ]
+    },
+    {
+      "id": "openalex:W2097005250:m2",
+      "paper_id": "openalex:W2097005250",
+      "name": "OBS cognitive impairment scale from short CARE structured assessment",
+      "description": "Organic brain syndrome cognitive impairment scale derived from the short CARE structured assessment, used to measure cognitive impairment at baseline and follow-up.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.158261Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

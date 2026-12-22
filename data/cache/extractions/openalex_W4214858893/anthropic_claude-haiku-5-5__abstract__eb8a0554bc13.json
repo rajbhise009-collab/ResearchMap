@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W4214858893",
+  "claims": [
+    {
+      "id": "openalex:W4214858893:c1",
+      "paper_id": "openalex:W4214858893",
+      "text": "Alcohol intake is negatively associated with global brain volume measures",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214858893:c2",
+      "paper_id": "openalex:W4214858893",
+      "text": "Alcohol intake is negatively associated with regional gray matter volumes",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214858893:c3",
+      "paper_id": "openalex:W4214858893",
+      "text": "Alcohol intake is negatively associated with white matter microstructure",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214858893:c4",
+      "paper_id": "openalex:W4214858893",
+      "text": "Negative associations between alcohol intake and brain macrostructure and microstructure are already apparent at an average of one to two daily alcohol units",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214858893:c5",
+      "paper_id": "openalex:W4214858893",
+      "text": "The negative associations between alcohol intake and brain structure become stronger as alcohol intake increases",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4214858893:e1",
+      "claim_id": "openalex:W4214858893:c1",
+      "description": "Consistent with prior literature, alcohol intake is negatively associated with global brain volume measures in 36,678 UK Biobank participants.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214858893:e2",
+      "claim_id": "openalex:W4214858893:c2",
+      "description": "Alcohol intake is negatively associated with regional gray matter volumes in multimodal imaging data from 36,678 UK Biobank participants.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214858893:e3",
+      "claim_id": "openalex:W4214858893:c3",
+      "description": "Alcohol intake is negatively associated with white matter microstructure in multimodal imaging data from 36,678 UK Biobank participants.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214858893:e4",
+      "claim_id": "openalex:W4214858893:c4",
+      "description": "The negative associations are already apparent in individuals consuming an average of only one to two daily alcohol units.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214858893:e5",
+      "claim_id": "openalex:W4214858893:c5",
+      "description": "The associations become stronger as alcohol intake increases.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4214858893:m1",
+      "paper_id": "openalex:W4214858893",
+      "name": "Multimodal neuroimaging association analysis in UK Biobank",
+      "description": "Examines associations between alcohol intake and gray/white matter brain structure in 36,678 generally healthy middle-aged and older adults, controlling for numerous potential confounds.",
+      "datasets": [
+        "UK Biobank"
+      ],
+      "conditions": [
+        "generally healthy middle-aged and older adults",
+        "controlling for numerous potential confounds"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.286246Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

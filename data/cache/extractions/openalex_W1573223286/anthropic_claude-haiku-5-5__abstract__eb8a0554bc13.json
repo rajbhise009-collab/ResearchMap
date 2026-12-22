@@ -1,0 +1,56 @@
+{
+  "paper_id": "openalex:W1573223286",
+  "claims": [
+    {
+      "id": "openalex:W1573223286:c1",
+      "paper_id": "openalex:W1573223286",
+      "text": "A meta-analysis of 19 experiments yields an overall mean effect size of 0.63 (random effects model) in support of stereotype threat theory among immigrants.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1573223286:c2",
+      "paper_id": "openalex:W1573223286",
+      "text": "Stereotype threat is one potential source of the immigrant achievement gap.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1573223286:e1",
+      "claim_id": "openalex:W1573223286:c1",
+      "description": "A meta-analysis of 19 experiments suggests an overall mean effect size of 0.63 (random effects model) in support of stereotype threat theory.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1573223286:e2",
+      "claim_id": "openalex:W1573223286:c2",
+      "description": "This paper provides a review and meta-analysis on one potential source of the immigrant achievement gap: stereotype threat, a situational predicament that may prevent students to perform up to their full abilities.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1573223286:m1",
+      "paper_id": "openalex:W1573223286",
+      "name": "Random-effects meta-analysis with moderator analyses",
+      "description": "Meta-analysis of 19 experiments on stereotype threat among immigrant students, with moderator analyses of circulation, cultural context, age, manipulation type, dependent measures, and identification of immigrant status.",
+      "datasets": [],
+      "conditions": [
+        "published or unpublished research",
+        "US versus Europe cultural context",
+        "age of immigrants",
+        "type of stereotype threat manipulation",
+        "dependent measures",
+        "means of identifying immigrant status"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.444227Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

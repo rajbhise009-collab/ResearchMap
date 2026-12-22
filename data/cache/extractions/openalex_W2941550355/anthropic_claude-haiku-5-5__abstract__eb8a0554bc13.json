@@ -1,0 +1,151 @@
+{
+  "paper_id": "openalex:W2941550355",
+  "claims": [
+    {
+      "id": "openalex:W2941550355:c1",
+      "paper_id": "openalex:W2941550355",
+      "text": "Part-time teleworkers reported higher use of self-reward on home days than on office days.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2941550355:c2",
+      "paper_id": "openalex:W2941550355",
+      "text": "Part-time teleworkers reported higher use of self-goal setting on home days than on office days.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2941550355:c3",
+      "paper_id": "openalex:W2941550355",
+      "text": "Part-time teleworkers reported higher visualization of successful performance on home days than on office days.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2941550355:c4",
+      "paper_id": "openalex:W2941550355",
+      "text": "The association between working location and self-reward is mediated by autonomy.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2941550355:c5",
+      "paper_id": "openalex:W2941550355",
+      "text": "The association between working location and self-goal setting is mediated by autonomy.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2941550355:c6",
+      "paper_id": "openalex:W2941550355",
+      "text": "The association between working location and visualization of successful performance is mediated by autonomy.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2941550355:c7",
+      "paper_id": "openalex:W2941550355",
+      "text": "The association between working location and evaluation of beliefs and assumptions is mediated by autonomy.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2941550355:c8",
+      "paper_id": "openalex:W2941550355",
+      "text": "There were no indirect effects of working location on ego depletion through self-leadership.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2941550355:c9",
+      "paper_id": "openalex:W2941550355",
+      "text": "On home days, part-time teleworkers were more satisfied with their job at the end of the workday through self-goal setting.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2941550355:e1",
+      "claim_id": "openalex:W2941550355:c1",
+      "description": "Multilevel analyses revealed that part-time teleworkers reported higher use of self-reward on home days than on office days (195 part-time teleworkers, 729 daily survey days).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2941550355:e2",
+      "claim_id": "openalex:W2941550355:c2",
+      "description": "Multilevel analyses revealed higher use of self-goal setting on home days than on office days.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2941550355:e3",
+      "claim_id": "openalex:W2941550355:c3",
+      "description": "Multilevel analyses revealed higher visualization of successful performance on home days than on office days.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2941550355:e4",
+      "claim_id": "openalex:W2941550355:c4",
+      "description": "The association between working location and self-reward was mediated by autonomy.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2941550355:e5",
+      "claim_id": "openalex:W2941550355:c5",
+      "description": "The association between working location and self-goal setting was mediated by autonomy.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2941550355:e6",
+      "claim_id": "openalex:W2941550355:c6",
+      "description": "The association between working location and visualization of successful performance was mediated by autonomy.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2941550355:e7",
+      "claim_id": "openalex:W2941550355:c7",
+      "description": "The association between working location and evaluation of beliefs and assumptions was mediated by autonomy.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2941550355:e8",
+      "claim_id": "openalex:W2941550355:c8",
+      "description": "There were no indirect effects of working location on ego depletion through self-leadership.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2941550355:e9",
+      "claim_id": "openalex:W2941550355:c9",
+      "description": "On home days, part-time teleworkers were more satisfied with their job at the end of the workday through self-goal setting.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2941550355:m1",
+      "paper_id": "openalex:W2941550355",
+      "name": "Daily surveys with multilevel analysis",
+      "description": "Part-time teleworkers filled out daily surveys across a typical workweek and multilevel analyses examined within-person variation in self-leadership by working location, with autonomy as a mediator.",
+      "datasets": [
+        "Daily surveys from 195 part-time teleworkers (729 days)"
+      ],
+      "conditions": [
+        "Home days versus office days within a typical workweek"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.367612Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

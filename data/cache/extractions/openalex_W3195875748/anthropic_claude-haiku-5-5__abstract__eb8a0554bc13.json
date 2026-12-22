@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W3195875748",
+  "claims": [
+    {
+      "id": "openalex:W3195875748:c1",
+      "paper_id": "openalex:W3195875748",
+      "text": "Fixed mindset slightly decreased during elementary school (4th–6th grade).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3195875748:c2",
+      "paper_id": "openalex:W3195875748",
+      "text": "Fixed mindset increased during middle school (7th–9th grade).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3195875748:c3",
+      "paper_id": "openalex:W3195875748",
+      "text": "The initial level of fixed mindset negatively predicted academic achievement through the low initial level of behavioral engagement.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3195875748:c4",
+      "paper_id": "openalex:W3195875748",
+      "text": "The slope of fixed mindset in the elementary school period did not influence academic achievement in 9th grade.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3195875748:c5",
+      "paper_id": "openalex:W3195875748",
+      "text": "The slope of fixed mindset in the middle school period affected academic achievement through the slope of behavioral engagement in the middle school period.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3195875748:c6",
+      "paper_id": "openalex:W3195875748",
+      "text": "An increase in students' fixed mindset in middle school plays a significant role in decreasing classroom engagement and academic achievement.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3195875748:e1",
+      "claim_id": "openalex:W3195875748:c1",
+      "description": "Piecewise latent growth model results on 3531 Korean students in the Gyeonggi Education Panel Study, six annual measurements from 4th to 9th grade.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3195875748:e2",
+      "claim_id": "openalex:W3195875748:c2",
+      "description": "Piecewise latent growth model results on 3531 Korean students in the Gyeonggi Education Panel Study, six annual measurements from 4th to 9th grade.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3195875748:e3",
+      "claim_id": "openalex:W3195875748:c3",
+      "description": "Mediation analysis with behavioral engagement (effort, attention, involvement) as mediator of the link between initial fixed mindset and 9th-grade average math, English, and Korean scores.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3195875748:e4",
+      "claim_id": "openalex:W3195875748:c4",
+      "description": "Reported non-significant effect of elementary-period fixed mindset slope on 9th-grade academic achievement.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3195875748:e5",
+      "claim_id": "openalex:W3195875748:c5",
+      "description": "Reported mediated effect of middle-school fixed mindset slope on achievement through engagement slope.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3195875748:e6",
+      "claim_id": "openalex:W3195875748:c6",
+      "description": "Summary of the middle-school results in the abstract, based on the piecewise latent growth model.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3195875748:m1",
+      "paper_id": "openalex:W3195875748",
+      "name": "Piecewise latent growth model with behavioral engagement as mediator",
+      "description": "Piecewise latent growth modeling of fixed mindset and school engagement trajectories across elementary and middle school, linked to 9th-grade achievement.",
+      "datasets": [
+        "Gyeonggi Education Panel Study (3531 Korean students, 4th to 9th grade)"
+      ],
+      "conditions": [
+        "Six measurements at 1-year intervals",
+        "Elementary period 4th–6th grade and middle school period 7th–9th grade"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.705366Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

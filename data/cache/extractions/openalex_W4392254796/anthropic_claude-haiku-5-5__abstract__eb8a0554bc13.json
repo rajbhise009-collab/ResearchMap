@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W4392254796",
+  "claims": [
+    {
+      "id": "openalex:W4392254796:c1",
+      "paper_id": "openalex:W4392254796",
+      "text": "The average numeracy score of junior high school students in Purworejo Regency is in the category requiring special intervention.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392254796:c2",
+      "paper_id": "openalex:W4392254796",
+      "text": "The growth mindset level of students is in the medium category.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392254796:c3",
+      "paper_id": "openalex:W4392254796",
+      "text": "There is a significant but low correlation between numeracy ability and growth mindset among students.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4392254796:e1",
+      "claim_id": "openalex:W4392254796:c1",
+      "description": "Survey of 171 class VIII students from three SMP and three Madrasah Tsanawiyah; data analyzed with parameter estimation; results state average numeracy score is in the category requiring special intervention.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4392254796:e2",
+      "claim_id": "openalex:W4392254796:c2",
+      "description": "Survey of 171 class VIII students from six schools in Purworejo Regency; parameter estimation used to estimate population growth mindset level, reported as medium category.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4392254796:e3",
+      "claim_id": "openalex:W4392254796:c3",
+      "description": "Correlation test between numeracy ability and growth mindset in 171 students found a significant but low relationship.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4392254796:m1",
+      "paper_id": "openalex:W4392254796",
+      "name": "Survey research with parameter estimation and correlation tests",
+      "description": "Survey of 171 grade VIII students across six schools in Purworejo Regency assessing numeracy and growth mindset, analyzed with parameter estimation and correlation tests.",
+      "datasets": [
+        "Survey data from 171 grade VIII students (three SMP and three Madrasah Tsanawiyah) in Purworejo Regency"
+      ],
+      "conditions": [
+        "Six schools in Purworejo Regency",
+        "Sample of 171 class VIII students"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.755956Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

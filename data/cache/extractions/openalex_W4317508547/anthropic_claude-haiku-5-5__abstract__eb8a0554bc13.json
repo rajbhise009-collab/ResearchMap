@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W4317508547",
+  "claims": [
+    {
+      "id": "openalex:W4317508547:c1",
+      "paper_id": "openalex:W4317508547",
+      "text": "Individuals in the highest quartile of ultra-processed food consumption had higher odds of depressive symptoms in the energy-adjusted model (OR = 1.89, 95% CI 1.06-3.28).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4317508547:c2",
+      "paper_id": "openalex:W4317508547",
+      "text": "The association between highest-quartile ultra-processed food consumption and depressive symptoms remained significant after adjustment for potential confounders (OR = 2.04, 95% CI 1.04-4.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4317508547:c3",
+      "paper_id": "openalex:W4317508547",
+      "text": "The association between highest-quartile ultra-processed food consumption and depressive symptoms became stronger after further adjustment for adherence to the Mediterranean diet (OR = 2.70, 95% CI 1.32-5.51).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4317508547:c4",
+      "paper_id": "openalex:W4317508547",
+      "text": "A positive association between ultra-processed food consumption and likelihood of depressive symptoms was found in younger Italian individuals.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4317508547:e1",
+      "claim_id": "openalex:W4317508547:c1",
+      "description": "Energy-adjusted model: OR = 1.89, 95% CI: 1.06, 3.28 in the highest UPF quartile (cross-sectional, n=596).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4317508547:e2",
+      "claim_id": "openalex:W4317508547:c2",
+      "description": "Confounder-adjusted model: OR = 2.04, 95% CI: 1.04, 4.01.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4317508547:e3",
+      "claim_id": "openalex:W4317508547:c3",
+      "description": "Adjusted for Mediterranean diet adherence as a proxy of diet quality: OR = 2.70, 95% CI: 1.32, 5.51.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4317508547:e4",
+      "claim_id": "openalex:W4317508547:c4",
+      "description": "Cross-sectional study of 596 individuals aged 18-35 in southern Italy using FFQ, NOVA classification, and CES-D-10.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4317508547:m1",
+      "paper_id": "openalex:W4317508547",
+      "name": "Cross-sectional association study with NOVA-based UPF quartile classification",
+      "description": "Food frequency questionnaires with NOVA classification and CES-D-10 depressive symptom assessment, analysed with energy-adjusted, confounder-adjusted, and Mediterranean diet-adjusted logistic models.",
+      "datasets": [
+        "Cross-sectional sample of 596 individuals aged 18-35 recruited in southern Italy"
+      ],
+      "conditions": [
+        "Energy-adjusted model",
+        "Adjustment for potential confounders",
+        "Further adjustment for Mediterranean diet adherence"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4317508547:l1",
+      "paper_id": "openalex:W4317508547",
+      "text": "Cross-sectional design cannot establish causal direction between UPF consumption and depressive symptoms.",
+      "normalized_category": "cross-sectional-design",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4317508547:l2",
+      "paper_id": "openalex:W4317508547",
+      "text": "Findings are from a sample of younger Italian adults recruited in southern Italy and may not generalize.",
+      "normalized_category": "limited-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4317508547:f1",
+      "paper_id": "openalex:W4317508547",
+      "text": "Further studies are needed to understand whether non-nutritional factors may play a role in human neurobiology.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.925309Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

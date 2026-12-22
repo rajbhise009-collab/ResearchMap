@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W2037079344",
+  "claims": [
+    {
+      "id": "openalex:W2037079344:c1",
+      "paper_id": "openalex:W2037079344",
+      "text": "Stereotype threat depresses women's math performance by interfering with their ability to formulate problem-solving strategies.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037079344:c2",
+      "paper_id": "openalex:W2037079344",
+      "text": "In Study 1, women underperformed men on a word problem math test.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037079344:c3",
+      "paper_id": "openalex:W2037079344",
+      "text": "In Study 1, women and men performed equally when the word problems were converted into their numerical equivalents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2037079344:c4",
+      "paper_id": "openalex:W2037079344",
+      "text": "In Study 2, when stereotype threat was high, women were less able to formulate problem-solving strategies than when stereotype threat was reduced.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2037079344:e1",
+      "claim_id": "openalex:W2037079344:c1",
+      "description": "We hypothesize that stereotype threat depresses women's math performance through interfering with their ability to formulate problem-solving strategies.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2037079344:e2",
+      "claim_id": "openalex:W2037079344:c2",
+      "description": "In Study 1, women underperformed in comparison to men on a word problem test.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2037079344:e3",
+      "claim_id": "openalex:W2037079344:c3",
+      "description": "Women and men performed equally when the word problems were converted into their numerical equivalents.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2037079344:e4",
+      "claim_id": "openalex:W2037079344:c4",
+      "description": "Men and women worked on difficult problems in a high- or reduced-stereotype-threat condition; problem-solving strategies were coded and women were less able to formulate strategies under high threat.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2037079344:m1",
+      "paper_id": "openalex:W2037079344",
+      "name": "Word problem versus numerical equivalent comparison (Study 1)",
+      "description": "Men and women were compared on a word problem math test and on numerical equivalents of the same problems.",
+      "datasets": [],
+      "conditions": [
+        "word problem format",
+        "numerical equivalent format"
+      ]
+    },
+    {
+      "id": "openalex:W2037079344:m2",
+      "paper_id": "openalex:W2037079344",
+      "name": "Stereotype threat manipulation with coded problem-solving strategies (Study 2)",
+      "description": "Men and women worked on difficult problems under high or reduced stereotype threat, and their problem-solving strategies were coded.",
+      "datasets": [],
+      "conditions": [
+        "high stereotype threat",
+        "reduced stereotype threat"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.486214Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

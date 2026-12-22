@@ -1,0 +1,77 @@
+{
+  "paper_id": "openalex:W2963323630",
+  "claims": [
+    {
+      "id": "openalex:W2963323630:c1",
+      "paper_id": "openalex:W2963323630",
+      "text": "The paper studies fair classification within the framework of Dwork et al. that assumes a similarity metric over pairs of individuals.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2963323630:c2",
+      "paper_id": "openalex:W2963323630",
+      "text": "The learner does not need the entire similarity metric to be known and can query the metric a bounded number of times.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2963323630:c3",
+      "paper_id": "openalex:W2963323630",
+      "text": "The paper proposes a notion of fairness called metric multifairness.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2963323630:c4",
+      "paper_id": "openalex:W2963323630",
+      "text": "The paper shows how to achieve metric multifairness in the bounded-query setting.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2963323630:c5",
+      "paper_id": "openalex:W2963323630",
+      "text": "Metric multifairness guarantees that similar subpopulations are treated similarly, as long as these subpopulations are identified within a rich collection of possibly overlapping comparison sets.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2963323630:e1",
+      "claim_id": "openalex:W2963323630:c2",
+      "description": "Unlike earlier work, we do not assume that the entire metric is known to the learning algorithm; instead, the learner can query this arbitrary metric a bounded number of times.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2963323630:e2",
+      "claim_id": "openalex:W2963323630:c5",
+      "description": "Metric multifairness is parameterized by a similarity metric d on pairs of individuals to classify and a rich collection C of (possibly overlapping) comparison sets over pairs of individuals.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2963323630:m1",
+      "paper_id": "openalex:W2963323630",
+      "name": "Metric multifairness with bounded metric queries",
+      "description": "A fair classification framework in which the learner accesses a similarity metric only through a bounded number of queries and enforces similar treatment of similar subpopulations within a collection of comparison sets.",
+      "datasets": [],
+      "conditions": [
+        "similarity metric unknown to learner",
+        "bounded number of metric queries",
+        "comparison sets drawn from a rich class C"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.669103Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

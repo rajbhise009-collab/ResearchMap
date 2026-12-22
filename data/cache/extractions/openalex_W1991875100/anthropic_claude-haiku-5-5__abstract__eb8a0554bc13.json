@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W1991875100",
+  "claims": [
+    {
+      "id": "openalex:W1991875100:c1",
+      "paper_id": "openalex:W1991875100",
+      "text": "Men who consumed 2 to 4 drinks per week had reduced risk of sudden cardiac death (RR=0.40; 95% CI 0.22 to 0.75) compared with those who rarely or never consumed alcohol.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1991875100:c2",
+      "paper_id": "openalex:W1991875100",
+      "text": "Men who consumed 5 to 6 drinks per week had reduced risk of sudden cardiac death (RR=0.21; 95% CI 0.08 to 0.56) compared with those who rarely or never consumed alcohol.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1991875100:c3",
+      "paper_id": "openalex:W1991875100",
+      "text": "The relationship between alcohol intake and sudden cardiac death is U-shaped (P=0.002), with risk approaching unity at 2 or more drinks per day.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1991875100:c4",
+      "paper_id": "openalex:W1991875100",
+      "text": "The relationship between alcohol intake and nonsudden coronary heart disease death is L-shaped or linear (P for trend=0.02).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1991875100:c5",
+      "paper_id": "openalex:W1991875100",
+      "text": "Men who consumed light-to-moderate amounts of alcohol (2 to 6 drinks per week) had a significantly reduced risk of sudden cardiac death compared with those who rarely or never consumed alcohol.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1991875100:e1",
+      "claim_id": "openalex:W1991875100:c1",
+      "description": "After control for multiple confounders, men who consumed 2 to 4 drinks/wk (RR=0.40; 95% CI, 0.22 to 0.75; P=0.004) at baseline had significantly reduced risks of SCD.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1991875100:e2",
+      "claim_id": "openalex:W1991875100:c2",
+      "description": "Men who consumed 5 to 6 drinks/wk (RR=0.21; 95% CI, 0.08 to 0.56; P=0.002) at baseline had significantly reduced risks of SCD.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1991875100:e3",
+      "claim_id": "openalex:W1991875100:c3",
+      "description": "The relationship for SCD was U-shaped (P=0.002), with the risk approaching unity at >/=2 drinks/d.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1991875100:e4",
+      "claim_id": "openalex:W1991875100:c4",
+      "description": "In contrast, the relationship of alcohol intake and nonsudden CHD death was L-shaped or linear (P for trend=0.02).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1991875100:e5",
+      "claim_id": "openalex:W1991875100:c5",
+      "description": "In these prospective data, men who consumed light-to-moderate amounts of alcohol (2 to 6 drinks/wk) had a significantly reduced risk of SCD compared with those who rarely or never consumed alcohol.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1991875100:m1",
+      "paper_id": "openalex:W1991875100",
+      "name": "Prospective cohort study of US male physicians (Physicians Health Study)",
+      "description": "Prospective assessment of alcohol intake at study entry and sudden cardiac death incidence over 12 years of follow-up among 21,537 male participants free of self-reported cardiovascular disease.",
+      "datasets": [
+        "Physicians Health Study"
+      ],
+      "conditions": [
+        "Male US physicians free of self-reported cardiovascular disease at entry",
+        "Complete alcohol intake information at study entry",
+        "12 years of follow-up",
+        "Multivariable control for multiple confounders"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1991875100:l1",
+      "paper_id": "openalex:W1991875100",
+      "text": "Study population was limited to male physicians, so generalizability to women and other populations is not established by this cohort.",
+      "normalized_category": "population-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.080804Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

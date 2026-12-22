@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W2909212904",
+  "claims": [
+    {
+      "id": "openalex:W2909212904:c1",
+      "paper_id": "openalex:W2909212904",
+      "text": "Differences in true positive rates between genders are correlated with existing gender imbalances in occupations.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2909212904:c2",
+      "paper_id": "openalex:W2909212904",
+      "text": "Occupation classification with explicit gender indicators (first names and pronouns) included in semantic representations of online biographies can produce allocation harms from semantic representation bias.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2909212904:c3",
+      "paper_id": "openalex:W2909212904",
+      "text": "Bias remains in occupation classification when explicit gender indicators are scrubbed from biographies.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2909212904:c4",
+      "paper_id": "openalex:W2909212904",
+      "text": "Proxy behavior occurs in occupation classification in the absence of explicit gender indicators.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2909212904:e1",
+      "claim_id": "openalex:W2909212904:c1",
+      "description": "As we demonstrate, differences in true positive rates between genders are correlated with existing gender imbalances in occupations, which may compound these imbalances.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2909212904:e2",
+      "claim_id": "openalex:W2909212904:c2",
+      "description": "We study the impact on occupation classification of including explicit gender indicators, such as first names and pronouns, in different semantic representations of online biographies, and analyze potential allocation harms from semantic representation bias.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2909212904:e3",
+      "claim_id": "openalex:W2909212904:c3",
+      "description": "Additionally, we quantify the bias that remains when these indicators are scrubbed.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2909212904:e4",
+      "claim_id": "openalex:W2909212904:c4",
+      "description": "We describe proxy behavior that occurs in the absence of explicit gender indicators.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2909212904:m1",
+      "paper_id": "openalex:W2909212904",
+      "name": "Semantic representation bias analysis in occupation classification",
+      "description": "Large-scale study of gender bias in occupation classification comparing semantic representations of online biographies with and without explicit gender indicators (first names, pronouns) and scrubbed variants.",
+      "datasets": [
+        "online biographies"
+      ],
+      "conditions": [
+        "explicit gender indicators included",
+        "explicit gender indicators scrubbed"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.665030Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

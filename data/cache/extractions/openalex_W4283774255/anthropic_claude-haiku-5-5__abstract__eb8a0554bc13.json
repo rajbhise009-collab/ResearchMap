@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W4283774255",
+  "claims": [
+    {
+      "id": "openalex:W4283774255:c1",
+      "paper_id": "openalex:W4283774255",
+      "text": "Recipe choices made in the non-personalized scenario were healthier than those made in the personalized scenario.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283774255:c2",
+      "paper_id": "openalex:W4283774255",
+      "text": "The use of nutrition labels (digital nudge) reduced choice difficulty when the content was personalized.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283774255:c3",
+      "paper_id": "openalex:W4283774255",
+      "text": "Often recommended (popular) recipes in previous food recommender studies have turned out to be unhealthy.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4283774255:e1",
+      "claim_id": "openalex:W4283774255:c1",
+      "description": "Online study (N = 600) with six recommender interfaces in a 2 (non-personalized vs. personalized) x 3 (No Label, Multiple Traffic Light, Nutri-Score) between-subjects design; non-personalized recipe choices were healthier.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4283774255:e2",
+      "claim_id": "openalex:W4283774255:c2",
+      "description": "Online study (N = 600) between-subjects design; nutrition labels reduced choice difficulty when content was personalized.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4283774255:e3",
+      "claim_id": "openalex:W4283774255:c3",
+      "description": "Abstract states that previously recommended popular recipes in prior studies turned out to be unhealthy.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4283774255:m1",
+      "paper_id": "openalex:W4283774255",
+      "name": "Online between-subjects study with nutrition labels in a recipe recommender",
+      "description": "An offline evaluation followed by an online study (N = 600) comparing non-personalized and personalized recipe advice crossed with No Label, Multiple Traffic Light, and Nutri-Score front-of-package labels.",
+      "datasets": [],
+      "conditions": [
+        "non-personalized vs. personalized recipe advice",
+        "No Label vs. Multiple Traffic Light vs. Nutri-Score labels",
+        "N = 600 online participants"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.538581Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

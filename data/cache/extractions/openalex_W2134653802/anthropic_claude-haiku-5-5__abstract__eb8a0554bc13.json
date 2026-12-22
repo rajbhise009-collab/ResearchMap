@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W2134653802",
+  "claims": [
+    {
+      "id": "openalex:W2134653802:c3",
+      "paper_id": "openalex:W2134653802",
+      "text": "A statistically significant inverse association between wine intake and vascular risk was found up to a daily intake of 150 mL of wine.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134653802:c6",
+      "paper_id": "openalex:W2134653802",
+      "text": "Light-to-moderate wine consumption shows a significant inverse association with vascular risk.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134653802:c7",
+      "paper_id": "openalex:W2134653802",
+      "text": "A similar, although smaller, association with vascular risk was apparent in beer consumption studies.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2134653802:e3",
+      "claim_id": "openalex:W2134653802:c3",
+      "description": "A statistically significant inverse association was found up to a daily intake of 150 mL of wine.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2134653802:e6",
+      "claim_id": "openalex:W2134653802:c6",
+      "description": "These findings show evidence of a significant inverse association between light-to-moderate wine consumption and vascular risk.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2134653802:e7",
+      "claim_id": "openalex:W2134653802:c7",
+      "description": "A similar, although smaller association was also apparent in beer consumption studies.",
+      "strength": 0.65
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2134653802:m1",
+      "paper_id": "openalex:W2134653802",
+      "name": "Meta-analysis of wine and beer consumption and vascular risk",
+      "description": "General variance-based method and fitting models applied to pooled quantitative estimates of vascular risk from 26 studies.",
+      "datasets": [
+        "26 pooled epidemiological studies on wine or beer consumption and vascular risk"
+      ],
+      "conditions": [
+        "Wine intake analyzed relative to nondrinkers",
+        "Dose-response analysis of wine and beer intake amounts"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2134653802:l1",
+      "paper_id": "openalex:W2134653802",
+      "text": "The beer finding is difficult to interpret because no meaningful relationship could be found between different amounts of beer intake and vascular risk.",
+      "normalized_category": "difficult-to-interpret-dose-response",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.200033Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

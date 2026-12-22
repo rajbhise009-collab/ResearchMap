@@ -1,0 +1,102 @@
+{
+  "paper_id": "openalex:W2032285703",
+  "claims": [
+    {
+      "id": "openalex:W2032285703:c1",
+      "paper_id": "openalex:W2032285703",
+      "text": "Smoking is associated with significantly higher disease-specific and all-cause mortality after colorectal cancer diagnosis (HR 1.30; 95% CI 1.09-1.74) compared with never-smokers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2032285703:c2",
+      "paper_id": "openalex:W2032285703",
+      "text": "The association between smoking and mortality after colorectal cancer diagnosis is most prominent in tumors with high microsatellite instability (HR 3.83; 95% CI 1.32-11.11).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2032285703:c3",
+      "paper_id": "openalex:W2032285703",
+      "text": "The association between smoking and mortality does not extend to patients with rectal cancer (HR 1.08; 95% CI 0.72-1.61).",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2032285703:c4",
+      "paper_id": "openalex:W2032285703",
+      "text": "The association between smoking and mortality does not extend to patients diagnosed before age 50 years (HR 0.99; 95% CI 0.67-1.48).",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2032285703:c5",
+      "paper_id": "openalex:W2032285703",
+      "text": "Alcohol consumption is not associated with disease-specific or all-cause mortality after colorectal cancer diagnosis, regardless of patient or tumor characteristics.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2032285703:e1",
+      "claim_id": "openalex:W2032285703:c1",
+      "description": "Disease-specific and all-cause mortality were significantly higher for smokers (HR, 1.30; 95% CI, 1.09-1.74) compared with never-smokers (HR, 1.51; 95% CI, 1.24-1.83).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2032285703:e2",
+      "claim_id": "openalex:W2032285703:c2",
+      "description": "This association was most prominent in those with tumors exhibiting high microsatellite instability (HR, 3.83; 95% CI, 1.32-11.11).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2032285703:e3",
+      "claim_id": "openalex:W2032285703:c3",
+      "description": "The association did not extend to those with rectal cancer (HR, 1.08; 95% CI, 0.72-1.61).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2032285703:e4",
+      "claim_id": "openalex:W2032285703:c4",
+      "description": "The association did not extend to those diagnosed before age 50 years (HR, 0.99; 95% CI, 0.67-1.48).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2032285703:e5",
+      "claim_id": "openalex:W2032285703:c5",
+      "description": "Alcohol consumption was not associated with disease-specific or all-cause mortality, regardless of patient or tumor characteristics.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2032285703:m1",
+      "paper_id": "openalex:W2032285703",
+      "name": "Cox proportional hazards regression with stratified analyses",
+      "description": "Cox proportional hazards regression estimated hazard ratios for smoking and alcohol consumption versus colorectal cancer mortality, stratified by sex, age at diagnosis, tumor site, stage, and microsatellite instability status.",
+      "datasets": [
+        "Seattle Colon Cancer Family Registry (13 counties in western Washington State, incident cases 1998-2007)",
+        "Surveillance, Epidemiology, and End Results (SEER) cancer registry",
+        "National Death Index (mortality linkage)"
+      ],
+      "conditions": [
+        "Smoking history and alcohol consumption collected by telephone interview",
+        "Stratified by sex",
+        "Stratified by age at diagnosis (<50, >=50 years)",
+        "Stratified by tumor site (proximal, distal, rectal)",
+        "Stratified by stage (I-II, III-IV)",
+        "Stratified by microsatellite instability status (stable/low, high)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.967137Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

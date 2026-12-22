@@ -1,0 +1,54 @@
+{
+  "paper_id": "openalex:W2565318388",
+  "claims": [
+    {
+      "id": "openalex:W2565318388:c2",
+      "paper_id": "openalex:W2565318388",
+      "text": "Patients reporting breast-related stereotype threat had significantly higher levels of the symptom cluster (anxiety, depression, fatigue) and of each individual symptom than patients without it.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2565318388:c4",
+      "paper_id": "openalex:W2565318388",
+      "text": "Patients with and without breast-related stereotype threat did not differ significantly in social and clinical characteristics.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2565318388:e2",
+      "claim_id": "openalex:W2565318388:c2",
+      "description": "They did not differ significantly in social and clinical characteristics compared with those without the stereotype, but did report significantly higher levels of the symptom cluster and each symptom (anxiety, depression and fatigue).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2565318388:e4",
+      "claim_id": "openalex:W2565318388:c4",
+      "description": "They did not differ significantly in social and clinical characteristics compared with those without the stereotype.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2565318388:m1",
+      "paper_id": "openalex:W2565318388",
+      "name": "Cross-sectional survey study",
+      "description": "Cross-sectional study assessing breast-related stereotype threat (single question), anxiety and depression (Hospital Anxiety and Depression Scale), and fatigue (FACIT-Fatigue Scale) in women with breast cancer, with odds ratios computed for the symptom cluster and each symptom.",
+      "datasets": [
+        "131 patients with breast cancer postmastectomy"
+      ],
+      "conditions": [
+        "Postmastectomy patients with breast cancer",
+        "Cross-sectional design"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.584070Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

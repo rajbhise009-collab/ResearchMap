@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W2144124331",
+  "claims": [
+    {
+      "id": "openalex:W2144124331:c1",
+      "paper_id": "openalex:W2144124331",
+      "text": "Both men and women who drank alcohol had decreased mortality compared with non-drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2144124331:c2",
+      "paper_id": "openalex:W2144124331",
+      "text": "Participants who drank two or more drinks per day had a 15% reduced risk of death.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2144124331:c3",
+      "paper_id": "openalex:W2144124331",
+      "text": "The reduced risk of death associated with alcohol was not limited to one type of alcohol.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2144124331:c4",
+      "paper_id": "openalex:W2144124331",
+      "text": "Stable drinkers had a significantly decreased risk of death compared with stable non-drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2144124331:c5",
+      "paper_id": "openalex:W2144124331",
+      "text": "Participants who started drinking at follow-up also had a significantly lower risk of death.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2144124331:c6",
+      "paper_id": "openalex:W2144124331",
+      "text": "Women who quit drinking were at increased risk of death.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2144124331:c7",
+      "paper_id": "openalex:W2144124331",
+      "text": "In elderly men and women, moderate alcohol intake exhibits a beneficial effect on mortality.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2144124331:c8",
+      "paper_id": "openalex:W2144124331",
+      "text": "Those who quit drinking may do so for health reasons that affect mortality.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2144124331:e1",
+      "claim_id": "openalex:W2144124331:c1",
+      "description": "Both men and women who drank alcohol had decreased mortality compared with non-drinkers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2144124331:e2",
+      "claim_id": "openalex:W2144124331:c2",
+      "description": "Those who drank two or more drinks per day had a 15% reduced risk of death.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2144124331:e3",
+      "claim_id": "openalex:W2144124331:c3",
+      "description": "The reduced risk was not limited to one type of alcohol.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2144124331:e4",
+      "claim_id": "openalex:W2144124331:c4",
+      "description": "Stable drinkers (those who reported drinking both at baseline and follow-up) had a significantly decreased risk of death compared with stable non-drinkers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2144124331:e5",
+      "claim_id": "openalex:W2144124331:c5",
+      "description": "Those who started drinking at follow-up also had a significantly lower risk.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2144124331:e6",
+      "claim_id": "openalex:W2144124331:c6",
+      "description": "Women who quit drinking were at increased risk of death.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2144124331:e7",
+      "claim_id": "openalex:W2144124331:c7",
+      "description": "CONCLUSION: in elderly men and women, moderate alcohol intake exhibits a beneficial effect on mortality.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2144124331:e8",
+      "claim_id": "openalex:W2144124331:c8",
+      "description": "Those who quit may do so for health reasons that affect mortality.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2144124331:m1",
+      "paper_id": "openalex:W2144124331",
+      "name": "Prospective population-based cohort study with proportional hazard regression",
+      "description": "Followed 8,877 women and 5,101 men of a California retirement community for 23 years, with alcohol intake assessed at baseline and two follow-ups, estimating age- and multivariate-adjusted risk ratios of death by sex.",
+      "datasets": [
+        "Leisure World Cohort Study postal health survey (early 1980s) with 1992 and 1998 follow-up questionnaires"
+      ],
+      "conditions": [
+        "Older adults (median age 74 years at baseline)",
+        "California retirement community residents",
+        "Follow-up 1981-2004"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.216026Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

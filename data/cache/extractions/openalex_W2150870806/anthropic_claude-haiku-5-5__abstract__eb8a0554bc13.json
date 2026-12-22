@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W2150870806",
+  "claims": [
+    {
+      "id": "openalex:W2150870806:c1",
+      "paper_id": "openalex:W2150870806",
+      "text": "Compared with abstainers, maternal alcohol consumption up to 10 g pure alcohol/day showed no effect on the risk of low birthweight and small for gestational age.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2150870806:c2",
+      "paper_id": "openalex:W2150870806",
+      "text": "Maternal alcohol consumption up to 18 g pure alcohol/day showed no effect on the risk of preterm birth.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2150870806:c3",
+      "paper_id": "openalex:W2150870806",
+      "text": "Above the no-effect thresholds, the relationship showed a monotonically increasing risk of adverse outcomes with increasing maternal alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2150870806:c4",
+      "paper_id": "openalex:W2150870806",
+      "text": "Moderate alcohol consumption during pre-pregnancy was associated with reduced risks for all outcomes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2150870806:c5",
+      "paper_id": "openalex:W2150870806",
+      "text": "Heavy alcohol consumption during pregnancy increases the risks of low birthweight, preterm birth and small for gestational age.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2150870806:c6",
+      "paper_id": "openalex:W2150870806",
+      "text": "Light to moderate alcohol consumption during pregnancy shows no effect on the risks of low birthweight, preterm birth and small for gestational age.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2150870806:e1",
+      "claim_id": "openalex:W2150870806:c1",
+      "description": "MAIN RESULTS: Compared with abstainers, the overall dose-response relationships for low birthweight and SGA showed no effect up to 10 g pure alcohol/day (an average of about 1 drink/day).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2150870806:e2",
+      "claim_id": "openalex:W2150870806:c2",
+      "description": "MAIN RESULTS: preterm birth showed no effect up to 18 g pure alcohol/day (an average of 1.5 drinks/day).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2150870806:e3",
+      "claim_id": "openalex:W2150870806:c3",
+      "description": "MAIN RESULTS: thereafter, the relationship showed a monotonically increasing risk for increasing maternal alcohol consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2150870806:e4",
+      "claim_id": "openalex:W2150870806:c4",
+      "description": "MAIN RESULTS: Moderate consumption during pre-pregnancy was associated with reduced risks for all outcomes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2150870806:e5",
+      "claim_id": "openalex:W2150870806:c5",
+      "description": "CONCLUSIONS: heavy alcohol consumption during pregnancy increases the risks of all three outcomes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2150870806:e6",
+      "claim_id": "openalex:W2150870806:c6",
+      "description": "CONCLUSIONS: light to moderate alcohol consumption shows no effect.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2150870806:m1",
+      "paper_id": "openalex:W2150870806",
+      "name": "Systematic review and dose-response meta-analysis",
+      "description": "Systematic review of case-control and cohort studies with dose-response meta-analyses using linear and first- and second-order fractional polynomial regression.",
+      "datasets": [
+        "MEDLINE",
+        "EMBASE",
+        "CINAHL",
+        "CABS",
+        "WHOlist",
+        "SIGLE",
+        "ETOH",
+        "Web of Science"
+      ],
+      "conditions": [
+        "Case-control or cohort studies assessed for quality with STROBE",
+        "36 included studies",
+        "Literature search 1 January 1980 to 1 August 2009",
+        "Two reviewers independently extracted data"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T14:08:26.043818Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

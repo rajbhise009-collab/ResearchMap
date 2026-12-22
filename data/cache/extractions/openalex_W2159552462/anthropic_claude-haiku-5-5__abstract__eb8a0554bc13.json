@@ -1,0 +1,61 @@
+{
+  "paper_id": "openalex:W2159552462",
+  "claims": [
+    {
+      "id": "openalex:W2159552462:c1",
+      "paper_id": "openalex:W2159552462",
+      "text": "Individuals are significantly more likely to have a growth mindset of athletic ability compared to intelligence.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2159552462:c2",
+      "paper_id": "openalex:W2159552462",
+      "text": "Individuals are significantly more likely to exhibit mastery-oriented responses in athletic environments versus academic environments.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2159552462:e1",
+      "claim_id": "openalex:W2159552462:c1",
+      "description": "A survey of 251 middle school students confirmed hypothesis (a): individuals are significantly more likely to have a growth mindset of athletic ability compared to intelligence.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2159552462:e2",
+      "claim_id": "openalex:W2159552462:c2",
+      "description": "A survey of 251 middle school students confirmed hypothesis (b): individuals are significantly more likely to exhibit mastery-oriented responses in athletic versus academic environments.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2159552462:m1",
+      "paper_id": "openalex:W2159552462",
+      "name": "Student survey on mindset and mastery-oriented responses across school and sport",
+      "description": "A survey of 251 middle school students comparing growth-mindset beliefs and mastery-oriented responses in athletic versus academic domains.",
+      "datasets": [
+        "Survey responses from 251 middle school students"
+      ],
+      "conditions": [
+        "Athletic ability domain",
+        "Academic intelligence domain"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2159552462:f1",
+      "paper_id": "openalex:W2159552462",
+      "text": "Identify malleable traits that students believe are changeable and design educational interventions that increase the number of students who believe intelligence can be improved with effort.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:15.622056Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

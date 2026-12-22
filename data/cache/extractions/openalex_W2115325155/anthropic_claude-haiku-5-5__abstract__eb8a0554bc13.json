@@ -1,0 +1,44 @@
+{
+  "paper_id": "openalex:W2115325155",
+  "claims": [
+    {
+      "id": "openalex:W2115325155:c1",
+      "paper_id": "openalex:W2115325155",
+      "text": "Active choice policy removes the default option and requires decision makers to make a choice.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2115325155:c2",
+      "paper_id": "openalex:W2115325155",
+      "text": "Enhanced active choice favors one alternative by highlighting the losses incumbent in the non-preferred alternative.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [],
+  "methodologies": [
+    {
+      "id": "openalex:W2115325155:m1",
+      "paper_id": "openalex:W2115325155",
+      "name": "Enhanced active choice",
+      "description": "A modified active choice policy with no default that highlights losses in the non-preferred alternative to favor the preferred option, tested in a series of studies including two field experiments.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2115325155:l1",
+      "paper_id": "openalex:W2115325155",
+      "text": "Opt-out (default) policies may not be feasible in health care settings.",
+      "normalized_category": "default-policy-infeasible-in-healthcare",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.508817Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W7242243489",
+  "claims": [
+    {
+      "id": "openalex:W7242243489:c1",
+      "paper_id": "openalex:W7242243489",
+      "text": "Growth mindset is positively associated with facilitative career learning experiences.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242243489:c2",
+      "paper_id": "openalex:W7242243489",
+      "text": "Facilitative career learning experiences are positively associated with career decision-making self-efficacy.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242243489:c3",
+      "paper_id": "openalex:W7242243489",
+      "text": "Facilitative career learning experiences are positively associated with career adaptability.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242243489:c4",
+      "paper_id": "openalex:W7242243489",
+      "text": "The serial indirect association linking growth mindset to career adaptability through facilitative career learning experiences and career decision-making self-efficacy is significant (standardized indirect effect = 0.144, 95% bias-corrected CI [0.106, 0.190]).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242243489:c5",
+      "paper_id": "openalex:W7242243489",
+      "text": "The direct path from growth mindset to negative emotional experiences is not significant.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242243489:c6",
+      "paper_id": "openalex:W7242243489",
+      "text": "The serial indirect effect through negative emotional experiences and career decision-making self-efficacy is not significant.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7242243489:e1",
+      "claim_id": "openalex:W7242243489:c1",
+      "description": "Structural equation modeling on cross-sectional questionnaire data from 908 students; growth mindset association with facilitative career learning experiences reported as statistically significant.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7242243489:e2",
+      "claim_id": "openalex:W7242243489:c2",
+      "description": "Structural equation modeling on cross-sectional questionnaire data from 908 students; association reported as positive and statistically significant.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7242243489:e3",
+      "claim_id": "openalex:W7242243489:c3",
+      "description": "Structural equation modeling on cross-sectional questionnaire data from 908 students; association reported as positive and statistically significant.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7242243489:e4",
+      "claim_id": "openalex:W7242243489:c4",
+      "description": "Indirect effects tested with 5,000 bootstrap resamples; standardized indirect effect = 0.144, 95% bias-corrected CI [0.106, 0.190].",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242243489:e5",
+      "claim_id": "openalex:W7242243489:c5",
+      "description": "Abstract reports the direct path from growth mindset to negative emotional experiences was not significant.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7242243489:e6",
+      "claim_id": "openalex:W7242243489:c6",
+      "description": "Abstract reports the serial indirect effect through negative emotional experiences and career decision-making self-efficacy was not significant.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7242243489:m1",
+      "paper_id": "openalex:W7242243489",
+      "name": "Structural equation modeling with bootstrap indirect effect testing",
+      "description": "Cross-sectional questionnaire study using SEM with facilitative career learning experiences modeled as a second-order latent construct and indirect effects tested via bootstrapping.",
+      "datasets": [
+        "Cross-sectional questionnaire data from 908 higher vocational college students"
+      ],
+      "conditions": [
+        "Facilitative career learning experiences modeled as second-order latent construct (mastery experiences, verbal persuasion, vicarious learning, positive emotional experiences)",
+        "Negative emotional experiences modeled separately",
+        "5,000 bootstrap resamples"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.806388Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

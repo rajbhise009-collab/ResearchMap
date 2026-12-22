@@ -1,0 +1,103 @@
+{
+  "paper_id": "openalex:W4362521767",
+  "claims": [
+    {
+      "id": "openalex:W4362521767:c1",
+      "paper_id": "openalex:W4362521767",
+      "text": "WFH for 5 days/week versus never WFH was associated with subsequently less work distraction (ß = -0.24, 95% CI = -0.38, -0.11)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362521767:c2",
+      "paper_id": "openalex:W4362521767",
+      "text": "WFH for 5 days/week versus never WFH was associated with subsequently greater perceived productivity/engagement (ß = 0.23, 95% CI = 0.11, 0.36)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362521767:c3",
+      "paper_id": "openalex:W4362521767",
+      "text": "WFH for 5 days/week versus never WFH was associated with subsequently greater job satisfaction (ß = 0.15, 95% CI = 0.02, 0.27)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362521767:c4",
+      "paper_id": "openalex:W4362521767",
+      "text": "WFH for 5 days/week versus never WFH was associated with subsequent work-family conflicts to a lesser extent (ß = -0.13, 95% CI = -0.26, 0.004)",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362521767:c5",
+      "paper_id": "openalex:W4362521767",
+      "text": "Long work hours, caregiving responsibilities, and a greater sense of meaningful work can potentially attenuate the benefits of WFH",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4362521767:e1",
+      "claim_id": "openalex:W4362521767:c1",
+      "description": "Linear regression of standardized subsequent work distraction on WFH frequency, adjusting for baseline outcome and covariates; longitudinal data collected June 2018 to July 2019 (N = 1,123).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4362521767:e2",
+      "claim_id": "openalex:W4362521767:c2",
+      "description": "Linear regression of standardized subsequent perceived productivity/engagement on WFH frequency, adjusting for baseline outcome and covariates (N = 1,123).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4362521767:e3",
+      "claim_id": "openalex:W4362521767:c3",
+      "description": "Linear regression of standardized subsequent job satisfaction on WFH frequency, adjusting for baseline outcome and covariates (N = 1,123).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4362521767:e4",
+      "claim_id": "openalex:W4362521767:c4",
+      "description": "Linear regression of standardized subsequent work-family conflict on WFH frequency, adjusting for baseline outcome and covariates; confidence interval includes zero.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4362521767:e5",
+      "claim_id": "openalex:W4362521767:c5",
+      "description": "The paper reports evidence suggesting long work hours, caregiving responsibilities, and sense of meaningful work can potentially attenuate WFH benefits (modifier analyses).",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4362521767:m1",
+      "paper_id": "openalex:W4362521767",
+      "name": "Longitudinal linear regression of subsequent work outcomes on WFH frequency",
+      "description": "Linear regression models regressing each standardized subsequent work outcome on WFH frequency, adjusting for baseline outcome values and other covariates, with examination of effect modifiers.",
+      "datasets": [
+        "Longitudinal employee sample collected June 2018 to July 2019 (N = 1,123, mean age 43.37 years)"
+      ],
+      "conditions": [
+        "Pre-pandemic data collection",
+        "Employees with frequent or full-time WFH common"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4362521767:f1",
+      "paper_id": "openalex:W4362521767",
+      "text": "Further research is needed to understand the impacts of WFH and resources for supporting employees who work from home in the post-pandemic era.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.461325Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

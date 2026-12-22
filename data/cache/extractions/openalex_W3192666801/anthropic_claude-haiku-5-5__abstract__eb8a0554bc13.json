@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W3192666801",
+  "claims": [
+    {
+      "id": "openalex:W3192666801:c1",
+      "paper_id": "openalex:W3192666801",
+      "text": "There is a positive correlation between growth mindset and grit among students.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3192666801:c2",
+      "paper_id": "openalex:W3192666801",
+      "text": "Growth mindset affects grit (β=0.445, p<0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3192666801:c3",
+      "paper_id": "openalex:W3192666801",
+      "text": "Growth mindset in students predicts grittier students to achieve goals and the best performance.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3192666801:e1",
+      "claim_id": "openalex:W3192666801:c1",
+      "description": "Results indicated a positive correlation between the growth mindset and grit (n=418 students, Mindset Scale 20 items α=0.804; Grit Scale 12 items α=0.774).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3192666801:e2",
+      "claim_id": "openalex:W3192666801:c2",
+      "description": "Grit also confirmed affected by a growth mindset (β=0.445, p<0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3192666801:e3",
+      "claim_id": "openalex:W3192666801:c3",
+      "description": "The growth mindset in students predicts grittier students to achieve goals and the best performance.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3192666801:m1",
+      "paper_id": "openalex:W3192666801",
+      "name": "Quantitative questionnaire survey",
+      "description": "Three sets of questionnaires (Mindset Scale and Grit Scale for Children and Adult) administered to students from high public and private schools in Purbalingga, Central Java.",
+      "datasets": [
+        "Students from high public and private schools in Purbalingga, Central Java (n=418)"
+      ],
+      "conditions": [
+        "Mindset Scale: 20 items, α=0.804",
+        "Grit Scale for Children and Adult: 12 items, α=0.774"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.703313Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W3041576363",
+  "claims": [
+    {
+      "id": "openalex:W3041576363:c1",
+      "paper_id": "openalex:W3041576363",
+      "text": "Students tended to shift towards viewing intelligence as a stable trait, with a stronger fixed mindset and weaker growth mindset over the semester.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3041576363:c2",
+      "paper_id": "openalex:W3041576363",
+      "text": "The shift toward a fixed mindset was particularly strong for students who persistently struggled in the course.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3041576363:c3",
+      "paper_id": "openalex:W3041576363",
+      "text": "Students attribute their beliefs about intelligence to five factors: academic experiences, observing peers, deducing logically, taking societal cues, and formal learning.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3041576363:c4",
+      "paper_id": "openalex:W3041576363",
+      "text": "The results corroborate the relationship between mindset and academic performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3041576363:c5",
+      "paper_id": "openalex:W3041576363",
+      "text": "Academic performance influences students' mindsets.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3041576363:c6",
+      "paper_id": "openalex:W3041576363",
+      "text": "Mindset and academic performance constitute a positive feedback loop.",
+      "type": "theoretical",
+      "confidence": 0.65,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3041576363:e1",
+      "claim_id": "openalex:W3041576363:c1",
+      "description": "Latent growth modeling of surveys from 875 students in an organic chemistry course at four time points.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3041576363:e2",
+      "claim_id": "openalex:W3041576363:c2",
+      "description": "Latent growth modeling showed the trend was particularly strong for students who persistently struggled in the course.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3041576363:e3",
+      "claim_id": "openalex:W3041576363:c3",
+      "description": "Qualitative analysis of written survey responses and interview transcripts from a subset of students.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3041576363:e4",
+      "claim_id": "openalex:W3041576363:c4",
+      "description": "Consistent with extensive prior research on mindset influencing academic performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3041576363:e5",
+      "claim_id": "openalex:W3041576363:c5",
+      "description": "Inferred from the observed relationship between mindset change and academic performance in the longitudinal survey data.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3041576363:e6",
+      "claim_id": "openalex:W3041576363:c6",
+      "description": "Authors state their results imply mindset and academic performance constitute a positive feedback loop.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3041576363:m1",
+      "paper_id": "openalex:W3041576363",
+      "name": "Latent growth modeling with qualitative analysis of survey and interview data",
+      "description": "Four-wave longitudinal survey of mindset in an upper-level organic chemistry course, combined with qualitative analysis of written responses and interview transcripts.",
+      "datasets": [
+        "Four-wave surveys of 875 students in an organic chemistry course",
+        "Interview transcripts from a subset of students"
+      ],
+      "conditions": [
+        "Upper-level STEM students",
+        "Single organic chemistry course across one semester"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3041576363:l1",
+      "paper_id": "openalex:W3041576363",
+      "text": "Study is confined to students in a single organic chemistry course over one semester, with interviews limited to a subset of students.",
+      "normalized_category": "single-course-sample",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.675058Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,134 @@
+{
+  "paper_id": "openalex:W2984681612",
+  "claims": [
+    {
+      "id": "openalex:W2984681612:c1",
+      "paper_id": "openalex:W2984681612",
+      "text": "Ego depletion could reliably be detected from thin slices of behavior.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2984681612:c2",
+      "paper_id": "openalex:W2984681612",
+      "text": "Nonverbal expressions coinciding with ego depletion are associated with cues signaling momentary levels of self-control capacity.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2984681612:c3",
+      "paper_id": "openalex:W2984681612",
+      "text": "Nonverbal expressions coinciding with ego depletion are associated with cues signaling fatigue.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2984681612:c4",
+      "paper_id": "openalex:W2984681612",
+      "text": "Nonverbal expressions coinciding with ego depletion are associated with cues signaling some negative affective states.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2984681612:c5",
+      "paper_id": "openalex:W2984681612",
+      "text": "Facial expressions coinciding with ego depletion are subtle.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2984681612:c6",
+      "paper_id": "openalex:W2984681612",
+      "text": "Facial expressions coinciding with ego depletion are extractable from facial dynamics rather than expression intensities.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2984681612:c7",
+      "paper_id": "openalex:W2984681612",
+      "text": "Self-control depletion might have interpersonal effects.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2984681612:c8",
+      "paper_id": "openalex:W2984681612",
+      "text": "Self-control depletion might have intrapersonal effects.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2984681612:e1",
+      "claim_id": "openalex:W2984681612:c1",
+      "description": "In four video-conditions (early-depleted; early-non-depleted; late-depleted; late-non-depleted) untrained observers rated target persons' available self-control capacity in Experiments 1 and 2 (without sound).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2984681612:e2",
+      "claim_id": "openalex:W2984681612:c2",
+      "description": "Untrained observers rated target persons' available self-control capacity in Experiments 1 and 2 (without sound).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2984681612:e3",
+      "claim_id": "openalex:W2984681612:c3",
+      "description": "Observers rated target persons in terms of fatigue and negative affect (Experiment 3).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2984681612:e4",
+      "claim_id": "openalex:W2984681612:c4",
+      "description": "Observers rated target persons in terms of fatigue and negative affect (Experiment 3).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2984681612:e5",
+      "claim_id": "openalex:W2984681612:c5",
+      "description": "Videos were analyzed with Noldus FaceReader software (Experiment 4), which indicated subtle facial expressions coinciding with ego depletion.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2984681612:e6",
+      "claim_id": "openalex:W2984681612:c6",
+      "description": "FaceReader analyses indicated that facial expressions coinciding with ego depletion are extractable from facial dynamics rather than expression intensities.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2984681612:m1",
+      "paper_id": "openalex:W2984681612",
+      "name": "Thin-slice video rating of ego depletion",
+      "description": "Untrained observers rated nonverbal behavior in videos of depleted and non-depleted target persons across four video conditions.",
+      "datasets": [],
+      "conditions": [
+        "early-depleted",
+        "early-non-depleted",
+        "late-depleted",
+        "late-non-depleted"
+      ]
+    },
+    {
+      "id": "openalex:W2984681612:m2",
+      "paper_id": "openalex:W2984681612",
+      "name": "Noldus FaceReader facial analysis",
+      "description": "Automated facial expression analysis of depletion videos using Noldus FaceReader software.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.742910Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

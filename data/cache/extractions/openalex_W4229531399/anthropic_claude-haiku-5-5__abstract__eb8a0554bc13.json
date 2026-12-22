@@ -1,0 +1,137 @@
+{
+  "paper_id": "openalex:W4229531399",
+  "claims": [
+    {
+      "id": "openalex:W4229531399:c1",
+      "paper_id": "openalex:W4229531399",
+      "text": "Default options have an enormous impact on household choices.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4229531399:c2",
+      "paper_id": "openalex:W4229531399",
+      "text": "Defaults affect 401(k) participation, savings rates, rollovers, and asset allocation.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4229531399:c3",
+      "paper_id": "openalex:W4229531399",
+      "text": "When employees are automatically enrolled in their 401(k) plan, only a tiny fraction opt out, producing nearly 100-percent enrollment.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4229531399:c4",
+      "paper_id": "openalex:W4229531399",
+      "text": "When employees are not automatically enrolled, less than half enroll on their own during their first year of employment.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4229531399:c5",
+      "paper_id": "openalex:W4229531399",
+      "text": "Acts of commission, such as opting out of a default, are costly.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4229531399:c6",
+      "paper_id": "openalex:W4229531399",
+      "text": "The costs of opting out vary over time, generating an option value of waiting for a low-cost period to opt out.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4229531399:c7",
+      "paper_id": "openalex:W4229531399",
+      "text": "People are susceptible to procrastination and tend to delay desired changes longer than they should.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4229531399:c8",
+      "paper_id": "openalex:W4229531399",
+      "text": "The choice of defaults can have significant welfare consequences.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4229531399:c9",
+      "paper_id": "openalex:W4229531399",
+      "text": "If all employees share a common optimal savings rate, selecting an optimal default is trivial.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4229531399:c10",
+      "paper_id": "openalex:W4229531399",
+      "text": "If employees have heterogeneous optimal savings rates, calculating an optimal default is not straightforward, and it may sometimes be optimal to set defaults that differ across employees.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4229531399:e1",
+      "claim_id": "openalex:W4229531399:c3",
+      "description": "When employees are automatically enrolled in their 401(k) plan, only a tiny fraction opt out, producing nearly 100-percent enrollment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4229531399:e2",
+      "claim_id": "openalex:W4229531399:c4",
+      "description": "But when employees are not automatically enrolled, less than half enroll on their own during their first year of employment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4229531399:e3",
+      "claim_id": "openalex:W4229531399:c2",
+      "description": "Such effects are documented in the literature on 401(k) plans (see Madrian and Dennis Shea, 2001; Choi et al., 2002, 2003b).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4229531399:e4",
+      "claim_id": "openalex:W4229531399:c5",
+      "description": "Defaults matter for three key reasons modeled in this paper: first, acts of commission (e.g., opting out of a default) are costly.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4229531399:e5",
+      "claim_id": "openalex:W4229531399:c6",
+      "description": "Second, these costs vary over time, generating an option value of waiting for a low-cost period to opt out.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4229531399:e6",
+      "claim_id": "openalex:W4229531399:c7",
+      "description": "Third, people are susceptible to procrastination. Even if they want to make a change, they have a tendency to delay that change longer than they should.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4229531399:m1",
+      "paper_id": "openalex:W4229531399",
+      "name": "Theoretical model of optimal defaults",
+      "description": "A model of default choice incorporating costly opt-out actions, time-varying opt-out costs with an option value of waiting, and procrastination, used to derive optimal defaults under homogeneous and heterogeneous savings rates.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.536481Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

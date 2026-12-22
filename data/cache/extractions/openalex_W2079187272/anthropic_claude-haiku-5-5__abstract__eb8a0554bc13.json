@@ -1,0 +1,109 @@
+{
+  "paper_id": "openalex:W2079187272",
+  "claims": [
+    {
+      "id": "openalex:W2079187272:c1",
+      "paper_id": "openalex:W2079187272",
+      "text": "In Study 1 with highly skilled participants, entity theorists experienced less anxiety when exposed to a malleable prime versus a fixed prime.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2079187272:c2",
+      "paper_id": "openalex:W2079187272",
+      "text": "In Study 1, entity theorists in the fixed prime condition performed better on the math test than incremental theorists.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2079187272:c3",
+      "paper_id": "openalex:W2079187272",
+      "text": "In Study 1, incremental theorists were unaffected by the malleable prime.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2079187272:c4",
+      "paper_id": "openalex:W2079187272",
+      "text": "In Study 2 with moderately skilled participants, incremental theorists attempted more math questions when exposed to a malleable prime versus a fixed prime.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2079187272:c5",
+      "paper_id": "openalex:W2079187272",
+      "text": "In Study 2, entity theorists were unaffected by the primes.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2079187272:e1",
+      "claim_id": "openalex:W2079187272:c1",
+      "description": "Study 1 utilized highly skilled participants and revealed that entity theorists experienced less anxiety when exposed to a malleable prime versus a fixed prime.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2079187272:e2",
+      "claim_id": "openalex:W2079187272:c2",
+      "description": "Entity theorists in the fixed condition performed better on the math test than incremental theorists.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2079187272:e3",
+      "claim_id": "openalex:W2079187272:c3",
+      "description": "Incremental theorists were unaffected by the malleable prime.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2079187272:e4",
+      "claim_id": "openalex:W2079187272:c4",
+      "description": "Study 2 utilized moderately skilled participants and found that incremental theorists attempted more math questions when exposed to a malleable prime versus a fixed prime.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2079187272:e5",
+      "claim_id": "openalex:W2079187272:c5",
+      "description": "Entity theorists were unaffected by the primes.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2079187272:m1",
+      "paper_id": "openalex:W2079187272",
+      "name": "Study 1 implicit theory priming with math test",
+      "description": "Women were primed with a malleable or fixed view of math intelligence before completing a math test, with highly skilled participants.",
+      "datasets": [],
+      "conditions": [
+        "malleable prime",
+        "fixed prime",
+        "highly skilled participants",
+        "women participants"
+      ]
+    },
+    {
+      "id": "openalex:W2079187272:m2",
+      "paper_id": "openalex:W2079187272",
+      "name": "Study 2 implicit theory priming with math questions",
+      "description": "Women were primed with a malleable or fixed view of math intelligence, and moderately skilled participants attempted math questions.",
+      "datasets": [],
+      "conditions": [
+        "malleable prime",
+        "fixed prime",
+        "moderately skilled participants",
+        "women participants"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.618137Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

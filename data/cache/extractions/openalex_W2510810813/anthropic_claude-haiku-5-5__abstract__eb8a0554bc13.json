@@ -1,0 +1,129 @@
+{
+  "paper_id": "openalex:W2510810813",
+  "claims": [
+    {
+      "id": "openalex:W2510810813:c1",
+      "paper_id": "openalex:W2510810813",
+      "text": "An online assignment to write about personal values closed the gender gap in course grades by 89.0% among 423 MBA students at an international business school (Study 1).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2510810813:c2",
+      "paper_id": "openalex:W2510810813",
+      "text": "Study 2 replicated the personal values writing effect among 396 MBA students in a different cohort using random assignment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2510810813:c3",
+      "paper_id": "openalex:W2510810813",
+      "text": "Personal values reflection reduced the gender gap by 66.5% in Study 2.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2510810813:c4",
+      "paper_id": "openalex:W2510810813",
+      "text": "Study 2 tested three related mediators: self-efficacy, self-doubt, and self-criticism.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2510810813:c5",
+      "paper_id": "openalex:W2510810813",
+      "text": "In Study 2, there was a significant indirect effect of personal values reflection on the gender gap through reduced self-doubt.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2510810813:c6",
+      "paper_id": "openalex:W2510810813",
+      "text": "Writing about organizational values did not close the gender performance gap.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2510810813:c7",
+      "paper_id": "openalex:W2510810813",
+      "text": "Stereotype threat can occur within a largely non-American population with work experience.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2510810813:c8",
+      "paper_id": "openalex:W2510810813",
+      "text": "Affirming one's core personal values, without organizational values, can ameliorate stereotype threat.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2510810813:e1",
+      "claim_id": "openalex:W2510810813:c1",
+      "description": "Study 1: online personal values writing assignment closed the gender gap in course grades by 89.0% among 423 MBAs.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2510810813:e2",
+      "claim_id": "openalex:W2510810813:c2",
+      "description": "Study 2 replicated this effect among 396 MBAs in a different cohort with random assignment.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2510810813:e3",
+      "claim_id": "openalex:W2510810813:c3",
+      "description": "Personal values reflection (but not reflecting on organizational or others' values) reduced the gender gap by 66.5%.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2510810813:e4",
+      "claim_id": "openalex:W2510810813:c5",
+      "description": "A significant indirect effect through reduced self-doubt was reported in Study 2.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2510810813:e5",
+      "claim_id": "openalex:W2510810813:c6",
+      "description": "Study 1 and Study 2 compared personal values writing with a similar writing assignment including organizational values; only the personal values condition closed the gap.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2510810813:e6",
+      "claim_id": "openalex:W2510810813:c7",
+      "description": "The abstract reports that stereotype threat occurred within a largely non-American MBA population with work experience.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2510810813:m1",
+      "paper_id": "openalex:W2510810813",
+      "name": "Field experiments with values affirmation writing",
+      "description": "Two field experiments in which MBA students wrote online about personal values (or organizational or others' values) to test whether values affirmation reduces stereotype threat-induced gender performance gaps.",
+      "datasets": [
+        "Course grades of MBA students at an international business school (Study 1, n=423)",
+        "Course grades of MBA students in a different cohort (Study 2, n=396)"
+      ],
+      "conditions": [
+        "Personal values writing",
+        "Organizational values writing",
+        "Writing about others' values",
+        "Random assignment (Study 2)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.576156Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W1974977649",
+  "claims": [
+    {
+      "id": "openalex:W1974977649:c1",
+      "paper_id": "openalex:W1974977649",
+      "text": "Depleted participants exhibited poorer test performance than non-depleted controls on the Serial Interception Sequence Learning task.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1974977649:c2",
+      "paper_id": "openalex:W1974977649",
+      "text": "Reducing available executive resources may adversely affect implicit sequence learning.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1974977649:c3",
+      "paper_id": "openalex:W1974977649",
+      "text": "Reducing available executive resources may adversely affect expression of sequence knowledge.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1974977649:c4",
+      "paper_id": "openalex:W1974977649",
+      "text": "Participants who reported higher depletion before or after training showed less sequence-specific knowledge on the post-training assessment.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1974977649:c5",
+      "paper_id": "openalex:W1974977649",
+      "text": "The results did not allow clear separation of ego depletion effects on learning versus subsequent sequence-specific performance.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1974977649:e1",
+      "claim_id": "openalex:W1974977649:c1",
+      "description": "Depleted participants exhibited poorer test performance than did non-depleted controls in the first experiment using the SISL task.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1974977649:e2",
+      "claim_id": "openalex:W1974977649:c2",
+      "description": "Abstract states results indicate that reducing available executive resources may adversely affect implicit sequence learning, expression of sequence knowledge, or both.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1974977649:e3",
+      "claim_id": "openalex:W1974977649:c3",
+      "description": "Abstract states results indicate that reducing available executive resources may adversely affect implicit sequence learning, expression of sequence knowledge, or both.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1974977649:e4",
+      "claim_id": "openalex:W1974977649:c4",
+      "description": "In the second experiment, participants reporting higher depletion before or after training again showed less sequence-specific knowledge on the post-training assessment.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W1974977649:e5",
+      "claim_id": "openalex:W1974977649:c5",
+      "description": "However, the results did not allow for clear separation of ego depletion effects on learning versus subsequent sequence-specific performance.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1974977649:m1",
+      "paper_id": "openalex:W1974977649",
+      "name": "Standard ego depletion manipulation prior to SISL task",
+      "description": "Participants received a standard ego depletion manipulation before performing the Serial Interception Sequence Learning task, compared against non-depleted controls.",
+      "datasets": [],
+      "conditions": [
+        "depleted",
+        "non-depleted control"
+      ]
+    },
+    {
+      "id": "openalex:W1974977649:m2",
+      "paper_id": "openalex:W1974977649",
+      "name": "Depletion timing relative to SISL training",
+      "description": "Ego depletion was administered either before or after SISL training and sequence-specific knowledge was assessed post-training.",
+      "datasets": [],
+      "conditions": [
+        "depletion before training",
+        "depletion after training"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1974977649:l1",
+      "paper_id": "openalex:W1974977649",
+      "text": "The results of the second experiment did not allow for clear separation of ego depletion effects on learning versus subsequent sequence-specific performance.",
+      "normalized_category": "learning-vs-performance-effects-not-separable",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.678781Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

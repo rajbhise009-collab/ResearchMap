@@ -1,0 +1,88 @@
+{
+  "paper_id": "openalex:W2790716722",
+  "claims": [
+    {
+      "id": "openalex:W2790716722:c1",
+      "paper_id": "openalex:W2790716722",
+      "text": "Patients in the stereotype threat condition performed worse on the Go/NoGo attention task than controls.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790716722:c2",
+      "paper_id": "openalex:W2790716722",
+      "text": "Groups did not differ on measures other than the Go/NoGo task.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790716722:c3",
+      "paper_id": "openalex:W2790716722",
+      "text": "Stereotype threat negatively impacted neuropsychological performance on an attention task.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2790716722:e1",
+      "claim_id": "openalex:W2790716722:c1",
+      "description": "As hypothesized, patients in the stereotype threat condition performed worse on the Go/NoGo task.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2790716722:e2",
+      "claim_id": "openalex:W2790716722:c2",
+      "description": "Groups did not differ on any other measures.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2790716722:e3",
+      "claim_id": "openalex:W2790716722:c3",
+      "description": "Stereotype threat negatively impacted neuropsychological performance on an attention task.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2790716722:m1",
+      "paper_id": "openalex:W2790716722",
+      "name": "Online randomized stereotype threat experiment in OCD",
+      "description": "Fifty participants with verified or likely OCD were randomly assigned to a stereotype threat cue condition or control condition and completed memory, Go/NoGo attention tasks, and questionnaires.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat cue emphasizing neurocognitive deficits in OCD",
+        "control condition without cue"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2790716722:l1",
+      "paper_id": "openalex:W2790716722",
+      "text": "The threat cue was perhaps too weak, or the stereotype threat was already internalized by patients and saturated at baseline, so no effect emerged on the other measures.",
+      "normalized_category": "weak-or-saturated-manipulation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2790716722:l2",
+      "paper_id": "openalex:W2790716722",
+      "text": "Participants with OCD were recruited online and only about verified or likely diagnoses were included.",
+      "normalized_category": "online-recruitment-unverified-diagnosis",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2790716722:f1",
+      "paper_id": "openalex:W2790716722",
+      "text": "Implications for clinical trials are discussed.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:12.596830Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

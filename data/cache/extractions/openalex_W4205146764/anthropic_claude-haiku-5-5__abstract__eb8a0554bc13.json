@@ -1,0 +1,77 @@
+{
+  "paper_id": "openalex:W4205146764",
+  "claims": [
+    {
+      "id": "openalex:W4205146764:c1",
+      "paper_id": "openalex:W4205146764",
+      "text": "Ultra-processed food intake was positively associated with the risk of breast cancer in adjusted models (OR T3-T1=1.93; 95% CI=1.11 to 3.35).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4205146764:c2",
+      "paper_id": "openalex:W4205146764",
+      "text": "A higher risk of oestrogen receptor positive breast cancer was observed with higher ultra-processed food intake (ORT3-T1=2.44, 95% CI=1.01 to 5.90, P-trend=0.049).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4205146764:c3",
+      "paper_id": "openalex:W4205146764",
+      "text": "No significant association was observed between ultra-processed food intake and oestrogen receptor negative breast cancer (ORT3-T1=1.87, 95% CI=0.43 to 8.13, P-trend=0.36).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4205146764:e1",
+      "claim_id": "openalex:W4205146764:c1",
+      "description": "Case-control study of 525 cases (women aged 20-45 years) and 525 matched population-based controls from Chile, Colombia, Costa Rica and Mexico; OR T3-T1=1.93; 95% CI=1.11 to 3.35 in adjusted models.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4205146764:e2",
+      "claim_id": "openalex:W4205146764:c2",
+      "description": "ORT3-T1=2.44, 95% CI=1.01 to 5.90, P-trend=0.049 for oestrogen receptor positive breast cancer.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4205146764:e3",
+      "claim_id": "openalex:W4205146764:c3",
+      "description": "ORT3-T1=1.87, 95% CI=0.43 to 8.13, P-trend=0.36 for oestrogen receptor negative breast cancer.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4205146764:m1",
+      "paper_id": "openalex:W4205146764",
+      "name": "Case-control study with NOVA food processing classification",
+      "description": "Case-control study of premenopausal breast cancer risk relating ultra-processed food intake, classified by the NOVA system, to breast cancer in Latin American women.",
+      "datasets": [
+        "PRECAMA study data: 525 cases and 525 matched population-based controls from Chile, Colombia, Costa Rica and Mexico"
+      ],
+      "conditions": [
+        "Women aged 20-45 years",
+        "Premenopausal women",
+        "Adjusted models",
+        "T3 vs T1 tertile comparison"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4205146764:f1",
+      "paper_id": "openalex:W4205146764",
+      "text": "Further studies should confirm these findings and disentangle specific mechanisms relating ultra-processed food intake and carcinogenic processes in the breast.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.891557Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

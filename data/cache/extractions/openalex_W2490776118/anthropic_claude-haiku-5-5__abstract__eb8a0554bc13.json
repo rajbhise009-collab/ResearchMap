@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W2490776118",
+  "claims": [
+    {
+      "id": "openalex:W2490776118:c1",
+      "paper_id": "openalex:W2490776118",
+      "text": "Stable moderate drinkers had lower levels of CRP than stable nondrinkers, stable heavy drinkers, former drinkers and nonstable drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2490776118:c2",
+      "paper_id": "openalex:W2490776118",
+      "text": "There were no differences in the rate of change in CRP over time between alcohol consumption groups.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2490776118:c3",
+      "paper_id": "openalex:W2490776118",
+      "text": "Stable nondrinkers had higher levels of IL-6 than stable moderate drinkers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2490776118:c4",
+      "paper_id": "openalex:W2490776118",
+      "text": "Stable heavy drinkers had higher levels of IL-6.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2490776118:c5",
+      "paper_id": "openalex:W2490776118",
+      "text": "Rates of change in IL-6 over time were increased in stable heavy drinkers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2490776118:c6",
+      "paper_id": "openalex:W2490776118",
+      "text": "Stable nondrinkers had higher levels of IL-1 receptor antagonist.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2490776118:c7",
+      "paper_id": "openalex:W2490776118",
+      "text": "The associations between drinking typologies and inflammatory markers were robust to adjustment for confounding factors.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2490776118:c8",
+      "paper_id": "openalex:W2490776118",
+      "text": "Stable moderate alcohol consumption is associated with a long-term inflammatory marker profile consistent with conferring a reduced risk of developing coronary heart disease.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2490776118:e1",
+      "claim_id": "openalex:W2490776118:c1",
+      "description": "RESULTS: Stable moderate drinkers had lower levels of CRP than stable nondrinkers, stable heavy drinkers, former drinkers and nonstable drinkers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2490776118:e2",
+      "claim_id": "openalex:W2490776118:c2",
+      "description": "RESULTS: there were no differences in the rate of change in CRP over time between groups.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2490776118:e3",
+      "claim_id": "openalex:W2490776118:c3",
+      "description": "RESULTS: Stable nondrinkers had higher levels of IL-6 as did stable heavy drinkers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2490776118:e4",
+      "claim_id": "openalex:W2490776118:c4",
+      "description": "RESULTS: Stable nondrinkers had higher levels of IL-6 as did stable heavy drinkers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2490776118:e5",
+      "claim_id": "openalex:W2490776118:c5",
+      "description": "RESULTS: rates of change in IL-6 over time were also increased in the latter group (stable heavy drinkers).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2490776118:e6",
+      "claim_id": "openalex:W2490776118:c6",
+      "description": "RESULTS: Stable nondrinkers also had higher levels of IL-1 RA.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2490776118:e7",
+      "claim_id": "openalex:W2490776118:c7",
+      "description": "RESULTS: These associations were robust to adjustment for confounding factors.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2490776118:e8",
+      "claim_id": "openalex:W2490776118:c8",
+      "description": "CONCLUSION: stable moderate alcohol consumption is associated with a long-term inflammatory marker profile that is consistent with conferring a reduced risk of developing coronary heart disease.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2490776118:m1",
+      "paper_id": "openalex:W2490776118",
+      "name": "Prospective cohort analysis of alcohol consumption typologies and inflammatory marker trajectories",
+      "description": "Alcohol drinking typologies defined from up to three measures over about 10 years were related to repeated CRP, IL-6 and IL-1 RA measurements over the following 12 years in the Whitehall II cohort.",
+      "datasets": [
+        "British Whitehall II study (8209 participants)"
+      ],
+      "conditions": [
+        "Alcohol consumption measured up to three times between 1985 and 1994",
+        "Typologies: stable nondrinkers, stable moderate drinkers (referent), stable heavy drinkers, nonstable drinkers, former drinkers",
+        "CRP, IL-6 and IL-1 RA measured up to three times over the following 12 years",
+        "Adjusted for confounding factors"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.264851Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

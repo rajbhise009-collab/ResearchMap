@@ -1,0 +1,160 @@
+{
+  "paper_id": "openalex:W2149650579",
+  "claims": [
+    {
+      "id": "openalex:W2149650579:c1",
+      "paper_id": "openalex:W2149650579",
+      "text": "A J-shaped relationship between alcohol consumption and total mortality was confirmed in adjusted studies, in both men and women.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2149650579:c2",
+      "paper_id": "openalex:W2149650579",
+      "text": "Consumption of alcohol up to 4 drinks per day in men and 2 drinks per day in women was inversely associated with total mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2149650579:c3",
+      "paper_id": "openalex:W2149650579",
+      "text": "Maximum protection against total mortality was 18% in women (99% CI, 13%-22%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2149650579:c4",
+      "paper_id": "openalex:W2149650579",
+      "text": "Maximum protection against total mortality was 17% in men (99% CI, 15%-19%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2149650579:c5",
+      "paper_id": "openalex:W2149650579",
+      "text": "Higher doses of alcohol were associated with increased mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2149650579:c6",
+      "paper_id": "openalex:W2149650579",
+      "text": "The inverse association between alcohol and total mortality in women disappeared at doses lower than in men.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2149650579:c7",
+      "paper_id": "openalex:W2149650579",
+      "text": "When adjusted and unadjusted data were compared, the maximum protection was reduced from 19% to 16%.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2149650579:c8",
+      "paper_id": "openalex:W2149650579",
+      "text": "The degree of association between alcohol and total mortality in men was lower in the United States than in Europe.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2149650579:c9",
+      "paper_id": "openalex:W2149650579",
+      "text": "Low levels of alcohol intake (1-2 drinks per day for women and 2-4 drinks per day for men) are inversely associated with total mortality in both men and women.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2149650579:e1",
+      "claim_id": "openalex:W2149650579:c1",
+      "description": "A J-shaped relationship between alcohol and total mortality was confirmed in adjusted studies, in both men and women.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2149650579:e2",
+      "claim_id": "openalex:W2149650579:c2",
+      "description": "Consumption of alcohol, up to 4 drinks per day in men and 2 drinks per day in women, was inversely associated with total mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2149650579:e3",
+      "claim_id": "openalex:W2149650579:c3",
+      "description": "maximum protection being 18% in women (99% confidence interval, 13%-22%)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2149650579:e4",
+      "claim_id": "openalex:W2149650579:c4",
+      "description": "maximum protection being 17% in men (99% confidence interval, 15%-19%)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2149650579:e5",
+      "claim_id": "openalex:W2149650579:c5",
+      "description": "Higher doses of alcohol were associated with increased mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2149650579:e6",
+      "claim_id": "openalex:W2149650579:c6",
+      "description": "The inverse association in women disappeared at doses lower than in men.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2149650579:e7",
+      "claim_id": "openalex:W2149650579:c7",
+      "description": "When adjusted and unadjusted data were compared, the maximum protection was only reduced from 19% to 16%.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2149650579:e8",
+      "claim_id": "openalex:W2149650579:c8",
+      "description": "The degree of association in men was lower in the United States than in Europe.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2149650579:e9",
+      "claim_id": "openalex:W2149650579:c9",
+      "description": "Low levels of alcohol intake (1-2 drinks per day for women and 2-4 drinks per day for men) are inversely associated with total mortality in both men and women.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2149650579:m1",
+      "paper_id": "openalex:W2149650579",
+      "name": "Meta-analysis of prospective studies with weighted regression of fractional polynomials",
+      "description": "PubMed-searched meta-analysis of 34 prospective studies (1,015,835 subjects, 94,533 deaths) pooling alcohol dosing and total mortality via weighted fractional polynomial regression.",
+      "datasets": [
+        "34 prospective studies on men and women (PubMed search through December 2005)"
+      ],
+      "conditions": [
+        "Studies available until December 2005",
+        "Adjusted and unadjusted data compared"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2149650579:l1",
+      "paper_id": "openalex:W2149650579",
+      "text": "The association in men was lower in the United States than in Europe, indicating heterogeneity across regions.",
+      "normalized_category": "geographic-heterogeneity",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.223492Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

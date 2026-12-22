@@ -1,0 +1,103 @@
+{
+  "paper_id": "openalex:W2964856141",
+  "claims": [
+    {
+      "id": "openalex:W2964856141:c1",
+      "paper_id": "openalex:W2964856141",
+      "text": "FoMO is positively associated with social media intensity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964856141:c2",
+      "paper_id": "openalex:W2964856141",
+      "text": "FoMO is negatively associated with social connection.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964856141:c3",
+      "paper_id": "openalex:W2964856141",
+      "text": "FoMO has a positive indirect effect on social connection through social media intensity.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964856141:c4",
+      "paper_id": "openalex:W2964856141",
+      "text": "FoMO impacts subjective well-being directly (negatively).",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964856141:c5",
+      "paper_id": "openalex:W2964856141",
+      "text": "FoMO impacts subjective well-being indirectly (positively) through its impact on social media intensity and social connection.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2964856141:e1",
+      "claim_id": "openalex:W2964856141:c1",
+      "description": "Study 1 (107 college students): \"FoMO is positively associated with social media intensity, but negatively associated with social connection.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2964856141:e2",
+      "claim_id": "openalex:W2964856141:c2",
+      "description": "Study 1 (107 college students): \"FoMO is positively associated with social media intensity, but negatively associated with social connection.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2964856141:e3",
+      "claim_id": "openalex:W2964856141:c3",
+      "description": "Study 1 mediation tests: \"FoMO has a positive indirect effect on social connection through social media intensity.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2964856141:e4",
+      "claim_id": "openalex:W2964856141:c4",
+      "description": "Study 2 (458 college students): \"FoMO impacts subjective well-being both directly (negatively) and indirectly (positively) through its impact on social media intensity and social connection.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2964856141:e5",
+      "claim_id": "openalex:W2964856141:c5",
+      "description": "Study 2 (458 college students): \"FoMO impacts subjective well-being both directly (negatively) and indirectly (positively) through its impact on social media intensity and social connection.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2964856141:m1",
+      "paper_id": "openalex:W2964856141",
+      "name": "Study 1: FoMO, social media intensity, and social connection analysis with mediation tests",
+      "description": "Examines relationships among FoMO, social media intensity, and social connection in a sample of college students using mediation tests.",
+      "datasets": [
+        "Study 1 sample of 107 college students"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W2964856141:m2",
+      "paper_id": "openalex:W2964856141",
+      "name": "Study 2: FoMO and subjective well-being model via social media intensity and social connection",
+      "description": "Examines direct and indirect effects of FoMO on subjective well-being through social media intensity and social connection in a sample of college students.",
+      "datasets": [
+        "Study 2 sample of 458 college students"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.231341Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

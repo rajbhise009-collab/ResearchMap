@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W4391817416",
+  "claims": [
+    {
+      "id": "openalex:W4391817416:c1",
+      "paper_id": "openalex:W4391817416",
+      "text": "COVID-induced telework is negatively associated with federal employees' job satisfaction.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391817416:c2",
+      "paper_id": "openalex:W4391817416",
+      "text": "COVID-induced telework is negatively associated with federal employees' retention intention.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391817416:c3",
+      "paper_id": "openalex:W4391817416",
+      "text": "Adequate organizational telework support for mandatory telework during the COVID peak, followed by decreasing telework after the peak, mitigates the negative effect of telework on job satisfaction and retention intention.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391817416:c4",
+      "paper_id": "openalex:W4391817416",
+      "text": "Solid organizational support for teleworkers during the pandemic's peak can discourage them from returning to the regular work setting even when it is safe.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391817416:c5",
+      "paper_id": "openalex:W4391817416",
+      "text": "The hidden cost of organizational support does not appear to be significant enough to warrant revisions in the level of crisis-specific organizational support.",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4391817416:e1",
+      "claim_id": "openalex:W4391817416:c1",
+      "description": "Analyses of the 2020 Federal Employee Viewpoint Survey data reveal a negative association between the amount of COVID-induced telework and the federal employees' JS and RI.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4391817416:e2",
+      "claim_id": "openalex:W4391817416:c2",
+      "description": "Analyses of the 2020 Federal Employee Viewpoint Survey data reveal a negative association between the amount of COVID-induced telework and the federal employees' JS and RI.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4391817416:e3",
+      "claim_id": "openalex:W4391817416:c3",
+      "description": "This negative effect is mitigated by offering adequate organizational telework support for mandatory telework during the COVID peak and subsequently decreasing the amount of telework after the peak.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4391817416:e4",
+      "claim_id": "openalex:W4391817416:c4",
+      "description": "Solid organizational support for teleworkers during the pandemic's peak can ironically discourage them from returning to the regular work setting even when it is safe, potentially compromising organizational performance.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4391817416:e5",
+      "claim_id": "openalex:W4391817416:c5",
+      "description": "This hidden cost does not appear to be significant enough to warrant revisions in the level of crisis-specific organizational support.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4391817416:m1",
+      "paper_id": "openalex:W4391817416",
+      "name": "Analysis of 2020 Federal Employee Viewpoint Survey data",
+      "description": "Statistical analyses of federal employee survey responses to relate COVID-induced telework and organizational telework support to job satisfaction and retention intention.",
+      "datasets": [
+        "2020 Federal Employee Viewpoint Survey"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.480954Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}
