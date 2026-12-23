@@ -132,8 +132,9 @@ export function HowToCite({ pageName, note }: {
   const [status, setStatus] = useState("");
   const BLOCKED = "Your browser blocked copying. Select the text above and copy it by hand.";
   const flash = (m: string) => { setStatus(m); setTimeout(() => setStatus(""), 4000); };
-  useEffect(() => { setUrl(canonicalPageUrl()); }, []);
-  const today = new Date().toISOString().slice(0, 10);
+  // Set in the browser: a date built into the page differs from the reader's date from the next day on.
+  const [today, setToday] = useState("");
+  useEffect(() => { setUrl(canonicalPageUrl()); setToday(new Date().toISOString().slice(0, 10)); }, []);
   const cite =
     `${site.siteName}. "${pageName}." Literature-analysis tool. ` +
     `Retrieved ${today} from ${url}. ` +

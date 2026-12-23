@@ -132,6 +132,7 @@ def main() -> int:
                     except Exception:  # same-page or hash navigation, or a client-side route
                         pg.wait_for_timeout(300)
                         st = pg.evaluate("fetch(location.href).then(r => r.status)")
+                    st = 200 if st == 304 else st       # Not Modified: the browser already holds the current page
                     want = 404 if name == "not-found" and h == path else 200
                     if st != want and not (name == "not-found" and st == 404):
                         fails.append({"page": name, "kind": "link", "what": h, "status": st})
