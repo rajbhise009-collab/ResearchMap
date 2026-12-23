@@ -1061,7 +1061,7 @@ main#main .lib-wide { padding-top: 0; }   /* the title starts where every other 
    ===================================================================================================== */
 .lp-kicker { font-size: clamp(1rem, 0.94rem + 0.3vw, 1.1875rem); }
 .gtrace { margin: 0; container-type: inline-size; }
-.gt-source { display: flex; align-items: baseline; gap: 10px; margin: 0 0 var(--s-4); color: var(--ink-soft); font-size: 0.9375rem; line-height: 1.45; }
+.gt-source { display: flex; align-items: baseline; gap: 10px; margin: 0 0 var(--s-4); color: var(--ink-soft); font-size: 1rem; line-height: 1.45; }
 .gt-source .mono { flex: none; padding: 2px 8px; border: 1px solid var(--rule-strong); border-radius: var(--r-sm); font-size: 0.8125rem; color: var(--ink-strong); }
 /* the plot: the paper on the left, a column of dots per later year, the open question on the right, one line through all */
 .gt-plot { position: relative; display: grid; grid-template-columns: 18px repeat(var(--n), minmax(0, 1fr)) 22px; column-gap: clamp(2px, 0.6vw, 8px);

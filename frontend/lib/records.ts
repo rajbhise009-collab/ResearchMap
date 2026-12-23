@@ -35,14 +35,19 @@ export function getLabelsSummary(): LabelsSummary {
                                                           validated: 0, counts: {} });
 }
 
+/** A pair named by its two papers no longer needs the data's own full line (tooltips and map labels would show that instead). */
+function named<T extends { title: string; title_full?: string }>(r: T, slug: string): T {
+  const title = pairName(slug, r.title);
+  return title === r.title ? r : { ...r, title, title_full: undefined };
+}
 let records: RecordSummary[] | null = null;
 export function getRecords(): RecordSummary[] {
   return records ??= readJson<{ items: RecordSummary[] }>("questions/index.json", { items: [] }).items
-    .map((r) => ({ ...r, title: pairName(slugOf(r.result_path), r.title) }));
+    .map((r) => named(r, slugOf(r.result_path)));
 }
 export function getRecord(qid: string): QuestionRecord {
   const r = readJson<QuestionRecord>(`questions/${qid}.json`, null as unknown as QuestionRecord);
-  return r && { ...r, title: pairName(r.result_slug, r.title) };
+  return r && named(r, r.result_slug);
 }
 /** The records that have a share image of their own (tools/og/make_record_images.py). */
 export function hasShareImage(qid: string): boolean {

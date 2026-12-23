@@ -84,8 +84,8 @@ def main(argv: list[str]) -> int:
                     pg.goto(f"{base}/library/{x['library']}/")
                     pg.wait_for_timeout(600)
                     m = pg.locator(f"svg.terrain a.mark[data-mark='{x['qid']}']")
-                    rec(m.count() == 1 and (m.get_attribute("aria-label") or "").startswith(f"Disagreement, {word}: ") and set(shapes(m)) == {"diamond-open"},
-                        tag + f"map: the mark says '{word}' and is a hollow diamond")
+                    rec(m.count() == 1 and h1.strip() in (m.get_attribute("aria-label") or "") and (m.get_attribute("aria-label") or "").startswith(f"Disagreement, {word}: ") and set(shapes(m)) == {"diamond-open"},
+                        tag + f"map: the mark says '{word}', names the papers and is a hollow diamond", m.get_attribute("aria-label") if m.count() else "no mark")
                     sw = pg.locator(f"label[for='{tid}']")
                     rec(sw.count() == 1 and word in sw.inner_text().lower() and f"{n_of}" in sw.inner_text(),
                         tag + f"map switch: '{word}' with its count", sw.inner_text() if sw.count() else "no switch")

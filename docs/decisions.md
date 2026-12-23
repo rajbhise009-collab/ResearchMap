@@ -8,7 +8,7 @@ The owner asked for the growth to 5,000 papers to be put forward and the site ma
   It is computed (`siteTotals`, `frontend/lib/data.ts`), and wherever it is put forward the page says most were read from their
   abstracts (202 in full text). Each library keeps its own count.
 - **"Questions tracked" left the home page.** Most of its records are flagged pairs that did not turn out to be a clear
-  disagreement, which by our own rule are not counted. The home page shows open questions (349); the full count of records stays on Questions.
+  disagreement, which by our own rule are not counted. The home page shows open questions (348); the full count of records stays on Questions.
 - **A flagged pair without a title of its own is named by its two papers** ("Possible disagreement: … and …", "Less sure: … and …"
   or "Set aside: … and …"),
   by code, on every page (`frontend/lib/pairTitle.ts`). The data still carries the old line; ids, addresses and history are unchanged.

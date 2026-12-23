@@ -27,7 +27,7 @@ export function generateStaticParams() {
 }
 
 interface GapRecord {
-  consumer: { headline: string; kind: string; paper_count?: number };
+  consumer: { headline: string; headline_full?: string; kind: string; paper_count?: number };
   supporting_papers?: unknown[];
   a_paper_id?: string; b_paper_id?: string; a_text?: string; b_text?: string;
   evidence_trail?: Array<{ kind: string; paper_id?: string | null; text?: string | null }>;
@@ -44,7 +44,8 @@ function distinguisher(slug: string): string {
 /** The result's own file; a pair nobody has checked is named by its two papers. */
 function readGap(lib: Parameters<typeof readFromLibrary>[0], slug: string): GapRecord {
   const o = readFromLibrary<GapRecord>(lib, `opportunity/${slug}.json`);
-  return { ...o, consumer: { ...o.consumer, headline: pairName(slug, o.consumer.headline) } };
+  const headline = pairName(slug, o.consumer.headline);
+  return headline === o.consumer.headline ? o : { ...o, consumer: { ...o.consumer, headline, headline_full: undefined } };
 }
 
 // Built from data at build time: the owning library's own record.

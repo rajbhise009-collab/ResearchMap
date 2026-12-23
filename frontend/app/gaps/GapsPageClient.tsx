@@ -34,7 +34,7 @@ function PairItem({ o, name, suffix, why }: { o: OpportunitiesFile["items"][numb
   return (
     <div className="evidence-item">
       {/* the heading above says the status, so the name leaves it out */}
-      <div className="src"><strong title={o.consumer.headline_full}>{name?.replace(/^[^:“]+: /, "") ?? o.consumer.headline}</strong></div>
+      <div className="src"><strong title={name ? undefined : o.consumer.headline_full}>{name?.replace(/^[^:“]+: /, "") ?? o.consumer.headline}</strong></div>
       {o.claims?.map((c, i) => <p key={i} style={{ margin: "var(--s-2) 0 0" }}><strong>{i ? "The other" : "One paper"}:</strong> {c}</p>)}
       <p style={{ margin: "var(--s-2) 0 0" }}>
         <strong>{why}:</strong> {o.consumer.verdict_reason || "See detail page."}

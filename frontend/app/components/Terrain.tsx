@@ -179,7 +179,7 @@ export function MarkList({ data, limit = 12 }: { data: TerrainData; limit?: numb
     <ul className="mark-list">
       {rows.map((m) => (
         <li key={m.id} data-mark={m.id} data-status={m.status}>
-          <a href={m.href} data-mark={m.id}><Glyph shape={markShape(m)} /><span title={m.title_full}><span className="sr-only">{markWord(m)}: </span>{m.title}</span></a>
+          <a href={m.href} data-mark={m.id} title={m.title_full}><Glyph shape={markShape(m)} /><span><span className="sr-only">{markWord(m)}: </span>{m.title}</span></a>
         </li>
       ))}
     </ul>

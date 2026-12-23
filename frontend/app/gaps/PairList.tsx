@@ -33,7 +33,7 @@ export default function PairList({ title, lede, items, all, suffix, children }: 
           {items.map((o) => (
             <div className="evidence-item" key={o.slug}>
               <div className="src">
-                <strong title={o.consumer.headline_full}>{names.get(o.slug) ?? o.consumer.headline}</strong>
+                <strong title={names.has(o.slug) ? undefined : o.consumer.headline_full}>{names.get(o.slug) ?? o.consumer.headline}</strong>
                 <Link prefetch={false} href={`/gap/${o.slug}/${suffix}`}>see the flagged pair</Link>
               </div>
               {children(o)}

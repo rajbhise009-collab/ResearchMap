@@ -10,6 +10,8 @@ export function getTerrain(slug: string): TerrainData | null {
   if (!fs.existsSync(f)) return null;
   const t = JSON.parse(fs.readFileSync(f, "utf8")) as TerrainData;
   const rec = new Map(getRecords().filter((r) => r.library === slug).map((r) => [r.qid, r]));
-  return { ...t, marks: t.marks.map((m) => (m.kind === "disagreement" ? { ...m, title: rec.get(m.id)?.title ?? m.title,
-    status: isLessSure(rec.get(m.id)?.verdict, rec.get(m.id)?.title) ? "less-sure" as const : m.status } : m)) };
+  return { ...t, marks: t.marks.map((m) => {
+    const r = m.kind === "disagreement" ? rec.get(m.id) : undefined;
+    return r ? { ...m, title: r.title, title_full: r.title_full, status: isLessSure(r.verdict, r.title) ? "less-sure" as const : m.status } : m;
+  }) };
 }
