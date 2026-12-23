@@ -256,7 +256,10 @@ def test_the_footer_names_the_right_library_in_the_static_html():
     name; everywhere else it states the whole collection (which library is shown there is only known in the browser)."""
     import json
     libs = json.loads((REPO / "frontend" / "public" / "data" / "libraries.json").read_text())["libraries"]
-    total = sum(l["n_papers"] for l in libs)
+    # a paper in two libraries counts once in the site's total (2026-12-23)
+    pub = REPO / "frontend" / "public"
+    total = len({p["wid"] for l in libs
+                 for p in json.loads((pub / l["snapshot_path"].strip("/") / "papers.json").read_text())["items"]})
     for l in libs:
         f = OUT / "library" / l["slug"] / "index.html"
         text = visible_text(f.read_text(errors="ignore"))

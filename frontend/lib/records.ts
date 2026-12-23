@@ -3,6 +3,8 @@
 // vocabulary every page uses. Build time only.
 import fs from "fs";
 import path from "path";
+import { pairName, slugOf } from "./pairNames";
+import { isLessSure } from "./pairTitle";
 
 const DATA = path.join(process.cwd(), "public", "data");
 function readJson<T>(rel: string, fallback: T): T {
@@ -33,11 +35,14 @@ export function getLabelsSummary(): LabelsSummary {
                                                           validated: 0, counts: {} });
 }
 
+let records: RecordSummary[] | null = null;
 export function getRecords(): RecordSummary[] {
-  return readJson<{ items: RecordSummary[] }>("questions/index.json", { items: [] }).items;
+  return records ??= readJson<{ items: RecordSummary[] }>("questions/index.json", { items: [] }).items
+    .map((r) => ({ ...r, title: pairName(slugOf(r.result_path), r.title) }));
 }
 export function getRecord(qid: string): QuestionRecord {
-  return readJson<QuestionRecord>(`questions/${qid}.json`, null as unknown as QuestionRecord);
+  const r = readJson<QuestionRecord>(`questions/${qid}.json`, null as unknown as QuestionRecord);
+  return r && { ...r, title: pairName(r.result_slug, r.title) };
 }
 /** The records that have a share image of their own (tools/og/make_record_images.py). */
 export function hasShareImage(qid: string): boolean {
@@ -56,7 +61,7 @@ import { STATUS, type StatusKey } from "./status";
 export { STATUS };
 export type { StatusKey };
 
-export function statusOf(r: Pick<RecordSummary, "kind" | "status" | "verdict">, history?: HistoryEvent[]): StatusKey {
+export function statusOf(r: Pick<RecordSummary, "kind" | "status" | "verdict" | "title">, history?: HistoryEvent[]): StatusKey {
   if (r.status === "no longer listed") {
     const last = [...(history || [])].reverse().find((e) => e.event === "status changed");
     const d = (last?.detail || "").toLowerCase();
@@ -66,6 +71,7 @@ export function statusOf(r: Pick<RecordSummary, "kind" | "status" | "verdict">, 
   }
   if (r.kind === "disagreement") {
     if (r.verdict === "genuine") return "real";
+    if (isLessSure(r.verdict, r.title)) return "less-sure";
     if (r.verdict === "artifact" || r.verdict === "duplicate") return "set-aside";
     return "unchecked";
   }

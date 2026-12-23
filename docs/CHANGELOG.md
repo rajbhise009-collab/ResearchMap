@@ -17,6 +17,10 @@ One entry per weekly growth run (newest first).
 - Recurring-limit pages now give the real years their papers cover (they printed a 0-1 score as "1 year"), and say so when we could read only the summaries.
 - Pages no longer say "checked by a person" for audits done by AI.
 - The citation date is the day the reader opens the page.
+- The home page, overview and footer now say how many different papers the site covers (5,023; a paper in two libraries counts once), and that most were read from their abstracts.
+- "Disagreement: less sure" is now a status of its own on every page and on each library's map, where less sure and set-aside pairs start switched off with their count shown.
+- A flagged pair without a title of its own is named by its two papers. Addresses and histories are unchanged.
+- Long lists show their first rows at once, with a button for the rest.
 
 
 ## 2026-12-22

@@ -146,7 +146,7 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
   const sameLib = !!serverLib && serverLib === res.library.slug;
   const showFace = !!face && sameLib && !!contradictionPair;
   const showTrail = !!trail && sameLib && trailCount === said.length;
-  const status = statusForResult(c.kind_id, c.verdict);
+  const status = statusForResult(c.kind_id, c.verdict, c.headline);
 
   // Some cards carry no kind_long of their own; the language pack's
   // description of that kind is the same text the gap list shows.

@@ -1,4 +1,5 @@
 import "../components/pages.css";   // styles for every page except home (first paint)
+import { waitingPairs } from "../../lib/pairTitle";
 import Link from "next/link";
 import { getSiteFacts, getValidation } from "../../lib/data";
 import { pageMeta } from "../../lib/meta";
@@ -104,8 +105,8 @@ export default function Method() {
           The map is a drawing to help you look around. Nothing on the site is counted or ranked
           from it, and distance on it is not evidence.</li>
         <li><strong>One set of status words.</strong> Every page uses the same labels: Open,
-          Partly addressed, Addressed, Disagreement: real, Set aside, Not yet checked, Recurring
-          limit, and No longer listed. &ldquo;Disagreement: real&rdquo; means audited (so far by AI during
+          Partly addressed, Addressed, Disagreement: real, Disagreement: less sure, Disagreement: set aside, Not yet
+          checked, Recurring limit, and No longer listed. &ldquo;Disagreement: real&rdquo; means audited (so far by AI during
           the build) and kept, with the caveats below.</li>
         <li><strong>Watching a question.</strong> The Watch button keeps your list in this
           browser only. Nothing is sent to us, there is no account, and clearing the
@@ -221,7 +222,7 @@ export default function Method() {
                 <td>{nm(d?.flagged)}</td>
                 <td>{nm(d?.confirmed)}</td>
                 <td>{nm(d?.set_aside)}</td>
-                <td>{d?.checked_how ?? (d && d.flagged === 0 ? "nothing was flagged" : "no note recorded")}</td>
+                <td>{d?.checked_how ?? (d && d.flagged === 0 ? "nothing was flagged" : waitingPairs(l) ? "not checked yet" : "no note recorded")}</td>
               </tr>
             );
           })}

@@ -9,7 +9,7 @@ import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { site, SITE_URL, IS_PRODUCTION, NON_AFFILIATION } from "../lib/site";
 import { ogImageFor } from "../lib/meta";
-import { getLanguage } from "../lib/data";
+import { getLanguage, siteTotals } from "../lib/data";
 import { DevModeProvider, DevBanner } from "./components/DevMode";
 import AppFrame from "./components/AppFrame";
 import SiteNav from "./components/SiteNav";
@@ -155,6 +155,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                         prefix={lang.ui.footer_scope_prefix ?? "Currently shown"}
                         suffix={lang.ui.footer_scope_suffix ?? "Not a comprehensive research tool."}
                         libs={lang.libraries_note.items.map((l) => ({ slug: l.slug, name: l.name, n_papers: l.n_papers }))}
+                        total={siteTotals().papers}
                       />
                     </p>
                     {site.contactEmail && <a className="foot-mail" href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>}

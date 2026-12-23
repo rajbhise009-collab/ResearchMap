@@ -7,7 +7,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { asset } from "../../lib/basePath";
-import { readWatched, toggleWatch, WATCH_EVENT } from "../../lib/watch";
+import { readWatched, recordTitle, toggleWatch, WATCH_EVENT } from "../../lib/watch";
 import { clearSaved, clearEverything, keptInThisBrowser, type Kept } from "../../lib/localData";
 import HoldButton from "../components/HoldButton";
 import { Select, TextInput } from "../components/Controls";
@@ -25,7 +25,7 @@ async function load(): Promise<Row[]> {
       if (!r.ok) return { qid, title: qid, since, changes: [], missing: true };
       const q = await r.json();
       const changes = (q.history || []).filter((e: { date: string | null }) => e.date && e.date > since);
-      return { qid, title: String(q.title), since, changes };
+      return { qid, title: await recordTitle(q), since, changes };
     } catch { return { qid, title: qid, since, changes: [], missing: true }; }
   }));
   return rows;

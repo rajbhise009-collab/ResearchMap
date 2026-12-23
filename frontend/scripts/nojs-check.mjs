@@ -54,10 +54,18 @@ for (const l of libs) {
 const def = libs.find((l) => l.slug === read(path.join(DATA, "libraries.json")).default_slug) || libs[0];
 test("library", "/library/", path.join(OUT, "library", "index.html"), [def.name, "What the tool found"]);
 
-// 2. question records
+// 2. question records. A pair without a title of its own is named by its two papers (lib/pairTitle.ts), so both must be on the page.
+const titleOf = new Map(libs.flatMap((l) => read(path.join(dirOf(l), "papers.json")).items.map((p) => [p.wid.toUpperCase(), p.title ?? ""])));
+const pairs = new Map(read(path.join(DATA, "questions", "index.json")).items.filter((r) => r.verdict === "unaudited"
+  || (["artifact", "duplicate"].includes(r.verdict) && /two papers (disagree on the finding|may disagree)/i.test(r.title))).map((r) => {
+  const slug = r.result_path.replace(/^\/gap\/|\/$/g, "");
+  const names = [...slug.matchAll(/openalex-(w\d+)/g)].map((m) => titleOf.get(m[1].toUpperCase()));
+  if (names.length !== 2 || names.some((n) => !n)) errors.push(`question record /q/${r.qid}/: its two papers are not in the library`);
+  return [slug, [r.verdict === "unaudited" ? "Possible disagreement: “" : /^less sure:/i.test(r.title) ? "Less sure: “" : "Set aside: “", ...names.map((n) => "“" + plain(n).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim().slice(0, 15))]];
+}));
 for (const r of read(path.join(DATA, "questions", "index.json")).items) {
   test("question record", `/q/${r.qid}/`, path.join(OUT, "q", r.qid, "index.html"),
-       [plain(r.title), `Record ${r.qid}`, "History", "The papers"]);
+       [...(pairs.get((r.result_path ?? "").replace(/^\/gap\/|\/$/g, "")) ?? [plain(r.title)]), `Record ${r.qid}`, "History", "The papers"]);
 }
 
 // every question record (except disagreements not found to be real) has its own share image; every image there is, its page points to
@@ -89,7 +97,7 @@ for (const l of libs) {
     if (seenG.has(slug)) continue;
     seenG.add(slug);
     const o = read(path.join(d, "opportunity", f));
-    test("result", `/gap/${slug}/`, path.join(OUT, "gap", slug, "index.html"), [plain(o.consumer?.headline)]);
+    test("result", `/gap/${slug}/`, path.join(OUT, "gap", slug, "index.html"), pairs.get(slug) ?? [plain(o.consumer?.headline)]);
   }
 }
 

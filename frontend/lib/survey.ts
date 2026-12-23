@@ -1,5 +1,6 @@
 // Facts the Survey pages draw, read at build time from the exported data files. Nothing here is typed
 // by hand: every count, date and measured figure comes from public/data.
+import { waitingPairs } from "./pairTitle";
 import fs from "fs";
 import path from "path";
 import { getLibraries, getSiteFacts, readFromLibrary } from "./data";
@@ -113,7 +114,7 @@ export function specimens(): Specimen[] {
 
 // ---- the weekly log ---------------------------------------------------------------------
 
-export interface WeekEvent { date: string; qid: string; title: string; status: "open" | "partly" | "addressed" | "limit" | "real" | "set-aside" | "unchecked" | "gone";
+export interface WeekEvent { date: string; qid: string; title: string; status: "open" | "partly" | "addressed" | "limit" | "real" | "less-sure" | "set-aside" | "unchecked" | "gone";
                             label: string; line: string; library: string; titleFull?: string; more?: number }
 /** Events that change the record but not its status: named for what they are, drawn with the status the record has now. */
 const OTHER_EVENTS: Record<string, string> = { label: "Label updated", correction: "Correction noted", erratum: "Erratum noted",
@@ -138,15 +139,16 @@ export function latestEvents(n = 4, library?: string): WeekEvent[] {
       else if (rec.kind === "disagreement") {
         // status, not kind, decides the glyph: only a hand-checked real one is drawn as real
         const st = statusOf(rec);
-        status = st === "real" || st === "set-aside" ? st : "unchecked";
+        status = st === "real" || st === "less-sure" || st === "set-aside" ? st : "unchecked";
         label = status === "unchecked" ? "Flagged, not yet checked" : e.event === "first listed" ? "Newly listed" : "Checked";
       }
       evs.push({ date: e.date, qid: rec.qid, title: plain(rec.title), titleFull: rec.title_full ? plain(rec.title_full) : undefined, status, label, line: plain(e.detail), library: rec.library });
     }
   }
-  // newest first; on one date, a change in the evidence comes before housekeeping (a new label, a place in a queue)
+  // newest first; on one date, pairs set aside or not checked come last, and a change in the evidence comes before housekeeping (a new label, a place in a queue)
   const quiet = (e: WeekEvent) => Number(e.label === OTHER_EVENTS.label || e.label === OTHER_EVENTS["queued for review"]);
-  evs.sort((a, b) => b.date.localeCompare(a.date) || quiet(a) - quiet(b) || a.qid.localeCompare(b.qid));
+  const last = (e: WeekEvent) => Number(e.status === "unchecked" || e.status === "less-sure" || e.status === "set-aside");
+  evs.sort((a, b) => b.date.localeCompare(a.date) || last(a) - last(b) || quiet(a) - quiet(b) || a.qid.localeCompare(b.qid));
   if (library) return evs.slice(0, n);
   // across every library: the same change to many records of one library on one day is one line, with its count
   const groups = new Map<string, WeekEvent[]>();
@@ -202,7 +204,7 @@ export function methodSpecimen(): { slug: string; headline: string; lib: Library
 export function emptyCheck(): { library: string; classified: number } | null {
   for (const f of getSiteFacts().libraries) {
     const d = f.disagreement_check;
-    if (d && d.confirmed === 0 && d.classified > 0) return { library: f.name, classified: d.classified };
+    if (d && d.confirmed === 0 && d.classified > 0 && !waitingPairs(f)) return { library: f.name, classified: d.classified };
   }
   return null;
 }

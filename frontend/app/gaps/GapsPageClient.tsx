@@ -8,6 +8,7 @@ import NextStepClues from "./NextStepClues";
 import Capped from "../components/Capped";
 import { DevKV } from "../components/DevMode";
 import { LoadingCards, LoadError } from "../components/States";
+import PairList, { usePairNames } from "./PairList";
 import { Glyph } from "../components/Glyph";
 
 interface OpportunitiesFile {
@@ -28,13 +29,13 @@ interface OpportunitiesFile {
   }>;
 }
 
-/** One pair the audit did not count: what each paper found when we have it (else its title), and why it is here. */
-function PairItem({ o, suffix, why }: { o: OpportunitiesFile["items"][number]; suffix: string; why: string }) {
+/** One pair the audit did not count: its two papers, what each found when we have it, and why it is here. */
+function PairItem({ o, name, suffix, why }: { o: OpportunitiesFile["items"][number]; name?: string; suffix: string; why: string }) {
   return (
     <div className="evidence-item">
-      {o.claims
-        ? <>{o.claims.map((c, i) => <p key={i} style={{ margin: "0 0 var(--s-2)" }}><strong>{i ? "The other" : "One paper"}:</strong> {c}</p>)}</>
-        : <div className="src"><strong title={o.consumer.headline_full}>{o.consumer.headline}</strong></div>}
+      {/* the heading above says the status, so the name leaves it out */}
+      <div className="src"><strong title={o.consumer.headline_full}>{name?.replace(/^[^:“]+: /, "") ?? o.consumer.headline}</strong></div>
+      {o.claims?.map((c, i) => <p key={i} style={{ margin: "var(--s-2) 0 0" }}><strong>{i ? "The other" : "One paper"}:</strong> {c}</p>)}
       <p style={{ margin: "var(--s-2) 0 0" }}>
         <strong>{why}:</strong> {o.consumer.verdict_reason || "See detail page."}
       </p>
@@ -48,6 +49,7 @@ export default function GapsPageClient({ lang, facts }: {
 }) {
   const res = useLibraryData<OpportunitiesFile>("opportunities.json");
   const items = res.state === "ready" ? res.data.items : [];
+  const names = usePairNames(items);
   // Split by verdict. If the library has no audit (e.g. LLM-cal),
   // everything is treated as ready-to-show (verdict undefined ⇒ genuine).
   const genuine = items.filter(
@@ -93,32 +95,20 @@ export default function GapsPageClient({ lang, facts }: {
       {res.state === "error" && <LoadError what="the gap list" />}
       {res.state === "ready" && (
         <>
-          <GapsClient gaps={genuineGaps} lang={lang}
+          <GapsClient gaps={genuineGaps} lang={lang} waiting={unchecked.length}
             aside={fact && <LibrarySummary fact={fact} />}
             after={<>
           {res.data.clues && <NextStepClues key={librarySlug} counts={res.data.clues} suffix={suffix} />}
 
           {unchecked.length > 0 && (
-            <section className="block set-aside">
-              <h2>Flagged by the system, not yet checked ({unchecked.length})</h2>
-              <p className="block-lede">
-                The classifier flagged these as possible disagreements, but
-                nobody has checked them against the source papers yet. They
-                are not counted in the headline.
-              </p>
-              {unchecked.map((o) => (
-                <div className="evidence-item" key={o.slug}>
-                  <div className="src">
-                    <strong title={o.consumer.headline_full}>{o.consumer.headline}</strong>
-                    <Link prefetch={false} href={`/gap/${o.slug}/${suffix}`}>see the flagged pair</Link>
-                  </div>
-                  <p className="verdict-chip small sans status" data-verdict="unaudited"
-                     style={{ margin: "var(--s-2) 0 0" }}>
-                    <Glyph shape="circle-dash" /> Flagged by the system, not yet checked
-                  </p>
-                </div>
-              ))}
-            </section>
+            <PairList title="Flagged by the system, not yet checked" items={unchecked} all={items} suffix={suffix}
+              lede="The classifier flagged these as possible disagreements, but nobody has checked them against the source papers yet. They are not counted in the headline.">
+              {() => (
+                <p className="verdict-chip small sans status" data-verdict="unaudited" style={{ margin: "var(--s-2) 0 0" }}>
+                  <Glyph shape="circle-dash" /> Flagged by the system, not yet checked
+                </p>
+              )}
+            </PairList>
           )}
 
           {lessSure.length + notConflict.length > 0 && (
@@ -133,7 +123,7 @@ export default function GapsPageClient({ lang, facts }: {
                 <p>The findings differ, but so does something else: who was studied, what was measured, or how.</p>
                 <Capped total={lessSure.length} resetKey={librarySlug ?? ""} noun={["pair", "pairs"]}>
                   <div className="cap-list">
-                    {lessSure.map((o) => <PairItem key={o.slug} o={o} suffix={suffix} why="Why less sure" />)}
+                    {lessSure.map((o) => <PairItem key={o.slug} o={o} name={names.get(o.slug)} suffix={suffix} why="Why less sure" />)}
                   </div>
                 </Capped>
               </>}
@@ -143,7 +133,7 @@ export default function GapsPageClient({ lang, facts }: {
                   <p>Both findings can hold at the same time.</p>
                   <Capped total={notConflict.length} resetKey={librarySlug ?? ""} noun={["pair", "pairs"]}>
                     <div className="cap-list">
-                      {notConflict.map((o) => <PairItem key={o.slug} o={o} suffix={suffix} why="Why not" />)}
+                      {notConflict.map((o) => <PairItem key={o.slug} o={o} name={names.get(o.slug)} suffix={suffix} why="Why not" />)}
                     </div>
                   </Capped>
                 </details>
@@ -152,15 +142,15 @@ export default function GapsPageClient({ lang, facts }: {
           )}
 
           {setAside.length > 0 && (
-            <section className="block set-aside">
-              <h2>Set aside after checking ({setAside.length})</h2>
-              <p className="block-lede">
-                Repeats of a disagreement already counted, and method-transfer leads that a language-model
-                check turned down. They are not counted as results, and they stay visible so
-                nothing is silently dropped.
-              </p>
-              {setAside.map((o) => <PairItem key={o.slug} o={o} suffix={suffix} why="Why set aside" />)}
-            </section>
+            <PairList title="Set aside after checking" items={setAside} all={items} suffix={suffix}
+              lede="Repeats of a disagreement already counted, and method-transfer leads that a language-model check turned down. They are not counted as results, and they stay visible so nothing is silently dropped.">
+              {(o) => (
+                <p style={{ margin: "var(--s-2) 0 0" }}>
+                  <strong>Why set aside:</strong>{" "}
+                  {o.consumer.verdict_reason || "See detail page."}
+                </p>
+              )}
+            </PairList>
           )}
             </>} />
         </>
