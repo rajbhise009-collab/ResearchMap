@@ -440,15 +440,15 @@ translation as LLM calibration (`backend/app/api/library_cards.py`,
 | library | disagreements kept after checking | recurring limitations | method-transfer leads | unfollowed questions | set aside after checking | total results |
 |:--|--:|--:|--:|--:|--:|--:|
 | LLM calibration | 0 | 1 | 2 | 63 | 10 | 66 |
-| Diet & mortality | 23 | 18 | 0 | 28 | 55 | 69 |
+| Diet & mortality | 23 | 17 | 0 | 29 | 55 | 69 |
 | ML fairness | 0 | 4 | 0 | 71 | 6 | 75 |
 | Nudges | 6 | 7 | 0 | 27 | 26 | 40 |
-| Social media & teens | 25 | 23 | 0 | 45 | 350 | 93 |
-| Ego depletion | 14 | 3 | 0 | 28 | 48 | 45 |
-| Growth mindset | 20 | 9 | 0 | 17 | 198 | 46 |
-| Stereotype threat | 32 | 3 | 0 | 14 | 196 | 49 |
-| Moderate drinking | 32 | 12 | 0 | 20 | 390 | 64 |
-| Ultra-processed foods | 21 | 12 | 0 | 22 | 260 | 55 |
+| Social media & teens | 25 | 23 | 0 | 41 | 350 | 89 |
+| Ego depletion | 14 | 3 | 0 | 29 | 48 | 46 |
+| Growth mindset | 20 | 8 | 0 | 19 | 198 | 47 |
+| Stereotype threat | 32 | 3 | 0 | 15 | 196 | 50 |
+| Moderate drinking | 32 | 12 | 0 | 21 | 390 | 65 |
+| Ultra-processed foods | 21 | 10 | 0 | 20 | 260 | 51 |
 | Remote work | 43 | 8 | 0 | 14 | 281 | 65 |
 <!-- /gen:scorer-yields -->
 

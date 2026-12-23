@@ -16,6 +16,7 @@ docs/reasoning-engine.md.
 from __future__ import annotations
 
 from collections import Counter, defaultdict
+from datetime import date
 
 import numpy as np
 
@@ -231,6 +232,8 @@ def orphan_evaluation(corpus: ReasoningCorpus) -> dict[str, dict]:
     scorer below and the weekly result accounting both read it."""
     s = get_settings()
     cutoff = max((p.year for p in corpus.papers.values() if p.year), default=None)
+    if cutoff:
+        cutoff = min(cutoff, date.today().year)      # a paper dated next year is no evidence that a year has passed
     labels_by_fw: dict[str, set] = defaultdict(set)
     for a in corpus.addressals:
         labels_by_fw[a.future_work_id].add(a.label)

@@ -156,6 +156,16 @@ def test_orphan_trivial_when_recent():
     assert S.score_orphaned_future_work(_orphan_corpus(n_near=6, age=1)) == []
 
 
+def test_a_paper_dated_next_year_does_not_age_a_question():
+    from datetime import date
+    this_year = date.today().year
+    corpus = _orphan_corpus(n_near=6, age=2026 - (this_year - 1))      # asked last year
+    early = _paper("early", this_year + 1, author="z")
+    corpus.papers["early"] = early
+    assert S.orphan_evaluation(corpus)["fw1"]["age"] == 1
+    assert S.score_orphaned_future_work(corpus) == []
+
+
 # --- 4. structural holes (semantic matcher) ---
 def test_structural_holes_semantic_fires_on_cross_cluster_match():
     dim = 8

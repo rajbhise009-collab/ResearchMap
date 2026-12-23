@@ -35,7 +35,9 @@ via `saturating(n,k)=n/(n+k)` (n=k gives 0.5) or explicit clamps.
 - Persistent blend: `w_count=0.55, w_diversity=0.25, w_timespan=0.20` —
   count dominates (it is the criterion), diversity/time-span are secondary
   design signals.
-- `reason_orphan_min_years=2` — the doc's defensible default.
+- `reason_orphan_min_years=2` — the doc's defensible default. Age runs to the
+  newest paper's year, never past the current year (some papers carry next
+  year's date).
 - `reason_n_clusters=8`, `reason_weak_bridge_max_edges=2` — clustering knobs.
 - `reason_enable_disjoint_bridging=false`.
 

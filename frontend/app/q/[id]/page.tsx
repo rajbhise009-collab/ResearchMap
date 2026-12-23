@@ -110,7 +110,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
             <StatusLine status={status} />
             <span className="muted">
               {isDis && r.verdict && r.verdict !== "unaudited" ? ` audited by AI against the abstracts during the build${checked?.date ? ` on ${dateOf(checked.date)}` : ""}`
-                : isOpen ? " no later paper here followed it up"
+                : isOpen ? " no later paper here was found to take it up"
                 : status === "unchecked" ? " flagged by code; not audited yet" : ""}
             </span>
           </p>
@@ -163,7 +163,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
                   <p>{plural(later, "later paper")} in this library worked on topics close to the item. {compared === 0
                     ? "None had a finding close enough to its wording to compare with it."
                     : compared != null ? `A language model read it against the ${plural(compared, "closest paper")}, one pair at a time, and none was judged to take it up.`
-                    : "A language model read it against the closest of them, one pair at a time, and none was judged to take it up."}{" "}Open here means no later paper in this library followed it up; it does not mean no one has.</p>
+                    : "A language model read it against the closest of them, one pair at a time, and none was judged to take it up."}{" "}Open here means we found no later paper in this library that took it up; it does not mean no one has.</p>
                 </>
               ) : <p>No later paper in this library was judged to take it up. Open here means within this library, not in the world.</p>}
               {fup && <p className="small muted">How reliable is the check? When it says a later paper takes up a question, a check of labelled pairs agreed in about {fup.pct} of 100

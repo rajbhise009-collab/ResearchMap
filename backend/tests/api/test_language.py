@@ -126,6 +126,22 @@ def test_strength_is_one_of_three_words_each_with_a_meaning(cards):
         assert language.STRENGTH_MEANING[s]
 
 
+def test_a_recurring_limit_states_its_own_years_and_what_we_could_read():
+    card = {"scorer": "persistent_limitations", "gap_type": "unaddressed_limitation", "confidence_tier": "high",
+            "title": "Recurring unresolved limitation 'small-sample-size' across 8 independent papers",
+            "explanation": "8 independent papers (1977–2026) report an own-work limitation",
+            "component_scores": {"n_independent": 8.0, "timespan": 1.0, "n_fulltext": 0.0},
+            "caveats": [{"code": "mixed_fidelity"}], "evidence_trail": []}
+    c = language.consumer_card(card)
+    assert "run from 1977 to 2026" in c["why"] and "span 1 year" not in c["why"]      # timespan is a 0-1 score, not years
+    assert "only their summaries" in c["strength_meaning"]
+    assert c["caveats"][0]["label"] == "Based on summaries only" and "For all of these" in c["caveats"][0]["text"]
+    card["component_scores"]["n_fulltext"] = 2.0
+    c = language.consumer_card(card)
+    assert "summaries" not in c["strength_meaning"] and "read 2 of them in full" in c["why"]
+    assert c["caveats"][0]["label"] == "Based partly on summaries only"
+
+
 def test_unconfirmed_method_transfer_never_reads_as_strong(cards):
     """A similarity match must not outrank confirmed evidence in wording,
     however high its raw numbers happen to be."""

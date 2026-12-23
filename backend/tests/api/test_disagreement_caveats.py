@@ -96,12 +96,19 @@ def test_other_card_types_do_not_get_the_repeated_problem_caveat():
 
 
 def test_time_span_is_pluralised():
-    one = language.why_it_surfaced({"scorer": "persistent_limitations",
-                                    "component_scores": {"n_independent": 3, "timespan": 1}})
-    two = language.why_it_surfaced({"scorer": "persistent_limitations",
-                                    "component_scores": {"n_independent": 3, "timespan": 4}})
-    assert "span 1 year." in one and "1 years" not in one
-    assert "span 4 years." in two
+    """The span is given as the papers' real years. component_scores["timespan"]
+    is a 0-1 score (scorers.py clamps it), so it must never be read as years:
+    it used to print "1 year" for papers from 1977 to 2026."""
+    def why(first, last):
+        return language.why_it_surfaced({
+            "scorer": "persistent_limitations", "component_scores": {"n_independent": 3, "timespan": 1.0},
+            "explanation": f"3 independent papers ({first}–{last}) report an own-work limitation"})
+    assert "Their papers run from 1977 to 2026." in why(1977, 2026)
+    for text in (why(1977, 2026), why(2024, 2024), why("?", "?"),
+                 language.why_it_surfaced({"scorer": "persistent_limitations",
+                                           "component_scores": {"n_independent": 3, "timespan": 1.0}})):
+        assert "1 year" not in text and "span" not in text
+    assert "run from" not in why(2024, 2024) and "run from" not in why("?", "?")
 
 
 def _libraries_with_problem_cards():

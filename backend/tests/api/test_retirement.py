@@ -75,6 +75,29 @@ def test_a_result_that_leaves_keeps_its_page_with_a_dated_status(tmp_path, monke
     assert "opp-lib-x-hole-w55555-w66666" not in reg2["results"]
 
 
+def test_a_retired_page_drops_a_cause_that_was_withdrawn(tmp_path, monkeypatch):
+    lib, slug, fw = "lib-x", "opp-lib-x-orphan-openalex-w11-f1", "openalex:W11:f1"
+    rows = [{"future_work_id": fw, "to_paper_id": "openalex:W22", "label": "partial"}]
+    d = _domain(tmp_path, lib, addressals=rows)
+    opp = tmp_path / "opp"
+    opp.mkdir()
+    (opp / f"{slug}.json").write_text(json.dumps(_card(slug, "Q")))
+    reg = rt.load(lib, tmp_path)
+    rt.retire_dir(lib, opp, set(), "result", reg=reg, root=tmp_path)
+    assert reg["results"][slug]["cause_paper_ids"][0] == "W22"
+    # read again: W22 does not take it up, W33 does
+    rows = [{**rows[0], "label": "not_addressed"}, {**rows[0], "to_paper_id": "openalex:W33"}]
+    (d / "reasoning" / "fw_addressals.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
+    rt.retire_dir(lib, opp, set(), "result", reg=reg, root=tmp_path)
+    assert reg["results"][slug]["cause_paper_ids"][0] == "W33"
+    # and when nothing takes it up but it was left out after reading
+    (d / "reasoning" / "fw_addressals.jsonl").write_text(json.dumps({**rows[1], "label": "not_addressed"}) + "\n")
+    (d / "reasoning" / "fw_unclear.json").write_text(json.dumps({"items": {fw: "It does not say what to study."}}))
+    rt.retire_dir(lib, opp, set(), "result", reg=reg, root=tmp_path)
+    assert reg["results"][slug]["status"] == rt.SET_ASIDE
+    assert "does not say what to study" in json.loads((opp / f"{slug}.json").read_text())["status_change"]["reason"]
+
+
 def test_papers_removed_or_merged_keep_their_pages(tmp_path, monkeypatch):
     monkeypatch.setenv("RETIRE_DATE", "2026-12-07")
     lib = "lib-y"
@@ -164,6 +187,16 @@ def test_site_facts_count_retired_results_for_the_claims_guard():
         ch = d / "changes.json"
         retired = sum(1 for c in json.loads(ch.read_text())["items"] if c["kind"] == "result") if ch.exists() else 0
         assert f["results_including_retired"] == f["results_total"] + retired, f["slug"]
+
+
+def test_a_recurring_limit_that_drops_below_three_papers_says_so():
+    # these two names were compared again on 2026-12-23 and no longer count together with others
+    left = rt.result_status("ultra-processed-foods-health",
+                            "opp-ultra-processed-foods-health-persist-exposure-misclassification")
+    assert left["status"] == rt.SET_ASIDE and "three-paper rule" in left["reason"]
+    # one that still meets the rule is never explained away
+    assert not rt.limit_no_longer_met("ultra-processed-foods-health",
+                                      "opp-ultra-processed-foods-health-persist-cross-sectional-design")
 
 
 def test_a_next_step_left_out_after_reading_keeps_its_page_and_says_why(tmp_path):
