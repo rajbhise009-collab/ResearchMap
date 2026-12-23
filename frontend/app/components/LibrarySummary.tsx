@@ -6,6 +6,7 @@
 import { useId, useState } from "react";
 import type { SiteFactsLibrary } from "../../lib/types";
 import { shortDate } from "./StatusChange";
+import { waitingLine, waitingPairs } from "../../lib/pairTitle";
 import { KINDS, KIND_OF_SCORER, KIND_ORDER, kindCount } from "../../lib/kinds";
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
@@ -14,6 +15,7 @@ export default function LibrarySummary({ fact }: { fact: SiteFactsLibrary }) {
   const [open, setOpen] = useState(false);
   const panel = useId();
   const zero = fact.results.some((r) => KIND_OF_SCORER[r.type] === "real" && r.count === 0);
+  const waiting = waitingPairs(fact);
   return (
     <div className="lib-summary">
       <p className="lib-summary-line">
@@ -25,7 +27,10 @@ export default function LibrarySummary({ fact }: { fact: SiteFactsLibrary }) {
           existing.
         </p>
       )}
-      {zero && (
+      {zero && waiting > 0 && (
+        <p className="lib-summary-zero small">{KINDS.real.many}: {waitingLine(waiting)}.</p>
+      )}
+      {zero && waiting === 0 && (
         <p className="lib-summary-zero small">
           {KINDS.real.many}: none found{fact.disagreement_check?.classified
             ? <> among the {fact.disagreement_check.classified.toLocaleString("en")} closely matched claim pairs checked</> : null}.

@@ -5,7 +5,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getAccuracy, getLabelsSummary, longDate } from "../../lib/records";
 import { pageMeta } from "../../lib/meta";
-import { getLibraries } from "../../lib/data";
+import { getLibraries, siteTotals } from "../../lib/data";
 
 export const metadata: Metadata = pageMeta({
   title: "Accuracy",
@@ -51,6 +51,7 @@ function AucPlot({ rows, narrow = false }: { rows: Array<{ ranking: string; auc:
 export default function AccuracyPage() {
   const a = getAccuracy();
   const lab = getLabelsSummary();
+  const total = siteTotals();
   const kinds = ["finding", "disagreement", "limitation", "open question", "lead"];
   const fullName = new Map(getLibraries().libraries.map((l) => [l.slug, l.name]));   // one name per library, everywhere
   const v = a.validation_v1;
@@ -108,11 +109,13 @@ export default function AccuracyPage() {
         <h2 id="audits">Are the disagreements real?<span className="h2-sub">Audits so far, all by AI</span></h2>
         <p><strong>Disagreements.</strong> Of {au.audited} disagreements the code flagged and an AI
           audited during the build, {au.by_verdict.genuine ?? 0} were real conflicts ({pct(au.genuine_share)}). The others were
-          set aside: {au.by_verdict.artifact ?? 0} compared different measures, {au.by_verdict.duplicate ?? 0} restated the same finding.
-          {" "}These audits were done by Claude in build sessions, against the abstracts. No person and no expert has reviewed them, so none is labelled Researcher-reviewed.</p>
+          set aside: {au.by_verdict.artifact ?? 0} compared different things or had compatible results ({au.less_sure} of them may still be disagreements, and are listed as less sure, not counted), {au.by_verdict.duplicate ?? 0} restated the same finding.
+          {" "}These audits were done by Claude in build sessions. The conflicts counted as real were checked against both abstracts; most of the others were set aside from the claims and titles alone, then read a second time. No person and no expert has reviewed them, so none is labelled Researcher-reviewed.</p>
         <p><strong>Method-transfer leads.</strong> A language model read {mt.checked} leads the code proposed:
           {" "}{mt.by_verdict.substantive ?? 0} looked worth a look ({pct(mt.worth_a_look_share)}), {mt.by_verdict.not_addressing ?? 0} did not.
           The similarity shortlist alone is a weak signal, which is why every lead is checked before it is shown.</p>
+        <p><strong>Open questions.</strong> Since 23 December 2026 most suggested next steps have been compared with the closest later papers (up to four each) by
+          Claude in a build session, not by the matcher measured below. No person has reviewed those readings and their precision has not been measured.</p>
         {a.measurements.map((m) => (
           <div key={m.id}>
             <p><strong>{m.what}</strong> Measured {longDate(m.measured_on)} on {m.method} (source: <code>{m.source}</code>).</p>
@@ -150,9 +153,10 @@ export default function AccuracyPage() {
           <tbody>{a.coverage.libraries.map((l) => (
             <tr key={l.library}><th scope="row">{fullName.get(l.library) ?? l.name}</th><td>{l.papers}</td><td>{l.full_text}</td><td>{l.abstract_only}</td></tr>
           ))}
-            <tr className="total"><th scope="row">All libraries</th><td>{a.coverage.total.papers}</td>
-              <td>{a.coverage.total.full_text}</td><td>{a.coverage.total.abstract_only}</td></tr></tbody>
+            <tr className="total"><th scope="row">All libraries</th><td>{a.coverage.total.papers.toLocaleString("en")}</td>
+              <td>{a.coverage.total.full_text.toLocaleString("en")}</td><td>{a.coverage.total.abstract_only.toLocaleString("en")}</td></tr></tbody>
         </table>
+        {total.shared > 0 && <p className="small">{total.shared} of these are a paper counted in more than one library: {total.papers.toLocaleString("en")} different papers in all, {total.fullText.toLocaleString("en")} read in full text.</p>}
         <p className="small">Retractions: {a.paper_flags.retracted_openalex} paper flagged as retracted by OpenAlex
           (checked {longDate(a.paper_flags.retraction_checked_on)}).
           {a.paper_flags.crossref_events ? ` Crossref lists ${a.paper_flags.crossref_events} correction or update notices for papers in the libraries.` : ""}</p>
@@ -194,7 +198,7 @@ export default function AccuracyPage() {
         </div>
         <p><strong>No item is Independently validated yet,</strong> so that label has no row above. It means: checked by someone outside
           the project, or by the retrospective time-split test (not yet run). Neither has happened (no outside review is recorded). Machine-checked means a check is recorded in the data: the
-          open questions the matcher compared with later papers in the same library, and the disagreements an AI audited during
+          open questions the matcher or an AI compared with later papers in the same library, and the disagreements an AI audited during
           the build. <strong>No item is Researcher-reviewed yet</strong>: that label needs an audit whose record names a human
           auditor, and none does.</p>
         {lab.pending > 0 && <p className="small muted">{lab.pending} machine-only item{lab.pending === 1 ? " is" : "s are"} queued for a

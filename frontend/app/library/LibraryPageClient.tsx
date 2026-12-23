@@ -9,6 +9,7 @@ import { LoadingCards } from "../components/States";
 import { longDate, shortDate } from "../components/StatusChange";
 import { useEffect, type ReactNode } from "react";
 import { KINDS, KIND_ORDER, KIND_OF_LANG, KIND_OF_SCORER } from "../../lib/kinds";
+import { waitingPairs } from "../../lib/pairTitle";
 
 interface OpportunitiesFile {
   total: number;
@@ -132,6 +133,16 @@ export default function LibraryPageClient({ lang, facts, initial, fixed = false,
           const r = fact?.results.find((x) => KIND_OF_SCORER[x.type] === key);
           const n = r?.count ?? (byKind.get(langId) || 0);
           if (r && r.count === 0 && key === "real") {
+            const waiting = waitingPairs(fact);
+            if (waiting) return (
+              <div className="empty" key={key}>
+                <h3>{waiting.toLocaleString("en")} possible disagreement{waiting === 1 ? "" : "s"}, not checked yet.</h3>
+                <p>A language model compared pairs of very similar claims from different papers in this library and flagged
+                  {" "}{waiting === 1 ? "one that" : "these as pairs that"} may conflict. Nobody has checked {waiting === 1 ? "it" : "them"} yet, so
+                  {" "}{waiting === 1 ? "it is not" : "none is"} counted as a disagreement.</p>
+                <p className="small"><Link prefetch={false} href={`/questions/?lib=${library?.slug ?? ""}&status=unchecked`}>See the flagged pairs</Link></p>
+              </div>
+            );
             return (
               <div className="empty" key={key}>
                 <h3>{lang.no_disagreements.headline}</h3>

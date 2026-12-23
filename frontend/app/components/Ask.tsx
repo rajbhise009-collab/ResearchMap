@@ -16,7 +16,7 @@ import type {
 import { matchingLibraries, type OtherLib } from "../../lib/otherLibraries";
 import { search } from "../../lib/search";
 import { forgivingSearch, type Correction } from "../../lib/spell";
-import { withSlices } from "../../lib/slices";
+import { preloadSlices, withSlices } from "../../lib/slices";
 import { useDev, DevKV, DevJSON } from "./DevMode";
 import { asset } from "../../lib/basePath";
 import { PaperResult } from "./ResultCard";
@@ -173,6 +173,7 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
           })));
         }
         setIndex(j);
+        preloadSlices(j);
       } catch {
         if (live) setIndexError(true);
       }

@@ -170,8 +170,12 @@ def main() -> int:
         jobs.append((OUT / f"{lib['slug']}.png",
                      card(t, site, "Library", lib["name"], lines, note, terrain=tr, url=f"research-map.com/library/{lib['slug']}/")))
     total = sum(l["papers"] for l in facts)
+    # a paper in two libraries counts once, as on the site (frontend/lib/data.ts siteTotals)
+    manifest = json.loads((FE / "public" / "data" / "libraries.json").read_text())["libraries"]
+    distinct = len({p["wid"] for l in manifest for p in json.loads(
+        (FE / "public" / l["snapshot_path"].strip("/") / "papers.json").read_text())["items"]})
     jobs.append((OUT / "default.png", card(
-        t, site, f"{len(facts)} libraries · {total} papers",
+        t, site, f"{len(facts)} libraries · {distinct:,} papers",
         "Understand the evidence. Uncover what the research misses.",
         [", ".join(l["name"] for l in facts)],
         "Results come only from the papers in the selected library. A starting point, not a verdict.",

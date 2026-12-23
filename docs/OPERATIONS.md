@@ -145,7 +145,7 @@ It uses OpenAlex filter calls (credits) and no Gemini call.
    rebuild also syncs the **provenance ledger**
    (`data/provenance/ledger.jsonl`): one append-only record per displayed
    claim and result, with source paper and DOI, abstract or full text,
-   model and prompt version, timestamp, and machine or human-audited. A
+   model and prompt version, timestamp, and machine, AI-audited or human-audited. A
    change is appended as a new version naming the one it supersedes; a
    field nobody recorded says "unknown" (`python -m
    backend.app.provenance.ledger`, `--check`).

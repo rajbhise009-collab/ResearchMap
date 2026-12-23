@@ -66,7 +66,7 @@ def lead_churn() -> dict | None:
 
 
 def disagreement_audit() -> dict:
-    by_lib, total, meta = {}, Counter(), None
+    by_lib, total, meta, less_sure = {}, Counter(), None, 0
     for lib in _libs():
         a = _j(DOMAINS / lib["slug"] / "reasoning" / "contradiction_audit.json")
         if not a:
@@ -74,9 +74,10 @@ def disagreement_audit() -> dict:
         c = Counter(v.get("verdict") for v in a.get("verdicts") or [])
         by_lib[lib["slug"]] = dict(c)
         total.update(c)
+        less_sure += sum(v.get("second_read") == "less_sure" for v in a.get("verdicts") or [])
         meta = meta or {"basis": a.get("basis"), "not_expert_review": a.get("not_expert_review")}
     n = sum(total.values())
-    return {"audited": n, "by_verdict": dict(total), "by_library": by_lib,
+    return {"audited": n, "by_verdict": dict(total), "by_library": by_lib, "less_sure": less_sure,
             "genuine_share": round(total.get("genuine", 0) / n, 3) if n else None, **(meta or {})}
 
 

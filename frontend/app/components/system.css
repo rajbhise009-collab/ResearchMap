@@ -1061,7 +1061,7 @@ main#main .lib-wide { padding-top: 0; }   /* the title starts where every other 
    ===================================================================================================== */
 .lp-kicker { font-size: clamp(1rem, 0.94rem + 0.3vw, 1.1875rem); }
 .gtrace { margin: 0; container-type: inline-size; }
-.gt-source { display: flex; align-items: baseline; gap: 10px; margin: 0 0 var(--s-4); color: var(--ink-soft); font-size: 0.9375rem; line-height: 1.45; }
+.gt-source { display: flex; align-items: baseline; gap: 10px; margin: 0 0 var(--s-4); color: var(--ink-soft); font-size: 1rem; line-height: 1.45; }
 .gt-source .mono { flex: none; padding: 2px 8px; border: 1px solid var(--rule-strong); border-radius: var(--r-sm); font-size: 0.8125rem; color: var(--ink-strong); }
 /* the plot: the paper on the left, a column of dots per later year, the open question on the right, one line through all */
 .gt-plot { position: relative; display: grid; grid-template-columns: 18px repeat(var(--n), minmax(0, 1fr)) 22px; column-gap: clamp(2px, 0.6vw, 8px);
@@ -1163,3 +1163,32 @@ main#main .lib-wide { padding-top: 0; }   /* the title starts where every other 
   .detail-head .byline { font-size: 1rem; }
 }
 @media (max-height: 500px) { .cmdk-scrim { padding-block: 12px; } .cmdk { display: flex; flex-direction: column; max-height: calc(100dvh - 24px); } .cmdk-list { flex: 1; min-height: 0; max-height: none; } }
+
+/* ---- the 5,000-paper library (2026-12-23) ---- */
+.lp-sub strong { font-weight: 600; color: var(--ink-strong); }
+.lp-stat-note { display: block; margin-top: 4px; font-weight: 400; font-size: 0.8125rem; line-height: 1.4; max-width: 26ch; }
+.lp-stats > div { align-content: start; }
+.counts .counts-note { flex-basis: 100%; color: var(--muted); }
+/* a map switch that is off reads as "press to show", not as crossed out; the list under the map follows the same switches */
+.tg-label .tg-off { display: none; margin-left: 2px; padding-left: 8px; border-left: 1px solid var(--rule-strong); color: var(--accent); }
+.lmap-main:has(#tg-open:not(:checked)) label[for="tg-open"], .lmap-main:has(#tg-dis:not(:checked)) label[for="tg-dis"],
+.lmap-main:has(#tg-unchecked:not(:checked)) label[for="tg-unchecked"], .lmap-main:has(#tg-setaside:not(:checked)) label[for="tg-setaside"],
+.lmap-main:has(#tg-limit:not(:checked)) label[for="tg-limit"], .lmap-main:has(#tg-bridge:not(:checked)) label[for="tg-bridge"] { opacity: 1; text-decoration: none; border-style: dashed; background-color: transparent; color: var(--ink-soft); }
+.lmap-main:has(#tg-open:not(:checked)) label[for="tg-open"] .tg-off, .lmap-main:has(#tg-dis:not(:checked)) label[for="tg-dis"] .tg-off,
+.lmap-main:has(#tg-unchecked:not(:checked)) label[for="tg-unchecked"] .tg-off, .lmap-main:has(#tg-setaside:not(:checked)) label[for="tg-setaside"] .tg-off,
+.lmap-main:has(#tg-limit:not(:checked)) label[for="tg-limit"] .tg-off, .lmap-main:has(#tg-bridge:not(:checked)) label[for="tg-bridge"] .tg-off { display: inline; }
+#tg-setaside:focus-visible ~ .lmap-toolbar label[for="tg-setaside"] { box-shadow: var(--focus); }
+.lmap-main:has(#tg-setaside:not(:checked)) :is(.mark-setaside, .mark-list li[data-status="set-aside"]),
+.lmap-main:has(#tg-unchecked:not(:checked)) .mark-list li[data-status="unchecked"] { display: none; }
+/* a long list starts with its first rows only, before the script runs, so thousands of rows are never laid out just to be hidden
+   (components/Capped.tsx). Without JavaScript every row shows. */
+@media (scripting: enabled) {
+  .capped-20:not([data-expanded]) .cap-list > :nth-child(n+21), .capped-10:not([data-expanded]) .cap-list > :nth-child(n+11) { display: none; }
+}
+/* the "Less sure" switch: the same rules as the switches above */
+.lmap-main:has(#tg-lesssure:not(:checked)) label[for="tg-lesssure"] { opacity: 1; text-decoration: none; border-style: dashed; background-color: transparent; color: var(--ink-soft); }
+.lmap-main:has(#tg-lesssure:not(:checked)) label[for="tg-lesssure"] .tg-off { display: inline; }
+#tg-lesssure:focus-visible ~ .lmap-toolbar label[for="tg-lesssure"] { box-shadow: var(--focus); }
+.lmap-main:has(#tg-lesssure:not(:checked)) :is(.mark-lesssure, .mark-list li[data-status="less-sure"]) { display: none; }
+.lp-sub strong { white-space: nowrap; }
+.home-map .map-note { margin: 10px 0 0; padding-inline: var(--s-3); }

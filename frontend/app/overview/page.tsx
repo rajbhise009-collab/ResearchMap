@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMeta } from "../../lib/meta";
-import { getSiteFacts } from "../../lib/data";
+import { getSiteFacts, siteTotals } from "../../lib/data";
 import { drawnTraces, kindCounts, latestEvents, libraryTiles, plural } from "../../lib/survey";
 import { cleanTitle } from "../../lib/text";
 import { longDate, STATUS } from "../../lib/records";
@@ -18,6 +18,7 @@ export const metadata: Metadata = pageMeta({
 
 export default function Overview() {
   const tiles = libraryTiles();
+  const total = siteTotals();
   const facts = getSiteFacts().libraries;
   const events = latestEvents(3);
   const open = drawnTraces();
@@ -25,7 +26,7 @@ export default function Overview() {
   return (
     <div className="overview">
       <PageHeader title="Where to start"
-        lede={<>Pick up where you left off, or open one of {tiles.length} libraries. Every count here comes from the published records.</>}
+        lede={<>Pick up where you left off, or open one of {total.libraries} libraries: {total.papers.toLocaleString("en")} papers, {total.fullText.toLocaleString("en")} of them read in full text and the rest from abstracts.</>}
         actions={<Link prefetch={false} className="btn btn-primary" href="/library/">Search a library</Link>} />
 
       <section className="pg-sec" aria-labelledby="ov-continue">

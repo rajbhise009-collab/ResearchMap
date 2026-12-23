@@ -6,7 +6,7 @@ export type KindKey = "open" | "real" | "limit" | "method";
 
 export const KINDS: Record<KindKey, { one: string; many: string; blurb: string }> = {
   open:   { one: "Open question", many: "Open questions",
-            blurb: "A paper said it needed studying. Nothing later in the library followed it up." },
+            blurb: "A paper said it needed studying. No later paper here was found to take it up." },
   real:   { one: "Disagreement", many: "Disagreements",
             blurb: "Two papers’ findings conflict; an AI audit during the build confirmed it (no person has reviewed it yet)." },
   limit:  { one: "Recurring limit", many: "Recurring limits",
@@ -23,7 +23,7 @@ export const KIND_OF_LANG: Record<string, KindKey> = {
   unfollowed_future_work: "open", disagreement: "real", unaddressed_limitation: "limit", method_transfer: "method",
 };
 /** The kinds in the order every page lists them. */
-export const KIND_ORDER: KindKey[] = ["open", "real", "limit", "method"];
+export const KIND_ORDER: KindKey[] = ["real", "open", "limit", "method"];
 
 /** "1 open question", "63 open questions" (lower case, for running text). */
 export function kindCount(n: number, key: KindKey): string {

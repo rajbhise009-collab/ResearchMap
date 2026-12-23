@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
 import dynamic from "next/dynamic";
-import type { TerrainData } from "../../lib/terrain";
+import { resultsOnly, type TerrainData } from "../../lib/terrain";
 import { asset } from "../../lib/basePath";
 import Glide from "./Glide";
 import Odometer from "./Odometer";
@@ -32,7 +32,7 @@ export default function HomeMapPills({ libs, active }: { libs: MapLib[]; active:
     let d = cache.current.get(next) ?? null;
     if (!d && next !== active) {
       setBusy(next);                                   // the pill shows it is working until the map arrives
-      try { d = await fetch(asset(`/data/terrain/${next}.json`)).then((r) => (r.ok ? r.json() : null)); } catch { d = null; }
+      try { d = await fetch(asset(`/data/terrain/${next}.json`)).then((r) => (r.ok ? r.json() : null)).then((t) => t && resultsOnly(t)); } catch { d = null; }
       setBusy(null);
       if (!d) return;
       cache.current.set(next, d);

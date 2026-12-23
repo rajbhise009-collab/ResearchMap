@@ -39,7 +39,7 @@ def test_backfill_records_provenance_and_says_unknown_where_nothing_was_recorded
         "https://doi.org/10.1/x", "abstract", "gemini:gemini-3.6-flash", "abc123", "2026-10-01T00:00:00Z", "machine")
     assert c["source_sentence"] == "unknown" and c["evidence_note"] == "The model's note."
     res = r["result:lib/opp-x"]
-    assert res["audit"] == "human-audited" and res["audit_verdict"] == "genuine"
+    assert res["audit"] == "ai-audited" and res["audit_verdict"] == "genuine"
     assert res["model"].startswith("none") and res["paper_ids"] == ["openalex:W1", "openalex:W2"]
     assert "result:lib/opp-gone" not in r                     # a retired page keeps its last version only
 

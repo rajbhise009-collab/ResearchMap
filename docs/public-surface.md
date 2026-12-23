@@ -17,7 +17,7 @@ build).
 | `robots.txt`, `sitemap.xml` | search-engine indexing of the pages |
 | `prefetch.js` | warms the library list before the page script runs |
 | `data/libraries.json`, `data/site-facts.json`, `data/language.json` | library list, the facts and wording every page shows |
-| per library (`data/` for the default, `data/library/<slug>/` for the rest): `opportunities.json`, `opportunity/<id>.json`, `papers.json`, `paper/<id>.json`, `stats.json`, `findings.json`, `search-index.json`, `language.json`, `meta.json`; plus `data/validation.json` (the method page) | what the pages fetch: results, their evidence trail, the papers behind them, the counts and caveats, the published findings, in-browser search |
+| per library (`data/` for the default, `data/library/<slug>/` for the rest): `opportunities.json`, `clues.json` (next steps partly taken up, or with too few later papers to judge; not counted), `opportunity/<id>.json`, `papers.json`, `paper/<id>.json`, `stats.json`, `findings.json`, `search-index.json`, `language.json`, `meta.json`; plus `data/validation.json` (the method page) | what the pages fetch: results, their evidence trail, the papers behind them, the counts and caveats, the published findings, in-browser search |
 
 The paper files carry the paper's title, year, venue, DOI, abstract (from
 OpenAlex) and the claims, methods, limitations and future-work items

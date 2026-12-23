@@ -3,6 +3,8 @@
 // vocabulary every page uses. Build time only.
 import fs from "fs";
 import path from "path";
+import { pairName, slugOf } from "./pairNames";
+import { isLessSure } from "./pairTitle";
 
 const DATA = path.join(process.cwd(), "public", "data");
 function readJson<T>(rel: string, fallback: T): T {
@@ -33,11 +35,23 @@ export function getLabelsSummary(): LabelsSummary {
                                                           validated: 0, counts: {} });
 }
 
+/** A pair named by its two papers no longer needs the data's own full line (tooltips and map labels would show that instead). */
+function named<T extends { title: string; title_full?: string }>(r: T, slug: string): T {
+  const title = pairName(slug, r.title);
+  return title === r.title ? r : { ...r, title, title_full: undefined };
+}
+let records: RecordSummary[] | null = null;
 export function getRecords(): RecordSummary[] {
-  return readJson<{ items: RecordSummary[] }>("questions/index.json", { items: [] }).items;
+  return records ??= readJson<{ items: RecordSummary[] }>("questions/index.json", { items: [] }).items
+    .map((r) => named(r, slugOf(r.result_path)));
 }
 export function getRecord(qid: string): QuestionRecord {
-  return readJson<QuestionRecord>(`questions/${qid}.json`, null as unknown as QuestionRecord);
+  const r = readJson<QuestionRecord>(`questions/${qid}.json`, null as unknown as QuestionRecord);
+  return r && named(r, r.result_slug);
+}
+/** The records that have a share image of their own (tools/og/make_record_images.py). */
+export function hasShareImage(qid: string): boolean {
+  return fs.existsSync(path.join(process.cwd(), "public", "og", "q", `${qid}.jpg`));
 }
 export function recordForResult(slug: string): string | null {
   const m = readJson<Record<string, string>>("questions/by-result.json", {});
@@ -52,7 +66,7 @@ import { STATUS, type StatusKey } from "./status";
 export { STATUS };
 export type { StatusKey };
 
-export function statusOf(r: Pick<RecordSummary, "kind" | "status" | "verdict">, history?: HistoryEvent[]): StatusKey {
+export function statusOf(r: Pick<RecordSummary, "kind" | "status" | "verdict" | "title">, history?: HistoryEvent[]): StatusKey {
   if (r.status === "no longer listed") {
     const last = [...(history || [])].reverse().find((e) => e.event === "status changed");
     const d = (last?.detail || "").toLowerCase();
@@ -62,6 +76,7 @@ export function statusOf(r: Pick<RecordSummary, "kind" | "status" | "verdict">, 
   }
   if (r.kind === "disagreement") {
     if (r.verdict === "genuine") return "real";
+    if (isLessSure(r.verdict, r.title)) return "less-sure";
     if (r.verdict === "artifact" || r.verdict === "duplicate") return "set-aside";
     return "unchecked";
   }
@@ -81,7 +96,7 @@ export interface Accuracy {
   benchmark: { status: string; document: string; registration_commit: string; raters: string;
                rules: Array<{ rule: string; measure: string; passes_if: string }> };
   lead_churn: null | { before: Record<string, string>; after: Record<string, string>; runs?: unknown[] };
-  disagreement_audit: { audited: number; by_verdict: Record<string, number>; genuine_share: number | null;
+  disagreement_audit: { audited: number; by_verdict: Record<string, number>; genuine_share: number | null; less_sure: number;
                         basis?: string; not_expert_review?: boolean };
   method_transfer_confirmations: { checked: number; by_verdict: Record<string, number>; worth_a_look_share: number | null };
   measurements: Array<{ id: string; what: string; method: string; measured_on: string; source: string;

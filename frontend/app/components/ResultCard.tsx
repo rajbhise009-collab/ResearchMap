@@ -21,7 +21,7 @@ export function GapResult({ gap, readMore }: { gap: GapDoc; readMore: string }) 
   const weak = c.strength === "Unverified lead";
   const href = `/gap/${gap.slug}/`;
   const qid = useRecordFor(href);
-  const status = statusForResult(c.kind_id, c.verdict);
+  const status = statusForResult(c.kind_id, c.verdict, c.headline);
   return (
     <article className={weak ? "result is-weak" : "result"}>
       <div className="result-head">

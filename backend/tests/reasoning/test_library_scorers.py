@@ -11,6 +11,7 @@ import pytest
 
 from backend.app.api.contradiction_titles import VERDICT_WORDS
 from backend.app.api.library_cards import scorer_cards, scorer_plan
+from backend.app.reasoning import library_corpus as LC
 from backend.app.reasoning import run_library_scorers as RS
 
 REPO = Path(__file__).resolve().parents[3]
@@ -34,8 +35,8 @@ def test_cards_unique_topic_titles_no_verdict_words(slug):
 
 
 def test_orphaned_future_work_runs_only_with_matcher_output(tmp_path, monkeypatch):
-    from backend.app.api import library_cards as LC
-    monkeypatch.setattr(LC, "DOMAINS", tmp_path)
+    from backend.app.api import library_cards
+    monkeypatch.setattr(library_cards, "DOMAINS", tmp_path)
     (tmp_path / "x" / "reasoning").mkdir(parents=True)
     run, skipped = scorer_plan("x")
     assert "orphaned_future_work" not in run and "orphaned_future_work" in skipped
@@ -101,3 +102,51 @@ def test_batch_driver_saves_state_and_never_repays(tmp_path, monkeypatch):
     # restart with the saved state: no new submit, no new billing
     raw2, _ = RS._run_batch("x", "hole_confirm", prompts, client=fake)
     assert fake.submits == 1 and len(SpendLedger.load()._read().entries) == n_entries
+
+
+# ---- limits named in several ways, and the two uncounted lists ----------------
+
+def _synonyms():
+    return json.loads((REPO / "config" / "limitation-synonyms.json").read_text())
+
+
+def test_a_name_belongs_to_one_group_and_published_names_are_never_merged_away():
+    d = _synonyms()
+    names = [n for g, others in d["groups"].items() for n in (g, *others)]
+    assert len(names) == len(set(names))
+    for slug, live in d["published_names"].items():
+        m = LC.limitation_names(slug)
+        assert live and not set(live) & set(m), slug          # its page keeps its own papers
+        assert not set(m.values()) & set(m), slug             # one step: no chains
+    assert LC.limitation_names("llm-calibration") == {}
+    m = LC.limitation_names("ultra-processed-foods-health")   # the published name stands for the group
+    assert m["sample-representativeness"] == "sampling-representativeness"
+    assert LC.limitation_names("a-new-library")["sampling-representativeness"] == "sample-representativeness"
+
+
+def test_merging_names_changes_no_stored_extraction_and_keeps_every_published_limit():
+    from backend.app.reasoning.scorers import score_persistent_limitations
+    slug = "stereotype-threat"
+    rc = LC.load_library_corpus(slug)
+    raw = {l.id: l.normalized_category for e in rc._loaded.extractions.values() for l in e.limitations}
+    m = LC.limitation_names(slug)
+    assert all(l.normalized_category == m.get(raw[l.id], raw[l.id]) for l, _p in rc.own_limitations)
+    assert any(l.normalized_category != raw[l.id] for l, _p in rc.own_limitations)
+    for o in score_persistent_limitations(rc):
+        assert len(o.supporting_paper_ids) >= 3               # the three-paper rule is unchanged
+
+
+def test_uncounted_leads_are_neither_results_nor_called_open():
+    from backend.app.api.clues import next_step_clues
+    from backend.app.reasoning.scorers import orphan_evaluation
+    slug = "stereotype-threat"
+    rc = LC.load_library_corpus(slug)
+    c, ev = next_step_clues(rc), orphan_evaluation(rc)
+    ids = [r["id"] for r in c["partly"] + c["too_few"]]
+    assert ids and len(ids) == len(set(ids))
+    assert not [i for i in ids if ev[i]["shown"]]             # never also an open question
+    assert not set(ids) & LC.fw_unclear(slug)
+    assert all(r["near"] < 5 for r in c["too_few"]) and all(b["found"] for r in c["partly"] for b in r["by"])
+    pub = REPO / "frontend/public/data/library" / slug
+    o = json.loads((pub / "opportunities.json").read_text())
+    assert o["total"] == len(o["items"]) and o["clues"] == {k: len(c[k]) for k in ("partly", "too_few")}

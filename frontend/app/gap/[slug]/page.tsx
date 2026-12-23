@@ -1,3 +1,4 @@
+import { pairName } from "../../../lib/pairNames";
 import "../../components/pages.css";   // styles for every page except home (first paint)
 import "../../components/launch.css";
 import type { Metadata } from "next";
@@ -26,7 +27,7 @@ export function generateStaticParams() {
 }
 
 interface GapRecord {
-  consumer: { headline: string; kind: string; paper_count?: number };
+  consumer: { headline: string; headline_full?: string; kind: string; paper_count?: number };
   supporting_papers?: unknown[];
   a_paper_id?: string; b_paper_id?: string; a_text?: string; b_text?: string;
   evidence_trail?: Array<{ kind: string; paper_id?: string | null; text?: string | null }>;
@@ -40,11 +41,18 @@ function distinguisher(slug: string): string {
   return recordForResult(slug) ?? createHash("sha1").update(slug).digest("hex").slice(0, 6);
 }
 
+/** The result's own file; a pair nobody has checked is named by its two papers. */
+function readGap(lib: Parameters<typeof readFromLibrary>[0], slug: string): GapRecord {
+  const o = readFromLibrary<GapRecord>(lib, `opportunity/${slug}.json`);
+  const headline = pairName(slug, o.consumer.headline);
+  return headline === o.consumer.headline ? o : { ...o, consumer: { ...o.consumer, headline, headline_full: undefined } };
+}
+
 // Built from data at build time: the owning library's own record.
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const lib = primaryOwner("opportunity", params.slug);
   if (!lib) return {};
-  const o = readFromLibrary<GapRecord>(lib, `opportunity/${params.slug}.json`);
+  const o = readGap(lib, params.slug);
   const n = o.consumer.paper_count ?? o.supporting_papers?.length ?? (o.a_paper_id ? 2 : 0);
   const tail = lib.not_advice_note
     ? "Research-literature analysis, not dietary or medical advice."
@@ -65,7 +73,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 
 export default function GapDetail({ params }: { params: { slug: string } }) {
   const lib = primaryOwner("opportunity", params.slug);
-  const rec = lib ? readFromLibrary<GapRecord>(lib, `opportunity/${params.slug}.json`) : undefined;
+  const rec = lib ? readGap(lib, params.slug) : undefined;
   const change = rec?.status_change;
   const retraction = rec?.retraction_flag;
   const qid = recordForResult(params.slug);

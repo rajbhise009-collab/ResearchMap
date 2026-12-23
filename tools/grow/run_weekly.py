@@ -541,6 +541,10 @@ def removal_reason(slug: str, item_slug: str) -> str:
             return (f"open question answered: the later paper {r['to_paper_id'].split(':')[-1]} was judged to "
                     f"address it ({r['label']}); an open question a later paper addresses is no longer open "
                     "(docs/opportunity-criteria.md)")
+        from backend.app.api import retirement
+        why = retirement.left_out_reason(slug, fw)
+        if why:
+            return f"left out of the open questions after reading it: {why}"
         ev = _orphan_rules(slug).get(fw)
         if ev and not ev["shown"] and ev["rule"] == "too few later near papers":
             from backend.app.config import get_settings
@@ -558,6 +562,9 @@ def removal_reason(slug: str, item_slug: str) -> str:
             return f"method-transfer lead: its pair-level evidence no longer holds ({left['reason']})"
         return ("method-transfer candidates are recomputed every run from the library's paper clusters; "
                 "with the library's current papers this pair is no longer a candidate")
+    from backend.app.api import retirement
+    if retirement.limit_no_longer_met(slug, item_slug):
+        return retirement.LIMIT_REASON
     return UNEXPLAINED
 
 

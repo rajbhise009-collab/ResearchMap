@@ -88,22 +88,24 @@ def test_dedupe_appends_distinguisher_on_collision_only():
     assert out[2] == "Alcohol and stroke: ..."  # no collision ⇒ unchanged
 
 
-def test_diet_audit_produces_unique_titles():
-    """End-to-end: run the title maker over the real diet audit JSON and
-    confirm all genuine titles are unique and verdict-word-free."""
-    audit = json.loads((REPO_ROOT / "data" / "domains" / "diet-and-mortality"
-                        / "reasoning" / "contradiction_audit.json").read_text())
-    titles = []
-    for v in audit["verdicts"]:
-        t = make_title(v.get("topic"), v.get("a_text_starts", ""),
-                       v.get("b_text_starts", ""))
-        _assert_no_verdict_words(t)
-        titles.append(t)
-    # Within a library, titles need to be unique after dedupe. The audit
-    # includes a `duplicate` verdict whose topic deliberately says "restated",
-    # which already differentiates it from the earlier pair.
-    assert len(set(titles)) == len(titles), (
-        f"duplicate titles: {titles}")
+def test_audited_disagreements_have_unique_titles_in_every_library():
+    """End-to-end over the real audits: no title carries a verdict word, the first
+    diet audit's titles differ even before dedupe, and every genuine disagreement
+    has its own title, as published (dedupe_titles_both, the exporter's step)."""
+    seen_any = False
+    for p in sorted((REPO_ROOT / "data" / "domains").glob("*/reasoning/contradiction_audit.json")):
+        audit = json.loads(p.read_text())["verdicts"]
+        titles = [make_title(v.get("topic"), v.get("a_text_starts", ""), v.get("b_text_starts", "")) for v in audit]
+        for t in titles:
+            _assert_no_verdict_words(t)
+        if "diet-and-mortality" in str(p):
+            assert len(set(titles[:10])) == 10, titles[:10]
+        short = [x for x, _ in dedupe_titles_both([(t, v["reason"]) for t, v in zip(titles, audit)])]
+        genuine = [t for t, v in zip(short, audit) if v["verdict"] == "genuine"]
+        assert len(set(genuine)) == len(genuine), (p, [t for t in genuine if genuine.count(t) > 1])
+        assert not any(t.startswith("Two papers disagree on the finding") for t in genuine), p
+        seen_any = seen_any or bool(genuine)
+    assert seen_any
 
 
 # ---------------------------------------------------------------------------

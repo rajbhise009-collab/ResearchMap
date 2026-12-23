@@ -5,7 +5,7 @@ import path from "path";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getLibraries, readFromLibrary } from "../../../lib/data";
-import { getRecord, getRecords, longDate, plain, statusOf, STATUS } from "../../../lib/records";
+import { getRecord, getRecords, hasShareImage, longDate, plain, statusOf, STATUS } from "../../../lib/records";
 import { pageMeta, clip, clipTitle } from "../../../lib/meta";
 import { absUrl } from "../../../lib/site";
 import StatusLine from "../../components/StatusLine";
@@ -37,8 +37,8 @@ export function generateMetadata({ params }: { params: { id: string } }): Metada
     description: clip(`${KIND_LABEL[r.kind] ?? r.kind} in the ${lib?.name ?? r.library} library: status, dated history `
       + "and the papers behind it. A starting point to check against the papers, not a verdict.", 158),
     path: `/q/${r.qid}/`, librarySlug: r.library,
-    // a flag nobody has reviewed yet shares its library's image (tools/og/make_record_images.py)
-    ...(r.kind === "disagreement" && r.verdict === "unaudited" ? {} : { image: `/og/q/${r.qid}.jpg` }),
+    // a disagreement not found to be real shares its library's image, unless it already had its own (tools/og/make_record_images.py)
+    ...(r.kind === "disagreement" && r.verdict !== "genuine" && !hasShareImage(r.qid) ? {} : { image: `/og/q/${r.qid}.jpg` }),
   });
 }
 
@@ -89,6 +89,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
   const B = isDis && card?.b_paper_id && card.b_text ? { p: paperInfo(lib, widOf(card.b_paper_id)), t: plain(card.b_text) } : null;
   const src = isOpen && r.paper_ids[0] ? paperInfo(lib, r.paper_ids[0]) : null;
   const later = card?.component_scores?.near_later ?? null;
+  const compared = card?.compared_papers ?? null;
   const sinceYear = card?.supporting_papers?.[0]?.year ?? src?.year ?? null;
   const dateOf = (d?: string | null) => longDate(d ?? null);
   const checked = r.history.find((e) => /hand|checked|audit/i.test(e.event + " " + e.detail));
@@ -109,7 +110,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
             <StatusLine status={status} />
             <span className="muted">
               {isDis && r.verdict && r.verdict !== "unaudited" ? ` audited by AI against the abstracts during the build${checked?.date ? ` on ${dateOf(checked.date)}` : ""}`
-                : isOpen ? " no later paper here followed it up"
+                : isOpen ? " no later paper here was found to take it up"
                 : status === "unchecked" ? " flagged by code; not audited yet" : ""}
             </span>
           </p>
@@ -125,7 +126,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
             {last && <div><dt>Last change</dt><dd>{dateOf(last.date)}</dd></div>}
             <div><dt>{isOpen ? "Papers in the library" : "Papers behind it"}</dt><dd>{isOpen ? lib.n_papers : r.paper_ids.length}</dd></div>
             {isDis && card?.cites_both && <div><dt>Papers citing both</dt><dd>{card.cites_both.total.toLocaleString("en")}</dd></div>}
-            {isOpen && later != null && <><div><dt>Later papers that came close</dt><dd>{later}</dd></div><div><dt>Followed it up</dt><dd>0</dd></div></>}
+            {isOpen && later != null && <><div><dt>Later papers on close topics</dt><dd>{later}</dd></div>{compared != null && <div><dt>Closest, compared with it</dt><dd>{compared}</dd></div>}<div><dt>Found to follow it up</dt><dd>0</dd></div></>}
           </dl>
           <p className="record-meta-line small muted">Record <strong>{r.qid}</strong> · {KIND_LABEL[r.kind] ?? r.kind} · {lib.name}</p>
           <RecordActions qid={r.qid} title={plain(r.title)} papers={bibPapers} />
@@ -159,8 +160,10 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
               {later != null ? (
                 <>
                   <p className="dots" aria-hidden="true">{Array.from({ length: Math.min(later, 40) }, (_, i) => <i key={i} />)}</p>
-                  <p>{plural(later, "later paper")} in this library came close to the item. A language model read each pair and none of them was
-                    judged to take it up. Open here means no later paper in this library followed it up; it does not mean no one has.</p>
+                  <p>{plural(later, "later paper")} in this library worked on topics close to the item. {compared === 0
+                    ? "None had a finding close enough to its wording to compare with it."
+                    : compared != null ? `A language model read it against the ${plural(compared, "closest paper")}, one pair at a time, and none was judged to take it up.`
+                    : "A language model read it against the closest of them, one pair at a time, and none was judged to take it up."}{" "}Open here means we found no later paper in this library that took it up; it does not mean no one has.</p>
                 </>
               ) : <p>No later paper in this library was judged to take it up. Open here means within this library, not in the world.</p>}
               {fup && <p className="small muted">How reliable is the check? When it says a later paper takes up a question, a check of labelled pairs agreed in about {fup.pct} of 100
@@ -286,7 +289,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
                       it.input_source && it.input_source !== "unknown" ? `read from the ${it.input_source}` : null,
                       it.model && it.model !== "unknown" && !it.model.startsWith("none") ? `model ${it.model.replace(/^gemini:/, "")}` : null,
                       it.prompt_version && !["unknown", "not applicable"].includes(it.prompt_version) ? `prompt version ${it.prompt_version}` : null,
-                      it.audit === "human-audited" ? "checked by a person" : "not checked by a person",
+                      it.audit === "human-audited" ? "checked by a person" : it.audit === "ai-audited" ? "audited by AI, not by a person" : "not checked by a person",
                       `record version ${it.version}`,
                     ].filter(Boolean).join(" · ")}</dd>
                   </div>
@@ -296,7 +299,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
               <dl className="kv">
                 <dt>Made by</dt><dd>Deterministic code, from claims a language model extracted from the papers</dd>
                 <dt>Papers</dt><dd>{rows.map((p) => p.doi ? p.doi.replace(/^https?:\/\/doi\.org\//, "doi:") : p.wid).join("; ")}</dd>
-                <dt>Checked by a person</dt><dd>{isDis && r.verdict && r.verdict !== "unaudited" ? `yes (${r.verdict})` : "no"}</dd>
+                <dt>Checked by a person</dt><dd>{isDis && r.verdict && r.verdict !== "unaudited" ? "no; audited by AI" : "no"}</dd>
               </dl>
             )}
             {rows.some((p) => p.input_source !== "fulltext") && (

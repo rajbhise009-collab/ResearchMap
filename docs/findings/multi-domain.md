@@ -48,16 +48,16 @@ coverage.
 | library (shortlist settings) | shortlisted pairs | classified | flagged by classifier | AI-audited genuine | artifact | duplicate |
 |:--|--:|--:|--:|--:|--:|--:|
 | LLM calibration (frozen 2026-07; threshold 0.78, cap 10) | 437 | 437 | 2 | 0 | — | — |
-| Diet & mortality (threshold 0.80, cap 2) | 2761 | 406 | 78 | 5 | 2 | 3 |
+| Diet & mortality (threshold 0.80, cap 2) | 2761 | 406 | 78 | 23 | 36 | 19 |
 | ML fairness (threshold 0.80, cap 2) | 336 | 94 | 0 | 0 | — | — |
-| Nudges (threshold 0.80, cap 2) | 676 | 132 | 32 | 0 | — | — |
-| Social media & teens (threshold 0.80, cap 2) | 3520 | 748 | 375 | 2 | 3 | 1 |
-| Ego depletion (threshold 0.80, cap 2) | 1607 | 204 | 62 | 7 | 11 | 5 |
-| Growth mindset (threshold 0.80, cap 2) | 2701 | 625 | 218 | 0 | — | — |
-| Stereotype threat (threshold 0.80, cap 2) | 2103 | 476 | 228 | 0 | — | — |
-| Moderate drinking (threshold 0.80, cap 2) | 4660 | 775 | 422 | 0 | — | — |
-| Ultra-processed foods (threshold 0.80, cap 2) | 3651 | 665 | 281 | 0 | — | — |
-| Remote work (threshold 0.80, cap 2) | 2306 | 562 | 324 | 0 | — | — |
+| Nudges (threshold 0.80, cap 2) | 676 | 132 | 32 | 6 | 24 | 2 |
+| Social media & teens (threshold 0.80, cap 2) | 3520 | 748 | 375 | 25 | 333 | 17 |
+| Ego depletion (threshold 0.80, cap 2) | 1607 | 204 | 62 | 14 | 42 | 6 |
+| Growth mindset (threshold 0.80, cap 2) | 2701 | 625 | 218 | 20 | 195 | 3 |
+| Stereotype threat (threshold 0.80, cap 2) | 2103 | 476 | 228 | 32 | 185 | 11 |
+| Moderate drinking (threshold 0.80, cap 2) | 4660 | 775 | 422 | 32 | 358 | 32 |
+| Ultra-processed foods (threshold 0.80, cap 2) | 3651 | 665 | 281 | 21 | 242 | 18 |
+| Remote work (threshold 0.80, cap 2) | 2306 | 562 | 324 | 43 | 268 | 13 |
 <!-- /gen:yield -->
 
 The hand-audited columns are the project builder's own reading against the
@@ -96,6 +96,9 @@ rather than deleted. They are not counted in the table above.
 | 9 | duplicate | triglycerides / coronary heart disease — EPIC-Norfolk estimate (duplicate) | `W1976428272` vs `W2127427274` | Same paper pair and same finding as the triglyceride pair above; the EPIC-Norfolk estimate is one component of Sarwar 2006's pooled result. |
 | 10 | duplicate | triglycerides / coronary heart disease — Reykjavik estimate (duplicate) | `W1976428272` vs `W2127427274` | Same paper pair and same finding as the triglyceride pair above; the Reykjavik estimate is one component of Sarwar 2006's pooled result. |
 <!-- /gen:diet-audit -->
+
+Pairs flagged after this audit are not in the table. They were audited by AI
+on 2026-12-23, and each one's page on the site gives its verdict and reason.
 
 All verdicts are the builder's hand review against the source abstracts,
 not expert review. The expert-review packet in
@@ -226,16 +229,16 @@ reputational grounds that meta-analyses in this field famously disagree.
 | library | predictor contested score | AI-audited confirmed contradictions |
 |:--|--:|--:|
 | LLM calibration | 0.818 (high) | 0 |
-| Diet & mortality | 0.44 (moderate) | 5 |
+| Diet & mortality | 0.44 (moderate) | 23 |
 | ML fairness | 0.667 (high) | 0 |
-| Nudges | 0.504 (moderate) | 0 |
-| Social media & teens | 0.833 (high) | 2 |
-| Ego depletion | 0.5 (moderate) | 7 |
-| Growth mindset | 0.465 (moderate) | 0 |
-| Stereotype threat | 0.585 (moderate) | 0 |
-| Moderate drinking | 0.577 (moderate) | 0 |
-| Ultra-processed foods | 0.72 (high) | 0 |
-| Remote work | 0.741 (high) | 0 |
+| Nudges | 0.504 (moderate) | 6 |
+| Social media & teens | 0.833 (high) | 25 |
+| Ego depletion | 0.5 (moderate) | 14 |
+| Growth mindset | 0.465 (moderate) | 20 |
+| Stereotype threat | 0.585 (moderate) | 32 |
+| Moderate drinking | 0.577 (moderate) | 32 |
+| Ultra-processed foods | 0.72 (high) | 21 |
+| Remote work | 0.741 (high) | 43 |
 <!-- /gen:predictor -->
 
 On these three libraries the predictor's ordering does not match the
@@ -437,16 +440,16 @@ translation as LLM calibration (`backend/app/api/library_cards.py`,
 | library | disagreements kept after checking | recurring limitations | method-transfer leads | unfollowed questions | set aside after checking | total results |
 |:--|--:|--:|--:|--:|--:|--:|
 | LLM calibration | 0 | 1 | 2 | 63 | 10 | 66 |
-| Diet & mortality | 5 | 9 | 0 | 9 | 73 | 23 |
-| ML fairness | 0 | 3 | 0 | 71 | 6 | 74 |
-| Nudges | 0 | 2 | 0 | 8 | 32 | 10 |
-| Social media & teens | 2 | 15 | 0 | 27 | 373 | 44 |
-| Ego depletion | 7 | 2 | 0 | 2 | 55 | 11 |
-| Growth mindset | 0 | 4 | 0 | skipped (budget) | 218 | 4 |
-| Stereotype threat | 0 | 0 | 0 | skipped (budget) | 228 | 0 |
-| Moderate drinking | 0 | 8 | 0 | skipped (budget) | 422 | 8 |
-| Ultra-processed foods | 0 | 4 | 0 | skipped (budget) | 281 | 4 |
-| Remote work | 0 | 2 | 0 | skipped (budget) | 324 | 2 |
+| Diet & mortality | 23 | 17 | 0 | 29 | 55 | 69 |
+| ML fairness | 0 | 4 | 0 | 71 | 6 | 75 |
+| Nudges | 6 | 7 | 0 | 27 | 26 | 40 |
+| Social media & teens | 25 | 23 | 0 | 41 | 350 | 89 |
+| Ego depletion | 14 | 3 | 0 | 29 | 48 | 46 |
+| Growth mindset | 20 | 8 | 0 | 19 | 198 | 47 |
+| Stereotype threat | 32 | 3 | 0 | 15 | 196 | 50 |
+| Moderate drinking | 32 | 12 | 0 | 21 | 390 | 65 |
+| Ultra-processed foods | 21 | 10 | 0 | 20 | 260 | 51 |
+| Remote work | 43 | 8 | 0 | 14 | 281 | 65 |
 <!-- /gen:scorer-yields -->
 
 - **Persistent limitations** — free, code only, same minimum of 3

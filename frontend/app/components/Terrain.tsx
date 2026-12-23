@@ -22,12 +22,12 @@ const WORD: Record<TerrainMark["kind"], string> = {
 };
 
 /** A disagreement is drawn and worded by its STATUS (lib/status.ts), never by its kind: real = filled diamond,
- *  set aside = hollow diamond, not yet checked = dashed circle. Anything that is not known to be real or set aside
+ *  less sure or set aside = hollow diamond, not yet checked = dashed circle. Anything that is not known to be real or set aside
  *  counts as not yet checked. */
-export function disagreementStatus(m: Pick<TerrainMark, "status">): "real" | "set-aside" | "unchecked" {
-  return m.status === "real" || m.status === "set-aside" ? m.status : "unchecked";
+export function disagreementStatus(m: Pick<TerrainMark, "status">): "real" | "less-sure" | "set-aside" | "unchecked" {
+  return m.status === "real" || m.status === "less-sure" || m.status === "set-aside" ? m.status : "unchecked";
 }
-const DIS_WORD = { real: "Disagreement", "set-aside": "Disagreement, set aside", unchecked: "Disagreement, not yet checked" } as const;
+const DIS_WORD = { real: "Disagreement", "less-sure": "Disagreement, less sure", "set-aside": "Disagreement, set aside", unchecked: "Disagreement, not yet checked" } as const;
 /** The words a mark is announced with: tooltip, aria-label and the plain list. */
 export function markWord(m: TerrainMark): string {
   return m.kind === "disagreement" ? DIS_WORD[disagreementStatus(m)] : WORD[m.kind];
@@ -88,7 +88,7 @@ function Mark({ m, featured }: { m: TerrainMark; featured: boolean }) {
     glyph = <circle cx={a[0]} cy={a[1]} r="4" fill="var(--ink)" />;
   }
   // a not-yet-checked disagreement has its own class so the map's "Not yet checked" toggle can hide it on its own
-  const cls = dis === "unchecked" ? "mark-unchecked" : `mark-${m.kind}`;
+  const cls = dis === "unchecked" ? "mark-unchecked" : dis === "less-sure" ? "mark-lesssure" : dis === "set-aside" ? "mark-setaside" : `mark-${m.kind}`;
   return <a href={m.href} aria-label={label} className={`mark ${cls}`} data-mark={m.id} data-status={dis ?? m.status}><title>{label}</title>{glyph}</a>;
 }
 
@@ -173,11 +173,13 @@ export default function Terrain({ data, featured, animate = false, crop = false,
 /** The same marks as a plain list, for screen readers, phones and keyboards. Each row is linked to its mark on the map
  *  (hover and focus highlight both; see MapExplorer). */
 export function MarkList({ data, limit = 12 }: { data: TerrainData; limit?: number }) {
+  const waiting = (m: TerrainMark) => m.status === "unchecked" || m.status === "less-sure" || m.status === "set-aside";
+  const rows = [...data.marks.filter((m) => !waiting(m)).slice(0, limit), ...data.marks.filter(waiting).slice(0, limit)];
   return (
     <ul className="mark-list">
-      {data.marks.slice(0, limit).map((m) => (
-        <li key={m.id} data-mark={m.id}>
-          <a href={m.href} data-mark={m.id}><Glyph shape={markShape(m)} /><span title={m.title_full}><span className="sr-only">{markWord(m)}: </span>{m.title}</span></a>
+      {rows.map((m) => (
+        <li key={m.id} data-mark={m.id} data-status={m.status}>
+          <a href={m.href} data-mark={m.id} title={m.title_full}><Glyph shape={markShape(m)} /><span><span className="sr-only">{markWord(m)}: </span>{m.title}</span></a>
         </li>
       ))}
     </ul>

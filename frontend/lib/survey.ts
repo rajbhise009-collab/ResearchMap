@@ -1,5 +1,6 @@
 // Facts the Survey pages draw, read at build time from the exported data files. Nothing here is typed
 // by hand: every count, date and measured figure comes from public/data.
+import { waitingPairs } from "./pairTitle";
 import fs from "fs";
 import path from "path";
 import { getLibraries, getSiteFacts, readFromLibrary } from "./data";
@@ -25,6 +26,8 @@ export function paperInfo(lib: LibraryManifest, wid: string): PaperInfo {
 interface Card {
   gap_type?: string; a_paper_id?: string; b_paper_id?: string; a_text?: string; b_text?: string;
   component_scores?: { near_later?: number; years_unfollowed?: number };
+  /** Later papers actually read against an open question (the closest few); absent where it was not recorded. */
+  compared_papers?: number;
   supporting_papers?: Array<{ paper_id: string; year?: number | null; title?: string }>;
   cites_both?: { query_date: string; total: number; top: Array<{ wid: string; title?: string | null; year?: number | null;
                  cited_by_count?: number; venue?: string | null; doi?: string | null }> } | null;
@@ -70,7 +73,7 @@ export function followUpCheck(): FollowUp | null {
 // ---- the featured open question (drawn by code each week; not a ranking) -----------------
 
 export interface Featured {
-  record: QuestionRecord; lib: LibraryManifest; source: PaperInfo | null; sinceYear: number | null; later: number | null;
+  record: QuestionRecord; lib: LibraryManifest; source: PaperInfo | null; sinceYear: number | null; later: number | null; compared: number | null;
 }
 export function featuredOpen(): Featured | null {
   const h = readOptional<{ items: Array<{ slot: string; qid: string }> }>("highlights.json");
@@ -83,7 +86,7 @@ export function featuredOpen(): Featured | null {
   const src = card?.supporting_papers?.[0];
   return { record: rec, lib, source: rec.paper_ids[0] ? paperInfo(lib, rec.paper_ids[0]) : null,
            sinceYear: src?.year ?? (rec.paper_ids[0] ? paperInfo(lib, rec.paper_ids[0]).year : null),
-           later: card?.component_scores?.near_later ?? null };
+           later: card?.component_scores?.near_later ?? null, compared: card?.compared_papers ?? null };
 }
 
 // ---- the specimen disagreement ----------------------------------------------------------
@@ -111,7 +114,7 @@ export function specimens(): Specimen[] {
 
 // ---- the weekly log ---------------------------------------------------------------------
 
-export interface WeekEvent { date: string; qid: string; title: string; status: "open" | "partly" | "addressed" | "limit" | "real" | "set-aside" | "unchecked" | "gone";
+export interface WeekEvent { date: string; qid: string; title: string; status: "open" | "partly" | "addressed" | "limit" | "real" | "less-sure" | "set-aside" | "unchecked" | "gone";
                             label: string; line: string; library: string; titleFull?: string; more?: number }
 /** Events that change the record but not its status: named for what they are, drawn with the status the record has now. */
 const OTHER_EVENTS: Record<string, string> = { label: "Label updated", correction: "Correction noted", erratum: "Erratum noted",
@@ -136,15 +139,16 @@ export function latestEvents(n = 4, library?: string): WeekEvent[] {
       else if (rec.kind === "disagreement") {
         // status, not kind, decides the glyph: only a hand-checked real one is drawn as real
         const st = statusOf(rec);
-        status = st === "real" || st === "set-aside" ? st : "unchecked";
+        status = st === "real" || st === "less-sure" || st === "set-aside" ? st : "unchecked";
         label = status === "unchecked" ? "Flagged, not yet checked" : e.event === "first listed" ? "Newly listed" : "Checked";
       }
       evs.push({ date: e.date, qid: rec.qid, title: plain(rec.title), titleFull: rec.title_full ? plain(rec.title_full) : undefined, status, label, line: plain(e.detail), library: rec.library });
     }
   }
-  // newest first; on one date, a change in the evidence comes before housekeeping (a new label, a place in a queue)
+  // newest first; on one date, pairs set aside or not checked come last, and a change in the evidence comes before housekeeping (a new label, a place in a queue)
   const quiet = (e: WeekEvent) => Number(e.label === OTHER_EVENTS.label || e.label === OTHER_EVENTS["queued for review"]);
-  evs.sort((a, b) => b.date.localeCompare(a.date) || quiet(a) - quiet(b) || a.qid.localeCompare(b.qid));
+  const last = (e: WeekEvent) => Number(e.status === "unchecked" || e.status === "less-sure" || e.status === "set-aside");
+  evs.sort((a, b) => b.date.localeCompare(a.date) || last(a) - last(b) || quiet(a) - quiet(b) || a.qid.localeCompare(b.qid));
   if (library) return evs.slice(0, n);
   // across every library: the same change to many records of one library on one day is one line, with its count
   const groups = new Map<string, WeekEvent[]>();
@@ -200,7 +204,7 @@ export function methodSpecimen(): { slug: string; headline: string; lib: Library
 export function emptyCheck(): { library: string; classified: number } | null {
   for (const f of getSiteFacts().libraries) {
     const d = f.disagreement_check;
-    if (d && d.confirmed === 0 && d.classified > 0) return { library: f.name, classified: d.classified };
+    if (d && d.confirmed === 0 && d.classified > 0 && !waitingPairs(f)) return { library: f.name, classified: d.classified };
   }
   return null;
 }
@@ -238,6 +242,8 @@ export interface GapTraceData {
   later: number;
   /** Of those, how many work on closely related topics (the scorer's own count). Which ones they are is not published. */
   near: number;
+  /** Later papers actually read against it; null where it was not recorded. */
+  compared: number | null;
 }
 /** The published facts behind an open question, or null when one is missing or they do not agree with each other. */
 export function gapTrace(lib: LibraryManifest, slug: string, qid: string | null = null): GapTraceData | null {
@@ -251,7 +257,7 @@ export function gapTrace(lib: LibraryManifest, slug: string, qid: string | null 
   const years = Array.from({ length: last - year }, (_, i) => ({ year: year + 1 + i, n: all.get(year + 1 + i) ?? 0 }));
   const later = years.reduce((n, y) => n + y.n, 0);
   if (!later || near > later) return null;
-  return { slug, qid, question: plain(card.consumer?.headline ?? ""), lib, source: paperInfo(lib, widOf(src.paper_id)), year, years, later, near };
+  return { slug, qid, question: plain(card.consumer?.headline ?? ""), lib, source: paperInfo(lib, widOf(src.paper_id)), year, years, later, near, compared: card.compared_papers ?? null };
 }
 const yearsCache = new Map<string, Map<number, number>>();
 /** How many papers a library holds from each year. */

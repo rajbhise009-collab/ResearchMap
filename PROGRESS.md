@@ -47,6 +47,9 @@ Design and working fixes across the whole site; no data, no backend, no new URL 
 Home, Overview, Questions and the open-question result pages now show where each gap comes from (the gap trace; `docs/decisions.md`,
 2026-12-22). It reads published fields only; nothing is scored or picked by it.
 
+2026-12-23: the site puts its 5,023 different papers forward (most read from abstracts, and it says so), names each unchecked pair by its
+two papers, lists what stands first with the three kinds in turn, and no longer says "none was flagged" where flagged pairs are waiting (docs/decisions.md).
+
 Second pass the same day: one corner scale and one label for every button, less repeated text, and a bug fixed that is on the live site:
 in the dark theme, words typed into the home search box were cream on white (a leftover rule in `records.css`).
 

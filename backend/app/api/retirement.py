@@ -129,6 +129,44 @@ def _orphan_rule(slug: str, fw_id: str) -> dict | None:
         return None
 
 
+def left_out_reason(slug: str, fw_id: str, root: Path | None = None) -> str | None:
+    """Why a next step was left out of the open questions after reading it."""
+    p = _domain(slug, root) / "reasoning" / "fw_unclear.json"
+    return json.loads(p.read_text())["items"].get(fw_id) if p.exists() else None
+
+
+def _cause_withdrawn(slug: str, item_slug: str, rec: dict, root: Path | None) -> bool:
+    """True when the page says a later paper took the question up, and that
+    pair has since been read again and no longer counts."""
+    m = re.search(r"-orphan-(openalex)-(w\d+)-(f\d+)$", item_slug)
+    p = _domain(slug, root) / "reasoning" / "fw_addressals.jsonl"
+    if not m or rec["status"] not in (PARTLY_ADDRESSED, NOW_ADDRESSED) or not p.exists():
+        return False
+    pair = (f"{m.group(1)}:{m.group(2).upper()}:{m.group(3)}", f"openalex:{rec['cause_paper_ids'][0]}")
+    rows = (json.loads(ln) for ln in p.read_text().splitlines() if ln.strip())
+    return any((r["future_work_id"], r["to_paper_id"]) == pair and r["label"] == "not_addressed" for r in rows)
+
+
+LIMIT_REASON = ("It no longer meets the three-paper rule. Papers name the same limit in different ways, and the names "
+                "were compared again: fewer than three independent papers here describe this limit in the same sense "
+                "under this name.")
+
+
+def limit_no_longer_met(slug: str, item_slug: str) -> bool:
+    """True when a recurring limit left because the three-paper rule, run on
+    the library as it is now, does not return its name."""
+    m = re.search(r"-persist-(.+)$", item_slug)
+    if not m:
+        return False
+    from backend.app.reasoning.library_corpus import load_library_corpus
+    from backend.app.reasoning.scorers import score_persistent_limitations
+    try:
+        found = score_persistent_limitations(load_library_corpus(slug))
+    except FileNotFoundError:      # no corpus: no rule can explain it
+        return False
+    return f"opp:persist:{m.group(1)}" not in {o.id for o in found}
+
+
 def _wids(item_slug: str) -> list[str]:
     return [w.upper() for w in re.findall(r"w\d{5,}", item_slug.lower())]
 
@@ -161,6 +199,10 @@ def result_status(slug: str, item_slug: str, root: Path | None = None) -> dict:
                     "reason": f"A later paper in the library, {to}, was judged to "
                               f"{'partly address' if partial else 'address'} this open question, "
                               "so it is no longer listed as open."}
+        why = left_out_reason(slug, fw, root)
+        if why:
+            return {"status": SET_ASIDE, "cause_paper_ids": [m.group(2).upper()],
+                    "reason": f"This next step was left out of the open questions. {why}"}
         ev = _orphan_rule(slug, fw)
         if ev and not ev.get("shown") and ev.get("rule") == "too few later near papers":
             return {"status": SET_ASIDE, "cause_paper_ids": [m.group(2).upper()],
@@ -178,6 +220,8 @@ def result_status(slug: str, item_slug: str, root: Path | None = None) -> dict:
         return {"status": SET_ASIDE, "cause_paper_ids": wids,
                 "reason": "Method-transfer leads are recomputed from the library's paper clusters whenever "
                           "papers are added. With the library's current papers, this pair is no longer a lead."}
+    elif limit_no_longer_met(slug, item_slug):
+        return {"status": SET_ASIDE, "cause_paper_ids": wids, "reason": LIMIT_REASON}
     return {"status": NO_LONGER_LISTED, "cause_paper_ids": wids,
             "reason": "This result is no longer in the list and no recorded rule explains why yet. "
                       "It is under review; this page stays."}
@@ -235,6 +279,12 @@ def retire_dir(slug: str, directory: Path, keep: set[str], kind: str, *,
         st = result_status(slug, f.stem, root) if kind == "result" else paper_status(slug, f.stem, root)
         bucket[f.stem] = {"date": today(), **st, "record": rec}
     for stem, r in bucket.items():
+        if kind == "result" and r["status"] == NO_LONGER_LISTED:   # under review: say why once a rule explains it
+            st = result_status(slug, stem, root)
+            if st["status"] != NO_LONGER_LISTED:
+                r.update(st)
+        elif kind == "result" and _cause_withdrawn(slug, stem, r, root):
+            r.update({"date": today(), **result_status(slug, stem, root)})
         rec = _current_caveats(r["record"], library_papers) if kind == "result" else r["record"]
         out = {**rec, "status_change": status_block(r)}
         (directory / f"{stem}.json").write_text(json.dumps(out))

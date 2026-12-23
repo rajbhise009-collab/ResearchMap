@@ -48,6 +48,7 @@ export default function GapTrace({ t, sourceLink = true }: { t: GapTraceData; so
       <dl className="gt-facts">
         <div><dt>later papers in this library, {per === 1 ? "one dot each" : `up to ${per} to a dot`}</dt><dd className="mono">{t.later}</dd></div>
         <div><dt>on closely related topics</dt><dd className="mono">{t.near}</dd></div>
+        {t.compared != null && <div><dt>closest ones, compared with it</dt><dd className="mono">{t.compared}</dd></div>}
         <div className="gt-zero"><dt>found to take it up</dt><dd className="mono">0</dd></div>
       </dl>
       <p className="gt-scope small">Checked only within this library&rsquo;s {t.lib.n_papers} papers. Someone outside them may have answered it.</p>

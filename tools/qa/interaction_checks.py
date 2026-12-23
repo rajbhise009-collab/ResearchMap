@@ -124,13 +124,13 @@ def main(argv: list[str]) -> int:
                 # ---- map and list in sync, selection in the URL ---------------------------------------------------------
                 pg.goto(base + pages["library"])
                 pg.wait_for_timeout(1400)
-                marks = pg.locator("svg.terrain a.mark")
+                marks = pg.locator("svg.terrain a.mark:visible")
                 rec(marks.count() > 0 and pg.locator(".mapx-list li").count() > 0, f"{device} library: map and list are both there")
                 if not ph:
                     m = marks.nth(2)
                     mid = m.get_attribute("data-mark")
                     m.scroll_into_view_if_needed()
-                    m.hover(force=True)
+                    m.locator("[data-shape], circle, path").last.hover(force=True)      # an end of the mark: the middle of a pair is empty map
                     pg.wait_for_timeout(250)
                     hid = pg.evaluate("document.querySelector('svg a.mark.is-hover')?.getAttribute('data-mark')")
                     rec(bool(hid) and pg.locator(f".mapx-list li.is-hover[data-mark='{hid}']").count() == 1, "hovering a mark lights its list row", str(hid))
@@ -150,10 +150,10 @@ def main(argv: list[str]) -> int:
                     # select: the mark goes into the URL, the record opens, Back finds it highlighted
                     pg.goto(base + pages["library"])
                     pg.wait_for_timeout(1200)
-                    m = pg.locator("svg.terrain a.mark").nth(2)
+                    m = pg.locator("svg.terrain a.mark:visible").nth(2)
                     mid = m.get_attribute("data-mark")
                     m.scroll_into_view_if_needed()
-                    m.click(force=True)
+                    m.locator("[data-shape], circle, path").last.click(force=True)
                     pg.wait_for_timeout(1200)
                     rec("/q/" in pg.url, "clicking a mark opens its question record", pg.url)
                     pg.go_back()

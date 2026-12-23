@@ -2,6 +2,28 @@
 
 One entry per weekly growth run (newest first).
 
+## 2026-12-23
+
+- All 1,981 disagreements that were pending review now have a verdict, read by AI (Claude), not by a person: 202 real, 1,667 set aside, 112 duplicates. Every page is kept, with its verdict and reason.
+- The set-aside pairs were read a second time: 1,084 may still be a disagreement. All set-aside pairs except duplicates are listed under "Less sure" on each library's results page, and never counted.
+- In ten libraries, the suggested next steps with a closely worded later finding were compared with up to four of the closest later papers, by AI (Claude), not by a person: 3,732 pairs. Next steps marked partly taken up were then read twice more against a wider set of later papers. A match now counts only when the later paper reports a result on part of the next step; "still unclear" or advice does not count. Those with no such paper are listed. Open questions listed there: 117 -> 286. For some of them no later finding was close enough to compare, and their pages say so. Five libraries list them for the first time.
+- Open questions that a later paper took up, fully or in part, are no longer listed as open. Their pages stay, with a dated status line and the paper that caused it.
+- Open-question pages now say how many later papers were actually compared, not only how many are on close topics.
+- A question's age is now counted to the current year at most. Three libraries hold a paper dated 2027, which made questions from 2025 look two years old.
+- Recurring limits in ten libraries: 49 -> 95, about 84 of them different limits. The other 11 are second names for a limit already in the same library; their pages were live, so they stay. Papers name the same limit in many ways (21 names for "cross-sectional" alone), so few names reached the three-paper rule. Names whose sentences say the same thing are now counted together (`config/limitation-synonyms.json`). The three-paper rule is the same, and every limit already listed keeps its page. General ones are marked "Broadly worded".
+- Each library's results page now shows one section per kind: disagreements, open questions, recurring limits, methods that might transfer. Inside each, the ones we are surest of come first. The Questions page puts listed records first, the three kinds in turn.
+- New on each of the ten results pages, never counted: "More leads from the papers", with next steps a later paper partly took up, and next steps with too few later papers in the library to judge.
+- 514 suggested next steps that name nothing to study, or are advice on policy or practice, are not listed. Nor is one whose source paper carries another paper's abstract.
+- Recurring-limit pages now give the real years their papers cover (they printed a 0-1 score as "1 year"), and say so when we could read only the summaries.
+- Pages no longer say "checked by a person" for audits done by AI.
+- The citation date is the day the reader opens the page.
+- The home page, overview and footer now say how many different papers the site covers (5,023; a paper in two libraries counts once), and that most were read from their abstracts.
+- "Disagreement: less sure" is now a status of its own on every page and on each library's map, where less sure and set-aside pairs start switched off with their count shown.
+- A flagged pair without a title of its own is named by its two papers. Addresses and histories are unchanged.
+- Long lists show their first rows at once, with a button for the rest.
+- Search in the four largest libraries keeps answering if the connection drops after the page has loaded. It showed no results.
+
+
 ## 2026-12-22
 
 - diet-and-mortality: results shown 16 -> 23 (+7 new, -0 no longer shown); 68 flagged disagreements (not yet checked)

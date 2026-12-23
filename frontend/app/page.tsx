@@ -3,7 +3,8 @@ import Odometer from "./components/Odometer";
 import Terrain from "./components/Terrain";
 import HomeMapPills from "./components/HomeMapPills";
 import { getTerrain } from "../lib/terrainServer";
-import { getLanguage, getSiteFacts, getLibraries } from "../lib/data";
+import { resultsOnly } from "../lib/terrain";
+import { getLanguage, getSiteFacts, getLibraries, siteTotals } from "../lib/data";
 import { plain, longDate, getRecords, getRecord, STATUS } from "../lib/records";
 import {
   featuredOpen, specimens, kindCounts, followUpCheck, latestEvents, libraryTiles,
@@ -72,7 +73,7 @@ export default function Landing() {
   const feat = featuredOpen();
   const mapSlug = feat?.lib.slug ?? tiles[0]?.slug;
   const terrain = mapSlug ? getTerrain(mapSlug) : null;
-  const papers = facts.reduce((n, f) => n + f.papers, 0);
+  const total = siteTotals();
   const lastRun = latestEvents(1)[0]?.date ?? facts.map((f) => f.built).filter(Boolean).sort().slice(-1)[0];
   const fup = followUpCheck();
   const specs = specimens();
@@ -88,7 +89,6 @@ export default function Landing() {
   const other = traces.find((t) => t !== lead) ?? lead;
   const limit = limitSpecimen(), method = methodSpecimen();
   const maxPapers = Math.max(1, ...facts.map((f) => f.papers));
-  const tracked = getRecords().filter((r) => r.status === "listed").length;
   const capIcon = (href: string) => href === "/briefs/" ? icon(P.brief) : RESEARCH.find((x) => x.href === href)?.icon;
 
   return (
@@ -106,8 +106,8 @@ export default function Landing() {
         )}
         <p className="lp-kicker"><span className="live-dot" aria-hidden="true" />Find research questions nobody has answered yet.</p>
         <h1 id="home-h1" className="lp-h1">Understand the evidence.<br /> <span className="lp-h1-2">Uncover what the research misses.</span></h1>
-        <p className="lp-sub">Papers say what still needs studying. {site.siteName} collects those questions across a field, checks
-          whether any later paper in the library took them up, and links each one to the paper it came from.</p>
+        <p className="lp-sub">Papers say what still needs studying. {site.siteName} has read <strong>{total.papers.toLocaleString("en")} papers</strong> in {total.libraries} fields,
+          most from their abstracts. It collects the questions they leave open, checks whether any later paper in the library took them up, and links each one to the paper it came from.</p>
         <div className="lp-actions">
           <CtaButton href="/overview/" id="hero-cta" track="cta-explore-hero">Explore ResearchMap</CtaButton>
           <a className="lp-link" href="#how-it-works">See how it works</a>
@@ -175,9 +175,9 @@ export default function Landing() {
 
       {/* ---- 2. the scale, in four real numbers ---- */}
       <dl className="lp-stats" aria-label="What is mapped today">
-        <div><dt>Papers read</dt><dd className="mono"><Odometer value={papers} /></dd></div>
-        <div><dt>Fields mapped</dt><dd className="mono"><Odometer value={libs.length} /></dd></div>
-        <div><dt>Questions tracked</dt><dd className="mono"><Odometer value={tracked} /></dd></div>
+        <div><dt>Papers read<span className="lp-stat-note">{total.fullText.toLocaleString("en")} in full text, the rest from abstracts</span></dt><dd className="mono"><Odometer value={total.papers} /></dd></div>
+        <div><dt>Fields mapped</dt><dd className="mono"><Odometer value={total.libraries} /></dd></div>
+        <div><dt>Open questions found</dt><dd className="mono"><Odometer value={counts.open} /></dd></div>
         <div><dt>Last weekly redraw</dt><dd className="lp-date">{longDate(lastRun)}</dd></div>
       </dl>
 
@@ -235,15 +235,15 @@ export default function Landing() {
           <div className="home-map-frame">
             <div className="home-map-canvas">
               <div id="home-terrain" className="home-terrain">
-                <Terrain data={terrain} featured={feat?.record.qid} animate theme="chart" crop contoursId="home-contours" />
+                <Terrain data={resultsOnly(terrain)} featured={feat?.record.qid} animate theme="chart" crop contoursId="home-contours" />
               </div>
               <ul className="legend" aria-label="Map key">
                 <li><Glyph shape="circle" /> Open question</li>
                 <li><Glyph shape="diamond" /> Disagreement</li>
-                <li><Glyph shape={STATUS.unchecked.shape} /> {STATUS.unchecked.word}</li>
                 <li><Glyph shape="triangle" /> Recurring limit</li>
                 <li><Glyph shape="bridge" /> Might transfer</li>
               </ul>
+              <p className="map-note small muted">Flagged pairs that are less sure, set aside or not yet checked are on each library&rsquo;s own map.</p>
             </div>
             <div className="home-map-aside">
               <HomeMapPills active={mapSlug}
@@ -252,7 +252,7 @@ export default function Landing() {
                 <aside className="map-callout" aria-label="The featured open question">
                   <p className="callout-kind small"><Glyph shape="circle" /> {lead && lead.qid === feat.record.qid ? "The question at the top of this page, on the map" : `${feat.sinceYear ? `Open since ${feat.sinceYear}` : "Open question"}, pinned on the map`}</p>
                   <p className="lit callout-q">{plain(feat.record.title)}</p>
-                  <p className="small muted">{feat.later != null ? `${plural(feat.later, "later paper")} came close; none followed it up. ` : ""}
+                  <p className="small muted">{feat.later != null ? `${plural(feat.later, "later paper")} on close topics; none found to follow it up. ` : ""}
                     Picked by code each week; not a ranking.</p>
                   <Link prefetch={false} className="callout-link" href={`/q/${feat.record.qid}/`}>See the evidence</Link>
                 </aside>
@@ -317,7 +317,7 @@ export default function Landing() {
               <div className="proof">
                 <div className="proof-vis flow" aria-hidden="true">
                   <span className="flow-box">A paper&rsquo;s future-work line</span><span className="flow-arrow" />
-                  <span className="flow-box">Checked against {feat?.later != null ? plural(feat.later, "later paper") : "later papers"}</span>
+                  <span className="flow-box">Compared with {feat?.compared ? `the ${plural(feat.compared, "closest later paper")}` : "the closest later papers"}</span>
                   <span className="flow-arrow" /><span className="status"><Glyph shape="circle" /> Open</span>
                 </div>
                 <h3>Code decides, not a chatbot</h3>

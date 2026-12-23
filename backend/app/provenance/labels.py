@@ -56,10 +56,17 @@ KINDS = ("disagreement", "limitation", "open question", "lead", "finding")
 # What counts as a recorded machine check, by kind of result. Only checks that exist as data are listed; a check that
 # has not been run on anything (verifier v2, "is it still open beyond the library?", mocks only so far) is not here.
 MACHINE_CHECKS = {
-    "open question": "The two-stage matcher compared this future-work item with every later paper in the library "
-                     "(reasoning/fw_checked.json) and found none that addressed it. Papers outside the library "
-                     "are not checked.",
+    "open question": "The two-stage matcher compared this future-work item with the closest later papers in the "
+                     "library (up to four each time it ran) and found none that addressed it. Papers outside the "
+                     "library are not checked.",
+    "open question, AI-read": "Code picked the later papers in the library closest to this next step, and an AI (Claude, in "
+                              "a build session, not a person) compared it with the closest finding of up to four of them. "
+                              "None took it up. Papers outside the library are not checked.",
+    "open question, none close": "Code compared the wording of this next step with the findings of every later paper in the "
+                                 "library. None was close enough to be read as a pair, so no model or person has read one. "
+                                 "Papers outside the library are not checked.",
 }
+AI_READER = "claude"         # detector_model prefix of a pair an AI read in a build session (fw_addressals.jsonl)
 
 
 def label(name: str, why: str, since: str | None = None, pending_since: str | None = None) -> dict:
@@ -100,6 +107,11 @@ class Context:
             and "claude" not in str(who.get("name")).lower()
         fw = _read(dom / "fw_checked.json")
         self.fw_checked = set(fw["ids"]) if fw else None       # None: no check recorded for this library
+        ap = dom / "fw_addressals.jsonl"
+        pairs = [json.loads(l) for l in ap.read_text().splitlines() if l.strip()] if ap.exists() else []
+        self.fw_read = {r["future_work_id"] for r in pairs}
+        self.fw_ai_read = {r["future_work_id"] for r in pairs
+                           if str(r.get("detector_model") or "").startswith(AI_READER)}
         self.queue = queue if queue is not None else load_queue()
         self.slug = slug
 
@@ -121,10 +133,14 @@ def result_label(ctx: Context, card: dict) -> dict:
             why = (f"Reviewed by a named person on {ctx.audit_date}: {ctx.audit_basis}. Verdict: {_verdict(card)}. "
                    "Not an outside expert review.")
             return label(REVIEWED, why, since=ctx.audit_date)
-        why = (f"Audited by AI during build{f' on {ctx.audit_date}' if ctx.audit_date else ''} (Claude, in a build "
-               f"session, against the two papers' abstracts). Verdict: {_verdict(card)}. No person is recorded as "
+        own = card.get("audit") if isinstance(card.get("audit"), dict) else {}
+        when = own.get("date") or ctx.audit_date
+        how = ("from the two claims and the papers' titles" if str(own.get("basis") or "").startswith("claims")
+               else "against the two papers' abstracts")
+        why = (f"Audited by AI during build{f' on {when}' if when else ''} (Claude, in a build "
+               f"session, {how}). Verdict: {_verdict(card)}. No person is recorded as "
                "having reviewed it, so it is not Researcher-reviewed.")
-        return label(CHECKED, why, since=ctx.audit_date, pending_since=pend)
+        return label(CHECKED, why, since=when, pending_since=pend)
     if gap == "unfollowed_future_work" and ctx.fw_checked is not None:
         ids = [t.get("id") for t in card.get("evidence_trail") or [] if t.get("kind") == "future_work"]
         if not ids:                                       # the summary has no trail: the id is in the slug
@@ -132,7 +148,9 @@ def result_label(ctx: Context, card: dict) -> dict:
             m = re.search(r"-orphan-openalex-(w\d+)-(f\d+)$", card.get("slug") or "")
             ids = [f"openalex:{m.group(1).upper()}:{m.group(2)}"] if m else []
         if any(i in ctx.fw_checked for i in ids):
-            return label(CHECKED, MACHINE_CHECKS["open question"], pending_since=pend)
+            how = ("open question, AI-read" if any(i in ctx.fw_ai_read for i in ids)
+                   else "open question" if any(i in ctx.fw_read for i in ids) else "open question, none close")
+            return label(CHECKED, MACHINE_CHECKS[how], pending_since=pend)
     return label(GENERATED, DEFINITIONS[GENERATED], pending_since=pend)
 
 

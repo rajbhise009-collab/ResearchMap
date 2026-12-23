@@ -4,7 +4,7 @@
   "abstract_only": 548,
   "n_extractions": 548,
   "extraction_coverage_note": "Claims read from 548 of 548 papers.",
-  "zero_finding_note": "Zero here means none were found among the claim pairs checked so far. It does not mean none exist.",
+  "zero_finding_note": null,
   "disagreement_check_note": "The disagreement check has covered 91 of the 548 papers read. Claim pairs involving the other 457 are still pending (1744 pairs not yet checked).",
   "audit_doubts": [],
   "disagreement_check": {
@@ -206,29 +206,27 @@
     },
     "n_future_work_items": 140
   },
-  "n_confirmed_contradictions": 0,
+  "n_confirmed_contradictions": 43,
   "raw_flagged_contradictions": 324,
   "contradiction_audit": {
     "raw_flagged": 324,
-    "genuine": 0,
-    "artifact": 0,
-    "duplicate": 0,
-    "unaudited": 324,
-    "confirmed": 0
+    "genuine": 43,
+    "artifact": 268,
+    "duplicate": 13,
+    "unaudited": 0,
+    "confirmed": 43
   },
   "scorer_yields": {
-    "unresolved_contradictions": 0,
-    "persistent_limitations": 2,
-    "orphaned_future_work": 0,
+    "unresolved_contradictions": 43,
+    "persistent_limitations": 8,
+    "orphaned_future_work": 14,
     "structural_holes": 0,
     "structural_holes_substantive": 0
   },
-  "scorers_skipped": {
-    "orphaned_future_work": "seeing whether later papers took up each paper's suggested next steps needs a paid language-model pass that did not fit this run's budget, so open questions are not listed for this library yet"
-  },
+  "scorers_skipped": {},
   "core": 548,
   "peripheral": 0,
   "manifest_hash": null,
   "relationships": 324,
-  "note": "Multi-domain library \u2014 claims extracted from 548 of 548 papers. Scorers run: disagreement check (audited by AI during the build), persistent limitations, orphaned future work, structural holes. Skipped: orphaned future work."
+  "note": "Multi-domain library \u2014 claims extracted from 548 of 548 papers. Scorers run: disagreement check (audited by AI during the build), persistent limitations, orphaned future work, structural holes."
 }

@@ -35,7 +35,9 @@ via `saturating(n,k)=n/(n+k)` (n=k gives 0.5) or explicit clamps.
 - Persistent blend: `w_count=0.55, w_diversity=0.25, w_timespan=0.20` —
   count dominates (it is the criterion), diversity/time-span are secondary
   design signals.
-- `reason_orphan_min_years=2` — the doc's defensible default.
+- `reason_orphan_min_years=2` — the doc's defensible default. Age runs to the
+  newest paper's year, never past the current year (some papers carry next
+  year's date).
 - `reason_n_clusters=8`, `reason_weak_bridge_max_edges=2` — clustering knobs.
 - `reason_enable_disjoint_bridging=false`.
 
@@ -108,3 +110,15 @@ all papers** ≈ **$4.65 (batch) + ~$0.71 rerun ≈ $5.4**, over the current
   retrospective time-split test; nothing should be built on them before the
   human review this phase stops for. Do NOT tune against the seed corpus
   (planted answers).
+
+## Limits named in several ways (topic libraries, 2026-12-23)
+
+The reader names each limitation freely, so ten libraries held 1,706 own-work
+limitations under 1,223 names and few names reached the ≥3-paper floor.
+`config/limitation-synonyms.json` groups names whose sentences say the same
+thing; `library_corpus.limitation_names` applies it to copies when the corpus
+is loaded. Unchanged: the scorer, the floor, the stored extractions and
+llm-calibration. A name already published in a library keeps its own card and
+stands for its group there, so no published result moves. The groups were
+read by an AI, not by a person; near misses stay apart (a small sample is not
+an unrepresentative one). Grouped limits carry the `generic_category` caveat.

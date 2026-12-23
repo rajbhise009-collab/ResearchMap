@@ -80,8 +80,7 @@ UNVERIFIED = "Unverified lead"
 
 STRENGTH_MEANING = {
     STRONG: (
-        "Several independent papers point at this, and we could read their "
-        "full text to check."
+        "Several independent papers point at this."
     ),
     WORTH_A_LOOK: (
         "There is real evidence behind this, but it rests on a small number "
@@ -92,6 +91,10 @@ STRENGTH_MEANING = {
         "Treat it as a hint to investigate, not a finding."
     ),
 }
+
+# The same word on a result none of whose papers we could read in full.
+STRONG_SUMMARIES_ONLY = ("Several independent papers point at this. We could read only "
+                         "their summaries, not their full text.")
 
 STRENGTH_ORDER = {STRONG: 0, WORTH_A_LOOK: 1, UNVERIFIED: 2}
 
@@ -299,7 +302,15 @@ def caveats_for(card: dict[str, Any]) -> list[dict[str, str]]:
                 fill_n, m = fill, str(card["uncompared_papers"])
                 fill = lambda v: fill_n(v).replace("{m}", m).replace(  # noqa: E731
                     "Nothing in this library followed this up", "None of the papers we compared followed this up")
-            out.append({"code": code, **{k: fill(v) for k, v in t.items()}})
+            row = {k: fill(v) for k, v in t.items()}
+            if card.get("compared_papers") is not None:
+                row = {k: v.replace("Nothing in this library followed this up", "We found nothing in this library that "
+                                    "followed this up") for k, v in row.items()}
+            if code == "mixed_fidelity" and _cs(card, "n_fulltext") == 0:
+                row = {"label": "Based on summaries only",
+                       "text": row["text"].replace("For some of these papers we only had the summary",
+                                                   "For all of these papers we only had the summary")}
+            out.append({"code": code, **row})
     if is_hole and status:
         cs = CONFIRM_STATUS.get(status)
         if cs:
@@ -338,6 +349,52 @@ CATEGORY_OVERRIDES = {
     "prompt-sensitivity": "results change a lot depending on how you word the "
                           "prompt",
     "inference-latency": "too slow to run in real time",
+    # Names the topic libraries count under (config/limitation-synonyms.json).
+    "cross-sectional-design": "everyone was measured only once, so cause and effect stay unclear",
+    "observational-design-causality": "the study shows a link, not a cause",
+    "limited-statistical-power": "too little data to detect the effect reliably",
+    "self-report-measurement": "the measures rely on what people said about themselves",
+    "self-report-exposure-measurement": "how much people drank rests on their own reports",
+    "study-heterogeneity": "the studies being combined differ too much from each other",
+    "residual-confounding": "other differences between the groups may explain the result",
+    "measurement-error": "what people ate, drank or did was measured with error",
+    "short-follow-up-duration": "long-term effects are not known",
+    "sample-representativeness": "the people studied do not represent the wider population",
+    "sampling-representativeness": "the people studied do not represent the wider population",
+    "convenience-sampling": "the people studied were not chosen at random",
+    "population-generalizability": "only one kind of group was studied, so the result may not hold for others",
+    "single-site-sample": "all the data came from one organization, school or clinic",
+    "small-sample-single-site": "few people were studied, all in one place",
+    "geographic-scope": "only one or a few places were studied",
+    "wide-confidence-intervals": "the estimates are too imprecise to be sure of",
+    "small-effect-size": "the effects found were small",
+    "limited-study-count": "there are too few studies to draw on",
+    "no-empirical-validation": "the idea has not been tested with real data",
+    "lack-of-empirical-validation": "the framework still needs testing in practice",
+    "needs-replication": "other studies still need to check the finding",
+    "preliminary-evidence": "the evidence is only a first look",
+    "unexplained-mechanism": "why the effect happens is not known",
+    "unblinded-design": "the study was not blinded",
+    "sample-attrition": "some people dropped out before the end",
+    "low-response-rate": "many of the people asked did not reply",
+    "no-control-group": "there was no comparison group",
+    "low-certainty-evidence": "some of the evidence was rated low in certainty",
+    "low-evidence-quality": "little of the evidence was rated high in quality",
+    "selection-bias": "those who took part may differ from those who did not",
+    "publication-bias": "studies that found an effect may be more likely to be published",
+    "ecological-validity": "the test setting differs from real life",
+    "accuracy-fairness-tradeoff": "making the model fairer made it less accurate",
+    # Second names for a limit listed above; their pages were live before the
+    # names were merged, so they stay (published_names in the same file).
+    "sample-generalizability": "only one kind of group was studied, so the result may not hold for others",
+    "self-report-bias": "what people said about themselves may be wrong or biased",
+    "sampling-bias": "the way people were picked may have skewed the sample",
+    "cross-sectional-design-causality": "measured at one point in time, so causes cannot be shown",
+    "cross-sectional-design-no-causality": "a snapshot in time cannot show what causes what",
+    "cross-sectional-design-causal-inference": "one-time measurements cannot confirm a cause",
+    "modest-effect-size": "the effects found were modest",
+    "small-single-site-sample": "few people were studied, all in one place",
+    "unmeasured-confounding": "things that were not measured may explain the result",
 }
 
 
@@ -422,7 +479,13 @@ def why_it_surfaced(card: dict[str, Any]) -> str:
                 "said this needed studying."]
         if yrs:
             bits.append(f"That was {yrs} years ago.")
-        if near:
+        n = card.get("compared_papers")
+        if near and n is not None:
+            bits.append(f"Since then {near} later papers in this library worked on closely related topics. " + (
+                "None had a finding close enough to its wording to compare with it." if n == 0 else
+                "We compared it with the closest one, which did not take it up." if n == 1 else
+                f"We compared it with the {n} closest, and none of them took it up."))
+        elif near:
             bits.append(
                 f"Since then {near} later papers in this library worked on "
                 "closely related topics, and none of them took this up."
@@ -434,12 +497,12 @@ def why_it_surfaced(card: dict[str, Any]) -> str:
     if scorer == "persistent_limitations":
         n = _int(_cs(card, "n_independent"))
         ft = _int(_cs(card, "n_fulltext"))
-        span = _int(_cs(card, "timespan"))
+        years = re.search(r"independent papers \((\d{4})[–-](\d{4})\)", card.get("explanation", ""))
         who = f"{n} separate research teams" if n else "Several separate teams"
         s = (f"{who} each reported hitting this in their own work. They did not "
              "build on each other, so this is unlikely to be one group's bad luck.")
-        if span:
-            s += f" Their papers span {span} {'year' if span == 1 else 'years'}."
+        if years and years.group(1) != years.group(2):
+            s += f" Their papers run from {years.group(1)} to {years.group(2)}."
         if ft:
             s += (f" We could read {ft} of them in full, which is where teams "
                   "describe what actually went wrong.")
@@ -531,7 +594,8 @@ def consumer_card(card: dict[str, Any]) -> dict[str, Any]:
         "kind_short": k["short"],
         "kind_long": k["long"],
         "strength": s,
-        "strength_meaning": STRENGTH_MEANING[s],
+        "strength_meaning": STRONG_SUMMARIES_ONLY if s == STRONG and _cs(card, "n_fulltext") == 0
+                            else STRENGTH_MEANING[s],
         "why": why_it_surfaced(card),
         "caveats": caveats_for(card),
         "paper_count": len(card.get("supporting_papers", [])),

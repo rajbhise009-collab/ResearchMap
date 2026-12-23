@@ -256,7 +256,10 @@ def test_the_footer_names_the_right_library_in_the_static_html():
     name; everywhere else it states the whole collection (which library is shown there is only known in the browser)."""
     import json
     libs = json.loads((REPO / "frontend" / "public" / "data" / "libraries.json").read_text())["libraries"]
-    total = sum(l["n_papers"] for l in libs)
+    # a paper in two libraries counts once in the site's total (2026-12-23)
+    pub = REPO / "frontend" / "public"
+    total = len({p["wid"] for l in libs
+                 for p in json.loads((pub / l["snapshot_path"].strip("/") / "papers.json").read_text())["items"]})
     for l in libs:
         f = OUT / "library" / l["slug"] / "index.html"
         text = visible_text(f.read_text(errors="ignore"))
@@ -266,3 +269,12 @@ def test_the_footer_names_the_right_library_in_the_static_html():
     about = visible_text((OUT / "about" / "index.html").read_text(errors="ignore"))
     assert f"{total:,} papers in {len(libs)} libraries." in about
 
+
+
+def test_no_page_bakes_the_build_date_into_its_citation(pages):
+    """'Retrieved <date>' is filled in by the reader's browser. Built into the page it is wrong from the next day
+    on, and React reports a mismatch on every such page (daily health failed on it, 2026-12-20 to 22)."""
+    citing = [(p, t) for p, t in pages if "How to cite this page" in t]
+    assert citing, "no page carries the citation block"
+    baked = [str(p) for p, t in citing if re.search(r"Retrieved\s+\d{4}-\d{2}-\d{2}", t)]
+    assert not baked, baked[:5]

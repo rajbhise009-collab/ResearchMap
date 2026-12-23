@@ -1,4 +1,5 @@
-"""A share image (1200x630) for every question record except disagreements nobody has reviewed yet, rendered from the
+"""A share image (1200x630) for every question record except disagreements not found to be real (not reviewed yet, or
+set aside; an image already published is kept and kept up to date), rendered from the
 record's own data with the design tokens. Free; offline; system Chrome via
 Playwright, like make_og_images.py.
 
@@ -72,7 +73,7 @@ def what(r: dict, libs: dict, terrains: dict) -> dict:
     later = _later(lib, r) if r["kind"] == "open question" else None
     lines = [f"First seen {r.get('first_seen') or 'unknown'} · {r.get('events', 0)} dated event{'' if r.get('events', 0) == 1 else 's'}"]
     if r["kind"] == "open question":
-        lines.insert(0, (f"{later} later papers came close; none followed it up." if later is not None
+        lines.insert(0, (f"{later} later papers on close topics; none found to follow it up." if later is not None
                          else "No later paper in the library followed it up."))
     scope = f"Within the {name} library's {lib.get('n_papers', '')} papers".replace("  ", " ")
     return {"qid": r["qid"], "mark_status": st[0] if r["kind"] == "disagreement" else None, "eyebrow": f"{KIND.get(r['kind'], r['kind'])} · {scope}", "status": st,
@@ -91,11 +92,12 @@ def main(argv: list[str]) -> int:
     terrains = {p.stem: json.loads(p.read_text()) for p in TERRAIN.glob("*.json")}
     OUT.mkdir(parents=True, exist_ok=True)
     mp = OUT / "manifest.json"
-    old = json.loads(mp.read_text()) if mp.exists() and "--all" not in argv else {}
+    published = json.loads(mp.read_text()) if mp.exists() else {}
+    old = {} if "--all" in argv else published
     new, jobs = {}, []
     for r in recs:
-        if r["kind"] == "disagreement" and r.get("verdict") == "unaudited":
-            continue                      # thousands of unreviewed flags: the page uses its library's image until reviewed
+        if r["kind"] == "disagreement" and r.get("verdict") != "genuine" and r["qid"] not in published:
+            continue                      # thousands of unreviewed or set-aside flags: the page uses its library's image
         w = what(r, libs, terrains)
         h = hashlib.sha1(json.dumps([w, t, site, "site-2"], sort_keys=True).encode()).hexdigest()[:16]
         new[r["qid"]] = h

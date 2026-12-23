@@ -89,30 +89,61 @@
   "method": "offline replay of the weekly runs (tools/qa/replay_method_transfer.py), four growing libraries"
  },
  "disagreement_audit": {
-  "audited": 39,
+  "audited": 2020,
   "by_verdict": {
-   "genuine": 14,
-   "artifact": 16,
-   "duplicate": 9
+   "genuine": 216,
+   "artifact": 1683,
+   "duplicate": 121
   },
   "by_library": {
    "diet-and-mortality": {
-    "genuine": 5,
-    "artifact": 2,
-    "duplicate": 3
+    "genuine": 23,
+    "artifact": 36,
+    "duplicate": 19
+   },
+   "nudge-effectiveness": {
+    "artifact": 24,
+    "genuine": 6,
+    "duplicate": 2
    },
    "social-media-teen-mental-health": {
-    "artifact": 3,
-    "duplicate": 1,
-    "genuine": 2
+    "artifact": 333,
+    "duplicate": 17,
+    "genuine": 25
    },
    "ego-depletion": {
-    "genuine": 7,
-    "artifact": 11,
-    "duplicate": 5
+    "genuine": 14,
+    "artifact": 42,
+    "duplicate": 6
+   },
+   "growth-mindset": {
+    "artifact": 195,
+    "genuine": 20,
+    "duplicate": 3
+   },
+   "stereotype-threat": {
+    "artifact": 185,
+    "genuine": 32,
+    "duplicate": 11
+   },
+   "moderate-drinking-health": {
+    "artifact": 358,
+    "genuine": 32,
+    "duplicate": 32
+   },
+   "ultra-processed-foods-health": {
+    "artifact": 242,
+    "duplicate": 18,
+    "genuine": 21
+   },
+   "remote-work-productivity": {
+    "artifact": 268,
+    "duplicate": 13,
+    "genuine": 43
    }
   },
-  "genuine_share": 0.359,
+  "less_sure": 1084,
+  "genuine_share": 0.107,
   "basis": "builder's hand review against the source abstracts (venue, method, population, dose, outcome)",
   "not_expert_review": true
  },
