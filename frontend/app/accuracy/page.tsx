@@ -5,7 +5,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getAccuracy, getLabelsSummary, longDate } from "../../lib/records";
 import { pageMeta } from "../../lib/meta";
-import { getLibraries } from "../../lib/data";
+import { getLibraries, siteTotals } from "../../lib/data";
 
 export const metadata: Metadata = pageMeta({
   title: "Accuracy",
@@ -51,6 +51,7 @@ function AucPlot({ rows, narrow = false }: { rows: Array<{ ranking: string; auc:
 export default function AccuracyPage() {
   const a = getAccuracy();
   const lab = getLabelsSummary();
+  const total = siteTotals();
   const kinds = ["finding", "disagreement", "limitation", "open question", "lead"];
   const fullName = new Map(getLibraries().libraries.map((l) => [l.slug, l.name]));   // one name per library, everywhere
   const v = a.validation_v1;
@@ -150,9 +151,10 @@ export default function AccuracyPage() {
           <tbody>{a.coverage.libraries.map((l) => (
             <tr key={l.library}><th scope="row">{fullName.get(l.library) ?? l.name}</th><td>{l.papers}</td><td>{l.full_text}</td><td>{l.abstract_only}</td></tr>
           ))}
-            <tr className="total"><th scope="row">All libraries</th><td>{a.coverage.total.papers}</td>
-              <td>{a.coverage.total.full_text}</td><td>{a.coverage.total.abstract_only}</td></tr></tbody>
+            <tr className="total"><th scope="row">All libraries</th><td>{a.coverage.total.papers.toLocaleString("en")}</td>
+              <td>{a.coverage.total.full_text.toLocaleString("en")}</td><td>{a.coverage.total.abstract_only.toLocaleString("en")}</td></tr></tbody>
         </table>
+        {total.shared > 0 && <p className="small">{total.shared} of these are a paper counted in more than one library: {total.papers.toLocaleString("en")} different papers in all, {total.fullText.toLocaleString("en")} read in full text.</p>}
         <p className="small">Retractions: {a.paper_flags.retracted_openalex} paper flagged as retracted by OpenAlex
           (checked {longDate(a.paper_flags.retraction_checked_on)}).
           {a.paper_flags.crossref_events ? ` Crossref lists ${a.paper_flags.crossref_events} correction or update notices for papers in the libraries.` : ""}</p>

@@ -3,6 +3,7 @@
 // vocabulary every page uses. Build time only.
 import fs from "fs";
 import path from "path";
+import { pairName, slugOf } from "./pairNames";
 
 const DATA = path.join(process.cwd(), "public", "data");
 function readJson<T>(rel: string, fallback: T): T {
@@ -33,11 +34,14 @@ export function getLabelsSummary(): LabelsSummary {
                                                           validated: 0, counts: {} });
 }
 
+let records: RecordSummary[] | null = null;
 export function getRecords(): RecordSummary[] {
-  return readJson<{ items: RecordSummary[] }>("questions/index.json", { items: [] }).items;
+  return records ??= readJson<{ items: RecordSummary[] }>("questions/index.json", { items: [] }).items
+    .map((r) => ({ ...r, title: pairName(slugOf(r.result_path), r.title) }));
 }
 export function getRecord(qid: string): QuestionRecord {
-  return readJson<QuestionRecord>(`questions/${qid}.json`, null as unknown as QuestionRecord);
+  const r = readJson<QuestionRecord>(`questions/${qid}.json`, null as unknown as QuestionRecord);
+  return r && { ...r, title: pairName(r.result_slug, r.title) };
 }
 export function recordForResult(slug: string): string | null {
   const m = readJson<Record<string, string>>("questions/by-result.json", {});

@@ -61,8 +61,10 @@ export default function QuestionsClient({ items, libs, statuses }: {
       </form>
       <div className="list-toolbar">
       <p className="counts" aria-live="polite">
-        <strong>{shown.length} of {items.length} records</strong>
-        {Object.entries(counts).map(([k, n]) => <span key={k} className="status"><Glyph shape={STATUS[k as StatusKey].shape} />{statuses[k]}: {n}</span>)}
+        <strong>{shown.length.toLocaleString("en")} of {items.length.toLocaleString("en")} records</strong>
+        {Object.entries(counts).map(([k, n]) => <span key={k} className="status"><Glyph shape={STATUS[k as StatusKey].shape} />{statuses[k]}: {n.toLocaleString("en")}</span>)}
+        {(counts.unchecked ?? 0) > 0 && shown.length > counts.unchecked &&
+          <span className="counts-note">Flagged pairs that nobody has checked yet come last.</span>}
       </p>
         <ExportButtons name="researchmap-questions" rows={() => shown.map((i) => ({ record: i.qid, title: i.title, kind: i.kind,
           library: libName.get(i.library) ?? i.library, status: statuses[i.statusKey] ?? i.statusKey, first_seen: i.first_seen ?? "", link: `/q/${i.qid}/` }))} />

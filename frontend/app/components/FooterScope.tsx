@@ -15,10 +15,12 @@ import { useLibraries, useCurrentLibrary } from "./LibrarySwitcher";
 
 export interface FooterLib { slug: string; name: string; n_papers: number }
 
-export default function FooterScope({ prefix, suffix, libs }: {
+export default function FooterScope({ prefix, suffix, libs, total }: {
   prefix: string;
   suffix: string;
   libs: FooterLib[];
+  /** different papers on the whole site (one in two libraries counts once) */
+  total: number;
 }) {
   const manifest = useLibraries();
   const chosen = useCurrentLibrary(manifest);
@@ -26,7 +28,6 @@ export default function FooterScope({ prefix, suffix, libs }: {
   const pageLib = onPage ? libs.find((l) => l.slug === onPage) : undefined;
   const current = pageLib ?? chosen;
   if (!current) {
-    const total = libs.reduce((n, l) => n + l.n_papers, 0);
     return <>{`${prefix}: ${total.toLocaleString("en")} papers in ${libs.length} libraries. ${suffix}`}</>;
   }
   return <>{`${prefix}: ${current.n_papers} papers on ${current.name.toLowerCase()}. ${suffix}`}</>;

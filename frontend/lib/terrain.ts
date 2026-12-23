@@ -11,3 +11,6 @@ export interface TerrainData {
   regions: Array<{ x: number; y: number; label: string }>;
   marks: TerrainMark[];
 }
+
+/** The map without flagged pairs that are set aside or not checked yet: small maps have no switch for them (a library's own map has). */
+export const resultsOnly = (t: TerrainData): TerrainData => ({ ...t, marks: t.marks.filter((m) => m.status !== "unchecked" && m.status !== "set-aside") });

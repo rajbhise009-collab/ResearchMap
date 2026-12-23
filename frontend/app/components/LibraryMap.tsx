@@ -22,13 +22,15 @@ export default function LibraryMap({ slug }: { slug: string }) {
   const shortName = (l: { slug: string; name: string }) => facts.find((f) => f.slug === l.slug)?.short_name ?? l.name;
   const events = latestEvents(3, slug);
   // flagged by code, nobody has checked them by hand: their own toggle and count, never folded into the real ones
-  const unchecked = getRecords().filter((r) => r.library === slug && r.status === "listed" && statusOf(r) === "unchecked").length;
+  const nOf = (k: "unchecked" | "set-aside") => getRecords().filter((r) => r.library === slug && r.status === "listed" && statusOf(r) === k).length;
+  const unchecked = nOf("unchecked"), setAside = nOf("set-aside");
   const toggles = [
     { id: "open", n: tile.open, label: KINDS.open.many, shape: "circle" as const },
     { id: "dis", n: tile.real, label: KINDS.real.many, shape: "diamond" as const },
-    { id: "unchecked", n: unchecked, label: STATUS.unchecked.word, shape: STATUS.unchecked.shape },
     { id: "limit", n: tile.limits, label: KINDS.limit.many, shape: "triangle" as const },
     { id: "bridge", n: tile.methods, label: KINDS.method.many, shape: "bridge" as const },
+    { id: "unchecked", n: unchecked, label: STATUS.unchecked.word, shape: STATUS.unchecked.shape },
+    { id: "setaside", n: setAside, label: "Set aside", shape: STATUS["set-aside"].shape },
   ].filter((t) => t.n > 0);
   // The disagreement check ran and listed none: say so next to the counts, in the data's own words (this library only).
   const dis = fact?.results.find((r) => r.type === "unresolved_contradictions");
@@ -58,10 +60,10 @@ export default function LibraryMap({ slug }: { slug: string }) {
         <div className="lmap-main">
           {terrain ? (
             <>
-              {toggles.map((t) => <input key={t.id} type="checkbox" id={`tg-${t.id}`} className="tg" defaultChecked />)}
+              {toggles.map((t) => <input key={t.id} type="checkbox" id={`tg-${t.id}`} className="tg" defaultChecked={t.id !== "unchecked" && t.id !== "setaside"} />)}
               <div className="lmap-toolbar" role="group" aria-label="Show or hide kinds of mark">
                 {toggles.map((t) => (
-                  <label key={t.id} htmlFor={`tg-${t.id}`} className="tg-label"><Glyph shape={t.shape} /> {t.label} <span className="tnum">{t.n}</span></label>
+                  <label key={t.id} htmlFor={`tg-${t.id}`} className="tg-label"><Glyph shape={t.shape} /> {t.label} <span className="tnum">{t.n}</span><span className="tg-off" aria-hidden="true">Show</span></label>
                 ))}
               </div>
               {zero}

@@ -1,4 +1,5 @@
 import "../components/pages.css";   // styles for every page except home (first paint)
+import { waitingPairs } from "../../lib/pairTitle";
 import Link from "next/link";
 import { getSiteFacts, getValidation } from "../../lib/data";
 import { pageMeta } from "../../lib/meta";
@@ -221,7 +222,7 @@ export default function Method() {
                 <td>{nm(d?.flagged)}</td>
                 <td>{nm(d?.confirmed)}</td>
                 <td>{nm(d?.set_aside)}</td>
-                <td>{d?.checked_how ?? (d && d.flagged === 0 ? "nothing was flagged" : "no note recorded")}</td>
+                <td>{d?.checked_how ?? (d && d.flagged === 0 ? "nothing was flagged" : waitingPairs(l) ? "not checked yet" : "no note recorded")}</td>
               </tr>
             );
           })}

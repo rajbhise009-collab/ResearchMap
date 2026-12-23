@@ -103,7 +103,10 @@ def main(argv: list[str]) -> int:
                 tg = pg.locator("label[for='tg-unchecked']")
                 rec(tg.count() == 1 and "Not yet checked" in tg.inner_text() and shapes(tg) == ["circle-dash"],
                     tag + "map toggle: 'Not yet checked' with the dashed circle", tg.inner_text() if tg.count() else "no toggle")
-                # the toggle hides exactly the unchecked marks
+                # the unchecked marks start switched off (2026-12-23); the toggle shows and hides exactly them
+                rec(pg.locator("svg.terrain a.mark-unchecked").count() >= 1 and pg.locator("svg.terrain a.mark-unchecked:visible").count() == 0,
+                    tag + "map toggle: unchecked marks are drawn but start hidden")
+                pg.locator("label[for='tg-unchecked']").click()
                 before = pg.locator("svg.terrain a.mark-unchecked:visible").count()
                 pg.locator("label[for='tg-unchecked']").click()
                 after = pg.locator("svg.terrain a.mark-unchecked:visible").count()
@@ -136,13 +139,16 @@ def main(argv: list[str]) -> int:
                 # 5 the home page -------------------------------------------------------------------------------------
                 pg.goto(f"{base}/?lib={lib}")
                 pg.wait_for_timeout(900)
-                leg = pg.locator(".legend li", has_text="Not yet checked")
-                rec(leg.count() == 1 and shapes(leg) == ["circle-dash"], tag + "home: the map key has 'Not yet checked' with the dashed circle")
+                # the home map leaves unchecked pairs out (it has no switch for them) and says where they are (2026-12-23)
+                note = pg.locator(".home-map .map-note", has_text="not yet checked")
+                rec(note.count() == 1 and pg.locator(".legend li", has_text="Not yet checked").count() == 0,
+                    tag + "home: the map says unchecked pairs are on each library's own map")
                 short = next(l for l in json.loads((DATA / "libraries.json").read_text())["libraries"] if l["slug"] == lib)
                 pg.locator(".map-pills .res-pill", has_text=short.get("short_name") or short["name"]).first.click()
                 pg.wait_for_timeout(900)
                 hm = pg.locator(f"#home-terrain a.mark[data-mark='{qid}']")
-                rec(hm.count() == 1 and set(shapes(hm)) == {"circle-dash"}, tag + "home: the hero map draws it as dashed circles", str(shapes(hm)))
+                rec(hm.count() == 0 and pg.locator("#home-terrain a.mark").count() > 0 and pg.locator("#home-terrain a.mark-unchecked").count() == 0,
+                    tag + "home: the map draws this library's marks and no unchecked pair")
                 wk = pg.locator(".week-log li", has=pg.locator(f"a[href='/q/{qid}/']"))
                 rec(wk.count() == 0 or shapes(wk) == ["circle-dash"], tag + "home: its entry in the weekly log (if shown) is a dashed circle")
                 # 6 search ---------------------------------------------------------------------------------------------

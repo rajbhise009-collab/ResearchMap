@@ -2,6 +2,8 @@
 // nothing is sent anywhere. A question's dated history (public/data/questions/<qid>.json) is compared
 // with the day it was first watched, so "what changed" needs no server.
 import { asset } from "./basePath";
+import { getLibraries } from "./prefetch";
+import { pairTitle, pairWids, unnamedPair } from "./pairTitle";
 
 export const WATCH_KEY = "rm.watch.v1";
 export const WATCH_EVENT = "researchmap:watch";
@@ -19,6 +21,15 @@ export function toggleWatch(qid: string): boolean {
   return !!w[qid];
 }
 
+/** A record's title in the browser: a pair without a title of its own is named by its two papers, as on its own page. */
+export async function recordTitle(q: { title: string; verdict?: string | null; library: string; result_path?: string | null }): Promise<string> {
+  if (!unnamedPair(q.verdict, q.title)) return String(q.title);
+  const base = (await getLibraries())?.libraries.find((l) => l.slug === q.library)?.snapshot_path;
+  const [a, b] = await Promise.all(pairWids(q.result_path).map((w) =>
+    fetch(asset(`${base}/paper/${w}.json`)).then((r) => (r.ok ? r.json() : null)).catch(() => null)));
+  return pairTitle(a, b, q.verdict) ?? String(q.title);
+}
+
 export interface Change { qid: string; title: string; events: Array<{ date: string; event: string; detail: string }> }
 /** Watched questions with history events dated after the day they were first watched. */
 export async function changesSince(): Promise<{ watching: Array<{ qid: string; title: string }>; changed: Change[] }> {
@@ -27,7 +38,7 @@ export async function changesSince(): Promise<{ watching: Array<{ qid: string; t
     try {
       const q = await fetch(asset(`/data/questions/${qid}.json`)).then((r) => (r.ok ? r.json() : null));
       if (!q) return null;
-      return { qid, title: String(q.title), events: (q.history || []).filter((e: { date: string | null }) => e.date && e.date > since) };
+      return { qid, title: await recordTitle(q), events: (q.history || []).filter((e: { date: string | null }) => e.date && e.date > since) };
     } catch { return null; }
   }));
   const ok = rows.filter((r): r is NonNullable<typeof r> => !!r);

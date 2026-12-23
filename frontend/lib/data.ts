@@ -2,6 +2,8 @@
 // Reads the static snapshot in public/data — no network, no API server.
 import fs from "fs";
 import path from "path";
+import { pairName } from "./pairNames";
+import { waitingLine, waitingPairs } from "./pairTitle";
 import type {
   Opportunity, PaperSummary, PaperDetail, Stats, Finding, LanguagePack,
   GapDoc, PaperDoc, LibrariesManifest, LibraryManifest, SiteFacts,
@@ -174,9 +176,25 @@ export function getValidation(): ValidationSummary | null {
   try { return read<ValidationSummary>("validation.json"); } catch { return null; }
 }
 
+/** The whole site in numbers. A paper that sits in two libraries counts once, so this is a little less than the
+ *  libraries' own counts added up. */
+let _totals: { papers: number; fullText: number; shared: number; libraries: number } | null = null;
+export function siteTotals() {
+  if (_totals) return _totals;
+  const libs = getLibraries().libraries, full = new Map<string, boolean>();
+  let rows = 0;
+  for (const l of libs) for (const p of readFromLibrary<{ items: PaperSummary[] }>(l, "papers.json").items) {
+    rows += 1; full.set(p.wid, full.get(p.wid) || !p.abstract_only);
+  }
+  return _totals = { papers: full.size, fullText: [...full.values()].filter(Boolean).length, shared: rows - full.size, libraries: libs.length };
+}
+
 /** Facts for the trust pages and library headers (backend/app/api/site_facts.py). */
 export function getSiteFacts(): SiteFacts {
-  return read<SiteFacts>("site-facts.json");
+  const s = read<SiteFacts>("site-facts.json");
+  // "none were found" is only true when no flagged pair is waiting for a check
+  return { ...s, libraries: s.libraries.map((l) => (!waitingPairs(l) ? l : { ...l, results: l.results.map((r) =>
+    (r.type === "unresolved_contradictions" && r.count === 0 ? { ...r, note: waitingLine(waitingPairs(l)) } : r)) })) };
 }
 
 /** The headline of every result page the build makes, listed or not (a
@@ -194,7 +212,7 @@ function builtGapHeadlines(): string[] {
     try { files = fs.readdirSync(oppDir).filter((f) => f.endsWith(".json")).sort(); } catch { continue; }
     for (const f of files) {
       const h = JSON.parse(fs.readFileSync(path.join(oppDir, f), "utf8"))?.consumer?.headline;
-      if (typeof h === "string") out.push(h);
+      if (typeof h === "string") out.push(pairName(f.slice(0, -5), h));
     }
   }
   _builtHeadlines = out;

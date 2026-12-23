@@ -88,7 +88,7 @@ function Mark({ m, featured }: { m: TerrainMark; featured: boolean }) {
     glyph = <circle cx={a[0]} cy={a[1]} r="4" fill="var(--ink)" />;
   }
   // a not-yet-checked disagreement has its own class so the map's "Not yet checked" toggle can hide it on its own
-  const cls = dis === "unchecked" ? "mark-unchecked" : `mark-${m.kind}`;
+  const cls = dis === "unchecked" ? "mark-unchecked" : dis === "set-aside" ? "mark-setaside" : `mark-${m.kind}`;
   return <a href={m.href} aria-label={label} className={`mark ${cls}`} data-mark={m.id} data-status={dis ?? m.status}><title>{label}</title>{glyph}</a>;
 }
 
@@ -173,10 +173,12 @@ export default function Terrain({ data, featured, animate = false, crop = false,
 /** The same marks as a plain list, for screen readers, phones and keyboards. Each row is linked to its mark on the map
  *  (hover and focus highlight both; see MapExplorer). */
 export function MarkList({ data, limit = 12 }: { data: TerrainData; limit?: number }) {
+  const waiting = (m: TerrainMark) => m.status === "unchecked" || m.status === "set-aside";
+  const rows = [...data.marks.filter((m) => !waiting(m)).slice(0, limit), ...data.marks.filter(waiting).slice(0, limit)];
   return (
     <ul className="mark-list">
-      {data.marks.slice(0, limit).map((m) => (
-        <li key={m.id} data-mark={m.id}>
+      {rows.map((m) => (
+        <li key={m.id} data-mark={m.id} data-status={m.status}>
           <a href={m.href} data-mark={m.id}><Glyph shape={markShape(m)} /><span title={m.title_full}><span className="sr-only">{markWord(m)}: </span>{m.title}</span></a>
         </li>
       ))}

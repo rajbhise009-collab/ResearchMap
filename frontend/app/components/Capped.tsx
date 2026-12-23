@@ -22,7 +22,7 @@ export default function Capped({ total, resetKey, noun, children, cap = 20 }: {
             <button type="button" className="btn btn-quiet" onClick={() => setAll(false)}>Show the first {CAP} only</button>
           ) : (
             <button type="button" className="btn" onClick={() => setAll(true)}>
-              Show all {total} {total === 1 ? noun[0] : noun[1]} <span className="muted">({total - CAP} more)</span>
+              Show all {total.toLocaleString("en")} {total === 1 ? noun[0] : noun[1]} <span className="muted">({(total - CAP).toLocaleString("en")} more)</span>
             </button>
           )}
         </p>

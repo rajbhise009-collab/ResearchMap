@@ -152,10 +152,24 @@ if (built) {
     .replace(/&lt;/g, "<").replace(/&gt;/g, ">");
   for (const lib of manifest.libraries) {
     const dir = lib.snapshot_path === "/data" ? DATA : path.join(DATA, lib.snapshot_path.replace(/^\/data\//, ""));
+    const names = new Map(read(path.join(dir, "papers.json")).items.map((x) => [x.wid.toUpperCase(), x.title ?? ""]));
     for (const it of read(path.join(dir, "opportunities.json")).items) {
       const p = path.join(OUT, "gap", it.slug, "index.html");
       if (!fs.existsSync(p)) { fail(`built: no page for ${it.slug}`); continue; }
-      const title = unescape((fs.readFileSync(p, "utf8").match(/<title>([^<]*)<\/title>/) || [])[1] || "");
+      const page = fs.readFileSync(p, "utf8");
+      const title = unescape((page.match(/<title>([^<]*)<\/title>/) || [])[1] || "");
+      const generic = /two papers disagree on the finding/i.test(it.consumer.headline);
+      if (it.verdict === "unaudited" || (generic && ["artifact", "duplicate"].includes(it.verdict))) {
+        const kind = it.verdict === "unaudited" ? "Possible disagreement: “" : "Set aside: “";
+        // a pair without a title of its own is named by its two papers (lib/pairTitle.ts): both must be in the page's heading
+        const h1 = unescape((page.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || "").replace(/<!-- -->/g, "");
+        const pair = [...it.slug.matchAll(/openalex-(w\d+)/g)].map((m) => names.get(m[1].toUpperCase()) ?? "");
+        const starts = pair.map((t) => "“" + unescape(t.replace(/<[^>]*>/g, " ")).replace(/\s+/g, " ").trim().slice(0, 15));
+        if (!title.startsWith(kind) || !h1.startsWith(kind))
+          fail(`built: ${it.slug} is not titled by its status and its two papers`);
+        if (pair.length !== 2 || starts.some((t) => t.length < 6 || !h1.includes(t))) fail(`built: ${it.slug} does not name its two papers`);
+        continue;
+      }
       const head = it.consumer.headline;
       const stem = head.slice(0, 40).replace(/…$/, "");
       if (!title.startsWith(stem)) fail(`built: page title for ${it.slug} does not start with its headline`);

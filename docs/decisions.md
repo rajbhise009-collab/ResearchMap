@@ -1,5 +1,21 @@
 # Decisions log
 
+## 2026-12-23 — the site speaks for 5,000 papers, and says what is not checked
+
+The owner asked for the growth to 5,000 papers to be put forward and the site made uniform.
+
+- **One total.** The site says 5,023 papers: a paper in two libraries counts once (the libraries' own counts add up to 5,090).
+  It is computed (`siteTotals`, `frontend/lib/data.ts`), and wherever it is put forward the page says most were read from their
+  abstracts (202 in full text). Each library keeps its own count.
+- **"Questions tracked" left the home page.** 1,981 of its 2,250 were flagged pairs nobody has checked, which by our own rule are not
+  counted. The home page shows open questions (180); the full count of records stays on Questions.
+- **A flagged pair without a title of its own is named by its two papers** ("Possible disagreement: … and …", or "Set aside: … and …"),
+  by code, on every page (`frontend/lib/pairTitle.ts`). The data still carries the old line; ids, addresses and history are unchanged.
+- **Order and maps.** Questions lists open questions first and unchecked pairs last. Pairs that are not checked or set aside start
+  switched off on a library's map, with their count and a "Show" switch; the home map leaves them out and says where they are.
+- **A false line corrected.** Six libraries said that no pair "was flagged as conflicting" while 32 to 422 flagged pairs were waiting for a
+  check. They now say so. `site-facts.json` still carries the old note; the page corrects it when it reads the file.
+
 ## 2026-12-22 — 5,000 papers, five new libraries, weekly growth on Haiku
 
 - **Bulk run** (`tools/grow/bulk_all.py`, `docs/runs/bulk-all.md`): 5,022 papers read, ₹397.67 of a ₹450 Anthropic cap. New

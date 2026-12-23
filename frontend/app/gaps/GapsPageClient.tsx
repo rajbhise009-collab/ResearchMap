@@ -6,6 +6,7 @@ import LibrarySummary from "../components/LibrarySummary";
 import GapsClient from "./GapsClient";
 import { DevKV } from "../components/DevMode";
 import { LoadingCards, LoadError } from "../components/States";
+import PairList from "./PairList";
 import { Glyph } from "../components/Glyph";
 
 interface OpportunitiesFile {
@@ -72,52 +73,28 @@ export default function GapsPageClient({ lang, facts }: {
       {res.state === "error" && <LoadError what="the gap list" />}
       {res.state === "ready" && (
         <>
-          <GapsClient gaps={genuineGaps} lang={lang}
+          <GapsClient gaps={genuineGaps} lang={lang} waiting={unchecked.length}
             aside={fact && <LibrarySummary fact={fact} />}
             after={<>
 
           {unchecked.length > 0 && (
-            <section className="block set-aside">
-              <h2>Flagged by the system, not yet checked ({unchecked.length})</h2>
-              <p className="block-lede">
-                The classifier flagged these as possible disagreements, but
-                nobody has checked them against the source papers yet. They
-                are not counted in the headline.
-              </p>
-              {unchecked.map((o) => (
-                <div className="evidence-item" key={o.slug}>
-                  <div className="src">
-                    <strong title={o.consumer.headline_full}>{o.consumer.headline}</strong>
-                    <Link prefetch={false} href={`/gap/${o.slug}/${suffix}`}>see the flagged pair</Link>
-                  </div>
-                  <p className="verdict-chip small sans status" data-verdict="unaudited"
-                     style={{ margin: "var(--s-2) 0 0" }}>
-                    <Glyph shape="circle-dash" /> Flagged by the system, not yet checked
-                  </p>
-                </div>
-              ))}
-            </section>
+            <PairList title="Flagged by the system, not yet checked" items={unchecked} suffix={suffix}
+              lede="The classifier flagged these as possible disagreements, but nobody has checked them against the source papers yet. They are not counted in the headline.">
+              {() => (
+                <p className="verdict-chip small sans status" data-verdict="unaudited" style={{ margin: "var(--s-2) 0 0" }}>
+                  <Glyph shape="circle-dash" /> Flagged by the system, not yet checked
+                </p>
+              )}
+            </PairList>
           )}
 
           {setAside.length > 0 && (
-            <section className="block set-aside">
-              <h2>Set aside after checking ({setAside.length})</h2>
-              <p className="block-lede">
-                These came up but were set aside after a check: disagreements by an
-                AI audit against the papers during the build, method-transfer leads by
-                a language-model check. They are not counted as results, and they stay visible so
-                nothing is silently dropped.
-              </p>
-              {setAside.map((o) => (
-                <div className="evidence-item" key={o.slug}>
-                  <div className="src">
-                    <strong title={o.consumer.headline_full}>{o.consumer.headline}</strong>
-                    <Link prefetch={false} href={`/gap/${o.slug}/${suffix}`}>see the flagged pair</Link>
-                  </div>
+            <PairList title="Set aside after checking" items={setAside} suffix={suffix}
+              lede="These came up but were set aside after a check: disagreements by an AI audit against the papers during the build, method-transfer leads by a language-model check. They are not counted as results, and they stay visible so nothing is silently dropped.">
+              {(o) => (
+                <>
                   {o.consumer.verdict_label && (
-                    <p className="verdict-chip small sans"
-                       data-verdict={o.verdict || "unaudited"}
-                       style={{ margin: "var(--s-2) 0 0" }}>
+                    <p className="verdict-chip small sans" data-verdict={o.verdict || "unaudited"} style={{ margin: "var(--s-2) 0 0" }}>
                       {o.consumer.verdict_label}
                     </p>
                   )}
@@ -125,9 +102,9 @@ export default function GapsPageClient({ lang, facts }: {
                     <strong>Why set aside:</strong>{" "}
                     {o.consumer.verdict_reason || "See detail page."}
                   </p>
-                </div>
-              ))}
-            </section>
+                </>
+              )}
+            </PairList>
           )}
             </>} />
         </>

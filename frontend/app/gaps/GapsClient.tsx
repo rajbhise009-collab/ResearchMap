@@ -8,15 +8,18 @@ import { GapResult } from "../components/ResultCard";
 import { Select } from "../components/Controls";
 import { useLabels, labelOf, labelKey } from "../../lib/labels";
 import { useHashParam } from "../../lib/urlstate";
+import { waitingLine } from "../../lib/pairTitle";
 
 // The list sits in the reading column; the library summary and the filters
 // sit in the aside (sticky on wide screens, above the list on phones).
 // `after` is anything that belongs under the list in the same column.
-export default function GapsClient({ gaps, lang, aside, after }: {
+export default function GapsClient({ gaps, lang, aside, after, waiting = 0 }: {
   gaps: GapDoc[];
   lang: LanguagePack;
   aside?: ReactNode;
   after?: ReactNode;
+  /** flagged pairs nobody has checked: then "none was flagged" would be untrue */
+  waiting?: number;
 }) {
   const [strength, setStrength] = useState("all");
   // the kind and label filters live in the address (#kind=method&label=machine-checked), like every other shareable state
@@ -90,6 +93,11 @@ export default function GapsClient({ gaps, lang, aside, after }: {
           <div className="empty" style={{ marginTop: "2rem" }}>
             <h2 className="empty-h">No results in this library yet</h2>
             <p>Nothing here has passed our checks so far. Anything flagged but not yet checked is listed below, and is not counted as a result.</p>
+          </div>
+        ) : askedForDisagreements && waiting > 0 ? (
+          <div className="empty" style={{ marginTop: "2rem" }}>
+            <h2 className="empty-h">No checked disagreements in this library yet</h2>
+            <p>{waitingLine(waiting).replace(/^./, (c) => c.toUpperCase())}. They are listed below.</p>
           </div>
         ) : askedForDisagreements ? (
           <div className="empty" style={{ marginTop: "2rem" }}>
