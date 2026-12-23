@@ -22,6 +22,9 @@ session; correction of 2026-12-17: this said "by hand", but no person read them)
 Audit dated 2026-12-10: 23 flagged pairs, of which 7 genuine, 11 artifact and 5 duplicate.
 <!-- /gen:ego-summary -->
 
+Pairs flagged after that date are not part of this finding. They were audited
+by AI on 2026-12-23, and each one's page on the site gives its verdict and reason.
+
 Only pairs marked "genuine" count anywhere on the site. "Artifact" and
 "duplicate" pairs are set aside: they stay on file, are not counted, and
 each one's page says why.

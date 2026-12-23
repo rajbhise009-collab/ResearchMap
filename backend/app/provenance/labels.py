@@ -121,10 +121,14 @@ def result_label(ctx: Context, card: dict) -> dict:
             why = (f"Reviewed by a named person on {ctx.audit_date}: {ctx.audit_basis}. Verdict: {_verdict(card)}. "
                    "Not an outside expert review.")
             return label(REVIEWED, why, since=ctx.audit_date)
-        why = (f"Audited by AI during build{f' on {ctx.audit_date}' if ctx.audit_date else ''} (Claude, in a build "
-               f"session, against the two papers' abstracts). Verdict: {_verdict(card)}. No person is recorded as "
+        own = card.get("audit") if isinstance(card.get("audit"), dict) else {}
+        when = own.get("date") or ctx.audit_date
+        how = ("from the two claims and the papers' titles" if str(own.get("basis") or "").startswith("claims")
+               else "against the two papers' abstracts")
+        why = (f"Audited by AI during build{f' on {when}' if when else ''} (Claude, in a build "
+               f"session, {how}). Verdict: {_verdict(card)}. No person is recorded as "
                "having reviewed it, so it is not Researcher-reviewed.")
-        return label(CHECKED, why, since=ctx.audit_date, pending_since=pend)
+        return label(CHECKED, why, since=when, pending_since=pend)
     if gap == "unfollowed_future_work" and ctx.fw_checked is not None:
         ids = [t.get("id") for t in card.get("evidence_trail") or [] if t.get("kind") == "future_work"]
         if not ids:                                       # the summary has no trail: the id is in the slug

@@ -33,7 +33,7 @@ CONTENT = ("kind", "library", "paper_id", "doi", "text", "source_sentence", "evi
            "model", "prompt_version", "extracted_at", "made_by", "audit", "paper_ids", "claim_ids",
            "label", "label_why", "label_since", "pending_since")
 _CACHE_RX = re.compile(r"^(?P<prov>[a-z]+)_(?P<model>.+)__(?P<src>abstract|fulltext)__(?P<hash>[0-9a-f]+)\.json$")
-AUDITED = {"genuine", "artifact", "duplicate"}          # disagreement verdicts set by the owner's audit
+AUDITED = {"genuine", "artifact", "duplicate"}          # disagreement verdicts set by an audit
 
 
 def _libs(pub: Path) -> list[tuple[str, Path]]:
@@ -99,7 +99,9 @@ def current(pub: Path | None = None, cache: Path | None = None) -> dict[str, dic
                 continue                       # a retired page: its last version stays in the ledger
             trail = o.get("evidence_trail") or []
             verdict = o.get("verdict") or (o.get("consumer") or {}).get("verdict")
-            human = o.get("gap_type") == "disagreement" and verdict in AUDITED
+            audited = o.get("gap_type") == "disagreement" and verdict in AUDITED
+            lab = marks.get(f"result:{slug}/{o.get('slug') or f.stem}")
+            human = audited and bool(lab) and lab["name"] == L.REVIEWED      # only an audit that names a person
             out[f"result:{slug}/{o.get('slug') or f.stem}"] = {
                 "kind": "result", "library": slug, "text": (o.get("consumer") or {}).get("headline") or o.get("title"),
                 "paper_ids": sorted({t["paper_id"] for t in trail if t.get("paper_id")}
@@ -108,10 +110,9 @@ def current(pub: Path | None = None, cache: Path | None = None) -> dict[str, dic
                 "claim_ids": sorted({t["id"] for t in trail if t.get("kind") in ("claim", "limitation", "future_work")}),
                 "made_by": f"code ({o.get('scorer') or o.get('gap_type') or UNKNOWN})",
                 "model": "none: made by deterministic code", "prompt_version": "not applicable",
-                "audit": "human-audited" if human else "machine",
-                **({"audit_verdict": verdict} if human else {}),
+                "audit": "human-audited" if human else "ai-audited" if audited else "machine",
+                **({"audit_verdict": verdict} if audited else {}),
             }
-            lab = marks.get(f"result:{slug}/{o.get('slug') or f.stem}")
             if lab:       # a label change is a new version of the item, with the reason and the date it was set
                 out[f"result:{slug}/{o.get('slug') or f.stem}"].update(
                     {"label": lab["name"], "label_why": lab["why"], "label_since": lab.get("since"),

@@ -144,12 +144,15 @@ def make_title(topic: str | None, a_text: str, b_text: str) -> str:
     """Deterministic topic-specific title for one contradiction pair.
 
     Prefers the hand-curated `TOPIC_TITLES` mapping (keyed on the audit's
-    `topic` field); falls back to a plain exposure-outcome question derived
-    from the two claim texts when no entry matches. Never contains any
+    `topic` field); then the audit's own topic; falls back to a plain
+    exposure-outcome question derived from the two claim texts when there is
+    no topic. Never contains any
     `VERDICT_WORDS`.
     """
     if topic and topic in TOPIC_TITLES:
         title = TOPIC_TITLES[topic]
+    elif topic:
+        title = f"{topic[0].upper()}{topic[1:]}: two papers disagree"
     else:
         title = _derive_from_texts(a_text or "", b_text or "")
     # Belt-and-braces: strip the forbidden words from any manual addition

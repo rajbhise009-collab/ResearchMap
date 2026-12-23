@@ -286,7 +286,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
                       it.input_source && it.input_source !== "unknown" ? `read from the ${it.input_source}` : null,
                       it.model && it.model !== "unknown" && !it.model.startsWith("none") ? `model ${it.model.replace(/^gemini:/, "")}` : null,
                       it.prompt_version && !["unknown", "not applicable"].includes(it.prompt_version) ? `prompt version ${it.prompt_version}` : null,
-                      it.audit === "human-audited" ? "checked by a person" : "not checked by a person",
+                      it.audit === "human-audited" ? "checked by a person" : it.audit === "ai-audited" ? "audited by AI, not by a person" : "not checked by a person",
                       `record version ${it.version}`,
                     ].filter(Boolean).join(" · ")}</dd>
                   </div>
@@ -296,7 +296,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
               <dl className="kv">
                 <dt>Made by</dt><dd>Deterministic code, from claims a language model extracted from the papers</dd>
                 <dt>Papers</dt><dd>{rows.map((p) => p.doi ? p.doi.replace(/^https?:\/\/doi\.org\//, "doi:") : p.wid).join("; ")}</dd>
-                <dt>Checked by a person</dt><dd>{isDis && r.verdict && r.verdict !== "unaudited" ? `yes (${r.verdict})` : "no"}</dd>
+                <dt>Checked by a person</dt><dd>{isDis && r.verdict && r.verdict !== "unaudited" ? "no; audited by AI" : "no"}</dd>
               </dl>
             )}
             {rows.some((p) => p.input_source !== "fulltext") && (

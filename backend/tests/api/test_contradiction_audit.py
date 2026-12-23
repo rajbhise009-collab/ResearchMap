@@ -19,7 +19,8 @@ def test_load_audit_diet_reads_expected_fields():
     a = load_audit("diet-and-mortality")
     assert a["domain"] == "diet-and-mortality"
     assert a["basis"] and "hand review" in a["basis"].lower()
-    assert len(a["verdicts"]) == 10
+    assert len(a["verdicts"]) >= 10            # append-only: later audits add dated verdicts
+    assert all(v.get("date") for v in a["verdicts"][10:])
     # The iteration-2 audit (first 7) must never be rewritten by later passes.
     assert [v["verdict"] for v in a["verdicts"][:7]] == [
         "genuine", "artifact", "genuine", "genuine", "genuine", "genuine",
@@ -83,6 +84,30 @@ def test_audit_summary_for_diet_matches_hand_count():
     assert s["raw_flagged"] == s["genuine"] + s["artifact"] + s["duplicate"] + s["unaudited"], s
     assert s["raw_flagged"] - s["unaudited"] == len(audit["verdicts"]), s   # every verdict maps to a pair
     assert s["confirmed"] == s["genuine"], s
+
+
+def test_claims_that_start_alike_keep_their_own_verdict_date_and_basis(monkeypatch):
+    """Two flags of one paper pair whose claims share their first 60 characters must not share a verdict."""
+    from backend.app.api import contradiction_audit as C
+    start = "Highest versus lowest intake is associated with a higher risk of dying "
+    pair = {"a_paper_id": "openalex:W1", "b_paper_id": "openalex:W2"}
+    rows = [{**pair, "a_text_starts": start + x, "b_text_starts": "No link.", "full_text": True, "verdict": v,
+             "date": "2026-12-23", "basis": "claims"} for x, v in (("of heart disease.", "genuine"), ("of any cause.", "duplicate"))]
+    monkeypatch.setattr(C, "load_audit", lambda slug: {"basis": "abstracts", "date": "2026-09-30", "verdicts": rows + [
+        {"a_paper_id": "openalex:W3", "b_paper_id": "openalex:W4", "a_text_starts": "x", "b_text_starts": "y", "verdict": "artifact"}]})
+    got = C.attach_verdicts("lib", [{**pair, "a_text": start + "of heart disease.", "b_text": "No link."},
+                                    {**pair, "a_text": start + "of any cause.", "b_text": "No link."},
+                                    {"a_paper_id": "openalex:W3", "b_paper_id": "openalex:W4", "a_text": "x", "b_text": "y"}])
+    assert [g["audit"]["verdict"] for g in got] == ["genuine", "duplicate", "artifact"]
+    assert [g["audit"]["date"] for g in got] == ["2026-12-23", "2026-12-23", "2026-09-30"]
+    assert got[2]["audit"]["basis"] == "abstracts"
+
+
+def test_no_paper_pair_is_counted_as_genuine_twice_by_the_2026_12_23_audit():
+    for p in Path("data/domains").glob("*/reasoning/contradiction_audit.json"):
+        g = [tuple(sorted((v["a_paper_id"], v["b_paper_id"]))) for v in json.loads(p.read_text())["verdicts"]
+             if v["verdict"] == "genuine" and v.get("date") == "2026-12-23"]
+        assert len(g) == len(set(g)), p
 
 
 def test_unaudited_domain_gets_unaudited_verdicts():

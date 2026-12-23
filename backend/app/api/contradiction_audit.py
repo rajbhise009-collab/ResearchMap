@@ -25,7 +25,7 @@ def _audit_path(slug: str) -> Path:
             / "contradiction_audit.json")
 
 
-def _norm(text: str, n: int = 60) -> str:
+def _norm(text: str, n: int | None = 60) -> str:
     return " ".join((text or "").split())[:n].strip()
 
 
@@ -43,21 +43,29 @@ def _key(a_pid: str, b_pid: str, a_text: str, b_text: str) -> tuple:
     return (a[0], b[0], a[1], b[1])
 
 
+def _full_key(a_pid: str, b_pid: str, a_text: str, b_text: str) -> tuple:
+    """Whole claim texts, for pairs of one paper pair whose claims share their first 60 characters."""
+    a, b = sorted([(a_pid, _norm(a_text, None)), (b_pid, _norm(b_text, None))])
+    return ("full", a[0], b[0], a[1], b[1])
+
+
 def verdict_lookup(slug: str) -> dict[tuple, dict]:
     """Return a dict keyed by canonical pair-key → verdict record.
-    Records include: verdict, reason, topic, basis, date."""
+    Records include: verdict, reason, topic, basis, date (a verdict's own
+    basis and date, when it has them, else the file's)."""
     audit = load_audit(slug)
     basis = audit.get("basis")
     date = audit.get("date")
     out: dict[tuple, dict] = {}
     for v in audit.get("verdicts", []):
-        k = _key(v["a_paper_id"], v["b_paper_id"],
-                 v.get("a_text_starts", ""), v.get("b_text_starts", ""))
+        key = _full_key if v.get("full_text") else _key
+        k = key(v["a_paper_id"], v["b_paper_id"],
+                v.get("a_text_starts", ""), v.get("b_text_starts", ""))
         out[k] = {
             "verdict": v.get("verdict", "unaudited"),
             "reason": v.get("reason", ""),
             "topic": v.get("topic", ""),
-            "basis": basis, "date": date,
+            "basis": v.get("basis", basis), "date": v.get("date", date),
         }
     return out
 
@@ -69,9 +77,10 @@ def attach_verdicts(slug: str, contradictions: list[dict]) -> list[dict]:
     table = verdict_lookup(slug)
     out = []
     for c in contradictions:
-        k = _key(c.get("a_paper_id", ""), c.get("b_paper_id", ""),
-                  c.get("a_text", ""), c.get("b_text", ""))
-        v = table.get(k, _UNAUDITED_DEFAULT.copy())
+        ids_texts = (c.get("a_paper_id", ""), c.get("b_paper_id", ""),
+                     c.get("a_text", ""), c.get("b_text", ""))
+        v = (table.get(_full_key(*ids_texts)) or table.get(_key(*ids_texts))
+             or _UNAUDITED_DEFAULT.copy())
         merged = dict(c)
         merged["audit"] = v
         out.append(merged)

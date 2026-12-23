@@ -104,7 +104,7 @@ def yield_table() -> str:
 
 
 def diet_audit() -> str:
-    a = _j(DATA / "domains" / "diet-and-mortality" / "reasoning" / "contradiction_audit.json")
+    a = _audit("diet-and-mortality")
     rows = [[i, v["verdict"], v["topic"], f"`{v['a_paper_id'].split(':')[-1]}` vs `{v['b_paper_id'].split(':')[-1]}`",
              v["reason"].replace("|", "/")]
             for i, v in enumerate(a["verdicts"], 1)]
@@ -112,7 +112,9 @@ def diet_audit() -> str:
 
 
 def _audit(slug: str) -> dict:
-    return _j(DATA / "domains" / slug / "reasoning" / "contradiction_audit.json")
+    """The audit the dated finding describes: verdicts added later carry their own date and are left out."""
+    a = _j(DATA / "domains" / slug / "reasoning" / "contradiction_audit.json")
+    return {**a, "verdicts": [v for v in a["verdicts"] if "date" not in v]}
 
 
 def ego_audit_summary() -> str:

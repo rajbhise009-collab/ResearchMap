@@ -97,6 +97,9 @@ rather than deleted. They are not counted in the table above.
 | 10 | duplicate | triglycerides / coronary heart disease — Reykjavik estimate (duplicate) | `W1976428272` vs `W2127427274` | Same paper pair and same finding as the triglyceride pair above; the Reykjavik estimate is one component of Sarwar 2006's pooled result. |
 <!-- /gen:diet-audit -->
 
+Pairs flagged after this audit are not in the table. They were audited by AI
+on 2026-12-23, and each one's page on the site gives its verdict and reason.
+
 All verdicts are the builder's hand review against the source abstracts,
 not expert review. The expert-review packet in
 `docs/review/diet-contradictions/` is what settles disputed pairs. The
