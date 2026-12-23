@@ -66,6 +66,8 @@ def verdict_lookup(slug: str) -> dict[tuple, dict]:
             "reason": v.get("reason", ""),
             "topic": v.get("topic", ""),
             "basis": v.get("basis", basis), "date": v.get("date", date),
+            # a second read of a set-aside pair: it may still be a disagreement (listed as less sure, never counted)
+            **({"less_sure": True} if v.get("second_read") == "less_sure" else {}),
         }
     return out
 

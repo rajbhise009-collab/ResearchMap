@@ -270,7 +270,7 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
         a_text = c.get("a_text", "")
         b_text = c.get("b_text", "")
         if verdict in ("artifact", "duplicate"):
-            base = make_set_aside_title(verdict, topic, a_text, b_text)
+            base = make_set_aside_title(verdict, topic, a_text, b_text, c["audit"].get("less_sure", False))
         else:
             base = make_title(topic, a_text, b_text)
         # The whole first sentence of the reason; dedupe_titles_both cuts it
@@ -329,7 +329,7 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
                 "strength": _verdict_strength.get(verdict, "Unverified lead"),
                 "why": c.get("explanation", "")[:400],
                 "verdict": verdict,
-                "verdict_label": make_verdict_label(verdict),
+                "verdict_label": make_verdict_label(verdict, c["audit"].get("less_sure", False)),
                 "verdict_reason": c["audit"].get("reason", ""),
                 "verdict_basis": c["audit"].get("basis", ""),
                 "verdict_topic": c["audit"].get("topic", ""),
@@ -349,6 +349,8 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
             "id": opp_slug, "slug": opp_slug, "rank": i,
             "gap_type": "disagreement", "consumer": card["consumer"],
             "verdict": verdict,
+            **({"claims": [c.get("a_text"), c.get("b_text")]} if verdict == "artifact" else {}),
+            **({"less_sure": True} if c["audit"].get("less_sure") else {}),
         })
     # Phase-4 scorer cards (persistent limitations, structural holes and,
     # where the matcher ran, orphaned future work) — same scorers and

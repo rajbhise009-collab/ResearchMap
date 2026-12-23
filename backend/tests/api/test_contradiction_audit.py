@@ -118,3 +118,19 @@ def test_unaudited_domain_gets_unaudited_verdicts():
     s = audit_summary("ml-fairness", raw)
     assert s["unaudited"] == 1
     assert s["confirmed"] == 0
+
+
+def test_less_sure_pairs_are_marked_but_never_counted():
+    """The second read only sorts set-aside pairs: a less-sure pair stays an artifact, so it is never a result."""
+    from backend.app.api.language import is_visible
+    from backend.app.api.contradiction_titles import make_set_aside_title, make_verdict_label
+    seen = 0
+    for p in Path("data/domains").glob("*/reasoning/contradiction_audit.json"):
+        for v in json.loads(p.read_text())["verdicts"]:
+            if "second_read" in v:
+                assert v["verdict"] == "artifact" and v["second_read"] in ("less_sure", "not_a_disagreement")
+                seen += v["second_read"] == "less_sure"
+    assert seen
+    assert not is_visible({"verdict": "artifact", "less_sure": True})
+    assert make_verdict_label("artifact", True).startswith("Less sure")
+    assert make_set_aside_title("artifact", None, "a", "b", True).startswith("Less sure")

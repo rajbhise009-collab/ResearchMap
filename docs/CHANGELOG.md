@@ -5,6 +5,7 @@ One entry per weekly growth run (newest first).
 ## 2026-12-23
 
 - All 1,981 disagreements that were pending review now have a verdict, read by AI (Claude), not by a person: 202 real, 1,667 set aside, 112 duplicates. Every page is kept, with its verdict and reason.
+- The set-aside pairs were read a second time: 1,084 may still be a disagreement. All set-aside pairs except duplicates are listed under "Less sure" on each library's results page, and never counted.
 - Pages no longer say "checked by a person" for audits done by AI.
 - The citation date is the day the reader opens the page.
 

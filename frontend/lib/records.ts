@@ -85,7 +85,7 @@ export interface Accuracy {
   benchmark: { status: string; document: string; registration_commit: string; raters: string;
                rules: Array<{ rule: string; measure: string; passes_if: string }> };
   lead_churn: null | { before: Record<string, string>; after: Record<string, string>; runs?: unknown[] };
-  disagreement_audit: { audited: number; by_verdict: Record<string, number>; genuine_share: number | null;
+  disagreement_audit: { audited: number; by_verdict: Record<string, number>; genuine_share: number | null; less_sure: number;
                         basis?: string; not_expert_review?: boolean };
   method_transfer_confirmations: { checked: number; by_verdict: Record<string, number>; worth_a_look_share: number | null };
   measurements: Array<{ id: string; what: string; method: string; measured_on: string; source: string;

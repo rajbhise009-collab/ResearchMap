@@ -19,8 +19,25 @@ interface OpportunitiesFile {
     rank?: number;
     gap_type?: string;
     verdict?: string;
+    less_sure?: boolean;
+    claims?: string[];
     consumer: GapDoc["consumer"];
   }>;
+}
+
+/** One pair the audit did not count: what each paper found when we have it (else its title), and why it is here. */
+function PairItem({ o, suffix, why }: { o: OpportunitiesFile["items"][number]; suffix: string; why: string }) {
+  return (
+    <div className="evidence-item">
+      {o.claims
+        ? <>{o.claims.map((c, i) => <p key={i} style={{ margin: "0 0 var(--s-2)" }}><strong>{i ? "The other" : "One paper"}:</strong> {c}</p>)}</>
+        : <div className="src"><strong title={o.consumer.headline_full}>{o.consumer.headline}</strong></div>}
+      <p style={{ margin: "var(--s-2) 0 0" }}>
+        <strong>{why}:</strong> {o.consumer.verdict_reason || "See detail page."}
+      </p>
+      <div className="src"><Link prefetch={false} href={`/gap/${o.slug}/${suffix}`}>see the flagged pair</Link></div>
+    </div>
+  );
 }
 
 export default function GapsPageClient({ lang, facts }: {
@@ -33,9 +50,10 @@ export default function GapsPageClient({ lang, facts }: {
   const genuine = items.filter(
     (o) => !o.verdict || o.verdict === "genuine"
   );
-  const setAside = items.filter(
-    (o) => o.verdict === "artifact" || o.verdict === "duplicate" || o.verdict === "set_aside"
-  );
+  // Flagged pairs the audit did not find to be a clear disagreement, in two groups (second read of 2026-12-23).
+  const lessSure = items.filter((o) => o.verdict === "artifact" && o.less_sure);
+  const notConflict = items.filter((o) => o.verdict === "artifact" && !o.less_sure);
+  const setAside = items.filter((o) => o.verdict === "duplicate" || o.verdict === "set_aside");
   // Flagged by the classifier but not hand-checked yet: shown, never
   // counted in the headline, never mixed in with checked disagreements.
   const unchecked = items.filter((o) => o.verdict === "unaudited");
@@ -99,34 +117,37 @@ export default function GapsPageClient({ lang, facts }: {
             </section>
           )}
 
+          {lessSure.length + notConflict.length > 0 && (
+            <section className="block set-aside" id="less-sure">
+              <h2>Less sure ({lessSure.length + notConflict.length})</h2>
+              <p className="block-lede">
+                The system flagged these pairs of papers as disagreeing. An AI read them and did not find a
+                clear disagreement, and no person has checked them. They are not counted as results.
+              </p>
+              {lessSure.length > 0 && <>
+                <h3>May be a disagreement ({lessSure.length})</h3>
+                <p>The findings differ, but so does something else: who was studied, what was measured, or how.</p>
+                {lessSure.map((o) => <PairItem key={o.slug} o={o} suffix={suffix} why="Why less sure" />)}
+              </>}
+              {notConflict.length > 0 && (
+                <details>
+                  <summary>Probably not a disagreement ({notConflict.length})</summary>
+                  <p>Both findings can hold at the same time.</p>
+                  {notConflict.map((o) => <PairItem key={o.slug} o={o} suffix={suffix} why="Why not" />)}
+                </details>
+              )}
+            </section>
+          )}
+
           {setAside.length > 0 && (
             <section className="block set-aside">
               <h2>Set aside after checking ({setAside.length})</h2>
               <p className="block-lede">
-                These came up but were set aside after a check: disagreements by an
-                AI audit against the papers during the build, method-transfer leads by
-                a language-model check. They are not counted as results, and they stay visible so
+                Repeats of a disagreement already counted, and method-transfer leads that a language-model
+                check turned down. They are not counted as results, and they stay visible so
                 nothing is silently dropped.
               </p>
-              {setAside.map((o) => (
-                <div className="evidence-item" key={o.slug}>
-                  <div className="src">
-                    <strong title={o.consumer.headline_full}>{o.consumer.headline}</strong>
-                    <Link prefetch={false} href={`/gap/${o.slug}/${suffix}`}>see the flagged pair</Link>
-                  </div>
-                  {o.consumer.verdict_label && (
-                    <p className="verdict-chip small sans"
-                       data-verdict={o.verdict || "unaudited"}
-                       style={{ margin: "var(--s-2) 0 0" }}>
-                      {o.consumer.verdict_label}
-                    </p>
-                  )}
-                  <p style={{ margin: "var(--s-2) 0 0" }}>
-                    <strong>Why set aside:</strong>{" "}
-                    {o.consumer.verdict_reason || "See detail page."}
-                  </p>
-                </div>
-              ))}
+              {setAside.map((o) => <PairItem key={o.slug} o={o} suffix={suffix} why="Why set aside" />)}
             </section>
           )}
             </>} />

@@ -166,11 +166,13 @@ def make_title(topic: str | None, a_text: str, b_text: str) -> str:
     return title
 
 
-def make_verdict_label(verdict: str) -> str | None:
+def make_verdict_label(verdict: str, less_sure: bool = False) -> str | None:
     """Plain-wording label chip for the per-pair verdict. Returns None
     for libraries with no audit data (so no label renders at all)."""
     if verdict == "genuine":
         return "Audited by AI against the abstracts during the build: a real disagreement"
+    if verdict == "artifact" and less_sure:
+        return "Less sure: the two papers may disagree, but they are not directly comparable"
     if verdict == "artifact":
         return "Set aside: the two papers measure different things"
     if verdict == "duplicate":
@@ -181,10 +183,12 @@ def make_verdict_label(verdict: str) -> str | None:
 
 
 def make_set_aside_title(verdict: str, topic: str | None,
-                         a_text: str, b_text: str) -> str:
+                         a_text: str, b_text: str, less_sure: bool = False) -> str:
     """Topic-naming title for set-aside cards. Starts from the same
     derivation but prefixes with 'Set aside — ' so the gaps list reads
     clearly without hiding the question."""
+    if verdict == "artifact" and less_sure:
+        return "Less sure: two papers may disagree"
     base = make_title(topic, a_text, b_text)
     if verdict == "duplicate":
         return f"Set aside (duplicate pair): {base}"
