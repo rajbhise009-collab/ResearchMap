@@ -7,7 +7,7 @@
 import type { SearchIndex } from "./types";
 import { asset } from "./basePath";
 
-type Sliced = SearchIndex & { slices?: { n: number; dir: string }; __loaded?: Set<number> };
+type Sliced = SearchIndex & { slices?: { n: number; dir: string }; __loaded?: Set<number>; __loading?: Map<number, Promise<void>> };
 
 /** 32-bit FNV-1a over UTF-8; the twin of search_index.fnv1a. */
 export function fnv1a(s: string): number {
@@ -35,6 +35,36 @@ function touchedTerms(index: SearchIndex, run: () => unknown): Set<string> {
   return seen;
 }
 
+/** Load one slice into the index, once, however many callers ask. A failed load can be tried again. */
+function loadSlice(ix: Sliced, k: number): Promise<void> {
+  const loaded = (ix.__loaded ??= new Set<number>()), loading = (ix.__loading ??= new Map<number, Promise<void>>());
+  if (loaded.has(k)) return Promise.resolve();
+  const running = loading.get(k);
+  if (running) return running;
+  const p = (async () => {
+    const r = await fetch(asset(`${ix.slices!.dir}/${k}.json`));
+    if (!r.ok) throw new Error(`search slice ${k}: ${r.status}`);
+    const shard = (await r.json()) as Record<string, Array<[number, number]>>;
+    for (const [t, posts] of Object.entries(shard)) for (const [i, w] of posts) ix.docs[i].terms[t] = w;
+    loaded.add(k);
+  })().finally(() => loading.delete(k));
+  loading.set(k, p);
+  return p;
+}
+
+/** Once the page is ready, load the slices no search has asked for yet, one at a time, so search keeps answering if the
+ *  connection drops. Not on a data-saver or 2G connection. */
+export function preloadSlices(index: SearchIndex): void {
+  const ix = index as Sliced;
+  if (!ix.slices) return;
+  const net = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
+  if (net?.saveData || /2g/.test(net?.effectiveType ?? "")) return;
+  const go = async () => {
+    try { for (let k = 0; k < ix.slices!.n; k++) await loadSlice(ix, k); } catch { /* the next search asks again */ }
+  };
+  if ("requestIdleCallback" in window) window.requestIdleCallback(go, { timeout: 2000 }); else setTimeout(go, 500);
+}
+
 /** Load every slice `run` (a search over `index`) needs. No-op for an unsliced index. */
 export async function ensureSlices(index: SearchIndex, run: () => unknown): Promise<void> {
   const ix = index as Sliced;
@@ -48,13 +78,7 @@ export async function ensureSlices(index: SearchIndex, run: () => unknown): Prom
       if (!loaded.has(k)) need.add(k);
     }
     if (!need.size) return;
-    await Promise.all([...need].map(async (k) => {
-      const r = await fetch(asset(`${s.dir}/${k}.json`));
-      if (!r.ok) throw new Error(`search slice ${k}: ${r.status}`);
-      const shard = (await r.json()) as Record<string, Array<[number, number]>>;
-      for (const [t, posts] of Object.entries(shard)) for (const [i, w] of posts) index.docs[i].terms[t] = w;
-      loaded.add(k);
-    }));
+    await Promise.all([...need].map((k) => loadSlice(ix, k)));
   }
 }
 

@@ -21,6 +21,7 @@ One entry per weekly growth run (newest first).
 - "Disagreement: less sure" is now a status of its own on every page and on each library's map, where less sure and set-aside pairs start switched off with their count shown.
 - A flagged pair without a title of its own is named by its two papers. Addresses and histories are unchanged.
 - Long lists show their first rows at once, with a button for the rest.
+- Search in the four largest libraries keeps answering if the connection drops after the page has loaded. It showed no results.
 
 
 ## 2026-12-22
