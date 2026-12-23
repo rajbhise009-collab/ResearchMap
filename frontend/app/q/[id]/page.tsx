@@ -89,6 +89,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
   const B = isDis && card?.b_paper_id && card.b_text ? { p: paperInfo(lib, widOf(card.b_paper_id)), t: plain(card.b_text) } : null;
   const src = isOpen && r.paper_ids[0] ? paperInfo(lib, r.paper_ids[0]) : null;
   const later = card?.component_scores?.near_later ?? null;
+  const compared = card?.compared_papers ?? null;
   const sinceYear = card?.supporting_papers?.[0]?.year ?? src?.year ?? null;
   const dateOf = (d?: string | null) => longDate(d ?? null);
   const checked = r.history.find((e) => /hand|checked|audit/i.test(e.event + " " + e.detail));
@@ -125,7 +126,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
             {last && <div><dt>Last change</dt><dd>{dateOf(last.date)}</dd></div>}
             <div><dt>{isOpen ? "Papers in the library" : "Papers behind it"}</dt><dd>{isOpen ? lib.n_papers : r.paper_ids.length}</dd></div>
             {isDis && card?.cites_both && <div><dt>Papers citing both</dt><dd>{card.cites_both.total.toLocaleString("en")}</dd></div>}
-            {isOpen && later != null && <><div><dt>Later papers that came close</dt><dd>{later}</dd></div><div><dt>Followed it up</dt><dd>0</dd></div></>}
+            {isOpen && later != null && <><div><dt>Later papers on close topics</dt><dd>{later}</dd></div>{compared != null && <div><dt>Closest, compared with it</dt><dd>{compared}</dd></div>}<div><dt>Found to follow it up</dt><dd>0</dd></div></>}
           </dl>
           <p className="record-meta-line small muted">Record <strong>{r.qid}</strong> · {KIND_LABEL[r.kind] ?? r.kind} · {lib.name}</p>
           <RecordActions qid={r.qid} title={plain(r.title)} papers={bibPapers} />
@@ -159,8 +160,10 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
               {later != null ? (
                 <>
                   <p className="dots" aria-hidden="true">{Array.from({ length: Math.min(later, 40) }, (_, i) => <i key={i} />)}</p>
-                  <p>{plural(later, "later paper")} in this library came close to the item. A language model read each pair and none of them was
-                    judged to take it up. Open here means no later paper in this library followed it up; it does not mean no one has.</p>
+                  <p>{plural(later, "later paper")} in this library worked on topics close to the item. {compared === 0
+                    ? "None had a finding close enough to its wording to compare with it."
+                    : compared != null ? `A language model read it against the ${plural(compared, "closest paper")}, one pair at a time, and none was judged to take it up.`
+                    : "A language model read it against the closest of them, one pair at a time, and none was judged to take it up."}{" "}Open here means no later paper in this library followed it up; it does not mean no one has.</p>
                 </>
               ) : <p>No later paper in this library was judged to take it up. Open here means within this library, not in the world.</p>}
               {fup && <p className="small muted">How reliable is the check? When it says a later paper takes up a question, a check of labelled pairs agreed in about {fup.pct} of 100

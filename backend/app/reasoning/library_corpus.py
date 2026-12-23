@@ -56,6 +56,13 @@ def load_fw_checked(slug: str) -> set[str]:
     return ids | {a.future_work_id for a in load_addressals(slug)}
 
 
+def fw_unclear(slug: str) -> set[str]:
+    """Suggested next steps read and found to name nothing to study (fw_unclear.json, with a reason each):
+    never listed as open questions."""
+    p = _dir(slug) / "fw_unclear.json"
+    return set(json.loads(p.read_text())["items"]) if p.exists() else set()
+
+
 def mark_fw_checked(slug: str, ids) -> int:
     p = fw_checked_path(slug)
     cur = set(json.loads(p.read_text())["ids"]) if p.exists() else set()
@@ -270,7 +277,7 @@ def load_library_corpus(slug: str) -> ReasoningCorpus:
     own = [(l, pid) for pid, ext in lc.extractions.items()
            for l in ext.limitations if l.source_scope == "this_work"]
     fids, fvecs = fw_vectors(slug, lc)
-    checked = load_fw_checked(slug)
+    checked = load_fw_checked(slug) - fw_unclear(slug)
     return ReasoningCorpus(
         papers=papers, own_limitations=own,
         future_work=[(fw, m) for fw, m in lc.future_work() if fw.id in checked],

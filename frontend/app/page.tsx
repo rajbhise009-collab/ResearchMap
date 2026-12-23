@@ -252,7 +252,7 @@ export default function Landing() {
                 <aside className="map-callout" aria-label="The featured open question">
                   <p className="callout-kind small"><Glyph shape="circle" /> {lead && lead.qid === feat.record.qid ? "The question at the top of this page, on the map" : `${feat.sinceYear ? `Open since ${feat.sinceYear}` : "Open question"}, pinned on the map`}</p>
                   <p className="lit callout-q">{plain(feat.record.title)}</p>
-                  <p className="small muted">{feat.later != null ? `${plural(feat.later, "later paper")} came close; none followed it up. ` : ""}
+                  <p className="small muted">{feat.later != null ? `${plural(feat.later, "later paper")} on close topics; none found to follow it up. ` : ""}
                     Picked by code each week; not a ranking.</p>
                   <Link prefetch={false} className="callout-link" href={`/q/${feat.record.qid}/`}>See the evidence</Link>
                 </aside>
@@ -317,7 +317,7 @@ export default function Landing() {
               <div className="proof">
                 <div className="proof-vis flow" aria-hidden="true">
                   <span className="flow-box">A paper&rsquo;s future-work line</span><span className="flow-arrow" />
-                  <span className="flow-box">Checked against {feat?.later != null ? plural(feat.later, "later paper") : "later papers"}</span>
+                  <span className="flow-box">Compared with {feat?.compared ? `the ${plural(feat.compared, "closest later paper")}` : "the closest later papers"}</span>
                   <span className="flow-arrow" /><span className="status"><Glyph shape="circle" /> Open</span>
                 </div>
                 <h3>Code decides, not a chatbot</h3>

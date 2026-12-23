@@ -161,6 +161,11 @@ def result_status(slug: str, item_slug: str, root: Path | None = None) -> dict:
                     "reason": f"A later paper in the library, {to}, was judged to "
                               f"{'partly address' if partial else 'address'} this open question, "
                               "so it is no longer listed as open."}
+        unclear = _domain(slug, root) / "reasoning" / "fw_unclear.json"
+        why = json.loads(unclear.read_text())["items"].get(fw) if unclear.exists() else None
+        if why:
+            return {"status": SET_ASIDE, "cause_paper_ids": [m.group(2).upper()],
+                    "reason": f"This next step was left out of the open questions. {why}"}
         ev = _orphan_rule(slug, fw)
         if ev and not ev.get("shown") and ev.get("rule") == "too few later near papers":
             return {"status": SET_ASIDE, "cause_paper_ids": [m.group(2).upper()],
@@ -235,6 +240,10 @@ def retire_dir(slug: str, directory: Path, keep: set[str], kind: str, *,
         st = result_status(slug, f.stem, root) if kind == "result" else paper_status(slug, f.stem, root)
         bucket[f.stem] = {"date": today(), **st, "record": rec}
     for stem, r in bucket.items():
+        if kind == "result" and r["status"] == NO_LONGER_LISTED:   # under review: say why once a rule explains it
+            st = result_status(slug, stem, root)
+            if st["status"] != NO_LONGER_LISTED:
+                r.update(st)
         rec = _current_caveats(r["record"], library_papers) if kind == "result" else r["record"]
         out = {**rec, "status_change": status_block(r)}
         (directory / f"{stem}.json").write_text(json.dumps(out))

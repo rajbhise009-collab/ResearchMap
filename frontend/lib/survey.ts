@@ -25,6 +25,8 @@ export function paperInfo(lib: LibraryManifest, wid: string): PaperInfo {
 interface Card {
   gap_type?: string; a_paper_id?: string; b_paper_id?: string; a_text?: string; b_text?: string;
   component_scores?: { near_later?: number; years_unfollowed?: number };
+  /** Later papers actually read against an open question (the closest few); absent where it was not recorded. */
+  compared_papers?: number;
   supporting_papers?: Array<{ paper_id: string; year?: number | null; title?: string }>;
   cites_both?: { query_date: string; total: number; top: Array<{ wid: string; title?: string | null; year?: number | null;
                  cited_by_count?: number; venue?: string | null; doi?: string | null }> } | null;
@@ -70,7 +72,7 @@ export function followUpCheck(): FollowUp | null {
 // ---- the featured open question (drawn by code each week; not a ranking) -----------------
 
 export interface Featured {
-  record: QuestionRecord; lib: LibraryManifest; source: PaperInfo | null; sinceYear: number | null; later: number | null;
+  record: QuestionRecord; lib: LibraryManifest; source: PaperInfo | null; sinceYear: number | null; later: number | null; compared: number | null;
 }
 export function featuredOpen(): Featured | null {
   const h = readOptional<{ items: Array<{ slot: string; qid: string }> }>("highlights.json");
@@ -83,7 +85,7 @@ export function featuredOpen(): Featured | null {
   const src = card?.supporting_papers?.[0];
   return { record: rec, lib, source: rec.paper_ids[0] ? paperInfo(lib, rec.paper_ids[0]) : null,
            sinceYear: src?.year ?? (rec.paper_ids[0] ? paperInfo(lib, rec.paper_ids[0]).year : null),
-           later: card?.component_scores?.near_later ?? null };
+           later: card?.component_scores?.near_later ?? null, compared: card?.compared_papers ?? null };
 }
 
 // ---- the specimen disagreement ----------------------------------------------------------
@@ -238,6 +240,8 @@ export interface GapTraceData {
   later: number;
   /** Of those, how many work on closely related topics (the scorer's own count). Which ones they are is not published. */
   near: number;
+  /** Later papers actually read against it; null where it was not recorded. */
+  compared: number | null;
 }
 /** The published facts behind an open question, or null when one is missing or they do not agree with each other. */
 export function gapTrace(lib: LibraryManifest, slug: string, qid: string | null = null): GapTraceData | null {
@@ -251,7 +255,7 @@ export function gapTrace(lib: LibraryManifest, slug: string, qid: string | null 
   const years = Array.from({ length: last - year }, (_, i) => ({ year: year + 1 + i, n: all.get(year + 1 + i) ?? 0 }));
   const later = years.reduce((n, y) => n + y.n, 0);
   if (!later || near > later) return null;
-  return { slug, qid, question: plain(card.consumer?.headline ?? ""), lib, source: paperInfo(lib, widOf(src.paper_id)), year, years, later, near };
+  return { slug, qid, question: plain(card.consumer?.headline ?? ""), lib, source: paperInfo(lib, widOf(src.paper_id)), year, years, later, near, compared: card.compared_papers ?? null };
 }
 const yearsCache = new Map<string, Map<number, number>>();
 /** How many papers a library holds from each year. */

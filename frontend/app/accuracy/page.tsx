@@ -113,6 +113,8 @@ export default function AccuracyPage() {
         <p><strong>Method-transfer leads.</strong> A language model read {mt.checked} leads the code proposed:
           {" "}{mt.by_verdict.substantive ?? 0} looked worth a look ({pct(mt.worth_a_look_share)}), {mt.by_verdict.not_addressing ?? 0} did not.
           The similarity shortlist alone is a weak signal, which is why every lead is checked before it is shown.</p>
+        <p><strong>Open questions.</strong> Since 23 December 2026 most suggested next steps have been compared with the closest later papers (up to four each) by
+          Claude in a build session, not by the matcher measured below. No person has reviewed those readings and their precision has not been measured.</p>
         {a.measurements.map((m) => (
           <div key={m.id}>
             <p><strong>{m.what}</strong> Measured {longDate(m.measured_on)} on {m.method} (source: <code>{m.source}</code>).</p>
@@ -194,7 +196,7 @@ export default function AccuracyPage() {
         </div>
         <p><strong>No item is Independently validated yet,</strong> so that label has no row above. It means: checked by someone outside
           the project, or by the retrospective time-split test (not yet run). Neither has happened (no outside review is recorded). Machine-checked means a check is recorded in the data: the
-          open questions the matcher compared with later papers in the same library, and the disagreements an AI audited during
+          open questions the matcher or an AI compared with later papers in the same library, and the disagreements an AI audited during
           the build. <strong>No item is Researcher-reviewed yet</strong>: that label needs an audit whose record names a human
           auditor, and none does.</p>
         {lab.pending > 0 && <p className="small muted">{lab.pending} machine-only item{lab.pending === 1 ? " is" : "s are"} queued for a

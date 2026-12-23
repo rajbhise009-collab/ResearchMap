@@ -299,7 +299,11 @@ def caveats_for(card: dict[str, Any]) -> list[dict[str, str]]:
                 fill_n, m = fill, str(card["uncompared_papers"])
                 fill = lambda v: fill_n(v).replace("{m}", m).replace(  # noqa: E731
                     "Nothing in this library followed this up", "None of the papers we compared followed this up")
-            out.append({"code": code, **{k: fill(v) for k, v in t.items()}})
+            row = {k: fill(v) for k, v in t.items()}
+            if card.get("compared_papers") is not None:
+                row = {k: v.replace("Nothing in this library followed this up", "We found nothing in this library that "
+                                    "followed this up") for k, v in row.items()}
+            out.append({"code": code, **row})
     if is_hole and status:
         cs = CONFIRM_STATUS.get(status)
         if cs:
@@ -422,7 +426,13 @@ def why_it_surfaced(card: dict[str, Any]) -> str:
                 "said this needed studying."]
         if yrs:
             bits.append(f"That was {yrs} years ago.")
-        if near:
+        n = card.get("compared_papers")
+        if near and n is not None:
+            bits.append(f"Since then {near} later papers in this library worked on closely related topics. " + (
+                "None had a finding close enough to its wording to compare with it." if n == 0 else
+                "We compared it with the closest one, which did not take it up." if n == 1 else
+                f"We compared it with the {n} closest, and none of them took it up."))
+        elif near:
             bits.append(
                 f"Since then {near} later papers in this library worked on "
                 "closely related topics, and none of them took this up."

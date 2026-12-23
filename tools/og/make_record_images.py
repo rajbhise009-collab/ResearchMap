@@ -73,7 +73,7 @@ def what(r: dict, libs: dict, terrains: dict) -> dict:
     later = _later(lib, r) if r["kind"] == "open question" else None
     lines = [f"First seen {r.get('first_seen') or 'unknown'} · {r.get('events', 0)} dated event{'' if r.get('events', 0) == 1 else 's'}"]
     if r["kind"] == "open question":
-        lines.insert(0, (f"{later} later papers came close; none followed it up." if later is not None
+        lines.insert(0, (f"{later} later papers on close topics; none found to follow it up." if later is not None
                          else "No later paper in the library followed it up."))
     scope = f"Within the {name} library's {lib.get('n_papers', '')} papers".replace("  ", " ")
     return {"qid": r["qid"], "mark_status": st[0] if r["kind"] == "disagreement" else None, "eyebrow": f"{KIND.get(r['kind'], r['kind'])} · {scope}", "status": st,

@@ -60,8 +60,8 @@ export default function Method() {
           not state is recorded as &ldquo;not reported&rdquo;.</li>
         <li><strong>Compare.</strong> Code looks for questions a paper raised that no later
           paper in the library took up, and for limits that recur. A later paper counts as
-          having taken a question up only when similar wording shortlists it and the model,
-          reading that one pair, says so. For disagreements, code picks out pairs of claims
+          having taken a question up only when similar wording shortlists it and a model,
+          reading that one pair, says so. On 23 December 2026 an AI also read the suggested next steps in ten libraries that were about to be listed for the first time, and left out those that name nothing to study. For disagreements, code picks out pairs of claims
           whose wording is very similar; only those pairs are ever checked, and the model is
           asked about each pair on its own. Code also looks for pairs of topic groups that
           share no method; the strongest become method-transfer leads, held back until they

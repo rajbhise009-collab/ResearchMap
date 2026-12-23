@@ -164,3 +164,20 @@ def test_site_facts_count_retired_results_for_the_claims_guard():
         ch = d / "changes.json"
         retired = sum(1 for c in json.loads(ch.read_text())["items"] if c["kind"] == "result") if ch.exists() else 0
         assert f["results_including_retired"] == f["results_total"] + retired, f["slug"]
+
+
+def test_a_next_step_left_out_after_reading_keeps_its_page_and_says_why(tmp_path):
+    lib, slug = "lib-u", "opp-lib-u-orphan-openalex-w77777-f1"
+    rdir = tmp_path / "data" / "domains" / lib / "reasoning"
+    rdir.mkdir(parents=True)
+    opp = tmp_path / "opp"
+    opp.mkdir()
+    (opp / f"{slug}.json").write_text(json.dumps({"id": "x", "scorer": "orphaned_future_work"}))
+    reg = rt.load(lib, tmp_path)
+    rt.retire_dir(lib, opp, set(), "result", reg=reg, root=tmp_path)
+    assert reg["results"][slug]["status"] == rt.NO_LONGER_LISTED      # no rule recorded yet
+    (rdir / "fw_unclear.json").write_text(json.dumps({"items": {"openalex:W77777:f1": "It does not say what to study."}}))
+    rt.retire_dir(lib, opp, set(), "result", reg=reg, root=tmp_path)
+    page = json.loads((opp / f"{slug}.json").read_text())
+    assert page["status_change"]["status"] == rt.SET_ASIDE
+    assert "It does not say what to study." in page["status_change"]["reason"]

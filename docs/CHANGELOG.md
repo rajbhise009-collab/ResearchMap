@@ -6,6 +6,10 @@ One entry per weekly growth run (newest first).
 
 - All 1,981 disagreements that were pending review now have a verdict, read by AI (Claude), not by a person: 202 real, 1,667 set aside, 112 duplicates. Every page is kept, with its verdict and reason.
 - The set-aside pairs were read a second time: 1,084 may still be a disagreement. All set-aside pairs except duplicates are listed under "Less sure" on each library's results page, and never counted.
+- In ten libraries, the suggested next steps with a closely worded later finding were compared with up to four of the closest later papers, by AI (Claude), not by a person: 3,732 pairs. Open questions listed there: 117 -> 262. For 50 of them no later finding was close enough to compare, and their pages say so. Five libraries list them for the first time.
+- Open questions that a later paper took up, fully or in part, are no longer listed as open. Their pages stay, with a dated status line and the paper that caused it.
+- Open-question pages now say how many later papers were actually compared, not only how many are on close topics.
+- 101 suggested next steps that name nothing to study, or are advice on policy or practice, are not listed. Nor is one whose source paper carries another paper's abstract.
 - Pages no longer say "checked by a person" for audits done by AI.
 - The citation date is the day the reader opens the page.
 

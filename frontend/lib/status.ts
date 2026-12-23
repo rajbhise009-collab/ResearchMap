@@ -4,7 +4,7 @@ import type { GlyphShape } from "../app/components/Glyph";
 
 export type StatusKey = "open" | "partly" | "addressed" | "real" | "set-aside" | "unchecked" | "limit" | "gone";
 export const STATUS: Record<StatusKey, { word: string; shape: GlyphShape; explain: string }> = {
-  open: { word: "Open", shape: "circle", explain: "No paper in this library has taken it up yet." },
+  open: { word: "Open", shape: "circle", explain: "No paper in this library was found to take it up." },
   partly: { word: "Partly addressed", shape: "half", explain: "A later paper took up part of it." },
   addressed: { word: "Addressed", shape: "dot", explain: "A later paper in this library was judged to address it." },
   real: { word: "Disagreement: real", shape: "diamond", explain: "Audited by AI during the build against the papers’ abstracts: the claims conflict. No person has reviewed it yet." },
