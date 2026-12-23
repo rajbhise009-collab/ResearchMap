@@ -17,8 +17,17 @@ export const metadata: Metadata = pageMeta({
 
 export default function QuestionsPage() {
   const libs = getLibraries().libraries.map((l) => ({ slug: l.slug, name: l.name }));
+  // What stands comes first, the three kinds in turn so none is buried under another; then records not yet checked,
+  // pairs set aside as no clear disagreement, and what has left the lists.
+  const seen: Record<string, number> = {};
+  const turn = (k: string) => (seen[k] = (seen[k] ?? 0) + 1);
+  const RANK: Record<string, number> = { real: 0, open: 0, limit: 0, unchecked: 1, partly: 2, addressed: 2, "set-aside": 3, gone: 4 };
+  const ORDER = ["real", "open", "limit"];
   const items = getRecords().map((r) => ({ ...r, title: plain(r.title), title_full: r.title_full ? plain(r.title_full) : undefined, statusKey: statusOf(r),
-    raised: r.kind === "open question" ? sourceYear(r.qid) : null }));
+    raised: r.kind === "open question" ? sourceYear(r.qid) : null }))
+    .map((i) => ({ i, rank: RANK[i.statusKey], n: RANK[i.statusKey] === 0 ? turn(i.statusKey) : 0 }))
+    .sort((a, b) => a.rank - b.rank || a.n - b.n || ORDER.indexOf(a.i.statusKey) - ORDER.indexOf(b.i.statusKey))
+    .map(({ i }) => i);
   return (
     <article className="doc">
       <div className="hero">

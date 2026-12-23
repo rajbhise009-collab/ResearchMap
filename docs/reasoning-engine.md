@@ -108,3 +108,15 @@ all papers** ≈ **$4.65 (batch) + ~$0.71 rerun ≈ $5.4**, over the current
   retrospective time-split test; nothing should be built on them before the
   human review this phase stops for. Do NOT tune against the seed corpus
   (planted answers).
+
+## Limits named in several ways (topic libraries, 2026-12-23)
+
+The reader names each limitation freely, so ten libraries held 1,706 own-work
+limitations under 1,223 names and few names reached the ≥3-paper floor.
+`config/limitation-synonyms.json` groups names whose sentences say the same
+thing; `library_corpus.limitation_names` applies it to copies when the corpus
+is loaded. Unchanged: the scorer, the floor, the stored extractions and
+llm-calibration. A name already published in a library keeps its own card and
+stands for its group there, so no published result moves. The groups were
+read by an AI, not by a person; near misses stay apart (a small sample is not
+an unrepresentative one). Grouped limits carry the `generic_category` caveat.

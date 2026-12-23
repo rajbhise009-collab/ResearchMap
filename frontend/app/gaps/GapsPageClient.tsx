@@ -4,12 +4,15 @@ import { useLibraryData } from "../components/useLibraryData";
 import type { GapDoc, LanguagePack, SiteFactsLibrary } from "../../lib/types";
 import LibrarySummary from "../components/LibrarySummary";
 import GapsClient from "./GapsClient";
+import NextStepClues from "./NextStepClues";
+import Capped from "../components/Capped";
 import { DevKV } from "../components/DevMode";
 import { LoadingCards, LoadError } from "../components/States";
 import { Glyph } from "../components/Glyph";
 
 interface OpportunitiesFile {
   total: number;
+  clues?: { partly: number; too_few: number };
   audit?: {
     raw_flagged: number; genuine: number; artifact: number;
     duplicate: number; unaudited: number; confirmed: number;
@@ -76,7 +79,7 @@ export default function GapsPageClient({ lang, facts }: {
         </h1>
         <p className="lede">
           {res.state === "ready" && (
-            <>Everything the tool found in the <em>{libName}</em> library, strongest first. Each one says how sure we are and what would undermine it.{" "}
+            <>Everything the tool found in the <em>{libName}</em> library, grouped by kind, with the ones we are surest of first in each group. Each one says how sure we are and what would undermine it.{" "}
               The same items, across every library and with their dated history, are in <Link prefetch={false} href="/questions/">Questions</Link>.</>
           )}
         </p>
@@ -93,6 +96,7 @@ export default function GapsPageClient({ lang, facts }: {
           <GapsClient gaps={genuineGaps} lang={lang}
             aside={fact && <LibrarySummary fact={fact} />}
             after={<>
+          {res.data.clues && <NextStepClues key={librarySlug} counts={res.data.clues} suffix={suffix} />}
 
           {unchecked.length > 0 && (
             <section className="block set-aside">
@@ -127,13 +131,21 @@ export default function GapsPageClient({ lang, facts }: {
               {lessSure.length > 0 && <>
                 <h3>May be a disagreement ({lessSure.length})</h3>
                 <p>The findings differ, but so does something else: who was studied, what was measured, or how.</p>
-                {lessSure.map((o) => <PairItem key={o.slug} o={o} suffix={suffix} why="Why less sure" />)}
+                <Capped total={lessSure.length} resetKey={librarySlug ?? ""} noun={["pair", "pairs"]}>
+                  <div className="cap-list">
+                    {lessSure.map((o) => <PairItem key={o.slug} o={o} suffix={suffix} why="Why less sure" />)}
+                  </div>
+                </Capped>
               </>}
               {notConflict.length > 0 && (
                 <details>
                   <summary>Probably not a disagreement ({notConflict.length})</summary>
                   <p>Both findings can hold at the same time.</p>
-                  {notConflict.map((o) => <PairItem key={o.slug} o={o} suffix={suffix} why="Why not" />)}
+                  <Capped total={notConflict.length} resetKey={librarySlug ?? ""} noun={["pair", "pairs"]}>
+                    <div className="cap-list">
+                      {notConflict.map((o) => <PairItem key={o.slug} o={o} suffix={suffix} why="Why not" />)}
+                    </div>
+                  </Capped>
                 </details>
               )}
             </section>

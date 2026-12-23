@@ -1,7 +1,7 @@
 "use client";
 import Capped from "../components/Capped";
 import { KINDS, KIND_ORDER, KIND_OF_LANG } from "../../lib/kinds";
-import { useState, type ReactNode } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import Link from "next/link";
 import type { GapDoc, LanguagePack } from "../../lib/types";
 import { GapResult } from "../components/ResultCard";
@@ -39,6 +39,16 @@ export default function GapsClient({ gaps, lang, aside, after }: {
     name: KINDS[key].many, long: KINDS[key].blurb }));
   const strengths = Object.keys(lang.strength_meaning)
     .sort((a, b) => lang.strength_order[a] - lang.strength_order[b]);
+
+  // One section per kind, so a long list of disagreements never hides the rest. Inside a section: how sure we are,
+  // then limits that name something specific before broadly worded ones, then the engine's own order.
+  const groups = useMemo(() => {
+    const broad = (g: GapDoc) => (g.consumer.caveats.some((c) => c.label === "Broadly worded") ? 1 : 0);
+    const by = (a: GapDoc, b: GapDoc) => lang.strength_order[a.consumer.strength] - lang.strength_order[b.consumer.strength]
+      || broad(a) - broad(b) || Number(a.dev.rank) - Number(b.dev.rank);
+    return KIND_ORDER.map((key) => ({ key, items: shown.filter((g) => KIND_OF_LANG[g.consumer.kind_id] === key).sort(by) }))
+      .filter((s) => s.items.length > 0);
+  }, [shown, lang.strength_order]);
 
   // Asking for disagreements is the one filter that can legitimately come
   // back empty, and the reason is a finding rather than a gap in the data.
@@ -112,14 +122,20 @@ export default function GapsClient({ gaps, lang, aside, after }: {
           </div>
         )
       ) : (
-        <Capped cap={10} total={shown.length} resetKey={shown.length + ":" + (shown[0]?.slug ?? "")} noun={["result", "results"]}>
-          <h2 className="sr-only">Results</h2>
-          <div className="results-list cap-list stagger">
-            {shown.map((g) => (
-              <GapResult key={g.slug} gap={g} readMore={lang.ui.read_more} />
-            ))}
-          </div>
-        </Capped>
+        groups.map(({ key, items }) => (
+          <section key={key} className="block" id={`kind-${key}`}>
+            <h2>{KINDS[key].many} ({items.length})</h2>
+            {kind === "all" && <p className="block-lede">{KINDS[key].blurb}</p>}
+            <Capped cap={10} total={items.length} resetKey={items.length + ":" + (items[0]?.slug ?? "")}
+                    noun={[KINDS[key].one.toLowerCase(), KINDS[key].many.toLowerCase()]}>
+              <div className="results-list cap-list stagger">
+                {items.map((g) => (
+                  <GapResult key={g.slug} gap={g} readMore={lang.ui.read_more} />
+                ))}
+              </div>
+            </Capped>
+          </section>
+        ))
       )}
       {after}
       </div>

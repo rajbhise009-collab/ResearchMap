@@ -23,7 +23,7 @@ export const KIND_OF_LANG: Record<string, KindKey> = {
   unfollowed_future_work: "open", disagreement: "real", unaddressed_limitation: "limit", method_transfer: "method",
 };
 /** The kinds in the order every page lists them. */
-export const KIND_ORDER: KindKey[] = ["open", "real", "limit", "method"];
+export const KIND_ORDER: KindKey[] = ["real", "open", "limit", "method"];
 
 /** "1 open question", "63 open questions" (lower case, for running text). */
 export function kindCount(n: number, key: KindKey): string {

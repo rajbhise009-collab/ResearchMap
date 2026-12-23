@@ -262,6 +262,21 @@ def not_compared(slug: str) -> frozenset[str]:
     return frozenset(json.loads(p.read_text()).get("not_compared_ids", [])) if p.exists() else frozenset()
 
 
+def limitation_names(slug: str) -> dict[str, str]:
+    """{name the reader gave: name it is counted under}, from config/limitation-synonyms.json.
+    A name already published in this library keeps its own page and stands for its group."""
+    d = json.loads((REPO_ROOT / "config" / "limitation-synonyms.json").read_text())
+    if slug in d["not_applied_to"]:
+        return {}
+    live = d["published_names"].get(slug, [])
+    out: dict[str, str] = {}
+    for group, others in d["groups"].items():
+        names = [group, *others]
+        to = group if group in live else next((n for n in live if n in names), group)
+        out.update({n: to for n in names if n != to and n not in live})
+    return out
+
+
 def load_library_corpus(slug: str) -> ReasoningCorpus:
     lc = load_loaded_corpus(slug)
     first, edges = _authors_and_edges(slug, lc)
@@ -274,7 +289,9 @@ def load_library_corpus(slug: str) -> ReasoningCorpus:
     for i, cid in enumerate(cids):
         by_paper.setdefault(lc.claim_paper[cid], []).append(cvecs[i])
     paper_vecs = {pid: np.mean(vs, axis=0) for pid, vs in by_paper.items()}
-    own = [(l, pid) for pid, ext in lc.extractions.items()
+    names = limitation_names(slug)
+    own = [(l.model_copy(update={"normalized_category": names[l.normalized_category]})
+            if l.normalized_category in names else l, pid) for pid, ext in lc.extractions.items()
            for l in ext.limitations if l.source_scope == "this_work"]
     fids, fvecs = fw_vectors(slug, lc)
     checked = load_fw_checked(slug) - fw_unclear(slug)

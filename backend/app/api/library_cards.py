@@ -87,12 +87,14 @@ def _say_what_was_compared(d: dict, readers: list[str]) -> None:
 def scorer_cards(slug: str) -> tuple[list[dict], dict, dict[str, str]]:
     """(cards ready for the snapshot, yields per scorer, skipped scorers)."""
     from backend.app.ranking.assemble import build_evidence_cards
-    from backend.app.reasoning.library_corpus import load_library_corpus
+    from backend.app.reasoning.library_corpus import limitation_names, load_library_corpus
     from backend.app.reasoning import stable_holes
     from backend.app.reasoning.run_library_scorers import confirmations_path, uncompared_papers
 
     run, skipped = scorer_plan(slug)
     rc = load_library_corpus(slug)
+    names = limitation_names(slug)
+    broad = set(names) | set(names.values())
     cards = build_evidence_cards(
         rc, scorers=run, confirmations_path=confirmations_path(slug),
         # method-transfer leads: the library's stable registry, listed leads only
@@ -122,6 +124,10 @@ def scorer_cards(slug: str) -> tuple[list[dict], dict, dict[str, str]]:
                 f"none of those compared addresses it (two-stage matcher; {m} not compared yet)")
         if c.scorer == "orphaned_future_work":
             _say_what_was_compared(d, read.get(c.id.removeprefix("opp:orphan:"), []))
+        if c.scorer == "persistent_limitations" and c.id.removeprefix("opp:persist:") in broad and not any(
+                v["code"] == "generic_category" for v in d["caveats"]):
+            d["caveats"].append({"code": "generic_category", "label": "Generic category",
+                                 "detail": "Several names for a general limit of study design are counted together here."})
         d["consumer"] = language.consumer_card(d)
         if d["consumer"].get("verdict"):
             d["verdict"] = d["consumer"]["verdict"]

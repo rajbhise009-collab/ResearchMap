@@ -364,9 +364,15 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
             "gap_type": card["gap_type"], "consumer": card["consumer"],
             **({"verdict": card["verdict"]} if card.get("verdict") else {}),
         })
+    # Next steps partly taken up, or with too few later papers to judge: listed on /gaps/, never counted.
+    from backend.app.api.clues import next_step_clues
+    from backend.app.reasoning.library_corpus import load_library_corpus
+    clues = next_step_clues(load_library_corpus(slug))
+    (lib_dir / "clues.json").write_text(json.dumps(clues))
     (lib_dir / "opportunities.json").write_text(json.dumps({
         "schema_version": "1.0.0",
         "total": len(opportunity_summaries),
+        "clues": {k: len(clues[k]) for k in ("partly", "too_few")},
         "audit": audit_counts,
         "items": opportunity_summaries,
     }))
