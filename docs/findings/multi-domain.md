@@ -440,16 +440,16 @@ translation as LLM calibration (`backend/app/api/library_cards.py`,
 | library | disagreements kept after checking | recurring limitations | method-transfer leads | unfollowed questions | set aside after checking | total results |
 |:--|--:|--:|--:|--:|--:|--:|
 | LLM calibration | 0 | 1 | 2 | 63 | 10 | 66 |
-| Diet & mortality | 23 | 9 | 0 | 9 | 55 | 41 |
-| ML fairness | 0 | 3 | 0 | 71 | 6 | 74 |
-| Nudges | 6 | 2 | 0 | 8 | 26 | 16 |
-| Social media & teens | 25 | 15 | 0 | 27 | 350 | 67 |
-| Ego depletion | 14 | 2 | 0 | 2 | 48 | 18 |
-| Growth mindset | 20 | 4 | 0 | skipped (budget) | 198 | 24 |
-| Stereotype threat | 32 | 0 | 0 | skipped (budget) | 196 | 32 |
-| Moderate drinking | 32 | 8 | 0 | skipped (budget) | 390 | 40 |
-| Ultra-processed foods | 21 | 4 | 0 | skipped (budget) | 260 | 25 |
-| Remote work | 43 | 2 | 0 | skipped (budget) | 281 | 45 |
+| Diet & mortality | 23 | 9 | 0 | 27 | 55 | 59 |
+| ML fairness | 0 | 3 | 0 | 69 | 6 | 72 |
+| Nudges | 6 | 2 | 0 | 25 | 26 | 33 |
+| Social media & teens | 25 | 15 | 0 | 43 | 350 | 83 |
+| Ego depletion | 14 | 2 | 0 | 25 | 48 | 41 |
+| Growth mindset | 20 | 4 | 0 | 15 | 198 | 39 |
+| Stereotype threat | 32 | 0 | 0 | 12 | 196 | 44 |
+| Moderate drinking | 32 | 8 | 0 | 19 | 390 | 59 |
+| Ultra-processed foods | 21 | 4 | 0 | 14 | 260 | 39 |
+| Remote work | 43 | 2 | 0 | 13 | 281 | 58 |
 <!-- /gen:scorer-yields -->
 
 - **Persistent limitations** — free, code only, same minimum of 3
