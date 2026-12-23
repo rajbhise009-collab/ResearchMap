@@ -1180,7 +1180,10 @@ main#main .lib-wide { padding-top: 0; }   /* the title starts where every other 
 #tg-setaside:focus-visible ~ .lmap-toolbar label[for="tg-setaside"] { box-shadow: var(--focus); }
 .lmap-main:has(#tg-setaside:not(:checked)) :is(.mark-setaside, .mark-list li[data-status="set-aside"]),
 .lmap-main:has(#tg-unchecked:not(:checked)) .mark-list li[data-status="unchecked"] { display: none; }
-/* a very long list: rows off the screen are not laid out until they come near it */
-.record-list > li { content-visibility: auto; contain-intrinsic-size: auto 92px; }
+/* a long list starts with its first rows only, before the script runs, so thousands of rows are never laid out just to be hidden
+   (components/Capped.tsx). Without JavaScript every row shows. */
+@media (scripting: enabled) {
+  .capped-20:not([data-expanded]) .cap-list > :nth-child(n+21), .capped-10:not([data-expanded]) .cap-list > :nth-child(n+11) { display: none; }
+}
 .lp-sub strong { white-space: nowrap; }
 .home-map .map-note { margin: 10px 0 0; padding-inline: var(--s-3); }
