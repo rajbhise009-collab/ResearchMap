@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W4384007568",
+  "claims": [
+    {
+      "id": "openalex:W4384007568:c1",
+      "paper_id": "openalex:W4384007568",
+      "text": "The amount of telework is negatively correlated with perceived productivity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4384007568:c2",
+      "paper_id": "openalex:W4384007568",
+      "text": "The amount of telework is negatively correlated with work engagement.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4384007568:c3",
+      "paper_id": "openalex:W4384007568",
+      "text": "The amount of telework is positively correlated with social isolation.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4384007568:c4",
+      "paper_id": "openalex:W4384007568",
+      "text": "Knowledge sharing is positively related to the outcomes (productivity, work engagement, and social isolation).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4384007568:c5",
+      "paper_id": "openalex:W4384007568",
+      "text": "Knowledge sharing did not mediate the effects of telework on the outcomes.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4384007568:c6",
+      "paper_id": "openalex:W4384007568",
+      "text": "Supervisor social support moderates the relationship between telework and knowledge sharing.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4384007568:c7",
+      "paper_id": "openalex:W4384007568",
+      "text": "With very low supervisor social support, large amounts of telework are accompanied by reduced knowledge sharing.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4384007568:e1",
+      "claim_id": "openalex:W4384007568:c1",
+      "description": "Weekly diary study with 847 datasets from 167 individuals; results revealed negative correlations of telework with productivity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4384007568:e2",
+      "claim_id": "openalex:W4384007568:c2",
+      "description": "Weekly diary study with 847 datasets from 167 individuals; results revealed negative correlations of telework with engagement.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4384007568:e3",
+      "claim_id": "openalex:W4384007568:c3",
+      "description": "Weekly diary study with 847 datasets from 167 individuals; results revealed a positive correlation of telework with social isolation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4384007568:e4",
+      "claim_id": "openalex:W4384007568:c4",
+      "description": "Abstract reports knowledge sharing positively related to the outcomes.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4384007568:e5",
+      "claim_id": "openalex:W4384007568:c5",
+      "description": "Abstract reports knowledge sharing did not mediate the effects of telework on the outcomes.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4384007568:e6",
+      "claim_id": "openalex:W4384007568:c6",
+      "description": "Abstract reports supervisor social support did moderate the relationship between telework and knowledge sharing.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4384007568:e7",
+      "claim_id": "openalex:W4384007568:c7",
+      "description": "Abstract reports that with very low-level supervisor social support, large amounts of telework were accompanied by reduced knowledge sharing.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4384007568:m1",
+      "paper_id": "openalex:W4384007568",
+      "name": "Weekly diary study",
+      "description": "Weekly diary study gathering repeated measures of telework, knowledge sharing, and outcomes from individuals during the early COVID-19 pandemic, analyzed with self-determination theory as the framework.",
+      "datasets": [
+        "847 datasets from 167 individuals (weekly diary study)"
+      ],
+      "conditions": [
+        "beginning of the COVID-19 pandemic",
+        "imposed telework"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.470699Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

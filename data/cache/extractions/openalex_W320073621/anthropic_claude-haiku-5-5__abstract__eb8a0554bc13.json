@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W320073621",
+  "claims": [
+    {
+      "id": "openalex:W320073621:c1",
+      "paper_id": "openalex:W320073621",
+      "text": "Support was found for the general stereotype threat effect in a sample of African-American high school students.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W320073621:c2",
+      "paper_id": "openalex:W320073621",
+      "text": "Tests of the effect of the manipulation on anxiety were statistically inconclusive.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W320073621:c3",
+      "paper_id": "openalex:W320073621",
+      "text": "Tests of the effect of the manipulation on perceptions of ability were statistically inconclusive.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W320073621:c4",
+      "paper_id": "openalex:W320073621",
+      "text": "Tests of the effect of the manipulation on expectancies for success were statistically inconclusive.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W320073621:c5",
+      "paper_id": "openalex:W320073621",
+      "text": "The data trended in the predicted direction for the effects of the manipulation on anxiety, perceptions of ability, and expectancies for success.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W320073621:c6",
+      "paper_id": "openalex:W320073621",
+      "text": "Stereotype threat was manipulated by presenting a visual spatial reasoning test as diagnostic of mathematical ability or as a culture and gender fair test of mathematical reasoning.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W320073621:e1",
+      "claim_id": "openalex:W320073621:c1",
+      "description": "Abstract: \"Support was found for the general effect.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W320073621:e2",
+      "claim_id": "openalex:W320073621:c2",
+      "description": "Abstract: \"tests of the effect of the manipulation on anxiety and perceptions of ability and expectancies for success were statistically inconclusive\".",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W320073621:e3",
+      "claim_id": "openalex:W320073621:c3",
+      "description": "Abstract: \"tests of the effect of the manipulation on anxiety and perceptions of ability and expectancies for success were statistically inconclusive\".",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W320073621:e4",
+      "claim_id": "openalex:W320073621:c4",
+      "description": "Abstract: \"tests of the effect of the manipulation on anxiety and perceptions of ability and expectancies for success were statistically inconclusive\".",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W320073621:e5",
+      "claim_id": "openalex:W320073621:c5",
+      "description": "Abstract: \"the data trended in the predicted direction\".",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W320073621:e6",
+      "claim_id": "openalex:W320073621:c6",
+      "description": "Abstract: \"Stereotype threat was manipulated by presenting a visual spatial reasoning test as (a) diagnostic of mathematical ability or (b) a culture and gender fair test of mathematical reasoning.\"",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W320073621:m1",
+      "paper_id": "openalex:W320073621",
+      "name": "Visual spatial reasoning test framing manipulation",
+      "description": "Stereotype threat is manipulated by framing a visual spatial reasoning test as diagnostic of mathematical ability versus as a culture and gender fair test of mathematical reasoning.",
+      "datasets": [
+        "visual spatial reasoning test"
+      ],
+      "conditions": [
+        "test presented as diagnostic of mathematical ability",
+        "test presented as culture and gender fair test of mathematical reasoning"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.633852Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

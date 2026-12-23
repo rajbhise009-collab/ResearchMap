@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W7240539961",
+  "claims": [
+    {
+      "id": "openalex:W7240539961:c1",
+      "paper_id": "openalex:W7240539961",
+      "text": "The paper proposes the Well-Being-Centered Sentiment Governance Framework (WBSG).",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240539961:c2",
+      "paper_id": "openalex:W7240539961",
+      "text": "Supportive, employee-empowering sentiment listening is contrasted with panoptic digital surveillance, which erodes psychological safety.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240539961:c3",
+      "paper_id": "openalex:W7240539961",
+      "text": "Sentiment analytics can, in principle, detect burnout triggers early while respecting employee privacy and data-protection mandates, as evaluated through the JD-R model, Socio-Technical Systems Theory, and Organizational Justice.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7240539961:e1",
+      "claim_id": "openalex:W7240539961:c1",
+      "description": "Abstract: 'This conceptual paper synthesizes foundational literature on hybrid work engagement, technostress, and algorithmic workplace control to propose the Well-Being-Centered Sentiment Governance Framework (WBSG).'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7240539961:e2",
+      "claim_id": "openalex:W7240539961:c2",
+      "description": "Abstract: 'The study contrasts supportive, employee-empowering sentiment listening against panoptic digital surveillance that erodes psychological safety.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7240539961:e3",
+      "claim_id": "openalex:W7240539961:c3",
+      "description": "Abstract: 'Drawing on the Job Demands-Resources (JD-R) model, Socio-Technical Systems Theory, and Organizational Justice, the paper evaluates how sentiment analytics can detect burnout triggers early while respecting employee privacy and data-protection mandates.'",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7240539961:m1",
+      "paper_id": "openalex:W7240539961",
+      "name": "Conceptual literature synthesis",
+      "description": "Synthesizes foundational literature on hybrid work engagement, technostress, and algorithmic workplace control to build a conceptual framework.",
+      "datasets": [],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W7240539961:m2",
+      "paper_id": "openalex:W7240539961",
+      "name": "Well-Being-Centered Sentiment Governance Framework (WBSG)",
+      "description": "Conceptual governance framework grounded in JD-R, Socio-Technical Systems Theory, and Organizational Justice for sentiment analytics in hybrid workplaces.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7240539961:l1",
+      "paper_id": "openalex:W7240539961",
+      "text": "The paper is conceptual and presents no empirical validation; an empirical research agenda is offered instead.",
+      "normalized_category": "no-empirical-validation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7240539961:l2",
+      "paper_id": "openalex:W7240539961",
+      "text": "Panoptic digital surveillance of employees erodes psychological safety, which motivates the need for alternative sentiment governance approaches.",
+      "normalized_category": "surveillance-erodes-psychological-safety",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7240539961:f1",
+      "paper_id": "openalex:W7240539961",
+      "text": "An empirical research agenda to test the WBSG framework and sentiment analytics for burnout prevention in hybrid workplaces.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.520243Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

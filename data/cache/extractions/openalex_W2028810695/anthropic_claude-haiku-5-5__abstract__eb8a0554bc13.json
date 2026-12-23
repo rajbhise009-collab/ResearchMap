@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W2028810695",
+  "claims": [
+    {
+      "id": "openalex:W2028810695:c1",
+      "paper_id": "openalex:W2028810695",
+      "text": "Increasing alcohol intake is associated with increasing risk for cirrhosis.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2028810695:c2",
+      "paper_id": "openalex:W2028810695",
+      "text": "Individuals who drank more than 5 drinks per day had a relative risk of 14 to 20 for developing cirrhosis compared with non- or light drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2028810695:c3",
+      "paper_id": "openalex:W2028810695",
+      "text": "Individuals drinking 16% to 30% wine of their total intake had a relative risk of 0.4 (95% CI 0.3-0.6) for developing cirrhosis compared with individuals who drank no wine.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2028810695:c4",
+      "paper_id": "openalex:W2028810695",
+      "text": "Individuals drinking 51% or more of wine had a relative risk of 0.3 (95% CI 0.2-0.5) for developing cirrhosis compared with individuals who drank no wine.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2028810695:c5",
+      "paper_id": "openalex:W2028810695",
+      "text": "A high intake of beer, wine, and spirits each conveys an increased risk for cirrhosis.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2028810695:c6",
+      "paper_id": "openalex:W2028810695",
+      "text": "Wine drinkers are at a lower risk for alcohol-induced cirrhosis than beer and spirits drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2028810695:e1",
+      "claim_id": "openalex:W2028810695:c1",
+      "description": "Confirmed the increasing risk for cirrhosis with increasing alcohol intake in 3 prospective studies of 30,630 participants (417,325 person-years) analyzed by multiplicative Poisson regression.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2028810695:e2",
+      "claim_id": "openalex:W2028810695:c2",
+      "description": "Individuals who drank more than 5 drinks per day had a relative risk of 14 to 20 for developing cirrhosis compared with non- or light drinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2028810695:e3",
+      "claim_id": "openalex:W2028810695:c3",
+      "description": "Compared with individuals who drank no wine (relative risk 1.0), those drinking 16% to 30% wine of total intake had a relative risk of 0.4 (95% confidence limits 0.3-0.6).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2028810695:e4",
+      "claim_id": "openalex:W2028810695:c4",
+      "description": "Compared with individuals who drank no wine (relative risk 1.0), those drinking 51% or more wine had a relative risk of 0.3 (95% confidence limits 0.2-0.5).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2028810695:e5",
+      "claim_id": "openalex:W2028810695:c5",
+      "description": "Conclusion states that a high intake of all 3 types of alcohol conveys an increased risk for cirrhosis.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2028810695:e6",
+      "claim_id": "openalex:W2028810695:c6",
+      "description": "Conclusion states wine drinkers are at a lower risk than beer and spirits drinkers.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2028810695:m1",
+      "paper_id": "openalex:W2028810695",
+      "name": "Prospective cohort study with multiplicative Poisson regression",
+      "description": "Three prospective studies of Copenhagen-area participants followed for cirrhosis (death certificates and National Hospital Discharge Register) with weekly beer, wine, and spirits intake from questionnaires, analyzed by multiplicative Poisson regression.",
+      "datasets": [
+        "Copenhagen area prospective studies (30,630 participants, 417,325 person-years)",
+        "National Hospital Discharge Register",
+        "Death certificates"
+      ],
+      "conditions": [
+        "Adjusted for sex, age, body mass index, smoking habits, and education",
+        "Outcome: first admission or death with alcohol-induced cirrhosis"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.112347Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

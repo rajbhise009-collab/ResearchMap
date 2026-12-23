@@ -1,0 +1,115 @@
+{
+  "paper_id": "openalex:W7252144198",
+  "claims": [
+    {
+      "id": "openalex:W7252144198:c1",
+      "paper_id": "openalex:W7252144198",
+      "text": "Perceived loneliness showed a positive indirect association between anxiety symptoms and problematic social media use (B = 0.0266, 95% bootstrap CI [0.0078, 0.0481]).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252144198:c2",
+      "paper_id": "openalex:W7252144198",
+      "text": "Neither family nor friend support moderated the association between anxiety symptoms and perceived loneliness.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252144198:c3",
+      "paper_id": "openalex:W7252144198",
+      "text": "In the association between perceived loneliness and problematic social media use, the friend support interaction remained statistically significant after Holm adjustment (B = 0.252, Holm adjusted p = 0.031, ΔR2 = 0.016, local f2 = 0.021).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252144198:c4",
+      "paper_id": "openalex:W7252144198",
+      "text": "In the association between perceived loneliness and problematic social media use, the family support interaction was not significant (p = 0.378).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252144198:c5",
+      "paper_id": "openalex:W7252144198",
+      "text": "The direct comparison of the interaction coefficients for family and friend support was not significant, so the study does not demonstrate that friend support is a stronger moderator than family support.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252144198:e1",
+      "claim_id": "openalex:W7252144198:c1",
+      "description": "Perceived loneliness showed a positive indirect association between anxiety symptoms and problematic social media use (B = 0.0266, 95% bootstrap CI [0.0078, 0.0481]); the discussion states this indirect association was statistically supported.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252144198:e2",
+      "claim_id": "openalex:W7252144198:c2",
+      "description": "Neither family nor friend support moderated the association between anxiety symptoms and perceived loneliness, as stated in the results and repeated in the discussion.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252144198:e3",
+      "claim_id": "openalex:W7252144198:c3",
+      "description": "The friend support interaction remained statistically significant after Holm adjustment (B = 0.252, Holm adjusted p = 0.031, ΔR2 = 0.016, local f2 = 0.021) in its source-specific model.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252144198:e4",
+      "claim_id": "openalex:W7252144198:c4",
+      "description": "The family support interaction was not significant (p = 0.378).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252144198:e5",
+      "claim_id": "openalex:W7252144198:c5",
+      "description": "The discussion states the direct comparison of the interaction coefficients was not significant and that the findings do not demonstrate friend support is a stronger moderator than family support.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252144198:m1",
+      "paper_id": "openalex:W7252144198",
+      "name": "Cross-sectional survey with conditional process models (PROCESS Models 4, 7, and 14)",
+      "description": "A cross-sectional survey of undergraduates analyzed with PROCESS conditional process models including mediation by perceived loneliness and moderation by family and friend support, using HC3 standard errors and 5,000 bootstrap resamples.",
+      "datasets": [
+        "Survey of 430 undergraduate students at Umm Al-Qura University, Saudi Arabia (M age = 21.0 years; 52.6% women)"
+      ],
+      "conditions": [
+        "Nonprobability convenience sampling",
+        "Measures: Bergen Social Media Addiction Scale, Three Item Loneliness Scale, DASS-21 anxiety subscale, MSPSS family and friends subscales",
+        "HC3 standard errors",
+        "5,000 bootstrap resamples",
+        "95% confidence intervals",
+        "Holm adjustment for multiple comparisons"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252144198:l1",
+      "paper_id": "openalex:W7252144198",
+      "text": "Participants were recruited through nonprobability convenience sampling at a single university, which constrains generalizability.",
+      "normalized_category": "sampling-representativeness",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252144198:l2",
+      "paper_id": "openalex:W7252144198",
+      "text": "The study does not demonstrate that friend support is a stronger moderator than family support, since the direct comparison of interaction coefficients was not significant.",
+      "normalized_category": "comparative-inference-unsupported",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.223257Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

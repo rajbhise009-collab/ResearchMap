@@ -1,0 +1,107 @@
+{
+  "paper_id": "openalex:W4283463913",
+  "claims": [
+    {
+      "id": "openalex:W4283463913:c1",
+      "paper_id": "openalex:W4283463913",
+      "text": "Higher ultra-processed food consumption significantly increased the risk of hypertension (odds ratio 1.23; 95% CI 1.11-1.37; P = 0.034).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283463913:c2",
+      "paper_id": "openalex:W4283463913",
+      "text": "The meta-analysis included nine observational studies involving 111,594 participants.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283463913:c3",
+      "paper_id": "openalex:W4283463913",
+      "text": "The association between ultra-processed food consumption and hypertension remained statistically significant in subgroup analyses by gender, study design, exposure assessment, outcome assessment, body mass index, energy intake, and physical activity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283463913:c4",
+      "paper_id": "openalex:W4283463913",
+      "text": "Ultra-processed foods might have detrimental effects on the incidence of hypertension in the general population.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283463913:c5",
+      "paper_id": "openalex:W4283463913",
+      "text": "Reducing consumption of ultra-processed foods may contribute to decreasing the risk of chronic noncommunicable diseases.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4283463913:e1",
+      "claim_id": "openalex:W4283463913:c1",
+      "description": "Results from this meta-analysis showed that higher UPFs consumption significantly increased the risk of hypertension (odds ratio: 1.23; 95% CI: 1.11, 1.37; P = 0.034).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4283463913:e2",
+      "claim_id": "openalex:W4283463913:c2",
+      "description": "Nine observational studies involving 111,594 participants were included.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4283463913:e3",
+      "claim_id": "openalex:W4283463913:c3",
+      "description": "Analyses were performed based on gender, study design, exposure assessment, outcome assessment, body mass index, energy intake, and physical activity, which suggested that the results remained statistically significant.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4283463913:e4",
+      "claim_id": "openalex:W4283463913:c4",
+      "description": "Our findings suggested that UPFs might have detrimental effects on the incidence of hypertension in the general population.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4283463913:e5",
+      "claim_id": "openalex:W4283463913:c5",
+      "description": "It cannot be denied that reducing consumption of UPFs may contribute to decrease the risk of chronic noncommunicable diseases.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4283463913:m1",
+      "paper_id": "openalex:W4283463913",
+      "name": "Systematic review and random-effects meta-analysis",
+      "description": "Systematic search of PubMed, Embase, and Cochrane Library for studies up to 31 January 2022 without language limitation, pooling effect sizes with a random-effects model.",
+      "datasets": [
+        "PubMed",
+        "Embase",
+        "Cochrane Library"
+      ],
+      "conditions": [
+        "Studies published up to 31 January 2022",
+        "No language limitation",
+        "Observational studies only"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4283463913:l1",
+      "paper_id": "openalex:W4283463913",
+      "text": "Although current evidence is limited, the association between ultra-processed food consumption and hypertension cannot be firmly established.",
+      "normalized_category": "limited-evidence-base",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.903982Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

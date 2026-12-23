@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W1589217226",
+  "claims": [
+    {
+      "id": "openalex:W1589217226:c1",
+      "paper_id": "openalex:W1589217226",
+      "text": "In adults aged 65 and older, consumption of 14 or more drinks per week was associated with a lower risk of incident myocardial infarction or coronary death compared with long-term abstainers (RR 0.58, 95% CI 0.39-0.86).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1589217226:c3",
+      "paper_id": "openalex:W1589217226",
+      "text": "The association between alcohol consumption and coronary outcomes showed a trend across consumption categories (P for trend=.007).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1589217226:c4",
+      "paper_id": "openalex:W1589217226",
+      "text": "Associations were similar for secondary coronary outcomes, including nonfatal and fatal events.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1589217226:c5",
+      "paper_id": "openalex:W1589217226",
+      "text": "No strong mediators of the alcohol-coronary heart disease association were identified.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1589217226:c6",
+      "paper_id": "openalex:W1589217226",
+      "text": "Fibrinogen appeared to account for 9% to 10% of the relationship between alcohol use and coronary heart disease.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1589217226:c7",
+      "paper_id": "openalex:W1589217226",
+      "text": "The associations were statistically similar for intake of wine, beer, and liquor.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1589217226:c8",
+      "paper_id": "openalex:W1589217226",
+      "text": "Associations were generally similar in subgroups with and without an apolipoprotein E4 allele.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1589217226:c9",
+      "paper_id": "openalex:W1589217226",
+      "text": "Clinicians should not recommend moderate drinking to prevent coronary heart disease based on this evidence alone.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1589217226:e1",
+      "claim_id": "openalex:W1589217226:c1",
+      "description": "Multivariate relative risk 0.58 (95% CI=0.39-0.86) for 14 or more drinks per week versus long-term abstainers among 4,410 adults aged 65 and older over 9.2 years of follow-up with 675 cases.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1589217226:e3",
+      "claim_id": "openalex:W1589217226:c3",
+      "description": "P for trend=.007 reported in the results.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1589217226:e4",
+      "claim_id": "openalex:W1589217226:c6",
+      "description": "Fibrinogen appeared to account for 9% to 10% of the relationship.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1589217226:m1",
+      "paper_id": "openalex:W1589217226",
+      "name": "Prospective cohort analysis of self-reported alcohol intake and incident coronary events",
+      "description": "Yearly self-reported beer, wine, and spirits consumption was related to incident myocardial infarction or coronary death in the Cardiovascular Health Study using multivariate relative risks.",
+      "datasets": [
+        "Cardiovascular Health Study"
+      ],
+      "conditions": [
+        "Adults aged 65 and older free of cardiovascular disease at baseline",
+        "Four U.S. communities",
+        "Mean follow-up 9.2 years"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1589217226:l1",
+      "paper_id": "openalex:W1589217226",
+      "text": "Confidence intervals for several consumption categories include 1.0, and the findings are associational in a single population.",
+      "normalized_category": "statistical-uncertainty-and-generalizability",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W1589217226:l2",
+      "paper_id": "openalex:W1589217226",
+      "text": "No strong mediators were identified, so the mechanism of the association remains unexplained.",
+      "normalized_category": "unexplained-mechanism",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.055886Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

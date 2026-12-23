@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2151480682",
+  "claims": [
+    {
+      "id": "openalex:W2151480682:c1",
+      "paper_id": "openalex:W2151480682",
+      "text": "Regardless of race, students who most strongly identified with academics had higher GPAs.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151480682:c2",
+      "paper_id": "openalex:W2151480682",
+      "text": "Regardless of race, students who most strongly identified with academics had lower levels of absenteeism.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151480682:c3",
+      "paper_id": "openalex:W2151480682",
+      "text": "Regardless of race, students who most strongly identified with academics had fewer behavioural referrals.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151480682:c4",
+      "paper_id": "openalex:W2151480682",
+      "text": "Among students of colour, the most strongly identified with academics were more likely to withdraw from school.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151480682:c5",
+      "paper_id": "openalex:W2151480682",
+      "text": "Identification with academics did not significantly influence the withdrawal of Caucasian students.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2151480682:c6",
+      "paper_id": "openalex:W2151480682",
+      "text": "Highly-invested individuals will most keenly experience the negative effects of stigma, so students of colour most invested in schooling may be most at risk of withdrawing.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2151480682:e1",
+      "claim_id": "openalex:W2151480682:c1",
+      "description": "Abstract reports that regardless of race, the students who most strongly identified with academics had higher GPAs.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2151480682:e2",
+      "claim_id": "openalex:W2151480682:c2",
+      "description": "Abstract reports lower levels of absenteeism among the students who most strongly identified with academics.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2151480682:e3",
+      "claim_id": "openalex:W2151480682:c3",
+      "description": "Abstract reports fewer behavioural referrals among the students who most strongly identified with academics.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2151480682:e4",
+      "claim_id": "openalex:W2151480682:c4",
+      "description": "Abstract reports that among students of colour, the most strongly identified were more likely to withdraw.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2151480682:e5",
+      "claim_id": "openalex:W2151480682:c5",
+      "description": "Abstract reports that identification with academics did not significantly influence withdrawal of Caucasian students.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2151480682:e6",
+      "claim_id": "openalex:W2151480682:c6",
+      "description": "Abstract frames the stereotype threat hypothesis: highly-invested group members most keenly experience the effects of stigma, and this hypothesis was tested.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2151480682:m1",
+      "paper_id": "openalex:W2151480682",
+      "name": "Identification with academics measurement among incoming high school students",
+      "description": "Identification with academics was measured among incoming students at a racially diverse inner-city high school and related to GPA, absenteeism, behavioural referrals, and withdrawal.",
+      "datasets": [
+        "Incoming students at a racially diverse inner-city high school in the Midwest USA"
+      ],
+      "conditions": [
+        "Students of colour",
+        "Caucasian students"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.548465Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

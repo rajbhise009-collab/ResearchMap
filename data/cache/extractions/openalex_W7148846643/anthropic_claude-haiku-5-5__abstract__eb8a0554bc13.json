@@ -1,0 +1,176 @@
+{
+  "paper_id": "openalex:W7148846643",
+  "claims": [
+    {
+      "id": "openalex:W7148846643:c1",
+      "paper_id": "openalex:W7148846643",
+      "text": "GPT reproduces the qualitative structure of human food preferences, correctly identifying influential attributes and the direction of effects with only a few exceptions.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7148846643:c2",
+      "paper_id": "openalex:W7148846643",
+      "text": "GPT's estimated utilities are systematically more deterministic than human choices, requiring substantial probability rescaling to approximate human choice variability.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7148846643:c3",
+      "paper_id": "openalex:W7148846643",
+      "text": "GPT struggles with attributes tied to cultural familiarity or sensory expectations.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7148846643:c4",
+      "paper_id": "openalex:W7148846643",
+      "text": "Personalization through sociodemographic and attitudinal profile information did not consistently improve alignment with human choices and sometimes increased distortions.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7148846643:c5",
+      "paper_id": "openalex:W7148846643",
+      "text": "GPT-derived parameters used as priors in design simulations improved design efficiency relative to uninformed priors.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7148846643:c6",
+      "paper_id": "openalex:W7148846643",
+      "text": "Across eight commercial models, there is high inter-model consistency in choices.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7148846643:c7",
+      "paper_id": "openalex:W7148846643",
+      "text": "Across eight commercial models, choices show strong correspondence with modal human choices.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7148846643:e1",
+      "claim_id": "openalex:W7148846643:c1",
+      "description": "GPT reproduced the qualitative structure of human preferences across all three discrete choice experiments, with only a few exceptions in identifying influential attributes and direction of effects.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7148846643:e2",
+      "claim_id": "openalex:W7148846643:c2",
+      "description": "Estimated utilities were systematically more deterministic, requiring substantial probability rescaling to approximate human choice variability.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7148846643:e3",
+      "claim_id": "openalex:W7148846643:c3",
+      "description": "Abstract states GPT also struggled with attributes tied to cultural familiarity or sensory expectations.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7148846643:e4",
+      "claim_id": "openalex:W7148846643:c4",
+      "description": "Personalization through profile information did not consistently improve alignment and sometimes increased distortions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7148846643:e5",
+      "claim_id": "openalex:W7148846643:c5",
+      "description": "When GPT-derived parameters were used as priors in design simulations, design efficiency improved relative to uninformed priors.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7148846643:e6",
+      "claim_id": "openalex:W7148846643:c6",
+      "description": "A comparison analysis across eight commercial models showed high inter-model consistency.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7148846643:e7",
+      "claim_id": "openalex:W7148846643:c7",
+      "description": "A comparison analysis across eight commercial models showed strong correspondence with modal human choices.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7148846643:m1",
+      "paper_id": "openalex:W7148846643",
+      "name": "Replicated discrete choice experiments with GPT and human participants",
+      "description": "Three discrete choice experiments on food products were replicated with GPT-generated choices and human choices, analysed with the same discrete choice framework.",
+      "datasets": [
+        "3D-printed chocolate choice experiment",
+        "tomato sauce from social farming choice experiment",
+        "fresh tomatoes with environmental quality claims choice experiment"
+      ],
+      "conditions": [
+        "uninformed prompts",
+        "prompts enriched with sociodemographic and attitudinal profiles"
+      ]
+    },
+    {
+      "id": "openalex:W7148846643:m2",
+      "paper_id": "openalex:W7148846643",
+      "name": "Design simulation with GPT-derived priors",
+      "description": "GPT-derived parameters were used as priors in experimental design simulations and compared against uninformed priors on design efficiency.",
+      "datasets": [],
+      "conditions": [
+        "GPT-derived priors",
+        "uninformed priors"
+      ]
+    },
+    {
+      "id": "openalex:W7148846643:m3",
+      "paper_id": "openalex:W7148846643",
+      "name": "Multi-model comparison across eight commercial LLMs",
+      "description": "Choices from eight commercial models were compared for inter-model consistency and correspondence with modal human choices.",
+      "datasets": [],
+      "conditions": [
+        "eight commercial models"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7148846643:l1",
+      "paper_id": "openalex:W7148846643",
+      "text": "GPT's estimated utilities are systematically more deterministic, requiring probability rescaling to match human choice variability, and it provides limited calibration.",
+      "normalized_category": "miscalibration-determinism",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7148846643:l2",
+      "paper_id": "openalex:W7148846643",
+      "text": "GPT struggles with attributes tied to cultural familiarity or sensory expectations.",
+      "normalized_category": "cultural-sensory-grounding",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7148846643:l3",
+      "paper_id": "openalex:W7148846643",
+      "text": "Personalization through profile information did not consistently improve alignment and sometimes increased distortions.",
+      "normalized_category": "personalization-inconsistency",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7148846643:l4",
+      "paper_id": "openalex:W7148846643",
+      "text": "LLMs have limited calibration, contextual grounding, and personalization, restricting their role as stand-alone surrogates for consumer behaviour in food choice contexts.",
+      "normalized_category": "limited-standalone-surrogacy",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.271851Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

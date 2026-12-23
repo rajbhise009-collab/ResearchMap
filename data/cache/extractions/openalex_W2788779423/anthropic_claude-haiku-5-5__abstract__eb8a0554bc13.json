@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W2788779423",
+  "claims": [
+    {
+      "id": "openalex:W2788779423:c1",
+      "paper_id": "openalex:W2788779423",
+      "text": "Age-based stereotype threat disrupts the selection of the most efficient imagery strategy in older adults.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2788779423:c2",
+      "paper_id": "openalex:W2788779423",
+      "text": "Age-based stereotype threat disrupts the execution of the most efficient imagery strategy in older adults.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2788779423:c3",
+      "paper_id": "openalex:W2788779423",
+      "text": "Stereotype threat effects are stronger on concrete words than on abstract words.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2788779423:e1",
+      "claim_id": "openalex:W2788779423:c1",
+      "description": "Results: age-based stereotype threat disrupts both the selection and execution of the most efficient, but also most resource-demanding, imagery strategy (experiment 1 allowed strategy choice).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2788779423:e2",
+      "claim_id": "openalex:W2788779423:c2",
+      "description": "Results: age-based stereotype threat disrupts both the selection and execution of the most efficient imagery strategy (experiment 2 forced strategy use).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2788779423:e3",
+      "claim_id": "openalex:W2788779423:c3",
+      "description": "Results: these stereotype threat effects were stronger on concrete words.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2788779423:m1",
+      "paper_id": "openalex:W2788779423",
+      "name": "Stereotype threat episodic memory paradigm with strategy selection and forced-strategy conditions",
+      "description": "Older adults randomly assigned to stereotype threat or control conditions encoded concrete and abstract word pairs using repetition or imagery strategies, then completed a cued-recall task; experiment 1 allowed strategy choice and experiment 2 forced strategy use.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat",
+        "control",
+        "strategy choice (experiment 1)",
+        "forced strategy (experiment 2)",
+        "concrete words",
+        "abstract words"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.595692Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

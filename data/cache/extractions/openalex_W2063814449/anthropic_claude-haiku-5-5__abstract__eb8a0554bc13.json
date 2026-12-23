@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W2063814449",
+  "claims": [
+    {
+      "id": "openalex:W2063814449:c1",
+      "paper_id": "openalex:W2063814449",
+      "text": "Persons drinking 6+ drinks per day had a multivariate relative risk of 1.9 (95% CI 1.0-3.5) for hemorrhagic stroke hospitalization compared with lifelong abstainers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2063814449:c2",
+      "paper_id": "openalex:W2063814449",
+      "text": "Persons drinking less than 1 drink per day (more than 1 per month) had a multivariate relative risk of 0.7 (95% CI 0.5-0.9) for hemorrhagic stroke.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2063814449:c3",
+      "paper_id": "openalex:W2063814449",
+      "text": "Relationships between alcohol consumption and hemorrhagic stroke were similar for subarachnoid and intracerebral hemorrhage.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2063814449:c4",
+      "paper_id": "openalex:W2063814449",
+      "text": "Relationships between alcohol consumption and hemorrhagic stroke were similar in men and women.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2063814449:c5",
+      "paper_id": "openalex:W2063814449",
+      "text": "Beverage choice (wine, beer, and liquor) was not independently related to hemorrhagic stroke risk.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2063814449:c6",
+      "paper_id": "openalex:W2063814449",
+      "text": "Only heavy drinking is weakly related to increased hemorrhagic stroke risk.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2063814449:c7",
+      "paper_id": "openalex:W2063814449",
+      "text": "Light drinking need not be proscribed with respect to hemorrhagic stroke risk.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2063814449:e1",
+      "claim_id": "openalex:W2063814449:c1",
+      "description": "6+/day = 1.9 (1.0-3.5) in Cox proportional hazards models with 6 covariates, 431 hemorrhagic stroke cases among 128,934 members.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2063814449:e2",
+      "claim_id": "openalex:W2063814449:c2",
+      "description": "<1 drink/day = 0.7 (0.5-0.9) in Cox proportional hazards models with 6 covariates.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2063814449:e3",
+      "claim_id": "openalex:W2063814449:c3",
+      "description": "Subarachnoid hemorrhage (31% of HS) and intracerebral hemorrhage (69% of HS) showed similar alcohol relationships.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2063814449:e4",
+      "claim_id": "openalex:W2063814449:c4",
+      "description": "Alcohol relationships to hemorrhagic stroke were similar in men and women.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2063814449:e5",
+      "claim_id": "openalex:W2063814449:c5",
+      "description": "Beverage choice (wine, beer, and liquor) was not independently related to HS.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2063814449:e6",
+      "claim_id": "openalex:W2063814449:c6",
+      "description": "Heavy drinking weakly related to increased HS risk per the conclusion; only 6+/day showed a significant elevated RR.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2063814449:e7",
+      "claim_id": "openalex:W2063814449:c7",
+      "description": "Authors conclude light drinking need not be proscribed with respect to HS risk; 1-2/day RR 0.8 (0.6-1.1) and <1/month RR 1.1 (0.8-1.4) were not elevated.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2063814449:m1",
+      "paper_id": "openalex:W2063814449",
+      "name": "Prospective cohort study with Cox proportional hazards models",
+      "description": "Alcohol use measured at 1978-1984 examinations was related to subsequent hospitalization for hemorrhagic stroke using Cox models adjusted for 6 covariates.",
+      "datasets": [
+        "Members of a prepaid health plan (n=128,934), 431 hemorrhagic stroke cases"
+      ],
+      "conditions": [
+        "Alcohol use determined at 1978-1984 examinations",
+        "Follow-up for hospitalization for hemorrhagic stroke",
+        "Adjustment for 6 covariates"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.135008Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

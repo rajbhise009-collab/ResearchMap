@@ -1,0 +1,167 @@
+{
+  "paper_id": "openalex:W2030288319",
+  "claims": [
+    {
+      "id": "openalex:W2030288319:c1",
+      "paper_id": "openalex:W2030288319",
+      "text": "Overall mortality incidence rates were lowest for moderate drinkers in each of three age groups.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030288319:c2",
+      "paper_id": "openalex:W2030288319",
+      "text": "CHD death rates for moderate drinkers were similar to those of non-drinkers, except in the oldest men, where rates were lower for moderate drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030288319:c3",
+      "paper_id": "openalex:W2030288319",
+      "text": "Proportional hazards models showed moderate or regular drinkers had lower risk of death than teetotalers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030288319:c4",
+      "paper_id": "openalex:W2030288319",
+      "text": "Regular drinkers had lower overall mortality than lifetime abstainers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030288319:c5",
+      "paper_id": "openalex:W2030288319",
+      "text": "Regular drinkers had lower CHD mortality than lifetime abstainers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030288319:c6",
+      "paper_id": "openalex:W2030288319",
+      "text": "Drinking heavily in the past was not related to increased risk of all-cause or CHD mortality.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030288319:c7",
+      "paper_id": "openalex:W2030288319",
+      "text": "Ever having tried to quit drinking was not related to increased risk of all-cause or CHD mortality.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030288319:c8",
+      "paper_id": "openalex:W2030288319",
+      "text": "Having had problems with alcohol was not related to increased risk of all-cause or CHD mortality.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030288319:c9",
+      "paper_id": "openalex:W2030288319",
+      "text": "The results lend support to the hypothesis of a beneficial effect of moderate drinking on mortality.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2030288319:e1",
+      "claim_id": "openalex:W2030288319:c1",
+      "description": "Incidence rates of overall mortality were lowest for moderate drinkers in each of three age groups (1,823 men followed 12 years, 159 deaths).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2030288319:e2",
+      "claim_id": "openalex:W2030288319:c2",
+      "description": "CHD death rates for moderate drinkers were similar to those of non-drinkers except in the oldest men where rates were lower for moderate drinkers (74 CHD deaths).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2030288319:e3",
+      "claim_id": "openalex:W2030288319:c3",
+      "description": "Proportional hazards models testing several measures of consumption consistently showed moderate or regular drinkers to have lower risk of death than teetotalers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2030288319:e4",
+      "claim_id": "openalex:W2030288319:c4",
+      "description": "Regular drinkers had lower overall and CHD mortality than lifetime abstainers.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2030288319:e5",
+      "claim_id": "openalex:W2030288319:c5",
+      "description": "Regular drinkers had lower overall and CHD mortality than lifetime abstainers.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2030288319:e6",
+      "claim_id": "openalex:W2030288319:c6",
+      "description": "For all-cause and CHD mortality, drinking heavily in the past was not related to increased risk.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2030288319:e7",
+      "claim_id": "openalex:W2030288319:c7",
+      "description": "For all-cause and CHD mortality, ever having tried to quit drinking was not related to increased risk.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2030288319:e8",
+      "claim_id": "openalex:W2030288319:c8",
+      "description": "For all-cause and CHD mortality, having had problems with alcohol was not related to increased risk.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2030288319:e9",
+      "claim_id": "openalex:W2030288319:c9",
+      "description": "These results lend support to the hypothesis of the beneficial effect of moderate drinking, with respect to mortality.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2030288319:m1",
+      "paper_id": "openalex:W2030288319",
+      "name": "Prospective longitudinal cohort with proportional hazards analysis (Normative Aging Study)",
+      "description": "Drinking questionnaire at baseline in 1973 followed by 12 years of mortality follow-up, analyzed with proportional hazards models of consumption measures.",
+      "datasets": [
+        "Normative Aging Study male cohort (n=1,823)"
+      ],
+      "conditions": [
+        "Male subjects prescreened for absence of serious or chronic disease",
+        "Approximately 21,716 person-years of follow-up"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2030288319:l1",
+      "paper_id": "openalex:W2030288319",
+      "text": "Prior prospective studies failed to control for changes in drinking and for the influence of comorbidity on consumption decisions.",
+      "normalized_category": "confounding-by-change-in-drinking-and-comorbidity",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2030288319:l2",
+      "paper_id": "openalex:W2030288319",
+      "text": "The sample was restricted to men prescreened for absence of serious or chronic disease, and only men were studied.",
+      "normalized_category": "restricted-sample-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.113212Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

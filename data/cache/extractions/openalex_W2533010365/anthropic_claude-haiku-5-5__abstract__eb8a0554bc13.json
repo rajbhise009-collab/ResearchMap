@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W2533010365",
+  "claims": [
+    {
+      "id": "openalex:W2533010365:c1",
+      "paper_id": "openalex:W2533010365",
+      "text": "LDL-c was not significantly associated with the risk of sudden cardiac death (SCD).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2533010365:c2",
+      "paper_id": "openalex:W2533010365",
+      "text": "HDL-c was not significantly associated with the risk of sudden cardiac death (SCD).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2533010365:c3",
+      "paper_id": "openalex:W2533010365",
+      "text": "Comparing the top (>4.22) versus bottom (≤2.30) quintile of serum LDL-c/HDL-c ratio, there was approximately a two-fold increase in SCD risk (HR 1.94, 95% CI 1.21-3.11; p=0.006) after multivariable adjustment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2533010365:c4",
+      "paper_id": "openalex:W2533010365",
+      "text": "Serum lipoprotein concentrations were assessed at baseline in 2,616 men aged 42-61 years from the Finnish Kuopio Ischemic Heart Disease (KIHD) prospective cohort, with SCD risk followed over a median of 23.0 years.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2533010365:e1",
+      "claim_id": "openalex:W2533010365:c1",
+      "description": "There was no significant evidence of an association of LDL-c or HDL-c with the risk of SCD.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2533010365:e2",
+      "claim_id": "openalex:W2533010365:c2",
+      "description": "There was no significant evidence of an association of LDL-c or HDL-c with the risk of SCD.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2533010365:e3",
+      "claim_id": "openalex:W2533010365:c3",
+      "description": "In analyses adjusted for age, examination year, body mass index, systolic blood pressure, smoking, alcohol consumption, physical activity, years of education, diabetes, previous myocardial infarction, family history of coronary heart disease, and serum high sensitivity C-reactive protein, there was approximately a two-fold increase in the risk of SCD (HR 1.94, 95% CI 1.21-3.11; p=0.006), comparing the top (>4.22) versus bottom (≤2.30) quintile of serum LDL-c/HDL-c ratio.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2533010365:m1",
+      "paper_id": "openalex:W2533010365",
+      "name": "KIHD prospective cohort analysis of lipoprotein ratios and SCD",
+      "description": "Baseline serum LDL-c, HDL-c, and LDL-c/HDL-c ratio were related to sudden cardiac death incidence using hazard ratios in the Kuopio Ischemic Heart Disease prospective cohort.",
+      "datasets": [
+        "Finnish Kuopio Ischemic Heart Disease (KIHD) prospective cohort study"
+      ],
+      "conditions": [
+        "2,616 men aged 42-61 years at recruitment",
+        "median follow-up 23.0 years",
+        "228 SCD events",
+        "adjusted for age, examination year, BMI, systolic blood pressure, smoking, alcohol, physical activity, education, diabetes, previous MI, family history of CHD, and hs-CRP"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2533010365:l1",
+      "paper_id": "openalex:W2533010365",
+      "text": "Findings are stated for a middle-aged male population only, which constrains generalizability.",
+      "normalized_category": "population-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2533010365:f1",
+      "paper_id": "openalex:W2533010365",
+      "text": "Further research is warranted to understand the mechanistic pathways underlying the association between high serum LDL-c/HDL-c ratio and increased SCD risk.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:00.031394Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

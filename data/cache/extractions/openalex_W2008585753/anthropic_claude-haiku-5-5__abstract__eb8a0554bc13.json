@@ -1,0 +1,154 @@
+{
+  "paper_id": "openalex:W2008585753",
+  "claims": [
+    {
+      "id": "openalex:W2008585753:c1",
+      "paper_id": "openalex:W2008585753",
+      "text": "The rs1229984 G→A polymorphism of the ADH1B gene was associated with lower prevalence of regular alcohol use at study entry.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2008585753:c2",
+      "paper_id": "openalex:W2008585753",
+      "text": "The rs1229984 G→A polymorphism was associated with decreased alcohol consumption among regular users at study entry.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2008585753:c3",
+      "paper_id": "openalex:W2008585753",
+      "text": "Six years after study entry, 502 men (14.2%) of the 3,542 participants showed evidence of cognitive impairment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2008585753:c4",
+      "paper_id": "openalex:W2008585753",
+      "text": "Abstainers and irregular drinkers had higher odds of cognitive impairment than regular drinkers (OR = 1.23, 95% CI = 1.00-1.51, after adjustment for other measured factors).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2008585753:c5",
+      "paper_id": "openalex:W2008585753",
+      "text": "The rs1229984 G→A polymorphism did not decrease the odds of cognitive impairment in the AA/GG comparison (OR = 1.35, 95% CI = 0.29-6.27).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2008585753:c6",
+      "paper_id": "openalex:W2008585753",
+      "text": "The rs1229984 G→A polymorphism did not decrease the odds of cognitive impairment in the GA/GG comparison (OR = 1.05, 95% CI = 0.71-1.55).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2008585753:c7",
+      "paper_id": "openalex:W2008585753",
+      "text": "Alcohol consumption, including heavy regular drinking and abuse, is not a direct cause of cognitive impairment in later life.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2008585753:c8",
+      "paper_id": "openalex:W2008585753",
+      "text": "The results are consistent with the possibility, but do not prove, that regular moderate drinking decreases the risk of cognitive impairment in older men.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2008585753:e1",
+      "claim_id": "openalex:W2008585753:c1",
+      "description": "At study entry, rs1229984 G→A polymorphism was associated with lower prevalence of regular use of alcohol and decreased consumption among regular users.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2008585753:e2",
+      "claim_id": "openalex:W2008585753:c2",
+      "description": "At study entry, rs1229984 G→A polymorphism was associated with lower prevalence of regular use of alcohol and decreased consumption among regular users.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2008585753:e3",
+      "claim_id": "openalex:W2008585753:c3",
+      "description": "Six years later, 502 men (14.2%) showed evidence of cognitive impairment.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2008585753:e4",
+      "claim_id": "openalex:W2008585753:c4",
+      "description": "Abstainers and irregular drinkers had higher odds of cognitive impairment than regular drinkers (OR = 1.23, 95% CI = 1.00-1.51, after adjustment for other measured factors).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2008585753:e5",
+      "claim_id": "openalex:W2008585753:c5",
+      "description": "The rs1229984 G→A polymorphism did not decrease the odds of cognitive impairment (AA/GG OR = 1.35, 95% CI = 0.29-6.27).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2008585753:e6",
+      "claim_id": "openalex:W2008585753:c6",
+      "description": "GA/GG OR = 1.05, 95% CI = 0.71-1.55.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2008585753:e7",
+      "claim_id": "openalex:W2008585753:c7",
+      "description": "CONCLUSIONS: Alcohol consumption, including heavy regular drinking and abuse, is not a direct cause of cognitive impairment in later life.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2008585753:e8",
+      "claim_id": "openalex:W2008585753:c8",
+      "description": "Our results are consistent with the possibility, but do not prove, that regular moderate drinking decreases the risk of cognitive impairment in older men.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2008585753:m1",
+      "paper_id": "openalex:W2008585753",
+      "name": "Mendelian randomization using ADH1B rs1229984 G→A genotype",
+      "description": "Retrospective analysis of a 6-year cohort study of community-dwelling older men, using the ADH1B rs1229984 variant to test whether alcohol consumption is causally associated with cognitive impairment.",
+      "datasets": [
+        "Cohort of 3,542 community-dwelling men aged 65 to 83 years followed for 6 years"
+      ],
+      "conditions": [
+        "Cognitive impairment defined as Mini-Mental State Examination score of 23 or less",
+        "Alcohol categories: abstainers, occasional drinkers, mild (<15 drinks/wk), moderate (15-27 drinks/wk), heavy (28-34 drinks/wk), abusers (≥35 drinks/wk)",
+        "Adjustment for age, education, marital status, smoking, physical activity, body mass index, diabetes, hypertension, and cardiovascular diseases"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2008585753:l1",
+      "paper_id": "openalex:W2008585753",
+      "text": "The study is a retrospective analysis of a cohort study.",
+      "normalized_category": "retrospective-design",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2008585753:l2",
+      "paper_id": "openalex:W2008585753",
+      "text": "The confidence interval for the AA/GG odds ratio is very wide (0.29-6.27), so the estimate is imprecise.",
+      "normalized_category": "imprecise-estimate",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.091571Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

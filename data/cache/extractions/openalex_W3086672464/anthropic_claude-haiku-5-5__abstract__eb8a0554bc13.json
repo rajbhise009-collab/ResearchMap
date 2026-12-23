@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W3086672464",
+  "claims": [
+    {
+      "id": "openalex:W3086672464:c1",
+      "paper_id": "openalex:W3086672464",
+      "text": "Loneliness was a significant predictor of incident type 2 diabetes (HR 1.46; 95% CI 1.15, 1.84; p = 0.002) independent of age, sex, ethnicity, wealth, smoking status, physical activity, alcohol consumption, BMI, HbA1c, hypertension and cardiovascular disease.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3086672464:c2",
+      "paper_id": "openalex:W3086672464",
+      "text": "Loneliness was associated with type 2 diabetes onset (HR 1.41; 95% CI 1.04, 1.90; p = 0.027) independent of depressive symptoms, living alone and social isolation.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3086672464:c3",
+      "paper_id": "openalex:W3086672464",
+      "text": "Living alone was not significantly associated with type 2 diabetes onset.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3086672464:c4",
+      "paper_id": "openalex:W3086672464",
+      "text": "Social isolation was not significantly associated with type 2 diabetes onset.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3086672464:c5",
+      "paper_id": "openalex:W3086672464",
+      "text": "264 (6.42%) of 4112 diabetes-free participants developed type 2 diabetes over the follow-up period.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3086672464:c6",
+      "paper_id": "openalex:W3086672464",
+      "text": "Loneliness is a risk factor for type 2 diabetes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3086672464:e1",
+      "claim_id": "openalex:W3086672464:c1",
+      "description": "Cox proportional hazards regression adjusted for potential confounders including cardiometabolic comorbidities: loneliness significant predictor, HR 1.46; 95% CI 1.15, 1.84; p = 0.002.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3086672464:e2",
+      "claim_id": "openalex:W3086672464:c2",
+      "description": "Further analyses: association between loneliness and type 2 diabetes onset, HR 1.41; 95% CI 1.04, 1.90; p = 0.027, independent of depressive symptoms, living alone and social isolation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3086672464:e3",
+      "claim_id": "openalex:W3086672464:c3",
+      "description": "Reported in results: living alone and social isolation were not significantly associated with type 2 diabetes onset.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3086672464:e4",
+      "claim_id": "openalex:W3086672464:c4",
+      "description": "Reported in results: living alone and social isolation were not significantly associated with type 2 diabetes onset.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3086672464:e5",
+      "claim_id": "openalex:W3086672464:c5",
+      "description": "Incident type 2 diabetes cases assessed 2006 to 2017 among 4112 diabetes-free participants from ELSA.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3086672464:e6",
+      "claim_id": "openalex:W3086672464:c6",
+      "description": "Conclusion drawn from longitudinal Cox analyses showing loneliness predicts incident type 2 diabetes after adjustment.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3086672464:m1",
+      "paper_id": "openalex:W3086672464",
+      "name": "Longitudinal observational cohort analysis with Cox proportional hazards regression",
+      "description": "Prospective analysis of loneliness (revised UCLA Loneliness Scale, 2004-2005) and incident type 2 diabetes (2006-2017) in ELSA, adjusted for confounders.",
+      "datasets": [
+        "English Longitudinal Study of Ageing (ELSA)"
+      ],
+      "conditions": [
+        "4112 diabetes-free participants, mean age 65.02 ± 9.05",
+        "loneliness assessed 2004-2005 with revised UCLA Loneliness Scale",
+        "incident type 2 diabetes followed 2006-2017",
+        "adjusted for age, sex, ethnicity, wealth, smoking, physical activity, alcohol, BMI, HbA1c, hypertension, cardiovascular disease, depressive symptoms, living alone, social isolation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W3086672464:f1",
+      "paper_id": "openalex:W3086672464",
+      "text": "The mechanisms underlying the relationship between loneliness and type 2 diabetes remain to be elucidated.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:00.036153Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

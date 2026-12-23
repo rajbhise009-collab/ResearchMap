@@ -56,6 +56,7 @@ REASON_RANK = {"cites-both": 0, "orphan-citer": 1, "snowball": 2, "snowball-forw
 SEARCH_TIERS = ("recent", "forward", "backward", "vocabulary")
 LIST_PER_PAGE = 200          # OpenAlex's maximum for a filter list
 FETCH_CHUNK = 50             # records fetched per openalex_id call
+DEEP_FETCH_CHUNK = 200       # bulk grow: candidates judged per round (still 50 ids per call)
 
 
 class GrowStop(RuntimeError):
@@ -75,6 +76,7 @@ class Clients:
     llm: Any                            # .generate(prompt) -> str
     fulltext: Callable[[dict, dict], str | None]   # (entry, raw record) -> source tag
     mock: bool = False
+    haiku: Any = None                   # set: extraction batches go to Claude Haiku (grow/haiku.py); the rest stays Gemini
 
 
 @dataclass
@@ -83,11 +85,12 @@ class Budget:
     approved last week) is recorded but does not count against this week."""
     weekly_inr: float
     committed: float = 0.0
+    held: float = 0.0            # kept back for reading new papers while the follow-on checks run
     lines: list[dict] = field(default_factory=list)
 
     @property
     def remaining(self) -> float:
-        return max(0.0, self.weekly_inr - self.committed)
+        return max(0.0, self.weekly_inr - self.committed - self.held)
 
     def fits(self, padded_inr: float) -> bool:
         return padded_inr <= self.remaining + 1e-9
@@ -108,6 +111,26 @@ def grow_dir(slug: str) -> Path:
 
 def pending_path(slug: str) -> Path:
     return grow_dir(slug) / "pending.json"
+
+
+def backlog_path(slug: str) -> Path:
+    return grow_dir(slug) / "backlog.json"
+
+
+def write_backlog(slug: str, *, ref: dt.date, published_ids: set[str]) -> int:
+    """After a bulk run: the papers whose checks AMONG THEMSELVES weekly growth does not work through (they would
+    take every run's budget for years). Those pairs stay unchecked, and coverage.json keeps counting them so.
+    Papers not in published_ids (the library before the run) never went through the future-work matcher either."""
+    from backend.app.corpus import multi_domain_reason as R
+    ids = sorted(e.paper_id for e in R.load_extractions(slug))
+    _write(backlog_path(slug), {"date": ref.isoformat(), "note": write_backlog.__doc__.split(":")[0] + ".",
+                                "paper_ids": ids, "not_compared_ids": [i for i in ids if i not in published_ids]})
+    return len(ids)
+
+
+def backlog(slug: str) -> set[str]:
+    p = backlog_path(slug)
+    return set(_read(p)["paper_ids"]) if p.exists() else set()
 
 
 def _wid(x: str) -> str:
@@ -259,7 +282,7 @@ def _without_year(flt: str) -> str:
     return _YEAR_RX.sub("", flt).strip(",")
 
 
-def tier_candidates(tier: str, slug: str, oa, *, ref: dt.date, errors: list[str]) -> list[dict]:
+def tier_candidates(tier: str, slug: str, oa, *, ref: dt.date, errors: list[str], deep: bool = False) -> list[dict]:
     """Candidates of one widening search tier, before rubric and dedupe.
     Every call is an OpenAlex filter list (1 credit each), never search=.
 
@@ -271,7 +294,8 @@ def tier_candidates(tier: str, slug: str, oa, *, ref: dt.date, errors: list[str]
                   foundational papers the library is missing)
       vocabulary  the library's own seed query (its rubric's strong terms and
                   outcome terms) by year slice: the last two years, then 3-5
-                  and 6-10 years back, most cited first
+                  and 6-10 years back, most cited first; deep (bulk grow
+                  only): narrower slices back to the start, up to 5 pages each
     """
     if tier == "recent":
         return find_candidates(slug, oa, ref=ref, errors=errors)
@@ -315,9 +339,13 @@ def tier_candidates(tier: str, slug: str, oa, *, ref: dt.date, errors: list[str]
         from backend.app.corpus.multi_domain_reason import DOMAINS
         base = _without_year(DOMAINS[slug].seed_filter)
         y = ref.year
-        for y0, y1 in ((y - 1, y), (y - 5, y - 2), (y - 10, y - 6)):
+        slices = ((y - 1, y), (y - 5, y - 2), (y - 10, y - 6))
+        if deep:
+            slices = ((y - 1, y), (y - 3, y - 2), (y - 5, y - 4), (y - 7, y - 6), (y - 10, y - 8), (y - 15, y - 11),
+                      (1950, y - 16))
+        for y0, y1 in slices:
             try:
-                for w in _list(oa, f"{base},publication_year:{y0}-{y1}"):
+                for w in _list(oa, f"{base},publication_year:{y0}-{y1}", pages=5 if deep else 1):
                     c = _cand(w, "vocabulary", f"matches this library's own search terms ({y0}-{y1})")
                     if c:
                         out.append(c)
@@ -329,7 +357,7 @@ def tier_candidates(tier: str, slug: str, oa, *, ref: dt.date, errors: list[str]
     raise ValueError(f"unknown search tier {tier!r}")
 
 
-def search(slug: str, oa, *, ref: dt.date, need: int, errors: list[str]) -> dict:
+def search(slug: str, oa, *, ref: dt.date, need: int, errors: list[str], deep: bool = False) -> dict:
     """Widen the search tier by tier until the library has `need` in-scope,
     deduplicated candidates, or every tier has been tried (exhausted). The
     rubric, core scope and dedupe are exactly select()'s; nothing is loosened.
@@ -343,6 +371,7 @@ def search(slug: str, oa, *, ref: dt.date, need: int, errors: list[str]) -> dict
     chosen: list[tuple[dict, dict]] = []
     drops: dict = {}
     stopped = None
+    fetch = DEEP_FETCH_CHUNK if deep else FETCH_CHUNK
     failed: list[str] = []           # tiers an OpenAlex error cut short (after retries)
     for tier in SEARCH_TIERS:
         if len(chosen) >= need:
@@ -350,7 +379,7 @@ def search(slug: str, oa, *, ref: dt.date, need: int, errors: list[str]) -> dict
         kept_before = len(chosen)
         n_err = len(errors)
         try:
-            new = [c for c in tier_candidates(tier, slug, oa, ref=ref, errors=errors) if c["wid"] not in seen]
+            new = [c for c in tier_candidates(tier, slug, oa, ref=ref, errors=errors, **({"deep": True} if deep else {})) if c["wid"] not in seen]
             if len(errors) > n_err:            # the tier caught an OpenAlex error itself
                 failed.append(tier)
         except CallBudget.Spent as e:
@@ -372,8 +401,8 @@ def search(slug: str, oa, *, ref: dt.date, need: int, errors: list[str]) -> dict
                 tried.add(c["wid"])
         seen.update({c["wid"]: c for c in new})
         todo = [c["wid"] for c in new if c["wid"] not in records]
-        for k in range(0, max(1, len(todo)), FETCH_CHUNK):
-            chunk = todo[k:k + FETCH_CHUNK]
+        for k in range(0, max(1, len(todo)), fetch):
+            chunk = todo[k:k + fetch]
             if chunk:
                 try:
                     records.update(fetch_records(oa, chunk))
@@ -386,7 +415,7 @@ def search(slug: str, oa, *, ref: dt.date, need: int, errors: list[str]) -> dict
                     break
                 tried.update(chunk)
             chosen, drops = select(slug, [c for c in seen.values() if c["wid"] in tried], records,
-                                   ref=ref, cap=need)
+                                   ref=ref, cap=need, need_abstract=deep)
             if len(chosen) >= need:
                 break
         tiers.append({"tier": tier, "seen": len(new), "kept": len(chosen) - kept_before})
@@ -407,10 +436,11 @@ def search(slug: str, oa, *, ref: dt.date, need: int, errors: list[str]) -> dict
 
 
 def fetch_records(oa, wids: list[str]) -> dict[str, dict]:
+    from backend.app.corpus.records import OPENALEX_SELECT
     out: dict[str, dict] = {}
     for k in range(0, len(wids), 50):
         body = with_retry(lambda: oa.get("/works", {"filter": "openalex_id:" + "|".join(wids[k:k + 50]),
-                                                    "per-page": "50"}))
+                                                    "per-page": "50", "select": OPENALEX_SELECT}))
         for r in body.get("results") or []:
             out[_wid(r.get("id", ""))] = r
     return out
@@ -431,7 +461,7 @@ def _entry(rec: dict, cand: dict, label: str, rationale: str, ref: dt.date) -> d
 
 
 def select(slug: str, cands: list[dict], records: dict[str, dict], *,
-           ref: dt.date, cap: int = MAX_NEW_PER_LIBRARY) -> tuple[list[tuple[dict, dict]], dict]:
+           ref: dt.date, cap: int = MAX_NEW_PER_LIBRARY, need_abstract: bool = False) -> tuple[list[tuple[dict, dict]], dict]:
     """Rubric, then dedupe; ranked; at most `cap` (this run's need for the
     library). Returns ([(entry, raw)], drop counts)."""
     from collections import Counter
@@ -461,6 +491,9 @@ def select(slug: str, cands: list[dict], records: dict[str, dict], *,
         rec = records.get(c["wid"])
         if rec is None:
             drops["record not returned"] += 1
+            continue
+        if need_abstract and not _abstract_of(rec):   # bulk grow reads abstracts only: nothing to read here
+            drops["no abstract"] += 1
             continue
         label, why = classify(rec, abstract=_abstract_of(rec), config=cfg)
         if label != "on-domain":                 # borderline is excluded from weekly growth
@@ -493,12 +526,22 @@ def select(slug: str, cands: list[dict], records: dict[str, dict], *,
     lib_papers = [from_openalex(r) for r in raw if _wid(r.get("id", "")) in known_wids]
     base = len(deduplicate(lib_papers))
     accepted: list[tuple[dict, dict]] = []
-    for e, r in out:
-        trial = lib_papers + [from_openalex(x) for _e, x in accepted] + [from_openalex(r)]
-        if len(deduplicate(trial)) != base + len(accepted) + 1:
+    papers: list = []
+
+    def accept(group: list) -> None:
+        """In order; a group that adds no duplicate is taken whole, else it is split (same result as one by one)."""
+        ps = [from_openalex(r) for _e, r in group]
+        if len(deduplicate(lib_papers + papers + ps)) == base + len(papers) + len(ps):
+            accepted.extend(group)
+            papers.extend(ps)
+        elif len(group) == 1:
             drops["duplicate by ingestion dedupe"] += 1
-            continue
-        accepted.append((e, r))
+        else:
+            accept(group[:len(group) // 2])
+            accept(group[len(group) // 2:])
+
+    if out:
+        accept(out)
     drops["beyond this run's need for the library"] += max(0, len(accepted) - cap)
     return accepted[:cap], {k: v for k, v in drops.items() if v}
 
@@ -521,7 +564,7 @@ def _prompt_for(entry: dict) -> tuple[str, str, float]:
 
 
 def prepare(slug: str, cl: Clients, *, ref: dt.date, errors: list[str], need: int = MAX_NEW_PER_LIBRARY,
-            oa=None) -> dict:
+            oa=None, deep: bool = False) -> dict:
     """Free: widening search (search) -> rubric -> core scope -> dedupe ->
     full text -> rendered prompts with per-paper projections (batch and
     sync), best first. Nothing is submitted here. `oa`: the run's
@@ -535,12 +578,13 @@ def prepare(slug: str, cl: Clients, *, ref: dt.date, errors: list[str], need: in
         return {"slug": slug, "items": [], "candidates": 0, "dropped": {}, "note": "no share this run",
                 "funnel": {"need": 0, "seen": 0, "kept": 0, "dropped": {}, "tiers": [], "exhausted": False,
                            "stopped": None, "short": 0}}
-    found = search(slug, oa or cl.openalex, ref=ref, need=need, errors=errors)
+    found = search(slug, oa or cl.openalex, ref=ref, need=need, errors=errors,
+                   **({"deep": True} if deep else {}))
     chosen, drops, funnel = found["chosen"], found["funnel"]["dropped"], found["funnel"]
     items = []
     for e, r in chosen:
         try:
-            src = cl.fulltext(e, r)
+            src = None if cl.haiku else cl.fulltext(e, r)          # Haiku settings: abstract only
         except Exception as ex:  # noqa: BLE001
             errors.append(f"{slug}: full text {e['wid']}: {type(ex).__name__}")
             src = None
@@ -548,6 +592,9 @@ def prepare(slug: str, cl: Clients, *, ref: dt.date, errors: list[str], need: in
         e["fulltext_source"] = src
         e["abstract_only"] = not src
         prompt, src2, inr = _prompt_for(e)
+        if cl.haiku:
+            from backend.app.grow import haiku
+            inr = haiku.cost_inr(prompt)
         items.append({"entry": e, "record": r, "prompt": prompt, "src": src2, "inr": inr,
                       "inr_sync": inr * SYNC_COST_FACTOR})
     return {"slug": slug, "items": items, "candidates": funnel["seen"], "dropped": drops, "funnel": funnel}
@@ -649,14 +696,19 @@ def submit(slug: str, cl: Clients, budget: Budget, items: list[dict], *, ref: dt
     res = {"slug": slug, "submitted": len(items), "projected_inr": round(proj, 4)}
     if not items:
         return res
-    from backend.app.extraction.spend_gate import preflight
-    preflight(stage=f"grow_extract_{slug}", projected_inr=proj, n_calls=len(items),
-              multiplier=EXTRACTION_MULT)               # money rule, recorded
+    if cl.haiku:
+        from backend.app.grow import haiku
+        haiku.guard(proj, cap_inr=budget.remaining)     # the Anthropic account's own money rule
+    else:
+        from backend.app.extraction.spend_gate import preflight
+        preflight(stage=f"grow_extract_{slug}", projected_inr=proj, n_calls=len(items),
+                  multiplier=EXTRACTION_MULT)           # money rule, recorded
     prompts = {f"openalex:{it['entry']['wid']}": it["prompt"] for it in items}
-    bid = with_retry(lambda: cl.batch.submit(prompts, display_name=f"researchmap-grow-{slug}"))
+    bid = with_retry(lambda: (cl.haiku or cl.batch).submit(prompts, display_name=f"researchmap-grow-{slug}"))
     budget.commit(f"extract_{slug}", proj, EXTRACTION_MULT)
     _write(pending_path(slug), {
         "batch_id": bid, "slug": slug, "submitted_on": ref.isoformat(),
+        "provider": "anthropic" if cl.haiku else "gemini",
         "submitted_at": time.time(), "projected_inr": proj, "ledger_recorded": False,
         "input_source": {f"openalex:{it['entry']['wid']}": it["src"] for it in items},
         "entries": [it["entry"] for it in items], "records": [it["record"] for it in items]})
@@ -732,7 +784,14 @@ def collect(slug: str, cl: Clients, *, ref: dt.date) -> dict:
     if not sp.exists():
         return {"slug": slug, "status": "nothing pending", "added": []}
     st = _read(sp)
-    job = with_retry(lambda: cl.batch.poll(st["batch_id"]))
+    on_haiku = st.get("provider") == "anthropic"       # who holds this batch, whatever this run submits to
+    if on_haiku:
+        from backend.app.extraction.anthropic_client import cache_model_id
+        from backend.app.grow import haiku
+        batch, model_id = cl.haiku or haiku.make_batch(), cache_model_id()
+    else:
+        batch, model_id = cl.batch, MODEL_ID
+    job = with_retry(lambda: batch.poll(st["batch_id"]))
     if not job.done:
         return {"slug": slug, "status": "pending", "state": job.state, "added": []}
     hist = grow_dir(slug) / "history" / f"{st['submitted_on']}-{st['batch_id'].rsplit('/', 1)[-1]}.json"
@@ -741,9 +800,10 @@ def collect(slug: str, cl: Clients, *, ref: dt.date) -> dict:
         _write(hist, st)
         sp.unlink()
         return {"slug": slug, "status": "failed", "state": job.state, "added": []}
-    with_usage = with_retry(lambda: cl.batch.results_with_usage(job))
+    with_usage = with_retry(lambda: haiku.results(batch, job, list(st["input_source"])) if on_haiku
+                            else batch.results_with_usage(job))
     if not st.get("ledger_recorded"):
-        st["recorded_inr"] = record_batch_usage(
+        st["recorded_inr"] = haiku.record(with_usage, slug) if on_haiku else record_batch_usage(
             with_usage, stage=f"grow_extract_{slug}_batch", model=MODEL_ID.split(":", 1)[1])
         st["ledger_recorded"] = True
         _write(sp, st)                       # billed once, even if the rest fails
@@ -755,9 +815,14 @@ def collect(slug: str, cl: Clients, *, ref: dt.date) -> dict:
             fails.append((pid, "unknown-paper"))
             continue
         e, _r = by_pid[pid]
+        if on_haiku:
+            text = haiku.gate_text(slug, text, _paper_from_entry(e), st["input_source"].get(pid, "abstract"))
+            if text is None:
+                fails.append((pid, "parse-fail"))
+                continue
         out = _validate_and_cache(_paper_from_entry(e), text,
                                   src=st["input_source"].get(pid, "abstract"),
-                                  model=MODEL_ID, cache=cache)
+                                  model=model_id, cache=cache)
         (added if out == "ok" else fails).append(pid if out == "ok" else (pid, out))
     for pid in sorted(set(st["input_source"]) - set(with_usage)):
         fails.append((pid, "no-result-returned"))
@@ -918,7 +983,13 @@ def _followon(slug: str, cl: Clients, budget: Budget) -> dict:
     exts = R.load_extractions(slug)
     pairs = R.compute_shortlist(exts, use_real_embeddings=True, slug=slug, embed_client=cl.embed)
     done = R.load_classified_keys(slug)
+    old = backlog(slug)
     unseen = [p for p in pairs if (p.from_claim_id, p.to_claim_id) not in done]
+    if old:
+        paper_of = {c.id: e.paper_id for e in exts for c in e.claims}
+        new = [p for p in unseen if not (paper_of[p.from_claim_id] in old and paper_of[p.to_claim_id] in old)]
+        out["backlog_pairs_left_unchecked"] = len(unseen) - len(new)
+        unseen = new
     per = R.projected_inr_per_pair()
     n_fit = min(len(unseen), int(budget.remaining / (per * CLASSIFY_MULT))) if per > 0 else len(unseen)
     # bounded per run as libraries grow: the rest stay unchecked (hidden,
@@ -948,19 +1019,20 @@ def _followon(slug: str, cl: Clients, budget: Budget) -> dict:
             budget.commit(f"embed_fw_{slug}", dry["projected_inr"], EXTRACTION_MULT)
         else:
             out["fw_embed"] = "skipped: over this run's budget"
-    fwd = S.fwmatch(slug, dry_run=True, max_items=st.max_fw_pairs_per_run)
+    fwd = S.fwmatch(slug, dry_run=True, max_items=st.max_fw_pairs_per_run, skip_among=old)
     if fwd["to_classify"] or S._state(slug, "fw_match").exists():
         if S._state(slug, "fw_match").exists() or budget.fits(fwd["projected_inr"] * CLASSIFY_MULT):
             if not S._state(slug, "fw_match").exists():
                 budget.commit(f"fw_match_{slug}", fwd["projected_inr"], CLASSIFY_MULT)
             try:
                 out["fw_match"] = S.fwmatch(slug, dry_run=False, client=cl.batch,
-                                            wait_timeout_s=followon_wait_s(), max_items=st.max_fw_pairs_per_run)
+                                            wait_timeout_s=followon_wait_s(), max_items=st.max_fw_pairs_per_run,
+                                            skip_among=old)
             except S.BatchPending as e:
                 out["fw_match"] = f"pending: {e}"
         else:
             out["fw_match"] = "skipped: over this run's budget"
-    else:
+    elif not fwd["left_unchecked"]:
         # nothing to classify: every embedded item has been looked at
         from backend.app.reasoning.library_corpus import load_library_corpus, mark_fw_checked
         mark_fw_checked(slug, load_library_corpus(slug).fw_ids)

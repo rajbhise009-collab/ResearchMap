@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W4288074855",
+  "claims": [
+    {
+      "id": "openalex:W4288074855:c1",
+      "paper_id": "openalex:W4288074855",
+      "text": "Consumption of ultraprocessed foods is associated with higher risk of all-cause dementia (HR 1.25 per 10% increase in UPF; 95% CI 1.14-1.37).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4288074855:c2",
+      "paper_id": "openalex:W4288074855",
+      "text": "Consumption of ultraprocessed foods is associated with higher risk of Alzheimer disease (HR 1.14; 95% CI 1.00-1.30).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4288074855:c3",
+      "paper_id": "openalex:W4288074855",
+      "text": "Consumption of ultraprocessed foods is associated with higher risk of vascular dementia (HR 1.28; 95% CI 1.06-1.55).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4288074855:c4",
+      "paper_id": "openalex:W4288074855",
+      "text": "Replacing 10% of ultraprocessed food weight in the diet with unprocessed or minimally processed foods is associated with a 19% lower risk of dementia (HR 0.81; 95% CI 0.74-0.89).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4288074855:e1",
+      "claim_id": "openalex:W4288074855:c1",
+      "description": "In the fully adjusted model, consumption of UPF was associated with higher risk of dementia (hazard ratio [HR] for 10% increase in UPF 1.25; 95% CI 1.14-1.37).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4288074855:e2",
+      "claim_id": "openalex:W4288074855:c2",
+      "description": "In the fully adjusted model, consumption of UPF was associated with higher risk of AD (HR 1.14; 95% CI 1.00-1.30).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4288074855:e3",
+      "claim_id": "openalex:W4288074855:c3",
+      "description": "In the fully adjusted model, consumption of UPF was associated with higher risk of vascular dementia (HR 1.28; 95% CI 1.06-1.55).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4288074855:e4",
+      "claim_id": "openalex:W4288074855:c4",
+      "description": "Replacing 10% of UPF weight in diet with an equivalent proportion of unprocessed or minimally processed foods was estimated to be associated with a 19% lower risk of dementia (HR 0.81; 95% CI 0.74-0.89).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4288074855:m1",
+      "paper_id": "openalex:W4288074855",
+      "name": "Prospective cohort with Cox proportional hazards regression",
+      "description": "Estimates the association between the percentage of UPF in the diet (NOVA classification) and subsequent incident dementia using Cox proportional hazards models.",
+      "datasets": [
+        "UK Biobank"
+      ],
+      "conditions": [
+        "Participants aged 55 years or older",
+        "Free from dementia at baseline",
+        "At least 2 24-hour dietary assessments",
+        "Follow-up through March 2021",
+        "Incident dementia ascertained via hospital and mortality record linkage"
+      ]
+    },
+    {
+      "id": "openalex:W4288074855:m2",
+      "paper_id": "openalex:W4288074855",
+      "name": "Substitution analysis",
+      "description": "Estimates dementia risk when replacing UPF with an equivalent proportion of unprocessed or minimally processed foods.",
+      "datasets": [
+        "UK Biobank"
+      ],
+      "conditions": [
+        "Substitution of 10% of UPF weight with unprocessed or minimally processed foods"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.906688Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

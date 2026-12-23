@@ -1,0 +1,89 @@
+{
+  "paper_id": "openalex:W4409869081",
+  "claims": [
+    {
+      "id": "openalex:W4409869081:c1",
+      "paper_id": "openalex:W4409869081",
+      "text": "Exposure to athletic images decreased self-esteem in 37% of participants.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409869081:c2",
+      "paper_id": "openalex:W4409869081",
+      "text": "The decrease in self-esteem from exposure to athletic images was particularly pronounced among women (p = 0.004).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409869081:c3",
+      "paper_id": "openalex:W4409869081",
+      "text": "Gender significantly influenced the tendency to compare oneself with athletic individuals (p = 0.02).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409869081:c4",
+      "paper_id": "openalex:W4409869081",
+      "text": "BMI was not significantly associated with body image perception (p = 0.05).",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4409869081:e1",
+      "claim_id": "openalex:W4409869081:c1",
+      "description": "RESULTS: Exposure to athletic images decreased self-esteem in 37% of participants, particularly among women (p = 0.004).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4409869081:e2",
+      "claim_id": "openalex:W4409869081:c2",
+      "description": "RESULTS: Exposure to athletic images decreased self-esteem in 37% of participants, particularly among women (p = 0.004).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4409869081:e3",
+      "claim_id": "openalex:W4409869081:c3",
+      "description": "RESULTS: Gender significantly influenced the tendency to compare oneself with athletic individuals (p = 0.02).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4409869081:e4",
+      "claim_id": "openalex:W4409869081:c4",
+      "description": "RESULTS: BMI was not significantly associated with body image perception (p = 0.05).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4409869081:m1",
+      "paper_id": "openalex:W4409869081",
+      "name": "Cross-sectional online survey with descriptive statistics and chi-square tests",
+      "description": "A cross-sectional online survey using the Body Esteem Scale and A. Sobczak's silhouette scale, analyzed with descriptive statistics and chi-square tests.",
+      "datasets": [
+        "Online survey responses from 211 participants"
+      ],
+      "conditions": [
+        "Exposure to fitspiration content",
+        "Gender and BMI as factors"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4409869081:f1",
+      "paper_id": "openalex:W4409869081",
+      "text": "Targeted interventions to mitigate negative impacts of social media-related body image perception among young adults.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:05.268145Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,108 @@
+{
+  "paper_id": "openalex:W2145100170",
+  "claims": [
+    {
+      "id": "openalex:W2145100170:c1",
+      "paper_id": "openalex:W2145100170",
+      "text": "Explicit memory was affected by stereotype threat in the Early Aging group (mean age 67.83).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2145100170:c2",
+      "paper_id": "openalex:W2145100170",
+      "text": "Explicit memory was not affected by stereotype threat in the Later Aging group (mean age 84.59).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2145100170:c3",
+      "paper_id": "openalex:W2145100170",
+      "text": "Implicit memory was not affected by stereotype threat in either the Early or Later Aging group.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2145100170:c4",
+      "paper_id": "openalex:W2145100170",
+      "text": "Stereotype threat for age-related memory decline affects memory processes requiring controlled retrieval.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2145100170:c5",
+      "paper_id": "openalex:W2145100170",
+      "text": "Stereotype threat for age-related memory decline spares item encoding.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2145100170:c6",
+      "paper_id": "openalex:W2145100170",
+      "text": "Stereotype threat appears to dissipate as aging progresses.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2145100170:e1",
+      "claim_id": "openalex:W2145100170:c1",
+      "description": "We found that explicit memory was affected by ST, but only in an Early Aging group (mean age 67.83).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2145100170:e2",
+      "claim_id": "openalex:W2145100170:c2",
+      "description": "...but only in an Early Aging group (mean age 67.83), and not in a Later Aging group (mean age 84.59).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2145100170:e3",
+      "claim_id": "openalex:W2145100170:c3",
+      "description": "Implicit memory was not affected in either the Early or Later Aging group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2145100170:e4",
+      "claim_id": "openalex:W2145100170:c4",
+      "description": "These results demonstrate that ST for age-related memory decline affects memory processes requiring controlled retrieval while sparing item encoding.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2145100170:e5",
+      "claim_id": "openalex:W2145100170:c5",
+      "description": "These results demonstrate that ST for age-related memory decline affects memory processes requiring controlled retrieval while sparing item encoding.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2145100170:e6",
+      "claim_id": "openalex:W2145100170:c6",
+      "description": "Furthermore, this form of ST appears to dissipate as aging progresses.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2145100170:m1",
+      "paper_id": "openalex:W2145100170",
+      "name": "Age-group comparison of explicit and implicit memory under stereotype threat",
+      "description": "Compares explicit and implicit memory performance under age-related stereotype threat across Early Aging and Later Aging groups.",
+      "datasets": [],
+      "conditions": [
+        "Early Aging group (mean age 67.83)",
+        "Later Aging group (mean age 84.59)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.544898Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

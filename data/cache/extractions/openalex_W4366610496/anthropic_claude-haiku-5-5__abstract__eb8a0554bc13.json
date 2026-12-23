@@ -1,0 +1,117 @@
+{
+  "paper_id": "openalex:W4366610496",
+  "claims": [
+    {
+      "id": "openalex:W4366610496:c1",
+      "paper_id": "openalex:W4366610496",
+      "text": "Office workers obliged to work from home during COVID-19 lockdowns perceived their health to be quite good in general.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4366610496:c2",
+      "paper_id": "openalex:W4366610496",
+      "text": "Gender, age, education, the at-home workspace, the presence of children in the household, and perceived organisational support were significantly related to self-perceived productivity in path analysis.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4366610496:c3",
+      "paper_id": "openalex:W4366610496",
+      "text": "Most of the effects of personal and environmental factors on self-perceived productivity were mediated by physical, mental, and/or social health indicators.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4366610496:c4",
+      "paper_id": "openalex:W4366610496",
+      "text": "Possible explanations for health issues among teleworkers include sedentary behaviour, unsuitable furniture, having to be at home, social isolation, and changed content and frequency of contact with colleagues.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4366610496:c5",
+      "paper_id": "openalex:W4366610496",
+      "text": "Engagement and organisational support of teleworkers are most relevant to ensure productivity while working from home.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4366610496:e1",
+      "claim_id": "openalex:W4366610496:c1",
+      "description": "Descriptive analyses of survey data from 25,058 and 18,859 Dutch office workers gathered April-November 2020; results state workers perceived their health to be quite good in general.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4366610496:e2",
+      "claim_id": "openalex:W4366610496:c2",
+      "description": "Path analysis reported these factors as significantly related to self-perceived productivity.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4366610496:e3",
+      "claim_id": "openalex:W4366610496:c3",
+      "description": "Path analysis found most of these effects were mediated by physical, mental, and/or social health indicators.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4366610496:e4",
+      "claim_id": "openalex:W4366610496:c4",
+      "description": "Descriptive analyses suggested these as possible explanations for health issues.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4366610496:e5",
+      "claim_id": "openalex:W4366610496:c5",
+      "description": "Conclusion states findings imply engagement and organisational support are most relevant to steer on to ensure productivity while WFH.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4366610496:m1",
+      "paper_id": "openalex:W4366610496",
+      "name": "Path analysis on large survey dataset",
+      "description": "Path model applied to a survey-based dataset of Dutch office workers obliged to work from home during COVID-19 lockdowns.",
+      "datasets": [
+        "Survey of 25,058 Dutch office workers (health), gathered April 27 - November 20, 2020"
+      ],
+      "conditions": [
+        "Obliged full-time work from home during COVID-19 lockdowns",
+        "Workers from different public organisations"
+      ]
+    },
+    {
+      "id": "openalex:W4366610496:m2",
+      "paper_id": "openalex:W4366610496",
+      "name": "Descriptive analyses on productivity survey dataset",
+      "description": "Descriptive analyses applied to a second survey-based dataset on health and productivity of Dutch office workers working from home.",
+      "datasets": [
+        "Survey of 18,859 Dutch office workers (productivity), gathered April 27 - November 20, 2020"
+      ],
+      "conditions": [
+        "Obliged full-time work from home during COVID-19 lockdowns",
+        "Workers from different public organisations"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4366610496:l1",
+      "paper_id": "openalex:W4366610496",
+      "text": "Sample consists of Dutch office workers from public organisations, limiting generalizability to other populations and settings.",
+      "normalized_category": "sample-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.464516Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

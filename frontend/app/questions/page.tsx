@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { getLibraries } from "../../lib/data";
 import { getRecords, plain, statusOf, STATUS } from "../../lib/records";
 import { pageMeta } from "../../lib/meta";
+import { sourceYear } from "../../lib/survey";
 import QuestionsClient from "./QuestionsClient";
 
 export const metadata: Metadata = pageMeta({
@@ -16,15 +17,15 @@ export const metadata: Metadata = pageMeta({
 
 export default function QuestionsPage() {
   const libs = getLibraries().libraries.map((l) => ({ slug: l.slug, name: l.name }));
-  const items = getRecords().map((r) => ({ ...r, title: plain(r.title), title_full: r.title_full ? plain(r.title_full) : undefined, statusKey: statusOf(r) }));
+  const items = getRecords().map((r) => ({ ...r, title: plain(r.title), title_full: r.title_full ? plain(r.title_full) : undefined, statusKey: statusOf(r),
+    raised: r.kind === "open question" ? sourceYear(r.qid) : null }));
   return (
     <article className="doc">
       <div className="hero">
-        <div className="eyebrow">Questions · across every library</div>
         <h1>Every question we track</h1>
-        <p className="lede">One list of every open question, disagreement and limitation, from all libraries. Use it to
-          filter, follow or cite a single question: each has a permanent record with its status in words, when it was
-          first seen, and every change since, with the papers behind each change.</p>
+        <p className="lede">Questions papers left open, findings that conflict and limits that keep coming back, all drawn from
+          the papers in our libraries. Each has a permanent record you can follow or cite: its status in words, the papers
+          behind it, and every change since it was first seen.</p>
         <p className="page-purpose small">To explore one field as a whole, with its map, open <Link prefetch={false} href="/library/">Libraries</Link>.</p>
       </div>
       <QuestionsClient items={items} libs={libs}

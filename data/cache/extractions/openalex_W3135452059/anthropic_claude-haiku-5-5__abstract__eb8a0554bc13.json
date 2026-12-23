@@ -1,0 +1,143 @@
+{
+  "paper_id": "openalex:W3135452059",
+  "claims": [
+    {
+      "id": "openalex:W3135452059:c1",
+      "paper_id": "openalex:W3135452059",
+      "text": "Socially anxious individuals engage online more problematically.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3135452059:c2",
+      "paper_id": "openalex:W3135452059",
+      "text": "Lonely individuals engage online more problematically.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3135452059:c3",
+      "paper_id": "openalex:W3135452059",
+      "text": "Socially anxious and lonely individuals seek out social support on social media, potentially to compensate for lack of in-person support.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3135452059:c4",
+      "paper_id": "openalex:W3135452059",
+      "text": "Social anxiety is associated with problematic social media use.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3135452059:c5",
+      "paper_id": "openalex:W3135452059",
+      "text": "Loneliness is a risk factor for problematic social media use.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3135452059:c6",
+      "paper_id": "openalex:W3135452059",
+      "text": "Problematic social media use has been defined in terms of frequency rather than pattern of use.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3135452059:e1",
+      "claim_id": "openalex:W3135452059:c1",
+      "description": "Abstract: \"Both socially anxious and lonely individuals engage online more problematically and seek out social support on social media\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3135452059:e2",
+      "claim_id": "openalex:W3135452059:c2",
+      "description": "Abstract: \"Both socially anxious and lonely individuals engage online more problematically and seek out social support on social media\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3135452059:e3",
+      "claim_id": "openalex:W3135452059:c3",
+      "description": "Abstract: \"seek out social support on social media, potentially to compensate for lack of in-person support\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3135452059:e4",
+      "claim_id": "openalex:W3135452059:c4",
+      "description": "Abstract: \"SA and LO are associated with problematic SMU\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3135452059:e5",
+      "claim_id": "openalex:W3135452059:c5",
+      "description": "Abstract: \"LO is a risk factor for problematic SMU.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3135452059:e6",
+      "claim_id": "openalex:W3135452059:c6",
+      "description": "Abstract: \"To date, problematic SMU has been defined in terms of frequency rather than pattern of use.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3135452059:m1",
+      "paper_id": "openalex:W3135452059",
+      "name": "Systematic review with multi-database search",
+      "description": "Systematic review of papers on social media use and social anxiety and/or loneliness, drawn from a multi-database search.",
+      "datasets": [],
+      "conditions": [
+        "Papers published prior to May 2020",
+        "Papers relevant to SMU and SA and/or LO"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3135452059:l1",
+      "paper_id": "openalex:W3135452059",
+      "text": "Most research has relied on self-report cross-sectional examinations of these constructs.",
+      "normalized_category": "self-report-cross-sectional-designs",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3135452059:l2",
+      "paper_id": "openalex:W3135452059",
+      "text": "To date, problematic SMU has been defined in terms of frequency rather than pattern of use.",
+      "normalized_category": "frequency-based-definition-of-problematic-smu",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3135452059:l3",
+      "paper_id": "openalex:W3135452059",
+      "text": "The review includes only papers published prior to May 2020.",
+      "normalized_category": "search-date-cutoff",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3135452059:f1",
+      "paper_id": "openalex:W3135452059",
+      "text": "More research on the relationship between social anxiety and social media use is needed.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W3135452059:f2",
+      "paper_id": "openalex:W3135452059",
+      "text": "More experimental and longitudinal designs are needed to elucidate potential bidirectional relationships between social anxiety, loneliness, and social media use.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:05.234493Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

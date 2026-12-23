@@ -1,5 +1,6 @@
 """Build the weekly-growth clients. Real clients need OPENALEX_API_KEY and
-GEMINI_API_KEY in the environment; a missing one is a clean stop, never a
+GEMINI_API_KEY in the environment (and RESEARCHMAP_ANTHROPIC_KEY when the
+extraction provider is anthropic); a missing one is a clean stop, never a
 fallback to anything else. Mock clients are only for the offline end-to-end
 test and are refused unless GROW_MOCK=1 is set explicitly."""
 
@@ -11,7 +12,10 @@ from backend.app.grow.core import Clients, GrowStop
 
 
 def real_clients() -> Clients:
-    missing = [k for k in ("OPENALEX_API_KEY", "GEMINI_API_KEY") if not os.environ.get(k)]
+    from backend.app.extraction.providers import provider_from_env
+    on_haiku = provider_from_env() == "anthropic"
+    need = ("OPENALEX_API_KEY", "GEMINI_API_KEY") + (("RESEARCHMAP_ANTHROPIC_KEY",) if on_haiku else ())
+    missing = [k for k in need if not os.environ.get(k)]
     if missing:
         raise GrowStop(
             f"missing secret(s): {', '.join(missing)}",
@@ -35,7 +39,9 @@ def real_clients() -> Clients:
                        "change GEMINI_MODEL in the workflow if Google retired it.") from None
     http = httpx.Client(timeout=25.0, follow_redirects=True,
                         headers={"User-Agent": "ResearchMap/0.3 weekly-grow"})
+    from backend.app.grow import haiku
     return Clients(
+        haiku=haiku.make_batch() if on_haiku else None,
         openalex=LiveOpenAlexClient(os.environ["OPENALEX_API_KEY"]),
         batch=batch,
         embed=GeminiEmbeddingClient(stage="grow_embed"),

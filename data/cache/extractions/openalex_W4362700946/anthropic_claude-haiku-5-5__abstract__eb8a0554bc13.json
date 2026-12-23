@@ -1,0 +1,102 @@
+{
+  "paper_id": "openalex:W4362700946",
+  "claims": [
+    {
+      "id": "openalex:W4362700946:c1",
+      "paper_id": "openalex:W4362700946",
+      "text": "Employee motivation has a significant positive impact on performance during telework.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362700946:c2",
+      "paper_id": "openalex:W4362700946",
+      "text": "Employees' dependence on coordination has a significant negative impact on performance during telework.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362700946:c3",
+      "paper_id": "openalex:W4362700946",
+      "text": "Employees' dependence on coordination has a moderately intense but significant positive correlation with perceived stress during teleworking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362700946:c4",
+      "paper_id": "openalex:W4362700946",
+      "text": "Employees' ability to self-organize their activity is strongly and significantly linked to perceived motivation.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362700946:c5",
+      "paper_id": "openalex:W4362700946",
+      "text": "Perceived stress has a significant negative impact on performance during telework.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4362700946:e1",
+      "claim_id": "openalex:W4362700946:c1",
+      "description": "Structural equation modeling on 219 Romanian employees (CFA and SEM) found motivation has a significant positive impact on performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4362700946:e2",
+      "claim_id": "openalex:W4362700946:c2",
+      "description": "Structural equation modeling on 219 Romanian employees found dependence on coordination has a significant negative impact on performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4362700946:e3",
+      "claim_id": "openalex:W4362700946:c3",
+      "description": "Structural equation modeling on 219 Romanian employees found a moderately intense but significant positive correlation between coordination dependence and perceived stress.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4362700946:e4",
+      "claim_id": "openalex:W4362700946:c4",
+      "description": "Structural equation modeling on 219 Romanian employees found self-organization is strongly and significantly linked to motivation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4362700946:e5",
+      "claim_id": "openalex:W4362700946:c5",
+      "description": "The hypothesis that perceived stress has a significant negative impact on performance was not confirmed in the model with 219 Romanian employees.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4362700946:m1",
+      "paper_id": "openalex:W4362700946",
+      "name": "Confirmatory Factor Analysis and Structural Equation Modeling",
+      "description": "Survey of 219 Romanian employees analyzed with CFA and SEM to test relationships among motivation, coordination dependence, self-organization, stress, and job performance during telework.",
+      "datasets": [
+        "Survey responses from 219 Romanian employees"
+      ],
+      "conditions": [
+        "Telework context in Romania"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4362700946:f1",
+      "paper_id": "openalex:W4362700946",
+      "text": "The results can be the basis for future developments of managerial teleworking strategies.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.462495Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

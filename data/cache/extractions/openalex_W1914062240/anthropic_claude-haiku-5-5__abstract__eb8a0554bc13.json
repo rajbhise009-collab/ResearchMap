@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W1914062240",
+  "claims": [
+    {
+      "id": "openalex:W1914062240:c1",
+      "paper_id": "openalex:W1914062240",
+      "text": "Alcohol-attributable cancer cases increased to approximately 770,000 worldwide in 2012, which is 5.5% of all cancer cases.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1914062240:c2",
+      "paper_id": "openalex:W1914062240",
+      "text": "Approximately 540,000 alcohol-attributable cancer cases occurred in men, which is 7.2% of cancer cases in men.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1914062240:c3",
+      "paper_id": "openalex:W1914062240",
+      "text": "Approximately 230,000 alcohol-attributable cancer cases occurred in women, which is 3.5% of cancer cases in women.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1914062240:c4",
+      "paper_id": "openalex:W1914062240",
+      "text": "Alcohol-attributable cancer deaths increased to approximately 480,000 in both sexes combined, which is 5.8% of all cancer deaths.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1914062240:c5",
+      "paper_id": "openalex:W1914062240",
+      "text": "Approximately 360,000 alcohol-attributable cancer deaths occurred in men, which is 7.8% of cancer deaths in men.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1914062240:c6",
+      "paper_id": "openalex:W1914062240",
+      "text": "Approximately 120,000 alcohol-attributable cancer deaths occurred in women, which is 3.3% of cancer deaths in women.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1914062240:c7",
+      "paper_id": "openalex:W1914062240",
+      "text": "The proportions of alcohol-attributable cancer burden were particularly high in the WHO Western Pacific region, the WHO European region, and the WHO South-East Asia region.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1914062240:e1",
+      "claim_id": "openalex:W1914062240:c1",
+      "description": "Over the 10-year period considered, the total number of alcohol-attributable cancer cases increased to approximately 770,000 worldwide (5.5% of the total number of cancer cases).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W1914062240:e2",
+      "claim_id": "openalex:W1914062240:c2",
+      "description": "540,000 men (7.2%) and 230,000 women (3.5%) were alcohol-attributable cancer cases.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W1914062240:e3",
+      "claim_id": "openalex:W1914062240:c3",
+      "description": "540,000 men (7.2%) and 230,000 women (3.5%) were alcohol-attributable cancer cases.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W1914062240:e4",
+      "claim_id": "openalex:W1914062240:c4",
+      "description": "Corresponding figures for cancer deaths attributable to alcohol consumption increased to approximately 480,000 (5.8% of the total number of cancer deaths) in both sexes combined.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W1914062240:e5",
+      "claim_id": "openalex:W1914062240:c5",
+      "description": "360,000 (7.8%) men and 120,000 (3.3%) women were alcohol-attributable cancer deaths.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W1914062240:e6",
+      "claim_id": "openalex:W1914062240:c6",
+      "description": "360,000 (7.8%) men and 120,000 (3.3%) women were alcohol-attributable cancer deaths.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W1914062240:e7",
+      "claim_id": "openalex:W1914062240:c7",
+      "description": "These proportions were particularly high in the WHO Western Pacific region, the WHO European region and the WHO South-East Asia region.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1914062240:m1",
+      "paper_id": "openalex:W1914062240",
+      "name": "Global estimation of alcohol-attributable cancer cases and deaths",
+      "description": "Updates the 2002 estimate to 2012 by combining global cancer case and death estimates, WHO global survey prevalence of drinkers, and relative risks for alcohol-related neoplasms from a recent meta-analysis.",
+      "datasets": [
+        "Global estimates of cancer cases and cancer deaths",
+        "WHO global survey on alcohol and health"
+      ],
+      "conditions": [
+        "Year 2012 estimates",
+        "Relative risks taken from a recent meta-analysis of alcohol-related neoplasms"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.944800Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

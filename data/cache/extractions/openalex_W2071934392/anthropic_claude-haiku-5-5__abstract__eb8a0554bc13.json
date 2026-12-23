@@ -1,0 +1,109 @@
+{
+  "paper_id": "openalex:W2071934392",
+  "claims": [
+    {
+      "id": "openalex:W2071934392:c1",
+      "paper_id": "openalex:W2071934392",
+      "text": "Long-term alcohol consumption reduces myocardial ischemia-reperfusion injury.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2071934392:c2",
+      "paper_id": "openalex:W2071934392",
+      "text": "Hearts from animals drinking ethanol showed improved functional recovery after global ischemia and reperfusion compared with controls.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2071934392:c3",
+      "paper_id": "openalex:W2071934392",
+      "text": "Hearts from animals drinking ethanol showed decreased myocyte damage after global ischemia and reperfusion compared with controls.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2071934392:c4",
+      "paper_id": "openalex:W2071934392",
+      "text": "Adenosine A1 receptor blockade abolished the protection provided by ethanol consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2071934392:c5",
+      "paper_id": "openalex:W2071934392",
+      "text": "Adenosine A1 receptors are required for the protective effect of ethanol consumption against ischemia-reperfusion injury.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2071934392:c6",
+      "paper_id": "openalex:W2071934392",
+      "text": "The cardioprotective effect of long-term alcohol consumption mimics preconditioning.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2071934392:e1",
+      "claim_id": "openalex:W2071934392:c1",
+      "description": "Hearts isolated from guinea pigs after drinking ethanol for 3-12 weeks and subjected to global ischemia and reperfusion showed improved outcomes versus controls.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2071934392:e2",
+      "claim_id": "openalex:W2071934392:c2",
+      "description": "Hearts from animals drinking ethanol showed improved functional recovery when compared with controls.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2071934392:e3",
+      "claim_id": "openalex:W2071934392:c3",
+      "description": "Hearts from animals drinking ethanol showed decreased myocyte damage when compared with controls.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2071934392:e4",
+      "claim_id": "openalex:W2071934392:c4",
+      "description": "Adenosine A1 receptor blockade abolished the protection provided by ethanol consumption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2071934392:e5",
+      "claim_id": "openalex:W2071934392:c5",
+      "description": "Adenosine A1 receptor blockade abolished ethanol-induced protection, indicating A1 receptors are required for this effect.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2071934392:e6",
+      "claim_id": "openalex:W2071934392:c6",
+      "description": "The authors state that the cardioprotective effect of long-term alcohol consumption mimics preconditioning.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2071934392:m1",
+      "paper_id": "openalex:W2071934392",
+      "name": "Isolated guinea pig heart global ischemia-reperfusion with chronic ethanol consumption and adenosine A1 receptor blockade",
+      "description": "Guinea pigs drank ethanol for 3-12 weeks, hearts were isolated and subjected to global ischemia and reperfusion, with functional recovery and myocyte damage compared against controls, with and without adenosine A1 receptor blockade.",
+      "datasets": [],
+      "conditions": [
+        "ethanol consumption for 3-12 weeks",
+        "global ischemia and reperfusion",
+        "adenosine A1 receptor blockade"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.138975Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

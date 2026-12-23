@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W4223946466",
+  "claims": [
+    {
+      "id": "openalex:W4223946466:c1",
+      "paper_id": "openalex:W4223946466",
+      "text": "Honesty-nudges (signing-at-the-beginning, a descriptive social norm message, and a solidarity message), standalone or in any combination, do not have significant effects in reducing indicators of insurance claims fraud across five outcome measures.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4223946466:c2",
+      "paper_id": "openalex:W4223946466",
+      "text": "Customers in all honesty-nudge treatment groups used significantly more characters to describe losses than customers in the control group.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4223946466:c3",
+      "paper_id": "openalex:W4223946466",
+      "text": "In post hoc analyses, signs were found that the direction of nudge effects varies across customers' age.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4223946466:c4",
+      "paper_id": "openalex:W4223946466",
+      "text": "In post hoc analyses, signs were found that the direction of nudge effects varies across customer loyalty.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4223946466:e1",
+      "claim_id": "openalex:W4223946466:c1",
+      "description": "Controlled field experiment (N = 5704) with real customers filing online insurance claims at a large Nordic insurer; across five outcome measures, honesty-nudges did not have significant effects on fraud indicators.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4223946466:e2",
+      "claim_id": "openalex:W4223946466:c2",
+      "description": "Treatment groups used significantly more characters to describe losses than the control group in the controlled field experiment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4223946466:e3",
+      "claim_id": "openalex:W4223946466:c3",
+      "description": "Post hoc analyses showed signs that nudge effect direction varies across customers' age.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W4223946466:e4",
+      "claim_id": "openalex:W4223946466:c4",
+      "description": "Post hoc analyses showed signs that nudge effect direction varies across customer loyalty.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4223946466:m1",
+      "paper_id": "openalex:W4223946466",
+      "name": "Controlled field experiment with honesty-nudges in online insurance claim filing",
+      "description": "Randomized controlled field experiment testing three honesty-nudges on actual customers filing claims online with a Nordic insurance provider.",
+      "datasets": [
+        "Real customer insurance claim filings from a large Nordic insurance provider (N = 5704)"
+      ],
+      "conditions": [
+        "Control group",
+        "Signing-at-the-beginning nudge",
+        "Descriptive social norm message nudge",
+        "Solidarity message nudge",
+        "Combinations of nudges"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4223946466:l1",
+      "paper_id": "openalex:W4223946466",
+      "text": "The existing literature on honesty-nudges is inconclusive, with empirical results that are mixed.",
+      "normalized_category": "inconclusive-prior-evidence",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.535522Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

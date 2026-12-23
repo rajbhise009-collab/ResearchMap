@@ -1,0 +1,133 @@
+{
+  "paper_id": "openalex:W3194621753",
+  "claims": [
+    {
+      "id": "openalex:W3194621753:c1",
+      "paper_id": "openalex:W3194621753",
+      "text": "Ultra-processed foods (NOVA 4) were found in all Nutri-Score categories.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3194621753:c2",
+      "paper_id": "openalex:W3194621753",
+      "text": "26.08% of foods in Nutri-Score category A were ultra-processed (NOVA 4).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3194621753:c3",
+      "paper_id": "openalex:W3194621753",
+      "text": "51.48% of foods in Nutri-Score category B were ultra-processed (NOVA 4).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3194621753:c4",
+      "paper_id": "openalex:W3194621753",
+      "text": "59.09% of foods in Nutri-Score category C were ultra-processed (NOVA 4).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3194621753:c5",
+      "paper_id": "openalex:W3194621753",
+      "text": "67.39% of foods in Nutri-Score category D were ultra-processed (NOVA 4).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3194621753:c6",
+      "paper_id": "openalex:W3194621753",
+      "text": "83.69% of foods in Nutri-Score category E were ultra-processed (NOVA 4).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3194621753:c7",
+      "paper_id": "openalex:W3194621753",
+      "text": "Nutri-Score does not consider other dimensions such as the degree of food processing.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3194621753:c8",
+      "paper_id": "openalex:W3194621753",
+      "text": "A simple correspondence analysis was used to study the relationship between Nutri-Score and NOVA classifications.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3194621753:c9",
+      "paper_id": "openalex:W3194621753",
+      "text": "Front-of-pack labelling with Nutri-Score should be accompanied by complementary labelling indicating the level of processing, such as the NOVA classification.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3194621753:e1",
+      "claim_id": "openalex:W3194621753:c1",
+      "description": "Ultra-processed foods (NOVA 4) were found in all Nutri-Score categories, ranging from 26.08% in category A to 83.69% in category E.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3194621753:e2",
+      "claim_id": "openalex:W3194621753:c2",
+      "description": "Ranging from 26.08% in nutritional category A.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3194621753:e3",
+      "claim_id": "openalex:W3194621753:c3",
+      "description": "51.48% in category B.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3194621753:e4",
+      "claim_id": "openalex:W3194621753:c4",
+      "description": "59.09% in category C.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3194621753:e5",
+      "claim_id": "openalex:W3194621753:c5",
+      "description": "67.39% in category D.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3194621753:e6",
+      "claim_id": "openalex:W3194621753:c6",
+      "description": "up to 83.69% in nutritional category E.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3194621753:m1",
+      "paper_id": "openalex:W3194621753",
+      "name": "Simple correspondence analysis of Nutri-Score and NOVA classifications",
+      "description": "A simple correspondence analysis was applied to foods in the Open Food Facts database to study the relationship between nutritional quality (Nutri-Score) and degree of processing (NOVA).",
+      "datasets": [
+        "Open Food Facts database"
+      ],
+      "conditions": [
+        "Foods classified by Nutri-Score category and NOVA group"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.877590Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

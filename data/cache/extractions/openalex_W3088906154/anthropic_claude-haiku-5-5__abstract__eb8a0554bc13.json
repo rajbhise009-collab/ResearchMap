@@ -1,0 +1,92 @@
+{
+  "paper_id": "openalex:W3088906154",
+  "claims": [
+    {
+      "id": "openalex:W3088906154:c1",
+      "paper_id": "openalex:W3088906154",
+      "text": "Four latent classes of adolescent alcohol use trajectories were identified: abstaining, late-onset moderate drinking, early-onset moderate drinking, and early-onset heavy drinking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3088906154:c2",
+      "paper_id": "openalex:W3088906154",
+      "text": "More alcohol-specific household rules reduced the relative risk of early-onset heavy drinking compared with late-onset moderate drinking (relative risk ratio 0.31; 99.5% CI 0.11-0.83).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3088906154:c3",
+      "paper_id": "openalex:W3088906154",
+      "text": "Having more substance-using peers increased the relative risk of early-onset heavy drinking compared with late-onset moderate drinking (relative risk ratio 3.43; 99.5% CI 2.10-5.62).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3088906154:c4",
+      "paper_id": "openalex:W3088906154",
+      "text": "Early-onset heavy drinking increased the odds of meeting criteria for alcohol use disorder in early adulthood (odds ratio 7.68; 99.5% CI 2.41-24.47).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3088906154:c5",
+      "paper_id": "openalex:W3088906154",
+      "text": "Parenting factors and peer influences in early adolescence should be considered to reduce risk of later alcohol-related harm.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3088906154:e1",
+      "claim_id": "openalex:W3088906154:c1",
+      "description": "Latent class modeling of survey data from a longitudinal cohort of Australian adolescents (n = 1813) over 5 annual follow-ups identified 4 classes: abstaining (n = 352); late-onset moderate drinking (n = 503); early-onset moderate drinking (n = 663); early-onset heavy drinking (n = 295).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3088906154:e2",
+      "claim_id": "openalex:W3088906154:c2",
+      "description": "Regression models adjusted for covariates: relative risk ratio 0.31; 99.5% CI 0.11-0.83 for alcohol-specific household rules.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3088906154:e3",
+      "claim_id": "openalex:W3088906154:c3",
+      "description": "Regression models adjusted for covariates: relative risk ratio 3.43; 99.5% CI 2.10-5.62 for substance-using peers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3088906154:e4",
+      "claim_id": "openalex:W3088906154:c4",
+      "description": "Regression of trajectory membership on self-reported AUD symptoms at final follow-up (mean age 18.8): odds ratio 7.68; 99.5% CI 2.41-24.47.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3088906154:m1",
+      "paper_id": "openalex:W3088906154",
+      "name": "Latent class trajectory modeling with regression of baseline predictors and adult AUD outcomes",
+      "description": "Latent class models of annual alcohol use over five follow-ups in an Australian adolescent cohort, with regression models testing baseline child, parent, and peer predictors and trajectory-predicted AUD symptoms at age 18.8.",
+      "datasets": [
+        "Longitudinal Australian adolescent survey cohort (n = 1813)"
+      ],
+      "conditions": [
+        "Annual follow-ups from mean age 13.9 to 17.8 years",
+        "Baseline mean age 12.9 years",
+        "Final follow-up mean age 18.8 years",
+        "99.5% confidence intervals"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.282525Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

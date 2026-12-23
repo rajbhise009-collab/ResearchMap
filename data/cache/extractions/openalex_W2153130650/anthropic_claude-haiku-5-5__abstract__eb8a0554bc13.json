@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W2153130650",
+  "claims": [
+    {
+      "id": "openalex:W2153130650:c1",
+      "paper_id": "openalex:W2153130650",
+      "text": "Alcohol consumption of 15 g/day or more was associated with a decreased risk of renal cell cancer (pooled multivariable RR = 0.72, 95% CI 0.60 to 0.86).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153130650:c2",
+      "paper_id": "openalex:W2153130650",
+      "text": "Statistically significant inverse trends between alcohol intake and renal cell cancer risk were seen in both women and men (P(trend)<.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153130650:c3",
+      "paper_id": "openalex:W2153130650",
+      "text": "No difference by sex was observed in the association between alcohol intake and renal cell cancer risk (P(heterogeneity) = .89).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153130650:c4",
+      "paper_id": "openalex:W2153130650",
+      "text": "The association between alcohol intake and renal cell cancer did not differ statistically by alcoholic beverage type (beer, wine, liquor) (P = .40).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153130650:c5",
+      "paper_id": "openalex:W2153130650",
+      "text": "The study-standardized incidence rate of renal cell cancer was 23 per 100,000 person-years among nondrinkers and 15 per 100,000 person-years among those drinking 15 g/day or more.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2153130650:e1",
+      "claim_id": "openalex:W2153130650:c1",
+      "description": "Pooled analysis of 12 prospective studies (530,469 women and 229,575 men; 1430 incident cases) using Cox models pooled by random-effects model: RR = 0.72, 95% CI 0.60 to 0.86.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2153130650:e2",
+      "claim_id": "openalex:W2153130650:c2",
+      "description": "Results: statistically significant inverse trends with increasing intake seen in both women and men; P(trend)<.001.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2153130650:e3",
+      "claim_id": "openalex:W2153130650:c3",
+      "description": "No difference by sex was observed; P(heterogeneity) = .89.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153130650:e4",
+      "claim_id": "openalex:W2153130650:c4",
+      "description": "Associations were not statistically different across alcoholic beverage type (beer vs wine vs liquor); P = .40.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153130650:e5",
+      "claim_id": "openalex:W2153130650:c5",
+      "description": "Study-standardized incidence rates: 23 per 100,000 person-years among nondrinkers vs 15 per 100,000 person-years among those drinking 15 g/day or more.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2153130650:m1",
+      "paper_id": "openalex:W2153130650",
+      "name": "Pooled analysis of prospective cohort studies",
+      "description": "Study-specific relative risks from Cox proportional hazards models using primary data from 12 prospective studies were pooled with a random-effects model.",
+      "datasets": [
+        "12 prospective studies (530,469 women and 229,575 men)"
+      ],
+      "conditions": [
+        "Maximum follow-up 7-20 years",
+        "Baseline validated food-frequency questionnaire",
+        "1430 incident renal cell cancer cases"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2153130650:l1",
+      "paper_id": "openalex:W2153130650",
+      "text": "Prior prospective studies of alcohol and renal cell cancer each included a small number of cases, limiting their conclusions; case-control results have been inconsistent.",
+      "normalized_category": "small-sample-size-prior-studies",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.226781Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

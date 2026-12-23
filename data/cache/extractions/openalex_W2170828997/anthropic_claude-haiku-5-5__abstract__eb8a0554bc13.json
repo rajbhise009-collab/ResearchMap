@@ -1,0 +1,47 @@
+{
+  "paper_id": "openalex:W2170828997",
+  "claims": [
+    {
+      "id": "openalex:W2170828997:c1",
+      "paper_id": "openalex:W2170828997",
+      "text": "After a willpower-draining task, athletes persisted significantly longer on an unsolvable puzzle than nonathletes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2170828997:c2",
+      "paper_id": "openalex:W2170828997",
+      "text": "The study uses a controlled experiment to test for differences in willpower depletion between athletes and nonathletes.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2170828997:e1",
+      "claim_id": "openalex:W2170828997:c1",
+      "description": "Abstract: 'The experimental results show that after administering a willpower-draining task, athletes persisted for significantly longer, exhibited less willpower depletion, on an unsolvable puzzle than nonathletes.'",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2170828997:m1",
+      "paper_id": "openalex:W2170828997",
+      "name": "Controlled willpower-depletion experiment",
+      "description": "A controlled experiment administers a willpower-draining task and then measures persistence on an unsolvable puzzle, comparing athletes with nonathletes.",
+      "datasets": [],
+      "conditions": [
+        "athletes vs. nonathletes",
+        "after willpower-draining task",
+        "persistence on unsolvable puzzle as depletion measure"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.697836Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

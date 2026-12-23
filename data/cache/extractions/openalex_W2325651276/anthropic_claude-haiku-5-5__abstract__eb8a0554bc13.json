@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W2325651276",
+  "claims": [
+    {
+      "id": "openalex:W2325651276:c1",
+      "paper_id": "openalex:W2325651276",
+      "text": "Depleted participants showed a bigger difference in choice difficulty between large and small assortments than non-depleted participants.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2325651276:c2",
+      "paper_id": "openalex:W2325651276",
+      "text": "A significant interaction effect of resource depletion and assortment size on choice difficulty was found.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2325651276:c3",
+      "paper_id": "openalex:W2325651276",
+      "text": "Depleted participants showed a smaller difference in anticipated regret between large and small assortments than non-depleted participants.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2325651276:c4",
+      "paper_id": "openalex:W2325651276",
+      "text": "No significant interaction effect of resource depletion and assortment size on product attractiveness was found.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2325651276:e1",
+      "claim_id": "openalex:W2325651276:c1",
+      "description": "Compared with non-depleted participants, depleted participants showed the bigger difference from the degree of choice difficulty and product attractiveness between large and small assortments.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2325651276:e2",
+      "claim_id": "openalex:W2325651276:c2",
+      "description": "The result revealed only a significant interaction effect of resource depletion and assortment size on choice difficulty.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2325651276:e3",
+      "claim_id": "openalex:W2325651276:c3",
+      "description": "Depleted participants showed the smaller difference from the degree of anticipated regret between large and small assortments than non-depleted participants.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2325651276:e4",
+      "claim_id": "openalex:W2325651276:c4",
+      "description": "The result revealed only a significant interaction effect on choice difficulty, implying no significant interaction effect on product attractiveness.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2325651276:m1",
+      "paper_id": "openalex:W2325651276",
+      "name": "Resource depletion manipulation with two-way ANOVA on laptop store choice",
+      "description": "Participants completed a Sudoku (depleting) or cube-diagram (non-depleting) self-regulation task, then chose between a small (6 options) and large (30 options) laptop assortment, rating choice difficulty, attractiveness, and anticipated regret on 7-point scales analyzed by two-way ANOVA.",
+      "datasets": [],
+      "conditions": [
+        "depleted vs non-depleted self-regulatory resources",
+        "small assortment (6 options) vs large assortment (30 options)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.704368Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

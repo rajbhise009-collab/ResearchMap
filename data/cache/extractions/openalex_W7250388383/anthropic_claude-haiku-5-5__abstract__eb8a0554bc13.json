@@ -1,0 +1,114 @@
+{
+  "paper_id": "openalex:W7250388383",
+  "claims": [
+    {
+      "id": "openalex:W7250388383:c1",
+      "paper_id": "openalex:W7250388383",
+      "text": "The Mediterranean diet has the most consistent evidence supporting reductions in systemic inflammatory markers, including C-reactive protein, IL-6, and TNF.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250388383:c2",
+      "paper_id": "openalex:W7250388383",
+      "text": "The Mediterranean diet has emerging associations with favorable respiratory outcomes.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250388383:c3",
+      "paper_id": "openalex:W7250388383",
+      "text": "Intermittent fasting and caloric restriction show metabolic and immunomodulatory effects through pathways regulating cellular stress, oxidative balance, and inflammatory signaling.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250388383:c4",
+      "paper_id": "openalex:W7250388383",
+      "text": "Evidence for plant-based and Paleolithic dietary patterns remains more limited.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250388383:c5",
+      "paper_id": "openalex:W7250388383",
+      "text": "Direct evidence that diet-induced reductions in systemic inflammation translate into reduced pulmonary inflammation remains limited and heterogeneous.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250388383:c6",
+      "paper_id": "openalex:W7250388383",
+      "text": "Systemic improvement with shifting dietary patterns may create a more favorable inflammatory environment.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250388383:c7",
+      "paper_id": "openalex:W7250388383",
+      "text": "Systemic improvement from shifting dietary patterns may not be sufficient to overcome tissue-specific immune dysregulation within the lung.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250388383:e1",
+      "claim_id": "openalex:W7250388383:c1",
+      "description": "Abstract: the Mediterranean diet has the most consistent evidence supporting reductions in systemic inflammatory markers, including C-reactive protein, IL-6, and TNF.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250388383:e2",
+      "claim_id": "openalex:W7250388383:c5",
+      "description": "Abstract: direct evidence that diet-induced reductions in systemic inflammation translate into reduced pulmonary inflammation remains limited and heterogeneous.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250388383:m1",
+      "paper_id": "openalex:W7250388383",
+      "name": "Conceptual analysis integrating clinical and preclinical evidence",
+      "description": "Integrates clinical and preclinical evidence on Paleolithic, plant-based, Mediterranean, intermittent fasting, and caloric restriction approaches to examine effects on systemic and pulmonary inflammation.",
+      "datasets": [],
+      "conditions": [
+        "Paleolithic, plant-based, and Mediterranean dietary patterns",
+        "Intermittent fasting and caloric restriction"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7250388383:l1",
+      "paper_id": "openalex:W7250388383",
+      "text": "The paper is a conceptual analysis and does not report primary data.",
+      "normalized_category": "no-primary-data",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7250388383:l2",
+      "paper_id": "openalex:W7250388383",
+      "text": "Direct evidence linking diet-induced reductions in systemic inflammation to reduced pulmonary inflammation is limited and heterogeneous.",
+      "normalized_category": "limited-heterogeneous-evidence",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7250388383:f1",
+      "paper_id": "openalex:W7250388383",
+      "text": "Studies integrating systemic and pulmonary inflammatory endpoints are needed to define the relationship between dietary interventions, systemic inflammation, and pulmonary health.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:26.019680Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2153296314",
+  "claims": [
+    {
+      "id": "openalex:W2153296314:c1",
+      "paper_id": "openalex:W2153296314",
+      "text": "There is a significant negative linear relationship between alcohol consumption and total cerebral brain volume (r = -0.25; P < .001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153296314:c2",
+      "paper_id": "openalex:W2153296314",
+      "text": "The relationship between alcohol consumption and total cerebral brain volume is modified by sex, with a stronger association in women than in men (r = -0.29 vs -0.20).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153296314:c3",
+      "paper_id": "openalex:W2153296314",
+      "text": "Moderate alcohol consumption was not protective against normal age-related differences in total brain volume.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153296314:c4",
+      "paper_id": "openalex:W2153296314",
+      "text": "The more alcohol consumed, the smaller the total brain volume.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2153296314:e1",
+      "claim_id": "openalex:W2153296314:c1",
+      "description": "Multivariate linear regression adjusted for age, sex, education, height, BMI, and Framingham Stroke Risk Profile in 1839 Offspring Study subjects with brain MRI; RESULTS report r = -0.25; P < .001.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2153296314:e2",
+      "claim_id": "openalex:W2153296314:c2",
+      "description": "RESULTS: This relationship was modified by sex, with alcohol consumption having a stronger association with TCBV in women than in men (r = -0.29 vs -0.20).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153296314:e3",
+      "claim_id": "openalex:W2153296314:c3",
+      "description": "CONCLUSIONS: In contrast to studies on cardiovascular disease, this study found that moderate alcohol consumption was not protective against normal age-related differences in total brain volume.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153296314:e4",
+      "claim_id": "openalex:W2153296314:c4",
+      "description": "CONCLUSIONS: The more alcohol consumed, the smaller the total brain volume.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2153296314:m1",
+      "paper_id": "openalex:W2153296314",
+      "name": "Multivariate linear regression of total cerebral brain volume on alcohol consumption category",
+      "description": "Total cerebral brain volume, corrected for head size, was regressed on five alcohol consumption categories (abstainers, former drinkers, low, moderate, high) with covariate adjustment, followed by pairwise group comparisons.",
+      "datasets": [
+        "Framingham Offspring Study brain MRI subjects (n=1839, scanned 1999-2001)"
+      ],
+      "conditions": [
+        "Adjusted for age, sex, education, height, body mass index, and Framingham Stroke Risk Profile"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.227397Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,132 @@
+{
+  "paper_id": "openalex:W2105954553",
+  "claims": [
+    {
+      "id": "openalex:W2105954553:c1",
+      "paper_id": "openalex:W2105954553",
+      "text": "In multivariate-adjusted analyses assessed after diagnosis, the Western dietary pattern was unrelated to all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105954553:c2",
+      "paper_id": "openalex:W2105954553",
+      "text": "In multivariate-adjusted analyses assessed after diagnosis, the prudent dietary pattern was unrelated to all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105954553:c3",
+      "paper_id": "openalex:W2105954553",
+      "text": "In multivariate-adjusted analyses assessed after diagnosis, the Western dietary pattern was unrelated to breast cancer mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105954553:c4",
+      "paper_id": "openalex:W2105954553",
+      "text": "In multivariate-adjusted analyses assessed after diagnosis, the prudent dietary pattern was unrelated to breast cancer mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105954553:c5",
+      "paper_id": "openalex:W2105954553",
+      "text": "Highest versus lowest quintile of prudent dietary pattern intake was associated with lower risk of death from causes other than breast cancer (RR 0.54, 95% CI 0.31 to 0.95; P = .03).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105954553:c6",
+      "paper_id": "openalex:W2105954553:c6",
+      "text": "The Western dietary pattern was positively associated with death from causes other than breast cancer (P = .04).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105954553:c7",
+      "paper_id": "openalex:W2105954553",
+      "text": "Results for dietary patterns assessed before diagnosis were similar to those assessed after diagnosis.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105954553:c8",
+      "paper_id": "openalex:W2105954553",
+      "text": "The prudent dietary pattern assessed before diagnosis was unrelated to mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105954553:c9",
+      "paper_id": "openalex:W2105954553",
+      "text": "A higher intake of the prudent dietary pattern may protect against mortality from causes unrelated to breast cancer.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105954553:c10",
+      "paper_id": "openalex:W2105954553",
+      "text": "A lower intake of the Western dietary pattern may protect against mortality from causes unrelated to breast cancer.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2105954553:e1",
+      "claim_id": "openalex:W2105954553:c1",
+      "description": "Western and prudent dietary patterns assessed after diagnosis were unrelated to all-cause or breast cancer mortality in multivariate-adjusted analyses.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2105954553:e2",
+      "claim_id": "openalex:W2105954553:c5",
+      "description": "Compared with lowest intake of prudent pattern, relative risks of death from other causes were 0.85, 0.74, 0.70, and 0.54 across quintiles (P = .03).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2105954553:e3",
+      "claim_id": "openalex:W2105954553:c6",
+      "description": "The Western dietary pattern was positively associated with death from causes other than breast cancer (P = .04).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2105954553:e4",
+      "claim_id": "openalex:W2105954553:c9",
+      "description": "Conclusion states a higher intake of the prudent pattern and a lower intake of the Western pattern may protect against non-breast-cancer mortality.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2105954553:m1",
+      "paper_id": "openalex:W2105954553",
+      "name": "Cox proportional hazards models in Nurses' Health Study breast cancer survivors",
+      "description": "Prospective Cox proportional hazards analysis of prudent and Western dietary pattern intake, assessed before and after diagnosis, against time to death after invasive breast cancer diagnosis.",
+      "datasets": [
+        "Nurses' Health Study"
+      ],
+      "conditions": [
+        "2,619 participants diagnosed with invasive breast cancer 1982-1998",
+        "Dietary questionnaire completed more than 1 year after diagnosis",
+        "Women with in situ or metastatic disease at diagnosis excluded",
+        "Median follow-up of 9 years through 2002"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.992524Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

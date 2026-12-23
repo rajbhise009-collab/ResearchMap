@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W4390034315",
+  "claims": [
+    {
+      "id": "openalex:W4390034315:c1",
+      "paper_id": "openalex:W4390034315",
+      "text": "The physical work environment had a significantly positive effect on job performance of IT professionals working from home in Sri Lanka.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4390034315:c2",
+      "paper_id": "openalex:W4390034315",
+      "text": "A one-unit increase in the physical work environment increased the likelihood of high job performance by 0.21%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4390034315:c3",
+      "paper_id": "openalex:W4390034315",
+      "text": "Work life balance had a significantly positive effect on job performance of IT professionals working from home in Sri Lanka.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4390034315:c4",
+      "paper_id": "openalex:W4390034315",
+      "text": "A one-unit increase in work life balance increased the likelihood of high job performance by 0.19%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4390034315:c5",
+      "paper_id": "openalex:W4390034315",
+      "text": "Work flexibility had a negative effect on job performance of IT professionals working from home.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4390034315:c6",
+      "paper_id": "openalex:W4390034315",
+      "text": "A one-unit increase in work flexibility resulted in a 0.18% decrease in the likelihood of high job performance.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4390034315:c7",
+      "paper_id": "openalex:W4390034315",
+      "text": "Effective communication had a positive but less significant impact on job performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4390034315:c8",
+      "paper_id": "openalex:W4390034315",
+      "text": "Data were collected using a standard questionnaire from 293 IT specialists in 50 different IT organizations in Sri Lanka.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4390034315:e1",
+      "claim_id": "openalex:W4390034315:c1",
+      "description": "Abstract: both the physical work environment and work life balance had a significantly positive effect on job performance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4390034315:e2",
+      "claim_id": "openalex:W4390034315:c2",
+      "description": "Abstract: a one-unit increase in the physical work environment increased the likelihood of high job performance by 0.21%.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4390034315:e3",
+      "claim_id": "openalex:W4390034315:c3",
+      "description": "Abstract: both the physical work environment and work life balance had a significantly positive effect on job performance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4390034315:e4",
+      "claim_id": "openalex:W4390034315:c4",
+      "description": "Abstract: a one-unit increase in work life balance increased the likelihood of high job performance by 0.19%.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4390034315:e5",
+      "claim_id": "openalex:W4390034315:c5",
+      "description": "Abstract: work flexibility had a negative effect on job performance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4390034315:e6",
+      "claim_id": "openalex:W4390034315:c6",
+      "description": "Abstract: with an increase of one unit, work flexibility resulted in a 0.18% decrease in the likelihood of high job performance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4390034315:e7",
+      "claim_id": "openalex:W4390034315:c7",
+      "description": "Abstract: the positive impact of effective communication on job performance was less significant.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4390034315:e8",
+      "claim_id": "openalex:W4390034315:c8",
+      "description": "Abstract: a standard questionnaire was used to collect data from 293 IT specialists in 50 different IT organizations in Sri Lanka.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4390034315:m1",
+      "paper_id": "openalex:W4390034315",
+      "name": "Stepwise probit model",
+      "description": "A stepwise probit regression was used to analyze questionnaire data on factors affecting job performance of WFH IT professionals.",
+      "datasets": [
+        "Questionnaire data from 293 IT specialists in 50 IT organizations in Sri Lanka"
+      ],
+      "conditions": [
+        "Work from home",
+        "Sri Lanka IT industry"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.479041Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

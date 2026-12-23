@@ -1,0 +1,65 @@
+{
+  "paper_id": "openalex:W2945903605",
+  "claims": [
+    {
+      "id": "openalex:W2945903605:c1",
+      "paper_id": "openalex:W2945903605",
+      "text": "Existing graph embedding techniques are unable to cope with fairness constraints.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2945903605:c2",
+      "paper_id": "openalex:W2945903605",
+      "text": "An adversarial framework is introduced to enforce fairness constraints on graph embeddings.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2945903605:c3",
+      "paper_id": "openalex:W2945903605",
+      "text": "The framework is compositional and can accommodate different combinations of fairness constraints during inference.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2945903605:e1",
+      "claim_id": "openalex:W2945903605:c2",
+      "description": "Experiments on standard knowledge graph and recommender system benchmarks are reported to highlight the utility of the proposed framework.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2945903605:m1",
+      "paper_id": "openalex:W2945903605",
+      "name": "Adversarial fairness framework for graph embeddings",
+      "description": "An adversarial training framework that enforces composable fairness constraints, such as invariance to attributes like age or gender, on learned graph node embeddings.",
+      "datasets": [
+        "standard knowledge graph benchmarks",
+        "standard recommender system benchmarks"
+      ],
+      "conditions": [
+        "embeddings invariant to user-selected sensitive attributes such as age and gender",
+        "different combinations of fairness constraints applied at inference"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2945903605:l1",
+      "paper_id": "openalex:W2945903605",
+      "text": "Existing graph embedding techniques are unable to cope with fairness constraints, e.g., ensuring that learned representations do not correlate with attributes such as age or gender.",
+      "normalized_category": "no-fairness-constraint-support",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.666370Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

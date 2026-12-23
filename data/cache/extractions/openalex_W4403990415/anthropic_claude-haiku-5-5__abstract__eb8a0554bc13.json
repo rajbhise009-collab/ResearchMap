@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W4403990415",
+  "claims": [
+    {
+      "id": "openalex:W4403990415:c1",
+      "paper_id": "openalex:W4403990415",
+      "text": "Employee engagement is positively associated with employee performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403990415:c2",
+      "paper_id": "openalex:W4403990415",
+      "text": "Employee engagement is positively associated with telecommuting propensity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403990415:c3",
+      "paper_id": "openalex:W4403990415",
+      "text": "There is no relationship between telecommuting propensity and employee performance.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4403990415:e1",
+      "claim_id": "openalex:W4403990415:c1",
+      "description": "Structural equation modelling of data from 478 respondents in South Africa's ICT sector found employee engagement positively associated with employee performance (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4403990415:e2",
+      "claim_id": "openalex:W4403990415:c2",
+      "description": "Structural equation modelling of data from 478 respondents in South Africa's ICT sector found employee engagement positively associated with telecommuting propensity (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4403990415:e3",
+      "claim_id": "openalex:W4403990415:c3",
+      "description": "Structural equation modelling of data from 478 respondents found no relationship between telecommuting propensity and employee performance (abstract).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4403990415:m1",
+      "paper_id": "openalex:W4403990415",
+      "name": "Structural equation modelling of employee engagement, telecommuting propensity, and performance",
+      "description": "Survey-based SEM testing relationships among engagement, telecommuting propensity, and employee performance, grounded in employee engagement theory, social exchange theory, and the Triarchy Model.",
+      "datasets": [
+        "Survey data from 478 employees in South Africa's ICT sector"
+      ],
+      "conditions": [
+        "South African ICT sector",
+        "Virtual or telecommuting work during and after the COVID-19 pandemic"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.498845Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W4220968389",
+  "claims": [
+    {
+      "id": "openalex:W4220968389:c1",
+      "paper_id": "openalex:W4220968389",
+      "text": "In crude models, the dietary contribution of ultra-processed foods was linearly associated with the diet carbon footprint.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220968389:c2",
+      "paper_id": "openalex:W4220968389",
+      "text": "In crude models, the dietary contribution of ultra-processed foods was linearly associated with the diet water footprint.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220968389:c3",
+      "paper_id": "openalex:W4220968389",
+      "text": "After adjustment for potential confounders, the association between ultra-processed food contribution and diet water footprint remained significant.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220968389:c4",
+      "paper_id": "openalex:W4220968389",
+      "text": "The diet water footprint increased by 10.1% between the lowest and highest quintile of ultra-processed food contribution to total energy intake.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220968389:c5",
+      "paper_id": "openalex:W4220968389",
+      "text": "After adjustment for potential confounders, the association between ultra-processed food contribution and diet carbon footprint did not remain significant.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220968389:c6",
+      "paper_id": "openalex:W4220968389",
+      "text": "Additional adjustment for total energy intake eliminated the association between ultra-processed food contribution and diet water footprint.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220968389:c7",
+      "paper_id": "openalex:W4220968389",
+      "text": "Ultra-processed foods increase the diet water footprint by increasing total energy intake.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220968389:c8",
+      "paper_id": "openalex:W4220968389",
+      "text": "The negative impact of ultra-processed foods on the diet water footprint was shown for the first time in this study.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4220968389:e1",
+      "claim_id": "openalex:W4220968389:c1",
+      "description": "RESULTS: In the crude models, the dietary contribution of ultra-processed foods was linearly associated with the carbon and water footprints of the Brazilian diet.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220968389:e2",
+      "claim_id": "openalex:W4220968389:c2",
+      "description": "RESULTS: In the crude models, the dietary contribution of ultra-processed foods was linearly associated with the carbon and water footprints of the Brazilian diet.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220968389:e3",
+      "claim_id": "openalex:W4220968389:c3",
+      "description": "RESULTS: After adjustment for potential confounders, the association remained significant only regarding the diet water footprint.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220968389:e4",
+      "claim_id": "openalex:W4220968389:c4",
+      "description": "RESULTS: ...the diet water footprint, which increased by 10.1% between the lowest and highest quintile of the contribution of ultra-processed foods.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4220968389:e5",
+      "claim_id": "openalex:W4220968389:c5",
+      "description": "RESULTS: After adjustment for potential confounders, the association remained significant only regarding the diet water footprint.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4220968389:e6",
+      "claim_id": "openalex:W4220968389:c6",
+      "description": "RESULTS: Additional adjustment for total energy intake eliminated this association.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4220968389:e7",
+      "claim_id": "openalex:W4220968389:c7",
+      "description": "RESULTS: Additional adjustment for total energy intake eliminated this association indicating that the dietary contribution of ultra-processed foods increases the diet water footprint by increasing energy intake.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4220968389:e8",
+      "claim_id": "openalex:W4220968389:c8",
+      "description": "CONCLUSIONS: The negative impact of ultra-processed foods on the diet water footprint, shown for the first time in this study, adds to the negative impacts of these foods.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4220968389:m1",
+      "paper_id": "openalex:W4220968389",
+      "name": "Cross-sectional linear regression of ultra-processed food intake against diet carbon and water footprints",
+      "description": "Two 24-hour food records per individual were multiplied by life-cycle greenhouse gas and freshwater coefficients, and crude and adjusted linear regression and tests for linear trends were run across quintiles of ultra-processed food energy contribution.",
+      "datasets": [
+        "Brazilian national probabilistic household sample, 2008-2009 (n = 32,886, aged 10 years or older)"
+      ],
+      "conditions": [
+        "Exposure: ultra-processed food contribution to total energy intake, in quintiles",
+        "Outcomes: diet carbon footprint (gCO2eq) and diet water footprint (L)",
+        "Adjusted for age, sex, education, income, and region",
+        "Total energy intake tested as a potential mediator"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.898399Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

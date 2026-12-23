@@ -1,0 +1,147 @@
+{
+  "paper_id": "openalex:W2154188964",
+  "claims": [
+    {
+      "id": "openalex:W2154188964:c1",
+      "paper_id": "openalex:W2154188964",
+      "text": "Chronic disease risk factors and features of unhealthy lifestyle were generally more prevalent among abstainers than drinkers in age- and sex-adjusted analyses.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154188964:c2",
+      "paper_id": "openalex:W2154188964",
+      "text": "Differences between abstainers and drinkers in chronic disease risk factors were generally attenuated or eliminated by additional adjustment for race and education.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154188964:c3",
+      "paper_id": "openalex:W2154188964",
+      "text": "For low fruit and vegetable intake, divorced marital status, and absence of a personal physician, adjustment for race and education reversed initially positive age- and sex-adjusted associations with abstention.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154188964:c4",
+      "paper_id": "openalex:W2154188964",
+      "text": "The comparison of sedentary and active individuals produced findings similar to the comparison of abstainers and drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154188964:c5",
+      "paper_id": "openalex:W2154188964",
+      "text": "Chronic disease risk factor levels were generally lower among more physically active individuals.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154188964:c6",
+      "paper_id": "openalex:W2154188964",
+      "text": "Observational studies of alcohol consumption and physical activity may be susceptible to uncontrolled confounding.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154188964:c7",
+      "paper_id": "openalex:W2154188964",
+      "text": "The results provide no evidence that moderate drinking is unique in its susceptibility to confounding.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2154188964:e1",
+      "claim_id": "openalex:W2154188964:c1",
+      "description": "Abstract RESULTS: risk factors and unhealthy lifestyle features were generally more prevalent among abstainers than drinkers in age- and sex-adjusted analyses (123,359 abstainers vs 126,674 moderate drinkers, 2003 BRFSS).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2154188964:e2",
+      "claim_id": "openalex:W2154188964:c2",
+      "description": "Abstract RESULTS: these differences were generally attenuated or eliminated by additional adjustment for race and education.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2154188964:e3",
+      "claim_id": "openalex:W2154188964:c3",
+      "description": "Abstract RESULTS: for low fruit and vegetable intake, divorced marital status, and absence of a personal physician, adjustment for race and education reversed initially positive age- and sex-adjusted associations with abstention.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2154188964:e4",
+      "claim_id": "openalex:W2154188964:c4",
+      "description": "Abstract RESULTS: comparison of sedentary and active individuals produced similar findings.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2154188964:e5",
+      "claim_id": "openalex:W2154188964:c5",
+      "description": "Abstract RESULTS: generally lower levels of risk factors among more physically active individuals.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2154188964:e6",
+      "claim_id": "openalex:W2154188964:c6",
+      "description": "Abstract CONCLUSION: observational studies of both factors may be susceptible to uncontrolled confounding.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2154188964:e7",
+      "claim_id": "openalex:W2154188964:c7",
+      "description": "Abstract CONCLUSION: our results provide no evidence that moderate drinking is unique in this regard.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2154188964:m1",
+      "paper_id": "openalex:W2154188964",
+      "name": "Cross-sectional analysis of 2003 Behavioral Risk Factor Surveillance System telephone survey",
+      "description": "Compares chronic disease risk factors between abstainers and moderate drinkers, and between sedentary and active adults, using age- and sex-adjusted and multivariable-adjusted models.",
+      "datasets": [
+        "2003 Behavioral Risk Factor Surveillance System"
+      ],
+      "conditions": [
+        "US adults",
+        "moderate drinking defined as <=2 drinks/day for men and <=1 drink/day for women",
+        "active defined as moderate activity >=30 min/day on >=5 days/week or vigorous activity >=20 min/day on >=3 days"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2154188964:l1",
+      "paper_id": "openalex:W2154188964",
+      "text": "Observational design may be susceptible to uncontrolled confounding.",
+      "normalized_category": "unmeasured-confounding",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2154188964:l2",
+      "paper_id": "openalex:W2154188964",
+      "text": "Adjustment was limited to a small set of sociodemographic features.",
+      "normalized_category": "limited-covariate-adjustment",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2154188964:f1",
+      "paper_id": "openalex:W2154188964",
+      "text": "Randomized trials of all such lifestyle factors will be needed to answer these questions definitively.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.231564Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

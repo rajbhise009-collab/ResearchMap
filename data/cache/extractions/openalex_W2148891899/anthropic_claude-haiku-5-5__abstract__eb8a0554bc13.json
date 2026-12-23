@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W2148891899",
+  "claims": [
+    {
+      "id": "openalex:W2148891899:c1",
+      "paper_id": "openalex:W2148891899",
+      "text": "Each 10-ms increase in QRS duration was associated with a 27% higher risk for sudden cardiac death (relative risk 1.27; 95% CI 1.14-1.40; P<0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2148891899:c2",
+      "paper_id": "openalex:W2148891899",
+      "text": "Subjects with QRS duration >110 ms (highest quintile) had a 2.50-fold risk for sudden cardiac death compared with those with QRS duration <96 ms (lowest quintile), after adjustment for established risk factors (relative risk 2.50; 95% CI 1.38-4.55; P=0.002).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2148891899:c3",
+      "paper_id": "openalex:W2148891899",
+      "text": "In addition to QRS duration, smoking, previous myocardial infarction, type 2 diabetes mellitus, cardiorespiratory fitness, body mass index, systolic blood pressure, and C-reactive protein were independently associated with the risk of sudden cardiac death.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2148891899:c4",
+      "paper_id": "openalex:W2148891899",
+      "text": "QRS duration is an independent predictor of the risk of sudden cardiac death.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2148891899:c5",
+      "paper_id": "openalex:W2148891899",
+      "text": "QRS duration may have utility in estimating sudden cardiac death risk in the general population.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2148891899:e1",
+      "claim_id": "openalex:W2148891899:c1",
+      "description": "Prospective cohort of 2049 men aged 42 to 60 years at baseline with 19-year follow-up, 156 SCDs; each 10-ms increase in QRS duration associated with RR 1.27 (95% CI 1.14-1.40; P<0.001).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2148891899:e2",
+      "claim_id": "openalex:W2148891899:c2",
+      "description": "Highest QRS quintile (>110 ms) vs lowest quintile (<96 ms): RR 2.50 (95% CI 1.38-4.55; P=0.002) after adjustment for age, alcohol, previous MI, smoking, lipids, CRP, diabetes, BMI, systolic BP, and cardiorespiratory fitness.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2148891899:e3",
+      "claim_id": "openalex:W2148891899:c3",
+      "description": "Multivariable analysis reported independent associations of smoking, previous MI, type 2 diabetes, cardiorespiratory fitness, BMI, systolic BP, and CRP with SCD risk.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2148891899:m1",
+      "paper_id": "openalex:W2148891899",
+      "name": "Prospective population-based cohort analysis of QRS duration and sudden cardiac death",
+      "description": "Prospective study of a population-based sample of men with 19-year follow-up relating resting ECG QRS duration to SCD risk, adjusted for established risk factors.",
+      "datasets": [
+        "Population-based cohort of 2049 men aged 42 to 60 years at baseline"
+      ],
+      "conditions": [
+        "19-year follow-up",
+        "156 SCD events",
+        "Adjustment for age, alcohol, previous MI, smoking, lipids, CRP, type 2 diabetes, BMI, systolic BP, cardiorespiratory fitness"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.013219Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

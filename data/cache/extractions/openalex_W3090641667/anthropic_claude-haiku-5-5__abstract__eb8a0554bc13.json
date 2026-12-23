@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W3090641667",
+  "claims": [
+    {
+      "id": "openalex:W3090641667:c1",
+      "paper_id": "openalex:W3090641667",
+      "text": "Stereotype threat predicted lower levels of computer use by older adults a year and a half later.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3090641667:c2",
+      "paper_id": "openalex:W3090641667",
+      "text": "Computer use was unrelated to the later experience of stereotype threat in the computer domain.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3090641667:c3",
+      "paper_id": "openalex:W3090641667",
+      "text": "A two-wave longitudinal study of 86 community-dwelling older adults was analyzed with an autoregressive cross-lagged panel analysis using structural equation modeling.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3090641667:e1",
+      "claim_id": "openalex:W3090641667:c1",
+      "description": "As expected, stereotype threat predicted lower levels of computer use a year and a half later.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3090641667:e2",
+      "claim_id": "openalex:W3090641667:c2",
+      "description": "In turn, computer use was unrelated to the later experience of stereotype threat in this domain.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3090641667:e3",
+      "claim_id": "openalex:W3090641667:c3",
+      "description": "A sample of 86 community-dwelling older adults (M age = 78.47, SD age = 7.92) participated in a two-wave longitudinal study; an autoregressive cross-lagged panel analysis was conducted using structural equation modeling.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3090641667:m1",
+      "paper_id": "openalex:W3090641667",
+      "name": "Autoregressive cross-lagged panel analysis using structural equation modeling",
+      "description": "Two-wave longitudinal panel design testing whether stereotype threat and computer use predict each other across a roughly one-and-a-half-year interval.",
+      "datasets": [
+        "Two-wave longitudinal sample of 86 community-dwelling older adults (M age = 78.47, SD age = 7.92)"
+      ],
+      "conditions": [
+        "Two measurement waves separated by about a year and a half"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.624083Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2105974149",
+  "claims": [
+    {
+      "id": "openalex:W2105974149:c1",
+      "paper_id": "openalex:W2105974149",
+      "text": "Processed meat consumption (highest vs lowest category) is associated with all-cause mortality, summary RR 1.23 (95% CI 1.17, 1.28; n = 6 studies).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105974149:c2",
+      "paper_id": "openalex:W2105974149",
+      "text": "Unprocessed red meat consumption (highest vs lowest category) is not statistically significantly associated with all-cause mortality, summary RR 1.10 (95% CI 0.98, 1.22; n = 6 studies).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105974149:c3",
+      "paper_id": "openalex:W2105974149",
+      "text": "Total red meat consumption (highest vs lowest category) is associated with all-cause mortality, summary RR 1.29 (95% CI 1.24, 1.35; n = 5 studies).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105974149:c4",
+      "paper_id": "openalex:W2105974149",
+      "text": "In a dose-response meta-analysis, consumption of processed meat and total red meat is statistically significantly positively associated with all-cause mortality in a nonlinear fashion.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105974149:c5",
+      "paper_id": "openalex:W2105974149",
+      "text": "In a dose-response meta-analysis, unprocessed red meat consumption is not statistically significantly associated with all-cause mortality.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105974149:c6",
+      "paper_id": "openalex:W2105974149",
+      "text": "High consumption of red meat, especially processed meat, may increase all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2105974149:e1",
+      "claim_id": "openalex:W2105974149:c1",
+      "description": "Summary relative risk of all-cause mortality for processed meat was 1.23 (95% CI: 1.17, 1.28; n = 6 studies) for the highest versus lowest category of consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2105974149:e2",
+      "claim_id": "openalex:W2105974149:c2",
+      "description": "Summary relative risk for unprocessed red meat was 1.10 (95% CI: 0.98, 1.22; n = 6 studies) for the highest versus lowest category of consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2105974149:e3",
+      "claim_id": "openalex:W2105974149:c3",
+      "description": "Summary relative risk for total red meat was 1.29 (95% CI: 1.24, 1.35; n = 5 studies) for the highest versus lowest category of consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2105974149:e4",
+      "claim_id": "openalex:W2105974149:c4",
+      "description": "Dose-response meta-analysis: processed meat and total red meat, but not unprocessed red meat, were statistically significantly positively associated with all-cause mortality in a nonlinear fashion.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2105974149:e5",
+      "claim_id": "openalex:W2105974149:c5",
+      "description": "Dose-response meta-analysis: unprocessed red meat was not statistically significantly associated with all-cause mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2105974149:e6",
+      "claim_id": "openalex:W2105974149:c6",
+      "description": "Abstract conclusion: these results indicate that high consumption of red meat, especially processed meat, may increase all-cause mortality.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2105974149:m1",
+      "paper_id": "openalex:W2105974149",
+      "name": "Random-effects meta-analysis of prospective cohort studies on red and processed meat and all-cause mortality",
+      "description": "Systematic PubMed search through May 2013 plus reference-list review, pooling study-specific relative risks with 95% CIs via random-effects models, including a dose-response analysis.",
+      "datasets": [
+        "Nine prospective studies identified via PubMed search through May 2013 and reference lists"
+      ],
+      "conditions": [
+        "Highest versus lowest category of red meat, unprocessed red meat, or processed meat consumption",
+        "Nonlinear dose-response analysis"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.992885Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

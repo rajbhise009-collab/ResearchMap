@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W2559706853",
+  "claims": [
+    {
+      "id": "openalex:W2559706853:c1",
+      "paper_id": "openalex:W2559706853",
+      "text": "WIC fruit/vegetable sales increased by US$40/month in intervention stores during the intervention period",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2559706853:c2",
+      "paper_id": "openalex:W2559706853",
+      "text": "WIC fruit/vegetable sales decreased by US$23/month in control stores during the intervention period",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2559706853:c5",
+      "paper_id": "openalex:W2559706853",
+      "text": "WIC customers in intervention stores reported increased fruit/vegetable purchases compared with control store customers (18% vs -2%)",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2559706853:c7",
+      "paper_id": "openalex:W2559706853",
+      "text": "Placement of fruits and vegetables near the front of corner stores increased purchase of produce by customers using WIC",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2559706853:e1",
+      "claim_id": "openalex:W2559706853:c1",
+      "description": "During the intervention period, WIC fruit/vegetable sales increased in intervention stores by US$40/month",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2559706853:e2",
+      "claim_id": "openalex:W2559706853:c2",
+      "description": "During the intervention period, WIC fruit/vegetable sales decreased in control stores by US$23/month",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2559706853:e5",
+      "claim_id": "openalex:W2559706853:c5",
+      "description": "Comparing baseline and intervention-period exit interview responses by WIC customers (n 134), intervention store customers reported increased fruit/vegetable purchases compared with control store customers (18 v. -2%)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2559706853:e7",
+      "claim_id": "openalex:W2559706853:c7",
+      "description": "Conclusions: placement of fruits/vegetables near the front of corner stores increased purchase of produce by customers using WIC",
+      "strength": 0.55
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2559706853:m1",
+      "paper_id": "openalex:W2559706853",
+      "name": "Randomized choice architecture pilot in corner stores",
+      "description": "Six corner stores randomly assigned to a choice architecture intervention (improved visibility and quality of fresh produce) or control, with WIC sales trends compared between baseline and intervention periods.",
+      "datasets": [
+        "State-provided store-level WIC sales data",
+        "Customer store exit interviews (n 575)"
+      ],
+      "conditions": [
+        "Chelsea, MA, USA, low-income urban community",
+        "Baseline December 2012 to October 2013",
+        "Intervention period December 2013 to April 2014",
+        "Intervention versus control store assignment"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.206895Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,99 @@
+{
+  "paper_id": "openalex:W4309293930",
+  "claims": [
+    {
+      "id": "openalex:W4309293930:c1",
+      "paper_id": "openalex:W4309293930",
+      "text": "In isolation, green advertising was effective in promoting low-carbon choices.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309293930:c2",
+      "paper_id": "openalex:W4309293930",
+      "text": "In isolation, communicating a social norm was effective in promoting low-carbon choices.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309293930:c3",
+      "paper_id": "openalex:W4309293930",
+      "text": "When green advertising and social norms were combined, advertising dominated choice and counteracted the positive effects of the social norm.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309293930:c4",
+      "paper_id": "openalex:W4309293930",
+      "text": "The combined-condition result is due to advertising affecting more decision channels than the social norm does.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309293930:c5",
+      "paper_id": "openalex:W4309293930",
+      "text": "Low-carbon norms have limited effectiveness in changing consumer preferences in a world dominated by advertising.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4309293930:e1",
+      "claim_id": "openalex:W4309293930:c1",
+      "description": "Abstract: 'In isolation, both green advertising and social norms were effective in promoting low-carbon choices.' Tested with 2728 US citizens viewing an imitation Facebook homepage.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4309293930:e2",
+      "claim_id": "openalex:W4309293930:c2",
+      "description": "Abstract: 'In isolation, both green advertising and social norms were effective in promoting low-carbon choices.' Tested with 2728 US citizens viewing an imitation Facebook homepage.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4309293930:e3",
+      "claim_id": "openalex:W4309293930:c3",
+      "description": "Abstract: 'But when combined, advertising dominated choice and counteracted the positive effects of the social norm.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4309293930:e4",
+      "claim_id": "openalex:W4309293930:c4",
+      "description": "Abstract: 'We show that this result is due to advertising affecting more decision channels than the social norm.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4309293930:e5",
+      "claim_id": "openalex:W4309293930:c5",
+      "description": "Abstract: 'It suggests that low-carbon norms have a limited effectiveness in changing consumer preferences in a world dominated by advertising.'",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4309293930:m1",
+      "paper_id": "openalex:W4309293930",
+      "name": "Imitation Facebook homepage nudge experiment",
+      "description": "Participants were shown an imitation Facebook homepage containing green or non-green advertising and weak or strong social norms, and their low- or high-carbon choices were measured.",
+      "datasets": [
+        "2728 US citizens (experimental sample)"
+      ],
+      "conditions": [
+        "green advertising",
+        "non-green advertising",
+        "weak social norm",
+        "strong social norm",
+        "combined advertising and social norm"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.241762Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

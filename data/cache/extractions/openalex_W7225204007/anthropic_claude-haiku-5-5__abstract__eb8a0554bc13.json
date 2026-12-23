@@ -1,0 +1,78 @@
+{
+  "paper_id": "openalex:W7225204007",
+  "claims": [
+    {
+      "id": "openalex:W7225204007:c1",
+      "paper_id": "openalex:W7225204007",
+      "text": "An ordinal regression model adjusted for baseline willingness shows no statistically significant differences between the three nudge conditions and the control group in stated willingness to change (all p > .48).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225204007:c2",
+      "paper_id": "openalex:W7225204007",
+      "text": "Point estimates of the nudge interventions are positive and increase with intervention intensity.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225204007:c3",
+      "paper_id": "openalex:W7225204007",
+      "text": "Cognitive biases (status quo dependence, default reliance, and decision inertia) trap individuals in Pareto-dominated equilibria in fund category choices modeled as a coordination game.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7225204007:e1",
+      "claim_id": "openalex:W7225204007:c1",
+      "description": "Ordinal regression adjusted for baseline willingness on a randomised experiment (N = 206) comparing social norms, framing, and framing plus loss aversion against control; all p > .48.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7225204007:e2",
+      "claim_id": "openalex:W7225204007:c2",
+      "description": "Abstract reports positive point estimates that increase with intervention intensity, without statistical significance.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7225204007:m1",
+      "paper_id": "openalex:W7225204007",
+      "name": "Embedded randomised online survey experiment with ordinal regression",
+      "description": "Primary survey of employed Croatian citizens with a randomised experiment testing social norms, framing, and framing plus loss aversion nudges against control, analysed with ordinal regression adjusted for baseline willingness.",
+      "datasets": [
+        "Primary online convenience survey of 259 employed Croatian citizens"
+      ],
+      "conditions": [
+        "Non-representative online convenience sample",
+        "Stated willingness to change mandatory pension fund category",
+        "Randomised experiment N = 206"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7225204007:l1",
+      "paper_id": "openalex:W7225204007",
+      "text": "The sample is non-representative, based on an online convenience sample.",
+      "normalized_category": "non-representative-sample",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7225204007:l2",
+      "paper_id": "openalex:W7225204007",
+      "text": "Effects are measured as stated willingness to change in the observed sample, and the tested interventions showed no statistically significant effects.",
+      "normalized_category": "stated-measures-no-significant-effect",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.559367Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,114 @@
+{
+  "paper_id": "openalex:W4322582728",
+  "claims": [
+    {
+      "id": "openalex:W4322582728:c1",
+      "paper_id": "openalex:W4322582728",
+      "text": "In adjusted analysis, there was a nonsignificant linear trend showing that more time spent on social media was related to poorer mental health 2 years later",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4322582728:c2",
+      "paper_id": "openalex:W4322582728",
+      "text": "In an unadjusted path analysis, 68% of the effect of social media use on mental health was mediated by self-esteem",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4322582728:c3",
+      "paper_id": "openalex:W4322582728",
+      "text": "In the adjusted analysis, self-esteem was no longer a significant mediator of the effect of social media use on mental health",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4322582728:c4",
+      "paper_id": "openalex:W4322582728",
+      "text": "There was no evidence that the association between social media use and mental health was mediated by social connectedness",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4322582728:c5",
+      "paper_id": "openalex:W4322582728",
+      "text": "Similar results were found in imputed data",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4322582728:c6",
+      "paper_id": "openalex:W4322582728",
+      "text": "There was little evidence that more time spent on social media was associated with later mental health problems in UK adolescents",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4322582728:e1",
+      "claim_id": "openalex:W4322582728:c1",
+      "description": "Adjusted analysis: nonsignificant linear trend (n=2603, β=.21, 95% CI −0.43 to 0.84; P=.52)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4322582728:e2",
+      "claim_id": "openalex:W4322582728:c2",
+      "description": "Unadjusted path analysis: indirect effect via self-esteem (n=2569, β=.70, 95% CI 0.15-1.30; P=.02)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4322582728:e3",
+      "claim_id": "openalex:W4322582728:c3",
+      "description": "Adjusted analysis: indirect effect via self-esteem (n=2316, β=.24, 95% CI −0.12 to 0.66; P=.22)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4322582728:e4",
+      "claim_id": "openalex:W4322582728:c4",
+      "description": "Mediation analysis did not find evidence of mediation by social connectedness (number of friends and happiness with friendships)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4322582728:e5",
+      "claim_id": "openalex:W4322582728:c5",
+      "description": "Results reported as similar in imputed data",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4322582728:e6",
+      "claim_id": "openalex:W4322582728:c6",
+      "description": "Conclusion stated in abstract based on the adjusted longitudinal and mediation results",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4322582728:m1",
+      "paper_id": "openalex:W4322582728",
+      "name": "Multilevel linear regression with path analysis using structural equation modeling",
+      "description": "Unadjusted and adjusted multilevel linear regression and path analysis with SEM estimate longitudinal association and mediation by self-esteem and social connectedness.",
+      "datasets": [
+        "Understanding Society (2009-2019) UK longitudinal household survey"
+      ],
+      "conditions": [
+        "Sample of 3228 UK 10- to 15-year-olds",
+        "Social media use measured at ages 12-13",
+        "Self-esteem and social connectedness measured at ages 13-14",
+        "Strengths and Difficulties Questionnaire mental health measured at ages 14-15",
+        "Unadjusted and adjusted models with demographic and household covariates",
+        "Imputed data sensitivity check"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.177523Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

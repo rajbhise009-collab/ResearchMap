@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W2133929706",
+  "claims": [
+    {
+      "id": "openalex:W2133929706:c1",
+      "paper_id": "openalex:W2133929706",
+      "text": "A significant interaction of time and gender was found in the 'girls better' condition and in the 'no gender difference' condition in mental-rotation performance of fourth graders.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2133929706:c2",
+      "paper_id": "openalex:W2133929706",
+      "text": "The male performance advantage in mental rotation disappeared after the 'girls better' and 'no gender difference' instructions, because girls improved and boys deteriorated.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2133929706:c3",
+      "paper_id": "openalex:W2133929706",
+      "text": "The gender effect in mental rotation is affected by stereotype threat and stereotype lift from the very beginning of its occurrence.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2133929706:e1",
+      "claim_id": "openalex:W2133929706:c1",
+      "description": "Two hundred sixteen males and females solved two mental-rotation tests with a gender-difference instruction given in between; a significant time-by-gender interaction was found in the 'girls better' and 'no gender difference' conditions.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2133929706:e2",
+      "claim_id": "openalex:W2133929706:c2",
+      "description": "As expected, the male performance advantage disappeared after these two instructions, because girls improved and boys deteriorated.",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W2133929706:e3",
+      "claim_id": "openalex:W2133929706:c3",
+      "description": "Thus, the study suggests that the gender effect in mental rotation is affected by stereotype threat and stereotype lift from the very beginning of its occurrence.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2133929706:m1",
+      "paper_id": "openalex:W2133929706",
+      "name": "Between-instruction mental-rotation experiment with gender-difference instructions",
+      "description": "Fourth graders solved two mental-rotation tests with a gender-difference instruction ('boys better', 'girls better', or 'no gender difference') given in between to test stereotype threat and lift effects.",
+      "datasets": [],
+      "conditions": [
+        "boys better instruction",
+        "girls better instruction",
+        "no gender difference instruction"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.533926Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W2806317178",
+  "claims": [
+    {
+      "id": "openalex:W2806317178:c6",
+      "paper_id": "openalex:W2806317178",
+      "text": "In all women, relative risk estimates for the work stress-mortality association were not significant",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2806317178:c7",
+      "paper_id": "openalex:W2806317178",
+      "text": "In men without cardiometabolic disease, relative risk estimates for the work stress-mortality association were not significant apart from effort-reward imbalance",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2806317178:c8",
+      "paper_id": "openalex:W2806317178",
+      "text": "The contribution of job strain to risk of death in men with cardiometabolic disease is clinically significant and independent of conventional risk factors, their treatment, and measured lifestyle factors",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2806317178:c9",
+      "paper_id": "openalex:W2806317178",
+      "text": "Standard care targeting conventional risk factors is unlikely to mitigate the mortality risk associated with job strain in men with cardiometabolic disease",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2806317178:e6",
+      "claim_id": "openalex:W2806317178:c6",
+      "description": "In all women and in men without cardiometabolic disease, relative risk estimates for the work stress-mortality association were not significant, apart from effort-reward imbalance in men without cardiometabolic disease",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2806317178:e7",
+      "claim_id": "openalex:W2806317178:c7",
+      "description": "In all women and in men without cardiometabolic disease, relative risk estimates for the work stress-mortality association were not significant, apart from effort-reward imbalance in men without cardiometabolic disease",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2806317178:e8",
+      "claim_id": "openalex:W2806317178:c8",
+      "description": "In men with cardiometabolic disease, the contribution of job strain to risk of death was clinically significant and independent of conventional risk factors and their treatment, and measured lifestyle factors",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2806317178:e9",
+      "claim_id": "openalex:W2806317178:c9",
+      "description": "Standard care targeting conventional risk factors is therefore unlikely to mitigate the mortality risk associated with job strain in this population",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2806317178:m1",
+      "paper_id": "openalex:W2806317178",
+      "name": "Multicohort IPD analysis with Cox proportional hazards regression",
+      "description": "Pooled individual-level data from seven IPD-Work consortium cohorts were analysed with Cox proportional hazards regression, with mortality obtained from national death registries.",
+      "datasets": [
+        "IPD-Work consortium cohorts (seven cohort studies, Finland, France, Sweden, UK)",
+        "National death registries"
+      ],
+      "conditions": [
+        "Men and women with and without prevalent cardiometabolic disease at baseline",
+        "Work stress measured as job strain or effort-reward imbalance",
+        "Mean follow-up 13.9 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.619385Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

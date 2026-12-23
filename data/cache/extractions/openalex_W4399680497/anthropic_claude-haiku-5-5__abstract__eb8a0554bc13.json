@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W4399680497",
+  "claims": [
+    {
+      "id": "openalex:W4399680497:c1",
+      "paper_id": "openalex:W4399680497",
+      "text": "Social media use had small, statistically insignificant effects on college students' mental health 4 months into the Covid-19 pandemic, during a period of social distancing.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399680497:c2",
+      "paper_id": "openalex:W4399680497",
+      "text": "Social media use had large, statistically significant negative effects on college students' mental health 18 months into the Covid-19 pandemic, when colleges were mostly back to normal operations.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399680497:c3",
+      "paper_id": "openalex:W4399680497",
+      "text": "There is some evidence of substitution away from activities that better support mental health (substance use, exercise, sleep, stress, social support) at later stages of the pandemic but not at early stages.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399680497:c4",
+      "paper_id": "openalex:W4399680497",
+      "text": "The negative effects of social media use are mostly concentrated among socially-isolated students.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399680497:c5",
+      "paper_id": "openalex:W4399680497",
+      "text": "Social support protects students from the negative effects of social media use.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4399680497:c6",
+      "paper_id": "openalex:W4399680497",
+      "text": "Resilience protects students from the negative effects of social media use.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4399680497:e1",
+      "claim_id": "openalex:W4399680497:c1",
+      "description": "Abstract: 'We find small insignificant effects of social media 4 months into the pandemic during a period of social distancing'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4399680497:e2",
+      "claim_id": "openalex:W4399680497:c2",
+      "description": "Abstract: 'but large statistically significant negative effects 18 months into the pandemic when colleges were mostly back to normal operations'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4399680497:e3",
+      "claim_id": "openalex:W4399680497:c3",
+      "description": "Abstract: 'we find some evidence of substitution away from activities that better support mental health at later stages of the pandemic but not at early stages'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4399680497:e4",
+      "claim_id": "openalex:W4399680497:c4",
+      "description": "Abstract: 'the negative effects of social media are mostly concentrated among socially-isolated students'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4399680497:e5",
+      "claim_id": "openalex:W4399680497:c5",
+      "description": "Abstract: 'Both social support and resilience protect students from the negative effects of social media use'",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W4399680497:e6",
+      "claim_id": "openalex:W4399680497:c6",
+      "description": "Abstract: 'Both social support and resilience protect students from the negative effects of social media use'",
+      "strength": 0.65
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4399680497:m1",
+      "paper_id": "openalex:W4399680497",
+      "name": "Longitudinal causal analysis of college student panel data",
+      "description": "Estimates causal effects of social media use on mental health using longitudinal data collected before the Covid-19 pandemic and at two points during it.",
+      "datasets": [
+        "Longitudinal panel data of college students collected before the Covid-19 pandemic and at two points during the pandemic"
+      ],
+      "conditions": [
+        "College students",
+        "Covid-19 pandemic (early social distancing and later post-restriction periods)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.191685Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

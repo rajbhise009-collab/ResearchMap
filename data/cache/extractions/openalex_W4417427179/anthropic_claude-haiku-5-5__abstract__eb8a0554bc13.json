@@ -1,0 +1,54 @@
+{
+  "paper_id": "openalex:W4417427179",
+  "claims": [
+    {
+      "id": "openalex:W4417427179:c7",
+      "paper_id": "openalex:W4417427179",
+      "text": "Inflammation, heart rate, and serum vitamin D together accounted for over 50% of the associations between the LS7 metric and mortality",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4417427179:c8",
+      "paper_id": "openalex:W4417427179",
+      "text": "The LS7 metric is associated with lower all-cause and cancer mortality in cancer survivors, potentially through shared biological mechanisms",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4417427179:e7",
+      "claim_id": "openalex:W4417427179:c7",
+      "description": "Mediation analysis of shared biological risk factors (inflammatory and renal markers, heart rate, serum vitamin D) accounting for over 50% of associations",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4417427179:e8",
+      "claim_id": "openalex:W4417427179:c8",
+      "description": "Summary of cohort associations between LS7 and all-cause and cancer mortality in cancer survivors with proposed shared mechanisms",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4417427179:m1",
+      "paper_id": "openalex:W4417427179",
+      "name": "Longitudinal cohort analysis of Life's Simple 7 score and mortality in cancer survivors",
+      "description": "Longitudinal analyses in the Moli-sani cohort relating LS7 categories and per-unit LS7 score to all-cause, cancer, CVD and other mortality, with mediation analysis of shared biological risk factors.",
+      "datasets": [
+        "Moli-sani study cohort (n = 24,325), including 779 cancer survivors"
+      ],
+      "conditions": [
+        "median follow-up of 14.6 years",
+        "LS7 categories poor (0-6), intermediate (7-9), ideal (10-14)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.686411Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

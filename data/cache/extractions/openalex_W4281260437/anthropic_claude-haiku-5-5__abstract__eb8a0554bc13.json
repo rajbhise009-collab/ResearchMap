@@ -1,0 +1,64 @@
+{
+  "paper_id": "openalex:W4281260437",
+  "claims": [
+    {
+      "id": "openalex:W4281260437:c9",
+      "paper_id": "openalex:W4281260437",
+      "text": "Several correlates were associated with reported increases in screen time during the pandemic, including adverse dietary behaviours, sleep, mental health, parental health, and eye health.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281260437:c10",
+      "paper_id": "openalex:W4281260437",
+      "text": "The majority of included studies were cross-sectional.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4281260437:e9",
+      "claim_id": "openalex:W4281260437:c9",
+      "description": "Findings: several correlates were associated with reported increases in screen time, including adverse dietary behaviours, sleep, mental health, parental health, and eye health.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4281260437:e10",
+      "claim_id": "openalex:W4281260437:c10",
+      "description": "Findings: the majority of studies were cross-sectional.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4281260437:m1",
+      "paper_id": "openalex:W4281260437",
+      "name": "Systematic review with random effects meta-analysis",
+      "description": "Systematic review of major databases from inception to 06/12/2021 pooling studies of screen time changes and correlates during COVID-19, with subgroup analysis by age group and screen time type.",
+      "datasets": [
+        "89 included studies (n = 204,734; median age 20.6; median female 53.3%)"
+      ],
+      "conditions": [
+        "Pre-published protocol (PROSPERO CRD42021261422)",
+        "Eligible studies reported pre-vs-during pandemic screen time, percentage change in screen time, or correlates of screen time during the pandemic",
+        "Random effects meta-analysis",
+        "Subgroup analysis by age group and type of screen time"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4281260437:l1",
+      "paper_id": "openalex:W4281260437",
+      "text": "The majority of included studies were cross-sectional.",
+      "normalized_category": "cross-sectional-study-design",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.239383Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

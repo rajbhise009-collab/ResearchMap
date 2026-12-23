@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W2793542015",
+  "claims": [
+    {
+      "id": "openalex:W2793542015:c1",
+      "paper_id": "openalex:W2793542015",
+      "text": "Social media adoption in 2009 predicted less social contact in 2011.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2793542015:c2",
+      "paper_id": "openalex:W2793542015",
+      "text": "Increased social media use between 2009 and 2011 positively predicted well-being.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2793542015:c3",
+      "paper_id": "openalex:W2793542015",
+      "text": "Social media use at prior times of day was not associated with future social interaction with close others.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2793542015:c4",
+      "paper_id": "openalex:W2793542015",
+      "text": "Social media use at prior times of day was not associated with future face-to-face interaction.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2793542015:c5",
+      "paper_id": "openalex:W2793542015",
+      "text": "Passive social media use at prior times predicted lower future well-being only when alone at prior times.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2793542015:c6",
+      "paper_id": "openalex:W2793542015",
+      "text": "Neither study supported the social displacement hypothesis.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2793542015:e1",
+      "claim_id": "openalex:W2793542015:c1",
+      "description": "Study 1 used the Longitudinal Study of American Youth (N = 2774) with latent change scores; social media adoption in 2009 predicted less social contact in 2011.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2793542015:e2",
+      "claim_id": "openalex:W2793542015:c2",
+      "description": "Study 1 latent change scores: increased social media use between 2009 and 2011 positively predicted well-being.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2793542015:e3",
+      "claim_id": "openalex:W2793542015:c3",
+      "description": "Study 2 experience sampling (N = 116, five times a day over five days): social media use at prior times was not associated with future social interaction with close others.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2793542015:e4",
+      "claim_id": "openalex:W2793542015:c4",
+      "description": "Study 2 experience sampling (N = 116): social media use at prior times was not associated with future face-to-face interaction.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2793542015:e5",
+      "claim_id": "openalex:W2793542015:c5",
+      "description": "Study 2 experience sampling: passive social media use predicted lower future well-being only when alone at prior times.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2793542015:e6",
+      "claim_id": "openalex:W2793542015:c6",
+      "description": "Across both Study 1 and Study 2, results did not support the social displacement hypothesis.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2793542015:m1",
+      "paper_id": "openalex:W2793542015",
+      "name": "Latent change score analysis of longitudinal survey data",
+      "description": "Tests displacement over three years using latent change scores relating social media adoption and use to social contact and well-being.",
+      "datasets": [
+        "Longitudinal Study of American Youth (N = 2774)"
+      ],
+      "conditions": [
+        "Three-year time period (2009-2011)",
+        "National probability sample of Generation X"
+      ]
+    },
+    {
+      "id": "openalex:W2793542015:m2",
+      "paper_id": "openalex:W2793542015",
+      "name": "Experience sampling of social media use and interaction",
+      "description": "Participants reported social interactions and passive social media use five times a day over five days to test within-person temporal associations.",
+      "datasets": [
+        "Community and undergraduate sample (N = 116)"
+      ],
+      "conditions": [
+        "Five times a day over five days",
+        "Passive social media use excluding chat"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2793542015:l1",
+      "paper_id": "openalex:W2793542015",
+      "text": "Identifying an appropriate time scale to study social displacement is a critical challenge for future research.",
+      "normalized_category": "time-scale-selection",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2793542015:f1",
+      "paper_id": "openalex:W2793542015",
+      "text": "Identify an appropriate time scale for studying social displacement.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.087792Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

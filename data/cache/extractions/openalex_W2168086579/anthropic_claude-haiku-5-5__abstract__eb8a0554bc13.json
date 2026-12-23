@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2168086579",
+  "claims": [
+    {
+      "id": "openalex:W2168086579:c1",
+      "paper_id": "openalex:W2168086579",
+      "text": "The Adventist Health Study-2 began in 2002 with the goal of investigating the role of selected foods in changing the risk of cancer.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2168086579:c2",
+      "paper_id": "openalex:W2168086579",
+      "text": "Adventists in North America are almost entirely a non-smoking population.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2168086579:c3",
+      "paper_id": "openalex:W2168086579",
+      "text": "Adventists in North America have a wide diversity in dietary practices.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2168086579:c4",
+      "paper_id": "openalex:W2168086579",
+      "text": "Previous Adventist studies in California indicated that Adventists had lower risks for most cancers, cardiovascular disease and diabetes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2168086579:c5",
+      "paper_id": "openalex:W2168086579",
+      "text": "Previous Adventist studies found strong evidence that meat increased risk of colon cancer and coronary heart disease.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2168086579:e1",
+      "claim_id": "openalex:W2168086579:c1",
+      "description": "AHS-2 began in 2002 with the goal of investigating the role of selected foods to change the risk of cancer.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2168086579:e2",
+      "claim_id": "openalex:W2168086579:c2",
+      "description": "The vast majority are nondrinkers and the small number who consume alcohol do so infrequently; Adventists in North America are almost entirely a non-smoking population.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2168086579:e3",
+      "claim_id": "openalex:W2168086579:c3",
+      "description": "But they have a wide diversity in dietary practices.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2168086579:e4",
+      "claim_id": "openalex:W2168086579:c4",
+      "description": "These studies in California indicated that Adventists had lower risks for most cancers, cardiovascular disease and diabetes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2168086579:e5",
+      "claim_id": "openalex:W2168086579:c5",
+      "description": "These studies found strong evidence that meat increased risk of colon cancer and coronary heart disease.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2168086579:m1",
+      "paper_id": "openalex:W2168086579",
+      "name": "Adventist Health Study-2 (AHS-2) cohort",
+      "description": "Prospective longitudinal cohort of Seventh-day Adventists begun in 2002 to study dietary factors and cancer risk.",
+      "datasets": [
+        "Seventh-day Adventist population"
+      ],
+      "conditions": [
+        "Seventh-day Adventist church members with diverse dietary habits"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2168086579:l1",
+      "paper_id": "openalex:W2168086579",
+      "text": "Previous pioneering research among Seventh-day Adventists (AMS and AHS-1) is described as less precise and comprehensive than AHS-2 is designed to be.",
+      "normalized_category": "prior-study-precision",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2168086579:l2",
+      "paper_id": "openalex:W2168086579",
+      "text": "Adherence to Adventist healthy lifestyle recommendations is quite variable.",
+      "normalized_category": "population-adherence-variability",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.022216Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

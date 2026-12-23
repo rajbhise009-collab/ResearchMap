@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W4309961139",
+  "claims": [
+    {
+      "id": "openalex:W4309961139:c1",
+      "paper_id": "openalex:W4309961139",
+      "text": "WFH is problematic for Indonesian public servants.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309961139:c2",
+      "paper_id": "openalex:W4309961139",
+      "text": "Among digital orientation, management support, IT training, technology infrastructure, and collectivist culture, only digital orientation significantly impacts individual productivity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309961139:c3",
+      "paper_id": "openalex:W4309961139",
+      "text": "The government should use digital orientation as a selection criterion for government employees transferred to the new state capital.",
+      "type": "method",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4309961139:e1",
+      "claim_id": "openalex:W4309961139:c1",
+      "description": "Path Analysis of a survey of 551 public servants in big cities of Kalimantan indicates WFH is problematic for Indonesian public servants.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4309961139:e2",
+      "claim_id": "openalex:W4309961139:c2",
+      "description": "Of variables digital orientation, management support, IT training, technology infrastructure, and collectivist culture, only digital orientation was found to significantly impact individual productivity (Path Analysis, n=551).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4309961139:e3",
+      "claim_id": "openalex:W4309961139:c3",
+      "description": "The findings suggest that the government uses digital orientation as a selection criterion for government employees who will be transferred to the new state capital.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4309961139:m1",
+      "paper_id": "openalex:W4309961139",
+      "name": "Survey with Path Analysis",
+      "description": "A questionnaire survey of 551 public servants in big cities of Kalimantan analysed with Path Analysis to identify determinants of WFH productivity.",
+      "datasets": [
+        "Survey of 551 public servants in Kalimantan, Indonesia"
+      ],
+      "conditions": [
+        "COVID-19 pandemic WFH arrangements",
+        "Indonesian public sector"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.451654Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

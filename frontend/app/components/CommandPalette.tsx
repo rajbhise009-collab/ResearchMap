@@ -17,6 +17,7 @@ import type {
   GapDoc, PaperDoc, LanguagePack, SearchIndex, SearchResult,
 } from "../../lib/types";
 import { forgivingSearch } from "../../lib/spell";
+import { withSlices } from "../../lib/slices";
 import { asset } from "../../lib/basePath";
 import { storageGet, typingInField, LIBRARY_KEY } from "../../lib/storage";
 import { cleanQuery, MAX_QUERY } from "../../lib/query";
@@ -211,12 +212,14 @@ function CommandPalette({ lang, gaps, papers }: {
     if (!trimmed || trimmed.length < 3) {
       setResult(null); setSelected(0); return;
     }
+    let cancelSlices = () => {};
     const t = setTimeout(() => {
-      const f = forgivingSearch(index, q, 12, { prefixLast: true });   // close misspellings are forgiven, and said so
-      setResult(f.result); setFixed(f.corrected ? f.corrected.words.map(([, b]) => b).join(", ") : null);
-      setSelected(0);
+      cancelSlices = withSlices(index, () => forgivingSearch(index, q, 12, { prefixLast: true }), (f) => {   // close misspellings are forgiven, and said so
+        setResult(f.result); setFixed(f.corrected ? f.corrected.words.map(([, b]) => b).join(", ") : null);
+        setSelected(0);
+      });
     }, DEBOUNCE_MS);
-    return () => clearTimeout(t);
+    return () => { clearTimeout(t); cancelSlices(); };
   }, [q, index]);
 
   const effectiveGaps = liveGaps ?? gaps;

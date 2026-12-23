@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W2018488045",
+  "claims": [
+    {
+      "id": "openalex:W2018488045:c1",
+      "paper_id": "openalex:W2018488045",
+      "text": "Participants in the self-regulatory strength depletion group showed significant degradations in isometric handgrip endurance performance compared to controls (p<.05)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2018488045:c2",
+      "paper_id": "openalex:W2018488045",
+      "text": "Participants in the depletion group exhibited higher forearm EMG activation on the second endurance trial compared to controls (p<.05)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2018488045:c3",
+      "paper_id": "openalex:W2018488045",
+      "text": "The results are consistent with the limited strength model of self-regulation",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2018488045:c4",
+      "paper_id": "openalex:W2018488045",
+      "text": "The results are interpretable in light of the central fatigue hypothesis",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2018488045:e1",
+      "claim_id": "openalex:W2018488045:c1",
+      "description": "Sedentary undergraduates (N=49) randomly assigned to cognitive depletion (modified Stroop) or control (color word) group; depletion group showed significant (p<.05) performance degradations on second isometric handgrip endurance trial.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2018488045:e2",
+      "claim_id": "openalex:W2018488045:c2",
+      "description": "Depletion group exhibited higher EMG activation in working forearm muscles on the second endurance trial (p<.05) compared to controls.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2018488045:e3",
+      "claim_id": "openalex:W2018488045:c3",
+      "description": "Results interpreted as consistent with the limited strength model of self-regulation.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2018488045:e4",
+      "claim_id": "openalex:W2018488045:c4",
+      "description": "Results interpreted in light of the central fatigue hypothesis.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2018488045:m1",
+      "paper_id": "openalex:W2018488045",
+      "name": "Self-regulatory strength depletion manipulation with isometric handgrip endurance trials",
+      "description": "Participants completed two maximal isometric handgrip endurance trials separated by either a modified Stroop depletion task or a color word control task, with forearm EMG recorded during the endurance task.",
+      "datasets": [],
+      "conditions": [
+        "cognitive depletion (modified Stroop task)",
+        "control (color word task)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:29.192899Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -160,43 +160,78 @@
    {
     "library": "diet-and-mortality",
     "name": "Diet & mortality",
-    "papers": 112,
-    "full_text": 20,
-    "abstract_only": 92
+    "papers": 551,
+    "full_text": 23,
+    "abstract_only": 528
    },
    {
     "library": "ml-fairness",
     "name": "ML fairness",
-    "papers": 124,
+    "papers": 313,
     "full_text": 63,
-    "abstract_only": 61
+    "abstract_only": 250
    },
    {
     "library": "nudge-effectiveness",
     "name": "Nudges",
-    "papers": 52,
-    "full_text": 14,
-    "abstract_only": 38
+    "papers": 393,
+    "full_text": 15,
+    "abstract_only": 378
    },
    {
     "library": "social-media-teen-mental-health",
     "name": "Social media & teens",
-    "papers": 120,
-    "full_text": 29,
-    "abstract_only": 91
+    "papers": 737,
+    "full_text": 30,
+    "abstract_only": 707
    },
    {
     "library": "ego-depletion",
     "name": "Ego depletion",
-    "papers": 68,
+    "papers": 395,
     "full_text": 4,
-    "abstract_only": 64
+    "abstract_only": 391
+   },
+   {
+    "library": "growth-mindset",
+    "name": "Growth mindset",
+    "papers": 535,
+    "full_text": 0,
+    "abstract_only": 535
+   },
+   {
+    "library": "stereotype-threat",
+    "name": "Stereotype threat",
+    "papers": 430,
+    "full_text": 0,
+    "abstract_only": 430
+   },
+   {
+    "library": "moderate-drinking-health",
+    "name": "Moderate drinking",
+    "papers": 555,
+    "full_text": 0,
+    "abstract_only": 555
+   },
+   {
+    "library": "ultra-processed-foods-health",
+    "name": "Ultra-processed foods",
+    "papers": 520,
+    "full_text": 0,
+    "abstract_only": 520
+   },
+   {
+    "library": "remote-work-productivity",
+    "name": "Remote work",
+    "papers": 548,
+    "full_text": 0,
+    "abstract_only": 548
    }
   ],
   "total": {
-   "papers": 589,
-   "full_text": 197,
-   "abstract_only": 392
+   "papers": 5090,
+   "full_text": 202,
+   "abstract_only": 4888
   }
  },
  "paper_flags": {
@@ -243,6 +278,7 @@
   "Libraries are small (tens to about a hundred papers each), so a paper outside a library can answer a question the site still lists as open.",
   "Many papers were read from the abstract only; abstracts state fewer limitations and open questions than full text.",
   "A language model reads the papers. It can misread, and its own confidence is never used to rank anything.",
-  "Disagreements were audited by AI during the build (Claude, in a build session), not by a person or an expert in the field."
+  "Disagreements were audited by AI during the build (Claude, in a build session), not by a person or an expert in the field.",
+  "From December 2026, new papers are read by Claude Haiku 5.5, chosen for cost (about ₹828 instead of ₹11,653 for 5,000 papers). In a pre-registered test it did not match the model used before (Gemini 3.6 Flash): it missed 3 of 7 bars, with more errors on population, sample size, follow-up and exposure, more numbers not found in the paper, and more misuse of \"not reported\". Code therefore checks every value against the paper text; a value it cannot find there is withheld and shown as \"not verified\"."
  ]
 }

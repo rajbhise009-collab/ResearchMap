@@ -1,0 +1,134 @@
+{
+  "paper_id": "openalex:W7240556106",
+  "claims": [
+    {
+      "id": "openalex:W7240556106:c1",
+      "paper_id": "openalex:W7240556106",
+      "text": "The mean percentage score for students' growth mindset was 81.88% with a standard deviation of 5.143.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240556106:c2",
+      "paper_id": "openalex:W7240556106",
+      "text": "The mean percentage score for students' mathematical reasoning ability was 61.68% with a standard deviation of 10.915.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240556106:c3",
+      "paper_id": "openalex:W7240556106",
+      "text": "The Spearman rank correlation between growth mindset and mathematical reasoning ability was r = 0.271 with a significance value of 0.147 (p > 0.05).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240556106:c4",
+      "paper_id": "openalex:W7240556106",
+      "text": "The study was unable to reject the null hypothesis of no correlation between growth mindset and mathematical reasoning ability.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240556106:c5",
+      "paper_id": "openalex:W7240556106",
+      "text": "The correlation between growth mindset and mathematical reasoning ability is positive but low and not statistically significant.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240556106:c6",
+      "paper_id": "openalex:W7240556106",
+      "text": "Students' mathematical reasoning ability is probably influenced by various factors beyond growth mindset.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7240556106:e1",
+      "claim_id": "openalex:W7240556106:c1",
+      "description": "Growth mindset questionnaire administered to 30 students of class VIII G at SMP Negeri 2 Plered; mean percentage score 81.88% with SD 5.143.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7240556106:e2",
+      "claim_id": "openalex:W7240556106:c2",
+      "description": "Essay test of four items based on four indicators of mathematical reasoning ability; mean percentage score 61.68% with SD 10.915.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7240556106:e3",
+      "claim_id": "openalex:W7240556106:c3",
+      "description": "Spearman rank correlation test in IBM SPSS Statistics 32 yielded r = 0.271 with significance 0.147.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7240556106:e4",
+      "claim_id": "openalex:W7240556106:c4",
+      "description": "Significance value of 0.147 (p > 0.05) means the study was unable to reject the null hypothesis.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7240556106:e5",
+      "claim_id": "openalex:W7240556106:c5",
+      "description": "The results show a positive correlation that is low and not statistically significant.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7240556106:e6",
+      "claim_id": "openalex:W7240556106:c6",
+      "description": "The authors state that the finding indicates reasoning ability is probably influenced by various other factors beyond growth mindset.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7240556106:m1",
+      "paper_id": "openalex:W7240556106",
+      "name": "Quantitative correlational study with Spearman rank correlation",
+      "description": "A preliminary quantitative correlational study that measured growth mindset and mathematical reasoning ability and analyzed their relationship with descriptive statistics and Spearman rank correlation.",
+      "datasets": [
+        "Growth mindset questionnaire",
+        "Four-item essay test of mathematical reasoning ability"
+      ],
+      "conditions": [
+        "30 students of class VIII G at SMP Negeri 2 Plered aged 13-14 years",
+        "Purposive sampling",
+        "Analysis in IBM SPSS Statistics 32"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7240556106:l1",
+      "paper_id": "openalex:W7240556106",
+      "text": "As a preliminary study with 30 students from a single school, the sample is small and the coverage is limited.",
+      "normalized_category": "small-sample-single-site",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7240556106:l2",
+      "paper_id": "openalex:W7240556106",
+      "text": "The correlation was low and not statistically significant, so the study could not confirm a relationship and other unmeasured factors may account for reasoning ability.",
+      "normalized_category": "non-significant-low-correlation",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7240556106:f1",
+      "paper_id": "openalex:W7240556106",
+      "text": "Further research with a larger sample and broader coverage to examine the correlation between growth mindset and mathematical reasoning ability more comprehensively.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:15.803350Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

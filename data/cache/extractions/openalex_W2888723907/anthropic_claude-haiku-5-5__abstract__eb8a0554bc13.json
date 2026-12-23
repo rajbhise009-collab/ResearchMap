@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W2888723907",
+  "claims": [
+    {
+      "id": "openalex:W2888723907:c1",
+      "paper_id": "openalex:W2888723907",
+      "text": "Gender-math stereotypes are associated with a gender gap in students' self-assessment in math-learning competency, even after controlling for math performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2888723907:c2",
+      "paper_id": "openalex:W2888723907",
+      "text": "Math self-assessment is associated with students' aspiration in science and engineering careers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2888723907:c3",
+      "paper_id": "openalex:W2888723907",
+      "text": "The effect of math self-assessment on science and engineering aspiration is stronger among girls than boys.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2888723907:c4",
+      "paper_id": "openalex:W2888723907",
+      "text": "Even after controlling for math self-assessment and gender-math stereotype, boys are more likely to aspire to science and engineering careers than girls.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2888723907:e1",
+      "claim_id": "openalex:W2888723907:c1",
+      "description": "Findings indicate that gender-math stereotypes are associated with a gender gap in students' self-assessment in math-learning competency, even after controlling for math performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2888723907:e2",
+      "claim_id": "openalex:W2888723907:c2",
+      "description": "This self-assessment is further associated with students' aspiration in science and engineering careers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2888723907:e3",
+      "claim_id": "openalex:W2888723907:c3",
+      "description": "Moreover, the effect of math self-assessment on science and engineering aspiration is stronger among girls than boys.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2888723907:e4",
+      "claim_id": "openalex:W2888723907:c4",
+      "description": "However, even after controlling for math self-assessment and gender-math stereotype, boys are still more likely to aspire to careers in science and engineering than girls.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2888723907:m1",
+      "paper_id": "openalex:W2888723907",
+      "name": "Secondary analysis of Chinese Education Panel Survey (CEPS) data",
+      "description": "Analyzes CEPS survey data with measures of gender-math stereotypes from students, parents, and peers to model math self-assessment and STEM aspiration.",
+      "datasets": [
+        "Chinese Education Panel Survey (CEPS)"
+      ],
+      "conditions": [
+        "early adolescents in China",
+        "controls for math performance"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.601252Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

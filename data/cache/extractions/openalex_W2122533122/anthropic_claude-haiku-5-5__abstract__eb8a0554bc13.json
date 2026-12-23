@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W2122533122",
+  "claims": [
+    {
+      "id": "openalex:W2122533122:c1",
+      "paper_id": "openalex:W2122533122",
+      "text": "An increase in the modified Mediterranean diet score was associated with lower overall mortality among elderly Europeans",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2122533122:c2",
+      "paper_id": "openalex:W2122533122",
+      "text": "A two unit increment in the modified Mediterranean diet score corresponded to a statistically significant 8% reduction in mortality (95% CI 3% to 12%)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2122533122:c3",
+      "paper_id": "openalex:W2122533122",
+      "text": "No statistically significant heterogeneity among countries was found in the association of the score with overall mortality",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2122533122:c4",
+      "paper_id": "openalex:W2122533122",
+      "text": "The association between the diet score and mortality was numerically stronger in Greece and Spain",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2122533122:c5",
+      "paper_id": "openalex:W2122533122",
+      "text": "When dietary exposures were calibrated across countries, the reduction in mortality was 7% (95% CI 1% to 12%)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2122533122:c6",
+      "paper_id": "openalex:W2122533122",
+      "text": "The Mediterranean diet, modified to apply across Europe, was associated with increased survival among older people",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2122533122:e1",
+      "claim_id": "openalex:W2122533122:c1",
+      "description": "Multicentre prospective cohort of 74,607 adults aged 60 or more across nine European countries; Cox regression on modified Mediterranean diet score (10-point scale) and all-cause death",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2122533122:e2",
+      "claim_id": "openalex:W2122533122:c2",
+      "description": "RESULTS: a two unit increment corresponding to a statistically significant reduction of 8% (95% confidence interval 3% to 12%)",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2122533122:e3",
+      "claim_id": "openalex:W2122533122:c3",
+      "description": "RESULTS: No statistically significant evidence of heterogeneity was found among countries in the association of the score with overall mortality",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2122533122:e4",
+      "claim_id": "openalex:W2122533122:c4",
+      "description": "RESULTS: the association was stronger in Greece and Spain",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2122533122:e5",
+      "claim_id": "openalex:W2122533122:c5",
+      "description": "RESULTS: When dietary exposures were calibrated across countries, the reduction in mortality was 7% (1% to 12%)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2122533122:e6",
+      "claim_id": "openalex:W2122533122:c6",
+      "description": "CONCLUSION: The Mediterranean diet, modified so as to apply across Europe, was associated with increased survival among older people",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2122533122:m1",
+      "paper_id": "openalex:W2122533122",
+      "name": "Modified Mediterranean diet score prospective cohort analysis",
+      "description": "Multicentre prospective cohort study scoring adherence to a modified Mediterranean diet (unsaturates substituted for monounsaturates) on a 10-point scale and modelling all-cause mortality with Cox regression.",
+      "datasets": [
+        "EPIC-elderly cohort"
+      ],
+      "conditions": [
+        "Adults aged 60 or more",
+        "Nine European countries",
+        "Without coronary heart disease, stroke, or cancer at enrolment",
+        "Complete dietary and confounder information",
+        "Dietary exposures calibrated across countries in sensitivity analysis"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.000111Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,151 @@
+{
+  "paper_id": "openalex:W2886615202",
+  "claims": [
+    {
+      "id": "openalex:W2886615202:c1",
+      "paper_id": "openalex:W2886615202",
+      "text": "The expected change towards more sustainable seafood choices was generally not found in supermarket signage interventions.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2886615202:c2",
+      "paper_id": "openalex:W2886615202",
+      "text": "In Norway, the choice of sustainable seafood increased in the prompt-only condition.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2886615202:c3",
+      "paper_id": "openalex:W2886615202",
+      "text": "In Norway, the increase in sustainable seafood choice was neutralised when social norms information was added to the prompt.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2886615202:c4",
+      "paper_id": "openalex:W2886615202",
+      "text": "In Germany, social norm messages led to a decline in sustainable seafood choices compared to baseline, a boomerang effect.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2886615202:c5",
+      "paper_id": "openalex:W2886615202",
+      "text": "An increase in the purchase of seafood (both sustainably labelled and unlabelled) was noted during the intervention.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2886615202:c6",
+      "paper_id": "openalex:W2886615202",
+      "text": "In a laboratory study, participants primed with food group stereotypes chose more groceries belonging to the primed food group in a virtual shop.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2886615202:c7",
+      "paper_id": "openalex:W2886615202",
+      "text": "Social norms interventions are not as universally applicable as suggested in the literature.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2886615202:c8",
+      "paper_id": "openalex:W2886615202",
+      "text": "Even descriptive norm messages can produce boomerang effects.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2886615202:e1",
+      "claim_id": "openalex:W2886615202:c1",
+      "description": "Abstract: 'The expected change towards more sustainable choices was generally not found.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2886615202:e2",
+      "claim_id": "openalex:W2886615202:c2",
+      "description": "Abstract: 'In Norway, the choice of sustainable seafood increased in the prompt-only condition, but the effect was neutralised when social norms information was added.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2886615202:e3",
+      "claim_id": "openalex:W2886615202:c3",
+      "description": "Abstract: 'but the effect was neutralised when social norms information was added.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2886615202:e4",
+      "claim_id": "openalex:W2886615202:c4",
+      "description": "Abstract: 'In Germany, social norm messages lead to a decline in sustainable choices compared to baseline, a boomerang effect.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2886615202:e5",
+      "claim_id": "openalex:W2886615202:c5",
+      "description": "Abstract: 'Overall, an increase in the purchase of seafood (both sustainably labelled and unlabelled) was noted during the intervention.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2886615202:e6",
+      "claim_id": "openalex:W2886615202:c6",
+      "description": "Abstract: 'Confirming the findings of Study 1, participants chose more of the groceries belonging to the food group they were primed with.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2886615202:e7",
+      "claim_id": "openalex:W2886615202:c7",
+      "description": "Abstract: 'these studies suggest that social norms interventions... are not as universally applicable as suggested in the literature.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2886615202:e8",
+      "claim_id": "openalex:W2886615202:c8",
+      "description": "Abstract: 'According to this study, even descriptive norm messages can produce boomerang effects.'",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2886615202:m1",
+      "paper_id": "openalex:W2886615202",
+      "name": "Field study of sustainable seafood signage in supermarkets",
+      "description": "Signs prompting sustainable seafood labels and informing about other consumers' choices were displayed in supermarkets in Norway and Germany, with sales observed before, during, and after implementation.",
+      "datasets": [
+        "Supermarket seafood sales data (Norway and Germany)"
+      ],
+      "conditions": [
+        "Prompt-only condition",
+        "Prompt plus social norms information condition",
+        "Baseline"
+      ]
+    },
+    {
+      "id": "openalex:W2886615202:m2",
+      "paper_id": "openalex:W2886615202",
+      "name": "Laboratory virtual shop priming study",
+      "description": "Participants viewed stereotypical food pictures with short sentences encouraging consumption patterns, then chose food products in a virtual shop.",
+      "datasets": [
+        "Participant choices in virtual shop"
+      ],
+      "conditions": [
+        "Food group priming"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.520221Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

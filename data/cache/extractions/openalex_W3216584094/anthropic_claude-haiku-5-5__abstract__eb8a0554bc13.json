@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W3216584094",
+  "claims": [
+    {
+      "id": "openalex:W3216584094:c1",
+      "paper_id": "openalex:W3216584094",
+      "text": "Higher UPF intake (Q4, >=11.3% of total food, vs Q1, <4.7%) is associated with higher hazard of all-cause mortality among individuals with history of CVD (HR 1.38; 95% CI 1.00-1.91).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3216584094:c2",
+      "paper_id": "openalex:W3216584094",
+      "text": "Higher UPF intake (Q4 vs Q1) is associated with higher hazard of CVD mortality among individuals with history of CVD (HR 1.65; 95% CI 1.07-2.55).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3216584094:c3",
+      "paper_id": "openalex:W3216584094",
+      "text": "A linear dose-response relationship exists between a 1% increment in UPF intake and all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3216584094:c4",
+      "paper_id": "openalex:W3216584094",
+      "text": "A linear dose-response relationship exists between a 1% increment in UPF intake and CVD mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3216584094:c5",
+      "paper_id": "openalex:W3216584094",
+      "text": "Altered levels of cystatin C explained 18.3% of the relation between UPF intake (1% increment) and all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3216584094:c6",
+      "paper_id": "openalex:W3216584094",
+      "text": "Altered levels of cystatin C explained 16.6% of the relation between UPF intake (1% increment) and CVD mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3216584094:c7",
+      "paper_id": "openalex:W3216584094",
+      "text": "The association of UPF intake with mortality may be possibly mediated through an altered renal function.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3216584094:e1",
+      "claim_id": "openalex:W3216584094:c1",
+      "description": "Multivariable-adjusted Cox analyses: Q4 vs Q1 UPF, all-cause mortality HR 1.38 (95% CI 1.00-1.91).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3216584094:e2",
+      "claim_id": "openalex:W3216584094:c2",
+      "description": "Multivariable-adjusted Cox analyses: Q4 vs Q1 UPF, CVD mortality HR 1.65 (95% CI 1.07-2.55).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3216584094:e3",
+      "claim_id": "openalex:W3216584094:c3",
+      "description": "A linear dose-response relationship of 1% increment in UPF intake with all-cause mortality was observed.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3216584094:e4",
+      "claim_id": "openalex:W3216584094:c4",
+      "description": "A linear dose-response relationship of 1% increment in UPF intake with CVD mortality was observed.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3216584094:e5",
+      "claim_id": "openalex:W3216584094:c5",
+      "description": "Mediation analysis using logistic regression within a counterfactual framework across 18 biomarkers: cystatin C explained 18.3% of the relation with all-cause mortality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3216584094:e6",
+      "claim_id": "openalex:W3216584094:c6",
+      "description": "Mediation analysis using logistic regression within a counterfactual framework across 18 biomarkers: cystatin C explained 16.6% of the relation with CVD mortality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3216584094:e7",
+      "claim_id": "openalex:W3216584094:c7",
+      "description": "Conclusion states the association is possibly through an altered renal function, supported indirectly by the cystatin C mediation results.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3216584094:m1",
+      "paper_id": "openalex:W3216584094",
+      "name": "Longitudinal cohort analysis with Cox regression and counterfactual mediation analysis",
+      "description": "Food frequency questionnaire-based UPF intake (NOVA classification, quartiles) analysed against all-cause and CVD mortality with Cox models and logistic-regression-based mediation across 18 biomarkers.",
+      "datasets": [
+        "Moli-sani Study"
+      ],
+      "conditions": [
+        "Individuals with history of cardiovascular disease",
+        "Italy, recruited 2005-10",
+        "Median follow-up 10.6 years",
+        "Mean age 67 ± 10 years, n=1171"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.888890Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W2092472647",
+  "claims": [
+    {
+      "id": "openalex:W2092472647:c1",
+      "paper_id": "openalex:W2092472647",
+      "text": "Extremely elevated risk for oral cancer (OR = 228) was found at the highest joint level of alcohol drinking (>=77 drinks/week) and smoking (>=25 cigarettes/day).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092472647:c2",
+      "paper_id": "openalex:W2092472647",
+      "text": "Extremely elevated risk for pharyngeal cancer (OR = 100) was found at the highest joint level of alcohol drinking (>=77 drinks/week) and smoking (>=25 cigarettes/day).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092472647:c3",
+      "paper_id": "openalex:W2092472647",
+      "text": "The risk increase for oral cancer was about 2-fold greater than that for pharyngeal cancer at each combined level of smoking and drinking, except at low levels of drinking in smokers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092472647:c4",
+      "paper_id": "openalex:W2092472647",
+      "text": "A clear departure from risk difference additivity was present for both oral and pharyngeal cancer in individuals heavily exposed to both factors versus non-smoking abstainers/light drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092472647:c5",
+      "paper_id": "openalex:W2092472647",
+      "text": "If smoking levels in a population do not change substantially but alcohol consumption increases, the increase in oral cancer would be greater than at any other upper aero-digestive tract site, including the pharynx.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2092472647:e1",
+      "claim_id": "openalex:W2092472647:c1",
+      "description": "Case-control comparison of 274 men with oral cancer and 1,254 controls from Italy and Switzerland; OR = 228 at highest joint drinking and smoking level.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2092472647:e2",
+      "claim_id": "openalex:W2092472647:c2",
+      "description": "Case-control comparison of 364 men with pharyngeal cancer and 1,254 controls from Italy and Switzerland; OR = 100 at highest joint drinking and smoking level.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2092472647:e3",
+      "claim_id": "openalex:W2092472647:c3",
+      "description": "Ratios of ORs between oral and pharyngeal cancer vs. controls, obtained by polytomous logistic regression.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2092472647:e4",
+      "claim_id": "openalex:W2092472647:c4",
+      "description": "Interaction analysis comparing heavily exposed individuals with non-smoking abstainers/light drinkers for both cancer sites.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2092472647:e5",
+      "claim_id": "openalex:W2092472647:c5",
+      "description": "Authors state findings help explain descriptive epidemiology observations on smoking and alcohol trends and oral cancer increase; inference rather than direct measurement.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2092472647:m1",
+      "paper_id": "openalex:W2092472647",
+      "name": "Polytomous logistic regression case-control analysis",
+      "description": "Frequency-matched case-control study comparing oral and pharyngeal cancer cases with controls on separate and combined alcohol and smoking exposure.",
+      "datasets": [
+        "Oral cancer cases (n=274 men)",
+        "Pharyngeal cancer cases (n=364 men)",
+        "Controls (n=1,254)"
+      ],
+      "conditions": [
+        "Frequency-matched for age and area of residence",
+        "Italy and Switzerland"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.155255Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

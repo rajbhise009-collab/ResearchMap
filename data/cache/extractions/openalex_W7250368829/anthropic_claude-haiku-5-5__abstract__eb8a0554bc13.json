@@ -1,0 +1,147 @@
+{
+  "paper_id": "openalex:W7250368829",
+  "claims": [
+    {
+      "id": "openalex:W7250368829:c1",
+      "paper_id": "openalex:W7250368829",
+      "text": "Roughly 38% of respondents aged 19–30 spent four or more hours per day on social media.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250368829:c2",
+      "paper_id": "openalex:W7250368829",
+      "text": "The single largest group of respondents aged 19–30 (about 24%) spent more than five hours per day on social media.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250368829:c3",
+      "paper_id": "openalex:W7250368829",
+      "text": "Approximately 49% of respondents aged 19–30 rated their sleep problems as 4 or 5 on a five-point scale.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250368829:c4",
+      "paper_id": "openalex:W7250368829",
+      "text": "About 47% of respondents aged 19–30 rated concentration difficulty as 4 or 5 on a five-point scale.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250368829:c5",
+      "paper_id": "openalex:W7250368829",
+      "text": "About 46% of respondents aged 19–30 rated depressive feelings as 4 or 5 on a five-point scale.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250368829:c6",
+      "paper_id": "openalex:W7250368829",
+      "text": "Mood swings clustered at the midpoint of the five-point self-rating scale among respondents aged 19–30.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250368829:c7",
+      "paper_id": "openalex:W7250368829",
+      "text": "The findings describe patterns of co-occurrence between social media use and well-being indicators and cannot establish causation.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250368829:e1",
+      "claim_id": "openalex:W7250368829:c1",
+      "description": "Respondents aged 19–30 reported heavy daily use: roughly 38% spent four or more hours per day on social media.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7250368829:e2",
+      "claim_id": "openalex:W7250368829:c2",
+      "description": "the single largest group (about 24%) spent more than five hours.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7250368829:e3",
+      "claim_id": "openalex:W7250368829:c3",
+      "description": "approximately 49% of these respondents rated their sleep problems as 4 or 5.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7250368829:e4",
+      "claim_id": "openalex:W7250368829:c4",
+      "description": "47% rated concentration difficulty as 4 or 5.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7250368829:e5",
+      "claim_id": "openalex:W7250368829:c5",
+      "description": "46% rated depressive feelings as 4 or 5.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7250368829:e6",
+      "claim_id": "openalex:W7250368829:c6",
+      "description": "whereas mood swings clustered at the midpoint.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250368829:e7",
+      "claim_id": "openalex:W7250368829:c7",
+      "description": "Because the data are cross-sectional, self-reported, and drawn from a non-probability sample, the findings describe patterns of co-occurrence and cannot establish causation.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250368829:m1",
+      "paper_id": "openalex:W7250368829",
+      "name": "Descriptive statistical analysis of secondary survey data",
+      "description": "Secondary Kaggle survey data (smmh.csv) were cleaned and analyzed in Python using descriptive statistics, histograms, pie charts, and count plots.",
+      "datasets": [
+        "Kaggle smmh.csv secondary survey data"
+      ],
+      "conditions": [
+        "Respondents aged 19–30 (76.3% of sample)",
+        "Five-point self-rating scales",
+        "Cross-sectional, self-reported, non-probability sample"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7250368829:l1",
+      "paper_id": "openalex:W7250368829",
+      "text": "Because the data are cross-sectional, self-reported, and drawn from a non-probability sample, the findings cannot establish causation.",
+      "normalized_category": "causal-inference-not-supported",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7250368829:l2",
+      "paper_id": "openalex:W7250368829",
+      "text": "The data are self-reported and drawn from a non-probability sample.",
+      "normalized_category": "self-report-and-sampling-bias",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7250368829:f1",
+      "paper_id": "openalex:W7250368829",
+      "text": "Recommendations for inferential follow-up analyses.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:05.316757Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

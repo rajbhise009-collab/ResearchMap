@@ -1,0 +1,66 @@
+{
+  "paper_id": "openalex:W2945123108",
+  "claims": [
+    {
+      "id": "openalex:c1",
+      "paper_id": "openalex:W2945123108",
+      "text": "Rearranging the menu in favor of vegetarian food has a large and significant effect on the willingness to order a vegetarian dish instead of meat.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:c2",
+      "paper_id": "openalex:W2945123108",
+      "text": "Small, inexpensive interventions can be used toward decreasing carbon emissions from food consumption.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:c3",
+      "paper_id": "openalex:W2945123108",
+      "text": "A randomized controlled experiment tested the effect of framing of a menu on the choice of ordering climate-friendly dishes.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:e1",
+      "claim_id": "openalex:c1",
+      "description": "Abstract: \"Rearranging the menu in favor of vegetarian food has a large and significant effect on the willingness to order a vegetarian dish instead of meat.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:e2",
+      "claim_id": "openalex:c2",
+      "description": "Abstract: \"Our results demonstrate that small, inexpensive interventions can be used toward decreasing carbon emissions from food consumption.\"",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:e3",
+      "claim_id": "openalex:c3",
+      "description": "Abstract: \"We test the effect of framing of a menu on the choice of ordering climate-friendly dishes in a randomized controlled experiment.\"",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:m1",
+      "paper_id": "openalex:W2945123108",
+      "name": "Randomized controlled menu-framing field experiment",
+      "description": "A randomized controlled field experiment that rearranges a restaurant menu to favor vegetarian dishes and measures ordering choices.",
+      "datasets": [],
+      "conditions": [
+        "menu framing favoring vegetarian dishes",
+        "control menu"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.217272Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

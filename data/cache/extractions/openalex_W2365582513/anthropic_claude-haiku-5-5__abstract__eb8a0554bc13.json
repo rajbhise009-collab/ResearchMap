@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W2365582513",
+  "claims": [
+    {
+      "id": "openalex:W2365582513:c2",
+      "paper_id": "openalex:W2365582513",
+      "text": "Participants who experienced ego depletion performed more poorly on a control test than participants who did not.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2365582513:c3",
+      "paper_id": "openalex:W2365582513",
+      "text": "Suboptimal performance is attributed to a decline in self-regulation capacity.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2365582513:c4",
+      "paper_id": "openalex:W2365582513",
+      "text": "Suppression strategies are not helpful in maintaining attention with respect to unwanted thoughts or distractions.",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2365582513:c5",
+      "paper_id": "openalex:W2365582513",
+      "text": "The energy required for handling conflict is reduced under ego depletion.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2365582513:e2",
+      "claim_id": "openalex:W2365582513:c2",
+      "description": "Studies 2 and 3 found participants who experienced ego depletion performed more poorly in the control test than participants who did not.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2365582513:e3",
+      "claim_id": "openalex:W2365582513:c3",
+      "description": "The suboptimal performance was attributed to the decline in self-regulation capacity (abstract interpretation of studies 2 and 3).",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2365582513:e4",
+      "claim_id": "openalex:W2365582513:c4",
+      "description": "Abstract states that as to unwanted thought or distractions, suppression strategies are not helpful in maintaining attention.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2365582513:e5",
+      "claim_id": "openalex:W2365582513:c5",
+      "description": "Abstract states that the energy of handling conflict would be reduced.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2365582513:m1",
+      "paper_id": "openalex:W2365582513",
+      "name": "Qualitative interviews with elite athletes",
+      "description": "Study 1 interviewed 14 Olympic Games and world champions from China about factors contributing to suboptimal performance.",
+      "datasets": [
+        "Interviews with 14 Olympic Games and world champions from China"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W2365582513:m2",
+      "paper_id": "openalex:W2365582513",
+      "name": "Experimental ego depletion paradigm with control test",
+      "description": "Studies 2 and 3 compared performance on a control test between participants who experienced ego depletion and those who did not.",
+      "datasets": [],
+      "conditions": [
+        "ego depletion condition",
+        "non-depletion control condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.706795Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

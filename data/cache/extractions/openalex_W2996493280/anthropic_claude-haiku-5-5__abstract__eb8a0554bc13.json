@@ -1,0 +1,127 @@
+{
+  "paper_id": "openalex:W2996493280",
+  "claims": [
+    {
+      "id": "openalex:W2996493280:c1",
+      "paper_id": "openalex:W2996493280",
+      "text": "32.8% of all advertisements photographed in two Stockholm districts promoted food.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996493280:c2",
+      "paper_id": "openalex:W2996493280",
+      "text": "65.4% of food advertisements promoted ultra-processed foods.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996493280:c3",
+      "paper_id": "openalex:W2996493280",
+      "text": "The proportion of food advertisements that were ultra-processed food advertisements was significantly higher in the low SES area Skärholmen than in the high SES area Östermalm (74.6% vs. 61.8%, p < 0.001) for one researcher's photographs.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996493280:c4",
+      "paper_id": "openalex:W2996493280:c4",
+      "text": "The proportion of food advertisements that were ultra-processed food advertisements was significantly higher in the low SES area than in the high SES area (70.4% vs. 54.8%, p = 0.001) for the second researcher's photographs.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996493280:c5",
+      "paper_id": "openalex:W2996493280",
+      "text": "There was no significant difference between the two areas in the proportion of food advertisements out of total advertisements.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2996493280:c6",
+      "paper_id": "openalex:W2996493280",
+      "text": "Residents in low SES areas might be more exposed to ultra-processed food advertisements than residents in high SES areas in Stockholm.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2996493280:e1",
+      "claim_id": "openalex:W2996493280:c1",
+      "description": "RESULTS: In total, 4092 advertisements were photographed in Skärholmen (n = 1935) and Östermalm (n = 2157). 32.8% of all advertisements promoted food.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2996493280:e2",
+      "claim_id": "openalex:W2996493280:c2",
+      "description": "32.8% of all advertisements promoted food, while 65.4% of food advertisements promoted ultra-processed foods.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2996493280:e3",
+      "claim_id": "openalex:W2996493280:c3",
+      "description": "A significantly higher proportion of ultra-processed food advertisements out of total food advertisements was identified in the low SES area, irrespective of the researcher taking the pictures (74.6% vs. 61.8%, p < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2996493280:e4",
+      "claim_id": "openalex:W2996493280:c4",
+      "description": "A significantly higher proportion of ultra-processed food advertisements out of total food advertisements was identified in the low SES area, irrespective of the researcher taking the pictures (70.4% vs. 54.8%, p = 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2996493280:e5",
+      "claim_id": "openalex:W2996493280:c5",
+      "description": "There was no significant difference in the proportion of food advertisements out of total advertisements between the two areas.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2996493280:e6",
+      "claim_id": "openalex:W2996493280:c6",
+      "description": "Based on our results, residents in low SES areas might be more exposed to ultra-processed food advertisements than those in high SES areas in Stockholm.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2996493280:m1",
+      "paper_id": "openalex:W2996493280",
+      "name": "Photographic mapping of food advertisements with chi-square comparison",
+      "description": "Two independent researchers photographed all advertisements, including storefronts, over consecutive days in two Stockholm districts; a trained dietician categorized food ads as ultra-processed or not, and a chi-square test compared proportions between areas.",
+      "datasets": [
+        "Advertisement photographs from Skärholmen (low SES) and Östermalmstorg (high SES), Stockholm"
+      ],
+      "conditions": [
+        "Consecutive days of photography",
+        "Streets inside and outside subway stations",
+        "Inside and outside local shopping malls",
+        "Two researchers photographing independently"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2996493280:l1",
+      "paper_id": "openalex:W2996493280",
+      "text": "The study provides initial evidence from only two Stockholm districts, and the findings would need to be confirmed in additional areas.",
+      "normalized_category": "limited-geographic-scope",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2996493280:f1",
+      "paper_id": "openalex:W2996493280",
+      "text": "Confirm the observed differences in ultra-processed food advertisement exposure across additional areas before deploying food advertisement regulatory actions.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.827475Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

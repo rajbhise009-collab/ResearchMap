@@ -1,0 +1,118 @@
+{
+  "paper_id": "openalex:W2798158843",
+  "claims": [
+    {
+      "id": "openalex:W2798158843:c1",
+      "paper_id": "openalex:W2798158843",
+      "text": "In the control group, an achievement gap exists between underrepresented minority and white students.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2798158843:c2",
+      "paper_id": "openalex:W2798158843",
+      "text": "In the control group, no sex-based achievement gap was found.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2798158843:c3",
+      "paper_id": "openalex:W2798158843",
+      "text": "After adjusting for variation in academic preparation, the mindset intervention eliminated the racial achievement gap.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2798158843:c4",
+      "paper_id": "openalex:W2798158843",
+      "text": "A random-assignment classroom experiment implemented a chemistry-specific growth-mindset intervention among first-year college students enrolled in General Chemistry 1.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2798158843:c5",
+      "paper_id": "openalex:W2798158843",
+      "text": "Qualitative analysis of students' written reflections from the intervention was conducted to examine their experiences of the mindset and control treatments.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2798158843:c6",
+      "paper_id": "openalex:W2798158843",
+      "text": "Previous research has shown that growth-mindset interventions can improve the overall performance and persistence of college students, particularly those from underrepresented groups.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2798158843:e1",
+      "claim_id": "openalex:W2798158843:c1",
+      "description": "Performance results revealed an achievement gap between underrepresented minority and white students in the control group.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2798158843:e2",
+      "claim_id": "openalex:W2798158843:c2",
+      "description": "Performance results revealed no sex-based gap in the control group.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2798158843:e3",
+      "claim_id": "openalex:W2798158843:c3",
+      "description": "Critically, after adjusting for variation in academic preparation, the mindset intervention eliminated this racial-achievement gap.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2798158843:e4",
+      "claim_id": "openalex:W2798158843:c4",
+      "description": "We report a random-assignment classroom experiment, which implemented a chemistry-specific growth-mindset intervention among first-year college students enrolled in General Chemistry 1.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2798158843:e5",
+      "claim_id": "openalex:W2798158843:c5",
+      "description": "Qualitative analysis of students' written reflections from the intervention shed light on their experiences of the mindset and control treatments.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2798158843:e6",
+      "claim_id": "openalex:W2798158843:c6",
+      "description": "Previous research has shown that such interventions can improve the overall performance and persistence of college students, particularly those who belong to underrepresented groups.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2798158843:m1",
+      "paper_id": "openalex:W2798158843",
+      "name": "Random-assignment growth-mindset classroom experiment",
+      "description": "A random-assignment classroom experiment testing a chemistry-specific growth-mindset intervention against a control treatment, with qualitative analysis of written reflections.",
+      "datasets": [
+        "First-year college students enrolled in General Chemistry 1"
+      ],
+      "conditions": [
+        "Growth-mindset intervention",
+        "Control treatment"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2798158843:l1",
+      "paper_id": "openalex:W2798158843",
+      "text": "Existing supplemental academic programs and active-learning approaches have not eliminated underrepresentation and achievement disparities in chemistry bachelor's degree attainment.",
+      "normalized_category": "prior-interventions-insufficient",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.644347Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

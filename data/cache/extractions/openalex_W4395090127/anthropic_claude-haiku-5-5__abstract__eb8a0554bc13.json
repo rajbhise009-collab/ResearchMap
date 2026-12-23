@@ -1,0 +1,73 @@
+{
+  "paper_id": "openalex:W4395090127",
+  "claims": [
+    {
+      "id": "openalex:W4395090127:c1",
+      "paper_id": "openalex:W4395090127",
+      "text": "The correlation coefficient between growth mindset and academic self-efficacy in students is rxy = 0.507 (p = 0.000), indicating a positive relationship.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4395090127:c2",
+      "paper_id": "openalex:W4395090127",
+      "text": "The coefficient of determination is R2 = 0.257, meaning 25.7% of the variance is accounted for by the examined variables.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4395090127:c3",
+      "paper_id": "openalex:W4395090127",
+      "text": "The hypothesis is that a positive relationship exists between growth mindset and academic self-efficacy in students.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4395090127:e1",
+      "claim_id": "openalex:W4395090127:c1",
+      "description": "The research results obtained a correlation coefficient (rxy) = 0.507 (p = 0.000), meaning a positive relationship exists between growth mindset and academic self-efficacy in students.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4395090127:e2",
+      "claim_id": "openalex:W4395090127:c2",
+      "description": "The coefficient of determination (R2) is 0.257, which shows that 25.7% of the variance is explained by the examined variables.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4395090127:e3",
+      "claim_id": "openalex:W4395090127:c3",
+      "description": "The hypothesis in this research is that a positive relationship exists between growth mindset and academic self-efficacy in students.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4395090127:m1",
+      "paper_id": "openalex:W4395090127",
+      "name": "Quantitative descriptive correlation survey",
+      "description": "A descriptive quantitative study that collects questionnaire data on a Likert scale and analyzes the correlation between growth mindset and academic self-efficacy.",
+      "datasets": [
+        "Questionnaire responses from students"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4395090127:l1",
+      "paper_id": "openalex:W4395090127",
+      "text": "The rest of the variance (about 74.3%) is influenced by other factors not examined in this research.",
+      "normalized_category": "unexamined-factors",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.761176Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

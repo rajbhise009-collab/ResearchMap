@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W2211409613",
+  "claims": [
+    {
+      "id": "openalex:W2211409613:c1",
+      "paper_id": "openalex:W2211409613",
+      "text": "Pilot studies indicate that self-compassion requires overriding habitual thinking.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2211409613:c2",
+      "paper_id": "openalex:W2211409613",
+      "text": "The compassionate message length measure of state self-compassion was not significantly predicted by ego depletion.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2211409613:c3",
+      "paper_id": "openalex:W2211409613",
+      "text": "On the scale measure, state self-compassion had a significant positive correlation with trait self-compassion.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2211409613:c4",
+      "paper_id": "openalex:W2211409613",
+      "text": "There was an interaction between trait self-compassion and ego depletion such that ego depletion resulted in higher state self-compassion only for participants with low trait self-compassion.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2211409613:c5",
+      "paper_id": "openalex:W2211409613",
+      "text": "The positive effect of ego depletion on state self-compassion may be due to a floor effect.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2211409613:c6",
+      "paper_id": "openalex:W2211409613",
+      "text": "The positive effect of ego depletion on state self-compassion may be due to distraction.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2211409613:e1",
+      "claim_id": "openalex:W2211409613:c1",
+      "description": "Pilot studies indicate that self-compassion requires overriding habitual thinking, suggesting it may require self-control.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2211409613:e2",
+      "claim_id": "openalex:W2211409613:c2",
+      "description": "The compassionate message length measure was not significantly predicted.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2211409613:e3",
+      "claim_id": "openalex:W2211409613:c3",
+      "description": "Using the scale measure, there was a significant positive correlation with trait self-compassion.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2211409613:e4",
+      "claim_id": "openalex:W2211409613:c4",
+      "description": "There was also an interaction between trait self-compassion and ego depletion, such that ego depletion resulted in higher state self-compassion only for those with low trait self-compassion.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2211409613:e5",
+      "claim_id": "openalex:W2211409613:c5",
+      "description": "The positive effect of ego depletion may be due to a floor effect or distraction.",
+      "strength": 0.3
+    },
+    {
+      "id": "openalex:W2211409613:e6",
+      "claim_id": "openalex:W2211409613:c6",
+      "description": "The positive effect of ego depletion may be due to a floor effect or distraction.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2211409613:m1",
+      "paper_id": "openalex:W2211409613",
+      "name": "Ego depletion manipulation with difficult GRE test and failure feedback",
+      "description": "Participants completed a difficult GRE test or a concentration or Solitaire task, then a manipulation check with a false failing GRE score, then two state self-compassion measures, with trait self-compassion measured beforehand.",
+      "datasets": [],
+      "conditions": [
+        "ego depletion (difficult GRE test)",
+        "non-depleted control (concentration or Solitaire task)",
+        "false failing GRE score manipulation check",
+        "n=115 participants"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2211409613:l1",
+      "paper_id": "openalex:W2211409613",
+      "text": "The positive effect of ego depletion may be due to a floor effect.",
+      "normalized_category": "floor-effect-confound",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2211409613:l2",
+      "paper_id": "openalex:W2211409613",
+      "text": "The positive effect of ego depletion may be due to distraction.",
+      "normalized_category": "distraction-confound",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.699605Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

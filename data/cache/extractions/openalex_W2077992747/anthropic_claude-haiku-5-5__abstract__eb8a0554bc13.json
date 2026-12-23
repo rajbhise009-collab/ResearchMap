@@ -1,0 +1,131 @@
+{
+  "paper_id": "openalex:W2077992747",
+  "claims": [
+    {
+      "id": "openalex:W2077992747:c1",
+      "paper_id": "openalex:W2077992747",
+      "text": "Consumption of large amounts of alcohol has negative effects on health.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2077992747:c2",
+      "paper_id": "openalex:W2077992747",
+      "text": "Alcohol may have both a neurotoxic and a neuroprotective effect.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2077992747:c3",
+      "paper_id": "openalex:W2077992747",
+      "text": "Longitudinal and brain imaging studies in the elderly show that excessive alcohol consumption may increase the risk of cognitive dysfunction and dementia.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2077992747:c4",
+      "paper_id": "openalex:W2077992747",
+      "text": "Low to moderate alcohol intake may protect against cognitive decline and dementia in the elderly.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2077992747:c5",
+      "paper_id": "openalex:W2077992747",
+      "text": "Low to moderate alcohol intake may provide cardiovascular benefits.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2077992747:c6",
+      "paper_id": "openalex:W2077992747",
+      "text": "The optimal drinking pattern that protects the elderly against dementia and cognitive decline has not been systematically investigated.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2077992747:e1",
+      "claim_id": "openalex:W2077992747:c1",
+      "description": "Consumption of large amounts of alcohol is known to have negative effects, but consumption in smaller amounts may be protective.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2077992747:e2",
+      "claim_id": "openalex:W2077992747:c2",
+      "description": "Alcohol may have both a neurotoxic and neuroprotective effect.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2077992747:e3",
+      "claim_id": "openalex:W2077992747:c3",
+      "description": "Longitudinal and brain imaging studies in the elderly show that excessive alcohol consumption may increase the risk of cognitive dysfunction and dementia.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2077992747:e4",
+      "claim_id": "openalex:W2077992747:c4",
+      "description": "Low to moderate alcohol intake may protect against cognitive decline and dementia and provide cardiovascular benefits; evidence exists but should be interpreted with caution.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2077992747:e5",
+      "claim_id": "openalex:W2077992747:c5",
+      "description": "Low to moderate alcohol intake may protect against cognitive decline and dementia and provide cardiovascular benefits.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2077992747:e6",
+      "claim_id": "openalex:W2077992747:c6",
+      "description": "The drinking pattern that will provide optimal protection against dementia and cognitive decline in the elderly has not been systematically investigated.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2077992747:m1",
+      "paper_id": "openalex:W2077992747",
+      "name": "Critical literature review via PubMed search",
+      "description": "Studies published from 1971 to 2011 on alcohol and cognition in the elderly were reviewed using a PubMed search.",
+      "datasets": [
+        "PubMed-indexed studies published 1971-2011"
+      ],
+      "conditions": [
+        "Studies related to alcohol and cognition in the elderly"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2077992747:l1",
+      "paper_id": "openalex:W2077992747",
+      "text": "Varying methodology and a lack of standardized definitions across studies mean findings should be interpreted with caution.",
+      "normalized_category": "heterogeneous-methodology-and-definitions",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2077992747:l2",
+      "paper_id": "openalex:W2077992747",
+      "text": "The optimal drinking pattern for protection against cognitive decline and dementia has not been systematically investigated.",
+      "normalized_category": "unknown-optimal-drinking-pattern",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2077992747:f1",
+      "paper_id": "openalex:W2077992747",
+      "text": "Conduct more well-designed studies to identify the alcohol drinking pattern that will optimally protect the elderly against cognitive decline and dementia.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.141225Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,92 @@
+{
+  "paper_id": "openalex:W2161931816",
+  "claims": [
+    {
+      "id": "openalex:W2161931816:c1",
+      "paper_id": "openalex:W2161931816",
+      "text": "ALDH2 genotype was strongly associated with alcohol consumption, with an F statistic of 71.0 in 2-stage least squares analysis.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2161931816:c2",
+      "paper_id": "openalex:W2161931816",
+      "text": "Alcohol consumption was not associated with delayed 10-word recall score (-0.03 words per alcohol unit, 95% confidence interval: -0.18, 0.13).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2161931816:c3",
+      "paper_id": "openalex:W2161931816",
+      "text": "Alcohol consumption was not associated with Mini-Mental State Examination (MMSE) score (0.06 points per alcohol unit, 95% confidence interval: -0.22, 0.34).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2161931816:c4",
+      "paper_id": "openalex:W2161931816",
+      "text": "Moderate alcohol use is unlikely to be cognitively protective.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2161931816:e1",
+      "claim_id": "openalex:W2161931816:c1",
+      "description": "ALHD2 genotype was strongly associated with alcohol consumption, with an F statistic of 71.0 in 2-stage least squares analysis.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2161931816:e2",
+      "claim_id": "openalex:W2161931816:c2",
+      "description": "Alcohol consumption was not associated with delayed 10-word recall score (-0.03 words per alcohol unit, 95% confidence interval: -0.18, 0.13) among men in the Guangzhou Biobank Cohort Study (n = 4,707).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2161931816:e3",
+      "claim_id": "openalex:W2161931816:c3",
+      "description": "Alcohol consumption was not associated with MMSE score (0.06 points per alcohol unit, 95% confidence interval: -0.22, 0.34) among men in the Guangzhou Biobank Cohort Study (n = 2,284).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2161931816:e4",
+      "claim_id": "openalex:W2161931816:c4",
+      "description": "Conclusion drawn from the null associations for delayed 10-word recall and MMSE scores under ALDH2-instrumented 2-stage least squares analysis.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2161931816:m1",
+      "paper_id": "openalex:W2161931816",
+      "name": "Mendelian randomization with ALDH2 genotype instrumental variable and 2-stage least squares",
+      "description": "ALDH2 genotype (AA, GA, GG) is used as an instrumental variable in 2-stage least squares analysis to estimate the causal effect of alcohol consumption on cognitive function.",
+      "datasets": [
+        "Guangzhou Biobank Cohort Study (2003-2008) male participants"
+      ],
+      "conditions": [
+        "Men only",
+        "Southern Chinese population with low to moderate alcohol use",
+        "Alcohol measured in units of 10 g ethanol per day",
+        "Cognition assessed by delayed 10-word recall (n = 4,707) and MMSE (n = 2,284)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2161931816:l1",
+      "paper_id": "openalex:W2161931816",
+      "text": "Observational studies of moderate alcohol use are vulnerable to residual confounding from systematic differences between moderate alcohol users and others.",
+      "normalized_category": "residual-confounding",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.239589Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

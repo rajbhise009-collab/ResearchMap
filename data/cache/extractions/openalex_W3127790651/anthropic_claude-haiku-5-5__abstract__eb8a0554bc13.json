@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W3127790651",
+  "claims": [
+    {
+      "id": "openalex:W3127790651:c1",
+      "paper_id": "openalex:W3127790651",
+      "text": "A J-shaped relation was observed between alcohol intake and risk of CVD, cancer, and mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127790651:c2",
+      "paper_id": "openalex:W3127790651",
+      "text": "The lowest risk occurred at 25 g/wk of alcohol, equivalent to about 2 servings per week.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127790651:c3",
+      "paper_id": "openalex:W3127790651",
+      "text": "Compared with consuming 1-25 g/wk, the adjusted hazard ratio for the composite outcome was 1.38 (95% CI 1.29-1.49) for non-drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127790651:c4",
+      "paper_id": "openalex:W3127790651",
+      "text": "Compared with consuming 1-25 g/wk, the adjusted hazard ratio for the composite outcome was 1.15 (95% CI 1.04-1.27) for 26-150 g/wk.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127790651:c5",
+      "paper_id": "openalex:W3127790651",
+      "text": "Compared with consuming 1-25 g/wk, the adjusted hazard ratio for the composite outcome was 1.22 (95% CI 1.10-1.34) for 151-350 g/wk.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127790651:c6",
+      "paper_id": "openalex:W3127790651",
+      "text": "Compared with consuming 1-25 g/wk, the adjusted hazard ratio for the composite outcome was 1.33 (95% CI 1.21-1.46) for 351-750 g/wk.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127790651:c7",
+      "paper_id": "openalex:W3127790651",
+      "text": "Compared with consuming 1-25 g/wk, the adjusted hazard ratio for the composite outcome was 1.57 (95% CI 1.30-1.90) for more than 750 g/wk.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3127790651:e1",
+      "claim_id": "openalex:W3127790651:c1",
+      "description": "Abstract RESULTS: 'We observed a J-shaped relation between alcohol intake and risk of CVD, cancer, and mortality' in 83,732 Chinese adults over a median follow-up of 10.0 years.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3127790651:e2",
+      "claim_id": "openalex:W3127790651:c2",
+      "description": "Abstract RESULTS: 'with the lowest risk at 25 g/wk., which is equivalent to ~ 2 servings/wk.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3127790651:e3",
+      "claim_id": "openalex:W3127790651:c3",
+      "description": "Abstract RESULTS: 'the adjusted HR for composite outcomes was 1.38 (95% CI: 1.29-1.49) for non-drinker', after adjusting for age, sex, lifestyle, socioeconomic status, and medication use.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3127790651:e4",
+      "claim_id": "openalex:W3127790651:c4",
+      "description": "Abstract RESULTS: '1.15 (95% CI: 1.04-1.27) for 26-150 g/wk.' relative to 1-25 g/wk, after covariate adjustment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3127790651:e5",
+      "claim_id": "openalex:W3127790651:c5",
+      "description": "Abstract RESULTS: '1.22 (95% CI: 1.10-1.34) for 151-350 g/wk.' relative to 1-25 g/wk, after covariate adjustment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3127790651:e6",
+      "claim_id": "openalex:W3127790651:c6",
+      "description": "Abstract RESULTS: '1.33 (95% CI: 1.21-1.46) for 351-750 g/wk.' relative to 1-25 g/wk, after covariate adjustment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3127790651:e7",
+      "claim_id": "openalex:W3127790651:c7",
+      "description": "Abstract RESULTS: '1.57 (95% CI: 1.30-1.90) for > 750 g/wk.' relative to 1-25 g/wk, after covariate adjustment.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3127790651:m1",
+      "paper_id": "openalex:W3127790651",
+      "name": "Prospective cohort study with Cox proportional hazard models",
+      "description": "Prospective cohort of Chinese adults assessing dose-response between self-reported alcohol consumption and composite and individual risks of CVD, cancer, and mortality using Cox proportional hazard models.",
+      "datasets": [
+        "83,732 adult Chinese participants free of CVD and cancer at baseline"
+      ],
+      "conditions": [
+        "Alcohol consumption categorized into 6 groups (0, 1-25, 26-150, 151-350, 351-750, >750 g/wk)",
+        "Median follow-up of 10.0 years",
+        "Incident cases confirmed by medical records",
+        "Adjusted for age, sex, lifestyle, socioeconomic status, and medication use"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.283705Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

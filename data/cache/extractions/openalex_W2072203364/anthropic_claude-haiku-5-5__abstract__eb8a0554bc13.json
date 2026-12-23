@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2072203364",
+  "claims": [
+    {
+      "id": "openalex:W2072203364:c1",
+      "paper_id": "openalex:W2072203364",
+      "text": "Each 1% increase in HbA1c was associated with an 8% increased risk of heart failure hospitalization and/or death among adults with diabetes (95% CI 5% to 12%) after adjustment for covariates",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2072203364:c2",
+      "paper_id": "openalex:W2072203364",
+      "text": "HbA1c >=10 relative to HbA1c <7 was associated with a 1.56-fold greater risk of heart failure (95% CI 1.26 to 1.93)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2072203364:c3",
+      "paper_id": "openalex:W2072203364",
+      "text": "The association between HbA1c and heart failure risk was stronger in men than in women",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2072203364:c4",
+      "paper_id": "openalex:W2072203364",
+      "text": "No differences in the association between HbA1c and heart failure risk existed by heart failure pathogenesis or hypertension status",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2072203364:c5",
+      "paper_id": "openalex:W2072203364",
+      "text": "Poor glycemic control may be associated with an increased risk of heart failure among adult patients with diabetes, confirming previous evidence",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2072203364:e1",
+      "claim_id": "openalex:W2072203364:c1",
+      "description": "Population-based cohort of 25,958 men and 22,900 women with diabetes, median follow-up 2.2 years, 935 events; each 1% increase in Hb A1c associated with 8% increased risk (95% CI 5% to 12%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2072203364:e2",
+      "claim_id": "openalex:W2072203364:c2",
+      "description": "Hb A1c >=10 relative to Hb A1c <7 associated with 1.56-fold (95% CI 1.26 to 1.93) greater risk of heart failure.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2072203364:e3",
+      "claim_id": "openalex:W2072203364:c3",
+      "description": "Abstract states the association was stronger in men than in women.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2072203364:e4",
+      "claim_id": "openalex:W2072203364:c4",
+      "description": "Abstract states no differences existed by heart failure pathogenesis or hypertension status.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2072203364:e5",
+      "claim_id": "openalex:W2072203364:c5",
+      "description": "Conclusions state results confirm previous evidence that poor glycemic control may be associated with increased heart failure risk.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2072203364:m1",
+      "paper_id": "openalex:W2072203364",
+      "name": "Population-based cohort study of HbA1c and heart failure",
+      "description": "Cohort design with baseline 1995-1996 and follow-up through December 1997 examining association of HbA1c with heart failure hospitalization and/or death in adults with diabetes.",
+      "datasets": [
+        "Population-based sample of adult patients with diabetes (25,958 men, 22,900 women)"
+      ],
+      "conditions": [
+        "Baseline January 1, 1995 to June 30, 1996",
+        "Follow-up through December 31, 1997 (median 2.2 years)",
+        "Adjusted for age, sex, race/ethnicity, education, smoking, alcohol, hypertension, obesity, beta-blocker and ACE inhibitor use, diabetes type and duration, interim myocardial infarction"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.978571Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

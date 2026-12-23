@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W4411362555",
+  "claims": [
+    {
+      "id": "openalex:W4411362555:c1",
+      "paper_id": "openalex:W4411362555",
+      "text": "Initial text message reminders increased the likelihood of repurchase of quality-certified sweetpotato vines.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411362555:c2",
+      "paper_id": "openalex:W4411362555",
+      "text": "Additional text message reminders in subsequent seasons reduced the likelihood of repurchase.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411362555:c3",
+      "paper_id": "openalex:W4411362555",
+      "text": "Simple text reminders may be a useful tool to encourage integration of formal and informal elements in seed systems.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411362555:c4",
+      "paper_id": "openalex:W4411362555",
+      "text": "Repeated use of text reminders may be counterproductive.",
+      "type": "negative",
+      "confidence": 0.55,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4411362555:e1",
+      "claim_id": "openalex:W4411362555:c1",
+      "description": "We observe some indication that initial text reminders increased the likelihood of repurchase.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4411362555:e2",
+      "claim_id": "openalex:W4411362555:c2",
+      "description": "In subsequent seasons, additional reminders reduced this likelihood.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4411362555:e3",
+      "claim_id": "openalex:W4411362555:c3",
+      "description": "This suggests that simple reminders may be a useful tool to encourage the swifter integration of formal and informal elements in seed systems.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W4411362555:e4",
+      "claim_id": "openalex:W4411362555:c4",
+      "description": "Their repeated use may be counterproductive.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4411362555:m1",
+      "paper_id": "openalex:W4411362555",
+      "name": "Randomized controlled trial of text message reminders",
+      "description": "A randomized controlled trial across 120 village clusters in a Ugandan sweetpotato district testing text reminders to encourage repurchase of certified pest- and disease-free vines.",
+      "datasets": [],
+      "conditions": [
+        "Sweetpotato growing district in Uganda",
+        "120 village clusters",
+        "Repeated seasons with initial and additional reminders"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4411362555:l1",
+      "paper_id": "openalex:W4411362555",
+      "text": "Only some indication of an initial positive effect of reminders was observed, indicating the evidence is tentative.",
+      "normalized_category": "weak-evidence-strength",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4411362555:f1",
+      "paper_id": "openalex:W4411362555",
+      "text": "Careful consideration is needed regarding frequency and implementation of text reminders to avoid negative effects.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:26.261940Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

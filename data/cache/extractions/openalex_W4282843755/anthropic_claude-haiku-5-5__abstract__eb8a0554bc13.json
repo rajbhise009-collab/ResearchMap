@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W4282843755",
+  "claims": [
+    {
+      "id": "openalex:W4282843755:c1",
+      "paper_id": "openalex:W4282843755",
+      "text": "The teacher-delivered growth-mindset intervention improved the grades of struggling students in the target class by 0.27 standard deviations.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4282843755:c2",
+      "paper_id": "openalex:W4282843755",
+      "text": "The teacher-delivered growth-mindset intervention improved the grades of struggling students in the target class by 2.81 grade percentage points.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4282843755:c3",
+      "paper_id": "openalex:W4282843755",
+      "text": "The effects of the intervention were largest for students whose teachers endorsed fixed mindsets before the intervention.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4282843755:c4",
+      "paper_id": "openalex:W4282843755",
+      "text": "Growth-mindset interventions can produce gains when delivered by teachers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4282843755:e1",
+      "claim_id": "openalex:W4282843755:c1",
+      "description": "Randomized controlled trial with N = 1,996 students and N = 50 teachers; the intervention improved the grades of struggling students in the target class by 0.27 standard deviations.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4282843755:e2",
+      "claim_id": "openalex:W4282843755:c2",
+      "description": "The intervention improved the grades of struggling students in the target class by 2.81 grade percentage points.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4282843755:e3",
+      "claim_id": "openalex:W4282843755:c3",
+      "description": "The effects were largest for students whose teachers endorsed fixed mindsets before the intervention.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4282843755:e4",
+      "claim_id": "openalex:W4282843755:c4",
+      "description": "This large-scale, randomized controlled trial demonstrates that growth-mindset interventions can produce gains when delivered by teachers.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4282843755:m1",
+      "paper_id": "openalex:W4282843755",
+      "name": "Teacher-delivered growth-mindset intervention with randomized controlled trial",
+      "description": "A teacher-delivered growth-mindset intervention designed to impart growth-mindset beliefs and create a supportive classroom environment, evaluated in a large-scale randomized controlled trial.",
+      "datasets": [
+        "U.S. adolescents in Grades 6 and 7 (N = 1,996 students, N = 50 teachers)"
+      ],
+      "conditions": [
+        "Struggling students in the target class",
+        "Teachers endorsing fixed mindsets before the intervention analyzed as moderator"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.719716Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

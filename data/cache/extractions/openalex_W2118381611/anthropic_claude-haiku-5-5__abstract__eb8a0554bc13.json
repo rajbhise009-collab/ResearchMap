@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W2118381611",
+  "claims": [
+    {
+      "id": "openalex:W2118381611:c1",
+      "paper_id": "openalex:W2118381611",
+      "text": "Consumption of fruits and vegetables was inversely associated with all-cause mortality (highest quartile HR = 0.90, 95% CI 0.86-0.94)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2118381611:c2",
+      "paper_id": "openalex:W2118381611",
+      "text": "Fruit and vegetable consumption was associated with a rate advancement period of 1.12 years (95% CI 0.70-1.54) among high consumers",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2118381611:c3",
+      "paper_id": "openalex:W2118381611",
+      "text": "Estimated preventable proportion of deaths from shifting consumption one quartile upward was 2.95%",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2118381611:c4",
+      "paper_id": "openalex:W2118381611",
+      "text": "The inverse association between fruit and vegetable consumption and mortality was driven mainly by cardiovascular disease mortality (highest quartile HR = 0.85, 95% CI 0.77-0.93)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2118381611:c5",
+      "paper_id": "openalex:W2118381611",
+      "text": "Inverse associations between fruit and vegetable consumption and mortality were stronger among participants with high alcohol consumption",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2118381611:c6",
+      "paper_id": "openalex:W2118381611",
+      "text": "Inverse associations between fruit and vegetable consumption and mortality were stronger among participants with high body mass index",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2118381611:c7",
+      "paper_id": "openalex:W2118381611",
+      "text": "Inverse associations between fruit and vegetable consumption and mortality were suggested in smokers",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2118381611:c8",
+      "paper_id": "openalex:W2118381611",
+      "text": "Inverse associations were stronger for raw than for cooked vegetable consumption",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2118381611:e1",
+      "claim_id": "openalex:W2118381611:c1",
+      "description": "Survival analyses of 451,151 participants from 10 European countries followed until 2010; hazard ratio = 0.90, 95% CI 0.86, 0.94 for highest quartile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2118381611:e2",
+      "claim_id": "openalex:W2118381611:c2",
+      "description": "Rate advancement period of 1.12 years (95% CI 0.70, 1.54) reported in abstract.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2118381611:e3",
+      "claim_id": "openalex:W2118381611:c3",
+      "description": "Preventable proportion of 2.95% estimated for shifting all participants 1 quartile upward.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2118381611:e4",
+      "claim_id": "openalex:W2118381611:c4",
+      "description": "Cardiovascular disease mortality hazard ratio = 0.85, 95% CI 0.77, 0.93 for highest quartile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2118381611:e5",
+      "claim_id": "openalex:W2118381611:c5",
+      "description": "Stronger inverse associations observed for participants with high alcohol consumption.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2118381611:e6",
+      "claim_id": "openalex:W2118381611:c6",
+      "description": "Stronger inverse associations observed for participants with high body mass index.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2118381611:e7",
+      "claim_id": "openalex:W2118381611:c7",
+      "description": "Associations suggested in smokers (abstract wording).",
+      "strength": 0.3
+    },
+    {
+      "id": "openalex:W2118381611:e8",
+      "claim_id": "openalex:W2118381611:c8",
+      "description": "Inverse associations stronger for raw than cooked vegetable consumption.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2118381611:m1",
+      "paper_id": "openalex:W2118381611",
+      "name": "Survival analysis of EPIC cohort with quartile-based hazard ratios, rate advancement periods, and preventable proportions",
+      "description": "Prospective cohort survival analyses comparing mortality risk across fruit and vegetable consumption quartiles in EPIC.",
+      "datasets": [
+        "European Prospective Investigation into Cancer and Nutrition (EPIC) cohort"
+      ],
+      "conditions": [
+        "451,151 participants from 10 European countries",
+        "recruited 1992-2000",
+        "followed until 2010"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.998614Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

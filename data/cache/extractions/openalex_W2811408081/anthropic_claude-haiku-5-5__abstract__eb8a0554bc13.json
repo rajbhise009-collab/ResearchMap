@@ -1,0 +1,102 @@
+{
+  "paper_id": "openalex:W2811408081",
+  "claims": [
+    {
+      "id": "openalex:W2811408081:c1",
+      "paper_id": "openalex:W2811408081",
+      "text": "Participants rated the math task as significantly more difficult while sitting slouched (M = 6.2) than while sitting erect (M = 4.9), ANOVA F(1,243) = 17.06, p < 0.001.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2811408081:c2",
+      "paper_id": "openalex:W2811408081",
+      "text": "Participants with the highest test anxiety, math difficulty and blanking out scores (TAMDBOS) rated the math task as significantly more difficult in the slouched position (M = 7.0) than in the erect position (M = 4.8), ANOVA F(1,75) = 17.85, p < 0.001.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2811408081:c3",
+      "paper_id": "openalex:W2811408081",
+      "text": "For participants with the lowest 30% TAMDBOS, there was no significant difference between slouched (M = 4.90) and erect (M = 4.0) positions.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2811408081:c4",
+      "paper_id": "openalex:W2811408081",
+      "text": "Participants with the highest TAMDBOS experienced significantly more somatic symptoms than those with the lowest TAMDBOS.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2811408081:c5",
+      "paper_id": "openalex:W2811408081",
+      "text": "Posture may affect mental math performance through a stereotype-threat-associated defense reaction that inhibits abstract thinking.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2811408081:e1",
+      "claim_id": "openalex:W2811408081:c1",
+      "description": "Mental math subtraction task (serial subtraction of 7 from 964 for 30 seconds) rated for difficulty 0-10 across slouched vs erect positions in 125 students, with positions reversed between tasks.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2811408081:e2",
+      "claim_id": "openalex:W2811408081:c2",
+      "description": "Subgroup with highest TAMDBOS scores rated slouched task M = 7.0 vs erect M = 4.8, ANOVA F(1,75) = 17.85, p < 0.001.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2811408081:e3",
+      "claim_id": "openalex:W2811408081:c3",
+      "description": "Subgroup with lowest 30% TAMDBOS showed slouched M = 4.90 vs erect M = 4.0 with no significant difference reported.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2811408081:e4",
+      "claim_id": "openalex:W2811408081:c4",
+      "description": "Somatic symptoms reported as significantly higher in highest TAMDBOS group compared with lowest TAMDBOS group.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2811408081:e5",
+      "claim_id": "openalex:W2811408081:c5",
+      "description": "Discussion of stereotypic threat associated with a 'defense reaction' by which posture may affect mental math and inhibit abstract thinking.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2811408081:m1",
+      "paper_id": "openalex:W2811408081",
+      "name": "Within-subject posture manipulation with mental math task",
+      "description": "Students sat erect or slouched, performed serial subtraction for 30 seconds, then reversed positions and repeated the task while rating difficulty on a 0-10 scale.",
+      "datasets": [],
+      "conditions": [
+        "slouched vs erect seated posture",
+        "class activity setting",
+        "TAMDBOS subgroup analysis (highest vs lowest 30%)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2811408081:f1",
+      "paper_id": "openalex:W2811408081",
+      "text": "Clinicians who work with students who have learning difficulty may improve outcomes by including posture changes.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:12.600299Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

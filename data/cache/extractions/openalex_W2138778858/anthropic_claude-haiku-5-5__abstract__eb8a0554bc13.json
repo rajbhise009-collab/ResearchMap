@@ -1,0 +1,118 @@
+{
+  "paper_id": "openalex:W2138778858",
+  "claims": [
+    {
+      "id": "openalex:W2138778858:c1",
+      "paper_id": "openalex:W2138778858",
+      "text": "Alcohol consumption is associated with a reduced risk of coronary heart disease (CHD).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2138778858:c2",
+      "paper_id": "openalex:W2138778858",
+      "text": "Alcohol consumption is associated with an increased risk of other causes of morbidity and mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2138778858:c3",
+      "paper_id": "openalex:W2138778858",
+      "text": "For females, an increased risk of CHD was found above 28 drinks per week relative to abstainers (relative risk = 2.6, 95% confidence interval 1.2-5.5).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2138778858:c4",
+      "paper_id": "openalex:W2138778858",
+      "text": "For males, no upturn in CHD risk was found at higher alcohol intake.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2138778858:c5",
+      "paper_id": "openalex:W2138778858",
+      "text": "Mortality data supported the CHD incidence results.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2138778858:e1",
+      "claim_id": "openalex:W2138778858:c1",
+      "description": "Abstract: Alcohol consumption is associated with a reduced risk of coronary heart disease (CHD) but an increased risk of other causes of morbidity and mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2138778858:e2",
+      "claim_id": "openalex:W2138778858:c2",
+      "description": "Abstract: Alcohol consumption is associated with a reduced risk of coronary heart disease (CHD) but an increased risk of other causes of morbidity and mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2138778858:e3",
+      "claim_id": "openalex:W2138778858:c3",
+      "description": "Abstract: For females, an increased risk was found above 28 drinks per week relative to abstainers (relative risk = 2.6, 95% confidence interval 1.2-5.5), which was significant, but was based on small numbers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2138778858:e4",
+      "claim_id": "openalex:W2138778858:c4",
+      "description": "Abstract: For males, no upturn in risk was found at higher intake.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2138778858:e5",
+      "claim_id": "openalex:W2138778858:c5",
+      "description": "Abstract: Mortality data supported these results.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2138778858:m1",
+      "paper_id": "openalex:W2138778858",
+      "name": "Cox regression analysis of NHANES I cohort",
+      "description": "Cox regression assessed the association between alcohol consumption and CHD incidence (hospitalization and mortality, ICD 410-414) in the NHANES I cohort with follow-up through 1987.",
+      "datasets": [
+        "National Health and Nutrition Examination Survey I"
+      ],
+      "conditions": [
+        "European-American males and females aged 40-75 years at baseline (1971-1975)",
+        "Mean follow-up 14.6 years"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2138778858:l1",
+      "paper_id": "openalex:W2138778858",
+      "text": "The increased risk found for females above 28 drinks per week was based on small numbers.",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2138778858:l2",
+      "paper_id": "openalex:W2138778858",
+      "text": "Sex differences require further exploration.",
+      "normalized_category": "unexplored-sex-differences",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2138778858:f1",
+      "paper_id": "openalex:W2138778858",
+      "text": "Sex differences in the alcohol-CHD relationship should be explored further, since they are relevant to understanding causal mechanisms and public policy and prevention.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:00.009804Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

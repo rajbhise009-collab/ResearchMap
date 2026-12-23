@@ -1,0 +1,109 @@
+{
+  "paper_id": "openalex:W2129258894",
+  "claims": [
+    {
+      "id": "openalex:W2129258894:c1",
+      "paper_id": "openalex:W2129258894",
+      "text": "Stereotype threat affects financial decision making.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2129258894:c2",
+      "paper_id": "openalex:W2129258894",
+      "text": "Stereotype threat led to gender differences in loss-aversion behavior.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2129258894:c3",
+      "paper_id": "openalex:W2129258894",
+      "text": "Women under stereotype threat in academic and business settings were more loss averse than men and non-threatened women.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2129258894:c4",
+      "paper_id": "openalex:W2129258894",
+      "text": "No gender differences in loss-aversion behavior were found in the absence of stereotype threat.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2129258894:c5",
+      "paper_id": "openalex:W2129258894",
+      "text": "Stereotype threat led to gender differences in risk-aversion behavior.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2129258894:c6",
+      "paper_id": "openalex:W2129258894",
+      "text": "Ego depletion mediated the effects of stereotype threat on women's decision making.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2129258894:e1",
+      "claim_id": "openalex:W2129258894:c1",
+      "description": "Three studies found that stereotype threat affected decision making.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2129258894:e2",
+      "claim_id": "openalex:W2129258894:c2",
+      "description": "In Study 1, women subjected to stereotype threat were more loss averse than men and non-threatened women.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2129258894:e3",
+      "claim_id": "openalex:W2129258894:c3",
+      "description": "In Study 1, women subjected to stereotype threat in academic and business settings were more loss averse than both men and women who were not facing the threat.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2129258894:e4",
+      "claim_id": "openalex:W2129258894:c4",
+      "description": "We found no gender differences in loss-aversion behavior in the absence of stereotype threat.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2129258894:e5",
+      "claim_id": "openalex:W2129258894:c5",
+      "description": "In Studies 2a and 2b, the same pattern of effects was found for risk-aversion behavior as for loss-aversion behavior.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2129258894:e6",
+      "claim_id": "openalex:W2129258894:c6",
+      "description": "In Study 2b, ego depletion mediated the effects of stereotype threat on women's decision making.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2129258894:m1",
+      "paper_id": "openalex:W2129258894",
+      "name": "Stereotype threat manipulation with loss-aversion and risk-aversion decision tasks",
+      "description": "Participants under stereotype threat or control conditions completed loss-aversion and risk-aversion behavioral decision tasks across three studies, with ego depletion measured in Study 2b.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat",
+        "no stereotype threat",
+        "academic and business settings"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.527825Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W2792934256",
+  "claims": [
+    {
+      "id": "openalex:W2792934256:c1",
+      "paper_id": "openalex:W2792934256",
+      "text": "When other features correlate to group membership, disparate learning processes (DLPs) will indirectly implement treatment disparity, undermining the policy desiderata they are designed to address.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792934256:c2",
+      "paper_id": "openalex:W2792934256",
+      "text": "When group membership is partly revealed by other features, DLPs induce within-class discrimination.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792934256:c3",
+      "paper_id": "openalex:W2792934256",
+      "text": "In general, DLPs provide a suboptimal trade-off between accuracy and impact parity.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792934256:c4",
+      "paper_id": "openalex:W2792934256",
+      "text": "Transparent treatment disparity is preferable to occluded methods for achieving impact parity.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2792934256:c5",
+      "paper_id": "openalex:W2792934256",
+      "text": "Experimental results on several real-world datasets highlight the practical consequences of applying DLPs versus per-group thresholds.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2792934256:e1",
+      "claim_id": "openalex:W2792934256:c1",
+      "description": "Abstract: \"(i) When other features correlate to group membership, DLPs will (indirectly) implement treatment disparity, undermining the policy desiderata they are designed to address\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2792934256:e2",
+      "claim_id": "openalex:W2792934256:c2",
+      "description": "Abstract: \"(ii) When group membership is partly revealed by other features, DLPs induce within-class discrimination\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2792934256:e3",
+      "claim_id": "openalex:W2792934256:c3",
+      "description": "Abstract: \"(iii) In general, DLPs provide a suboptimal trade-off between accuracy and impact parity\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2792934256:e4",
+      "claim_id": "openalex:W2792934256:c4",
+      "description": "Abstract: \"Based on our technical analysis, we argue that transparent treatment disparity is preferable to occluded methods for achieving impact parity\"",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2792934256:e5",
+      "claim_id": "openalex:W2792934256:c5",
+      "description": "Abstract: \"Experimental results on several real-world datasets highlight the practical consequences of applying DLPs vs. per-group thresholds\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2792934256:m1",
+      "paper_id": "openalex:W2792934256",
+      "name": "Disparate learning processes (DLPs)",
+      "description": "Learning algorithms that see group membership during training but produce a group-blind classifier at test time, analyzed theoretically and compared against per-group thresholds.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.661693Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

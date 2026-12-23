@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W4282976169",
+  "claims": [
+    {
+      "id": "openalex:W4282976169:c2",
+      "paper_id": "openalex:W4282976169",
+      "text": "Observed effects of mobile phone and wireless device use on mental health differed depending on time and type of usage.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4282976169:c3",
+      "paper_id": "openalex:W4282976169",
+      "text": "Risk of bias was rated high for 16 studies, moderate for five studies, and low for four studies.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4282976169:c4",
+      "paper_id": "openalex:W4282976169",
+      "text": "Substantial between-study heterogeneity in design and measurement of mobile phone and wireless device usage and mental health outcomes limited the ability to infer general conclusions.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4282976169:e2",
+      "claim_id": "openalex:W4282976169:c2",
+      "description": "'Observed effects differed depending on time and type of MP/WD usage.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4282976169:e3",
+      "claim_id": "openalex:W4282976169:c3",
+      "description": "'Risk of bias was rated as high for 16 studies, moderate for five studies and low for four studies.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4282976169:e4",
+      "claim_id": "openalex:W4282976169:c4",
+      "description": "'Substantial between-study heterogeneity in design and measurement of MP/WD usage and mental health outcomes limited our ability to infer general conclusions.'",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4282976169:m1",
+      "paper_id": "openalex:W4282976169",
+      "name": "Systematic review of observational studies",
+      "description": "Systematic literature review of Medline, Embase and PsycINFO for studies published before July 15, 2019 (PROSPERO CRD42019146750) on associations between mobile phone/wireless device use and children's and adolescents' mental health.",
+      "datasets": [
+        "Medline",
+        "Embase",
+        "PsycINFO"
+      ],
+      "conditions": [
+        "Studies published prior to July 15, 2019",
+        "Observational studies published January 1, 2011 to 2019"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4282976169:l1",
+      "paper_id": "openalex:W4282976169",
+      "text": "Substantial between-study heterogeneity in design and measurement of MP/WD usage and mental health outcomes limited the ability to infer general conclusions.",
+      "normalized_category": "between-study-heterogeneity",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W4282976169:l2",
+      "paper_id": "openalex:W4282976169",
+      "text": "Evidence is suggestive but limited, and the role of sleep and type of MP/WD use on mental health trajectories remains unclear.",
+      "normalized_category": "limited-evidence-base",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4282976169:f1",
+      "paper_id": "openalex:W4282976169",
+      "text": "More high-quality longitudinal studies are needed to clarify the role of sleep and of type of MP/WD use (e.g. social media) on mental health trajectories in children and adolescents.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4282976169:f2",
+      "paper_id": "openalex:W4282976169",
+      "text": "Mechanistic research is needed to clarify the role of sleep and of type of MP/WD use (e.g. social media) on mental health trajectories in children and adolescents.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:05.240076Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

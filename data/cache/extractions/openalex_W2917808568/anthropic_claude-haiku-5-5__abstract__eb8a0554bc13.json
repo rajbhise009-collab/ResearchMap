@@ -1,0 +1,57 @@
+{
+  "paper_id": "openalex:W2917808568",
+  "claims": [
+    {
+      "id": "openalex:W2917808568:c3",
+      "paper_id": "openalex:W2917808568",
+      "text": "Higher frequency of ultra-processed food intake was associated with higher risk of all-cause mortality in a representative sample of US adults",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2917808568:e3",
+      "claim_id": "openalex:W2917808568:c3",
+      "description": "Prospective analyses of reported frequency of ultra-processed food intake in 1988-1994 linked to all-cause mortality through 2011 in a nationally representative sample of US adults.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2917808568:m1",
+      "paper_id": "openalex:W2917808568",
+      "name": "Prospective cohort analysis of NHANES III with mortality linkage",
+      "description": "Prospective analysis relating reported frequency of ultra-processed food intake at baseline (1988-1994) to all-cause and CVD mortality through 2011, adjusting for demographic, socio-economic and health behaviour confounders.",
+      "datasets": [
+        "NHANES III (1988-1994)"
+      ],
+      "conditions": [
+        "US adults aged >=20 years (n 11898)",
+        "median follow-up 19 years",
+        "mortality through 2011",
+        "highest vs lower quartiles of ultra-processed food frequency"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2917808568:l1",
+      "paper_id": "openalex:W2917808568",
+      "text": "More longitudinal studies with dietary data reflecting the modern food supply are needed to confirm the results.",
+      "normalized_category": "dietary-data-outdated-for-modern-food-supply",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2917808568:f1",
+      "paper_id": "openalex:W2917808568",
+      "text": "More longitudinal studies with dietary data reflecting the modern food supply are needed to confirm the results.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:23.623937Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

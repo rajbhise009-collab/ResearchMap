@@ -1,0 +1,74 @@
+{
+  "paper_id": "openalex:W4214934755",
+  "claims": [
+    {
+      "id": "openalex:W4214934755:c1",
+      "paper_id": "openalex:W4214934755",
+      "text": "Cardiovascular disease is the leading cause of death in the United States.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214934755:c2",
+      "paper_id": "openalex:W4214934755",
+      "text": "Interventions to improve diet are effective in cardiovascular disease prevention.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214934755:c3",
+      "paper_id": "openalex:W4214934755",
+      "text": "A diet consisting predominantly of fruits, vegetables, legumes, nuts, seeds, plant protein and fatty fish is optimal for the prevention of atherosclerotic cardiovascular disease.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214934755:c4",
+      "paper_id": "openalex:W4214934755",
+      "text": "Reducing consumption of foods with saturated fat, dietary cholesterol, salt, refined grain, and ultra-processed food is a common component of a healthful dietary pattern for ASCVD prevention.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4214934755:e1",
+      "claim_id": "openalex:W4214934755:c1",
+      "description": "Abstract states that despite advances in cardiovascular care, CVD is the leading cause of death in the US.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214934755:e2",
+      "claim_id": "openalex:W4214934755:c2",
+      "description": "Abstract states there is compelling evidence that interventions to improve diet are effective in CVD prevention.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4214934755:e3",
+      "claim_id": "openalex:W4214934755:c3",
+      "description": "Abstract states a diet predominantly of fruits, vegetables, legumes, nuts, seeds, plant protein and fatty fish is optimal for ASCVD prevention.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4214934755:m1",
+      "paper_id": "openalex:W4214934755",
+      "name": "Evidence-based dietary pattern recommendation",
+      "description": "Clinical practice statement recommending predominantly plant-based dietary patterns with fatty fish and reduced saturated fat, cholesterol, salt, refined grain and ultra-processed food for ASCVD prevention.",
+      "datasets": [],
+      "conditions": [
+        "prevention of ASCVD and risk factors (hyperlipidemia, hypertension, diabetes, obesity)",
+        "special populations including pediatrics and older persons"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.896243Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

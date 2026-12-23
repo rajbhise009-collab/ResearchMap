@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W2103733768",
+  "claims": [
+    {
+      "id": "openalex:W2103733768:c1",
+      "paper_id": "openalex:W2103733768",
+      "text": "Stereotype threat from a threatening social comparison with younger people caused performance decrements in older people in both negatively and positively stereotyped task domains, relative to control.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103733768:c2",
+      "paper_id": "openalex:W2103733768",
+      "text": "The stereotype threat effect on older people's performance was partially mediated by anxiety.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103733768:c3",
+      "paper_id": "openalex:W2103733768",
+      "text": "An enhancing social comparison with younger people boosted older people's performance on a crossword task, a positively stereotyped domain.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103733768:c4",
+      "paper_id": "openalex:W2103733768",
+      "text": "Study 1 used nationally representative data to establish performance domains in which older people are stereotypically either disadvantaged or advantaged relative to younger people.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2103733768:e1",
+      "claim_id": "openalex:W2103733768:c1",
+      "description": "Study 2 experiment: compared with the control condition, stereotype threat caused performance decrements in both task domains.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2103733768:e2",
+      "claim_id": "openalex:W2103733768:c2",
+      "description": "Reported in Results: the effect was partially mediated by anxiety.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2103733768:e3",
+      "claim_id": "openalex:W2103733768:c3",
+      "description": "Study 2 experiment: the enhancing social comparison boosted performance, but only on a crossword task.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2103733768:m1",
+      "paper_id": "openalex:W2103733768",
+      "name": "Nationally representative data analysis for domain identification",
+      "description": "Study 1 uses nationally representative survey data to identify task domains where older people are stereotypically advantaged or disadvantaged relative to younger people.",
+      "datasets": [
+        "nationally representative data"
+      ],
+      "conditions": [
+        "older versus younger people",
+        "negatively and positively stereotyped domains"
+      ]
+    },
+    {
+      "id": "openalex:W2103733768:m2",
+      "paper_id": "openalex:W2103733768",
+      "name": "Three-condition social comparison experiment",
+      "description": "Study 2 experimentally compares threatening, control, and enhancing social comparisons with younger people on performance in negatively and positively stereotyped task domains.",
+      "datasets": [],
+      "conditions": [
+        "threatening comparison",
+        "control",
+        "enhancing comparison",
+        "negatively stereotyped domain",
+        "positively stereotyped domain (crossword)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.512549Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

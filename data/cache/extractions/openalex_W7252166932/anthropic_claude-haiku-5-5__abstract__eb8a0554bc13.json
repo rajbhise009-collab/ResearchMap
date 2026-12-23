@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W7252166932",
+  "claims": [
+    {
+      "id": "openalex:W7252166932:c1",
+      "paper_id": "openalex:W7252166932",
+      "text": "Social media addiction is substantially associated with poor sleep quality among teenagers (t = 4.811, p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252166932:c2",
+      "paper_id": "openalex:W7252166932",
+      "text": "Students in advanced grades had greater levels of social media addiction and poor sleep quality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252166932:c3",
+      "paper_id": "openalex:W7252166932",
+      "text": "No significant associations were found between social media addiction or sleep quality and age, gender, or income.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252166932:c4",
+      "paper_id": "openalex:W7252166932",
+      "text": "External factors such as academic pressure and digital habits may play a more critical role than demographics in shaping adolescents' sleep patterns and addiction levels.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252166932:e1",
+      "claim_id": "openalex:W7252166932:c1",
+      "description": "Abstract reports the link between social media addiction and poor sleep quality was substantial (t = 4.811, p < 0.001) in a cross-sectional survey of 206 Basra secondary school students using the Bergen Social Media Addiction Scale and Pittsburgh Sleep Quality Index.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252166932:e2",
+      "claim_id": "openalex:W7252166932:c2",
+      "description": "Abstract conclusion states students in advanced grades had greater levels of social media addiction and poor sleep quality; grade 2nd intermediate had the largest percentage (33%) of respondents.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7252166932:e3",
+      "claim_id": "openalex:W7252166932:c3",
+      "description": "Abstract conclusion states that while no significant associations were found with age, gender, or income, the findings suggest external factors may play a more critical role.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7252166932:e4",
+      "claim_id": "openalex:W7252166932:c4",
+      "description": "Abstract conclusion suggests external factors like academic pressure and digital habits may play a more critical role in shaping adolescents' sleep patterns and addiction levels; this is framed as a suggestion rather than a tested result.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252166932:m1",
+      "paper_id": "openalex:W7252166932",
+      "name": "Descriptive cross-sectional survey with standardized questionnaires",
+      "description": "Standardized Bergen Social Media Addiction Scale and Pittsburgh Sleep Quality Index administered to secondary school students, analyzed with SPSS.",
+      "datasets": [
+        "Survey responses from 206 Basra secondary school students"
+      ],
+      "conditions": [
+        "Descriptive cross-sectional design",
+        "Standardized questionnaires (BSMAS, PSQI)",
+        "Analysis conducted in SPSS"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.320027Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

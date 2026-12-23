@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W3164350937",
+  "claims": [
+    {
+      "id": "openalex:W3164350937:c1",
+      "paper_id": "openalex:W3164350937",
+      "text": "Work functioning impairment was significantly associated with a 'No' response to recommended physical work environments while working from home.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164350937:c2",
+      "paper_id": "openalex:W3164350937",
+      "text": "The highest odds ratio of work functioning impairment was associated with a 'No' response to 'There is enough light to do my work' (aOR 2.02, 95% CI 1.73 to 2.35, P < 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164350937:c3",
+      "paper_id": "openalex:W3164350937",
+      "text": "Improving work environments may prevent negative health effects while working from home.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164350937:c4",
+      "paper_id": "openalex:W3164350937",
+      "text": "Improving work environments may improve productivity while working from home.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3164350937:e1",
+      "claim_id": "openalex:W3164350937:c1",
+      "description": "Data from 5760 workers who worked from home at least 1 day a month were analyzed using mixed-effects logistic regression with prefecture of residence as a random effect.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3164350937:e2",
+      "claim_id": "openalex:W3164350937:c2",
+      "description": "Adjusted odds ratio 2.02 (95% CI 1.73 to 2.35, P < 0.01) for 'No' response to 'There is enough light to do my work'.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3164350937:e3",
+      "claim_id": "openalex:W3164350937:c3",
+      "description": "Conclusion states improving work environments may prevent negative health effects while WFH; this is a conclusion-level suggestion not directly measured.",
+      "strength": 0.3
+    },
+    {
+      "id": "openalex:W3164350937:e4",
+      "claim_id": "openalex:W3164350937:c4",
+      "description": "Conclusion states improving work environments may improve productivity while WFH; productivity was not directly measured in the reported analysis.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3164350937:m1",
+      "paper_id": "openalex:W3164350937",
+      "name": "Cross-sectional survey with mixed-effects logistic regression",
+      "description": "Cross-sectional study of workers who worked from home, relating physical work environment to work functioning impairment measured by WFun, with prefecture of residence as a random effect.",
+      "datasets": [
+        "Japanese workers who worked from home at least 1 day a month (n=5760)"
+      ],
+      "conditions": [
+        "COVID-19 pandemic",
+        "Working from home"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3164350937:l1",
+      "paper_id": "openalex:W3164350937",
+      "text": "Cross-sectional design limits causal inference between the physical work environment and work functioning impairment.",
+      "normalized_category": "cross-sectional-design",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.390456Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

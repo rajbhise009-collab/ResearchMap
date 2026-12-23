@@ -1,0 +1,130 @@
+{
+  "paper_id": "openalex:W1568085300",
+  "claims": [
+    {
+      "id": "openalex:W1568085300:c1",
+      "paper_id": "openalex:W1568085300",
+      "text": "Moderate alcohol consumption (adjusted for confounders) is associated with a reduced risk of Type 2 diabetes in men",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1568085300:c2",
+      "paper_id": "openalex:W1568085300",
+      "text": "Moderate alcohol consumption is not associated with reduced risk of Type 2 diabetes in women",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1568085300:c3",
+      "paper_id": "openalex:W1568085300",
+      "text": "The reduced risk of Type 2 diabetes is primarily linked to wine consumption",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1568085300:c4",
+      "paper_id": "openalex:W1568085300",
+      "text": "No increased risk of diabetes was seen in participants reporting binge drinking or in problem drinkers",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1568085300:c5",
+      "paper_id": "openalex:W1568085300",
+      "text": "Alcohol consumption is compatible with a reduced risk of autoimmune diabetes",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1568085300:c6",
+      "paper_id": "openalex:W1568085300",
+      "text": "A protective effect of alcohol intake may be limited to men",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1568085300:c7",
+      "paper_id": "openalex:W1568085300",
+      "text": "High alcohol consumption does not seem to carry an increased risk of diabetes",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1568085300:c8",
+      "paper_id": "openalex:W1568085300",
+      "text": "Moderate alcohol consumption associates with reduced risk of both Type 2 diabetes and autoimmune diabetes",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1568085300:e1",
+      "claim_id": "openalex:W1568085300:c1",
+      "description": "Hazard ratio for men 10-15 g/day 0.48, 95% CI 0.28-0.77",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1568085300:e2",
+      "claim_id": "openalex:W1568085300:c2",
+      "description": "Hazard ratio for women ≥ 10 g/day 0.81, 95% CI 0.33-1.96",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1568085300:e3",
+      "claim_id": "openalex:W1568085300:c3",
+      "description": "Wine hazard ratio 0.93, 95% CI 0.87-0.99 (per g/day)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1568085300:e4",
+      "claim_id": "openalex:W1568085300:c5",
+      "description": "Hazard ratio 0.70, 95% CI 0.45-1.08 (frequent consumption) and hazard ratio 0.36, 95% CI 0.13-0.97 (2-7 g/day)",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1568085300:m1",
+      "paper_id": "openalex:W1568085300",
+      "name": "Nord-Trøndelag Health Survey (HUNT) prospective cohort analysis",
+      "description": "Hazard ratio estimation of alcohol use measures against incident Type 2 and autoimmune diabetes, with diabetes cases identified by self-report and anti-GAD status.",
+      "datasets": [
+        "Nord-Trøndelag Health Survey (HUNT) surveys 1984-1986, 1995-1997, 2006-2008"
+      ],
+      "conditions": [
+        "Adults aged ≥ 20 years from Nord-Trøndelag County",
+        "Type 2 diabetes onset age ≥ 35 years, anti-GAD negative (n = 1841)",
+        "Autoimmune diabetes onset age ≥ 35 years, anti-GAD positive (n = 140)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1568085300:l1",
+      "paper_id": "openalex:W1568085300",
+      "text": "Diabetes cases were identified using self-reports",
+      "normalized_category": "self-report-outcome-ascertainment",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W1568085300:l2",
+      "paper_id": "openalex:W1568085300",
+      "text": "Autoimmune diabetes results were compatible with reduced risk but confidence intervals were wide and included null for some exposures",
+      "normalized_category": "wide-confidence-intervals-small-autoimmune-sample",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.053527Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

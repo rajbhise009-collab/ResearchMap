@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W2007144291",
+  "claims": [
+    {
+      "id": "openalex:W2007144291:c1",
+      "paper_id": "openalex:W2007144291",
+      "text": "Higher degree of adherence to the traditional Mediterranean diet was associated with lower overall cancer incidence.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2007144291:c2",
+      "paper_id": "openalex:W2007144291",
+      "text": "A two-point increase in the Mediterranean diet adherence score corresponded to a 12% reduction in cancer incidence (adjusted hazard ratio 0.88, 95% CI 0.80 to 0.95).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2007144291:c3",
+      "paper_id": "openalex:W2007144291",
+      "text": "The inverse association with Mediterranean diet adherence was exposure-dependent.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2007144291:c4",
+      "paper_id": "openalex:W2007144291",
+      "text": "The inverse association with Mediterranean diet adherence was stronger among women.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2007144291:c5",
+      "paper_id": "openalex:W2007144291",
+      "text": "The inverse association with Mediterranean diet adherence was considerably stronger than that predicted from the associations of the individual components of the diet.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2007144291:e1",
+      "claim_id": "openalex:W2007144291:c1",
+      "description": "Using proportional hazards regression with adjustment for potential confounders, a higher degree of MD adherence was associated with lower overall cancer incidence (851 incident cases among 25,623 participants over median follow-up of 7.9 years).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2007144291:e2",
+      "claim_id": "openalex:W2007144291:c2",
+      "description": "A two-point increase in the score corresponded to a 12% reduction in cancer incidence (adjusted hazard ratio, 0.88 (95% confidence interval 0.80, 0.95)).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2007144291:e3",
+      "claim_id": "openalex:W2007144291:c3",
+      "description": "The association was exposure-dependent.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2007144291:e4",
+      "claim_id": "openalex:W2007144291:c4",
+      "description": "The association was stronger among women.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2007144291:e5",
+      "claim_id": "openalex:W2007144291:c5",
+      "description": "This inverse association with MD adherence was considerably stronger than that predicted on the basis of the associations of the individual components of this diet.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2007144291:m1",
+      "paper_id": "openalex:W2007144291",
+      "name": "Prospective cohort analysis of Mediterranean diet adherence and cancer incidence",
+      "description": "Degree of traditional Mediterranean diet adherence, scored on a 10-point scale from a validated semi-quantitative food-frequency questionnaire, was related to incident cancer using proportional hazards regression with confounder adjustment.",
+      "datasets": [
+        "Greek segment of the European Prospective Investigation into Cancer and Nutrition (EPIC) cohort"
+      ],
+      "conditions": [
+        "25,623 participants (10,582 men, 15,041 women)",
+        "median follow-up of 7.9 years",
+        "188,042 total person-years",
+        "851 medically confirmed incident cancer cases"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.957243Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

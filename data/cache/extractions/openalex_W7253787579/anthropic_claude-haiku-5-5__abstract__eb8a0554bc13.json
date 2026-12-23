@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W7253787579",
+  "claims": [
+    {
+      "id": "openalex:W7253787579:c1",
+      "paper_id": "openalex:W7253787579",
+      "text": "In the deterministic setting, a perturbation analysis of the proximal gradient method yields a total gradient complexity of Õ(ε^-4) in the strongly concave case.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253787579:c2",
+      "paper_id": "openalex:W7253787579",
+      "text": "In the deterministic setting, the total gradient complexity is Õ(ε^-7) in the concave-only case.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253787579:c3",
+      "paper_id": "openalex:W7253787579",
+      "text": "In the stochastic setting, the total sample complexity is Õ(ε^-9) in the strongly concave case.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253787579:c4",
+      "paper_id": "openalex:W7253787579",
+      "text": "In the stochastic setting, the total sample complexity is Õ(ε^-14) in the concave-only case.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253787579:c5",
+      "paper_id": "openalex:W7253787579",
+      "text": "CREAM finds an approximate KKT point of the original stochastic nonconvex problem with robust constraints.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253787579:c6",
+      "paper_id": "openalex:W7253787579",
+      "text": "Replacing each nonsmooth robust constraint function by its Moreau envelope yields a smoothed problem amenable to augmented Lagrangian methods.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253787579:c7",
+      "paper_id": "openalex:W7253787579",
+      "text": "A stability property of the approximate minimax solution enables variance reduction in the stochastic setting.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7253787579:e1",
+      "claim_id": "openalex:W7253787579:c1",
+      "description": "Abstract: deterministic setting yields total gradient complexity of Õ(ε^-4) in the strongly concave case.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253787579:e2",
+      "claim_id": "openalex:W7253787579:c2",
+      "description": "Abstract: total gradient complexity of Õ(ε^-7) in the concave-only case.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253787579:e3",
+      "claim_id": "openalex:W7253787579:c3",
+      "description": "Abstract: total sample complexity becomes Õ(ε^-9) in the strongly concave case in the stochastic setting.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253787579:e4",
+      "claim_id": "openalex:W7253787579:c4",
+      "description": "Abstract: total sample complexity becomes Õ(ε^-14) in the concave-only case in the stochastic setting.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253787579:e5",
+      "claim_id": "openalex:W7253787579:c5",
+      "description": "Abstract: the smoothed problem is solved by CREAM, which finds an approximate KKT point of the original problem.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7253787579:e6",
+      "claim_id": "openalex:W7253787579:c6",
+      "description": "Abstract: each constraint function is replaced by its Moreau envelope to address nonsmoothness caused by non-unique maximizers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7253787579:e7",
+      "claim_id": "openalex:W7253787579:c7",
+      "description": "Abstract: a stability property of the approximate minimax solution enables variance reduction, yielding the stochastic sample complexities.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7253787579:m1",
+      "paper_id": "openalex:W7253787579",
+      "name": "CREAM (constrained robust envelope augmented Lagrangian method)",
+      "description": "Double-loop smoothed augmented Lagrangian method where the outer loop updates multipliers and penalty, and the inner loop combines proximal gradient with a minimax subroutine computing approximate Moreau envelopes and gradients.",
+      "datasets": [],
+      "conditions": [
+        "deterministic setting",
+        "stochastic setting",
+        "strongly concave case",
+        "concave-only case"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.684177Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

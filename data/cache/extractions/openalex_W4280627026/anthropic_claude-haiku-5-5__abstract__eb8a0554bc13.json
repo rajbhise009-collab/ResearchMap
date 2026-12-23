@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W4280627026",
+  "claims": [
+    {
+      "id": "openalex:W4280627026:c1",
+      "paper_id": "openalex:W4280627026",
+      "text": "Situational anxiety, as an emotional mechanism, explains why stereotype threat negatively influences women's opportunity evaluation.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4280627026:c2",
+      "paper_id": "openalex:W4280627026",
+      "text": "Emotional intelligence is a boundary condition that enables women to cope with stereotype threat during opportunity evaluation.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4280627026:c3",
+      "paper_id": "openalex:W4280627026",
+      "text": "The authors test their idea using a two-randomized-experiment strategy.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4280627026:c4",
+      "paper_id": "openalex:W4280627026",
+      "text": "The authors achieve external validity using a survey of female entrepreneurs.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4280627026:e1",
+      "claim_id": "openalex:W4280627026:c1",
+      "description": "Abstract: \"We find that situational anxiety, as an emotional mechanism, explains why stereotype threat negatively influences opportunity evaluation among women.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4280627026:e2",
+      "claim_id": "openalex:W4280627026:c2",
+      "description": "Abstract: \"We further unveil emotional intelligence as a boundary condition enabling women to cope with stereotype threat during opportunity evaluation.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4280627026:e3",
+      "claim_id": "openalex:W4280627026:c3",
+      "description": "Abstract: \"We test our idea using a two-randomized-experiment strategy.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4280627026:e4",
+      "claim_id": "openalex:W4280627026:c4",
+      "description": "Abstract: \"achieve external validity using a survey of female entrepreneurs.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4280627026:m1",
+      "paper_id": "openalex:W4280627026",
+      "name": "Two randomized experiments with a survey of female entrepreneurs",
+      "description": "Two randomized experiments test the effect of stereotype threat on women's opportunity evaluation through anxiety, with a survey of female entrepreneurs providing external validity.",
+      "datasets": [
+        "survey of female entrepreneurs"
+      ],
+      "conditions": [
+        "stereotype threat",
+        "situational anxiety",
+        "emotional intelligence"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.641252Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

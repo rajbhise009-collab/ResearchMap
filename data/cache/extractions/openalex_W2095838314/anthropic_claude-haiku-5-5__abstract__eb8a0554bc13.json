@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2095838314",
+  "claims": [
+    {
+      "id": "openalex:W2095838314:c1",
+      "paper_id": "openalex:W2095838314",
+      "text": "Results from 4 experiments support the mere effort account of stereotype threat performance effects.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2095838314:c2",
+      "paper_id": "openalex:W2095838314",
+      "text": "Results from 4 experiments do not support the working memory interference account of stereotype threat performance effects.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2095838314:c3",
+      "paper_id": "openalex:W2095838314",
+      "text": "The working memory interference account proposes that stereotype threat impairs performance because cognitive resources are expended on processing information associated with negative stereotypes.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2095838314:c4",
+      "paper_id": "openalex:W2095838314",
+      "text": "The mere effort account proposes that stereotype threat participants are motivated to perform well, which potentiates the prepotent response but also leads to efforts to counter it when participants recognize the response is incorrect, know the correct response, and have the opportunity to make it.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2095838314:c5",
+      "paper_id": "openalex:W2095838314",
+      "text": "The antisaccade task is used to test the working memory interference account of stereotype threat.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2095838314:e1",
+      "claim_id": "openalex:W2095838314:c1",
+      "description": "Abstract: Results from 4 experiments support the mere effort but not the working memory interference account.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2095838314:e2",
+      "claim_id": "openalex:W2095838314:c2",
+      "description": "Abstract: Results from 4 experiments support the mere effort but not the working memory interference account.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2095838314:e3",
+      "claim_id": "openalex:W2095838314:c5",
+      "description": "Abstract: The antisaccade task provides a vehicle to test this account because optimal performance requires working memory resources to inhibit the prepotent response and to generate volitional saccades.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2095838314:m1",
+      "paper_id": "openalex:W2095838314",
+      "name": "Antisaccade task",
+      "description": "Participants inhibit a look toward an irrelevant peripheral cue and generate volitional saccades to a target, used to test whether stereotype threat consumes working memory resources.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.507754Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

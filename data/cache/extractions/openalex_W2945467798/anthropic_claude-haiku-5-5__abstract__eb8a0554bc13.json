@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W2945467798",
+  "claims": [
+    {
+      "id": "openalex:W2945467798:c1",
+      "paper_id": "openalex:W2945467798",
+      "text": "Obesity frequency in the sample was 47.0%.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2945467798:c2",
+      "paper_id": "openalex:W2945467798",
+      "text": "21.5% of adolescents presented increased waist circumference.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2945467798:c3",
+      "paper_id": "openalex:W2945467798",
+      "text": "The average energy intake was 4,176 kcal/day.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2945467798:c4",
+      "paper_id": "openalex:W2945467798",
+      "text": "50.6% of energy intake was derived from ultra-processed foods.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2945467798:c5",
+      "paper_id": "openalex:W2945467798",
+      "text": "Industrial loaves/cakes had the highest caloric contribution among ultra-processed food categories at 16.2%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2945467798:c6",
+      "paper_id": "openalex:W2945467798",
+      "text": "Sweets and candy contributed 6.2% of caloric intake among ultra-processed food categories.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2945467798:c7",
+      "paper_id": "openalex:W2945467798",
+      "text": "Pastas contributed 6.0% of caloric intake among ultra-processed food categories.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2945467798:c8",
+      "paper_id": "openalex:W2945467798",
+      "text": "Sweetened drinks contributed 5.1% of caloric intake among ultra-processed food categories.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2945467798:c9",
+      "paper_id": "openalex:W2945467798",
+      "text": "No association was found between ultra-processed food consumption and anthropometric indicators.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2945467798:c10",
+      "paper_id": "openalex:W2945467798",
+      "text": "The study was a cross-sectional study with a convenience sample of 200 adolescents aged 10 to 18 from Campinas, São Paulo.",
+      "type": "method",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2945467798:e1",
+      "claim_id": "openalex:W2945467798:c1",
+      "description": "Results: The frequency of obesity was 47.0%, and 21.5% presented increased waist circumference.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2945467798:e2",
+      "claim_id": "openalex:W2945467798:c4",
+      "description": "The average energy intake was 4,176kcal/day, of which 50.6% was derived from ultra-processed foods.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2945467798:e3",
+      "claim_id": "openalex:W2945467798:c9",
+      "description": "No association was found between ultra-processed food consumption and anthropometric indicators.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2945467798:m1",
+      "paper_id": "openalex:W2945467798",
+      "name": "Cross-sectional dietary and anthropometric assessment",
+      "description": "Semiquantitative food frequency questionnaire used to estimate ultra-processed food caloric contribution, with overweight and obesity defined by BMI-for-age Z-scores and associations tested by chi-square and linear trend tests.",
+      "datasets": [
+        "Convenience sample of 200 adolescents aged 10-18 from Campinas, SP"
+      ],
+      "conditions": [
+        "Usual dietary intake assessed via semiquantitative FFQ",
+        "Overweight defined as Z-score>+1",
+        "Obesity defined as Z-score>+2",
+        "Chi-square test and linear trend test"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.816249Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

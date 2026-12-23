@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W7204482074",
+  "claims": [
+    {
+      "id": "openalex:W7204482074:c1",
+      "paper_id": "openalex:W7204482074",
+      "text": "Workload, work environment, and competence jointly explained substantial variance in employee performance (R² = .703, adjusted R² = .671, F(3, 28) = 22.045, p < .001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7204482074:c2",
+      "paper_id": "openalex:W7204482074",
+      "text": "Workload had a negative standardised effect on employee performance (b = −0.434, 95% CI [−0.811, −0.057], β = −.368, t = −2.357, p = .026).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7204482074:c3",
+      "paper_id": "openalex:W7204482074",
+      "text": "Work environment had a positive effect on employee performance (β = .287, p = .033).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7204482074:c4",
+      "paper_id": "openalex:W7204482074",
+      "text": "Competence had a positive effect on employee performance (β = .295, p < .001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7204482074:c5",
+      "paper_id": "openalex:W7204482074",
+      "text": "In error-intolerant, statutorily deadlined, audit-exposed work, quantitative workload operates as a hindrance demand that depletes rather than mobilises.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7204482074:e1",
+      "claim_id": "openalex:W7204482074:c1",
+      "description": "OLS regression showed the three predictors jointly explained substantial variance in performance, F(3, 28) = 22.045, p < .001, R² = .703, adjusted R² = .671.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7204482074:e2",
+      "claim_id": "openalex:W7204482074:c2",
+      "description": "Workload carried the largest standardised coefficient and its sign was negative (b = −0.434, 95% CI [−0.811, −0.057], β = −.368, t = −2.357, p = .026).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7204482074:e3",
+      "claim_id": "openalex:W7204482074:c3",
+      "description": "Work environment was positive (β = .287, p = .033).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7204482074:e4",
+      "claim_id": "openalex:W7204482074:c4",
+      "description": "Competence was positive (β = .295, p < .001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7204482074:e5",
+      "claim_id": "openalex:W7204482074:c5",
+      "description": "The negative estimate contradicts the challenge-demand reading common in applied research; in error-intolerant, statutorily deadlined, audit-exposed work, quantitative load operates as a hindrance demand that depletes rather than mobilises.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7204482074:m1",
+      "paper_id": "openalex:W7204482074",
+      "name": "Ordinary least squares regression on census survey",
+      "description": "OLS regression of employee performance on workload, work environment, and competence using an 18-item Likert instrument, with a census of civil-service staff.",
+      "datasets": [
+        "Census of civil-service employees of a regional financial and asset management agency in North Sumatra (n=32, complete responses)"
+      ],
+      "conditions": [
+        "18-item Likert instrument",
+        "Job Demands–Resources and Conservation of Resources theory as organising lens",
+        "Single district-level agency"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7204482074:l1",
+      "paper_id": "openalex:W7204482074",
+      "text": "Estimates are subject to the precision limits of a 32-observation design.",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.772167Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

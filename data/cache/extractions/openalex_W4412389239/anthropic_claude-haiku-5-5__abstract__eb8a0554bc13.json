@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W4412389239",
+  "claims": [
+    {
+      "id": "openalex:W4412389239:c1",
+      "paper_id": "openalex:W4412389239",
+      "text": "The informational nudge increased energy consumption in certain student accommodation.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412389239:c2",
+      "paper_id": "openalex:W4412389239",
+      "text": "The competition without prizes nudge effectively reduced energy usage.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412389239:c3",
+      "paper_id": "openalex:W4412389239",
+      "text": "The competition with prizes nudge showed no significant effect on energy consumption.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412389239:c4",
+      "paper_id": "openalex:W4412389239",
+      "text": "The study employs a quasi-experimental design across six buildings divided into four groups: Control, Information-only, Competition Without Prizes and Competition With Prizes.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4412389239:e1",
+      "claim_id": "openalex:W4412389239:c1",
+      "description": "Abstract: 'Results reveal that the informational nudge, contrary to expectations, increased energy consumption in certain accommodation, possibly due to rebound effects or moral licensing.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4412389239:e2",
+      "claim_id": "openalex:W4412389239:c2",
+      "description": "Abstract: 'the competition without prizes nudge effectively reduced energy usage, highlighting the power of intrinsic motivation and social comparison.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4412389239:e3",
+      "claim_id": "openalex:W4412389239:c3",
+      "description": "Abstract: 'the competition with prizes nudge showed no significant effect, suggesting that extrinsic rewards might undermine the intrinsic motivation to save energy.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4412389239:e4",
+      "claim_id": "openalex:W4412389239:c4",
+      "description": "Abstract: 'This study employs a quasi-experimental design across six buildings divided into four groups: Control, Information-only, Competition Without Prizes and Competition With Prizes.'",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4412389239:m1",
+      "paper_id": "openalex:W4412389239",
+      "name": "Quasi-experimental longitudinal nudge study",
+      "description": "Quasi-experimental design comparing control, informational feedback, and competition-based nudges (with and without prizes) across six student accommodation buildings, examining energy use over multiple years.",
+      "datasets": [
+        "Energy consumption records from six student accommodation buildings across multiple years"
+      ],
+      "conditions": [
+        "Control",
+        "Information-only",
+        "Competition Without Prizes",
+        "Competition With Prizes"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.264048Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

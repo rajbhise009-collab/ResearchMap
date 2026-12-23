@@ -1,0 +1,78 @@
+{
+  "paper_id": "openalex:W2093031264",
+  "claims": [
+    {
+      "id": "openalex:W2093031264:c1",
+      "paper_id": "openalex:W2093031264",
+      "text": "Women who consumed predominantly whole grain fiber (4.7 g/2,000 kcal whole grain fiber and 1.9 g/2,000 kcal refined grain fiber) had a 17% lower mortality rate than women who consumed predominantly refined grain fiber (4.5 g/2,000 kcal refined, 1.3 g/2,000 kcal whole grain)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2093031264:c2",
+      "paper_id": "openalex:W2093031264",
+      "text": "The adjusted relative risk of mortality was 0.83 (95% CI 0.73-0.94) for the whole grain fiber-predominant group compared with the refined grain fiber-predominant group",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2093031264:c3",
+      "paper_id": "openalex:W2093031264",
+      "text": "Grain fiber intake studies that do not differentiate fiber sources may be limited in their inferences about morbidity or mortality",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2093031264:c4",
+      "paper_id": "openalex:W2093031264",
+      "text": "Public health policy should differentiate whole grains from refined grains and recommend increased consumption of whole grains",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2093031264:e1",
+      "claim_id": "openalex:W2093031264:c1",
+      "description": "After multivariate adjustment in proportional hazards regression, women consuming predominantly whole grain fiber had a 17% lower mortality rate (RR=0.83, 95% CI=0.73-0.94) among 11,040 postmenopausal women followed 1986-1997 with 1,341 deaths.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2093031264:e2",
+      "claim_id": "openalex:W2093031264:c2",
+      "description": "RR=0.83, 95% CI=0.73-0.94 from proportional hazards regression in 11,040 postmenopausal women in the Iowa Women's Health Study.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2093031264:m1",
+      "paper_id": "openalex:W2093031264",
+      "name": "Prospective cohort study with proportional hazards regression",
+      "description": "Postmenopausal women matched on total grain fiber intake but differing in whole vs. refined grain fiber proportion were followed for mortality and analyzed with multivariate proportional hazards regression.",
+      "datasets": [
+        "Iowa Women's Health Study"
+      ],
+      "conditions": [
+        "11,040 postmenopausal women",
+        "baseline 1986 through 31 December 1997",
+        "1,341 deaths over 124,823 woman-years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2093031264:f1",
+      "paper_id": "openalex:W2093031264",
+      "text": "Future studies should distinguish fiber from whole vs. refined grains",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:50:59.987548Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

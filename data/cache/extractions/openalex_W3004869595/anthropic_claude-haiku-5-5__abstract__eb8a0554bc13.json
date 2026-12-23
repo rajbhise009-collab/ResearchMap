@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W3004869595",
+  "claims": [
+    {
+      "id": "openalex:W3004869595:c1",
+      "paper_id": "openalex:W3004869595",
+      "text": "Breast cancer incidence was nonsignificantly lower in the low-fat dietary intervention group during 8.5 years of intervention.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3004869595:c2",
+      "paper_id": "openalex:W3004869595",
+      "text": "Deaths as a result of breast cancer were nonsignificantly lower in the dietary intervention group during 8.5 years of intervention.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3004869595:c3",
+      "paper_id": "openalex:W3004869595",
+      "text": "Deaths after breast cancer were statistically significantly lower in the intervention group during intervention and through 16.1-year median follow-up.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3004869595:c4",
+      "paper_id": "openalex:W3004869595",
+      "text": "At 19.6-year median follow-up, deaths after breast cancer were significantly reduced in the intervention group (359 [0.12%] v 652 [0.14%]; HR 0.85; 95% CI 0.74 to 0.96; P = .01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3004869595:c5",
+      "paper_id": "openalex:W3004869595",
+      "text": "A statistically significant reduction in deaths as a result of breast cancer emerged in the intervention group (132 [0.037%] v 251 [0.047%]; HR 0.79; 95% CI 0.64 to 0.97; P = .02).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3004869595:c6",
+      "paper_id": "openalex:W3004869595",
+      "text": "Adoption of a low-fat dietary pattern with increased vegetable, fruit, and grain intake may reduce the risk of death as a result of breast cancer in postmenopausal women.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3004869595:e1",
+      "claim_id": "openalex:W3004869595:c1",
+      "description": "RESULTS: During 8.5 years of dietary intervention, breast cancer incidence and deaths as a result of breast cancer were nonsignificantly lower in the intervention group.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3004869595:e2",
+      "claim_id": "openalex:W3004869595:c2",
+      "description": "RESULTS: During 8.5 years of dietary intervention, breast cancer incidence and deaths as a result of breast cancer were nonsignificantly lower in the intervention group.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3004869595:e3",
+      "claim_id": "openalex:W3004869595:c3",
+      "description": "Deaths after breast cancer were statistically significantly lower both during intervention and through a 16.1-year (median) follow-up.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3004869595:e4",
+      "claim_id": "openalex:W3004869595:c4",
+      "description": "After a long-term, cumulative 19.6-year (median) follow-up, the significant reduction in deaths after breast cancer persists (359 [0.12%] v 652 [0.14%] deaths; HR, 0.85; 95% CI, 0.74 to 0.96; P = .01).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W3004869595:e5",
+      "claim_id": "openalex:W3004869595:c5",
+      "description": "A statistically significant reduction in deaths as a result of breast cancer emerged (132 [0.037%, annualized risk] v 251 [0.047%] deaths; HR, 0.79; 95% CI, 0.64 to 0.97; P = .02).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W3004869595:e6",
+      "claim_id": "openalex:W3004869595:c6",
+      "description": "CONCLUSION: Adoption of a low-fat dietary pattern associated with increased vegetable, fruit, and grain intake, demonstrably achievable by many, may reduce the risk of death as a result of breast cancer in postmenopausal women.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3004869595:m1",
+      "paper_id": "openalex:W3004869595",
+      "name": "WHI Dietary Modification randomized clinical trial with long-term follow-up",
+      "description": "Randomized trial assigning postmenopausal women to a low-fat dietary intervention or usual diet comparison, with central medical record review and serial National Death Index linkages for mortality outcomes.",
+      "datasets": [
+        "Women's Health Initiative Dietary Modification trial cohort (48,835 postmenopausal women aged 50-79)"
+      ],
+      "conditions": [
+        "Postmenopausal women with fat intake of at least 32% of energy and no prior breast cancer",
+        "Dietary intervention targeting 20% of energy from fat and increased vegetable, fruit, and grain intake",
+        "Median follow-up of 19.6 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.631255Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

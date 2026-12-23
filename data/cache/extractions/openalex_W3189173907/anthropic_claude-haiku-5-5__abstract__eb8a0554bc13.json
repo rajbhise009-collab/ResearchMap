@@ -1,0 +1,107 @@
+{
+  "paper_id": "openalex:W3189173907",
+  "claims": [
+    {
+      "id": "openalex:W3189173907:c1",
+      "paper_id": "openalex:W3189173907",
+      "text": "Nearly half of patients do not take their cardiovascular medications as prescribed",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3189173907:c2",
+      "paper_id": "openalex:W3189173907",
+      "text": "The PRECIS-2 tool indicated that the study protocol is very pragmatic",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3189173907:c3",
+      "paper_id": "openalex:W3189173907",
+      "text": "The PRECIS-2 tool indicated that there is variability across PRECIS-2 dimensions",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3189173907:c4",
+      "paper_id": "openalex:W3189173907",
+      "text": "The study protocol has limited power to detect some subgroup effects",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3189173907:e1",
+      "claim_id": "openalex:W3189173907:c1",
+      "description": "Abstract background: \"Nearly half of patients do not take their cardiovascular medications as prescribed, resulting in increased morbidity, mortality, and healthcare costs.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3189173907:e2",
+      "claim_id": "openalex:W3189173907:c2",
+      "description": "Abstract methods: \"The PRECIS-2 tool indicated that the study protocol is very pragmatic, although there is variability across PRECIS-2 dimensions.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3189173907:e3",
+      "claim_id": "openalex:W3189173907:c3",
+      "description": "Abstract methods: \"The PRECIS-2 tool indicated that the study protocol is very pragmatic, although there is variability across PRECIS-2 dimensions.\"",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3189173907:e4",
+      "claim_id": "openalex:W3189173907:c4",
+      "description": "Abstract discussion: \"The project has limitations including limited power to detect some subgroup effects...\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3189173907:m1",
+      "paper_id": "openalex:W3189173907",
+      "name": "NUDGE pragmatic randomized controlled trial",
+      "description": "Randomized trial of approximately 10,000 patients across three integrated health systems comparing usual care, generic nudge text reminder, optimized nudge, and optimized nudge plus AI chat bot to improve medication adherence measured by proportion of days covered.",
+      "datasets": [
+        "Pharmacy refill data across three integrated healthcare delivery systems"
+      ],
+      "conditions": [
+        "Patients taking medications for hypertension, atrial fibrillation, coronary artery disease, diabetes, or hyperlipidemia",
+        "Four study arms: usual care, generic nudge, optimized nudge, optimized nudge plus AI chat bot"
+      ]
+    },
+    {
+      "id": "openalex:W3189173907:m2",
+      "paper_id": "openalex:W3189173907",
+      "name": "Theory of mHealth, Expanded RE-AIM/PRISM, and PRECIS-2 frameworks",
+      "description": "Frameworks used for program planning, implementation, and evaluation of the trial, with focus on dissemination and cost.",
+      "datasets": [],
+      "conditions": [
+        "Planning, implementation, and evaluation phases"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3189173907:l1",
+      "paper_id": "openalex:W3189173907",
+      "text": "The project has limited power to detect some subgroup effects",
+      "normalized_category": "statistical-power-subgroup",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3189173907:l2",
+      "paper_id": "openalex:W3189173907",
+      "text": "Medication complications (bleeding) and longer-term outcomes (myocardial infarction) are limitations of the project",
+      "normalized_category": "outcome-scope-long-term-safety",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.230806Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

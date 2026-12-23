@@ -1,0 +1,134 @@
+{
+  "paper_id": "openalex:W7226692718",
+  "claims": [
+    {
+      "id": "openalex:W7226692718:c1",
+      "paper_id": "openalex:W7226692718",
+      "text": "Alcohol is best viewed as a dose-, pattern-, and host-dependent cardiovascular stressor.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7226692718:c2",
+      "paper_id": "openalex:W7226692718",
+      "text": "Uncertainty persists regarding cardiovascular risk at very low alcohol exposure levels.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7226692718:c3",
+      "paper_id": "openalex:W7226692718",
+      "text": "Acute or binge drinking, sustained heavy intake, chronic intake with episodic binges, and withdrawal produce overlapping but distinct cardiovascular phenotypes.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7226692718:c4",
+      "paper_id": "openalex:W7226692718",
+      "text": "Coronary microvascular dysfunction may represent a convergence pathway rather than an obligatory mediator of alcohol-related cardiovascular injury.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7226692718:c5",
+      "paper_id": "openalex:W7226692718",
+      "text": "Alcohol-related cardiovascular ageing is proposed as a unifying cumulative phenotype.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7226692718:c6",
+      "paper_id": "openalex:W7226692718",
+      "text": "Direct human evidence for alcohol-related cardiovascular ageing remains incomplete.",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7226692718:c7",
+      "paper_id": "openalex:W7226692718",
+      "text": "Structured exposure assessment and alcohol reduction or abstinence, when indicated, are actionable components of cardiovascular prevention and care.",
+      "type": "method",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7226692718:e1",
+      "claim_id": "openalex:W7226692718:c1",
+      "description": "Alcohol is therefore best viewed as a dose-, pattern-, and host-dependent cardiovascular stressor.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7226692718:e2",
+      "claim_id": "openalex:W7226692718:c2",
+      "description": "Uncertainty nevertheless persists at very low exposure levels and for selected coronary or all-cause outcomes.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7226692718:e3",
+      "claim_id": "openalex:W7226692718:c3",
+      "description": "Acute or binge drinking, sustained heavy intake, chronic intake with episodic binges, and withdrawal produce overlapping but distinct phenotypes, including hypertension, atrial fibrillation, ventricular arrhythmias, sudden death, alcohol-associated cardiomyopathy, heart failure, stroke, and vascular disease.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7226692718:e4",
+      "claim_id": "openalex:W7226692718:c4",
+      "description": "Coronary microvascular dysfunction may represent a convergence pathway rather than an obligatory mediator.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7226692718:e5",
+      "claim_id": "openalex:W7226692718:c5",
+      "description": "Alcohol-related cardiovascular ageing is proposed as a unifying cumulative phenotype encompassing mitochondrial dysfunction, oxidative and nitrative stress, inflammageing, senescence, impaired repair, circadian and epigenetic dysregulation, fibrosis, and ventriculo-arterial uncoupling.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7226692718:e6",
+      "claim_id": "openalex:W7226692718:c6",
+      "description": "Although direct human evidence remains incomplete.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7226692718:e7",
+      "claim_id": "openalex:W7226692718:c7",
+      "description": "Structured exposure assessment and alcohol reduction or abstinence, when indicated, are actionable components of cardiovascular prevention and care.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7226692718:m1",
+      "paper_id": "openalex:W7226692718",
+      "name": "Systems-cardiology framework",
+      "description": "A review framework integrating direct myocardial injury, electrical instability, haemodynamic and autonomic stress, microvascular dysfunction, and inter-organ signalling in alcohol-related cardiovascular disease.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7226692718:l1",
+      "paper_id": "openalex:W7226692718",
+      "text": "Direct human evidence for alcohol-related cardiovascular ageing remains incomplete.",
+      "normalized_category": "insufficient-human-evidence",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7226692718:l2",
+      "paper_id": "openalex:W7226692718",
+      "text": "Uncertainty persists at very low exposure levels and for selected coronary or all-cause outcomes.",
+      "normalized_category": "exposure-level-uncertainty",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.301965Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

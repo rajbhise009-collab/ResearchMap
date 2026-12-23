@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2135670457",
+  "claims": [
+    {
+      "id": "openalex:W2135670457:c1",
+      "paper_id": "openalex:W2135670457",
+      "text": "Light and moderate prenatal alcohol drinking in the first 3 months of pregnancy was associated with child CBCL z-scores indicative of positive behaviour over 14 years after adjusting for maternal and sociodemographic characteristics.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2135670457:c2",
+      "paper_id": "openalex:W2135670457",
+      "text": "The z-score changes associated with light and moderate prenatal alcohol exposure indicated a clinically meaningful reduction in total, internalising and externalising behavioural problems across 14 years of follow-up.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2135670457:c3",
+      "paper_id": "openalex:W2135670457",
+      "text": "The findings do not implicate light-moderate alcohol consumption in pregnancy as a risk factor in the epidemiology of child behavioural problems.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2135670457:e1",
+      "claim_id": "openalex:W2135670457:c1",
+      "description": "Longitudinal regression models of Raine Study data (2900 pregnancies; alcohol intake reported at 18 and 34 weeks) on CBCL z-scores across ages 2, 5, 8, 10 and 14, adjusted for confounders.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2135670457:e2",
+      "claim_id": "openalex:W2135670457:c2",
+      "description": "Results report changes in CBCL z-scores indicating a clinically meaningful reduction in total, internalising and externalising problems over 14 years for light and moderate drinkers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2135670457:e3",
+      "claim_id": "openalex:W2135670457:c3",
+      "description": "Conclusions state that findings do not implicate light-moderate consumption of alcohol in pregnancy as a risk factor for child behavioural problems.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2135670457:m1",
+      "paper_id": "openalex:W2135670457",
+      "name": "Western Australian Pregnancy Cohort (Raine) Study prospective follow-up",
+      "description": "Longitudinal regression of prenatal alcohol exposure on Child Behaviour Checklist z-scores and clinical cutoffs over 14 years, adjusted for confounders.",
+      "datasets": [
+        "Western Australian Pregnancy Cohort (Raine) Study, 2900 pregnancies recruited 1989-91"
+      ],
+      "conditions": [
+        "Weekly alcohol intake reported at 18 and 34 weeks of gestation",
+        "CBCL assessed at ages 2, 5, 8, 10 and 14 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.200866Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,56 @@
+{
+  "paper_id": "openalex:W2100178122",
+  "claims": [
+    {
+      "id": "openalex:W2100178122:c2",
+      "paper_id": "openalex:W2100178122",
+      "text": "Among men with diabetes at baseline, relative risk of CHD death was 1.00 (referent) for rarely/never, 1.11 for monthly, 0.67 for weekly, and 0.42 for daily alcohol consumption (95% CI 0.23 to 0.77 for daily; P for trend=0.0019).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2100178122:c3",
+      "paper_id": "openalex:W2100178122",
+      "text": "Light to moderate alcohol consumption is associated with similar risk reductions in CHD among diabetic and nondiabetic men.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2100178122:e2",
+      "claim_id": "openalex:W2100178122:c2",
+      "description": "Among men with diabetes at baseline, relative risk estimates were 1.00 (referent), 1.11, 0.67, and 0.42 (95% CI 0.23 to 0.77; P for trend=0.0019).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2100178122:e3",
+      "claim_id": "openalex:W2100178122:c3",
+      "description": "Conclusions state that light to moderate alcohol consumption is associated with similar CHD risk reductions among diabetic and nondiabetic men, based on the relative risk estimates above.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2100178122:m1",
+      "paper_id": "openalex:W2100178122",
+      "name": "Prospective cohort study within the Physicians' Health Study",
+      "description": "Men free of MI, stroke, cancer, or liver disease at baseline were followed for an average of 5.5 years for CHD-caused death, with relative risks by alcohol consumption stratified by diabetes status.",
+      "datasets": [
+        "Physicians' Health Study (87,938 US physicians, 2790 with diagnosed diabetes)"
+      ],
+      "conditions": [
+        "Followed for average 5.5 years",
+        "480,876 person-years of follow-up",
+        "850 CHD deaths (717 nondiabetic, 133 diabetic)",
+        "Adjusted for age, aspirin use, smoking, physical activity, BMI, and history of angina, hypertension, and high cholesterol"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.162098Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

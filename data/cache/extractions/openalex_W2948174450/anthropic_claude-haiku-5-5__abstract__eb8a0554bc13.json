@@ -1,0 +1,94 @@
+{
+  "paper_id": "openalex:W2948174450",
+  "claims": [
+    {
+      "id": "openalex:W2948174450:c1",
+      "paper_id": "openalex:W2948174450",
+      "text": "Participants' performance on the letter cancellation ego depletion task was affected by text manipulation (semantically meaningful vs non-meaningful sentences and words).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2948174450:c2",
+      "paper_id": "openalex:W2948174450",
+      "text": "Participants' performance on the letter cancellation ego depletion task was affected by rule complexity manipulation.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2948174450:c3",
+      "paper_id": "openalex:W2948174450",
+      "text": "There was no relation between ego depletion task performance and subsequent Stroop task performance.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2948174450:c4",
+      "paper_id": "openalex:W2948174450",
+      "text": "Stroop performance was unaffected irrespective of the difficulty of the ego depletion task.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2948174450:c5",
+      "paper_id": "openalex:W2948174450",
+      "text": "The widely used cancellation task may not be a suitable inducer of ego depletion if ego depletion is considered as a lack of inhibitory control.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2948174450:e1",
+      "claim_id": "openalex:W2948174450:c1",
+      "description": "Difficulty of the cancellation task was systematically manipulated by modifying the text from semantically meaningful to non-meaningful sentences and words (Experiment 1); participants' performance was affected by both text and rule manipulations.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2948174450:e2",
+      "claim_id": "openalex:W2948174450:c2",
+      "description": "Difficulty was manipulated by increasing ego depletion rule complexity (Experiment 2); participants' performance was affected by both text and rule manipulations.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2948174450:e3",
+      "claim_id": "openalex:W2948174450:c3",
+      "description": "There was no relation between ego depletion task performance and subsequent Stroop performance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2948174450:e4",
+      "claim_id": "openalex:W2948174450:c4",
+      "description": "Thus, irrespective of the difficulty of the ego depletion task, Stroop performance was unaffected.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2948174450:e5",
+      "claim_id": "openalex:W2948174450:c5",
+      "description": "The widely used cancellation task may not be a suitable inducer of ego depletion if ego depletion is considered as a lack of inhibitory control.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2948174450:m1",
+      "paper_id": "openalex:W2948174450",
+      "name": "Letter 'e' cancellation ego depletion task followed by Stroop task",
+      "description": "Adults (N = 523) completed the letter 'e' cancellation ego depletion task with systematically manipulated text meaningfulness (Experiment 1) and rule complexity (Experiment 2), then were tested on Stroop performance.",
+      "datasets": [],
+      "conditions": [
+        "Semantically meaningful vs non-meaningful sentences and words (text manipulation)",
+        "Increased ego depletion rule complexity (rule manipulation)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.738890Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

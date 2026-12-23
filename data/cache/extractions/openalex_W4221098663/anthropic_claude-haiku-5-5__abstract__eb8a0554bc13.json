@@ -1,0 +1,95 @@
+{
+  "paper_id": "openalex:W4221098663",
+  "claims": [
+    {
+      "id": "openalex:W4221098663:c1",
+      "paper_id": "openalex:W4221098663",
+      "text": "Manipulation checks confirmed the efficacy of the ego depletion and seductive details interventions.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4221098663:c2",
+      "paper_id": "openalex:W4221098663",
+      "text": "Learning outcome measures yielded mixed results.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4221098663:c3",
+      "paper_id": "openalex:W4221098663",
+      "text": "The seductive details effect was amplified on transfer for depleted participants.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4221098663:c4",
+      "paper_id": "openalex:W4221098663",
+      "text": "The amplified seductive details effect was not found on retention for depleted participants.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4221098663:c5",
+      "paper_id": "openalex:W4221098663",
+      "text": "Ego depletion may not always occur to an extent that significantly influences learning in learner-paced learning environments.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4221098663:e1",
+      "claim_id": "openalex:W4221098663:c1",
+      "description": "Abstract: 'Although manipulation checks confirmed the efficacy of the interventions'.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4221098663:e2",
+      "claim_id": "openalex:W4221098663:c2",
+      "description": "Abstract: 'we found mixed results in learning outcome measures, particularly in the investigation of an interaction between the seductive details effect and ego depletion'.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4221098663:e3",
+      "claim_id": "openalex:W4221098663:c3",
+      "description": "Abstract: 'we found an amplified seductive details effect on transfer but not retention for depleted participants'.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4221098663:e4",
+      "claim_id": "openalex:W4221098663:c4",
+      "description": "Abstract: 'we found an amplified seductive details effect on transfer but not retention for depleted participants'.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4221098663:e5",
+      "claim_id": "openalex:W4221098663:c5",
+      "description": "Abstract: 'These results suggest that ego depletion may not always occur to an extent that significantly influences learning in learner-paced learning environments.'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4221098663:m1",
+      "paper_id": "openalex:W4221098663",
+      "name": "Randomized controlled experiment with 2x2 between-subjects design",
+      "description": "Ego depletion and seductive details were manipulated as two between-subjects independent variables in a randomized controlled experiment measuring transfer and retention learning outcomes.",
+      "datasets": [],
+      "conditions": [
+        "ego depletion vs. non-depleted control",
+        "seductive details present vs. absent",
+        "learner-paced learning environment"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.756609Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

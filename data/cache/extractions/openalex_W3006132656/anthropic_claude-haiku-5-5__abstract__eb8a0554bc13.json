@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W3006132656",
+  "claims": [
+    {
+      "id": "openalex:W3006132656:c1",
+      "paper_id": "openalex:W3006132656",
+      "text": "No consistent ego depletion effects were observed in Study 1 (N = 125).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3006132656:c2",
+      "paper_id": "openalex:W3006132656",
+      "text": "Momentary self-control success was impaired only after setbacks (prior self-control efforts failed) in Study 1.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3006132656:c3",
+      "paper_id": "openalex:W3006132656",
+      "text": "The role of prior setbacks in impairing subsequent self-control was replicated in Study 2 (N = 205).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3006132656:c4",
+      "paper_id": "openalex:W3006132656",
+      "text": "Setbacks in self-control, not merely resisting, impair subsequent self-control efforts.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3006132656:e1",
+      "claim_id": "openalex:W3006132656:c1",
+      "description": "Abstract: No consistent ego depletion effects were observed in Study 1; ambulatory assessment data from N = 125 and 205 across two studies.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3006132656:e2",
+      "claim_id": "openalex:W3006132656:c2",
+      "description": "Abstract: momentary self-control success was only impaired after setbacks (prior self-control efforts failed).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3006132656:e3",
+      "claim_id": "openalex:W3006132656:c3",
+      "description": "Abstract: The role of prior setbacks was replicated in Study 2, highlighting the importance of setbacks in subsequent self-control efforts beyond mere resisting.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3006132656:e4",
+      "claim_id": "openalex:W3006132656:c4",
+      "description": "Abstract: setbacks in subsequent self-control efforts beyond mere resisting, based on two ambulatory assessment studies.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3006132656:m1",
+      "paper_id": "openalex:W3006132656",
+      "name": "Ambulatory assessment of ego depletion and setbacks",
+      "description": "Two ambulatory assessment studies in daily life testing whether prior self-control setbacks predict subsequent momentary self-control success.",
+      "datasets": [
+        "Study 1 ambulatory assessment sample (N = 125)",
+        "Study 2 ambulatory assessment sample (N = 205)"
+      ],
+      "conditions": [
+        "daily life setting",
+        "ambulatory assessment",
+        "comparison of ego depletion operationalizations"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3006132656:l1",
+      "paper_id": "openalex:W3006132656",
+      "text": "Prior ego depletion research relied on dual-task settings with short tasks and low ecological validity.",
+      "normalized_category": "low-ecological-validity",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3006132656:l2",
+      "paper_id": "openalex:W3006132656",
+      "text": "Prior studies on ego depletion in daily life used diverging operationalizations and yielded ambiguous results.",
+      "normalized_category": "inconsistent-operationalization",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3006132656:f1",
+      "paper_id": "openalex:W3006132656",
+      "text": "Setbacks should be incorporated in interventions targeting self-control improvements.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:02.745793Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

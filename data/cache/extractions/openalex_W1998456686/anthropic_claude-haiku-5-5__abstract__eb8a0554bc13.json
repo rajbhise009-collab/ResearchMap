@@ -1,0 +1,118 @@
+{
+  "paper_id": "openalex:W1998456686",
+  "claims": [
+    {
+      "id": "openalex:W1998456686:c1",
+      "paper_id": "openalex:W1998456686",
+      "text": "In the presence of stress, abstinence increased the risk of sickness absence compared with moderate drinking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1998456686:c2",
+      "paper_id": "openalex:W1998456686",
+      "text": "No significant relationship between excessive drinking and sickness absence was found.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1998456686:c3",
+      "paper_id": "openalex:W1998456686",
+      "text": "Stress mediated the associations between work stressors and alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1998456686:c4",
+      "paper_id": "openalex:W1998456686",
+      "text": "Stress mediated the association between work stressors and sickness absence.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1998456686:c5",
+      "paper_id": "openalex:W1998456686",
+      "text": "Work stressors also directly predicted sickness absence.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1998456686:e1",
+      "claim_id": "openalex:W1998456686:c1",
+      "description": "Regression analyses: in the presence of stress, abstinence increased the risk of sickness absence compared with moderate drinking.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1998456686:e2",
+      "claim_id": "openalex:W1998456686:c2",
+      "description": "The authors report they failed to find a significant relationship between excessive drinking and sickness absence.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1998456686:e3",
+      "claim_id": "openalex:W1998456686:c3",
+      "description": "Secondly, stress mediated the associations between stressor and alcohol consumption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1998456686:e4",
+      "claim_id": "openalex:W1998456686:c4",
+      "description": "Stress mediated the associations between stressor and sickness absence.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1998456686:e5",
+      "claim_id": "openalex:W1998456686:c5",
+      "description": "Stressors also directly predicted sickness absence.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1998456686:m1",
+      "paper_id": "openalex:W1998456686",
+      "name": "Cross-sectional survey with regression analyses",
+      "description": "Cross-sectional survey of blue-collar and white-collar workers testing an interactional model of work stressors, perceived stress, alcohol consumption and sickness absence using regression analyses.",
+      "datasets": [
+        "Blue-collar workers from two Municipal Garbage Collecting Departments and white-collar workers from a Pharmaceutical Company in the Netherlands (N = 471)"
+      ],
+      "conditions": [
+        "Covariates: type of work-site (blue- or white-collar) and smoking behaviour",
+        "Socio-demographic covariates: gender, age, education, marital status"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1998456686:l1",
+      "paper_id": "openalex:W1998456686",
+      "text": "The failure to find a significant detrimental effect of excessive drinking may have been due to use of a low threshold for excessive drinking and/or low power.",
+      "normalized_category": "low-power-and-threshold-definition",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W1998456686:l2",
+      "paper_id": "openalex:W1998456686",
+      "text": "The cross-sectional design does not allow causal relationships between the variables to be established.",
+      "normalized_category": "cross-sectional-design-causal-inference",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W1998456686:f1",
+      "paper_id": "openalex:W1998456686",
+      "text": "Prospective studies are needed to gain insight into causal relationships between the variables concerned.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.086333Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

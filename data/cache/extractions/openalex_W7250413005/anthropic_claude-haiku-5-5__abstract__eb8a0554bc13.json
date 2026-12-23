@@ -1,0 +1,148 @@
+{
+  "paper_id": "openalex:W7250413005",
+  "claims": [
+    {
+      "id": "openalex:W7250413005:c1",
+      "paper_id": "openalex:W7250413005",
+      "text": "National team players scored higher than comparison participants on passion, grit and implicit theories of intelligence.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250413005:c2",
+      "paper_id": "openalex:W7250413005",
+      "text": "Grit was the only measure for which a statistically significant group difference was detected (g = 0.46).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250413005:c3",
+      "paper_id": "openalex:W7250413005",
+      "text": "The grit group difference was not robust to Welch's correction or to adjustment for multiple comparisons.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250413005:c4",
+      "paper_id": "openalex:W7250413005",
+      "text": "Grit and implicit theories scores were strongly correlated among national players (r = .54, 95% CI [.17, .77]).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250413005:c5",
+      "paper_id": "openalex:W7250413005",
+      "text": "Grit and implicit theories scores were more weakly correlated in the comparison group (r = .14).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250413005:c6",
+      "paper_id": "openalex:W7250413005",
+      "text": "Passion showed only weak associations with grit and implicit theories among national players.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250413005:c7",
+      "paper_id": "openalex:W7250413005",
+      "text": "No differences were detected for passion or implicit theories between groups.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250413005:e1",
+      "claim_id": "openalex:W7250413005:c1",
+      "description": "The national players scored higher on all three measures, but grit was the only measure for which a statistically significant group difference was detected (g = 0.46).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250413005:e2",
+      "claim_id": "openalex:W7250413005:c2",
+      "description": "grit was the only measure for which a statistically significant group difference was detected ( g = 0.46)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250413005:e3",
+      "claim_id": "openalex:W7250413005:c3",
+      "description": "this difference was not robust to Welch's correction or to adjustment for multiple comparisons",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7250413005:e4",
+      "claim_id": "openalex:W7250413005:c4",
+      "description": "Grit and implicit theories scores were strongly correlated among national players ( r =.54, 95% CI [.17,.77])",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7250413005:e5",
+      "claim_id": "openalex:W7250413005:c5",
+      "description": "more weakly in the comparison group ( r =.14)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7250413005:e6",
+      "claim_id": "openalex:W7250413005:c6",
+      "description": "Passion showed only weak associations with grit and implicit theories among national players.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250413005:e7",
+      "claim_id": "openalex:W7250413005:c7",
+      "description": "no differences were detected for passion or implicit theories",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250413005:m1",
+      "paper_id": "openalex:W7250413005",
+      "name": "Cross-sectional group comparison with correlational analysis",
+      "description": "Questionnaires on passion, grit and implicit theories of intelligence were compared between national team football players and university students using Welch-corrected independent t-tests, Hedges' g and Pearson correlations.",
+      "datasets": [
+        "Self-reported questionnaire data from 24 Icelandic national team players and 128 comparison participants"
+      ],
+      "conditions": [
+        "Cross-sectional design",
+        "Small elite sample",
+        "Non-equivalent comparison group",
+        "No direct performance measure"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7250413005:l1",
+      "paper_id": "openalex:W7250413005",
+      "text": "Given the cross-sectional design, the small elite sample, the non-equivalent comparison group and the absence of a direct performance measure, these findings are exploratory.",
+      "normalized_category": "design-and-sample-limitations",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7250413005:l2",
+      "paper_id": "openalex:W7250413005",
+      "text": "The grit group difference was not robust to Welch's correction or to adjustment for multiple comparisons.",
+      "normalized_category": "statistical-robustness",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7250413005:f1",
+      "paper_id": "openalex:W7250413005",
+      "text": "These findings should be tested in larger, longitudinal studies of elite players.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:15.810277Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

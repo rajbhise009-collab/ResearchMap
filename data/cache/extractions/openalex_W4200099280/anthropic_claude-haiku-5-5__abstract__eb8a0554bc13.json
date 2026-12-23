@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W4200099280",
+  "claims": [
+    {
+      "id": "openalex:W4200099280:c1",
+      "paper_id": "openalex:W4200099280",
+      "text": "In almost all countries and age groups, increases in the dietary share of ultraprocessed foods were associated with increases in energy density of diets.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200099280:c2",
+      "paper_id": "openalex:W4200099280",
+      "text": "In almost all countries and age groups, increases in the dietary share of ultraprocessed foods were associated with increases in free sugars content of diets.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200099280:c3",
+      "paper_id": "openalex:W4200099280",
+      "text": "In almost all countries and age groups, increases in the dietary share of ultraprocessed foods were associated with decreases in fiber content of diets.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200099280:c4",
+      "paper_id": "openalex:W4200099280",
+      "text": "Ultraprocessed food consumption is a potential determinant of obesity in children and adolescents.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200099280:c5",
+      "paper_id": "openalex:W4200099280",
+      "text": "Ultraprocessed foods, defined by the NOVA system, ranged from 18% of total energy intake among preschool children in Colombia to 68% among adolescents in the United Kingdom.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4200099280:e1",
+      "claim_id": "openalex:W4200099280:c1",
+      "description": "Linear regression models evaluated associations between dietary share of ultraprocessed foods (country and age group-specific quintiles and a 10% share increase) and energy density of diets, using nationally representative data from 2004-2014 across eight countries.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4200099280:e2",
+      "claim_id": "openalex:W4200099280:c2",
+      "description": "Linear regression models evaluated associations between dietary share of ultraprocessed foods and free sugars content, using nationally representative data from 2004-2014.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4200099280:e3",
+      "claim_id": "openalex:W4200099280:c3",
+      "description": "Linear regression models evaluated associations between dietary share of ultraprocessed foods and fiber content, using nationally representative data from 2004-2014.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4200099280:e4",
+      "claim_id": "openalex:W4200099280:c4",
+      "description": "The authors state the findings suggest ultraprocessed food consumption is a potential determinant of obesity in children and adolescents; the association is observational.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W4200099280:e5",
+      "claim_id": "openalex:W4200099280:c5",
+      "description": "Ultraprocessed foods defined by the NOVA system ranged from 18% of total energy intake among preschool children in Colombia to 68% among adolescents in the United Kingdom.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4200099280:m1",
+      "paper_id": "openalex:W4200099280",
+      "name": "Multicountry linear regression of dietary ultraprocessed food share on nutrient profiles",
+      "description": "Linear regression models relating dietary share of NOVA-defined ultraprocessed foods to energy density, free sugars, and fiber in children and adolescents using nationally representative dietary surveys.",
+      "datasets": [
+        "Nationally representative dietary survey data from Argentina, Australia, Brazil, Chile, Colombia, Mexico, the United Kingdom, and the United States (2004-2014)"
+      ],
+      "conditions": [
+        "Country and age group-specific quintiles of ultraprocessed food share",
+        "10% share increase in ultraprocessed food share",
+        "Children and adolescents"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4200099280:f1",
+      "paper_id": "openalex:W4200099280",
+      "text": "Effective global policy action to address growing ultraprocessed food consumption and childhood obesity is urgently needed.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.889646Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

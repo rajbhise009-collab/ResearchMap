@@ -1,0 +1,61 @@
+{
+  "paper_id": "openalex:W2134461388",
+  "claims": [
+    {
+      "id": "openalex:W2134461388:c1",
+      "paper_id": "openalex:W2134461388",
+      "text": "The study tested 70 participants on a dual-task paradigm involving dissimilar self-control tasks, with a sugar-containing or artificial-sweetener drink consumed between tasks.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134461388:c2",
+      "paper_id": "openalex:W2134461388",
+      "text": "Sugar consumption does not counteract ego depletion.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134461388:c3",
+      "paper_id": "openalex:W2134461388",
+      "text": "The absence of a sugar effect on ego depletion holds even when dissimilar self-control tasks are used.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2134461388:e1",
+      "claim_id": "openalex:W2134461388:c2",
+      "description": "Results suggest that sugar consumption does not counteract ego depletion even when dissimilar self-control tasks are used.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2134461388:e2",
+      "claim_id": "openalex:W2134461388:c3",
+      "description": "Results suggest that sugar consumption does not counteract ego depletion even when dissimilar self-control tasks are used.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2134461388:m1",
+      "paper_id": "openalex:W2134461388",
+      "name": "Dual-task ego-depletion paradigm with sugar versus artificial sweetener drink",
+      "description": "Participants completed dissimilar initial and consecutive self-control tasks and consumed either a sugar-containing or artificial-sweetener drink between them.",
+      "datasets": [],
+      "conditions": [
+        "70 participants",
+        "dissimilar initial and consecutive self-control tasks",
+        "sugar-containing drink vs artificial sweetener drink"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.694590Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W1847387945",
+  "claims": [
+    {
+      "id": "openalex:W1847387945:c1",
+      "paper_id": "openalex:W1847387945",
+      "text": "Among adults with low average alcohol consumption, those who drank relatively infrequently (14 or fewer days per month) consumed more drinks during drinking days than frequent drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1847387945:c2",
+      "paper_id": "openalex:W1847387945",
+      "text": "Infrequent drinkers were more likely to exceed the US Dietary Guidelines drinking limits than frequent drinkers (41.0% versus 9.7%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1847387945:c3",
+      "paper_id": "openalex:W1847387945",
+      "text": "Infrequent drinkers had a larger proportion of drinking days that included binge drinking than frequent drinkers (13.4% versus 4.3%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1847387945:c4",
+      "paper_id": "openalex:W1847387945",
+      "text": "Infrequent drinkers had a higher prevalence of 13 of 15 risk factors assessed compared with more frequent drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1847387945:c5",
+      "paper_id": "openalex:W1847387945",
+      "text": "Findings from analyses of adults aged 40 years or older were similar to the overall findings.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1847387945:c6",
+      "paper_id": "openalex:W1847387945",
+      "text": "Confounding may contribute to favorable associations between 'moderate' average alcohol consumption and increased drinking frequency observed in non-randomized studies.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1847387945:e1",
+      "claim_id": "openalex:W1847387945:c1",
+      "description": "RESULTS: Those who drank relatively infrequently (14 or fewer days per month) consumed more during drinking days, using 2008 BRFSS data.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1847387945:e2",
+      "claim_id": "openalex:W1847387945:c2",
+      "description": "RESULTS: were more likely to exceed the US Dietary Guidelines drinking limits (41.0% versus 9.7%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1847387945:e3",
+      "claim_id": "openalex:W1847387945:c3",
+      "description": "RESULTS: had a larger proportion of drinking days that included binge drinking (13.4% versus 4.3%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1847387945:e4",
+      "claim_id": "openalex:W1847387945:c4",
+      "description": "RESULTS: Infrequent drinkers also had a higher prevalence of 13 of 15 risk factors assessed.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1847387945:e5",
+      "claim_id": "openalex:W1847387945:c5",
+      "description": "RESULTS: Findings from analyses of those aged ≥40 years were similar.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1847387945:e6",
+      "claim_id": "openalex:W1847387945:c6",
+      "description": "CONCLUSIONS: suggesting that confounding may contribute to favorable associations with 'moderate' average alcohol consumption and increased drinking frequency observed in non-randomized studies.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1847387945:m1",
+      "paper_id": "openalex:W1847387945",
+      "name": "Analysis of 2008 Behavioral Risk Factor Surveillance System (BRFSS) survey data",
+      "description": "Cross-sectional characterization of alcohol consumption characteristics and their relationship with risk factors among low-average-consumption adult drinkers, comparing infrequent and frequent drinkers.",
+      "datasets": [
+        "2008 Behavioral Risk Factor Surveillance System survey"
+      ],
+      "conditions": [
+        "adult men averaging fewer than two drinks per day",
+        "adult women averaging fewer than one drink per day",
+        "subgroup aged 40 years or older"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.059730Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

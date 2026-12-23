@@ -1,0 +1,155 @@
+{
+  "paper_id": "openalex:W2768894107",
+  "claims": [
+    {
+      "id": "openalex:W2768894107:c1",
+      "paper_id": "openalex:W2768894107",
+      "text": "Statistical fairness constraints over a small set of pre-defined groups are susceptible to fairness gerrymandering, in which a classifier appears fair on each group but violates the constraint on structured subgroups.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2768894107:c2",
+      "paper_id": "openalex:W2768894107",
+      "text": "Auditing subgroup fairness for equality of false positive rates is equivalent to weak agnostic learning.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2768894107:c3",
+      "paper_id": "openalex:W2768894107",
+      "text": "Auditing subgroup fairness for statistical parity is equivalent to weak agnostic learning.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2768894107:c4",
+      "paper_id": "openalex:W2768894107",
+      "text": "Auditing subgroup fairness is computationally hard in the worst case, even for simple structured subclasses.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2768894107:c5",
+      "paper_id": "openalex:W2768894107",
+      "text": "The first proposed algorithm provably converges to the best fair classifier in a polynomial number of steps, given agnostic learning oracles.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2768894107:c6",
+      "paper_id": "openalex:W2768894107",
+      "text": "The second proposed algorithm provably converges asymptotically to the best fair classifier, given agnostic learning oracles.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2768894107:c7",
+      "paper_id": "openalex:W2768894107",
+      "text": "The simpler algorithm, implemented with linear regression as a heuristic oracle, can effectively audit and learn fair classifiers on real datasets.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2768894107:e1",
+      "claim_id": "openalex:W2768894107:c1",
+      "description": "Abstract: statistical definitions fix a small collection of pre-defined groups; constraints of this form are susceptible to intentional or inadvertent fairness gerrymandering.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2768894107:e2",
+      "claim_id": "openalex:W2768894107:c2",
+      "description": "Abstract: We prove that the computational problem of auditing subgroup fairness for equality of false positive rates ... is equivalent to the problem of weak agnostic learning.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2768894107:e3",
+      "claim_id": "openalex:W2768894107:c3",
+      "description": "Abstract: We prove that the computational problem of auditing subgroup fairness for ... statistical parity is equivalent to the problem of weak agnostic learning.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2768894107:e4",
+      "claim_id": "openalex:W2768894107:c4",
+      "description": "Abstract: which means it is computationally hard in the worst case, even for simple structured subclasses.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2768894107:e5",
+      "claim_id": "openalex:W2768894107:c5",
+      "description": "Abstract: Our first algorithm provably converges in a polynomial number of steps.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2768894107:e6",
+      "claim_id": "openalex:W2768894107:c6",
+      "description": "Abstract: Our second algorithm enjoys only provably asymptotic convergence, but has the merit of simplicity and faster per-step computation.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2768894107:e7",
+      "claim_id": "openalex:W2768894107:c7",
+      "description": "Abstract: We implement the simpler algorithm using linear regression as a heuristic oracle, and show that we can effectively both audit and learn fair classifiers on real datasets.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2768894107:m1",
+      "paper_id": "openalex:W2768894107",
+      "name": "Subgroup fairness as a two-player zero-sum game between Learner and Auditor",
+      "description": "Formulates subgroup fairness constraints over exponentially or infinitely many structured subgroups as a zero-sum game solved by two algorithms that use agnostic learning oracles.",
+      "datasets": [],
+      "conditions": [
+        "access to oracles that solve the agnostic learning problem"
+      ]
+    },
+    {
+      "id": "openalex:W2768894107:m2",
+      "paper_id": "openalex:W2768894107",
+      "name": "Simpler subgroup fairness algorithm with linear regression heuristic oracle",
+      "description": "Implements the asymptotically convergent algorithm using linear regression as a heuristic oracle to audit and learn fair classifiers.",
+      "datasets": [
+        "real datasets (unspecified in abstract)"
+      ],
+      "conditions": [
+        "linear regression used as heuristic oracle rather than exact agnostic learner"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2768894107:l1",
+      "paper_id": "openalex:W2768894107",
+      "text": "The second algorithm enjoys only provably asymptotic convergence.",
+      "normalized_category": "asymptotic-convergence-only",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2768894107:l2",
+      "paper_id": "openalex:W2768894107",
+      "text": "Auditing subgroup fairness is computationally hard in the worst case, even for simple structured subclasses.",
+      "normalized_category": "computational-hardness",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2768894107:l3",
+      "paper_id": "openalex:W2768894107",
+      "text": "Statistical fairness definitions over pre-defined groups are susceptible to fairness gerrymandering.",
+      "normalized_category": "gerrymandering-vulnerability",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.062764Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

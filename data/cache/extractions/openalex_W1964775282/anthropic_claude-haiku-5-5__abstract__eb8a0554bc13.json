@@ -1,0 +1,56 @@
+{
+  "paper_id": "openalex:W1964775282",
+  "claims": [
+    {
+      "id": "openalex:W1964775282:c1",
+      "paper_id": "openalex:W1964775282",
+      "text": "Results using an alternative measure of math identification (intention to major in math or a math-related discipline) were not supportive of predictions arising from stereotype threat theory.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964775282:c2",
+      "paper_id": "openalex:W1964775282",
+      "text": "Stereotype threat theory findings from laboratory settings may not generalize to real-world testing environments.",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1964775282:e1",
+      "claim_id": "openalex:W1964775282:c1",
+      "description": "Abstract: 'Results using this alternative measure of identification were not supportive of predictions arising from stereotype threat theory, reinforcing Cullen et al.'s call for caution in generalizing stereotype threat theory lab findings to real-world testing environments.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1964775282:e2",
+      "claim_id": "openalex:W1964775282:c2",
+      "description": "Abstract: 'reinforcing Cullen et al.'s call for caution in generalizing stereotype threat theory lab findings to real-world testing environments.'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1964775282:m1",
+      "paper_id": "openalex:W1964775282",
+      "name": "Pattern-of-relationships modeling of SAT math vs. English grades by gender and math identification",
+      "description": "Develops models of expected relationships between SAT math scores and English grades for math-identified and non-math-identified men and women under stereotype threat, using an alternative identification measure based on intended math major.",
+      "datasets": [
+        "Scholastic Assessment Test (SAT) math scores",
+        "English grades"
+      ],
+      "conditions": [
+        "math-identified vs non-math-identified students",
+        "men and women",
+        "high school students' intention to major in math or math-related discipline"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.452068Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,132 @@
+{
+  "paper_id": "openalex:W7122754257",
+  "claims": [
+    {
+      "id": "openalex:W7122754257:c1",
+      "paper_id": "openalex:W7122754257",
+      "text": "A U-shaped association was observed between after-school social media use and adolescent well-being.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7122754257:c2",
+      "paper_id": "openalex:W7122754257",
+      "text": "Compared with moderate users, girls in grades 7-9 with the highest after-school social media use had greater odds of low well-being (OR 3.13, 95% CI 2.88-3.39).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7122754257:c3",
+      "paper_id": "openalex:W7122754257",
+      "text": "Compared with moderate users, boys in grades 7-9 with the highest after-school social media use had greater odds of low well-being (OR 2.25, 95% CI 1.86-2.72).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7122754257:c4",
+      "paper_id": "openalex:W7122754257",
+      "text": "Nonusers in grades 10-12 girls had higher odds of low well-being compared with moderate users (OR 1.79, 95% CI 1.41-2.27).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7122754257:c5",
+      "paper_id": "openalex:W7122754257",
+      "text": "Nonusers in grades 10-12 boys had higher odds of low well-being compared with moderate users (OR 3.00, 95% CI 2.01-4.46).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7122754257:c6",
+      "paper_id": "openalex:W7122754257",
+      "text": "The observed patterns of association were consistent across survey years and robust to sensitivity analyses.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7122754257:c7",
+      "paper_id": "openalex:W7122754257",
+      "text": "Heavy social media use was associated with poorer well-being, and abstinence sometimes coincided with less favorable outcomes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7122754257:e1",
+      "claim_id": "openalex:W7122754257:c1",
+      "description": "Results: A U-shaped association was observed between after-school social media use and well-being.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7122754257:e2",
+      "claim_id": "openalex:W7122754257:c2",
+      "description": "Girls grades 7-9, highest vs moderate use: OR 3.13 [95% CI, 2.88-3.39].",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7122754257:e3",
+      "claim_id": "openalex:W7122754257:c3",
+      "description": "Boys grades 7-9, highest vs moderate use: OR 2.25 [95% CI, 1.86-2.72].",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7122754257:e4",
+      "claim_id": "openalex:W7122754257:c4",
+      "description": "Girls grades 10-12, nonusers: OR 1.79 [95% CI, 1.41-2.27].",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7122754257:e5",
+      "claim_id": "openalex:W7122754257:c5",
+      "description": "Boys grades 10-12, nonusers: OR 3.00 [95% CI, 2.01-4.46].",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7122754257:e6",
+      "claim_id": "openalex:W7122754257:c6",
+      "description": "These patterns were consistent across survey years and robust to sensitivity analyses.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7122754257:e7",
+      "claim_id": "openalex:W7122754257:c7",
+      "description": "While heavy use was associated with poorer well-being and abstinence sometimes coincided with less favorable outcomes, these findings are observational.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7122754257:m1",
+      "paper_id": "openalex:W7122754257",
+      "name": "Longitudinal cohort analysis with mixed-effects logistic models",
+      "description": "Mixed-effects logistic models stratified by sex and adjusted for demographic covariates, modeled within a repeated cross-sectional framework using annual school-based surveys.",
+      "datasets": [
+        "Australian student cohort, grades 4-12, 2019-2022 (100 991 adolescents, 173 533 observations)"
+      ],
+      "conditions": [
+        "After-school social media use categorized as none, moderate (>0 to <12.5 h/wk), or highest (≥12.5 h/wk)",
+        "Well-being dichotomized as high vs low across 8 validated indicators"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7122754257:l1",
+      "paper_id": "openalex:W7122754257",
+      "text": "These findings are observational and should be interpreted cautiously.",
+      "normalized_category": "observational-design",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.281815Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

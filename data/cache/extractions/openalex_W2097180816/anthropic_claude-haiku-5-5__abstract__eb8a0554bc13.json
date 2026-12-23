@@ -1,0 +1,133 @@
+{
+  "paper_id": "openalex:W2097180816",
+  "claims": [
+    {
+      "id": "openalex:W2097180816:c1",
+      "paper_id": "openalex:W2097180816",
+      "text": "Light to moderate alcohol consumption has a U-shaped association with risk of ischemic stroke among older adults.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097180816:c2",
+      "paper_id": "openalex:W2097180816",
+      "text": "Consumers of 1 to 6 drinks per week had modestly lower risk of ischemic stroke (RR 0.75, 95% CI 0.53 to 1.06) compared with long-term abstainers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097180816:c3",
+      "paper_id": "openalex:W2097180816",
+      "text": "The trend test for the association of alcohol consumption with ischemic stroke risk was not statistically significant (P quadratic trend 0.06).",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097180816:c4",
+      "paper_id": "openalex:W2097180816",
+      "text": "ApoE genotype appeared to modify the alcohol-ischemic stroke relationship, with generally lower risk among drinkers than abstainers in apoE4-negative participants.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097180816:c5",
+      "paper_id": "openalex:W2097180816",
+      "text": "Among apoE4-positive participants, drinkers had higher risk of ischemic stroke than abstainers.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097180816:c6",
+      "paper_id": "openalex:W2097180816",
+      "text": "Candidate mediators among lipid, inflammatory, and prothrombotic factors could not be identified.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2097180816:e1",
+      "claim_id": "openalex:W2097180816:c1",
+      "description": "Multivariate relative risks vs long-term abstainers were 0.85, 0.75, 0.82, and 1.03 across consumption categories (<1, 1-6, 7-13, >=14 drinks/week), P quadratic trend 0.06, among 434 incident ischemic stroke cases over 9.2 years.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2097180816:e2",
+      "claim_id": "openalex:W2097180816:c2",
+      "description": "Reported RR 0.75 (95% CI, 0.53 to 1.06) for 1 to 6 drinks per week versus long-term abstainers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2097180816:e3",
+      "claim_id": "openalex:W2097180816:c3",
+      "description": "P quadratic trend 0.06 reported for the alcohol-stroke association; CIs for all categories include 1.0.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2097180816:e4",
+      "claim_id": "openalex:W2097180816:c4",
+      "description": "ApoE genotype interaction P 0.08; generally lower risks among drinkers than abstainers in apoE4-negative participants.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2097180816:e5",
+      "claim_id": "openalex:W2097180816:c5",
+      "description": "Higher risks among drinkers than abstainers among apoE4-positive participants; authors state even moderate intake may be associated with increased risk in this subgroup.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2097180816:e6",
+      "claim_id": "openalex:W2097180816:c6",
+      "description": "Paper states: 'We could not identify candidate mediators among lipid, inflammatory, and prothrombotic factors.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2097180816:m1",
+      "paper_id": "openalex:W2097180816",
+      "name": "Prospective cohort analysis of alcohol consumption and ischemic stroke",
+      "description": "Multivariate relative risks of incident ischemic stroke by weekly alcohol consumption category in the Cardiovascular Health Study, with apoE genotype stratification and mediator analysis.",
+      "datasets": [
+        "Cardiovascular Health Study"
+      ],
+      "conditions": [
+        "Participants free of cardiovascular disease at baseline",
+        "Average follow-up 9.2 years",
+        "Yearly self-reported alcohol consumption"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2097180816:l1",
+      "paper_id": "openalex:W2097180816",
+      "text": "The association between alcohol and ischemic stroke was not statistically significant across categories (P quadratic trend 0.06; all 95% CIs include 1.0 except none), so the U-shape is not firmly established.",
+      "normalized_category": "statistical-power-and-significance",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2097180816:l2",
+      "paper_id": "openalex:W2097180816",
+      "text": "Mediating factors could not be identified among lipid, inflammatory, and prothrombotic factors.",
+      "normalized_category": "unexplained-mechanism",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2097180816:l3",
+      "paper_id": "openalex:W2097180816",
+      "text": "The apoE genotype interaction was not statistically strong (P interaction 0.08).",
+      "normalized_category": "weak-effect-modification-evidence",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.158798Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

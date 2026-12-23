@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W7252473596",
+  "claims": [
+    {
+      "id": "openalex:W7252473596:c1",
+      "paper_id": "openalex:W7252473596",
+      "text": "Higher UPF intake is associated with higher adiposity factor scores in the highest versus lowest UPF quartile (β=0.128; 95% CI 0.015 to 0.240).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252473596:c2",
+      "paper_id": "openalex:W7252473596",
+      "text": "Higher UPF intake is associated with lower muscularity factor scores in the highest versus lowest UPF quartile (β=−0.153; 95% CI −0.259 to −0.047).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252473596:c3",
+      "paper_id": "openalex:W7252473596",
+      "text": "Significant trends across UPF quartiles were observed for both adiposity and muscularity phenotypes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252473596:c4",
+      "paper_id": "openalex:W7252473596",
+      "text": "Higher UPF intake is associated with a higher Adiposity–Muscularity Imbalance (AMI) score (β=0.369; 95% CI 0.135 to 0.603).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252473596:c5",
+      "paper_id": "openalex:W7252473596",
+      "text": "In sensitivity analyses without BMI adjustment, the adiposity association persisted.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252473596:c6",
+      "paper_id": "openalex:W7252473596",
+      "text": "In sensitivity analyses without BMI adjustment, the muscularity association was no longer significant.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252473596:c7",
+      "paper_id": "openalex:W7252473596",
+      "text": "Exploratory factor analysis of visceral fat, body fat percentage, waist-to-height ratio, skeletal muscle index, and handgrip strength identified latent adiposity and muscularity phenotypes explaining 91.26% of the variance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252473596:c8",
+      "paper_id": "openalex:W7252473596",
+      "text": "Multidimensional phenotypes may provide a useful framework for evaluating body composition profiles in relation to UPF intake.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252473596:e1",
+      "claim_id": "openalex:W7252473596:c1",
+      "description": "Compared with the lowest quartile, participants in the highest UPF quartile had higher adiposity scores (β= 0.128; 95% CI, 0.015 to 0.240).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252473596:e2",
+      "claim_id": "openalex:W7252473596:c2",
+      "description": "Participants in the highest UPF quartile had lower muscularity scores (β= −0.153; 95% CI, −0.259 to −0.047).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252473596:e3",
+      "claim_id": "openalex:W7252473596:c3",
+      "description": "Significant trends across quartiles for both phenotypes were reported.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252473596:e4",
+      "claim_id": "openalex:W7252473596:c4",
+      "description": "Higher UPF intake was associated with a higher AMI score (β= 0.369; 95% CI, 0.135 to 0.603).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252473596:e5",
+      "claim_id": "openalex:W7252473596:c5",
+      "description": "In sensitivity analyses without BMI adjustment, the adiposity association persisted.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252473596:e6",
+      "claim_id": "openalex:W7252473596:c6",
+      "description": "In sensitivity analyses without BMI adjustment, the muscularity association was no longer significant.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252473596:e7",
+      "claim_id": "openalex:W7252473596:c7",
+      "description": "Exploratory factor analysis identified latent phenotypes explaining 91.26% of the variance.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252473596:m1",
+      "paper_id": "openalex:W7252473596",
+      "name": "Cross-sectional exploratory factor analysis with multivariable linear regression across UPF quartiles",
+      "description": "Latent adiposity and muscularity phenotypes were derived by exploratory factor analysis of body composition measures and related to UPF intake quartiles via multivariable linear regression, with an AMI score as the factor-score difference.",
+      "datasets": [
+        "416 university students aged 18–35 years, two non-consecutive 24-h dietary recalls"
+      ],
+      "conditions": [
+        "UPF intake expressed as percentage of total energy from NOVA group 4 foods",
+        "BMI-adjusted and unadjusted sensitivity analyses"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252473596:l1",
+      "paper_id": "openalex:W7252473596",
+      "text": "Sensitivity analysis without BMI adjustment showed the muscularity association was no longer significant.",
+      "normalized_category": "confounding-by-bmi-adjustment",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:26.025299Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

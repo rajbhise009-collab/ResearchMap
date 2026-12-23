@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W7166137976",
+  "claims": [
+    {
+      "id": "openalex:W7166137976:c1",
+      "paper_id": "openalex:W7166137976",
+      "text": "Parents' perceptions of their adolescents' digital media use were not statistically significantly related to the child's internalized feelings.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7166137976:c2",
+      "paper_id": "openalex:W7166137976",
+      "text": "There was no statistical evidence for a relationship between children's digital media use and their internalized feelings.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7166137976:c3",
+      "paper_id": "openalex:W7166137976",
+      "text": "There was statistical evidence that sleep is associated with the impact on internalized feelings in adolescents with ADHD.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7166137976:e1",
+      "claim_id": "openalex:W7166137976:c1",
+      "description": "Regression analyses showed that parents' perceptions of their children's digital media use were not statistically significantly related with their child's internalized feelings.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7166137976:e2",
+      "claim_id": "openalex:W7166137976:c2",
+      "description": "Moreover, there was no statistical evidence for a relationship between children's digital media use and their internalized feelings.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7166137976:e3",
+      "claim_id": "openalex:W7166137976:c3",
+      "description": "However, there was statistical evidence associated with sleep and the impact it has on internalized feelings.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7166137976:m1",
+      "paper_id": "openalex:W7166137976",
+      "name": "Parent-reported survey with regression analysis",
+      "description": "Parents of adolescents diagnosed with ADHD, recruited via Prolific, reported on sleep behavior and digital media use, and regression analyses assessed associations with child internalized feelings, framed by dopaminergic dysregulation theory.",
+      "datasets": [
+        "Parent survey data from Prolific (N = 79)"
+      ],
+      "conditions": [
+        "Adolescents aged 13–18 diagnosed with ADHD",
+        "Parent-reported perceptions of sleep and digital media use"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.288344Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

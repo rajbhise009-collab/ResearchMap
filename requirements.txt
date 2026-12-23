@@ -7,6 +7,7 @@ psycopg[binary]>=3.2.0
 pgvector>=0.3.0
 numpy>=1.26
 httpx>=0.27.0
+anthropic>=2.23.0   # optional Haiku extraction provider (RESEARCHMAP_ANTHROPIC_KEY); imported lazily
 python-dotenv>=1.0.1
 tenacity>=9.0.0
 pytest>=8.3.0

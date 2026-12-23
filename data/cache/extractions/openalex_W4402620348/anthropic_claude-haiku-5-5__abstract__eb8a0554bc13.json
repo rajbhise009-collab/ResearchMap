@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W4402620348",
+  "claims": [
+    {
+      "id": "openalex:W4402620348:c1",
+      "paper_id": "openalex:W4402620348",
+      "text": "Symptoms of addiction to ultra-processed foods mediate the association between perceived stress during the COVID-19 pandemic and emotional eating behaviour.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402620348:c2",
+      "paper_id": "openalex:W4402620348",
+      "text": "Approximately 61% of the influence of perceived stress on emotional eating during the pandemic was explained by symptoms of UPF addiction.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402620348:c3",
+      "paper_id": "openalex:W4402620348",
+      "text": "Addressing symptoms of UPF addiction could be pivotal in public health strategies aimed at promoting healthy eating habits among distressed undergraduate students in the post-COVID-19 era.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4402620348:e1",
+      "claim_id": "openalex:W4402620348:c1",
+      "description": "Mediation analysis among 368 undergraduate Brazilian students (cross-sectional online study, May to November 2021) revealed a significant indirect effect of perceived stress on emotional eating via food addiction symptoms.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4402620348:e2",
+      "claim_id": "openalex:W4402620348:c2",
+      "description": "Results reported that 61% of the influence of perceived stress on emotional eating during the pandemic was explained by symptoms of UPF addiction.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4402620348:e3",
+      "claim_id": "openalex:W4402620348:c3",
+      "description": "Conclusion states that findings suggest addressing UPF addiction symptoms could be pivotal in public health strategies for distressed undergraduate students in the post-COVID-19 era.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4402620348:m1",
+      "paper_id": "openalex:W4402620348",
+      "name": "Cross-sectional online mediation analysis",
+      "description": "Cross-sectional online survey using validated scales (Coronavirus Stress Measure, Modified Yale Food Addiction Scale 2.0, Emotional Eating Questionnaire) with mediation analysis to test whether UPF addiction symptoms mediate stress-emotional eating links.",
+      "datasets": [
+        "Survey responses from 368 undergraduate Brazilian students"
+      ],
+      "conditions": [
+        "COVID-19 pandemic period, data collected May to November 2021"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.979276Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

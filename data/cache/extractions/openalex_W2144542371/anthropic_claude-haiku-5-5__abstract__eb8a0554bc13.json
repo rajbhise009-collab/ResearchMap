@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W2144542371",
+  "claims": [
+    {
+      "id": "openalex:W2144542371:c1",
+      "paper_id": "openalex:W2144542371",
+      "text": "In females, the velocity of force production within the first milliseconds of the contraction decreased when the negative stereotype was induced.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2144542371:c2",
+      "paper_id": "openalex:W2144542371",
+      "text": "In females, maximal force did not change when the negative stereotype was induced.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2144542371:c3",
+      "paper_id": "openalex:W2144542371",
+      "text": "In males, stereotype induction increased maximal force.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2144542371:c4",
+      "paper_id": "openalex:W2144542371",
+      "text": "Stereotype threat may impair motor skills in the absence of explicit monitoring processes, by influencing the planning stage of force production.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2144542371:e1",
+      "claim_id": "openalex:W2144542371:c1",
+      "description": "Results showed that the velocity of force production within the first milliseconds of the contraction decreased in females when the negative stereotype was induced, whereas maximal force did not change.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2144542371:e2",
+      "claim_id": "openalex:W2144542371:c2",
+      "description": "Results showed that the velocity of force production within the first milliseconds of the contraction decreased in females when the negative stereotype was induced, whereas maximal force did not change.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2144542371:e3",
+      "claim_id": "openalex:W2144542371:c3",
+      "description": "In males, the stereotype induction only increased maximal force.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2144542371:e4",
+      "claim_id": "openalex:W2144542371:c4",
+      "description": "These findings suggest that stereotype threat may impair motor skills in the absence of explicit monitoring processes, by influencing the planning stage of force production.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2144542371:m1",
+      "paper_id": "openalex:W2144542371",
+      "name": "Maximum voluntary contraction strength task under stereotype manipulation",
+      "description": "Forty females and males performed maximum voluntary contractions under stereotypical or nullified-stereotype conditions, with force production velocity and maximal force measured.",
+      "datasets": [],
+      "conditions": [
+        "stereotypical condition",
+        "nullified-stereotype condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.543376Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

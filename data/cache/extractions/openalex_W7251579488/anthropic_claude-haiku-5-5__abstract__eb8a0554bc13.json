@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W7251579488",
+  "claims": [
+    {
+      "id": "openalex:W7251579488:c1",
+      "paper_id": "openalex:W7251579488",
+      "text": "The selected Indonesian legal and governance instruments provide relatively strong coverage of transparency, data governance, fairness, and human oversight.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251579488:c2",
+      "paper_id": "openalex:W7251579488",
+      "text": "The selected instruments do not fully integrate transparency, data governance, fairness, and human oversight with Sharia accountability in pre-contractual algorithmic decision-making.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251579488:c3",
+      "paper_id": "openalex:W7251579488",
+      "text": "The regulatory and normative divergence is conceptualized as the Sharia Algorithmic Governance Gap.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251579488:c4",
+      "paper_id": "openalex:W7251579488",
+      "text": "The study normatively constructs the Sharia Algorithmic Governance Framework (SAGF) comprising data legitimacy, transparency, explainability, algorithmic fairness, human oversight, contestability, and Sharia accountability.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251579488:c5",
+      "paper_id": "openalex:W7251579488",
+      "text": "The study employs normative legal research combined with directed qualitative content analysis, comparing six instruments across seven analytical dimensions using an ordinal coding scheme.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7251579488:e1",
+      "claim_id": "openalex:W7251579488:c1",
+      "description": "The analysis shows that the selected instruments provide relatively strong coverage of transparency, data governance, fairness, and human oversight.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7251579488:e2",
+      "claim_id": "openalex:W7251579488:c2",
+      "description": "...but do not fully integrate these dimensions with Sharia accountability in pre-contractual algorithmic decision-making.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7251579488:e3",
+      "claim_id": "openalex:W7251579488:c3",
+      "description": "This regulatory and normative divergence is conceptualized as the Sharia Algorithmic Governance Gap.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7251579488:e4",
+      "claim_id": "openalex:W7251579488:c4",
+      "description": "Building on these findings, the study normatively constructs the Sharia Algorithmic Governance Framework (SAGF), comprising seven elements.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7251579488:e5",
+      "claim_id": "openalex:W7251579488:c5",
+      "description": "The study employs normative legal research using statutory, conceptual, and Sharia normative approaches, combined with directed qualitative content analysis; six instruments are compared through seven predetermined dimensions using an ordinal coding scheme.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7251579488:m1",
+      "paper_id": "openalex:W7251579488",
+      "name": "Normative legal research with directed qualitative content analysis",
+      "description": "Compares six selected Indonesian legal and governance instruments across seven predetermined analytical dimensions using an ordinal coding scheme, under statutory, conceptual, and Sharia normative approaches.",
+      "datasets": [
+        "Six selected legal and governance instruments on algorithmic credit scoring in Indonesia"
+      ],
+      "conditions": [
+        "Seven predetermined analytical dimensions",
+        "Ordinal coding scheme",
+        "Statutory, conceptual, and Sharia normative approaches"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7251579488:l1",
+      "paper_id": "openalex:W7251579488",
+      "text": "The SAGF is proposed as a conceptual legal framework rather than an empirically validated governance model.",
+      "normalized_category": "no-empirical-validation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7251579488:l2",
+      "paper_id": "openalex:W7251579488",
+      "text": "Algorithmic credit scoring raises concerns about bias, decision opacity, data inaccuracy, and limited correction mechanisms.",
+      "normalized_category": "algorithmic-bias-and-opacity",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.094861Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

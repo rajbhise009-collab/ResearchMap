@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W4318678064",
+  "claims": [
+    {
+      "id": "openalex:W4318678064:c1",
+      "paper_id": "openalex:W4318678064",
+      "text": "Every 10 percentage point increment in UPF consumption was associated with increased incidence of overall cancer (HR 1.02; 95% CI 1.01-1.04).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4318678064:c2",
+      "paper_id": "openalex:W4318678064",
+      "text": "Every 10 percentage point increment in UPF consumption was associated with increased incidence of ovarian cancer (HR 1.19; 95% CI 1.08-1.30).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4318678064:c3",
+      "paper_id": "openalex:W4318678064",
+      "text": "Every 10 percentage point increment in UPF consumption was associated with increased overall cancer mortality (HR 1.06; 95% CI 1.03-1.09).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4318678064:c4",
+      "paper_id": "openalex:W4318678064",
+      "text": "Every 10 percentage point increment in UPF consumption was associated with increased ovarian cancer mortality (HR 1.30; 95% CI 1.13-1.50).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4318678064:c5",
+      "paper_id": "openalex:W4318678064",
+      "text": "Every 10 percentage point increment in UPF consumption was associated with increased breast cancer mortality (HR 1.16; 95% CI 1.02-1.32).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4318678064:c6",
+      "paper_id": "openalex:W4318678064",
+      "text": "The mean UPF consumption in the total diet was 22.9% (SD 13.3%) among UK Biobank participants.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4318678064:e1",
+      "claim_id": "openalex:W4318678064:c1",
+      "description": "Abstract Findings: every 10 percentage points increment in UPF consumption associated with overall incidence HR 1.02 (1.01-1.04) in a prospective Cox analysis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4318678064:e2",
+      "claim_id": "openalex:W4318678064:c2",
+      "description": "Abstract Findings: ovarian cancer incidence HR 1.19 (1.08-1.30) per 10 percentage point increment in UPF consumption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4318678064:e3",
+      "claim_id": "openalex:W4318678064:c3",
+      "description": "Abstract Findings: overall cancer-related mortality HR 1.06 (1.03-1.09) per 10 percentage point increment in UPF consumption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4318678064:e4",
+      "claim_id": "openalex:W4318678064:c4",
+      "description": "Abstract Findings: ovarian cancer-related mortality HR 1.30 (1.13-1.50) per 10 percentage point increment in UPF consumption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4318678064:e5",
+      "claim_id": "openalex:W4318678064:c5",
+      "description": "Abstract Findings: breast cancer-related mortality HR 1.16 (1.02-1.32) per 10 percentage point increment in UPF consumption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4318678064:e6",
+      "claim_id": "openalex:W4318678064:c6",
+      "description": "Abstract Findings: the mean UPF consumption was 22.9% (SD 13.3%) in the total diet.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4318678064:m1",
+      "paper_id": "openalex:W4318678064",
+      "name": "Prospective cohort analysis with multivariable Cox proportional hazards models",
+      "description": "UK Biobank participants' UPF consumption, classified by the NOVA system from 24-h dietary recalls, was related to subsequent cancer incidence and mortality using adjusted Cox models.",
+      "datasets": [
+        "UK Biobank"
+      ],
+      "conditions": [
+        "Adults aged 40-69 years who completed 24-h dietary recalls between 2009 and 2012 (N = 197426)",
+        "Followed up until Jan 31, 2021 (median 9.8 years)",
+        "Adjusted for socio-demographics, smoking, physical activity, BMI, alcohol and total energy intake",
+        "Exposure expressed as percentage of total food intake (g/day)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.655534Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

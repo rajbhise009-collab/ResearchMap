@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W4221004260",
+  "claims": [
+    {
+      "id": "openalex:W4221004260:c1",
+      "paper_id": "openalex:W4221004260",
+      "text": "Students' self-perceived math anxiety decreased significantly in the MAGMA intervention group compared to control counterparts",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4221004260:c2",
+      "paper_id": "openalex:W4221004260",
+      "text": "Female students showed considerable anxiety reduction under the MAGMA intervention",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4221004260:c3",
+      "paper_id": "openalex:W4221004260",
+      "text": "No differences were found in final exam scores between the intervention and control groups",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4221004260:c4",
+      "paper_id": "openalex:W4221004260",
+      "text": "A combined mindfulness and growth mindset intervention (MAGMA) was effective in reducing math anxiety in a semester-long statistics course in a preliminary pilot study",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4221004260:e1",
+      "claim_id": "openalex:W4221004260:c1",
+      "description": "Results indicate that overall, students' self-perceived math anxiety decreased significantly compared to their control counterparts.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4221004260:e2",
+      "claim_id": "openalex:W4221004260:c2",
+      "description": "Furthermore, considerable anxiety reduction was found for female students.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4221004260:e3",
+      "claim_id": "openalex:W4221004260:c3",
+      "description": "However, no differences were found for final exam scores between the intervention and control group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4221004260:e4",
+      "claim_id": "openalex:W4221004260:c4",
+      "description": "Findings from preliminary research suggest that a combined mindfulness and growth mindset intervention ... was effective in reducing math anxiety in students in a semester-long statistics course.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4221004260:m1",
+      "paper_id": "openalex:W4221004260",
+      "name": "MAGMA (Mindfulness and Growth Mindset Approach)",
+      "description": "A combined mindfulness and growth mindset classroom intervention designed to address anticipation and execution math anxiety, evaluated against a control group across various STEM-related courses and instructors.",
+      "datasets": [
+        "Students in various STEM-related courses at a community college"
+      ],
+      "conditions": [
+        "Intervention vs. control group",
+        "Different instructors",
+        "Replication of pilot study in a semester-long statistics course"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.715877Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

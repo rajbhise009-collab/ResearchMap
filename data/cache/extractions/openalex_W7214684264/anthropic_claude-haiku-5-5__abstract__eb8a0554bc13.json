@@ -1,0 +1,151 @@
+{
+  "paper_id": "openalex:W7214684264",
+  "claims": [
+    {
+      "id": "openalex:W7214684264:c1",
+      "paper_id": "openalex:W7214684264",
+      "text": "Pooled adjusted odds ratio for the association between screen-based digital media use and anxiety was 1.40 (95% CI 1.26-1.54).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7214684264:c2",
+      "paper_id": "openalex:W7214684264",
+      "text": "Heterogeneity across the primary adjusted dataset was I2 = 51.7%.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7214684264:c3",
+      "paper_id": "openalex:W7214684264",
+      "text": "Screen type significantly moderated the association between screen use and anxiety after Holm correction.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7214684264:c4",
+      "paper_id": "openalex:W7214684264",
+      "text": "In the dose-response analysis of seven independent studies, the linear component of the association was significant (p = 0.039).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7214684264:c5",
+      "paper_id": "openalex:W7214684264",
+      "text": "Nonlinearity in the dose-response association was not supported (p = 0.132; wild-cluster p = 0.163).",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7214684264:c6",
+      "paper_id": "openalex:W7214684264",
+      "text": "Greater screen exposure was associated with higher odds of anxiety, supporting a graded pattern without a discrete threshold.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7214684264:c7",
+      "paper_id": "openalex:W7214684264",
+      "text": "The exposure-response gradient should be interpreted as an association rather than evidence that greater screen use causes anxiety, since reverse and reciprocal pathways remain possible.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7214684264:e1",
+      "claim_id": "openalex:W7214684264:c1",
+      "description": "Primary adjusted dataset included 79 odds-ratio effects from 17 independent studies (pooled OR 1.40, 95% CI 1.26-1.54; I2 = 51.7%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7214684264:e2",
+      "claim_id": "openalex:W7214684264:c2",
+      "description": "Primary adjusted dataset included 79 odds-ratio effects from 17 independent studies (pooled OR 1.40, 95% CI 1.26-1.54; I2 = 51.7%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7214684264:e3",
+      "claim_id": "openalex:W7214684264:c3",
+      "description": "Screen type significantly moderated the association after Holm correction.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7214684264:e4",
+      "claim_id": "openalex:W7214684264:c4",
+      "description": "The dose-response analysis included seven independent studies; the linear component was significant (p = 0.039).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7214684264:e5",
+      "claim_id": "openalex:W7214684264:c5",
+      "description": "Nonlinearity was not supported (p = 0.132; wild-cluster p = 0.163).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7214684264:e6",
+      "claim_id": "openalex:W7214684264:c6",
+      "description": "Greater screen exposure was associated with higher odds of anxiety, supporting a graded pattern without a discrete threshold.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7214684264:e7",
+      "claim_id": "openalex:W7214684264:c7",
+      "description": "Because the evidence was predominantly observational and cross-sectional, the gradient should be interpreted as an association rather than evidence of causation; reverse and reciprocal pathways remain possible.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7214684264:m1",
+      "paper_id": "openalex:W7214684264",
+      "name": "Systematic review with three-level random-effects meta-analysis and restricted cubic splines",
+      "description": "Synthesis of observational studies of screen exposure and anxiety outcomes using three-level random-effects meta-analysis and restricted cubic splines for dose-response.",
+      "datasets": [
+        "PubMed/MEDLINE",
+        "Web of Science Core Collection",
+        "Scopus",
+        "CNKI"
+      ],
+      "conditions": [
+        "Participants aged 6-19 years",
+        "Time- or frequency-based screen exposure",
+        "Anxiety-specific outcomes",
+        "Study quality assessed with AHRQ checklist or Newcastle-Ottawa Scale"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7214684264:l1",
+      "paper_id": "openalex:W7214684264",
+      "text": "Evidence was predominantly observational and cross-sectional.",
+      "normalized_category": "observational-cross-sectional-design",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7214684264:l2",
+      "paper_id": "openalex:W7214684264",
+      "text": "Dose-response data were limited.",
+      "normalized_category": "limited-dose-response-data",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7214684264:l3",
+      "paper_id": "openalex:W7214684264",
+      "text": "This review was not registered.",
+      "normalized_category": "no-protocol-registration",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.291525Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

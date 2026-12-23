@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W3159073714",
+  "claims": [
+    {
+      "id": "openalex:W3159073714:c1",
+      "paper_id": "openalex:W3159073714",
+      "text": "Fixed mindset beliefs that intelligence is fixed-at-birth are linked to dropout from engineering studies.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3159073714:c2",
+      "paper_id": "openalex:W3159073714",
+      "text": "Growth mindset beliefs that intelligence can be improved with effort make students more likely to persist when confronting difficulties.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3159073714:c3",
+      "paper_id": "openalex:W3159073714",
+      "text": "The systematic review of fifteen included studies shows a variation in effectiveness among growth mindset interventions for engineering students.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3159073714:e1",
+      "claim_id": "openalex:W3159073714:c1",
+      "description": "Abstract: 'Dropout from engineering studies has been linked to fixed mindset beliefs of intelligence as fixed-at-birth that make students more likely to disengage when facing new challenges.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3159073714:e2",
+      "claim_id": "openalex:W3159073714:c2",
+      "description": "Abstract: 'growth mindset beliefs that intelligence can be improved with effort make students more likely to persist when confronting difficulties.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3159073714:e3",
+      "claim_id": "openalex:W3159073714:c3",
+      "description": "Abstract: 'The results show a variation in effectiveness among the fifteen included studies.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3159073714:m1",
+      "paper_id": "openalex:W3159073714",
+      "name": "Systematic literature review",
+      "description": "Systematic review of engineering, education and psychology databases on growth mindset interventions for engineering students, comparing interventions by geographical location, type, mindset assessment methodology, other topics, and effectiveness.",
+      "datasets": [
+        "engineering, education and psychology databases"
+      ],
+      "conditions": [
+        "fifteen included studies"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T14:08:23.935703Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

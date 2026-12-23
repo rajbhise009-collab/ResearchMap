@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W1962164844",
+  "claims": [
+    {
+      "id": "openalex:W1962164844:c1",
+      "paper_id": "openalex:W1962164844",
+      "text": "Repeated acts of self-control in each trial of the Accumulation task progressively reduced capuchins' self-control capacity within each session, as predicted by the Strength Model.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1962164844:c2",
+      "paper_id": "openalex:W1962164844",
+      "text": "Experiencing a reduction in energy level (testing before versus after the daily meal) did not decrease performance in the subsequent Accumulation task.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1962164844:c3",
+      "paper_id": "openalex:W1962164844",
+      "text": "Taking part in a highly demanding cognitive task did not decrease performance in the subsequent Accumulation task.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1962164844:e1",
+      "claim_id": "openalex:W1962164844:c1",
+      "description": "Repeated acts of self-control in each trial of the Accumulation task progressively reduced this capacity within each session, as predicted by the Strength Model.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1962164844:e2",
+      "claim_id": "openalex:W1962164844:c2",
+      "description": "Neither experiencing a reduction in energy level nor taking part in a highly demanding cognitive task decreased performance in the subsequent Accumulation task.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1962164844:e3",
+      "claim_id": "openalex:W1962164844:c3",
+      "description": "Neither experiencing a reduction in energy level nor taking part in a highly demanding cognitive task decreased performance in the subsequent Accumulation task.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1962164844:m1",
+      "paper_id": "openalex:W1962164844",
+      "name": "Accumulation task",
+      "description": "Food items are accumulated within an individual's reach for as long as the subject refrains from taking them, measuring self-control in five tufted capuchin monkeys.",
+      "datasets": [],
+      "conditions": [
+        "Energy Depletion Experiment: testing before versus after daily meal",
+        "Cognitive Depletion Experiment: testing after two tasks with different cognitive complexity levels",
+        "Repeated trials within and across consecutive sessions"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1962164844:l1",
+      "paper_id": "openalex:W1962164844",
+      "text": "Methodological issues potentially affecting the lack of depletion effects in capuchins are discussed.",
+      "normalized_category": "methodological-issues-null-depletion-effects",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W1962164844:l2",
+      "paper_id": "openalex:W1962164844",
+      "text": "Study was conducted with only five tufted capuchin monkeys.",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.677721Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

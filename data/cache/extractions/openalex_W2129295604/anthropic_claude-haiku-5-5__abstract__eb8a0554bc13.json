@@ -1,0 +1,86 @@
+{
+  "paper_id": "openalex:W2129295604",
+  "claims": [
+    {
+      "id": "openalex:W2129295604:c1",
+      "paper_id": "openalex:W2129295604",
+      "text": "A two point increase in Mediterranean diet adherence score is significantly associated with reduced overall mortality (pooled relative risk 0.91, 95% CI 0.89 to 0.94).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2129295604:c2",
+      "paper_id": "openalex:W2129295604",
+      "text": "Greater adherence to a Mediterranean diet is associated with reduced cardiovascular mortality (pooled relative risk 0.91, 95% CI 0.87 to 0.95).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2129295604:c3",
+      "paper_id": "openalex:W2129295604",
+      "text": "Greater adherence to a Mediterranean diet is associated with reduced incidence of or mortality from cancer (pooled relative risk 0.94, 95% CI 0.92 to 0.96).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2129295604:c4",
+      "paper_id": "openalex:W2129295604",
+      "text": "Greater adherence to a Mediterranean diet is associated with reduced incidence of Parkinson's disease and Alzheimer's disease (pooled relative risk 0.87, 95% CI 0.80 to 0.96).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2129295604:e1",
+      "claim_id": "openalex:W2129295604:c1",
+      "description": "Cumulative analysis among eight cohorts (514,816 subjects and 33,576 deaths) evaluating overall mortality: pooled relative risk 0.91 (0.89 to 0.94) per two point increase in adherence score.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2129295604:e2",
+      "claim_id": "openalex:W2129295604:c2",
+      "description": "Analyses showed a beneficial role for greater adherence on cardiovascular mortality (pooled relative risk 0.91, 0.87 to 0.95).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2129295604:e3",
+      "claim_id": "openalex:W2129295604:c3",
+      "description": "Analyses showed a beneficial role for greater adherence on incidence of or mortality from cancer (0.94, 0.92 to 0.96).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2129295604:e4",
+      "claim_id": "openalex:W2129295604:c4",
+      "description": "Analyses showed a beneficial role for greater adherence on incidence of Parkinson's disease and Alzheimer's disease (0.87, 0.80 to 0.96).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2129295604:m1",
+      "paper_id": "openalex:W2129295604",
+      "name": "Meta-analysis of prospective cohort studies",
+      "description": "Systematic review and meta-analysis of 12 prospective cohort studies relating adherence to a Mediterranean diet to mortality and chronic disease incidence in primary prevention.",
+      "datasets": [
+        "PubMed",
+        "Embase",
+        "Web of Science",
+        "Cochrane Central Register of Controlled Trials"
+      ],
+      "conditions": [
+        "Publications from 1966 to 30 June 2008",
+        "English and non-English publications",
+        "12 studies with 1,574,299 subjects followed three to 18 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.002572Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

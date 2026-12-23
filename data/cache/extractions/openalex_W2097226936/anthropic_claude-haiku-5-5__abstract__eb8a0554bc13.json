@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W2097226936",
+  "claims": [
+    {
+      "id": "openalex:W2097226936:c1",
+      "paper_id": "openalex:W2097226936",
+      "text": "Increasing PUFA consumption in place of SFA reduces CHD events in RCTs",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097226936:c2",
+      "paper_id": "openalex:W2097226936",
+      "text": "The overall pooled risk reduction from increased PUFA in place of SFA was 19% (RR = 0.81, 95% CI 0.70-0.95, p = 0.008)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097226936:c3",
+      "paper_id": "openalex:W2097226936",
+      "text": "Each 5% energy increase in PUFA was associated with 10% reduced CHD risk (RR = 0.90, 95% CI 0.83-0.97)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097226936:c4",
+      "paper_id": "openalex:W2097226936",
+      "text": "Study duration was an independent determinant of risk reduction in meta-regression (p = 0.017), with longer studies showing greater benefits",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097226936:c5",
+      "paper_id": "openalex:W2097226936",
+      "text": "No statistical heterogeneity was observed across included trials (Q-statistic p = 0.13; I2 = 37%)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097226936:c6",
+      "paper_id": "openalex:W2097226936",
+      "text": "A shift toward greater population PUFA consumption in place of SFA would significantly reduce rates of CHD",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2097226936:e1",
+      "claim_id": "openalex:W2097226936:c1",
+      "description": "Eight RCTs totaling 13,614 participants with 1,042 CHD events; PUFA 14.9% energy vs 5.0% energy in controls",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2097226936:e2",
+      "claim_id": "openalex:W2097226936:c2",
+      "description": "Overall pooled RR = 0.81, 95% CI 0.70-0.95, p = 0.008 from inverse-variance-weighted random effects meta-analysis",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2097226936:e3",
+      "claim_id": "openalex:W2097226936:c3",
+      "description": "Dose-response estimate: RR = 0.90, 95% CI 0.83-0.97 per 5% energy of increased PUFA",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2097226936:e4",
+      "claim_id": "openalex:W2097226936:c4",
+      "description": "Meta-regression identified study duration as independent determinant of risk reduction (p = 0.017)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2097226936:e5",
+      "claim_id": "openalex:W2097226936:c5",
+      "description": "Q-statistic p = 0.13; I2 = 37%",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2097226936:m1",
+      "paper_id": "openalex:W2097226936",
+      "name": "Systematic review and inverse-variance-weighted random effects meta-analysis of RCTs",
+      "description": "Systematic search of databases through June 2009 and grey literature to pool RCTs of increased PUFA replacing SFA on CHD endpoints.",
+      "datasets": [
+        "Eight RCTs from 346 identified abstracts, 13,614 participants, 1,042 CHD events"
+      ],
+      "conditions": [
+        "Increased PUFA for at least 1 year without major concomitant interventions",
+        "Appropriate control group",
+        "Reported incidence of CHD (MI and/or cardiac death)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2097226936:l1",
+      "paper_id": "openalex:W2097226936",
+      "text": "Only eight trials met inclusion criteria, a small number of studies with a limited pooled sample",
+      "normalized_category": "small-number-of-included-studies",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2097226936:l2",
+      "paper_id": "openalex:W2097226936",
+      "text": "Absence of strong supporting evidence from RCTs of clinical CHD events for reduced SFA consumption in prior guidelines",
+      "normalized_category": "insufficient-prior-rct-evidence",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.595866Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

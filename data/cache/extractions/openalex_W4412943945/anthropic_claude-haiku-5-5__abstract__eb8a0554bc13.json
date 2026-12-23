@@ -1,0 +1,161 @@
+{
+  "paper_id": "openalex:W4412943945",
+  "claims": [
+    {
+      "id": "openalex:W4412943945:c1",
+      "paper_id": "openalex:W4412943945",
+      "text": "Reviewed evidence reveals substantial heterogeneity in health outcomes across UPF subtypes",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412943945:c2",
+      "paper_id": "openalex:W4412943945",
+      "text": "Sugar-sweetened beverages are consistently associated with adverse health outcomes",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412943945:c3",
+      "paper_id": "openalex:W4412943945",
+      "text": "Fortified cereals demonstrate neutral or protective health effects",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412943945:c4",
+      "paper_id": "openalex:W4412943945",
+      "text": "Certain dairy products demonstrate neutral or protective health effects",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412943945:c5",
+      "paper_id": "openalex:W4412943945",
+      "text": "The binary NOVA classification fails to account for nutritional composition",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412943945:c6",
+      "paper_id": "openalex:W4412943945",
+      "text": "The binary NOVA classification fails to account for fortification benefits",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412943945:c7",
+      "paper_id": "openalex:W4412943945",
+      "text": "The binary NOVA classification fails to account for cultural food traditions",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412943945:c8",
+      "paper_id": "openalex:W4412943945",
+      "text": "NOVA categorisation of UPFs is inconsistent across different contexts",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412943945:c9",
+      "paper_id": "openalex:W4412943945",
+      "text": "Experimental design flaws in UPF research conflate processing with other dietary factors",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412943945:c10",
+      "paper_id": "openalex:W4412943945",
+      "text": "Wholesale reduction of UPFs could increase environmental resource demands",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4412943945:e1",
+      "claim_id": "openalex:W4412943945:c1",
+      "description": "A review of evidence revealed substantial heterogeneity in health outcomes across UPF subtypes (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4412943945:e2",
+      "claim_id": "openalex:W4412943945:c2",
+      "description": "Products like sugar-sweetened beverages consistently associated with adverse outcomes (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4412943945:e3",
+      "claim_id": "openalex:W4412943945:c3",
+      "description": "Fortified cereals and certain dairy products demonstrate neutral or protective effects (abstract).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4412943945:e4",
+      "claim_id": "openalex:W4412943945:c4",
+      "description": "Fortified cereals and certain dairy products demonstrate neutral or protective effects (abstract).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4412943945:m1",
+      "paper_id": "openalex:W4412943945",
+      "name": "Critical narrative review of UPF evidence",
+      "description": "The paper reviews existing evidence on health outcomes of ultra-processed food subtypes and critically examines the NOVA classification system.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4412943945:l1",
+      "paper_id": "openalex:W4412943945",
+      "text": "Inadequate dietary assessment tools in UPF research",
+      "normalized_category": "dietary-assessment-measurement",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W4412943945:l2",
+      "paper_id": "openalex:W4412943945",
+      "text": "Selective reporting of negative findings in UPF research",
+      "normalized_category": "selective-reporting",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W4412943945:l3",
+      "paper_id": "openalex:W4412943945",
+      "text": "Experimental design flaws that conflate processing with other dietary factors",
+      "normalized_category": "confounding-by-design",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W4412943945:l4",
+      "paper_id": "openalex:W4412943945",
+      "text": "Binary NOVA classification oversimplifies food categories by ignoring nutritional composition, fortification, and cultural traditions",
+      "normalized_category": "binary-classification-oversimplification",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4412943945:f1",
+      "paper_id": "openalex:W4412943945",
+      "text": "Develop more nuanced food classification systems that integrate processing methods with nutritional quality to inform public health strategies",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.991058Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W3173704106",
+  "claims": [
+    {
+      "id": "openalex:W3173704106:c1",
+      "paper_id": "openalex:W3173704106",
+      "text": "Information nudges combining energy saving tips with an online energy service platform providing electricity consumption information were evaluated for effects on household electricity consumption in a randomized field experiment in Finland.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3173704106:c2",
+      "paper_id": "openalex:W3173704106",
+      "text": "Households with access to usage feedback and versatile energy saving tips (without social norm comparisons) reduced their electricity consumption around 10% in wintertime.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3173704106:c3",
+      "paper_id": "openalex:W3173704106",
+      "text": "Treatment effects of the information nudges showed high seasonal variation within the groups who were registered users of the online energy service platform.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3173704106:c4",
+      "paper_id": "openalex:W3173704106",
+      "text": "Peer comparisons (social norm) were tested as a means to influence households' electricity consumption.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3173704106:c5",
+      "paper_id": "openalex:W3173704106",
+      "text": "The results imply challenges in encouraging energy saving behavior among households less interested in following their electricity consumption.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3173704106:e1",
+      "claim_id": "openalex:W3173704106:c1",
+      "description": "This opt-in experiment was conducted in Finland. Information was administered via monthly email newsletters and an online energy service platform.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3173704106:e2",
+      "claim_id": "openalex:W3173704106:c2",
+      "description": "Those with access to usage feedback and versatile energy savings tips (without the social norm comparisons) reduced their electricity consumption around 10% in wintertime.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3173704106:e3",
+      "claim_id": "openalex:W3173704106:c3",
+      "description": "The results show a high seasonal variation in the treatment effects within the groups who were registered users of the online energy service platform.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3173704106:e4",
+      "claim_id": "openalex:W3173704106:c4",
+      "description": "The aim is to find out whether peer comparisons (i.e., social norm) influence households' electricity consumption.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3173704106:e5",
+      "claim_id": "openalex:W3173704106:c5",
+      "description": "The results imply challenges in encouraging energy saving behavior among households less interested in following their electricity consumption.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3173704106:m1",
+      "paper_id": "openalex:W3173704106",
+      "name": "Randomized field experiment with opt-in households",
+      "description": "An opt-in randomized field experiment in Finland delivering energy saving tips and consumption feedback via monthly email newsletters and an online energy service platform to measure effects on residential electricity use.",
+      "datasets": [
+        "Household residential electricity consumption data from Finland"
+      ],
+      "conditions": [
+        "Opt-in participation",
+        "Monthly email newsletters",
+        "Online energy service platform access for registered users",
+        "Wintertime and seasonal comparison"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3173704106:l1",
+      "paper_id": "openalex:W3173704106",
+      "text": "The effectiveness of information nudges varies depending on information content, delivery mode and study area, and the sample is opt-in, with treatment effects showing high seasonal variation within registered platform users.",
+      "normalized_category": "opt-in-sample-and-seasonal-variation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3173704106:l2",
+      "paper_id": "openalex:W3173704106",
+      "text": "Challenges remain in encouraging energy saving behavior among households less interested in following their electricity consumption.",
+      "normalized_category": "low-engagement-households",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.229254Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

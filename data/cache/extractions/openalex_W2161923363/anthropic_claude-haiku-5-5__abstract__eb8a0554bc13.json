@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W2161923363",
+  "claims": [
+    {
+      "id": "openalex:W2161923363:c1",
+      "paper_id": "openalex:W2161923363",
+      "text": "Stereotype threat is the risk of confirming, as self-characteristic, a negative stereotype about one's group.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2161923363:c2",
+      "paper_id": "openalex:W2161923363",
+      "text": "Black participants underperformed relative to White participants on a difficult verbal test in the ability-diagnostic condition, with Scholastic Aptitude Tests controlled.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2161923363:c3",
+      "paper_id": "openalex:W2161923363",
+      "text": "Black participants did not underperform relative to White participants on the difficult verbal test in the nondiagnostic condition.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2161923363:c4",
+      "paper_id": "openalex:W2161923363",
+      "text": "Ability-diagnosticity cognitively activated the racial stereotype in participants.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2161923363:c5",
+      "paper_id": "openalex:W2161923363",
+      "text": "Participants were motivated not to conform to the racial stereotype or to be judged by it under ability-diagnostic conditions.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2161923363:c6",
+      "paper_id": "openalex:W2161923363",
+      "text": "Mere salience of the stereotype could impair Black participants' performance even when the test was not ability diagnostic.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2161923363:e1",
+      "claim_id": "openalex:W2161923363:c1",
+      "description": "Stereotype threat is being at risk of confirming, as self-characteristic, a negative stereotype about one's group (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2161923363:e2",
+      "claim_id": "openalex:W2161923363:c2",
+      "description": "Studies 1 and 2 : Blacks underperformed in relation to Whites in the ability-diagnostic condition (with Scholastic Aptitude Tests controlled) (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2161923363:e3",
+      "claim_id": "openalex:W2161923363:c3",
+      "description": "Blacks underperformed in relation to Whites in the ability-diagnostic condition but not in the nondiagnostic condition (abstract, Studies 1 and 2).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2161923363:e4",
+      "claim_id": "openalex:W2161923363:c4",
+      "description": "Study 3 validated that ability-diagnosticity cognitively activated the racial stereotype in these participants (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2161923363:e5",
+      "claim_id": "openalex:W2161923363:c5",
+      "description": "Study 3 showed participants were motivated not to conform to the stereotype or to be judged by it (abstract).",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W2161923363:e6",
+      "claim_id": "openalex:W2161923363:c6",
+      "description": "Study 4 showed that mere salience of the stereotype could impair Blacks' performance even when the test was not ability diagnostic (abstract).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2161923363:m1",
+      "paper_id": "openalex:W2161923363",
+      "name": "Ability-diagnosticity manipulation of a difficult verbal test with Black and White participants",
+      "description": "Participants took a difficult verbal test under ostensibly ability-diagnostic versus nondiagnostic framing, with Scholastic Aptitude Tests controlled, to vary stereotype vulnerability.",
+      "datasets": [],
+      "conditions": [
+        "ability-diagnostic",
+        "nondiagnostic",
+        "Scholastic Aptitude Tests controlled"
+      ]
+    },
+    {
+      "id": "openalex:W2161923363:m2",
+      "paper_id": "openalex:W2161923363",
+      "name": "Stereotype salience manipulation on a verbal test",
+      "description": "Stereotype salience was manipulated in a test that was not ability diagnostic to examine its effect on Black participants' performance.",
+      "datasets": [],
+      "conditions": [
+        "stereotype salience",
+        "nondiagnostic test"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.554513Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

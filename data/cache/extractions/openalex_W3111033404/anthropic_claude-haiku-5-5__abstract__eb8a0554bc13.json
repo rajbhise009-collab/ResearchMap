@@ -1,0 +1,54 @@
+{
+  "paper_id": "openalex:W3111033404",
+  "claims": [
+    {
+      "id": "openalex:W3111033404:c1",
+      "paper_id": "openalex:W3111033404",
+      "text": "87.1% of administrative staff at Universiti Teknologi MARA Cawangan Selangor were satisfied with working from home.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3111033404:c2",
+      "paper_id": "openalex:W3111033404",
+      "text": "Work performance, measured through the availability of ICT peripherals, was 53.7% among the surveyed employees working from home.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3111033404:e1",
+      "claim_id": "openalex:W3111033404:c1",
+      "description": "The findings indicated that 87.1% were satisfied with working from home (survey of 503 administrative staff, 80.9% response).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3111033404:e2",
+      "claim_id": "openalex:W3111033404:c2",
+      "description": "The work performance, measured through the availability of ICT peripherals, showed a dismaying 53.7%.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3111033404:m1",
+      "paper_id": "openalex:W3111033404",
+      "name": "Employee survey on working from home",
+      "description": "Survey of 503 administrative staff (80.9% response) at UiTM Cawangan Selangor measuring job satisfaction and performance while working from home during the pandemic lockdown.",
+      "datasets": [
+        "Survey responses from 503 administrative staff at Universiti Teknologi MARA Cawangan Selangor, Malaysia"
+      ],
+      "conditions": [
+        "Working from home during the pandemic lockdown",
+        "Performance measured by availability of ICT peripherals"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.378261Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

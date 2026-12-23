@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W7242354488",
+  "claims": [
+    {
+      "id": "openalex:W7242354488:c1",
+      "paper_id": "openalex:W7242354488",
+      "text": "Doomscrolling has a weak negative correlation with mental health literacy among emerging adults in Indonesia (ρ = −.137).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242354488:c2",
+      "paper_id": "openalex:W7242354488",
+      "text": "The relationship between doomscrolling and mental health literacy is statistically nonsignificant (p = .131).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242354488:c3",
+      "paper_id": "openalex:W7242354488",
+      "text": "The hypothesis that doomscrolling is related to mental health literacy was not supported.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7242354488:e1",
+      "claim_id": "openalex:W7242354488:c1",
+      "description": "Spearman's rank correlation performed on 122 participants with complete scores yielded ρ = −.137.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242354488:e2",
+      "claim_id": "openalex:W7242354488:c2",
+      "description": "Spearman's rank correlation between doomscrolling and MHL was nonsignificant, p = .131.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242354488:e3",
+      "claim_id": "openalex:W7242354488:c3",
+      "description": "The results indicated a weak negative but statistically nonsignificant relationship, so the hypothesis was not supported.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7242354488:m1",
+      "paper_id": "openalex:W7242354488",
+      "name": "Quantitative correlational design with Spearman's rank correlation",
+      "description": "A quantitative correlational study analyzed in Jamovi using Spearman's rank correlation between doomscrolling and mental health literacy.",
+      "datasets": [
+        "Survey data from 131 social media users aged 18–26 in Indonesia, recruited via purposive sampling; 122 with complete scores analyzed"
+      ],
+      "conditions": [
+        "Purposive sampling",
+        "Emerging adults aged 18–26",
+        "Indonesia",
+        "Analysis performed on participants with complete scores"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.305440Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

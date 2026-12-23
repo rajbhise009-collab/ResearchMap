@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2082757616",
+  "claims": [
+    {
+      "id": "openalex:W2082757616:c1",
+      "paper_id": "openalex:W2082757616",
+      "text": "Among HIV-infected men, hazardous drinking was associated with a higher prevalence of cardiovascular disease compared with infrequent and moderate drinking (OR = 1.43, 95% CI 1.05 to 1.94).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082757616:c2",
+      "paper_id": "openalex:W2082757616",
+      "text": "Among HIV-infected men, alcohol abuse and dependence was associated with a higher prevalence of cardiovascular disease compared with infrequent and moderate drinking (OR = 1.55, 95% CI 1.07 to 2.23).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082757616:c3",
+      "paper_id": "openalex:W2082757616",
+      "text": "Among HIV-uninfected men, past drinkers had a higher prevalence of cardiovascular disease (OR = 1.30, 95% CI 1.01 to 1.67).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082757616:c4",
+      "paper_id": "openalex:W2082757616",
+      "text": "Traditional cardiovascular risk factors were associated with cardiovascular disease in both HIV-infected and HIV-uninfected men.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082757616:c5",
+      "paper_id": "openalex:W2082757616",
+      "text": "Kidney disease was associated with cardiovascular disease in both HIV-infected and HIV-uninfected men.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082757616:c6",
+      "paper_id": "openalex:W2082757616",
+      "text": "Among HIV-infected men, the associations of hazardous drinking and alcohol abuse and dependence with cardiovascular disease persisted after adjustment for traditional cardiovascular risk factors, antiretroviral therapy, and CD4 count.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2082757616:e1",
+      "claim_id": "openalex:W2082757616:c1",
+      "description": "Hazardous drinking [OR = 1.43, 95% confidence interval (CI) = 1.05 to 1.94] was associated with a higher prevalence of CVD among HIV-infected men compared with infrequent and moderate drinking.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2082757616:e2",
+      "claim_id": "openalex:W2082757616:c2",
+      "description": "Alcohol abuse and dependence (OR = 1.55, 95% CI = 1.07 to 2.23) was associated with a higher prevalence of CVD among HIV-infected men.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2082757616:e3",
+      "claim_id": "openalex:W2082757616:c3",
+      "description": "Among HIV-uninfected men, past drinkers had a higher prevalence of CVD (OR = 1.30, 95% CI = 1.01 to 1.67).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2082757616:e4",
+      "claim_id": "openalex:W2082757616:c4",
+      "description": "For HIV-infected and HIV-uninfected men, traditional risk factors and kidney disease were associated with CVD.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2082757616:e5",
+      "claim_id": "openalex:W2082757616:c5",
+      "description": "For HIV-infected and HIV-uninfected men, traditional risk factors and kidney disease were associated with CVD.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2082757616:e6",
+      "claim_id": "openalex:W2082757616:c6",
+      "description": "Among HIV-infected men, hazardous drinking and alcohol abuse and dependence were associated with a higher prevalence of CVD even after adjusting for traditional CVD risk factors, antiretroviral therapy, and CD4 count.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2082757616:m1",
+      "paper_id": "openalex:W2082757616",
+      "name": "Cross-sectional logistic regression analysis of alcohol consumption and prevalent CVD",
+      "description": "Cross-sectional analysis of Veterans Aging Cohort Study data using logistic regression to estimate odds ratios for the association between alcohol consumption categories and prevalent cardiovascular disease, using established alcohol consumption thresholds.",
+      "datasets": [
+        "Veterans Aging Cohort Study"
+      ],
+      "conditions": [
+        "4743 men",
+        "51% HIV-infected",
+        "HIV-infected and demographically similar HIV-uninfected veterans"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.143365Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

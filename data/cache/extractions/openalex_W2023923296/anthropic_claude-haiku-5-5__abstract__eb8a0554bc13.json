@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W2023923296",
+  "claims": [
+    {
+      "id": "openalex:W2023923296:c1",
+      "paper_id": "openalex:W2023923296",
+      "text": "Total mortality exhibited a J-shaped pattern in relation to alcohol consumption in middle-aged and elderly men.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2023923296:c2",
+      "paper_id": "openalex:W2023923296",
+      "text": "There was a trend for lower rates of combined fatal and nonfatal coronary heart disease events with increasing alcohol consumption in both middle-aged and elderly men.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2023923296:c3",
+      "paper_id": "openalex:W2023923296",
+      "text": "Increasing alcohol consumption was related to an increased risk of fatal and nonfatal strokes in middle-aged men.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2023923296:c4",
+      "paper_id": "openalex:W2023923296",
+      "text": "Elderly light and moderate drinkers were at increased risk for fatal and nonfatal strokes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2023923296:c5",
+      "paper_id": "openalex:W2023923296",
+      "text": "Heavy drinkers were at increased risk for fatal and nonfatal malignant neoplasms in the two age groups examined.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2023923296:c6",
+      "paper_id": "openalex:W2023923296",
+      "text": "High levels of alcohol consumption were shown to be related to an increasing risk of diseases of considerable public health importance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2023923296:e1",
+      "claim_id": "openalex:W2023923296:c1",
+      "description": "After controlling for several potentially confounding factors, total mortality exhibited a J-shaped pattern in relation to alcohol consumption in middle-aged and elderly men.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2023923296:e2",
+      "claim_id": "openalex:W2023923296:c2",
+      "description": "There was a trend for lower rates of occurrence of combined fatal and nonfatal coronary heart disease events with increasing alcohol consumption in both middle-aged and elderly men.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2023923296:e3",
+      "claim_id": "openalex:W2023923296:c3",
+      "description": "Increasing alcohol consumption was related to an increased risk of fatal and nonfatal strokes in middle-aged men, whereas elderly light and moderate drinkers were at increased risk for fatal and nonfatal strokes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2023923296:e4",
+      "claim_id": "openalex:W2023923296:c4",
+      "description": "Elderly light and moderate drinkers were at increased risk for fatal and nonfatal strokes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2023923296:e5",
+      "claim_id": "openalex:W2023923296:c5",
+      "description": "Heavy drinkers were at increased risk for fatal and nonfatal malignant neoplasms in the two age groups examined.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2023923296:e6",
+      "claim_id": "openalex:W2023923296:c6",
+      "description": "High levels of alcohol consumption were shown to be related to an increasing risk of diseases of considerable public health importance.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2023923296:m1",
+      "paper_id": "openalex:W2023923296",
+      "name": "Prospective epidemiological cohort study (Honolulu Heart Program)",
+      "description": "Approximately 15-year prospective follow-up of Japanese-American men classified by self-reported alcohol intake at baseline and reexamination 6 years later.",
+      "datasets": [
+        "Honolulu Heart Program cohort of Japanese-American men"
+      ],
+      "conditions": [
+        "Men aged 51 to 64 (middle-aged) and 65 to 75 (elderly) at baseline",
+        "Free from coronary heart disease, cerebrovascular disease, and cancer at baseline and reexamination",
+        "Self-reported alcohol intake measured at 1965-1968 baseline and 1971-1974 reexamination",
+        "Alcohol groups: abstainers, light (1 to 14 mL/day), moderate (15 to 39 mL/day), heavy (40 mL/day or more), very light (1 to 4.9 mL/day)",
+        "Follow-up through end of 1988 with adjustment for several potentially confounding factors"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.102775Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

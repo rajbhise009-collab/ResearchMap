@@ -1,0 +1,101 @@
+{
+  "paper_id": "openalex:W2307181640",
+  "claims": [
+    {
+      "id": "openalex:W2307181640:c1",
+      "paper_id": "openalex:W2307181640",
+      "text": "Average daily consumption of 10 g of ethanol (about one drink) in the week prior to recognition of pregnancy is related to a decrease in infant birth weight of 225 g after adjustment for covariates.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2307181640:c2",
+      "paper_id": "openalex:W2307181640",
+      "text": "Consumption of 10 g of ethanol per day in the week before first prenatal visit is related to a comparable decrease in birth weight for male infants.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2307181640:c3",
+      "paper_id": "openalex:W2307181640",
+      "text": "The comparable decrease in birth weight associated with consumption in the week before first prenatal visit is not observed for female infants.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2307181640:c4",
+      "paper_id": "openalex:W2307181640",
+      "text": "Risk of decreased intrauterine growth begins very early in pregnancy.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2307181640:c5",
+      "paper_id": "openalex:W2307181640",
+      "text": "Fetal response to later alcohol use may vary with sex of the child.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2307181640:e1",
+      "claim_id": "openalex:W2307181640:c1",
+      "description": "Average daily consumption of 10 g of ethanol in the week prior to recognition of pregnancy is related to a decrease in infant birth weight of 225 g, after adjustment for gestational age, sex of child, maternal age, weight, height, pregnancy weight gain, social class, gravidity, and parity.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2307181640:e2",
+      "claim_id": "openalex:W2307181640:c2",
+      "description": "Consumption of this amount in the week before first prenatal visit is related to a comparable decrease in birth weight for male but not for female infants.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2307181640:e3",
+      "claim_id": "openalex:W2307181640:c3",
+      "description": "Consumption of this amount in the week before first prenatal visit is related to a comparable decrease in birth weight for male but not for female infants.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2307181640:e4",
+      "claim_id": "openalex:W2307181640:c4",
+      "description": "These findings suggest that risk of decreased intrauterine growth begins very early in pregnancy.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2307181640:e5",
+      "claim_id": "openalex:W2307181640:c5",
+      "description": "These findings suggest that fetal response to later alcohol use may vary with sex of the child.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2307181640:m1",
+      "paper_id": "openalex:W2307181640",
+      "name": "Prenatal clinic cohort study of moderate drinking and birth weight",
+      "description": "Examines the relationship between maternal moderate alcohol consumption in early pregnancy and fetal growth (infant birth weight) in a sample of 144 low-risk, nonsmoking prenatal patients, with adjustment for covariates.",
+      "datasets": [
+        "144 women seen at the prenatal clinic of University College Obstetrics Hospital, London, July 1979 to May 1980"
+      ],
+      "conditions": [
+        "white",
+        "aged 19-35 years",
+        "8-16 weeks gestation at first prenatal visit",
+        "nonsmoker",
+        "nonalcoholic",
+        "lower middle class or higher",
+        "general good health"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.257109Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

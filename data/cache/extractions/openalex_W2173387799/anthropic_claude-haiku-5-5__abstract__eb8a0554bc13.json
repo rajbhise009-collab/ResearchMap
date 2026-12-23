@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2173387799",
+  "claims": [
+    {
+      "id": "openalex:W2173387799:c1",
+      "paper_id": "openalex:W2173387799",
+      "text": "In Experiment 1, participants in the extrinsic motivation group performed better on the dumbbell task than participants in the depletion control group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2173387799:c2",
+      "paper_id": "openalex:W2173387799",
+      "text": "In Experiment 1, participants in the positive affect group performed better on the dumbbell task than participants in the depletion control group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2173387799:c3",
+      "paper_id": "openalex:W2173387799",
+      "text": "The Experiment 1 results were replicated in Experiment 2.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2173387799:c4",
+      "paper_id": "openalex:W2173387799",
+      "text": "In Experiment 2, the positive affect group performed better than the depletion control group on the additional unexpected dumbbell task performed after a neutral video.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2173387799:c5",
+      "paper_id": "openalex:W2173387799",
+      "text": "The Experiment 2 positive affect result indicates an increase in self-regulatory resources and supports the replenishment effect of positive affect.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2173387799:c6",
+      "paper_id": "openalex:W2173387799",
+      "text": "In Experiment 2, no significant difference was found between the motivation group and the depletion control group.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2173387799:e1",
+      "claim_id": "openalex:W2173387799:c1",
+      "description": "Abstract: participants in the motivation and positive affect groups performed better on the dumbbell task than participants in the depletion control group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2173387799:e2",
+      "claim_id": "openalex:W2173387799:c2",
+      "description": "Abstract: participants in the motivation and positive affect groups performed better on the dumbbell task than participants in the depletion control group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2173387799:e3",
+      "claim_id": "openalex:W2173387799:c3",
+      "description": "Abstract: The results of Experiment 1 were replicated; however, participants' performance on the additional dumbbell task differed.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2173387799:e4",
+      "claim_id": "openalex:W2173387799:c4",
+      "description": "Abstract: The positive affect group performed better than the depletion control group, indicating an increase in self-regulatory resources.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2173387799:e5",
+      "claim_id": "openalex:W2173387799:c5",
+      "description": "Abstract: indicating an increase in self-regulatory resources and thus supporting the replenishment effect of positive affect.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2173387799:e6",
+      "claim_id": "openalex:W2173387799:c6",
+      "description": "Abstract: No significant difference was found between the motivation group and the depletion control group.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2173387799:m1",
+      "paper_id": "openalex:W2173387799",
+      "name": "Crossing-out-letter ego depletion induction with dumbbell task outcome measure",
+      "description": "Participants complete a crossing-out-letter task to induce ego depletion, are randomly assigned to motivation, positive affect, or depletion control conditions, and then perform a dumbbell task measuring remaining self-regulatory resources.",
+      "datasets": [],
+      "conditions": [
+        "extrinsic motivation",
+        "positive affect",
+        "depletion control",
+        "neutral video (Experiment 2)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.698636Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

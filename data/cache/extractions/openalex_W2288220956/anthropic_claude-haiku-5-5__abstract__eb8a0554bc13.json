@@ -1,0 +1,103 @@
+{
+  "paper_id": "openalex:W2288220956",
+  "claims": [
+    {
+      "id": "openalex:W2288220956:c1",
+      "paper_id": "openalex:W2288220956",
+      "text": "The paper studies three classical machine learning algorithms (adaptive boosting, support vector machines, logistic regression) in the context of algorithmic fairness.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2288220956:c2",
+      "paper_id": "openalex:W2288220956",
+      "text": "The first contribution is a method for achieving fairness by shifting the decision boundary for the protected group, based on the theory of margins for boosting.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2288220956:c3",
+      "paper_id": "openalex:W2288220956",
+      "text": "Even hopelessly naive modifications of a biased algorithm, which cannot reasonably be said to be fair, can achieve low bias.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2288220956:c4",
+      "paper_id": "openalex:W2288220956",
+      "text": "Even hopelessly naive modifications of a biased algorithm, which cannot reasonably be said to be fair, can achieve high accuracy.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2288220956:c5",
+      "paper_id": "openalex:W2288220956",
+      "text": "The paper proposes a new measure of fairness, called resilience to random bias (RRB).",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2288220956:c6",
+      "paper_id": "openalex:W2288220956",
+      "text": "RRB distinguishes well between naive and sensible fairness algorithms.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2288220956:e1",
+      "claim_id": "openalex:W2288220956:c3",
+      "description": "Abstract: 'We demonstrate that even hopelessly naive modifications of a biased algorithm, which cannot be reasonably said to be fair, can still achieve low bias and high accuracy.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2288220956:e2",
+      "claim_id": "openalex:W2288220956:c4",
+      "description": "Abstract: 'We demonstrate that even hopelessly naive modifications of a biased algorithm, which cannot be reasonably said to be fair, can still achieve low bias and high accuracy.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2288220956:e3",
+      "claim_id": "openalex:W2288220956:c6",
+      "description": "Abstract: 'We demonstrate that RRB distinguishes well between our naive and sensible fairness algorithms.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2288220956:m1",
+      "paper_id": "openalex:W2288220956",
+      "name": "Margin-based decision boundary shifting for protected group",
+      "description": "A fairness method that shifts the decision boundary for the protected group, grounded in boosting margin theory, applied to adaptive boosting, SVMs, and logistic regression.",
+      "datasets": [],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W2288220956:m2",
+      "paper_id": "openalex:W2288220956",
+      "name": "Resilience to random bias (RRB)",
+      "description": "A proposed fairness measure that assesses how well an algorithm distinguishes naive from sensible fairness algorithms, used alongside bias and accuracy.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2288220956:l1",
+      "paper_id": "openalex:W2288220956",
+      "text": "The bias-error trade-off studied in most of the algorithmic fairness literature has shortcomings, since naive algorithms can achieve low bias and high accuracy without being fair.",
+      "normalized_category": "bias-error-tradeoff-shortcomings",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.058910Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

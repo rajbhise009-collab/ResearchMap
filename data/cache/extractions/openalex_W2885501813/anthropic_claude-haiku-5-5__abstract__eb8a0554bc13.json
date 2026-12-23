@@ -1,0 +1,95 @@
+{
+  "paper_id": "openalex:W2885501813",
+  "claims": [
+    {
+      "id": "openalex:W2885501813:c1",
+      "paper_id": "openalex:W2885501813",
+      "text": "The unfairness of a regressor is evaluated by measuring the correlation between the estimator and the sensitive attribute.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2885501813:c2",
+      "paper_id": "openalex:W2885501813",
+      "text": "The coefficient of determination (CoD) is a natural extension of the correlation coefficient when more than one sensitive attribute exists.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2885501813:c3",
+      "paper_id": "openalex:W2885501813",
+      "text": "There is a trade-off between fairness and accuracy of a regressor, so a perfectly fair optimizer does not always yield a useful prediction.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2885501813:c4",
+      "paper_id": "openalex:W2885501813",
+      "text": "The method optimizes estimation accuracy subject to a user-defined level of fairness.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2885501813:c5",
+      "paper_id": "openalex:W2885501813",
+      "text": "A fairness-level constraint induces nonconvexity of the feasible region, which disables the use of an off-the-shelf convex optimizer.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2885501813:c6",
+      "paper_id": "openalex:W2885501813",
+      "text": "An exact solution is available despite the nonconvexity, by using tools of global optimization theory.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2885501813:c7",
+      "paper_id": "openalex:W2885501813",
+      "text": "The method allows dealing with numeric and multiple sensitive attributes.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2885501813:e1",
+      "claim_id": "openalex:W2885501813:c6",
+      "description": "Abstract: 'Despite such nonconvexity, we show an exact solution is available by using tools of global optimization theory.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2885501813:m1",
+      "paper_id": "openalex:W2885501813",
+      "name": "Fairness-constrained regression via global optimization",
+      "description": "Accuracy-maximizing regression subject to a user-defined correlation-based (CoD) fairness constraint, solved exactly with global optimization theory despite the resulting nonconvex feasible region.",
+      "datasets": [],
+      "conditions": [
+        "user-defined fairness level as constraint",
+        "numeric sensitive attributes supported",
+        "multiple sensitive attributes supported"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2885501813:l1",
+      "paper_id": "openalex:W2885501813",
+      "text": "Most existing fairness-aware machine learning methods cannot deal with numeric and multiple sensitive attributes.",
+      "normalized_category": "limited-sensitive-attribute-support",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.663556Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,48 @@
+{
+  "paper_id": "openalex:W3093510296",
+  "claims": [
+    {
+      "id": "openalex:W3093510296:c1",
+      "paper_id": "openalex:W3093510296",
+      "text": "Individuals in a state of ego-depletion judge older adults as more forgetful than individuals not in this state.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3093510296:c2",
+      "paper_id": "openalex:W3093510296",
+      "text": "Participants engaged in ego-depletion/non-depletion tasks and then completed stereotype self-report measures.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3093510296:e1",
+      "claim_id": "openalex:W3093510296:c1",
+      "description": "Group comparison using a t-test indicated that individuals in a state of ego-depletion judged older adults as more forgetful than those not in this state, measured with a Stroop mismatch test and a task measuring stereotyping of older adults as forgetful (n = 65 college students).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3093510296:m1",
+      "paper_id": "openalex:W3093510296",
+      "name": "Ego-depletion manipulation with Stroop mismatch test and forgetful-stereotype self-report measure",
+      "description": "Between-group design in which ego-depletion versus non-depletion tasks were followed by a Stroop mismatch test and a self-report measure of stereotyping older adults as forgetful, analyzed with t-tests.",
+      "datasets": [
+        "65 adult college students (23 female, mean age 21.5 years)"
+      ],
+      "conditions": [
+        "ego-depletion",
+        "non-depletion"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.748815Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2921122483",
+  "claims": [
+    {
+      "id": "openalex:W2921122483:c1",
+      "paper_id": "openalex:W2921122483",
+      "text": "Participants often followed the default option.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2921122483:c2",
+      "paper_id": "openalex:W2921122483",
+      "text": "Participants followed the default option particularly when the default was smart (became more conservative as retirement approached).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2921122483:c3",
+      "paper_id": "openalex:W2921122483",
+      "text": "Participants followed the default option particularly when it was presented together with dynamic pictographs (updated each year assuming the investment was held until retirement).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2921122483:c4",
+      "paper_id": "openalex:W2921122483",
+      "text": "Participants most likely to make optimal choices (consistent with the life cycle model) were presented with a smart default or dynamic pictographs.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2921122483:e1",
+      "claim_id": "openalex:W2921122483:c1",
+      "description": "Abstract: \"Participants often followed the default option, particularly when it was 'smart' ... and when presented together with dynamic pictographs.\" No numeric effect size reported in abstract.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2921122483:e2",
+      "claim_id": "openalex:W2921122483:c2",
+      "description": "Abstract: participants followed the default option particularly when it was 'smart' (i.e., became more conservative as retirement approached). No numeric effect size reported in abstract.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2921122483:e3",
+      "claim_id": "openalex:W2921122483:c3",
+      "description": "Abstract: participants followed the default particularly when presented together with dynamic pictographs (i.e., updated each year assuming the investment was held until retirement). No numeric effect size reported in abstract.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2921122483:e4",
+      "claim_id": "openalex:W2921122483:c4",
+      "description": "Abstract: \"Those most likely to make optimal choices (i.e., consistent with the life cycle model) were presented with a smart default or dynamic pictographs.\" Experiment with 459 participants.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2921122483:m1",
+      "paper_id": "openalex:W2921122483",
+      "name": "Incentive-compatible simulated working-life investment experiment",
+      "description": "Participants (n=459) simulated their working life and periodically chose between investment options, with default option (smart vs. standard) and pictograph display (dynamic vs. static) manipulated as nudge and signpost interventions.",
+      "datasets": [],
+      "conditions": [
+        "Smart vs. non-smart default investment option",
+        "Dynamic vs. static pictograph summarizing expected return",
+        "Periodic investment choices during simulated working life"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.215903Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

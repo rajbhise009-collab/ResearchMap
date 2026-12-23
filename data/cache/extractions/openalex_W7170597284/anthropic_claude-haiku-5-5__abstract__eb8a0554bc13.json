@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W7170597284",
+  "claims": [
+    {
+      "id": "openalex:W7170597284:c1",
+      "paper_id": "openalex:W7170597284",
+      "text": "Behavioral interventions are valuable adjuncts to cardiovascular care",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7170597284:c2",
+      "paper_id": "openalex:W7170597284",
+      "text": "The most consistent benefit of behavioral interventions is improvement in process measures, including medication adherence, guideline-directed medical therapy initiation, patient engagement, physical activity, and cardiovascular risk factor control",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7170597284:c3",
+      "paper_id": "openalex:W7170597284",
+      "text": "More intensive, integrated interventions that combine digital tools with clinician feedback or structured patient-clinician interactions generally demonstrate greater effectiveness than passive reminder-based approaches",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7170597284:c4",
+      "paper_id": "openalex:W7170597284",
+      "text": "Evidence demonstrating reductions in hard clinical endpoints (myocardial infarction, hospitalization, and mortality) from behavioral interventions remains inconsistent",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7170597284:c5",
+      "paper_id": "openalex:W7170597284",
+      "text": "Only select high-intensity, multicomponent interventions show meaningful clinical benefit on hard clinical endpoints",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7170597284:e1",
+      "claim_id": "openalex:W7170597284:c2",
+      "description": "Abstract: 'Across these approaches, the most consistent benefit is improvement in process measures, including medication adherence, guideline-directed medical therapy initiation, patient engagement, physical activity, and cardiovascular risk factor control.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7170597284:e2",
+      "claim_id": "openalex:W7170597284:c3",
+      "description": "Abstract: 'More intensive, integrated interventions that combine digital tools with clinician feedback or structured patient-clinician interactions generally demonstrate greater effectiveness than passive reminder-based approaches.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7170597284:e3",
+      "claim_id": "openalex:W7170597284:c4",
+      "description": "Abstract: 'evidence demonstrating reductions in hard clinical endpoints, including myocardial infarction, hospitalization, and mortality, remains inconsistent'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7170597284:e4",
+      "claim_id": "openalex:W7170597284:c5",
+      "description": "Abstract: 'with only select high-intensity, multicomponent interventions showing meaningful clinical benefit'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W7170597284:l1",
+      "paper_id": "openalex:W7170597284",
+      "text": "Current behavioral strategies face limitations including digital divide",
+      "normalized_category": "digital-divide",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7170597284:l2",
+      "paper_id": "openalex:W7170597284",
+      "text": "Current behavioral strategies face limitations including declining long term patient and clinician engagement",
+      "normalized_category": "declining-long-term-engagement",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7170597284:l3",
+      "paper_id": "openalex:W7170597284",
+      "text": "Current behavioral strategies face limitations including alert fatigue",
+      "normalized_category": "alert-fatigue",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7170597284:l4",
+      "paper_id": "openalex:W7170597284",
+      "text": "Current behavioral strategies face limitations including scalability challenges",
+      "normalized_category": "scalability",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7170597284:l5",
+      "paper_id": "openalex:W7170597284",
+      "text": "Current behavioral strategies face limitations including reimbursement barriers that limit implementation in routine practice",
+      "normalized_category": "reimbursement-barriers",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7170597284:f1",
+      "paper_id": "openalex:W7170597284",
+      "text": "Emerging approaches incorporating predictive analytics, wearable-derived digital biomarkers, just-in-time adaptive interventions, and learning health systems offer opportunities to deliver more personalized, scalable, and sustainable behavioral support",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7170597284:f2",
+      "paper_id": "openalex:W7170597284",
+      "text": "Integrated, adaptive care models that align patient engagement, clinician decision-making, and longitudinal care delivery to improve long-term cardiovascular outcomes",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:07.554502Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

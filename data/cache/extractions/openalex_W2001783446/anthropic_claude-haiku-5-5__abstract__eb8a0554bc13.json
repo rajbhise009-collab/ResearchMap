@@ -1,0 +1,134 @@
+{
+  "paper_id": "openalex:W2001783446",
+  "claims": [
+    {
+      "id": "openalex:W2001783446:c1",
+      "paper_id": "openalex:W2001783446",
+      "text": "Fiber intake was inversely associated with colorectal-cancer mortality with an energy-adjusted rate ratio of 0.89 (95% CI 0.80-0.97).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2001783446:c2",
+      "paper_id": "openalex:W2001783446",
+      "text": "An increase of 10 gram of daily intake of fiber was associated with a 33% lower 25-year colorectal-cancer mortality risk.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2001783446:c3",
+      "paper_id": "openalex:W2001783446",
+      "text": "Intake of vitamin B6 was inversely associated with colorectal-cancer risk [0.84 (0.71-0.99)].",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2001783446:c4",
+      "paper_id": "openalex:W2001783446",
+      "text": "Intake of alpha-tocopherol was inversely associated with colorectal-cancer risk [0.94 (0.89-0.99)].",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2001783446:c5",
+      "paper_id": "openalex:W2001783446",
+      "text": "Consumption of plant foods and related sub-groups was not related to colorectal cancer.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2001783446:c6",
+      "paper_id": "openalex:W2001783446",
+      "text": "Fiber intake best indicates the part of plant food consumption, including whole grains, that is relevant for lowering colorectal cancer risk.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2001783446:c7",
+      "paper_id": "openalex:W2001783446",
+      "text": "The study performed an ecological analysis of Seven Countries Study data, calculating crude and energy-adjusted mortality-rate ratios per 10% change in mean intake of fiber and plant foods.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2001783446:e1",
+      "claim_id": "openalex:W2001783446:c1",
+      "description": "Energy-adjusted rate ratio 0.89 (95% CI 0.80-0.97) for fiber intake and 25-year colorectal-cancer mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2001783446:e2",
+      "claim_id": "openalex:W2001783446:c2",
+      "description": "A 10 gram daily increase in fiber intake was associated with a 33% lower 25-year colorectal-cancer mortality risk.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2001783446:e3",
+      "claim_id": "openalex:W2001783446:c3",
+      "description": "Vitamin B6 rate ratio 0.84 (0.71-0.99).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2001783446:e4",
+      "claim_id": "openalex:W2001783446:c4",
+      "description": "Alpha-tocopherol rate ratio 0.94 (0.89-0.99).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2001783446:e5",
+      "claim_id": "openalex:W2001783446:c5",
+      "description": "Plant foods and related sub-groups were not related to colorectal cancer in the analysis.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2001783446:e6",
+      "claim_id": "openalex:W2001783446:c6",
+      "description": "Authors conclude fiber intake best indicates the relevant part of plant food consumption, including whole grains.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2001783446:e7",
+      "claim_id": "openalex:W2001783446:c7",
+      "description": "Ecological analysis of 16 cohorts in 7 countries from the Seven Countries Study, with 25-year follow-up of mortality.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2001783446:m1",
+      "paper_id": "openalex:W2001783446",
+      "name": "Ecological analysis of Seven Countries Study cohorts",
+      "description": "Cross-cohort ecological analysis relating average dietary nutrient intake per cohort to 25-year colorectal-cancer mortality rate ratios per 10% change in intake.",
+      "datasets": [
+        "Seven Countries Study"
+      ],
+      "conditions": [
+        "12,763 men aged 40 to 59 enrolled around 1960",
+        "16 cohorts in 7 countries",
+        "25-year mortality follow-up",
+        "Crude and energy-adjusted mortality-rate ratios"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2001783446:l1",
+      "paper_id": "openalex:W2001783446",
+      "text": "Baseline dietary information was gathered in small random samples per cohort, and nutrient intakes were based on chemical analyses of the average diets per cohort.",
+      "normalized_category": "ecological-exposure-measurement",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.955801Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

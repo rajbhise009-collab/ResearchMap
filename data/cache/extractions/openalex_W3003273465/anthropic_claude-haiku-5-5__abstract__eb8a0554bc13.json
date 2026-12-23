@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W3003273465",
+  "claims": [
+    {
+      "id": "openalex:W3003273465:c1",
+      "paper_id": "openalex:W3003273465",
+      "text": "Machine learning combined with nudge theory significantly increased the uptake rate for colorectal cancer examinations.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3003273465:c2",
+      "paper_id": "openalex:W3003273465",
+      "text": "Of 12,162 people recommended for colorectal cancer examination, 3264 (26.8%) received it.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3003273465:c3",
+      "paper_id": "openalex:W3003273465",
+      "text": "The examination uptake rate of 26.8% exceeded the upper expectation limit of the initial plan (19.0%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3003273465:c4",
+      "paper_id": "openalex:W3003273465",
+      "text": "Social impact bonds are an effective scheme for realizing machine-learning-based health consciousness applications.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3003273465:e1",
+      "claim_id": "openalex:W3003273465:c1",
+      "description": "Machine learning based on historical health examination data, insurance receipts, and colorectal cancer examination records was used to identify segments for whom examination was recommended, in a healthcare SIB project in Hachioji, Tokyo.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3003273465:e2",
+      "claim_id": "openalex:W3003273465:c2",
+      "description": "The result revealed that out of the 12,162 people for whom the examination was recommended, 3264 (26.8%) received it.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3003273465:e3",
+      "claim_id": "openalex:W3003273465:c3",
+      "description": "The result ... 3264 (26.8%) ... exceeded the upper expectation limit of the initial plan (19.0%).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3003273465:e4",
+      "claim_id": "openalex:W3003273465:c4",
+      "description": "The paper discusses the effectiveness of social impact bonds as a scheme for realizing these applications and concludes this was a successful case.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3003273465:m1",
+      "paper_id": "openalex:W3003273465",
+      "name": "Machine learning with nudge theory in a healthcare social impact bond",
+      "description": "Machine learning models trained on historical periodic health examination data, digitalized insurance receipts, and colorectal cancer examination records were used to identify segments recommended for examination, combined with nudge-based outreach.",
+      "datasets": [
+        "Designated periodical health examination data (Hachioji, Tokyo)",
+        "Digitalized medical insurance receipts",
+        "Colorectal cancer medical examination records"
+      ],
+      "conditions": [
+        "Healthcare SIB project in the city of Hachioji, Tokyo"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W3003273465:f1",
+      "paper_id": "openalex:W3003273465",
+      "text": "Further applications of this approach to wider regions and more diseases.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:07.524153Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

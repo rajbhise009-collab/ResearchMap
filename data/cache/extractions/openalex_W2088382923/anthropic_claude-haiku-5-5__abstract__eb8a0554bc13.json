@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W2088382923",
+  "claims": [
+    {
+      "id": "openalex:W2088382923:c1",
+      "paper_id": "openalex:W2088382923",
+      "text": "The age-adjusted incidence of hypertension among current male drinkers increased significantly even with a light intake of alcohol (<23 g of ethanol per day).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088382923:c2",
+      "paper_id": "openalex:W2088382923",
+      "text": "In women, the incidence of hypertension was also significantly higher in drinkers than in nondrinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088382923:c3",
+      "paper_id": "openalex:W2088382923",
+      "text": "In multivariate analysis, alcohol intake remained a significant independent risk factor for hypertension in men after adjustment for age and body mass index.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088382923:c4",
+      "paper_id": "openalex:W2088382923",
+      "text": "In multivariate analysis, alcohol intake was not a significant independent risk factor for hypertension in women.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088382923:c5",
+      "paper_id": "openalex:W2088382923",
+      "text": "In men, light drinking (compared with nondrinking) was a significant risk factor for hypertension (RR 2.00; 95% CI 1.07-3.76).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088382923:c6",
+      "paper_id": "openalex:W2088382923",
+      "text": "In men, moderate drinking (23-45 g per day) was a significant risk factor for hypertension (RR 2.60; 95% CI 1.50-4.49).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088382923:c7",
+      "paper_id": "openalex:W2088382923",
+      "text": "In men, heavy drinking (>=46 g/day) was a significant risk factor for hypertension (RR 2.24; 95% CI 1.26-3.99).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2088382923:c8",
+      "paper_id": "openalex:W2088382923",
+      "text": "Alcohol intake, even light drinking, is a predictor of future hypertension among Japanese men.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2088382923:e1",
+      "claim_id": "openalex:W2088382923:c1",
+      "description": "Age-adjusted incidence of hypertension among current male drinkers increased significantly even with light intake (<23 g ethanol/day) in a 10-year follow-up of 1101 residents.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2088382923:e2",
+      "claim_id": "openalex:W2088382923:c2",
+      "description": "Incidence of hypertension was significantly higher in female drinkers than nondrinkers in age-adjusted analysis.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2088382923:e3",
+      "claim_id": "openalex:W2088382923:c3",
+      "description": "In multivariate analysis, alcohol intake, along with age and BMI, remained a significant independent risk factor for hypertension in men.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2088382923:e4",
+      "claim_id": "openalex:W2088382923:c4",
+      "description": "In multivariate analysis, alcohol intake was a significant independent risk factor in men but not in women.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2088382923:e5",
+      "claim_id": "openalex:W2088382923:c5",
+      "description": "Light drinking vs nondrinking in men: RR 2.00; 95% CI 1.07-3.76 after adjustment for age and BMI.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2088382923:e6",
+      "claim_id": "openalex:W2088382923:c6",
+      "description": "Moderate drinking (23-45 g/day) in men: RR 2.60; 95% CI 1.50-4.49.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2088382923:e7",
+      "claim_id": "openalex:W2088382923:c7",
+      "description": "Heavy drinking (>=46 g/day) in men: RR 2.24; 95% CI 1.26-3.99.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2088382923:e8",
+      "claim_id": "openalex:W2088382923:c8",
+      "description": "Conclusion: alcohol intake, even light drinking, is a predictor of future hypertension among Japanese men.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2088382923:m1",
+      "paper_id": "openalex:W2088382923",
+      "name": "10-year prospective cohort follow-up study (Hisayama Study)",
+      "description": "Enrolled 1101 normotensive, cardiovascular-disease-free residents aged 40+ in Hisayama, Japan in 1978 and followed incidence of hypertension over 10 years using interview-based self-administered drinking questionnaires and multivariate analysis adjusting for age and BMI.",
+      "datasets": [
+        "Hisayama Study cohort (1101 residents; 433 men, 668 women)"
+      ],
+      "conditions": [
+        "Baseline normal blood pressure",
+        "Free from cardiovascular disease at enrollment",
+        "Age 40 years or more",
+        "Subrural community in Hisayama, Japan"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.149112Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

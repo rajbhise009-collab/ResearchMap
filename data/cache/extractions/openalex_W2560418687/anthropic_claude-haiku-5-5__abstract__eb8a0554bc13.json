@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W2560418687",
+  "claims": [
+    {
+      "id": "openalex:W2560418687:c1",
+      "paper_id": "openalex:W2560418687",
+      "text": "Highest tertile of ultra-processed food consumption was associated with higher risk of hypertension incidence compared with the lowest tertile (adjusted HR 1.21; 95% CI 1.06-1.37; P for trend = 0.004)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2560418687:c2",
+      "paper_id": "openalex:W2560418687",
+      "text": "A positive association between ultra-processed food consumption and hypertension risk was observed in a prospective cohort of Spanish middle-aged adult university graduates",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2560418687:e1",
+      "claim_id": "openalex:W2560418687:c1",
+      "description": "Cox proportional hazards models in 14,790 initially normotensive participants followed for mean 9.1 years, with 1,702 incident hypertension cases; adjusted HR 1.21 (95% CI 1.06, 1.37; P for trend = 0.004) for highest vs lowest tertile",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2560418687:e2",
+      "claim_id": "openalex:W2560418687:c2",
+      "description": "Positive association reported in the abstract conclusions based on the same adjusted Cox analysis of the SUN cohort",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2560418687:m1",
+      "paper_id": "openalex:W2560418687",
+      "name": "Prospective cohort study with Cox proportional hazards models",
+      "description": "Prospective evaluation of UPF intake, assessed by a validated 136-item semi-quantitative food-frequency questionnaire, and incident hypertension risk in the SUN cohort.",
+      "datasets": [
+        "Seguimiento Universidad de Navarra (SUN) cohort"
+      ],
+      "conditions": [
+        "Spanish adult university graduates initially free of hypertension at baseline",
+        "Mean follow-up 9.1 years (SD 3.9)",
+        "Total person-years 134,784"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2560418687:l1",
+      "paper_id": "openalex:W2560418687",
+      "text": "Additional longitudinal studies are needed to confirm the results",
+      "normalized_category": "need-for-replication",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2560418687:f1",
+      "paper_id": "openalex:W2560418687",
+      "text": "Additional longitudinal studies to confirm the association between UPF consumption and hypertension",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.787669Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

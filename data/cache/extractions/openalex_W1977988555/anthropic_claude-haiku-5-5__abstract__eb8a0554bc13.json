@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W1977988555",
+  "claims": [
+    {
+      "id": "openalex:W1977988555:c2",
+      "paper_id": "openalex:W1977988555",
+      "text": "A combination of moderate to severe steatosis and alcohol intake is independently associated with extensive liver fibrosis (OR = 7.02, CI 1.12-44).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1977988555:c4",
+      "paper_id": "openalex:W1977988555",
+      "text": "Body mass index and infection with genotype 3 are independently associated with moderate to severe steatosis (OR = 1.13 and OR = 5.5, respectively).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1977988555:c5",
+      "paper_id": "openalex:W1977988555",
+      "text": "Alcohol consumption is not independently associated with steatosis.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1977988555:c6",
+      "paper_id": "openalex:W1977988555",
+      "text": "There is a synergistic interaction between steatosis and even low alcohol consumption as a contributory factor in extensive liver fibrosis.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1977988555:e2",
+      "claim_id": "openalex:W1977988555:c2",
+      "description": "A combination of moderate to severe steatosis and alcohol intake (OR = 7.02, CI = 1.12-44) was independently associated with extensive fibrosis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1977988555:e4",
+      "claim_id": "openalex:W1977988555:c4",
+      "description": "Independent parameters significantly associated with moderate to severe steatosis were body mass index (OR = 1.13, CI = 1.02-1.26) and infection with genotype 3 (OR = 5.5, CI = 1.88-16).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1977988555:e5",
+      "claim_id": "openalex:W1977988555:c5",
+      "description": "Independent parameters associated with moderate to severe steatosis were BMI and genotype 3, but not alcohol consumption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1977988555:e6",
+      "claim_id": "openalex:W1977988555:c6",
+      "description": "The study underlines the synergistic interaction between steatosis and even low alcohol consumption as a contributory factor in extensive liver fibrosis.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1977988555:m1",
+      "paper_id": "openalex:W1977988555",
+      "name": "Retrospective cohort analysis of liver biopsies in anti-HCV-positive patients with multivariate analysis",
+      "description": "Among 142 selected untreated HCV patients with biopsy and a known risk factor, Knodell scoring and steatosis grading were related to alcohol intake, iron overload, and drug exposure using multivariate analysis.",
+      "datasets": [
+        "142 untreated anti-HCV-positive patients with liver biopsy selected from 700 screened patients"
+      ],
+      "conditions": [
+        "Patients with a definite date of contamination",
+        "Steatosis defined as >30% hepatocytes affected",
+        "Drinkers defined as >30 g/day men and >20 g/day women"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.074131Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

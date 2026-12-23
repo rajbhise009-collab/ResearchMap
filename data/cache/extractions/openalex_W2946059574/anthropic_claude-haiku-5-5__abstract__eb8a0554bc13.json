@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W2946059574",
+  "claims": [
+    {
+      "id": "openalex:W2946059574:c1",
+      "paper_id": "openalex:W2946059574",
+      "text": "In the focal sample restricted to operational testing-relevant conditions, stereotype threat showed a threat effect of d = -.14 (k = 45, N = 3,532, SDδ = .31).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2946059574:c2",
+      "paper_id": "openalex:W2946059574",
+      "text": "A small subset of studies in operational test settings and studies using motivational incentives yielded d-values ranging from .00 to -.14.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2946059574:c3",
+      "paper_id": "openalex:W2946059574",
+      "text": "The meta-analytic database shows nontrivial evidence for publication bias.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2946059574:c4",
+      "paper_id": "openalex:W2946059574",
+      "text": "A previously unrecognized methodological error in analyzing studies that control for scores on a prior cognitive ability test resulted in a biased estimate of stereotype threat.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2946059574:c5",
+      "paper_id": "openalex:W2946059574",
+      "text": "The stereotype threat effect experienced on cognitive ability tests in operational scenarios such as college admissions and employment testing may range from negligible to small.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2946059574:e1",
+      "claim_id": "openalex:W2946059574:c1",
+      "description": "The focal sample, restricting the database to samples utilizing operational testing-relevant conditions, displayed a threat effect of d = -.14 (k = 45, N = 3,532, SDδ = .31).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2946059574:e2",
+      "claim_id": "openalex:W2946059574:c2",
+      "description": "Third, we examine a small subset of studies in operational test settings and studies utilizing motivational incentives, which yielded d-values ranging from .00 to -.14.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2946059574:e3",
+      "claim_id": "openalex:W2946059574:c3",
+      "description": "Fourth, the meta-analytic database is subjected to tests of publication bias, finding nontrivial evidence for publication bias.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2946059574:e4",
+      "claim_id": "openalex:W2946059574:c4",
+      "description": "We also take into account a previously unrecognized methodological error in how data are analyzed in studies that control for scores on a prior cognitive ability test, which resulted in a biased estimate of stereotype threat.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2946059574:e5",
+      "claim_id": "openalex:W2946059574:c5",
+      "description": "Overall, results indicate that the size of the stereotype threat effect that can be experienced on tests of cognitive ability in operational scenarios such as college admissions tests and employment testing may range from negligible to small.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2946059574:m1",
+      "paper_id": "openalex:W2946059574",
+      "name": "Meta-analysis of stereotype threat effects with focal analysis restricted to operational-relevant conditions",
+      "description": "Meta-analysis of stereotype threat on cognitive ability tests that removes conditions not present in high-stakes settings and corrects a prior-score covariate analysis error, plus publication bias tests.",
+      "datasets": [],
+      "conditions": [
+        "cognitive ability test metric",
+        "stereotype threat cue activation strength",
+        "type of nonthreat control group",
+        "operational testing-relevant conditions",
+        "motivational incentives"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2946059574:l1",
+      "paper_id": "openalex:W2946059574",
+      "text": "The stereotype threat literature primarily comprises lab studies, many of which involve features that would not be present in high-stakes testing settings.",
+      "normalized_category": "lab-vs-operational-ecological-validity",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2946059574:l2",
+      "paper_id": "openalex:W2946059574",
+      "text": "A previously unrecognized methodological error in how data are analyzed in studies that control for scores on a prior cognitive ability test resulted in a biased estimate of stereotype threat.",
+      "normalized_category": "prior-analysis-methodological-error",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2946059574:l3",
+      "paper_id": "openalex:W2946059574",
+      "text": "The analysis includes only a small subset of studies in operational test settings and studies utilizing motivational incentives.",
+      "normalized_category": "small-operational-subset",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.607816Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

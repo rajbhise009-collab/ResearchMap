@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W3186892902",
+  "claims": [
+    {
+      "id": "openalex:W3186892902:c1",
+      "paper_id": "openalex:W3186892902",
+      "text": "For men, depression and anxiety predicted greater cyberbullying victimization and perpetration, particularly among men with relatively higher levels of social media use.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3186892902:c2",
+      "paper_id": "openalex:W3186892902",
+      "text": "Depression and anxiety were uncorrelated with cyberbullying for women, regardless of level of social media use.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3186892902:c3",
+      "paper_id": "openalex:W3186892902",
+      "text": "Multiple regression analyses revealed significant three-way interactions between mental health, degree of social media use, and gender in models predicting cyberbullying victimization and perpetration.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3186892902:c4",
+      "paper_id": "openalex:W3186892902",
+      "text": "Study 2 largely replicated the Study 1 findings using well-validated measures of mental health in U.S. adults recruited through Prolific.co (N = 482).",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3186892902:e1",
+      "claim_id": "openalex:W3186892902:c1",
+      "description": "Study 1 (N = 525, U.S. adults via Amazon Mechanical Turk) multiple regression analyses of depression and anxiety predicting cyberbullying, moderated by social media use, reported for men.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3186892902:e2",
+      "claim_id": "openalex:W3186892902:c2",
+      "description": "Study 1 multiple regression for women showed depression and anxiety uncorrelated with cyberbullying regardless of social media use level.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3186892902:e3",
+      "claim_id": "openalex:W3186892902:c3",
+      "description": "Study 1 multiple regression analyses revealed significant three-way interactions between mental health, social media use, and gender.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3186892902:e4",
+      "claim_id": "openalex:W3186892902:c4",
+      "description": "Study 2 (N = 482, Prolific.co) used well-validated measures (CES-D, Beck Anxiety Inventory, GAIN-SU) and largely replicated Study 1 findings.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3186892902:m1",
+      "paper_id": "openalex:W3186892902",
+      "name": "Study 1 online survey with multiple regression",
+      "description": "Online survey of mental health and cyberbullying measures analyzed with multiple regression testing three-way interactions with social media use and gender.",
+      "datasets": [
+        "Amazon Mechanical Turk U.S. adult sample (N = 525)"
+      ],
+      "conditions": [
+        "U.S. adults",
+        "online survey"
+      ]
+    },
+    {
+      "id": "openalex:W3186892902:m2",
+      "paper_id": "openalex:W3186892902",
+      "name": "Study 2 replication survey with validated mental health measures",
+      "description": "Replication online survey using CES-D, Beck Anxiety Inventory, and GAIN-SU substance use scale to test Study 1 findings.",
+      "datasets": [
+        "Prolific.co U.S. adult sample (N = 482)"
+      ],
+      "conditions": [
+        "U.S. adults",
+        "online survey",
+        "well-validated mental health measures"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.139598Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

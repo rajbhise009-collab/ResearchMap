@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W2612687767",
+  "claims": [
+    {
+      "id": "openalex:W2612687767:c1",
+      "paper_id": "openalex:W2612687767",
+      "text": "Current light alcohol drinkers (1-6 drinks per week) had a lower risk of aortic valve stenosis than never drinkers (multivariable HR 0.82; 95% CI 0.68-0.99).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2612687767:c2",
+      "paper_id": "openalex:W2612687767",
+      "text": "The risk of aortic valve stenosis increased with increasing smoking intensity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2612687767:c3",
+      "paper_id": "openalex:W2612687767",
+      "text": "Compared with never smokers, current smokers of 30 or more pack-years had a higher risk of aortic valve stenosis (HR 1.46; 95% CI 1.16-1.85).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2612687767:c4",
+      "paper_id": "openalex:W2612687767",
+      "text": "Former smokers who quit 10 or more years previously had a risk of aortic valve stenosis similar to never smokers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2612687767:c5",
+      "paper_id": "openalex:W2612687767",
+      "text": "The association between smoking and aortic valve stenosis risk is reversible.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2612687767:e1",
+      "claim_id": "openalex:W2612687767:c1",
+      "description": "Compared with never drinkers, the risk of AVS was significantly lower in current light drinkers (1-6 drinks per week); multivariable HR 0.82; 95% CI: 0.68-0.99.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2612687767:e2",
+      "claim_id": "openalex:W2612687767:c2",
+      "description": "The risk of AVS increased with increasing smoking intensity, based on Cox proportional hazards analysis of 1249 AVS cases.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2612687767:e3",
+      "claim_id": "openalex:W2612687767:c3",
+      "description": "Compared with never smokers, the HR was 1.46 (95% CI: 1.16-1.85) in current smokers of 30 or more pack-years.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2612687767:e4",
+      "claim_id": "openalex:W2612687767:c4",
+      "description": "Former smokers who had quit smoking 10 or more years previously had similar risk for AVS as never smokers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2612687767:e5",
+      "claim_id": "openalex:W2612687767:c5",
+      "description": "Conclusion states the association between smoking and AVS risk indicates reversibility, inferred from the quit-smoking risk pattern.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2612687767:m1",
+      "paper_id": "openalex:W2612687767",
+      "name": "Prospective cohort analysis with Cox proportional hazards regression",
+      "description": "Hazard ratios for aortic valve stenosis incidence by alcohol consumption and smoking were estimated in two Swedish prospective cohorts, with AVS and death ascertained via national registry linkage.",
+      "datasets": [
+        "Swedish Mammography Cohort",
+        "Cohort of Swedish Men"
+      ],
+      "conditions": [
+        "69,365 adults without cardiovascular disease at baseline",
+        "Mean follow-up of 15.3 years",
+        "AVS incidence and death ascertained by linkage to Swedish National Patient and Causes of Death Registers"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.269872Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

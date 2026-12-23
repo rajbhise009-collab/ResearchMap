@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2785113552",
+  "claims": [
+    {
+      "id": "openalex:W2785113552:c1",
+      "paper_id": "openalex:W2785113552",
+      "text": "Only one of three studies found the predicted effect of ego depletion in the case of conflict between the impulsive heuristic and Bayesian updating.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2785113552:c2",
+      "paper_id": "openalex:W2785113552",
+      "text": "One study found decreased error rates for depleted participants in the case where the heuristic is aligned with Bayesian updating.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2785113552:c3",
+      "paper_id": "openalex:W2785113552",
+      "text": "The effects of self-control depletion in complex decision-making tasks are less systematic and robust than assumed in the literature.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2785113552:c4",
+      "paper_id": "openalex:W2785113552",
+      "text": "The authors conducted 3 studies using different depletion manipulations plus controls with milder versions of the manipulations.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2785113552:e1",
+      "claim_id": "openalex:W2785113552:c1",
+      "description": "Abstract: 'We conducted 3 studies using different depletion manipulations plus controls with milder versions (as standard in the literature). Only 1 study found the predicted effect in case of conflict.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2785113552:e2",
+      "claim_id": "openalex:W2785113552:c2",
+      "description": "Abstract: 'One study found decreased error rates for depleted participants in case of alignment, which is consistent with an increased reliance on the heuristic in this case.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2785113552:e3",
+      "claim_id": "openalex:W2785113552:c3",
+      "description": "Abstract: 'We conclude that the effects of self-control depletion in complex decision-making tasks are less systematic and robust than assumed in the literature.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2785113552:e4",
+      "claim_id": "openalex:W2785113552:c4",
+      "description": "Abstract: 'We conducted 3 studies using different depletion manipulations plus controls with milder versions (as standard in the literature).'",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2785113552:m1",
+      "paper_id": "openalex:W2785113552",
+      "name": "Incentivized Bayesian-updating decision-making task with ego depletion manipulation",
+      "description": "Three studies examining whether ego depletion impairs inhibition of an impulsive reinforcement-based heuristic in an incentivized task requiring Bayesian belief updating, using different depletion manipulations and milder control versions.",
+      "datasets": [],
+      "conditions": [
+        "depleted vs. control participants",
+        "heuristic in conflict with Bayesian updating",
+        "heuristic aligned with Bayesian updating"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.725469Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

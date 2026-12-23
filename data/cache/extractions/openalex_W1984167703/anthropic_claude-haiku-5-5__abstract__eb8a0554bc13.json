@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W1984167703",
+  "claims": [
+    {
+      "id": "openalex:W1984167703:c1",
+      "paper_id": "openalex:W1984167703",
+      "text": "Framing an athletic task as diagnostic of negative racial stereotypes about Black or White athletes can impede their athletic performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1984167703:c2",
+      "paper_id": "openalex:W1984167703",
+      "text": "In Experiment 1, Black participants performed significantly worse than control participants when a golf task was framed as diagnostic of sports intelligence.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1984167703:c3",
+      "paper_id": "openalex:W1984167703",
+      "text": "In Experiment 1, White participants performed worse than control participants when the golf task was framed as diagnostic of natural athletic ability.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1984167703:c4",
+      "paper_id": "openalex:W1984167703",
+      "text": "In Experiment 2, stereotype threat affected the athletic performance of White participants for whom sports performance represented a significant measure of their self-worth.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1984167703:e1",
+      "claim_id": "openalex:W1984167703:c1",
+      "description": "Abstract: two experiments showed that framing an athletic task as diagnostic of negative racial stereotypes about Black or White athletes can impede their performance in sports.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1984167703:e2",
+      "claim_id": "openalex:W1984167703:c2",
+      "description": "Abstract: In Experiment 1, Black participants performed significantly worse than did control participants when performance on a golf task was framed as diagnostic of \"sports intelligence.\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1984167703:e3",
+      "claim_id": "openalex:W1984167703:c3",
+      "description": "Abstract: In comparison, White participants performed worse than did control participants when the golf task was framed as diagnostic of \"natural athletic ability.\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1984167703:e4",
+      "claim_id": "openalex:W1984167703:c4",
+      "description": "Abstract: Experiment 2 observed the effect of stereotype threat on the athletic performance of White participants for whom performance in sports represented a significant measure of their self-worth.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1984167703:m1",
+      "paper_id": "openalex:W1984167703",
+      "name": "Experiment 1: golf task under stereotype-diagnosticity framing",
+      "description": "Black and White participants performed a golf task framed as diagnostic of sports intelligence or natural athletic ability versus a control condition.",
+      "datasets": [],
+      "conditions": [
+        "stereotype-diagnostic framing (sports intelligence for Black participants; natural athletic ability for White participants)",
+        "control condition"
+      ]
+    },
+    {
+      "id": "openalex:W1984167703:m2",
+      "paper_id": "openalex:W1984167703",
+      "name": "Experiment 2: stereotype threat with White participants high in sports self-worth",
+      "description": "White participants for whom sports performance was a significant measure of self-worth performed an athletic task under stereotype threat framing.",
+      "datasets": [],
+      "conditions": [
+        "White participants with high sports self-worth",
+        "stereotype threat framing"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.460327Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W4304782278",
+  "claims": [
+    {
+      "id": "openalex:W4304782278:c1",
+      "paper_id": "openalex:W4304782278",
+      "text": "Mean age-and-gender-adjusted UPF intake increased four times among Chinese adults during 1997-2011.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4304782278:c2",
+      "paper_id": "openalex:W4304782278",
+      "text": "The prevalence of diabetes increased eight times among Chinese adults during 1997-2011.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4304782278:c3",
+      "paper_id": "openalex:W4304782278",
+      "text": "Compared with non-consumers, adults with mean UPF consumption of 1-19 g/day had an odds ratio of 1.21 (95% CI 0.98-1.48) for diabetes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4304782278:c4",
+      "paper_id": "openalex:W4304782278",
+      "text": "Compared with non-consumers, adults with mean UPF consumption of 20-49 g/day had an odds ratio of 1.49 (95% CI 1.19-1.86) for diabetes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4304782278:c5",
+      "paper_id": "openalex:W4304782278",
+      "text": "Compared with non-consumers, adults with mean UPF consumption of 50 g/day or more had an odds ratio of 1.40 (95% CI 1.08-1.80) for diabetes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4304782278:c6",
+      "paper_id": "openalex:W4304782278",
+      "text": "Higher UPF consumption was positively associated with diabetes (p trend < 0.001).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4304782278:e1",
+      "claim_id": "openalex:W4304782278:c1",
+      "description": "Results: The age and gender adjusted mean UPF intake increased four times and the prevalence of diabetes increased eight times in 1997-2011.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4304782278:e2",
+      "claim_id": "openalex:W4304782278:c2",
+      "description": "Results: The age and gender adjusted mean UPF intake increased four times and the prevalence of diabetes increased eight times in 1997-2011.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4304782278:e3",
+      "claim_id": "openalex:W4304782278:c3",
+      "description": "Odds ratios (95% CI) of diabetes for 1-19 g/day, 20-49 g/day, and >=50 g/day were 1.21 (0.98, 1.48), 1.49 (1.19, 1.86), and 1.40 (1.08, 1.80), respectively, adjusted for smoking, alcohol drinking, physical activity, BMI and hypertension.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4304782278:e4",
+      "claim_id": "openalex:W4304782278:c4",
+      "description": "Odds ratios (95% CI) of diabetes for 1-19 g/day, 20-49 g/day, and >=50 g/day were 1.21 (0.98, 1.48), 1.49 (1.19, 1.86), and 1.40 (1.08, 1.80), respectively, adjusted for smoking, alcohol drinking, physical activity, BMI and hypertension.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4304782278:e5",
+      "claim_id": "openalex:W4304782278:c5",
+      "description": "Odds ratios (95% CI) of diabetes for 1-19 g/day, 20-49 g/day, and >=50 g/day were 1.21 (0.98, 1.48), 1.49 (1.19, 1.86), and 1.40 (1.08, 1.80), respectively, adjusted for smoking, alcohol drinking, physical activity, BMI and hypertension.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4304782278:e6",
+      "claim_id": "openalex:W4304782278:c6",
+      "description": "Results: p trend < 0.001 after adjustment; Conclusions: Higher UPF consumption was positively associated with diabetes.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4304782278:m1",
+      "paper_id": "openalex:W4304782278",
+      "name": "Mixed-effects logistic regression on China Health and Nutrition Survey data",
+      "description": "Mixed-effect logistic regression examining association of NOVA-defined UPF intake (from 3-day 24-hour dietary recall) with diabetes in Chinese adults across repeated surveys, adjusted for lifestyle factors, BMI and hypertension.",
+      "datasets": [
+        "China Health and Nutrition Survey (1997-2011)"
+      ],
+      "conditions": [
+        "Adults aged 20 years and over attending at least two surveys",
+        "UPF defined by NOVA classification",
+        "Diabetes from questionnaire and/or fasting blood tests"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.914129Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W2790589826",
+  "claims": [
+    {
+      "id": "openalex:W2790589826:c1",
+      "paper_id": "openalex:W2790589826",
+      "text": "Behavioral interventions spill over to untreated sectors by altering consumer choice.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790589826:c2",
+      "paper_id": "openalex:W2790589826",
+      "text": "Social norms messaging about residential water use induces a small reduction in summertime electricity use.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790589826:c3",
+      "paper_id": "openalex:W2790589826",
+      "text": "The nudge alters electricity choices, as supported by empirical tests and household survey data.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790589826:c4",
+      "paper_id": "openalex:W2790589826",
+      "text": "Complementarities between appliances that use water and electricity explain roughly a quarter of the electricity reduction.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790589826:c5",
+      "paper_id": "openalex:W2790589826",
+      "text": "Incorporating the cross-sectoral spillover increases the net benefits of the intervention substantially.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2790589826:e1",
+      "claim_id": "openalex:W2790589826:c1",
+      "description": "Randomized controlled trial and high-frequency data testing effect of water-use social norms messaging on electricity consumption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2790589826:e2",
+      "claim_id": "openalex:W2790589826:c2",
+      "description": "Messaging appears to induce a small reduction in summertime electricity use (randomized controlled trial, high-frequency data).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2790589826:e3",
+      "claim_id": "openalex:W2790589826:c3",
+      "description": "Empirical tests and household survey data support the hypothesis that this nudge alters electricity choices.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2790589826:e4",
+      "claim_id": "openalex:W2790589826:c4",
+      "description": "An engineering simulation suggests complementarities between water- and electricity-using appliances explain roughly a quarter of the electricity reduction.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2790589826:e5",
+      "claim_id": "openalex:W2790589826:c5",
+      "description": "Incorporating the cross-sectoral spillover increases the net benefits of the intervention substantially.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2790589826:m1",
+      "paper_id": "openalex:W2790589826",
+      "name": "Randomized controlled trial of social norms messaging",
+      "description": "Randomized controlled trial of social norms messaging about residential water use, with high-frequency electricity consumption data analyzed for cross-sectoral spillovers.",
+      "datasets": [
+        "High-frequency residential water and electricity use data",
+        "Household survey data"
+      ],
+      "conditions": [
+        "Summertime electricity use"
+      ]
+    },
+    {
+      "id": "openalex:W2790589826:m2",
+      "paper_id": "openalex:W2790589826",
+      "name": "Engineering simulation of appliance complementarities",
+      "description": "Engineering simulation of complementarities between water- and electricity-using appliances used to attribute part of the electricity reduction.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.212921Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

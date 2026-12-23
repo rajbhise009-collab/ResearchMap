@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W7126385380",
+  "claims": [
+    {
+      "id": "openalex:W7126385380:c1",
+      "paper_id": "openalex:W7126385380",
+      "text": "Daily screen time of 4 hours or more is associated with higher odds of anxiety (aOR = 1.45, 95% CI: 1.33, 1.58).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7126385380:c2",
+      "paper_id": "openalex:W7126385380",
+      "text": "Daily screen time of 4 hours or more is associated with higher odds of depression (aOR = 1.61, 95% CI: 1.40, 1.84).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7126385380:c3",
+      "paper_id": "openalex:W7126385380",
+      "text": "Daily screen time of 4 hours or more is associated with higher odds of behavior or conduct problems (aOR = 1.24, 95% CI: 1.13, 1.37).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7126385380:c4",
+      "paper_id": "openalex:W7126385380",
+      "text": "Daily screen time of 4 hours or more is associated with higher odds of ADHD (aOR = 1.21, 95% CI: 1.11, 1.33).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7126385380:c5",
+      "paper_id": "openalex:W7126385380",
+      "text": "Physical activity is the strongest mediator of the screen time–mental health association, accounting for 30.9% to 38.9% of the association.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7126385380:c6",
+      "paper_id": "openalex:W7126385380",
+      "text": "Irregular bedtime mediates 18.4% to 23.9% of the association between screen time and mental health problems.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7126385380:c7",
+      "paper_id": "openalex:W7126385380",
+      "text": "Short sleep duration mediates 4.16% to 7.24% of the association between screen time and mental health problems.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7126385380:c8",
+      "paper_id": "openalex:W7126385380",
+      "text": "Prolonged screen time is associated with poorer mental health through the mediation of physical activity, bedtime regularity, and short sleep duration.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7126385380:e1",
+      "claim_id": "openalex:W7126385380:c1",
+      "description": "Daily screen time ≥ 4 hours was associated with higher risks of anxiety (aOR = 1.45, 95% CI: 1.33, 1.58) in analysis of 50231 children and adolescents from NSCH 2020-2021.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7126385380:e2",
+      "claim_id": "openalex:W7126385380:c2",
+      "description": "Daily screen time ≥ 4 hours was associated with higher risks of depression (aOR = 1.61, 95% CI: 1.40, 1.84).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7126385380:e3",
+      "claim_id": "openalex:W7126385380:c3",
+      "description": "Daily screen time ≥ 4 hours was associated with higher risks of behavior or conduct problems (aOR = 1.24, 95% CI: 1.13, 1.37).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7126385380:e4",
+      "claim_id": "openalex:W7126385380:c4",
+      "description": "Daily screen time ≥ 4 hours was associated with higher risks of ADHD (aOR = 1.21, 95% CI: 1.11, 1.33).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7126385380:e5",
+      "claim_id": "openalex:W7126385380:c5",
+      "description": "Physical activity was the strongest mediator, accounting for 30.9% to 38.9% of the association, using exact natural effect and structural equation modeling.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7126385380:e6",
+      "claim_id": "openalex:W7126385380:c6",
+      "description": "Irregular bedtime accounted for 18.4% to 23.9% of the association, followed by physical activity as the strongest mediator.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7126385380:e7",
+      "claim_id": "openalex:W7126385380:c7",
+      "description": "Short sleep duration accounted for 4.16% to 7.24% of the association.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7126385380:e8",
+      "claim_id": "openalex:W7126385380:c8",
+      "description": "Abstract states that prolonged screen time is associated with poorer mental health through the mediation of physical activity, bedtime regularity, and short sleep duration.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7126385380:m1",
+      "paper_id": "openalex:W7126385380",
+      "name": "Exact natural effect and structural equation mediation analysis",
+      "description": "Analyzes NSCH 2020-2021 data to estimate mediating effects of physical activity, sleep duration, and bedtime regularity on the association between screen time and child mental health problems.",
+      "datasets": [
+        "United States National Survey of Children's Health 2020-2021"
+      ],
+      "conditions": [
+        "Children and adolescents aged 6 to 17 years (n=50231)",
+        "Daily screen time ≥ 4 hours as exposure",
+        "Outcomes: anxiety, depression, behavior or conduct problems, ADHD"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.216514Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

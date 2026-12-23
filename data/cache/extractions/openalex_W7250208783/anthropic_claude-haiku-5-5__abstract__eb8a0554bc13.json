@@ -1,0 +1,174 @@
+{
+  "paper_id": "openalex:W7250208783",
+  "claims": [
+    {
+      "id": "openalex:W7250208783:c1",
+      "paper_id": "openalex:W7250208783",
+      "text": "The paper proposes a Continuous Responsible-AI Audit and Mitigation Framework.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250208783:c2",
+      "paper_id": "openalex:W7250208783",
+      "text": "The proposed framework connects data auditing, baseline model evaluation, subgroup fairness assessment, mitigation, explanation, human review and post-deployment monitoring.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250208783:c3",
+      "paper_id": "openalex:W7250208783",
+      "text": "The framework maps naturally to the Govern, Map, Measure and Manage lifecycle risk-management practices.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250208783:c4",
+      "paper_id": "openalex:W7250208783",
+      "text": "A prospective evaluation protocol is defined to compare baseline and mitigated models across predictive utility, subgroup metrics, robustness and documentation quality.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250208783:c5",
+      "paper_id": "openalex:W7250208783",
+      "text": "No new fairness algorithm, software implementation or experimental improvement is claimed in this paper.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250208783:c6",
+      "paper_id": "openalex:W7250208783",
+      "text": "The discussion highlights conflicts between fairness metrics.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250208783:c7",
+      "paper_id": "openalex:W7250208783",
+      "text": "The discussion highlights privacy constraints as a challenge for Responsible AI.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250208783:c8",
+      "paper_id": "openalex:W7250208783",
+      "text": "The discussion highlights small subgroup sample sizes as a challenge for fairness assessment.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250208783:c9",
+      "paper_id": "openalex:W7250208783",
+      "text": "The discussion highlights data drift as a risk for deployed AI systems.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250208783:c10",
+      "paper_id": "openalex:W7250208783",
+      "text": "The discussion highlights additional risks posed by generative AI.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250208783:c11",
+      "paper_id": "openalex:W7250208783",
+      "text": "The paper concludes that responsible deployment requires repeatable evidence.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250208783:c12",
+      "paper_id": "openalex:W7250208783",
+      "text": "The paper concludes that responsible deployment requires accountable decision-making.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250208783:c13",
+      "paper_id": "openalex:W7250208783",
+      "text": "The paper concludes that responsible deployment requires corrective action throughout the AI lifecycle.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250208783:e1",
+      "claim_id": "openalex:W7250208783:c1",
+      "description": "Abstract: the paper proposes a Continuous Responsible-AI Audit and Mitigation Framework building on the seminar presentation.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250208783:e2",
+      "claim_id": "openalex:W7250208783:c2",
+      "description": "Abstract lists the framework connecting data auditing, baseline model evaluation, subgroup fairness assessment, mitigation, explanation, human review and post-deployment monitoring.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250208783:e3",
+      "claim_id": "openalex:W7250208783:c4",
+      "description": "Abstract: a prospective evaluation protocol is defined to compare baseline and mitigated models across predictive utility, subgroup metrics, robustness and documentation quality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250208783:e4",
+      "claim_id": "openalex:W7250208783:c5",
+      "description": "Abstract: No new fairness algorithm, software implementation or experimental improvement is claimed in this paper; the contribution is the proposed integration and evaluation design.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250208783:m1",
+      "paper_id": "openalex:W7250208783",
+      "name": "Continuous Responsible-AI Audit and Mitigation Framework",
+      "description": "A lifecycle framework integrating data auditing, baseline evaluation, subgroup fairness assessment, mitigation, explanation, human review and post-deployment monitoring, with technical methods varying by use case.",
+      "datasets": [],
+      "conditions": [
+        "Technical methods selected per use case",
+        "Prospective evaluation of baseline versus mitigated models; not empirically run in this paper"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7250208783:l1",
+      "paper_id": "openalex:W7250208783",
+      "text": "The evaluation is a prospective protocol only; no empirical results are reported in this paper.",
+      "normalized_category": "no-empirical-validation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7250208783:l2",
+      "paper_id": "openalex:W7250208783",
+      "text": "The paper claims no new fairness algorithm, software implementation or experimental improvement.",
+      "normalized_category": "limited-contribution-scope",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7250208783:f1",
+      "paper_id": "openalex:W7250208783",
+      "text": "Carry out the prospective evaluation comparing baseline and mitigated models across predictive utility, subgroup metrics, robustness and documentation quality.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.089381Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

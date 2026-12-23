@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2071512149",
+  "claims": [
+    {
+      "id": "openalex:W2071512149:c1",
+      "paper_id": "openalex:W2071512149",
+      "text": "Minorities with greater LPC-P/PCC phase-locking in the theta band reported more accurate error estimations.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2071512149:c2",
+      "paper_id": "openalex:W2071512149",
+      "text": "All individuals experienced less self-doubt to the extent they exhibited greater LPC-MPFC phase-locking in the alpha band.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2071512149:c3",
+      "paper_id": "openalex:W2071512149",
+      "text": "The effect of LPC-MPFC alpha phase-locking on self-doubt was driven by minorities.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2071512149:c4",
+      "paper_id": "openalex:W2071512149",
+      "text": "Minorities reported more self-doubt to the extent they overestimated errors.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2071512149:e1",
+      "claim_id": "openalex:W2071512149:c1",
+      "description": "Results revealed that minorities with greater LPC-P/PCC phase-locking in the theta band reported more accurate error estimations.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2071512149:e2",
+      "claim_id": "openalex:W2071512149:c2",
+      "description": "All individuals experienced less self-doubt to the extent they exhibited greater LPC-MPFC phase-locking in the alpha band.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2071512149:e3",
+      "claim_id": "openalex:W2071512149:c3",
+      "description": "This effect was driven by minorities.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2071512149:e4",
+      "claim_id": "openalex:W2071512149:c4",
+      "description": "Minorities also reported more self-doubt to the extent they overestimated errors.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2071512149:m1",
+      "paper_id": "openalex:W2071512149",
+      "name": "Resting EEG dipole source phase-locking analysis",
+      "description": "Resting electroencephalographic activity from white and minority participants was used to compute spontaneous phase-locking between DMN dipole sources (LPC, P/PCC, MPFC) to predict later error estimates and self-doubt under stereotype threat.",
+      "datasets": [],
+      "conditions": [
+        "resting-state EEG",
+        "stereotype threat condition",
+        "white and minority participants"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.500162Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

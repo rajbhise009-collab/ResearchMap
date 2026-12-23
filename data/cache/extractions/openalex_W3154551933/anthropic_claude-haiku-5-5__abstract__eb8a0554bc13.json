@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W3154551933",
+  "claims": [
+    {
+      "id": "openalex:W3154551933:c1",
+      "paper_id": "openalex:W3154551933",
+      "text": "The average dietary share of ultra-processed foods increased linearly and significantly with increasing Nova score for consumption of ultra-processed foods.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3154551933:c2",
+      "paper_id": "openalex:W3154551933",
+      "text": "Participants were substantially agreed in their classification by fifths of Nova score and fifths of dietary share of ultra-processed foods (Pabak index = 0.67).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3154551933:c3",
+      "paper_id": "openalex:W3154551933",
+      "text": "Age was inversely associated with a relatively high frequency of ultra-processed food consumption (upper fifth of the distribution) for both Nova score and dietary share of ultra-processed foods.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3154551933:c4",
+      "paper_id": "openalex:W3154551933",
+      "text": "The Nova score for ultra-processed food consumption is calculated as the number of reported subgroups out of 23 commonly consumed in Brazil, collected via a 3-minute electronic self-report tablet questionnaire.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3154551933:e1",
+      "claim_id": "openalex:W3154551933:c1",
+      "description": "Average dietary share of UPF increased linearly and significantly with the increase of the Nova score, per linear regression models against a 30-minute 24-hour dietary recall.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3154551933:e2",
+      "claim_id": "openalex:W3154551933:c2",
+      "description": "Results report a substantial agreement in participants' classification according to fifths of Nova score and fifths of dietary share of UPF (Pabak index = 0.67).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3154551933:e3",
+      "claim_id": "openalex:W3154551933:c3",
+      "description": "Results report age inversely associated with relatively high frequency of UPF consumption (upper fifth) for both score and dietary share.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3154551933:e4",
+      "claim_id": "openalex:W3154551933:c4",
+      "description": "Methods: participants answered a 3-minute electronic self-report questionnaire on consumption of 23 UPF subgroups regarding the day prior to the survey; each score corresponded to the number of subgroups reported.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3154551933:m1",
+      "paper_id": "openalex:W3154551933",
+      "name": "Nova score electronic self-report questionnaire",
+      "description": "A tablet-based 3-minute self-report questionnaire scoring the number of 23 UPF subgroups consumed the day prior, compared against dietary share of UPF from 24-hour dietary recall.",
+      "datasets": [
+        "convenience sample of 300 adults in São Paulo, Brazil"
+      ],
+      "conditions": [
+        "day-prior consumption reporting",
+        "reference dietary share from 30-minute complete 24-hour dietary recall by trained nutritionists",
+        "linear regression and Pabak agreement analysis"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.868475Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

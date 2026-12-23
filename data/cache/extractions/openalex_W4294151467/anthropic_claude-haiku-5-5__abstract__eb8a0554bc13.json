@@ -1,0 +1,177 @@
+{
+  "paper_id": "openalex:W4294151467",
+  "claims": [
+    {
+      "id": "openalex:W4294151467:c1",
+      "paper_id": "openalex:W4294151467",
+      "text": "Job autonomy significantly influences social performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4294151467:c2",
+      "paper_id": "openalex:W4294151467",
+      "text": "Job autonomy significantly influences technical performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4294151467:c3",
+      "paper_id": "openalex:W4294151467",
+      "text": "Engagement significantly influences social performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4294151467:c4",
+      "paper_id": "openalex:W4294151467",
+      "text": "Engagement significantly influences technical performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4294151467:c5",
+      "paper_id": "openalex:W4294151467",
+      "text": "Family-work conflict significantly influences social performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4294151467:c6",
+      "paper_id": "openalex:W4294151467",
+      "text": "Family-work conflict significantly influences technical performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4294151467:c7",
+      "paper_id": "openalex:W4294151467",
+      "text": "PhD education significantly influences social performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4294151467:c8",
+      "paper_id": "openalex:W4294151467",
+      "text": "Trust in management significantly influences social performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4294151467:c9",
+      "paper_id": "openalex:W4294151467",
+      "text": "Motivation, stress, and the share of time spent in remote work significantly influence technical performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4294151467:c10",
+      "paper_id": "openalex:W4294151467",
+      "text": "Children in the household and household size significantly influence technical performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4294151467:e1",
+      "claim_id": "openalex:W4294151467:c1",
+      "description": "Abstract: job autonomy, engagement, communication skills, trust in co-workers, occupational self-efficacy, and family-work conflict significantly influence both social and technical performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4294151467:e2",
+      "claim_id": "openalex:W4294151467:c2",
+      "description": "Abstract: job autonomy significantly influences both social and technical performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4294151467:e3",
+      "claim_id": "openalex:W4294151467:c3",
+      "description": "Abstract: engagement significantly influences both social and technical performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4294151467:e4",
+      "claim_id": "openalex:W4294151467:c4",
+      "description": "Abstract: engagement significantly influences both social and technical performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4294151467:e5",
+      "claim_id": "openalex:W4294151467:c5",
+      "description": "Abstract: family-work conflict significantly influences both social and technical performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4294151467:e6",
+      "claim_id": "openalex:W4294151467:c6",
+      "description": "Abstract: family-work conflict significantly influences both social and technical performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4294151467:e7",
+      "claim_id": "openalex:W4294151467:c7",
+      "description": "Abstract: PhD education and trust in management significantly influence social performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4294151467:e8",
+      "claim_id": "openalex:W4294151467:c8",
+      "description": "Abstract: PhD education and trust in management significantly influence social performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4294151467:e9",
+      "claim_id": "openalex:W4294151467:c9",
+      "description": "Abstract: motivation, stress, and share of time spent in remote work influence only technical performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4294151467:e10",
+      "claim_id": "openalex:W4294151467:c10",
+      "description": "Abstract: children in the household and household size influence only technical performance.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4294151467:m1",
+      "paper_id": "openalex:W4294151467",
+      "name": "Ordinary least squares regression",
+      "description": "OLS regression estimates the average effect of explanatory variables on self-assessed social and technical performance.",
+      "datasets": [
+        "Survey of 801 Romanian employees"
+      ],
+      "conditions": [
+        "Remote work during the COVID-19 pandemic"
+      ]
+    },
+    {
+      "id": "openalex:W4294151467:m2",
+      "paper_id": "openalex:W4294151467",
+      "name": "Quantile regression",
+      "description": "Quantile regression estimates effects across the entire conditional distribution of performance, allowing effects to differ by performance level.",
+      "datasets": [
+        "Survey of 801 Romanian employees"
+      ],
+      "conditions": [
+        "Remote work during the COVID-19 pandemic"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.438235Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W2220131028",
+  "claims": [
+    {
+      "id": "openalex:W2220131028:c1",
+      "paper_id": "openalex:W2220131028",
+      "text": "Participants performed worse over a period of 18 minutes in an exhausting indoor cycling task when they were ego depleted.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2220131028:c2",
+      "paper_id": "openalex:W2220131028",
+      "text": "Depleted participants invested less effort in the cycling task, as indicated by lower heart rate.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2220131028:c3",
+      "paper_id": "openalex:W2220131028",
+      "text": "The effect of ego depletion on cycling performance escalated over time, as indicated by a time x condition interaction.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2220131028:c4",
+      "paper_id": "openalex:W2220131028",
+      "text": "Self-control strength is necessary to obtain an optimal level of performance in endurance tasks requiring high levels of persistence.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2220131028:e1",
+      "claim_id": "openalex:W2220131028:c1",
+      "description": "In line with our hypothesis, hierarchical linear modelling (HLM) revealed that participants consistently performed worse over a period of 18 minutes when they were ego depleted.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2220131028:e2",
+      "claim_id": "openalex:W2220131028:c2",
+      "description": "HLM analysis revealed that depleted participants invested less effort in the cycling task, as indicated by their lower heart rate.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2220131028:e3",
+      "claim_id": "openalex:W2220131028:c3",
+      "description": "This effect escalated over time, as indicated by a time x condition interaction.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2220131028:e4",
+      "claim_id": "openalex:W2220131028:c4",
+      "description": "These results indicate that self-control strength is necessary to obtain an optimal level of performance in endurance tasks requiring high levels of persistence.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2220131028:m1",
+      "paper_id": "openalex:W2220131028",
+      "name": "Within-subjects ego depletion manipulation with cycling task",
+      "description": "Participants (N = 20) completed a Stroop-based depletion manipulation (counterbalanced order) before an exhausting indoor cycling task at two measurement points seven days apart, analyzed with hierarchical linear modelling.",
+      "datasets": [],
+      "conditions": [
+        "depletion: yes vs. no",
+        "order counterbalanced",
+        "two measurement points exactly seven days apart",
+        "18-minute cycling task"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2220131028:l1",
+      "paper_id": "openalex:W2220131028",
+      "text": "Small sample size (N = 20 active participants).",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.700520Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W2131153105",
+  "claims": [
+    {
+      "id": "openalex:W2131153105:c1",
+      "paper_id": "openalex:W2131153105",
+      "text": "Epidemiologic studies have consistently reported an inverse relationship between dietary fibre and type 2 diabetes mellitus.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2131153105:c2",
+      "paper_id": "openalex:W2131153105",
+      "text": "Epidemiologic studies have consistently reported an inverse relationship between dietary fibre and cardiovascular mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2131153105:c3",
+      "paper_id": "openalex:W2131153105",
+      "text": "Clinical studies consistently show that the intake of viscous dietary fibre decreases low density lipoprotein cholesterol.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2131153105:c4",
+      "paper_id": "openalex:W2131153105",
+      "text": "Clinical studies consistently show that the intake of viscous dietary fibre decreases postprandial glucose levels.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2131153105:c5",
+      "paper_id": "openalex:W2131153105",
+      "text": "Intake of viscous dietary fibre induces short term satiety.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2131153105:c6",
+      "paper_id": "openalex:W2131153105",
+      "text": "Few clinical trials have demonstrated that the intake of dietary fibre has a positive effect on the control of diabetes and body weight.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2131153105:e1",
+      "claim_id": "openalex:W2131153105:c1",
+      "description": "Abstract: Epidemiologic studies have consistently reported an inverse relationship between dietary fibre and type 2 diabetes mellitus or cardiovascular mortality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2131153105:e2",
+      "claim_id": "openalex:W2131153105:c2",
+      "description": "Abstract: Epidemiologic studies have consistently reported an inverse relationship between dietary fibre and type 2 diabetes mellitus or cardiovascular mortality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2131153105:e3",
+      "claim_id": "openalex:W2131153105:c3",
+      "description": "Abstract: clinical studies consistently show that the intake of viscous dietary fibre decreases the low density lipoprotein cholesterol and postprandial glucose levels.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2131153105:e4",
+      "claim_id": "openalex:W2131153105:c4",
+      "description": "Abstract: clinical studies consistently show that the intake of viscous dietary fibre decreases the low density lipoprotein cholesterol and postprandial glucose levels.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2131153105:e5",
+      "claim_id": "openalex:W2131153105:c5",
+      "description": "Abstract: and induces short term satiety.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2131153105:e6",
+      "claim_id": "openalex:W2131153105:c6",
+      "description": "Abstract: However, few clinical trials have demonstrated that the intake of dietary fibre has a positive effect on the control of diabetes and body weight.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2131153105:m1",
+      "paper_id": "openalex:W2131153105",
+      "name": "Narrative literature review of observational and experimental studies",
+      "description": "Review of observational and experimental studies examining effects of dietary fibre types and sources on body weight, glucose metabolism and lipid profile.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2131153105:l1",
+      "paper_id": "openalex:W2131153105",
+      "text": "Few clinical trials have demonstrated a positive effect of dietary fibre on control of diabetes and body weight.",
+      "normalized_category": "limited-clinical-evidence",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.005628Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

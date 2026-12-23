@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W1995697203",
+  "claims": [
+    {
+      "id": "openalex:W1995697203:c1",
+      "paper_id": "openalex:W1995697203",
+      "text": "Men with vitamin C deficiency (plasma ascorbate <11.4 µmol/l) had a relative risk of acute myocardial infarction of 3.5 (95% CI 1.8 to 6.7) compared with non-deficient men, adjusted for age, year of examination, and season.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1995697203:c2",
+      "paper_id": "openalex:W1995697203",
+      "text": "After additional adjustment for strongest risk factors and dietary intakes of tea, fibre, carotene, and saturated fats, men with plasma ascorbate <11.4 µmol/l had a relative risk of myocardial infarction of 2.5 (95% CI 1.3 to 5.2) compared with men with higher vitamin C concentrations.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1995697203:c3",
+      "paper_id": "openalex:W1995697203",
+      "text": "13.2% of vitamin C deficient men (12 of 91) had a myocardial infarction, compared with 3.8% of non-deficient men (58 of 1514).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1995697203:c4",
+      "paper_id": "openalex:W1995697203",
+      "text": "Vitamin C deficiency, as assessed by low plasma ascorbate concentration, is a risk factor for coronary heart disease.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1995697203:c5",
+      "paper_id": "openalex:W1995697203",
+      "text": "The findings provide additional support for the role of oxidative stress and lipid peroxidation in coronary heart disease.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1995697203:c6",
+      "paper_id": "openalex:W1995697203",
+      "text": "This study does not provide evidence in favour of the benefit of vitamin C supplements.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1995697203:e1",
+      "claim_id": "openalex:W1995697203:c1",
+      "description": "Cox proportional hazards model adjusted for age, year of examination, and season: RR 3.5 (95% CI 1.8 to 6.7, P = 0.0002) for vitamin C deficient men.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1995697203:e2",
+      "claim_id": "openalex:W1995697203:c2",
+      "description": "Multivariable model adjusted additionally for strongest risk factors and dietary intakes: RR 2.5 (1.3 to 5.2, P = 0.0095).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1995697203:e3",
+      "claim_id": "openalex:W1995697203:c3",
+      "description": "Among 1605 men, 12 of 91 deficient men (13.2%) and 58 of 1514 non-deficient men (3.8%) had myocardial infarction during follow-up.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1995697203:e4",
+      "claim_id": "openalex:W1995697203:c4",
+      "description": "Key messages: vitamin C deficiency may be associated with increased risk of myocardial infarction; the study is a prospective population study of 1605 men.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1995697203:e5",
+      "claim_id": "openalex:W1995697203:c5",
+      "description": "Key messages state the findings provide additional support for the role of oxidative stress and lipid peroxidation in coronary heart disease.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W1995697203:e6",
+      "claim_id": "openalex:W1995697203:c6",
+      "description": "Key messages: although deficiency may increase coronary risk, this study does not provide evidence in favour of vitamin C supplement benefit.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1995697203:m1",
+      "paper_id": "openalex:W1995697203",
+      "name": "Prospective population study with Cox proportional hazards modelling",
+      "description": "Baseline fasting plasma vitamin C was measured in randomly selected men from the Kuopio ischaemic heart disease risk factor study and related to incident acute myocardial infarction using Cox models with adjustment for confounders.",
+      "datasets": [
+        "Kuopio ischaemic heart disease risk factor study cohort (1605 men aged 42, 48, 54, 60, Eastern Finland)"
+      ],
+      "conditions": [
+        "Men without symptomatic coronary heart disease or ischaemia on exercise testing at entry",
+        "Follow-up March 1984 to December 1992",
+        "Plasma ascorbate <11.4 µmol/l defined as deficiency"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1995697203:l1",
+      "paper_id": "openalex:W1995697203",
+      "text": "The study does not provide evidence in favour of the benefit of vitamin C supplements.",
+      "normalized_category": "no-supplementation-evidence",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.953642Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W2729963306",
+  "claims": [
+    {
+      "id": "openalex:W2729963306:c1",
+      "paper_id": "openalex:W2729963306",
+      "text": "At low levels of responsibility outside the work environment, teleworkers present lower family-interference-with-work (FIW) than non-teleworkers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2729963306:c2",
+      "paper_id": "openalex:W2729963306",
+      "text": "At high levels of responsibility outside the work environment, teleworkers show higher family-interference-with-work (FIW) than non-teleworkers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2729963306:c3",
+      "paper_id": "openalex:W2729963306",
+      "text": "Supervisors' control of teleworkers has a negative effect on their pro-activity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2729963306:c4",
+      "paper_id": "openalex:W2729963306",
+      "text": "Supervisors' control of teleworkers has a negative effect on their adaptability to tasks.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2729963306:e1",
+      "claim_id": "openalex:W2729963306:c1",
+      "description": "Findings: where there are low-responsibility levels, teleworkers present a lower FIW than non-teleworkers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2729963306:e2",
+      "claim_id": "openalex:W2729963306:c2",
+      "description": "Findings: with high levels of responsibility, teleworkers show higher FIW.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2729963306:e3",
+      "claim_id": "openalex:W2729963306:c3",
+      "description": "Findings: supervisors' control of teleworkers was found to have a negative effect on their pro-activity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2729963306:e4",
+      "claim_id": "openalex:W2729963306:c4",
+      "description": "Findings: supervisors' control of teleworkers was found to have a negative effect on their adaptability to tasks.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2729963306:m1",
+      "paper_id": "openalex:W2729963306",
+      "name": "Hierarchical linear regression analysis",
+      "description": "Hierarchical linear regression models were used to evaluate the influence of telework on work-family conflict and performance outcomes.",
+      "datasets": [
+        "Interviews with 92 teleworkers",
+        "Interviews with 72 non-teleworkers in the same departments",
+        "Interviews with 33 supervisors evaluating performance of both groups"
+      ],
+      "conditions": [
+        "Four public institutions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.364044Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

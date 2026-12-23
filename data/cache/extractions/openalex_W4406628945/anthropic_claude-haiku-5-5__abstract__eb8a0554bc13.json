@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W4406628945",
+  "claims": [
+    {
+      "id": "openalex:W4406628945:c1",
+      "paper_id": "openalex:W4406628945",
+      "text": "Empowering leadership positively influences adaptive performance of employees in hybrid work.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406628945:c2",
+      "paper_id": "openalex:W4406628945",
+      "text": "Knowledge sharing partially mediates the relationship between empowering leadership and adaptive performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406628945:c3",
+      "paper_id": "openalex:W4406628945",
+      "text": "Employee agility partially mediates the relationship between empowering leadership and adaptive performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406628945:c4",
+      "paper_id": "openalex:W4406628945",
+      "text": "Knowledge sharing and employee agility serially mediate the impact of empowering leadership on adaptive performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4406628945:e1",
+      "claim_id": "openalex:W4406628945:c1",
+      "description": "Survey data from 290 IT manufacturing employees working in hybrid work in South Korea; abstract reports the positive influence finding.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4406628945:e2",
+      "claim_id": "openalex:W4406628945:c2",
+      "description": "Abstract reports knowledge sharing partially mediates the relationship based on analysis of 290 employees.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4406628945:e3",
+      "claim_id": "openalex:W4406628945:c3",
+      "description": "Abstract reports employee agility partially mediates the relationship based on analysis of 290 employees.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4406628945:e4",
+      "claim_id": "openalex:W4406628945:c4",
+      "description": "Abstract reports serial mediation by knowledge sharing and employee agility based on analysis of 290 employees.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4406628945:m1",
+      "paper_id": "openalex:W4406628945",
+      "name": "Serial mediation analysis of empowering leadership on adaptive performance",
+      "description": "Survey-based analysis of mediation effects of knowledge sharing and employee agility, grounded in social exchange and self-determination theories.",
+      "datasets": [
+        "Survey data from 290 IT manufacturing employees in hybrid work in South Korea"
+      ],
+      "conditions": [
+        "Hybrid work setting",
+        "South Korea",
+        "IT manufacturing sector"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.502257Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

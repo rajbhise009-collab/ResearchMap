@@ -1,0 +1,71 @@
+{
+  "paper_id": "openalex:W7249789060",
+  "claims": [
+    {
+      "id": "openalex:W7249789060:c1",
+      "paper_id": "openalex:W7249789060",
+      "text": "Low public regard combined with high racial centrality attenuated the association between vicarious online racial discrimination and anxiety.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249789060:c2",
+      "paper_id": "openalex:W7249789060",
+      "text": "Low private regard combined with high racial centrality weakened the association between vicarious online racial discrimination and anxiety.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7249789060:e1",
+      "claim_id": "openalex:W7249789060:c1",
+      "description": "Results revealed that low public regard combined with high racial centrality attenuated the association between vicarious online racial discrimination and anxiety (abstract; sample of 565 Black young adults).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7249789060:e2",
+      "claim_id": "openalex:W7249789060:c2",
+      "description": "Against expectation, low private regard combined with high racial centrality weakened the association between vicarious online racial discrimination and anxiety (abstract; sample of 565 Black young adults).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7249789060:m1",
+      "paper_id": "openalex:W7249789060",
+      "name": "Survey of racial identity, online racial discrimination, and anxiety with moderation analysis",
+      "description": "Participants completed measures of racial identity, online racial discrimination, and anxiety, and racial centrality was examined as a moderator of the effects of public and private regard.",
+      "datasets": [
+        "Survey responses from 565 Black young adults"
+      ],
+      "conditions": [
+        "Vicarious online racial discrimination",
+        "High racial centrality",
+        "Low public regard",
+        "High private regard"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7249789060:l1",
+      "paper_id": "openalex:W7249789060",
+      "text": "Prior studies examining combinations of racial identity dimensions have focused on offline racial discrimination, despite evidence that online racial discrimination contributes uniquely to poor mental health.",
+      "normalized_category": "offline-focus-in-prior-work",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7249789060:l2",
+      "paper_id": "openalex:W7249789060",
+      "text": "Prior research examining the protective effects of low public regard and high private regard has yielded mixed findings.",
+      "normalized_category": "mixed-prior-findings",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.313532Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

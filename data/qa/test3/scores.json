@@ -1,0 +1,210 @@
+{
+ "results": {
+  "haiku_medium": {
+   "bars": {
+    "1_deterministic_errors_within_3pts": {
+     "met": false,
+     "numbers": {
+      "population": {
+       "haiku": 0.05454545454545454,
+       "gemini": 0.0
+      },
+      "design": {
+       "haiku": 0.0,
+       "gemini": 0.01818181818181818
+      },
+      "sample_size": {
+       "haiku": 0.18181818181818182,
+       "gemini": 0.14545454545454545
+      },
+      "follow_up": {
+       "haiku": 0.03636363636363636,
+       "gemini": 0.0
+      },
+      "exposure_or_intervention": {
+       "haiku": 0.09090909090909091,
+       "gemini": 0.03636363636363636
+      },
+      "outcome_definition": {
+       "haiku": 0.03636363636363636,
+       "gemini": 0.01818181818181818
+      },
+      "measurement": {
+       "haiku": 0.01818181818181818,
+       "gemini": 0.03636363636363636
+      },
+      "datasets": {
+       "haiku": 0.0,
+       "gemini": 0.01818181818181818
+      },
+      "result_direction": {
+       "haiku": 0.0,
+       "gemini": 0.01818181818181818
+      },
+      "data_availability": {
+       "haiku": 0.0,
+       "gemini": 0.03636363636363636
+      },
+      "code_availability": {
+       "haiku": 0.0,
+       "gemini": 0.0
+      },
+      "preregistration": {
+       "haiku": 0.0,
+       "gemini": 0.0
+      }
+     }
+    },
+    "2_invented_numbers_no_higher": {
+     "met": false,
+     "numbers": {
+      "haiku": {
+       "rate": 0.11594202898550725,
+       "bad": 24,
+       "items": 207
+      },
+      "gemini": {
+       "rate": 0.09036144578313253,
+       "bad": 15,
+       "items": 166
+      }
+     }
+    },
+    "3_verdict_accuracy_within_1": {
+     "met": true,
+     "numbers": {
+      "haiku": "14/23",
+      "gemini": "12/23"
+     }
+    },
+    "4_false_genuine_no_higher": {
+     "met": true,
+     "numbers": {
+      "haiku": 6,
+      "gemini": 11
+     }
+    },
+    "5_genuine_misses_within_1": {
+     "met": true,
+     "numbers": {
+      "haiku": 1,
+      "gemini": 0
+     },
+     "note": "n = 7 genuine pairs: a weak check"
+    },
+    "6_validity_at_least_95pct": {
+     "met": true,
+     "numbers": {
+      "haiku": {
+       "rate": 0.9924812030075187,
+       "valid": 132,
+       "outputs": 133
+      },
+      "gemini": {
+       "rate": 1.0,
+       "valid": 133,
+       "outputs": 133
+      }
+     }
+    },
+    "7_not_reported_misuse_no_higher": {
+     "met": false,
+     "numbers": {
+      "haiku": {
+       "rate": 0.05454545454545454,
+       "flagged": 36,
+       "slots": 660
+      },
+      "gemini": {
+       "rate": 0.045454545454545456,
+       "flagged": 30,
+       "slots": 660
+      }
+     }
+    }
+   },
+   "verdict": "FAIL"
+  }
+ },
+ "cost": {
+  "spent_inr": 106.04348580000003,
+  "gemini_spent_inr": 91.31427900000001,
+  "errored": {
+   "haiku_medium": 0,
+   "baseline": 0
+  }
+ },
+ "cost_5000": {
+  "haiku_medium": {
+   "per_paper": {
+    "fulltext": {
+     "papers": 8,
+     "in": 45964,
+     "out": 3986,
+     "usd": 0.0032948
+    },
+    "abstract": {
+     "papers": 47,
+     "in": 3971,
+     "out": 1971,
+     "usd": 0.0006913691489361703
+    }
+   },
+   "studydesign": {
+    "fulltext": {
+     "papers": 8,
+     "in": 44540,
+     "out": 1243,
+     "usd": 0.0025377875
+    },
+    "abstract": {
+     "papers": 47,
+     "in": 3981,
+     "out": 1140,
+     "usd": 0.00048401914893617023
+    }
+   },
+   "cost": {
+    "standard_usd": 9.862703243337766,
+    "contested_only_usd": 6.314229596768618
+   }
+  },
+  "baseline": {
+   "per_paper": {
+    "abstract": {
+     "papers": 47,
+     "in": 2231,
+     "out": 3268,
+     "usd": 0.013928170212765958
+    },
+    "fulltext": {
+     "papers": 8,
+     "in": 32802,
+     "out": 3268,
+     "usd": 0.036856125
+    }
+   },
+   "studydesign": {
+    "fulltext": {
+     "papers": 8,
+     "in": 31967,
+     "out": 6060,
+     "usd": 0.0467000625
+    },
+    "abstract": {
+     "papers": 47,
+     "in": 1622,
+     "out": 3409,
+     "usd": 0.013998845744680851
+    }
+   },
+   "cost": {
+    "standard_usd": 138.72850175763435,
+    "contested_only_usd": 107.4777223105891
+   }
+  }
+ },
+ "winner": "baseline",
+ "why": "no candidate has passed: Haiku failed and the cost-saver has not run (see below)",
+ "note": "Haiku failed, so the cost-saver is next, but it was REFUSED and nothing was submitted for it: test cap: \u20b9106.04 spent + \u20b9183.30 projected > \u20b9200. Pre-registered: to run it, raise the Gemini budget and re-run with --cap/--cap-gemini."
+}

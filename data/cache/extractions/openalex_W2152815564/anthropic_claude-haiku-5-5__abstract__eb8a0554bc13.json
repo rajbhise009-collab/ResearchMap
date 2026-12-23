@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W2152815564",
+  "claims": [
+    {
+      "id": "openalex:W2152815564:c3",
+      "paper_id": "openalex:W2152815564",
+      "text": "Crude analysis showed higher average daily intakes of energy and carbohydrates among adolescents with MetS",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152815564:c4",
+      "paper_id": "openalex:W2152815564",
+      "text": "Crude analysis showed higher average daily intakes of ultra-processed foods among adolescents with MetS",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152815564:c6",
+      "paper_id": "openalex:W2152815564",
+      "text": "High consumption of ultra-processed foods was associated with the prevalence of MetS in this adolescent group",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2152815564:e3",
+      "claim_id": "openalex:W2152815564:c3",
+      "description": "Crude analysis showed higher average daily intakes of energy, carbohydrates and ultra-processed foods among adolescents with MetS",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2152815564:e4",
+      "claim_id": "openalex:W2152815564:c4",
+      "description": "Crude analysis showed higher average daily intakes of energy, carbohydrates and ultra-processed foods among adolescents with MetS",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2152815564:e6",
+      "claim_id": "openalex:W2152815564:c6",
+      "description": "CONCLUSIONS: High consumption of ultra-processed foods was associated with the prevalence of MetS in this adolescents group.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2152815564:m1",
+      "paper_id": "openalex:W2152815564",
+      "name": "Cross-sectional survey with semi-quantitative FFQ and generalized estimation equations Poisson regression",
+      "description": "Cross-sectional study of 210 adolescents in the Niterói Family Doctor Program assessing food intake by food group (unprocessed, processed culinary ingredients, ultra-processed) and association with MetS using adjusted GEE Poisson regression.",
+      "datasets": [
+        "Survey of 210 adolescents assisted by the Family Doctor Program in Niterói, Brazil"
+      ],
+      "conditions": [
+        "July 2006 to December 2007",
+        "Adolescents assisted by the Family Doctor Program (FDP) in Niterói, Rio de Janeiro State, Brazil",
+        "MetS defined as three or more of: TAG ≥110 mg/dl; HDL <50 mg/dl (girls 12-19, boys 12-14) or <45 mg/dl (boys 15-19); waist circumference ≥75th percentile; glucose >100 mg/dl; blood pressure ≥90th percentile",
+        "Associations adjusted for sociodemographic, behavioural and family history covariates"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.784290Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

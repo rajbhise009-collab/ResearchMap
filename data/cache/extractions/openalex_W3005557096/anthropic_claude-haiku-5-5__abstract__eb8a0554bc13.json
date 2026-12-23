@@ -1,0 +1,103 @@
+{
+  "paper_id": "openalex:W3005557096",
+  "claims": [
+    {
+      "id": "openalex:W3005557096:c1",
+      "paper_id": "openalex:W3005557096",
+      "text": "Simple reminders increase the probability of tax compliance by 2.7 percentage points relative to baseline where about a quarter of taxpayers are compliant.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3005557096:c2",
+      "paper_id": "openalex:W3005557096",
+      "text": "Nudges that refer to elements of tax morale increase compliance by another 1.4 percentage points.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3005557096:c3",
+      "paper_id": "openalex:W3005557096",
+      "text": "Deterrence nudges, which inform taxpayers about enforcement parameters, increase compliance by an additional 3.2 percentage points on top of reminders.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3005557096:c4",
+      "paper_id": "openalex:W3005557096",
+      "text": "Nudges are more effective when targeting the sub-population of late-payers.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3005557096:c5",
+      "paper_id": "openalex:W3005557096",
+      "text": "The sample of randomized trials may be susceptible to selective reporting of results.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3005557096:c6",
+      "paper_id": "openalex:W3005557096",
+      "text": "Taxpayers are biased by various informational and behavioral constraints.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3005557096:e1",
+      "claim_id": "openalex:W3005557096:c1",
+      "description": "Meta-analysis of nudging experiments finds simple reminders increase compliance by 2.7 percentage points relative to baseline of about a quarter compliant.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3005557096:e2",
+      "claim_id": "openalex:W3005557096:c2",
+      "description": "Meta-analysis finds tax morale nudges increase compliance by another 1.4 percentage points.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3005557096:e3",
+      "claim_id": "openalex:W3005557096:c3",
+      "description": "Meta-analysis finds deterrence nudges increase compliance the most, an additional 3.2 percentage points on top of reminders.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3005557096:e4",
+      "claim_id": "openalex:W3005557096:c5",
+      "description": "Abstract states the sample of randomized trials may be susceptible to selective reporting of results.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3005557096:m1",
+      "paper_id": "openalex:W3005557096",
+      "name": "Meta-analysis of tax compliance nudging randomized experiments",
+      "description": "Synthesizes the literature evaluating nudging experiments for tax collection using meta-analytical methods.",
+      "datasets": [],
+      "conditions": [
+        "randomized controlled trials of tax nudges"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3005557096:l1",
+      "paper_id": "openalex:W3005557096",
+      "text": "The sample of randomized trials may be susceptible to selective reporting of results.",
+      "normalized_category": "selective-reporting-bias",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.220663Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

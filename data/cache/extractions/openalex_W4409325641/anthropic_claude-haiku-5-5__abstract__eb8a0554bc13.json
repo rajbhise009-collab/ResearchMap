@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W4409325641",
+  "claims": [
+    {
+      "id": "openalex:W4409325641:c1",
+      "paper_id": "openalex:W4409325641",
+      "text": "A normative model determines a value-maximizing quality threshold as a guideline for triggering preventive maintenance under condition-based maintenance policy.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409325641:c2",
+      "paper_id": "openalex:W4409325641",
+      "text": "Combining CB-PM and TB-PM secondary signals together with completion priming significantly increases adherence to CB-PM guidelines.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409325641:c3",
+      "paper_id": "openalex:W4409325641",
+      "text": "Individuals exposed to the combined treatments forfeit far less value than those receiving CB-PM signals alone.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4409325641:e1",
+      "claim_id": "openalex:W4409325641:c1",
+      "description": "Here, we describe a normative model of optimal CB-PM policy determination; specifically, a generalized means by which to determine a value-maximizing quality threshold as a guideline for triggering PM.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4409325641:e2",
+      "claim_id": "openalex:W4409325641:c2",
+      "description": "Results showed that the combination of CB-PM and TB-PM signals, along with completion priming, significantly increases adherence to CB-PM guidelines.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4409325641:e3",
+      "claim_id": "openalex:W4409325641:c3",
+      "description": "We demonstrate that individuals exposed to this combination of treatments forfeit far less value than those receiving CB-PM signals alone.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4409325641:m1",
+      "paper_id": "openalex:W4409325641",
+      "name": "Controlled laboratory study with secondary signal and completion priming manipulations",
+      "description": "Participants in a controlled laboratory experiment were exposed to a TB-PM-type supplemental secondary signal and a pre-task completion priming manipulation to test effects on adherence to CB-PM guidelines.",
+      "datasets": [],
+      "conditions": [
+        "CB-PM signals alone",
+        "CB-PM plus TB-PM secondary signal",
+        "completion priming"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.259058Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

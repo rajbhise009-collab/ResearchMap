@@ -1,0 +1,88 @@
+{
+  "paper_id": "openalex:W7215120242",
+  "claims": [
+    {
+      "id": "openalex:W7215120242:c1",
+      "paper_id": "openalex:W7215120242",
+      "text": "Deep survival analysis uses neural networks to predict time-to-event outcomes from complex biomedical data.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7215120242:c2",
+      "paper_id": "openalex:W7215120242",
+      "text": "Discrimination measures a model's ability to rank patients by risk.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7215120242:c3",
+      "paper_id": "openalex:W7215120242",
+      "text": "Calibration assesses how closely predicted risks agree with observed outcomes.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7215120242:e1",
+      "claim_id": "openalex:W7215120242:c1",
+      "description": "Abstract: 'Deep survival analysis uses neural networks to predict time-to-event outcomes from complex biomedical data.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7215120242:e2",
+      "claim_id": "openalex:W7215120242:c2",
+      "description": "Abstract: 'We also discuss how discrimination measures a model's ability to rank patients by risk, while calibration assesses how closely predicted risks agree with observed outcomes.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7215120242:e3",
+      "claim_id": "openalex:W7215120242:c3",
+      "description": "Abstract: 'We also discuss how discrimination measures a model's ability to rank patients by risk, while calibration assesses how closely predicted risks agree with observed outcomes.'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7215120242:m1",
+      "paper_id": "openalex:W7215120242",
+      "name": "Narrative review of deep survival analysis methods",
+      "description": "Narrative review examining neural Cox models, discrete-time models, distribution-based approaches, recurrent networks, and transformers for time-to-event prediction in biomedicine.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W7215120242:f1",
+      "paper_id": "openalex:W7215120242",
+      "text": "Handling missing data in deep survival models.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7215120242:f2",
+      "paper_id": "openalex:W7215120242",
+      "text": "Validating models in independent populations.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7215120242:f3",
+      "paper_id": "openalex:W7215120242",
+      "text": "Improving interpretability of deep survival models.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7215120242:f4",
+      "paper_id": "openalex:W7215120242",
+      "text": "Assessing performance across patient groups.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:09.676078Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

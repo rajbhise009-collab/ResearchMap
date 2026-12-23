@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W7119813335",
+  "claims": [
+    {
+      "id": "openalex:W7119813335:c1",
+      "paper_id": "openalex:W7119813335",
+      "text": "The school-based intervention significantly reduced UPF energy intake among adolescents by 1062 Kcal/day (95% CI -2100 to -67)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7119813335:c2",
+      "paper_id": "openalex:W7119813335",
+      "text": "The intervention significantly reduced processed food energy intake among adolescents by 274 Kcal/day (95% CI -526 to -23)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7119813335:c3",
+      "paper_id": "openalex:W7119813335",
+      "text": "The intervention produced no significant changes in minimally processed food consumption among adolescents",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7119813335:c4",
+      "paper_id": "openalex:W7119813335",
+      "text": "The intervention had no significant impact on parents' energy intake for any NOVA-classified food category",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7119813335:c5",
+      "paper_id": "openalex:W7119813335",
+      "text": "Process evaluation found high participant engagement with the intervention",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7119813335:c6",
+      "paper_id": "openalex:W7119813335",
+      "text": "Process evaluation found the intervention feasible in school settings",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7119813335:e1",
+      "claim_id": "openalex:W7119813335:c1",
+      "description": "FINDINGS: The intervention significantly reduced UPF energy intake among adolescents by 1062 Kcal/day (95% CI -2100 to -67)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7119813335:e2",
+      "claim_id": "openalex:W7119813335:c2",
+      "description": "FINDINGS: ...processed food by 274 Kcal/day (95% CI -526 to -23)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7119813335:e3",
+      "claim_id": "openalex:W7119813335:c3",
+      "description": "FINDINGS: However, no significant changes were observed in minimally processed food consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7119813335:e4",
+      "claim_id": "openalex:W7119813335:c4",
+      "description": "FINDINGS: Among parents, the intervention had no significant impact on energy intake for any of the NOVA classified food categories.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7119813335:e5",
+      "claim_id": "openalex:W7119813335:c5",
+      "description": "FINDINGS: Process evaluation highlighted high participant engagement and feasibility of the intervention in school settings.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7119813335:e6",
+      "claim_id": "openalex:W7119813335:c6",
+      "description": "FINDINGS: Process evaluation highlighted high participant engagement and feasibility of the intervention in school settings.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7119813335:m1",
+      "paper_id": "openalex:W7119813335",
+      "name": "Cluster-randomised controlled trial with PRECEDE-PROCEED-based school intervention",
+      "description": "Cluster-randomised trial across 12 public schools in Chandigarh, India, delivering 11 adolescent sessions over 6 months plus one parent session, evaluated with difference-in-difference analysis of two non-consecutive 24-hour dietary recalls.",
+      "datasets": [
+        "Dietary recalls of Grade 8 adolescents and parents in Chandigarh schools"
+      ],
+      "conditions": [
+        "Baseline and endline dietary intake measurement",
+        "NOVA food classification",
+        "PURE study energy estimates"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.687964Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

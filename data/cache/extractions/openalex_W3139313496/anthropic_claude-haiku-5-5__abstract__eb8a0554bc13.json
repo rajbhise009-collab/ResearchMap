@@ -1,0 +1,134 @@
+{
+  "paper_id": "openalex:W3139313496",
+  "claims": [
+    {
+      "id": "openalex:W3139313496:c1",
+      "paper_id": "openalex:W3139313496",
+      "text": "The association between screen time and subsequent depressive symptoms is small to very small in size.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3139313496:c2",
+      "paper_id": "openalex:W3139313496",
+      "text": "There is limited evidence of a reverse association between depressive symptoms and subsequent screen time.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3139313496:c3",
+      "paper_id": "openalex:W3139313496",
+      "text": "The association between screen time and depressive symptoms varies between different devices and uses.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3139313496:c4",
+      "paper_id": "openalex:W3139313496",
+      "text": "Evidence supporting longitudinal associations between screen time and anxiety is lacking.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3139313496:c5",
+      "paper_id": "openalex:W3139313496",
+      "text": "Evidence supporting longitudinal associations between screen time and self-esteem is lacking.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3139313496:c6",
+      "paper_id": "openalex:W3139313496",
+      "text": "Evidence supporting longitudinal associations between screen time and general internalising problems is lacking.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3139313496:c7",
+      "paper_id": "openalex:W3139313496",
+      "text": "The impact of increased screen time on the prevalence of mental health problems among young people is likely to be negligible or small.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3139313496:e1",
+      "claim_id": "openalex:W3139313496:c1",
+      "description": "Abstract: 'The association between screen time and subsequent depressive symptoms was found to be small to very small in size.' Based on 35 longitudinal studies (n = 126 to 12,866).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3139313496:e2",
+      "claim_id": "openalex:W3139313496:c2",
+      "description": "Abstract: 'There was limited evidence of any reverse association between depressive symptoms and subsequent screen time.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3139313496:e3",
+      "claim_id": "openalex:W3139313496:c3",
+      "description": "Abstract: 'The association between screen time and depressive symptoms varied between different devices and uses.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3139313496:e4",
+      "claim_id": "openalex:W3139313496:c4",
+      "description": "Abstract: 'In contrast to depressive symptoms, evidence to support longitudinal associations between screen time and other internalising mental health symptoms, including anxiety, self-esteem, and general internalising problems, was lacking.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3139313496:e5",
+      "claim_id": "openalex:W3139313496:c5",
+      "description": "Abstract: 'In contrast to depressive symptoms, evidence to support longitudinal associations between screen time and other internalising mental health symptoms, including anxiety, self-esteem, and general internalising problems, was lacking.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3139313496:e6",
+      "claim_id": "openalex:W3139313496:c6",
+      "description": "Abstract: 'In contrast to depressive symptoms, evidence to support longitudinal associations between screen time and other internalising mental health symptoms, including anxiety, self-esteem, and general internalising problems, was lacking.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3139313496:e7",
+      "claim_id": "openalex:W3139313496:c7",
+      "description": "Abstract: 'Together, these results suggest that the impact of increased screen time on the prevalence of mental health problems among young people is likely to be negligible or small.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3139313496:m1",
+      "paper_id": "openalex:W3139313496",
+      "name": "Systematic review of longitudinal studies",
+      "description": "Systematic search of PsycINFO, PubMed/Medline and EMBASE (up to August 2020) synthesizing longitudinal studies of screen time and internalising mental health symptoms.",
+      "datasets": [
+        "PsycINFO",
+        "PubMed/Medline",
+        "EMBASE"
+      ],
+      "conditions": [
+        "Articles published up to August 2020",
+        "Longitudinal design",
+        "Thirty-five included studies with sample sizes from 126 to 12,866 participants"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W3139313496:f1",
+      "paper_id": "openalex:W3139313496",
+      "text": "Further longitudinal studies that examine screen content and motivations underlying screen use are required to better discern any relationship between screen time and internalising mental health symptoms.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:05.234856Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

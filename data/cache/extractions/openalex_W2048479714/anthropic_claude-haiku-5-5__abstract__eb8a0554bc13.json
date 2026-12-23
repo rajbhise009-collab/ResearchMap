@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W2048479714",
+  "claims": [
+    {
+      "id": "openalex:W2048479714:c1",
+      "paper_id": "openalex:W2048479714",
+      "text": "There appears to exist sufficient evidence that diet influences longevity.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2048479714:c2",
+      "paper_id": "openalex:W2048479714",
+      "text": "An optimal diet for the prevention of both coronary heart disease and cancer is likely to extensively overlap with the traditional Mediterranean diet.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2048479714:c3",
+      "paper_id": "openalex:W2048479714",
+      "text": "Olive oil, plant foods and moderate wine consumption are likely candidate components responsible for the apparent health effects of the Mediterranean diet.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2048479714:e1",
+      "claim_id": "openalex:W2048479714:c1",
+      "description": "Five cohort studies exploring the association of the Mediterranean diet with overall mortality and hence longevity are reviewed.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2048479714:e2",
+      "claim_id": "openalex:W2048479714:c3",
+      "description": "It is not yet clear which components in the Mediterranean diet are more important for its apparent health effects, but olive oil, plant foods and moderate wine consumption are likely candidates.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2048479714:m1",
+      "paper_id": "openalex:W2048479714",
+      "name": "Narrative review of five cohort studies",
+      "description": "Review of five cohort studies examining the association of Mediterranean diet with overall mortality.",
+      "datasets": [],
+      "conditions": [
+        "overall mortality as outcome"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2048479714:l1",
+      "paper_id": "openalex:W2048479714",
+      "text": "It is not yet clear which components in the Mediterranean diet are more important for its apparent health effects.",
+      "normalized_category": "component-attribution-unclear",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.972098Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

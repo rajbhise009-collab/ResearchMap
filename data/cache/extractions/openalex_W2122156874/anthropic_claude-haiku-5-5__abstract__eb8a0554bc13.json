@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W2122156874",
+  "claims": [
+    {
+      "id": "openalex:W2122156874:c1",
+      "paper_id": "openalex:W2122156874",
+      "text": "The opt-out default of directing a fraction of the tax refund to U.S. Savings Bonds had no impact on savings among low-income tax filers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2122156874:c2",
+      "paper_id": "openalex:W2122156874",
+      "text": "The treatment estimate is sufficiently precise to reject effects as small as 20 percent of those found in the literature on defaults and 401(k) plans.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2122156874:c3",
+      "paper_id": "openalex:W2122156874",
+      "text": "Results have implications for understanding when default interventions will be effective and when their influence will be limited.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2122156874:e1",
+      "claim_id": "openalex:W2122156874:c1",
+      "description": "Abstract: \"We find that this opt-out default had no impact on savings\" in a field experiment on default options at federal tax filing.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2122156874:e2",
+      "claim_id": "openalex:W2122156874:c2",
+      "description": "Abstract: \"our treatment estimate is sufficiently precise to reject effects as small as 20 percent of those found in the literature on defaults and 401 (k) plans.\"",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2122156874:e3",
+      "claim_id": "openalex:W2122156874:c3",
+      "description": "Abstract: \"Our results have implications for understanding when default interventions will be effective and when their influence will be limited.\"",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2122156874:m1",
+      "paper_id": "openalex:W2122156874",
+      "name": "Field experiment on opt-out defaults at tax filing",
+      "description": "A field experiment in which a fraction of the federal tax refund is automatically directed to U.S. Savings Bonds unless the filer actively chooses another allocation.",
+      "datasets": [],
+      "conditions": [
+        "low-income households",
+        "federal tax filing",
+        "opt-out default allocation to U.S. Savings Bonds"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.509104Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

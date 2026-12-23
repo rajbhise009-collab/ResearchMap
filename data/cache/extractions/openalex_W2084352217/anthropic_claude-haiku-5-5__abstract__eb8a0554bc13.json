@@ -1,0 +1,154 @@
+{
+  "paper_id": "openalex:W2084352217",
+  "claims": [
+    {
+      "id": "openalex:W2084352217:c1",
+      "paper_id": "openalex:W2084352217",
+      "text": "Among men who drank alcohol, subjects with a heavy drinking pattern (six or more drinks at a time) had higher all-cause mortality than drinkers without heavy drinking occasions after adjustment for age, education, smoking, and average alcohol intake (RR 1.57; 95% CI 1.17 to 2.10).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2084352217:c2",
+      "paper_id": "openalex:W2084352217",
+      "text": "Heavy drinking occasions were associated with increased risk of ischaemic heart disease mortality (RR 1.77; 95% CI 1.01 to 3.08).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2084352217:c3",
+      "paper_id": "openalex:W2084352217",
+      "text": "Heavy drinking occasions were associated with increased risk of external-cause mortality (RR 2.90; 95% CI 1.47 to 5.72), not adjusted for smoking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2084352217:c4",
+      "paper_id": "openalex:W2084352217",
+      "text": "Heavy drinking occasions were associated with increased risk of alcohol-related mortality (RR 2.73; 95% CI 1.13 to 6.64), not adjusted for smoking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2084352217:c5",
+      "paper_id": "openalex:W2084352217",
+      "text": "Relative risk point estimates were approximately similar for drinkers with heavy drinking occasions irrespective of beverage type.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2084352217:c6",
+      "paper_id": "openalex:W2084352217",
+      "text": "The risk ratios for beer and wine did not reach statistical significance, probably because of the small number of cases.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2084352217:c7",
+      "paper_id": "openalex:W2084352217",
+      "text": "The highest average alcohol intake was found among drinkers who consumed all three types of beverage.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2084352217:c8",
+      "paper_id": "openalex:W2084352217",
+      "text": "No clear evidence for beverage-specific differences was found.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2084352217:e1",
+      "claim_id": "openalex:W2084352217:c1",
+      "description": "MAIN RESULTS: subjects with heavy drinking pattern (six or more drinks at a time) still had higher mortality from all causes than drinkers without heavy drinking occasions (RR 1.57; 95% CI 1.17 to 2.10) in Cox proportional hazards model.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2084352217:e2",
+      "claim_id": "openalex:W2084352217:c2",
+      "description": "Respective analyses showed increased risk also for ischaemic heart disease (1.77; 95% CI 1.01 to 3.08).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2084352217:e3",
+      "claim_id": "openalex:W2084352217:c3",
+      "description": "Respective analyses showed increased risk also for external causes (2.90; 95% CI 1.47 to 5.72); the last two risk ratios were not adjusted for smoking.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2084352217:e4",
+      "claim_id": "openalex:W2084352217:c4",
+      "description": "Respective analyses showed increased risk also for alcohol related causes of death (2.73; 95% CI 1.13 to 6.64); not adjusted for smoking.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2084352217:e5",
+      "claim_id": "openalex:W2084352217:c5",
+      "description": "Relative risk point estimates were approximately similar for drinkers with heavy drinking occasions irrespective of beverage type.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2084352217:e6",
+      "claim_id": "openalex:W2084352217:c6",
+      "description": "Those for beer and wine did not reach significance, probably because of the small number of cases.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2084352217:e7",
+      "claim_id": "openalex:W2084352217:c7",
+      "description": "The highest average alcohol intake was found among drinkers who consumed all three types of beverage.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2084352217:e8",
+      "claim_id": "openalex:W2084352217:c8",
+      "description": "The authors found no clear evidence for beverage specific differences.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2084352217:m1",
+      "paper_id": "openalex:W2084352217",
+      "name": "Cohort study with Cox proportional hazards model",
+      "description": "Prospective cohort of Finnish working-age men followed for average 7.3 years, with mortality outcomes analysed by Cox proportional hazards regression adjusted for age, education, smoking, and average alcohol intake.",
+      "datasets": [
+        "General population sample of 5092 Finnish men aged 25 to 64 years who drank alcohol in the prior 12 months"
+      ],
+      "conditions": [
+        "Excluded cases with previous myocardial infarction at baseline",
+        "Average follow-up 7.3 years",
+        "External causes and alcohol-related death analyses not adjusted for smoking"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2084352217:l1",
+      "paper_id": "openalex:W2084352217",
+      "text": "Risk ratios for beer and wine did not reach significance, probably because of the small number of cases.",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2084352217:l2",
+      "paper_id": "openalex:W2084352217",
+      "text": "The last two risk ratios (external causes and alcohol-related causes of death) were not adjusted for smoking.",
+      "normalized_category": "confounding-residual-smoking",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.145334Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

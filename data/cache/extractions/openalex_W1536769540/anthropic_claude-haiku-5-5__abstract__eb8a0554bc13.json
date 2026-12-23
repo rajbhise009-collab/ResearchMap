@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W1536769540",
+  "claims": [
+    {
+      "id": "openalex:W1536769540:c1",
+      "paper_id": "openalex:W1536769540",
+      "text": "No significant effects on TEACh-5 attention test performance were found in children of mothers drinking up to 8 drinks per week compared with children of mothers who abstained.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1536769540:c2",
+      "paper_id": "openalex:W1536769540",
+      "text": "Maternal consumption of 9 or more drinks per week in early pregnancy was significantly associated with increased risk of a low overall attention score in children at 5 years (OR 3.50, 95% CI 1.15-10.68).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1536769540:c3",
+      "paper_id": "openalex:W1536769540",
+      "text": "No consistent or significant associations were observed between maternal binge drinking in early pregnancy and children's attention test scores.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1536769540:e1",
+      "claim_id": "openalex:W1536769540:c1",
+      "description": "RESULTS: There were no significant effects on test performance in children of mothers drinking up to 8 drinks per week compared with children of mothers who abstained.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1536769540:e2",
+      "claim_id": "openalex:W1536769540:c2",
+      "description": "RESULTS: there was a significant association between maternal consumption of 9 or more drinks per week and risk of a low overall attention score (OR 3.50, 95% CI 1.15-10.68).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1536769540:e3",
+      "claim_id": "openalex:W1536769540:c3",
+      "description": "RESULTS: No consistent or significant associations were observed between binge drinking and attention test scores.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1536769540:m1",
+      "paper_id": "openalex:W1536769540",
+      "name": "Prospective cohort follow-up with TEACh-5 attention testing",
+      "description": "Children of women sampled by alcohol consumption in pregnancy from the Danish National Birth Cohort were tested at age 5 with the Test of Everyday Attention for Children at Five and analyzed with multivariable models adjusting for confounders.",
+      "datasets": [
+        "Danish National Birth Cohort (1628 women and children)"
+      ],
+      "conditions": [
+        "Maternal alcohol consumption categories in early pregnancy (abstinent, up to 8 drinks/week, 9+ drinks/week, binge drinking)",
+        "Testing at age 5 in four Danish cities, 2003-2008",
+        "Adjustment for parental education, maternal IQ, smoking, BMI, parity, home environment, and child health"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.051282Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

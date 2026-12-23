@@ -1,0 +1,173 @@
+{
+  "paper_id": "openalex:W7252390343",
+  "claims": [
+    {
+      "id": "openalex:W7252390343:c1",
+      "paper_id": "openalex:W7252390343",
+      "text": "IDF/SVM approaches remain strong on structured classification datasets",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252390343:c2",
+      "paper_id": "openalex:W7252390343",
+      "text": "Transformer-based approaches provide richer semantic representations for resume screening",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252390343:c3",
+      "paper_id": "openalex:W7252390343",
+      "text": "Graph-based approaches provide richer semantic representations for resume screening",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252390343:c4",
+      "paper_id": "openalex:W7252390343",
+      "text": "Reported performance across reviewed studies cannot be compared directly because datasets, labels, tasks and evaluation protocols differ substantially",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252390343:c5",
+      "paper_id": "openalex:W7252390343",
+      "text": "The reviewed DistilBERT study demonstrates the practical relevance of knowledge distillation for resume screening",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252390343:c6",
+      "paper_id": "openalex:W7252390343",
+      "text": "The broader NLP literature establishes the value of knowledge distillation for reducing model size and inference cost",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252390343:c7",
+      "paper_id": "openalex:W7252390343",
+      "text": "Knowledge distillation is a promising but comparatively underexplored direction for building efficient resume-screening systems",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252390343:e1",
+      "claim_id": "openalex:W7252390343:c1",
+      "description": "Abstract: IDF/SVM approaches remain strong on structured classification datasets",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252390343:e2",
+      "claim_id": "openalex:W7252390343:c2",
+      "description": "Abstract: transformer and graph-based approaches provide richer semantic representations",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252390343:e3",
+      "claim_id": "openalex:W7252390343:c3",
+      "description": "Abstract: transformer and graph-based approaches provide richer semantic representations",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252390343:e4",
+      "claim_id": "openalex:W7252390343:c4",
+      "description": "Abstract: datasets, labels, tasks and evaluation protocols differ substantially",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252390343:e5",
+      "claim_id": "openalex:W7252390343:c5",
+      "description": "Abstract: the reviewed DistilBERT study demonstrates its practical relevance",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252390343:e6",
+      "claim_id": "openalex:W7252390343:c6",
+      "description": "Abstract: the broader NLP literature establishes its value for reducing model size and inference cost",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252390343:e7",
+      "claim_id": "openalex:W7252390343:c7",
+      "description": "Abstract: Knowledge distillation appears as a promising but comparatively underexplored direction",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W7252390343:l1",
+      "paper_id": "openalex:W7252390343",
+      "text": "Small or private datasets persist as a problem in the reviewed resume-screening literature",
+      "normalized_category": "dataset-scarcity",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7252390343:l2",
+      "paper_id": "openalex:W7252390343",
+      "text": "Heterogeneous resume formats persist as a problem in the reviewed literature",
+      "normalized_category": "data-heterogeneity",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7252390343:l3",
+      "paper_id": "openalex:W7252390343",
+      "text": "Fairness problems persist in the reviewed literature",
+      "normalized_category": "fairness",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7252390343:l4",
+      "paper_id": "openalex:W7252390343",
+      "text": "Explainability problems persist in the reviewed literature",
+      "normalized_category": "explainability",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7252390343:l5",
+      "paper_id": "openalex:W7252390343",
+      "text": "Privacy problems persist in the reviewed literature",
+      "normalized_category": "privacy",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7252390343:l6",
+      "paper_id": "openalex:W7252390343",
+      "text": "Generalizability problems persist in the reviewed literature",
+      "normalized_category": "generalizability",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7252390343:l7",
+      "paper_id": "openalex:W7252390343",
+      "text": "Computational cost problems persist in the reviewed literature",
+      "normalized_category": "computational-cost",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7252390343:f1",
+      "paper_id": "openalex:W7252390343",
+      "text": "Future resume-screening systems should evaluate accuracy together with efficiency",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7252390343:f2",
+      "paper_id": "openalex:W7252390343",
+      "text": "Future resume-screening systems should evaluate fairness, explainability and robustness alongside accuracy rather than optimizing a single classification metric",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.095532Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2147427185",
+  "claims": [
+    {
+      "id": "openalex:W2147427185:c1",
+      "paper_id": "openalex:W2147427185",
+      "text": "The paper proposes techniques for direct discrimination prevention in data mining that clean training data sets and outsourced data sets so that discriminatory decision rules are converted to nondiscriminatory classification rules.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147427185:c2",
+      "paper_id": "openalex:W2147427185",
+      "text": "The paper proposes techniques for indirect discrimination prevention in data mining that clean training data sets and outsourced data sets so that discriminatory decision rules are converted to nondiscriminatory classification rules.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147427185:c3",
+      "paper_id": "openalex:W2147427185",
+      "text": "The paper proposes new metrics to evaluate the utility of the proposed discrimination prevention approaches.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147427185:c4",
+      "paper_id": "openalex:W2147427185",
+      "text": "The experimental evaluations demonstrate that the proposed techniques are effective at removing direct discrimination biases in the original data set.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147427185:c5",
+      "paper_id": "openalex:W2147427185",
+      "text": "The experimental evaluations demonstrate that the proposed techniques are effective at removing indirect discrimination biases in the original data set.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147427185:c6",
+      "paper_id": "openalex:W2147427185",
+      "text": "The experimental evaluations demonstrate that the proposed techniques preserve data quality while removing discrimination biases.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2147427185:e1",
+      "claim_id": "openalex:W2147427185:c1",
+      "description": "In this paper, we tackle discrimination prevention in data mining and propose new techniques applicable for direct or indirect discrimination prevention individually or both at the same time. We discuss how to clean training data sets and outsourced data sets in such a way that direct and/or indirect discriminatory decision rules are converted to legitimate (nondiscriminatory) classification rules.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2147427185:e2",
+      "claim_id": "openalex:W2147427185:c2",
+      "description": "In this paper, we tackle discrimination prevention in data mining and propose new techniques applicable for direct or indirect discrimination prevention individually or both at the same time. We discuss how to clean training data sets and outsourced data sets in such a way that direct and/or indirect discriminatory decision rules are converted to legitimate (nondiscriminatory) classification rules.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2147427185:e3",
+      "claim_id": "openalex:W2147427185:c3",
+      "description": "We also propose new metrics to evaluate the utility of the proposed approaches and we compare these approaches.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2147427185:e4",
+      "claim_id": "openalex:W2147427185:c4",
+      "description": "The experimental evaluations demonstrate that the proposed techniques are effective at removing direct and/or indirect discrimination biases in the original data set while preserving data quality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2147427185:e5",
+      "claim_id": "openalex:W2147427185:c5",
+      "description": "The experimental evaluations demonstrate that the proposed techniques are effective at removing direct and/or indirect discrimination biases in the original data set while preserving data quality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2147427185:e6",
+      "claim_id": "openalex:W2147427185:c6",
+      "description": "The experimental evaluations demonstrate that the proposed techniques are effective at removing direct and/or indirect discrimination biases in the original data set while preserving data quality.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2147427185:m1",
+      "paper_id": "openalex:W2147427185",
+      "name": "Direct and indirect discrimination prevention via training and outsourced data cleaning",
+      "description": "Cleans training and outsourced data sets so that direct and/or indirect discriminatory decision rules become nondiscriminatory classification rules, evaluated with new utility metrics.",
+      "datasets": [],
+      "conditions": [
+        "direct discrimination prevention",
+        "indirect discrimination prevention",
+        "both applied at the same time",
+        "training data sets",
+        "outsourced data sets"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.058037Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

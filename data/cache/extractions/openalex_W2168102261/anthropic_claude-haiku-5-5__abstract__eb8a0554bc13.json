@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2168102261",
+  "claims": [
+    {
+      "id": "openalex:W2168102261:c1",
+      "paper_id": "openalex:W2168102261",
+      "text": "Moderate drinkers who engaged in episodic heavy drinking had more than 2 times higher odds of 20-year mortality in comparison with regular moderate drinkers after adjusting for covariates and overall alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2168102261:c2",
+      "paper_id": "openalex:W2168102261",
+      "text": "Among older moderate drinkers, those who engage in episodic heavy drinking show significantly increased total mortality risk compared to regular moderate drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2168102261:c3",
+      "paper_id": "openalex:W2168102261",
+      "text": "Episodic heavy drinking is a significant public health concern even when average alcohol consumption remains moderate.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2168102261:e1",
+      "claim_id": "openalex:W2168102261:c1",
+      "description": "In multiple logistic regression analyses, after adjusting for all covariates as well as overall alcohol consumption, moderate drinkers who engaged in episodic heavy drinking had more than 2 times higher odds of 20-year mortality than regular moderate drinkers (74 episodic vs 372 regular moderate drinkers; 20-year follow-up, death confirmed primarily by death certificate).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2168102261:e2",
+      "claim_id": "openalex:W2168102261:c2",
+      "description": "Conclusions state that older moderate drinkers who engage in episodic heavy drinking show significantly increased total mortality risk compared to regular moderate drinkers.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2168102261:e3",
+      "claim_id": "openalex:W2168102261:c3",
+      "description": "Conclusions state that episodic heavy drinking, even when average consumption remains moderate, is a significant public health concern.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2168102261:m1",
+      "paper_id": "openalex:W2168102261",
+      "name": "Prospective cohort with multiple logistic regression on 20-year mortality",
+      "description": "Baseline cohort of 446 adults aged 55 to 65 classified as episodic heavy drinking moderate drinkers (n=74) or regular moderate drinkers (n=372), followed for 20 years with mortality confirmed mainly by death certificate, analyzed by multiple logistic regression adjusting for covariates and overall alcohol consumption.",
+      "datasets": [],
+      "conditions": [
+        "Adults aged 55 to 65 at baseline",
+        "Moderate drinkers",
+        "Adjustment for sociodemographic, behavioral, and health status covariates and overall alcohol consumption",
+        "20-year follow-up"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.248255Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W7252596693",
+  "claims": [
+    {
+      "id": "openalex:W7252596693:c1",
+      "paper_id": "openalex:W7252596693",
+      "text": "Employee task performance has a strong, positive, statistically significant relationship with flexible work scheduling (r = .642, p < .005).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252596693:c2",
+      "paper_id": "openalex:W7252596693",
+      "text": "Employee task performance has a strong, positive, statistically significant relationship with virtual collaboration practices (r = .718, p < .005).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252596693:c3",
+      "paper_id": "openalex:W7252596693",
+      "text": "Employee task performance has a strong, positive, statistically significant relationship with remote work autonomy (r = .685, p < .005).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252596693:c4",
+      "paper_id": "openalex:W7252596693",
+      "text": "The study concluded that structured remote work practices enhance task completion timeliness, accuracy, and technical quality despite regional infrastructural bottlenecks.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252596693:e1",
+      "claim_id": "openalex:W7252596693:c1",
+      "description": "Pearson Product-Moment Correlation between task performance and flexible work scheduling, r = .642, p < .005, from 49 respondents in four ICT firms in Owerri, Imo State.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252596693:e2",
+      "claim_id": "openalex:W7252596693:c2",
+      "description": "Pearson Product-Moment Correlation between task performance and virtual collaboration practices, r = .718, p < .005, from 49 respondents in four ICT firms in Owerri, Imo State.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7252596693:e3",
+      "claim_id": "openalex:W7252596693:c3",
+      "description": "Pearson Product-Moment Correlation between task performance and remote work autonomy, r = .685, p < .005, from 49 respondents in four ICT firms in Owerri, Imo State.",
+      "strength": 0.72
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252596693:m1",
+      "paper_id": "openalex:W7252596693",
+      "name": "Descriptive survey with Pearson Product-Moment Correlation analysis",
+      "description": "A census-based descriptive survey collected digitally via SurveyMonkey, with hypotheses tested by Pearson correlation in IBM SPSS v27 at a 0.05 significance level.",
+      "datasets": [
+        "Survey responses from 49 technical and administrative personnel across four ICT firms in Owerri, Imo State (96.08% valid return rate)"
+      ],
+      "conditions": [
+        "Significance level of 0.05",
+        "Cronbach's Alpha above 0.80 across all constructs"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.527278Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

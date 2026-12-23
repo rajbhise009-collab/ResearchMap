@@ -1,0 +1,170 @@
+{
+  "paper_id": "openalex:W2604804505",
+  "claims": [
+    {
+      "id": "openalex:W2604804505:c1",
+      "paper_id": "openalex:W2604804505",
+      "text": "The ego-depletion literature lacks clearly articulated and generally agreed-upon operational definitions of self-control.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2604804505:c2",
+      "paper_id": "openalex:W2604804505",
+      "text": "Tasks used in ego-depletion research have not been independently validated as effective measures of self-control.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2604804505:c3",
+      "paper_id": "openalex:W2604804505",
+      "text": "The domain-generality assumption that Tasks 1 and 2 draw on the same pool of self-control resources lacks independent empirical evidence.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2604804505:c4",
+      "paper_id": "openalex:W2604804505",
+      "text": "The domain-generality assumption of shared self-control resources is built on circular logic.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2604804505:c5",
+      "paper_id": "openalex:W2604804505",
+      "text": "Existing ego-depletion models, including the strength model, are too underspecified to derive unambiguous, falsifiable predictions.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2604804505:c6",
+      "paper_id": "openalex:W2604804505",
+      "text": "The revised strength model with a central governor is flexible enough to fit any data and is therefore unfalsifiable in the authors' view.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2604804505:c7",
+      "paper_id": "openalex:W2604804505",
+      "text": "Replication efforts alone are unlikely to succeed unless the conceptual and related methodological issues of ego-depletion research are addressed.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2604804505:e1",
+      "claim_id": "openalex:W2604804505:c1",
+      "description": "Problem section 1: the field lacks clearly articulated and generally agreed-upon operational definitions of self-control; the same task (3-digit by 3-digit multiplication) has been used as both depletion and control task.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2604804505:e2",
+      "claim_id": "openalex:W2604804505:c2",
+      "description": "Problem section 2: various tasks, such as the video-viewing task and essay writing without certain letters, have not been independently validated as effective measures of self-control.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2604804505:e3",
+      "claim_id": "openalex:W2604804505:c3",
+      "description": "Problem section 2: the authors know of no independent evidence for the domain-generality assumption, despite prior evidence for domain/process-specific ego-depletion effects.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2604804505:e4",
+      "claim_id": "openalex:W2604804505:c4",
+      "description": "Problem section 2: domain-general resources must be present because the ego-depletion effect is observed, which the authors describe as circular logic.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2604804505:e5",
+      "claim_id": "openalex:W2604804505:c5",
+      "description": "Problem section 3: the strength model does not specify how resources are consumed by Tasks 1 and 2 or when remaining resources impair Task 2 performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2604804505:e6",
+      "claim_id": "openalex:W2604804505:c6",
+      "description": "Problem section 3: the revised model (Baumeister & Vohs, 2016b) incorporates a central governor that the authors view as making the model flexible enough to fit any data.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2604804505:e7",
+      "claim_id": "openalex:W2604804505:c7",
+      "description": "Introduction: although replication efforts are important, unless fundamental conceptual and methodological issues are addressed, attempts to evaluate the ego-depletion effect would unlikely be successful.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W2604804505:l1",
+      "paper_id": "openalex:W2604804505",
+      "text": "Many ego-depletion studies use circular logic to justify task selection, noting only that the task was used before and had a depleting effect.",
+      "normalized_category": "circular-task-justification",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2604804505:l2",
+      "paper_id": "openalex:W2604804505",
+      "text": "Some ego-depletion tasks, such as the video-viewing task, lack objective measures of task performance that could index self-control.",
+      "normalized_category": "lack-of-objective-task-measures",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2604804505:l3",
+      "paper_id": "openalex:W2604804505",
+      "text": "Existing models of ego-depletion, such as the strength model, are underspecified in resource-consumption parameters and thresholds.",
+      "normalized_category": "underspecified-models",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2604804505:l4",
+      "paper_id": "openalex:W2604804505",
+      "text": "Replication attempts of ego-depletion have focused on preregistration and sample size while leaving conceptual problems unaddressed.",
+      "normalized_category": "replication-without-conceptual-focus",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2604804505:f1",
+      "paper_id": "openalex:W2604804505",
+      "text": "Conduct correlational (e.g., latent-variable) and experimental simultaneous dual-task studies to establish shared self-control resources across commonly used ego-depletion tasks.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2604804505:f2",
+      "paper_id": "openalex:W2604804505",
+      "text": "Provide more objective measures of task performance, such as pupillometry, to quantify self-control demands of Task 1.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2604804505:f3",
+      "paper_id": "openalex:W2604804505",
+      "text": "Formally specify resource-consumption functions via mathematical or computational modeling, and specify critical moderating variables.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2604804505:f4",
+      "paper_id": "openalex:W2604804505",
+      "text": "Systematically and parametrically manipulate task durations or attentional demands of Task 1 to reveal resource-performance functions.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2604804505:f5",
+      "paper_id": "openalex:W2604804505",
+      "text": "Develop a field-wide classification and operational definition of facets of self-control, analogous to executive function research, and examine which facets link to ego-depletion.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:29.202539Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

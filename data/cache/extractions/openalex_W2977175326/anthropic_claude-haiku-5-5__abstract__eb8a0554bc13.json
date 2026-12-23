@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W2977175326",
+  "claims": [
+    {
+      "id": "openalex:W2977175326:c1",
+      "paper_id": "openalex:W2977175326",
+      "text": "Default acceptance is predicted by a default-by-attitude interaction",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2977175326:c2",
+      "paper_id": "openalex:W2977175326",
+      "text": "Actual environmentally friendly product choices are an additive function of defaults and participants' environmental attitude",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2977175326:c3",
+      "paper_id": "openalex:W2977175326",
+      "text": "The interplay of defaults and attitudes depends on what is considered a default effect",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2977175326:e1",
+      "claim_id": "openalex:W2977175326:c1",
+      "description": "In line with our hypotheses, default acceptance was predicted by a default-by-attitude interaction (n = 231 participants, online shopping scenario, environmental attitude assessed with the General Ecological Behavior scale)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2977175326:e2",
+      "claim_id": "openalex:W2977175326:c2",
+      "description": "In contrast, actual environmentally friendly product choices were found to be an additive function of defaults and participants' environmental attitude; actual choices identified if participants rejected a given default product",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2977175326:e3",
+      "claim_id": "openalex:W2977175326:c3",
+      "description": "Integrating both assumptions, we argue that the interplay of defaults and attitudes depends on what is considered a default effect",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2977175326:m1",
+      "paper_id": "openalex:W2977175326",
+      "name": "Online shopping scenario with green versus conventional default products",
+      "description": "Participants were presented with environmentally friendly or conventional default products in an online shopping scenario and environmental attitude was measured with the General Ecological Behavior scale.",
+      "datasets": [
+        "Online shopping scenario participant sample (n = 231)"
+      ],
+      "conditions": [
+        "Environmentally friendly default",
+        "Conventional default",
+        "Environmental attitude (General Ecological Behavior scale)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.218484Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

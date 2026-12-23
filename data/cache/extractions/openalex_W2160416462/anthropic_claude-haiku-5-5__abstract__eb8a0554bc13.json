@@ -1,0 +1,151 @@
+{
+  "paper_id": "openalex:W2160416462",
+  "claims": [
+    {
+      "id": "openalex:W2160416462:c1",
+      "paper_id": "openalex:W2160416462",
+      "text": "In survivors of a recent AMI, the adjusted risk of cardiovascular complications was reduced by 59% (95% CI 17 to 80) in patients with average ethanol intake of 7.7% of total energy (about 2 drinks/day) compared with abstainers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2160416462:c2",
+      "paper_id": "openalex:W2160416462",
+      "text": "In survivors of a recent AMI, the adjusted risk of cardiovascular complications was reduced by 52% (95% CI 4 to 76) in patients with average ethanol intake of 16% of total energy (about 4 drinks/day) compared with abstainers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2160416462:c3",
+      "paper_id": "openalex:W2160416462",
+      "text": "Among 437 patients with at least 2 reliable drinking assessments, 104 cardiovascular complications occurred during a mean follow-up of 4 years.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2160416462:c4",
+      "paper_id": "openalex:W2160416462",
+      "text": "Wine ethanol represented 92% of total ethanol intake in the study population, which had an average ethanol intake of 7.6% of total energy intake.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2160416462:c5",
+      "paper_id": "openalex:W2160416462",
+      "text": "Moderate wine drinking was associated with a significant reduction in the risk of complications in a homogeneous population of coronary heart disease patients.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2160416462:e1",
+      "claim_id": "openalex:W2160416462:c1",
+      "description": "Adjusted risk of complications reduced by 59% (95% CI: 17 to 80) at average ethanol intake 7.7% of total energy (about 2 drinks/day) versus abstainers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2160416462:e2",
+      "claim_id": "openalex:W2160416462:c2",
+      "description": "Adjusted risk of complications reduced by 52% (95% CI: 4 to 76) at average ethanol intake of 16% of energy (about 4 drinks/day) versus abstainers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2160416462:e3",
+      "claim_id": "openalex:W2160416462:c3",
+      "description": "104 cardiovascular complications occurred during a mean follow-up period of 4 years among patients with at least 2 reliable assessments of drinking habits (n=437).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2160416462:e4",
+      "claim_id": "openalex:W2160416462:c4",
+      "description": "The average ethanol intake was 7.6% of total energy intake, wherein wine ethanol represented 92% of the total.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2160416462:e5",
+      "claim_id": "openalex:W2160416462:c5",
+      "description": "Moderate wine drinking was associated with a significant reduction in the risk of complications in this homogenous population of coronary heart disease patients.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2160416462:m1",
+      "paper_id": "openalex:W2160416462",
+      "name": "Follow-up cohort analysis of alcohol intake and recurrence risk after AMI",
+      "description": "Survivors of a recent AMI were classified by regular ethanol intake during follow-up and analyzed for association with cardiovascular complication risk, adjusting for prognostic factors including AMI severity and drug treatment.",
+      "datasets": [],
+      "conditions": [
+        "Patients with at least 2 reliable assessments of drinking and dietary habits (n=437)",
+        "Mean follow-up of 4 years",
+        "Comparison against abstainers",
+        "Adjustment for severity of prior AMI and drug treatment"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2160416462:l1",
+      "paper_id": "openalex:W2160416462",
+      "text": "Further studies are required to confirm the data.",
+      "normalized_category": "needs-confirmatory-replication",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2160416462:l2",
+      "paper_id": "openalex:W2160416462",
+      "text": "The study cannot establish whether the observed relations are due to ethanol or to other wine ingredients.",
+      "normalized_category": "confounding-by-wine-constituents",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2160416462:l3",
+      "paper_id": "openalex:W2160416462",
+      "text": "The population is homogeneous coronary heart disease patients, so generalizability beyond this population is not established.",
+      "normalized_category": "limited-population-generalizability",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2160416462:l4",
+      "paper_id": "openalex:W2160416462",
+      "text": "Scientific data on the clinical impact of moderate alcohol consumption after a recent AMI are limited.",
+      "normalized_category": "limited-prior-evidence",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2160416462:l5",
+      "paper_id": "openalex:W2160416462",
+      "text": "The specific effect of wine ethanol has not been studied.",
+      "normalized_category": "unstudied-wine-specific-effect",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2160416462:f1",
+      "paper_id": "openalex:W2160416462",
+      "text": "Further studies to confirm the data.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2160416462:f2",
+      "paper_id": "openalex:W2160416462",
+      "text": "Define the clinical and biological profile of patients who would most benefit from wine drinking after recent AMI.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2160416462:f3",
+      "paper_id": "openalex:W2160416462",
+      "text": "Examine whether the relations found are due to ethanol or other wine ingredients.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.237363Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

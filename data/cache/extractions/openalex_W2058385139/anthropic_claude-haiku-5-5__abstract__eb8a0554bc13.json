@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2058385139",
+  "claims": [
+    {
+      "id": "openalex:W2058385139:c1",
+      "paper_id": "openalex:W2058385139",
+      "text": "Legume consumption was significantly and inversely associated with risk of coronary heart disease after adjustment for established CVD risk factors (P=.002 for trend)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2058385139:c2",
+      "paper_id": "openalex:W2058385139",
+      "text": "Legume consumption was significantly and inversely associated with risk of cardiovascular disease after adjustment for established CVD risk factors (P=.02 for trend)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2058385139:c3",
+      "paper_id": "openalex:W2058385139",
+      "text": "Legume consumption 4 times or more per week compared with less than once a week was associated with a 22% lower risk of CHD (relative risk 0.78; 95% CI 0.68-0.90)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2058385139:c4",
+      "paper_id": "openalex:W2058385139",
+      "text": "Legume consumption 4 times or more per week compared with less than once a week was associated with an 11% lower risk of CVD (relative risk 0.89; 95% CI 0.80-0.98)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2058385139:c5",
+      "paper_id": "openalex:W2058385139",
+      "text": "Increasing legume intake may be an important part of a dietary approach to the primary prevention of CHD in the general population",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2058385139:e1",
+      "claim_id": "openalex:W2058385139:c1",
+      "description": "Over an average of 19 years of follow-up, 1802 incident CHD cases among 9632 participants; association significant after adjustment for established CVD risk factors",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2058385139:e2",
+      "claim_id": "openalex:W2058385139:c2",
+      "description": "3680 incident CVD cases documented over follow-up; inverse association with P=.02 for trend after adjustment",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2058385139:e3",
+      "claim_id": "openalex:W2058385139:c3",
+      "description": "Relative risk 0.78 (95% CI 0.68-0.90) for CHD at highest vs lowest legume consumption frequency",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2058385139:e4",
+      "claim_id": "openalex:W2058385139:c4",
+      "description": "Relative risk 0.89 (95% CI 0.80-0.98) for CVD at highest vs lowest legume consumption frequency",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2058385139:e5",
+      "claim_id": "openalex:W2058385139:c5",
+      "description": "Authors conclude the observed inverse relationship suggests increasing legume intake may be an important part of dietary primary prevention of CHD",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2058385139:m1",
+      "paper_id": "openalex:W2058385139",
+      "name": "Prospective cohort study using NHEFS",
+      "description": "Prospective cohort analysis of legume intake (3-month food frequency questionnaire) and incident CHD/CVD from medical records and death certificates over about 19 years of follow-up.",
+      "datasets": [
+        "First National Health and Nutrition Examination Survey Epidemiologic Follow-up Study (NHEFS)"
+      ],
+      "conditions": [
+        "9632 men and women free of CVD at baseline",
+        "Adjustment for established CVD risk factors"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.975993Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -177,6 +177,10 @@ def tokenize(text: str) -> list[str]:
 PHRASE_MIN_DOC_FREQ = 3
 # The specific-term bypass in search() needs its term in this many papers.
 SPECIFIC_MIN_DOCS = PHRASE_MIN_DOC_FREQ
+# From this many documents on, a question of three or more ideas also needs papers holding most of them together (see
+# search()). Smaller libraries keep the gate as it was: their vocabulary is narrow enough for unknown words to refuse
+# a foreign question. Set between the libraries of 2026-12-22 (179 documents, then 387 and up).
+TOGETHER_FROM_DOCS = 300
 
 
 def expand_query(tokens: Iterable[str], raw_words: Iterable[str]) -> list[str]:
@@ -622,6 +626,21 @@ def search(index: dict[str, Any], query: str, limit: int = 20,
     else:
         verdict = "out_of_domain"
 
+    # A large library uses almost every everyday word SOMEWHERE, so a foreign
+    # question of three or more words can pass every gate above without one
+    # paper putting its words together (2026-12-22: five libraries claimed
+    # "social media and teenage depression"). In-domain then needs
+    # SPECIFIC_MIN_DOCS documents that each hold two thirds of the ideas.
+    if verdict == "in_domain" and n >= TOGETHER_FROM_DOCS:
+        ideas = [{t, *(_stem(s) for s in DOMAIN_SYNONYMS.get(w, []))} & idf.keys()
+                 for t, w in verdict_pairs if understood(t, w)]
+        if len(ideas) >= 3:
+            need = -(-2 * len(ideas) // 3)
+            together = sum(1 for d in index["docs"]
+                           if sum(1 for g_ in ideas if any(t in d["terms"] for t in g_)) >= need)
+            if together < SPECIFIC_MIN_DOCS:
+                verdict = "borderline"
+
     # TYPING state: a half-typed trailing word must never land as
     # out_of_domain. If the complete tokens (verdict_pairs) are empty
     # OR the only "signal" came from the trailing prefix, call it
@@ -649,5 +668,57 @@ def search(index: dict[str, Any], query: str, limit: int = 20,
             "trailing_prefix": best_prefix}
 
 
+SLICE_ABOVE_BYTES = 1_000_000     # a library index whose doc weights exceed this is written in slices
+SLICE_TARGET_BYTES = 120_000      # aim per slice file
+
+
+def fnv1a(term: str) -> int:
+    """32-bit FNV-1a over UTF-8; the twin of fnv1a() in frontend/lib/slices.ts."""
+    h = 0x811C9DC5
+    for b in term.encode("utf-8"):
+        h ^= b
+        h = (h * 0x01000193) & 0xFFFFFFFF
+    return h
+
+
+def write_index(lib_dir, idx: dict[str, Any], *, site_dir: str | None = None,
+                slice_above: int = SLICE_ABOVE_BYTES) -> int:
+    """Write search-index.json. Small indexes: one file, unchanged. Large ones: a manifest (the whole
+    vocabulary, synonyms, gate and each doc without its term weights) plus search-index/<k>.json slices
+    {term: [[doc_index, weight], ...]} keyed by fnv1a(term) % n, so the browser loads only the slices a
+    query touches (frontend/lib/slices.ts). Returns the number of slices (0 = single file)."""
+    from pathlib import Path
+    lib_dir = Path(lib_dir)
+    sdir = lib_dir / "search-index"
+    weights = len(json.dumps([d["terms"] for d in idx["docs"]]))
+    for old in (sdir.glob("*.json") if sdir.exists() else []):
+        old.unlink()
+    if weights <= slice_above:
+        (lib_dir / "search-index.json").write_text(json.dumps(idx))
+        return 0
+    n = max(2, -(-weights // SLICE_TARGET_BYTES))
+    shards: list[dict[str, list]] = [{} for _ in range(n)]
+    for i, d in enumerate(idx["docs"]):
+        for t, w in d["terms"].items():
+            shards[fnv1a(t) % n].setdefault(t, []).append([i, w])
+    sdir.mkdir(parents=True, exist_ok=True)
+    for k, sh in enumerate(shards):
+        (sdir / f"{k}.json").write_text(json.dumps(sh))
+    manifest = {**idx, "docs": [{**d, "terms": {}} for d in idx["docs"]],
+                "slices": {"n": n, "dir": f"{site_dir}/search-index" if site_dir else "search-index"}}
+    (lib_dir / "search-index.json").write_text(json.dumps(manifest))
+    return n
+
+
 def load(path) -> dict[str, Any]:
-    return json.loads(open(path).read())
+    """The full index, reassembled from slices when it was written sliced."""
+    from pathlib import Path
+    path = Path(path)
+    idx = json.loads(path.read_text())
+    sl = idx.pop("slices", None)
+    if sl:
+        for k in range(sl["n"]):
+            for t, posts in json.loads((path.parent / "search-index" / f"{k}.json").read_text()).items():
+                for i, w in posts:
+                    idx["docs"][i]["terms"][t] = w
+    return idx

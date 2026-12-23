@@ -1,0 +1,66 @@
+{
+  "paper_id": "openalex:W4372352696",
+  "claims": [
+    {
+      "id": "openalex:W4372352696:c1",
+      "paper_id": "openalex:W4372352696",
+      "text": "An overwhelming majority (99%) of healthcare employees who teleworked during the pandemic preferred to continue teleworking to some degree post-pandemic.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4372352696:c2",
+      "paper_id": "openalex:W4372352696",
+      "text": "The majority (52%) of healthcare employees who teleworked during the pandemic preferred to telework for all work hours.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4372352696:c3",
+      "paper_id": "openalex:W4372352696",
+      "text": "Hybrid work arrangements are especially important for clinical telework employees.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4372352696:e1",
+      "claim_id": "openalex:W4372352696:c1",
+      "description": "Abstract: \"An overwhelming majority (99%) preferred to continue teleworking to some degree\".",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4372352696:e2",
+      "claim_id": "openalex:W4372352696:c2",
+      "description": "Abstract: \"the majority (52%) preferred to telework for all work hours\".",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4372352696:e3",
+      "claim_id": "openalex:W4372352696:c3",
+      "description": "Abstract: \"hybrid work arrangements are especially important for clinical telework employees\" stated as a management consideration; no supporting data given in abstract.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4372352696:m1",
+      "paper_id": "openalex:W4372352696",
+      "name": "Study of healthcare employee telework preference",
+      "description": "Investigates post-pandemic preference for continued teleworking and its determinants among healthcare employees who teleworked during the pandemic; specific design not described in abstract.",
+      "datasets": [],
+      "conditions": [
+        "healthcare employees who teleworked during the COVID-19 pandemic",
+        "post-pandemic period"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.466376Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

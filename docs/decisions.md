@@ -1,5 +1,37 @@
 # Decisions log
 
+## 2026-12-22 — 5,000 papers, five new libraries, weekly growth on Haiku
+
+- **Bulk run** (`tools/grow/bulk_all.py`, `docs/runs/bulk-all.md`): 5,022 papers read, ₹397.67 of a ₹450 Anthropic cap. New
+  papers are read from abstracts by Claude Haiku 5.5 (medium effort) behind the validation gate; study design is not
+  extracted yet. Papers added to the existing libraries have had no disagreement check beyond the pairs listed in the
+  report; in the new libraries about 14% of candidate pairs (best word overlap first) were checked. Unchecked pairs are
+  never counted, and every new disagreement is Pending review.
+- **New libraries:** stereotype threat, growth mindset, moderate drinking, ultra-processed foods, remote work. Blind
+  self-audits were labelled by AI, 15 papers each: 100%, 87%, 80%, 93%, 80% (bar 80%). After the audits the title rule in
+  `backend/app/grow/scope.py` was tightened for four of them.
+- **Embeddings:** owner top-up of ₹100 on the Gemini account; `tools/grow/bulk_embed.py`, capped at ₹214.
+- **Weekly growth** reads new papers with Haiku (`backend/app/grow/haiku.py`, workflow input `provider`, default
+  anthropic; key: the repository secret RESEARCHMAP_ANTHROPIC_KEY): abstracts only, batch mode only, on the Anthropic
+  money rule and ledger. Follow-on checks, embeddings and queued builds stay on Gemini. `provider: gemini` goes back.
+
+## 2026-12-20 — extraction model for the 5,000-paper expansion: owner override on cost
+
+**Test 3 FAILED and that verdict stands** (`docs/test3-preregistration.md`, `docs/runs/test3-verdict.md`): Claude
+Haiku 5.5 at medium effort did not match Gemini 3.6 Flash (default thinking) on 3 of the 7 pre-registered bars —
+bar 1, field errors more than 3 points above Gemini on population (5.5% vs 0.0%), sample size (18.2% vs 14.5%),
+follow-up (3.6% vs 0.0%) and exposure/intervention (9.1% vs 3.6%); bar 2, invented numbers (11.6% vs 9.0%); bar 7,
+"not reported" misuse (5.5% vs 4.5%). Haiku has not passed any of the three tests.
+
+**Owner decision, on cost grounds only:** new papers are extracted by `claude-haiku-5-5` at medium effort, because
+5,000 papers cost about ₹828 with it against ₹11,653 with Gemini (padded, test 3's measured tokens). Gemini stays the
+fallback. To limit the quality gap, a **validation gate** (`backend/app/quality/gate.py`) runs on every provider's
+output before publish: it withholds any value whose quote is not in the paper, whose numbers are not in its quote
+(claims: not in the paper text), or that fails a deterministic check; withheld values are marked "not verified" in
+data and on pages and logged in `data/domains/<slug>/withheld.jsonl`. Study design moves to prompt v3
+(`studydesign-v3`) as its own later stage; until it runs, new papers' study-design fields read "not yet extracted".
+Config: `config/bulk_grow.json` (locked by `backend/tests/grow/test_bulk_config.py`).
+
 ## 2026-12-18 — authors, open access, excerpts and study design on paper records
 
 - **Authors and open-access status come from OpenAlex, free**, into one committed store, `data/openalex_meta.json`
@@ -33,6 +65,23 @@ view; `overflow-x: clip` keeps the no-sideways-scroll guarantee without that. **
 grid was widened to about 1,800 px by the library pills' scroll row, so a phone showed 3 of its 66 marks at a huge
 zoom; the column can no longer grow past the screen. Map label overlaps on the library map
 come from the terrain build's label positions and are left for a build change.
+
+## 2026-12-22 — the home page leads with where the gaps come from
+
+The owner asked for the main point of difference (gaps and open questions taken straight from the research papers) to be the
+highlight. The headline, the claims-list sentence above it and "See how it works" stay as they were. What changed: the line under
+the headline says where the questions come from; the window shows one real open question being traced (it showed a
+disagreement; that is still the fallback, and disagreements keep their own row and card); "How it works" explains how a gap
+is found; "The product" lists the four kinds of gap, each with a real one and its paper. The three cards that were there
+moved down to "Built to be checked".
+
+## 2026-12-22 — one shape for every control, and less on each page
+
+The owner asked for consistent buttons and no information overload. Controls had eight corner sizes; they now come from one scale
+(`docs/design/system.md`). Taken off a page because the same thing was already on it: the home page's second list of the four counts
+and its small disagreement card, the library page's second list of mark counts and second tagline, three of Overview's six recent
+changes and its "Where next" row. Moved one tap away, not removed: the footer's library notes, source descriptions and privacy
+text, the home page's evidence-boundaries and living-record cards, and Explore's "Not mapped yet".
 
 ## 2026-12-18 — the plan's shell, landing and remaining screens
 

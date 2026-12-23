@@ -1,0 +1,133 @@
+{
+  "paper_id": "openalex:W1904549045",
+  "claims": [
+    {
+      "id": "openalex:W1904549045:c1",
+      "paper_id": "openalex:W1904549045",
+      "text": "Relative to combined abstainers, reductions in the risk of type 2 diabetes were present at all levels of alcohol intake below 63 g/day, with risks increasing above this threshold.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1904549045:c2",
+      "paper_id": "openalex:W1904549045",
+      "text": "Peak risk reduction for type 2 diabetes was present between 10-14 g/day of alcohol intake, at an 18% decrease in hazards.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1904549045:c3",
+      "paper_id": "openalex:W1904549045",
+      "text": "Reductions in risk of type 2 diabetes may be specific to women only.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1904549045:c4",
+      "paper_id": "openalex:W1904549045",
+      "text": "Reductions in risk of type 2 diabetes were absent in studies that adopted a never-drinking abstention category.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1904549045:c5",
+      "paper_id": "openalex:W1904549045",
+      "text": "Reductions in risk of type 2 diabetes were absent in studies that sampled an Asian population region.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1904549045:c6",
+      "paper_id": "openalex:W1904549045",
+      "text": "Reductions in risk among moderate alcohol drinkers may have been overestimated by studies using a referent group contaminated by less healthy former drinkers.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1904549045:c7",
+      "paper_id": "openalex:W1904549045",
+      "text": "Fractional polynomial regression was used to determine the best-fitting dose-response relationship between alcohol intake and type 2 diabetes.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1904549045:e1",
+      "claim_id": "openalex:W1904549045:c1",
+      "description": "Results: reductions in the risk of type 2 diabetes were present at all levels of alcohol intake <63 g/day relative to combined abstainers, with risks increasing above this threshold.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1904549045:e2",
+      "claim_id": "openalex:W1904549045:c2",
+      "description": "Results: peak risk reduction was present between 10-14 g/day at an 18% decrease in hazards.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1904549045:e3",
+      "claim_id": "openalex:W1904549045:c3",
+      "description": "Results: stratification of available data revealed that reductions in risk may be specific to women only.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1904549045:e4",
+      "claim_id": "openalex:W1904549045:c4",
+      "description": "Results: reductions in risk were absent in studies that adopted a never-drinking abstention category (five studies reported such a category).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1904549045:e5",
+      "claim_id": "openalex:W1904549045:c5",
+      "description": "Results: reductions in risk were absent in studies that sampled an Asian population region.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1904549045:e6",
+      "claim_id": "openalex:W1904549045:c6",
+      "description": "Conclusions: although based on a minority of studies, there is also the possibility that reductions in risk may have been overestimated by studies using a referent group contaminated by less healthy former drinkers.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1904549045:e7",
+      "claim_id": "openalex:W1904549045:c7",
+      "description": "Models were constructed using fractional polynomial regression to determine the best-fitting dose-response relationship, with a priori testing of sex and referent group interactions.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1904549045:m1",
+      "paper_id": "openalex:W1904549045",
+      "name": "Systematic review and dose-response meta-analysis with fractional polynomial regression",
+      "description": "A systematic search identified observational studies of alcohol consumption and type 2 diabetes risk, and fractional polynomial regression modeled the dose-response relationship with a priori sex and referent group interaction tests.",
+      "datasets": [
+        "38 observational studies (1,902,605 participants, 125,926 cases of type 2 diabetes)"
+      ],
+      "conditions": [
+        "No restrictions on language or date of publication",
+        "Non-English publications translated using online translation tools",
+        "Conventional noncurrent drinking category reported by 33 studies; never-drinking category reported by 5 studies"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1904549045:l1",
+      "paper_id": "openalex:W1904549045",
+      "text": "Based on a minority of studies, there is a possibility that reductions in risk were overestimated by studies using a referent group contaminated by less healthy former drinkers.",
+      "normalized_category": "referent-group-contamination",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.061023Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

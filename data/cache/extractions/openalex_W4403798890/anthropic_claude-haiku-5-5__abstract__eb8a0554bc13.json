@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W4403798890",
+  "claims": [
+    {
+      "id": "openalex:W4403798890:c1",
+      "paper_id": "openalex:W4403798890",
+      "text": "About one-half of teenagers had 4 hours or more of daily screen time during July 2021-December 2023 (50.4%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403798890:c2",
+      "paper_id": "openalex:W4403798890",
+      "text": "Black non-Hispanic teenagers (60.4%) were most likely to have 4 hours or more of daily screen time compared with teenagers in other race and Hispanic origin groups.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403798890:c3",
+      "paper_id": "openalex:W4403798890",
+      "text": "About 1 in 4 teenagers with 4 hours or more of daily screen time have experienced anxiety in the past 2 weeks (27.1%).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403798890:c4",
+      "paper_id": "openalex:W4403798890",
+      "text": "About 1 in 4 teenagers with 4 hours or more of daily screen time have experienced depression symptoms in the past 2 weeks (25.9%).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403798890:c5",
+      "paper_id": "openalex:W4403798890",
+      "text": "Data from the July 2021-December 2023 National Health Interview Survey-Teen were used to estimate self-reported daily screen time prevalence among teenagers ages 12-17 years.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4403798890:e1",
+      "claim_id": "openalex:W4403798890:c1",
+      "description": "Key findings: During July 2021-December 2023, about one-half of teenagers had 4 hours or more of daily screen time (50.4%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4403798890:e2",
+      "claim_id": "openalex:W4403798890:c2",
+      "description": "Key findings: Black non-Hispanic teenagers (60.4%) were most likely to have 4 hours or more of daily screen time compared with teenagers in other race and Hispanic origin groups.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4403798890:e3",
+      "claim_id": "openalex:W4403798890:c3",
+      "description": "Key findings: About 1 in 4 teenagers with 4 hours or more of daily screen time have experienced anxiety (27.1%) or depression symptoms (25.9%) in the past 2 weeks.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4403798890:e4",
+      "claim_id": "openalex:W4403798890:c4",
+      "description": "Key findings: About 1 in 4 teenagers with 4 hours or more of daily screen time have experienced anxiety (27.1%) or depression symptoms (25.9%) in the past 2 weeks.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4403798890:e5",
+      "claim_id": "openalex:W4403798890:c5",
+      "description": "Methods: Data from the July 2021-December 2023 National Health Interview Survey-Teen were used for this analysis; point estimates and confidence intervals were calculated using SAS-callable SUDAAN.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4403798890:m1",
+      "paper_id": "openalex:W4403798890",
+      "name": "NHIS-Teen descriptive prevalence analysis with SUDAAN",
+      "description": "Weighted prevalence estimates and confidence intervals of daily screen time among teenagers were computed from NHIS-Teen data accounting for its complex sample design.",
+      "datasets": [
+        "National Health Interview Survey-Teen (July 2021-December 2023)"
+      ],
+      "conditions": [
+        "self-reported data",
+        "teenagers ages 12-17 years",
+        "SAS-callable SUDAAN for complex sample design",
+        "two-sided significance tests at the 0.05 level"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.259131Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,11 +1,11 @@
 {
  "what": "tools/grow/e2e_mock.py full run (every publish gate in scenarios 1, 2 and 7), mocked OpenAlex and Gemini, temporary ledger and money config, local stand-in for GitHub",
- "date": "2026-12-19",
- "tested_commit": "3684fa7fa3d41b7150b55e7e0a90826b2ffcf307",
- "tested_tree": "f241c60d8e839405641560011f60ef315e0ffaba",
+ "date": "2026-12-23",
+ "tested_commit": "ab9384f99f76053b670263f0c2c02f46b02ca707",
+ "tested_tree": "f10eb842098c3d19ca190598790dea247fe12a8e",
  "tested_tree_note": "git tree of tested_commit with this file left out; check a commit with python tools/grow/e2e_mock.py --verify-marker <rev>",
  "full": true,
- "passed": 109,
+ "passed": 106,
  "failed": 0,
  "scenarios": [
   "1",
@@ -29,5 +29,8 @@
   "8",
   "9",
   "all"
+ ],
+ "skipped": [
+  "queued-library build (scenarios 1, 2 and 16): no library is queued in the registry"
  ]
 }

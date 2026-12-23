@@ -1,0 +1,75 @@
+{
+  "paper_id": "openalex:W3203773762",
+  "claims": [
+    {
+      "id": "openalex:W3203773762:c1",
+      "paper_id": "openalex:W3203773762",
+      "text": "Statistically significant differences were revealed between students in the control group and students who used the e-learning platform (experimental group) in growth mindset development.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3203773762:c2",
+      "paper_id": "openalex:W3203773762",
+      "text": "The effects of using the e-learning platform on growth mindset development were significantly lower for girls than for boys.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3203773762:c3",
+      "paper_id": "openalex:W3203773762",
+      "text": "Girls tend to have lower expectations of success and lower self-reported proficiency in mathematics than boys, even without gender disparities in math achievement.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3203773762:e1",
+      "claim_id": "openalex:W3203773762:c1",
+      "description": "Empirical data was collected during an experiment involving 6,300 third grade students from 343 regional schools in Russia; statistically significant differences were revealed between control and experimental groups.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3203773762:e2",
+      "claim_id": "openalex:W3203773762:c2",
+      "description": "However, the effects of using the platform were significantly lower for girls than boys.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3203773762:e3",
+      "claim_id": "openalex:W3203773762:c3",
+      "description": "STEM education research indicates a gender gap in how students perceive their mathematical ability; girls tend to have lower expectations of success and lower self-reported proficiency than boys.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3203773762:m1",
+      "paper_id": "openalex:W3203773762",
+      "name": "Experimental e-learning platform with automated feedback study",
+      "description": "Experiment comparing control and experimental groups of third grade students using an e-learning platform with automated formative feedback to assess growth mindset development.",
+      "datasets": [
+        "Third grade students (n=6,300) from 343 regional schools in Russia"
+      ],
+      "conditions": [
+        "Control group vs. e-learning platform experimental group",
+        "Analysis by gender (boys vs. girls)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W3203773762:f1",
+      "paper_id": "openalex:W3203773762",
+      "text": "Integrate tailored feedback for boys and girls to mitigate gender differences in school math education.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:15.707409Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

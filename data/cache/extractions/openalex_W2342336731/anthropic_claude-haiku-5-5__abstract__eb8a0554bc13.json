@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2342336731",
+  "claims": [
+    {
+      "id": "openalex:W2342336731:c1",
+      "paper_id": "openalex:W2342336731",
+      "text": "The study sampled 114 participants (53 reporting a history of ADHD and 61 not reporting ADHD) to test whether ADHD-based stereotype threat hinders GRE performance beyond symptomatology.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2342336731:c2",
+      "paper_id": "openalex:W2342336731",
+      "text": "Participants reporting ADHD achieved significantly lower scores on verbal GRE questions than participants without ADHD.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2342336731:c3",
+      "paper_id": "openalex:W2342336731",
+      "text": "Participants reporting ADHD achieved significantly lower scores on quantitative GRE questions than participants without ADHD.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2342336731:c4",
+      "paper_id": "openalex:W2342336731",
+      "text": "Participants aged 18 to 24 reporting ADHD who were explicitly exposed to stereotype threat achieved significantly lower quantitative GRE scores than their ADHD-reporting peers who were not explicitly exposed to stereotype threat.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2342336731:c5",
+      "paper_id": "openalex:W2342336731",
+      "text": "Domain-relevant mental health labels may trigger stereotype threat in test-taking situations.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2342336731:e1",
+      "claim_id": "openalex:W2342336731:c1",
+      "description": "Sample of 114 participants (53 reporting a history of ADHD and 61 not reporting a history of ADHD) considered for whether stereotype threat invoked on the basis of ADHD hinders GRE performance beyond symptomatology.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2342336731:e2",
+      "claim_id": "openalex:W2342336731:c2",
+      "description": "RESULTS: Participants reporting ADHD achieved significantly lower scores on verbal and quantitative GRE questions than participants without ADHD.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2342336731:e3",
+      "claim_id": "openalex:W2342336731:c3",
+      "description": "RESULTS: Participants reporting ADHD achieved significantly lower scores on verbal and quantitative GRE questions than participants without ADHD.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2342336731:e4",
+      "claim_id": "openalex:W2342336731:c4",
+      "description": "RESULTS: Participants between the ages of 18 and 24 reporting ADHD who were explicitly exposed to stereotype threat achieved significantly lower scores on quantitative GRE questions than their ADHD-reporting peers who were not explicitly exposed to stereotype threat.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2342336731:e5",
+      "claim_id": "openalex:W2342336731:c5",
+      "description": "CONCLUSION: Domain-relevant mental health labels may trigger stereotype threat in test-taking situations.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2342336731:m1",
+      "paper_id": "openalex:W2342336731",
+      "name": "GRE performance comparison of ADHD-reporting and non-ADHD participants under stereotype threat exposure",
+      "description": "Compares verbal and quantitative GRE question scores between participants reporting ADHD and those not reporting ADHD, including explicit stereotype threat exposure conditions, while considering symptomatology.",
+      "datasets": [
+        "GRE verbal and quantitative questions (sample of 114 participants)"
+      ],
+      "conditions": [
+        "ADHD history reported (n=53) versus not reported (n=61)",
+        "explicit stereotype threat exposure",
+        "participants aged 18 to 24"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.572373Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -73,6 +73,7 @@ DOMAINS_DIR = REPO_ROOT / "data" / "domains"
 
 
 from backend.app.corpus.domain_config import DomainConfig  # noqa: E402  (re-exported)
+from backend.app.corpus.records import OPENALEX_SELECT  # noqa: E402
 
 
 # --------------------------------------------------------------------------
@@ -334,6 +335,11 @@ from backend.app.corpus.domains_2026_10 import ALL as _ALL_2026_10  # noqa: E402
 
 DOMAINS.update(_ALL_2026_10)
 
+# Libraries approved 2026-12-20, and their two reserves.
+from backend.app.corpus.domains_2026_12 import ALL as _ALL_2026_12  # noqa: E402
+
+DOMAINS.update(_ALL_2026_12)
+
 
 # --------------------------------------------------------------------------
 # Classifier (contribution, not vocabulary)
@@ -575,7 +581,7 @@ def _fetch_by_ids(client: OpenAlexClient, ids: list[str], batch: int = 50) -> li
     for i in range(0, len(ids), batch):
         chunk = ids[i:i + batch]
         filt = f"ids.openalex:{'|'.join(chunk)}"
-        out.extend(client.raw_works(filter=filt, limit=batch, per_page=batch))
+        out.extend(client.raw_works(filter=filt, limit=batch, per_page=batch, select=OPENALEX_SELECT))
     return out
 
 
@@ -604,6 +610,7 @@ def snowball(config: DomainConfig, *, hop1_expand: int = 50) -> dict:
             sort="cited_by_count:desc",
             limit=200,
             per_page=100,
+            select=OPENALEX_SELECT,
         ))
         # Prelabel to pick on-domain seeds only
         seeds: list[dict] = []
@@ -657,6 +664,7 @@ def snowball(config: DomainConfig, *, hop1_expand: int = 50) -> dict:
                 sort="cited_by_count:desc",
                 limit=config.per_seed_cap * 2,
                 per_page=50,
+                select=OPENALEX_SELECT,
             ):
                 wid = _native_id(rec.get("id", ""))
                 if not wid or wid in seen_ids or wid in rejected:

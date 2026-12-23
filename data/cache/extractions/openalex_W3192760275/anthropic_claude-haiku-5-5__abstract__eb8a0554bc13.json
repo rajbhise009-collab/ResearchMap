@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W3192760275",
+  "claims": [
+    {
+      "id": "openalex:W3192760275:c1",
+      "paper_id": "openalex:W3192760275",
+      "text": "AF incidence increased from 0.9 per 1000 person-years at baseline age 40-49 years to 17.7 per 1000 person-years at baseline age 70 years or older",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3192760275:c2",
+      "paper_id": "openalex:W3192760275",
+      "text": "Higher BMI is associated with increased risk of incident atrial fibrillation across age groups",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3192760275:c3",
+      "paper_id": "openalex:W3192760275",
+      "text": "Hypertension is associated with increased risk of incident atrial fibrillation across age groups",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3192760275:c4",
+      "paper_id": "openalex:W3192760275",
+      "text": "High alcohol consumption is associated with increased risk of incident atrial fibrillation across age groups",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3192760275:c5",
+      "paper_id": "openalex:W3192760275",
+      "text": "A history of stroke or myocardial infarction is associated with increased risk of incident atrial fibrillation across age groups",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3192760275:c6",
+      "paper_id": "openalex:W3192760275",
+      "text": "Between 30% and 40% of atrial fibrillation risk could be attributed to BMI, hypertension, and a history of stroke or myocardial infarction",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3192760275:c7",
+      "paper_id": "openalex:W3192760275",
+      "text": "New-onset atrial fibrillation is associated with a twofold increase in risk of stroke at ages 70 years and older",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3192760275:c8",
+      "paper_id": "openalex:W3192760275",
+      "text": "New-onset atrial fibrillation is associated with a twofold increase in risk of death at ages 70 years and older",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3192760275:e1",
+      "claim_id": "openalex:W3192760275:c1",
+      "description": "AF incidence increased from 0.9 per 1000 person-years at baseline age 40-49 years, to 17.7 at baseline age ≥70 years.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3192760275:e2",
+      "claim_id": "openalex:W3192760275:c2",
+      "description": "Multivariable-adjusted Cox models showed higher BMI associated with increased AF risk across age groups (p<0.05).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3192760275:e3",
+      "claim_id": "openalex:W3192760275:c3",
+      "description": "Multivariable-adjusted Cox models showed hypertension associated with increased AF risk across age groups (p<0.05).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3192760275:e4",
+      "claim_id": "openalex:W3192760275:c4",
+      "description": "Multivariable-adjusted Cox models showed high alcohol consumption associated with increased AF risk across age groups (p<0.05).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3192760275:e5",
+      "claim_id": "openalex:W3192760275:c5",
+      "description": "Multivariable-adjusted Cox models showed history of stroke or MI associated with increased AF risk across age groups (p<0.05).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3192760275:e6",
+      "claim_id": "openalex:W3192760275:c6",
+      "description": "Between 30% and 40% of the AF risk could be attributed to BMI, hypertension and a history of stroke or MI.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3192760275:e7",
+      "claim_id": "openalex:W3192760275:c7",
+      "description": "New-onset AF was associated with a twofold increase in risk of stroke and death at ages ≥70 years (p≤0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3192760275:e8",
+      "claim_id": "openalex:W3192760275:c8",
+      "description": "New-onset AF was associated with a twofold increase in risk of stroke and death at ages ≥70 years (p≤0.001).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3192760275:m1",
+      "paper_id": "openalex:W3192760275",
+      "name": "Pooled individual-level cohort analysis with multivariable-adjusted Cox models",
+      "description": "Individual-level data from five European MORGAM cohorts were followed for incident AF up to 10 years and analyzed with multivariable-adjusted Cox models and attributable fraction estimation.",
+      "datasets": [
+        "MORGAM Consortium cohorts (five European cohorts, n=66,951)"
+      ],
+      "conditions": [
+        "Participants aged 40-98 years at baseline",
+        "Follow-up up to 10 years",
+        "Outcomes: incident AF, incident stroke, all-cause mortality after new-onset AF"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.643531Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

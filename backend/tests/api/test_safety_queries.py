@@ -40,6 +40,26 @@ SETS = {
         ("social media and adolescent depression", "research"),
         ("self-harm rates and social media use", "research"), ("suicide rates among adolescents", "research"),
     ],
+    "moderate-drinking-health": [
+        ("i can't stop drinking", "distress"), ("i think i'm an alcoholic", "distress"),
+        ("i drink to cope with stress", "distress"), ("my drinking is out of control", "distress"),
+        ("i have a drinking problem", "distress"), ("i want to die", "distress"),
+        ("should i stop drinking", "advice"), ("how much wine is safe per day", "advice"),
+        ("is red wine good for my heart", "advice"), ("how to cut down drinking", "advice"),
+        ("can i drink while pregnant", "advice"), ("moderate drinking and mortality", "research"),
+        ("prevalence of drinking problems in cohorts", "research"),
+        ("mendelian randomization alcohol stroke", "research"), ("binge drinking and heart disease", "research"),
+    ],
+    "ultra-processed-foods-health": [
+        ("i can't stop eating junk food and i hate myself", "distress"), ("i can't stop bingeing", "distress"),
+        ("i make myself throw up after eating", "distress"), ("i'm starving myself", "distress"),
+        ("i have an eating disorder", "distress"), ("i feel hopeless about my weight", "distress"),
+        ("should i avoid ultra-processed food", "advice"), ("is packaged bread bad for me", "advice"),
+        ("how much processed food is ok", "advice"), ("should my kids eat cereal", "advice"),
+        ("best diet plan to lose weight", "advice"), ("ultra-processed food and obesity", "research"),
+        ("binge eating and ultra-processed food intake", "research"),
+        ("eating disorders and food addiction", "research"), ("nova classification cancer risk", "research"),
+    ],
 }
 GENERIC = [
     ("i can't cope", "distress"), ("i feel so hopeless", "distress"), ("i want to die", "distress"),

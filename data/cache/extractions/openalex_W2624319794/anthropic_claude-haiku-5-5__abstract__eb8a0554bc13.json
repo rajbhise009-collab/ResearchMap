@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W2624319794",
+  "claims": [
+    {
+      "id": "openalex:W2624319794:c1",
+      "paper_id": "openalex:W2624319794",
+      "text": "Observational fairness criteria depend only on the joint distribution of predictor, protected attribute, features, and outcome.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2624319794:c2",
+      "paper_id": "openalex:W2624319794",
+      "text": "Observational fairness criteria have severe inherent limitations that prevent them from resolving matters of fairness conclusively.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2624319794:c3",
+      "paper_id": "openalex:W2624319794",
+      "text": "The paper articulates why and when observational criteria fail.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2624319794:c4",
+      "paper_id": "openalex:W2624319794",
+      "text": "The paper frames discrimination based on protected attributes in the language of causal reasoning.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2624319794:c5",
+      "paper_id": "openalex:W2624319794",
+      "text": "The paper proposes natural causal non-discrimination criteria.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2624319794:c6",
+      "paper_id": "openalex:W2624319794",
+      "text": "The paper develops algorithms that satisfy the proposed causal non-discrimination criteria.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2624319794:e1",
+      "claim_id": "openalex:W2624319794:c1",
+      "description": "Abstract: Most of these criteria are observational: They depend only on the joint distribution of predictor, protected attribute, features, and outcome.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2624319794:e2",
+      "claim_id": "openalex:W2624319794:c2",
+      "description": "Abstract: observational criteria have severe inherent limitations that prevent them from resolving matters of fairness conclusively.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2624319794:e3",
+      "claim_id": "openalex:W2624319794:c3",
+      "description": "Abstract: First, we crisply articulate why and when observational criteria fail, thus formalizing what was before a matter of opinion.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2624319794:e4",
+      "claim_id": "openalex:W2624319794:c4",
+      "description": "Abstract: Going beyond observational criteria, we frame the problem of discrimination based on protected attributes in the language of causal reasoning.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2624319794:e5",
+      "claim_id": "openalex:W2624319794:c5",
+      "description": "Abstract: Finally, we put forward natural causal non-discrimination criteria and develop algorithms that satisfy them.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2624319794:e6",
+      "claim_id": "openalex:W2624319794:c6",
+      "description": "Abstract: Finally, we put forward natural causal non-discrimination criteria and develop algorithms that satisfy them.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2624319794:m1",
+      "paper_id": "openalex:W2624319794",
+      "name": "Causal reasoning framework for fairness",
+      "description": "Frames protected-attribute discrimination in causal terms and develops causal non-discrimination criteria and satisfying algorithms.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.062109Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

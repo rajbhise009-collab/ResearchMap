@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W2127211271",
+  "claims": [
+    {
+      "id": "openalex:W2127211271:c1",
+      "paper_id": "openalex:W2127211271",
+      "text": "Older adults showed higher activation than younger adults in posterior midline regions associated with self-referencing, including the precuneus, when judging stereotype words versus control words.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127211271:c2",
+      "paper_id": "openalex:W2127211271",
+      "text": "Older adults showed significantly greater activation for threat over resilient responses in posterior midline regions including the precuneus, associated with self-reflective thought.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127211271:c3",
+      "paper_id": "openalex:W2127211271",
+      "text": "Older adults showed significantly greater activation for threat over resilient responses in the parahippocampal gyrus, implicated in autobiographical memory.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2127211271:e1",
+      "claim_id": "openalex:W2127211271:c1",
+      "description": "Event-related fMRI study with 17 younger and 16 older adults judging whether stereotypical aging words and control words described them; stereotype versus control contrast revealed higher activations in posterior midline regions for older adults.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2127211271:e2",
+      "claim_id": "openalex:W2127211271:c2",
+      "description": "Exploratory analysis found significant activation in older adults for threat over resilient responses in posterior midline regions including the precuneus.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2127211271:e3",
+      "claim_id": "openalex:W2127211271:c3",
+      "description": "Exploratory analysis found significant activation in older adults for threat over resilient responses in the parahippocampal gyrus.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2127211271:m1",
+      "paper_id": "openalex:W2127211271",
+      "name": "Event-related functional MRI comparison of age groups during stereotype judgment task",
+      "description": "Younger and older adults judged whether aging-stereotype words and control words described them during event-related fMRI scanning.",
+      "datasets": [],
+      "conditions": [
+        "17 younger adults",
+        "16 older adults",
+        "stereotype words versus control words"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.526838Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

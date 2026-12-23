@@ -1,0 +1,61 @@
+{
+  "paper_id": "openalex:W2330375207",
+  "claims": [
+    {
+      "id": "openalex:W2330375207:c1",
+      "paper_id": "openalex:W2330375207",
+      "text": "Stereotype threat was applied to the health sciences in an experiment with Black and White women (N = 162) in a virtual health care situation.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2330375207:c2",
+      "paper_id": "openalex:W2330375207",
+      "text": "Black women in the stereotype threat condition who were strongly identified as Black reported significantly greater anxiety while waiting to see the doctor in the virtual health care setting than all other women.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2330375207:c3",
+      "paper_id": "openalex:W2330375207",
+      "text": "Stereotype threat experienced in health care settings is hypothesized to be one overlooked social barrier contributing to disparities in health care utilization and broader health disparities among Black women.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2330375207:e1",
+      "claim_id": "openalex:W2330375207:c2",
+      "description": "As predicted, Black women in the stereotype threat condition who were strongly identified as Black (in terms of having explored what their ethnic identity means to them and the role it plays in their lives) reported significantly greater anxiety while waiting to see the doctor in the virtual health care setting than all other women.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2330375207:e2",
+      "claim_id": "openalex:W2330375207:c1",
+      "description": "The present experiment applied stereotype threat to the health sciences with Black and White women (N = 162) engaged in a virtual health care situation.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2330375207:m1",
+      "paper_id": "openalex:W2330375207",
+      "name": "Virtual health care stereotype threat experiment",
+      "description": "Between-groups experiment in which Black and White women engaged in a virtual health care situation, with ethnic identity and negative stereotypes of Black women made salient in the experimental condition.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat condition with ethnic identity and negative Black women stereotypes made salient",
+        "ethnic identity strength (Black women strongly identified as Black)",
+        "virtual health care waiting-to-see-doctor scenario"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.571351Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

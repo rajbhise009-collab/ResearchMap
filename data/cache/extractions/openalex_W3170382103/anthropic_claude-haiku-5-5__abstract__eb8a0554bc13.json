@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W3170382103",
+  "claims": [
+    {
+      "id": "openalex:W3170382103:c1",
+      "paper_id": "openalex:W3170382103",
+      "text": "When auditors are not ego depleted, their trait skepticism influences their judgments.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3170382103:c2",
+      "paper_id": "openalex:W3170382103",
+      "text": "When auditors are ego depleted, their trait skepticism does not influence their judgments.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3170382103:c3",
+      "paper_id": "openalex:W3170382103",
+      "text": "When depleted, auditors make more skeptical judgments regardless of their trait skepticism.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3170382103:c4",
+      "paper_id": "openalex:W3170382103",
+      "text": "Ego depletion moderates the relationship between trait skepticism and auditor judgment.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3170382103:e1",
+      "claim_id": "openalex:W3170382103:c1",
+      "description": "Results from an experiment involving a risk assessment task: when not depleted, auditors' judgments are in-line with their trait skepticism.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3170382103:e2",
+      "claim_id": "openalex:W3170382103:c2",
+      "description": "Results from an experiment involving a risk assessment task: when depleted, trait skepticism does not influence judgments due to lack of cognitive resources (as contended in the paper).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3170382103:e3",
+      "claim_id": "openalex:W3170382103:c3",
+      "description": "Results from an experiment involving a risk assessment task: when depleted, auditors make more skeptical judgments regardless of their trait skepticism.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3170382103:e4",
+      "claim_id": "openalex:W3170382103:c4",
+      "description": "Experiment involving a risk assessment task supports the expectation that ego depletion moderates the trait skepticism-judgment relationship.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3170382103:m1",
+      "paper_id": "openalex:W3170382103",
+      "name": "Experiment with ego depletion manipulation and risk assessment task",
+      "description": "An experiment manipulating ego depletion among auditors and measuring trait skepticism and judgments on a risk assessment task.",
+      "datasets": [],
+      "conditions": [
+        "depleted",
+        "not depleted"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.752250Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

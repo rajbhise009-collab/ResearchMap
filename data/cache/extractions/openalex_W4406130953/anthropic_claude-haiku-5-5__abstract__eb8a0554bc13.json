@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W4406130953",
+  "claims": [
+    {
+      "id": "openalex:W4406130953:c1",
+      "paper_id": "openalex:W4406130953",
+      "text": "CDAI is inversely associated with the prevalence of CVD in people with dyslipidemia after adjustment for confounders (OR 0.979, 95% CI 0.964-0.995)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406130953:c2",
+      "paper_id": "openalex:W4406130953",
+      "text": "CDAI is inversely associated with the prevalence of ASCVD in people with dyslipidemia after adjustment for confounders (OR 0.977, 95% CI 0.961-0.993)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406130953:c3",
+      "paper_id": "openalex:W4406130953",
+      "text": "CDAI is inversely associated with CVD mortality in people with dyslipidemia (HR 0.957, 95% CI 0.939-0.976, p < 0.0001)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406130953:c4",
+      "paper_id": "openalex:W4406130953",
+      "text": "The association between CDAI and CVD/ASCVD is nonlinear, with significant associations occurring only when CDAI is less than or equal to 0",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406130953:c5",
+      "paper_id": "openalex:W4406130953",
+      "text": "The association between CDAI and CVD mortality is observed only when CDAI is greater than -2",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406130953:c6",
+      "paper_id": "openalex:W4406130953",
+      "text": "Age, sex, and drinking modify the association of CDAI with CVD/ASCVD",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406130953:c7",
+      "paper_id": "openalex:W4406130953",
+      "text": "Body mass index influences the relationship between CDAI and CVD mortality",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4406130953:e1",
+      "claim_id": "openalex:W4406130953:c1",
+      "description": "After adjusting for potential confounders, CDAI was inversely associated with the prevalence of both CVD and ASCVD in dyslipidemia populations (OR and 95% CI 0.979 (0.964, 0.995) and 0.977 (0.961, 0.993), respectively).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4406130953:e2",
+      "claim_id": "openalex:W4406130953:c2",
+      "description": "After adjusting for potential confounders, CDAI was inversely associated with the prevalence of both CVD and ASCVD in dyslipidemia populations (OR and 95% CI 0.979 (0.964, 0.995) and 0.977 (0.961, 0.993), respectively).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4406130953:e3",
+      "claim_id": "openalex:W4406130953:c3",
+      "description": "CDAI was also inversely associated with CVD mortality in dyslipidemia participants (HR = 0.957, 95% CI = 0.939-0.976, p < 0.0001).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4406130953:e4",
+      "claim_id": "openalex:W4406130953:c4",
+      "description": "Restricted cubic spline and threshold effects analyses indicated that CDAI was nonlinearly associated with CVD/ASCVD, with significant associations occurring only when CDAI≤0.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4406130953:e5",
+      "claim_id": "openalex:W4406130953:c5",
+      "description": "The association of CDAI with CVD mortality was observed only when CDAI > -2.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4406130953:e6",
+      "claim_id": "openalex:W4406130953:c6",
+      "description": "Furthermore, age, sex, and drinking were found to modify the association of CDAI with CVD/ASCVD.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4406130953:e7",
+      "claim_id": "openalex:W4406130953:c7",
+      "description": "While body mass index influenced the relationship between CDAI and CVD mortality.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4406130953:m1",
+      "paper_id": "openalex:W4406130953",
+      "name": "Multivariate logistic regression, Cox proportional hazards regression, and restricted cubic spline threshold analyses of CDAI",
+      "description": "Cross-sectional and prospective analyses of the composite dietary antioxidant index (vitamins A, C, E, zinc, selenium, carotenoids) against CVD/ASCVD and CVD mortality in dyslipidemia.",
+      "datasets": [
+        "NHANES 2001-2018",
+        "National Death Index linked mortality records"
+      ],
+      "conditions": [
+        "adults with dyslipidemia"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.667162Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

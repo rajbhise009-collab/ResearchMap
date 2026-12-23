@@ -1,0 +1,145 @@
+{
+  "paper_id": "openalex:W4409709971",
+  "claims": [
+    {
+      "id": "openalex:W4409709971:c1",
+      "paper_id": "openalex:W4409709971",
+      "text": "Cross-sectionally, each additional hour of screen time corresponded with a 1.25 increase in depression measures.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409709971:c2",
+      "paper_id": "openalex:W4409709971",
+      "text": "Cross-sectionally, each additional hour of screen time corresponded with a .79 increase in anxiety measures.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409709971:c3",
+      "paper_id": "openalex:W4409709971",
+      "text": "Longitudinally, each additional hour of screen time corresponded with a .15 increase in depression at 12-month follow-up.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409709971:c4",
+      "paper_id": "openalex:W4409709971",
+      "text": "Longitudinally, screen time showed no association with anxiety at 12-month follow-up.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409709971:c5",
+      "paper_id": "openalex:W4409709971",
+      "text": "Longitudinal associations between screen time and mental health symptoms were markedly weaker than cross-sectional associations.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409709971:c6",
+      "paper_id": "openalex:W4409709971",
+      "text": "Neither gender nor maladaptive social media use substantially influenced screen time-symptom associations.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409709971:c7",
+      "paper_id": "openalex:W4409709971",
+      "text": "High screen time is unlikely to cause depression and anxiety in adolescents.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409709971:c8",
+      "paper_id": "openalex:W4409709971",
+      "text": "The observed relationships between screen time and adolescent mental health may be bidirectional.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4409709971:e1",
+      "claim_id": "openalex:W4409709971:c1",
+      "description": "Screen time was associated with mental health symptoms cross-sectionally, with each additional hour of screen time corresponding with a 1.25 and .79 increase in measures of depression and anxiety, respectively.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4409709971:e2",
+      "claim_id": "openalex:W4409709971:c2",
+      "description": "Screen time was associated with mental health symptoms cross-sectionally, with each additional hour of screen time corresponding with a 1.25 and .79 increase in measures of depression and anxiety, respectively.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4409709971:e3",
+      "claim_id": "openalex:W4409709971:c3",
+      "description": "Each additional hour of screen time corresponded with only a .15 increase in depression at 12 months.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4409709971:e4",
+      "claim_id": "openalex:W4409709971:c4",
+      "description": "Each additional hour of screen time corresponded with only a .15 increase in depression at 12 months and showed no association with anxiety at 12 months.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4409709971:e5",
+      "claim_id": "openalex:W4409709971:c5",
+      "description": "Longitudinally, these associations were markedly weaker.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4409709971:e6",
+      "claim_id": "openalex:W4409709971:c6",
+      "description": "Neither gender nor maladaptive social media use substantially influenced screen time-symptom associations.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4409709971:e7",
+      "claim_id": "openalex:W4409709971:c7",
+      "description": "Compared to cross-sectional associations, longitudinal associations were weak, indicating that high screen time is unlikely to cause depression and anxiety.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4409709971:e8",
+      "claim_id": "openalex:W4409709971:c8",
+      "description": "Observed relationships may be bidirectional.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4409709971:m1",
+      "paper_id": "openalex:W4409709971",
+      "name": "Linear mixed models using Future Proofing Study data",
+      "description": "Linear mixed models applied to Time 1 and Time 2 (12-month follow-up) data from a 5-year prospective cohort to examine cross-sectional and longitudinal associations of screen time with depression and anxiety.",
+      "datasets": [
+        "Future Proofing Study"
+      ],
+      "conditions": [
+        "Sample of 4058 adolescents (mean age 13.9) recruited from 134 Australian schools",
+        "Time 1 and Time 2 (12-month follow-up)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4409709971:f1",
+      "paper_id": "openalex:W4409709971",
+      "text": "Experimental studies are needed to understand the nuances underlying the relationship between screen time and mental health, to support targeted strategies promoting healthy screen time habits among adolescents.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.204530Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

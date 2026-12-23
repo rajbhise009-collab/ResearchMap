@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W2783685602",
+  "claims": [
+    {
+      "id": "openalex:W2783685602:c1",
+      "paper_id": "openalex:W2783685602",
+      "text": "Regional gray matter volume in the left dorsolateral prefrontal cortex negatively predicted trait grit in 231 healthy adolescent students.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2783685602:c2",
+      "paper_id": "openalex:W2783685602",
+      "text": "Regional gray matter volume in the right putamen positively predicted trait grit.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2783685602:c3",
+      "paper_id": "openalex:W2783685602",
+      "text": "Growth mindset mediates the association between left DLPFC volume and grit.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2783685602:c4",
+      "paper_id": "openalex:W2783685602",
+      "text": "The neuroanatomical associations with grit persisted after controlling for self-control and delayed gratification.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2783685602:e1",
+      "claim_id": "openalex:W2783685602:c1",
+      "description": "Whole-brain regression analyses on voxel-based morphometry data revealed that rGMV in the left DLPFC negatively predicted grit.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2783685602:e2",
+      "claim_id": "openalex:W2783685602:c2",
+      "description": "Whole-brain regression analyses revealed that rGMV in the right putamen positively predicted grit.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2783685602:e3",
+      "claim_id": "openalex:W2783685602:c3",
+      "description": "Mediating analyses suggested that growth mindset served as a mediator in the association between left DLPFC volume and grit.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2783685602:e4",
+      "claim_id": "openalex:W2783685602:c4",
+      "description": "Results persisted even after controlling for the influences of self-control and delayed gratification.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2783685602:m1",
+      "paper_id": "openalex:W2783685602",
+      "name": "Voxel-based morphometry with whole-brain regression and mediation analysis",
+      "description": "Structural MRI voxel-based morphometry with whole-brain regression of regional gray matter volume on trait grit, followed by mediation analysis of growth mindset.",
+      "datasets": [
+        "231 healthy adolescent students structural MRI"
+      ],
+      "conditions": [
+        "healthy late adolescents",
+        "controlling for self-control and delayed gratification"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.640598Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

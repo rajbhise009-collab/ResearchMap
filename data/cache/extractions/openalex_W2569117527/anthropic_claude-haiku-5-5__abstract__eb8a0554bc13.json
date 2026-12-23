@@ -1,0 +1,132 @@
+{
+  "paper_id": "openalex:W2569117527",
+  "claims": [
+    {
+      "id": "openalex:W2569117527:c1",
+      "paper_id": "openalex:W2569117527",
+      "text": "A randomized controlled trial found that a protocol of five prenatal scans, compared with a single mid-pregnancy morphology scan, does not prevent preterm birth.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2569117527:c2",
+      "paper_id": "openalex:W2569117527",
+      "text": "Raine Study participants had slightly more pregnancies with complications than contemporaneous Western Australian births.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2569117527:c3",
+      "paper_id": "openalex:W2569117527",
+      "text": "Raine Study participants had slightly more caesarean deliveries than contemporaneous Western Australian births.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2569117527:c4",
+      "paper_id": "openalex:W2569117527",
+      "text": "Raine Study participants had more first-time mothers than contemporaneous Western Australian births.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2569117527:c5",
+      "paper_id": "openalex:W2569117527",
+      "text": "Participation of infants of Aboriginal and Torres Strait Islander ethnicity in the cohort gradually reduced across follow-ups.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2569117527:e1",
+      "claim_id": "openalex:W2569117527:c1",
+      "description": "The randomized controlled trial demonstrated that a protocol of five prenatal scans, compared with a single mid-pregnancy morphology scan alone, does not prevent preterm birth or improve pregnancy outcomes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2569117527:e2",
+      "claim_id": "openalex:W2569117527:c2",
+      "description": "Raine Study participants were compared with all Western Australian live births at birth; they had slightly more pregnancies with complications and caesarean deliveries.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2569117527:e3",
+      "claim_id": "openalex:W2569117527:c3",
+      "description": "Raine Study participants were compared with all Western Australian live births at birth; they had slightly more pregnancies with complications and caesarean deliveries.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2569117527:e4",
+      "claim_id": "openalex:W2569117527:c4",
+      "description": "Overall, the characteristics of Raine participants were similar to all Western Australian contemporaneous births except that Raine Study participants had more first-time mothers and unmarried mothers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2569117527:e5",
+      "claim_id": "openalex:W2569117527:c5",
+      "description": "An exception was a gradual reduction in participation of infants of Aboriginal and Torres Strait Islander ethnicity.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2569117527:m1",
+      "paper_id": "openalex:W2569117527",
+      "name": "Prospective longitudinal birth cohort with repeated assessments",
+      "description": "The Raine Study Generation 2 cohort follows live births from antenatal recruitment at about 18 weeks gestation through 14 assessments up to age 22 years, combining questionnaires, clinical assessments, and biological samples.",
+      "datasets": [
+        "Raine Study Generation 2 cohort data"
+      ],
+      "conditions": [
+        "Pregnant women recruited at 16-20 weeks gestation at Perth, Western Australia clinics, 1989-1991",
+        "Follow-up at birth and ages 1, 2, 3, 5, 8, 10, 14, 17, 18, 20 and 22 years"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2569117527:l1",
+      "paper_id": "openalex:W2569117527",
+      "text": "The reduced participation rate at the 2-year follow-up was due to the study running out of resources to complete data collection of the whole cohort.",
+      "normalized_category": "resource-constrained-attrition",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2569117527:l2",
+      "paper_id": "openalex:W2569117527",
+      "text": "The proportion of eligible participants providing data has reduced in young adulthood, and participation of Aboriginal and Torres Strait Islander infants gradually declined across follow-ups.",
+      "normalized_category": "differential-attrition",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2569117527:l3",
+      "paper_id": "openalex:W2569117527",
+      "text": "The cohort is not fully representative of the Western Australian population: it had more first-time and unmarried mothers, more pregnancy complications and caesarean deliveries, and more tertiary-educated families.",
+      "normalized_category": "sample-representativeness",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2569117527:l4",
+      "paper_id": "openalex:W2569117527",
+      "text": "At the 18-year follow-up, participants with mobility problems or a history of mental health issues were not invited due to the social stressor assessment.",
+      "normalized_category": "exclusion-criteria",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2569117527:f1",
+      "paper_id": "openalex:W2569117527",
+      "text": "Assessment of participants at age 27 years is currently under way.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.081134Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

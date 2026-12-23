@@ -1,0 +1,129 @@
+{
+  "paper_id": "openalex:W3170780845",
+  "claims": [
+    {
+      "id": "openalex:W3170780845:c1",
+      "paper_id": "openalex:W3170780845",
+      "text": "Households exposed to the social norm nudge click more often on a link to a personal web page to start or adjust an automatic savings plan.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3170780845:c2",
+      "paper_id": "openalex:W3170780845",
+      "text": "The social norm nudge has no treatment effect on actual savings in the short run.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3170780845:c3",
+      "paper_id": "openalex:W3170780845",
+      "text": "The social norm nudge has no treatment effect on actual savings in the long run.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3170780845:c4",
+      "paper_id": "openalex:W3170780845",
+      "text": "The null findings on savings are quite precisely estimated.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3170780845:c5",
+      "paper_id": "openalex:W3170780845",
+      "text": "Participants noticed the social norm nudge in a complementary small-scale survey experiment.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3170780845:c6",
+      "paper_id": "openalex:W3170780845",
+      "text": "The social norm nudge had an impact on savings intentions in a complementary small-scale survey experiment.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3170780845:e1",
+      "claim_id": "openalex:W3170780845:c1",
+      "description": "We find that households who are exposed to the social norm nudge click more often on a link to a personal web page where they can start or adjust an automatic savings plan.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3170780845:e2",
+      "claim_id": "openalex:W3170780845:c2",
+      "description": "Analyzing detailed bank data, we find no treatment effect on actual savings, neither in the short run nor in the long run.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3170780845:e3",
+      "claim_id": "openalex:W3170780845:c3",
+      "description": "Analyzing detailed bank data, we find no treatment effect on actual savings, neither in the short run nor in the long run.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3170780845:e4",
+      "claim_id": "openalex:W3170780845:c4",
+      "description": "Our null findings are quite precisely estimated.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3170780845:e5",
+      "claim_id": "openalex:W3170780845:c5",
+      "description": "A complementary small-scale survey experiment suggests that people did notice the social norm nudge.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3170780845:e6",
+      "claim_id": "openalex:W3170780845:c6",
+      "description": "A complementary small-scale survey experiment suggests that the social norm nudge also had an impact on savings intentions.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3170780845:m1",
+      "paper_id": "openalex:W3170780845",
+      "name": "Large-scale field experiment at a retail bank",
+      "description": "Social norm nudge randomized field experiment at a retail bank in the Netherlands, with outcomes from clicks and detailed bank savings data.",
+      "datasets": [
+        "Retail bank customer account and savings data"
+      ],
+      "conditions": [
+        "Households exposed to social norm nudge versus control",
+        "Short-run and long-run savings outcomes"
+      ]
+    },
+    {
+      "id": "openalex:W3170780845:m2",
+      "paper_id": "openalex:W3170780845",
+      "name": "Small-scale survey experiment",
+      "description": "Complementary survey experiment assessing whether people noticed the social norm nudge and its effect on savings intentions.",
+      "datasets": [],
+      "conditions": [
+        "Small-scale sample",
+        "Survey-measured noticing and savings intentions"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3170780845:l1",
+      "paper_id": "openalex:W3170780845",
+      "text": "The complementary evidence on noticing and savings intentions comes from a small-scale survey experiment rather than the main field experiment.",
+      "normalized_category": "small-sample-survey-evidence",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.228781Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

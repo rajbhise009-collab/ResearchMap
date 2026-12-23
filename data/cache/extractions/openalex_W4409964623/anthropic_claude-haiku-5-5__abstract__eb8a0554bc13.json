@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W4409964623",
+  "claims": [
+    {
+      "id": "openalex:W4409964623:c1",
+      "paper_id": "openalex:W4409964623",
+      "text": "Having a teacher with a growth mindset increases students' standardized test scores by approximately 0.02 SD.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409964623:c2",
+      "paper_id": "openalex:W4409964623",
+      "text": "The effect of having a growth mindset teacher is larger for students with high grade point averages.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409964623:c3",
+      "paper_id": "openalex:W4409964623",
+      "text": "The effect of having a growth mindset teacher is larger for students from low socioeconomic backgrounds.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409964623:c4",
+      "paper_id": "openalex:W4409964623",
+      "text": "Growth mindset teachers are more likely to employ effective classroom practices than teachers with a fixed mindset (exploratory analysis).",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4409964623:e1",
+      "claim_id": "openalex:W4409964623:c1",
+      "description": "Using data from two subject teachers per student in a nationwide sample from Chile, having a teacher with a growth mindset increases standardized test scores by approximately 0.02 SD.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4409964623:e2",
+      "claim_id": "openalex:W4409964623:c2",
+      "description": "The abstract reports that the effect is larger for students with high grade point averages, without a reported numeric value.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4409964623:e3",
+      "claim_id": "openalex:W4409964623:c3",
+      "description": "The abstract reports that the effect is larger for students from low socioeconomic backgrounds, without a reported numeric value.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4409964623:e4",
+      "claim_id": "openalex:W4409964623:c4",
+      "description": "The abstract describes this as exploratory analysis suggesting growth mindset teachers are more likely to employ effective classroom practices than those with a fixed mindset.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4409964623:m1",
+      "paper_id": "openalex:W4409964623",
+      "name": "Teacher growth mindset assignment analysis",
+      "description": "Estimates the effect of being assigned to a teacher with a growth mindset on standardized test scores, using data from two subject teachers per student in a nationwide Chilean sample.",
+      "datasets": [
+        "Nationwide student sample from Chile with two subject teachers per student"
+      ],
+      "conditions": [
+        "Standardized test scores",
+        "Grade point average subgroups",
+        "Socioeconomic background subgroups",
+        "Exploratory classroom practice analysis"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.786503Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

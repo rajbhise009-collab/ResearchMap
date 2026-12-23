@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2105323129",
+  "claims": [
+    {
+      "id": "openalex:W2105323129:c1",
+      "paper_id": "openalex:W2105323129",
+      "text": "Online communication has a positive effect on adolescents' well-being consistent with the stimulation hypothesis.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105323129:c2",
+      "paper_id": "openalex:W2105323129",
+      "text": "The displacement hypothesis, that online communication reduces adolescents' well-being, was not supported.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105323129:c3",
+      "paper_id": "openalex:W2105323129",
+      "text": "Instant messaging positively predicted adolescents' well-being via time spent with existing friends.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105323129:c4",
+      "paper_id": "openalex:W2105323129",
+      "text": "Instant messaging positively predicted adolescents' well-being via the quality of existing friendships.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105323129:c5",
+      "paper_id": "openalex:W2105323129",
+      "text": "Chat in a public chatroom had no effect on adolescents' well-being via the mediating variables.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2105323129:e1",
+      "claim_id": "openalex:W2105323129:c1",
+      "description": "Using mediation analyses, we found support for the stimulation hypothesis but not for the displacement hypothesis (online survey of 1,210 Dutch teenagers aged 10 to 17).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2105323129:e2",
+      "claim_id": "openalex:W2105323129:c2",
+      "description": "Using mediation analyses, we found support for the stimulation hypothesis but not for the displacement hypothesis.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2105323129:e3",
+      "claim_id": "openalex:W2105323129:c3",
+      "description": "Instant messaging, which was mostly used to communicate with existing friends, positively predicted well-being via the mediating variables (a) time spent with existing friends and (b) the quality of these friendships.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2105323129:e4",
+      "claim_id": "openalex:W2105323129:c4",
+      "description": "Instant messaging, which was mostly used to communicate with existing friends, positively predicted well-being via the mediating variables (a) time spent with existing friends and (b) the quality of these friendships.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2105323129:e5",
+      "claim_id": "openalex:W2105323129:c5",
+      "description": "Chat in a public chatroom, which was relatively often used to talk with strangers, had no effect on adolescents' well-being via the mediating variables.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2105323129:m1",
+      "paper_id": "openalex:W2105323129",
+      "name": "Online survey with mediation analysis",
+      "description": "An online survey of 1,210 Dutch teenagers aged 10 to 17 analyzed with mediation analyses to test the stimulation versus displacement hypotheses.",
+      "datasets": [
+        "Online survey of 1,210 Dutch teenagers aged 10 to 17"
+      ],
+      "conditions": [
+        "Self-reported online communication use (instant messaging, public chatroom)",
+        "Mediating variables: time spent with existing friends and friendship quality"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.071761Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

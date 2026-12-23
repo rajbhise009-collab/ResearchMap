@@ -1,0 +1,54 @@
+{
+  "paper_id": "openalex:W4220903675",
+  "claims": [
+    {
+      "id": "openalex:W4220903675:c1",
+      "paper_id": "openalex:W4220903675",
+      "text": "Remote working has a positive impact on employee motivation, engagement, and job satisfaction in the UAE service sector.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220903675:c2",
+      "paper_id": "openalex:W4220903675",
+      "text": "Remote working has a negative impact on employee motivation, engagement, and job satisfaction in the UAE service sector.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4220903675:e1",
+      "claim_id": "openalex:W4220903675:c1",
+      "description": "The empirical examination of 316 employee's perception shows that remote working has a positive as well as negative impact on employee motivation, engagement, and job satisfaction.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4220903675:e2",
+      "claim_id": "openalex:W4220903675:c2",
+      "description": "The empirical examination of 316 employee's perception shows that remote working has a positive as well as negative impact on employee motivation, engagement, and job satisfaction.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4220903675:m1",
+      "paper_id": "openalex:W4220903675",
+      "name": "Employee perception survey",
+      "description": "Empirical examination of perceptions from 316 employees in the UAE service sector regarding remote working's effects on motivation, engagement, and job satisfaction.",
+      "datasets": [
+        "316 employee perception responses from UAE service sector"
+      ],
+      "conditions": [
+        "Remote working during the COVID-19 pandemic",
+        "UAE service sector"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.419873Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

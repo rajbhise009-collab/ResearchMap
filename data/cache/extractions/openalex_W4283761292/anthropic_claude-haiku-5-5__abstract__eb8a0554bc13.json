@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W4283761292",
+  "claims": [
+    {
+      "id": "openalex:W4283761292:c1",
+      "paper_id": "openalex:W4283761292",
+      "text": "Work motivation positively affected employees' job performance during WFH.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283761292:c2",
+      "paper_id": "openalex:W4283761292",
+      "text": "Work discipline positively affected employees' job performance during WFH.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283761292:c3",
+      "paper_id": "openalex:W4283761292",
+      "text": "Compensation did not significantly affect employees' job performance during WFH.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283761292:c4",
+      "paper_id": "openalex:W4283761292",
+      "text": "Compensation had a positive relationship with employees' job performance during WFH.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4283761292:c5",
+      "paper_id": "openalex:W4283761292",
+      "text": "Work discipline was the most dominant variable affecting the increase in employee performance during WFH.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4283761292:e1",
+      "claim_id": "openalex:W4283761292:c1",
+      "description": "Abstract: 'This study found that work motivation and discipline positively affected employees' job performance.' Sample of 104 of 140 employees via purposive sampling.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4283761292:e2",
+      "claim_id": "openalex:W4283761292:c2",
+      "description": "Abstract: 'This study found that work motivation and discipline positively affected employees' job performance.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4283761292:e3",
+      "claim_id": "openalex:W4283761292:c3",
+      "description": "Abstract: 'Compensation did not affect but had a positive relationship with employees' job performance.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4283761292:e4",
+      "claim_id": "openalex:W4283761292:c4",
+      "description": "Abstract: 'Compensation did not affect but had a positive relationship with employees' job performance.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4283761292:e5",
+      "claim_id": "openalex:W4283761292:c5",
+      "description": "Abstract: 'Work discipline was found to be the most dominant variable affecting the increase in employee performance during WFH.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4283761292:m1",
+      "paper_id": "openalex:W4283761292",
+      "name": "Purposive sampling survey of WFH employees",
+      "description": "Survey of 104 of 140 employees at a digital marketing company using purposive sampling to test effects of work motivation, work discipline, and compensation on employee performance during WFH.",
+      "datasets": [
+        "Employee sample (104 of 140) at a digital marketing company"
+      ],
+      "conditions": [
+        "Work from home during COVID-19 pandemic",
+        "Purposive sampling based on several criteria"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.429852Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

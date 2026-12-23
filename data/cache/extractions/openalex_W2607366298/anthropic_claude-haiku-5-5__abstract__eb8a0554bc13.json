@@ -1,0 +1,134 @@
+{
+  "paper_id": "openalex:W2607366298",
+  "claims": [
+    {
+      "id": "openalex:W2607366298:c1",
+      "paper_id": "openalex:W2607366298",
+      "text": "Patients viewing the quantitative module were more likely to be screened than those who did not.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2607366298:c2",
+      "paper_id": "openalex:W2607366298",
+      "text": "Patients viewing the nudge module had a greater increase in perceived colorectal cancer risk than those who did not.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2607366298:c3",
+      "paper_id": "openalex:W2607366298",
+      "text": "Patients viewing the quantitative module had a smaller increase in perceived colorectal cancer risk than those who did not.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2607366298:c4",
+      "paper_id": "openalex:W2607366298",
+      "text": "The effect of the quantitative module on perceived colorectal cancer risk was moderated by numeracy.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2607366298:c5",
+      "paper_id": "openalex:W2607366298",
+      "text": "Among patients with high numeracy who did not view the nudge module, those who viewed the quantitative module had a greater increase in intent to undergo FIT than those who did not.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2607366298:c6",
+      "paper_id": "openalex:W2607366298",
+      "text": "Adding a nudge to undergo FIT did not increase colorectal cancer screening uptake.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2607366298:e1",
+      "claim_id": "openalex:W2607366298:c1",
+      "description": "Patients viewing the quantitative module were more likely to be screened than those who did not (P = 0.012).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2607366298:e2",
+      "claim_id": "openalex:W2607366298:c2",
+      "description": "Patients viewing the nudge module had a greater increase in perceived colorectal cancer risk than those who did not (P = 0.041).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2607366298:e3",
+      "claim_id": "openalex:W2607366298:c3",
+      "description": "Those viewing the quantitative module had a smaller increase in perceived risk than those who did not (P = 0.046).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2607366298:e4",
+      "claim_id": "openalex:W2607366298:c4",
+      "description": "The effect was moderated by numeracy.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2607366298:e5",
+      "claim_id": "openalex:W2607366298:c5",
+      "description": "Among patients with high numeracy who did not view the nudge module, those who viewed the quantitative module had a greater increase in intent to undergo FIT (P = 0.028) than did those who did not.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2607366298:e6",
+      "claim_id": "openalex:W2607366298:c6",
+      "description": "Adding a nudge to undergo FIT did not increase uptake, while adding quantitative information increased uptake of colorectal cancer screening.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2607366298:m1",
+      "paper_id": "openalex:W2607366298",
+      "name": "Pilot randomized trial of colorectal cancer screening decision aid with quantitative information and nudge modules",
+      "description": "Primary care patients eligible for colorectal cancer screening were randomized to quantitative module, FIT nudge module, neither, or both, and outcomes were measured before, after, and at 6 months.",
+      "datasets": [
+        "Primary care patients eligible for colorectal cancer screening (n = 213)"
+      ],
+      "conditions": [
+        "Quantitative module",
+        "Nudge module",
+        "Neither module",
+        "Both modules"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2607366298:l1",
+      "paper_id": "openalex:W2607366298",
+      "text": "The limited sample size.",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2607366298:l2",
+      "paper_id": "openalex:W2607366298",
+      "text": "Single healthcare system.",
+      "normalized_category": "single-healthcare-system",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2607366298:f1",
+      "paper_id": "openalex:W2607366298",
+      "text": "Further research on quantitative information in decision aids is warranted.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:07.514451Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,99 @@
+{
+  "paper_id": "openalex:W2011494492",
+  "claims": [
+    {
+      "id": "openalex:W2011494492:c1",
+      "paper_id": "openalex:W2011494492",
+      "text": "Moderate alcohol consumption was associated with an increased risk of incident atrial fibrillation compared with low consumption among adults aged 55 or older with cardiovascular disease or diabetes (adjusted HR 1.14, 95% CI 1.04-1.26).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2011494492:c2",
+      "paper_id": "openalex:W2011494492",
+      "text": "High alcohol consumption was associated with a higher risk of incident atrial fibrillation compared with low consumption (adjusted HR 1.32, 95% CI 0.97-1.80).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2011494492:c3",
+      "paper_id": "openalex:W2011494492",
+      "text": "The age- and sex-standardized incidence rate of atrial fibrillation per 1000 person-years was 14.5 for low alcohol consumption, 17.3 for moderate consumption and 20.8 for high consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2011494492:c4",
+      "paper_id": "openalex:W2011494492",
+      "text": "Among moderate alcohol drinkers, binge drinking was associated with an increased risk of atrial fibrillation compared with non-binge drinking (adjusted HR 1.29, 95% CI 1.02-1.62).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2011494492:c5",
+      "paper_id": "openalex:W2011494492",
+      "text": "Results for the association between alcohol consumption and atrial fibrillation were similar after excluding binge drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2011494492:e1",
+      "claim_id": "openalex:W2011494492:c1",
+      "description": "Compared with participants who had a low level of consumption, those with moderate consumption had an adjusted HR of 1.14 (95% CI 1.04-1.26) for incident atrial fibrillation among 30,433 adults in two antihypertensive trials.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2011494492:e2",
+      "claim_id": "openalex:W2011494492:c2",
+      "description": "For high consumption, the adjusted HR was 1.32 (95% CI 0.97-1.80) compared with low consumption; the confidence interval includes 1.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2011494492:e3",
+      "claim_id": "openalex:W2011494492:c3",
+      "description": "The age- and sex-standardized incidence rate per 1000 person-years was 14.5 among low, 17.3 among moderate and 20.8 among high consumers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2011494492:e4",
+      "claim_id": "openalex:W2011494492:c4",
+      "description": "Among those with moderate alcohol consumption, binge drinkers had an adjusted HR of 1.29 (95% CI 1.02-1.62) for atrial fibrillation compared with non-binge drinkers.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2011494492:e5",
+      "claim_id": "openalex:W2011494492:c5",
+      "description": "Results were similar after the authors excluded binge drinkers from the analysis.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2011494492:m1",
+      "paper_id": "openalex:W2011494492",
+      "name": "Secondary analysis of two large antihypertensive drug treatment trials with incident atrial fibrillation outcome",
+      "description": "Analyzed trial data from 30,433 adults without baseline atrial fibrillation, classifying alcohol intake by median cut-offs and estimating adjusted hazard ratios for incident atrial fibrillation.",
+      "datasets": [
+        "Data from 2 large antihypertensive drug treatment trials"
+      ],
+      "conditions": [
+        "Age 55 years or older",
+        "History of cardiovascular disease or diabetes with end-organ damage",
+        "No atrial fibrillation at baseline",
+        "Alcohol intake classified as low, moderate or high using median cut-offs",
+        "Binge drinking defined as more than 5 drinks a day"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.093968Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

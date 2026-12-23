@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W2300872908",
+  "claims": [
+    {
+      "id": "openalex:W2300872908:c1",
+      "paper_id": "openalex:W2300872908",
+      "text": "Participants in the highest quartile of total time per day spent on social media had significantly increased odds of depression compared to the lowest quartile (AOR = 1.66, 95% CI = 1.14-2.42).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2300872908:c2",
+      "paper_id": "openalex:W2300872908",
+      "text": "Participants in the highest quartile of social media site visits per week had significantly increased odds of depression compared to the lowest quartile (AOR = 2.74, 95% CI = 1.86-4.04).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2300872908:c3",
+      "paper_id": "openalex:W2300872908",
+      "text": "Participants with a higher global social media frequency score had significantly increased odds of depression compared to the lowest quartile (AOR = 3.05, 95% CI = 2.03-4.59).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2300872908:c4",
+      "paper_id": "openalex:W2300872908",
+      "text": "All associations between social media use variables and depression showed strong, linear, dose-response trends.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2300872908:c5",
+      "paper_id": "openalex:W2300872908",
+      "text": "Results were robust to all sensitivity analyses.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2300872908:c6",
+      "paper_id": "openalex:W2300872908",
+      "text": "Social media use was significantly associated with increased depression among U.S. young adults.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2300872908:e1",
+      "claim_id": "openalex:W2300872908:c1",
+      "description": "Compared to those in the lowest quartile of total time per day spent on SM, participants in the highest quartile had significantly increased odds of depression (AOR = 1.66, 95% CI = 1.14-2.42) after controlling for all covariates.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2300872908:e2",
+      "claim_id": "openalex:W2300872908:c2",
+      "description": "Individuals in the highest quartile of SM site visits per week had significantly increased odds of depression (AOR = 2.74, 95% CI = 1.86-4.04).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2300872908:e3",
+      "claim_id": "openalex:W2300872908:c3",
+      "description": "Those with a higher global frequency score had significantly increased odds of depression (AOR = 3.05, 95% CI = 2.03-4.59).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2300872908:e4",
+      "claim_id": "openalex:W2300872908:c4",
+      "description": "All associations between independent variables and depression had strong, linear, dose-response trends.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2300872908:e5",
+      "claim_id": "openalex:W2300872908:c5",
+      "description": "Results were robust to all sensitivity analyses.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2300872908:e6",
+      "claim_id": "openalex:W2300872908:c6",
+      "description": "SM use was significantly associated with increased depression in a nationally representative sample of 1,787 adults aged 19 to 32, analyzed with chi-squared tests and ordered logistic regressions with sample weights.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2300872908:m1",
+      "paper_id": "openalex:W2300872908",
+      "name": "Nationally representative survey with ordered logistic regression",
+      "description": "Survey of 1,787 U.S. adults aged 19 to 32 on self-reported social media use and PROMIS Depression Scale Short Form scores, analyzed with chi-squared tests and weighted ordered logistic regressions.",
+      "datasets": [
+        "Survey of 1,787 U.S. young adults recruited via random digit dialing and address-based sampling"
+      ],
+      "conditions": [
+        "Self-reported total time per day on SM",
+        "Visits per week",
+        "Global frequency score based on Pew Internet Research Questionnaire",
+        "Sample weights applied",
+        "Covariate adjustment"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2300872908:f1",
+      "paper_id": "openalex:W2300872908",
+      "text": "Identifying the mechanisms and direction of the association between social media use and depression is critical for informing interventions.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.076264Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,56 @@
+{
+  "paper_id": "openalex:W4361297402",
+  "claims": [
+    {
+      "id": "openalex:W4361297402:c1",
+      "paper_id": "openalex:W4361297402",
+      "text": "Participants in the top quintile of ultra-processed food intake had 31% higher odds of recurrent depressive symptoms (OR 1.31; 95% CI 1.04-1.64) compared with the four lowest quintiles after adjustment for socio-demographic factors, health behaviours and health status.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4361297402:c2",
+      "paper_id": "openalex:W4361297402",
+      "text": "Associations between adherence to several diet quality measures and recurrent depressive symptoms were partially attenuated (17-27%) by ultra-processed food intake.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4361297402:e1",
+      "claim_id": "openalex:W4361297402:c1",
+      "description": "After adjusting for socio-demographic factors, health behaviours and health status, top-quintile UPF intake (mean 33% of total daily intake in grams) was associated with OR 1.31 (95% CI 1.04-1.64) for recurrent DepS versus the four lowest quintiles (mean 18.1%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4361297402:e2",
+      "claim_id": "openalex:W4361297402:c2",
+      "description": "Additional analyses showed that associations between adherence to several diet quality measures and recurrent DepS were partially attenuated (17-27%) by UPF intakes.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4361297402:m1",
+      "paper_id": "openalex:W4361297402",
+      "name": "Whitehall II cohort analysis of NOVA-classified ultra-processed food intake and recurrent depressive symptoms",
+      "description": "Cumulative average UPF intake (g/day) estimated from a 127-item food frequency questionnaire using the NOVA classification over 11 years was related to recurrent depressive symptoms (two or more episodes, CES-D ≥16 or antidepressant use) across four follow-up phases.",
+      "datasets": [
+        "Whitehall II cohort"
+      ],
+      "conditions": [
+        "British white participants only (N=4554; 74% men; mean age 61, SD 5.9)",
+        "UPF exposure period 1991/1994-2002/2004",
+        "Recurrent depressive symptoms outcome measured during 2002/2004-2015/2016",
+        "Adjusted for socio-demographic factors, health behaviours and health status"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.935602Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,154 @@
+{
+  "paper_id": "openalex:W2153902627",
+  "claims": [
+    {
+      "id": "openalex:W2153902627:c1",
+      "paper_id": "openalex:W2153902627",
+      "text": "Moderate, high and very high alcohol consumption was associated with a reduced risk of coronary heart disease in men",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153902627:c2",
+      "paper_id": "openalex:W2153902627",
+      "text": "Former drinkers in men had hazard ratio 0.90 (95% CI 0.56 to 1.44) for CHD",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153902627:c3",
+      "paper_id": "openalex:W2153902627",
+      "text": "Low alcohol consumers in men had hazard ratio 0.65 (95% CI 0.41 to 1.04) for CHD",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153902627:c4",
+      "paper_id": "openalex:W2153902627",
+      "text": "Moderate alcohol consumers in men had hazard ratio 0.49 (95% CI 0.32 to 0.76) for CHD",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153902627:c5",
+      "paper_id": "openalex:W2153902627",
+      "text": "High alcohol consumers in men had hazard ratio 0.46 (95% CI 0.30 to 0.71) for CHD",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153902627:c6",
+      "paper_id": "openalex:W2153902627",
+      "text": "Very high alcohol consumers in men had hazard ratio 0.50 (95% CI 0.29 to 0.85) for CHD",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153902627:c7",
+      "paper_id": "openalex:W2153902627",
+      "text": "The association between alcohol intake and CHD was negative in women, with p values above 0.05 in all categories",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153902627:c8",
+      "paper_id": "openalex:W2153902627",
+      "text": "Alcohol intake in men aged 29-69 years was associated with a more than 30% lower CHD incidence",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2153902627:e1",
+      "claim_id": "openalex:W2153902627:c1",
+      "description": "RESULTS: Moderate, high and very high consumption was associated with a reduced risk of CHD in men.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2153902627:e2",
+      "claim_id": "openalex:W2153902627:c2",
+      "description": "hazard ratio 0.90 (95% CI 0.56 to 1.44) for former drinkers",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2153902627:e3",
+      "claim_id": "openalex:W2153902627:c3",
+      "description": "0.65 (95% CI 0.41 to 1.04) for low",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2153902627:e4",
+      "claim_id": "openalex:W2153902627:c4",
+      "description": "0.49 (95% CI 0.32 to 0.76) for moderate",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153902627:e5",
+      "claim_id": "openalex:W2153902627:c5",
+      "description": "0.46 (95% CI 0.30 to 0.71) for high",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153902627:e6",
+      "claim_id": "openalex:W2153902627:c6",
+      "description": "0.50 (95% CI 0.29 to 0.85) for very high consumers",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153902627:e7",
+      "claim_id": "openalex:W2153902627:c7",
+      "description": "A negative association was found in women, with p values above 0.05 in all categories.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2153902627:e8",
+      "claim_id": "openalex:W2153902627:c8",
+      "description": "CONCLUSIONS: Alcohol intake in men aged 29-69 years was associated with a more than 30% lower CHD incidence.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2153902627:m1",
+      "paper_id": "openalex:W2153902627",
+      "name": "Cox regression cohort analysis in the Spanish EPIC cohort",
+      "description": "Prospective cohort study using Cox regression adjusted for covariates and stratified by age, with separate models for men and women, and alcohol intake estimated from a validated dietary history questionnaire.",
+      "datasets": [
+        "Spanish cohort of the European Prospective Investigation into Cancer (EPIC)"
+      ],
+      "conditions": [
+        "15630 men and 25808 women",
+        "median follow-up 10 years",
+        "definite CHD event as case definition"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2153902627:l1",
+      "paper_id": "openalex:W2153902627",
+      "text": "Associations in women were not statistically significant (p values above 0.05 in all categories)",
+      "normalized_category": "non-significant-results-women",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2153902627:l2",
+      "paper_id": "openalex:W2153902627",
+      "text": "Whether the alcohol-CHD association is causal or biased remains discussed in the literature",
+      "normalized_category": "causal-inference-uncertainty",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.230321Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W3102217018",
+  "claims": [
+    {
+      "id": "openalex:W3102217018:c1",
+      "paper_id": "openalex:W3102217018",
+      "text": "Believing in innate math ability was associated with lower ability self-concept and intrinsic motivation in female but not male tenth graders",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3102217018:c2",
+      "paper_id": "openalex:W3102217018",
+      "text": "In language arts, students' mindsets were unrelated to their motivation",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3102217018:c3",
+      "paper_id": "openalex:W3102217018",
+      "text": "A fixed mindset presents an additional burden for female students in math",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3102217018:c4",
+      "paper_id": "openalex:W3102217018",
+      "text": "A fixed mindset does not present an additional burden for male or female students in language arts",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3102217018:e1",
+      "claim_id": "openalex:W3102217018:c1",
+      "description": "In line with math-male stereotypes, believing in innate math ability was associated with lower ability self-concept and intrinsic motivation in female but not male students (n = 423 female, 447 male tenth graders from Germany).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3102217018:e2",
+      "claim_id": "openalex:W3102217018:c2",
+      "description": "In language arts, students' mindsets were unrelated to their motivation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3102217018:e3",
+      "claim_id": "openalex:W3102217018:c3",
+      "description": "The results suggest that a fixed mindset presents an additional burden for female students in math.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3102217018:e4",
+      "claim_id": "openalex:W3102217018:c4",
+      "description": "The results suggest that a fixed mindset presents an additional burden for female students in math, but not for male or female students in language arts.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3102217018:m1",
+      "paper_id": "openalex:W3102217018",
+      "name": "Survey of German tenth graders on fixed mindset, ability self-concept, and intrinsic motivation by domain and gender",
+      "description": "Cross-sectional survey of 870 tenth graders (423 female, 447 male) comparing associations of fixed mindset with ability self-concept and intrinsic motivation in math and language arts across genders.",
+      "datasets": [
+        "German tenth-grade student sample (n=870)"
+      ],
+      "conditions": [
+        "Math domain",
+        "Language arts domain",
+        "Female vs. male students",
+        "Ages 14-18 (M = 16.09, SD = 0.68)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.684826Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

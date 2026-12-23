@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W2947904584",
+  "claims": [
+    {
+      "id": "openalex:W2947904584:c1",
+      "paper_id": "openalex:W2947904584",
+      "text": "Participants in the highest quarter of ultra-processed food consumption had a higher hazard for all-cause mortality compared with the lowest quarter (multivariable adjusted HR 1.62, 95% CI 1.13 to 2.33).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2947904584:c2",
+      "paper_id": "openalex:W2947904584",
+      "text": "The association between ultra-processed food consumption and all-cause mortality showed a significant dose-response relation (P for linear trend=0.005).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2947904584:c3",
+      "paper_id": "openalex:W2947904584",
+      "text": "Each additional serving of ultra-processed food was associated with an 18% relative increase in all-cause mortality (adjusted HR 1.18, 95% CI 1.05 to 1.33).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2947904584:e1",
+      "claim_id": "openalex:W2947904584:c1",
+      "description": "RESULTS: 335 deaths occurred during 200 432 person-years of follow-up. Highest vs lowest quarter multivariable adjusted hazard ratio 1.62, 95% confidence interval 1.13 to 2.33.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2947904584:e2",
+      "claim_id": "openalex:W2947904584:c2",
+      "description": "Significant dose-response relation reported with P for linear trend=0.005.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2947904584:e3",
+      "claim_id": "openalex:W2947904584:c3",
+      "description": "Adjusted hazard ratio 1.18, 95% confidence interval 1.05 to 1.33 per additional serving of ultra-processed foods.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2947904584:m1",
+      "paper_id": "openalex:W2947904584",
+      "name": "Prospective cohort analysis with multivariable Cox proportional hazard models",
+      "description": "Energy-adjusted ultra-processed food intake, classified by the NOVA system from a validated 136-item food frequency questionnaire, was analysed in quartiles against all-cause mortality in the SUN cohort.",
+      "datasets": [
+        "Seguimiento Universidad de Navarra (SUN) cohort of university graduates, Spain, 1999-2018"
+      ],
+      "conditions": [
+        "Participants aged 20-91 years",
+        "Food intake assessed every two years between December 1999 and February 2014",
+        "Energy-adjusted intake categorised into quarters",
+        "Outcome: all-cause mortality"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.818890Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -60,6 +60,7 @@
   /* Two-tone ring: a page-coloured gap, then the accent. Visible on every
      surface in both themes (the old 28% glow was hard to see on cards). */
   --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent);
+  --shade: #0b0a05;         /* what shadows and scrims are mixed from, in both themes */
 
   /* --- Type: local-only stacks, no network ---------------------------- */
   /* Charter and Iowan Old Style are bundled with macOS. Palatino is the
@@ -107,8 +108,8 @@
   --gutter: 2rem;            /* page side padding */
   --col-gap: clamp(2.5rem, 5vw, 5rem);
   --band: #efece2;           /* footer band */
-  --radius-sm: 4px;
-  --radius: 8px;
+  --radius-sm: 6px;
+  --radius: 10px;
   --radius-lg: 14px;
 
   /* --- Motion --------------------------------------------------------- */
@@ -425,7 +426,7 @@ main.reading { max-width: calc(var(--measure) + var(--s-6) * 2); }
   color: var(--fg);
   background: var(--surface);
   border: 1px solid var(--rule);
-  border-radius: 6px;
+  border-radius: var(--r-sm);
   padding: 4px 8px;
   cursor: pointer;
 }
@@ -752,7 +753,7 @@ main.reading { max-width: calc(var(--measure) + var(--s-6) * 2); }
 }
 .example-chip:hover { color: var(--ink-strong); border-color: var(--ink-strong); background: var(--raise-1); }
 .example-chip:active, .cta:active, .text-btn:active { transform: scale(0.98); }
-.example-chip { border-radius: 18px; text-align: left; line-height: 1.3; }
+.example-chip { border-radius: var(--r-xl); text-align: left; line-height: 1.3; }
 .example-chip { transition: border-color var(--dur) var(--ease), color var(--dur) var(--ease),
                             background var(--dur) var(--ease), transform var(--dur-fast) var(--ease); }
 
@@ -777,7 +778,7 @@ main.reading { max-width: calc(var(--measure) + var(--s-6) * 2); }
 .verdict-chip {
   display: inline-block;
   padding: 3px 10px;
-  border-radius: 12px;          /* stays tidy when the label wraps on phones */
+  border-radius: var(--r-lg);          /* stays tidy when the label wraps on phones */
   line-height: var(--line-snug);
   border: 1px solid var(--rule);
   background: var(--bg-sub, transparent);
@@ -1235,7 +1236,7 @@ html[data-nav=""] main#main > * { animation: page-in var(--m-page) var(--m-out) 
   background: var(--surface);
   color: var(--fg);
   border: 1px solid var(--rule-strong);
-  border-radius: 6px;
+  border-radius: var(--r-sm);
   cursor: pointer;
 }
 .cite-btn:hover { border-color: var(--accent); color: var(--accent); }
@@ -1243,7 +1244,7 @@ html[data-nav=""] main#main > * { animation: page-in var(--m-page) var(--m-out) 
 .bib-preview {
   background: var(--surface-raise-1, #faf3e6);
   border: 1px solid var(--rule);
-  border-radius: 6px;
+  border-radius: var(--r-sm);
   padding: var(--s-4);
   overflow-x: auto;
   font-size: var(--step--2);
@@ -1257,7 +1258,7 @@ html[data-nav=""] main#main > * { animation: page-in var(--m-page) var(--m-out) 
   padding: var(--s-4);
   background: var(--surface);
   border: 1px solid var(--rule);
-  border-radius: 6px;
+  border-radius: var(--r-sm);
   overflow-x: auto;
 }
 
@@ -1495,7 +1496,7 @@ main#main { min-height: 100vh; }
   border-left: 3px solid var(--accent);
   background: var(--bg-elev, transparent);
   padding: var(--s-4) var(--s-5);
-  border-radius: 6px;
+  border-radius: var(--r-sm);
   max-width: 62ch;
 }
 .distress-note p { margin: 0 0 var(--s-3); }
@@ -1540,7 +1541,7 @@ main#main { min-height: 100vh; }
 /* Controls: every select, text box, search box, pill and button reads these (components/controls.css). */
 :root, .field {
   --ctl-h: 44px;                                            /* the touch target; fields are 16 px text */
-  --ctl-radius: 8px;
+  --ctl-radius: var(--r-md);
   --ctl-fill: var(--raise-1);
   --ctl-fill-hover: var(--raise-2);
   --ctl-border: var(--rule-ui);

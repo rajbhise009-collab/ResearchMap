@@ -1,0 +1,133 @@
+{
+  "paper_id": "openalex:W2942883300",
+  "claims": [
+    {
+      "id": "openalex:W2942883300:c1",
+      "paper_id": "openalex:W2942883300",
+      "text": "Ego depletion had the most obvious effect on power output at the beginning of the time-trial.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2942883300:c2",
+      "paper_id": "openalex:W2942883300",
+      "text": "Ego depletion had the most obvious effect on cycling times per lap at the beginning of the time-trial.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2942883300:c3",
+      "paper_id": "openalex:W2942883300",
+      "text": "The effect of ego depletion on revolutions per minute was large in the early parts of the time-trial.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2942883300:c4",
+      "paper_id": "openalex:W2942883300",
+      "text": "The effect of ego depletion on heart rate was large in the early parts of the time-trial.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2942883300:c5",
+      "paper_id": "openalex:W2942883300",
+      "text": "The effect of ego depletion on revolutions per minute and heart rate faded somewhat during the middle of the time-trial.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2942883300:c6",
+      "paper_id": "openalex:W2942883300",
+      "text": "The effect of ego depletion on revolutions per minute and heart rate increased again towards the end of the time-trial.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2942883300:c7",
+      "paper_id": "openalex:W2942883300",
+      "text": "Non-parametric bootstrapping was used to analyse the effects of ego depletion on the time-trial outcomes.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2942883300:e1",
+      "claim_id": "openalex:W2942883300:c1",
+      "description": "Non-parametric bootstrapping revealed that ego depletion had the most obvious effect on power output and cycling times per lap at the beginning of the time-trial.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2942883300:e2",
+      "claim_id": "openalex:W2942883300:c2",
+      "description": "Non-parametric bootstrapping revealed that ego depletion had the most obvious effect on power output and cycling times per lap at the beginning of the time-trial.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2942883300:e3",
+      "claim_id": "openalex:W2942883300:c3",
+      "description": "The effect of ego depletion on revolutions per minute and heart rate was large in the early parts of the time-trial.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2942883300:e4",
+      "claim_id": "openalex:W2942883300:c4",
+      "description": "The effect of ego depletion on revolutions per minute and heart rate was large in the early parts of the time-trial.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2942883300:e5",
+      "claim_id": "openalex:W2942883300:c5",
+      "description": "The effect faded somewhat during the middle, while it increased again towards the end of the time-trial.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2942883300:e6",
+      "claim_id": "openalex:W2942883300:c6",
+      "description": "The effect faded somewhat during the middle, while it increased again towards the end of the time-trial.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2942883300:e7",
+      "claim_id": "openalex:W2942883300:c7",
+      "description": "Non-parametric bootstrapping revealed effects of ego depletion on power output, cycling times, revolutions per minute and heart rate across the time-trial.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2942883300:m1",
+      "paper_id": "openalex:W2942883300",
+      "name": "Within-subjects ego depletion time-trial",
+      "description": "Participants underwent non-depletion and ego depletion conditions, counterbalanced in order and measured 48 hours apart, before a 6 km indoor cycling time trial analysed with non-parametric bootstrapping.",
+      "datasets": [],
+      "conditions": [
+        "non-depletion",
+        "ego depletion",
+        "counterbalanced order",
+        "two measurement points 48 hours apart",
+        "6 km indoor track time trial",
+        "N = 13 participants"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2942883300:f1",
+      "paper_id": "openalex:W2942883300",
+      "text": "Develop strategies which help to replenish depleted self-control strength.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:02.737103Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

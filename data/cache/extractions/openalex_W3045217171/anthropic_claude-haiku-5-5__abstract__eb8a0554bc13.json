@@ -1,0 +1,152 @@
+{
+  "paper_id": "openalex:W3045217171",
+  "claims": [
+    {
+      "id": "openalex:W3045217171:c1",
+      "paper_id": "openalex:W3045217171",
+      "text": "In academic journal nudge trials, the average impact of a nudge is an 8.7 percentage point take-up effect, a 33.5% increase over the average control.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3045217171:c2",
+      "paper_id": "openalex:W3045217171",
+      "text": "In Nudge Unit trials, the average impact is statistically significant at 1.4 percentage points, an 8.1% increase.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3045217171:c3",
+      "paper_id": "openalex:W3045217171",
+      "text": "Publication bias in academic journals, exacerbated by low statistical power, can account for the full difference in effect sizes between academic and Nudge Unit trials.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3045217171:c4",
+      "paper_id": "openalex:W3045217171",
+      "text": "Academic involvement does not account for the difference in effect sizes between academic and Nudge Unit trials.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3045217171:c5",
+      "paper_id": "openalex:W3045217171",
+      "text": "Different nudge features, such as in-person versus letter-based communication, can partially explain the different effect sizes.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3045217171:c6",
+      "paper_id": "openalex:W3045217171",
+      "text": "Most forecasters overestimate the impact of the Nudge Unit interventions.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3045217171:c7",
+      "paper_id": "openalex:W3045217171",
+      "text": "Nudge practitioners are almost perfectly calibrated in their forecasts of Nudge Unit intervention impacts.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3045217171:c8",
+      "paper_id": "openalex:W3045217171",
+      "text": "Larger sample sizes and institutional constraints are conjectured to be relevant in other at-scale nudge implementations.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3045217171:e1",
+      "claim_id": "openalex:W3045217171:c1",
+      "description": "Comparison of nudge trials published in academic journals from two recent meta-analyses: average take-up effect of 8.7 percentage points, a 33.5% increase over control.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3045217171:e2",
+      "claim_id": "openalex:W3045217171:c2",
+      "description": "Data set of 126 RCTs covering over 23 million individuals, including all trials run by two large US Nudge Units: average impact 1.4 percentage points, 8.1% increase, highly statistically significant.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W3045217171:e3",
+      "claim_id": "openalex:W3045217171:c3",
+      "description": "Decomposition of channels for the gap: publication bias combined with low statistical power can account for the full difference in effect sizes.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3045217171:e4",
+      "claim_id": "openalex:W3045217171:c4",
+      "description": "Decomposition of channels for the gap: academic involvement does not account for the difference.",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W3045217171:e5",
+      "claim_id": "openalex:W3045217171:c5",
+      "description": "Differences in nudge features, such as in-person versus letter-based communication, likely reflecting institutional constraints, partially explain the different effect sizes.",
+      "strength": 0.55
+    },
+    {
+      "id": "openalex:W3045217171:e6",
+      "claim_id": "openalex:W3045217171:c6",
+      "description": "Comparison of forecaster predictions with Nudge Unit outcomes: most forecasters overestimate the impact.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3045217171:e7",
+      "claim_id": "openalex:W3045217171:c7",
+      "description": "Comparison of practitioner predictions with Nudge Unit outcomes: nudge practitioners are almost perfectly calibrated.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3045217171:e8",
+      "claim_id": "openalex:W3045217171:c8",
+      "description": "Authors state they conjecture that larger sample sizes and institutional constraints are relevant in other at-scale implementations.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3045217171:m1",
+      "paper_id": "openalex:W3045217171",
+      "name": "Cross-setting comparison of nudge RCT effect sizes",
+      "description": "Compares effect sizes from 126 Nudge Unit RCTs with nudge trials from academic journals and decomposes the gap across five channels.",
+      "datasets": [
+        "126 RCTs from two large US Nudge Units covering over 23 million individuals",
+        "Academic nudge trials from two recent meta-analyses"
+      ],
+      "conditions": [
+        "Nudge Unit implementation at scale",
+        "Academic journal publication"
+      ]
+    },
+    {
+      "id": "openalex:W3045217171:m2",
+      "paper_id": "openalex:W3045217171",
+      "name": "Forecaster and practitioner prediction comparison",
+      "description": "Compares predictions of academics and practitioners with realized Nudge Unit intervention impacts to assess calibration.",
+      "datasets": [
+        "Predictions from academics and nudge practitioners",
+        "Nudge Unit trial outcomes"
+      ],
+      "conditions": [
+        "Forecasts elicited for Nudge Unit interventions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.526094Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

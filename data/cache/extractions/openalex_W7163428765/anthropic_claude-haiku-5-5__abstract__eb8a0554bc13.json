@@ -1,0 +1,48 @@
+{
+  "paper_id": "openalex:W7163428765",
+  "claims": [
+    {
+      "id": "openalex:W7163428765:c1",
+      "paper_id": "openalex:W7163428765",
+      "text": "The treatment group scored significantly higher than the control group in diagnostic reasoning (mean difference 7.6 percentage points; 95% CI 1.4-13.9; P=0.016).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7163428765:c2",
+      "paper_id": "openalex:W7163428765",
+      "text": "A dual-component behavioral nudge (anchoring cue reporting ChatGPT benchmark accuracy plus a case-specific selective-attention cue with numeric accuracy rating and color-coded traffic light derived from three distinct-family LLMs) was evaluated as a strategy to mitigate automation bias in physician-LLM diagnostic reasoning.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7163428765:e1",
+      "claim_id": "openalex:W7163428765:c1",
+      "description": "Randomized trial of 72 AI-trained physicians evaluating six vignettes (three with deliberate clinically significant errors) with blinded reviewers scoring diagnostic reasoning against an expert rubric; treatment arm scored significantly higher than control.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7163428765:m1",
+      "paper_id": "openalex:W7163428765",
+      "name": "Randomized controlled trial of behavioral nudge",
+      "description": "Physicians were randomized to receive a dual-component nudge or recommendations alone while evaluating vignettes with ChatGPT-5.1 recommendations, and blinded reviewers scored diagnostic reasoning against an expert rubric.",
+      "datasets": [
+        "Six clinical vignettes (three with deliberate clinically significant errors)"
+      ],
+      "conditions": [
+        "Treatment arm: dual-component behavioral nudge",
+        "Control arm: recommendations alone"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.272343Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

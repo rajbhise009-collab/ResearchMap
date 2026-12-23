@@ -1,0 +1,108 @@
+{
+  "paper_id": "openalex:W2137271830",
+  "claims": [
+    {
+      "id": "openalex:W2137271830:c1",
+      "paper_id": "openalex:W2137271830",
+      "text": "Women reporting moderate drinking before and during early pregnancy were relatively affluent compared with women reporting lighter drinking, and their children had higher KS2 and IQ scores.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2137271830:c2",
+      "paper_id": "openalex:W2137271830",
+      "text": "Children whose mothers' genotype predisposes to lower consumption or abstinence during early pregnancy had higher KS2 scores (mean difference +1.7, 95% CI +0.4, +3.0) than children of mothers whose genotype predisposed to heavier drinking, after adjustment for population stratification.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2137271830:c3",
+      "paper_id": "openalex:W2137271830",
+      "text": "Better offspring cognitive/educational outcomes observed in association with prenatal alcohol exposure presumably reflected residual confounding by factors associated with social position and maternal education.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2137271830:c4",
+      "paper_id": "openalex:W2137271830",
+      "text": "The unconfounded Mendelian randomization estimates suggest a small but potentially important detrimental effect of small increases in prenatal alcohol exposure, at least on educational outcomes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2137271830:e1",
+      "claim_id": "openalex:W2137271830:c1",
+      "description": "Women reporting moderate drinking before and during early pregnancy were relatively affluent compared with women reporting lighter drinking, and their children had higher KS2 and IQ scores (ALSPAC observational analyses).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2137271830:e2",
+      "claim_id": "openalex:W2137271830:c2",
+      "description": "Children of mothers with ADH1B rs1229984 genotype predisposing to lower consumption had higher KS2 scores (mean difference +1.7, 95% CI +0.4, +3.0) after adjustment for population stratification.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2137271830:e3",
+      "claim_id": "openalex:W2137271830:c3",
+      "description": "Observational associations were interpreted by the authors as presumably reflecting residual confounding by social position and maternal education.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2137271830:e4",
+      "claim_id": "openalex:W2137271830:c4",
+      "description": "Mendelian randomization estimates using the ADH1B variant suggest a small detrimental effect of small increases in prenatal alcohol exposure on educational outcomes.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2137271830:m1",
+      "paper_id": "openalex:W2137271830",
+      "name": "Mendelian randomization using ADH1B variant (rs1229984)",
+      "description": "Uses an ADH1B genetic variant associated with reduced alcohol consumption as an instrument to estimate the unconfounded effect of prenatal alcohol exposure on offspring cognition and school performance.",
+      "datasets": [
+        "Avon Longitudinal Study of Parents and Children (ALSPAC)",
+        "National Pupil Database (KS2 linkage)"
+      ],
+      "conditions": [
+        "Women of White European origin",
+        "Genotype and self-reported prenatal alcohol consumption available",
+        "IQ assessed in clinic (N=4061 pairs)",
+        "KS2 score available (N=6268)",
+        "Adjusted for population stratification"
+      ]
+    },
+    {
+      "id": "openalex:W2137271830:m2",
+      "paper_id": "openalex:W2137271830",
+      "name": "Conventional observational analysis",
+      "description": "Standard observational association analysis between self-reported prenatal alcohol consumption and offspring IQ and KS2 scores.",
+      "datasets": [
+        "Avon Longitudinal Study of Parents and Children (ALSPAC)",
+        "National Pupil Database (KS2 linkage)"
+      ],
+      "conditions": [
+        "Self-reported prenatal alcohol consumption",
+        "Women of White European origin"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2137271830:l1",
+      "paper_id": "openalex:W2137271830",
+      "text": "Observational associations between moderate prenatal drinking and better offspring outcomes are confounded by social position and maternal education.",
+      "normalized_category": "residual-confounding",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.203219Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

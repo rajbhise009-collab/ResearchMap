@@ -1,0 +1,148 @@
+{
+  "paper_id": "openalex:W1964727028",
+  "claims": [
+    {
+      "id": "openalex:W1964727028:c1",
+      "paper_id": "openalex:W1964727028",
+      "text": "Current cigarette smokers had no higher odds of LUTS than never smokers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964727028:c2",
+      "paper_id": "openalex:W1964727028",
+      "text": "Former heavy smokers (50 or more pack-years) had higher odds of LUTS than never smokers (odds ratio 2.01; 95% CI 1.04-3.89).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964727028:c3",
+      "paper_id": "openalex:W1964727028",
+      "text": "Men who drank alcohol daily had lower odds of LUTS than non-drinkers (odds ratio 0.59; 95% CI 0.37-0.95; P trend 0.07).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964727028:c4",
+      "paper_id": "openalex:W1964727028",
+      "text": "All levels of moderate and vigorous physical activity were statistically significantly inversely associated with LUTS (P trend 0.06).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964727028:c5",
+      "paper_id": "openalex:W1964727028",
+      "text": "Men reporting no leisure-time physical activity had greater odds of LUTS (odds ratio 2.06; 95% CI 1.26-3.39).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964727028:c6",
+      "paper_id": "openalex:W1964727028",
+      "text": "Current cigarette smoking was not consistently associated with LUTS.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964727028:c7",
+      "paper_id": "openalex:W1964727028",
+      "text": "Moderate alcohol consumption may be protective against LUTS.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964727028:c8",
+      "paper_id": "openalex:W1964727028",
+      "text": "Physical activity may be protective against LUTS.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1964727028:e1",
+      "claim_id": "openalex:W1964727028:c1",
+      "description": "Current cigarette smokers had no higher odds of LUTS than 'never' smokers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1964727028:e2",
+      "claim_id": "openalex:W1964727028:c2",
+      "description": "Former heavy smokers (> or = 50 pack-years) had a higher odds of LUTS than never smokers (odds ratio 2.01; 95% confidence interval 1.04-3.89).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1964727028:e3",
+      "claim_id": "openalex:W1964727028:c3",
+      "description": "Men who drank alcohol daily had a lower chance of LUTS than non-drinkers (0.59; 0.37-0.95; P trend, 0.07).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1964727028:e4",
+      "claim_id": "openalex:W1964727028:c4",
+      "description": "All levels of moderate and vigorous activity were statistically significantly inversely associated with LUTS (P trend, 0.06).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1964727028:e5",
+      "claim_id": "openalex:W1964727028:c5",
+      "description": "Men who reported no leisure-time physical activity had a greater odds of LUTS (2.06; 1.26-3.39).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1964727028:e6",
+      "claim_id": "openalex:W1964727028:c6",
+      "description": "Current cigarette smoking was not consistently associated with the condition.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1964727028:e7",
+      "claim_id": "openalex:W1964727028:c7",
+      "description": "CONCLUSIONS: Moderate alcohol consumption and physical activity may be protective against LUTS.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1964727028:e8",
+      "claim_id": "openalex:W1964727028:c8",
+      "description": "CONCLUSIONS: Moderate alcohol consumption and physical activity may be protective against LUTS.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1964727028:m1",
+      "paper_id": "openalex:W1964727028",
+      "name": "Logistic regression on NHANES III interview data with sampling weights",
+      "description": "Cross-sectional analysis of NHANES III men aged 60 or older, comparing LUTS cases (at least three of nocturia, hesitancy, weak stream, incomplete emptying) with symptom-free controls, adjusted for age and race.",
+      "datasets": [
+        "Third National Health and Nutrition Examination Survey (NHANES III)"
+      ],
+      "conditions": [
+        "Men aged 60 years or older",
+        "Cases: at least three LUTS symptoms; men with non-cancer prostate surgery excluded",
+        "Controls: no symptoms or surgery",
+        "Adjusted for age and race",
+        "Sampling weights applied for selection probability"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W1964727028:f1",
+      "paper_id": "openalex:W1964727028",
+      "text": "The possible association in former smokers warrants further investigation.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.063574Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,160 @@
+{
+ "target": 5000,
+ "existing_live": 589,
+ "live_by_library": {
+  "llm-calibration": 113,
+  "diet-and-mortality": 112,
+  "ml-fairness": 124,
+  "nudge-effectiveness": 52,
+  "social-media-teen-mental-health": 120,
+  "ego-depletion": 68
+ },
+ "new_papers": 4411,
+ "fulltext_share": 0.307,
+ "fulltext_requests_per_paper_after_chunking": 1.104,
+ "assumptions": {
+  "haiku_output_thinking_mult": 2.0,
+  "pad": 1.5,
+  "fx": 84.0,
+  "effect_sizes": "upper bound: one request per new paper",
+  "gemini_input": "chars/3 (repo projection rule)",
+  "haiku_prices": {
+   "batch": [
+    0.05,
+    0.25
+   ],
+   "standard": [
+    0.1,
+    0.5
+   ]
+  },
+  "gemini_prices": {
+   "batch": [
+    0.75,
+    3.75
+   ],
+   "standard": [
+    1.5,
+    7.5
+   ]
+  }
+ },
+ "table": {
+  "haiku_batch": {
+   "per_paper_usd": {
+    "extraction": 0.00162,
+    "population_outcome": 0.00125,
+    "effect_sizes": 0.0012
+   },
+   "tokens_per_paper": {
+    "extraction": [
+     14798,
+     3509
+    ],
+    "population_outcome": [
+     16015,
+     1810
+    ],
+    "effect_sizes": [
+     14914,
+     1810
+    ]
+   },
+   "stages_usd": {
+    "extraction": 7.13,
+    "population_outcome": 5.53,
+    "effect_sizes": 5.29
+   },
+   "total_usd": 17.95,
+   "padded_usd": 26.92,
+   "padded_inr": 2261
+  },
+  "haiku_standard": {
+   "per_paper_usd": {
+    "extraction": 0.00323,
+    "population_outcome": 0.00251,
+    "effect_sizes": 0.0024
+   },
+   "tokens_per_paper": {
+    "extraction": [
+     14798,
+     3509
+    ],
+    "population_outcome": [
+     16015,
+     1810
+    ],
+    "effect_sizes": [
+     14914,
+     1810
+    ]
+   },
+   "stages_usd": {
+    "extraction": 14.27,
+    "population_outcome": 11.06,
+    "effect_sizes": 10.57
+   },
+   "total_usd": 35.89,
+   "padded_usd": 53.84,
+   "padded_inr": 4523
+  },
+  "gemini_batch": {
+   "per_paper_usd": {
+    "extraction": 0.02093,
+    "population_outcome": 0.02202,
+    "effect_sizes": 0.02202
+   },
+   "tokens_per_paper": {
+    "extraction": [
+     11565,
+     3268
+    ],
+    "population_outcome": [
+     10365,
+     3800
+    ],
+    "effect_sizes": [
+     10365,
+     3800
+    ]
+   },
+   "stages_usd": {
+    "extraction": 92.32,
+    "population_outcome": 97.15,
+    "effect_sizes": 97.15
+   },
+   "total_usd": 286.61,
+   "padded_usd": 429.92,
+   "padded_inr": 36113
+  },
+  "gemini_standard": {
+   "per_paper_usd": {
+    "extraction": 0.04186,
+    "population_outcome": 0.04405,
+    "effect_sizes": 0.04405
+   },
+   "tokens_per_paper": {
+    "extraction": [
+     11565,
+     3268
+    ],
+    "population_outcome": [
+     10365,
+     3800
+    ],
+    "effect_sizes": [
+     10365,
+     3800
+    ]
+   },
+   "stages_usd": {
+    "extraction": 184.64,
+    "population_outcome": 194.29,
+    "effect_sizes": 194.29
+   },
+   "total_usd": 573.22,
+   "padded_usd": 859.84,
+   "padded_inr": 72226
+  }
+ }
+}

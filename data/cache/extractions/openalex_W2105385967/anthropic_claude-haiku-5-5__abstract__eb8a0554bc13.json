@@ -1,0 +1,117 @@
+{
+  "paper_id": "openalex:W2105385967",
+  "claims": [
+    {
+      "id": "openalex:W2105385967:c1",
+      "paper_id": "openalex:W2105385967",
+      "text": "Individuals with habitual daily moderate wine consumption have significant reductions in all-cause and particularly cardiovascular mortality compared with abstainers or those who drink alcohol to excess.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105385967:c2",
+      "paper_id": "openalex:W2105385967",
+      "text": "Moderate ethanol intake from any type of beverage improves lipoprotein metabolism.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105385967:c3",
+      "paper_id": "openalex:W2105385967",
+      "text": "Moderate ethanol intake from any type of beverage lowers cardiovascular mortality risk.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105385967:c4",
+      "paper_id": "openalex:W2105385967",
+      "text": "Molecules present in grapes and in wine alter cellular metabolism and signaling.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105385967:c5",
+      "paper_id": "openalex:W2105385967",
+      "text": "Molecules present in grapes and in wine are consistent mechanistically with reducing arterial disease.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2105385967:e1",
+      "claim_id": "openalex:W2105385967:c1",
+      "description": "Epidemiologic studies from numerous disparate populations reveal that individuals with the habit of daily moderate wine consumption enjoy significant reductions in all-cause and particularly cardiovascular mortality when compared with individuals who abstain or who drink alcohol to excess.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2105385967:e2",
+      "claim_id": "openalex:W2105385967:c2",
+      "description": "Moderate ethanol intake from any type of beverage improves lipoprotein metabolism and lowers cardiovascular mortality risk.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2105385967:e3",
+      "claim_id": "openalex:W2105385967:c3",
+      "description": "Moderate ethanol intake from any type of beverage improves lipoprotein metabolism and lowers cardiovascular mortality risk.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2105385967:e4",
+      "claim_id": "openalex:W2105385967:c4",
+      "description": "Scientific research has demonstrated that the molecules present in grapes and in wine alter cellular metabolism and signaling.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2105385967:e5",
+      "claim_id": "openalex:W2105385967:c5",
+      "description": "Scientific research has demonstrated that the molecules present in grapes and in wine alter cellular metabolism and signaling, which is consistent mechanistically with reducing arterial disease.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W2105385967:l1",
+      "paper_id": "openalex:W2105385967",
+      "text": "Discovering the nutritional properties of wine is challenging because the biological actions and bioavailability of the >200 individual phenolic compounds must be documented and interpreted within the societal factors that stratify wine consumption and the myriad effects of alcohol alone.",
+      "normalized_category": "confounding-by-societal-and-alcohol-effects",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2105385967:l2",
+      "paper_id": "openalex:W2105385967",
+      "text": "The health benefits of wine address slowly developing diseases for which validated biomarkers are rare.",
+      "normalized_category": "lack-of-validated-biomarkers",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2105385967:l3",
+      "paper_id": "openalex:W2105385967",
+      "text": "Consensus on wine's health benefits is developing more slowly than for fruit and vegetable polyphenols.",
+      "normalized_category": "slow-scientific-consensus",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2105385967:f1",
+      "paper_id": "openalex:W2105385967",
+      "text": "Future research must address specific mechanisms of both alcohol and polyphenolic action.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2105385967:f2",
+      "paper_id": "openalex:W2105385967",
+      "text": "Future research must develop biomarkers of the role of alcohol and polyphenols in disease prevention in individuals.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T14:08:26.043094Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

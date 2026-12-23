@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W2799325102",
+  "claims": [
+    {
+      "id": "openalex:W2799325102:c1",
+      "paper_id": "openalex:W2799325102",
+      "text": "Consumption of ultra-processed products is positively associated with the presence of asthma in Brazilian adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2799325102:c2",
+      "paper_id": "openalex:W2799325102",
+      "text": "Consumption of ultra-processed products is positively associated with the presence of wheezing in Brazilian adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2799325102:c3",
+      "paper_id": "openalex:W2799325102",
+      "text": "The ultra-processed consumption score shows a dose-response positive association with asthma and wheezing.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2799325102:c4",
+      "paper_id": "openalex:W2799325102",
+      "text": "The adjusted odds ratio of asthma for ultra-processed meats comparing extreme consumption categories is 1.30 (95% CI 1.21-1.40).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2799325102:c5",
+      "paper_id": "openalex:W2799325102",
+      "text": "The adjusted odds ratio of asthma for sweets/candies comparing extreme consumption categories is 1.08 (95% CI 1.03-1.13).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2799325102:c6",
+      "paper_id": "openalex:W2799325102",
+      "text": "The adjusted odds ratio of asthma comparing highest to lowest quintile of ultra-processed consumption score is 1.27 (95% CI 1.15-1.41).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2799325102:c7",
+      "paper_id": "openalex:W2799325102",
+      "text": "The adjusted odds ratio of wheezing comparing highest to lowest quintile of ultra-processed consumption score is 1.42 (95% CI 1.35-1.50).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2799325102:e1",
+      "claim_id": "openalex:W2799325102:c1",
+      "description": "Adjusted OR of asthma comparing extreme categories ranged from 1.08 to 1.30 across products; score quintile OR 1.27 (95% CI 1.15-1.41).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2799325102:e2",
+      "claim_id": "openalex:W2799325102:c2",
+      "description": "Similar magnitude of associations was found for wheezing outcome; score quintile OR 1.42 (1.35-1.50).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2799325102:e3",
+      "claim_id": "openalex:W2799325102:c3",
+      "description": "The ultra-processed consumption score was positively associated with asthma and wheezing in a dose-response manner.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2799325102:e4",
+      "claim_id": "openalex:W2799325102:c4",
+      "description": "RESULTS: adjusted odds ratio of asthma for ultra-processed meats was 1.30 (1.21-1.40).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2799325102:e5",
+      "claim_id": "openalex:W2799325102:c5",
+      "description": "RESULTS: adjusted odds ratio of asthma for sweets/candies was 1.08 (95% CI 1.03-1.13).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2799325102:e6",
+      "claim_id": "openalex:W2799325102:c6",
+      "description": "RESULTS: adjusted OR of asthma comparing highest to lowest quintile of score was 1.27 (95% CI 1.15-1.41).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2799325102:e7",
+      "claim_id": "openalex:W2799325102:c7",
+      "description": "RESULTS: adjusted OR of wheezing comparing highest to lowest quintile of score was 1.42 (1.35-1.50).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2799325102:m1",
+      "paper_id": "openalex:W2799325102",
+      "name": "Cross-sectional analysis of National Survey of School Health 2012 data",
+      "description": "Adjusted odds ratios of self-reported asthma and wheezing by weekly ultra-processed product intake and an ultra-processed consumption score among a representative sample of Brazilian adolescents.",
+      "datasets": [
+        "National Survey of School Health 2012 (Brazil, n=109,104 adolescents)"
+      ],
+      "conditions": [
+        "Weekly intake categories (0-2, 3-4, >=5 d/wk) of six ultra-processed products over the previous 7 days",
+        "Ultra-processed consumption score ranging 0-42",
+        "Wheezing in previous 12 months and asthma at any time, self-reported"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.805343Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

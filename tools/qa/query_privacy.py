@@ -108,18 +108,18 @@ def _ood_panel_switch(pg, q):
 SCENARIOS = [
     # (name, start library, query, action, library the query should arrive in)
     ("type + Enter, in-domain", "ml-fairness", "demographic parity", _type_enter, None),
-    ("type + Enter, out-of-domain", "ml-fairness", "volcano eruption forecasting", _type_enter, None),
+    ("type + Enter, out-of-domain", "ml-fairness", "volcano eruption", _type_enter, None),
     ("type-ahead, no Enter", "ml-fairness", "equalized odds", _type_only, None),
     ("example chip", "ml-fairness", "what is demographic parity", _chip, None),
     ("palette: type", "ml-fairness", "risk assessment", _palette_type, None),
     ("palette: Enter on a result", "ml-fairness", "risk assessment", _palette_enter, None),
-    ("palette: Enter with no results", "ml-fairness", "volcano eruption forecasting", _palette_enter,
+    ("palette: Enter with no results", "ml-fairness", "volcano eruption", _palette_enter,
      "ml-fairness"),
-    ("palette: 'See what this library covers'", "ml-fairness", "volcano eruption forecasting",
+    ("palette: 'See what this library covers'", "ml-fairness", "volcano eruption",
      _palette_see_what_covers, "ml-fairness"),
     ("'Maybe wrong library? Switch and ask there'", "ml-fairness", "social media and teenage loneliness",
      _maybe_wrong_library, "social-media-teen-mental-health"),
-    ("out-of-domain panel: 'switch and ask there'", "ml-fairness", "volcano eruption forecasting",
+    ("out-of-domain panel: 'switch and ask there'", "ml-fairness", "volcano eruption",
      _ood_panel_switch, "*"),
     ("health query (distress check)", "social-media-teen-mental-health", "screen time and depression",
      _type_enter, None),
@@ -149,7 +149,7 @@ def dev_note_visible(br, base: str, path: str) -> dict:
     pg = ctx.new_page()
     pg.goto(f"{base}{path}", wait_until="networkidle")
     pg.wait_for_timeout(700)
-    _type_enter(pg, "volcano eruption forecasting")
+    _type_enter(pg, "volcano eruption")
     pg.wait_for_timeout(1500)
     before = pg.locator("body").inner_text()
     pg.locator("button.cta").first.click()

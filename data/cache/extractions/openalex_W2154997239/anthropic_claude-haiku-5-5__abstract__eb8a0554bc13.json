@@ -1,0 +1,154 @@
+{
+  "paper_id": "openalex:W2154997239",
+  "claims": [
+    {
+      "id": "openalex:W2154997239:c1",
+      "paper_id": "openalex:W2154997239",
+      "text": "In age-adjusted Cox models, higher DQI was positively related to all-cause mortality rates in both women and men.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154997239:c2",
+      "paper_id": "openalex:W2154997239",
+      "text": "In age-adjusted Cox models, higher DQI was positively related to all-circulatory-disease mortality rates in both women and men.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154997239:c3",
+      "paper_id": "openalex:W2154997239",
+      "text": "In age-adjusted Cox models, higher DQI was positively related to cancer mortality rates in men only.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154997239:c4",
+      "paper_id": "openalex:W2154997239",
+      "text": "In fully adjusted Cox models, only circulatory disease mortality was clearly positively related to DQI, and only in women (medium-low-quality vs. highest-quality diet rate ratio = 1.86, 95% CI 1.19-2.89).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154997239:c5",
+      "paper_id": "openalex:W2154997239",
+      "text": "Trend tests indicated significant positive relations between DQI and all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154997239:c6",
+      "paper_id": "openalex:W2154997239",
+      "text": "Effects of DQI on all-cause mortality were small, with rate ratios of 1.31 or less.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154997239:c7",
+      "paper_id": "openalex:W2154997239",
+      "text": "DQI was unrelated to cancer mortality in fully adjusted analyses.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154997239:c8",
+      "paper_id": "openalex:W2154997239",
+      "text": "As currently constructed, the DQI may have limited ability to predict mortality.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2154997239:e1",
+      "claim_id": "openalex:W2154997239:c1",
+      "description": "Abstract: in age-adjusted Cox models, a higher DQI was positively related to all-cause and all-circulatory-disease mortality rates in both women and men.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2154997239:e2",
+      "claim_id": "openalex:W2154997239:c2",
+      "description": "Abstract: in age-adjusted Cox models, a higher DQI was positively related to all-circulatory-disease mortality rates in both women and men.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2154997239:e3",
+      "claim_id": "openalex:W2154997239:c3",
+      "description": "Abstract: a higher DQI was positively related to cancer mortality in men only in age-adjusted Cox models.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2154997239:e4",
+      "claim_id": "openalex:W2154997239:c4",
+      "description": "Abstract: in fully adjusted Cox models, only circulatory disease mortality was clearly positively related to DQI and only in women (rate ratio = 1.86, 95% CI 1.19, 2.89).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2154997239:e5",
+      "claim_id": "openalex:W2154997239:c5",
+      "description": "Abstract: trend tests indicated significant positive relations between DQI and all-cause mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2154997239:e6",
+      "claim_id": "openalex:W2154997239:c6",
+      "description": "Abstract: effects were small (rate ratios </= 1.31), and confidence intervals were wide, generally including 1.0.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2154997239:e7",
+      "claim_id": "openalex:W2154997239:c7",
+      "description": "Abstract: DQI was unrelated to cancer mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2154997239:e8",
+      "claim_id": "openalex:W2154997239:c8",
+      "description": "Abstract: as currently constructed, the DQI may have limited ability to predict mortality.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2154997239:m1",
+      "paper_id": "openalex:W2154997239",
+      "name": "Cox proportional hazards models of DQI and mortality",
+      "description": "Age-adjusted and fully adjusted Cox models relating Diet Quality Index to all-cause, circulatory-disease, and cancer mortality in a prospective cohort over 4 years of follow-up.",
+      "datasets": [
+        "American Cancer Society Cancer Prevention Study II Nutrition Cohort"
+      ],
+      "conditions": [
+        "US adults aged 50-79 years",
+        "disease-free at baseline (1992-1993)",
+        "follow-up 1992-1996"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2154997239:l1",
+      "paper_id": "openalex:W2154997239",
+      "text": "Effects were small (rate ratios </= 1.31) and confidence intervals were wide, generally including 1.0, so trend-test results are imprecise.",
+      "normalized_category": "small-effect-wide-confidence-intervals",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2154997239:l2",
+      "paper_id": "openalex:W2154997239",
+      "text": "The DQI as currently constructed may have limited ability to predict mortality.",
+      "normalized_category": "limited-predictive-validity",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.016042Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

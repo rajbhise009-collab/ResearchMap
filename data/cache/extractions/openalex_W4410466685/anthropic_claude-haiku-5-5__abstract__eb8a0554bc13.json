@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W4410466685",
+  "claims": [
+    {
+      "id": "openalex:W4410466685:c1",
+      "paper_id": "openalex:W4410466685",
+      "text": "Social media addiction at T1 has a positive correlation with doomscrolling at T2 among adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410466685:c2",
+      "paper_id": "openalex:W4410466685",
+      "text": "Social media addiction at T1 has a positive correlation with social media addiction at T2.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410466685:c3",
+      "paper_id": "openalex:W4410466685",
+      "text": "Doomscrolling at T1 did not significantly predict the development of social media addiction at T2.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410466685:c4",
+      "paper_id": "openalex:W4410466685",
+      "text": "Adolescents' social media addiction levels increase the risk of doomscrolling.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4410466685:e1",
+      "claim_id": "openalex:W4410466685:c1",
+      "description": "The analyses revealed positive and significant relationships between social media addiction and doomscrolling; at T1, addiction to social media had a positive correlation with doomscrolling at T2.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4410466685:e2",
+      "claim_id": "openalex:W4410466685:c2",
+      "description": "Social media addiction at T1 had a positive correlation with social media addiction at T2 in a cross-lagged path analytic model with 301 adolescents.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4410466685:e3",
+      "claim_id": "openalex:W4410466685:c3",
+      "description": "The study found that engaging in doomscrolling at T1 did not significantly predict the development of social media addiction at T2.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4410466685:e4",
+      "claim_id": "openalex:W4410466685:c4",
+      "description": "In conclusion, adolescents' social media addiction levels increase the risk of doomscrolling.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4410466685:m1",
+      "paper_id": "openalex:W4410466685",
+      "name": "Two-wave cross-lagged path analysis",
+      "description": "Longitudinal survey of adolescents at two time points two months apart, analyzed with a cross-lagged path model to examine relations between social media addiction and doomscrolling.",
+      "datasets": [
+        "Survey data from 301 adolescents aged 12 to 19 in 20 cities in Turkey"
+      ],
+      "conditions": [
+        "Two time points (T1, T2) separated by two months"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.207784Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

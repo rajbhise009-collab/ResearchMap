@@ -1,0 +1,101 @@
+{
+  "paper_id": "openalex:W4220736657",
+  "claims": [
+    {
+      "id": "openalex:W4220736657:c1",
+      "paper_id": "openalex:W4220736657",
+      "text": "Increased duration of screen time had a small but significant correlation with more externalizing behavior problems in children (90 samples; r = 0.11; 95% CI 0.10-0.12).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220736657:c2",
+      "paper_id": "openalex:W4220736657",
+      "text": "Increased duration of screen time had a small but significant correlation with more internalizing behavior problems in children (43 samples; r = 0.07; 95% CI 0.05-0.08).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220736657:c3",
+      "paper_id": "openalex:W4220736657",
+      "text": "Several methodological moderators explained between-study heterogeneity in the screen time and behavior problem association.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220736657:c4",
+      "paper_id": "openalex:W4220736657",
+      "text": "There was evidence of significant between-study heterogeneity (I2 = 87.80).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220736657:c5",
+      "paper_id": "openalex:W4220736657",
+      "text": "Methodological differences across studies likely contributed to the mixed findings in the literature on screen time and children's behavior problems.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4220736657:e1",
+      "claim_id": "openalex:W4220736657:c1",
+      "description": "Results: Increased duration of screen time had a small but significant correlation with more externalizing problems (90 samples; r, 0.11; 95% CI, 0.10-0.12) in children.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4220736657:e2",
+      "claim_id": "openalex:W4220736657:c2",
+      "description": "Results: Increased duration of screen time had a small but significant correlation with more internalizing problems (43 samples; r, 0.07; 95% CI, 0.05-0.08) in children.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4220736657:e3",
+      "claim_id": "openalex:W4220736657:c3",
+      "description": "Results: Several methodological moderators explained between-study heterogeneity.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220736657:e4",
+      "claim_id": "openalex:W4220736657:c4",
+      "description": "Results: There was evidence of significant between study heterogeneity (I2 = 87.80).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4220736657:e5",
+      "claim_id": "openalex:W4220736657:c5",
+      "description": "Conclusions and Relevance: Methodological differences across studies likely contributed to the mixed findings in the literature.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4220736657:m1",
+      "paper_id": "openalex:W4220736657",
+      "name": "Systematic review and random-effects meta-analysis following PRISMA",
+      "description": "Searched MEDLINE, Embase, and PsycINFO (January 1960 to May 2021), screened studies, extracted data with 2 independent coders, and pooled effect sizes using a random-effects model.",
+      "datasets": [
+        "MEDLINE",
+        "Embase",
+        "PsycINFO"
+      ],
+      "conditions": [
+        "Children 12 years or younger",
+        "Observational or experimental studies with baseline data",
+        "English-language articles",
+        "Studies measuring screen time duration and externalizing or internalizing behavior problems",
+        "Studies conducted during the COVID-19 pandemic excluded"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.237372Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

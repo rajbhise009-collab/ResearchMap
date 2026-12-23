@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W1583830198",
+  "claims": [
+    {
+      "id": "openalex:W1583830198:c1",
+      "paper_id": "openalex:W1583830198",
+      "text": "Combined consumption of white wine and extra-virgin olive oil significantly reduced plasma CRP and IL-6 in CKD patients (CRP 4.1 to 2.4 mg/l, IL-6 5.3 to 3.4 mg/l, p<0.05)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1583830198:c2",
+      "paper_id": "openalex:W1583830198",
+      "text": "Combined consumption of white wine and extra-virgin olive oil significantly reduced CRP in healthy volunteers (2.6 to 1.9 mg/l, p<0.05)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1583830198:c3",
+      "paper_id": "openalex:W1583830198",
+      "text": "IL-6 decreased in healthy volunteers during combined treatment (2.2 to 1.7 mg/l) but the change was not significant (p=ns)",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1583830198:c4",
+      "paper_id": "openalex:W1583830198",
+      "text": "No significant variation versus baseline was observed during extra-virgin olive oil alone treatment",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1583830198:c5",
+      "paper_id": "openalex:W1583830198",
+      "text": "Urinary tyrosol and hydroxytyrosol levels significantly increased during combined white wine and olive oil treatment",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1583830198:c6",
+      "paper_id": "openalex:W1583830198",
+      "text": "White wine and extra-virgin olive oil intervention may have a possible anti-inflammatory effect",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1583830198:e1",
+      "claim_id": "openalex:W1583830198:c1",
+      "description": "Plasma CRP and IL-6 decreased from 4.1 ± 1.8 to 2.4 ± 1.9 mg/l and from 5.3 ± 3.2 to 3.4 ± 2.3 mg/l (p < 0.05) in CKD patients during treatment A",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1583830198:e2",
+      "claim_id": "openalex:W1583830198:c2",
+      "description": "CRP decreased from 2.6 ± 1.2 to 1.9 ± 0.9 mg/l (p < 0.05) in healthy volunteers",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1583830198:e3",
+      "claim_id": "openalex:W1583830198:c3",
+      "description": "IL-6 decreased from 2.2 ± 1.8 to 1.7 ± 1.3 mg/l (p = ns) in healthy volunteers",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1583830198:e4",
+      "claim_id": "openalex:W1583830198:c4",
+      "description": "No significant variation versus baseline was observed during treatment B",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1583830198:e5",
+      "claim_id": "openalex:W1583830198:c5",
+      "description": "A significant increase in urinary Tyr and OH-Tyr was observed during treatment A",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1583830198:e6",
+      "claim_id": "openalex:W1583830198:c6",
+      "description": "Plasma markers of chronic inflammation were significantly reduced in CKD patients during combined consumption, suggesting a possible anti-inflammatory effect",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1583830198:m1",
+      "paper_id": "openalex:W1583830198",
+      "name": "Prospective single-blind randomized cross-over trial of white wine and extra-virgin olive oil",
+      "description": "Ten healthy volunteers and ten CKD stage III-IV patients were randomized to 2-week white wine plus olive oil or olive oil alone periods separated by a 2-week washout, with inflammatory markers and urinary tyrosol metabolites measured.",
+      "datasets": [],
+      "conditions": [
+        "CKD K-DOQI stage III-IV patients",
+        "healthy volunteers",
+        "4 ml/kg white wine (0.48 g/kg alcohol, 12%) plus extra-virgin olive oil",
+        "extra-virgin olive oil alone",
+        "2-week washout after alcoholic beverages"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1583830198:l1",
+      "paper_id": "openalex:W1583830198",
+      "text": "Small sample size of 10 healthy volunteers and 10 CKD patients",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.055363Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

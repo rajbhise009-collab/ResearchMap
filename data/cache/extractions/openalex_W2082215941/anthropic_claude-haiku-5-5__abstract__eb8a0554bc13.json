@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W2082215941",
+  "claims": [
+    {
+      "id": "openalex:W2082215941:c1",
+      "paper_id": "openalex:W2082215941",
+      "text": "Among 43,757 US male health professionals followed for 6 years, the age-adjusted relative risk for total MI was 0.59 (95% CI 0.46 to 0.76) in the highest quintile of total dietary fiber intake compared with the lowest quartile.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082215941:c2",
+      "paper_id": "openalex:W2082215941",
+      "text": "The inverse association between dietary fiber and fatal coronary heart disease was strongest, with RR 0.45 (95% CI 0.28 to 0.72).",
+      "type": "finding",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082215941:c3",
+      "paper_id": "openalex:W2082215941",
+      "text": "After controlling for smoking, physical activity, other nondietary cardiovascular risk factors, saturated fat, vitamin E, total energy intake, and alcohol intake, the relative risks were only modestly attenuated.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082215941:c4",
+      "paper_id": "openalex:W2082215941",
+      "text": "Each 10-g increase in total dietary fiber corresponded to an RR for total MI of 0.81 (95% CI 0.70 to 0.93).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082215941:c5",
+      "paper_id": "openalex:W2082215941",
+      "text": "Among the three main food contributors to fiber intake, cereal fiber was most strongly associated with reduced risk of total MI (RR 0.71 per 10-g/day increase; 95% CI 0.55 to 0.91).",
+      "type": "finding",
+      "confidence": 0.94,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082215941:c6",
+      "paper_id": "openalex:W2082215941",
+      "text": "The results suggest an inverse association between fiber intake and myocardial infarction.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2082215941:c7",
+      "paper_id": "openalex:W2082215941",
+      "text": "Fiber appears to be an important dietary component for prevention of coronary disease, independent of fat intake.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2082215941:e1",
+      "claim_id": "openalex:W2082215941:c1",
+      "description": "RR for total MI 0.59 (95% CI, 0.46 to 0.76) in highest quintile (median 28.9 g/d) vs lowest quartile (median 12.4 g/d), age-adjusted; 734 MI cases over 6 years of follow-up.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2082215941:e2",
+      "claim_id": "openalex:W2082215941:c2",
+      "description": "RR 0.45 (95% CI 0.28 to 0.72) for fatal coronary disease (229 fatal cases).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2082215941:e3",
+      "claim_id": "openalex:W2082215941:c3",
+      "description": "After multivariable control, RRs were only modestly attenuated relative to age-adjusted estimates.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2082215941:e4",
+      "claim_id": "openalex:W2082215941:c4",
+      "description": "A 10-g increase in total dietary fiber corresponded to RR 0.81 (95% CI 0.70 to 0.93) for total MI.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2082215941:e5",
+      "claim_id": "openalex:W2082215941:c5",
+      "description": "RR 0.71 (95% CI 0.55 to 0.91) for each 10-g increase in cereal fiber per day.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2082215941:e6",
+      "claim_id": "openalex:W2082215941:c6",
+      "description": "Stated conclusion of inverse association between fiber intake and MI from the cohort analysis.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2082215941:e7",
+      "claim_id": "openalex:W2082215941:c7",
+      "description": "Conclusion states fiber, independent of fat intake, is an important dietary component for prevention of coronary disease.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2082215941:m1",
+      "paper_id": "openalex:W2082215941",
+      "name": "Prospective cohort study of US male health professionals",
+      "description": "Cohort of 43,757 men aged 40 to 75 free of diagnosed CVD and diabetes, dietary intake measured by a 131-item food frequency questionnaire in 1986 and followed for MI over 6 years.",
+      "datasets": [
+        "Health Professionals cohort (43,757 US men)"
+      ],
+      "conditions": [
+        "Men aged 40 to 75",
+        "Free of diagnosed cardiovascular disease and diabetes at baseline",
+        "6 years of follow-up",
+        "Outcome: fatal and nonfatal myocardial infarction"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.982746Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

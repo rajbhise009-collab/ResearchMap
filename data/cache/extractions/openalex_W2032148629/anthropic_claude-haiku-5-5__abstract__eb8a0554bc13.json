@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W2032148629",
+  "claims": [
+    {
+      "id": "openalex:W2032148629:c1",
+      "paper_id": "openalex:W2032148629",
+      "text": "Use of the recognition heuristic was more likely under depleted cognitive resources than under non-depleted resources.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2032148629:c2",
+      "paper_id": "openalex:W2032148629",
+      "text": "Cognitive resources were manipulated through an executive control procedure previously used in ego-depletion research.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2032148629:c3",
+      "paper_id": "openalex:W2032148629",
+      "text": "The probability of using the recognition heuristic was estimated from choice frequencies by means of a multinomial processing tree model.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2032148629:c4",
+      "paper_id": "openalex:W2032148629",
+      "text": "The findings corroborate the general notion that a need for effort reduction fosters use of simple decision heuristics.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2032148629:e1",
+      "claim_id": "openalex:W2032148629:c1",
+      "description": "Results confirmed that use of the recognition heuristic was indeed more likely under depleted resources and thus limited cognitive capacity.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2032148629:e2",
+      "claim_id": "openalex:W2032148629:c2",
+      "description": "In an experiment, we manipulated cognitive resources through an executive control procedure previously used in ego-depletion research.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2032148629:e3",
+      "claim_id": "openalex:W2032148629:c3",
+      "description": "From the choice frequencies, the probability of using the recognition heuristic was estimated by means of a multinomial processing tree model.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2032148629:e4",
+      "claim_id": "openalex:W2032148629:c4",
+      "description": "These findings corroborate the general notion that a need for effort reduction fosters use of simple decision heuristics.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2032148629:m1",
+      "paper_id": "openalex:W2032148629",
+      "name": "Executive control depletion with multinomial processing tree estimation of recognition heuristic use",
+      "description": "Cognitive resources were depleted via an ego-depletion style executive control procedure, and recognition heuristic use was estimated from paired-comparison choice frequencies using a multinomial processing tree model.",
+      "datasets": [],
+      "conditions": [
+        "depleted cognitive resources",
+        "non-depleted cognitive resources"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.682548Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

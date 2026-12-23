@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2800528674",
+  "claims": [
+    {
+      "id": "openalex:W2800528674:c1",
+      "paper_id": "openalex:W2800528674",
+      "text": "A randomized controlled experiment embedded in a free tax-preparation product offered in 2013 to low- and moderate-income households involved approximately 470,000 filers.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2800528674:c2",
+      "paper_id": "openalex:W2800528674",
+      "text": "Filers exposed to the behavioral treatments were more likely than a control group to save their tax refund.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2800528674:c3",
+      "paper_id": "openalex:W2800528674",
+      "text": "On average, filers exposed to the treatments saved more of their tax refund than the control group.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2800528674:c4",
+      "paper_id": "openalex:W2800528674",
+      "text": "The treatments were associated with saving more of the tax refund six months after filing, according to a follow-up survey.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2800528674:c5",
+      "paper_id": "openalex:W2800528674",
+      "text": "Anchors encouraging filers to deposit certain amounts were more effective than persuasive messaging emphasizing savings.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2800528674:e1",
+      "claim_id": "openalex:W2800528674:c1",
+      "description": "The experiment involved approximately 470,000 filers and assessed the impact of behavioral interventions on their savings behaviors.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2800528674:e2",
+      "claim_id": "openalex:W2800528674:c2",
+      "description": "The results show that filers exposed to the treatments, which involved anchoring, choice architecture, and persuasive messaging, were more likely than a control group to save their tax refund.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2800528674:e3",
+      "claim_id": "openalex:W2800528674:c3",
+      "description": "The results show that filers exposed to the treatments saved more of the refund, on average, than the control group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2800528674:e4",
+      "claim_id": "openalex:W2800528674:c4",
+      "description": "A follow-up survey of these tax filers found that the treatments were associated with saving more of the tax refund six months after filing.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2800528674:e5",
+      "claim_id": "openalex:W2800528674:c5",
+      "description": "The findings show that anchors encouraging filers to deposit certain amounts are more effective than persuasive messaging emphasizing savings.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2800528674:m1",
+      "paper_id": "openalex:W2800528674",
+      "name": "Randomized controlled experiment in a free tax-preparation product (Refund to Savings experiment)",
+      "description": "Filers were randomly assigned to behavioral interventions (anchoring, choice architecture, persuasive messaging) or a control group within a free tax-preparation product, with a follow-up survey six months after filing.",
+      "datasets": [
+        "Free tax-preparation product filers, 2013, approximately 470,000 low- and moderate-income filers"
+      ],
+      "conditions": [
+        "Low- and moderate-income households",
+        "Tax refund savings decision",
+        "Follow-up survey six months after filing"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.517717Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

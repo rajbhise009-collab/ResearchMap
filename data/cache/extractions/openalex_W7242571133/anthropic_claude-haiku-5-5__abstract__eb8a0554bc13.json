@@ -1,0 +1,162 @@
+{
+  "paper_id": "openalex:W7242571133",
+  "claims": [
+    {
+      "id": "openalex:W7242571133:c1",
+      "paper_id": "openalex:W7242571133",
+      "text": "Fairness and bias mitigation dominate the selected evidence in the review.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242571133:c2",
+      "paper_id": "openalex:W7242571133",
+      "text": "Explainability, applicant trust, human oversight, assessment validity and governance are connected to fairness and bias mitigation but are unevenly represented in the selected evidence.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242571133:c3",
+      "paper_id": "openalex:W7242571133",
+      "text": "Fairness interventions and explanations do not independently guarantee responsible outcomes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242571133:c4",
+      "paper_id": "openalex:W7242571133",
+      "text": "Human review can fail when reviewers lack competence, evidence, time or authority.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242571133:c5",
+      "paper_id": "openalex:W7242571133",
+      "text": "The review proposes the Human-Centered Responsible AI Recruitment Framework (HCR-AIR).",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242571133:c6",
+      "paper_id": "openalex:W7242571133",
+      "text": "HCR-AIR integrates data and process integrity, fairness assessment, explainable AI, meaningful human intervention, accountable decisions and applicant redress, and continuous monitoring.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242571133:c7",
+      "paper_id": "openalex:W7242571133",
+      "text": "The comparative sample of 65 records is not represented as the final PRISMA inclusion count for the complete search pool, because full-pool human screening and adjudication were not reconciled.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242571133:c8",
+      "paper_id": "openalex:W7242571133",
+      "text": "HCR-AIR is a conceptual framework that requires empirical validation.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7242571133:e1",
+      "claim_id": "openalex:W7242571133:c1",
+      "description": "Abstract: Findings show that fairness and bias mitigation dominate the selected evidence.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7242571133:e2",
+      "claim_id": "openalex:W7242571133:c2",
+      "description": "Abstract: explainability, applicant trust, human oversight, assessment validity and governance are connected but unevenly represented.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7242571133:e3",
+      "claim_id": "openalex:W7242571133:c3",
+      "description": "Abstract: Fairness interventions and explanations do not independently guarantee responsible outcomes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242571133:e4",
+      "claim_id": "openalex:W7242571133:c4",
+      "description": "Abstract: human review can also fail when reviewers lack competence, evidence, time or authority.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242571133:e5",
+      "claim_id": "openalex:W7242571133:c5",
+      "description": "Abstract: The review proposes the Human-Centered Responsible AI Recruitment Framework (HCR-AIR).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7242571133:e6",
+      "claim_id": "openalex:W7242571133:c6",
+      "description": "Abstract: integrating data and process integrity, fairness assessment, explainable AI, meaningful human intervention, accountable decisions and applicant redress, and continuous monitoring.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7242571133:e7",
+      "claim_id": "openalex:W7242571133:c7",
+      "description": "Abstract: The comparative sample is not represented as the final PRISMA inclusion count for the complete search pool because full-pool human screening and adjudication were not reconciled.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7242571133:e8",
+      "claim_id": "openalex:W7242571133:c8",
+      "description": "Abstract: HCR-AIR is a conceptual framework requiring empirical validation.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7242571133:m1",
+      "paper_id": "openalex:W7242571133",
+      "name": "PRISMA-based systematic literature review",
+      "description": "Systematic review of OpenAlex records on responsible AI recruitment, with post-export filtering, deduplication, machine-assisted classification and curation of 65 records for bibliometric and thematic analysis.",
+      "datasets": [
+        "OpenAlex exports retrieved 10 November 2026 (11,023 records)"
+      ],
+      "conditions": [
+        "Post-export filtering for 2020-2026",
+        "Duplicate identification yielding 8,184 unique records",
+        "Machine-assisted classification and prioritisation producing a comparative pool of 65 curated records",
+        "Full-pool human screening and adjudication not reconciled"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7242571133:l1",
+      "paper_id": "openalex:W7242571133",
+      "text": "The comparative sample is not the final PRISMA inclusion count because full-pool human screening and adjudication were not reconciled.",
+      "normalized_category": "incomplete-screening-reconciliation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242571133:l2",
+      "paper_id": "openalex:W7242571133",
+      "text": "HCR-AIR is a conceptual framework requiring empirical validation.",
+      "normalized_category": "unvalidated-framework",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7242571133:f1",
+      "paper_id": "openalex:W7242571133",
+      "text": "Empirical validation of the HCR-AIR framework.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.086683Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

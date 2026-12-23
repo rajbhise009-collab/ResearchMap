@@ -1,0 +1,63 @@
+{
+  "paper_id": "openalex:W2810548318",
+  "claims": [
+    {
+      "id": "openalex:W2810548318:c1",
+      "paper_id": "openalex:W2810548318",
+      "text": "A growth mindset intervention (Brainology) had a significant difference in the motivation of adolescent special education participants.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2810548318:c2",
+      "paper_id": "openalex:W2810548318",
+      "text": "A growth mindset intervention had no significant difference in the self-efficacy of adolescent special education participants.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2810548318:c3",
+      "paper_id": "openalex:W2810548318",
+      "text": "The study used a quasi-experimental design including both a comparison group and a treatment group.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2810548318:e1",
+      "claim_id": "openalex:W2810548318:c1",
+      "description": "Results suggested that a growth mindset intervention had a significant difference in the motivation, but not self-efficacy, of adolescent special education participants; motivation was measured with the Motivation for Reading Questionnaire.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2810548318:e2",
+      "claim_id": "openalex:W2810548318:c2",
+      "description": "Results suggested that a growth mindset intervention had a significant difference in the motivation, but not self-efficacy, of adolescent special education participants; self-efficacy was measured with the Reader Self-Perception Scale 2nd Edition.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2810548318:m1",
+      "paper_id": "openalex:W2810548318",
+      "name": "Quasi-experimental growth mindset intervention study",
+      "description": "A quasi-experimental comparison of a treatment group receiving the Brainology growth mindset intervention against a comparison group, measuring self-efficacy and reading motivation.",
+      "datasets": [
+        "Reader Self-Perception Scale 2nd Edition",
+        "Motivation for Reading Questionnaire"
+      ],
+      "conditions": [
+        "Sixth, seventh, and eighth grade students receiving learning disability services in reading",
+        "Treatment group received the Brainology growth mindset intervention"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.647976Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

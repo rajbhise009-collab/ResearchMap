@@ -1,0 +1,131 @@
+{
+  "paper_id": "openalex:W2103592177",
+  "claims": [
+    {
+      "id": "openalex:W2103592177:c1",
+      "paper_id": "openalex:W2103592177",
+      "text": "Among 50,112 Nurses' Health Study participants, there were 4,893 deaths between 1986 and 2004.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103592177:c2",
+      "paper_id": "openalex:W2103592177",
+      "text": "Of the deaths, 1,026 were from cardiovascular disease.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103592177:c3",
+      "paper_id": "openalex:W2103592177",
+      "text": "Age is directly related to all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103592177:c4",
+      "paper_id": "openalex:W2103592177",
+      "text": "Current smoking is directly related to all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103592177:c5",
+      "paper_id": "openalex:W2103592177",
+      "text": "Physical activity is inversely associated with all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103592177:c6",
+      "paper_id": "openalex:W2103592177",
+      "text": "Moderate alcohol consumption is associated with decreased mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103592177:c7",
+      "paper_id": "openalex:W2103592177",
+      "text": "A competing-risks model allowing risk factor associations to differ by cause of death fit significantly better than a model with common associations across all causes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2103592177:e1",
+      "claim_id": "openalex:W2103592177:c1",
+      "description": "The authors used competing risks survival analysis among 50,112 participants in the Nurses' Health Study; there were 4,893 deaths between 1986 and 2004.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2103592177:e2",
+      "claim_id": "openalex:W2103592177:c2",
+      "description": "There were 1,026 deaths from cardiovascular disease, 931 from smoking-related cancers, 1,430 from cancers not related to smoking, and 1,506 from all other causes.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2103592177:e3",
+      "claim_id": "openalex:W2103592177:c3",
+      "description": "Age was directly related to all-cause mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2103592177:e4",
+      "claim_id": "openalex:W2103592177:c4",
+      "description": "Current smoking and pack-years of smoking were directly related to all-cause mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2103592177:e5",
+      "claim_id": "openalex:W2103592177:c5",
+      "description": "Inverse associations were found for physical activity and intakes of nuts, polyunsaturated fat, and cereal fiber.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2103592177:e6",
+      "claim_id": "openalex:W2103592177:c6",
+      "description": "Moderate alcohol consumption was associated with decreased mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2103592177:e7",
+      "claim_id": "openalex:W2103592177:c7",
+      "description": "A model incorporating differences in associations across specific causes of death had a significantly better fit compared with a model with common associations across all causes.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2103592177:m1",
+      "paper_id": "openalex:W2103592177",
+      "name": "Competing risks survival analysis",
+      "description": "Competing risks survival analysis evaluating lifestyle and dietary factors with all-cause and cause-specific mortality in the Nurses' Health Study.",
+      "datasets": [
+        "Nurses' Health Study"
+      ],
+      "conditions": [
+        "50,112 participants",
+        "deaths 1986-2004"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2103592177:f1",
+      "paper_id": "openalex:W2103592177",
+      "text": "The new model may be used to identify individuals at increased risk of mortality.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:50:59.991845Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,56 @@
+{
+  "paper_id": "openalex:W2725612285",
+  "claims": [
+    {
+      "id": "openalex:W2725612285:c10",
+      "paper_id": "openalex:W2725612285",
+      "text": "Among the three diet quality indices, only the dietary intake of ultra-processed products was significantly associated with metabolic syndrome in the Eeyouch.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2725612285:e10",
+      "claim_id": "openalex:W2725612285:c10",
+      "description": "CONCLUSIONS: only the dietary intake of UPP was significantly associated with MetS in the Eeyouch.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2725612285:m1",
+      "paper_id": "openalex:W2725612285",
+      "name": "Cross-sectional diet quality and metabolic syndrome analysis using logistic regression across quintiles",
+      "description": "Logistic regressions relate quintiles of aHEI-2010, FQS, and NOVA-based ultra-processed product energy contribution to metabolic syndrome and its components, computed from 24 h food recalls.",
+      "datasets": [
+        "Nituuchischaayihititaau Aschii Environment-and-Health Study 2005-2009"
+      ],
+      "conditions": [
+        "Eeyouch adults aged 18 years or older from seven James Bay communities (n 811)",
+        "MetS defined with latest harmonized definition",
+        "Dietary data from 24 h food recalls"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2725612285:l1",
+      "paper_id": "openalex:W2725612285",
+      "text": "Existing diet quality indices may not be suited to the food environment of northern Indigenous communities, as the authors state that indices tailored to this context are essential.",
+      "normalized_category": "measurement-validity-indigenous-context",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2725612285:f1",
+      "paper_id": "openalex:W2725612285",
+      "text": "Develop diet quality indices tailored to the food environment of northern communities to further understand the impact of diet quality in this context.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.793669Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

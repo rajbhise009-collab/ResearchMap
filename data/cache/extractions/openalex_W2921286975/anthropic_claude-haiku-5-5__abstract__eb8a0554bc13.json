@@ -1,0 +1,131 @@
+{
+  "paper_id": "openalex:W2921286975",
+  "claims": [
+    {
+      "id": "openalex:W2921286975:c1",
+      "paper_id": "openalex:W2921286975",
+      "text": "Rates of overweight and obesity are high in both children and adolescents in the studied Madrid population.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2921286975:c2",
+      "paper_id": "openalex:W2921286975",
+      "text": "Overweight plus total obesity according to BMI is 27.23%.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2921286975:c3",
+      "paper_id": "openalex:W2921286975",
+      "text": "Overweight plus obesity according to the waist-height index (ICT) is 35.17%.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2921286975:c4",
+      "paper_id": "openalex:W2921286975",
+      "text": "Abdominal obesity according to the waist-height index represents a greater percentage than global obesity diagnosed with BMI.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2921286975:c5",
+      "paper_id": "openalex:W2921286975",
+      "text": "Sedentariness prevalence is 25.12%.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2921286975:c6",
+      "paper_id": "openalex:W2921286975",
+      "text": "Consumption of highly caloric products of low nutritional value is high, mainly at breakfast, mid-morning and snack.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2921286975:c7",
+      "paper_id": "openalex:W2921286975",
+      "text": "The high prevalence of overweight and obesity is probably associated with increasing consumption of ultra-processed products and high rates of sedentary lifestyle.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2921286975:e1",
+      "claim_id": "openalex:W2921286975:c1",
+      "description": "Results report high rates of overweight and obesity in both children and adolescents.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2921286975:e2",
+      "claim_id": "openalex:W2921286975:c2",
+      "description": "Overweight + total obesity according to BMI: 27.23% (Cole cut-off points).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2921286975:e3",
+      "claim_id": "openalex:W2921286975:c3",
+      "description": "Overweight + obesity according to ICT: 35.17%.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2921286975:e4",
+      "claim_id": "openalex:W2921286975:c4",
+      "description": "Abdominal obesity by ICT (35.17%) exceeds global obesity by BMI (27.23%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2921286975:e5",
+      "claim_id": "openalex:W2921286975:c5",
+      "description": "Sedentariness is high at 25.12%.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2921286975:e6",
+      "claim_id": "openalex:W2921286975:c6",
+      "description": "Survey results show high consumption of highly caloric, low nutritional value products mainly at breakfast, mid-morning and snack.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2921286975:e7",
+      "claim_id": "openalex:W2921286975:c7",
+      "description": "Conclusions state the prevalence is probably associated with ultra-processed product consumption and sedentary lifestyle; the abstract does not present a direct analysis of this association.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2921286975:m1",
+      "paper_id": "openalex:W2921286975",
+      "name": "Cross-sectional descriptive study with anthropometric assessment and food-habit/lifestyle survey",
+      "description": "Anthropometric measurements and a survey on food habits and lifestyle were collected from schoolchildren to describe nutritional status, eating habits, and physical activity.",
+      "datasets": [
+        "1,939 schoolchildren aged 7 to 16 years in the Community of Madrid"
+      ],
+      "conditions": [
+        "BMI adapted with Cole cut-off points",
+        "Waist-height index (ICT)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2921286975:f1",
+      "paper_id": "openalex:W2921286975",
+      "text": "Develop programs to prevent obesity and nutritional education.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.813011Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

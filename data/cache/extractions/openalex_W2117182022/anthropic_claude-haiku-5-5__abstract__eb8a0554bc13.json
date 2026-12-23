@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2117182022",
+  "claims": [
+    {
+      "id": "openalex:W2117182022:c1",
+      "paper_id": "openalex:W2117182022",
+      "text": "Cycling performance showed a significant training x time two-way interaction (P < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2117182022:c2",
+      "paper_id": "openalex:W2117182022",
+      "text": "Across sessions, cycling performance increased in both training groups.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2117182022:c3",
+      "paper_id": "openalex:W2117182022",
+      "text": "Cycling performance did not change in the trial-matched cognitive task control group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2117182022:c4",
+      "paper_id": "openalex:W2117182022",
+      "text": "Cycling performance declined in the time-matched control group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2117182022:c5",
+      "paper_id": "openalex:W2117182022",
+      "text": "The training x time x cognitive task three-way interaction was only a trend (P = 0.07), not a significant effect.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2117182022:c6",
+      "paper_id": "openalex:W2117182022",
+      "text": "Isometric handgrip training leads to self-control strength adaptations that enhance maximal cardiovascular exercise performance or tolerance of exercise at maximal levels of effort.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2117182022:e1",
+      "claim_id": "openalex:W2117182022:c1",
+      "description": "Results showed a significant 2-way (training X time) interaction (P < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2117182022:e2",
+      "claim_id": "openalex:W2117182022:c2",
+      "description": "Decomposition of the interactions revealed that across sessions cycling performance increased in both training groups.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2117182022:e3",
+      "claim_id": "openalex:W2117182022:c3",
+      "description": "Cycling performance did not change in the trial-matched cognitive task control group.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2117182022:e4",
+      "claim_id": "openalex:W2117182022:c4",
+      "description": "Cycling performance declined in the time-matched control group.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2117182022:e5",
+      "claim_id": "openalex:W2117182022:c5",
+      "description": "Results showed a trend for the 3-way (training X time X cognitive task) interaction (P = 0.07).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2117182022:e6",
+      "claim_id": "openalex:W2117182022:c6",
+      "description": "We conclude that isometric handgrip training leads to self-control strength adaptations that enhance maximal cardiovascular exercise performance or tolerance of exercise at maximal levels of effort.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2117182022:m1",
+      "paper_id": "openalex:W2117182022",
+      "name": "Two-week self-control strength training with handgrip trainers and pre/post maximal graded cycling test",
+      "description": "Forty-one participants completed a Stroop depletion task and a maximal graded cycling test, were randomized to twice-daily maximal endurance handgrip training or no-treatment control, and were retested at 2 weeks with time-matched or trial-matched Stroop tasks.",
+      "datasets": [],
+      "conditions": [
+        "Two weeks of training",
+        "Twice-daily maximal endurance isometric handgrip contractions",
+        "Stroop cognitive self-control depletion task",
+        "Time-matched versus trial-matched cognitive task control",
+        "Maximal graded cycling test"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.692149Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

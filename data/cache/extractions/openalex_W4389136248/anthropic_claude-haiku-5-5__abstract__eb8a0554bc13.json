@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W4389136248",
+  "claims": [
+    {
+      "id": "openalex:W4389136248:c1",
+      "paper_id": "openalex:W4389136248",
+      "text": "Combined teacher and student mindset intervention condition was the most efficient for increasing student growth mindset",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4389136248:c2",
+      "paper_id": "openalex:W4389136248",
+      "text": "A short and easy-to-implement mindset intervention for teachers can help students develop a growth mindset",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4389136248:c3",
+      "paper_id": "openalex:W4389136248",
+      "text": "The study environment, in particular the teacher's mindset about intelligence, is an important moderator of mindset intervention efficacy",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4389136248:e1",
+      "claim_id": "openalex:W4389136248:c1",
+      "description": "Six middle schools from underprivileged Paris-area neighborhoods were randomly assigned to no intervention, student-only mindset intervention, or combined teacher and student mindset intervention; results show the combined condition was most efficient for increasing student growth mindset.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4389136248:e2",
+      "claim_id": "openalex:W4389136248:c2",
+      "description": "The combined teacher and student condition increased student growth mindset, supporting the suggestion that a short teacher mindset intervention can help students develop a growth mindset.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4389136248:e3",
+      "claim_id": "openalex:W4389136248:c3",
+      "description": "Authors hypothesized teacher mindset as a moderator and tested it via random assignment across three conditions.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4389136248:m1",
+      "paper_id": "openalex:W4389136248",
+      "name": "Randomized assignment of middle schools to mindset intervention conditions",
+      "description": "Six middle schools in underprivileged Paris-area neighborhoods were randomly assigned to no intervention, student-only mindset interventions, or teacher and student mindset interventions.",
+      "datasets": [
+        "Student growth mindset measures from six Paris-area middle schools"
+      ],
+      "conditions": [
+        "No intervention",
+        "Mindset interventions for students only",
+        "Mindset interventions for teachers and students"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.750935Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

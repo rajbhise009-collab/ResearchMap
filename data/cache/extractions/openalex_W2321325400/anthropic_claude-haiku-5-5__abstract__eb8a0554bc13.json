@@ -1,0 +1,128 @@
+{
+  "paper_id": "openalex:W2321325400",
+  "claims": [
+    {
+      "id": "openalex:W2321325400:c1",
+      "paper_id": "openalex:W2321325400",
+      "text": "The risk of diabetes decreased monotonically with increasing alcohol consumption among women in the Nurses' Health Study (chi trend = -9.4, p < 0.0001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2321325400:c2",
+      "paper_id": "openalex:W2321325400",
+      "text": "Women consuming 5-14.9 g of alcohol per day had an age-adjusted relative risk of diabetes of 0.4 (95% CI 0.3-0.6) compared with nondrinkers.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2321325400:c3",
+      "paper_id": "openalex:W2321325400",
+      "text": "Women consuming 15 g or more of alcohol per day had an age-adjusted relative risk of diabetes of 0.3 (95% CI 0.2-0.4) compared with nondrinkers.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2321325400:c4",
+      "paper_id": "openalex:W2321325400",
+      "text": "A strong inverse association between alcohol drinking and body weight explained much of the apparent protective effect of alcohol.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2321325400:c5",
+      "paper_id": "openalex:W2321325400",
+      "text": "After adjustment for Quetelet index, family history of diabetes, total caloric intake, and age, the relative risk of diabetes for consumers of 5-14.9 g per day was 0.8 (95% CI 0.6-1.2).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2321325400:c6",
+      "paper_id": "openalex:W2321325400",
+      "text": "After the same adjustment, women drinking 15+ g per day had a relative risk of diabetes of 0.6 (95% CI 0.3-0.9).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2321325400:c7",
+      "paper_id": "openalex:W2321325400",
+      "text": "The data provide no support for the hypothesis that moderate alcohol intake increases the risk of non-insulin-dependent diabetes.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2321325400:e1",
+      "claim_id": "openalex:W2321325400:c1",
+      "description": "Risk of diabetes decreased monotonically with increasing alcohol consumption (chi trend = -9.4, p less than 0.0001) among 85,051 women.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2321325400:e2",
+      "claim_id": "openalex:W2321325400:c2",
+      "description": "Compared with nondrinkers, women consuming 5-14.9 g of alcohol per day had an age-adjusted relative risk of diabetes of 0.4 (95% CI 0.3-0.6).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2321325400:e3",
+      "claim_id": "openalex:W2321325400:c3",
+      "description": "For 15 g or more per day, the age-adjusted relative risk was 0.3 (95% CI 0.2-0.4).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2321325400:e4",
+      "claim_id": "openalex:W2321325400:c5",
+      "description": "After simultaneous adjustment for Quetelet index, family history of diabetes, total caloric intake, and age, relative risk for 5-14.9 g per day was 0.8 (95% CI 0.6-1.2).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2321325400:e5",
+      "claim_id": "openalex:W2321325400:c6",
+      "description": "After the same adjustment, relative risk for 15+ g per day was 0.6 (95% CI 0.3-0.9).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2321325400:e6",
+      "claim_id": "openalex:W2321325400:c4",
+      "description": "A strong inverse association between alcohol drinking and body weight explained much of the apparent protective effect of alcohol.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2321325400:m1",
+      "paper_id": "openalex:W2321325400",
+      "name": "Prospective cohort study within the Nurses' Health Study",
+      "description": "Women aged 34-59 in 1980 with no prior cancer, coronary heart disease, or diabetes were followed with biennial questionnaires, with incident non-insulin-dependent diabetes cases confirmed by supplementary questionnaire.",
+      "datasets": [
+        "Nurses' Health Study"
+      ],
+      "conditions": [
+        "Baseline dietary questionnaire on beer, wine, and liquor intake",
+        "Follow-up questionnaires in 1982 and 1984 (98% response to at least one)",
+        "526 cases confirmed by supplementary questionnaire",
+        "Age-adjusted and multivariate-adjusted relative risks"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2321325400:l1",
+      "paper_id": "openalex:W2321325400",
+      "text": "The apparent protective effect of alcohol is largely explained by a strong inverse association between alcohol drinking and body weight, so the crude association is confounded by adiposity.",
+      "normalized_category": "confounding-by-body-weight",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.258145Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

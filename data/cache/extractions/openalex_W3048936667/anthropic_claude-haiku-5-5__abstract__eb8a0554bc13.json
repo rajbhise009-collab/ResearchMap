@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W3048936667",
+  "claims": [
+    {
+      "id": "openalex:W3048936667:c1",
+      "paper_id": "openalex:W3048936667",
+      "text": "A growth mindset intervention did not yield meaningful differences in academic success between intervention and control groups in the full sample.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3048936667:c2",
+      "paper_id": "openalex:W3048936667",
+      "text": "A growth mindset intervention did not yield meaningful differences in academic success between intervention and control groups among minority, Pell-eligible, and first-generation college students.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3048936667:e1",
+      "claim_id": "openalex:W3048936667:c1",
+      "description": "Analyses using the full sample ... did not yield meaningful differences in students' academic success between the intervention and control groups.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3048936667:e2",
+      "claim_id": "openalex:W3048936667:c2",
+      "description": "Analyses using the ... minority sample, Pell-eligible, and first-generation college students did not yield meaningful differences in students' academic success between the intervention and control groups.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3048936667:m1",
+      "paper_id": "openalex:W3048936667",
+      "name": "Randomized controlled growth mindset intervention",
+      "description": "Students in gateway math and introductory psychology courses were randomly assigned to receive a growth mindset message or a study skills message.",
+      "datasets": [
+        "Students in gateway math and introductory psychology courses at a university with a diverse student population"
+      ],
+      "conditions": [
+        "Random assignment to growth mindset message or study skills control message"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3048936667:l1",
+      "paper_id": "openalex:W3048936667",
+      "text": "The present study did not represent other populations, so the mindset intervention's reported success with those populations could not be tested here.",
+      "normalized_category": "sample-population-coverage",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3048936667:f1",
+      "paper_id": "openalex:W3048936667",
+      "text": "Further research should investigate why mindset intervention has proven successful with other populations not represented in the present study.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:15.678909Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

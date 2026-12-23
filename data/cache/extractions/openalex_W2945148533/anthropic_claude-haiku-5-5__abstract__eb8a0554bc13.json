@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2945148533",
+  "claims": [
+    {
+      "id": "openalex:W2945148533:c1",
+      "paper_id": "openalex:W2945148533",
+      "text": "Hope showed a significant positive correlation with growth mindset among workers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2945148533:c2",
+      "paper_id": "openalex:W2945148533",
+      "text": "Hope showed a significant positive correlation with grit among workers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2945148533:c3",
+      "paper_id": "openalex:W2945148533",
+      "text": "Hope showed a significant positive correlation with the sub-factors of self-directed learning.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2945148533:c4",
+      "paper_id": "openalex:W2945148533",
+      "text": "Hope has a direct effect on self-directed learning in path analysis.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2945148533:c5",
+      "paper_id": "openalex:W2945148533",
+      "text": "Hope has an indirect effect on self-directed learning mediated by growth mindset and grit.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2945148533:e1",
+      "claim_id": "openalex:W2945148533:c1",
+      "description": "Correlation analysis result: significant positive correlation between hope and growth mindset across all sub-factors reported in the abstract.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2945148533:e2",
+      "claim_id": "openalex:W2945148533:c2",
+      "description": "Correlation analysis result: significant positive correlation between hope and grit reported in the abstract.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2945148533:e3",
+      "claim_id": "openalex:W2945148533:c3",
+      "description": "Correlation analysis result: significant positive correlation between hope and all sub-factors of self-directed learning reported in the abstract.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2945148533:e4",
+      "claim_id": "openalex:W2945148533:c4",
+      "description": "Path analysis result: hope directly influences self-directed learning, per the abstract.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2945148533:e5",
+      "claim_id": "openalex:W2945148533:c5",
+      "description": "Mediation result from structural equation modeling: hope indirectly influences self-directed learning through growth mindset and grit, per the abstract.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2945148533:m1",
+      "paper_id": "openalex:W2945148533",
+      "name": "Structural equation modeling with correlation and frequency analysis",
+      "description": "Survey-based study using frequency analysis, correlation analysis, and structural equation modeling to test mediation of growth mindset and grit between hope and self-directed learning.",
+      "datasets": [
+        "Survey responses from 368 workers at 32 workplaces in Seoul, Daejeon, Chungnam, and Chungbuk"
+      ],
+      "conditions": [
+        "Workers in South Korean regions listed in the abstract",
+        "Cross-sectional survey data"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.657599Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

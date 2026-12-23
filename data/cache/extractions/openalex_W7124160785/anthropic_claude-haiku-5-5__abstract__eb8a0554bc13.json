@@ -1,0 +1,146 @@
+{
+  "paper_id": "openalex:W7124160785",
+  "claims": [
+    {
+      "id": "openalex:W7124160785:c1",
+      "paper_id": "openalex:W7124160785",
+      "text": "Shorter average sleep duration is associated with higher psychopathology symptoms, primarily externalizing problems, in adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7124160785:c2",
+      "paper_id": "openalex:W7124160785",
+      "text": "Greater variability in sleep duration between weekdays and weekends is associated with higher psychopathology symptoms in adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7124160785:c3",
+      "paper_id": "openalex:W7124160785",
+      "text": "Social media use duration neither moderates nor directly predicts psychopathology.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7124160785:c4",
+      "paper_id": "openalex:W7124160785",
+      "text": "Social media use duration neither moderates nor directly predicts sleep.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7124160785:c5",
+      "paper_id": "openalex:W7124160785",
+      "text": "Longer-than-usual sleep predicts more positive affect within persons.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7124160785:c6",
+      "paper_id": "openalex:W7124160785",
+      "text": "Longer-than-usual sleep predicts less negative affect within persons.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7124160785:c7",
+      "paper_id": "openalex:W7124160785",
+      "text": "Longer-than-usual sleep predicts lower next-day social media use within persons.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7124160785:e1",
+      "claim_id": "openalex:W7124160785:c1",
+      "description": "Cross-sectional models with 85 adolescents (ages 12-18) using 14 days of wrist actigraphy; FDR correction applied.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7124160785:e2",
+      "claim_id": "openalex:W7124160785:c2",
+      "description": "Cross-sectional models with 85 adolescents using 14 days of wrist actigraphy; FDR correction applied.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7124160785:e3",
+      "claim_id": "openalex:W7124160785:c3",
+      "description": "Cross-sectional moderation models and objective SMU duration tracking across 14 days; no moderation or direct prediction found.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7124160785:e4",
+      "claim_id": "openalex:W7124160785:c4",
+      "description": "Cross-sectional moderation models and objective SMU duration tracking across 14 days; no direct prediction of sleep found.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7124160785:e5",
+      "claim_id": "openalex:W7124160785:c5",
+      "description": "Multilevel daily models with smartphone EMA of affect; these associations did not survive correction for multiple comparisons.",
+      "strength": 0.3
+    },
+    {
+      "id": "openalex:W7124160785:e6",
+      "claim_id": "openalex:W7124160785:c6",
+      "description": "Multilevel daily models with smartphone EMA of affect; these associations did not survive correction for multiple comparisons.",
+      "strength": 0.3
+    },
+    {
+      "id": "openalex:W7124160785:e7",
+      "claim_id": "openalex:W7124160785:c7",
+      "description": "Multilevel daily models of within-person lagged associations; did not survive correction for multiple comparisons.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7124160785:m1",
+      "paper_id": "openalex:W7124160785",
+      "name": "Concurrent objective sleep, social media use, and EMA study",
+      "description": "Fourteen days of wrist actigraphy, smartphone EMA of mood and affect, and objective SMU duration tracking in adolescents, analyzed with cross-sectional moderation and multilevel lagged models.",
+      "datasets": [],
+      "conditions": [
+        "85 adolescents aged 12-18",
+        "school year",
+        "FDR correction applied",
+        "controlling for age and sex"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7124160785:l1",
+      "paper_id": "openalex:W7124160785",
+      "text": "Within-person sleep-affect and sleep-SMU associations did not survive correction for multiple comparisons.",
+      "normalized_category": "multiple-comparison-nonsignificance",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7124160785:l2",
+      "paper_id": "openalex:W7124160785",
+      "text": "Duration-based measures of SMU may incompletely capture adolescents' digital experiences.",
+      "normalized_category": "duration-measure-construct-validity",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7124160785:f1",
+      "paper_id": "openalex:W7124160785",
+      "text": "More granular, context-sensitive indicators of online behavior are needed to understand youth mental health.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.216000Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,177 @@
+{
+  "paper_id": "openalex:W2962771056",
+  "claims": [
+    {
+      "id": "openalex:W2962771056:c1",
+      "paper_id": "openalex:W2962771056",
+      "text": "The paper introduces the study of fairness in multi-armed bandit problems, defining fairness as never favoring a worse applicant over a better one despite the learner's uncertainty over true payoffs.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962771056:c2",
+      "paper_id": "openalex:W2962771056",
+      "text": "A provably fair algorithm for the classic stochastic bandits problem (no contexts) is provided, based on chained confidence intervals.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962771056:c3",
+      "paper_id": "openalex:W2962771056",
+      "text": "The chained-confidence-interval fair algorithm has a cumulative regret bound with a cubic dependence on the number of arms.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962771056:c4",
+      "paper_id": "openalex:W2962771056",
+      "text": "Any fair algorithm must have a cubic dependence on the number of arms in its regret.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962771056:c5",
+      "paper_id": "openalex:W2962771056",
+      "text": "Combined with regret bounds for standard non-fair algorithms such as UCB, the results prove a strong separation between fair and unfair learning in the classic stochastic bandit setting.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962771056:c6",
+      "paper_id": "openalex:W2962771056",
+      "text": "The fair versus unfair separation extends to the general contextual bandit case.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962771056:c7",
+      "paper_id": "openalex:W2962771056",
+      "text": "There is a tight connection between fairness and the KWIK (Knows What It Knows) learning model in the general contextual case.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962771056:c8",
+      "paper_id": "openalex:W2962771056",
+      "text": "A KWIK learning algorithm for a class of functions can be transformed into a provably fair contextual bandit algorithm.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962771056:c9",
+      "paper_id": "openalex:W2962771056",
+      "text": "Any fair contextual bandit algorithm can be transformed into a KWIK learning algorithm.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962771056:c10",
+      "paper_id": "openalex:W2962771056",
+      "text": "A provably fair algorithm is provided for the linear contextual bandit problem with polynomial dependence on the dimension.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2962771056:c11",
+      "paper_id": "openalex:W2962771056",
+      "text": "For a different class of functions, there is a worst-case exponential gap in regret between fair and non-fair learning algorithms.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2962771056:e1",
+      "claim_id": "openalex:W2962771056:c1",
+      "description": "We introduce the study of fairness in multi-armed bandit problems. Our fairness definition can be interpreted as demanding that given a pool of applicants ... a worse applicant is never favored over a better one.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2962771056:e2",
+      "claim_id": "openalex:W2962771056:c2",
+      "description": "In the important special case of the classic stochastic bandits problem (i.e., in which there are no contexts), we provide a provably fair algorithm based on chained confidence intervals.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2962771056:e3",
+      "claim_id": "openalex:W2962771056:c3",
+      "description": "provide a cumulative regret bound with a cubic dependence on the number of arms.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2962771056:e4",
+      "claim_id": "openalex:W2962771056:c4",
+      "description": "We further show that any fair algorithm must have such a dependence.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2962771056:e5",
+      "claim_id": "openalex:W2962771056:c5",
+      "description": "When combined with regret bounds for standard non-fair algorithms such as UCB, this proves a strong separation between fair and unfair learning, which extends to the general contextual case.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2962771056:e6",
+      "claim_id": "openalex:W2962771056:c6",
+      "description": "this proves a strong separation between fair and unfair learning, which extends to the general contextual case.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2962771056:e7",
+      "claim_id": "openalex:W2962771056:c7",
+      "description": "In the general contextual case, we prove a tight connection between fairness and the KWIK (Knows What It Knows) learning model.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2962771056:e8",
+      "claim_id": "openalex:W2962771056:c8",
+      "description": "a KWIK algorithm for a class of functions can be transformed into a provably fair contextual bandit algorithm.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2962771056:e9",
+      "claim_id": "openalex:W2962771056:c9",
+      "description": "conversely any fair contextual bandit algorithm can be transformed into a KWIK learning algorithm.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2962771056:e10",
+      "claim_id": "openalex:W2962771056:c10",
+      "description": "This tight connection allows us to provide a provably fair algorithm for the linear contextual bandit problem with a polynomial dependence on the dimension.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2962771056:e11",
+      "claim_id": "openalex:W2962771056:c11",
+      "description": "to show (for a different class of functions) a worst-case exponential gap in regret between fair and non-fair learning algorithms.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2962771056:m1",
+      "paper_id": "openalex:W2962771056",
+      "name": "Fair algorithm based on chained confidence intervals",
+      "description": "A provably fair multi-armed bandit algorithm that uses chained confidence intervals to ensure worse arms are never favored over better arms under uncertainty.",
+      "datasets": [],
+      "conditions": [
+        "classic stochastic bandits (no contexts)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.668452Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,148 @@
+{
+  "paper_id": "openalex:W2167632576",
+  "claims": [
+    {
+      "id": "openalex:W2167632576:c1",
+      "paper_id": "openalex:W2167632576",
+      "text": "Alcohol consumption did not influence estimated insulin sensitivity overall (SMD 0.08 [-0.09 to 0.24]) compared with control.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2167632576:c2",
+      "paper_id": "openalex:W2167632576",
+      "text": "Alcohol consumption did not influence fasting glucose (SMD 0.07 [-0.11 to 0.24]) compared with control.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2167632576:c3",
+      "paper_id": "openalex:W2167632576",
+      "text": "Alcohol consumption reduced HbA1c (SMD -0.62 [-1.01 to -0.23]) compared with control.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2167632576:c4",
+      "paper_id": "openalex:W2167632576:c4",
+      "text": "Alcohol consumption reduced fasting insulin concentrations (SMD -0.19 [-0.35 to -0.02]) compared with control.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2167632576:c5",
+      "paper_id": "openalex:W2167632576",
+      "text": "Among women, alcohol consumption reduced fasting insulin (SMD -0.23 [-0.41 to -0.04]).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2167632576:c6",
+      "paper_id": "openalex:W2167632576",
+      "text": "Among women, alcohol consumption tended to improve insulin sensitivity (SMD 0.16 [-0.04 to 0.37]).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2167632576:c7",
+      "paper_id": "openalex:W2167632576",
+      "text": "Results were similar after excluding studies with high alcohol dosages (>40 g/day).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2167632576:c8",
+      "paper_id": "openalex:W2167632576",
+      "text": "Among men, alcohol consumption did not improve insulin sensitivity.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2167632576:e1",
+      "claim_id": "openalex:W2167632576:c1",
+      "description": "Alcohol consumption did not influence estimated insulin sensitivity (SMD 0.08 [-0.09 to 0.24]).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2167632576:e2",
+      "claim_id": "openalex:W2167632576:c2",
+      "description": "Alcohol consumption did not influence ... fasting glucose (SMD 0.07 [-0.11 to 0.24]).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2167632576:e3",
+      "claim_id": "openalex:W2167632576:c3",
+      "description": "...but reduced HbA1c (SMD -0.62 [-1.01 to -0.23]) compared with the control condition.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2167632576:e4",
+      "claim_id": "openalex:W2167632576:c4",
+      "description": "...and fasting insulin concentrations (SMD -0.19 [-0.35 to -0.02]) compared with the control condition.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2167632576:e5",
+      "claim_id": "openalex:W2167632576:c5",
+      "description": "Alcohol consumption among women reduced fasting insulin (SMD -0.23 [-0.41 to -0.04]).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2167632576:e6",
+      "claim_id": "openalex:W2167632576:c6",
+      "description": "Alcohol consumption among women ... tended to improve insulin sensitivity (SMD 0.16 [-0.04 to 0.37]).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2167632576:e7",
+      "claim_id": "openalex:W2167632576:c7",
+      "description": "Results were similar after excluding studies with high alcohol dosages (>40 g/day) and were not influenced by dosage and duration of the intervention.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2167632576:e8",
+      "claim_id": "openalex:W2167632576:c8",
+      "description": "Alcohol consumption among women ... tended to improve insulin sensitivity ... but not among men.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2167632576:m1",
+      "paper_id": "openalex:W2167632576",
+      "name": "Systematic review and meta-analysis of intervention studies",
+      "description": "PubMed and Embase searched up to August 2014 for intervention studies of at least 2 weeks on alcohol consumption and insulin sensitivity or glycemic markers, pooled as standardized mean differences.",
+      "datasets": [
+        "PubMed",
+        "Embase"
+      ],
+      "conditions": [
+        "Intervention duration of at least 2 weeks",
+        "Biological markers of insulin sensitivity or glycemic status",
+        "Comparison against control condition"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2167632576:l1",
+      "paper_id": "openalex:W2167632576",
+      "text": "The included studies had small sample sizes and were of short duration.",
+      "normalized_category": "small-sample-short-duration",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.246757Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

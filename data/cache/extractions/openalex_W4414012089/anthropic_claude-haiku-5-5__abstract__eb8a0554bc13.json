@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W4414012089",
+  "claims": [
+    {
+      "id": "openalex:W4414012089:c1",
+      "paper_id": "openalex:W4414012089",
+      "text": "Providing an additional evaluative translation of the option's energy and water consumption increases pro-environmental choices in a value-based decision making task.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414012089:c2",
+      "paper_id": "openalex:W4414012089",
+      "text": "The behaviorally consistent effect of attribute translations on choice is driven by distinct cognitive mechanisms.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414012089:c3",
+      "paper_id": "openalex:W4414012089",
+      "text": "In Study 1, behavior change from attribute translations is accompanied by attribute reweighting.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414012089:c4",
+      "paper_id": "openalex:W4414012089",
+      "text": "In Study 1, behavior change from attribute translations is accompanied by reduced attentional bias.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414012089:c5",
+      "paper_id": "openalex:W4414012089",
+      "text": "In Study 2, attribute weights remain unchanged under attribute translations.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414012089:c6",
+      "paper_id": "openalex:W4414012089",
+      "text": "In Study 2, the effect of attribute translations on choice is driven by increased dwell time on consumption-related information.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414012089:c7",
+      "paper_id": "openalex:W4414012089",
+      "text": "In Study 2, the effect of attribute translations on choice is driven by a generally strong attribute-level attentional bias.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4414012089:e1",
+      "claim_id": "openalex:W4414012089:c1",
+      "description": "Across studies, providing an additional evaluative translation of the option's energy and water consumption increases pro-environmental choices in a value-based decision making task (pre-existing dataset N = 701 and preregistered experiment N = 638).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4414012089:e2",
+      "claim_id": "openalex:W4414012089:c2",
+      "description": "Computational modeling reveals that the behaviorally consistent effect is driven by distinct cognitive mechanisms, using the multi-attribute attentional drift diffusion model (maaDDM).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4414012089:e3",
+      "claim_id": "openalex:W4414012089:c3",
+      "description": "In Study 1, behavior change is accompanied by attribute reweighting and reduced attentional bias.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4414012089:e4",
+      "claim_id": "openalex:W4414012089:c4",
+      "description": "In Study 1, behavior change is accompanied by attribute reweighting and reduced attentional bias.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4414012089:e5",
+      "claim_id": "openalex:W4414012089:c5",
+      "description": "In Study 2, attribute weights remain unchanged. Instead, the effect on choice is driven by increased dwell time and a generally strong attribute-level attentional bias.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4414012089:e6",
+      "claim_id": "openalex:W4414012089:c6",
+      "description": "In Study 2, the effect on choice is driven by increased dwell time on consumption-related information.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4414012089:e7",
+      "claim_id": "openalex:W4414012089:c7",
+      "description": "In Study 2, the effect on choice is driven by a generally strong attribute-level attentional bias.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4414012089:m1",
+      "paper_id": "openalex:W4414012089",
+      "name": "Multi-attribute attentional drift diffusion model (maaDDM)",
+      "description": "Computational model jointly capturing information acquisition and evidence accumulation to explain choice under attribute translations.",
+      "datasets": [
+        "Pre-existing dataset (N = 701)",
+        "Preregistered experiment (N = 638)"
+      ],
+      "conditions": [
+        "Attribute translation of energy and water consumption",
+        "Value-based decision making task with pro-environmental choice"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.552891Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

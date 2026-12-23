@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W4361275614",
+  "claims": [
+    {
+      "id": "openalex:W4361275614:c1",
+      "paper_id": "openalex:W4361275614",
+      "text": "Employee sentiment around remote work as part of hybrid work is more favourable in non-sales fields.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4361275614:c2",
+      "paper_id": "openalex:W4361275614",
+      "text": "Employee sentiment around remote work as part of hybrid work is more favourable among employees who actually work remotely more often.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4361275614:c3",
+      "paper_id": "openalex:W4361275614",
+      "text": "Psychological safety moderates the relationship between employee sentiment around remote work and work performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4361275614:c4",
+      "paper_id": "openalex:W4361275614",
+      "text": "The positive relationship between employee sentiment around remote work and work performance is stronger when psychological safety is high.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4361275614:e1",
+      "claim_id": "openalex:W4361275614:c1",
+      "description": "Hypotheses confirmed using non-parametric Kruskal-Wallis tests in a sample of 857 participants from a large insurance company.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4361275614:e2",
+      "claim_id": "openalex:W4361275614:c2",
+      "description": "Hypotheses confirmed using non-parametric Kruskal-Wallis tests in a sample of 857 participants from a large insurance company.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4361275614:e3",
+      "claim_id": "openalex:W4361275614:c3",
+      "description": "Authors report that psychological safety moderates the relationship between remote work sentiment and work performance.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4361275614:e4",
+      "claim_id": "openalex:W4361275614:c4",
+      "description": "Authors observed the positive relationship between remote work sentiment and work performance is stronger when psychological safety is high.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4361275614:m1",
+      "paper_id": "openalex:W4361275614",
+      "name": "Cross-sectional quantitative questionnaire study",
+      "description": "Cross-sectional quantitative design using a questionnaire with three scales (Worktango remote work sentiment survey, Worktango psychological health and safety survey, Goodman and Svyantek performance scale) analyzed with non-parametric Kruskal-Wallis tests.",
+      "datasets": [
+        "Questionnaire responses from 857 managers and non-managers at a large insurance company"
+      ],
+      "conditions": [
+        "Hybrid work arrangements",
+        "Post-pandemic period"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.460574Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -60,10 +60,11 @@ for (const r of read(path.join(DATA, "questions", "index.json")).items) {
        [plain(r.title), `Record ${r.qid}`, "History", "The papers"]);
 }
 
-// every question record has its own share image, and its page points to it
+// every question record (except flags not reviewed yet) has its own share image, and its page points to it
 const ogq = fs.existsSync(path.join(FE, "public", "og", "q", "manifest.json"))
   ? read(path.join(FE, "public", "og", "q", "manifest.json")) : {};
 for (const r of read(path.join(DATA, "questions", "index.json")).items) {
+  if (r.kind === "disagreement" && r.verdict === "unaudited") continue;   // not reviewed yet: its library's image
   if (!ogq[r.qid] || !fs.existsSync(path.join(FE, "public", "og", "q", `${r.qid}.jpg`)))
     errors.push(`share image: none for ${r.qid} (python tools/og/make_record_images.py)`);
   const f = path.join(OUT, "q", r.qid, "index.html");

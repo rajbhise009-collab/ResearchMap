@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2092255081",
+  "claims": [
+    {
+      "id": "openalex:W2092255081:c1",
+      "paper_id": "openalex:W2092255081",
+      "text": "Minority students (female students in a group with two men) performed worse on a math test than same-gender students in both public and private environments.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092255081:c2",
+      "paper_id": "openalex:W2092255081",
+      "text": "Stereotypes can threaten student performance in private settings, not only under public evaluation.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2092255081:c3",
+      "paper_id": "openalex:W2092255081",
+      "text": "The results support the concept of threatening intellectual environments.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2092255081:e1",
+      "claim_id": "openalex:W2092255081:c1",
+      "description": "Results revealed that minority students performed worse than same-gender students in both public and private environments.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2092255081:e2",
+      "claim_id": "openalex:W2092255081:c2",
+      "description": "The current study examined whether stereotypes can also threaten in private settings; minority students performed worse than same-gender students in private environments.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2092255081:e3",
+      "claim_id": "openalex:W2092255081:c3",
+      "description": "This finding supports the concept of threatening intellectual environments and shows how far reaching the effects of stereotypes can be.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2092255081:m1",
+      "paper_id": "openalex:W2092255081",
+      "name": "Three-person group math test with public vs. private performance manipulation",
+      "description": "Female students completed a math test in 3-person groups with either two women (same gender) or two men (minority), under public or private performance broadcast conditions.",
+      "datasets": [],
+      "conditions": [
+        "same-gender group",
+        "minority (male) group",
+        "public evaluation",
+        "private evaluation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.506354Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

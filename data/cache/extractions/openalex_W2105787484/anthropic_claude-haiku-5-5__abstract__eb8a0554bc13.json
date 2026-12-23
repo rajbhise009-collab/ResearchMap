@@ -1,0 +1,154 @@
+{
+  "paper_id": "openalex:W2105787484",
+  "claims": [
+    {
+      "id": "openalex:W2105787484:c1",
+      "paper_id": "openalex:W2105787484",
+      "text": "Long-term light alcohol intake (<=20 g per day), compared with no alcohol, is inversely associated with cerebrovascular mortality (HR 0.43, 95% CI 0.26 to 0.70).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105787484:c2",
+      "paper_id": "openalex:W2105787484",
+      "text": "Long-term light alcohol intake (<=20 g per day), compared with no alcohol, is inversely associated with total cardiovascular mortality (HR 0.70, 95% CI 0.55 to 0.89).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105787484:c3",
+      "paper_id": "openalex:W2105787484",
+      "text": "Long-term light alcohol intake (<=20 g per day), compared with no alcohol, is inversely associated with all-cause mortality (HR 0.75, 95% CI 0.63 to 0.91).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105787484:c4",
+      "paper_id": "openalex:W2105787484:c4",
+      "text": "Independent of total alcohol intake, long-term wine consumption of less than half a glass per day on average is inversely associated with coronary heart disease (HR 0.61, 95% CI 0.41 to 0.89).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105787484:c5",
+      "paper_id": "openalex:W2105787484",
+      "text": "Independent of total alcohol intake, long-term wine consumption of less than half a glass per day on average is inversely associated with total cardiovascular mortality (HR 0.68, 95% CI 0.53 to 0.86).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105787484:c6",
+      "paper_id": "openalex:W2105787484",
+      "text": "Independent of total alcohol intake, long-term wine consumption of less than half a glass per day on average is inversely associated with all-cause mortality (HR 0.73, 95% CI 0.62 to 0.87).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105787484:c7",
+      "paper_id": "openalex:W2105787484",
+      "text": "The associations between alcohol intake and mortality could not be explained by differences in socioeconomic status.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2105787484:c8",
+      "paper_id": "openalex:W2105787484",
+      "text": "Life expectancy at age 50 was about 5 years longer in men who consumed wine compared with those who did not use alcoholic beverages.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2105787484:e1",
+      "claim_id": "openalex:W2105787484:c1",
+      "description": "Long-term light alcohol intake, that is < or =20 g per day, compared with no alcohol, was strongly and inversely associated with cerebrovascular (HR 0.43, 95% CI 0.26 to 0.70).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2105787484:e2",
+      "claim_id": "openalex:W2105787484:c2",
+      "description": "...total cardiovascular (HR 0.70, 95% CI 0.55 to 0.89)...",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2105787484:e3",
+      "claim_id": "openalex:W2105787484:c3",
+      "description": "...and all-cause mortality (HR 0.75, 95% CI 0.63 to 0.91).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2105787484:e4",
+      "claim_id": "openalex:W2105787484:c4",
+      "description": "Independent of total alcohol intake, long-term wine consumption of, on average, less than half a glass per day was strongly and inversely associated with coronary heart disease (HR 0.61, 95% CI 0.41 to 0.89).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2105787484:e5",
+      "claim_id": "openalex:W2105787484:c5",
+      "description": "...total cardiovascular (HR 0.68, 95% CI 0.53 to 0.86)...",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2105787484:e6",
+      "claim_id": "openalex:W2105787484:c6",
+      "description": "...and all-cause mortality (HR 0.73, 95% CI 0.62 to 0.87).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2105787484:e7",
+      "claim_id": "openalex:W2105787484:c7",
+      "description": "These results could not be explained by differences in socioeconomic status.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2105787484:e8",
+      "claim_id": "openalex:W2105787484:c8",
+      "description": "Life expectancy was about 5 years longer in men who consumed wine compared with those who did not use alcoholic beverages.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2105787484:m1",
+      "paper_id": "openalex:W2105787484",
+      "name": "Time-dependent Cox regression with survival-curve life expectancy estimation",
+      "description": "Hazard ratios for total alcohol and wine, beer and spirits were obtained from time-dependent Cox models in the Zutphen Study cohort, and life expectancy at age 50 was calculated from areas under survival curves.",
+      "datasets": [
+        "Zutphen Study cohort of 1373 men born 1900-1920, examined 1960-2000"
+      ],
+      "conditions": [
+        "Long-term alcohol intake exposure",
+        "Cardiovascular and all-cause mortality outcomes",
+        "Life expectancy at age 50"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2105787484:l1",
+      "paper_id": "openalex:W2105787484",
+      "text": "More studies are needed to verify the life expectancy result associated with light wine consumption.",
+      "normalized_category": "needs-independent-replication",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2105787484:f1",
+      "paper_id": "openalex:W2105787484",
+      "text": "More studies are needed to verify the association of light wine consumption with 5 years longer life expectancy.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.166862Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W3085536313",
+  "claims": [
+    {
+      "id": "openalex:W3085536313:c1",
+      "paper_id": "openalex:W3085536313",
+      "text": "Adolescents with more social media use report higher SDQ symptom scores at baseline (B = 2.40, 95% CI 2.03-2.77).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3085536313:c2",
+      "paper_id": "openalex:W3085536313",
+      "text": "On a within-person level, no cross-lagged association was found between changes in social media use and subsequent changes in mental ill-health symptoms after 1 year (B = .02, 95% CI -.12 to .16).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3085536313:c3",
+      "paper_id": "openalex:W3085536313",
+      "text": "No cross-lagged association was found in the reverse direction, from changes in mental ill-health symptoms to subsequent changes in social media use (B = .00, 95% CI -.02 to .02).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3085536313:c4",
+      "paper_id": "openalex:W3085536313",
+      "text": "Weak cross-sectional associations were found between changes in social media use and concurrent changes in mental ill-health symptoms (B = .24, 95% CI .00-.48).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3085536313:c5",
+      "paper_id": "openalex:W3085536313",
+      "text": "There is no evidence for a longitudinal association between increased social media use and mental health problems.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3085536313:c6",
+      "paper_id": "openalex:W3085536313",
+      "text": "Social media may be rather an indicator than a risk factor for symptoms of mental ill-health.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3085536313:e1",
+      "claim_id": "openalex:W3085536313:c1",
+      "description": "Adolescents with more social media use also reported higher SDQ scores, B (95% CI) = 2.40 (2.03-2.77).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3085536313:e2",
+      "claim_id": "openalex:W3085536313:c2",
+      "description": "On a within-person level, no cross-lagged associations were found between changes in social media use and subsequent changes in symptoms of mental ill-health after 1 year, B (95% CI) = .02 (-.12 to .16).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3085536313:e3",
+      "claim_id": "openalex:W3085536313:c3",
+      "description": "...or vice versa B (95% CI) = .00 (-.02 to .02).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3085536313:e4",
+      "claim_id": "openalex:W3085536313:c4",
+      "description": "Weak cross-sectional associations were found between changes in social media use and concurrent changes in symptoms of mental ill-health, B (95% CI) = .24 (.00-.48).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3085536313:e5",
+      "claim_id": "openalex:W3085536313:c5",
+      "description": "there is no evidence for a longitudinal association between increased use and mental health problems.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3085536313:e6",
+      "claim_id": "openalex:W3085536313:c6",
+      "description": "This suggests that social media may be rather an indicator than a risk factor for symptoms of mental ill-health.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3085536313:m1",
+      "paper_id": "openalex:W3085536313",
+      "name": "Random-Intercept Cross-Lagged Panel Model (RI-CLPM)",
+      "description": "Longitudinal cross-lagged panel model applied to separate between-person from within-person associations between social media use and mental ill-health symptoms measured by the SDQ.",
+      "datasets": [
+        "KUPOL school-based Swedish longitudinal cohort (3,501 adolescents, grade 8 at baseline, followed 2 years)"
+      ],
+      "conditions": [
+        "Daily social media use as weighted average of self-reported weekday and weekend use",
+        "Mental health measured with Strength and Difficulties Questionnaire (SDQ)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.115491Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,127 @@
+{
+  "paper_id": "openalex:W4310942107",
+  "claims": [
+    {
+      "id": "openalex:W4310942107:c1",
+      "paper_id": "openalex:W4310942107",
+      "text": "Higher cumulative average consumption of ultra-processed foods is associated with increased risk of conventional adenomas (highest vs lowest quintile OR = 1.18, 95% CI 1.11 to 1.26)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4310942107:c2",
+      "paper_id": "openalex:W4310942107",
+      "text": "Higher cumulative average consumption of ultra-processed foods is associated with increased risk of serrated lesions (highest vs lowest quintile OR = 1.20, 95% CI 1.13 to 1.28)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4310942107:c3",
+      "paper_id": "openalex:W4310942107",
+      "text": "Higher cumulative average consumption of ultra-processed foods is associated with increased risk of high-risk polyps (advanced adenomas and serrated lesions ≥10 mm; OR = 1.17, 95% CI 1.07 to 1.28)",
+      "type": "finding",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4310942107:c4",
+      "paper_id": "openalex:W4310942107",
+      "text": "The associations between ultra-processed food consumption and colorectal polyps were slightly attenuated but remained statistically significant after further adjustment for body mass index, Western dietary pattern score, or individual dietary factors (fiber, folate, calcium, and vitamin D)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4310942107:c5",
+      "paper_id": "openalex:W4310942107",
+      "text": "Results remained essentially unchanged after excluding processed meat from total ultra-processed food intake",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4310942107:c6",
+      "paper_id": "openalex:W4310942107",
+      "text": "Higher ultra-processed food consumption is associated with increased risk of colorectal cancer precursors",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4310942107:c7",
+      "paper_id": "openalex:W4310942107",
+      "text": "Ultra-processed foods might be a modifiable target for early prevention of colorectal cancer",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4310942107:e1",
+      "claim_id": "openalex:W4310942107:c1",
+      "description": "RESULTS: Compared with participants in the lowest quintile of UPF consumption, those in the highest quintile had an increased risk of conventional adenomas (OR = 1.18, 95% CI = 1.11 to 1.26).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4310942107:e2",
+      "claim_id": "openalex:W4310942107:c2",
+      "description": "RESULTS: ... and serrated lesions (OR = 1.20, 95% CI = 1.13 to 1.28).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4310942107:e3",
+      "claim_id": "openalex:W4310942107:c3",
+      "description": "Similar results were found for high-risk polyps (ie, advanced adenomas and ≥10 mm serrated lesions; OR = 1.17, 95% CI = 1.07 to 1.28).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4310942107:e4",
+      "claim_id": "openalex:W4310942107:c4",
+      "description": "These associations were slightly attenuated but remained statistically significant after further adjusting for body mass index, Western dietary pattern score, or individual dietary factors (fiber, folate, calcium, and vitamin D).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4310942107:e5",
+      "claim_id": "openalex:W4310942107:c5",
+      "description": "The results remained essentially unchanged after excluding processed meat from total UPF intake.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4310942107:e6",
+      "claim_id": "openalex:W4310942107:c6",
+      "description": "Pooled analysis of 142 052 participants from NHS, NHS II, and HPFS with 11 644 conventional adenomas and 10 478 serrated lesions over 18-20 years of follow-up.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4310942107:e7",
+      "claim_id": "openalex:W4310942107:c7",
+      "description": "CONCLUSIONS: UPFs might be a modifiable target for early prevention of CRC.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4310942107:m1",
+      "paper_id": "openalex:W4310942107",
+      "name": "Multivariable logistic regression for clustered data",
+      "description": "Prospective cohort analysis using multivariable logistic regression accounting for multiple endoscopy records per participant to estimate odds ratios of colorectal polyps by cumulative average UPF consumption.",
+      "datasets": [
+        "Nurses' Health Study",
+        "Nurses' Health Study II",
+        "Health Professionals Follow-up Study"
+      ],
+      "conditions": [
+        "142 052 participants with at least one lower GI endoscopy during follow-up",
+        "18-20 years of follow-up",
+        "quintile comparison of cumulative average UPF intake"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.918713Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

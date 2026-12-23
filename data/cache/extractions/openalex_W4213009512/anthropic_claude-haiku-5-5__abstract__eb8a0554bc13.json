@@ -1,0 +1,62 @@
+{
+  "paper_id": "openalex:W4213009512",
+  "claims": [
+    {
+      "id": "openalex:W4213009512:c1",
+      "paper_id": "openalex:W4213009512",
+      "text": "Defaulting customers into a time-varying electricity pricing program produces a default effect on program participation.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4213009512:c2",
+      "paper_id": "openalex:W4213009512",
+      "text": "Passive consumers who did not opt-out but would not have opted in, comprising more than 70% of the sample, reduce electricity consumption in response to higher prices.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4213009512:c3",
+      "paper_id": "openalex:W4213009512",
+      "text": "Observing follow-on consumption behaviour enables assessment of competing explanations for the default effect.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4213009512:e1",
+      "claim_id": "openalex:W4213009512:c1",
+      "description": "In the large-scale randomized controlled trial, one treatment group was defaulted into the program but allowed to opt-out, and the paper reports dramatic evidence of a default effect on participation.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4213009512:e2",
+      "claim_id": "openalex:W4213009512:c2",
+      "description": "Passive consumers who did not opt-out but would not have opted in, comprising more than 70% of the sample, nonetheless reduce consumption in response to higher prices.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4213009512:m1",
+      "paper_id": "openalex:W4213009512",
+      "name": "Randomized controlled trial of default versus opt-in enrollment in residential time-varying electricity pricing",
+      "description": "A large-scale randomized controlled trial assigns one group to opt-in to time-varying pricing and another to default enrollment with opt-out, and observes participation and subsequent electricity consumption.",
+      "datasets": [
+        "Residential electricity customer data from a time-varying pricing program trial"
+      ],
+      "conditions": [
+        "Randomized assignment to opt-in or default-with-opt-out treatment",
+        "Observation of subsequent electricity consumption under higher prices"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.235113Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

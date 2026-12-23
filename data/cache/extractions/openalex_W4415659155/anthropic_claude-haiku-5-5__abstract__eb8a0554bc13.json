@@ -1,0 +1,123 @@
+{
+  "paper_id": "openalex:W4415659155",
+  "claims": [
+    {
+      "id": "openalex:W4415659155:c1",
+      "paper_id": "openalex:W4415659155",
+      "text": "The nudge decreases the fraction of cardholders who only pay exactly the minimum by 23 percent after six months.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415659155:c2",
+      "paper_id": "openalex:W4415659155",
+      "text": "The nudge does not significantly reduce credit card debt.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415659155:c3",
+      "paper_id": "openalex:W4415659155",
+      "text": "Nudged cardholders often choose autopay amounts that are only slightly higher than the minimum payment.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415659155:c4",
+      "paper_id": "openalex:W4415659155",
+      "text": "The nudge reduces autopay enrollment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415659155:c5",
+      "paper_id": "openalex:W4415659155",
+      "text": "The nudge increases missed payments.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415659155:c6",
+      "paper_id": "openalex:W4415659155",
+      "text": "The nudge reduces manual payments by autopay enrollees.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415659155:c7",
+      "paper_id": "openalex:W4415659155",
+      "text": "Cardholders frequently lacking liquid cash best explains the results.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4415659155:e1",
+      "claim_id": "openalex:W4415659155:c1",
+      "description": "After six months, the nudge decreases the fraction of cardholders who only pay exactly the minimum by 23 percent.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4415659155:e2",
+      "claim_id": "openalex:W4415659155:c2",
+      "description": "However, the nudge does not significantly reduce credit card debt.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4415659155:e3",
+      "claim_id": "openalex:W4415659155:c3",
+      "description": "Nudged cardholders often choose autopay amounts that are only slightly higher than the minimum payment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4415659155:e4",
+      "claim_id": "openalex:W4415659155:c4",
+      "description": "The nudge reduces autopay enrollment, which increases missed payments.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4415659155:e5",
+      "claim_id": "openalex:W4415659155:c5",
+      "description": "The nudge reduces autopay enrollment, which increases missed payments.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4415659155:e6",
+      "claim_id": "openalex:W4415659155:c6",
+      "description": "The nudge reduces manual payments by autopay enrollees.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4415659155:e7",
+      "claim_id": "openalex:W4415659155:c7",
+      "description": "Cardholders frequently lacking liquid cash best explains our results.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4415659155:m1",
+      "paper_id": "openalex:W4415659155",
+      "name": "Field experiment with shrouded autopay nudge on credit cards",
+      "description": "A field experiment in which the autopay enrollment option for cardholders to pay exactly the minimum payment each month is shrouded.",
+      "datasets": [
+        "Credit card cardholder accounts in a field experiment"
+      ],
+      "conditions": [
+        "Six-month follow-up after nudge"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.268774Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

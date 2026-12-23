@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W1999098726",
+  "claims": [
+    {
+      "id": "openalex:W1999098726:c1",
+      "paper_id": "openalex:W1999098726",
+      "text": "A default menu presenting only appealing or unappealing meat-free meal options increased the probability that participants chose a meat-free meal option compared with conventional menu configurations.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1999098726:c2",
+      "paper_id": "openalex:W1999098726",
+      "text": "The probability of choosing a meat-free meal option was higher when appealing default meal options were provided than when unappealing defaults were provided.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1999098726:c3",
+      "paper_id": "openalex:W1999098726",
+      "text": "Provision of information on the menus did not contribute to the logistic model of meal choice.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1999098726:c4",
+      "paper_id": "openalex:W1999098726",
+      "text": "Proenvironmental value orientation and worldview of participants did not contribute to the logistic model of meal choice.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1999098726:c5",
+      "paper_id": "openalex:W1999098726",
+      "text": "Default-based interventions can be important tools in motivating proenvironmental behavior.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1999098726:e1",
+      "claim_id": "openalex:W1999098726:c1",
+      "description": "An experiment in campus dining halls compared a default menu of only appealing or unappealing meat-free options with more conventional menu configurations; the default increased the probability of choosing a meat-free meal.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1999098726:e2",
+      "claim_id": "openalex:W1999098726:c2",
+      "description": "The abstract reports that the probability of meat-free choice increased when appealing default meal options were provided.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1999098726:e3",
+      "claim_id": "openalex:W1999098726:c3",
+      "description": "Neither the provision of information on the menus nor the proenvironmental value orientation and worldview contributed to the logistic model.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1999098726:e4",
+      "claim_id": "openalex:W1999098726:c4",
+      "description": "Neither the provision of information on the menus nor the proenvironmental value orientation and worldview contributed to the logistic model.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1999098726:e5",
+      "claim_id": "openalex:W1999098726:c5",
+      "description": "The authors conclude that default-based interventions can be important tools in motivating proenvironmental behavior and complement information and education efforts over the long term.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1999098726:m1",
+      "paper_id": "openalex:W1999098726",
+      "name": "Default menu nudge experiment in campus dining halls",
+      "description": "An experiment comparing default menus of appealing or unappealing meat-free options with conventional menu configurations, analyzed with a logistic model of meal choice.",
+      "datasets": [
+        "Campus dining hall meal choices"
+      ],
+      "conditions": [
+        "Default menu with appealing meat-free options",
+        "Default menu with unappealing meat-free options",
+        "Conventional menu configurations"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T14:08:17.843296Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

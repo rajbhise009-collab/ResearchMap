@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W1992046038",
+  "claims": [
+    {
+      "id": "openalex:W1992046038:c1",
+      "paper_id": "openalex:W1992046038",
+      "text": "Light-to-moderate drinking (1.5 to 29.9 g per day) was associated with a decreased risk of death from cardiovascular disease.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1992046038:c2",
+      "paper_id": "openalex:W1992046038",
+      "text": "Relative risk of death for women consuming 1.5 to 4.9 g of alcohol per day compared with nondrinkers was 0.83 (95% CI 0.74 to 0.93).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1992046038:c3",
+      "paper_id": "openalex:W1992046038",
+      "text": "Relative risk of death for women consuming 5.0 to 29.9 g of alcohol per day compared with nondrinkers was 0.88 (95% CI 0.80 to 0.98).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1992046038:c4",
+      "paper_id": "openalex:W1992046038",
+      "text": "Relative risk of death for women consuming 30 g or more of alcohol per day compared with nondrinkers was 1.19 (95% CI 1.02 to 1.38).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1992046038:c5",
+      "paper_id": "openalex:W1992046038",
+      "text": "Heavier drinking was associated with an increased risk of death from other causes, particularly breast cancer and cirrhosis.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1992046038:c6",
+      "paper_id": "openalex:W1992046038",
+      "text": "The benefit associated with light-to-moderate drinking was most apparent among women with risk factors for coronary heart disease and those 50 years of age or older.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1992046038:c7",
+      "paper_id": "openalex:W1992046038",
+      "text": "Among women, light-to-moderate alcohol consumption is associated with a reduced mortality rate.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1992046038:e1",
+      "claim_id": "openalex:W1992046038:c1",
+      "description": "Light-to-moderate drinking (1.5 to 29.9 g per day) was associated with a decreased risk of death from cardiovascular disease.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1992046038:e2",
+      "claim_id": "openalex:W1992046038:c2",
+      "description": "RRs 0.83 (95 percent CI, 0.74 to 0.93) for women who consumed 1.5 to 4.9 g of alcohol per day.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1992046038:e3",
+      "claim_id": "openalex:W1992046038:c3",
+      "description": "RRs 0.88 (95 percent CI, 0.80 to 0.98) for those who consumed 5.0 to 29.9 g per day.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1992046038:e4",
+      "claim_id": "openalex:W1992046038:c4",
+      "description": "RRs 1.19 (95 percent CI, 1.02 to 1.38) for those who consumed 30 g or more per day, after adjustment for other predictors of mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1992046038:e5",
+      "claim_id": "openalex:W1992046038:c5",
+      "description": "Heavier drinking was associated with an increased risk of death from other causes, particularly breast cancer and cirrhosis.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W1992046038:e6",
+      "claim_id": "openalex:W1992046038:c6",
+      "description": "The benefit associated with light-to-moderate drinking was most apparent among women with risk factors for coronary heart disease and those 50 years of age or older.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1992046038:e7",
+      "claim_id": "openalex:W1992046038:c7",
+      "description": "CONCLUSIONS: Among women, light-to-moderate alcohol consumption is associated with a reduced mortality rate, but this apparent survival benefit appears largely confined to women at greater risk for coronary heart disease.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1992046038:m1",
+      "paper_id": "openalex:W1992046038",
+      "name": "Prospective cohort study of alcohol consumption and mortality among women",
+      "description": "Prospective study of 85,709 women aged 34 to 59 without prior myocardial infarction, angina, stroke, or cancer, using a 1980 dietary questionnaire and 12-year follow-up with 2658 documented deaths.",
+      "datasets": [],
+      "conditions": [
+        "Women aged 34 to 59",
+        "No history of myocardial infarction, angina, stroke, or cancer at baseline",
+        "12-year follow-up period",
+        "Adjustment for other predictors of mortality"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.081740Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

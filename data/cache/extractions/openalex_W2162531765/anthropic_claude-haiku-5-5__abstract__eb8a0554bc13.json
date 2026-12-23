@@ -1,0 +1,151 @@
+{
+  "paper_id": "openalex:W2162531765",
+  "claims": [
+    {
+      "id": "openalex:W2162531765:c1",
+      "paper_id": "openalex:W2162531765",
+      "text": "HDL cholesterol concentrations increased 18% with alcohol compared with control.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162531765:c2",
+      "paper_id": "openalex:W2162531765",
+      "text": "apoA-I concentrations increased by 10% with alcohol due to higher apoA-I transport rate.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162531765:c3",
+      "paper_id": "openalex:W2162531765",
+      "text": "apoA-II concentrations increased by 17% with alcohol due to higher apoA-II transport rate.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162531765:c4",
+      "paper_id": "openalex:W2162531765",
+      "text": "The fractional catabolic rate of both apoA-I and apoA-II did not change with alcohol consumption.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162531765:c5",
+      "paper_id": "openalex:W2162531765",
+      "text": "The amount of alcohol consumed correlated with the degree of increase in HDL-C (Pearson r=0.66, P=0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162531765:c6",
+      "paper_id": "openalex:W2162531765",
+      "text": "The amount of alcohol consumed correlated with the increase in apoA-I transport rate (r=0.57, P=0.03).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162531765:c7",
+      "paper_id": "openalex:W2162531765",
+      "text": "The increase in HDL-C correlated with the increase in apoA-I transport rate (r=0.61, P=0.02).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162531765:c8",
+      "paper_id": "openalex:W2162531765",
+      "text": "Alcohol intake increases HDL-C in a dose-dependent fashion.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162531765:c9",
+      "paper_id": "openalex:W2162531765",
+      "text": "The HDL-C increase with alcohol is associated with and possibly caused by an increase in transport rate of apoA-I and apoA-II.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2162531765:e1",
+      "claim_id": "openalex:W2162531765:c1",
+      "description": "HDL-C concentrations increased 18% with alcohol compared with the control (Wilcoxon matched-pairs test, P=0.002).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2162531765:e2",
+      "claim_id": "openalex:W2162531765:c2",
+      "description": "The apoA-I concentrations increased by 10% (P=0.048) due to higher apoA-I TRs.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2162531765:e3",
+      "claim_id": "openalex:W2162531765:c3",
+      "description": "apoA-II concentrations increased by 17% (P=0.005) due to higher apoA-II TRs.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2162531765:e4",
+      "claim_id": "openalex:W2162531765:c4",
+      "description": "The FCR of both apoA-I and -II did not change.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2162531765:e5",
+      "claim_id": "openalex:W2162531765:c5",
+      "description": "The amount of alcohol consumed correlated with the degree of increase in HDL-C (Pearson's r=0.66, P=0.01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2162531765:e6",
+      "claim_id": "openalex:W2162531765:c6",
+      "description": "The amount of alcohol consumed correlated with apoA-I TR (r=0.57, P=0.03).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2162531765:e7",
+      "claim_id": "openalex:W2162531765:c7",
+      "description": "The increase in HDL-C correlated with the increase in apoA-I TR (r=0.61, P=0.02).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2162531765:e8",
+      "claim_id": "openalex:W2162531765:c8",
+      "description": "Alcohol intake increases HDL-C in a dose-dependent fashion.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2162531765:e9",
+      "claim_id": "openalex:W2162531765:c9",
+      "description": "CONCLUSIONS: associated with and possibly caused by an increase in the TR of HDL apolipoproteins apoA-I and -II.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2162531765:m1",
+      "paper_id": "openalex:W2162531765",
+      "name": "Paired in vivo radiolabeled apoA-I and apoA-II turnover study with and without alcohol",
+      "description": "Fractional catabolic rate and transport rate of radiolabeled apoA-I and apoA-II were measured in paired control and alcohol periods within a 4-week Western-type metabolic diet.",
+      "datasets": [],
+      "conditions": [
+        "14 subjects",
+        "Western-type metabolic diet with isocaloric carbohydrate exchange",
+        "Vodka at 0.20 to 0.81 g/kg/day (mean 0.45 +/- 0.19)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.240118Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

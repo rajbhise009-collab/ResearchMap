@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W4387389835",
+  "claims": [
+    {
+      "id": "openalex:W4387389835:c1",
+      "paper_id": "openalex:W4387389835",
+      "text": "Evaluated 2D and 3D medical imaging models across five architectures on three common eye diseases reveals significant biases across race, gender, and ethnicity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387389835:c2",
+      "paper_id": "openalex:W4387389835",
+      "text": "The proposed fair identity scaling (FIS) method improves overall model performance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387389835:c3",
+      "paper_id": "openalex:W4387389835",
+      "text": "The proposed fair identity scaling (FIS) method improves fairness across protected attributes.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387389835:c4",
+      "paper_id": "openalex:W4387389835",
+      "text": "The authors release Harvard-FairVision, a medical fairness dataset with 30,000 subjects.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387389835:c5",
+      "paper_id": "openalex:W4387389835",
+      "text": "Harvard-FairVision features both 2D and 3D imaging data and six demographic identity attributes.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387389835:c6",
+      "paper_id": "openalex:W4387389835",
+      "text": "Harvard-FairVision provides labels for three major eye disorders.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4387389835:e1",
+      "claim_id": "openalex:W4387389835:c1",
+      "description": "Abstract: the study evaluates fairness across five architectures on three common eye diseases, revealing significant biases across race, gender, and ethnicity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4387389835:e2",
+      "claim_id": "openalex:W4387389835:c2",
+      "description": "Abstract: FIS is proposed as a method that improves both overall performance and fairness.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4387389835:e3",
+      "claim_id": "openalex:W4387389835:c3",
+      "description": "Abstract: FIS is proposed as a method that improves both overall performance and fairness.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4387389835:e4",
+      "claim_id": "openalex:W4387389835:c4",
+      "description": "Abstract: the authors release Harvard-FairVision, a large-scale medical fairness dataset with 30,000 subjects.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4387389835:e5",
+      "claim_id": "openalex:W4387389835:c5",
+      "description": "Abstract: Harvard-FairVision features both 2D and 3D imaging data and six demographic identity attributes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4387389835:e6",
+      "claim_id": "openalex:W4387389835:c6",
+      "description": "Abstract: Harvard-FairVision provides labels for three major eye disorders affecting about 380 million people worldwide.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4387389835:m1",
+      "paper_id": "openalex:W4387389835",
+      "name": "Fair identity scaling (FIS)",
+      "description": "A proposed method intended to improve both overall performance and fairness of medical imaging models.",
+      "datasets": [
+        "Harvard-FairVision"
+      ],
+      "conditions": [
+        "2D and 3D medical imaging models",
+        "five architectures",
+        "three common eye diseases",
+        "race, gender, and ethnicity attributes"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.081624Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

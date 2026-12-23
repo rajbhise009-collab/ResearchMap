@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W4303962244",
+  "claims": [
+    {
+      "id": "openalex:W4303962244:c1",
+      "paper_id": "openalex:W4303962244",
+      "text": "UPF consumption at baseline was 8.19% (SD 6.95%) of total daily dietary intake in grams",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4303962244:c2",
+      "paper_id": "openalex:W4303962244",
+      "text": "Each 10% daily increment in UPF consumption in 1 year was associated with greater FLI (β 1.60 points, 95% CI 1.24;1.96 points)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4303962244:c3",
+      "paper_id": "openalex:W4303962244",
+      "text": "Each 10% daily increment in UPF consumption in 1 year was associated with greater HSI (0.43, 95% CI 0.29;0.57)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4303962244:c4",
+      "paper_id": "openalex:W4303962244",
+      "text": "Associations between UPF consumption and FLI/HSI persisted statistically significant after adjusting for potential dietary confounders and NAFLD risk factors",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4303962244:c5",
+      "paper_id": "openalex:W4303962244",
+      "text": "Higher UPF consumption was associated with higher levels of NAFLD-related biomarkers in older adults with overweight/obesity and MetS",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4303962244:e1",
+      "claim_id": "openalex:W4303962244:c1",
+      "description": "Consumption of UPF at baseline was 8.19% (SD 6.95%) of total daily dietary intake in grams, measured with a validated 143-item FFQ and NOVA classification.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4303962244:e2",
+      "claim_id": "openalex:W4303962244:c2",
+      "description": "In multivariable models, each 10% daily increment in UPF consumption in 1 year was associated with significantly greater FLI (β 1.60 points, 95% CI 1.24;1.96 points), all p<0.001, using mixed-effects linear models with repeated measurements.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4303962244:e3",
+      "claim_id": "openalex:W4303962244:c3",
+      "description": "Each 10% daily increment in UPF consumption in 1 year was associated with HSI (0.43, 95% CI 0.29;0.57), all p<0.001.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4303962244:e4",
+      "claim_id": "openalex:W4303962244:c4",
+      "description": "These associations persisted statistically significant after adjusting for potential dietary confounders and NAFLD risk factors.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4303962244:e5",
+      "claim_id": "openalex:W4303962244:c5",
+      "description": "Conclusions: A higher UPF consumption was associated with higher levels of NAFLD-related biomarkers in older adults with overweight/obesity and MetS.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4303962244:m1",
+      "paper_id": "openalex:W4303962244",
+      "name": "Prospective cohort analysis with mixed-effects linear models",
+      "description": "One-year prospective analysis of UPF consumption changes and non-invasive liver biomarkers (FLI, HSI) in PREDIMED-Plus participants using mixed-effects linear models with repeated measurements.",
+      "datasets": [
+        "PREDIMED-Plus trial cohort (n=5867)"
+      ],
+      "conditions": [
+        "Older adults with overweight/obesity and metabolic syndrome",
+        "UPF intake measured by 143-item semi-quantitative FFQ at baseline, 6, and 12 months",
+        "NOVA classification for degree of food processing"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.912897Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

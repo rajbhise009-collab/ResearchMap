@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W2949200088",
+  "claims": [
+    {
+      "id": "openalex:W2949200088:c1",
+      "paper_id": "openalex:W2949200088",
+      "text": "The paper introduces a flexible mechanism to design fair classifiers by leveraging a measure of decision boundary (un)fairness.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2949200088:c2",
+      "paper_id": "openalex:W2949200088",
+      "text": "The fairness mechanism is instantiated with logistic regression and support vector machines.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2949200088:c3",
+      "paper_id": "openalex:W2949200088",
+      "text": "On real-world data, the mechanism allows fine-grained control on the degree of fairness.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2949200088:c4",
+      "paper_id": "openalex:W2949200088",
+      "text": "Increasing the degree of fairness often comes at a small cost in terms of accuracy.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2949200088:e1",
+      "claim_id": "openalex:W2949200088:c1",
+      "description": "In this paper, we introduce a flexible mechanism to design fair classifiers by leveraging a novel intuitive measure of decision boundary (un)fairness.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2949200088:e2",
+      "claim_id": "openalex:W2949200088:c2",
+      "description": "We instantiate this mechanism with two well-known classifiers, logistic regression and support vector machines.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2949200088:e3",
+      "claim_id": "openalex:W2949200088:c3",
+      "description": "Show on real-world data that our mechanism allows for a fine-grained control on the degree of fairness.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2949200088:e4",
+      "claim_id": "openalex:W2949200088:c4",
+      "description": "often at a small cost in terms of accuracy.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2949200088:m1",
+      "paper_id": "openalex:W2949200088",
+      "name": "Decision boundary fairness constraint mechanism",
+      "description": "A mechanism that constrains classifiers such as logistic regression and support vector machines using a decision boundary unfairness measure to control the degree of fairness.",
+      "datasets": [
+        "real-world data (unspecified in abstract)"
+      ],
+      "conditions": [
+        "applied to logistic regression",
+        "applied to support vector machines"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.070105Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

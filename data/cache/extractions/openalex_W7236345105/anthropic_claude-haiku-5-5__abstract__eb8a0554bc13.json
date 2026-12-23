@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W7236345105",
+  "claims": [
+    {
+      "id": "openalex:W7236345105:c1",
+      "paper_id": "openalex:W7236345105",
+      "text": "Parents' growth mindset is positively associated with students' creative thinking tendencies (β = 0.068, p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7236345105:c2",
+      "paper_id": "openalex:W7236345105",
+      "text": "Parents' growth mindset has a positive unstandardized direct association with students' creative thinking tendencies (B = 0.102, 95% CI [0.064, 0.141]).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7236345105:c3",
+      "paper_id": "openalex:W7236345105",
+      "text": "Parents' growth mindset has a significant indirect association with students' creative thinking tendencies through intrinsic learning motivation (B = 0.037, 95% CI [0.022, 0.055]).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7236345105:c4",
+      "paper_id": "openalex:W7236345105",
+      "text": "Parents' growth mindset has a significant indirect association with students' creative thinking tendencies through positive academic emotions (B = 0.014, 95% CI [0.001, 0.027]).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7236345105:c5",
+      "paper_id": "openalex:W7236345105",
+      "text": "Parents' growth mindset has a significant serial indirect association with students' creative thinking tendencies sequentially through intrinsic learning motivation and positive academic emotions (B = 0.034, 95% CI [0.019, 0.050]).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7236345105:e1",
+      "claim_id": "openalex:W7236345105:c1",
+      "description": "Parents' growth mindset was positively associated with students' creative thinking tendencies (β = 0.068, p < 0.001) in cross-sectional data from 3354 matched student-parent dyads.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7236345105:e2",
+      "claim_id": "openalex:W7236345105:c2",
+      "description": "Bootstrap analyses indicated a positive unstandardized direct association (B = 0.102, 95% CI [0.064, 0.141]).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7236345105:e3",
+      "claim_id": "openalex:W7236345105:c3",
+      "description": "Bootstrap analyses indicated a significant indirect association through intrinsic learning motivation (B = 0.037, 95% CI [0.022, 0.055]).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7236345105:e4",
+      "claim_id": "openalex:W7236345105:c4",
+      "description": "Bootstrap analyses indicated a significant indirect association through positive academic emotions (B = 0.014, 95% CI [0.001, 0.027]).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7236345105:e5",
+      "claim_id": "openalex:W7236345105:c5",
+      "description": "Bootstrap analyses indicated a significant sequential indirect association through intrinsic learning motivation and positive academic emotions (B = 0.034, 95% CI [0.019, 0.050]).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7236345105:m1",
+      "paper_id": "openalex:W7236345105",
+      "name": "Cross-sectional serial mediation analysis with bootstrapping",
+      "description": "Parents reported growth mindset while students reported intrinsic learning motivation, positive academic emotions, and creative thinking tendencies, analyzed via bootstrapped specific and serial indirect effects.",
+      "datasets": [
+        "Matched student-parent dyads (n=3354) across seven provinces in eastern, central, and western China"
+      ],
+      "conditions": [
+        "Cross-sectional data",
+        "Primary and junior secondary school students"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.800189Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

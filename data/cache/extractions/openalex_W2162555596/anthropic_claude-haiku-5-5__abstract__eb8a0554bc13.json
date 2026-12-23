@@ -1,0 +1,100 @@
+{
+  "paper_id": "openalex:W2162555596",
+  "claims": [
+    {
+      "id": "openalex:W2162555596:c1",
+      "paper_id": "openalex:W2162555596",
+      "text": "Higher adherence to a DASH-style diet score is associated with lower risk of coronary heart disease across quintiles (top quintile RR 0.76, 95% CI 0.67-0.85; P<.001 for trend).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162555596:c2",
+      "paper_id": "openalex:W2162555596",
+      "text": "The magnitude of the DASH score's risk difference was similar for nonfatal myocardial infarction and fatal CHD.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162555596:c3",
+      "paper_id": "openalex:W2162555596",
+      "text": "The DASH score is significantly associated with lower risk of stroke (top quintile multivariate RR 0.82; P=.002 for trend).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162555596:c4",
+      "paper_id": "openalex:W2162555596",
+      "text": "The DASH score is significantly associated with lower plasma levels of C-reactive protein (P=.008 for trend) in a cross-sectional subgroup.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162555596:c5",
+      "paper_id": "openalex:W2162555596",
+      "text": "The DASH score is significantly associated with lower plasma levels of interleukin 6 (P=.04 for trend) in a cross-sectional subgroup.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2162555596:e1",
+      "claim_id": "openalex:W2162555596:c1",
+      "description": "After adjustment for age, smoking, and other cardiovascular risk factors, relative risks of CHD across DASH score quintiles were 1.0, 0.99, 0.86, 0.87, and 0.76 (95% CI 0.67-0.85; P<.001 for trend).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2162555596:e2",
+      "claim_id": "openalex:W2162555596:c2",
+      "description": "The magnitude of risk difference was similar for nonfatal myocardial infarction and fatal CHD (2129 nonfatal MI cases and 976 CHD deaths documented).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2162555596:e3",
+      "claim_id": "openalex:W2162555596:c3",
+      "description": "Multivariate relative risks of stroke across DASH score quintiles were 1.0, 0.92, 0.91, 0.89, and 0.82 (P=.002 for trend), with 2317 stroke cases documented.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2162555596:e4",
+      "claim_id": "openalex:W2162555596:c4",
+      "description": "In a subgroup of women with blood samples, DASH score was significantly associated with lower plasma C-reactive protein (P=.008 for trend).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2162555596:e5",
+      "claim_id": "openalex:W2162555596:c5",
+      "description": "In the same blood-sample subgroup, DASH score was significantly associated with lower plasma interleukin 6 (P=.04 for trend).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2162555596:m1",
+      "paper_id": "openalex:W2162555596",
+      "name": "Prospective cohort with DASH-style diet adherence score and Cox proportional hazards model",
+      "description": "Diet was assessed seven times over 24 years using validated food frequency questionnaires, a DASH score from 8 components was computed, and Cox proportional hazard models adjusted for confounders estimated CHD and stroke risk.",
+      "datasets": [
+        "Female nurses cohort (88,517 women aged 34-59 years, free of CVD or diabetes in 1980; follow-up 1980-2004)"
+      ],
+      "conditions": [
+        "Prospective cohort design",
+        "24 years of follow-up (1980-2004)",
+        "Diet assessed 7 times with validated food frequency questionnaires",
+        "Lifestyle and medical information collected biennially by questionnaire",
+        "Outcomes: confirmed nonfatal MI, CHD death, and stroke",
+        "Subgroup cross-sectional analysis of women with blood samples for CRP and IL-6"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.020081Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

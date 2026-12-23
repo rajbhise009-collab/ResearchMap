@@ -44,7 +44,7 @@ OUT_TOKENS = 3800        # measured 2026-12-09 (diet pair papers, batch): 629 an
 class FieldValue(BaseModel):
     value: Any = NOT_REPORTED
     source_sentence: str = NOT_REPORTED
-    status: Literal["reported", "not reported"] = "not reported"
+    status: Literal["reported", "not reported", "not verified"] = "not reported"   # not verified: withheld by the gate
     note: str | None = None             # why a value was not accepted, when it was not
 
 
@@ -78,7 +78,8 @@ def _json(raw: str) -> dict:
     return json.loads(raw)
 
 
-def validate(raw: str, *, paper_id: str, text: str, source: str, model: str) -> StudyDesign:
+def validate(raw: str, *, paper_id: str, text: str, source: str, model: str,
+             designs: tuple = DESIGNS, directions: tuple = DIRECTIONS) -> StudyDesign:
     """Parse the model's answer; code checks every field (allowed values,
     integer sample size, and that the quote really is in the text)."""
     data = _json(raw)
@@ -90,10 +91,11 @@ def validate(raw: str, *, paper_id: str, text: str, source: str, model: str) -> 
             out[f] = FieldValue(value=[] if f == "datasets" else NOT_REPORTED)
             continue
         note = None
-        if f == "design" and str(val).lower() not in DESIGNS:
+        if f == "design" and str(val).lower() not in designs:
             note = f"design {val!r} is not one of the allowed designs"
-        elif f == "result_direction" and str(val).lower() not in DIRECTIONS:
-            note = f"direction {val!r} is not positive, null, negative or mixed"
+        elif f == "result_direction" and str(val).lower() not in directions:
+            note = (f"direction {val!r} is not positive, null, negative or mixed" if directions == DIRECTIONS
+                    else f"direction {val!r} is not one of " + ", ".join(directions))
         elif f == "sample_size" and not (isinstance(val, int) or (isinstance(val, str) and val.isdigit())):
             note = f"sample size {val!r} is not a whole number"
         elif f == "datasets" and not (isinstance(val, list) and all(isinstance(x, str) for x in val)):

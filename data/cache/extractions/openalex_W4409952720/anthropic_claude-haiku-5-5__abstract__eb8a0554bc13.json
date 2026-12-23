@@ -1,0 +1,133 @@
+{
+  "paper_id": "openalex:W4409952720",
+  "claims": [
+    {
+      "id": "openalex:W4409952720:c1",
+      "paper_id": "openalex:W4409952720",
+      "text": "Dietary fiber intake was negatively associated with stroke in the fully adjusted model (OR 0.98, 95% CI 0.97-0.99; P<0.0001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409952720:c2",
+      "paper_id": "openalex:W4409952720",
+      "text": "Highest fiber tertile (T3) versus lowest (T1) was associated with lower stroke odds (OR 0.71, 95% CI 0.57-0.88; P=0.002).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409952720:c3",
+      "paper_id": "openalex:W4409952720",
+      "text": "Spline regression indicated a stable linear negative relationship between dietary fiber intake and stroke risk (nonlinear P=0.566).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409952720:c4",
+      "paper_id": "openalex:W4409952720",
+      "text": "Dietary fiber intake (T3 versus T1) was associated with reduced all-cause mortality among stroke survivors (OR 0.68, 95% CI 0.47-0.97; P=0.04).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409952720:c5",
+      "paper_id": "openalex:W4409952720",
+      "text": "Kaplan-Meier analysis indicated that higher fiber intake improved survival of patients with stroke (P=0.02325).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409952720:c6",
+      "paper_id": "openalex:W4409952720",
+      "text": "Two-sample Mendelian randomization supported a causal relationship between increased dietary fiber intake and reduced risk of small vessel stroke (OR 0.8326, 95% CI 0.7051-0.9833; P=0.0309).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4409952720:e1",
+      "claim_id": "openalex:W4409952720:c1",
+      "description": "Survey-weighted multivariate logistic regression in 1453 NHANES stroke patients (1999-2018), fully adjusted model: OR 0.98 [95% CI 0.97-0.99]; P<0.0001.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4409952720:e2",
+      "claim_id": "openalex:W4409952720:c2",
+      "description": "Tertile comparison T3 versus T1 in the logistic regression: OR 0.71 [95% CI 0.57-0.88]; P=0.002.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4409952720:e3",
+      "claim_id": "openalex:W4409952720:c3",
+      "description": "Multivariate adjusted spline regression model; nonlinear P=0.566.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4409952720:e4",
+      "claim_id": "openalex:W4409952720:c4",
+      "description": "Survey-weighted multivariate Cox regression: T3 versus T1 OR 0.68 [95% CI 0.47-0.97]; P=0.04.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4409952720:e5",
+      "claim_id": "openalex:W4409952720:c5",
+      "description": "Kaplan-Meier survival analysis combined with survey-weighted Cox models; P=0.02325.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4409952720:e6",
+      "claim_id": "openalex:W4409952720:c6",
+      "description": "Two-sample Mendelian randomization using inverse-variance weighted method: OR 0.8326 [95% CI 0.7051-0.9833]; P=0.0309.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4409952720:m1",
+      "paper_id": "openalex:W4409952720",
+      "name": "Survey-weighted multivariate logistic regression with subgroup analysis",
+      "description": "Assesses association of dietary fiber intake with stroke incidence in NHANES participants using survey-weighted logistic regression and subgroup analyses.",
+      "datasets": [
+        "NHANES 1999-2018"
+      ],
+      "conditions": [
+        "Patients with stroke",
+        "Survey-weighted analysis"
+      ]
+    },
+    {
+      "id": "openalex:W4409952720:m2",
+      "paper_id": "openalex:W4409952720",
+      "name": "Kaplan-Meier survival analysis with survey-weighted Cox regression",
+      "description": "Evaluates all-cause mortality among stroke survivors by fiber intake using Kaplan-Meier curves and survey-weighted Cox models.",
+      "datasets": [
+        "NHANES 1999-2018"
+      ],
+      "conditions": [
+        "Stroke survivors",
+        "Survey-weighted analysis"
+      ]
+    },
+    {
+      "id": "openalex:W4409952720:m3",
+      "paper_id": "openalex:W4409952720",
+      "name": "Two-sample Mendelian randomization with inverse-variance weighted method",
+      "description": "Estimates causal effect of dietary fiber intake on stroke, including small vessel stroke, using genetic instruments and the inverse-variance weighted estimator.",
+      "datasets": [],
+      "conditions": [
+        "Reported per STROBE-MR guidelines"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.675374Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W4308723250",
+  "claims": [
+    {
+      "id": "openalex:W4308723250:c1",
+      "paper_id": "openalex:W4308723250",
+      "text": "Participants assigned to a plant-based default were 3.52 (95% CI: 2.44 to 5.09) times more likely to select plant-based meals than those assigned to a meat default.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4308723250:c2",
+      "paper_id": "openalex:W4308723250",
+      "text": "Using modeled meal footprints and RCT results, plant-based default hypothetical events showed a reduction of up to 42.3% in greenhouse gas emissions compared with meat-based default events.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4308723250:c3",
+      "paper_id": "openalex:W4308723250",
+      "text": "Using modeled meal footprints and RCT results, plant-based default hypothetical events showed a reduction of 41.8% in land use compared with meat-based default events.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4308723250:c4",
+      "paper_id": "openalex:W4308723250",
+      "text": "Using modeled meal footprints and RCT results, plant-based default hypothetical events showed a reduction of 38.9% in nitrogen footprint compared with meat-based default events.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4308723250:c5",
+      "paper_id": "openalex:W4308723250",
+      "text": "Using modeled meal footprints and RCT results, plant-based default hypothetical events showed a reduction of 42.7% in phosphorus footprint compared with meat-based default events.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4308723250:c6",
+      "paper_id": "openalex:W4308723250",
+      "text": "Plant-based default menu options can decrease consumption of animal products at catered events while maintaining participant choice.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4308723250:e1",
+      "claim_id": "openalex:W4308723250:c1",
+      "description": "Three parallel-group randomized controlled trials at catered events (n = 280) across two college campuses; the primary outcome was proportion selecting plant-based meals; reported OR 3.52 (95% CI: 2.44 to 5.09).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4308723250:e2",
+      "claim_id": "openalex:W4308723250:c2",
+      "description": "Projection for two hypothetical 100-person events using modeled footprints of four meals and RCT results: GHGE reduction up to 42.3%.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4308723250:e3",
+      "claim_id": "openalex:W4308723250:c3",
+      "description": "Projection for two hypothetical 100-person events: land use reduction of 41.8%.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4308723250:e4",
+      "claim_id": "openalex:W4308723250:c4",
+      "description": "Projection for two hypothetical 100-person events: nitrogen reduction of 38.9%.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4308723250:e5",
+      "claim_id": "openalex:W4308723250:c5",
+      "description": "Projection for two hypothetical 100-person events: phosphorus reduction of 42.7%.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4308723250:e6",
+      "claim_id": "openalex:W4308723250:c6",
+      "description": "Conclusion states plant-based default menu options are effective and can reduce planetary impact while maintaining participant choice, based on the RCT results and modeled projections.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4308723250:m1",
+      "paper_id": "openalex:W4308723250",
+      "name": "Three parallel-group randomized controlled trials of default meal options at catered events",
+      "description": "Participants received an RSVP form presenting either a meat default (control) or plant-based default (intervention) and the proportion selecting plant-based meals was compared.",
+      "datasets": [
+        "Catered events on two college campuses: graduate orientation, sorority dinner, academic conference (n = 280)"
+      ],
+      "conditions": [
+        "Convenience sampling",
+        "Eligibility: age 18 or older and invited to RSVP for an enrolled event",
+        "Balanced random assignment to control (meat default) or intervention (plant-based default)"
+      ]
+    },
+    {
+      "id": "openalex:W4308723250:m2",
+      "paper_id": "openalex:W4308723250",
+      "name": "Footprint modeling of hypothetical catered events",
+      "description": "Modeled GHGE, land use, nitrogen, and phosphorus footprints of four hypothetical meals and combined with RCT results to project impacts of two hypothetical 100-person events.",
+      "datasets": [
+        "Four hypothetical meals (modeled footprints)"
+      ],
+      "conditions": [
+        "Hypothetical 100-person events",
+        "Projections based on RCT selection proportions"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4308723250:l1",
+      "paper_id": "openalex:W4308723250",
+      "text": "Environmental impacts are modeled projections for hypothetical events rather than measured outcomes.",
+      "normalized_category": "modeled-not-measured-impacts",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4308723250:l2",
+      "paper_id": "openalex:W4308723250",
+      "text": "Experimental sites used convenience sampling at three catered events across two college campuses.",
+      "normalized_category": "convenience-sampling",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.539929Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

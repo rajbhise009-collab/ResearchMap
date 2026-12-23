@@ -1,0 +1,132 @@
+{
+  "paper_id": "openalex:W2804186780",
+  "claims": [
+    {
+      "id": "openalex:W2804186780:c1",
+      "paper_id": "openalex:W2804186780",
+      "text": "In a model containing all three risk factor scales, midlife clinical profile at age 50 was the strongest predictor of first cardiometabolic disease among disease-free participants (hazard ratio 3.74; 95% CI 3.14-4.45) for the least versus most favourable profile.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2804186780:c2",
+      "paper_id": "openalex:W2804186780",
+      "text": "Among participants with one cardiometabolic disease, adverse midlife socioeconomic position was associated with progression to cardiometabolic multimorbidity (hazard ratio 1.54; 95% CI 1.10-2.15).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2804186780:c3",
+      "paper_id": "openalex:W2804186780",
+      "text": "Among participants with one cardiometabolic disease, adverse midlife behavioural factors were associated with progression to cardiometabolic multimorbidity (hazard ratio 2.00; 95% CI 1.40-2.85).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2804186780:c4",
+      "paper_id": "openalex:W2804186780",
+      "text": "Midlife clinical characteristics were not associated with progression from one cardiometabolic disease to cardiometabolic multimorbidity.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2804186780:c5",
+      "paper_id": "openalex:W2804186780",
+      "text": "Midlife behavioural factors predicted mortality among participants with cardiometabolic disease (hazard ratio 2.12; 95% CI 1.41-3.18).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2804186780:c6",
+      "paper_id": "openalex:W2804186780",
+      "text": "Midlife behavioural factors predicted mortality among participants with cardiometabolic multimorbidity (hazard ratio 3.47; 95% CI 1.81-6.66).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2804186780:c7",
+      "paper_id": "openalex:W2804186780",
+      "text": "When behavioural and clinical risk factors were considered individually, only smoking was associated with all five transitions in the cardiometabolic disease trajectory.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2804186780:e1",
+      "claim_id": "openalex:W2804186780:c1",
+      "description": "Clinical profile was the strongest predictor of first cardiometabolic disease in the combined model; HR 3.74 (95% CI 3.14-4.45) among disease-free participants.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2804186780:e2",
+      "claim_id": "openalex:W2804186780:c2",
+      "description": "Adverse midlife socioeconomic factors associated with progression to multimorbidity among participants with one disease: 1.54 (95% CI 1.10-2.15).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2804186780:e3",
+      "claim_id": "openalex:W2804186780:c3",
+      "description": "Adverse midlife behavioural factors associated with progression to multimorbidity among participants with one disease: 2.00 (95% CI 1.40-2.85).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2804186780:e4",
+      "claim_id": "openalex:W2804186780:c4",
+      "description": "Clinical characteristics, but not socioeconomic or behavioural factors, were not associated with progression to multimorbidity among participants with one cardiometabolic disease.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2804186780:e5",
+      "claim_id": "openalex:W2804186780:c5",
+      "description": "Only midlife behavioural factors predicted mortality among participants with cardiometabolic disease: 2.12 (95% CI 1.41-3.18).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2804186780:e6",
+      "claim_id": "openalex:W2804186780:c6",
+      "description": "Only midlife behavioural factors predicted mortality among participants with cardiometabolic multimorbidity: 3.47 (95% CI 1.81-6.66).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2804186780:e7",
+      "claim_id": "openalex:W2804186780:c7",
+      "description": "Smoking was the only individual risk factor associated with all five transitions when factors were considered individually.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2804186780:m1",
+      "paper_id": "openalex:W2804186780",
+      "name": "Multi-state models of cardiometabolic disease trajectory",
+      "description": "Multi-state survival models examining midlife clinical, socioeconomic, and behavioural risk factors across five transitions from healthy state to disease, multimorbidity, and death.",
+      "datasets": [
+        "Whitehall II cohort study (8,270 men and women, mean follow-up 23.7 years, 1985 to 2017)"
+      ],
+      "conditions": [
+        "Risk factors assessed at age 50 years on a 5-point scale",
+        "Outcomes: diabetes, coronary heart disease, stroke, cardiometabolic multimorbidity, mortality"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2804186780:l1",
+      "paper_id": "openalex:W2804186780",
+      "text": "The study was not large enough to estimate transitions between each disease and subsequent outcomes and between all possible pairs of diseases.",
+      "normalized_category": "insufficient-sample-size-for-transition-estimates",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.618566Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W1989944462",
+  "claims": [
+    {
+      "id": "openalex:W1989944462:c1",
+      "paper_id": "openalex:W1989944462",
+      "text": "After 4 months of treatment, all alcohol-consuming groups of rats had decreased bone turnover.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989944462:c2",
+      "paper_id": "openalex:W1989944462",
+      "text": "The inhibitory effects of alcohol on bone formation were dose dependent.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989944462:c3",
+      "paper_id": "openalex:W1989944462",
+      "text": "A reduction in osteoclast number occurred at the lowest level of alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989944462:c4",
+      "paper_id": "openalex:W1989944462",
+      "text": "There were no further reductions in osteoclast number at higher levels of alcohol consumption.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989944462:c5",
+      "paper_id": "openalex:W1989944462",
+      "text": "An imbalance between bone formation and bone resorption at higher levels of alcohol consumption resulted in trabecular thinning.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989944462:c6",
+      "paper_id": "openalex:W1989944462",
+      "text": "Moderate consumption of alcoholic beverages in humans may reduce bone turnover and potentially have detrimental effects on the skeleton.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1989944462:e1",
+      "claim_id": "openalex:W1989944462:c1",
+      "description": "Abstract: After 4 months of treatment, all alcohol-consuming groups of rats had decreased bone turnover.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1989944462:e2",
+      "claim_id": "openalex:W1989944462:c2",
+      "description": "Abstract: The inhibitory effects of alcohol on bone formation were dose dependent.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1989944462:e3",
+      "claim_id": "openalex:W1989944462:c3",
+      "description": "Abstract: A reduction in osteoclast number occurred at the lowest level of consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1989944462:e4",
+      "claim_id": "openalex:W1989944462:c4",
+      "description": "Abstract: there were no further reductions with higher levels of consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1989944462:e5",
+      "claim_id": "openalex:W1989944462:c5",
+      "description": "Abstract: An imbalance between bone formation and bone resorption at higher levels of consumption of alcohol resulted in trabecular thinning.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1989944462:m1",
+      "paper_id": "openalex:W1989944462",
+      "name": "Long-term alcohol dose-response study in female rats with cancellous bone histomorphometry",
+      "description": "Adult female rats were given alcohol at 0, 3, 6, 13, or 35% of caloric intake for 4 months and cancellous bone of the proximal tibia was examined.",
+      "datasets": [
+        "Proximal tibia cancellous bone of 8-month-old female rats"
+      ],
+      "conditions": [
+        "Alcohol at 0, 3, 6, 13, and 35% caloric intake",
+        "4 months of treatment",
+        "8-month-old female rats"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1989944462:l1",
+      "paper_id": "openalex:W1989944462",
+      "text": "Observations are from rats; the authors state that extending them to moderate alcohol consumption in humans is a concern rather than an established result.",
+      "normalized_category": "animal-model-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.080429Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

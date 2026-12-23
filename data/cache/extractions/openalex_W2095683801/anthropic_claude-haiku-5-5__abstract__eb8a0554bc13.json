@@ -1,0 +1,61 @@
+{
+  "paper_id": "openalex:W2095683801",
+  "claims": [
+    {
+      "id": "openalex:W2095683801:c1",
+      "paper_id": "openalex:W2095683801",
+      "text": "Overweight children assigned to avatars of normal body size scored significantly better on all four measured variables than those assigned to avatars of large body size",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2095683801:c2",
+      "paper_id": "openalex:W2095683801",
+      "text": "Overweight children in the stereotype threat absent condition scored significantly better on three of four measured variables than those in the stereotype threat present condition",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2095683801:c3",
+      "paper_id": "openalex:W2095683801",
+      "text": "Using normal-body-size avatars and not exposing children to stereotypical messages has the potential to increase the effectiveness of exergames among overweight children",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2095683801:e1",
+      "claim_id": "openalex:W2095683801:c1",
+      "description": "Multivariate analysis of covariance tests in a 2x2 factorial experiment with 140 overweight children aged 9 to 12 showed significantly better scores for normal-body-size avatar conditions on all four variables",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2095683801:e2",
+      "claim_id": "openalex:W2095683801:c2",
+      "description": "Multivariate analysis of covariance tests in a 2x2 factorial experiment with 140 overweight children aged 9 to 12 showed significantly better scores in the stereotype threat absent condition on three of four variables",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2095683801:m1",
+      "paper_id": "openalex:W2095683801",
+      "name": "2x2 factorial experiment in a virtual running exergame",
+      "description": "Factorial experiment crossing avatar body size (normal vs overweight) and stereotype threat (present vs absent) with overweight children, analyzed by multivariate analysis of covariance.",
+      "datasets": [],
+      "conditions": [
+        "avatar body size: normal vs overweight",
+        "stereotype threat: present vs absent",
+        "participants: 140 overweight children aged 9 to 12"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.507428Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

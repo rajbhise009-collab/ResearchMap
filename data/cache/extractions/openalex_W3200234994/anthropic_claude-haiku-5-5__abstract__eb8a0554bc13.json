@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W3200234994",
+  "claims": [
+    {
+      "id": "openalex:W3200234994:c1",
+      "paper_id": "openalex:W3200234994",
+      "text": "During COVID-19, remote work shifted from a discretionary flexible work policy to a mandatory requirement for several workplaces.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3200234994:c2",
+      "paper_id": "openalex:W3200234994",
+      "text": "The study uses conservation of resources theory to explore factors influencing wellbeing and productivity of employees working remotely in the COVID-19 environment.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3200234994:c3",
+      "paper_id": "openalex:W3200234994",
+      "text": "The study identifies challenges associated with working remotely in the COVID-19 environment.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3200234994:c4",
+      "paper_id": "openalex:W3200234994",
+      "text": "The study identifies important resources for wellbeing and productivity of employees working remotely.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3200234994:e1",
+      "claim_id": "openalex:W3200234994:c1",
+      "description": "Abstract: 'Coronavirus disease 2019 (COVID-19) has seen a shift in remote work from being a discretionary flexible work policy to a mandatory requirement for several workplaces.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3200234994:e2",
+      "claim_id": "openalex:W3200234994:c2",
+      "description": "Abstract: 'Drawing on findings from two qualitative phases of research in an Australian resources company, we use conservation of resources theory to explore the factors influencing processes related to wellbeing and productivity for employees working remotely in the COVID-19 environment.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3200234994:e3",
+      "claim_id": "openalex:W3200234994:c3",
+      "description": "Abstract: 'We identify challenges associated with working remotely, as well as important resources for wellbeing and productivity.' (qualitative findings, no measured result reported in abstract)",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3200234994:e4",
+      "claim_id": "openalex:W3200234994:c4",
+      "description": "Abstract: 'We identify challenges associated with working remotely, as well as important resources for wellbeing and productivity.' (qualitative findings, no measured result reported in abstract)",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3200234994:m1",
+      "paper_id": "openalex:W3200234994",
+      "name": "Two-phase qualitative research with conservation of resources theory",
+      "description": "Two qualitative research phases in an Australian resources company, analysed through the conservation of resources theory lens.",
+      "datasets": [
+        "Qualitative data from employees of an Australian resources company"
+      ],
+      "conditions": [
+        "Forced remote working during COVID-19",
+        "Australian workplace context"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.401270Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

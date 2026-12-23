@@ -1,0 +1,63 @@
+{
+  "paper_id": "openalex:W3016682301",
+  "claims": [
+    {
+      "id": "openalex:W3016682301:c1",
+      "paper_id": "openalex:W3016682301",
+      "text": "Iterative Null-space Projection (INLP) removes information from neural representations by repeatedly training linear classifiers to predict a target property and projecting representations onto their null-space.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3016682301:c2",
+      "paper_id": "openalex:W3016682301",
+      "text": "INLP mitigates bias in word embeddings.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3016682301:c3",
+      "paper_id": "openalex:W3016682301",
+      "text": "INLP increases fairness in a multi-class classification setting.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3016682301:e1",
+      "claim_id": "openalex:W3016682301:c1",
+      "description": "We present Iterative Null-space Projection (INLP), a novel method for removing information from neural representations. Our method is based on repeated training of linear classifiers that predict a certain property we aim to remove, followed by projection of the representations on their null-space.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3016682301:e2",
+      "claim_id": "openalex:W3016682301:c2",
+      "description": "we evaluate our method on bias and fairness use-cases, and show that our method is able to mitigate bias in word embeddings",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3016682301:e3",
+      "claim_id": "openalex:W3016682301:c3",
+      "description": "we evaluate our method on bias and fairness use-cases, and show that our method is able to ... increase fairness in a setting of multi-class classification",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3016682301:m1",
+      "paper_id": "openalex:W3016682301",
+      "name": "Iterative Null-space Projection (INLP)",
+      "description": "Repeatedly trains linear classifiers to predict a target property and projects representations onto their null-space so that the classifiers become oblivious to that property.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.671427Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

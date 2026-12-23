@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W7252494962",
+  "claims": [
+    {
+      "id": "openalex:W7252494962:c1",
+      "paper_id": "openalex:W7252494962",
+      "text": "FoMO correlated positively with social anxiety (r = .526) among adolescents in Pakistan",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252494962:c2",
+      "paper_id": "openalex:W7252494962",
+      "text": "FoMO correlated positively with problematic social media use (r = .553) among adolescents in Pakistan",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252494962:c3",
+      "paper_id": "openalex:W7252494962",
+      "text": "Social anxiety correlated positively with problematic social media use (r = .500) among adolescents in Pakistan",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252494962:c4",
+      "paper_id": "openalex:W7252494962",
+      "text": "Social anxiety partially mediated the FoMO–problematic social media use relationship (indirect effect B = 0.0755, 95% CI [0.0277, 0.1293])",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252494962:c5",
+      "paper_id": "openalex:W7252494962",
+      "text": "Social anxiety accounts for about 27.4% of the total effect of FoMO on problematic social media use",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252494962:e1",
+      "claim_id": "openalex:W7252494962:c1",
+      "description": "Cross-sectional correlational design with convenience sample of 100 adolescents; FoMO correlated positively with social anxiety (r = .526), p < .001",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252494962:e2",
+      "claim_id": "openalex:W7252494962:c2",
+      "description": "FoMO correlated positively with PSMU (r = .553), p < .001",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252494962:e3",
+      "claim_id": "openalex:W7252494962:c3",
+      "description": "Social anxiety correlated positively with PSMU (r = .500), p < .001",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252494962:e4",
+      "claim_id": "openalex:W7252494962:c4",
+      "description": "Indirect effect B = 0.0755, 95% CI [0.0277, 0.1293]",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252494962:e5",
+      "claim_id": "openalex:W7252494962:c5",
+      "description": "Accounting for about 27.4% of the total effect",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252494962:m1",
+      "paper_id": "openalex:W7252494962",
+      "name": "Cross-sectional correlational mediation analysis",
+      "description": "Online survey measures of FoMO, social anxiety, and PSMU analyzed for correlations and mediation effects in a convenience sample of adolescents.",
+      "datasets": [
+        "Convenience sample of 100 adolescents (53 female, 47 male; M age = 15.95, SD = 1.68) from 18 schools and colleges in Pakistan"
+      ],
+      "conditions": [
+        "Online self-report measures",
+        "Cross-sectional design"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252494962:l1",
+      "paper_id": "openalex:W7252494962",
+      "text": "Causal conclusions cannot be drawn from the present cross-sectional design",
+      "normalized_category": "cross-sectional-design-causal-inference",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252494962:l2",
+      "paper_id": "openalex:W7252494962",
+      "text": "Recommendations require evaluation through intervention research, which was not conducted",
+      "normalized_category": "no-intervention-evaluation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252494962:l3",
+      "paper_id": "openalex:W7252494962",
+      "text": "Convenience sample of 100 adolescents limits generalizability",
+      "normalized_category": "convenience-sample-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7252494962:f1",
+      "paper_id": "openalex:W7252494962",
+      "text": "Evaluate the recommended steps (assessment of FoMO and social anxiety, awareness and coping-skills sessions, encouraging supportive offline interaction) through intervention research",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.225800Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

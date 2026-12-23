@@ -1,0 +1,132 @@
+{
+  "paper_id": "openalex:W1988234135",
+  "claims": [
+    {
+      "id": "openalex:W1988234135:c1",
+      "paper_id": "openalex:W1988234135",
+      "text": "Mediterranean-type diet group had a 56% reduction in risk of total deaths compared with control diet group after adjustment (P=.03)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1988234135:c2",
+      "paper_id": "openalex:W1988234135",
+      "text": "Mediterranean-type diet group had a 61% reduction in cancer risk compared with control diet group after adjustment (P=.05)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1988234135:c3",
+      "paper_id": "openalex:W1988234135",
+      "text": "Mediterranean-type diet group had a 56% reduction in risk of the combined outcome of deaths and cancers after adjustment (P=.01)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1988234135:c4",
+      "paper_id": "openalex:W1988234135",
+      "text": "Experimental group had 24 deaths versus 14 in the control group over 4 years of follow-up",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1988234135:c5",
+      "paper_id": "openalex:W1988234135",
+      "text": "Experimental group had higher intakes of fruits, vegetables, and cereals, with more fiber and vitamin C (P<.05)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1988234135:c6",
+      "paper_id": "openalex:W1988234135",
+      "text": "Experimental group had higher plasma omega-3 fatty acid levels measured 2 months after randomization (P<.001)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1988234135:c7",
+      "paper_id": "openalex:W1988234135",
+      "text": "Experimental group had higher plasma levels of vitamins C and E measured 2 months after randomization (P<.05)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1988234135:e1",
+      "claim_id": "openalex:W1988234135:c1",
+      "description": "Adjusted for age, sex, smoking, leukocyte count, cholesterol level, and aspirin use: reduction of risk for total deaths 56% (P=.03); 38 total deaths (24 controls vs 14 experimental)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1988234135:e2",
+      "claim_id": "openalex:W1988234135:c2",
+      "description": "Adjusted reduction of cancer risk 61% (P=.05); 24 cancers (17 vs 7), 14 after excluding early diagnoses (12 vs 2)",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1988234135:e3",
+      "claim_id": "openalex:W1988234135:c3",
+      "description": "Adjusted reduction for combined deaths and cancers 56% (P=.01)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1988234135:e4",
+      "claim_id": "openalex:W1988234135:c4",
+      "description": "During a follow-up of 4 years, there were a total of 38 deaths (24 in controls vs 14 in the experimental group)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1988234135:e5",
+      "claim_id": "openalex:W1988234135:c5",
+      "description": "The intakes of fruits, vegetables, and cereals were significantly higher in experimental subjects, providing larger amounts of fiber and vitamin C (P<.05)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1988234135:e6",
+      "claim_id": "openalex:W1988234135:c6",
+      "description": "Plasma levels of omega-3 fatty acids (P<.001), measured 2 months after randomization, were higher in experimental subjects",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1988234135:e7",
+      "claim_id": "openalex:W1988234135:c7",
+      "description": "Plasma levels of vitamins C and E (P<.05), measured 2 months after randomization, were higher in experimental subjects",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1988234135:m1",
+      "paper_id": "openalex:W1988234135",
+      "name": "Lyon Diet Heart Study randomized trial",
+      "description": "Randomized comparison of a cardioprotective Mediterranean-type diet versus a control diet close to the AHA step 1 prudent diet in patients with coronary heart disease, assessing survival and cancer incidence.",
+      "datasets": [
+        "Lyon Diet Heart Study (605 patients with coronary heart disease)"
+      ],
+      "conditions": [
+        "Coronary heart disease patients",
+        "Follow-up of 4 years",
+        "Plasma biomarkers measured 2 months after randomization"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W1988234135:f1",
+      "paper_id": "openalex:W1988234135",
+      "text": "Further studies are warranted to confirm the data and to explore the role of the different lipids and fatty acids in this protection against cancer and mortality",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:50:59.948340Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W4281260822",
+  "claims": [
+    {
+      "id": "openalex:W4281260822:c1",
+      "paper_id": "openalex:W4281260822",
+      "text": "High alcohol consumption is associated with increased colorectal cancer risk.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281260822:c2",
+      "paper_id": "openalex:W4281260822",
+      "text": "Alcohol abstinence is associated with increased colorectal cancer risk, to a lower extent than high alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281260822:c6",
+      "paper_id": "openalex:W4281260822",
+      "text": "Interactions between alcohol consumption and polygenic risk score did not reach statistical significance for either EOCRC or LOCRC risk.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281260822:c7",
+      "paper_id": "openalex:W4281260822",
+      "text": "The estimated impact of high lifetime alcohol consumption on EOCRC is equivalent to having 47 percentiles higher PRS (GRE 47, 95% CI 12-82).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281260822:c8",
+      "paper_id": "openalex:W4281260822",
+      "text": "The estimated impact of high lifetime alcohol consumption on LOCRC is equivalent to having 18 percentiles higher PRS (GRE 18, 95% CI 8-29).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281260822:c9",
+      "paper_id": "openalex:W4281260822",
+      "text": "Excessive alcohol use is strongly associated with EOCRC risk independent of PRS levels.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4281260822:c10",
+      "paper_id": "openalex:W4281260822",
+      "text": "Abstaining from heavy drinking could reduce colorectal cancer risk, particularly for EOCRC.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4281260822:e1",
+      "claim_id": "openalex:W4281260822:c1",
+      "description": "High alcohol consumption associated with increased CRC risk in 5104 cases and 4131 controls (DACHS study).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4281260822:e2",
+      "claim_id": "openalex:W4281260822:c2",
+      "description": "Alcohol abstinence associated with increased CRC risk, to a lower extent than high consumption.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4281260822:e6",
+      "claim_id": "openalex:W4281260822:c6",
+      "description": "Interaction P-values between alcohol and PRS did not reach statistical significance for EOCRC or LOCRC.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4281260822:e7",
+      "claim_id": "openalex:W4281260822:c7",
+      "description": "Genetic Risk Equivalent (GRE) of 47 (95% CI 12-82) for EOCRC based on 140 CRC-related loci PRS.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4281260822:e8",
+      "claim_id": "openalex:W4281260822:c8",
+      "description": "Genetic Risk Equivalent (GRE) of 18 (95% CI 8-29) for LOCRC based on 140 CRC-related loci PRS.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4281260822:e9",
+      "claim_id": "openalex:W4281260822:c9",
+      "description": "Interpretation section: excessive alcohol use strongly associated with EOCRC risk, independent of PRS levels.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4281260822:e10",
+      "claim_id": "openalex:W4281260822:c10",
+      "description": "Interpretation section: abstaining from heavy drinking could reduce CRC risk, in particular EOCRC, to an extent equivalent to a much lower genetically determined risk.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4281260822:m1",
+      "paper_id": "openalex:W4281260822",
+      "name": "Multiple logistic regression with Genetic Risk Equivalent (GRE) comparison",
+      "description": "Logistic regression assessing alcohol consumption association with CRC across polygenic risk score levels, comparing alcohol and PRS effects via GRE.",
+      "datasets": [
+        "DACHS population-based case-control study (5104 CRC cases, 4131 controls)"
+      ],
+      "conditions": [
+        "140 CRC-related loci PRS",
+        "early-onset CRC (<55 years)",
+        "late-onset CRC (>=55 years)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.288775Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

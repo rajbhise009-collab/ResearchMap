@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W4214867566",
+  "claims": [
+    {
+      "id": "openalex:W4214867566:c1",
+      "paper_id": "openalex:W4214867566",
+      "text": "There is reasonable evidence from studies of real behaviour that personalising communications increases COVID-19 vaccine uptake.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214867566:c2",
+      "paper_id": "openalex:W4214867566",
+      "text": "There is reasonable evidence from studies of real behaviour that sending booking reminders via text message increases COVID-19 vaccine uptake.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214867566:c3",
+      "paper_id": "openalex:W4214867566",
+      "text": "Communicating uncertainty about the vaccine does not decrease vaccination intention.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214867566:c4",
+      "paper_id": "openalex:W4214867566",
+      "text": "Making vaccination mandatory could have a negative impact on vaccination intention.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214867566:c5",
+      "paper_id": "openalex:W4214867566",
+      "text": "Findings on vaccination intention are mixed.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4214867566:e1",
+      "claim_id": "openalex:W4214867566:c1",
+      "description": "Narrative synthesis highlighted reasonable evidence from studies investigating real behaviour that personalising communications increases vaccine uptake.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4214867566:e2",
+      "claim_id": "openalex:W4214867566:c2",
+      "description": "Narrative synthesis highlighted reasonable evidence from studies investigating real behaviour that sending booking reminders via text message increases vaccine uptake.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4214867566:e3",
+      "claim_id": "openalex:W4214867566:c3",
+      "description": "Findings on vaccination intention suggest that communicating uncertainty about the vaccine does not decrease intention.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4214867566:e4",
+      "claim_id": "openalex:W4214867566:c4",
+      "description": "Findings on vaccination intention suggest that making vaccination mandatory could have a negative impact.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4214867566:e5",
+      "claim_id": "openalex:W4214867566:c5",
+      "description": "Findings on vaccination intention are mixed, per the narrative synthesis of 39 studies across 33 papers, 32 of which measured intention.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4214867566:m1",
+      "paper_id": "openalex:W4214867566",
+      "name": "Systematic review with narrative synthesis",
+      "description": "Searched six databases from March 2020 to July 2021 for quantitative and qualitative studies of COVID-19 vaccine uptake interventions and assessed risk of bias with the NHLBI quality assessment tool.",
+      "datasets": [
+        "Embase",
+        "Medline",
+        "Psychology & Behavioral Science",
+        "PsycInfo",
+        "Web of Science",
+        "NIH Preprints Portfolio"
+      ],
+      "conditions": [
+        "39 studies across 33 papers included",
+        "28 studies rated good quality",
+        "7 studies measured vaccination uptake",
+        "32 studies measured vaccination intention"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4214867566:l1",
+      "paper_id": "openalex:W4214867566",
+      "text": "Very few of the included studies measured real behavioural outcomes; much of the research used experimental designs.",
+      "normalized_category": "few-behavioral-outcome-measures",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W4214867566:l2",
+      "paper_id": "openalex:W4214867566",
+      "text": "Only 7 studies measured vaccination uptake while 32 measured intention.",
+      "normalized_category": "outcome-measure-imbalance",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4214867566:f1",
+      "paper_id": "openalex:W4214867566",
+      "text": "Understanding which interventions are most effective amongst vaccine-hesitant populations and in the context of booster vaccinations will be important.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:07.534845Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

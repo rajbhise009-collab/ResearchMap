@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W1992198993",
+  "claims": [
+    {
+      "id": "openalex:W1992198993:c1",
+      "paper_id": "openalex:W1992198993",
+      "text": "Light drinking in pregnancy (up to 2 units per week) is not linked to developmental problems in mid-childhood.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1992198993:c2",
+      "paper_id": "openalex:W1992198993",
+      "text": "For boys, unadjusted parent-rated behavioural difficulties differed by -11.5 percentage SD score points between children of light drinkers and non-drinkers.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1992198993:c3",
+      "paper_id": "openalex:W1992198993",
+      "text": "After adjustment for potential confounders, differences in behavioural difficulties were attenuated and lost statistical significance, except for teacher-rated boys' difficulties.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1992198993:c4",
+      "paper_id": "openalex:W1992198993",
+      "text": "After adjustment for potential confounders, cognitive test score differences for reading and spatial skills in boys remained statistically significant.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1992198993:c5",
+      "paper_id": "openalex:W1992198993",
+      "text": "The findings support current UK Department of Health guidelines on drinking during pregnancy.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1992198993:e1",
+      "claim_id": "openalex:W1992198993:c1",
+      "description": "CONCLUSION: The findings suggest that light drinking during pregnancy is not linked to developmental problems in mid-childhood.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1992198993:e2",
+      "claim_id": "openalex:W1992198993:c2",
+      "description": "For boys, parent-rated behavioural difficulties: unadjusted, -11.5; OLS, -4.3; PSM, -6.8.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1992198993:e3",
+      "claim_id": "openalex:W1992198993:c3",
+      "description": "On adjustment for potential confounders, differences were attenuated, with a loss of statistical significance, except for teacher-rated boys' difficulties.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1992198993:e4",
+      "claim_id": "openalex:W1992198993:c4",
+      "description": "After adjustment, estimates remained statistically significantly different for reading and for spatial skills in boys (reading PSM 7.3; spatial PSM 8.1).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1992198993:e5",
+      "claim_id": "openalex:W1992198993:c5",
+      "description": "CONCLUSION: These findings support current UK Department of Health guidelines on drinking during pregnancy.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1992198993:m1",
+      "paper_id": "openalex:W1992198993",
+      "name": "Propensity score matching (PSM) quasi-experimental cohort analysis",
+      "description": "Quasi-experimental comparison of children born to light drinkers versus non-drinkers in a UK prospective population-based cohort, using PSM alongside OLS regression.",
+      "datasets": [
+        "UK prospective population-based birth cohort (10,534 seven-year-olds)"
+      ],
+      "conditions": [
+        "Light drinking defined as up to 2 units per week",
+        "Non-drinkers as comparison group",
+        "Outcomes: parent- and teacher-rated behavioural difficulties; reading, maths and spatial test scores"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1992198993:l1",
+      "paper_id": "openalex:W1992198993",
+      "text": "Most behavioural and cognitive differences lost statistical significance after adjustment for potential confounders, so results are not robust across all outcomes.",
+      "normalized_category": "residual-confounding-and-attenuated-estimates",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.082187Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

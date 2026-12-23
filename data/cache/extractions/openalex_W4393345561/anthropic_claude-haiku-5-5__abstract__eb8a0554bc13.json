@@ -1,0 +1,63 @@
+{
+  "paper_id": "openalex:W4393345561",
+  "claims": [
+    {
+      "id": "openalex:W4393345561:c1",
+      "paper_id": "openalex:W4393345561",
+      "text": "Self-control training is effective in reducing ego depletion in college students (significance level 0.008, p<0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4393345561:c2",
+      "paper_id": "openalex:W4393345561",
+      "text": "The study used a pre-experimental one-group pretest-posttest design with 9 students from the Faculty of Psychology UNM as participants.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4393345561:c3",
+      "paper_id": "openalex:W4393345561",
+      "text": "The ego depletion scale used as the measuring instrument had a reliability value of 0.912.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4393345561:e1",
+      "claim_id": "openalex:W4393345561:c1",
+      "description": "Wilcoxon test results indicate that self-control training is effective in reducing ego depletion in college students with a significant level of 0.008 (p<0.05).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4393345561:e2",
+      "claim_id": "openalex:W4393345561:c3",
+      "description": "The ego depletion scale was reported with a reliability value of 0.912.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4393345561:m1",
+      "paper_id": "openalex:W4393345561",
+      "name": "One-group pretest-posttest pre-experimental design with self-control training",
+      "description": "A pre-experimental one-group pretest-posttest design evaluating a self-control training intervention on ego depletion, analyzed with the non-parametric Wilcoxon test.",
+      "datasets": [
+        "Ego depletion scale scores from 9 students of the Faculty of Psychology UNM"
+      ],
+      "conditions": [
+        "Pretest and posttest measurement of ego depletion",
+        "Self-control training intervention",
+        "Wilcoxon non-parametric analysis"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.764493Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

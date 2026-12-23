@@ -1,0 +1,133 @@
+{
+  "paper_id": "openalex:W2138005066",
+  "claims": [
+    {
+      "id": "openalex:W2138005066:c1",
+      "paper_id": "openalex:W2138005066",
+      "text": "Compared with zero alcohol consumption, consumption of 15-29 g/day of alcohol was associated with a 36% lower risk of type 2 diabetes (RR = 0.64; 95% CI 0.53-0.77).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2138005066:c2",
+      "paper_id": "openalex:W2138005066",
+      "text": "The inverse association between moderate alcohol consumption and diabetes remained when light drinkers rather than abstainers were used as the reference group (RR = 0.60, CI 0.50-0.73).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2138005066:c3",
+      "paper_id": "openalex:W2138005066",
+      "text": "The inverse association persisted among drinkers of 50 g/day or more of alcohol (RR = 0.60, CI 0.43-0.84).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2138005066:c4",
+      "paper_id": "openalex:W2138005066",
+      "text": "Consumption of alcohol on at least 5 days/week provided the greatest protection against type 2 diabetes, even when less than one drink per drinking day was consumed (RR = 0.48, CI 0.27-0.86).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2138005066:c5",
+      "paper_id": "openalex:W2138005066",
+      "text": "For each additional day per week that alcohol was consumed, risk of diabetes was reduced by 7% (95% CI 3-10%) after controlling for average daily consumption.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2138005066:c6",
+      "paper_id": "openalex:W2138005066",
+      "text": "There were similar and independent inverse associations between diabetes risk and consumption of beer, liquor, and white wine.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2138005066:c7",
+      "paper_id": "openalex:W2138005066",
+      "text": "Beverage choice did not alter diabetes risk.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2138005066:e1",
+      "claim_id": "openalex:W2138005066:c1",
+      "description": "Abstract: consumption of 15-29 g/day associated with 36% lower risk of diabetes (RR = 0.64; 95% CI 0.53-0.77) versus zero consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2138005066:e2",
+      "claim_id": "openalex:W2138005066:c2",
+      "description": "Abstract: inverse association remained with light drinkers as reference (RR = 0.60, CI 0.50-0.73).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2138005066:e3",
+      "claim_id": "openalex:W2138005066:c3",
+      "description": "Abstract: inverse association persisted to drinking >=50 g/day (RR = 0.60, CI 0.43-0.84).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2138005066:e4",
+      "claim_id": "openalex:W2138005066:c4",
+      "description": "Abstract: consumption on at least 5 days/week gave greatest protection (RR = 0.48, CI 0.27-0.86).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2138005066:e5",
+      "claim_id": "openalex:W2138005066:c5",
+      "description": "Abstract: risk reduced by 7% per additional drinking day per week (95% CI 3-10%) after controlling for average daily consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2138005066:e6",
+      "claim_id": "openalex:W2138005066:c6",
+      "description": "Abstract: similar and independent inverse associations reported for beer, liquor, and white wine.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2138005066:e7",
+      "claim_id": "openalex:W2138005066:c7",
+      "description": "Abstract: beverage choice did not alter risk.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2138005066:m1",
+      "paper_id": "openalex:W2138005066",
+      "name": "12-year prospective cohort study with biennial postal questionnaires",
+      "description": "Prospective cohort analysis of alcohol consumption pattern and incident type 2 diabetes among male health professionals.",
+      "datasets": [
+        "46,892 U.S. male health professionals (biennial postal questionnaires)"
+      ],
+      "conditions": [
+        "12-year follow-up",
+        "1,571 incident type 2 diabetes cases",
+        "adjustment for average daily consumption"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2138005066:l1",
+      "paper_id": "openalex:W2138005066",
+      "text": "There were few heavy drinkers in the cohort.",
+      "normalized_category": "small-heavy-drinker-subgroup",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.205721Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

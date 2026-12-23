@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W2024597415",
+  "claims": [
+    {
+      "id": "openalex:W2024597415:c1",
+      "paper_id": "openalex:W2024597415",
+      "text": "Replacing 10% of energy intake from carbohydrate with vegetable fat was associated with a lower risk of lethal prostate cancer (HR 0.71; 95% CI 0.51-0.98; P = .04)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2024597415:c2",
+      "paper_id": "openalex:W2024597415",
+      "text": "Replacing 10% of energy intake from carbohydrate with vegetable fat was associated with a lower risk of all-cause mortality (HR 0.74; 95% CI 0.61-0.88; P = .001)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2024597415:c3",
+      "paper_id": "openalex:W2024597415",
+      "text": "No other fats were associated with lethal prostate cancer",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2024597415:c4",
+      "paper_id": "openalex:W2024597415",
+      "text": "Saturated fat after diagnosis (replacing 5% of energy from carbohydrate) was associated with higher all-cause mortality (HR 1.30; 95% CI 1.05-1.60; P = .02)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2024597415:c5",
+      "paper_id": "openalex:W2024597415:c5",
+      "text": "Trans fat after diagnosis (replacing 1% of energy from carbohydrate) was associated with higher all-cause mortality (HR 1.25; 95% CI 1.05-1.49; P = .01)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2024597415:e1",
+      "claim_id": "openalex:W2024597415:c1",
+      "description": "Replacing 10% of energy intake from carbohydrate with vegetable fat was associated with a lower risk of lethal prostate cancer (HR, 0.71; 95% CI, 0.51-0.98; P = .04)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2024597415:e2",
+      "claim_id": "openalex:W2024597415:c2",
+      "description": "Replacing 10% of energy intake from carbohydrate with vegetable fat was associated with a lower risk of all-cause mortality (HR, 0.74; 95% CI, 0.61-0.88; P = .001)",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2024597415:e3",
+      "claim_id": "openalex:W2024597415:c3",
+      "description": "No other fats were associated with lethal prostate cancer",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2024597415:e4",
+      "claim_id": "openalex:W2024597415:c4",
+      "description": "Saturated and trans fats after diagnosis (replacing 5% and 1% of energy from carbohydrate, respectively) were associated with higher all-cause mortality (HR, 1.30 [95% CI, 1.05-1.60; P = .02])",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2024597415:e5",
+      "claim_id": "openalex:W2024597415:c5",
+      "description": "Saturated and trans fats after diagnosis (replacing 5% and 1% of energy from carbohydrate, respectively) were associated with higher all-cause mortality (HR, 1.25 [95% CI, 1.05-1.49; P = .01])",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2024597415:m1",
+      "paper_id": "openalex:W2024597415",
+      "name": "Prospective cohort analysis of postdiagnostic dietary fat intake",
+      "description": "Examines postdiagnostic saturated, monounsaturated, polyunsaturated, trans, animal, and vegetable fat intake in relation to lethal prostate cancer and all-cause mortality among men with nonmetastatic prostate cancer.",
+      "datasets": [
+        "Health Professionals Follow-up Study"
+      ],
+      "conditions": [
+        "Nonmetastatic prostate cancer",
+        "Median follow-up 8.4 years",
+        "1986-2010 follow-up period"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2024597415:f1",
+      "paper_id": "openalex:W2024597415",
+      "text": "The potential benefit of vegetable fat for prostate cancer-specific outcomes merits further research",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:50:59.964142Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

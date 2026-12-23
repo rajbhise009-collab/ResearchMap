@@ -1,0 +1,149 @@
+{
+  "paper_id": "openalex:W7238653770",
+  "claims": [
+    {
+      "id": "openalex:W7238653770:c1",
+      "paper_id": "openalex:W7238653770",
+      "text": "Extension strategies remain under-explored in current data-level fairness research.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238653770:c2",
+      "paper_id": "openalex:W7238653770",
+      "text": "Extension strategies have potential to address systemic imbalances.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238653770:c3",
+      "paper_id": "openalex:W7238653770",
+      "text": "Most studies treat fairness metrics as a secondary or hindsight consideration.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238653770:c4",
+      "paper_id": "openalex:W7238653770",
+      "text": "Most studies have limited depth of empirical evaluation of fairness metrics.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238653770:c5",
+      "paper_id": "openalex:W7238653770",
+      "text": "There is a lack of consistent terminology and guidance for the effective selection of data-level fairness techniques for practitioners.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238653770:c6",
+      "paper_id": "openalex:W7238653770",
+      "text": "Data-level fairness interventions were systematically reviewed across 79 papers and mapped to data refinement and data extension pillars of data-centric AI.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238653770:c7",
+      "paper_id": "openalex:W7238653770",
+      "text": "The paper proposes the data-centric algorithmic fairness paradigm to establish a unified language for data-level fairness interventions.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7238653770:e1",
+      "claim_id": "openalex:W7238653770:c1",
+      "description": "Abstract: \"extension strategies remain under-explored despite their potential to address systemic imbalances.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7238653770:e2",
+      "claim_id": "openalex:W7238653770:c2",
+      "description": "Abstract: \"extension strategies remain under-explored despite their potential to address systemic imbalances.\"",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7238653770:e3",
+      "claim_id": "openalex:W7238653770:c3",
+      "description": "Abstract: \"most studies treat fairness metrics as a secondary or hindsight consideration with limited depth of empirical evaluation.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7238653770:e4",
+      "claim_id": "openalex:W7238653770:c4",
+      "description": "Abstract: \"most studies treat fairness metrics as a secondary or hindsight consideration with limited depth of empirical evaluation.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7238653770:e5",
+      "claim_id": "openalex:W7238653770:c5",
+      "description": "Abstract: \"we observe a lack of consistent terminology and guidance for the effective selection of techniques for practitioners.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7238653770:e6",
+      "claim_id": "openalex:W7238653770:c6",
+      "description": "Abstract: \"systematically reviewing 79 papers and mapping the identified data-level fairness interventions to the two pillars of data-centric AI: data refinement and data extension.\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7238653770:e7",
+      "claim_id": "openalex:W7238653770:c7",
+      "description": "Abstract: \"We propose the data-centric algorithmic fairness paradigm to establish a unified language for data-level fairness interventions.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7238653770:m1",
+      "paper_id": "openalex:W7238653770",
+      "name": "Systematic review of data-level fairness interventions",
+      "description": "Reviews 79 papers and maps data-level fairness interventions to data refinement and data extension pillars of data-centric AI.",
+      "datasets": [],
+      "conditions": [
+        "79 reviewed papers"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7238653770:l1",
+      "paper_id": "openalex:W7238653770",
+      "text": "Most studies treat fairness metrics as a secondary or hindsight consideration with limited depth of empirical evaluation.",
+      "normalized_category": "limited-fairness-metric-evaluation",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7238653770:l2",
+      "paper_id": "openalex:W7238653770",
+      "text": "Lack of consistent terminology and guidance for the effective selection of techniques for practitioners.",
+      "normalized_category": "inconsistent-terminology-and-guidance",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7238653770:f1",
+      "paper_id": "openalex:W7238653770",
+      "text": "More efforts focused on specific fairness objectives along the entire lifecycle.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7238653770:f2",
+      "paper_id": "openalex:W7238653770",
+      "text": "Highlight the potential of the data-centric algorithmic fairness paradigm to augment model-centric approaches for future applications.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.085527Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

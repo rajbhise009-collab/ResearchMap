@@ -1,0 +1,89 @@
+{
+  "paper_id": "openalex:W4404231186",
+  "claims": [
+    {
+      "id": "openalex:W4404231186:c2",
+      "paper_id": "openalex:W4404231186",
+      "text": "Remote working is associated with heavy digital presence, increased workload, and blurred boundaries between work and life.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404231186:c3",
+      "paper_id": "openalex:W4404231186",
+      "text": "Literature addressing remote employee well-being is scarce and contributions are dispersed across different fields.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404231186:c4",
+      "paper_id": "openalex:W4404231186",
+      "text": "A sample of 64 publications on remote employee well-being was collected from two different databases.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4404231186:e2",
+      "claim_id": "openalex:W4404231186:c2",
+      "description": "Abstract: 'Heavy digital presence, increased workload, and blurred boundaries between work and life are some of the hindrances derived from remote working that directly affect employee well-being.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4404231186:e3",
+      "claim_id": "openalex:W4404231186:c3",
+      "description": "Abstract: 'literature addressing these research topics is scarce, and many contributions are dispersed across different fields.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4404231186:e4",
+      "claim_id": "openalex:W4404231186:c4",
+      "description": "Abstract: 'A sample of 64 publications was collected from two different databases.'",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4404231186:m1",
+      "paper_id": "openalex:W4404231186",
+      "name": "Bibliometric analysis with content analysis",
+      "description": "Performance measurement, scientific mapping of collaboration networks and thematic trends, complemented by content analysis of remote employee well-being publications.",
+      "datasets": [
+        "64 publications from two databases"
+      ],
+      "conditions": [
+        "Remote and hybrid work settings",
+        "Organizational perspective on employee well-being"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4404231186:l1",
+      "paper_id": "openalex:W4404231186",
+      "text": "Literature addressing remote employee well-being is scarce and dispersed across different fields.",
+      "normalized_category": "sparse-and-dispersed-literature",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4404231186:f1",
+      "paper_id": "openalex:W4404231186",
+      "text": "Opportunities for future research on the organizational perspective of employee well-being in remote working settings.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4404231186:f2",
+      "paper_id": "openalex:W4404231186",
+      "text": "Major challenges and research agendas for remote employee well-being.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.499208Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

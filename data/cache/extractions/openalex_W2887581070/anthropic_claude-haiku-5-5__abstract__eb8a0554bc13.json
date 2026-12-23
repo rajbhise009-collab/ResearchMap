@@ -1,0 +1,48 @@
+{
+  "paper_id": "openalex:W2887581070",
+  "claims": [
+    {
+      "id": "openalex:W2887581070:c1",
+      "paper_id": "openalex:W2887581070",
+      "text": "Targeted reciprocity-evoking SNS activities (such as chatting, giving and receiving feedback) are positively linked to adolescents' positive emotions.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2887581070:c2",
+      "paper_id": "openalex:W2887581070",
+      "text": "Targeted reciprocity-evoking SNS activities are best suited to promote users' positive emotions.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2887581070:e1",
+      "claim_id": "openalex:W2887581070:c1",
+      "description": "Quantitative 7-day diary study of 162 adolescent Facebook users attending German schools; based on a linear mixed model analysis, results confirm a positive link between targeted reciprocity-evoking activities and adolescents' positive emotions.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2887581070:m1",
+      "paper_id": "openalex:W2887581070",
+      "name": "7-day diary study with linear mixed model analysis",
+      "description": "Quantitative 7-day diary study of daily SNS activities and subjective well-being, analysed with a linear mixed model.",
+      "datasets": [
+        "Diary data from 162 adolescent Facebook users attending German schools"
+      ],
+      "conditions": [
+        "7-day diary period",
+        "adolescent Facebook users in German schools"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.091040Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

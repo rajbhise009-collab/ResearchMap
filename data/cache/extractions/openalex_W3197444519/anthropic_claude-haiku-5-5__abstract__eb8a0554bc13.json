@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W3197444519",
+  "claims": [
+    {
+      "id": "openalex:W3197444519:c1",
+      "paper_id": "openalex:W3197444519",
+      "text": "Relying on Chi-squared tests, significant differences were detected in 25 out of 29 statements where hybrid workers are more often supporting, caring, rewarding, forgiving and inspiring than cubicle workers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3197444519:c2",
+      "paper_id": "openalex:W3197444519",
+      "text": "In four cases, the Chi-squared test did not detect any significant difference in respect and dignity dimensions: treating each other with respect, demonstrating integrity, fostering dignity in one another and showing appreciation for one another.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3197444519:c3",
+      "paper_id": "openalex:W3197444519",
+      "text": "Organisations that offer a hybrid working model have a high score of positivity and effectiveness in providing the best place to work.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3197444519:c4",
+      "paper_id": "openalex:W3197444519",
+      "text": "The hybrid model might be an inevitable arrangement for some organisations.",
+      "type": "theoretical",
+      "confidence": 0.4,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3197444519:e1",
+      "claim_id": "openalex:W3197444519:c1",
+      "description": "Chi-squared tests detected significant differences in 25 out of 29 statements comparing hybrid and cubicle workers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3197444519:e2",
+      "claim_id": "openalex:W3197444519:c2",
+      "description": "In four cases, the test did not detect any significant difference of respect and dignity dimensions.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3197444519:e3",
+      "claim_id": "openalex:W3197444519:c3",
+      "description": "Evidently, as shown by the data obtained, organisations that offer a hybrid working model have a very high score of positivity and effectiveness.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3197444519:m1",
+      "paper_id": "openalex:W3197444519",
+      "name": "Mixed quantitative and qualitative survey via WhatsApp with Chi-squared tests",
+      "description": "Mixed research methods using the WhatsApp medium, analyzed with Chi-squared tests on statements about workplace culture, plus interview data.",
+      "datasets": [
+        "Austrian hybrid and on-site (cubicle) workers survey responses",
+        "Interview data"
+      ],
+      "conditions": [
+        "Hybrid versus cubicle (on-site) working models in Austria"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3197444519:l1",
+      "paper_id": "openalex:W3197444519",
+      "text": "The interview data present a clearer picture of some pros and cons, implying the quantitative results alone do not fully capture trade-offs.",
+      "normalized_category": "limited-quantitative-coverage",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3197444519:f1",
+      "paper_id": "openalex:W3197444519",
+      "text": "Further study of whether benefits persist as companies shift to hybrid working at scale and at pace.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T14:09:33.023753Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

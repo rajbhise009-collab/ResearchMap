@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W2800651690",
+  "claims": [
+    {
+      "id": "openalex:W2800651690:c1",
+      "paper_id": "openalex:W2800651690",
+      "text": "Ultra-processed foods provide 58% of energy intake in the American diet.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2800651690:c2",
+      "paper_id": "openalex:W2800651690",
+      "text": "Ultra-processed foods provide 89% of added sugars in the American diet.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2800651690:c11",
+      "paper_id": "openalex:W2800651690",
+      "text": "Higher consumption of ultra-processed food is associated with excess weight in a US nationally representative sample.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2800651690:c12",
+      "paper_id": "openalex:W2800651690",
+      "text": "The association between ultra-processed food consumption and excess weight is more pronounced among women.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2800651690:e1",
+      "claim_id": "openalex:W2800651690:c1",
+      "description": "Ultra-processed foods provide 58 % of energy intake and 89 % of added sugars in the American diet.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2800651690:e2",
+      "claim_id": "openalex:W2800651690:c2",
+      "description": "Ultra-processed foods provide 58 % of energy intake and 89 % of added sugars in the American diet.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2800651690:e11",
+      "claim_id": "openalex:W2800651690:c11",
+      "description": "Cross-sectional analysis of 15 977 adults in NHANES 2005-2014; multivariable regression across ultra-processed food consumption tertiles.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2800651690:e12",
+      "claim_id": "openalex:W2800651690:c12",
+      "description": "Significant female-by-UPF interactions for BMI, WC and BMI≥25 kg/m2.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2800651690:m1",
+      "paper_id": "openalex:W2800651690",
+      "name": "Cross-sectional analysis of NHANES 2005-2014 with NOVA food classification",
+      "description": "Multivariable linear and logistic regression relating ultra-processed food energy share (24-h recall) to BMI, waist circumference and obesity odds in US adults.",
+      "datasets": [
+        "National Health and Nutrition Examination Survey 2005-2014"
+      ],
+      "conditions": [
+        "US adults aged 20-64 years",
+        "n=15,977",
+        "Dietary data by 24-h recall",
+        "Foods classified by NOVA classification"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.806342Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

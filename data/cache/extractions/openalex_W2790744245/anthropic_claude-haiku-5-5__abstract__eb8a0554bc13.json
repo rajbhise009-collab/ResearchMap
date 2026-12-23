@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2790744245",
+  "claims": [
+    {
+      "id": "openalex:W2790744245:c1",
+      "paper_id": "openalex:W2790744245",
+      "text": "The approach reduces fair binary classification to a sequence of cost-sensitive classification problems.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790744245:c2",
+      "paper_id": "openalex:W2790744245",
+      "text": "Solutions to the cost-sensitive classification problems yield a randomized classifier.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790744245:c3",
+      "paper_id": "openalex:W2790744245",
+      "text": "The randomized classifier has the lowest empirical error subject to the desired fairness constraints.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790744245:c4",
+      "paper_id": "openalex:W2790744245",
+      "text": "The approach focuses on two well-known quantitative definitions of fairness.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790744245:c5",
+      "paper_id": "openalex:W2790744245",
+      "text": "The approach encompasses many other previously studied fairness definitions as special cases.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790744245:c6",
+      "paper_id": "openalex:W2790744245",
+      "text": "Two reductions are introduced that work for any representation of the cost-sensitive classifier.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [],
+  "methodologies": [
+    {
+      "id": "openalex:W2790744245:m1",
+      "paper_id": "openalex:W2790744245",
+      "name": "Reduction of fair classification to cost-sensitive classification",
+      "description": "Fair binary classification is reduced to a sequence of cost-sensitive classification problems whose solutions yield a randomized classifier.",
+      "datasets": [],
+      "conditions": [
+        "binary classification setting",
+        "two quantitative fairness definitions"
+      ]
+    },
+    {
+      "id": "openalex:W2790744245:m2",
+      "paper_id": "openalex:W2790744245",
+      "name": "Two reductions for arbitrary cost-sensitive classifier representations",
+      "description": "Two reductions are introduced that apply to any representation of the cost-sensitive classifier.",
+      "datasets": [],
+      "conditions": [
+        "any representation of the cost-sensitive classifier"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.065726Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

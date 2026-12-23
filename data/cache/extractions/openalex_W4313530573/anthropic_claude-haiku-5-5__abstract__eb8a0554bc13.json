@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W4313530573",
+  "claims": [
+    {
+      "id": "openalex:W4313530573:c1",
+      "paper_id": "openalex:W4313530573",
+      "text": "Social anxiety was associated with cyberbullying victimization among college students",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4313530573:c2",
+      "paper_id": "openalex:W4313530573",
+      "text": "Social anxiety was associated with cyberbullying perpetration among college students",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4313530573:c3",
+      "paper_id": "openalex:W4313530573",
+      "text": "Social comparison was not associated with cyberbullying among college students",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4313530573:c4",
+      "paper_id": "openalex:W4313530573",
+      "text": "Cyberbullying victimization was not a moderator between social comparison and anxiety among college students",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4313530573:e1",
+      "claim_id": "openalex:W4313530573:c1",
+      "description": "Survey of 486 undergraduate students from southern Texas and northern Ohio assessed social anxiety and cyberbullying victimization; social anxiety was associated with victimization.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4313530573:e2",
+      "claim_id": "openalex:W4313530573:c2",
+      "description": "Survey of 486 undergraduate students assessed social anxiety and cyberbullying perpetration; social anxiety was associated with perpetration.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4313530573:e3",
+      "claim_id": "openalex:W4313530573:c3",
+      "description": "Survey of 486 undergraduate students assessed social comparison and cyberbullying experiences; social comparison was not associated.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4313530573:e4",
+      "claim_id": "openalex:W4313530573:c4",
+      "description": "Moderation analysis in survey of 486 undergraduate students found cyberbullying victimization did not moderate the social comparison-anxiety relationship.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4313530573:m1",
+      "paper_id": "openalex:W4313530573",
+      "name": "PsychData survey of college students",
+      "description": "Convenience sample survey of 486 undergraduates assessing social anxiety, social comparison, and cyberbullying victimization and perpetration.",
+      "datasets": [
+        "Convenience sample of 486 undergraduate students from southern Texas and northern Ohio"
+      ],
+      "conditions": [
+        "Convenience sampling",
+        "Undergraduate students only",
+        "Two US regions"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4313530573:l1",
+      "paper_id": "openalex:W4313530573",
+      "text": "Convenience sample of undergraduate students from two regions limits generalizability",
+      "normalized_category": "sampling-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.173892Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

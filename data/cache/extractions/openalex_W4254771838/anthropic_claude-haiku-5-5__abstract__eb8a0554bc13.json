@@ -1,0 +1,118 @@
+{
+  "paper_id": "openalex:W4254771838",
+  "claims": [
+    {
+      "id": "openalex:W4254771838:c1",
+      "paper_id": "openalex:W4254771838",
+      "text": "If all Americans restricted dietary fat by reducing saturated fat and dietary cholesterol, the resulting serum cholesterol reductions could reduce coronary heart disease mortality rates by 5% to 20%, depending on age.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4254771838:c2",
+      "paper_id": "openalex:W4254771838",
+      "text": "Overall, if the assumptions are correct, about 42,000 of the 2.3 million adult deaths per year in the United States could be deferred.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4254771838:c3",
+      "paper_id": "openalex:W4254771838",
+      "text": "The estimated 2% mortality benefit is equivalent to an increase in average life expectancy of 3 to 4 months.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4254771838:c4",
+      "paper_id": "openalex:W4254771838",
+      "text": "The estimated benefits would accrue chiefly to people over the age of 65 years.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4254771838:c5",
+      "paper_id": "openalex:W4254771838",
+      "text": "If the relationship between dietary fat and cancer is as strong as observed in some studies, proportional effects on fat-related cancer mortality could be greater, while absolute effects would be smaller given lower cancer mortality rates.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4254771838:e1",
+      "claim_id": "openalex:W4254771838:c1",
+      "description": "Serum cholesterol reductions from restricting saturated fat and dietary cholesterol could reduce CHD mortality rates by 5% to 20%, depending on age, under the paper's assumptions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4254771838:e2",
+      "claim_id": "openalex:W4254771838:c2",
+      "description": "Abstract states that about 42,000 of 2.3 million annual adult US deaths could be deferred, a 2% benefit, if assumptions are correct.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4254771838:e3",
+      "claim_id": "openalex:W4254771838:c3",
+      "description": "Abstract states the 2% benefit is equivalent to an increase in average life expectancy of 3 to 4 months.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4254771838:e4",
+      "claim_id": "openalex:W4254771838:c4",
+      "description": "Abstract states the benefits would accrue chiefly to people over 65 years of age.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4254771838:e5",
+      "claim_id": "openalex:W4254771838:c5",
+      "description": "Abstract notes proportional cancer mortality effects could be even greater if the diet-cancer relationship is as strong as some studies observed, while absolute effects would be smaller.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4254771838:m1",
+      "paper_id": "openalex:W4254771838",
+      "name": "Quantitative mortality estimate of dietary fat reduction",
+      "description": "Estimates mortality effects of reducing US dietary fat intake to 30% of energy by linking saturated fat and cholesterol reduction to serum cholesterol and then to CHD and fat-related cancer mortality, based on stated assumptions.",
+      "datasets": [],
+      "conditions": [
+        "Baseline fat intake of 37% of energy in Americans",
+        "Target fat intake of 30% of energy",
+        "All Americans adopt the dietary change",
+        "Results depend on the assumptions underlying the recommendations"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4254771838:l1",
+      "paper_id": "openalex:W4254771838",
+      "text": "The estimates hold only if the underlying assumptions are correct.",
+      "normalized_category": "assumption-dependence",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4254771838:l2",
+      "paper_id": "openalex:W4254771838",
+      "text": "If recent concerns that cholesterol lowering may harm noncardiovascular mortality are valid, the modest benefits would be overestimates of the actual effect.",
+      "normalized_category": "unmodeled-noncardiovascular-harm",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4254771838:l3",
+      "paper_id": "openalex:W4254771838",
+      "text": "The cancer mortality effects depend on a diet-cancer relationship as strong as some studies observed, which is uncertain.",
+      "normalized_category": "uncertain-diet-cancer-link",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.039289Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

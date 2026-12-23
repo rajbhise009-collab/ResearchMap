@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W4294809084",
+  "claims": [
+    {
+      "id": "openalex:W4294809084:c1",
+      "paper_id": "openalex:W4294809084",
+      "text": "WFH enhances job performance in terms of job quality compared with WFO among 861 Chinese respondents.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4294809084:c2",
+      "paper_id": "openalex:W4294809084",
+      "text": "WFH lowers job performance in terms of job productivity compared with WFO among 861 Chinese respondents.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4294809084:c3",
+      "paper_id": "openalex:W4294809084",
+      "text": "Job control items 'talking right' and 'work rate' are vital factors contributing to performance differences between WFH and WFO during the pandemic.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4294809084:c4",
+      "paper_id": "openalex:W4294809084",
+      "text": "Job demand items 'a long time of intense concentration' and 'hecticness of the job' are vital factors contributing to performance differences between WFH and WFO during the pandemic.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4294809084:e1",
+      "claim_id": "openalex:W4294809084:c1",
+      "description": "Entropy balance matching quasi-experimental comparison of job quality between WFH and WFO, 861 Chinese respondents.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4294809084:e2",
+      "claim_id": "openalex:W4294809084:c2",
+      "description": "Entropy balance matching quasi-experimental comparison of job productivity between WFH and WFO, 861 Chinese respondents.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4294809084:e3",
+      "claim_id": "openalex:W4294809084:c3",
+      "description": "Job demand control support model applied to measure job control items between WFH and WFO.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W4294809084:e4",
+      "claim_id": "openalex:W4294809084:c4",
+      "description": "Job demand control support model applied to measure job demand items between WFH and WFO.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4294809084:m1",
+      "paper_id": "openalex:W4294809084",
+      "name": "Entropy balance matching quasi-experimental comparison",
+      "description": "Compares job performance (quality and productivity) between WFH and WFO using entropy balance matching.",
+      "datasets": [
+        "861 Chinese respondents survey"
+      ],
+      "conditions": [
+        "Early period of China's ending of COVID-19 lockdown policy"
+      ]
+    },
+    {
+      "id": "openalex:W4294809084:m2",
+      "paper_id": "openalex:W4294809084",
+      "name": "Job demand control support model",
+      "description": "Framework used to measure variations in job control and job demand between WFH and WFO.",
+      "datasets": [
+        "861 Chinese respondents survey"
+      ],
+      "conditions": [
+        "Early period of China's ending of COVID-19 lockdown policy"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.438869Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

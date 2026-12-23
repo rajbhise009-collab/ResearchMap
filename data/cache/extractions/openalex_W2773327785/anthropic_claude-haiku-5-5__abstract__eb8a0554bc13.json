@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2773327785",
+  "claims": [
+    {
+      "id": "openalex:W2773327785:c1",
+      "paper_id": "openalex:W2773327785",
+      "text": "Experiment 1 found that the ego depletion measure failed and there were no differences between the groups.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2773327785:c2",
+      "paper_id": "openalex:W2773327785",
+      "text": "Using a different ego depletion method, experiment 2 found that ego-depleted participants aggressed earlier than controls.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2773327785:c3",
+      "paper_id": "openalex:W2773327785",
+      "text": "Circumstances that produce ego depletion could lead to the inappropriate use of force through reducing self-control.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2773327785:e1",
+      "claim_id": "openalex:W2773327785:c1",
+      "description": "Experiment 1 found that the ego depletion measure failed and there were no differences between the groups.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2773327785:e2",
+      "claim_id": "openalex:W2773327785:c2",
+      "description": "Experiment 2 found that ego-depleted participants aggressed earlier than controls, using a different ego depletion method.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2773327785:e3",
+      "claim_id": "openalex:W2773327785:c3",
+      "description": "These results indicate that circumstances that produce ego depletion could lead to the inappropriate use of force through reducing self-control.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2773327785:m1",
+      "paper_id": "openalex:W2773327785",
+      "name": "Two-experiment ego depletion paradigm with police officers",
+      "description": "Two experiments with officers from a German State Police force required participants to use force against a provocative role player after an ego depletion manipulation.",
+      "datasets": [
+        "Officers from a German State Police force"
+      ],
+      "conditions": [
+        "Ego-depleted vs. control groups",
+        "Different ego depletion method in experiment 2"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.723909Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

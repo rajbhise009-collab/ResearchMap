@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W3081221311",
+  "claims": [
+    {
+      "id": "openalex:W3081221311:c1",
+      "paper_id": "openalex:W3081221311",
+      "text": "Colorectal cancer patients in the highest compared to lowest EDIH quintile had a 66% greater risk of colorectal cancer-specific death (HR 1.66; 95% CI 1.03, 2.69).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3081221311:c2",
+      "paper_id": "openalex:W3081221311",
+      "text": "Colorectal cancer patients in the highest compared to lowest EDIH quintile had a 24% greater risk of all-cause death (HR 1.24; 95% CI 0.97, 1.58).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3081221311:c3",
+      "paper_id": "openalex:W3081221311",
+      "text": "Patients who persistently consumed hyperinsulinemic diets from pre- to post-diagnosis had higher risk of colorectal cancer death compared to those consuming low insulinemic diets (HR 1.51; 95% CI 0.98, 2.32).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3081221311:c4",
+      "paper_id": "openalex:W3081221311",
+      "text": "Patients who persistently consumed hyperinsulinemic diets from pre- to post-diagnosis had higher risk of all-cause death compared to those consuming low insulinemic diets (HR 1.31; 95% CI 1.04, 2.64).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3081221311:c5",
+      "paper_id": "openalex:W3081221311",
+      "text": "A hyperinsulinemic dietary pattern after colorectal cancer diagnosis is associated with poorer survival.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3081221311:e1",
+      "claim_id": "openalex:W3081221311:c1",
+      "description": "In multivariable-adjusted analyses, highest vs lowest EDIH quintile: HR 1.66; 95% CI 1.03, 2.69 for colorectal cancer-specific death.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3081221311:e2",
+      "claim_id": "openalex:W3081221311:c2",
+      "description": "In multivariable-adjusted analyses, highest vs lowest EDIH quintile: HR 1.24; 95% CI 0.97, 1.58 for all-cause death.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3081221311:e3",
+      "claim_id": "openalex:W3081221311:c3",
+      "description": "Persistent hyperinsulinemic diet vs low insulinemic diet from pre- to post-diagnosis: HR 1.51; 95% CI 0.98, 2.32 for colorectal cancer death.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3081221311:e4",
+      "claim_id": "openalex:W3081221311:c4",
+      "description": "Persistent hyperinsulinemic diet vs low insulinemic diet from pre- to post-diagnosis: HR 1.31; 95% CI 1.04, 2.64 for all-cause death.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3081221311:e5",
+      "claim_id": "openalex:W3081221311:c5",
+      "description": "Cohort of 1718 stage I-III CRC patients (NHS and HPFS), median follow-up 9.9 years, 1008 deaths including 272 CRC-specific deaths; Cox regression.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3081221311:m1",
+      "paper_id": "openalex:W3081221311",
+      "name": "Empirical dietary index for hyperinsulinemia (EDIH) with multivariable-adjusted Cox regression",
+      "description": "Computes post-diagnosis EDIH insulinemic potential scores from food frequency data and relates quintiles and diet change to colorectal cancer-specific and all-cause mortality.",
+      "datasets": [
+        "Nurses' Health Study",
+        "Health Professionals Follow-up Study"
+      ],
+      "conditions": [
+        "Stage I-III colorectal cancer patients",
+        "Median follow-up 9.9 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W3081221311:f1",
+      "paper_id": "openalex:W3081221311",
+      "text": "Interventions with dietary patterns to reduce insulinemic activity and impact survivorship are warranted.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:23.632365Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

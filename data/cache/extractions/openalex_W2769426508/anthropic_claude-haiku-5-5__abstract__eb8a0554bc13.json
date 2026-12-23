@@ -1,0 +1,74 @@
+{
+  "paper_id": "openalex:W2769426508",
+  "claims": [
+    {
+      "id": "openalex:W2769426508:c1",
+      "paper_id": "openalex:W2769426508",
+      "text": "Primed subjects endured the willpower task significantly longer than the control group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2769426508:c2",
+      "paper_id": "openalex:W2769426508",
+      "text": "Famous quotations related to willpower help to increase willpower capacity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2769426508:c3",
+      "paper_id": "openalex:W2769426508",
+      "text": "Famous quotations related to willpower counteract the effect of willpower depletion.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2769426508:c4",
+      "paper_id": "openalex:W2769426508",
+      "text": "Two experiments randomly assigned subjects to groups primed with famous quotations and compared their performance in a willpower task with a control group.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2769426508:e1",
+      "claim_id": "openalex:W2769426508:c1",
+      "description": "As a result, primed subjects endured the willpower task significantly more time than control group.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2769426508:e2",
+      "claim_id": "openalex:W2769426508:c2",
+      "description": "This work attempts to confirm whether the famous quotations that people often use to inspire or motivate themselves can have a real effect on willpower; results show primed subjects endured longer, demonstrating that famous quotations related to willpower help to increase this capacity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2769426508:e3",
+      "claim_id": "openalex:W2769426508:c3",
+      "description": "The second experiment added a willpower depletion task before priming, and the abstract states that famous quotations counteract the effect of willpower depletion.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2769426508:m1",
+      "paper_id": "openalex:W2769426508",
+      "name": "Quotation priming willpower task experiments",
+      "description": "Two experiments randomly assign subjects to a quotation-priming group or a control group and compare willpower task persistence, with the second experiment adding a willpower depletion task before priming.",
+      "datasets": [],
+      "conditions": [
+        "random assignment to primed or control group",
+        "second experiment includes a willpower depletion task before priming"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.723222Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

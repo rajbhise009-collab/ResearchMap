@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W2943021219",
+  "claims": [
+    {
+      "id": "openalex:W2943021219:c1",
+      "paper_id": "openalex:W2943021219",
+      "text": "80.2% (PAHO model) to 66.4% (Chilean model) of packaged foods in Bogotá met the criteria for front-of-package warning label regulation",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2943021219:c2",
+      "paper_id": "openalex:W2943021219",
+      "text": "Meats had the highest proportion of regulated products (97.3% PAHO model; 87.5% Chilean model)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2943021219:c3",
+      "paper_id": "openalex:W2943021219",
+      "text": "Sweets had 95.6% regulated products under the PAHO model",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2943021219:c4",
+      "paper_id": "openalex:W2943021219",
+      "text": "Snacks had the highest proportion of regulated products under the Chilean model",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2943021219:c5",
+      "paper_id": "openalex:W2943021219",
+      "text": "Cereals had the lowest proportion of regulated products under the PAHO model (47.3%)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2943021219:c6",
+      "paper_id": "openalex:W2943021219",
+      "text": "Miscellaneous foods and fish/seafood had the lowest proportions of regulated products under the Chilean model (39.0% and 39.5%, respectively)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2943021219:c7",
+      "paper_id": "openalex:W2943021219",
+      "text": "Under both the PAHO and Chilean nutrient profile models, the majority of packaged foods available in Bogotá would be eligible for front-of-package warning labels",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2943021219:c8",
+      "paper_id": "openalex:W2943021219",
+      "text": "A warning label law could have a major impact on the Colombian food supply",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2943021219:e1",
+      "claim_id": "openalex:W2943021219:c1",
+      "description": "Products (n = 6708) exceeding nutrient criteria based on each model were identified as subject to regulation; 80.2% (PAHO) to 66.4% (Chilean) met criteria.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2943021219:e2",
+      "claim_id": "openalex:W2943021219:c2",
+      "description": "RESULTS: The categories with the highest proportion of regulated products were meats (97.3% PAHO model; 87.5% Chilean model).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2943021219:e3",
+      "claim_id": "openalex:W2943021219:c3",
+      "description": "RESULTS: sweets (95.6% PAHO).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2943021219:e4",
+      "claim_id": "openalex:W2943021219:c4",
+      "description": "RESULTS: snacks (Chilean model) had the highest proportion of regulated products.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2943021219:e5",
+      "claim_id": "openalex:W2943021219:c5",
+      "description": "RESULTS: cereals (47.3% PAHO model) had the lowest proportions of regulated products.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2943021219:e6",
+      "claim_id": "openalex:W2943021219:c6",
+      "description": "RESULTS: miscellaneous foods and fish/seafood (39.0% and 39.5%, respectively, Chilean model) had the lowest proportions.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2943021219:e7",
+      "claim_id": "openalex:W2943021219:c7",
+      "description": "CONCLUSIONS: Under both the PAHO and Chilean nutrient profile models, the majority of packaged foods available in Bogotá would be eligible to receive front-of-package warning labels.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2943021219:e8",
+      "claim_id": "openalex:W2943021219:c8",
+      "description": "CONCLUSIONS: These results suggest a warning label law could have a major impact on the Colombian food supply.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2943021219:m1",
+      "paper_id": "openalex:W2943021219",
+      "name": "Comparison of two nutrient profile models for front-of-package warning label eligibility",
+      "description": "Packaged products (n = 6708) in Bogotá were classified as regulated or not under the PAHO nutrient profile model and the Chilean food labeling law nutrient profile model, and proportions were compared by food category.",
+      "datasets": [
+        "Packaged food products available in Bogotá, Colombia (n = 6708)"
+      ],
+      "conditions": [
+        "PAHO nutrient profile model criteria",
+        "Chilean food labeling and advertising law nutrient profile criteria"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.815448Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

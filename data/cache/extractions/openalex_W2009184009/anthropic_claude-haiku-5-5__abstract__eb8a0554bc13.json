@@ -1,0 +1,86 @@
+{
+  "paper_id": "openalex:W2009184009",
+  "claims": [
+    {
+      "id": "openalex:W2009184009:c1",
+      "paper_id": "openalex:W2009184009",
+      "text": "The results showed the expected pattern of performance for participants' math performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2009184009:c2",
+      "paper_id": "openalex:W2009184009",
+      "text": "The expected pattern of performance was not found for concentration achievement.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2009184009:c3",
+      "paper_id": "openalex:W2009184009",
+      "text": "The observed pattern suggests that ineffective self-regulation by suppressing mind wandering can at least partly explain stereotype threat effects on performance.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2009184009:c4",
+      "paper_id": "openalex:W2009184009",
+      "text": "A reappraisal strategy of task-irrelevant thoughts may prevent the impairment of performance under stereotype threat.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2009184009:e1",
+      "claim_id": "openalex:W2009184009:c1",
+      "description": "The results showed the expected pattern for participants' math performance, but not for concentration achievement.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2009184009:e2",
+      "claim_id": "openalex:W2009184009:c2",
+      "description": "The results showed the expected pattern for participants' math performance, but not for concentration achievement.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2009184009:e3",
+      "claim_id": "openalex:W2009184009:c3",
+      "description": "This pattern suggests that ineffective self-regulation by suppressing mind wandering can at least partly explain stereotype threat effects on performance, whereas a reappraisal strategy can prevent this impairment.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2009184009:e4",
+      "claim_id": "openalex:W2009184009:c4",
+      "description": "This pattern suggests that ineffective self-regulation by suppressing mind wandering can at least partly explain stereotype threat effects on performance, whereas a reappraisal strategy can prevent this impairment.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2009184009:m1",
+      "paper_id": "openalex:W2009184009",
+      "name": "Factorial manipulation of stereotype threat and cognitive regulation strategy",
+      "description": "Stereotype threat (ST vs. NT) was crossed with regulation strategy (suppression, reappraisal, or no strategy), and women's performance on a math task and a concentration task was measured (N = 113).",
+      "datasets": [
+        "math task performance (women participants, N = 113)",
+        "concentration task performance (women participants, N = 113)"
+      ],
+      "conditions": [
+        "stereotype threat (ST)",
+        "no threat (NT)",
+        "suppression strategy",
+        "reappraisal strategy",
+        "no strategy"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.474584Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

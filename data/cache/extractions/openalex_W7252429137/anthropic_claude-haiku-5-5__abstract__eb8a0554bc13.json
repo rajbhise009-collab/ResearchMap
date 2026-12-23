@@ -1,0 +1,200 @@
+{
+  "paper_id": "openalex:W7252429137",
+  "claims": [
+    {
+      "id": "openalex:W7252429137:c1",
+      "paper_id": "openalex:W7252429137",
+      "text": "Aggregate fairness metrics such as demographic parity and equalized odds cannot reveal unfairness concentrated in a geographically clustered subpopulation.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252429137:c2",
+      "paper_id": "openalex:W7252429137",
+      "text": "A diabetes-risk model whose equalized-odds gap passes conventional tolerances for race/ethnicity and income retains statistically significant, spatially clustered residual error concentrated in high-minority and high-poverty tracts.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252429137:c3",
+      "paper_id": "openalex:W7252429137",
+      "text": "A centred, group-balanced audit statistic computed on SHAP explanations identifies limited English proficiency as a leading disparity-localizing channel for both protected attributes.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252429137:c4",
+      "paper_id": "openalex:W7252429137",
+      "text": "A centred, group-balanced audit statistic computed on SHAP explanations identifies lack of vehicle access as a leading disparity-localizing channel for both protected attributes.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252429137:c5",
+      "paper_id": "openalex:W7252429137",
+      "text": "The clustering of limited English proficiency and lack of vehicle access as disparity-localizing channels exceeds what the demographic geography of the groups alone produces.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252429137:c6",
+      "paper_id": "openalex:W7252429137",
+      "text": "The clustering of disparity-localizing channels persists under Geographical-XGBoost.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252429137:c7",
+      "paper_id": "openalex:W7252429137",
+      "text": "In a semi-synthetic injection experiment, aggregate metrics never detected an injected localized disparity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252429137:c8",
+      "paper_id": "openalex:W7252429137",
+      "text": "In a semi-synthetic injection experiment, the proposed statistic responded more strongly to group-targeted than to group-neutral injections in 97% of paired replicates in the tested settings.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252429137:c9",
+      "paper_id": "openalex:W7252429137",
+      "text": "The proposed statistic's response scaled with an independently measured error gap and identified the perturbed feature blind.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252429137:c10",
+      "paper_id": "openalex:W7252429137",
+      "text": "The finding replicates on hypertension and partially survives county-level aggregation.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252429137:c11",
+      "paper_id": "openalex:W7252429137",
+      "text": "In a simulated allocation scenario, equalized-odds mitigation removed model-predicted intervention eligibility from hundreds of tracts, most of them high-poverty.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252429137:e1",
+      "claim_id": "openalex:W7252429137:c1",
+      "description": "Aggregate fairness metrics such as demographic parity and equalized odds are the standard basis for auditing but cannot reveal unfairness concentrated in a geographically clustered subpopulation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252429137:e2",
+      "claim_id": "openalex:W7252429137:c2",
+      "description": "A model whose equalized-odds gap passes conventional tolerances for race/ethnicity and income retains statistically significant, spatially clustered residual error concentrated in high-minority and high-poverty tracts (n = 78,638 tracts).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252429137:e3",
+      "claim_id": "openalex:W7252429137:c3",
+      "description": "Identifies limited English proficiency and lack of vehicle access as the two leading disparity-localizing channels for both protected attributes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252429137:e4",
+      "claim_id": "openalex:W7252429137:c4",
+      "description": "Identifies limited English proficiency and lack of vehicle access as the two leading disparity-localizing channels for both protected attributes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252429137:e5",
+      "claim_id": "openalex:W7252429137:c5",
+      "description": "Their clustering exceeds what the demographic geography of the groups alone produces.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252429137:e6",
+      "claim_id": "openalex:W7252429137:c6",
+      "description": "Their clustering persists under Geographical-XGBoost.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252429137:e7",
+      "claim_id": "openalex:W7252429137:c7",
+      "description": "In a blind, placebo-controlled semi-synthetic injection experiment, aggregate metrics never detected an injected localized disparity.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252429137:e8",
+      "claim_id": "openalex:W7252429137:c8",
+      "description": "The proposed statistic responded more strongly to group-targeted than to group-neutral injections in 97% of paired replicates in the tested semi-synthetic settings.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252429137:e9",
+      "claim_id": "openalex:W7252429137:c9",
+      "description": "The statistic scaled with an independently measured error gap and identified the perturbed feature blind.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7252429137:e10",
+      "claim_id": "openalex:W7252429137:c10",
+      "description": "The finding replicates on hypertension and partially survives county-level aggregation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252429137:e11",
+      "claim_id": "openalex:W7252429137:c11",
+      "description": "In a simulated allocation scenario, equalized-odds mitigation also removed model-predicted intervention eligibility from hundreds of tracts, most of them high-poverty.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252429137:m1",
+      "paper_id": "openalex:W7252429137",
+      "name": "XAI-SHAP centred group-balanced fairness audit with local spatial statistics",
+      "description": "Couples SHAP attributions with a centred, group-balanced audit statistic and local spatial statistics to localize and decompose group prediction disparities in a census-tract diabetes-risk model.",
+      "datasets": [
+        "CDC PLACES",
+        "CDC Social Vulnerability Index"
+      ],
+      "conditions": [
+        "national census-tract data (n = 78,638 tracts)",
+        "semi-synthetic injection experiments",
+        "hypertension replication",
+        "county-level aggregation",
+        "Geographical-XGBoost comparison",
+        "simulated allocation scenario"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252429137:l1",
+      "paper_id": "openalex:W7252429137",
+      "text": "The injection experiment results hold only in the tested semi-synthetic settings; the finding only partially survives county-level aggregation.",
+      "normalized_category": "limited-generalizability-of-tested-settings",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252429137:l2",
+      "paper_id": "openalex:W7252429137",
+      "text": "Aggregate fairness metrics are the standard basis for auditing and fail to reveal spatially concentrated unfairness.",
+      "normalized_category": "aggregate-metrics-blind-to-localized-disparity",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.096738Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

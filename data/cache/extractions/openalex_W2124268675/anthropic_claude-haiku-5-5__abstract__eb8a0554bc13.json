@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W2124268675",
+  "claims": [
+    {
+      "id": "openalex:W2124268675:c1",
+      "paper_id": "openalex:W2124268675",
+      "text": "Moderate alcohol intake within the range of 5 to 15 g/day was significantly associated with lower risk of incident depression (HR 0.72, 95% CI 0.53 to 0.98, versus abstainers).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2124268675:c2",
+      "paper_id": "openalex:W2124268675",
+      "text": "Wine consumption in the range of two to seven drinks/week was significantly associated with lower rates of depression (HR 0.68, 95% CI 0.47 to 0.98).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2124268675:c3",
+      "paper_id": "openalex:W2124268675",
+      "text": "Moderate consumption of wine may reduce the incidence of depression.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2124268675:c4",
+      "paper_id": "openalex:W2124268675",
+      "text": "Heavy drinkers seem to be at higher risk of depression.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2124268675:e1",
+      "claim_id": "openalex:W2124268675:c1",
+      "description": "Cox regression over 23,655 person-years in 5,505 PREDIMED participants: HR (95% CI) = 0.72 (0.53 to 0.98) versus abstainers for 5 to 15 g/day.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2124268675:e2",
+      "claim_id": "openalex:W2124268675:c2",
+      "description": "Wine consumption of two to seven drinks/week: HR (95% CI) = 0.68 (0.47 to 0.98).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2124268675:e3",
+      "claim_id": "openalex:W2124268675:c3",
+      "description": "Conclusion states moderate consumption of wine may reduce the incidence of depression.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2124268675:e4",
+      "claim_id": "openalex:W2124268675:c4",
+      "description": "Conclusion states heavy drinkers seem to be at higher risk, with no effect estimate reported in the abstract.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2124268675:m1",
+      "paper_id": "openalex:W2124268675",
+      "name": "Prospective cohort analysis within PREDIMED Trial with Cox regression",
+      "description": "Followed 5,505 high-risk adults aged 55 to 80 for up to seven years, with annual 137-item food frequency questionnaire to assess repeated alcohol intake and Cox regression for incident depression.",
+      "datasets": [
+        "PREDIMED Trial cohort"
+      ],
+      "conditions": [
+        "Participants initially free of depression or history of depression",
+        "No history of alcohol-related problems",
+        "Incident depression defined as new clinical diagnosis and/or initiation of antidepressant drugs"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.185099Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

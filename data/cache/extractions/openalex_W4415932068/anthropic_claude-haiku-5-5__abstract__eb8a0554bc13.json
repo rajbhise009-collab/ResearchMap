@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W4415932068",
+  "claims": [
+    {
+      "id": "openalex:W4415932068:c1",
+      "paper_id": "openalex:W4415932068",
+      "text": "Students with induced mastery goals exhibited better self-control and less ego depletion compared to students with induced ability goals.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415932068:c2",
+      "paper_id": "openalex:W4415932068",
+      "text": "Students with induced normative goals showed intermediate levels of self-control performance, although these trends were not statistically significant.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415932068:c3",
+      "paper_id": "openalex:W4415932068",
+      "text": "Anxiety, task-irrelevant thoughts, and interest did not significantly mediate the effects of achievement goals on self-control.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415932068:c4",
+      "paper_id": "openalex:W4415932068",
+      "text": "Ability-validation goals have detrimental effects on self-control in achievement settings.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4415932068:e1",
+      "claim_id": "openalex:W4415932068:c1",
+      "description": "College students (N = 114) assigned to goal conditions; Stroop task and jelly consumption measure used to assess ego depletion; mastery-goal students showed better self-control and less ego depletion than ability-goal students.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4415932068:e2",
+      "claim_id": "openalex:W4415932068:c2",
+      "description": "Normative-goal students showed intermediate self-control performance, with trends not statistically significant.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4415932068:e3",
+      "claim_id": "openalex:W4415932068:c3",
+      "description": "Anxiety, task-irrelevant thoughts, and interest were tested as potential mediators; no significant mediation effects were found.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4415932068:e4",
+      "claim_id": "openalex:W4415932068:c4",
+      "description": "Abstract states findings underscore detrimental effects of ability-validation goals on self-control, with striving to demonstrate ability depleting regulatory resources more than striving to improve competence.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4415932068:m1",
+      "paper_id": "openalex:W4415932068",
+      "name": "Induced achievement goal experiment with ego depletion tasks",
+      "description": "College students were randomly assigned to mastery, ability-performance, or normative-performance goal conditions, then performed depletion tasks and were assessed with a Stroop task and jelly consumption measure.",
+      "datasets": [
+        "College student sample (N = 114)"
+      ],
+      "conditions": [
+        "Mastery goal condition",
+        "Ability-performance goal condition",
+        "Normative-performance goal condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.770062Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

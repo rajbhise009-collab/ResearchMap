@@ -1,0 +1,116 @@
+{
+  "paper_id": "openalex:W3106799528",
+  "claims": [
+    {
+      "id": "openalex:W3106799528:c1",
+      "paper_id": "openalex:W3106799528",
+      "text": "Moderate alcohol consumption, independently of the method of assessment, was associated with increased probability of advanced fibrosis in NAFLD (adjusted OR 5.5-9.7, 95% CI 1.05-69.6).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3106799528:c2",
+      "paper_id": "openalex:W3106799528",
+      "text": "Average weekly alcohol consumption was higher in the group with advanced fibrosis.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3106799528:c3",
+      "paper_id": "openalex:W3106799528",
+      "text": "Patients with type 2 diabetes mellitus consuming moderate amounts of alcohol had a significantly higher rate of advanced fibrosis compared with those consuming low amounts (50.0-60.0% vs. 3.3-21.6%, p < 0.05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3106799528:c4",
+      "paper_id": "openalex:W3106799528",
+      "text": "PEth in blood ≥ 50 ng/mL may be a biological marker indicating increased risk for advanced fibrosis in NAFLD.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3106799528:c5",
+      "paper_id": "openalex:W3106799528",
+      "text": "Moderate alcohol consumption is associated with advanced fibrosis irrespective of assessment method (clinical interview, AUDIT-C, and PEth).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3106799528:c6",
+      "paper_id": "openalex:W3106799528",
+      "text": "Patients with T2DM consuming moderate amounts of alcohol had the highest risk of advanced fibrosis, indicating a synergistic effect of insulin resistance and alcohol on histopathological progression of NAFLD.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3106799528:e1",
+      "claim_id": "openalex:W3106799528:c1",
+      "description": "Moderate alcohol consumption, independently of the method of assessment, was associated with increased probability of advanced fibrosis (adjusted OR 5.5-9.7, 95% CI 1.05-69.6).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3106799528:e2",
+      "claim_id": "openalex:W3106799528:c2",
+      "description": "Average weekly alcohol consumption was higher in the group with advanced fibrosis.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3106799528:e3",
+      "claim_id": "openalex:W3106799528:c3",
+      "description": "Patients with T2DM consuming moderate amounts of alcohol had a significantly higher rate of advanced fibrosis compared with those consuming low amounts (50.0-60.0% vs. 3.3-21.6%, p < 0.05).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3106799528:e4",
+      "claim_id": "openalex:W3106799528:c4",
+      "description": "PEth in blood ≥ 50 ng/mL may be a biological marker indicating increased risk for advanced fibrosis in NAFLD.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W3106799528:e5",
+      "claim_id": "openalex:W3106799528:c5",
+      "description": "Moderate alcohol consumption, irrespective of assessment method (clinical interview, AUDIT-C, and PEth), was associated with advanced fibrosis.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3106799528:e6",
+      "claim_id": "openalex:W3106799528:c6",
+      "description": "Patients with T2DM consuming moderate amounts of alcohol had the highest risk of advanced fibrosis, indicating a synergistic effect of insulin resistance and alcohol on histopathological progression of NAFLD.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3106799528:m1",
+      "paper_id": "openalex:W3106799528",
+      "name": "Cross-sectional study of biopsy-proven NAFLD patients",
+      "description": "Cross-sectional study of 86 biopsy-proven NAFLD patients assessing alcohol consumption via PEth, AUDIT-C, and clinical interview in relation to advanced fibrosis.",
+      "datasets": [],
+      "conditions": [
+        "biopsy-proven NAFLD",
+        "alcohol consumption < 140 g/week"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3106799528:l1",
+      "paper_id": "openalex:W3106799528",
+      "text": "Wide confidence intervals (1.05-69.6) for the adjusted odds ratio indicate imprecise estimates.",
+      "normalized_category": "small-sample-imprecision",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.283296Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

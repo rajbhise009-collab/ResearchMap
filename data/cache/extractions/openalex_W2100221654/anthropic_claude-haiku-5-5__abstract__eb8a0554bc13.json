@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W2100221654",
+  "claims": [
+    {
+      "id": "openalex:W2100221654:c1",
+      "paper_id": "openalex:W2100221654",
+      "text": "The relationship between alcohol consumption (as percentage of total daily energy intake) and overall mortality is J-shaped.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2100221654:c2",
+      "paper_id": "openalex:W2100221654",
+      "text": "The relationship between alcohol consumption (as percentage of total daily energy intake) and cardiovascular mortality is J-shaped.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2100221654:c3",
+      "paper_id": "openalex:W2100221654",
+      "text": "The J-shaped relationship between alcohol consumption and mortality remains evident after adjusting for age, cigarette smoking and occupation.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2100221654:c4",
+      "paper_id": "openalex:W2100221654",
+      "text": "The inverse relationship for consumption of small quantities of alcohol is no longer significant when men with previous cardiovascular manifestations are excluded.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2100221654:c5",
+      "paper_id": "openalex:W2100221654",
+      "text": "The inverse relationship for consumption of small quantities of alcohol is never completely eliminated even when men with previous cardiovascular manifestations are excluded.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2100221654:e1",
+      "claim_id": "openalex:W2100221654:c1",
+      "description": "Analysis of 1536 men aged 45–64 with 463 deaths over 15-year follow-up in the Italian rural cohorts of the Seven Countries Study shows a J-shaped relationship with overall mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2100221654:e2",
+      "claim_id": "openalex:W2100221654:c2",
+      "description": "The analysis shows a J-shaped relationship between alcohol consumption and cardiovascular mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2100221654:e3",
+      "claim_id": "openalex:W2100221654:c3",
+      "description": "The J-shaped relationship is evident even after adjusting for age, cigarette smoking and occupation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2100221654:e4",
+      "claim_id": "openalex:W2100221654:c4",
+      "description": "The inverse relationship for small quantities is no longer significant when all men with previous cardiovascular manifestations are excluded from the analysis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2100221654:e5",
+      "claim_id": "openalex:W2100221654:c5",
+      "description": "The inverse relationship for small quantities of alcohol, represented by the left side of the J-curve, is never completely eliminated.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2100221654:m1",
+      "paper_id": "openalex:W2100221654",
+      "name": "Prospective cohort analysis of alcohol consumption and mortality in Italian rural Seven Countries Study cohorts",
+      "description": "Prospective analysis relating dietary alcohol intake (percentage of total daily energy) measured in 1965 to overall and cardiovascular mortality over 15 years of follow-up, adjusted for age, smoking and occupation.",
+      "datasets": [
+        "Italian rural cohorts of the Seven Countries Study"
+      ],
+      "conditions": [
+        "men aged 45–64",
+        "15-year follow-up",
+        "adjustment for age, cigarette smoking and occupation",
+        "sensitivity analysis excluding men with prior cardiovascular manifestations"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.990158Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

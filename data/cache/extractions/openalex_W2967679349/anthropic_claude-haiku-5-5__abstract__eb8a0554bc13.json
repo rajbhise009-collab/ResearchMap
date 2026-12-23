@@ -1,0 +1,74 @@
+{
+  "paper_id": "openalex:W2967679349",
+  "claims": [
+    {
+      "id": "openalex:W2967679349:c1",
+      "paper_id": "openalex:W2967679349",
+      "text": "Reminding female football players of the negative stereotype that women cannot play football significantly reduced their goal scoring precision (hits) relative to non-reminded participants.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2967679349:c2",
+      "paper_id": "openalex:W2967679349",
+      "text": "Stereotype threat did not affect adherence to task instructions (e.g. shooting distance or foot used) during goal shooting.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2967679349:c3",
+      "paper_id": "openalex:W2967679349",
+      "text": "None of the tested mediators (cognitive interference, collective identification, and others) emerged as an unquestionable link between threat and motor performance.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2967679349:c4",
+      "paper_id": "openalex:W2967679349",
+      "text": "Collective identification appears to be a more promising explanatory concept than cognitive demand for the observed stereotype threat effect on motor performance.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2967679349:e1",
+      "claim_id": "openalex:W2967679349:c1",
+      "description": "Participants (N = 80) reminded of the stereotype scored significantly fewer hits than those not reminded.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2967679349:e2",
+      "claim_id": "openalex:W2967679349:c2",
+      "description": "Deviations from instructions during task execution were recorded; stereotype threat did not affect this measure.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2967679349:e3",
+      "claim_id": "openalex:W2967679349:c3",
+      "description": "Potential mediators such as measures of cognitive interference and collective identification were tested; none emerged as an unquestionable link.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2967679349:m1",
+      "paper_id": "openalex:W2967679349",
+      "name": "Experimental stereotype threat manipulation with goal-scoring precision task",
+      "description": "Female football players were experimentally reminded or not reminded of the stereotype that women cannot play football, then performed a goal-shooting task scored for hits and instruction deviations, with mediators measured.",
+      "datasets": [],
+      "conditions": [
+        "Female football players (N = 80)",
+        "Reminded vs. not reminded of stereotype"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.610665Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W7251917700",
+  "claims": [
+    {
+      "id": "openalex:W7251917700:c1",
+      "paper_id": "openalex:W7251917700",
+      "text": "Work stress has a negative and significant effect on job satisfaction among remote working employees in East Java (path coefficient -0.166, t-statistic 2.358, p-value 0.019).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251917700:c2",
+      "paper_id": "openalex:W7251917700",
+      "text": "Time management has a positive and significant effect on job satisfaction among remote working employees in East Java (path coefficient 0.741, t-statistic 10.356, p-value < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251917700:c3",
+      "paper_id": "openalex:W7251917700",
+      "text": "Work stress and time management jointly explain 65.3% of the variance in job satisfaction (R-square 0.653).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251917700:c4",
+      "paper_id": "openalex:W7251917700",
+      "text": "The study expands the Job Demands-Resources and Conservation of Resources models.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251917700:c5",
+      "paper_id": "openalex:W7251917700",
+      "text": "Time management acts as a dominant personal resource for Gen Z workers in a communal culture.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7251917700:e1",
+      "claim_id": "openalex:W7251917700:c1",
+      "description": "PLS-SEM results from a survey of 133 purposively sampled remote and hybrid employees: work stress path coefficient -0.166, t 2.358, p 0.019.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7251917700:e2",
+      "claim_id": "openalex:W7251917700:c2",
+      "description": "PLS-SEM results from a survey of 133 purposively sampled remote and hybrid employees: time management path coefficient 0.741, t 10.356, p < 0.001.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7251917700:e3",
+      "claim_id": "openalex:W7251917700:c3",
+      "description": "Reported R-square value of 0.653 for job satisfaction in the PLS-SEM model.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7251917700:e4",
+      "claim_id": "openalex:W7251917700:c4",
+      "description": "Abstract states that theoretically the study expands the Job Demands-Resources and Conservation of Resources models.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W7251917700:e5",
+      "claim_id": "openalex:W7251917700:c5",
+      "description": "Abstract states that the study confirms time management as a dominant personal resource for Gen Z workers in a communal culture.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7251917700:m1",
+      "paper_id": "openalex:W7251917700",
+      "name": "Quantitative survey with PLS-SEM",
+      "description": "Online five-point Likert questionnaire analyzed with Partial Least Squares Structural Equation Modeling to test effects of work stress and time management on job satisfaction.",
+      "datasets": [
+        "Online questionnaire responses from 133 remote working employees in East Java"
+      ],
+      "conditions": [
+        "Full remote or hybrid remote work arrangements",
+        "Purposive sampling based on predetermined criteria"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.526652Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

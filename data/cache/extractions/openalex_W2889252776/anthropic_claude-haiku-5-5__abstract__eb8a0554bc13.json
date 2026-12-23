@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W2889252776",
+  "claims": [
+    {
+      "id": "openalex:W2889252776:c1",
+      "paper_id": "openalex:W2889252776",
+      "text": "The paper formalizes an equal-opportunity fairness notion for allocation problems, where conditional on being a candidate, the probability of receiving the resource is approximately independent of group membership.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2889252776:c2",
+      "paper_id": "openalex:W2889252776",
+      "text": "The paper investigates the algorithmic consequences of the formalized fairness notion for allocation problems.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2889252776:c3",
+      "paper_id": "openalex:W2889252776",
+      "text": "The paper presents an efficient learning algorithm that converges to an optimal fair allocation.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2889252776:c4",
+      "paper_id": "openalex:W2889252776",
+      "text": "The learning algorithm converges to an optimal fair allocation even when the allocator does not know the frequency of candidates in each group.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2889252776:c5",
+      "paper_id": "openalex:W2889252776",
+      "text": "The learning algorithm operates in a censored feedback model in which only the number of candidates who received the resource in a given allocation can be observed.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2889252776:c6",
+      "paper_id": "openalex:W2889252776",
+      "text": "The learning algorithm provably overcomes the potential feedback loop arising from training on arrest data gathered from its own prior deployments in predictive policing.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2889252776:e1",
+      "claim_id": "openalex:W2889252776:c1",
+      "description": "Abstract: 'we formalize this general notion of fairness for allocation problems and investigate its algorithmic consequences.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2889252776:e2",
+      "claim_id": "openalex:W2889252776:c3",
+      "description": "Abstract: 'Our main technical results include an efficient learning algorithm that converges to an optimal fair allocation even when the allocator does not know the frequency of candidates.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2889252776:e3",
+      "claim_id": "openalex:W2889252776:c4",
+      "description": "Abstract: 'converges to an optimal fair allocation even when the allocator does not know the frequency of candidates (i.e. creditworthy individuals or criminals) in each group.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2889252776:e4",
+      "claim_id": "openalex:W2889252776:c5",
+      "description": "Abstract: 'This algorithm operates in a censored feedback model in which only the number of candidates who received the resource in a given allocation can be observed.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2889252776:e5",
+      "claim_id": "openalex:W2889252776:c6",
+      "description": "Abstract: 'The learning algorithm is trained on arrest data gathered from its own deployments on previous days, resulting in a potential feedback loop that our algorithm provably overcomes.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2889252776:m1",
+      "paper_id": "openalex:W2889252776",
+      "name": "Fair learning algorithm for allocation under censored feedback",
+      "description": "An efficient learning algorithm that converges to an optimal fair allocation when candidate frequencies are unknown and only allocated-candidate counts are observed.",
+      "datasets": [
+        "Philadelphia Crime Incidents dataset"
+      ],
+      "conditions": [
+        "censored feedback model",
+        "allocator does not know candidate frequency per group",
+        "predictive policing setting with arrest data from own prior deployments"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.663942Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W4212852762",
+  "claims": [
+    {
+      "id": "openalex:W4212852762:c1",
+      "paper_id": "openalex:W4212852762",
+      "text": "Among females in the EPITeen cohort, serum IL-6 concentration increased with increasing UPF intake after adjustment for socio-economic and behaviour variables.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4212852762:c3",
+      "paper_id": "openalex:W4212852762",
+      "text": "Among males in the Pelotas cohort, serum IL-6 concentration increased with increasing UPF intake.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4212852762:c6",
+      "paper_id": "openalex:W4212852762",
+      "text": "The indirect effect of UPF on IL-6 through body fat mass was not significant.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4212852762:c7",
+      "paper_id": "openalex:W4212852762",
+      "text": "The association between UPF consumption and IL-6 was not explained by adiposity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4212852762:e1",
+      "claim_id": "openalex:W4212852762:c1",
+      "description": "After adjustment for socio-economic and behaviour variables, among females from the EPITeen, the concentration of IL-6 (pg/ml) increased with increasing intake of UPF from first to fourth UPF quartile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4212852762:e3",
+      "claim_id": "openalex:W4212852762:c3",
+      "description": "A similar result was found among males in the Pelotas Cohort, IL-6 increased with UPF intake.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4212852762:e6",
+      "claim_id": "openalex:W4212852762:c6",
+      "description": "The indirect effect through fat mass was NS.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4212852762:e7",
+      "claim_id": "openalex:W4212852762:c7",
+      "description": "Our findings suggest that the consumption of UPF was associated with an increase in IL-6 concentration; however, this association was not explained by adiposity.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4212852762:m1",
+      "paper_id": "openalex:W4212852762",
+      "name": "Generalised linear models with G-computation mediation analysis",
+      "description": "Generalised linear models tested UPF-IL-6 associations using FFQ dietary intake, and G-computation estimated mediation by body fat mass.",
+      "datasets": [
+        "EPITeen Cohort (Porto, Portugal), n=524 adults",
+        "1982 Pelotas Birth Cohort (Pelotas, Brazil), n=2888 participants"
+      ],
+      "conditions": [
+        "Dietary intake collected by FFQ at age 21 (EPITeen) and 23 (Pelotas)",
+        "Serum IL-6 and body fat mass measured at age 27 (EPITeen) and 30 (Pelotas)",
+        "Adjusted for socio-economic and behaviour variables"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.895096Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

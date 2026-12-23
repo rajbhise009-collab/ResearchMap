@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W3203524801",
+  "claims": [
+    {
+      "id": "openalex:W3203524801:c3",
+      "paper_id": "openalex:W3203524801",
+      "text": "Male sex was associated with a lower risk of UPF consumption.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3203524801:c4",
+      "paper_id": "openalex:W3203524801",
+      "text": "Attending a public school was associated with a lower risk of UPF consumption.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3203524801:c5",
+      "paper_id": "openalex:W3203524801",
+      "text": "Having more meals with parents was associated with a lower risk of UPF consumption.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3203524801:c6",
+      "paper_id": "openalex:W3203524801",
+      "text": "The change in magnitude of the standardised score after adding covariates was almost negligible.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3203524801:c7",
+      "paper_id": "openalex:W3203524801",
+      "text": "The model was significantly improved with the inclusion of covariates.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3203524801:e3",
+      "claim_id": "openalex:W3203524801:c3",
+      "description": "The following variables were associated with a lower risk of UPF consumption: male sex, public school and having more meals with parents.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3203524801:e4",
+      "claim_id": "openalex:W3203524801:c4",
+      "description": "The following variables were associated with a lower risk of UPF consumption: male sex, public school and having more meals with parents.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3203524801:e5",
+      "claim_id": "openalex:W3203524801:c5",
+      "description": "The following variables were associated with a lower risk of UPF consumption: male sex, public school and having more meals with parents.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3203524801:e6",
+      "claim_id": "openalex:W3203524801:c6",
+      "description": "The change in the magnitude of the standardised score was almost negligible, but the model was significantly improved with the inclusion of covariates.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3203524801:e7",
+      "claim_id": "openalex:W3203524801:c7",
+      "description": "The change in the magnitude of the standardised score was almost negligible, but the model was significantly improved with the inclusion of covariates.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3203524801:m1",
+      "paper_id": "openalex:W3203524801",
+      "name": "Cross-sectional structural equation modelling of UPF and internalising symptoms",
+      "description": "Paper-pencil classroom survey of adolescents assessing UPF intake via FFQ and internalising symptoms via IS-SBQ, analysed with crude and adjusted structural equation models.",
+      "datasets": [
+        "Brazilian National School Health Survey FFQ",
+        "Social Behaviour Questionnaire internalising symptoms sub-scale (IS-SBQ)"
+      ],
+      "conditions": [
+        "Cross-sectional design",
+        "Adolescent students in São Paulo city, Brazil (n = 2680)",
+        "Crude and covariate-adjusted models"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3203524801:l1",
+      "paper_id": "openalex:W3203524801",
+      "text": "The association between UPF consumption and internalising symptoms, despite being significant after adjustment, is of low magnitude.",
+      "normalized_category": "small-effect-magnitude",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.883999Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -115,6 +115,14 @@ def fw_candidates(slug: str, rc=None):
                                       shortlist_threshold=0.70, max_papers_per_fw=4)
 
 
+def uncompared_papers(slug: str, rc=None) -> dict[str, int]:
+    """Future-work id -> how many close later papers the matcher has not compared with it (none: not listed)."""
+    ap = addressals_path(slug)
+    done = {json.loads(l)["id"] for l in ap.read_text().splitlines() if l.strip()} if ap.exists() else set()
+    rc, cands = fw_candidates(slug, rc)
+    return dict(Counter(c.fw_id for c in cands if f"fwa:{c.fw_id}__{c.to_paper_id}" not in done))
+
+
 # ---- shared batch driver ---------------------------------------------------
 
 def _project(prompts: dict[str, str]) -> float:
@@ -203,13 +211,14 @@ def confirm(slug: str, *, dry_run: bool, client=None,
     return res
 
 
-def fwmatch(slug: str, *, dry_run: bool, client=None,
-            wait_timeout_s: float = 26 * 3600, max_items: int | None = None) -> dict:
+def fwmatch(slug: str, *, dry_run: bool, client=None, wait_timeout_s: float = 26 * 3600,
+            max_items: int | None = None, skip_among: set[str] = frozenset()) -> dict:
     """max_items: at most this many (future-work item, later paper) pairs this
     run. A future-work item is marked checked only once ALL its pairs are
     classified, so a capped run never hides an unchecked one; the rest are
     carried over to a later run. A batch already submitted is resumed as it
-    was (nothing re-paid)."""
+    was (nothing re-paid). skip_among: pairs between two of these papers are
+    left unclassified (grow/core.py write_backlog); their items stay unchecked."""
     rc, cands = fw_candidates(slug)
     ap = addressals_path(slug)
     done = {json.loads(l)["id"] for l in ap.read_text().splitlines() if l.strip()} if ap.exists() else set()
@@ -217,11 +226,13 @@ def fwmatch(slug: str, *, dry_run: bool, client=None,
     # view exposes to the scorers (a new library has none checked yet)
     fw_text = {fw.id: fw.text for fw, _m in rc._loaded.future_work()}
     todo_all = [c for c in cands if f"fwa:{c.fw_id}__{c.to_paper_id}" not in done]
-    todo = todo_all if max_items is None else todo_all[:max_items]
+    fw_paper = {fw.id: m.paper_id for fw, m in rc._loaded.future_work()}
+    allowed = [c for c in todo_all if not (fw_paper[c.fw_id] in skip_among and c.to_paper_id in skip_among)]
+    todo = allowed if max_items is None else allowed[:max_items]
     prompts = {f"{c.fw_id}||{c.to_paper_id}": F.build_prompt(c, fw_text[c.fw_id]) for c in todo}
     res = {"slug": slug, "fw_items": len(rc.fw_ids), "candidate_pairs": len(cands),
            "already_classified": len(cands) - len(todo_all), "to_classify": len(todo),
-           "carried_over": len(todo_all) - len(todo),
+           "carried_over": len(allowed) - len(todo), "left_unchecked": len(todo_all) - len(allowed),
            "projected_inr": round(_project(prompts), 4) if prompts else 0.0}
     if dry_run or not prompts:
         return res

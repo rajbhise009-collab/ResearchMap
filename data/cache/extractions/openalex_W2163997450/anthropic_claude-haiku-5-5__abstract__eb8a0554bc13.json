@@ -1,0 +1,130 @@
+{
+  "paper_id": "openalex:W2163997450",
+  "claims": [
+    {
+      "id": "openalex:W2163997450:c1",
+      "paper_id": "openalex:W2163997450",
+      "text": "Some form of cardioprotective association between average alcohol consumption and ischaemic heart disease was confirmed in all strata.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2163997450:c2",
+      "paper_id": "openalex:W2163997450",
+      "text": "Differential dose-response risk curves for alcohol and ischaemic heart disease were found by sex and by end-point (mortality versus morbidity).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2163997450:c3",
+      "paper_id": "openalex:W2163997450",
+      "text": "Substantial heterogeneity across the included studies remained unexplained.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2163997450:c4",
+      "paper_id": "openalex:W2163997450",
+      "text": "Confidence intervals were relatively wide, in particular for average consumption of one to two drinks per day.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2163997450:c5",
+      "paper_id": "openalex:W2163997450",
+      "text": "A cardioprotective association between alcohol use and ischaemic heart disease cannot be assumed for all drinkers, even at low levels of intake.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2163997450:e1",
+      "claim_id": "openalex:W2163997450:c1",
+      "description": "Although some form of a cardioprotective association was confirmed in all strata, substantial heterogeneity across studies remained unexplained.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2163997450:e2",
+      "claim_id": "openalex:W2163997450:c2",
+      "description": "Differential risk curves were found by sex and end-point.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2163997450:e3",
+      "claim_id": "openalex:W2163997450:c3",
+      "description": "Substantial heterogeneity across studies remained unexplained.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2163997450:e4",
+      "claim_id": "openalex:W2163997450:c4",
+      "description": "Confidence intervals were relatively wide, in particular for average consumption of one to two drinks/day.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2163997450:e5",
+      "claim_id": "openalex:W2163997450:c5",
+      "description": "CONCLUSIONS: A cardioprotective association between alcohol use and ischaemic heart disease cannot be assumed for all drinkers, even at low levels of intake.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2163997450:m1",
+      "paper_id": "openalex:W2163997450",
+      "name": "Stratified continuous dose-response meta-analysis using generalized least-squares trend models",
+      "description": "Generalized least-squares trend models were used to derive best-fitting dose-response curves stratified by sex and IHD end-point.",
+      "datasets": [
+        "44 observational studies (case-control or cohort) reporting relative risk for average alcohol intake and IHD risk",
+        "38,627 IHD events among 957,684 participants"
+      ],
+      "conditions": [
+        "Systematic search of electronic databases, 1980-2010"
+      ]
+    },
+    {
+      "id": "openalex:W2163997450:m2",
+      "paper_id": "openalex:W2163997450",
+      "name": "Categorical meta-analysis versus long-term abstainers",
+      "description": "Categorical meta-analyses were used to verify uncertainty for low to moderate levels of consumption compared with long-term abstainers.",
+      "datasets": [
+        "44 observational studies (case-control or cohort) reporting relative risk for average alcohol intake and IHD risk"
+      ],
+      "conditions": [
+        "Systematic search of electronic databases, 1980-2010"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2163997450:l1",
+      "paper_id": "openalex:W2163997450",
+      "text": "Substantial heterogeneity across studies remained unexplained.",
+      "normalized_category": "unexplained-heterogeneity",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2163997450:l2",
+      "paper_id": "openalex:W2163997450",
+      "text": "Confidence intervals were relatively wide, in particular for average consumption of one to two drinks/day.",
+      "normalized_category": "wide-confidence-intervals",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2163997450:f1",
+      "paper_id": "openalex:W2163997450",
+      "text": "More evidence on the overall benefit-risk ratio of average alcohol consumption in relation to ischaemic heart disease and other diseases is needed to inform the public or physicians about safe or low-risk drinking levels.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.242192Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

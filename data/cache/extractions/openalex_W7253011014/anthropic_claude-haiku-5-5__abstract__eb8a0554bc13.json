@@ -1,0 +1,201 @@
+{
+  "paper_id": "openalex:W7253011014",
+  "claims": [
+    {
+      "id": "openalex:W7253011014:c1",
+      "paper_id": "openalex:W7253011014",
+      "text": "Accuracy on curated benchmarks is not always maintained in the field and on other datasets.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253011014:c2",
+      "paper_id": "openalex:W7253011014",
+      "text": "Accuracy on curated benchmarks suggests domain shift.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253011014:c3",
+      "paper_id": "openalex:W7253011014",
+      "text": "None of the main agricultural AI studies identified include results for farm size, irrigation, tenure, or cultivator gender.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253011014:c4",
+      "paper_id": "openalex:W7253011014",
+      "text": "The only disaggregation found is regional, in two of the authors' own studies, and it shows large gaps between states or zones.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253011014:c5",
+      "paper_id": "openalex:W7253011014",
+      "text": "Land records show who holds title and not who farms, so they cannot reliably identify the gender of cultivators.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253011014:c6",
+      "paper_id": "openalex:W7253011014",
+      "text": "The paper proposes a data–model–socio-agronomic coupling framework.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253011014:c7",
+      "paper_id": "openalex:W7253011014",
+      "text": "The paper proposes a six-step subgroup audit workflow.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253011014:c8",
+      "paper_id": "openalex:W7253011014",
+      "text": "The paper proposes an audit-readiness scorecard.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7253011014:e1",
+      "claim_id": "openalex:W7253011014:c1",
+      "description": "Paraphrase of abstract: accuracy on curated benchmarks is not always maintained in the field and on other datasets, suggesting domain shift.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7253011014:e2",
+      "claim_id": "openalex:W7253011014:c2",
+      "description": "Paraphrase of abstract: the first of three findings stated is domain shift, inferred from field and cross-dataset accuracy.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7253011014:e3",
+      "claim_id": "openalex:W7253011014:c3",
+      "description": "Paraphrase of abstract: none of the main agricultural AI studies identified include results for farm size, irrigation, tenure or cultivator gender, so there is no test of unfairness across these groups.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7253011014:e4",
+      "claim_id": "openalex:W7253011014:c4",
+      "description": "Paraphrase of abstract: the only disaggregation found is regional, in two of the authors' own studies, showing large gaps between states or zones.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7253011014:e5",
+      "claim_id": "openalex:W7253011014:c5",
+      "description": "Paraphrase of abstract: land records show who holds title and not who farms, so they cannot reliably identify cultivator gender.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7253011014:e6",
+      "claim_id": "openalex:W7253011014:c6",
+      "description": "Paraphrase of abstract: the authors propose a data–model–socio-agronomic coupling framework, not yet validated empirically.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W7253011014:e7",
+      "claim_id": "openalex:W7253011014:c7",
+      "description": "Paraphrase of abstract: the authors propose a six-step subgroup audit workflow, not yet validated empirically.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W7253011014:e8",
+      "claim_id": "openalex:W7253011014:c8",
+      "description": "Paraphrase of abstract: the authors propose an audit-readiness scorecard, not yet validated empirically.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7253011014:m1",
+      "paper_id": "openalex:W7253011014",
+      "name": "PRISMA 2020 systematic review with narrative synthesis",
+      "description": "Systematic review of agricultural AI bias, subgroup fairness and transferability, with narrative synthesis of evidence strength.",
+      "datasets": [
+        "Scopus",
+        "Web of Science",
+        "IEEE Xplore",
+        "ACM",
+        "PMLR"
+      ],
+      "conditions": [
+        "Search period 2010 to August 2026",
+        "Focus on smallholder farming in India",
+        "87 sources retained from search plus four authors' prior studies, totaling 91 sources",
+        "Targeted rather than exhaustive search",
+        "Screening and extraction not duplicated"
+      ]
+    },
+    {
+      "id": "openalex:W7253011014:m2",
+      "paper_id": "openalex:W7253011014",
+      "name": "Six-step subgroup audit workflow",
+      "description": "Proposed workflow for auditing AI performance by subgroup; not validated empirically.",
+      "datasets": [],
+      "conditions": [
+        "Not validated empirically"
+      ]
+    },
+    {
+      "id": "openalex:W7253011014:m3",
+      "paper_id": "openalex:W7253011014",
+      "name": "Audit-readiness scorecard",
+      "description": "Proposed scorecard for assessing audit readiness of agricultural AI; not validated empirically.",
+      "datasets": [],
+      "conditions": [
+        "Not validated empirically"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7253011014:l1",
+      "paper_id": "openalex:W7253011014",
+      "text": "The search was targeted rather than exhaustive.",
+      "normalized_category": "search-coverage",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7253011014:l2",
+      "paper_id": "openalex:W7253011014",
+      "text": "Screening and extraction were not duplicated.",
+      "normalized_category": "single-reviewer-screening",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7253011014:l3",
+      "paper_id": "openalex:W7253011014",
+      "text": "The proposed coupling framework, six-step subgroup audit workflow and audit-readiness scorecard have not been validated empirically.",
+      "normalized_category": "unvalidated-framework",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7253011014:l4",
+      "paper_id": "openalex:W7253011014",
+      "text": "Almost all agricultural AI systems are evaluated on a single score, which does not indicate which farmers have the errors.",
+      "normalized_category": "single-aggregate-metric",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7253011014:l5",
+      "paper_id": "openalex:W7253011014",
+      "text": "None of the main agricultural AI studies include results for farm size, irrigation, tenure or cultivator gender.",
+      "normalized_category": "missing-subgroup-disaggregation",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.681180Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

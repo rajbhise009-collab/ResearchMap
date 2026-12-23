@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W2954419802",
+  "claims": [
+    {
+      "id": "openalex:W2954419802:c1",
+      "paper_id": "openalex:W2954419802",
+      "text": "Higher socioeconomic status was associated with fewer fixed beliefs about academic ability among ninth-grade students in U.S. public schools (a group difference of .22 standard deviations).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2954419802:c2",
+      "paper_id": "openalex:W2954419802",
+      "text": "There was a negative association between a fixed mindset and grades that was similar regardless of students' SES.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2954419802:c3",
+      "paper_id": "openalex:W2954419802",
+      "text": "Student mindsets were a significant but small factor in explaining the existing relationship between SES and achievement.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2954419802:c4",
+      "paper_id": "openalex:W2954419802",
+      "text": "The vast majority of the existing socioeconomic achievement gap in the U.S. is likely driven by the root causes of inequality rather than mindsets.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2954419802:e1",
+      "claim_id": "openalex:W2954419802:c1",
+      "description": "Data from a recent nationally representative sample of ninth-grade students in U.S. public schools; group difference of .22 standard deviations.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2954419802:e2",
+      "claim_id": "openalex:W2954419802:c2",
+      "description": "Negative association between fixed mindset and grades, similar across SES levels, in nationally representative ninth-grade sample.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2954419802:e3",
+      "claim_id": "openalex:W2954419802:c3",
+      "description": "Mindsets were a significant but small factor explaining the SES-achievement relationship.",
+      "strength": 0.65
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2954419802:m1",
+      "paper_id": "openalex:W2954419802",
+      "name": "Nationally representative ninth-grade survey analysis of mindsets, SES, and achievement",
+      "description": "Analyzes data from a nationally representative sample of ninth-grade U.S. public school students to relate SES, fixed mindsets, and grades, and to estimate mindsets' role in explaining the SES-achievement relationship.",
+      "datasets": [
+        "Nationally representative sample of ninth-grade students in U.S. public schools"
+      ],
+      "conditions": [
+        "U.S. public schools",
+        "ninth-grade students"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.659588Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

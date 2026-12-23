@@ -1,0 +1,63 @@
+{
+  "paper_id": "openalex:W4408723920",
+  "claims": [
+    {
+      "id": "openalex:W4408723920:c1",
+      "paper_id": "openalex:W4408723920",
+      "text": "Travellers simultaneously aware of environmental and health-related implications are more likely to use greener travel modes (e.g., transit, biking, and walking).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408723920:c2",
+      "paper_id": "openalex:W4408723920",
+      "text": "The design of nudging interventions plays a crucial role in maximizing individuals' Value of Greener (VOGer).",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408723920:c3",
+      "paper_id": "openalex:W4408723920",
+      "text": "The study uses an error-component mixed logit model estimated on controlled stated preference choice experiment data to capture respondents' behavioural changes across experiment stages.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4408723920:e1",
+      "claim_id": "openalex:W4408723920:c1",
+      "description": "Abstract: 'Travellers simultaneously aware of environmental and health-related implications are more likely to use greener travel modes (e.g., transit, biking, and walking).' Based on SP experiment with 606 valid samples in the Greater Toronto Area.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4408723920:e2",
+      "claim_id": "openalex:W4408723920:c2",
+      "description": "Abstract: 'The study finds that the design of nudging interventions plays a crucial role in maximizing individuals' VOGer.' Derived from mixed logit parameter estimation results.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4408723920:m1",
+      "paper_id": "openalex:W4408723920",
+      "name": "Stated preference choice experiment with error-component mixed logit model",
+      "description": "Controlled SP discrete choice experiment nudging travel mode choices with GHG environmental externality and health self-interest information, analysed with an error-component mixed logit model to estimate Value of Greener (VOGer).",
+      "datasets": [
+        "Stated preference survey responses from 606 valid samples in the Greater Toronto Area, Canada"
+      ],
+      "conditions": [
+        "Environmental externality information (GHG emissions)",
+        "Self-interest information (health implications)",
+        "Various experiment stages"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.257321Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

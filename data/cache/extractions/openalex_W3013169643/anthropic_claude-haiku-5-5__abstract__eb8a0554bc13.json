@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W3013169643",
+  "claims": [
+    {
+      "id": "openalex:W3013169643:c1:s1",
+      "paper_id": "openalex:W3013169643",
+      "text": "than those returning standard ADs (49.5%, 45 of",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": "openalex:W3013169643:c1"
+    },
+    {
+      "id": "openalex:W3013169643:c1:s2",
+      "paper_id": "openalex:W3013169643",
+      "text": "or life-extending ADs (37.5%, 33 of",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": "openalex:W3013169643:c1"
+    },
+    {
+      "id": "openalex:W3013169643:c1:s3",
+      "paper_id": "openalex:W3013169643",
+      "text": "(P = .001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": "openalex:W3013169643:c1"
+    },
+    {
+      "id": "openalex:W3013169643:c2",
+      "paper_id": "openalex:W3013169643",
+      "text": "In the mITT sample, 33.9% of patients completing comfort ADs, 28.5% completing standard ADs, and 22.0% completing life-extending ADs chose comfort care (P = .02), with non-returners coded as not selecting comfort care.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3013169643:c3",
+      "paper_id": "openalex:W3013169643",
+      "text": "Median hospital-free days with comfort default ADs were noninferior to standard ADs (rate ratio 1.05; 95% CI, 0.90-1.23).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3013169643:c4",
+      "paper_id": "openalex:W3013169643",
+      "text": "Median hospital-free days with life-extending default ADs were noninferior to standard ADs (rate ratio 1.03; 95% CI, 0.88-1.20).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3013169643:c5",
+      "paper_id": "openalex:W3013169643",
+      "text": "There were no differences among groups in other secondary outcomes.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3013169643:c6",
+      "paper_id": "openalex:W3013169643",
+      "text": "Default options in ADs altered the care choices seriously ill patients made without changing clinical outcomes.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3013169643:e1",
+      "claim_id": "openalex:W3013169643:c1",
+      "description": "Among 264 patients who returned legally valid ADs: comfort AD 54 of 85 (63.5%) vs standard AD 45 of 91 (49.5%) vs life-extending AD 33 of 88 (37.5%), P = .001.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3013169643:e2",
+      "claim_id": "openalex:W3013169643:c2",
+      "description": "In the 492-patient mITT sample: 57 of 168 (33.9%) comfort, 47 of 165 (28.5%) standard, 35 of 159 (22.0%) life-extending chose comfort care, P = .02.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W3013169643:e3",
+      "claim_id": "openalex:W3013169643:c3",
+      "description": "Hospital-free days: standard AD 486 [306-717]; comfort AD 554 [296-833]; rate ratio 1.05; 95% CI, 0.90-1.23.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W3013169643:e4",
+      "claim_id": "openalex:W3013169643:c4",
+      "description": "Hospital-free days: standard AD 486 [306-717]; life-extending AD 550 [325-783]; rate ratio 1.03; 95% CI, 0.88-1.20.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W3013169643:e5",
+      "claim_id": "openalex:W3013169643:c5",
+      "description": "Results state there were no differences among groups in other secondary outcomes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3013169643:e6",
+      "claim_id": "openalex:W3013169643:c6",
+      "description": "Conclusions: default options in ADs altered the choices seriously ill patients made regarding future care without changing clinical outcomes.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3013169643:m1",
+      "paper_id": "openalex:W3013169643",
+      "name": "Randomized clinical trial of default options in advance directives",
+      "description": "Patients with serious illness were randomized to a comfort default AD, a life-extending default AD, or a standard AD with no preselected choices, and outcomes included hospital-free days and care choices.",
+      "datasets": [],
+      "conditions": [
+        "Serious illness",
+        "Outpatient clinics at University of Pennsylvania Health System and University of Pittsburgh Medical Center",
+        "Median follow-up of 18 months",
+        "Enrollment February 2014 to April 2016"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.221149Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

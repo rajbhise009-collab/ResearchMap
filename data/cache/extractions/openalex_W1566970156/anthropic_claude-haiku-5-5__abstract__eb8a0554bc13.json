@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W1566970156",
+  "claims": [
+    {
+      "id": "openalex:W1566970156:c1",
+      "paper_id": "openalex:W1566970156",
+      "text": "Telecommuting leads to a substantial reduction in trip generation.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1566970156:c2",
+      "paper_id": "openalex:W1566970156",
+      "text": "Telecommuting leads to a substantial reduction in vehicle-miles traveled.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1566970156:c3",
+      "paper_id": "openalex:W1566970156",
+      "text": "Telecommuting leads to a substantial reduction in peak period travel.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1566970156:c4",
+      "paper_id": "openalex:W1566970156",
+      "text": "Telecommuting leads to a substantial reduction in car use.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1566970156:c5",
+      "paper_id": "openalex:W1566970156",
+      "text": "Telecommuting leads to a substantial reduction in freeway travel.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1566970156:c6",
+      "paper_id": "openalex:W1566970156",
+      "text": "Telecommuting does not lead to an increase in non-work trips.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1566970156:c7",
+      "paper_id": "openalex:W1566970156",
+      "text": "The study used a three-day trip diary administered before and after telecommuting began to telecommuters, a control group, and driving-age household members of both groups in a State of California government employee pilot project.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1566970156:e1",
+      "claim_id": "openalex:W1566970156:c1",
+      "description": "Abstract: Findings include telecommuting leads to a substantial reduction in trip generation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1566970156:e2",
+      "claim_id": "openalex:W1566970156:c2",
+      "description": "Abstract: Findings include telecommuting leads to a substantial reduction in vehicle-miles traveled.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1566970156:e3",
+      "claim_id": "openalex:W1566970156:c3",
+      "description": "Abstract: Findings include telecommuting leads to a substantial reduction in peak period travel.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1566970156:e4",
+      "claim_id": "openalex:W1566970156:c4",
+      "description": "Abstract: Findings include telecommuting leads to a substantial reduction in car use.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1566970156:e5",
+      "claim_id": "openalex:W1566970156:c5",
+      "description": "Abstract: Findings include telecommuting leads to a substantial reduction in freeway travel.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1566970156:e6",
+      "claim_id": "openalex:W1566970156:c6",
+      "description": "Abstract: It does not lead to an increase in non-work trips.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1566970156:e7",
+      "claim_id": "openalex:W1566970156:c7",
+      "description": "Abstract: A three-day trip diary was administered, before and after telecommuting began, to telecommuters, a control group, and driving-age household members of both groups; a sample of 219 stayers is analyzed.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1566970156:m1",
+      "paper_id": "openalex:W1566970156",
+      "name": "Pilot project trip diary with control group",
+      "description": "Three-day trip diaries collected before and after telecommuting began from telecommuters, a control group, and driving-age household members of both groups.",
+      "datasets": [
+        "Telecommuting pilot project data from State of California government employees"
+      ],
+      "conditions": [
+        "Before and after telecommuting began",
+        "Telecommuters versus control group",
+        "Sample of 219 stayers analyzed"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.343321Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

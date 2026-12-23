@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W3166895016",
+  "claims": [
+    {
+      "id": "openalex:W3166895016:c1",
+      "paper_id": "openalex:W3166895016",
+      "text": "Two dietary patterns were identified in three-year-old Dutch children: 'minimally processed foods' indicating high intakes of vegetables, sauces and savory dishes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3166895016:c2",
+      "paper_id": "openalex:W3166895016",
+      "text": "Two dietary patterns were identified in three-year-old Dutch children: 'ultra-processed foods' indicating high intakes of white bread, crisps and sugary drinks.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3166895016:c3",
+      "paper_id": "openalex:W3166895016",
+      "text": "A 1 SD increase in the 'ultra-processed foods' pattern score increased the odds of overweight at 10 years (adjusted OR 1.30; 95%CI 1.08-1.57; p = 0.006).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3166895016:c4",
+      "paper_id": "openalex:W3166895016",
+      "text": "The 'minimally processed foods' pattern was not associated with overweight.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3166895016:c5",
+      "paper_id": "openalex:W3166895016",
+      "text": "High adherence to both dietary patterns was associated with a higher BMI-SDS up to 10 years of age.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3166895016:c6",
+      "paper_id": "openalex:W3166895016",
+      "text": "The association with BMI-SDS was stronger for the 'ultra-processed foods' pattern than for the 'minimally processed foods' pattern (p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3166895016:e1",
+      "claim_id": "openalex:W3166895016:c1",
+      "description": "Dietary patterns derived using principal components analysis (PCA) from a validated FFQ at 3 years in the GECKO Drenthe cohort (N = 1306).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3166895016:e2",
+      "claim_id": "openalex:W3166895016:c2",
+      "description": "Dietary patterns derived using principal components analysis (PCA) from a validated FFQ at 3 years in the GECKO Drenthe cohort (N = 1306).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3166895016:e3",
+      "claim_id": "openalex:W3166895016:c3",
+      "description": "Logistic regression of pattern scores against overweight at 10 years: adjusted OR 1.30; 95%CI 1.08, 1.57; p = 0.006.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3166895016:e4",
+      "claim_id": "openalex:W3166895016:c4",
+      "description": "The 'minimally processed foods' pattern was not associated with overweight in logistic regression analyses.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3166895016:e5",
+      "claim_id": "openalex:W3166895016:c5",
+      "description": "Linear mixed-effect model estimating BMI-SDS development between 3 and 10 years according to quartiles of pattern adherence.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3166895016:e6",
+      "claim_id": "openalex:W3166895016:c6",
+      "description": "Linear mixed-effect model comparison showed a stronger association for the ultra-processed pattern (p < 0.001).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3166895016:m1",
+      "paper_id": "openalex:W3166895016",
+      "name": "Principal components analysis of FFQ dietary patterns with logistic regression and linear mixed-effect models",
+      "description": "Dietary patterns were derived by PCA from a validated FFQ at age 3 and related to overweight (logistic regression) and BMI-SDS development (linear mixed-effect model) in the GECKO Drenthe birth cohort.",
+      "datasets": [
+        "GECKO Drenthe birth cohort (N = 1306)"
+      ],
+      "conditions": [
+        "Body height and weight measured at ages 3, 4, 5, and 10 years",
+        "Overweight defined according to Cole and Lobstein",
+        "Diet measured by validated FFQ at 3 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.869267Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

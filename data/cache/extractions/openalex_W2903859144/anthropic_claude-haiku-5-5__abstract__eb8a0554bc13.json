@@ -1,0 +1,116 @@
+{
+  "paper_id": "openalex:W2903859144",
+  "claims": [
+    {
+      "id": "openalex:W2903859144:c1",
+      "paper_id": "openalex:W2903859144",
+      "text": "Self-regulation resource depletion is significantly and negatively correlated with exercise and diet among T2DM patients",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2903859144:c2",
+      "paper_id": "openalex:W2903859144",
+      "text": "T2DM patients performed worse on the Spatial Incompatibility Task than healthy controls",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2903859144:c3",
+      "paper_id": "openalex:W2903859144",
+      "text": "No difference in Spatial Incompatibility Task performance, reaction time, or error number was found between patients asked to keep a one-week dietary record and patients asked only to record eating times",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2903859144:c4",
+      "paper_id": "openalex:W2903859144",
+      "text": "Low levels of diabetes self-care execution are associated with patients' deficiency in self-regulatory resource",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2903859144:c5",
+      "paper_id": "openalex:W2903859144",
+      "text": "Self-care, as a series of goal-directed behaviors, consumes patients' self-regulatory resources before these behaviors become habits",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2903859144:e1",
+      "claim_id": "openalex:W2903859144:c1",
+      "description": "Study 1 surveyed 104 patients with the Self-Regulatory Fatigue Scale (SRF-S) and Diabetes Self-care Scale (DSCS); the correlation was reported as significant and negative.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2903859144:e2",
+      "claim_id": "openalex:W2903859144:c2",
+      "description": "Study 2 recruited 30 T2DM patients and 30 healthy controls and used a sequential-task paradigm; patients showed poorer Spatial Incompatibility Task performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2903859144:e3",
+      "claim_id": "openalex:W2903859144:c3",
+      "description": "Study 3 compared 60 T2DM patients under different depletion manipulations; no difference in Spatial Incompatibility Task performance, reaction time, or error number between dietary-record and eating-time-record conditions.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2903859144:e4",
+      "claim_id": "openalex:W2903859144:c4",
+      "description": "Abstract states that low levels of diabetes self-care execution were associated with patients' deficiency in self-regulatory resource, based on Studies 1 and 2.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2903859144:e5",
+      "claim_id": "openalex:W2903859144:c5",
+      "description": "Abstract concludes that self-care behaviors consumed self-regulatory resources before becoming habits; this is an interpretive conclusion rather than a directly measured result.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2903859144:m1",
+      "paper_id": "openalex:W2903859144",
+      "name": "Self-report survey (SRF-S and DSCS)",
+      "description": "Survey of T2DM patients measuring self-regulatory fatigue and diabetes self-care, correlated to test the link between resource depletion and exercise and diet.",
+      "datasets": [],
+      "conditions": [
+        "Study 1: 104 T2DM patients"
+      ]
+    },
+    {
+      "id": "openalex:W2903859144:m2",
+      "paper_id": "openalex:W2903859144",
+      "name": "Sequential-task paradigm with Spatial Incompatibility Task",
+      "description": "Sequential-task manipulation of self-regulation resources followed by a Spatial Incompatibility Task, comparing T2DM patients with healthy controls.",
+      "datasets": [],
+      "conditions": [
+        "Study 2: 30 T2DM patients",
+        "Study 2: 30 healthy controls"
+      ]
+    },
+    {
+      "id": "openalex:W2903859144:m3",
+      "paper_id": "openalex:W2903859144",
+      "name": "Resource depletion manipulation with dietary record",
+      "description": "T2DM patients assigned to different depletion manipulation levels, including one-week dietary recording versus recording eating times only, and compared on Spatial Incompatibility Task performance.",
+      "datasets": [],
+      "conditions": [
+        "Study 3: 60 T2DM patients",
+        "One-week dietary record condition",
+        "Eating-time recording condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.732243Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

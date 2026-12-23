@@ -1,0 +1,147 @@
+{
+  "paper_id": "openalex:W3174369008",
+  "claims": [
+    {
+      "id": "openalex:W3174369008:c1",
+      "paper_id": "openalex:W3174369008",
+      "text": "1394 health and nutrition-related front-of-pack claims were identified on 216 plant-based meat-analogue products in the USA, including 685 nutrition claims and 709 other health-related claims.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3174369008:c2",
+      "paper_id": "openalex:W3174369008",
+      "text": "No front-of-pack health claims were identified on the products analysed.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3174369008:c3",
+      "paper_id": "openalex:W3174369008",
+      "text": "Most nutrient claims were for nutrients associated with meat, with 94% of products carrying a protein claim.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3174369008:c4",
+      "paper_id": "openalex:W3174369008",
+      "text": "30% of products carried a cholesterol claim.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3174369008:c5",
+      "paper_id": "openalex:W3174369008",
+      "text": "74% of products carried a GMO-free claim.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3174369008:c6",
+      "paper_id": "openalex:W3174369008",
+      "text": "63% of products carried a plant-based claim.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3174369008:c7",
+      "paper_id": "openalex:W3174369008",
+      "text": "Companies appear to be using nutritional marketing primarily to position their products in relation to meat.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3174369008:c8",
+      "paper_id": "openalex:W3174369008",
+      "text": "There is a focus on nutrient and ingredient claims, with discussion of processing largely avoided.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3174369008:e1",
+      "claim_id": "openalex:W3174369008:c1",
+      "description": "RESULTS: 1394 health and nutrition-related FOPL claims were identified on 216 products, including 685 nutrition claims and 709 'other health-related' claims.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3174369008:e2",
+      "claim_id": "openalex:W3174369008:c2",
+      "description": "No FOPL health claims were identified.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3174369008:e3",
+      "claim_id": "openalex:W3174369008:c3",
+      "description": "Most nutrient claims were for nutrients associated with meat, with 94 % of products carrying a protein claim and 30 % carrying a cholesterol claim.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3174369008:e4",
+      "claim_id": "openalex:W3174369008:c4",
+      "description": "with 30 % carrying a cholesterol claim.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3174369008:e5",
+      "claim_id": "openalex:W3174369008:c5",
+      "description": "74 % of products carried a GMO-free claim, and 63 % carried a plant-based claim.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3174369008:e6",
+      "claim_id": "openalex:W3174369008:c6",
+      "description": "74 % of products carried a GMO-free claim, and 63 % carried a plant-based claim.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3174369008:e7",
+      "claim_id": "openalex:W3174369008:c7",
+      "description": "CONCLUSIONS: Companies involved in this category appear to be using nutritional marketing primarily to position their products in relation to meat.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3174369008:e8",
+      "claim_id": "openalex:W3174369008:c8",
+      "description": "There is a focus on nutrient and ingredient claims, with discussion of processing largely avoided.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3174369008:m1",
+      "paper_id": "openalex:W3174369008",
+      "name": "Front-of-pack and website claim content analysis guided by INFORMAS taxonomy",
+      "description": "Identified largest food manufacturers, meat processors and alternative protein companies in the USA and analysed publicly available front-of-pack and webpage health and nutrition claims using the INFORMAS taxonomy.",
+      "datasets": [
+        "Publicly available front-of-pack labels and company webpages of USA alternative protein products"
+      ],
+      "conditions": [
+        "USA setting",
+        "Voluntary health and nutrition claims",
+        "Participants not applicable"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3174369008:l1",
+      "paper_id": "openalex:W3174369008",
+      "text": "The study is exploratory and limited to products and companies in the USA at a single point in time.",
+      "normalized_category": "exploratory-scope-limited-sample",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.871407Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

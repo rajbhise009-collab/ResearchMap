@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W2892912084",
+  "claims": [
+    {
+      "id": "openalex:W2892912084:c1",
+      "paper_id": "openalex:W2892912084",
+      "text": "Active fairness methods can achieve calibration and single error parity (e.g., equal opportunity) on real-world datasets.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2892912084:c2",
+      "paper_id": "openalex:W2892912084",
+      "text": "Active fairness methods can achieve parity in both false positive and false negative rates (equal odds) on real-world datasets.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2892912084:c3",
+      "paper_id": "openalex:W2892912084",
+      "text": "Active approaches can substantially outperform randomization-based classifiers previously considered optimal while avoiding intra-group unfairness.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2892912084:c4",
+      "paper_id": "openalex:W2892912084",
+      "text": "Randomization-based post-processing fairness methods entail information inefficiency, intra-group unfairness, and Pareto sub-optimality.",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2892912084:e1",
+      "claim_id": "openalex:W2892912084:c1",
+      "description": "We show on real-world datasets that these can achieve: 1) calibration and single error parity (e.g., equal opportunity).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2892912084:e2",
+      "claim_id": "openalex:W2892912084:c2",
+      "description": "We show on real-world datasets that these can achieve: 2) parity in both false positive and false negative rates (i.e., equal odds).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2892912084:e3",
+      "claim_id": "openalex:W2892912084:c3",
+      "description": "Moreover, we show that by leveraging their additional degree of freedom, active approaches can substantially outperform randomization-based classifiers previously considered optimal, while avoiding limitations such as intra-group unfairness.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2892912084:e4",
+      "claim_id": "openalex:W2892912084:c4",
+      "description": "These methods, however, have raised concern due to the information inefficiency, intra-group unfairness, and Pareto sub-optimality they entail.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2892912084:m1",
+      "paper_id": "openalex:W2892912084",
+      "name": "Active fairness framework for fair classification",
+      "description": "A deployment-time framework in which the decision-maker adaptively acquires information according to group- or individual-level needs to balance classification performance disparities.",
+      "datasets": [
+        "real-world datasets"
+      ],
+      "conditions": [
+        "group-level information acquisition",
+        "individual-level information acquisition"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2892912084:l1",
+      "paper_id": "openalex:W2892912084",
+      "text": "Randomization-based post-processing methods raise concern due to information inefficiency, intra-group unfairness, and Pareto sub-optimality.",
+      "normalized_category": "information-inefficiency-and-intra-group-unfairness",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.664347Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

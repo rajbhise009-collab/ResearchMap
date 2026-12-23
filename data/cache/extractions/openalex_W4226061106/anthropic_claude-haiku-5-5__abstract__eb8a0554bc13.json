@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W4226061106",
+  "claims": [
+    {
+      "id": "openalex:W4226061106:c1",
+      "paper_id": "openalex:W4226061106",
+      "text": "Work from home has a positive and significant effect on work-life balance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4226061106:c2",
+      "paper_id": "openalex:W4226061106",
+      "text": "Work from home has a positive and significant effect on job satisfaction.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4226061106:c3",
+      "paper_id": "openalex:W4226061106",
+      "text": "Work from home has a positive and significant effect on employee performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4226061106:c4",
+      "paper_id": "openalex:W4226061106",
+      "text": "Work-life balance positively and significantly impacts employee performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4226061106:c5",
+      "paper_id": "openalex:W4226061106",
+      "text": "Job satisfaction does not affect employee performance.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4226061106:e1",
+      "claim_id": "openalex:W4226061106:c1",
+      "description": "Results of SEM analysis (AMOS 23) on 141 employee questionnaire respondents at PT X company show work from home has a positive and significant effect on work-life balance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4226061106:e2",
+      "claim_id": "openalex:W4226061106:c2",
+      "description": "Results of SEM analysis (AMOS 23) on 141 employee questionnaire respondents at PT X company show work from home has a positive and significant effect on job satisfaction.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4226061106:e3",
+      "claim_id": "openalex:W4226061106:c3",
+      "description": "Results of SEM analysis (AMOS 23) on 141 employee questionnaire respondents at PT X company show work from home has a positive and significant effect on employee performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4226061106:e4",
+      "claim_id": "openalex:W4226061106:c4",
+      "description": "Results of SEM analysis (AMOS 23) on 141 employee questionnaire respondents at PT X company show work-life balance positively and significantly impacts employee performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4226061106:e5",
+      "claim_id": "openalex:W4226061106:c5",
+      "description": "Results of SEM analysis (AMOS 23) on 141 employee questionnaire respondents at PT X company show job satisfaction does not affect employee performance.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4226061106:m1",
+      "paper_id": "openalex:W4226061106",
+      "name": "Structural Equation Modeling questionnaire study",
+      "description": "Quantitative survey of 141 randomly selected PT X employees using a 37-item questionnaire analyzed with SEM in AMOS version 23.",
+      "datasets": [
+        "Questionnaire responses from 141 employees of PT X company"
+      ],
+      "conditions": [
+        "COVID-19 pandemic context",
+        "Simple random sampling"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.422719Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

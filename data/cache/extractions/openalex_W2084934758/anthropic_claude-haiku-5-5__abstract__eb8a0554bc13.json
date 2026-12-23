@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W2084934758",
+  "claims": [
+    {
+      "id": "openalex:W2084934758:c1",
+      "paper_id": "openalex:W2084934758",
+      "text": "An inverted J-shaped curve characterized the association between alcohol consumption and leisure-time physical activity, with odds ratios increasing from abstinence (1.00) to moderate drinking (1.84) and declining at heavier consumption (1.61).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2084934758:c2",
+      "paper_id": "openalex:W2084934758",
+      "text": "Stratified analyses yielded similar results with peaks at light or moderate consumption for current smokers, persons aged 55 and over, and those with cardiovascular risk conditions.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2084934758:c3",
+      "paper_id": "openalex:W2084934758",
+      "text": "As activity intensity increased, the inverted J-shaped curve persisted with more pronounced peaks at moderate drinking.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2084934758:c4",
+      "paper_id": "openalex:W2084934758",
+      "text": "Robust findings show an association between cardioprotective leisure-time physical activity and moderate alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2084934758:c5",
+      "paper_id": "openalex:W2084934758",
+      "text": "The association between moderate alcohol consumption and leisure-time physical activity provides evidence for a health-promoting lifestyle that may play an explanatory role in the alcohol-coronary heart disease relationship.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2084934758:e1",
+      "claim_id": "openalex:W2084934758:c1",
+      "description": "Multivariate logistic regression on N = 41,104 U.S. respondents from the 1990 National Health Interview Survey, using lifetime abstainers as the reference group; OR 1.84 at moderate drinking and 1.61 at heavier consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2084934758:e2",
+      "claim_id": "openalex:W2084934758:c2",
+      "description": "Stratified analyses by current smoking status, age 55 and over, and cardiovascular risk conditions showed similar peaks at light or moderate consumption.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2084934758:e3",
+      "claim_id": "openalex:W2084934758:c3",
+      "description": "Higher activity intensity preserved the inverted J-shaped curve with more pronounced peaks at moderate drinking.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2084934758:m1",
+      "paper_id": "openalex:W2084934758",
+      "name": "Multivariate logistic regression on 1990 National Health Interview Survey data",
+      "description": "Cross-sectional analysis of the association between alcohol consumption and leisure-time physical activity in a nationally representative U.S. sample, with lifetime abstainers as reference.",
+      "datasets": [
+        "1990 National Health Interview Survey (N = 41,104; 52.5% women)"
+      ],
+      "conditions": [
+        "Multistage probability design",
+        "Lifetime abstainers as reference group",
+        "Stratified analyses by smoking status, age 55 and over, and cardiovascular risk conditions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.145742Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

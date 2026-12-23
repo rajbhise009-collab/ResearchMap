@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W7247693948",
+  "claims": [
+    {
+      "id": "openalex:W7247693948:c1",
+      "paper_id": "openalex:W7247693948",
+      "text": "WFH reduces absenteeism.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7247693948:c2",
+      "paper_id": "openalex:W7247693948",
+      "text": "Conditional on working, WFH raises productivity by 8%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7247693948:c3",
+      "paper_id": "openalex:W7247693948",
+      "text": "The productivity gain from WFH is primarily through reduced distractions.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7247693948:c4",
+      "paper_id": "openalex:W7247693948",
+      "text": "29% of workers are less productive when assigned to WFH.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7247693948:c5",
+      "paper_id": "openalex:W7247693948",
+      "text": "When supervisors match tasks to work locations, productivity gains increase from 8% to 18%.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7247693948:e1",
+      "claim_id": "openalex:W7247693948:c1",
+      "description": "Abstract: \"WFH reduces absenteeism and, conditional on working, raises productivity by 8%, primarily through reduced distractions.\" Based on administrative data with exogenous home/office rotation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7247693948:e2",
+      "claim_id": "openalex:W7247693948:c2",
+      "description": "Abstract: \"conditional on working, raises productivity by 8%\" using administrative data with exogenous rotation and algorithmic task assignment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7247693948:e3",
+      "claim_id": "openalex:W7247693948:c3",
+      "description": "Abstract: \"raises productivity by 8%, primarily through reduced distractions.\"",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7247693948:e4",
+      "claim_id": "openalex:W7247693948:c4",
+      "description": "Abstract: \"The average masks substantial heterogeneity: 29% of workers are less productive when assigned to WFH.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7247693948:e5",
+      "claim_id": "openalex:W7247693948:c5",
+      "description": "Abstract: \"When supervisors match tasks to work locations, productivity gains increase from 8% to 18%.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7247693948:m1",
+      "paper_id": "openalex:W7247693948",
+      "name": "Exogenous home-office rotation with algorithmic task assignment",
+      "description": "Estimates average and distributional effects of WFH using administrative data where workers rotate exogenously between home and office and an algorithm assigns tasks.",
+      "datasets": [
+        "administrative data"
+      ],
+      "conditions": [
+        "workers rotate exogenously between home and office",
+        "an algorithm assigns tasks"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.522836Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

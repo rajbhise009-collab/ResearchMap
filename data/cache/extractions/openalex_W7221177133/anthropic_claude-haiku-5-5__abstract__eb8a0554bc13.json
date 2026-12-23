@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W7221177133",
+  "claims": [
+    {
+      "id": "openalex:W7221177133:c1",
+      "paper_id": "openalex:W7221177133",
+      "text": "Attitude towards remote work positively affects concentration during remote work.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7221177133:c2",
+      "paper_id": "openalex:W7221177133",
+      "text": "Concentration during remote work subsequently enhances remote work performance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7221177133:c3",
+      "paper_id": "openalex:W7221177133",
+      "text": "Built environment ICT and other enablers' availability contributes positively to remote work satisfaction.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7221177133:c4",
+      "paper_id": "openalex:W7221177133",
+      "text": "Built environment facilities contribute positively to remote work satisfaction.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7221177133:c5",
+      "paper_id": "openalex:W7221177133",
+      "text": "Remote work satisfaction positively correlates with remote work performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7221177133:c6",
+      "paper_id": "openalex:W7221177133",
+      "text": "The working conditions of a built environment do not significantly influence remote work satisfaction.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7221177133:e1",
+      "claim_id": "openalex:W7221177133:c1",
+      "description": "Abstract: 'Attitude towards remote work positively affects concentration during remote work' (SEM, n=205, Google Forms data).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7221177133:e2",
+      "claim_id": "openalex:W7221177133:c2",
+      "description": "Abstract: 'Attitude towards remote work positively affects concentration during remote work, subsequently enhancing remote work performance' (SEM, n=205).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7221177133:e3",
+      "claim_id": "openalex:W7221177133:c3",
+      "description": "Abstract: 'Both built environment ICT and other enablers' availability, along with built environment facilities, contribute positively to remote work satisfaction' (SEM, n=205).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7221177133:e4",
+      "claim_id": "openalex:W7221177133:c4",
+      "description": "Abstract: 'Both built environment ICT and other enablers' availability, along with built environment facilities, contribute positively to remote work satisfaction' (SEM, n=205).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7221177133:e5",
+      "claim_id": "openalex:W7221177133:c5",
+      "description": "Abstract: 'Moreover, remote work satisfaction positively correlates with remote work performance' (SEM, n=205).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7221177133:e6",
+      "claim_id": "openalex:W7221177133:c6",
+      "description": "Abstract: 'the working conditions of a built environment do not significantly influence remote work satisfaction' (SEM, n=205).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7221177133:m1",
+      "paper_id": "openalex:W7221177133",
+      "name": "Structural Equation Modeling (SEM) survey study",
+      "description": "Survey of back-office employees in private banks using Structural Equation Modeling on data collected via Google Forms.",
+      "datasets": [
+        "Google Forms survey responses from 205 respondents"
+      ],
+      "conditions": [
+        "Back-office employees in private banks",
+        "Minimum of one year of work experience",
+        "Remote work context post-Covid-19"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.514809Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

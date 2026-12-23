@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W3097540521",
+  "claims": [
+    {
+      "id": "openalex:W3097540521:c1",
+      "paper_id": "openalex:W3097540521",
+      "text": "A fair queueing algorithm, based on an earlier suggestion by Nagle, is proposed.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3097540521:c2",
+      "paper_id": "openalex:W3097540521",
+      "text": "Analysis and simulations are used to compare the fair queueing algorithm to other congestion control schemes.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3097540521:c3",
+      "paper_id": "openalex:W3097540521",
+      "text": "Fair queueing provides fair allocation of bandwidth relative to first-come-first-serve queueing.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3097540521:c4",
+      "paper_id": "openalex:W3097540521",
+      "text": "Fair queueing provides lower delay for sources using less than their full share of bandwidth relative to first-come-first-serve queueing.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3097540521:c5",
+      "paper_id": "openalex:W3097540521",
+      "text": "Fair queueing provides protection from ill-behaved sources relative to first-come-first-serve queueing.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3097540521:e1",
+      "claim_id": "openalex:W3097540521:c1",
+      "description": "Abstract: 'A fair queueing algorithm, based on an earlier suggestion by Nagle, is proposed.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3097540521:e2",
+      "claim_id": "openalex:W3097540521:c2",
+      "description": "Abstract: 'Analysis and simulations are used to compare this algorithm to other congestion control schemes.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3097540521:e3",
+      "claim_id": "openalex:W3097540521:c3",
+      "description": "Abstract: 'We find that fair queueing provides several important advantages ... fair allocation of bandwidth'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3097540521:e4",
+      "claim_id": "openalex:W3097540521:c4",
+      "description": "Abstract: 'lower delay for sources using less than their full share of bandwidth'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3097540521:e5",
+      "claim_id": "openalex:W3097540521:c5",
+      "description": "Abstract: 'protection from ill-behaved sources'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3097540521:m1",
+      "paper_id": "openalex:W3097540521",
+      "name": "Fair queueing gateway algorithm",
+      "description": "A gateway queueing algorithm based on Nagle's earlier suggestion, evaluated by analysis and simulation against other congestion control schemes.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.672832Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

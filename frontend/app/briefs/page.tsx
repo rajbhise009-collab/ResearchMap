@@ -20,7 +20,6 @@ export default function BriefsPage() {
   return (
     <article className="doc">
       <div className="hero">
-        <div className="eyebrow">Proposal check</div>
         <h1>A proposal check, before you commit</h1>
         <p className="lede">
           You give us one research question you are thinking of working on. You get back a short written report,

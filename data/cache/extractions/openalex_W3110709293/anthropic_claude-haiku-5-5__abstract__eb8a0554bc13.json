@@ -1,0 +1,132 @@
+{
+  "paper_id": "openalex:W3110709293",
+  "claims": [
+    {
+      "id": "openalex:W3110709293:c1",
+      "paper_id": "openalex:W3110709293",
+      "text": "SMU problems were associated with decreased mental health one year later.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3110709293:c2",
+      "paper_id": "openalex:W3110709293",
+      "text": "Mental health was not associated with subsequent SMU problems (no reverse association from mental health to SMU problems).",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3110709293:c3",
+      "paper_id": "openalex:W3110709293",
+      "text": "SMU problems predicted increased levels of upward social comparisons one year later.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3110709293:c4",
+      "paper_id": "openalex:W3110709293",
+      "text": "SMU problems predicted increased levels of cybervictimization one year later.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3110709293:c5",
+      "paper_id": "openalex:W3110709293",
+      "text": "Upward social comparisons and cybervictimization did not mediate the effect of SMU problems on decreased mental health.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3110709293:c6",
+      "paper_id": "openalex:W3110709293",
+      "text": "SMU intensity and mental health were not associated in any direction over time.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3110709293:c7",
+      "paper_id": "openalex:W3110709293",
+      "text": "SMU intensity was not indirectly associated with mental health through any of the mediators.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3110709293:c8",
+      "paper_id": "openalex:W3110709293",
+      "text": "Harmful effects of SMU intensity may be limited.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3110709293:e1",
+      "claim_id": "openalex:W3110709293:c1",
+      "description": "Random intercept cross-lagged panel models showed a direct unidirectional association between SMU problems and mental health: SMU problems were associated with decreased mental health one year later, but not vice versa. Three-wave longitudinal study, N=2109.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3110709293:e2",
+      "claim_id": "openalex:W3110709293:c3",
+      "description": "SMU problems also predicted increased levels of upward social comparisons one year later (RI-CLPM, three-wave longitudinal study).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3110709293:e3",
+      "claim_id": "openalex:W3110709293:c4",
+      "description": "SMU problems also predicted increased levels of cybervictimization one year later (RI-CLPM, three-wave longitudinal study).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3110709293:e4",
+      "claim_id": "openalex:W3110709293:c5",
+      "description": "Yet, these processes did not mediate the observed effect of SMU problems on decreased mental health.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3110709293:e5",
+      "claim_id": "openalex:W3110709293:c6",
+      "description": "Over time, SMU intensity and mental health were not associated in any direction; neither directly, nor indirectly through any of the mediators.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3110709293:e6",
+      "claim_id": "openalex:W3110709293:c7",
+      "description": "SMU intensity and mental health were not associated neither directly, nor indirectly through any of the mediators.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3110709293:e7",
+      "claim_id": "openalex:W3110709293:c8",
+      "description": "Findings of our study suggest that harmful effects of SMU intensity may be limited and highlight the potential risk of SMU problems to adolescent mental health.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3110709293:m1",
+      "paper_id": "openalex:W3110709293",
+      "name": "Random intercept cross-lagged panel models (RI-CLPM) on three-wave longitudinal data",
+      "description": "Three-wave longitudinal study of 2109 secondary school adolescents testing bidirectional associations between social media use intensity/problems and mental health, with mediators upward social comparison, cybervictimization, school achievement, and face-to-face contact with friends.",
+      "datasets": [
+        "Three-wave longitudinal survey of secondary school adolescents (N=2109, Mage=13.1)"
+      ],
+      "conditions": [
+        "Mental health measured by depressive symptoms and life satisfaction",
+        "One-year lag between waves"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.119017Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

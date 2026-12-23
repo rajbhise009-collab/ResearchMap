@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2017968840",
+  "claims": [
+    {
+      "id": "openalex:W2017968840:c1",
+      "paper_id": "openalex:W2017968840",
+      "text": "Women who are made aware of the negative stereotype that women are bad at math perform worse than women who are not made aware of this stereotype.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2017968840:c2",
+      "paper_id": "openalex:W2017968840",
+      "text": "Women with greater self-esteem who were presented with an alternative, positive social identity were buffered from stereotype threat by eliminating working memory decrements responsible for poor math performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2017968840:c3",
+      "paper_id": "openalex:W2017968840",
+      "text": "Women lower in self-esteem did not benefit from a positive, alternative social identity when it was available.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2017968840:c4",
+      "paper_id": "openalex:W2017968840",
+      "text": "Women lower in self-esteem fell prey to stereotype-based working memory and performance decrements.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2017968840:e1",
+      "claim_id": "openalex:W2017968840:c1",
+      "description": "Abstract: women made aware of the negative stereotype that women are bad at math perform worse than women not made aware of this stereotype.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2017968840:e2",
+      "claim_id": "openalex:W2017968840:c2",
+      "description": "Abstract: women with greater self-esteem presented with an alternative positive social identity were buffered from stereotype threat by eliminating working memory decrements.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2017968840:e3",
+      "claim_id": "openalex:W2017968840:c3",
+      "description": "Abstract: women lower in self-esteem did not benefit from a positive, alternative social identity when available.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2017968840:e4",
+      "claim_id": "openalex:W2017968840:c4",
+      "description": "Abstract: women lower in self-esteem fell prey to stereotype-based working memory and performance decrements.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2017968840:m1",
+      "paper_id": "openalex:W2017968840",
+      "name": "Stereotype threat manipulation with alternative social identity and self-esteem moderation",
+      "description": "Experimental manipulation of stereotype awareness and availability of a positive alternative social identity (college student), with self-esteem as a moderator of math performance and working memory outcomes.",
+      "datasets": [],
+      "conditions": [
+        "women primed with negative math stereotype",
+        "alternative positive social identity available",
+        "high versus low self-esteem"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.477392Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

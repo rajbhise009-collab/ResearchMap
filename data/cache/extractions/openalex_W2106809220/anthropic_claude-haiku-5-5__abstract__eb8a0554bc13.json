@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W2106809220",
+  "claims": [
+    {
+      "id": "openalex:W2106809220:c1",
+      "paper_id": "openalex:W2106809220",
+      "text": "Among men aged 40-80 years there is a J-shaped association between alcohol consumption and pulse-wave velocity (PWV).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2106809220:c2",
+      "paper_id": "openalex:W2106809220",
+      "text": "Men drinking 4-10 glasses of alcoholic beverage per week had a -0.77 m/s (95% CI -1.26 to -0.28) difference in mean PWV compared with men drinking 0-3 glasses per week.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2106809220:c3",
+      "paper_id": "openalex:W2106809220",
+      "text": "Men drinking 11-21 glasses of alcoholic beverage per week had a -0.57 m/s (95% CI -1.07 to -0.08) difference in mean PWV compared with men drinking 0-3 glasses per week.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2106809220:c4",
+      "paper_id": "openalex:W2106809220",
+      "text": "Men drinking 22-58 glasses of alcoholic beverage per week had a -0.14 m/s (95% CI -0.65 to 0.36) difference in mean PWV compared with men drinking 0-3 glasses per week.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2106809220:c5",
+      "paper_id": "openalex:W2106809220",
+      "text": "Adjustment for factors that correlated with PWV or alcohol consumption did not change the strength of the association.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2106809220:c6",
+      "paper_id": "openalex:W2106809220",
+      "text": "The findings further support a decreased risk of cardiovascular disease with moderate alcohol consumption.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2106809220:e1",
+      "claim_id": "openalex:W2106809220:c1",
+      "description": "Cross-sectional study of 370 men aged 40-80 years in Utrecht; alcohol intake from a standardized questionnaire and aortic stiffness by PWV measurement; conclusion states a J-shaped association.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2106809220:e2",
+      "claim_id": "openalex:W2106809220:c2",
+      "description": "Results: 4-10 glasses per week vs 0-3 glasses per week, -0.77 m/s (95% CI -1.26 to -0.28).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2106809220:e3",
+      "claim_id": "openalex:W2106809220:c3",
+      "description": "Results: 11-21 glasses per week vs 0-3 glasses per week, -0.57 m/s (95% CI -1.07 to -0.08).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2106809220:e4",
+      "claim_id": "openalex:W2106809220:c4",
+      "description": "Results: 22-58 glasses per week vs 0-3 glasses per week, -0.14 m/s (95% CI -0.65 to 0.36).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2106809220:e5",
+      "claim_id": "openalex:W2106809220:c5",
+      "description": "Adjustment for factors correlated with PWV or alcohol consumption did not change the strength of the association.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2106809220:e6",
+      "claim_id": "openalex:W2106809220:c6",
+      "description": "Conclusion: this further supports a decreased risk of cardiovascular disease with moderate alcohol consumption; this is an inference from PWV, not a directly measured outcome.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2106809220:m1",
+      "paper_id": "openalex:W2106809220",
+      "name": "Cross-sectional pulse-wave velocity association study",
+      "description": "Cross-sectional analysis relating questionnaire-based alcohol intake to non-invasively measured aortic PWV in men aged 40-80 years.",
+      "datasets": [
+        "Male population of Utrecht (n=370)"
+      ],
+      "conditions": [
+        "Men aged 40-80 years",
+        "Alcohol intake from standardized questionnaire",
+        "Aortic stiffness measured by pulse-wave velocity",
+        "Reference group 0-3 glasses per week",
+        "Adjustment for factors correlated with PWV or alcohol consumption"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.168276Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

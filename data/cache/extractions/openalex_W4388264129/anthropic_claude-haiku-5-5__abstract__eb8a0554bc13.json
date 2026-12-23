@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W4388264129",
+  "claims": [
+    {
+      "id": "openalex:W4388264129:c1",
+      "paper_id": "openalex:W4388264129",
+      "text": "Boosts outperformed nudges in accumulated energy savings over a seven-month period in a student dormitory setting.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388264129:c2",
+      "paper_id": "openalex:W4388264129",
+      "text": "Boosts kept energy consumption consistently low relative to nudges throughout the seven-month experimental period in a student dormitory setting.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388264129:c3",
+      "paper_id": "openalex:W4388264129",
+      "text": "The tested boost and nudge interventions show mechanistic markers consistent with being instances of their respective policy types.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4388264129:e1",
+      "claim_id": "openalex:W4388264129:c1",
+      "description": "Abstract: 'we competitively tested boosts against nudges... We found that boosts outperform nudges throughout a seven-month period in a student dormitory setting – both in terms of accumulated energy savings'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4388264129:e2",
+      "claim_id": "openalex:W4388264129:c2",
+      "description": "Abstract: 'in keeping consumption consistently low during the experimental period'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4388264129:e3",
+      "claim_id": "openalex:W4388264129:c3",
+      "description": "Abstract: 'we explored the processes behind the boosts and nudges through a number of mechanistic markers and showed that the tested interventions indeed are instances of the respective types'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4388264129:m1",
+      "paper_id": "openalex:W4388264129",
+      "name": "Long-term field randomized controlled trial comparing boosts and nudges",
+      "description": "A competitive field RCT testing behavioral boosts against nudges for residential energy consumption, with mechanistic markers used to verify intervention types.",
+      "datasets": [
+        "Energy consumption data from a student dormitory"
+      ],
+      "conditions": [
+        "Boost intervention",
+        "Nudge intervention",
+        "Seven-month experimental period",
+        "Student dormitory residential setting"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.544403Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

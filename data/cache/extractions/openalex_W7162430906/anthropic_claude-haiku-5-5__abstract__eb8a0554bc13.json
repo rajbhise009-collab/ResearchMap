@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W7162430906",
+  "claims": [
+    {
+      "id": "openalex:W7162430906:c1",
+      "paper_id": "openalex:W7162430906",
+      "text": "The social trust pathway yielded the strongest indirect association between screen time and well-being (β = -0.030, p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7162430906:c2",
+      "paper_id": "openalex:W7162430906",
+      "text": "The social trust indirect association was nearly twice the magnitude of family-based mechanisms (β = -0.011, p < 0.001).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7162430906:c3",
+      "paper_id": "openalex:W7162430906",
+      "text": "The direct emotional pathway linking screen time to well-being was non-significant (β = -0.004, p > 0.05).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7162430906:c4",
+      "paper_id": "openalex:W7162430906",
+      "text": "Negative emotions did not function as an independent parallel pathway.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7162430906:c5",
+      "paper_id": "openalex:W7162430906",
+      "text": "Negative emotions emerged sequentially downstream of trust erosion.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7162430906:e1",
+      "claim_id": "openalex:W7162430906:c1",
+      "description": "Competing-models structural equation analysis with 5000-iteration bootstrap resampling on CFPS 2022 youth data (N = 1967) reported β = -0.030, p < 0.001 for the social trust pathway.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7162430906:e2",
+      "claim_id": "openalex:W7162430906:c2",
+      "description": "Abstract reports social trust indirect effect (β = -0.030) relative to family-based mechanisms (β = -0.011, p < 0.001).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7162430906:e3",
+      "claim_id": "openalex:W7162430906:c3",
+      "description": "Abstract reports direct emotional pathway β = -0.004, p > 0.05.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7162430906:e4",
+      "claim_id": "openalex:W7162430906:c4",
+      "description": "Abstract states negative emotions did not function as an independent parallel pathway in the competing-models analysis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7162430906:e5",
+      "claim_id": "openalex:W7162430906:c5",
+      "description": "Abstract states negative emotions emerged sequentially downstream of trust erosion.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7162430906:m1",
+      "paper_id": "openalex:W7162430906",
+      "name": "Competing-models structural equation framework with bootstrap resampling",
+      "description": "Simultaneously tests three rival pathways linking screen time to youth well-being using SEM with 5000-iteration bootstrap resampling.",
+      "datasets": [
+        "China Family Panel Studies 2022 (nationally representative Chinese youth, N = 1967)"
+      ],
+      "conditions": [
+        "5000-iteration bootstrap resampling",
+        "91.4% young adults in sample"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.286769Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W2063928557",
+  "claims": [
+    {
+      "id": "openalex:W2063928557:c1",
+      "paper_id": "openalex:W2063928557",
+      "text": "Daily living, commuting, and total physical activity METs had inverse dose-response relationships with T2DM incidence (P-trend = 0.0033, 0.0022, and <0.0001, respectively).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2063928557:c2",
+      "paper_id": "openalex:W2063928557",
+      "text": "Regular participation in exercise or sports reduced T2DM risk (HR = 0.86, 95%CI: 0.76-0.98).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2063928557:c3",
+      "paper_id": "openalex:W2063928557",
+      "text": "Moderate alcohol intake (1-3 drinks/day) was inversely related to T2DM risk (HR = 0.80, 95%CI: 0.67-0.94).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2063928557:c4",
+      "paper_id": "openalex:W2063928557",
+      "text": "Smoking more than 20 cigarettes per day was associated with increased T2DM risk (HR = 1.25, 95%CI: 1.00-1.56).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2063928557:c5",
+      "paper_id": "openalex:W2063928557",
+      "text": "Smoking more than 40 pack-years was associated with increased T2DM risk (HR = 1.28, 95%CI: 1.04-1.57).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2063928557:e1",
+      "claim_id": "openalex:W2063928557:c1",
+      "description": "Daily living, commuting, and total physical activity METs had inverse negative dose-response relationships with T2DM (P-trend = 0.0033, 0.0022, and <0.0001, respectively).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2063928557:e2",
+      "claim_id": "openalex:W2063928557:c2",
+      "description": "Regular participation in exercise or sports reduced T2DM risk (HR = 0.86, 95%CI: 0.76-0.98).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2063928557:e3",
+      "claim_id": "openalex:W2063928557:c3",
+      "description": "Moderate alcohol intake (1-3 drinks/day) was inversely related to T2DM risk (HR = 0.80, 95%CI: 0.67-0.94).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2063928557:e4",
+      "claim_id": "openalex:W2063928557:c4",
+      "description": "HRs were 1.25 (95%CI: 1.00-1.56) for smoking more than 20 cigarettes per day.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2063928557:e5",
+      "claim_id": "openalex:W2063928557:c5",
+      "description": "HRs were 1.28 (95%CI: 1.04-1.57) for smoking more than 40 pack-years.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2063928557:m1",
+      "paper_id": "openalex:W2063928557",
+      "name": "Prospective cohort study with Cox proportional hazards analysis",
+      "description": "Men aged 40-74 free of T2DM, CHD, and stroke at baseline were followed with biennial-to-triennial surveys to identify incident T2DM and assess lifestyle associations via Cox regression.",
+      "datasets": [
+        "Shanghai Men's Health Study (urban Shanghai men aged 40-74)"
+      ],
+      "conditions": [
+        "Baseline free of T2DM, CHD, and stroke",
+        "Follow-up surveys every 2-3 years",
+        "Mean follow-up 5.4 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2063928557:f1",
+      "paper_id": "openalex:W2063928557",
+      "text": "Preventive measures should be developed to focus on these modifiable lifestyle habits to reduce the upward trend of T2DM.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.135401Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

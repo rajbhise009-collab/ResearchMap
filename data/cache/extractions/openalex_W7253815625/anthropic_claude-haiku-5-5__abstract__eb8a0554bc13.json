@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W7253815625",
+  "claims": [
+    {
+      "id": "openalex:W7253815625:c1",
+      "paper_id": "openalex:W7253815625",
+      "text": "Households with lower income were independently associated with higher shares of ultra-processed food (UPF) purchases.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253815625:c2",
+      "paper_id": "openalex:W7253815625",
+      "text": "Households with lower education were independently associated with higher shares of UPF purchases.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253815625:c3",
+      "paper_id": "openalex:W7253815625",
+      "text": "Households with lower occupational socio-economic position (SEP) were independently associated with higher shares of UPF purchases.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253815625:c4",
+      "paper_id": "openalex:W7253815625",
+      "text": "Households where the main shopper was living with obesity were independently associated with higher shares of UPF purchases.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253815625:c5",
+      "paper_id": "openalex:W7253815625",
+      "text": "The socio-demographic association with UPF purchasing was driven mainly by purchases of UPF that were also high in fat, salt and sugar (HFSS).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253815625:c6",
+      "paper_id": "openalex:W7253815625",
+      "text": "Ethnic minority households purchased less UPF.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253815625:c7",
+      "paper_id": "openalex:W7253815625",
+      "text": "There was less evidence of sociodemographic inequalities in the 47% of UPF purchases that were not HFSS.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253815625:c8",
+      "paper_id": "openalex:W7253815625",
+      "text": "Current HFSS retail policies in England appear well targeted to tackle inequalities in UPF purchasing.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7253815625:e1",
+      "claim_id": "openalex:W7253815625:c1",
+      "description": "Abstract: households with lower-income ... were independently associated with higher shares of UPF purchases, using nine years of Worldpanel Take Home panel data (~87,000 households).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7253815625:e2",
+      "claim_id": "openalex:W7253815625:c2",
+      "description": "Abstract: households with lower-education ... were independently associated with higher shares of UPF purchases.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7253815625:e3",
+      "claim_id": "openalex:W7253815625:c3",
+      "description": "Abstract: households with lower-occupational SEP ... were independently associated with higher shares of UPF purchases.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7253815625:e4",
+      "claim_id": "openalex:W7253815625:c4",
+      "description": "Abstract: households where the main shopper was living with obesity were independently associated with higher shares of UPF purchases.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7253815625:e5",
+      "claim_id": "openalex:W7253815625:c5",
+      "description": "Abstract: This was driven mainly by purchases of UPF that were also HFSS.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7253815625:e6",
+      "claim_id": "openalex:W7253815625:c6",
+      "description": "Abstract: Ethnic minority households purchased less UPF.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7253815625:e7",
+      "claim_id": "openalex:W7253815625:c7",
+      "description": "Abstract: There was less evidence of sociodemographic inequalities in the 47% of UPF purchases that were not HFSS.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7253815625:e8",
+      "claim_id": "openalex:W7253815625:c8",
+      "description": "Abstract: current HFSS policies nevertheless appear well targeted to tackle inequalities in UPF purchasing.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7253815625:m1",
+      "paper_id": "openalex:W7253815625",
+      "name": "Household purchase panel analysis of UPF purchasing by socio-demographic group",
+      "description": "Analyzes nine years of household grocery purchase data to relate UPF purchase shares to income, education, occupational SEP, ethnicity and BMI in England, and classifies UPF purchases by HFSS regulatory status.",
+      "datasets": [
+        "Worldpanel by Numerator Take Home panel (~87,000 households)"
+      ],
+      "conditions": [
+        "England",
+        "nine years of purchase data",
+        "HFSS vs non-HFSS UPF classification"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:26.031317Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

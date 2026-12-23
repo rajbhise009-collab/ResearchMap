@@ -173,7 +173,7 @@ def pending_commitments() -> list[dict]:
             st = json.loads(p.read_text())
         except Exception:  # noqa: BLE001
             continue
-        if st.get("ledger_recorded"):
+        if st.get("ledger_recorded") or st.get("provider") == "anthropic":     # Anthropic: its own account
             continue
         out.append({"file": str(p.relative_to(_REPO_ROOT)), "batch_id": st.get("batch_id"),
                     "projected_inr": round(float(st.get("projected_inr") or 0.0), 4),

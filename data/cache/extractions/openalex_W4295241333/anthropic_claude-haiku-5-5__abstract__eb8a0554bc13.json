@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W4295241333",
+  "claims": [
+    {
+      "id": "openalex:W4295241333:c1",
+      "paper_id": "openalex:W4295241333",
+      "text": "High consumption of ultra-processed foods is associated with an increased risk of pancreatic cancer (fully adjusted HR quartile 4 vs 1: 1.49; 95% CI 1.07-2.07; Ptrend=.021).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4295241333:c2",
+      "paper_id": "openalex:W4295241333",
+      "text": "The association of ultra-processed food consumption with pancreatic cancer risk follows a linear dose-response pattern (Pnonlinearity=.075).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4295241333:c3",
+      "paper_id": "openalex:W4295241333",
+      "text": "The positive association between ultra-processed food consumption and pancreatic cancer risk is more pronounced in subjects aged <65 years (HR quartile 4 vs 1: 2.17; 95% CI 1.14-4.15).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4295241333:c4",
+      "paper_id": "openalex:W4295241333",
+      "text": "In subjects aged ≥65 years, the association between ultra-processed food consumption and pancreatic cancer risk was not statistically significant (HR quartile 4 vs 1: 1.32; 95% CI 0.88-1.94).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4295241333:c5",
+      "paper_id": "openalex:W4295241333",
+      "text": "The interaction test between age subgroup and ultra-processed food consumption did not reach statistical significance (Pinteraction=.061).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4295241333:c6",
+      "paper_id": "openalex:W4295241333",
+      "text": "Reducing ultra-processed food consumption may be beneficial in decreasing pancreatic cancer incidence.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4295241333:e1",
+      "claim_id": "openalex:W4295241333:c1",
+      "description": "Cox regression in a cohort of 98,265 American adults from the PLCO trial over a mean follow-up of 8.86 years (387 pancreatic cancer cases): HR quartile 4 vs 1 = 1.49 (95% CI 1.07-2.07; Ptrend=.021).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4295241333:e2",
+      "claim_id": "openalex:W4295241333:c2",
+      "description": "Dose-response analysis reports a linear pattern with Pnonlinearity=.075.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4295241333:e3",
+      "claim_id": "openalex:W4295241333:c3",
+      "description": "Subgroup analysis by age: HR quartile 4 vs 1 = 2.17 (95% CI 1.14-4.15) in subjects aged <65 years.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4295241333:e4",
+      "claim_id": "openalex:W4295241333:c4",
+      "description": "Subgroup analysis by age: HR quartile 4 vs 1 = 1.32 (95% CI 0.88-1.94) in subjects aged ≥65 years.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4295241333:e5",
+      "claim_id": "openalex:W4295241333:c5",
+      "description": "Interaction test for age modification did not achieve statistical significance (Pinteraction=.061).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4295241333:e6",
+      "claim_id": "openalex:W4295241333:c6",
+      "description": "Authors conclude that findings suggest reducing ultra-processed food consumption may be beneficial in decreasing pancreatic cancer incidence.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4295241333:m1",
+      "paper_id": "openalex:W4295241333",
+      "name": "Prospective cohort analysis with Cox regression",
+      "description": "Prospective population-based cohort study estimating hazard ratios for pancreatic cancer incidence by ultra-processed food consumption quartile.",
+      "datasets": [
+        "Prostate, Lung, Colorectal and Ovarian Cancer Screening Trial (PLCO) cohort of 98,265 American adults"
+      ],
+      "conditions": [
+        "Mean follow-up of 8.86 years",
+        "387 pancreatic cancer cases",
+        "Ultra-processed foods defined by NOVA classification",
+        "Subgroup analysis by age (<65 vs ≥65 years)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.909305Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

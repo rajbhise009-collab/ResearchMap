@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W3163626725",
+  "claims": [
+    {
+      "id": "openalex:W3163626725:c1",
+      "paper_id": "openalex:W3163626725",
+      "text": "Depressive symptoms significantly increased following pandemic onset for both boys and girls among adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3163626725:c2",
+      "paper_id": "openalex:W3163626725",
+      "text": "The increase in adolescent depressive symptoms was earlier and more pronounced among girls than boys.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3163626725:c3",
+      "paper_id": "openalex:W3163626725",
+      "text": "Boys' depressive symptoms increased significantly only during the persistent period of the pandemic and to a lesser degree.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3163626725:c4",
+      "paper_id": "openalex:W3163626725",
+      "text": "Trajectories of adolescent depression were influenced by loneliness and social connections.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3163626725:c5",
+      "paper_id": "openalex:W3163626725",
+      "text": "Adolescent depression levels increased during COVID-19 and were higher for girls and for those who are lonely.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3163626725:e1",
+      "claim_id": "openalex:W3163626725:c1",
+      "description": "Significant increases in depressive symptoms followed pandemic onset for boys and girls (piecewise growth modeling, 175 adolescents, questionnaires before and during the pandemic).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3163626725:e2",
+      "claim_id": "openalex:W3163626725:c2",
+      "description": "This increase was earlier and more pronounced among girls than boys.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3163626725:e3",
+      "claim_id": "openalex:W3163626725:c3",
+      "description": "Boys' depression only increased significantly during the persistent period (8 months) and to a lesser degree.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3163626725:e4",
+      "claim_id": "openalex:W3163626725:c4",
+      "description": "Trajectories of depression were influenced by loneliness and social connections.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3163626725:e5",
+      "claim_id": "openalex:W3163626725:c5",
+      "description": "Conclusions state depression levels increased during COVID-19 and are higher for girls and lonely adolescents.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3163626725:m1",
+      "paper_id": "openalex:W3163626725",
+      "name": "Piecewise growth modeling of adolescent depressive symptoms",
+      "description": "Piecewise growth models of questionnaire data from a community sample of adolescents assessed before and twice during the COVID-19 pandemic, estimating acute (7 weeks) and persistent (8 months) effects by sex and social connectedness.",
+      "datasets": [
+        "Community sample of 175 adolescents (51% boys, mean age 16.01 years)"
+      ],
+      "conditions": [
+        "Questionnaires completed once before and twice during the COVID-19 pandemic",
+        "Social connectedness domains: loneliness, social media use, social video game time, social activity participation"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3163626725:l1",
+      "paper_id": "openalex:W3163626725",
+      "text": "Most participants had economic stability and minimal exposure to the virus.",
+      "normalized_category": "sample-representativeness-socioeconomic-status",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3163626725:l2",
+      "paper_id": "openalex:W3163626725",
+      "text": "Exacerbation of depressive symptoms may be more severe in higher risk populations, which were not well represented in the sample.",
+      "normalized_category": "generalizability-to-higher-risk-populations",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.134566Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W4417488514",
+  "claims": [
+    {
+      "id": "openalex:W4417488514:c1",
+      "paper_id": "openalex:W4417488514",
+      "text": "IPTW analyses indicated no significant effect of social media use frequency at age 11 (use on most days) on emotional problems at age 14.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4417488514:c2",
+      "paper_id": "openalex:W4417488514",
+      "text": "IPTW analyses indicated no significant effect of time spent on social media at age 14 (≥2 h per weekday) on self-harm at age 17.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4417488514:c3",
+      "paper_id": "openalex:W4417488514",
+      "text": "Higher time spent on social media at age 14 was significantly associated with lifetime suicide attempts at age 17.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4417488514:c4",
+      "paper_id": "openalex:W4417488514",
+      "text": "Counterfactual analysis with inverse probability of treatment weighting accounts for measured confounding when estimating effects of social media use on adolescent mental health.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4417488514:e1",
+      "claim_id": "openalex:W4417488514:c1",
+      "description": "Abstract: IPTW analyses indicated no significant effects of social media use frequency at age 11 (defined as use on most days) ... on emotional problems or self-harm at age 14 or 17 (analytic n = 3036–4419).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4417488514:e2",
+      "claim_id": "openalex:W4417488514:c2",
+      "description": "Abstract: IPTW analyses indicated no significant effects of ... time spent at age 14 (≥2 h per weekday) ... on self-harm at age 17 (analytic n = 3036–4419).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4417488514:e3",
+      "claim_id": "openalex:W4417488514:c3",
+      "description": "Abstract: The only exception was significant association between higher time spent on social media at age 14 and lifetime suicide attempts at age 17.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4417488514:e4",
+      "claim_id": "openalex:W4417488514:c4",
+      "description": "Abstract: we used counterfactual analysis to account for measured confounding ... Inverse probability of treatment weighting (IPTW) analyses ... Data was from the UK Millennium Cohort Study.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4417488514:m1",
+      "paper_id": "openalex:W4417488514",
+      "name": "Counterfactual analysis using inverse probability of treatment weighting (IPTW)",
+      "description": "Estimates causal effects of social media use on adolescent mental health by comparing observed outcomes with those expected under an alternative exposure, adjusting for measured confounders via IPTW.",
+      "datasets": [
+        "UK Millennium Cohort Study (MCS)"
+      ],
+      "conditions": [
+        "Social media use at ages 11 and 14",
+        "Mental health outcomes at ages 14 and 17",
+        "Analytic n = 3036–4419"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4417488514:f1",
+      "paper_id": "openalex:W4417488514",
+      "text": "Future research should apply similar approaches utilizing more nuanced measures of social media use than frequency and time-based measures.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:05.280807Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

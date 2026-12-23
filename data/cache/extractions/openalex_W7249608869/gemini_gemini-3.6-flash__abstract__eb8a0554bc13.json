@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W7249608869",
+  "claims": [
+    {
+      "id": "openalex:W7249608869:c1",
+      "paper_id": "openalex:W7249608869",
+      "text": "Malaria-specific reminders boost initial uptake of mosquito nets.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249608869:c2",
+      "paper_id": "openalex:W7249608869",
+      "text": "Higher frequency of reminders reduces their effectiveness due to attention costs.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249608869:c3",
+      "paper_id": "openalex:W7249608869",
+      "text": "The reduction in reminder effectiveness at higher frequencies is amplified by social spillovers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249608869:c4",
+      "paper_id": "openalex:W7249608869",
+      "text": "Self-reports and motion sensors reveal contrasting patterns when measuring mosquito net use.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7249608869:e1",
+      "claim_id": "openalex:W7249608869:c1",
+      "description": "In a randomized controlled trial in Burkina Faso, malaria-specific reminders boost initial uptake of bednets.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7249608869:e2",
+      "claim_id": "openalex:W7249608869:c2",
+      "description": "Experimental evaluation varying reminder frequency showed higher frequency reduces effectiveness due to attention costs.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7249608869:e3",
+      "claim_id": "openalex:W7249608869:c3",
+      "description": "Trial results indicate the negative impact of higher reminder frequency is further amplified by social spillovers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7249608869:e4",
+      "claim_id": "openalex:W7249608869:c4",
+      "description": "Net use was measured through both self-reports and motion sensors, revealing contrasting patterns between the two measurement types.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7249608869:m1",
+      "paper_id": "openalex:W7249608869",
+      "name": "Randomized controlled trial of health reminder frequency and content",
+      "description": "A randomized controlled trial implemented alongside free net distribution varying reminder content (general health vs malaria-specific) and frequency, measuring net use with self-reports and motion sensors.",
+      "datasets": [
+        "Burkina Faso bednet trial dataset"
+      ],
+      "conditions": [
+        "general health reminders",
+        "malaria-specific reminders",
+        "varying reminder frequencies",
+        "self-reported net use",
+        "motion sensor net use"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:22:52.436238Z",
+  "extractor": "gemini:gemini-3.6-flash"
+}

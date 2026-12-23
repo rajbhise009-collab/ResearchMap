@@ -1,0 +1,121 @@
+{
+  "paper_id": "openalex:W4415700305",
+  "claims": [
+    {
+      "id": "openalex:W4415700305:c1",
+      "paper_id": "openalex:W4415700305",
+      "text": "Auto-enrollment replicates its impact on retirement plan participation and contributions in the short run (at 12 months).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415700305:c2",
+      "paper_id": "openalex:W4415700305",
+      "text": "The gains from auto-enrollment in participation and contributions are attenuated over the medium run (at 36 months).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415700305:c3",
+      "paper_id": "openalex:W4415700305",
+      "text": "At 36 months, the average savings increases from auto-enrollment are modest.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415700305:c4",
+      "paper_id": "openalex:W4415700305",
+      "text": "Auto-enrollment significantly lowers inequality in savings.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415700305:c5",
+      "paper_id": "openalex:W4415700305",
+      "text": "A life cycle consumption-savings model can fit the observed auto-enrollment savings patterns with a switching cost of approximately $250.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415700305:c6",
+      "paper_id": "openalex:W4415700305",
+      "text": "The estimated switching cost of approximately $250 is smaller than previous estimates.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4415700305:e1",
+      "claim_id": "openalex:W4415700305:c1",
+      "description": "Abstract: 'I replicate the impact of AE on participation and contributions in the short run (at 12 months)'.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4415700305:e2",
+      "claim_id": "openalex:W4415700305:c2",
+      "description": "Abstract: 'these gains are attenuated over the medium run (at 36 months)'.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4415700305:e3",
+      "claim_id": "openalex:W4415700305:c3",
+      "description": "Abstract: 'At this longer horizon, the average savings increases are modest'.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4415700305:e4",
+      "claim_id": "openalex:W4415700305:c4",
+      "description": "Abstract: 'AE significantly lowers inequality in savings'.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4415700305:e5",
+      "claim_id": "openalex:W4415700305:c5",
+      "description": "Abstract: 'I estimate a life cycle consumption-savings model that can fit the observed patterns with a switching cost of approximately $250'.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4415700305:e6",
+      "claim_id": "openalex:W4415700305:c6",
+      "description": "Abstract: 'with a switching cost of approximately $250, smaller than previous estimates'.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4415700305:m1",
+      "paper_id": "openalex:W4415700305",
+      "name": "Empirical analysis of auto-enrollment effects on retirement savings",
+      "description": "Uses administrative data from over 100 US retirement plans and a representative UK panel to measure AE effects at 12 and 36 month horizons.",
+      "datasets": [
+        "Data from over 100 US retirement plans",
+        "Representative UK panel"
+      ],
+      "conditions": [
+        "Short run (12 months)",
+        "Medium run (36 months)"
+      ]
+    },
+    {
+      "id": "openalex:W4415700305:m2",
+      "paper_id": "openalex:W4415700305",
+      "name": "Life cycle consumption-savings model with switching cost",
+      "description": "Estimates a life cycle consumption-savings model with a switching cost to fit observed auto-enrollment savings patterns.",
+      "datasets": [],
+      "conditions": [
+        "Switching cost of approximately $250"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.269216Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

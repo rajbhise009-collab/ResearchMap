@@ -1,0 +1,89 @@
+{
+  "paper_id": "openalex:W2208625136",
+  "claims": [
+    {
+      "id": "openalex:W2208625136:c1",
+      "paper_id": "openalex:W2208625136",
+      "text": "Activating stereotype threat reduced recognition of both studied and non-studied words relative to the control condition in older adults.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2208625136:c2",
+      "paper_id": "openalex:W2208625136",
+      "text": "The reduction in recognition of non-studied associated words is attributed to a conservative criterion shift for associated test words.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2208625136:c3",
+      "paper_id": "openalex:W2208625136",
+      "text": "Stereotype threat can reduce false memory in older adults.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2208625136:c4",
+      "paper_id": "openalex:W2208625136",
+      "text": "The results help clarify mixed results from prior ageing research on stereotype effects on memory.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2208625136:c5",
+      "paper_id": "openalex:W2208625136",
+      "text": "Under stereotype threat, older adults respond more conservatively when error-prevention is emphasised at retrieval, consistent with the regulatory focus hypothesis.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2208625136:e1",
+      "claim_id": "openalex:W2208625136:c1",
+      "description": "Relative to the control condition, activating stereotype threat reduced the recognition of both studied and non-studied words.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2208625136:e2",
+      "claim_id": "openalex:W2208625136:c2",
+      "description": "Implicating a conservative criterion shift for associated test words.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2208625136:e3",
+      "claim_id": "openalex:W2208625136:c3",
+      "description": "These results indicate that stereotype threat can reduce false memory, using the Deese-Roediger-McDermott false memory illusion with a warned surprise memory test.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2208625136:e4",
+      "claim_id": "openalex:W2208625136:c5",
+      "description": "Consistent with the regulatory focus hypothesis, threat motivates older adults to respond more conservatively when error-prevention is emphasised at retrieval.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2208625136:m1",
+      "paper_id": "openalex:W2208625136",
+      "name": "Deese-Roediger-McDermott false memory paradigm with stereotype threat manipulation",
+      "description": "Older adults studied semantically associated word lists, read either an age-related memory decline passage (threat) or an age-neutral passage (control), then took a surprise recognition test with a warning to avoid false recognition of non-studied associates.",
+      "datasets": [],
+      "conditions": [
+        "threat condition: age-related memory decline passage",
+        "control condition: age-neutral passage",
+        "surprise memory test with warning against false recognition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.561216Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

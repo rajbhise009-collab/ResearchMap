@@ -1,0 +1,103 @@
+{
+  "paper_id": "openalex:W2914005688",
+  "claims": [
+    {
+      "id": "openalex:W2914005688:c1",
+      "paper_id": "openalex:W2914005688",
+      "text": "Some behavioural nudge interventions fail to replicate even when the identical, previously successful intervention is used.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914005688:c2",
+      "paper_id": "openalex:W2914005688",
+      "text": "One cause of nudge replication failure is that people default to using some or all previously successful existing nudges for any problem (the 'kitchen sink' approach).",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914005688:c3",
+      "paper_id": "openalex:W2914005688",
+      "text": "The success of an intervention depends on understanding people's current behaviour and beliefs so that a nudge will actually 'budge' them from their current beliefs.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914005688:c4",
+      "paper_id": "openalex:W2914005688",
+      "text": "The Beliefs–Barriers–Context model is introduced, with three components: understanding beliefs, barriers, and context to change behaviour through a budge.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914005688:c5",
+      "paper_id": "openalex:W2914005688",
+      "text": "Designing a budge has the goal of identifying the psychological mechanism that drives a target behaviour, focusing on the psychology of the target population before attempting to change that behaviour.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914005688:c6",
+      "paper_id": "openalex:W2914005688",
+      "text": "Budges are best complemented with mechanism experiments to identify what undergirds behaviour change.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2914005688:e1",
+      "claim_id": "openalex:W2914005688:c1",
+      "description": "Abstract: 'some interventions fail to replicate, even when the identical, previously successful intervention is used.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2914005688:e2",
+      "claim_id": "openalex:W2914005688:c2",
+      "description": "Abstract: 'One cause of this problem is that people default to using some of or all of the previously-successful existing nudges for any problem—the \"kitchen sink\" approach.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2914005688:e3",
+      "claim_id": "openalex:W2914005688:c4",
+      "description": "Abstract: 'We introduce the Beliefs–Barriers–Context model, with three components: understanding beliefs, barriers, and context to change behaviour through a budge.'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2914005688:m1",
+      "paper_id": "openalex:W2914005688",
+      "name": "Beliefs–Barriers–Context model",
+      "description": "A framework for designing behaviour-change 'budges' by understanding target beliefs, barriers, and context.",
+      "datasets": [],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W2914005688:m2",
+      "paper_id": "openalex:W2914005688",
+      "name": "Mechanism experiments",
+      "description": "Experiments proposed to identify the psychological mechanisms underlying behaviour change, used alongside budges.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2914005688:l1",
+      "paper_id": "openalex:W2914005688",
+      "text": "Some nudge interventions fail to replicate, even when the identical, previously successful intervention is used.",
+      "normalized_category": "replication-failure",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.215417Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

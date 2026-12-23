@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W4404668006",
+  "claims": [
+    {
+      "id": "openalex:W4404668006:c1",
+      "paper_id": "openalex:W4404668006",
+      "text": "Adolescents under the PERMA-based positive education intervention reported significantly improved growth mindset.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404668006:c2",
+      "paper_id": "openalex:W4404668006",
+      "text": "Adolescents under the PERMA-based positive education intervention reported significantly improved resilience.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404668006:c3",
+      "paper_id": "openalex:W4404668006",
+      "text": "The study was a randomized controlled trial with an experimental group (n=84) and a control group (n=83) of boarding middle school adolescents, using pre-tests and post-tests.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4404668006:e1",
+      "claim_id": "openalex:W4404668006:c1",
+      "description": "Results: the results showed that adolescents under the intervention condition reported significantly improved growth mindset and resilience.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4404668006:e2",
+      "claim_id": "openalex:W4404668006:c2",
+      "description": "Discussion: compared with the control group, resilience significantly increased.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4404668006:e3",
+      "claim_id": "openalex:W4404668006:c3",
+      "description": "Methods: this study is a randomized controlled trial with both a control group and an experimental group, including pre-tests and post-tests; 167 adolescents (84 experimental, 83 control).",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4404668006:m1",
+      "paper_id": "openalex:W4404668006",
+      "name": "PERMA-based positive education intervention RCT",
+      "description": "Randomized controlled trial testing a positive education intervention based on the PERMA model against a control group on growth mindset and resilience among boarding middle school adolescents.",
+      "datasets": [
+        "167 boarding middle school adolescents in China (84 experimental, 83 control)"
+      ],
+      "conditions": [
+        "experimental group receiving PERMA-based positive education intervention",
+        "control group",
+        "pre-tests and post-tests"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.773914Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W2098974197",
+  "claims": [
+    {
+      "id": "openalex:W2098974197:c1",
+      "paper_id": "openalex:W2098974197",
+      "text": "Better diet quality (HEI, AHEI, aMED, DASH scores) is associated with 18%-26% lower all-cause mortality risk in postmenopausal women",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098974197:c2",
+      "paper_id": "openalex:W2098974197",
+      "text": "Better diet quality (HEI, AHEI, aMED, DASH scores) is associated with 18%-26% lower cardiovascular disease (CVD) mortality risk in postmenopausal women",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098974197:c3",
+      "paper_id": "openalex:W2098974197",
+      "text": "Higher HEI, aMED, and DASH scores are associated with a 20%-23% lower cancer death risk",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2098974197:c4",
+      "paper_id": "openalex:W2098974197",
+      "text": "Higher AHEI scores are not associated with a statistically significant lower cancer death risk",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2098974197:e1",
+      "claim_id": "openalex:W2098974197:c1",
+      "description": "Across indices and after adjustment for multiple covariates, having better diet quality was associated with statistically significant 18%-26% lower all-cause and CVD mortality risk (abstract)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2098974197:e2",
+      "claim_id": "openalex:W2098974197:c2",
+      "description": "Across indices and after adjustment for multiple covariates, having better diet quality was associated with statistically significant 18%-26% lower all-cause and CVD mortality risk (abstract)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2098974197:e3",
+      "claim_id": "openalex:W2098974197:c3",
+      "description": "Higher HEI, aMED, and DASH (but not AHEI) scores were associated with a statistically significant 20%-23% lower risk of cancer death (abstract)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2098974197:e4",
+      "claim_id": "openalex:W2098974197:c4",
+      "description": "Higher HEI, aMED, and DASH (but not AHEI) scores were associated with a statistically significant 20%-23% lower risk of cancer death; AHEI was the exception (abstract)",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2098974197:m1",
+      "paper_id": "openalex:W2098974197",
+      "name": "Prospective cohort study with Cox proportional hazards models",
+      "description": "Prospective cohort of 63,805 postmenopausal women in the Women's Health Initiative Observational Study (1993-2010) using food frequency questionnaires and Cox models with person-years as time metric to estimate multivariate hazard ratios across quintiles of four diet quality indices.",
+      "datasets": [
+        "Women's Health Initiative Observational Study"
+      ],
+      "conditions": [
+        "postmenopausal women",
+        "follow-up 12.9 years",
+        "5,692 deaths including 1,483 CVD and 2,384 cancer"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.596347Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

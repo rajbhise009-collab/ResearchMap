@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W7128596411",
+  "claims": [
+    {
+      "id": "openalex:W7128596411:c1",
+      "paper_id": "openalex:W7128596411",
+      "text": "Work-from-home does not have a direct significant relationship with employee performance",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7128596411:c2",
+      "paper_id": "openalex:W7128596411",
+      "text": "Work-from-home has an indirect relationship with employee performance mediated by digital literacy",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7128596411:c3",
+      "paper_id": "openalex:W7128596411",
+      "text": "Technostress significantly and negatively moderates the relationship between digital literacy and employee performance",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7128596411:c4",
+      "paper_id": "openalex:W7128596411",
+      "text": "Technostress moderates the indirect relationship between work-from-home and employee performance through digital literacy",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7128596411:e1",
+      "claim_id": "openalex:W7128596411:c1",
+      "description": "The findings indicate that work-from-home (WFH) does not exhibit a direct significant relationship with employee performance, except for an indirect relationship mediated by digital literacy.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7128596411:e2",
+      "claim_id": "openalex:W7128596411:c2",
+      "description": "The findings indicate that work-from-home (WFH) does not exhibit a direct significant relationship with employee performance, except for an indirect relationship mediated by digital literacy.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7128596411:e3",
+      "claim_id": "openalex:W7128596411:c3",
+      "description": "Conversely, technostress significantly and negatively moderated the relationship between digital literacy and employee performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7128596411:e4",
+      "claim_id": "openalex:W7128596411:c4",
+      "description": "Moreover, technostress moderated the indirect relationship between WFH and employee performance through digital literacy.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7128596411:m1",
+      "paper_id": "openalex:W7128596411",
+      "name": "PLS-SEM survey of university lecturers",
+      "description": "Structured questionnaire with 320 responses from university lecturers analyzed using partial least squares structural equation modelling in smartPLS-4.",
+      "datasets": [
+        "320 survey responses from lecturers at public universities in Malaysia"
+      ],
+      "conditions": [
+        "public universities in Malaysia",
+        "remote/work-from-home employees"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7128596411:l1",
+      "paper_id": "openalex:W7128596411",
+      "text": "The study examined only public university lecturers in Malaysia, so findings may not generalize beyond this setting.",
+      "normalized_category": "limited-sample-population",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7128596411:f1",
+      "paper_id": "openalex:W7128596411",
+      "text": "Future research should explore these findings in other service sectors, such as information technology and customer services.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.513442Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

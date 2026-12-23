@@ -1,0 +1,128 @@
+{
+  "paper_id": "openalex:W4381434065",
+  "claims": [
+    {
+      "id": "openalex:W4381434065:c1",
+      "paper_id": "openalex:W4381434065",
+      "text": "Appointment reminder letters incorporating brief behavioral nudges had no effect on missed appointment rate in VA primary care clinics (OR = 1.14, 95%CI 0.96-1.36, p = 0.15) when comparing nudge arms to control.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4381434065:c2",
+      "paper_id": "openalex:W4381434065",
+      "text": "Appointment reminder letters incorporating brief behavioral nudges had no effect on missed appointment rate in VA mental health clinics (OR = 1.20, 95%CI 0.90-1.60, p = 0.21) when comparing nudge arms to control.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4381434065:c3",
+      "paper_id": "openalex:W4381434065",
+      "text": "When comparing individual nudge arms, no differences in missed appointment rates were observed.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4381434065:c4",
+      "paper_id": "openalex:W4381434065",
+      "text": "When comparing individual nudge arms, no differences in cancellation rates were observed.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4381434065:c5",
+      "paper_id": "openalex:W4381434065",
+      "text": "Missed appointment rates in study arms ranged from 10.5 to 12.1% in primary care clinics and 18.0 to 21.9% in mental health clinics.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4381434065:c6",
+      "paper_id": "openalex:W4381434065",
+      "text": "More complex or intensive interventions may be necessary to significantly reduce missed appointments below current rates.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4381434065:e1",
+      "claim_id": "openalex:W4381434065:c1",
+      "description": "KEY RESULTS: There was no effect of nudges on missed appointment rate in primary care (OR = 1.14, 95%CI = 0.96-1.36, p = 0.15) when comparing the nudge arms to the control arm.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4381434065:e2",
+      "claim_id": "openalex:W4381434065:c2",
+      "description": "KEY RESULTS: There was no effect of nudges on missed appointment rate in mental health (OR = 1.20, 95%CI = 0.90-1.60, p = 0.21) clinics when comparing the nudge arms to the control arm.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4381434065:e3",
+      "claim_id": "openalex:W4381434065:c3",
+      "description": "KEY RESULTS: When comparing individual nudge arms, no differences in missed appointment rates nor cancellation rates were observed.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4381434065:e4",
+      "claim_id": "openalex:W4381434065:c4",
+      "description": "KEY RESULTS: When comparing individual nudge arms, no differences in missed appointment rates nor cancellation rates were observed.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4381434065:e5",
+      "claim_id": "openalex:W4381434065:c5",
+      "description": "KEY RESULTS: Missed appointment rates in study arms ranged from 10.5 to 12.1% in primary care clinics and 18.0 to 21.9% in mental health clinics.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4381434065:m1",
+      "paper_id": "openalex:W4381434065",
+      "name": "Cluster randomized controlled pragmatic trial of nudge-enhanced appointment reminder letters",
+      "description": "Providers were randomized to four nudge arms or usual care; nudge letters combined brief behavioral science messages (social norms, specific instructions, consequences of missing) and outcomes were analyzed with logistic regression clustered by clinic and patient.",
+      "datasets": [
+        "VA medical center primary care appointments (49,598 appointments, 27,540 patients)",
+        "VA medical center mental health appointments (38,945 appointments, 9420 patients)"
+      ],
+      "conditions": [
+        "Cluster randomization of providers (primary care n=231; mental health n=215) into five arms with equal allocation",
+        "Study period October 15, 2020 to October 14, 2021",
+        "Adjustment for demographic and clinical characteristics; clustering for clinics and patients"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4381434065:l1",
+      "paper_id": "openalex:W4381434065",
+      "text": "Nudge interventions tested were brief reminder-letter messages; more complex or intensive interventions may be needed to reduce missed appointments.",
+      "normalized_category": "intervention-intensity",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4381434065:l2",
+      "paper_id": "openalex:W4381434065",
+      "text": "Study conducted at a single VA medical center and its satellite clinics.",
+      "normalized_category": "single-site-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4381434065:f1",
+      "paper_id": "openalex:W4381434065",
+      "text": "Investigate more complex or intensive interventions to significantly reduce missed appointments below current rates.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:07.542878Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

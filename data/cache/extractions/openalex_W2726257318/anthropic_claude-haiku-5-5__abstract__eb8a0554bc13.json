@@ -1,0 +1,135 @@
+{
+  "paper_id": "openalex:W2726257318",
+  "claims": [
+    {
+      "id": "openalex:W2726257318:c1",
+      "paper_id": "openalex:W2726257318",
+      "text": "In the dietary group, fat intake decreased (P < .001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2726257318:c2",
+      "paper_id": "openalex:W2726257318",
+      "text": "In the dietary group, body weight decreased (P < .001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2726257318:c3",
+      "paper_id": "openalex:W2726257318",
+      "text": "During the 8.5-year dietary intervention, fewer deaths as a result of breast cancer occurred in the dietary group, but this difference was not statistically significant (HR 0.67; 95% CI 0.43 to 1.06; P = .08).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2726257318:c4",
+      "paper_id": "openalex:W2726257318",
+      "text": "During the 8.5-year dietary intervention, deaths after breast cancer were significantly reduced by the dietary intervention (HR 0.65; 95% CI 0.45 to 0.94; P = .02).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2726257318:c5",
+      "paper_id": "openalex:W2726257318",
+      "text": "During the 16.1-year follow-up, deaths after breast cancer were significantly reduced in the dietary group (HR 0.82; 95% CI 0.70 to 0.96; P = .01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2726257318:c6",
+      "paper_id": "openalex:W2726257318",
+      "text": "Compared with a usual diet comparison group, a low-fat dietary pattern led to a lower incidence of deaths after breast cancer.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2726257318:c7:s1",
+      "paper_id": "openalex:W2726257318",
+      "text": "or a usual diet comparison (n = 29",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": "openalex:W2726257318:c7"
+    },
+    {
+      "id": "openalex:W2726257318:c7:s2",
+      "paper_id": "openalex:W2726257318",
+      "text": "at 40 US clinical centers from 1993 to 1998.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": "openalex:W2726257318:c7"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2726257318:e1",
+      "claim_id": "openalex:W2726257318:c1",
+      "description": "In the dietary group, fat intake and body weight decreased (all P < .001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2726257318:e2",
+      "claim_id": "openalex:W2726257318:c2",
+      "description": "In the dietary group, fat intake and body weight decreased (all P < .001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2726257318:e3",
+      "claim_id": "openalex:W2726257318:c3",
+      "description": "27 deaths [0.016% per year] v 61 deaths [0.024% per year]; hazard ratio [HR], 0.67; 95% CI, 0.43 to 1.06; P = .08.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2726257318:e4",
+      "claim_id": "openalex:W2726257318:c4",
+      "description": "40 deaths [0.025% per year] v 94 deaths [0.038% per year]; HR, 0.65; 95% CI, 0.45 to 0.94; P = .02.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2726257318:e5",
+      "claim_id": "openalex:W2726257318:c5",
+      "description": "234 deaths [0.085% per year] v 443 deaths [0.11% per year]; HR, 0.82; 95% CI, 0.70 to 0.96; P = .01.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2726257318:e6",
+      "claim_id": "openalex:W2726257318:c6",
+      "description": "Conclusion: Compared with a usual diet comparison group, a low-fat dietary pattern led to a lower incidence of deaths after breast cancer.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2726257318:e7",
+      "claim_id": "openalex:W2726257318:c7",
+      "description": "The trial randomly assigned 48,835 postmenopausal women with normal mammograms and without prior breast cancer from 1993 to 1998 at 40 US clinical centers to a dietary intervention (40%; n = 19,541) or to a usual diet comparison (60%; n = 29,294).",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2726257318:m1",
+      "paper_id": "openalex:W2726257318",
+      "name": "Women's Health Initiative Dietary Modification randomized controlled trial",
+      "description": "Randomized prevention trial assigning postmenopausal women to a low-fat, high-fruit/vegetable/grain dietary intervention or usual diet, with breast cancer deaths analyzed over 8.5-year intervention and 16.1-year follow-up.",
+      "datasets": [
+        "Women's Health Initiative Dietary Modification trial cohort"
+      ],
+      "conditions": [
+        "postmenopausal women with normal mammograms",
+        "no prior breast cancer",
+        "dietary goal of 20% of energy from fat",
+        "8.5-year median dietary intervention",
+        "16.1-year median follow-up"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.613595Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

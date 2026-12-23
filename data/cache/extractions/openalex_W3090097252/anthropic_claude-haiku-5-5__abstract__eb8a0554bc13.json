@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W3090097252",
+  "claims": [
+    {
+      "id": "openalex:W3090097252:c1",
+      "paper_id": "openalex:W3090097252",
+      "text": "During quarantine, incidence of physical inactivity was 76.3% (95%CI 70.3-81.5) among adults with depression vs 70.1% (95%CI 67.4-72.8) among those without depression.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3090097252:c2",
+      "paper_id": "openalex:W3090097252",
+      "text": "During quarantine, incidence of high TV-viewing (≥ 4 h/day) was 33.9% (95%CI 30.5-37.4) among adults with depression vs 31.2% (95%CI 29.6-32.8) among those without depression.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3090097252:c3",
+      "paper_id": "openalex:W3090097252",
+      "text": "During quarantine, incidence of low frequency of fruit or vegetable consumption (≤ 4 days/week) was 31.5% (95%CI 26.1-37.5) among adults with depression vs 28.3% (95%CI 25.8-31.0) among those without depression.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3090097252:c4",
+      "paper_id": "openalex:W3090097252",
+      "text": "During quarantine, incidence of elevated frequency of ultra-processed food consumption (≥ 5 days/week) was 15.2% (95%CI 13.0-17.7) among adults with depression vs 9.7% (95%CI 8.9-10.7) among those without depression.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3090097252:c5",
+      "paper_id": "openalex:W3090097252",
+      "text": "Participants with depression were more likely to present elevated frequency of ultra-processed food consumption incidence (OR 1.49, 95%CI 1.21-1.83).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3090097252:c6",
+      "paper_id": "openalex:W3090097252",
+      "text": "Participants with previous diagnosis of depression were at risk for incidence of unhealthy diet behaviors during quarantine.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3090097252:e1",
+      "claim_id": "openalex:W3090097252:c1",
+      "description": "Abstract: incidence of physical inactivity [70.1% (95%CI: 67.4-72.8) vs 76.3 (70.3-81.5)] for people without vs with depression.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3090097252:e2",
+      "claim_id": "openalex:W3090097252:c2",
+      "description": "Abstract: high TV-viewing [31.2 (29.6-32.8) vs 33.9 (30.5-37.4)] for people without vs with depression.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3090097252:e3",
+      "claim_id": "openalex:W3090097252:c3",
+      "description": "Abstract: low frequency of fruit or vegetable consumption [28.3 (25.8-31.0) vs 31.5 (26.1-37.5)] for people without vs with depression.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3090097252:e4",
+      "claim_id": "openalex:W3090097252:c4",
+      "description": "Abstract: elevated frequency of UPF consumption [9.7 (8.9-10.7) vs 15.2 (13.0-17.7)] for people without vs with depression.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3090097252:e5",
+      "claim_id": "openalex:W3090097252:c5",
+      "description": "Abstract: Participants with depression were more likely to present elevated frequency of UPF consumption incidence [OR:1.49 (95%CI:1.21-1.83)].",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3090097252:e6",
+      "claim_id": "openalex:W3090097252:c6",
+      "description": "Abstract conclusion: participants with previous diagnosis of depression were at risk for incidence of unhealthy diet behaviors.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3090097252:m1",
+      "paper_id": "openalex:W3090097252",
+      "name": "Comparison of lifestyle behavior incidence by lifetime depression status during COVID-19 quarantine",
+      "description": "Compares incidence of physical inactivity, high TV-viewing, low fruit/vegetable consumption and elevated UPF consumption between Brazilian adults with and without previously diagnosed lifetime depression, reporting odds ratios for UPF consumption.",
+      "datasets": [
+        "Brazilian adult sample (41,923 participants: 6,881 with depression, 35,042 without)"
+      ],
+      "conditions": [
+        "Incidence computed only among participants without the risk behavior before quarantine",
+        "Behaviors measured during COVID-19 quarantine"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.850628Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

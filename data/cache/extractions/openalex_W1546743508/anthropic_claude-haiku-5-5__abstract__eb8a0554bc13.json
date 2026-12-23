@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W1546743508",
+  "claims": [
+    {
+      "id": "openalex:W1546743508:c1",
+      "paper_id": "openalex:W1546743508",
+      "text": "Positive affect benefitted consecutive self-control performance when response conflicts in the two tasks were different (resisting sweets followed by a Stroop task).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1546743508:c2",
+      "paper_id": "openalex:W1546743508",
+      "text": "Positive affect impaired self-control performance when response conflicts in the two tasks were the same (two consecutive Stroop tasks).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1546743508:c3",
+      "paper_id": "openalex:W1546743508",
+      "text": "Negative affect did not affect self-control performance in the second study.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1546743508:c4",
+      "paper_id": "openalex:W1546743508",
+      "text": "The cognitive control perspective predicts decrements in self-control only when people switch to a different response conflict in the second task, whereas the strength model predicts decrements whenever both tasks require a limited resource.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1546743508:c5",
+      "paper_id": "openalex:W1546743508",
+      "text": "Drawing on cognitive control models could add substantially to research on self-control.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1546743508:e1",
+      "claim_id": "openalex:W1546743508:c1",
+      "description": "Positive affect only benefitted consecutive self-control performance if response conflicts in the two tasks were different (resisting sweets followed by a Stroop task).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1546743508:e2",
+      "claim_id": "openalex:W1546743508:c2",
+      "description": "If they were the same (two consecutive Stroop tasks), positive affect impaired self-control performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1546743508:e3",
+      "claim_id": "openalex:W1546743508:c3",
+      "description": "These effects were partially replicated in the second study that also examined negative affect, which did not affect self-control performance.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1546743508:m1",
+      "paper_id": "openalex:W1546743508",
+      "name": "Two-task paradigm with manipulated response conflict",
+      "description": "Participants performed two consecutive self-control tasks, varying whether response conflicts were the same (two Stroop tasks) or different (resisting sweets followed by Stroop), with positive affect manipulated.",
+      "datasets": [],
+      "conditions": [
+        "same vs. different response conflict across tasks",
+        "positive affect",
+        "negative affect (study 2)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1546743508:l1",
+      "paper_id": "openalex:W1546743508",
+      "text": "The second study's effects were only partially replicated.",
+      "normalized_category": "partial-replication",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.673344Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W3094354626",
+  "claims": [
+    {
+      "id": "openalex:W3094354626:c1",
+      "paper_id": "openalex:W3094354626",
+      "text": "Most research on social media use and adolescent well-being to date has been cross-sectional.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3094354626:c2",
+      "paper_id": "openalex:W3094354626",
+      "text": "Research distinguishing type of social media use, as opposed to frequency of use, is producing more significant results.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3094354626:c3",
+      "paper_id": "openalex:W3094354626",
+      "text": "A systematic search of PsychINFO, Web of Science, and Assia in January 2019 identified 14 longitudinal papers meeting inclusion criteria.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3094354626:e1",
+      "claim_id": "openalex:W3094354626:c1",
+      "description": "Abstract: \"most research to date has been cross-sectional, limiting the inferences that can be drawn to correlational observations.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3094354626:e2",
+      "claim_id": "openalex:W3094354626:c2",
+      "description": "Abstract: \"research distinguishing type of SM use, as opposed to mere frequency of SM use, is producing more significant results.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3094354626:e3",
+      "claim_id": "openalex:W3094354626:c3",
+      "description": "Abstract: \"A systematic search of PsychINFO, Web of Science, and Assia conducted in January 2019 identified 14 papers meeting inclusion criteria.\"",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3094354626:m1",
+      "paper_id": "openalex:W3094354626",
+      "name": "Systematic narrative review of longitudinal studies",
+      "description": "Narrative review of longitudinal studies of social media use and adolescent well-being from 2006 to 2019, identified through a systematic database search.",
+      "datasets": [
+        "PsychINFO",
+        "Web of Science",
+        "Assia"
+      ],
+      "conditions": [
+        "Publications from 2006 to 2019",
+        "Search conducted January 2019",
+        "14 papers met inclusion criteria"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3094354626:l1",
+      "paper_id": "openalex:W3094354626",
+      "text": "The reviewed studies rely on unvalidated, self-report exposure measures of social media use.",
+      "normalized_category": "unvalidated-self-report-measures",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3094354626:l2",
+      "paper_id": "openalex:W3094354626",
+      "text": "The reviewed studies fail to consider conditional effects.",
+      "normalized_category": "conditional-effects-not-modeled",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3094354626:f1",
+      "paper_id": "openalex:W3094354626",
+      "text": "Study designs able to capture the complexities of social media engagement beyond time spent online are needed, and addressing the review's identified challenges presents avenues for future research.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:05.233907Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

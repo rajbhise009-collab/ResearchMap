@@ -1,0 +1,108 @@
+{
+  "paper_id": "openalex:W3034038324",
+  "claims": [
+    {
+      "id": "openalex:W3034038324:c1",
+      "paper_id": "openalex:W3034038324",
+      "text": "Meeting all 3 movement behaviour recommendations (physical activity, sedentary time, sleep duration) is favourably associated with better mental health indicators among children and adolescents compared with meeting none of the recommendations.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3034038324:c2",
+      "paper_id": "openalex:W3034038324",
+      "text": "There is evidence of a dose-response gradient between an increasing number of movement recommendations met and better mental health indicators.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3034038324:c3",
+      "paper_id": "openalex:W3034038324",
+      "text": "Meeting the screen time and sleep duration recommendations appears to be associated with more mental health benefits than meeting the physical activity recommendation.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3034038324:c4",
+      "paper_id": "openalex:W3034038324",
+      "text": "The quality of evidence reviewed is 'very low' according to GRADE.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3034038324:e1",
+      "claim_id": "openalex:W3034038324:c1",
+      "description": "Overall, the findings indicated favourable associations between meeting all 3 recommendations and better mental health indicators among children and adolescents when compared with meeting none of the recommendations; 13 cross-sectional studies in 10 papers, 115,540 participants from 12 countries.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3034038324:e2",
+      "claim_id": "openalex:W3034038324:c2",
+      "description": "There was evidence of a dose-response gradient between an increasing number of recommendations met and better mental health indicators.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3034038324:e3",
+      "claim_id": "openalex:W3034038324:c3",
+      "description": "Meeting the screen time and sleep duration recommendations appeared to be associated with more mental health benefits than meeting the physical activity recommendation.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3034038324:e4",
+      "claim_id": "openalex:W3034038324:c4",
+      "description": "The quality of evidence reviewed was 'very low' according to GRADE.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3034038324:m1",
+      "paper_id": "openalex:W3034038324",
+      "name": "Systematic review with narrative synthesis and GRADE quality assessment",
+      "description": "Systematic review of cross-sectional studies on combinations of physical activity, sedentary time, and sleep duration and mental health outcomes, using Cochrane risk of bias assessment and GRADE, with narrative synthesis.",
+      "datasets": [
+        "Medline",
+        "EMBASE",
+        "PsycINFO",
+        "SportDiscus"
+      ],
+      "conditions": [
+        "Studies published up to September 30, 2019",
+        "English or French peer-reviewed studies",
+        "Apparently healthy children and adolescents aged 5-17 years"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3034038324:l1",
+      "paper_id": "openalex:W3034038324",
+      "text": "High levels of heterogeneity across studies precluded meta-analysis and required narrative synthesis.",
+      "normalized_category": "heterogeneity-across-studies",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3034038324:l2",
+      "paper_id": "openalex:W3034038324",
+      "text": "Evidence is of very low quality according to GRADE, and there is a clear need for high-quality studies that use robust measures of all movement behaviours and validated measures of mental health.",
+      "normalized_category": "low-quality-evidence-and-measurement",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3034038324:f1",
+      "paper_id": "openalex:W3034038324",
+      "text": "High-quality studies that use robust measures of all movement behaviours and validated measures of mental health are needed.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:05.232427Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

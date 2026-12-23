@@ -1,0 +1,135 @@
+{
+  "paper_id": "openalex:W1981752081",
+  "claims": [
+    {
+      "id": "openalex:W1981752081:c1",
+      "paper_id": "openalex:W1981752081",
+      "text": "Patients who consumed less than 7 alcoholic drinks per week before AMI had a lower all-cause mortality rate than abstainers (3.4 vs 6.3 deaths per 100 person-years; HR 0.55; 95% CI 0.43-0.71).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1981752081:c2",
+      "paper_id": "openalex:W1981752081",
+      "text": "Patients who consumed 7 or more alcoholic drinks per week before AMI had a lower all-cause mortality rate than abstainers (2.4 vs 6.3 deaths per 100 person-years; HR 0.38; 95% CI 0.25-0.55; P<.001 for trend).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1981752081:c3",
+      "paper_id": "openalex:W1981752081",
+      "text": "After adjustment for propensity to drink and other potential confounders, consumption of less than 7 drinks per week remained associated with lower mortality (adjusted HR 0.79; 95% CI 0.60-1.03).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1981752081:c4",
+      "paper_id": "openalex:W1981752081",
+      "text": "After adjustment for propensity to drink and other potential confounders, consumption of 7 or more drinks per week remained associated with lower mortality (adjusted HR 0.68; 95% CI 0.45-1.05; P=.01 for trend).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1981752081:c5",
+      "paper_id": "openalex:W1981752081",
+      "text": "The association between prior alcohol consumption and mortality was similar for total and cardiovascular mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1981752081:c6",
+      "paper_id": "openalex:W1981752081",
+      "text": "The association between prior alcohol consumption and mortality was similar among men and women.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1981752081:c7",
+      "paper_id": "openalex:W1981752081",
+      "text": "The association between prior alcohol consumption and mortality was similar among different types of alcoholic beverages.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1981752081:c8",
+      "paper_id": "openalex:W1981752081",
+      "text": "Self-reported moderate alcohol consumption in the year prior to AMI is associated with reduced mortality following infarction.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1981752081:e1",
+      "claim_id": "openalex:W1981752081:c1",
+      "description": "Compared with abstainers, patients who consumed less than 7 drinks/wk had a lower all-cause mortality rate (3.4 vs 6.3 deaths per 100 person-years; HR, 0.55; 95% CI, 0.43-0.71).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1981752081:e2",
+      "claim_id": "openalex:W1981752081:c2",
+      "description": "Patients who consumed 7 or more drinks/wk had a lower all-cause mortality rate (2.4 vs 6.3 deaths per 100 person-years; HR, 0.38; 95% CI, 0.25-0.55; P<.001 for trend).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1981752081:e3",
+      "claim_id": "openalex:W1981752081:c3",
+      "description": "After adjusting for propensity to drink and other potential confounders, adjusted HR 0.79 (95% CI, 0.60-1.03) for less than 7 drinks/wk.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1981752081:e4",
+      "claim_id": "openalex:W1981752081:c4",
+      "description": "After adjusting for propensity to drink and other potential confounders, adjusted HR 0.68 (95% CI, 0.45-1.05; P=.01 for trend) for 7 or more drinks/wk.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1981752081:e5",
+      "claim_id": "openalex:W1981752081:c8",
+      "description": "Prospective inception cohort of 1913 adults hospitalized with AMI at 45 US hospitals, median follow-up 3.8 years; self-reported alcohol use in the year prior to AMI.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1981752081:m1",
+      "paper_id": "openalex:W1981752081",
+      "name": "Prospective inception cohort study of prior alcohol consumption and post-AMI mortality",
+      "description": "Patients hospitalized with AMI were classified by self-reported weekly alcohol consumption in the year before AMI and followed for all-cause mortality with Cox-type hazard ratios adjusted for propensity to drink and confounders.",
+      "datasets": [
+        "1913 adults hospitalized with AMI at 45 US community and tertiary care hospitals (1989-1994)"
+      ],
+      "conditions": [
+        "Median follow-up 3.8 years",
+        "Self-reported average weekly consumption of beer, wine, and liquor in the year prior to AMI"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1981752081:l1",
+      "paper_id": "openalex:W1981752081",
+      "text": "Alcohol consumption was self-reported, which may introduce measurement error.",
+      "normalized_category": "self-report-exposure-measurement",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W1981752081:l2",
+      "paper_id": "openalex:W1981752081",
+      "text": "Adjusted hazard ratios had wide confidence intervals that crossed 1 for the heavier-drinking group and for the lighter-drinking group, so the adjusted associations were not statistically significant.",
+      "normalized_category": "residual-confounding-imprecision",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.076071Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

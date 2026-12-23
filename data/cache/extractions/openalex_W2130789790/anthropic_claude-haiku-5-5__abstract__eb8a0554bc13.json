@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W2130789790",
+  "claims": [
+    {
+      "id": "openalex:W2130789790:c1",
+      "paper_id": "openalex:W2130789790",
+      "text": "Moderate alcohol consumption increased plasma adiponectin level by 11% (P = 0.0002)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2130789790:c2",
+      "paper_id": "openalex:W2130789790",
+      "text": "Moderate alcohol consumption did not affect plasma TNF-alpha level",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2130789790:c3",
+      "paper_id": "openalex:W2130789790",
+      "text": "An increase in insulin sensitivity index of 21% (P = 0.11) was observed in an insulin-resistant subgroup",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2130789790:c4",
+      "paper_id": "openalex:W2130789790",
+      "text": "The relative alcohol-induced increase in plasma adiponectin positively correlated with the increase in insulin sensitivity index (r = 0.73, P = 0.02)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2130789790:c5",
+      "paper_id": "openalex:W2130789790",
+      "text": "Moderate alcohol consumption improved insulin sensitivity in relatively insulin-resistant middle-aged men",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2130789790:c6",
+      "paper_id": "openalex:W2130789790",
+      "text": "The experimental results are in agreement with observational data",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2130789790:c7",
+      "paper_id": "openalex:W2130789790",
+      "text": "A randomized crossover partially diet-controlled study was used to test whether alcohol-induced adiponectin increases decrease TNF-alpha and increase insulin sensitivity",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2130789790:e1",
+      "claim_id": "openalex:W2130789790:c1",
+      "description": "Moderate alcohol consumption increased plasma adiponectin level (11%; P = 0.0002) in the randomized crossover study of 23 men.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2130789790:e2",
+      "claim_id": "openalex:W2130789790:c2",
+      "description": "Moderate alcohol consumption ... did not affect plasma TNF-alpha level.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2130789790:e3",
+      "claim_id": "openalex:W2130789790:c3",
+      "description": "An increase in insulin sensitivity index was observed in an insulin-resistant subgroup (21%; P = 0.11).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2130789790:e4",
+      "claim_id": "openalex:W2130789790:c4",
+      "description": "Insulin sensitivity increase positively correlated with the relative alcohol-induced increase in plasma adiponectin level (r = 0.73, P = 0.02).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2130789790:e5",
+      "claim_id": "openalex:W2130789790:c5",
+      "description": "Moderate alcohol consumption improved insulin sensitivity in relatively insulin-resistant middle-aged men, an effect that may be mediated through adiponectin increases.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2130789790:e6",
+      "claim_id": "openalex:W2130789790:c6",
+      "description": "The experimental results are in agreement with observational data.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2130789790:e7",
+      "claim_id": "openalex:W2130789790:c7",
+      "description": "A total of 23 healthy middle-aged male subjects consumed daily four glasses of whisky (40 g ethanol) or tap water with dinner during two successive periods of 17 days.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2130789790:m1",
+      "paper_id": "openalex:W2130789790",
+      "name": "Randomized crossover partially diet-controlled study",
+      "description": "Healthy middle-aged men consumed daily whisky (40 g ethanol) or tap water with dinner across two successive 17-day periods and were compared on adiponectin, TNF-alpha, and insulin sensitivity.",
+      "datasets": [
+        "23 healthy middle-aged male subjects"
+      ],
+      "conditions": [
+        "Four glasses of whisky (40 g ethanol) daily with dinner",
+        "Tap water control",
+        "Two successive 17-day periods",
+        "Partially diet-controlled"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.194391Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2132811857",
+  "claims": [
+    {
+      "id": "openalex:W2132811857:c1",
+      "paper_id": "openalex:W2132811857",
+      "text": "A performance gap favoring males was observed in the control condition of a difficult math test.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2132811857:c2",
+      "paper_id": "openalex:W2132811857",
+      "text": "The performance gap favoring males widened when students attempted to suppress threatening thoughts.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2132811857:c3",
+      "paper_id": "openalex:W2132811857",
+      "text": "The performance gap favoring males narrowed when students were primed with the alternative positive stereotype.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2132811857:c4",
+      "paper_id": "openalex:W2132811857",
+      "text": "Priming a positive achieved identity (e.g., private college student) can subdue stereotype threat associated with an ascribed identity (e.g., female).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2132811857:e1",
+      "claim_id": "openalex:W2132811857:c1",
+      "description": "As predicted, a performance gap favoring males was observed in the control condition.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2132811857:e2",
+      "claim_id": "openalex:W2132811857:c2",
+      "description": "This gap widened when students attempted to suppress threatening thoughts.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2132811857:e3",
+      "claim_id": "openalex:W2132811857:c3",
+      "description": "This gap ... narrowed when they were primed with the alternative positive stereotype.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2132811857:e4",
+      "claim_id": "openalex:W2132811857:c4",
+      "description": "Our results demonstrate that priming a positive achieved identity (e.g., private college student) can subdue stereotype threat associated with an ascribed identity (e.g., female).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2132811857:m1",
+      "paper_id": "openalex:W2132811857",
+      "name": "Three-condition coping message experiment on a difficult math test",
+      "description": "Participants completed a difficult math test after reading one of three coping messages: control perseverance, suppression, or replacement with an alternative positive stereotype.",
+      "datasets": [],
+      "conditions": [
+        "control message encouraging perseverance",
+        "suppression message instructing participants to suppress threatening thoughts",
+        "replacement message presenting an alternative self-relevant positive stereotype"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.530608Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

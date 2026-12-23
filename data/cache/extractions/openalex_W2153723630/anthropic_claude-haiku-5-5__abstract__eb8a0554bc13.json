@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W2153723630",
+  "claims": [
+    {
+      "id": "openalex:W2153723630:c1",
+      "paper_id": "openalex:W2153723630",
+      "text": "Women reach peak bone mass by about age 35.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153723630:c2",
+      "paper_id": "openalex:W2153723630",
+      "text": "There is tenuous evidence that moderate alcohol consumption may protect bone.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153723630:c3",
+      "paper_id": "openalex:W2153723630",
+      "text": "Chronic heavy drinking, particularly during adolescence and young adulthood, can dramatically compromise bone quality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153723630:c4",
+      "paper_id": "openalex:W2153723630",
+      "text": "Chronic heavy drinking, particularly during adolescence and young adulthood, may increase osteoporosis risk.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153723630:c5",
+      "paper_id": "openalex:W2153723630",
+      "text": "The effects of heavy alcohol use on bone cannot be reversed even if alcohol consumption is terminated.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153723630:c6",
+      "paper_id": "openalex:W2153723630",
+      "text": "Tobacco use, nutrition, weight-bearing exercise, increased body weight, and hormone replacement therapy affect bone development and osteoporosis risk in women.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153723630:c7",
+      "paper_id": "openalex:W2153723630",
+      "text": "There has been little examination of how alcohol interacts with other lifestyle factors to influence bone health.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2153723630:e1",
+      "claim_id": "openalex:W2153723630:c3",
+      "description": "Abstract: human and animal studies clearly indicate that chronic heavy drinking, particularly during adolescence and the young adult years, can dramatically compromise bone quality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153723630:e2",
+      "claim_id": "openalex:W2153723630:c4",
+      "description": "Abstract: chronic heavy drinking ... may increase osteoporosis risk.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2153723630:e3",
+      "claim_id": "openalex:W2153723630:c2",
+      "description": "Abstract: there is tenuous evidence that moderate alcohol consumption may protect bone.",
+      "strength": 0.3
+    },
+    {
+      "id": "openalex:W2153723630:e4",
+      "claim_id": "openalex:W2153723630:c5",
+      "description": "Abstract: research indicates that the effects of heavy alcohol use on bone cannot be reversed, even if alcohol consumption is terminated.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2153723630:e5",
+      "claim_id": "openalex:W2153723630:c6",
+      "description": "Abstract: research suggests that in addition to alcohol, other lifestyle factors affect bone development and osteoporosis risk in women.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W2153723630:l1",
+      "paper_id": "openalex:W2153723630",
+      "text": "There has been little examination of how alcohol interacts with tobacco use, nutrition, weight-bearing exercise, body weight, and hormone replacement therapy in influencing bone health.",
+      "normalized_category": "unexamined-alcohol-interactions",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.228723Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

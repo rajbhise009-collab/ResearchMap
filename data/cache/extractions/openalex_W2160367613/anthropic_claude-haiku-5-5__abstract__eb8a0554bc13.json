@@ -1,0 +1,142 @@
+{
+  "paper_id": "openalex:W2160367613",
+  "claims": [
+    {
+      "id": "openalex:W2160367613:c1",
+      "paper_id": "openalex:W2160367613",
+      "text": "Overall, 25% of profiles displayed depressive symptoms.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2160367613:c2",
+      "paper_id": "openalex:W2160367613",
+      "text": "2.5% of profiles met criteria for a major depressive episode (MDE).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2160367613:c3",
+      "paper_id": "openalex:W2160367613",
+      "text": "Profile owners were more likely to reference depression if they averaged at least one online response from friends to a status update disclosing depressive symptoms (exp(B) = 2.1, P<.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2160367613:c4",
+      "paper_id": "openalex:W2160367613",
+      "text": "Profile owners were more likely to reference depression if they used Facebook more frequently (P<.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2160367613:c5",
+      "paper_id": "openalex:W2160367613",
+      "text": "College students commonly display symptoms consistent with depression on Facebook.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2160367613:c6",
+      "paper_id": "openalex:W2160367613",
+      "text": "Students who receive online reinforcement from friends are more likely to discuss depressive symptoms publicly on Facebook.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2160367613:c7",
+      "paper_id": "openalex:W2160367613",
+      "text": "Social networking sites could be an innovative avenue for combating stigma surrounding mental health conditions.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2160367613:c8",
+      "paper_id": "openalex:W2160367613",
+      "text": "Social networking sites could be a means for identifying students at risk for depression.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2160367613:e1",
+      "claim_id": "openalex:W2160367613:c1",
+      "description": "Overall, 25% of profiles displayed depressive symptoms and 2.5% met criteria for MDE (200 profiles evaluated, 1-year status updates, DSM criteria applied).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2160367613:e2",
+      "claim_id": "openalex:W2160367613:c2",
+      "description": "Overall, 25% of profiles displayed depressive symptoms and 2.5% met criteria for MDE.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2160367613:e3",
+      "claim_id": "openalex:W2160367613:c3",
+      "description": "Negative binomial regression: profile owners more likely to reference depression if they averaged at least one online response from friends to a depressive status update (exp(B) = 2.1, P<.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2160367613:e4",
+      "claim_id": "openalex:W2160367613:c4",
+      "description": "Negative binomial regression: more frequent Facebook use associated with more depression references (P<.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2160367613:e5",
+      "claim_id": "openalex:W2160367613:c5",
+      "description": "Given the frequency of depression symptom displays on public profiles among 200 evaluated profiles.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2160367613:e6",
+      "claim_id": "openalex:W2160367613:c6",
+      "description": "Association between friends' online responses to depressive disclosures and subsequent public depression discussion (exp(B) = 2.1, P<.001).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2160367613:m1",
+      "paper_id": "openalex:W2160367613",
+      "name": "Facebook status update DSM criteria content analysis",
+      "description": "Public Facebook profiles of sophomore and junior undergraduates were coded for DSM depression symptoms and MDE criteria using 1-year status updates, with negative binomial regression modeling associations with demographics and Facebook use.",
+      "datasets": [
+        "Public Facebook profiles of 200 sophomore and junior undergraduates (43.5% female, mean age 20)"
+      ],
+      "conditions": [
+        "Public profiles only",
+        "1-year status updates",
+        "Personally written text only (status updates)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2160367613:l1",
+      "paper_id": "openalex:W2160367613",
+      "text": "Study sample limited to public Facebook profiles of sophomore and junior undergraduates, restricting generalizability.",
+      "normalized_category": "sample-representativeness",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2160367613:f1",
+      "paper_id": "openalex:W2160367613",
+      "text": "Social networking sites as an avenue for combating mental health stigma and identifying at-risk students warrants further exploration.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.073968Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

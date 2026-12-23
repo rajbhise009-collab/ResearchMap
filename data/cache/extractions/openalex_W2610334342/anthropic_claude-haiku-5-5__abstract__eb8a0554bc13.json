@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W2610334342",
+  "claims": [
+    {
+      "id": "openalex:W2610334342:c1",
+      "paper_id": "openalex:W2610334342",
+      "text": "After adjustment for known risk factors, the highest fifth of estimated gluten intake had a multivariable hazard ratio for coronary heart disease of 0.95 (95% CI 0.88 to 1.02; P for trend=0.29).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2610334342:c2",
+      "paper_id": "openalex:W2610334342",
+      "text": "After additional adjustment for whole grain intake, the multivariate hazard ratio for coronary heart disease associated with gluten intake was 1.00 (95% CI 0.92 to 1.09; P for trend=0.77).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2610334342:c3",
+      "paper_id": "openalex:W2610334342",
+      "text": "After additional adjustment for refined grain intake, estimated gluten consumption was associated with a lower risk of coronary heart disease (multivariate hazard ratio 0.85, 95% CI 0.77 to 0.93; P for trend=0.002).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2610334342:c5",
+      "paper_id": "openalex:W2610334342",
+      "text": "Avoidance of gluten may result in reduced consumption of beneficial whole grains, which may affect cardiovascular risk.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2610334342:c6",
+      "paper_id": "openalex:W2610334342",
+      "text": "The promotion of gluten-free diets among people without celiac disease should not be encouraged.",
+      "type": "negative",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2610334342:e1",
+      "claim_id": "openalex:W2610334342:c1",
+      "description": "Multivariable HR 0.95 (0.88 to 1.02; P for trend=0.29) for highest vs lowest fifth of estimated gluten intake after adjustment for known risk factors.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2610334342:e2",
+      "claim_id": "openalex:W2610334342:c2",
+      "description": "Multivariate HR 1.00 (0.92 to 1.09; P for trend=0.77) after additional adjustment for whole grain intake.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2610334342:e3",
+      "claim_id": "openalex:W2610334342:c3",
+      "description": "Multivariate HR 0.85 (0.77 to 0.93; P for trend=0.002) after additional adjustment for refined grain intake.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2610334342:e5",
+      "claim_id": "openalex:W2610334342:c5",
+      "description": "Stated in the abstract conclusion as a possible consequence of gluten avoidance, with 'may' hedging.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2610334342:e6",
+      "claim_id": "openalex:W2610334342:c6",
+      "description": "Stated as a recommendation in the abstract conclusion; not a measured result.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2610334342:m1",
+      "paper_id": "openalex:W2610334342",
+      "name": "Prospective cohort analysis of gluten intake and incident coronary heart disease",
+      "description": "Gluten intake estimated from semiquantitative food frequency questionnaires was related to incident fatal or non-fatal myocardial infarction over 26 years of follow-up, with multivariable hazard ratios and adjustment for whole and refined grain intake.",
+      "datasets": [
+        "Nurses' Health Study",
+        "Health Professionals Follow-up Study"
+      ],
+      "conditions": [
+        "Adults without celiac disease",
+        "No prior history of coronary heart disease",
+        "131-item semiquantitative food frequency questionnaire from 1986, updated every four years through 2010"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.612064Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

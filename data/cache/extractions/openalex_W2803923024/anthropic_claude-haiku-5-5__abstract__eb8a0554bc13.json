@@ -1,0 +1,136 @@
+{
+  "paper_id": "openalex:W2803923024",
+  "claims": [
+    {
+      "id": "openalex:W2803923024:c1",
+      "paper_id": "openalex:W2803923024",
+      "text": "Systematic censoring of training data by existing biased policies can cause a fairness-adjusted predictor to be unfair on the target population.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2803923024:c2",
+      "paper_id": "openalex:W2803923024",
+      "text": "Under certain conditions, fairness-adjusted classifiers induce residual unfairness.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2803923024:c3",
+      "paper_id": "openalex:W2803923024",
+      "text": "The induced residual unfairness perpetuates the same injustices against the same groups that biased the data to begin with.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2803923024:c4",
+      "paper_id": "openalex:W2803923024",
+      "text": "Criteria are provided for when residual unfairness may or may not appear.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2803923024:c5",
+      "paper_id": "openalex:W2803923024",
+      "text": "When certain benchmark data is available, sample reweighting can estimate and adjust fairness metrics while accounting for censoring.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2803923024:c6",
+      "paper_id": "openalex:W2803923024",
+      "text": "In the Stop, Question, and Frisk (SQF) case, attempting to adjust for fairness perpetuates the same injustices that the policy is known for.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2803923024:e1",
+      "claim_id": "openalex:W2803923024:c1",
+      "description": "Study of residual unfairness arising when a fairness-adjusted predictor is not fair on the target population due to systematic censoring of training data by existing biased policies.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2803923024:e2",
+      "claim_id": "openalex:W2803923024:c2",
+      "description": "We prove that, under certain conditions, fairness-adjusted classifiers will in fact induce residual unfairness.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2803923024:e3",
+      "claim_id": "openalex:W2803923024:c3",
+      "description": "Fairness-adjusted classifiers induce residual unfairness that perpetuates the same injustices, against the same groups, that biased the data to begin with.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2803923024:e4",
+      "claim_id": "openalex:W2803923024:c4",
+      "description": "We characterize theoretically the impact of such censoring on standard fairness metrics for binary classifiers and provide criteria for when residual unfairness may or may not appear.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2803923024:e5",
+      "claim_id": "openalex:W2803923024:c5",
+      "description": "When certain benchmark data is available, we show how sample reweighting can estimate and adjust fairness metrics while accounting for censoring.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2803923024:e6",
+      "claim_id": "openalex:W2803923024:c6",
+      "description": "We use this to study the case of Stop, Question, and Frisk (SQF) and demonstrate that attempting to adjust for fairness perpetuates the same injustices that the policy is infamous for.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2803923024:m1",
+      "paper_id": "openalex:W2803923024",
+      "name": "Sample reweighting for censoring-adjusted fairness metrics",
+      "description": "Reweights training samples using benchmark data to estimate and adjust fairness metrics while accounting for censoring of training data.",
+      "datasets": [
+        "Certain benchmark data (unspecified in abstract)"
+      ],
+      "conditions": [
+        "Benchmark data is available"
+      ]
+    },
+    {
+      "id": "openalex:W2803923024:m2",
+      "paper_id": "openalex:W2803923024",
+      "name": "Stop, Question, and Frisk (SQF) case study",
+      "description": "Applies the fairness adjustment analysis to the SQF policy to examine whether fairness adjustment perpetuates its injustices.",
+      "datasets": [
+        "Stop, Question, and Frisk (SQF) data"
+      ],
+      "conditions": [
+        "Censored training data from existing biased policy"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2803923024:l1",
+      "paper_id": "openalex:W2803923024",
+      "text": "The reweighting approach for estimating and adjusting fairness metrics applies only when certain benchmark data is available.",
+      "normalized_category": "requires-benchmark-data",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2803923024:l2",
+      "paper_id": "openalex:W2803923024",
+      "text": "Existing fairness methods equalize accuracy metrics across groups without accounting for systematic censoring of training data by biased policies.",
+      "normalized_category": "ignores-censoring-in-training-data",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.662452Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

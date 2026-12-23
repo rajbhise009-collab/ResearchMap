@@ -1,0 +1,57 @@
+{
+  "paper_id": "openalex:W2116933058",
+  "claims": [
+    {
+      "id": "openalex:W2116933058:c1",
+      "paper_id": "openalex:W2116933058",
+      "text": "Homocysteine levels of social drinkers increased during the 6-week observation period, independent of which beverage (beer, red wine or spirits) was consumed.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2116933058:c2",
+      "paper_id": "openalex:W2116933058",
+      "text": "Elevated homocysteine in social drinkers with regular moderate alcohol intake places them at risk of developing cardiovascular diseases, contradicting the cardioprotection suggested by the 'French paradox'.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2116933058:c3",
+      "paper_id": "openalex:W2116933058",
+      "text": "The study randomly assigned 60 normally nourished subjects without vascular disease or other hyperhomocysteinaemia risk factors to receive mineral water or 30 g of alcohol per day for 6 weeks.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2116933058:e1",
+      "claim_id": "openalex:W2116933058:c1",
+      "description": "Homocysteine levels of social drinkers, independent of which beverage was consumed, increased during the observation.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2116933058:m1",
+      "paper_id": "openalex:W2116933058",
+      "name": "Six-week moderate alcohol intervention in healthy social drinkers",
+      "description": "A total of 60 healthy normally nourished subjects were assigned to receive mineral water or 30 g of alcohol per day (as beer, red wine or spirits) for 6 weeks and homocysteine levels were monitored.",
+      "datasets": [],
+      "conditions": [
+        "healthy normally nourished subjects",
+        "no evidence of vascular disease",
+        "no other risk factors for hyperhomocysteinaemia",
+        "30 g alcohol per day",
+        "6-week observation period"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.178702Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

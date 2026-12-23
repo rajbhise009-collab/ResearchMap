@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W2153403046",
+  "claims": [
+    {
+      "id": "openalex:W2153403046:c1",
+      "paper_id": "openalex:W2153403046",
+      "text": "In logistic regression analyses, there was no association between alcohol intake and the presence of MRI-defined infarction.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153403046:c2",
+      "paper_id": "openalex:W2153403046",
+      "text": "In linear regression analyses, alcohol intake was not associated with white matter lesion grade.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153403046:c3",
+      "paper_id": "openalex:W2153403046",
+      "text": "Each additional alcoholic drink per week was associated with a 0.01 grade greater ventricular size (P=0.03) after adjustment for age, sex, race, body mass index, smoking, income, sports index, and diabetes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153403046:c4",
+      "paper_id": "openalex:W2153403046",
+      "text": "Each additional alcoholic drink per week was associated with a 0.009 grade greater sulcal size (P=0.02) after adjustment for the same covariates.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153403046:c5",
+      "paper_id": "openalex:W2153403046",
+      "text": "The positive associations of alcohol intake with ventricular and sulcal size were consistent across sex and race subgroups.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153403046:c6",
+      "paper_id": "openalex:W2153403046",
+      "text": "A protective effect of low to moderate alcohol intake on cerebral infarction was not found.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153403046:c7",
+      "paper_id": "openalex:W2153403046",
+      "text": "Increased alcohol intake was associated with brain atrophy.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2153403046:e1",
+      "claim_id": "openalex:W2153403046:c1",
+      "description": "RESULTS: In logistic regression analyses, there was no association between alcohol intake and the presence of MRI infarction.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2153403046:e2",
+      "claim_id": "openalex:W2153403046:c2",
+      "description": "RESULTS: In linear regression analyses, alcohol intake was not associated with white matter grade.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2153403046:e3",
+      "claim_id": "openalex:W2153403046:c3",
+      "description": "Intake of each additional alcoholic drink per week was associated with a 0.01 grade greater ventricular size (P=0.03) after adjustment for age, sex, race, body mass index, smoking, income, sports index, and diabetes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153403046:e4",
+      "claim_id": "openalex:W2153403046:c4",
+      "description": "Intake of each additional alcoholic drink per week was associated with a 0.009 grade greater sulcal size (P=0.02) after the same adjustment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153403046:e5",
+      "claim_id": "openalex:W2153403046:c5",
+      "description": "The positive associations of alcohol intake with ventricular and sulcal size were consistent across sex and race subgroups.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2153403046:e6",
+      "claim_id": "openalex:W2153403046:c6",
+      "description": "CONCLUSIONS: A protective effect of low to moderate alcohol intake on cerebral infarction was not found.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153403046:e7",
+      "claim_id": "openalex:W2153403046:c7",
+      "description": "CONCLUSIONS: Increased alcohol intake was associated with brain atrophy.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2153403046:m1",
+      "paper_id": "openalex:W2153403046",
+      "name": "Cross-sectional MRI analysis of alcohol intake in ARIC cohort",
+      "description": "Logistic and linear regression of alcohol intake against MRI-coded infarction, white matter lesion grade, ventricular size, and sulcal size in a community-based middle-aged cohort.",
+      "datasets": [
+        "ARIC Study cohort (Forsyth County, NC and Jackson, MS; 1909 adults, 1993-1994 MRI exam)"
+      ],
+      "conditions": [
+        "Adjusted for age, sex, race, body mass index, smoking, income, sports index, and diabetes",
+        "Subgroup analyses by sex and race"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.227819Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

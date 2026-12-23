@@ -1,0 +1,95 @@
+{
+  "paper_id": "openalex:W3172491374",
+  "claims": [
+    {
+      "id": "openalex:W3172491374:c1",
+      "paper_id": "openalex:W3172491374",
+      "text": "A significant increase in back pain was reported among office workers who switched to working from home during the COVID-19 pandemic (P < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3172491374:c2",
+      "paper_id": "openalex:W3172491374",
+      "text": "Significant weight gain was observed among participants working from home (P < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3172491374:c3",
+      "paper_id": "openalex:W3172491374",
+      "text": "Weight gain was connected to a decrease in physical activity.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3172491374:c4",
+      "paper_id": "openalex:W3172491374",
+      "text": "Weight gain was connected to an increase in the consumption of junk food.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3172491374:c5",
+      "paper_id": "openalex:W3172491374",
+      "text": "Participants self-reported an increase in productivity while working from home despite the negative health impact.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3172491374:e1",
+      "claim_id": "openalex:W3172491374:c1",
+      "description": "RESULTS: A significant increase in back pain was revealed (P < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3172491374:e2",
+      "claim_id": "openalex:W3172491374:c2",
+      "description": "Significant weight gain was observed (P < 0.001) connected to a decrease in physical activity and an increase in the consumption of junk food.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3172491374:e3",
+      "claim_id": "openalex:W3172491374:c3",
+      "description": "Significant weight gain was observed (P < 0.001) connected to a decrease in physical activity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3172491374:e4",
+      "claim_id": "openalex:W3172491374:c4",
+      "description": "Significant weight gain was observed (P < 0.001) connected to an increase in the consumption of junk food.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3172491374:e5",
+      "claim_id": "openalex:W3172491374:c5",
+      "description": "Despite the negative health impact, participants self-reported an increase in productivity.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3172491374:m1",
+      "paper_id": "openalex:W3172491374",
+      "name": "Online cross-sectional survey with descriptive and multivariate regression analysis",
+      "description": "Office workers who switched to working from home during COVID-19 completed an online survey (n = 194) analyzed with descriptive and multivariate regression methods.",
+      "datasets": [
+        "Online survey of office workers (n = 194)"
+      ],
+      "conditions": [
+        "Switch to working from home during the COVID-19 pandemic"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.393338Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

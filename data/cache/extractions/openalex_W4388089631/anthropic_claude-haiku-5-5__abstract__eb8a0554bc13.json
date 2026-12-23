@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W4388089631",
+  "claims": [
+    {
+      "id": "openalex:W4388089631:c1",
+      "paper_id": "openalex:W4388089631",
+      "text": "ADHD symptoms are positively associated with several engagement in risky behaviors (ERBs) in college students",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388089631:c2",
+      "paper_id": "openalex:W4388089631",
+      "text": "Frustration tolerance (FT) is positively associated with several engagement in risky behaviors (ERBs) in college students",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388089631:c3",
+      "paper_id": "openalex:W4388089631",
+      "text": "The Stroop Color-Word Task failed to adequately deplete self-control resources",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388089631:c4",
+      "paper_id": "openalex:W4388089631",
+      "text": "The Self-Control Strength Model cannot be fully analyzed in this study",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4388089631:c5",
+      "paper_id": "openalex:W4388089631",
+      "text": "State irritability is positively associated with engagement in risky behaviors (ERBs) in college students",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4388089631:e1",
+      "claim_id": "openalex:W4388089631:c1",
+      "description": "Abstract: linear and logistic regressions demonstrated that ADHD symptoms and FT were positively associated with several ERBs",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4388089631:e2",
+      "claim_id": "openalex:W4388089631:c2",
+      "description": "Abstract: linear and logistic regressions demonstrated that ADHD symptoms and FT were positively associated with several ERBs",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4388089631:e3",
+      "claim_id": "openalex:W4388089631:c3",
+      "description": "Abstract: due to failure of the Stroop to adequately deplete self-control resources, the SCSM cannot be fully analyzed",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4388089631:e4",
+      "claim_id": "openalex:W4388089631:c4",
+      "description": "Abstract: due to failure of the Stroop to adequately deplete self-control resources, the SCSM cannot be fully analyzed",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4388089631:e5",
+      "claim_id": "openalex:W4388089631:c5",
+      "description": "Abstract: results provide additional support for positive associations between ADHD symptoms, state irritability, and ERB in college students",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4388089631:m1",
+      "paper_id": "openalex:W4388089631",
+      "name": "Randomized depletion experiment with Stroop Color-Word Task and Paced Auditory Serial Addition Task (Computerized)",
+      "description": "247 college students were randomized into depletion or non-depletion groups, completed state and trait measures, the Stroop task to deplete resources, and the PASAT-C to induce frustration and measure frustration tolerance.",
+      "datasets": [
+        "247 college students"
+      ],
+      "conditions": [
+        "depletion group",
+        "non-depletion group",
+        "students with and without ADHD risk"
+      ]
+    },
+    {
+      "id": "openalex:W4388089631:m2",
+      "paper_id": "openalex:W4388089631",
+      "name": "Linear and logistic regression analysis",
+      "description": "Linear and logistic regressions were used to analyze associations among ADHD symptoms, frustration tolerance, irritability, self-control depletion, and engagement in risky behaviors.",
+      "datasets": [
+        "247 college students"
+      ],
+      "conditions": [
+        "ADHD symptoms",
+        "frustration tolerance",
+        "state irritability",
+        "self-control depletion"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4388089631:l1",
+      "paper_id": "openalex:W4388089631",
+      "text": "The Stroop task failed to adequately deplete self-control resources, so the Self-Control Strength Model cannot be fully analyzed",
+      "normalized_category": "manipulation-failure",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.763879Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W4412736228",
+  "claims": [
+    {
+      "id": "openalex:W4412736228:c1",
+      "paper_id": "openalex:W4412736228",
+      "text": "Customer incivility indirectly reduces extra-role performance via ego depletion",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412736228:c2",
+      "paper_id": "openalex:W4412736228",
+      "text": "Customer incivility does not affect in-role performance",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412736228:c3",
+      "paper_id": "openalex:W4412736228",
+      "text": "Mindfulness buffers the negative impact of customer incivility on ego depletion",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4412736228:e1",
+      "claim_id": "openalex:W4412736228:c1",
+      "description": "Findings: the results showed that CI indirectly reduced extra-role performance via ego depletion, while in-role performance remained unaffected.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4412736228:e2",
+      "claim_id": "openalex:W4412736228:c2",
+      "description": "Findings: the results showed that CI indirectly reduced extra-role performance via ego depletion, while in-role performance remained unaffected.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4412736228:e3",
+      "claim_id": "openalex:W4412736228:c3",
+      "description": "Findings: mindfulness buffered the negative impact of CI on ego depletion. Survey data from 217 airport frontline employees in Vietnam tested with PLS-SEM.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4412736228:m1",
+      "paper_id": "openalex:W4412736228",
+      "name": "Partial least squares structural equation modeling (PLS-SEM) on survey data",
+      "description": "Survey data from 217 airport frontline employees in Vietnam were analyzed with PLS-SEM to test a mediated-moderation model grounded in conservation of resources and ego depletion theory.",
+      "datasets": [
+        "Survey data from 217 airport frontline employees in Vietnam"
+      ],
+      "conditions": [
+        "Airport frontline employees in Vietnam",
+        "Cross-sectional survey"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.769479Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

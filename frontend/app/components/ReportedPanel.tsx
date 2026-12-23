@@ -75,7 +75,7 @@ export default function ReportedPanel({ p }: { p: PaperDetail }) {
               {r.values.length
                 ? <><InfoState state="reported" />{" "}
                     {r.values.length === 1 && /^\d+$/.test(r.values[0])
-                      ? <span className="tnum mono">{r.values[0]}</span> : <span>{r.values.join("; ")}</span>}</>
+                      ? <span className="tnum mono">{r.values[0]}</span> : <span data-from-paper="">{r.values.join("; ")}</span>}</>
                 : <InfoState state="missing">Not reported</InfoState>}
             </dd>
           </div>

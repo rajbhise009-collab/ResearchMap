@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W3023591441",
+  "claims": [
+    {
+      "id": "openalex:W3023591441:c1",
+      "paper_id": "openalex:W3023591441",
+      "text": "Telecommuting reduces work trips.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3023591441:c2",
+      "paper_id": "openalex:W3023591441",
+      "text": "No indication is present that telecommuting induces new nonwork trips.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3023591441:c3",
+      "paper_id": "openalex:W3023591441",
+      "text": "Family members of telecommuters may reduce nonwork trips.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3023591441:e1",
+      "claim_id": "openalex:W3023591441:c1",
+      "description": "Travel diary survey results from California's State Employee Telecommute Pilot Project, with data from 185 state workers and their household members, indicate that telecommuting reduces work trips as expected.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3023591441:e2",
+      "claim_id": "openalex:W3023591441:c2",
+      "description": "Travel diary survey data from 185 state workers and household members indicate no indication that telecommuting induces new nonwork trips.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3023591441:e3",
+      "claim_id": "openalex:W3023591441:c3",
+      "description": "The results suggest that family members of telecommuters may also reduce nonwork trips.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3023591441:m1",
+      "paper_id": "openalex:W3023591441",
+      "name": "Travel diary survey of California State Employee Telecommute Pilot Project",
+      "description": "Evaluates the travel impact of home telecommuting using travel diary survey results from California's State Employee Telecommute Pilot Project.",
+      "datasets": [
+        "Travel diary survey results from California State Employee Telecommute Pilot Project"
+      ],
+      "conditions": [
+        "Data from 185 state workers and their household members"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.369545Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,99 @@
+{
+  "paper_id": "openalex:W1576497894",
+  "claims": [
+    {
+      "id": "openalex:W1576497894:c1",
+      "paper_id": "openalex:W1576497894",
+      "text": "Among women, drinkers who consumed 30 g/d or more of alcohol showed a suggestion of a modest increased risk of AMD (RR 1.5; 95% CI 1.0-2.4).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1576497894:c2",
+      "paper_id": "openalex:W1576497894",
+      "text": "The increased risk among women drinking 30 g/d or more was limited to the early and dry form of AMD (RR 2.0; 95% CI 1.2-3.4).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1576497894:c3",
+      "paper_id": "openalex:W1576497894",
+      "text": "Pooled relative risks of AMD compared with nondrinkers were 1.0 (0.7-1.2) for 0.1 to 4.9 g/d, 0.9 (0.6-1.4) for 5 to 14.9 g/d, 1.1 (0.7-1.7) for 15 to 29.9 g/d, and 1.3 (0.9-1.8) for 30 g/d or more, with no clear protective association.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1576497894:c4",
+      "paper_id": "openalex:W1576497894",
+      "text": "No specific type of alcohol provided protection against AMD.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1576497894:c5",
+      "paper_id": "openalex:W1576497894",
+      "text": "The prospective study does not support an inverse relationship between moderate alcohol consumption and risk of AMD.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1576497894:e1",
+      "claim_id": "openalex:W1576497894:c1",
+      "description": "Among women, drinkers consuming 30 g/d or more: RR, 1.5; 95% CI, 1.0-2.4, described as a suggestion of a modest increased risk.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1576497894:e2",
+      "claim_id": "openalex:W1576497894:c2",
+      "description": "Increased risk limited to early and dry form (RR, 2.0; 95% CI, 1.2-3.4).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1576497894:e3",
+      "claim_id": "openalex:W1576497894:c3",
+      "description": "Pooled RRs after controlling for age, smoking, and other risk factors: 1.0 (0.7-1.2), 0.9 (0.6-1.4), 1.1 (0.7-1.7), 1.3 (0.9-1.8) across alcohol intake categories compared with nondrinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1576497894:e4",
+      "claim_id": "openalex:W1576497894:c4",
+      "description": "No specific type of alcohol provided protection against AMD (stated in results).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1576497894:e5",
+      "claim_id": "openalex:W1576497894:c5",
+      "description": "Conclusion: this prospective study does not support an inverse relationship between moderate alcohol consumption and risk of AMD.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1576497894:m1",
+      "paper_id": "openalex:W1576497894",
+      "name": "Prospective cohort study of alcohol intake and AMD incidence",
+      "description": "Prospective cohort of female nurses (1980-1994) and male health professionals (1986-1994) with alcohol intake assessed by a validated semiquantitative food-frequency questionnaire and updated during follow-up, with pooled relative risk estimates.",
+      "datasets": [
+        "Female nurses cohort (32764 women)",
+        "Male health professionals cohort (29488 men)"
+      ],
+      "conditions": [
+        "Age 50 years or older",
+        "No diagnosis of AMD or cancer at baseline",
+        "Adjusted for age, smoking, and other risk factors",
+        "AMD defined as visual acuity loss of 20/30 or worse"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.054627Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

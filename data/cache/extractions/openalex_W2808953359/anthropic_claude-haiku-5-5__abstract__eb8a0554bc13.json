@@ -1,0 +1,62 @@
+{
+  "paper_id": "openalex:W2808953359",
+  "claims": [
+    {
+      "id": "openalex:W2808953359:c1",
+      "paper_id": "openalex:W2808953359",
+      "text": "Participants perceived the donor's underlying preference to donate as stronger under the default opt-in and mandated choice systems than under the default opt-out and mandatory donor systems.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2808953359:c2",
+      "paper_id": "openalex:W2808953359",
+      "text": "The perceived underlying preference to donate was judged similarly regardless of which country participants came from.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2808953359:c3",
+      "paper_id": "openalex:W2808953359",
+      "text": "Uncertainty around inferences of underlying preference from a nudged choice may be ameliorable through potential approaches the authors propose.",
+      "type": "method",
+      "confidence": 0.4,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2808953359:e1",
+      "claim_id": "openalex:W2808953359:c1",
+      "description": "Across three studies with American and European participants randomly assigned to one of four organ donation legislative systems, perceived underlying preference to donate was stronger under default opt-in and mandated choice than under default opt-out and mandatory systems.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2808953359:e2",
+      "claim_id": "openalex:W2808953359:c2",
+      "description": "Overall, regardless of which country participants came from, perceived donor preference followed the same pattern across legislative systems.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2808953359:m1",
+      "paper_id": "openalex:W2808953359",
+      "name": "Third-party judgment of underlying donation preference across organ donation legislative systems",
+      "description": "Participants acting as third parties judged the likelihood that a registered decedent's true wish was to donate, after random assignment to one of four legislative systems.",
+      "datasets": [],
+      "conditions": [
+        "default opt-in",
+        "default opt-out",
+        "mandated choice",
+        "mandatory donor system"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.518959Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

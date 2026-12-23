@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W4362702399",
+  "claims": [
+    {
+      "id": "openalex:W4362702399:c1",
+      "paper_id": "openalex:W4362702399",
+      "text": "Flexible work has a significant and positive effect on job performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362702399:c2",
+      "paper_id": "openalex:W4362702399",
+      "text": "Telework does not have a significant effect on job performance.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362702399:c3",
+      "paper_id": "openalex:W4362702399",
+      "text": "Flexible work positively affects work engagement.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362702399:c4",
+      "paper_id": "openalex:W4362702399",
+      "text": "Work engagement significantly mediates the relationship between flexible work and job performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362702399:c5",
+      "paper_id": "openalex:W4362702399",
+      "text": "Telework does not affect work engagement.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362702399:c6",
+      "paper_id": "openalex:W4362702399",
+      "text": "Work engagement does not mediate the proposed relation between telework and job performance.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4362702399:c7",
+      "paper_id": "openalex:W4362702399",
+      "text": "The JD-R model can be extended to the hybrid workplace setting by linking hybrid workplace components with job performance and work engagement.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4362702399:e1",
+      "claim_id": "openalex:W4362702399:c1",
+      "description": "Findings reveal that flexible work, not telework, has a significant and positive effect on job performance (PLS-SEM, n=277).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4362702399:e2",
+      "claim_id": "openalex:W4362702399:c2",
+      "description": "Findings reveal that flexible work, not telework, has a significant and positive effect on job performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4362702399:e3",
+      "claim_id": "openalex:W4362702399:c3",
+      "description": "It also emerges that flexible work positively affects work engagement.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4362702399:e4",
+      "claim_id": "openalex:W4362702399:c4",
+      "description": "Work engagement significantly mediates the relationship between flexible work and job performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4362702399:e5",
+      "claim_id": "openalex:W4362702399:c5",
+      "description": "The findings do not support the effect of telework on work engagement.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4362702399:e6",
+      "claim_id": "openalex:W4362702399:c6",
+      "description": "The findings do not support the mediating role of work engagement in the proposed relation between telework and job performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4362702399:e7",
+      "claim_id": "openalex:W4362702399:c7",
+      "description": "The paper extends the JD-R model to the hybrid workplace setting (Originality/value).",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4362702399:m1",
+      "paper_id": "openalex:W4362702399",
+      "name": "Partial least squares structural equation modelling (PLS-SEM) on quantitative survey data",
+      "description": "Quantitative survey of employees to test hypotheses on hybrid workplace (telework and flexible work), work engagement, and job performance using PLS-SEM, grounded in the JD-R model.",
+      "datasets": [
+        "Survey data from 277 employees working in universities in Nigeria"
+      ],
+      "conditions": [
+        "Employees working in universities in Nigeria",
+        "Hybrid workplace model (telework and flexible work)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.462847Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

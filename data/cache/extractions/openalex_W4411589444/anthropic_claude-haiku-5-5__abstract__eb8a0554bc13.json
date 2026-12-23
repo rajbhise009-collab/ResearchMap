@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W4411589444",
+  "claims": [
+    {
+      "id": "openalex:W4411589444:c1",
+      "paper_id": "openalex:W4411589444",
+      "text": "Monitored indoor environmental quality conditions showed weak associations with well-being and work performance outcomes in work-from-home settings.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411589444:c2",
+      "paper_id": "openalex:W4411589444",
+      "text": "Perception-based assessments, such as satisfaction with ergonomic furniture, daylight, and workspace aesthetics, showed stronger associations with positive well-being and performance outcomes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411589444:c3",
+      "paper_id": "openalex:W4411589444",
+      "text": "Non-IEQ contextual factors, including work hours, gender, residence characteristics, and personality traits, were strongly associated with well-being and work performance outcomes.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4411589444:e1",
+      "claim_id": "openalex:W4411589444:c1",
+      "description": "Results revealed weak associations between monitored IEQ conditions and well-being, and work performance outcomes (abstract).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4411589444:e2",
+      "claim_id": "openalex:W4411589444:c2",
+      "description": "Perception-based assessments, such as satisfaction with ergonomic furniture, daylight, and workspace aesthetics, showed stronger associations with positive well-being and performance outcomes (abstract).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4411589444:e3",
+      "claim_id": "openalex:W4411589444:c3",
+      "description": "Contextual factors, including work hours, gender, residence characteristics, and personality traits, were strongly associated with the outcomes (abstract).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4411589444:m1",
+      "paper_id": "openalex:W4411589444",
+      "name": "Objective IEQ monitoring combined with subjective questionnaires",
+      "description": "Ninety-five WFH participants provided objective monitored IEQ data (t VOCs, PM2.5, CO2, temperature, humidity, sound pressure levels) and subjective questionnaire assessments of IEQ perception, workspace quality, and well-being and performance measures.",
+      "datasets": [
+        "95 participants from Metro Vancouver, Vancouver Island, and Seattle Metropolitan area"
+      ],
+      "conditions": [
+        "work-from-home residential settings",
+        "seasonal monitoring"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4411589444:l1",
+      "paper_id": "openalex:W4411589444",
+      "text": "Highlights the limitations of seasonal, objective monitoring in capturing complex human-environment interactions.",
+      "normalized_category": "seasonal-objective-monitoring-limits",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.507525Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

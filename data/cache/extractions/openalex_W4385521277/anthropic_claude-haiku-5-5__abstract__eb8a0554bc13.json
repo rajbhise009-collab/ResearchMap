@@ -1,0 +1,137 @@
+{
+  "paper_id": "openalex:W4385521277",
+  "claims": [
+    {
+      "id": "openalex:W4385521277:c1",
+      "paper_id": "openalex:W4385521277",
+      "text": "Workers randomly assigned to work from home are 18% less productive than workers in the office.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4385521277:c2",
+      "paper_id": "openalex:W4385521277",
+      "text": "Two-thirds of the WFH productivity effect manifests from the first day of work.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4385521277:c3",
+      "paper_id": "openalex:W4385521277",
+      "text": "The remainder of the WFH productivity effect is due to quicker learning in the office.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4385521277:c4",
+      "paper_id": "openalex:W4385521277",
+      "text": "There is negative selection into office work: workers who prefer home-based work are 12% faster at baseline.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4385521277:c5",
+      "paper_id": "openalex:W4385521277",
+      "text": "Workers who prefer home-based work are 12% more accurate at baseline.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4385521277:c6",
+      "paper_id": "openalex:W4385521277",
+      "text": "There is negative selection on treatment effects: workers who prefer WFH are 27% less productive at home than in the office.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4385521277:c7",
+      "paper_id": "openalex:W4385521277",
+      "text": "Workers who prefer the office are 13% less productive at home than in the office.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4385521277:c8",
+      "paper_id": "openalex:W4385521277",
+      "text": "Negative selection effects are partially explained by subgroups facing bigger constraints on selecting into office work and additional attention demands at home, such as those with children or other home care responsibilities.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4385521277:e1",
+      "claim_id": "openalex:W4385521277:c1",
+      "description": "RCT in the data entry sector in India exogenously allocating workers to WFH or office; WFH productivity found to be 18% lower.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4385521277:e2",
+      "claim_id": "openalex:W4385521277:c2",
+      "description": "Abstract: Two-thirds of the effect manifests itself from the first day of work with the remainder due to quicker learning in the office.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4385521277:e3",
+      "claim_id": "openalex:W4385521277:c3",
+      "description": "Abstract: the remainder due to quicker learning in the office.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4385521277:e4",
+      "claim_id": "openalex:W4385521277:c4",
+      "description": "Abstract: workers who prefer home-based work are 12% faster and more accurate at baseline.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4385521277:e5",
+      "claim_id": "openalex:W4385521277:c5",
+      "description": "Abstract: workers who prefer home-based work are 12% faster and more accurate at baseline.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4385521277:e6",
+      "claim_id": "openalex:W4385521277:c6",
+      "description": "Abstract: workers who prefer WFH are substantially less productive at home than the office (27% less compared to 13% less for workers who prefer the office).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4385521277:e7",
+      "claim_id": "openalex:W4385521277:c7",
+      "description": "Abstract: 13% less for workers who prefer the office.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4385521277:e8",
+      "claim_id": "openalex:W4385521277:c8",
+      "description": "Abstract: partially explained by subgroups that face bigger constraints on selecting into office work and additional demands on attention when at home, such as those with children or other home care responsibilities.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4385521277:m1",
+      "paper_id": "openalex:W4385521277",
+      "name": "Randomized controlled trial of WFH versus office allocation",
+      "description": "An RCT in India's data entry sector that exogenously allocates workers to work from home or the office to estimate productivity effects and selection.",
+      "datasets": [
+        "Data entry worker productivity data from India"
+      ],
+      "conditions": [
+        "Random assignment to WFH or office"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.472387Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

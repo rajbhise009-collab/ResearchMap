@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2033073527",
+  "claims": [
+    {
+      "id": "openalex:W2033073527:c1",
+      "paper_id": "openalex:W2033073527",
+      "text": "Alcohol consumption and wages have an inverse U-shaped relationship",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2033073527:c2",
+      "paper_id": "openalex:W2033073527",
+      "text": "Wages peak at approximately 1.5 to 2.5 drinks per day on average",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2033073527:c3",
+      "paper_id": "openalex:W2033073527",
+      "text": "Controlling for other variables and conditional on working, moderate alcohol users have higher wages than abstainers and heavy drinkers at these worksites",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2033073527:c4",
+      "paper_id": "openalex:W2033073527",
+      "text": "Alcohol use is related to wages through human capital variables",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2033073527:e1",
+      "claim_id": "openalex:W2033073527:c1",
+      "description": "Our findings suggest an inverse U-shaped relationship between alcohol consumption and wages with a peak at approximately 1.5 to 2.5 drinks per day on average.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2033073527:e2",
+      "claim_id": "openalex:W2033073527:c2",
+      "description": "Our findings suggest an inverse U-shaped relationship between alcohol consumption and wages with a peak at approximately 1.5 to 2.5 drinks per day on average.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2033073527:e3",
+      "claim_id": "openalex:W2033073527:c3",
+      "description": "Thus, controlling for other variables and conditional on working, moderate alcohol users have higher wages than abstainers and heavy drinkers at these worksites.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2033073527:e4",
+      "claim_id": "openalex:W2033073527:c4",
+      "description": "We also find evidence that alcohol use is related to wages through human capital variables.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2033073527:m1",
+      "paper_id": "openalex:W2033073527",
+      "name": "Nonlinear wage regression on worksite employee database",
+      "description": "Tests for a nonlinear relationship between alcohol use and wages using a newly created database on employees at four worksites, including indirect effects via education, marital status, and poor health.",
+      "datasets": [
+        "Newly created database of employees at four worksites"
+      ],
+      "conditions": [
+        "Controlling for other variables",
+        "Conditional on working"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2033073527:l1",
+      "paper_id": "openalex:W2033073527",
+      "text": "Findings are based on employees at four worksites, so results apply to those worksites.",
+      "normalized_category": "limited-sample-generalizability",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2033073527:l2",
+      "paper_id": "openalex:W2033073527",
+      "text": "Prior studies have found alcoholism associated with greater unemployment and lower earnings, but little research has examined differential effects of drinking levels on job compensation.",
+      "normalized_category": "prior-work-gap",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.115884Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

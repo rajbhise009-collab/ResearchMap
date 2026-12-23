@@ -1,0 +1,114 @@
+{
+  "paper_id": "openalex:W2418138576",
+  "claims": [
+    {
+      "id": "openalex:W2418138576:c1",
+      "paper_id": "openalex:W2418138576",
+      "text": "Individuals who drank ≥ 46 g/day ethanol had a lower age-adjusted mean %FMD than non-drinkers",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2418138576:c2",
+      "paper_id": "openalex:W2418138576",
+      "text": "Heavy alcohol consumption (≥ 46.0 g/day ethanol) was associated with higher odds of low %FMD (age-adjusted OR 2.99, 95% CI 1.56-5.70) compared with non-drinkers",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2418138576:c3",
+      "paper_id": "openalex:W2418138576",
+      "text": "Heavy alcohol consumption was associated with higher odds of low %FMD after multivariable adjustment (OR 2.39, 95% CI 1.15-4.95) compared with non-drinkers",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2418138576:c4",
+      "paper_id": "openalex:W2418138576",
+      "text": "Heavy alcohol consumption may be an independent risk factor of endothelial dysfunction in Japanese men",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2418138576:c5",
+      "paper_id": "openalex:W2418138576",
+      "text": "Light, moderate, and former drinking were not associated with significantly higher odds of low %FMD compared with non-drinkers",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2418138576:e1",
+      "claim_id": "openalex:W2418138576:c1",
+      "description": "Cross-sectional analysis of 404 men aged 30-79 years in CIRCS; individuals drinking ≥ 46 g/day had lower age-adjusted mean %FMD than non-drinkers (p<0.01)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2418138576:e2",
+      "claim_id": "openalex:W2418138576:c2",
+      "description": "Age-adjusted OR of low %FMD (<5.3%) for heavy drinkers was 2.99 (1.56-5.70) vs non-drinkers",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2418138576:e3",
+      "claim_id": "openalex:W2418138576:c3",
+      "description": "Multivariable-adjusted OR of low %FMD for heavy drinkers was 2.39 (1.15-4.95) vs non-drinkers",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2418138576:e4",
+      "claim_id": "openalex:W2418138576:c4",
+      "description": "Heavy alcohol consumption associated with low %FMD after adjustment for age, brachial artery diameter, BMI, SBP, LDL-C, HbA1c, smoking, antihypertensive medication, and community; paper states 'may be' an independent risk factor",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2418138576:e5",
+      "claim_id": "openalex:W2418138576:c5",
+      "description": "Former (multivariable OR 1.76, 0.69-4.50), light (0.86, 0.42-1.76), and moderate (0.98, 0.45-2.12) drinkers had confidence intervals spanning 1",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2418138576:m1",
+      "paper_id": "openalex:W2418138576",
+      "name": "Cross-sectional logistic regression of alcohol consumption and brachial artery flow-mediated dilation",
+      "description": "Cross-sectional analysis of self-reported alcohol intake (g/day ethanol) and %FMD during reactive hyperemia in men from two CIRCS communities, using logistic regression with multivariable adjustment.",
+      "datasets": [
+        "Circulatory Risk in Communities Study (CIRCS) cohort, 404 men aged 30-79 years from 2 communities"
+      ],
+      "conditions": [
+        "Recruited 2013-2014",
+        "Alcohol intake converted to grams of ethanol per day",
+        "Endothelial function assessed by brachial FMD during reactive hyperemia",
+        "Low %FMD defined as <5.3%",
+        "Adjusted for age, baseline brachial artery diameter, BMI, SBP, LDL-C, HbA1c, smoking, antihypertensive medication, and community"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2418138576:l1",
+      "paper_id": "openalex:W2418138576",
+      "text": "The study is cross-sectional, so causal direction between heavy alcohol consumption and endothelial dysfunction cannot be established; the paper states heavy drinking 'may be' an independent risk factor",
+      "normalized_category": "cross-sectional-design",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2418138576:l2",
+      "paper_id": "openalex:W2418138576",
+      "text": "Included only 404 men from two communities, limiting generalizability; wide confidence intervals for several drinker categories",
+      "normalized_category": "small-sample-limited-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.264378Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

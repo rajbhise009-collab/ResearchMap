@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W4321749497",
+  "claims": [
+    {
+      "id": "openalex:W4321749497:c1",
+      "paper_id": "openalex:W4321749497",
+      "text": "Nutritional frailty prevalence was 27% among the 2185 older adults assessed.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4321749497:c2",
+      "paper_id": "openalex:W4321749497",
+      "text": "Nutritional frailty was more frequent in males.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4321749497:c3",
+      "paper_id": "openalex:W4321749497",
+      "text": "Eating more unprocessed or minimally processed foods was inversely related to nutritional frailty, even after adjustment (OR: 0.10, 95%CI 0.07-0.16).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4321749497:c4",
+      "paper_id": "openalex:W4321749497",
+      "text": "The moderate-consumption quintile of processed foods was associated with a nearly 50% increase in nutritional frailty probability (OR: 1.46, 95%CI 1.03-2.06).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4321749497:c5",
+      "paper_id": "openalex:W4321749497",
+      "text": "The highest quintile of processed food consumption, compared with the lowest, was associated with roughly double the probability of nutritional frailty (OR: 3.22, 95%CI 2.27-4.58).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4321749497:c6",
+      "paper_id": "openalex:W4321749497",
+      "text": "A growing probability of nutritional frailty was observed with increasing ultra-processed food consumption, but the association was not statistically significant.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4321749497:e1",
+      "claim_id": "openalex:W4321749497:c1",
+      "description": "Nutritional frailty prevalence was 27%, being more frequent in males.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4321749497:e2",
+      "claim_id": "openalex:W4321749497:c2",
+      "description": "Nutritional frailty prevalence was 27%, being more frequent in males.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4321749497:e3",
+      "claim_id": "openalex:W4321749497:c3",
+      "description": "Eating more unprocessed or minimally processed foods was inversely related to nutritional frailty, even after adjustment (OR: 0.10, 95%CI 0.07-0.16), showing a downward ORs behavior toward lower consumption quintiles.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4321749497:e4",
+      "claim_id": "openalex:W4321749497:c4",
+      "description": "Listing in the quintile of moderate consumption of processed foods meant a nearly 50% increase in nutritional frailty probability (OR: 1.46, 95%CI 1.03-2.06).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4321749497:e5",
+      "claim_id": "openalex:W4321749497:c5",
+      "description": "The probability was double for the highest quintile against the lowest (OR: 3.22, 95%CI 2.27-4.58).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4321749497:e6",
+      "claim_id": "openalex:W4321749497:c6",
+      "description": "A growing probability of nutritional frailty was found for increasing consumption of ultra-processed foods, but significance was lacking.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4321749497:m1",
+      "paper_id": "openalex:W4321749497",
+      "name": "NOVA-based food processing classification with logistic regression on FFQ intake quintiles",
+      "description": "Daily intakes from an 85-item self-administered FFQ were classified by NOVA into three categories and related to nutritional frailty via raw and adjusted logistic regression across consumption quintiles.",
+      "datasets": [
+        "Salus in Apulia dataset"
+      ],
+      "conditions": [
+        "Older adults (2185 with completed nutritional assessment)",
+        "Nutritional frailty defined as CHS physical frailty plus nutritional imbalance"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.930971Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

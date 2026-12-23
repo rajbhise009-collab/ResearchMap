@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W4223899587",
+  "claims": [
+    {
+      "id": "openalex:W4223899587:c1",
+      "paper_id": "openalex:W4223899587",
+      "text": "Students in the growth mindset group scored significantly lower on mental health issues than students in the fixed mindset group.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4223899587:c2",
+      "paper_id": "openalex:W4223899587",
+      "text": "Students in the growth mindset group scored significantly lower on stress due to life events than students in the fixed mindset group.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4223899587:c3",
+      "paper_id": "openalex:W4223899587",
+      "text": "Individuals with a growth mindset are less prone to mental health problems than individuals with a fixed mindset.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4223899587:e1",
+      "claim_id": "openalex:W4223899587:c1",
+      "description": "Data from 2,505 freshmen at a Chinese university measured with the Growth Mindset Scale and SCL-90 Scale; growth mindset group scored significantly lower on mental health issues.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4223899587:e2",
+      "claim_id": "openalex:W4223899587:c2",
+      "description": "Data from 2,505 freshmen measured with the Growth Mindset Scale and Adolescent Self-rating Life Events Checklist; growth mindset group scored significantly lower on stress due to life events.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4223899587:e3",
+      "claim_id": "openalex:W4223899587:c3",
+      "description": "Authors suggest from findings that individuals with a growth mindset are less prone to mental health problems than those with a fixed mindset.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4223899587:m1",
+      "paper_id": "openalex:W4223899587",
+      "name": "Cross-sectional survey of growth mindset and mental health",
+      "description": "Administered the Growth Mindset Scale, Adolescent Self-rating Life Events Checklist, and SCL-90 Scale to compare mental health and life-event stress between growth and fixed mindset groups.",
+      "datasets": [
+        "Survey data from 2,505 freshmen at a University in China"
+      ],
+      "conditions": [
+        "Self-reported measures",
+        "Growth vs. fixed mindset group comparison"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.716519Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

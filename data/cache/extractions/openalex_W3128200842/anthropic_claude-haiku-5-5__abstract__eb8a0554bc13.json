@@ -1,0 +1,53 @@
+{
+  "paper_id": "openalex:W3128200842",
+  "claims": [
+    {
+      "id": "openalex:W3128200842:c1",
+      "paper_id": "openalex:W3128200842",
+      "text": "Personal and technology-related factors affect an individual's attitude toward working from home during COVID-19.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128200842:c2",
+      "paper_id": "openalex:W3128200842",
+      "text": "Personal and technology-related factors affect an individual's productivity while working from home during COVID-19.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3128200842:e1",
+      "claim_id": "openalex:W3128200842:c1",
+      "description": "From analyzing results from a global survey we conducted, we found that both personal and technology-related factors affect an individual's attitude toward working from home and productivity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3128200842:e2",
+      "claim_id": "openalex:W3128200842:c2",
+      "description": "From analyzing results from a global survey we conducted, we found that both personal and technology-related factors affect an individual's attitude toward working from home and productivity.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3128200842:m1",
+      "paper_id": "openalex:W3128200842",
+      "name": "Global survey of academics",
+      "description": "A global survey of academics analyzed to identify factors influencing productivity while working from home during the COVID-19 self-isolation mandate.",
+      "datasets": [
+        "Global academic survey responses"
+      ],
+      "conditions": [
+        "Working from home during COVID-19 mandate to self-isolate"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.384494Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W1978233904",
+  "claims": [
+    {
+      "id": "openalex:W1978233904:c1",
+      "paper_id": "openalex:W1978233904",
+      "text": "Neuroticism is associated with impaired self-control following an initial phase of working on a simple task in public versus in private.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1978233904:c2",
+      "paper_id": "openalex:W1978233904",
+      "text": "Impression management is associated with enhanced self-control following an initial phase of working on a simple task in public versus in private.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1978233904:c3",
+      "paper_id": "openalex:W1978233904",
+      "text": "The results of Study 1 were replicated and extended to other domains of self-control in Study 2.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1978233904:c4",
+      "paper_id": "openalex:W1978233904",
+      "text": "Public settings are associated with restored self-control resources mostly among high impression management individuals in depleted participants.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1978233904:e1",
+      "claim_id": "openalex:W1978233904:c1",
+      "description": "Study 1: neuroticism was associated with impaired self-control following an initial phase of working on a simple task in public (vs. in private).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1978233904:e2",
+      "claim_id": "openalex:W1978233904:c2",
+      "description": "Study 1: IM was associated with enhanced self-control following an initial phase of working on a simple task in public (vs. in private).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1978233904:e3",
+      "claim_id": "openalex:W1978233904:c3",
+      "description": "Study 2 replicated and extended these results to other domains of self-control.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1978233904:e4",
+      "claim_id": "openalex:W1978233904:c4",
+      "description": "Study 3: depleted participants engaged in a self-control task alone or in public; public settings were associated with restored self-control mostly among high IM individuals.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1978233904:m1",
+      "paper_id": "openalex:W1978233904",
+      "name": "Three-experiment public vs. private self-control paradigm",
+      "description": "Participants work on a simple self-control task in public or private settings, with neuroticism and impression management as individual difference moderators, and depleted participants perform a subsequent self-control task alone or in public.",
+      "datasets": [],
+      "conditions": [
+        "public social context",
+        "private context",
+        "depleted vs. non-depleted participants"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.679178Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

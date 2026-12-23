@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W3208258650",
+  "claims": [
+    {
+      "id": "openalex:W3208258650:c1",
+      "paper_id": "openalex:W3208258650",
+      "text": "Psychological demands increased over time among teleworkers during the COVID-19 pandemic.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3208258650:c2",
+      "paper_id": "openalex:W3208258650",
+      "text": "The prevalence of presenteeism remained unchanged over the three waves of the study.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3208258650:c3",
+      "paper_id": "openalex:W3208258650",
+      "text": "Psychosocial safety climate increased over time among teleworkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3208258650:c4",
+      "paper_id": "openalex:W3208258650",
+      "text": "Higher psychosocial safety climate at T1 led to lower psychological demands at T2, which led to reduced presenteeism at T3.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3208258650:c5",
+      "paper_id": "openalex:W3208258650",
+      "text": "Higher psychological demands at T2 led to decreased evaluation of psychosocial safety climate at T3.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3208258650:e1",
+      "claim_id": "openalex:W3208258650:c1",
+      "description": "Three-wave online survey (n = 275) of a representative sample of teleworkers; psychological demands increased over time.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3208258650:e2",
+      "claim_id": "openalex:W3208258650:c2",
+      "description": "Contrary to expectations, the prevalence of presenteeism remained unchanged while PSC increased over time.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3208258650:e3",
+      "claim_id": "openalex:W3208258650:c3",
+      "description": "Contrary to expectations, the prevalence of presenteeism remained unchanged while PSC increased over time.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3208258650:e4",
+      "claim_id": "openalex:W3208258650:c4",
+      "description": "The data fully supported the mediating effect of psychological demands in a cross-lagged panel model.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3208258650:e5",
+      "claim_id": "openalex:W3208258650:c5",
+      "description": "A reciprocal relationship was found, with higher psychological demands at T2 leading to decreased evaluation of PSC at T3.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3208258650:m1",
+      "paper_id": "openalex:W3208258650",
+      "name": "Three-wave cross-lagged panel model",
+      "description": "Three-wave online survey of a representative sample of teleworkers (T1 April, T2 June, T3 December 2020) testing PSC, psychological demands, and presenteeism with a mediation model.",
+      "datasets": [
+        "Representative sample of teleworkers during COVID-19 (n = 275)"
+      ],
+      "conditions": [
+        "First months of the COVID-19 pandemic",
+        "Teleworking",
+        "Three waves: April, June, December 2020"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.404233Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

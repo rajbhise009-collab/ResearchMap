@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W2274591123",
+  "claims": [
+    {
+      "id": "openalex:W2274591123:c1",
+      "paper_id": "openalex:W2274591123",
+      "text": "Participants in the depletion condition did not perform worse than control participants on the subsequent self-control task.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2274591123:c2",
+      "paper_id": "openalex:W2274591123",
+      "text": "The null result did not change after considering moderator variables (task characteristics and individual differences).",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2274591123:c3",
+      "paper_id": "openalex:W2274591123",
+      "text": "The findings add to a growing body of evidence suggesting ego-depletion is not a reliable phenomenon.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2274591123:e1",
+      "claim_id": "openalex:W2274591123:c1",
+      "description": "Contrary to the ego-depletion hypothesis, participants in the depletion condition did not perform worse than control participants on the subsequent self-control task, even after considering moderator variables.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2274591123:e2",
+      "claim_id": "openalex:W2274591123:c2",
+      "description": "Abstract states the depletion-control null result held even after considering moderator variables.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2274591123:e3",
+      "claim_id": "openalex:W2274591123:c3",
+      "description": "Abstract: these findings add to a growing body of evidence suggesting ego-depletion is not a reliable phenomenon.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2274591123:m1",
+      "paper_id": "openalex:W2274591123",
+      "name": "Pre-registered ego-depletion experiment with video-viewing attention control task",
+      "description": "Pre-registered hypotheses, procedure, and analyses testing whether depletion via a video-viewing attention control task impairs subsequent self-control, with moderator analyses.",
+      "datasets": [],
+      "conditions": [
+        "depletion condition",
+        "control condition",
+        "task characteristics as moderators",
+        "individual differences as moderators"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2274591123:l1",
+      "paper_id": "openalex:W2274591123",
+      "text": "More research is needed that uses large sample sizes, implying the present study may be limited in sample size.",
+      "normalized_category": "sample-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2274591123:f1",
+      "paper_id": "openalex:W2274591123",
+      "text": "More research is needed that uses large sample sizes, considers moderator variables, and pre-registers prior to data collection.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:29.198308Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

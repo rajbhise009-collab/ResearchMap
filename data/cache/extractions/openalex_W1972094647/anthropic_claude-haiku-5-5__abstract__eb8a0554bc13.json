@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W1972094647",
+  "claims": [
+    {
+      "id": "openalex:W1972094647:c1",
+      "paper_id": "openalex:W1972094647",
+      "text": "Maternal consumption of seven or more drinks per week was associated with an adjusted odds ratio of 1.9 (95% CI 1.1-3.4) for spontaneous abortion.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1972094647:c2",
+      "paper_id": "openalex:W1972094647",
+      "text": "Any paternal alcohol consumption was associated with an adjusted odds ratio of 1.2 (CI 0.93-1.5) for spontaneous abortion.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1972094647:c3",
+      "paper_id": "openalex:W1972094647",
+      "text": "No dose-response effect was seen for paternal alcohol consumption.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1972094647:c4",
+      "paper_id": "openalex:W1972094647",
+      "text": "Among pregnancies in which the mother did not drink, there was no association between paternal drinking and spontaneous abortion.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1972094647:c5",
+      "paper_id": "openalex:W1972094647",
+      "text": "There was some evidence that cases had less opportunity than controls to decrease consumption during their shorter pregnancies, potentially biasing the odds ratio upward.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1972094647:e1",
+      "claim_id": "openalex:W1972094647:c1",
+      "description": "The odds ratio for consumption of seven or more drinks per week was 1.9 [95% CI = 1.1-3.4] when adjusted for maternal smoking, passive smoking, and maternal age.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1972094647:e2",
+      "claim_id": "openalex:W1972094647:c2",
+      "description": "The adjusted odds ratio for any paternal alcohol consumption was 1.2 (CI = 0.93-1.5).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1972094647:e3",
+      "claim_id": "openalex:W1972094647:c3",
+      "description": "The adjusted odds ratio for any paternal alcohol consumption was 1.2 (CI = 0.93-1.5), with no dose-response effect seen.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1972094647:e4",
+      "claim_id": "openalex:W1972094647:c4",
+      "description": "Among pregnancies in which the mother did not drink, there was no association with paternal drinking.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1972094647:e5",
+      "claim_id": "openalex:W1972094647:c5",
+      "description": "There was some evidence that cases may have had less opportunity than controls to decrease consumption during their shorter pregnancies, potentially biasing the odds ratio upward.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1972094647:m1",
+      "paper_id": "openalex:W1972094647",
+      "name": "Case-control analysis of maternal and paternal alcohol consumption and spontaneous abortion",
+      "description": "Case-control study of spontaneous abortion that used a weighted average of weekly alcohol consumption during the first trimester, with adjusted odds ratios.",
+      "datasets": [
+        "Case-control study of spontaneous abortion (626 cases, 1,300 controls)"
+      ],
+      "conditions": [
+        "Adjusted for maternal smoking, passive smoking, and maternal age",
+        "Alcohol consumption before and during pregnancy ascertained, including timing of change in consumption"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1972094647:l1",
+      "paper_id": "openalex:W1972094647",
+      "text": "Data were too sparse to examine higher consumption levels.",
+      "normalized_category": "sparse-data-high-exposure-levels",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W1972094647:l2",
+      "paper_id": "openalex:W1972094647",
+      "text": "Cases may have had less opportunity than controls to decrease consumption during their shorter pregnancies, potentially biasing the odds ratio upward.",
+      "normalized_category": "potential-upward-bias-exposure-timing",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.070113Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

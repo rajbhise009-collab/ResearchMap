@@ -1,0 +1,571 @@
+{
+ "item2": {
+  "per_field": {
+   "A.claims": 0.016814159292035398,
+   "A.limitations": 0.035398230088495575,
+   "A.future_work": 0.30973451327433627,
+   "A.methodologies": 0.02654867256637168,
+   "B.population.status": 0.8596491228070176,
+   "B.population.value": 0.46153846153846156,
+   "B.design.status": 0.7017543859649122,
+   "B.design.value": 0.7105263157894737,
+   "B.sample_size.status": 1.0,
+   "B.sample_size.value": 1.0,
+   "B.follow_up.status": 0.9824561403508771,
+   "B.follow_up.value": null,
+   "B.exposure_or_intervention.status": 0.8421052631578947,
+   "B.exposure_or_intervention.value": 0.4166666666666667,
+   "B.outcome_definition.status": 0.8771929824561403,
+   "B.outcome_definition.value": 0.3684210526315789,
+   "B.measurement.status": 0.8245614035087719,
+   "B.measurement.value": 0.35714285714285715,
+   "B.datasets.status": 1.0,
+   "B.datasets.value": null,
+   "B.result_direction.status": 0.8771929824561403,
+   "B.result_direction.value": 0.8571428571428571,
+   "B.data_availability.status": 1.0,
+   "B.data_availability.value": 0.0,
+   "B.code_availability.status": 0.9824561403508771,
+   "B.code_availability.value": null,
+   "B.preregistration.status": 1.0,
+   "B.preregistration.value": 1.0
+  },
+  "n_value_pairs": {
+   "population": 13,
+   "design": 38,
+   "sample_size": 4,
+   "follow_up": 0,
+   "exposure_or_intervention": 36,
+   "outcome_definition": 38,
+   "measurement": 14,
+   "datasets": 0,
+   "result_direction": 42,
+   "data_availability": 3,
+   "code_availability": 0,
+   "preregistration": 1
+  },
+  "bar": "every scored field >= 0.80",
+  "met": false,
+  "n_disagreements_total": {
+   "B": 141,
+   "A_unmatched_items": 1259
+  }
+ },
+ "item3": {
+  "pairs": 23,
+  "tally": {
+   "haiku": {
+    "correct": 12,
+    "genuine_missed": 1,
+    "invalid": 0
+   },
+   "gemini": {
+    "correct": 12,
+    "genuine_missed": 0,
+    "invalid": 0
+   }
+  },
+  "by_audit": {
+   "genuine": {
+    "haiku": 6,
+    "gemini": 7,
+    "n": 7
+   },
+   "artifact": {
+    "haiku": 3,
+    "gemini": 0,
+    "n": 11
+   },
+   "duplicate": {
+    "haiku": 3,
+    "gemini": 5,
+    "n": 5
+   }
+  },
+  "bar": "haiku correct >= gemini correct AND haiku genuine missed <= gemini",
+  "met": false
+ },
+ "item6a": {
+  "rates": {
+   "B.population": {
+    "haiku": 0.12280701754385964,
+    "gemini": 0.08771929824561403
+   },
+   "B.design": {
+    "haiku": 0.017543859649122806,
+    "gemini": 0.03508771929824561
+   },
+   "B.sample_size": {
+    "haiku": 0.03508771929824561,
+    "gemini": 0.03508771929824561
+   },
+   "B.follow_up": {
+    "haiku": 0.017543859649122806,
+    "gemini": 0.017543859649122806
+   },
+   "B.exposure_or_intervention": {
+    "haiku": 0.12280701754385964,
+    "gemini": 0.05263157894736842
+   },
+   "B.outcome_definition": {
+    "haiku": 0.07017543859649122,
+    "gemini": 0.08771929824561403
+   },
+   "B.measurement": {
+    "haiku": 0.21052631578947367,
+    "gemini": 0.19298245614035087
+   },
+   "B.datasets": {
+    "haiku": 0.03508771929824561,
+    "gemini": 0.03508771929824561
+   },
+   "B.result_direction": {
+    "haiku": 0.05263157894736842,
+    "gemini": 0.05263157894736842
+   },
+   "B.data_availability": {
+    "haiku": 0.017543859649122806,
+    "gemini": 0.017543859649122806
+   },
+   "B.code_availability": {
+    "haiku": 0.03508771929824561,
+    "gemini": 0.017543859649122806
+   },
+   "B.preregistration": {
+    "haiku": 0.03508771929824561,
+    "gemini": 0.03508771929824561
+   },
+   "A.claims_numbers": {
+    "haiku": 0.0,
+    "gemini": 0.053763440860215055
+   }
+  },
+  "detail": {
+   "haiku": {
+    "population": {
+     "errors": 7,
+     "items": 57,
+     "quote": 1,
+     "numbers": 3,
+     "value": 0,
+     "nr_flag": 4,
+     "attempted": 19,
+     "not_reported": 38,
+     "invalid_output": 0
+    },
+    "design": {
+     "errors": 1,
+     "items": 57,
+     "quote": 1,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 0,
+     "attempted": 56,
+     "not_reported": 1,
+     "invalid_output": 0
+    },
+    "sample_size": {
+     "errors": 2,
+     "items": 57,
+     "quote": 0,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 2,
+     "attempted": 4,
+     "not_reported": 53,
+     "invalid_output": 0
+    },
+    "follow_up": {
+     "errors": 1,
+     "items": 57,
+     "quote": 0,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 1,
+     "attempted": 1,
+     "not_reported": 56,
+     "invalid_output": 0
+    },
+    "exposure_or_intervention": {
+     "errors": 7,
+     "items": 57,
+     "quote": 1,
+     "numbers": 2,
+     "value": 0,
+     "nr_flag": 4,
+     "attempted": 38,
+     "not_reported": 19,
+     "invalid_output": 0
+    },
+    "outcome_definition": {
+     "errors": 4,
+     "items": 57,
+     "quote": 0,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 4,
+     "attempted": 40,
+     "not_reported": 17,
+     "invalid_output": 0
+    },
+    "measurement": {
+     "errors": 12,
+     "items": 57,
+     "quote": 1,
+     "numbers": 2,
+     "value": 0,
+     "nr_flag": 9,
+     "attempted": 21,
+     "not_reported": 36,
+     "invalid_output": 0
+    },
+    "datasets": {
+     "errors": 2,
+     "items": 57,
+     "quote": 0,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 2,
+     "attempted": 0,
+     "not_reported": 57,
+     "invalid_output": 0
+    },
+    "result_direction": {
+     "errors": 3,
+     "items": 57,
+     "quote": 1,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 2,
+     "attempted": 45,
+     "not_reported": 12,
+     "invalid_output": 0
+    },
+    "data_availability": {
+     "errors": 1,
+     "items": 57,
+     "quote": 0,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 1,
+     "attempted": 3,
+     "not_reported": 54,
+     "invalid_output": 0
+    },
+    "code_availability": {
+     "errors": 2,
+     "items": 57,
+     "quote": 0,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 2,
+     "attempted": 0,
+     "not_reported": 57,
+     "invalid_output": 0
+    },
+    "preregistration": {
+     "errors": 2,
+     "items": 57,
+     "quote": 1,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 1,
+     "attempted": 2,
+     "not_reported": 55,
+     "invalid_output": 0
+    }
+   },
+   "gemini": {
+    "population": {
+     "errors": 5,
+     "items": 57,
+     "quote": 0,
+     "numbers": 1,
+     "value": 0,
+     "nr_flag": 4,
+     "attempted": 16,
+     "not_reported": 41,
+     "invalid_output": 0
+    },
+    "design": {
+     "errors": 2,
+     "items": 57,
+     "quote": 1,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 1,
+     "attempted": 39,
+     "not_reported": 18,
+     "invalid_output": 0
+    },
+    "sample_size": {
+     "errors": 2,
+     "items": 57,
+     "quote": 0,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 2,
+     "attempted": 4,
+     "not_reported": 53,
+     "invalid_output": 0
+    },
+    "follow_up": {
+     "errors": 1,
+     "items": 57,
+     "quote": 0,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 1,
+     "attempted": 0,
+     "not_reported": 57,
+     "invalid_output": 0
+    },
+    "exposure_or_intervention": {
+     "errors": 3,
+     "items": 57,
+     "quote": 0,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 3,
+     "attempted": 44,
+     "not_reported": 13,
+     "invalid_output": 0
+    },
+    "outcome_definition": {
+     "errors": 5,
+     "items": 57,
+     "quote": 1,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 4,
+     "attempted": 44,
+     "not_reported": 13,
+     "invalid_output": 0
+    },
+    "measurement": {
+     "errors": 11,
+     "items": 57,
+     "quote": 0,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 11,
+     "attempted": 18,
+     "not_reported": 39,
+     "invalid_output": 0
+    },
+    "datasets": {
+     "errors": 2,
+     "items": 57,
+     "quote": 0,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 2,
+     "attempted": 0,
+     "not_reported": 57,
+     "invalid_output": 0
+    },
+    "result_direction": {
+     "errors": 3,
+     "items": 57,
+     "quote": 0,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 3,
+     "attempted": 47,
+     "not_reported": 10,
+     "invalid_output": 0
+    },
+    "data_availability": {
+     "errors": 1,
+     "items": 57,
+     "quote": 0,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 1,
+     "attempted": 3,
+     "not_reported": 54,
+     "invalid_output": 0
+    },
+    "code_availability": {
+     "errors": 1,
+     "items": 57,
+     "quote": 0,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 1,
+     "attempted": 1,
+     "not_reported": 56,
+     "invalid_output": 0
+    },
+    "preregistration": {
+     "errors": 2,
+     "items": 57,
+     "quote": 1,
+     "numbers": 0,
+     "value": 0,
+     "nr_flag": 1,
+     "attempted": 2,
+     "not_reported": 55,
+     "invalid_output": 0
+    }
+   }
+  },
+  "claims": {
+   "haiku": {
+    "errors": 0,
+    "items": 4,
+    "invalid_output": 105
+   },
+   "gemini": {
+    "errors": 15,
+    "items": 279,
+    "invalid_output": 0
+   }
+  },
+  "per_field_met": {
+   "B.population": false,
+   "B.design": true,
+   "B.sample_size": true,
+   "B.follow_up": true,
+   "B.exposure_or_intervention": false,
+   "B.outcome_definition": true,
+   "B.measurement": false,
+   "B.datasets": true,
+   "B.result_direction": true,
+   "B.data_availability": true,
+   "B.code_availability": false,
+   "B.preregistration": true,
+   "A.claims_numbers": true
+  },
+  "effect_size_consistency": "not applicable: this run produced no effect-size outputs",
+  "bar": "on every field, haiku error rate <= gemini error rate",
+  "met": false
+ },
+ "item6b": {
+  "available": true,
+  "papers_in_set_a": 33,
+  "counts": {
+   "haiku": {
+    "scope": [
+     0,
+     33
+    ],
+    "has_limitation": [
+     0,
+     33
+    ],
+    "has_future_work": [
+     1,
+     33
+    ],
+    "invalid": 32
+   },
+   "gemini": {
+    "scope": [
+     4,
+     33
+    ],
+    "has_limitation": [
+     25,
+     33
+    ],
+    "has_future_work": [
+     13,
+     33
+    ],
+    "invalid": 0
+   }
+  },
+  "accuracy": {
+   "haiku": {
+    "scope": 0.0,
+    "has_limitation": 0.0,
+    "has_future_work": 0.030303030303030304,
+    "invalid": 32
+   },
+   "gemini": {
+    "scope": 0.12121212121212122,
+    "has_limitation": 0.7575757575757576,
+    "has_future_work": 0.3939393939393939,
+    "invalid": 0
+   }
+  },
+  "earlier_gemini_scope_agreement": "73% (22/30), PROGRESS.md:2861, different subset",
+  "on_domain": "not scorable: extraction outputs no domain judgement",
+  "bar": "reported only"
+ },
+ "item6c": {
+  "per_model": {
+   "haiku": {
+    "C": 14,
+    "P": 6,
+    "W": 0,
+    "n": 20,
+    "not_correct_schema": 3,
+    "not_correct_model": 3,
+    "items": {
+     "1": "sample_size:C",
+     "2": "population:P",
+     "4": "population:P",
+     "9": "outcome_definition:C",
+     "11": "population:C",
+     "12": "follow_up:C",
+     "13": "design:P",
+     "17": "measurement:C",
+     "19": "sample_size:C",
+     "20": "design:C",
+     "25": "result_direction:C",
+     "26": "data_availability:P",
+     "29": "measurement:C",
+     "30": "data_availability:C",
+     "32": "outcome_definition:C",
+     "33": "result_direction:P",
+     "36": "exposure_or_intervention:C",
+     "38": "exposure_or_intervention:C",
+     "39": "preregistration:C",
+     "40": "design:P"
+    }
+   },
+   "gemini": {
+    "C": 14,
+    "P": 4,
+    "W": 2,
+    "n": 20,
+    "not_correct_schema": 3,
+    "not_correct_model": 3,
+    "items": {
+     "3": "sample_size:C",
+     "5": "population:C",
+     "6": "exposure_or_intervention:C",
+     "7": "population:C",
+     "8": "design:W",
+     "10": "result_direction:C",
+     "14": "result_direction:P",
+     "15": "measurement:P",
+     "16": "design:C",
+     "18": "code_availability:C",
+     "21": "measurement:C",
+     "22": "outcome_definition:P",
+     "23": "data_availability:C",
+     "24": "sample_size:P",
+     "27": "data_availability:C",
+     "28": "design:W",
+     "31": "preregistration:C",
+     "34": "outcome_definition:C",
+     "35": "exposure_or_intervention:C",
+     "37": "population:C"
+    }
+   }
+  },
+  "bar_correct": false,
+  "bar_wrong": true,
+  "met": false,
+  "label": "single AI rater, not human-validated"
+ },
+ "verdict": "withheld until the owner's blind ratings are in (amendment 1, item 7)",
+ "bars_known_so_far": {
+  "item2": false,
+  "item3": false,
+  "item6a": false
+ }
+}

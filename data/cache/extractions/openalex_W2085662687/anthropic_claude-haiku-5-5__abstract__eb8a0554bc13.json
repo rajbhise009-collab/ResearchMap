@@ -1,0 +1,136 @@
+{
+  "paper_id": "openalex:W2085662687",
+  "claims": [
+    {
+      "id": "openalex:W2085662687:c1",
+      "paper_id": "openalex:W2085662687",
+      "text": "Drinking during pregnancy was positively associated with infant difficultness.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085662687:c2",
+      "paper_id": "openalex:W2085662687",
+      "text": "Drinking during pregnancy was not associated with infant positive mood.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085662687:c3",
+      "paper_id": "openalex:W2085662687",
+      "text": "Drinking during pregnancy was not associated with infant fearfulness.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085662687:c4",
+      "paper_id": "openalex:W2085662687",
+      "text": "Both light-to-moderate and heavy drinking during pregnancy were associated with an increase in infant difficultness.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085662687:c5",
+      "paper_id": "openalex:W2085662687",
+      "text": "Light-to-moderate drinking during pregnancy was not associated with low birth weight.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085662687:c6",
+      "paper_id": "openalex:W2085662687",
+      "text": "Maternal alcohol use during pregnancy is a risk factor for infant behavioral outcomes after accounting for many confounding factors.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085662687:c7",
+      "paper_id": "openalex:W2085662687",
+      "text": "Infant behavioral outcomes appear more vulnerable to light-to-moderate levels of alcohol use during pregnancy than birth weight is.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2085662687:e1",
+      "claim_id": "openalex:W2085662687:c1",
+      "description": "Estimates from the sibling fixed-effects model (NLSY, n = 1618) indicated that drinking during pregnancy was positively associated with infant difficultness.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2085662687:e2",
+      "claim_id": "openalex:W2085662687:c2",
+      "description": "Estimates indicated drinking during pregnancy was not associated with positive mood or fearfulness.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2085662687:e3",
+      "claim_id": "openalex:W2085662687:c3",
+      "description": "Estimates indicated drinking during pregnancy was not associated with positive mood or fearfulness.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2085662687:e4",
+      "claim_id": "openalex:W2085662687:c4",
+      "description": "Further analysis by frequency of alcohol use suggested both light-to-moderate and heavy drinking were associated with increased infant difficultness.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2085662687:e5",
+      "claim_id": "openalex:W2085662687:c5",
+      "description": "While low-to-moderate drinking was associated with infant difficultness, drinking at this level was not associated with low birth weight.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2085662687:e6",
+      "claim_id": "openalex:W2085662687:c6",
+      "description": "Conclusion states maternal alcohol use during pregnancy is a risk factor for infant behavioral outcomes after taking into account many confounding factors.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2085662687:e7",
+      "claim_id": "openalex:W2085662687:c7",
+      "description": "Conclusion states infant behavioral outcomes appear more vulnerable to light-to-moderate alcohol use than birth weight is.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2085662687:m1",
+      "paper_id": "openalex:W2085662687",
+      "name": "Sibling fixed-effects model",
+      "description": "Sibling fixed-effects analysis of NLSY children to adjust for maternal, genetic and social confounders when estimating effects of prenatal alcohol exposure on infant behavior and birth weight.",
+      "datasets": [
+        "United States National Longitudinal Survey of Youth (NLSY)"
+      ],
+      "conditions": [
+        "Maternal alcohol use classified as non-drinker, light-to-moderate drinker, or heavy drinker",
+        "n = 1618 children"
+      ]
+    },
+    {
+      "id": "openalex:W2085662687:m2",
+      "paper_id": "openalex:W2085662687",
+      "name": "Modified Rothbart Infant Behavior Questionnaire",
+      "description": "Assessment of infant behavior along positive mood, fearfulness and difficultness dimensions in the NLSY.",
+      "datasets": [
+        "United States National Longitudinal Survey of Youth (NLSY)"
+      ],
+      "conditions": [
+        "Modified Rothbart Infant Behavior Questionnaire administered in NLSY"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.146106Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

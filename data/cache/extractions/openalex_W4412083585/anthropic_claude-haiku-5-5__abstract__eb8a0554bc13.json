@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W4412083585",
+  "claims": [
+    {
+      "id": "openalex:W4412083585:c1",
+      "paper_id": "openalex:W4412083585",
+      "text": "Higher Dietary Inflammatory Index was associated with increased odds of advanced CKM stages",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412083585:c2",
+      "paper_id": "openalex:W4412083585",
+      "text": "Higher Dietary Inflammatory Index was associated with increased risk of all-cause mortality in CKM patients",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412083585:c3",
+      "paper_id": "openalex:W4412083585",
+      "text": "The optimal risk stratification threshold for Dietary Inflammatory Index to predict all-cause mortality was 1.93",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412083585:c4",
+      "paper_id": "openalex:W4412083585",
+      "text": "Biological aging accounted for 23% of the effect of Dietary Inflammatory Index on advanced CKM stages",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412083585:c5",
+      "paper_id": "openalex:W4412083585",
+      "text": "Biological aging accounted for 13% of the effect of Dietary Inflammatory Index on all-cause mortality",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412083585:c6",
+      "paper_id": "openalex:W4412083585",
+      "text": "The Light Gradient Boosting Machine model predicted advanced CKM staging with AUC 0.896",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412083585:c7",
+      "paper_id": "openalex:W4412083585",
+      "text": "Logistic regression predicted all-cause mortality with AUC 0.857",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4412083585:c8",
+      "paper_id": "openalex:W4412083585",
+      "text": "Intake of magnesium and n-3 fatty acids was associated with reduced risk of both advanced CKM stages and all-cause mortality",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4412083585:e1",
+      "claim_id": "openalex:W4412083585:c1",
+      "description": "Tertile 3 OR 1.85 (1.56, 2.20) for advanced CKM stages, from NHANES 2005-2018 logistic regression (abstract)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4412083585:e2",
+      "claim_id": "openalex:W4412083585:c2",
+      "description": "Tertile 3 HR 1.45 (1.21-1.73) for all-cause mortality over median 9.3-year follow-up, 819 deaths (abstract)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4412083585:e3",
+      "claim_id": "openalex:W4412083585:c3",
+      "description": "Optimal risk stratification threshold for DII predicting all-cause mortality reported as 1.93 (abstract)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4412083585:e4",
+      "claim_id": "openalex:W4412083585:c4",
+      "description": "Mediation analysis: biological aging accounted for 23% (95% CI 18-28%) of DII effect on advanced CKM stages (abstract)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4412083585:e5",
+      "claim_id": "openalex:W4412083585:c5",
+      "description": "Mediation analysis: biological aging accounted for 13% (95% CI 8-22%) of DII effect on all-cause mortality (abstract)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4412083585:e6",
+      "claim_id": "openalex:W4412083585:c6",
+      "description": "LightGBM AUC 0.896 (95% CI 0.882-0.911) for advanced CKM staging (abstract)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4412083585:e7",
+      "claim_id": "openalex:W4412083585:c7",
+      "description": "Logistic regression AUC 0.857 (95% CI 0.831-0.884) for all-cause mortality (abstract)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4412083585:e8",
+      "claim_id": "openalex:W4412083585:c8",
+      "description": "SHAP analysis identified magnesium and n-3 fatty acid intake as associated with reduced risk of advanced CKM stages and all-cause mortality (abstract)",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4412083585:m1",
+      "paper_id": "openalex:W4412083585",
+      "name": "Multivariable logistic regression, Cox proportional hazards, mediation analysis, and machine learning with SHAP interpretation",
+      "description": "Cross-sectional and cohort analyses of DII with CKM staging and mortality, mediation by biological aging, and ML classification and prediction with SHAP attribution of DII components.",
+      "datasets": [
+        "NHANES 2005-2018 (7,918 participants)"
+      ],
+      "conditions": [
+        "Median follow-up 9.3 years",
+        "819 deaths recorded"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.680664Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

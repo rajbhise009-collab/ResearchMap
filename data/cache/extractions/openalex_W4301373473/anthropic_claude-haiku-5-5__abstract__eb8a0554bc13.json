@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W4301373473",
+  "claims": [
+    {
+      "id": "openalex:W4301373473:c1",
+      "paper_id": "openalex:W4301373473",
+      "text": "Among 19 text message interventions, 5 (26.3%) had a significantly greater influenza vaccination rate than control.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4301373473:c2",
+      "paper_id": "openalex:W4301373473",
+      "text": "On average, the 19 interventions increased influenza vaccination relative to control by 1.8 percentage points (6.1%).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4301373473:c3",
+      "paper_id": "openalex:W4301373473",
+      "text": "The top performing text message, describing the vaccine as \"reserved for you\", increased vaccination by 3.1 percentage points relative to control (95% CI, 1.3 to 4.9; P < .001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4301373473:c4",
+      "paper_id": "openalex:W4301373473",
+      "text": "Three of the top five performing messages described the vaccine as \"reserved for you\".",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4301373473:c5",
+      "paper_id": "openalex:W4301373473",
+      "text": "None of the interventions performed worse than control.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4301373473:c6",
+      "paper_id": "openalex:W4301373473",
+      "text": "Text messages encouraging vaccination and delivered prior to an upcoming appointment significantly increased influenza vaccination rates.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4301373473:e1",
+      "claim_id": "openalex:W4301373473:c1",
+      "description": "5 of 19 (26.3%) interventions had a significantly greater vaccination rate than control.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4301373473:e2",
+      "claim_id": "openalex:W4301373473:c2",
+      "description": "On average, the 19 interventions increased vaccination relative to control by 1.8 percentage points or 6.1% (P = .005).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4301373473:e3",
+      "claim_id": "openalex:W4301373473:c3",
+      "description": "The top performing text message described the vaccine as \"reserved for you\" and led to a 3.1 percentage point increase (95% CI, 1.3 to 4.9; P < .001) in vaccination relative to control.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4301373473:e4",
+      "claim_id": "openalex:W4301373473:c4",
+      "description": "Three of the top five performing messages described the vaccine as \"reserved for you.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4301373473:e5",
+      "claim_id": "openalex:W4301373473:c5",
+      "description": "None of the interventions performed worse than control.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4301373473:e6",
+      "claim_id": "openalex:W4301373473:c6",
+      "description": "Conclusions: text messages encouraging vaccination and delivered prior to an upcoming appointment significantly increased influenza vaccination rates.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4301373473:m1",
+      "paper_id": "openalex:W4301373473",
+      "name": "Randomized controlled trial of pre-appointment text message nudges",
+      "description": "Patients with an upcoming primary care visit were randomized to 19 intervention arms or control and received 1-2 text messages in the 3 days before their appointment, analyzed by intention-to-treat.",
+      "datasets": [
+        "Patient records from two health systems in the Northeastern US (74,811 adults)"
+      ],
+      "conditions": [
+        "Sept 2020 to March 2021",
+        "19 intervention arms vs control",
+        "1-2 text messages in the 3 days preceding appointment",
+        "Outcome: influenza vaccination"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.240712Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

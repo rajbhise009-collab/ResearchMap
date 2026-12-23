@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W2619728366",
+  "claims": [
+    {
+      "id": "openalex:W2619728366:c1",
+      "paper_id": "openalex:W2619728366",
+      "text": "The default experiment increased energy intake from vegetables among study participants (124 kcal vs. 90 kcal in control, p<0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2619728366:c2",
+      "paper_id": "openalex:W2619728366",
+      "text": "The priming condition reduced total energy intake among study participants (169 kcal, p<0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2619728366:c3",
+      "paper_id": "openalex:W2619728366",
+      "text": "The perceived variety condition reduced total energy intake among study participants (124 kcal, p<0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2619728366:c4",
+      "paper_id": "openalex:W2619728366",
+      "text": "The reduction in total energy intake under priming and perceived variety was mainly through a decrease in the meat-based meal component.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2619728366:c5",
+      "paper_id": "openalex:W2619728366",
+      "text": "Consumer behaviour can be influenced without restricting or providing incentives for behaviour change.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2619728366:e1",
+      "claim_id": "openalex:W2619728366:c1",
+      "description": "RESULTS: The default experiment successfully increased the energy intake from vegetables among the study participants (124 kcal vs. 90 kcal in control, p<0.01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2619728366:e2",
+      "claim_id": "openalex:W2619728366:c2",
+      "description": "RESULTS: Both the priming condition and perceived variety reduced the total energy intake among the study participants (169 kcal, p<0.01 and 124 kcal, p<0.01, respectively).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2619728366:e3",
+      "claim_id": "openalex:W2619728366:c3",
+      "description": "RESULTS: Both the priming condition and perceived variety reduced the total energy intake among the study participants (169 kcal, p<0.01 and 124 kcal, p<0.01, respectively).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2619728366:e4",
+      "claim_id": "openalex:W2619728366:c4",
+      "description": "RESULTS: ...reduced the total energy intake among the study participants ..., mainly through a decrease in the meat-based meal component.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2619728366:m1",
+      "paper_id": "openalex:W2619728366",
+      "name": "Priming nudge (leafy environment)",
+      "description": "Creating a leafy environment with green plants and an herb odour in a food lab self-service buffet to nudge vegetable consumption.",
+      "datasets": [
+        "Food lab-based experiment sample of 88 participants recruited in Copenhagen, Denmark"
+      ],
+      "conditions": [
+        "Within-subject design, each participant tested twice as own control, randomly assigned order"
+      ]
+    },
+    {
+      "id": "openalex:W2619728366:m2",
+      "paper_id": "openalex:W2619728366",
+      "name": "Default option nudge (pre-portioned salad)",
+      "description": "Pre-portioning the salad into a bowl containing 200g of vegetables as a default option in a self-service buffet.",
+      "datasets": [
+        "Food lab-based experiment sample of 88 participants recruited in Copenhagen, Denmark"
+      ],
+      "conditions": [
+        "Within-subject design, each participant tested twice as own control, randomly assigned order"
+      ]
+    },
+    {
+      "id": "openalex:W2619728366:m3",
+      "paper_id": "openalex:W2619728366",
+      "name": "Perceived variety nudge (separated salad components)",
+      "description": "Dividing the pre-mixed salad into its components to increase visual variety of vegetables without increasing items.",
+      "datasets": [
+        "Food lab-based experiment sample of 88 participants recruited in Copenhagen, Denmark"
+      ],
+      "conditions": [
+        "Within-subject design, each participant tested twice as own control, randomly assigned order"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.208964Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

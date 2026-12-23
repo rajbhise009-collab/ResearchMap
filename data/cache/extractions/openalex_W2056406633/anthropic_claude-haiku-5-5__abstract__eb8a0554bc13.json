@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W2056406633",
+  "claims": [
+    {
+      "id": "openalex:W2056406633:c1",
+      "paper_id": "openalex:W2056406633",
+      "text": "Eighteen hours after moderate alcohol consumption, monocyte production of TNF-alpha and IL-1beta in response to LPS or staphylococcal enterotoxin B stimulation was significantly reduced",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2056406633:c2",
+      "paper_id": "openalex:W2056406633",
+      "text": "Acute alcohol consumption inhibited LPS-induced DNA binding of the p65/p50 NF-kappaB in monocytes",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2056406633:c3",
+      "paper_id": "openalex:W2056406633",
+      "text": "Acute alcohol treatment (25 mM) significantly reduced LPS-induced activation of an NF-kappaB-driven reporter gene",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2056406633:c4",
+      "paper_id": "openalex:W2056406633",
+      "text": "LPS-induced IkappaBalpha degradation was not affected by acute alcohol consumption, indicating an IkappaBalpha-independent mechanism",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2056406633:c5",
+      "paper_id": "openalex:W2056406633",
+      "text": "Monocyte production of the anti-inflammatory cytokine IL-10 was augmented by acute alcohol intake",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2056406633:c6",
+      "paper_id": "openalex:W2056406633",
+      "text": "Acute alcohol consumption has dual anti-inflammatory effects involving augmentation of IL-10 and attenuation of monocyte inflammatory responses via inhibition of NF-kappaB",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2056406633:e1",
+      "claim_id": "openalex:W2056406633:c1",
+      "description": "Significant reduction in monocyte production of TNF-alpha and IL-1beta in response to LPS or staphylococcal enterotoxin B stimulation 18 hours after moderate alcohol consumption (ELISA).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2056406633:e2",
+      "claim_id": "openalex:W2056406633:c2",
+      "description": "Electromobility shift assay showed acute alcohol consumption inhibited LPS-induced DNA binding of p65/p50 NF-kappaB in monocytes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2056406633:e3",
+      "claim_id": "openalex:W2056406633:c3",
+      "description": "Promoter-driven reporter activity showed acute alcohol treatment (25 mM) significantly reduced LPS-induced NF-kappaB-driven reporter gene activation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2056406633:e4",
+      "claim_id": "openalex:W2056406633:c4",
+      "description": "Western blotting of cytoplasmic extracts showed LPS-induced IkappaBalpha degradation was not affected by acute alcohol consumption.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2056406633:e5",
+      "claim_id": "openalex:W2056406633:c5",
+      "description": "Monocyte IL-10 production measured by ELISA was augmented by acute alcohol intake.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2056406633:e6",
+      "claim_id": "openalex:W2056406633:c6",
+      "description": "Conclusion states acute alcohol consumption has dual anti-inflammatory effects involving augmented IL-10 and attenuated monocyte inflammatory responses through NF-kappaB inhibition.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2056406633:m1",
+      "paper_id": "openalex:W2056406633",
+      "name": "In vivo acute alcohol consumption challenge with ex vivo monocyte stimulation",
+      "description": "Human blood monocytes isolated by plastic adherence before and after acute alcohol consumption (2 ml vodka/kg) were stimulated with LPS or superantigen and assessed for cytokine production and NF-kappaB activity.",
+      "datasets": [],
+      "conditions": [
+        "acute alcohol consumption 2 ml vodka/kg body weight",
+        "LPS or staphylococcal enterotoxin B stimulation",
+        "measurement 18 hours after consumption"
+      ]
+    },
+    {
+      "id": "openalex:W2056406633:m2",
+      "paper_id": "openalex:W2056406633",
+      "name": "NF-kappaB activity and IkappaBalpha assays",
+      "description": "Electromobility shift assay, promoter-driven reporter assay, and Western blotting of cytoplasmic IkappaBalpha were used to assess NF-kappaB signaling in monocytes.",
+      "datasets": [],
+      "conditions": [
+        "25 mM alcohol treatment for reporter assay"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.130823Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

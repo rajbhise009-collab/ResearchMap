@@ -1,0 +1,54 @@
+{
+  "paper_id": "openalex:W4401425955",
+  "claims": [
+    {
+      "id": "openalex:W4401425955:c1",
+      "paper_id": "openalex:W4401425955",
+      "text": "Highest occurrence of musculoskeletal disorders was observed in the neck, hip and lower back among WFH employees.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401425955:c2",
+      "paper_id": "openalex:W4401425955",
+      "text": "The risk factors associated with each body part were determined using ordinal logistic regression.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4401425955:e1",
+      "claim_id": "openalex:W4401425955:c1",
+      "description": "Findings: highest occurrence of musculoskeletal disorders was observed in the neck, hip and lower back among WFH employees (survey data using CMDQ).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4401425955:e2",
+      "claim_id": "openalex:W4401425955:c2",
+      "description": "Design/methodology/approach: risk factors associated with each body part are determined using ordinal logistic regression on survey data.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4401425955:m1",
+      "paper_id": "openalex:W4401425955",
+      "name": "Survey questionnaire with Cornell Musculoskeletal Discomfort Questionnaire and ordinal logistic regression",
+      "description": "A survey of IT work-from-home employees collecting demographic, job, VDT workspace, chair usability, and CMDQ data, analyzed with ordinal logistic regression per body part.",
+      "datasets": [
+        "Survey questionnaire responses from IT industry work-from-home employees"
+      ],
+      "conditions": [
+        "Work-from-home setting",
+        "IT industry employees"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.494033Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

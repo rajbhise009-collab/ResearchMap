@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2030570009",
+  "claims": [
+    {
+      "id": "openalex:W2030570009:c1",
+      "paper_id": "openalex:W2030570009",
+      "text": "Current smokers had an increased risk of hip fracture compared with never smokers (age-adjusted OR 1.66; 95% CI 1.41-1.95)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030570009:c2",
+      "paper_id": "openalex:W2030570009",
+      "text": "Duration of smoking, particularly postmenopausal smoking, was more important than the amount smoked in relation to hip fracture risk",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030570009:c3",
+      "paper_id": "openalex:W2030570009",
+      "text": "Former smokers had a small increase in hip fracture risk (age-adjusted OR 1.15; 95% CI 0.97-1.37) that decreased with duration of cessation",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030570009:c4",
+      "paper_id": "openalex:W2030570009",
+      "text": "Women consuming alcohol had an age-adjusted odds ratio of 0.80 (95% CI 0.69-0.93) for hip fracture",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030570009:c5",
+      "paper_id": "openalex:W2030570009",
+      "text": "Cigarette smoking is a risk factor for hip fracture among postmenopausal women, and risk decreases after cessation",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030570009:c6",
+      "paper_id": "openalex:W2030570009",
+      "text": "Alcohol consumption has a weak inverse association with hip fracture risk",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2030570009:e1",
+      "claim_id": "openalex:W2030570009:c1",
+      "description": "Compared with never smokers, current smokers had an increased risk of hip fracture (age-adjusted OR, 1.66; 95% CI, 1.41-1.95) in a Swedish population-based case-control study of 1328 cases and 3312 controls.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2030570009:e2",
+      "claim_id": "openalex:W2030570009:c2",
+      "description": "Duration of smoking-particularly postmenopausal smoking-was more important than the amount smoked.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2030570009:e3",
+      "claim_id": "openalex:W2030570009:c3",
+      "description": "Former smokers had a small increase in risk (age-adjusted OR, 1.15; 95% CI, 0.97-1.37) that decreased with the duration of cessation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2030570009:e4",
+      "claim_id": "openalex:W2030570009:c4",
+      "description": "The age-adjusted OR for women consuming alcohol was 0.80 (95% CI, 0.69-0.93).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2030570009:e5",
+      "claim_id": "openalex:W2030570009:c5",
+      "description": "Cigarette smoking is a risk factor for hip fracture among postmenopausal women; risk decreases after cessation.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2030570009:e6",
+      "claim_id": "openalex:W2030570009:c6",
+      "description": "Alcohol consumption has a weak inverse association with risk.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2030570009:m1",
+      "paper_id": "openalex:W2030570009",
+      "name": "Population-based case-control study with mailed questionnaire and logistic regression",
+      "description": "Swedish population-based case-control study of postmenopausal women with hip fracture after minor trauma, using a mailed lifestyle questionnaire and age-adjusted logistic regression to estimate odds ratios.",
+      "datasets": [
+        "Swedish population-based case-control data (cases with hip fracture, controls from population register), 1993-1995"
+      ],
+      "conditions": [
+        "Postmenopausal women aged 50 to 81 years",
+        "Hip fracture after minor trauma between October 1, 1993 and February 28, 1995",
+        "Questionnaire administered 3 months after fracture for cases and simultaneously for controls"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.113658Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

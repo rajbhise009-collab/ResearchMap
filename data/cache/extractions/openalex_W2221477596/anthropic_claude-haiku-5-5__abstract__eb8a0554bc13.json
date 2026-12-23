@@ -1,0 +1,54 @@
+{
+  "paper_id": "openalex:W2221477596",
+  "claims": [
+    {
+      "id": "openalex:W2221477596:c1",
+      "paper_id": "openalex:W2221477596",
+      "text": "Negative comparison on Facebook predicted decreases in adolescents' life satisfaction over time.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2221477596:c2",
+      "paper_id": "openalex:W2221477596",
+      "text": "Lower scores on life satisfaction predicted increases in negative comparison on Facebook over time.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2221477596:e1",
+      "claim_id": "openalex:W2221477596:c1",
+      "description": "Cross-lagged structural equation modeling in a two-wave study of a representative sample of Flemish adolescents (N Time1 = 1,840) indicated that negative comparison on Facebook predicted decreases in life satisfaction over time.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2221477596:e2",
+      "claim_id": "openalex:W2221477596:c2",
+      "description": "Cross-lagged structural equation modeling in the same two-wave study indicated that lower life satisfaction predicted increases in negative comparison on Facebook.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2221477596:m1",
+      "paper_id": "openalex:W2221477596",
+      "name": "Two-wave cross-lagged structural equation modeling",
+      "description": "A two-wave panel study analyzed with structural equation modeling to test reciprocal relations between Facebook negative comparison and life satisfaction.",
+      "datasets": [
+        "Representative sample of Flemish adolescents (N Time1 = 1,840)"
+      ],
+      "conditions": [
+        "Two waves of data collection",
+        "Self-reported negative comparison on Facebook and life satisfaction"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.075522Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

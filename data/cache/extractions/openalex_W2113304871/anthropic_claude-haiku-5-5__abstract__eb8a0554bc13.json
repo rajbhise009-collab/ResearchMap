@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2113304871",
+  "claims": [
+    {
+      "id": "openalex:W2113304871:c1",
+      "paper_id": "openalex:W2113304871",
+      "text": "Dietary fiber independently and directly associated with eGFR (adjusted difference 2.6 ml/min per 1.73 m2 per 10 g/d higher)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113304871:c2",
+      "paper_id": "openalex:W2113304871",
+      "text": "Odds of C-reactive protein >3 mg/L were lower with higher dietary fiber quartiles (linear trend P=0.002)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113304871:c3",
+      "paper_id": "openalex:W2113304871",
+      "text": "Higher dietary fiber was associated with lower mortality in unadjusted analysis",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113304871:c4",
+      "paper_id": "openalex:W2113304871",
+      "text": "Fiber-mortality association was stronger in participants with kidney dysfunction (eGFR<60; HR 0.58, 95% CI 0.35 to 0.98) than without (HR 1.30, 95% CI 0.76 to 2.22; interaction P=0.04)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113304871:c5",
+      "paper_id": "openalex:W2113304871",
+      "text": "Fiber-mortality association was mainly explained by lower incidence of cancer-related deaths in individuals with kidney dysfunction (HR 0.25, 95% CI 0.10 to 0.65)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113304871:c6",
+      "paper_id": "openalex:W2113304871",
+      "text": "Multiplicative interactions were observed between dietary fiber intake and kidney dysfunction in the prediction of mortality",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2113304871:e1",
+      "claim_id": "openalex:W2113304871:c1",
+      "description": "Results: dietary fiber independently and directly associated with eGFR (adjusted difference, 2.6 ml/min per 1.73 m(2) per 10 g/d higher; 95% CI 0.3 to 4.9)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2113304871:e2",
+      "claim_id": "openalex:W2113304871:c2",
+      "description": "Results: odds of C-reactive protein >3 mg/L were lower (linear trend, P=0.002) with higher fiber quartiles",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2113304871:e3",
+      "claim_id": "openalex:W2113304871:c3",
+      "description": "Results: higher dietary fiber was associated with lower mortality in unadjusted analysis",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2113304871:e4",
+      "claim_id": "openalex:W2113304871:c4",
+      "description": "Results: associations stronger in kidney dysfunction (HR 0.58; 95% CI 0.35 to 0.98) than without (HR 1.30; 95% CI 0.76 to 2.22; P value for interaction P=0.04)",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2113304871:e5",
+      "claim_id": "openalex:W2113304871:c5",
+      "description": "Results: associations mainly explained by lower incidence of cancer-related deaths (0.25; 95% CI 0.10 to 0.65) in individuals with kidney dysfunction",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2113304871:e6",
+      "claim_id": "openalex:W2113304871:c6",
+      "description": "Results: multiplicative interactions observed between dietary fiber intake and kidney dysfunction in the prediction of mortality",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2113304871:m1",
+      "paper_id": "openalex:W2113304871",
+      "name": "Prospective cohort analysis of dietary fiber, cystatin C-based eGFR, inflammation, and mortality",
+      "description": "Dietary fiber from 7-day dietary records (residual method energy adjustment) analyzed against cystatin C eGFR, CRP, and prospectively registered deaths over median 10.0-year follow-up.",
+      "datasets": [
+        "Uppsala Longitudinal Study of Adult Men (1110 participants aged 70-71 years, examinations 1991-1995)"
+      ],
+      "conditions": [
+        "Community-dwelling elderly men in Sweden",
+        "Kidney dysfunction defined as eGFR<60 ml/min per 1.73 m2",
+        "Median follow-up 10.0 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.997141Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

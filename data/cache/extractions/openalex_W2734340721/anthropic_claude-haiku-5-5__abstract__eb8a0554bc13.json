@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W2734340721",
+  "claims": [
+    {
+      "id": "openalex:W2734340721:c1",
+      "paper_id": "openalex:W2734340721",
+      "text": "Ego depletion theory has failed to replicate.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2734340721:c2",
+      "paper_id": "openalex:W2734340721",
+      "text": "Glucose is not supported as a mediator of ego depletion.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2734340721:c3",
+      "paper_id": "openalex:W2734340721",
+      "text": "Ego depletion research places undue stress on single replication studies rather than replication with variation.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2734340721:c4",
+      "paper_id": "openalex:W2734340721",
+      "text": "Ego depletion research has failed to document generalizability.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2734340721:c5",
+      "paper_id": "openalex:W2734340721",
+      "text": "Ego depletion research places undue stress on physical rather than psychological moderators and mediators.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2734340721:c6",
+      "paper_id": "openalex:W2734340721",
+      "text": "The self-regulation field overemphasizes deduction as the core scientific method.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2734340721:e1",
+      "claim_id": "openalex:W2734340721:c1",
+      "description": "Abstract: 'This paper identifies problems with ego depletion theory including failures to replicate'.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2734340721:e2",
+      "claim_id": "openalex:W2734340721:c2",
+      "description": "Abstract: 'non-support for glucose as a mediator'.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2734340721:e3",
+      "claim_id": "openalex:W2734340721:c3",
+      "description": "Abstract: 'the stress on single replication studies rather than replication with variation'.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2734340721:e4",
+      "claim_id": "openalex:W2734340721:c4",
+      "description": "Abstract: 'the failure to document generalizability'.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2734340721:e5",
+      "claim_id": "openalex:W2734340721:c5",
+      "description": "Abstract: 'the stress on physical as opposed to psychological moderators and mediators'.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2734340721:e6",
+      "claim_id": "openalex:W2734340721:c6",
+      "description": "Abstract: 'the overemphasis on deduction as the core scientific method'.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W2734340721:l1",
+      "paper_id": "openalex:W2734340721",
+      "text": "Ego depletion theory has failures to replicate.",
+      "normalized_category": "replication-failure",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2734340721:l2",
+      "paper_id": "openalex:W2734340721",
+      "text": "Non-support for glucose as a mediator of ego depletion.",
+      "normalized_category": "mediator-non-support",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2734340721:l3",
+      "paper_id": "openalex:W2734340721",
+      "text": "Reliance on single replication studies rather than replication with variation.",
+      "normalized_category": "single-replication-reliance",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2734340721:l4",
+      "paper_id": "openalex:W2734340721",
+      "text": "Failure to document generalizability.",
+      "normalized_category": "generalizability-gap",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2734340721:l5",
+      "paper_id": "openalex:W2734340721",
+      "text": "Stress on physical as opposed to psychological moderators and mediators.",
+      "normalized_category": "moderator-focus-imbalance",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2734340721:l6",
+      "paper_id": "openalex:W2734340721",
+      "text": "Overemphasis on deduction as the core scientific method.",
+      "normalized_category": "deductive-overemphasis",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.720544Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

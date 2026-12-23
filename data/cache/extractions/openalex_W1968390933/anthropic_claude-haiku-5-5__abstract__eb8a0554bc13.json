@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W1968390933",
+  "claims": [
+    {
+      "id": "openalex:W1968390933:c1",
+      "paper_id": "openalex:W1968390933",
+      "text": "Chronic hepatitis C patients had increased risk for overall mortality compared with controls",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1968390933:c2",
+      "paper_id": "openalex:W1968390933",
+      "text": "Chronic hepatitis C patients had increased risk for liver-related mortality compared with controls",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1968390933:c3",
+      "paper_id": "openalex:W1968390933",
+      "text": "Chronic hepatitis C patients with excessive alcohol consumption had higher risks for overall mortality and liver-related mortality",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1968390933:c4",
+      "paper_id": "openalex:W1968390933",
+      "text": "The risk of overall mortality associated with chronic hepatitis C increased with moderate alcohol consumption of 1-19 g/day",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1968390933:c5",
+      "paper_id": "openalex:W1968390933",
+      "text": "The risk of overall mortality associated with chronic hepatitis C increased with heavy alcohol consumption of 30 g/day or more",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1968390933:e1",
+      "claim_id": "openalex:W1968390933:c1",
+      "description": "CH-C patients had increased risk for both overall mortality and liver-related mortality in NHANES III-mortality linked files (8985 participants, 218 with CH-C).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1968390933:e2",
+      "claim_id": "openalex:W1968390933:c2",
+      "description": "CH-C patients had increased risk for both overall mortality and liver-related mortality in NHANES III-mortality linked files (8985 participants, 218 with CH-C).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1968390933:e3",
+      "claim_id": "openalex:W1968390933:c3",
+      "description": "CH-C patients with excessive alcohol consumption had even higher risks for overall mortality and liver-related mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1968390933:e4",
+      "claim_id": "openalex:W1968390933:c4",
+      "description": "The risk of overall mortality associated with CH-C increased with moderate alcohol consumption of 1-19 g/day.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1968390933:e5",
+      "claim_id": "openalex:W1968390933:c5",
+      "description": "The risk of overall mortality associated with CH-C increased with heavy alcohol consumption of 30 g/day or more.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1968390933:m1",
+      "paper_id": "openalex:W1968390933",
+      "name": "Multivariate Cox proportional hazards model on NHANES III-mortality linked data",
+      "description": "Population-based cohort analysis using Cox proportional hazards to assess effects of chronic hepatitis C and alcohol consumption (g/day) on all-cause, cardiovascular, and liver mortality.",
+      "datasets": [
+        "Third National Health and Nutrition Examination Survey (NHANES III)-mortality linked files"
+      ],
+      "conditions": [
+        "8985 participants",
+        "218 with chronic hepatitis C",
+        "alcohol consumption estimated in grams/day"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.067188Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

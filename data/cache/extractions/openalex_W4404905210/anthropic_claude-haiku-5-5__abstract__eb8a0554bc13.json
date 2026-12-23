@@ -1,0 +1,148 @@
+{
+  "paper_id": "openalex:W4404905210",
+  "claims": [
+    {
+      "id": "openalex:W4404905210:c1",
+      "paper_id": "openalex:W4404905210",
+      "text": "Text message reminders targeting patients who delay refilling cardiovascular medications did not improve medication adherence based on pharmacy refill data at 12 months.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404905210:c2",
+      "paper_id": "openalex:W4404905210",
+      "text": "Text message reminders targeting patients who delay refilling cardiovascular medications did not reduce clinical events at 12 months.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404905210:c3",
+      "paper_id": "openalex:W4404905210",
+      "text": "At 12 months, the mean proportion of days covered was 62.0% for generic reminder, 62.3% for behavioral nudge, 63.0% for behavioral nudge plus chatbot, and 60.6% for usual care (P = .06).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404905210:c4",
+      "paper_id": "openalex:W4404905210",
+      "text": "In adjusted analysis, mean proportion of days covered was 2.2 percentage points higher for generic reminder than usual care (95% CI, 0.3-4.2; P = .02), not statistically significant after multiple comparisons correction.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404905210:c5",
+      "paper_id": "openalex:W4404905210",
+      "text": "In adjusted analysis, mean proportion of days covered was 2.0 percentage points higher for behavioral nudge than usual care (95% CI, 0.1-3.9; P = .04), not statistically significant after multiple comparisons correction.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404905210:c6",
+      "paper_id": "openalex:W4404905210",
+      "text": "In adjusted analysis, mean proportion of days covered was 2.3 percentage points higher for behavioral nudge plus chatbot than usual care (95% CI, 0.4-4.2; P = .02), not statistically significant after multiple comparisons correction.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404905210:c7",
+      "paper_id": "openalex:W4404905210",
+      "text": "There were no differences in clinical events between study groups.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404905210:c8",
+      "paper_id": "openalex:W4404905210",
+      "text": "Poor medication adherence may be due to multiple factors.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4404905210:e1",
+      "claim_id": "openalex:W4404905210:c1",
+      "description": "Conclusions: text message reminders targeting patients who delay refilling cardiovascular medications did not improve medication adherence based on pharmacy refill data or reduce clinical events at 12 months.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4404905210:e2",
+      "claim_id": "openalex:W4404905210:c2",
+      "description": "Conclusions: text message reminders did not reduce clinical events at 12 months.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4404905210:e3",
+      "claim_id": "openalex:W4404905210:c3",
+      "description": "Results: at 12 months, mean proportion of days covered was 62.0% generic reminder, 62.3% behavioral nudge, 63.0% behavioral nudge + chatbot, 60.6% usual care (P = .06).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4404905210:e4",
+      "claim_id": "openalex:W4404905210:c4",
+      "description": "Results: generic reminder 2.2 percentage points higher than usual care (95% CI, 0.3-4.2; P = .02), none significant after multiple comparisons correction.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4404905210:e5",
+      "claim_id": "openalex:W4404905210:c5",
+      "description": "Results: behavioral nudge 2.0 percentage points higher than usual care (95% CI, 0.1-3.9; P = .04), none significant after multiple comparisons correction.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4404905210:e6",
+      "claim_id": "openalex:W4404905210:c6",
+      "description": "Results: behavioral nudge + chatbot 2.3 percentage points higher than usual care (95% CI, 0.4-4.2; P = .02), none significant after multiple comparisons correction.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4404905210:e7",
+      "claim_id": "openalex:W4404905210:c7",
+      "description": "Results: there were no differences in clinical events between study groups.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4404905210:e8",
+      "claim_id": "openalex:W4404905210:c8",
+      "description": "Conclusions: poor medication adherence may be due to multiple factors; future interventions may need to address these factors.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4404905210:m1",
+      "paper_id": "openalex:W4404905210",
+      "name": "Patient-level randomized pragmatic trial of text message adherence interventions",
+      "description": "Patients nonadherent to cardiovascular medications were randomized to generic text reminders, behavioral nudge text reminders, behavioral nudge plus fixed-message chatbot, or usual care, with refill adherence measured from pharmacy data.",
+      "datasets": [
+        "pharmacy refill data",
+        "clinical event records (emergency department visits, hospitalizations, mortality)"
+      ],
+      "conditions": [
+        "adults aged 18 to under 90 with cardiovascular condition and prescribed medication",
+        "opted in and had a 7-day refill gap",
+        "randomized across 3 US health care systems, October 2019 to April 2022, follow-up to April 2023",
+        "primary outcome proportion of days covered at 12 months"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4404905210:f1",
+      "paper_id": "openalex:W4404905210",
+      "text": "Future interventions may need to be designed to address the multiple factors influencing adherence.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:26.252570Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

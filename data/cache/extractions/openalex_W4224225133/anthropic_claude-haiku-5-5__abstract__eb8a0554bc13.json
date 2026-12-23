@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W4224225133",
+  "claims": [
+    {
+      "id": "openalex:W4224225133:c1",
+      "paper_id": "openalex:W4224225133",
+      "text": "Sustained mild alcohol drinking is associated with decreased risk of ischemic stroke (adjusted HR 0.88, 95% CI 0.86-0.90) compared with sustained nondrinking.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224225133:c2",
+      "paper_id": "openalex:W4224225133",
+      "text": "Sustained heavy alcohol drinking is associated with increased risk of ischemic stroke (adjusted HR 1.06, 95% CI 1.02-1.10).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224225133:c3",
+      "paper_id": "openalex:W4224225133",
+      "text": "Increasing alcohol consumption from mild to moderate is associated with increased risk of ischemic stroke (adjusted HR 1.11, 95% CI 1.06-1.17) compared with sustained mild drinkers.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224225133:c4",
+      "paper_id": "openalex:W4224225133",
+      "text": "Increasing alcohol consumption from mild to heavy is associated with increased risk of ischemic stroke (adjusted HR 1.28, 95% CI 1.19-1.38) compared with sustained mild drinkers.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224225133:c5",
+      "paper_id": "openalex:W4224225133",
+      "text": "Reduction of alcohol consumption from heavy to mild level is associated with a 17% decreased risk of ischemic stroke through three examinations.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224225133:c6",
+      "paper_id": "openalex:W4224225133",
+      "text": "Light-to-moderate alcohol consumption is associated with a decreased risk of ischemic stroke, although it might not be causal and could be impacted by sick people abstaining from drinking.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4224225133:e1",
+      "claim_id": "openalex:W4224225133:c1",
+      "description": "Sustained mild drinking associated with decreased risk of ischemic stroke (adjusted hazard ratio, 0.88 [95% CI, 0.86-0.90]) compared with sustained nondrinking.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4224225133:e2",
+      "claim_id": "openalex:W4224225133:c2",
+      "description": "Sustained heavy drinking associated with increased risk of ischemic stroke (adjusted hazard ratio, 1.06 [95% CI, 1.02-1.10]).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4224225133:e3",
+      "claim_id": "openalex:W4224225133:c3",
+      "description": "Increasing alcohol consumption from mild to moderate (adjusted hazard ratio, 1.11 [95% CI, 1.06-1.17]) compared with sustained mild drinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4224225133:e4",
+      "claim_id": "openalex:W4224225133:c4",
+      "description": "Increasing alcohol consumption from mild to heavy (adjusted hazard ratio, 1.28 [95% CI, 1.19-1.38]) compared with sustained mild drinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4224225133:e5",
+      "claim_id": "openalex:W4224225133:c5",
+      "description": "Reduction of alcohol consumption from heavy to mild level was associated with 17% decreased risk of ischemic stroke through 3 examinations.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4224225133:e6",
+      "claim_id": "openalex:W4224225133:c6",
+      "description": "Conclusions state light-to-moderate alcohol consumption is associated with decreased ischemic stroke risk, possibly non-causal and confounded by sick people abstaining.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4224225133:m1",
+      "paper_id": "openalex:W4224225133",
+      "name": "Population-based retrospective cohort with Cox proportional hazards model",
+      "description": "Retrospective cohort using Korean National Health Insurance Service data, classifying alcohol consumption change by category shift across national health examinations and analyzing ischemic stroke risk with Cox regression.",
+      "datasets": [
+        "National Health Insurance Service database (Korea)"
+      ],
+      "conditions": [
+        "Participants aged ≥40 years who underwent two subsequent national health examinations in 2009 and 2011",
+        "Alcohol intake categorized as non-, mild, moderate, and heavy drinking",
+        "Adjustment for age, sex, smoking, exercise, socioeconomic status, comorbidities, Charlson Comorbidity Index, systolic blood pressure, and laboratory results",
+        "Subgroup analysis among those with a third examination"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4224225133:l1",
+      "paper_id": "openalex:W4224225133",
+      "text": "The association may not be causal, and could be impacted by sick people abstaining from drinking (reverse causation/sick-quitter bias).",
+      "normalized_category": "confounding-sick-quitter-bias",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.287051Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

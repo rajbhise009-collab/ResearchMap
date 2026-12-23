@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W4405280218",
+  "claims": [
+    {
+      "id": "openalex:W4405280218:c1",
+      "paper_id": "openalex:W4405280218",
+      "text": "The effects of social media on psychosocial functioning had low rank-order stability (r = .05-.25).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4405280218:c2",
+      "paper_id": "openalex:W4405280218",
+      "text": "The effects of social media use varied between individuals.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4405280218:c3",
+      "paper_id": "openalex:W4405280218",
+      "text": "The effects of social media use changed substantially within individuals over time.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4405280218:e1",
+      "claim_id": "openalex:W4405280218:c1",
+      "description": "Abstract: across two separate 3-week ESM studies conducted 6 months apart in 2019 and 2020, the effects of social media on psychosocial functioning had low rank-order stability (r = .05-.25).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4405280218:e2",
+      "claim_id": "openalex:W4405280218:c2",
+      "description": "Abstract: the effects of social media use varied not only between individuals but also changed substantially within individuals over time.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4405280218:e3",
+      "claim_id": "openalex:W4405280218:c3",
+      "description": "Abstract: the effects of social media use varied not only between individuals but also changed substantially within individuals over time.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4405280218:m1",
+      "paper_id": "openalex:W4405280218",
+      "name": "Two-wave experience sampling methodology (ESM) study",
+      "description": "Two separate 3-week ESM studies conducted 6 months apart (2019 and 2020) in which adolescents completed 126 momentary questionnaires on social media use, affective well-being, self-esteem, and friendship closeness.",
+      "datasets": [
+        "ESM data from 297 adolescents (Mage = 14.1 years, 97% Dutch) in each of two ESM studies"
+      ],
+      "conditions": [
+        "Two 3-week ESM studies conducted 6 months apart in 2019 and 2020",
+        "126 momentary questionnaires per study",
+        "Measures: social media use, affective well-being, self-esteem, friendship closeness"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.260321Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

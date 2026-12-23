@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W7128717831",
+  "claims": [
+    {
+      "id": "openalex:W7128717831:c1",
+      "paper_id": "openalex:W7128717831",
+      "text": "Individual growth mindset is positively associated with students' academic resilience.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7128717831:c2",
+      "paper_id": "openalex:W7128717831",
+      "text": "Peer growth mindset is positively associated with students' academic resilience.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7128717831:c3",
+      "paper_id": "openalex:W7128717831",
+      "text": "There is a positive interaction effect between individual and peer growth mindsets on academic resilience, such that students with a growth mindset surrounded by peers with a growth mindset show the highest levels of academic resilience.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7128717831:e1",
+      "claim_id": "openalex:W7128717831:c1",
+      "description": "Multilevel logit regression on 606,191 secondary school students from 79 countries indicated that individual growth mindset was positively associated with academic resilience.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7128717831:e2",
+      "claim_id": "openalex:W7128717831:c2",
+      "description": "Multilevel logit regression on 606,191 secondary school students from 79 countries indicated that peer growth mindset was positively associated with academic resilience.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7128717831:e3",
+      "claim_id": "openalex:W7128717831:c3",
+      "description": "The study reported a positive interaction effect; students with a growth mindset surrounded by peers with a growth mindset enjoyed the highest levels of academic resilience.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7128717831:m1",
+      "paper_id": "openalex:W7128717831",
+      "name": "Multilevel logit regression",
+      "description": "Multilevel logit regression analyses of cross-national secondary school student data to examine individual and peer growth mindsets as correlates of academic resilience.",
+      "datasets": [
+        "Cross-national secondary school student sample (606,191 students, 79 countries)"
+      ],
+      "conditions": [
+        "Socioeconomically adverse contexts",
+        "Individual and peer growth mindset measures"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.796364Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,101 @@
+{
+  "paper_id": "openalex:W4402466996",
+  "claims": [
+    {
+      "id": "openalex:W4402466996:c1",
+      "paper_id": "openalex:W4402466996",
+      "text": "AI systems can inadvertently encode and amplify biases present in educational data, leading to unfair or discriminatory outcomes.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402466996:c2",
+      "paper_id": "openalex:W4402466996",
+      "text": "This survey provides a systematic review of algorithmic fairness within educational AI.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402466996:c3",
+      "paper_id": "openalex:W4402466996",
+      "text": "The survey integrates bias sources, fairness definitions, mitigation strategies, evaluation resources, and ethical considerations into a harmonized, education-centered framework.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402466996:c4",
+      "paper_id": "openalex:W4402466996",
+      "text": "The survey examines practical challenges such as censored or partially observed learning outcomes.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402466996:c5",
+      "paper_id": "openalex:W4402466996",
+      "text": "Quantifying and managing the trade-off between fairness and predictive utility is persistently difficult.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4402466996:e1",
+      "claim_id": "openalex:W4402466996:c2",
+      "description": "Abstract: 'this survey provides a comprehensive systematic review of algorithmic fairness within educational AI, explicitly bridging the gap between technical fairness research and educational applications.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4402466996:e2",
+      "claim_id": "openalex:W4402466996:c4",
+      "description": "Abstract: 'we explicitly examine practical challenges such as censored or partially observed learning outcomes and the persistent difficulty in quantifying and managing the trade-off between fairness and predictive utility.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4402466996:e3",
+      "claim_id": "openalex:W4402466996:c5",
+      "description": "Abstract: 'the persistent difficulty in quantifying and managing the trade-off between fairness and predictive utility.'",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4402466996:m1",
+      "paper_id": "openalex:W4402466996",
+      "name": "Systematic literature review",
+      "description": "A comprehensive systematic review of algorithmic fairness research within educational AI, organizing bias sources, fairness definitions, mitigation strategies, evaluation resources, and ethics into one framework.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4402466996:l1",
+      "paper_id": "openalex:W4402466996",
+      "text": "Existing surveys either focus on algorithmic fairness without an educational setting or emphasize educational methods while overlooking fairness.",
+      "normalized_category": "prior-survey-scope-gap",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W4402466996:l2",
+      "paper_id": "openalex:W4402466996",
+      "text": "Research on fairness in educational AI remains fragmented due to differing assumptions, methodologies, and application contexts.",
+      "normalized_category": "fragmented-literature",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4402466996:f1",
+      "paper_id": "openalex:W4402466996",
+      "text": "Outline an emerging pathway toward fair AI-driven education.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:09.675741Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

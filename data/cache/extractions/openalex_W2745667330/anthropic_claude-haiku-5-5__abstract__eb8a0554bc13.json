@@ -1,0 +1,109 @@
+{
+  "paper_id": "openalex:W2745667330",
+  "claims": [
+    {
+      "id": "openalex:W2745667330:c1",
+      "paper_id": "openalex:W2745667330",
+      "text": "Extent of telecommuting is not directly related to work-related well-being.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2745667330:c2",
+      "paper_id": "openalex:W2745667330",
+      "text": "Social support from colleagues is directly related to work-related well-being.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2745667330:c3",
+      "paper_id": "openalex:W2745667330",
+      "text": "Participation in decision-making is directly related to work-related well-being.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2745667330:c4",
+      "paper_id": "openalex:W2745667330",
+      "text": "Task autonomy is directly related to work-related well-being.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2745667330:c5",
+      "paper_id": "openalex:W2745667330",
+      "text": "Work-to-family conflict is directly related to work-related well-being.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2745667330:c6",
+      "paper_id": "openalex:W2745667330",
+      "text": "Extent of telecommuting is indirectly related to work-related well-being via social support.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2745667330:e1",
+      "claim_id": "openalex:W2745667330:c1",
+      "description": "Results: social support, decision-making participation, task autonomy, and work-to-family conflict, but not extent of telecommuting, were directly related to work-related well-being.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2745667330:e2",
+      "claim_id": "openalex:W2745667330:c2",
+      "description": "Results: social support from colleagues was directly related to work-related well-being in mediation path analyses of 878 employees.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2745667330:e3",
+      "claim_id": "openalex:W2745667330:c3",
+      "description": "Results: participation in decision-making was directly related to work-related well-being.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2745667330:e4",
+      "claim_id": "openalex:W2745667330:c4",
+      "description": "Results: task autonomy was directly related to work-related well-being.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2745667330:e5",
+      "claim_id": "openalex:W2745667330:c5",
+      "description": "Results: work-to-family conflict was directly related to work-related well-being.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2745667330:e6",
+      "claim_id": "openalex:W2745667330:c6",
+      "description": "Results: extent of telecommuting was indirectly related to well-being via social support.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2745667330:m1",
+      "paper_id": "openalex:W2745667330",
+      "name": "Survey with mediation path analysis",
+      "description": "A survey of psychosocial risk factors and well-being among 878 employees of an international telecommunication company, analyzed with mediation path analyses.",
+      "datasets": [
+        "Survey of 878 employees at an international telecommunication company"
+      ],
+      "conditions": [
+        "Employees with a long history of telecommuting"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.364355Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

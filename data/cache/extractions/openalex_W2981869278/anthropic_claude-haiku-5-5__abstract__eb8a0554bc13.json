@@ -1,0 +1,135 @@
+{
+  "paper_id": "openalex:W2981869278",
+  "claims": [
+    {
+      "id": "openalex:W2981869278:c1",
+      "paper_id": "openalex:W2981869278",
+      "text": "A widely used commercial health-care prediction algorithm exhibits significant racial bias.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2981869278:c2",
+      "paper_id": "openalex:W2981869278",
+      "text": "At a given risk score, Black patients are considerably sicker than White patients, as evidenced by signs of uncontrolled illnesses.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2981869278:c3",
+      "paper_id": "openalex:W2981869278",
+      "text": "Remedying the disparity would increase the percentage of Black patients receiving additional help from 17.7% to 46.5%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2981869278:c4",
+      "paper_id": "openalex:W2981869278",
+      "text": "The bias arises because the algorithm predicts health care costs rather than illness.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2981869278:c5",
+      "paper_id": "openalex:W2981869278",
+      "text": "Unequal access to care means less money is spent caring for Black patients than for White patients, so cost-based labels underrepresent Black patients' health needs.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2981869278:c6",
+      "paper_id": "openalex:W2981869278",
+      "text": "Health care cost appears to be an effective proxy for health by some measures of predictive accuracy.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2981869278:c7",
+      "paper_id": "openalex:W2981869278",
+      "text": "Large racial biases arise despite health care cost appearing to be an effective proxy for health by some measures of predictive accuracy.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2981869278:c8",
+      "paper_id": "openalex:W2981869278",
+      "text": "The choice of convenient, seemingly effective proxies for ground truth can be an important source of algorithmic bias in many contexts.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2981869278:e1",
+      "claim_id": "openalex:W2981869278:c1",
+      "description": "Abstract: 'We show that a widely used algorithm, typical of this industry-wide approach and affecting millions of patients, exhibits significant racial bias.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2981869278:e2",
+      "claim_id": "openalex:W2981869278:c2",
+      "description": "Abstract: 'At a given risk score, Black patients are considerably sicker than White patients, as evidenced by signs of uncontrolled illnesses.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2981869278:e3",
+      "claim_id": "openalex:W2981869278:c3",
+      "description": "Abstract: 'Remedying this disparity would increase the percentage of Black patients receiving additional help from 17.7 to 46.5%.'",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2981869278:e4",
+      "claim_id": "openalex:W2981869278:c4",
+      "description": "Abstract: 'The bias arises because the algorithm predicts health care costs rather than illness.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2981869278:e5",
+      "claim_id": "openalex:W2981869278:c5",
+      "description": "Abstract: 'Unequal access to care means that we spend less money caring for Black patients than for White patients.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2981869278:e6",
+      "claim_id": "openalex:W2981869278:c6",
+      "description": "Abstract: 'despite health care cost appearing to be an effective proxy for health by some measures of predictive accuracy'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2981869278:e7",
+      "claim_id": "openalex:W2981869278:c7",
+      "description": "Abstract: 'Thus, despite health care cost appearing to be an effective proxy for health by some measures of predictive accuracy, large racial biases arise.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2981869278:e8",
+      "claim_id": "openalex:W2981869278:c8",
+      "description": "Abstract: 'We suggest that the choice of convenient, seemingly effective proxies for ground truth can be an important source of algorithmic bias in many contexts.'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2981869278:m1",
+      "paper_id": "openalex:W2981869278",
+      "name": "Racial bias audit of a commercial health-risk prediction algorithm",
+      "description": "Examines whether a widely used commercial algorithm that predicts health care costs to identify patients with complex needs shows racial bias at given risk scores, using signs of uncontrolled illness as the health measure.",
+      "datasets": [],
+      "conditions": [
+        "Commercial risk-score prediction algorithm used by health systems to manage population health"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.073533Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

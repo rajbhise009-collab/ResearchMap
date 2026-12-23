@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W7171724802",
+  "claims": [
+    {
+      "id": "openalex:W7171724802:c1",
+      "paper_id": "openalex:W7171724802",
+      "text": "In the validation experiment, for the 25% of individuals most responsive to loss framing, conversion is estimated to rise by 9.4 percentage points relative to gain framing.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7171724802:c2",
+      "paper_id": "openalex:W7171724802",
+      "text": "In the validation experiment, for the 25% of individuals most responsive to gain framing, conversion is expected to fall by 8.4 percentage points under loss framing.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7171724802:c3",
+      "paper_id": "openalex:W7171724802",
+      "text": "Loss framing raises contributions for 64% of contributors, by €737 on average.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7171724802:c4",
+      "paper_id": "openalex:W7171724802",
+      "text": "Loss framing backfires for the remaining contributors, reducing contributions by €615 on average.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7171724802:c5",
+      "paper_id": "openalex:W7171724802",
+      "text": "A personalized targeting policy based on causal machine learning is expected to increase participation by 51%, from 4.53% to 6.86%, relative to uniform loss framing.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7171724802:c6",
+      "paper_id": "openalex:W7171724802",
+      "text": "A personalized targeting policy based on causal machine learning is expected to increase average savings by 18%, from €2,062 to €2,442 per converted customer, relative to uniform loss framing.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7171724802:c7",
+      "paper_id": "openalex:W7171724802",
+      "text": "Causal machine learning can estimate heterogeneous treatment effects of loss versus gain framing across socioeconomic characteristics.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7171724802:e1",
+      "claim_id": "openalex:W7171724802:c1",
+      "description": "Validation experiment (second, independent randomized experiment) reports conversion rising by 9.4 percentage points relative to gain framing for the 25% most responsive to loss framing.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7171724802:e2",
+      "claim_id": "openalex:W7171724802:c2",
+      "description": "Validation experiment reports conversion expected to fall by 8.4 points for the 25% most responsive to gain framing.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7171724802:e3",
+      "claim_id": "openalex:W7171724802:c3",
+      "description": "Abstract states loss framing raises contributions for 64% of contributors, by €737 on average.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7171724802:e4",
+      "claim_id": "openalex:W7171724802:c4",
+      "description": "Abstract states loss framing backfires for the rest, by €615 on average.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7171724802:e5",
+      "claim_id": "openalex:W7171724802:c5",
+      "description": "Abstract reports expected participation increase of 51% (4.53% to 6.86%) under a personalized targeting policy relative to uniform loss framing.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7171724802:e6",
+      "claim_id": "openalex:W7171724802:c6",
+      "description": "Abstract reports expected average savings increase of 18% (€2,062 to €2,442 per converted customer) under a personalized targeting policy relative to uniform loss framing.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7171724802:e7",
+      "claim_id": "openalex:W7171724802:c7",
+      "description": "Abstract describes using causal machine learning to estimate heterogeneous treatment effects, validated in a second independent experiment.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7171724802:m1",
+      "paper_id": "openalex:W7171724802",
+      "name": "Causal machine learning for heterogeneous treatment effects",
+      "description": "Causal machine learning is used to estimate heterogeneous effects of loss versus gain framing on retirement savings participation and amounts, then validated in an independent experiment.",
+      "datasets": [
+        "Large-scale randomized field experiment with a European retirement savings company",
+        "Second independent validation experiment"
+      ],
+      "conditions": [
+        "Loss-framed reminders",
+        "Gain-framed reminders"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.554891Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

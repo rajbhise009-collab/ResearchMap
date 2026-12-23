@@ -1,0 +1,114 @@
+{
+  "paper_id": "openalex:W3110942603",
+  "claims": [
+    {
+      "id": "openalex:W3110942603:c1",
+      "paper_id": "openalex:W3110942603",
+      "text": "Significant direct dose-response associations exist between the dietary share of ultra-processed foods and indicators of obesity in Australian adults after adjustment (P-trend ≤ 0.001)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3110942603:c2",
+      "paper_id": "openalex:W3110942603",
+      "text": "Adults in the highest quintile of ultra-processed food consumption had significantly higher BMI (0.97 kg/m2; 95% CI 0.42, 1.51) than those in the lowest quintile",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3110942603:c3",
+      "paper_id": "openalex:W3110942603",
+      "text": "Adults in the highest quintile of ultra-processed food consumption had significantly higher waist circumference (1.92 cm; 95% CI 0.57, 3.27) than those in the lowest quintile",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3110942603:c4",
+      "paper_id": "openalex:W3110942603",
+      "text": "Adults in the highest quintile of ultra-processed food consumption had higher odds of obesity (OR = 1.61; 95% CI 1.27, 2.04) compared with the lowest quintile",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3110942603:c5",
+      "paper_id": "openalex:W3110942603",
+      "text": "Adults in the highest quintile of ultra-processed food consumption had higher odds of abdominal obesity (OR = 1.38; 95% CI 1.10, 1.72) compared with the lowest quintile",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3110942603:c6",
+      "paper_id": "openalex:W3110942603",
+      "text": "The trend towards positive associations between ultra-processed food consumption and obesity indicators remained across all age groups, sexes and physical activity levels",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3110942603:e1",
+      "claim_id": "openalex:W3110942603:c1",
+      "description": "Significant (P-trend ≤ 0.001) direct dose-response associations between the dietary share of ultra-processed foods and indicators of obesity were found after adjustment.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3110942603:e2",
+      "claim_id": "openalex:W3110942603:c2",
+      "description": "In the multivariable regression analysis, those in the highest quintile had significantly higher BMI (0.97 kg/m2; 95% CI 0.42, 1.51) compared with the lowest quintile.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3110942603:e3",
+      "claim_id": "openalex:W3110942603:c3",
+      "description": "In the multivariable regression analysis, those in the highest quintile had significantly higher WC (1.92 cm; 95% CI 0.57, 3.27) compared with the lowest quintile.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3110942603:e4",
+      "claim_id": "openalex:W3110942603:c4",
+      "description": "Those in the highest quintile had higher odds of having obesity (OR = 1.61; 95% CI 1.27, 2.04) compared with the lowest quintile.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3110942603:e5",
+      "claim_id": "openalex:W3110942603:c5",
+      "description": "Those in the highest quintile had higher odds of abdominal obesity (OR = 1.38; 95% CI 1.10, 1.72) compared with the lowest quintile.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3110942603:e6",
+      "claim_id": "openalex:W3110942603:c6",
+      "description": "Subgroup analyses showed that the trend towards positive associations for all obesity indicators remained in all age groups, sex and physical activity level.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3110942603:m1",
+      "paper_id": "openalex:W3110942603",
+      "name": "Cross-sectional analysis of NNPAS 2011-2012 data with NOVA-based ultra-processed food classification and regression models",
+      "description": "Cross-sectional analysis of anthropometric and 24-h recall dietary data from 7411 Australians aged 20 years or older, classifying foods with the NOVA system and regressing obesity indicators on quintiles of ultra-processed food share, adjusting for socio-demographics, physical activity and smoking.",
+      "datasets": [
+        "National Nutrition and Physical Activity Survey 2011-2012"
+      ],
+      "conditions": [
+        "Australian adults aged 20 years or older",
+        "n=7411",
+        "24-h dietary recall",
+        "NOVA classification of ultra-processed foods",
+        "Quintiles of dietary share of ultra-processed foods",
+        "Adjusted for socio-demographics, physical activity and smoking"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.858021Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

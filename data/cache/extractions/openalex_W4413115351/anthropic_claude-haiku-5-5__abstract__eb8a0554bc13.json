@@ -1,0 +1,158 @@
+{
+  "paper_id": "openalex:W4413115351",
+  "claims": [
+    {
+      "id": "openalex:W4413115351:c1",
+      "paper_id": "openalex:W4413115351",
+      "text": "Higher baseline CRP levels are significantly associated with increased risk of all-cause mortality after adjusting for traditional risk factors.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413115351:c2",
+      "paper_id": "openalex:W4413115351",
+      "text": "Higher baseline CRP levels are significantly associated with increased risk of cardiovascular mortality after adjusting for traditional risk factors.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413115351:c3",
+      "paper_id": "openalex:W4413115351",
+      "text": "Higher baseline CRP levels are significantly associated with increased risk of cancer mortality after adjusting for traditional risk factors.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413115351:c4",
+      "paper_id": "openalex:W4413115351",
+      "text": "Non-linear associations are observed between CRP levels and all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413115351:c5",
+      "paper_id": "openalex:W4413115351",
+      "text": "Non-linear associations are observed between CRP levels and cancer mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413115351:c6",
+      "paper_id": "openalex:W4413115351",
+      "text": "Adding CRP level significantly improves reclassification beyond conventional risk factor models for all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413115351:c7",
+      "paper_id": "openalex:W4413115351",
+      "text": "Adding CRP level significantly improves discrimination beyond conventional risk factor models for all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413115351:c8",
+      "paper_id": "openalex:W4413115351",
+      "text": "Adding CRP level significantly improves reclassification beyond conventional risk factor models for cancer mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413115351:c9",
+      "paper_id": "openalex:W4413115351",
+      "text": "Adding CRP level significantly improves discrimination beyond conventional risk factor models for cancer mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413115351:c10",
+      "paper_id": "openalex:W4413115351",
+      "text": "Elevated CRP is an independent risk factor for all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413115351:c11",
+      "paper_id": "openalex:W4413115351",
+      "text": "Elevated CRP is an independent risk factor for cardiovascular mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413115351:c12",
+      "paper_id": "openalex:W4413115351",
+      "text": "Elevated CRP is an independent risk factor for cancer mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4413115351:e1",
+      "claim_id": "openalex:W4413115351:c1",
+      "description": "After adjusting for traditional risk factors, higher baseline CRP levels were significantly associated with increased risk of all-cause mortality (Cox proportional hazards, 920 deaths over median 10.52 years).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4413115351:e2",
+      "claim_id": "openalex:W4413115351:c2",
+      "description": "After adjusting for traditional risk factors, higher baseline CRP levels were significantly associated with increased risk of cardiovascular mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4413115351:e3",
+      "claim_id": "openalex:W4413115351:c3",
+      "description": "After adjusting for traditional risk factors, higher baseline CRP levels were significantly associated with increased risk of cancer mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4413115351:e4",
+      "claim_id": "openalex:W4413115351:c4",
+      "description": "Non-linear associations were observed between CRP levels and all-cause and cancer mortality using restricted cubic splines.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4413115351:e5",
+      "claim_id": "openalex:W4413115351:c6",
+      "description": "The addition of CRP level significantly improved the reclassification and discrimination ability beyond conventional risk factor models for all-cause mortality (NRI and IDI).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4413115351:e6",
+      "claim_id": "openalex:W4413115351:c8",
+      "description": "The addition of CRP level significantly improved the reclassification and discrimination ability beyond conventional risk factor models for cancer mortality (NRI and IDI).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4413115351:m1",
+      "paper_id": "openalex:W4413115351",
+      "name": "Community-based prospective cohort with Cox proportional hazards and competing risk analysis",
+      "description": "Prospective cohort of 9360 Shanghai residents followed to death or 30 September 2023 via vital registry, using Cox models, competing risk analyses, restricted cubic splines, and C-index, IDI and NRI.",
+      "datasets": [
+        "Pudong New Area community cohort (9360 residents, 34 communities, enrolled 2013)",
+        "Vital Registry of Pudong New Area, Shanghai"
+      ],
+      "conditions": [
+        "Adjusted for age, sex, area, marriage status, education, current smoking, alcohol consumption, physical activity, BMI, systolic and diastolic blood pressure, type 2 diabetes, dyslipidaemia and chronic kidney disease"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.682433Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

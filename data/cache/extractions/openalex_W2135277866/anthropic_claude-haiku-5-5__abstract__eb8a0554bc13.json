@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2135277866",
+  "claims": [
+    {
+      "id": "openalex:W2135277866:c1",
+      "paper_id": "openalex:W2135277866",
+      "text": "High ethnically identified Asian Americans performed better when an ethnicity-ethnic stereotype cue was present.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2135277866:c2",
+      "paper_id": "openalex:W2135277866",
+      "text": "High ethnically identified Latinos performed worse when an ethnicity-ethnic stereotype cue was present.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2135277866:c3",
+      "paper_id": "openalex:W2135277866",
+      "text": "The performance of low ethnically identified Asian Americans and Latinos was not affected by the stereotype cue.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2135277866:c4",
+      "paper_id": "openalex:W2135277866",
+      "text": "Stereotype boost and stereotype threat effects occur similarly for members of positively and negatively stereotyped groups.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2135277866:e1",
+      "claim_id": "openalex:W2135277866:c1",
+      "description": "Results showed that high ethnically identified Asian Americans performed better when an ethnicity-ethnic stereotype cue was present.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2135277866:e2",
+      "claim_id": "openalex:W2135277866:c2",
+      "description": "Results showed that high ethnically identified Latinos performed worse when an ethnicity-ethnic stereotype cue was present.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2135277866:e3",
+      "claim_id": "openalex:W2135277866:c3",
+      "description": "The performance of low ethnically identified Asian Americans and Latinos was not affected by this cue.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2135277866:e4",
+      "claim_id": "openalex:W2135277866:c4",
+      "description": "This effect occurs similarly for members of positively and negatively stereotyped groups (i.e., stereotype boost and stereotype threat, respectively).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2135277866:m1",
+      "paper_id": "openalex:W2135277866",
+      "name": "Ethnic identification moderation of stereotype effects on math performance",
+      "description": "Examines ethnic group identification as a moderator of stereotype boost (Asian Americans) and stereotype threat (Latinos) on math performance under an ethnicity-ethnic stereotype cue.",
+      "datasets": [],
+      "conditions": [
+        "ethnicity-ethnic stereotype cue present",
+        "ethnicity-ethnic stereotype cue absent",
+        "high vs. low ethnic identification"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.536554Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W7222992568",
+  "claims": [
+    {
+      "id": "openalex:W7222992568:c1",
+      "paper_id": "openalex:W7222992568",
+      "text": "Swap nudges significantly improved basket healthiness.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7222992568:c2",
+      "paper_id": "openalex:W7222992568",
+      "text": "Swap nudges significantly reduced carbon footprint.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7222992568:c3",
+      "paper_id": "openalex:W7222992568",
+      "text": "User approval correlated positively with behavioral change.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7222992568:c4",
+      "paper_id": "openalex:W7222992568",
+      "text": "Increases in cognitive load over time correlated positively with behavioral change.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7222992568:c5",
+      "paper_id": "openalex:W7222992568",
+      "text": "Approval and cognitive load may be drivers, rather than barriers, of nudge-induced behavior change.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7222992568:e1",
+      "claim_id": "openalex:W7222992568:c1",
+      "description": "Large-scale multi-session online experiment (N = 1,201; three visits each) in a simulated online grocery platform; swap nudges significantly improved basket healthiness.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7222992568:e2",
+      "claim_id": "openalex:W7222992568:c2",
+      "description": "Same experiment; swap nudges significantly reduced carbon footprint.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7222992568:e3",
+      "claim_id": "openalex:W7222992568:c3",
+      "description": "Abstract reports user approval correlated positively with behavioral change.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7222992568:e4",
+      "claim_id": "openalex:W7222992568:c4",
+      "description": "Abstract reports increases in cognitive load over time correlated positively with behavioral change.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7222992568:e5",
+      "claim_id": "openalex:W7222992568:c5",
+      "description": "Abstract states the correlations suggest a possible interpretation of approval and cognitive load as drivers rather than barriers.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7222992568:m1",
+      "paper_id": "openalex:W7222992568",
+      "name": "Multi-session online experiment with product swap nudges",
+      "description": "Participants completed simulated grocery shopping tasks across three visits; pop-up category-alternative recommendations were shown when poorly rated products were selected, with healthiness, CO2, both, or no labels.",
+      "datasets": [],
+      "conditions": [
+        "Control group with no labels",
+        "Healthiness label condition",
+        "CO2 label condition",
+        "Combined healthiness and CO2 label condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.558351Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

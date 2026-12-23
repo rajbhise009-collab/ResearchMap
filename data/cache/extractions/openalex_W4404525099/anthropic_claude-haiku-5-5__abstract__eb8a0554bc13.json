@@ -1,0 +1,134 @@
+{
+  "paper_id": "openalex:W4404525099",
+  "claims": [
+    {
+      "id": "openalex:W4404525099:c1",
+      "paper_id": "openalex:W4404525099",
+      "text": "Nudging the recommendation algorithm by playing videos from verified and ideologically balanced news channels in the background significantly and sustainably increases recommendations to news.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404525099:c2",
+      "paper_id": "openalex:W4404525099",
+      "text": "Nudging the recommendation algorithm by playing videos from verified and ideologically balanced news channels in the background significantly and sustainably increases consumption of news.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404525099:c3",
+      "paper_id": "openalex:W4404525099",
+      "text": "Nudging the algorithm minimizes ideological biases in recommendations and consumption, particularly among conservative users.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404525099:c4",
+      "paper_id": "openalex:W4404525099",
+      "text": "Recommendations have stronger effects on users' exposure than users' exposure has on subsequent recommendations.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404525099:c5",
+      "paper_id": "openalex:W4404525099",
+      "text": "Nudging the users (rather than the algorithm) has no observable effects on news consumption.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404525099:c6",
+      "paper_id": "openalex:W4404525099",
+      "text": "Increased news consumption has no effects on political participation, belief accuracy, perceived and affective polarization, or support for democratic norms.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4404525099:c7",
+      "paper_id": "openalex:W4404525099",
+      "text": "The intervention does not adversely affect user engagement on YouTube.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4404525099:e1",
+      "claim_id": "openalex:W4404525099:c1",
+      "description": "Sock-puppet experiment (n = 8,600 sock puppets) alongside a month-long randomized experiment with 2,142 frequent YouTube users.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4404525099:e2",
+      "claim_id": "openalex:W4404525099:c2",
+      "description": "Month-long randomized experiment with 2,142 frequent YouTube users measuring news consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4404525099:e3",
+      "claim_id": "openalex:W4404525099:c3",
+      "description": "Reported that nudging minimizes ideological biases in recommendations and consumption, particularly among conservative users.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4404525099:e4",
+      "claim_id": "openalex:W4404525099:c4",
+      "description": "Reported that recommendations have stronger effects on users' exposure than the reverse.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4404525099:e5",
+      "claim_id": "openalex:W4404525099:c5",
+      "description": "Nudging the users has no observable effects on news consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4404525099:e6",
+      "claim_id": "openalex:W4404525099:c6",
+      "description": "Increased news consumption has no effects on a range of survey outcomes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4404525099:e7",
+      "claim_id": "openalex:W4404525099:c7",
+      "description": "The intervention does not adversely affect user engagement on YouTube.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4404525099:m1",
+      "paper_id": "openalex:W4404525099",
+      "name": "Computational nudging via background playback of verified balanced news channels",
+      "description": "Sock-puppet experiment and month-long randomized experiment testing whether balanced news input to the YouTube recommender increases and diversifies news recommendations and consumption.",
+      "datasets": [
+        "YouTube sock-puppet accounts (n = 8,600)",
+        "YouTube frequent users (n = 2,142)"
+      ],
+      "conditions": [
+        "algorithm nudge: background playback of verified ideologically balanced news channels",
+        "user nudge condition",
+        "survey outcomes measured"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4404525099:l1",
+      "paper_id": "openalex:W4404525099",
+      "text": "Increased news consumption had no effects on survey outcomes, which the authors attribute to the growing evidence of limited attitudinal effects of on-platform exposure rather than a demonstrated effect of the intervention.",
+      "normalized_category": "limited-attitudinal-effects",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.251148Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

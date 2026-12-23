@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W2983590536",
+  "claims": [
+    {
+      "id": "openalex:W2983590536:c1",
+      "paper_id": "openalex:W2983590536",
+      "text": "The impact of co-workers working from home on performance is considerable.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2983590536:c2",
+      "paper_id": "openalex:W2983590536",
+      "text": "The impact of co-workers working from home on performance has remained hidden in past studies because they did not account for co-worker effects.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2983590536:c3",
+      "paper_id": "openalex:W2983590536",
+      "text": "Co-workers working from home negatively impact employee performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2983590536:c4",
+      "paper_id": "openalex:W2983590536",
+      "text": "Team performance is worse when more co-workers are working from home.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2983590536:e1",
+      "claim_id": "openalex:W2983590536:c1",
+      "description": "Data from a large-scale survey involving nine European countries, 259 establishments, 869 teams and 11,011 employees.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2983590536:e2",
+      "claim_id": "openalex:W2983590536:c3",
+      "description": "Data from a large-scale survey involving nine European countries, 259 establishments, 869 teams and 11,011 employees.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2983590536:e3",
+      "claim_id": "openalex:W2983590536:c4",
+      "description": "Data from a large-scale survey involving nine European countries, 259 establishments, 869 teams and 11,011 employees.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2983590536:m1",
+      "paper_id": "openalex:W2983590536",
+      "name": "Large-scale cross-national survey analysis of co-worker effects",
+      "description": "Uses survey data from employees, teams and establishments to estimate the influence of co-workers' work-from-home status on individual and team performance.",
+      "datasets": [
+        "Large-scale survey of nine European countries (259 establishments, 869 teams, 11,011 employees)"
+      ],
+      "conditions": [
+        "Nine European countries",
+        "Establishment, team and employee levels"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.368639Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

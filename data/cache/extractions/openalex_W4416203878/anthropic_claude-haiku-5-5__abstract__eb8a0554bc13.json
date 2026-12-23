@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W4416203878",
+  "claims": [
+    {
+      "id": "openalex:W4416203878:c1",
+      "paper_id": "openalex:W4416203878",
+      "text": "The study builds an ego depletion scale for University of Mosul students using a random sample of 400 male and female students.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4416203878:c2",
+      "paper_id": "openalex:W4416203878",
+      "text": "Apparent validity of the scale was established by presenting it to a group of experts in educational and psychological sciences.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4416203878:c4",
+      "paper_id": "openalex:W4416203878",
+      "text": "Test-retest stability correlation coefficient of the scale was 0.83.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4416203878:c5",
+      "paper_id": "openalex:W4416203878",
+      "text": "Alpha coefficient of the scale was 0.82.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4416203878:c6",
+      "paper_id": "openalex:W4416203878",
+      "text": "Internal consistency of the scale paragraphs ranged from 0.102 to 0.92.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4416203878:c7",
+      "paper_id": "openalex:W4416203878",
+      "text": "The final scale contains 67 paragraphs, with a maximum expected score of 134, a minimum of zero, and a hypothetical average of 67.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4416203878:e1",
+      "claim_id": "openalex:W4416203878:c1",
+      "description": "Abstract: scale built on a sample of (400) male and female students using a random method.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4416203878:e2",
+      "claim_id": "openalex:W4416203878:c2",
+      "description": "Abstract: apparent validity was extracted by presenting the scale to a group of experts in educational and psychological sciences.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4416203878:e4",
+      "claim_id": "openalex:W4416203878:c4",
+      "description": "Abstract: stability extracted by testing and re-testing, correlation coefficient (0.83).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4416203878:e5",
+      "claim_id": "openalex:W4416203878:c5",
+      "description": "Abstract: alpha coefficient was (0.82).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4416203878:e6",
+      "claim_id": "openalex:W4416203878:c6",
+      "description": "Abstract: internal consistency ranged between (0.102 - 0.92).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4416203878:e7",
+      "claim_id": "openalex:W4416203878:c7",
+      "description": "Abstract: number of paragraphs in final form (67); maximum expected degree (134), lowest expected degree (zero), hypothetical average (67).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4416203878:m1",
+      "paper_id": "openalex:W4416203878",
+      "name": "Ego depletion scale construction and psychometric validation",
+      "description": "Scale built from a random sample of 400 Mosul University students and validated through expert review, discrimination t-tests, test-retest stability, alpha coefficient, and internal consistency.",
+      "datasets": [
+        "Sample of 400 male and female students at the University of Mosul"
+      ],
+      "conditions": [
+        "Random sampling",
+        "Expert review for apparent validity",
+        "Test-retest stability",
+        "Alpha coefficient",
+        "Internal consistency"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.770456Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

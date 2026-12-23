@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W4414570185",
+  "claims": [
+    {
+      "id": "openalex:W4414570185:c1",
+      "paper_id": "openalex:W4414570185",
+      "text": "Students used substantially less social media during school breaktimes after the smartphone ban compared to before the ban.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414570185:c2",
+      "paper_id": "openalex:W4414570185",
+      "text": "Emotional loneliness showed a small mean-level increase from pre-ban to post-ban.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414570185:c3",
+      "paper_id": "openalex:W4414570185",
+      "text": "Mean levels of social loneliness remained stable after the smartphone ban.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414570185:c4",
+      "paper_id": "openalex:W4414570185",
+      "text": "Higher baseline levels of social avoidance and distress (SAD) predicted increased social loneliness post-ban.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414570185:c5",
+      "paper_id": "openalex:W4414570185",
+      "text": "There were no changes in problematic social media use (PSMU) at the mean level after the smartphone ban.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414570185:c6",
+      "paper_id": "openalex:W4414570185",
+      "text": "There were no changes in problematic social media use (PSMU) in relation to students' baseline levels of SAD after the smartphone ban.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414570185:c7",
+      "paper_id": "openalex:W4414570185",
+      "text": "A smartphone ban did not alleviate secondary school students' loneliness and problematic social media use.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414570185:c8",
+      "paper_id": "openalex:W4414570185",
+      "text": "A smartphone ban may entail an initial adjustment period and may not be a one-size-fits-all solution for improving socio-emotional functioning.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4414570185:e1",
+      "claim_id": "openalex:W4414570185:c1",
+      "description": "Students used substantially less social media during school breaktimes post-ban compared to pre-ban (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4414570185:e2",
+      "claim_id": "openalex:W4414570185:c2",
+      "description": "Found a small mean-level increase in emotional loneliness from pre-ban to post-ban (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4414570185:e3",
+      "claim_id": "openalex:W4414570185:c3",
+      "description": "While mean levels of social loneliness remained stable (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4414570185:e4",
+      "claim_id": "openalex:W4414570185:c4",
+      "description": "Higher baseline levels of SAD predicted increased social loneliness post-ban (abstract; regression analyses).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4414570185:e5",
+      "claim_id": "openalex:W4414570185:c5",
+      "description": "There were no changes in PSMU at the mean level nor in relation to students' baseline levels of SAD (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4414570185:e6",
+      "claim_id": "openalex:W4414570185:c6",
+      "description": "There were no changes in PSMU in relation to baseline SAD (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4414570185:e7",
+      "claim_id": "openalex:W4414570185:c7",
+      "description": "We did not find that a smartphone ban alleviates secondary school students' loneliness and problematic social media use (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4414570185:e8",
+      "claim_id": "openalex:W4414570185:c8",
+      "description": "On the contrary, such a ban may entail an initial adjustment period and may not be a one-size-fits-all solution (abstract; interpretive statement).",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4414570185:m1",
+      "paper_id": "openalex:W4414570185",
+      "name": "Pre-post longitudinal survey with difference score and multiple regression analyses",
+      "description": "Two-wave questionnaire study (pre-ban W1, three months post-ban W2) of 982 Dutch secondary school students assessing loneliness, PSMU, and SAD.",
+      "datasets": [
+        "Questionnaire data from 982 students (Mage = 14.1 years) in two Dutch secondary schools"
+      ],
+      "conditions": [
+        "Full smartphone ban during all school hours including breaks",
+        "Measurement before the ban (W1) and three months after the ban (W2)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.276631Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

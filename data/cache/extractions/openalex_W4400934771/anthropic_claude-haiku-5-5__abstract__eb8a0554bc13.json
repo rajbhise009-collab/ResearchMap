@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W4400934771",
+  "claims": [
+    {
+      "id": "openalex:W4400934771:c1",
+      "paper_id": "openalex:W4400934771",
+      "text": "A digital growth mindset intervention significantly improved motivation among secondary school chemistry students in the experimental group compared to the control group.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400934771:c2",
+      "paper_id": "openalex:W4400934771",
+      "text": "A digital growth mindset intervention significantly improved chemistry achievement among secondary school students in the experimental group compared to the control group.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400934771:c3",
+      "paper_id": "openalex:W4400934771",
+      "text": "Experimental group students showed higher mean scores from pre-tests and post-tests compared to the control group.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4400934771:e1",
+      "claim_id": "openalex:W4400934771:c1",
+      "description": "The results showed a significant improvement in motivation among students in the experimental group, as evidenced by higher mean scores compared to the control group.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4400934771:e2",
+      "claim_id": "openalex:W4400934771:c2",
+      "description": "The results showed a significant improvement in chemistry achievement among students in the experimental group compared to the control group.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4400934771:e3",
+      "claim_id": "openalex:W4400934771:c3",
+      "description": "Higher mean scores from the pre-tests and the post-tests compared to the control group, as reported in the abstract.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4400934771:m1",
+      "paper_id": "openalex:W4400934771",
+      "name": "Mixed-method ordered-explanatory design with matching-only pre-test–post-test control-group design",
+      "description": "Quasi-experimental mixed-methods study pairing a matched pre-test/post-test control-group quantitative component with focus group discussions in the experimental group.",
+      "datasets": [
+        "Secondary school chemistry students in Lahore, Pakistan (up to tenth grade)"
+      ],
+      "conditions": [
+        "Experimental group received digital growth mindset activities",
+        "Control group taught with traditional methods",
+        "Qualitative focus group discussions with experimental group students"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.766787Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

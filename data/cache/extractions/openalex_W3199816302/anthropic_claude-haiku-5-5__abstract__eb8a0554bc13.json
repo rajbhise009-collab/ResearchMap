@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W3199816302",
+  "claims": [
+    {
+      "id": "openalex:W3199816302:c1",
+      "paper_id": "openalex:W3199816302",
+      "text": "Participants demonstrated increased insomnia longitudinally over 3 months (B = 0.12 and 0.19; p = 0.003 and <0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3199816302:c2",
+      "paper_id": "openalex:W3199816302",
+      "text": "Insomnia was associated with nomophobia (B = 0.20; p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3199816302:c3",
+      "paper_id": "openalex:W3199816302",
+      "text": "Insomnia was associated with addictive use of social media (B = 0.49; p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3199816302:c4",
+      "paper_id": "openalex:W3199816302",
+      "text": "Nomophobia interacted with time in associations with insomnia (B = 0.05; p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3199816302:c5",
+      "paper_id": "openalex:W3199816302",
+      "text": "Addictive use of social media interacted with time in associations with insomnia (B = 0.13; p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3199816302:c6",
+      "paper_id": "openalex:W3199816302",
+      "text": "Both nomophobia and addictive use of social media are potential risk factors for adolescent insomnia.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3199816302:e1",
+      "claim_id": "openalex:W3199816302:c1",
+      "description": "Multilevel linear mixed-effects regression showed increased insomnia over 3 months (B = 0.12 and 0.19; p = 0.003 and <0.001) in a longitudinal cohort of Iranian adolescents.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3199816302:e2",
+      "claim_id": "openalex:W3199816302:c2",
+      "description": "Multilevel linear mixed-effects regression reported B = 0.20; p < 0.001 for the insomnia-nomophobia association.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3199816302:e3",
+      "claim_id": "openalex:W3199816302:c3",
+      "description": "Multilevel linear mixed-effects regression reported B = 0.49; p < 0.001 for the insomnia-addictive social media use association.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3199816302:e4",
+      "claim_id": "openalex:W3199816302:c4",
+      "description": "Significant interaction term reported (B = 0.05; p < 0.001) for nomophobia with time in associations with insomnia.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3199816302:e5",
+      "claim_id": "openalex:W3199816302:c5",
+      "description": "Significant interaction term reported (B = 0.13; p < 0.001) for addictive social media use with time in associations with insomnia.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3199816302:e6",
+      "claim_id": "openalex:W3199816302:c6",
+      "description": "Conclusions state both nomophobia and addictive use of social media are potential risk factors for adolescent insomnia, based on the longitudinal results.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3199816302:m1",
+      "paper_id": "openalex:W3199816302",
+      "name": "Longitudinal cohort with multilevel linear mixed-effects regression",
+      "description": "Baseline and three monthly follow-up assessments of nomophobia, addictive social media use, and insomnia among Iranian adolescents, analyzed with multilevel linear mixed-effects regression.",
+      "datasets": [
+        "Iranian adolescent cohort recruited from 40 randomly selected classes in Qazvin (n = 1098 at baseline; n = 812 completers)"
+      ],
+      "conditions": [
+        "Baseline plus three follow-up assessments one month apart",
+        "Measured with NMP-Q, BSMAS, and ISI questionnaires",
+        "Adolescents aged 13 to 19"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.145430Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

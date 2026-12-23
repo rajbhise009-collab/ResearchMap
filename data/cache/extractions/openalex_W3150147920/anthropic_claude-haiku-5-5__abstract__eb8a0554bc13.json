@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W3150147920",
+  "claims": [
+    {
+      "id": "openalex:W3150147920:c1",
+      "paper_id": "openalex:W3150147920",
+      "text": "Participants in the highest baseline tertile of ultra-processed food consumption had a higher risk of type 2 diabetes compared with the lowest tertile (multivariable adjusted HR 1.53, 95% CI 1.06 to 2.22)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3150147920:c2",
+      "paper_id": "openalex:W3150147920",
+      "text": "The association between ultra-processed food consumption and type 2 diabetes risk showed a significant dose-response relationship (p for linear trend = 0.024)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3150147920:c3",
+      "paper_id": "openalex:W3150147920",
+      "text": "Using repeated measurements of ultra-processed food intake, the multivariable adjusted HR comparing extreme tertiles was 1.65 (95% CI 1.14-2.38)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3150147920:c4",
+      "paper_id": "openalex:W3150147920",
+      "text": "Higher intake of ultra-processed foods is independently associated with a higher risk of type 2 diabetes in a highly-educated Mediterranean cohort with a low absolute risk",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3150147920:e1",
+      "claim_id": "openalex:W3150147920:c1",
+      "description": "Highest baseline tertile vs lowest tertile of UPF consumption: multivariable adjusted HR 1.53, 95% CI 1.06 to 2.22, among 20,060 SUN participants with 175 incident T2D cases.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3150147920:e2",
+      "claim_id": "openalex:W3150147920:c2",
+      "description": "Significant dose-response relationship reported with p for linear trend = 0.024 in the baseline-tertile analysis.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3150147920:e3",
+      "claim_id": "openalex:W3150147920:c3",
+      "description": "Repeated dietary measurements with updating after 10 years of follow-up yielded HR 1.65 (95% CI 1.14-2.38) comparing extreme tertiles.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3150147920:e4",
+      "claim_id": "openalex:W3150147920:c4",
+      "description": "Cox proportional hazard models over median 12 years follow-up, 215,149 person-years, 175 new-onset T2D cases in a 61.5% female cohort.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3150147920:m1",
+      "paper_id": "openalex:W3150147920",
+      "name": "Prospective cohort analysis of UPF intake and incident type 2 diabetes using Cox proportional hazards models",
+      "description": "SUN project cohort with biennial follow-up, 136-item FFQ with NOVA classification, tertiles of UPF energy-adjusted intake, and repeated dietary measurements.",
+      "datasets": [
+        "SUN project (Seguimiento Universidad de Navarra) cohort, 20,060 participants"
+      ],
+      "conditions": [
+        "Median follow-up 12 years",
+        "Tertiles of UPF consumption adjusted for total energy intake",
+        "Updated dietary information after 10 years of follow-up"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.867504Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

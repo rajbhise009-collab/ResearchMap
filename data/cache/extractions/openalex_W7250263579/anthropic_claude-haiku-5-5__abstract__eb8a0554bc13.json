@@ -1,0 +1,115 @@
+{
+  "paper_id": "openalex:W7250263579",
+  "claims": [
+    {
+      "id": "openalex:W7250263579:c1",
+      "paper_id": "openalex:W7250263579",
+      "text": "Criterion selection for AI fairness is an irreducibly normative act.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250263579:c2",
+      "paper_id": "openalex:W7250263579",
+      "text": "The constraints binding the five fairness criteria are restated at their correct strength.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250263579:c3",
+      "paper_id": "openalex:W7250263579",
+      "text": "Each of the five fairness criteria is mapped to articles of the Universal Declaration of Human Rights and to binding instruments that give them legal effect.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250263579:c4",
+      "paper_id": "openalex:W7250263579",
+      "text": "No binding or auditable instrument among the seven evaluated supplies a recorded, externally reviewable justification for the chosen fairness criterion.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250263579:c5",
+      "paper_id": "openalex:W7250263579",
+      "text": "No binding or auditable instrument among the seven evaluated supplies independent audit of AI used by judicial authorities.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250263579:c6",
+      "paper_id": "openalex:W7250263579",
+      "text": "The EU AI Act routes audit of AI used by judicial authorities to self-assessment.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250263579:e1",
+      "claim_id": "openalex:W7250263579:c1",
+      "description": "Abstract: criterion selection is therefore an irreducibly normative act.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250263579:e2",
+      "claim_id": "openalex:W7250263579:c2",
+      "description": "Abstract: We restate the constraints binding these criteria at their correct strength.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250263579:e3",
+      "claim_id": "openalex:W7250263579:c3",
+      "description": "Abstract: map each criterion to articles of the Universal Declaration of Human Rights and to the binding instruments that give them legal effect.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250263579:e4",
+      "claim_id": "openalex:W7250263579:c4",
+      "description": "Abstract: The evaluation locates two capabilities no binding or auditable instrument supplies: a recorded, externally reviewable justification for the criterion chosen.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250263579:e5",
+      "claim_id": "openalex:W7250263579:c5",
+      "description": "Abstract: The evaluation locates two capabilities no binding or auditable instrument supplies: independent audit of AI used by judicial authorities.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250263579:e6",
+      "claim_id": "openalex:W7250263579:c6",
+      "description": "Abstract: independent audit of AI used by judicial authorities, which the EU AI Act routes to self-assessment.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250263579:m1",
+      "paper_id": "openalex:W7250263579",
+      "name": "Design-science strategy combining formal, doctrinal and structured case analysis",
+      "description": "The paper combines formal, doctrinal and structured case analysis to examine five fairness criteria across recidivism prediction, pretrial detention, employment screening, credit scoring and housing allocation.",
+      "datasets": [],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W7250263579:m2",
+      "paper_id": "openalex:W7250263579",
+      "name": "Coverage analysis of a five-pillar rights-preserving AI framework",
+      "description": "The constructed five-pillar framework for litigation is evaluated by coverage analysis against seven existing instruments.",
+      "datasets": [],
+      "conditions": [
+        "Seven existing instruments: EU AI Act, ISO/IEC 42001, NIST AI Risk Management Framework, HUDERIA, 2025 CEPEJ guidelines for courts, among others"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.090926Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,145 @@
+{
+  "paper_id": "openalex:W2125423012",
+  "claims": [
+    {
+      "id": "openalex:W2125423012:c1",
+      "paper_id": "openalex:W2125423012",
+      "text": "Moving fruit away from the checkouts increased fruit sales in the university canteen.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2125423012:c2",
+      "paper_id": "openalex:W2125423012",
+      "text": "Most interviewed customers bought fruit intentionally.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2125423012:c3",
+      "paper_id": "openalex:W2125423012",
+      "text": "Customers who bought confectionary did so on impulse.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2125423012:c4",
+      "paper_id": "openalex:W2125423012",
+      "text": "Restricting baguettes to brown bread did not reduce overall baguette sales, as customers simply bought more brown baguettes.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2125423012:c5",
+      "paper_id": "openalex:W2125423012",
+      "text": "The increase in brown baguette purchases did not persist after the intervention ended.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2125423012:c6",
+      "paper_id": "openalex:W2125423012",
+      "text": "Simple changes in the location and availability of food items can nudge customers' purchases towards healthier options.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2125423012:c7",
+      "paper_id": "openalex:W2125423012",
+      "text": "Purchases of fruit (intention/deliberation) and confectionary (impulse/reflex) may be guided by different processes.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2125423012:e1",
+      "claim_id": "openalex:W2125423012:c1",
+      "description": "Study 1 manipulated the location of fruit and confectionary; fruit sales increased when positioned away from the checkouts.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2125423012:e2",
+      "claim_id": "openalex:W2125423012:c2",
+      "description": "The majority of interviewed customers bought fruit intentionally.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2125423012:e3",
+      "claim_id": "openalex:W2125423012:c3",
+      "description": "Those who bought confectionary did it on impulse.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2125423012:e4",
+      "claim_id": "openalex:W2125423012:c4",
+      "description": "In Study 2, a restricted choice of baguettes did not reduce sales, with customers simply buying more brown baguettes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2125423012:e5",
+      "claim_id": "openalex:W2125423012:c5",
+      "description": "This increase did not persist after the intervention.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2125423012:e6",
+      "claim_id": "openalex:W2125423012:c6",
+      "description": "Results of both field experiments on location and availability of food items were taken together to support nudging towards healthier options.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2125423012:e7",
+      "claim_id": "openalex:W2125423012:c7",
+      "description": "The abstract suggests there may be different processes guiding fruit versus confectionary purchases.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2125423012:m1",
+      "paper_id": "openalex:W2125423012",
+      "name": "Field experiment on fruit and confectionary location",
+      "description": "Study 1 manipulated the location of fruit and confectionary in a university canteen and measured sales, with customer interviews.",
+      "datasets": [
+        "University canteen customer purchases"
+      ],
+      "conditions": [
+        "Fruit positioned away from checkouts",
+        "Confectionary location manipulated"
+      ]
+    },
+    {
+      "id": "openalex:W2125423012:m2",
+      "paper_id": "openalex:W2125423012",
+      "name": "Field experiment on restricted bread choice",
+      "description": "Study 2 restricted sandwich bread choice to brown baguettes only in a university canteen and measured sales.",
+      "datasets": [
+        "University canteen baguette sales"
+      ],
+      "conditions": [
+        "Brown-only baguette availability",
+        "Pre- and post-intervention sales"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2125423012:l1",
+      "paper_id": "openalex:W2125423012",
+      "text": "The restricted bread choice effect did not persist after the intervention ended.",
+      "normalized_category": "limited-persistence-of-effect",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.509406Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

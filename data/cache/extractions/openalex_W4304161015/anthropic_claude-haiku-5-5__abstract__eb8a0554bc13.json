@@ -1,0 +1,127 @@
+{
+  "paper_id": "openalex:W4304161015",
+  "claims": [
+    {
+      "id": "openalex:W4304161015:c1",
+      "paper_id": "openalex:W4304161015",
+      "text": "Higher ultra-processed food consumption is associated with lower adherence to the Mediterranean diet in senior subjects with overweight/obesity and metabolic syndrome",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4304161015:c2",
+      "paper_id": "openalex:W4304161015",
+      "text": "Higher ultra-processed food consumption is associated with higher total energy intake in senior subjects with overweight/obesity and metabolic syndrome",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4304161015:c3",
+      "paper_id": "openalex:W4304161015",
+      "text": "Alloprevotella is positively associated with ultra-processed food consumption tertiles (p = 0.041 vs. T2; p = 0.065 vs. T3)",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4304161015:c4",
+      "paper_id": "openalex:W4304161015",
+      "text": "Negativibacillus is positively associated with ultra-processed food consumption tertiles (p = 0.096 vs. T3)",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4304161015:c5",
+      "paper_id": "openalex:W4304161015",
+      "text": "Prevotella is positively associated with ultra-processed food consumption tertiles (p = 0.116 vs. T3)",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4304161015:c6",
+      "paper_id": "openalex:W4304161015",
+      "text": "Sutterella is positively associated with ultra-processed food consumption tertiles (p = 0.116 vs. T2)",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4304161015:c7",
+      "paper_id": "openalex:W4304161015",
+      "text": "Positive associations between specific fecal microbiota taxa and ultra-processed food consumption are related to inflammatory gastro-intestinal diseases and low fruit and vegetable consumption",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4304161015:e1",
+      "claim_id": "openalex:W4304161015:c1",
+      "description": "Subjects in the highest UPF tertile (21.4 ± 5.0 % kcal/day) presented lower adherence to MedDiet (p < 0.001)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4304161015:e2",
+      "claim_id": "openalex:W4304161015:c2",
+      "description": "Subjects in the highest UPF tertile presented higher total energy intake (p < 0.001)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4304161015:e3",
+      "claim_id": "openalex:W4304161015:c3",
+      "description": "Significant (Benjamini-Hochberg adjusted p < 0.2) positive association between Alloprevotella and UPF tertiles (p = 0.041 vs. T2; p = 0.065 vs. T3)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4304161015:e4",
+      "claim_id": "openalex:W4304161015:c4",
+      "description": "Negativibacillus positive association with UPF tertiles (p = 0.096 vs. T3), within Benjamini-Hochberg adjusted p < 0.2 threshold",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4304161015:e5",
+      "claim_id": "openalex:W4304161015:c5",
+      "description": "Prevotella positive association with UPF tertiles (p = 0.116 vs. T3), within Benjamini-Hochberg adjusted p < 0.2 threshold",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4304161015:e6",
+      "claim_id": "openalex:W4304161015:c6",
+      "description": "Sutterella positive association with UPF tertiles (p = 0.116 vs. T2), within Benjamini-Hochberg adjusted p < 0.2 threshold",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4304161015:e7",
+      "claim_id": "openalex:W4304161015:c7",
+      "description": "Taxa positively associated with UPF are related to inflammatory gastro-intestinal diseases and low fruit and vegetable consumption, per the paper's discussion of the observed associations",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4304161015:m1",
+      "paper_id": "openalex:W4304161015",
+      "name": "Cross-sectional association analysis of UPF consumption and gut microbiota within PREDIMED-Plus",
+      "description": "Cross-sectional study relating NOVA group 4 ultra-processed food intake (from food frequency questionnaires, tertiles) to fecal taxonomic microbiota composition with bioinformatics analysis.",
+      "datasets": [
+        "PREDIMED-Plus trial participants (n = 645)"
+      ],
+      "conditions": [
+        "Adults aged 55-75 years",
+        "Overweight/obesity (BMI ≤27 and <40 kg/m2)",
+        "Metabolic syndrome",
+        "No documented cardiovascular disease at enrollment",
+        "Benjamini-Hochberg adjusted p < 0.2 threshold"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.913333Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

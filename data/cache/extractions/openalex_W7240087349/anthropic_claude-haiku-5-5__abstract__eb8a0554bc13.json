@@ -1,0 +1,141 @@
+{
+  "paper_id": "openalex:W7240087349",
+  "claims": [
+    {
+      "id": "openalex:W7240087349:c1",
+      "paper_id": "openalex:W7240087349",
+      "text": "Nearly all types of screen time activities are negatively associated with average physical activity (p < 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240087349:c2",
+      "paper_id": "openalex:W7240087349",
+      "text": "Nearly all types of screen time activities are negatively associated with total physical activity (p < 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240087349:c3",
+      "paper_id": "openalex:W7240087349",
+      "text": "Greater participation in team sports is associated with higher average active-time METs than greater participation in individual sports across each screen time type (p < 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240087349:c4",
+      "paper_id": "openalex:W7240087349",
+      "text": "Higher anxiety strengthens the negative relationship between weekend school-related technology usage and total METs (β = -6.592, p = 0.01).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240087349:c5",
+      "paper_id": "openalex:W7240087349",
+      "text": "Sport participation does not moderate the associations between screen time and physical activity.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240087349:c6",
+      "paper_id": "openalex:W7240087349",
+      "text": "Sport participation is independently associated with physical activity in several models.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240087349:c7",
+      "paper_id": "openalex:W7240087349",
+      "text": "Not all screen time types have the same effect on physical activity levels.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240087349:c8",
+      "paper_id": "openalex:W7240087349",
+      "text": "Screen time may be closely related to reductions in physical activity, not just increased sedentary behavior.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7240087349:e1",
+      "claim_id": "openalex:W7240087349:c1",
+      "description": "RESULTS: Nearly all types of screen time activities were negatively associated with both average and total physical activity (p < 0.01). Linear regression in ABCD sample of 5,052 participants with Fitbit-measured activity.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7240087349:e2",
+      "claim_id": "openalex:W7240087349:c2",
+      "description": "RESULTS: Nearly all types of screen time activities were negatively associated with both average and total physical activity (p < 0.01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7240087349:e3",
+      "claim_id": "openalex:W7240087349:c3",
+      "description": "RESULTS: Greater participation in team sports was associated with higher average active-time METs than greater participation in individual sports across each screen time type (p < 0.01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7240087349:e4",
+      "claim_id": "openalex:W7240087349:c4",
+      "description": "RESULTS: Higher anxiety strengthened the negative relationship between weekend school-related technology usage and total METs (β = -6.592, p = 0.01).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7240087349:e5",
+      "claim_id": "openalex:W7240087349:c5",
+      "description": "CONCLUSIONS: Sport participation does not moderate these associations but is independently associated with PA in several models.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7240087349:e6",
+      "claim_id": "openalex:W7240087349:c6",
+      "description": "CONCLUSIONS: Sport participation does not moderate these associations but is independently associated with PA in several models.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7240087349:e7",
+      "claim_id": "openalex:W7240087349:c7",
+      "description": "CONCLUSIONS: Findings suggest that not all screen time types may have the same effect on physical activity levels.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7240087349:e8",
+      "claim_id": "openalex:W7240087349:c8",
+      "description": "CONCLUSIONS: Findings suggest screen time types may be closely related to reductions in physical activity, not just increasing sedentary behavior.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7240087349:m1",
+      "paper_id": "openalex:W7240087349",
+      "name": "Secondary analysis with linear regression of screen time types and objectively measured physical activity",
+      "description": "Linear regression models examined associations between screen time types (Youth Screen Time Questionnaire), Fitbit-measured physical activity, sport participation, and anxiety, including moderation tests.",
+      "datasets": [
+        "Adolescent Brain Cognitive Development (ABCD) Study"
+      ],
+      "conditions": [
+        "Youth Screen Time Questionnaire",
+        "Fitbit-derived objective physical activity",
+        "Sport and Activity Involvement Questionnaire (individual vs team sports)",
+        "Youth Self-Report for Mental Health (anxiety)",
+        "Sample of 5,052 participants, 47.5% female, mean age 16.1 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.219486Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

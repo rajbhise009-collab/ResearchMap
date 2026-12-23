@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W4411073486",
+  "claims": [
+    {
+      "id": "openalex:W4411073486:c1",
+      "paper_id": "openalex:W4411073486",
+      "text": "COVID-19-related stress significantly increased ego depletion among employees.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411073486:c2",
+      "paper_id": "openalex:W4411073486",
+      "text": "Ego depletion negatively affected job performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411073486:c3",
+      "paper_id": "openalex:W4411073486",
+      "text": "A significant three-way interaction showed that the buffering effect of polychronicity-monochronicity flexibility against stress-induced ego depletion was more pronounced among office-based employees.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4411073486:c4",
+      "paper_id": "openalex:W4411073486",
+      "text": "Data were collected from 469 full-time employees in Taiwan in a two-wave design before and after the implementation of strict pandemic-related measures, including remote work mandates.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4411073486:e1",
+      "claim_id": "openalex:W4411073486:c1",
+      "description": "The results showed that COVID-19 stress significantly increased ego depletion, thereby negatively affecting job performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4411073486:e2",
+      "claim_id": "openalex:W4411073486:c2",
+      "description": "COVID-19 stress significantly increased ego depletion, thereby negatively affecting job performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4411073486:e3",
+      "claim_id": "openalex:W4411073486:c3",
+      "description": "Importantly, a significant three-way interaction revealed that the buffering effect of P-M flexibility against stress-induced ego depletion was more pronounced among office-based employees.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4411073486:e4",
+      "claim_id": "openalex:W4411073486:c4",
+      "description": "Using a two-wave design, I collected survey data from 469 full-time employees across diverse industries in Taiwan before and after the implementation of strict pandemic-related measures, including remote work mandates.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4411073486:m1",
+      "paper_id": "openalex:W4411073486",
+      "name": "Two-wave employee survey design",
+      "description": "Survey data were collected from 469 full-time employees in Taiwan before and after strict pandemic-related measures and analyzed for moderated mediation of COVID-19 stress, ego depletion, and job performance.",
+      "datasets": [
+        "Survey data from 469 full-time employees in Taiwan"
+      ],
+      "conditions": [
+        "Before and after implementation of strict pandemic-related measures, including remote work mandates",
+        "In-office versus remote work conditions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.769186Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

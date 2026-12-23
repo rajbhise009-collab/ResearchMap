@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W7253819053",
+  "claims": [
+    {
+      "id": "openalex:W7253819053:c1",
+      "paper_id": "openalex:W7253819053",
+      "text": "Mean daily screen time among 210 respondents aged 5-25 in Coimbatore City was 6.28 hours (SD = 3.44).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253819053:c2",
+      "paper_id": "openalex:W7253819053",
+      "text": "Screen time is significantly associated with spectacle usage.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253819053:c3",
+      "paper_id": "openalex:W7253819053",
+      "text": "Screen time is significantly associated with academic performance decline.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253819053:c4",
+      "paper_id": "openalex:W7253819053",
+      "text": "Screen usage patterns vary significantly across gadgets and purposes.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253819053:c5",
+      "paper_id": "openalex:W7253819053",
+      "text": "No significant gender difference in screen time was observed.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7253819053:e1",
+      "claim_id": "openalex:W7253819053:c1",
+      "description": "Based on the respondents information, the mean daily screen time recorded was 6.28 hours (SD = 3.44).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253819053:e2",
+      "claim_id": "openalex:W7253819053:c2",
+      "description": "Key findings reveal significant associations between screen time and spectacle usage.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7253819053:e3",
+      "claim_id": "openalex:W7253819053:c3",
+      "description": "Key findings reveal significant associations between screen time and academic performance decline.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7253819053:e4",
+      "claim_id": "openalex:W7253819053:c4",
+      "description": "Key findings reveal ... varying usage patterns across gadgets and purposes.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7253819053:e5",
+      "claim_id": "openalex:W7253819053:c5",
+      "description": "No significant gender difference in screen time was observed.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7253819053:m1",
+      "paper_id": "openalex:W7253819053",
+      "name": "Structured questionnaire survey with non-parametric statistical analysis",
+      "description": "Primary data from 210 respondents collected via convenience sampling and analyzed with Chi-Square, Mann-Whitney U, Kruskal-Wallis, Spearman correlation, logistic and multiple regression, K-Means clustering, and Friedman tests in IBM SPSS and SYSTAT.",
+      "datasets": [
+        "Primary questionnaire data from 210 respondents in Coimbatore City"
+      ],
+      "conditions": [
+        "Convenience sampling",
+        "Respondents aged 5-25 years"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7253819053:l1",
+      "paper_id": "openalex:W7253819053",
+      "text": "Data were collected using convenience sampling, which limits representativeness.",
+      "normalized_category": "sampling-bias",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.323935Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

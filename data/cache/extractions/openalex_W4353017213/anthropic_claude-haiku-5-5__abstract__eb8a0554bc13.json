@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W4353017213",
+  "claims": [
+    {
+      "id": "openalex:W4353017213:c1",
+      "paper_id": "openalex:W4353017213",
+      "text": "Social media addiction (BSMAS) was significantly associated with psychological distress (DASS-21), standardized coefficient β = 0.45, p < 0.01.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4353017213:c2",
+      "paper_id": "openalex:W4353017213",
+      "text": "Psychological distress (DASS-21) was significantly associated with food addiction (YFAS 2.0), standardized coefficient β = 0.43, p < 0.01.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4353017213:c3",
+      "paper_id": "openalex:W4353017213",
+      "text": "A mediation analysis with 100 bootstrap samples showed an indirect effect of DASS-21 psychological distress in the association between BSMAS social media addiction and YFAS 2.0 food addiction.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4353017213:e1",
+      "claim_id": "openalex:W4353017213:c1",
+      "description": "Structural equation modeling showed the significant associations between BSMAS and DASS-21 (standardized coefficient [β] = 0.45; p < 0.01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4353017213:e2",
+      "claim_id": "openalex:W4353017213:c2",
+      "description": "Structural equation modeling showed the significant associations between DASS-21 and YFAS 2.0 (β = 0.43; p < 0.01).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4353017213:e3",
+      "claim_id": "openalex:W4353017213:c3",
+      "description": "Mediation effect with 100 bootstrapping samples showed the indirect effect of DASS-21 in the association between BSMAS and YFAS 2.0 (abstract text truncated before the reported statistic).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4353017213:m1",
+      "paper_id": "openalex:W4353017213",
+      "name": "Structural equation modeling with bootstrapped mediation analysis on an online survey",
+      "description": "An online cross-sectional survey measured social media addiction, psychological distress, and food addiction, and structural equation modeling with 100-sample bootstrapping tested direct and indirect associations.",
+      "datasets": [
+        "Online survey responses from 598 participants completing BSMAS, DASS-21, and YFAS 2.0"
+      ],
+      "conditions": [
+        "Taiwanese university students",
+        "Mean age 22.8 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.243778Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

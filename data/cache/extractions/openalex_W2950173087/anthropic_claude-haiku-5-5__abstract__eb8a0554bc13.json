@@ -1,0 +1,100 @@
+{
+  "paper_id": "openalex:W2950173087",
+  "claims": [
+    {
+      "id": "openalex:W2950173087:c1",
+      "paper_id": "openalex:W2950173087",
+      "text": "The paper proposes complementary measures to quantify bias with respect to protected attributes such as gender and age in ranking systems.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2950173087:c2",
+      "paper_id": "openalex:W2950173087",
+      "text": "The paper presents algorithms for computing fairness-aware re-ranking of search and recommendation results.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2950173087:c3",
+      "paper_id": "openalex:W2950173087",
+      "text": "The framework can be tailored to achieve equality of opportunity fairness criteria depending on the choice of desired distribution.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2950173087:c4",
+      "paper_id": "openalex:W2950173087",
+      "text": "The framework can be tailored to achieve demographic parity fairness criteria depending on the choice of desired distribution.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2950173087:c5",
+      "paper_id": "openalex:W2950173087",
+      "text": "In LinkedIn Talent Search online A/B testing, the framework increased the number of search queries with representative results nearly three-fold.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2950173087:c6",
+      "paper_id": "openalex:W2950173087",
+      "text": "The fairness-aware ranking approach did not negatively affect business metrics in LinkedIn Talent Search A/B testing.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2950173087:c7",
+      "paper_id": "openalex:W2950173087",
+      "text": "The approach was deployed to 100% of LinkedIn Recruiter users worldwide.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2950173087:e1",
+      "claim_id": "openalex:W2950173087:c5",
+      "description": "Abstract: nearly three fold increase in the number of search queries with representative results from online A/B testing in LinkedIn Talent Search.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2950173087:e2",
+      "claim_id": "openalex:W2950173087:c6",
+      "description": "Abstract: online A/B testing results without affecting the business metrics.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2950173087:e3",
+      "claim_id": "openalex:W2950173087:c7",
+      "description": "Abstract: paved the way for deployment to 100% of LinkedIn Recruiter users worldwide.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2950173087:m1",
+      "paper_id": "openalex:W2950173087",
+      "name": "Fairness-aware re-ranking framework",
+      "description": "Computes re-ranked results so that top-ranked results achieve a desired distribution over protected attributes such as gender and age.",
+      "datasets": [
+        "LinkedIn Talent Search"
+      ],
+      "conditions": [
+        "Simulations over different parameter choices",
+        "Online A/B testing in LinkedIn Talent Search"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.667037Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

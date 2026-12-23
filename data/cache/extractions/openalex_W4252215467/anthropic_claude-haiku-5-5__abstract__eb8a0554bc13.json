@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W4252215467",
+  "claims": [
+    {
+      "id": "openalex:W4252215467:c1",
+      "paper_id": "openalex:W4252215467",
+      "text": "Findings did not show consistent ego depletion effects across two studies using repeated dual-task blocks.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4252215467:c2",
+      "paper_id": "openalex:W4252215467",
+      "text": "Performance was stable or increased over the course of the experiments, depending on the task measure.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4252215467:c3",
+      "paper_id": "openalex:W4252215467",
+      "text": "Self-control is not as volatile as suggested by the large body of research using one short dual-task setting.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4252215467:c4",
+      "paper_id": "openalex:W4252215467",
+      "text": "Participants are able to adapt to re-occurring self-control demands in the presence of various other self-control demands.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4252215467:e1",
+      "claim_id": "openalex:W4252215467:c1",
+      "description": "Study 1 (n=83, four dual-task blocks) and Study 2 (n=92, twelve dual-task blocks): \"Findings did not show consistent ego depletion effects.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4252215467:e2",
+      "claim_id": "openalex:W4252215467:c2",
+      "description": "\"Instead, performance was stable or increased over the course of the experiments, depending on the task measure.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4252215467:e3",
+      "claim_id": "openalex:W4252215467:c3",
+      "description": "\"These results demonstrate that self-control is not as volatile as suggested by the large body of research using one short dual-task setting.\"",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4252215467:e4",
+      "claim_id": "openalex:W4252215467:c4",
+      "description": "\"Participants are able to adapt to re-occurring self-control demands in the presence of various other self-control demands.\"",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4252215467:m1",
+      "paper_id": "openalex:W4252215467",
+      "name": "Repeated dual-task ego depletion paradigm",
+      "description": "Participants completed multiple consecutive dual-task blocks (four in Study 1, twelve in Study 2) to examine ego depletion effects over time.",
+      "datasets": [],
+      "conditions": [
+        "Study 1: four dual-task blocks, n=83",
+        "Study 2: twelve dual-task blocks, n=92"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.757877Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

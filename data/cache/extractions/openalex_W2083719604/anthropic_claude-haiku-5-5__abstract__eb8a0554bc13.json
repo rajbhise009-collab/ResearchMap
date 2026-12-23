@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W2083719604",
+  "claims": [
+    {
+      "id": "openalex:W2083719604:c1",
+      "paper_id": "openalex:W2083719604",
+      "text": "Mortality risk increased steadily as heavy drinking frequency increased.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083719604:c2",
+      "paper_id": "openalex:W2083719604",
+      "text": "Daily heavy drinkers exhibited an almost 2-fold risk of death compared with abstainers (p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083719604:c3",
+      "paper_id": "openalex:W2083719604",
+      "text": "Regular nonheavy drinking was associated with decreased mortality, similar to the J-shaped curve reported in past research.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083719604:c4",
+      "paper_id": "openalex:W2083719604",
+      "text": "The potential protective effect of nonheavy drinking peaked around 2 nonheavy occasions per week.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083719604:c5",
+      "paper_id": "openalex:W2083719604",
+      "text": "Over a third of past-year drinkers reported heavy drinking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083719604:c6",
+      "paper_id": "openalex:W2083719604",
+      "text": "Any heavy drinking likely elevates mortality risk.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083719604:c7",
+      "paper_id": "openalex:W2083719604",
+      "text": "Substantial health benefits could be realized by reducing heavy drinking occasions or limiting overall drinking.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2083719604:c8",
+      "paper_id": "openalex:W2083719604",
+      "text": "Heavy and nonheavy drinking frequencies are valid targets for clinical screening.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2083719604:e1",
+      "claim_id": "openalex:W2083719604:c1",
+      "description": "Mortality risk increased steadily as heavy drinking frequency increased (NHIS 1997-2001 linked to mortality follow-up through 2006, n = 111,511).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2083719604:e2",
+      "claim_id": "openalex:W2083719604:c2",
+      "description": "Daily heavy drinkers exhibited an almost 2-fold risk of death compared with abstainers (p < 0.001).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2083719604:e3",
+      "claim_id": "openalex:W2083719604:c3",
+      "description": "Regular nonheavy drinking was associated with decreased mortality, similar to the J-shaped curve highlighted in past research.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2083719604:e4",
+      "claim_id": "openalex:W2083719604:c4",
+      "description": "This potential protective effect peaked around 2 nonheavy occasions per week.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2083719604:e5",
+      "claim_id": "openalex:W2083719604:c5",
+      "description": "Over a third of past-year drinkers reported heavy drinking.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2083719604:m1",
+      "paper_id": "openalex:W2083719604",
+      "name": "NHIS-linked mortality cohort analysis of drinking pattern",
+      "description": "Paired 1997-2001 National Health Interview Survey data with NHIS Linked Mortality Files to estimate all-cause mortality by frequency of heavy (5+ drinks) and nonheavy (<5 drinks) drinking occasions.",
+      "datasets": [
+        "National Health Interview Survey 1997-2001 (n = 111,511)",
+        "NHIS Linked Mortality Files through end of 2006"
+      ],
+      "conditions": [
+        "Covariates: survey wave, sex, age, race/ethnicity, family income to poverty ratio, educational attainment, BMI, smoking status"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.983553Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,56 @@
+{
+  "paper_id": "openalex:W4384156182",
+  "claims": [
+    {
+      "id": "openalex:W4384156182:c1",
+      "paper_id": "openalex:W4384156182",
+      "text": "There is a positive and significant relationship between growth mindset and academic grit in working college students.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4384156182:c3",
+      "paper_id": "openalex:W4384156182",
+      "text": "The correlation between growth mindset and academic grit is strong (R = 0.718).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4384156182:e1",
+      "claim_id": "openalex:W4384156182:c1",
+      "description": "Simple linear regression with F count > F table (89.626 > 3.96) showed a positive and significant relationship.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4384156182:e3",
+      "claim_id": "openalex:W4384156182:c3",
+      "description": "R is 0.718 (strong correlation) from simple linear regression on a sample of 86 students.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4384156182:m1",
+      "paper_id": "openalex:W4384156182",
+      "name": "Simple linear regression correlational survey",
+      "description": "Correlational study using growth mindset and academic grit scales with simple linear regression on 86 working students sampled by incidental sampling.",
+      "datasets": [
+        "Growth mindset scale (α=0.913)",
+        "Academic grit scale (α=0.869)"
+      ],
+      "conditions": [
+        "Working college students at UNS",
+        "n=86",
+        "Incidental sampling"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.743638Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W4367624289",
+  "claims": [
+    {
+      "id": "openalex:W4367624289:c1",
+      "paper_id": "openalex:W4367624289",
+      "text": "Individuals in the highest quartile of ultra-processed food intake had a 1.40 times higher likelihood of having depression, with marginal significance (95% CI 1.00-1.96)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4367624289:c2",
+      "paper_id": "openalex:W4367624289",
+      "text": "In a sex-specific stratification, higher ultra-processed food intake was significantly associated with depression among females (OR = 1.51, 95% CI 1.04-2.21)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4367624289:c3",
+      "paper_id": "openalex:W4367624289",
+      "text": "The association between ultra-processed food intake and depression among females remained significant after adjusting for confounders (p-value for trend = 0.023)",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4367624289:c4",
+      "paper_id": "openalex:W4367624289",
+      "text": "Higher ultra-processed food intake was not significantly associated with depression among males in the Korean general population",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4367624289:e1",
+      "claim_id": "openalex:W4367624289:c1",
+      "description": "Logistic regression across quartiles of UPF intake in 9463 KNHANES adults aged above 19; highest quartile 1.40 times higher likelihood of depression, marginal significance (95% CI 1.00-1.96)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4367624289:e2",
+      "claim_id": "openalex:W4367624289:c2",
+      "description": "Sex-specific stratification showed significant association only among females (OR = 1.51, 95% CI 1.04-2.21)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4367624289:e3",
+      "claim_id": "openalex:W4367624289:c3",
+      "description": "Association among females persisted after adjusting for confounders with p-value for trend = 0.023",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4367624289:e4",
+      "claim_id": "openalex:W4367624289:c4",
+      "description": "Sex-stratified analysis reported no significant association among males",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4367624289:m1",
+      "paper_id": "openalex:W4367624289",
+      "name": "Cross-sectional analysis of KNHANES with NOVA-based UPF energy percentage and PHQ-9 depression",
+      "description": "Logistic regression of depression (PHQ-9) on quartiles of percentage energy from ultra-processed foods (NOVA classification) from 24-h recall, stratified by sex.",
+      "datasets": [
+        "Korea National Health and Nutrition Examination Survey"
+      ],
+      "conditions": [
+        "Adults aged above 19 years",
+        "n = 9463 (4200 males, 5263 females)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.939549Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

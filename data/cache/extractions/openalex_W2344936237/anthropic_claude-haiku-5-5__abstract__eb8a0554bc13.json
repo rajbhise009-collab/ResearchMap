@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W2344936237",
+  "claims": [
+    {
+      "id": "openalex:W2344936237:c1",
+      "paper_id": "openalex:W2344936237",
+      "text": "A one unit increase in Mediterranean diet score (MDS >12) is associated with lower major adverse cardiovascular events (adjusted HR 0.95, 95% CI 0.91-0.98, P = 0.002)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2344936237:c2",
+      "paper_id": "openalex:W2344936237",
+      "text": "MACE occurred in 7.3% of subjects with MDS >=15, 10.5% with MDS 13-14, and 10.8% with MDS <=12 after a median follow-up of 3.7 years",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2344936237:c3",
+      "paper_id": "openalex:W2344936237",
+      "text": "There is no association between Western diet score and MACE (adjusted HR 0.99, 95% CI 0.97-1.01)",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2344936237:c4",
+      "paper_id": "openalex:W2344936237",
+      "text": "Greater consumption of healthy foods may be more important for secondary prevention of coronary artery disease than avoidance of less healthy Western diet foods",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2344936237:e1",
+      "claim_id": "openalex:W2344936237:c1",
+      "description": "A one unit increase in MDS >12 was associated with lower MACE after adjusting for all covariates (+1 category HR 0.95, 95% CI 0.91, 0.98, P = 0.002).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2344936237:e2",
+      "claim_id": "openalex:W2344936237:c2",
+      "description": "MACE occurred in 7.3% of 2885 subjects with an MDS >=15, 10.5% of 4018 subjects with an MDS of 13-14, and 10.8% of 8579 subjects with an MDS <=12.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2344936237:e3",
+      "claim_id": "openalex:W2344936237:c3",
+      "description": "There was no association between WDS (adjusted model +1 category HR 0.99, 95% CI 0.97, 1.01) and MACE.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2344936237:e4",
+      "claim_id": "openalex:W2344936237:c4",
+      "description": "CONCLUSION: Greater consumption of healthy foods may be more important for secondary prevention of coronary artery disease than avoidance of less healthy foods typical of Western diets.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2344936237:m1",
+      "paper_id": "openalex:W2344936237",
+      "name": "Mediterranean and Western diet score analysis with multivariable Cox proportional hazards models",
+      "description": "Self-administered food frequency questionnaire scores (MDS and WDS) were related to MACE using multivariable Cox proportional hazards models in the STABILITY trial cohort.",
+      "datasets": [
+        "STABILITY trial cohort (15,482 patients with stable coronary heart disease from 39 countries)"
+      ],
+      "conditions": [
+        "stable coronary heart disease",
+        "median follow-up 3.7 years",
+        "MACE defined as CV death, non-fatal MI, or non-fatal stroke"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.607303Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

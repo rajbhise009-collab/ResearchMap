@@ -1,0 +1,74 @@
+{
+  "paper_id": "openalex:W4368362908",
+  "claims": [
+    {
+      "id": "openalex:W4368362908:c1",
+      "paper_id": "openalex:W4368362908",
+      "text": "Participants with the highest energy-adjusted ultra-processed food intake had increased odds of elevated psychological distress (K10 ≥ 20) at follow-up compared with the lowest intake (aOR 1.23; 95% CI 1.10, 1.38; p for trend = 0.001) after adjustment for sociodemographic, lifestyle and health-related behaviours.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4368362908:c2",
+      "paper_id": "openalex:W4368362908",
+      "text": "No evidence was found for an interaction of sex, age or body mass index with ultra-processed food intake in relation to elevated psychological distress.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4368362908:e1",
+      "claim_id": "openalex:W4368362908:c1",
+      "description": "RESULTS: After adjusting for sociodemographic characteristics and lifestyle and health-related behaviours, participants with the highest relative intake of ultra-processed food were at increased odds of elevated psychological distress compared to participants with the lowest intake (aOR: 1.23; 95%CI: 1.10, 1.38, p for trend = 0.001).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4368362908:e2",
+      "claim_id": "openalex:W4368362908:c2",
+      "description": "We fitted additional logistic regression models to determine whether these associations were modified by sex, age and body mass index. RESULTS: We found no evidence for an interaction of sex, age and body mass index with ultra-processed food intake.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4368362908:m1",
+      "paper_id": "openalex:W4368362908",
+      "name": "NOVA-based ultra-processed food intake assessment with logistic regression on MCCS cohort data",
+      "description": "Ultra-processed food intake at baseline was derived by applying the NOVA classification to a food frequency questionnaire and related to elevated psychological distress (K10 ≥ 20) at 15-year follow-up using unadjusted and adjusted logistic regression.",
+      "datasets": [
+        "Melbourne Collaborative Cohort Study (MCCS), n = 23,299"
+      ],
+      "conditions": [
+        "Energy-adjusted ultra-processed food intake in quartiles",
+        "Outcome: K10 ≥ 20 at 15-year follow-up",
+        "Effect modification tested by sex, age and body mass index"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4368362908:f1",
+      "paper_id": "openalex:W4368362908",
+      "text": "Further prospective and intervention studies are needed to identify possible underlying pathways linking ultra-processed food to psychological distress.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4368362908:f2",
+      "paper_id": "openalex:W4368362908",
+      "text": "Future studies should specify the precise attributes of ultra-processed food that confer harm.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4368362908:f3",
+      "paper_id": "openalex:W4368362908",
+      "text": "Further work is needed to optimise nutrition-related and public health strategies for common mental disorders.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.940343Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

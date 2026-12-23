@@ -1,0 +1,134 @@
+{
+  "paper_id": "openalex:W3137182646",
+  "claims": [
+    {
+      "id": "openalex:W3137182646:c1",
+      "paper_id": "openalex:W3137182646",
+      "text": "The ultra-processed foods market in Latin America has grown rapidly.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3137182646:c2",
+      "paper_id": "openalex:W3137182646",
+      "text": "Ultra-processed food consumption, along with other social and environmental factors, is associated with the prevalence of non-communicable diseases such as obesity, type 2 diabetes, hypertension, cardiovascular disease, cancer, and all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3137182646:c3",
+      "paper_id": "openalex:W3137182646",
+      "text": "Ultra-processed foods are generally calorically dense.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3137182646:c4",
+      "paper_id": "openalex:W3137182646",
+      "text": "Ultra-processed foods are generally high in sodium, sugar, and saturated and trans fats.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3137182646:c5",
+      "paper_id": "openalex:W3137182646",
+      "text": "Ultra-processed foods are generally low in fiber and protein.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3137182646:c6",
+      "paper_id": "openalex:W3137182646",
+      "text": "Ultra-processed foods may contain additives and neoformed compounds that affect health in ways not adequately researched.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3137182646:c7",
+      "paper_id": "openalex:W3137182646",
+      "text": "The packaging of ultra-processed foods may contain hormone disruptors whose effects on humans are not entirely clear.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3137182646:e1",
+      "claim_id": "openalex:W3137182646:c1",
+      "description": "Abstract: 'This review addresses the rapid growth of the ultra-processed foods market in Latin America.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3137182646:e2",
+      "claim_id": "openalex:W3137182646:c2",
+      "description": "Abstract: ultra-processed foods, 'along with other social and environmental factors, has been shown to be highly influential in the prevalence of non-communicable diseases such as obesity, type 2 diabetes, hypertension and cardiovascular disease, cancer, and all-cause mortality.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3137182646:e3",
+      "claim_id": "openalex:W3137182646:c3",
+      "description": "Abstract: 'They are generally calorically dense and high in sodium, sugar, and saturated and trans fats, and low in fiber and protein.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3137182646:e4",
+      "claim_id": "openalex:W3137182646:c4",
+      "description": "Abstract: 'They are generally calorically dense and high in sodium, sugar, and saturated and trans fats, and low in fiber and protein.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3137182646:e5",
+      "claim_id": "openalex:W3137182646:c5",
+      "description": "Abstract: 'They are generally calorically dense and high in sodium, sugar, and saturated and trans fats, and low in fiber and protein.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3137182646:e6",
+      "claim_id": "openalex:W3137182646:c6",
+      "description": "Abstract: 'they may contain additives and neoformed compounds that affect health in ways that have not been adequately researched.'",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W3137182646:e7",
+      "claim_id": "openalex:W3137182646:c7",
+      "description": "Abstract: 'the packaging of ultra-processed foods may contain hormone disruptors whose effects on humans are not entirely clear.'",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3137182646:m1",
+      "paper_id": "openalex:W3137182646",
+      "name": "Narrative literature review",
+      "description": "The paper is a review that assesses current trends and plausible mechanisms linking ultra-processed food consumption to non-communicable diseases in Latin America.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3137182646:l1",
+      "paper_id": "openalex:W3137182646",
+      "text": "The effects of additives and neoformed compounds in ultra-processed foods on health have not been adequately researched.",
+      "normalized_category": "insufficient-research-on-additives",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3137182646:l2",
+      "paper_id": "openalex:W3137182646",
+      "text": "The effects of hormone disruptors potentially present in ultra-processed food packaging on humans are not entirely clear.",
+      "normalized_category": "unclear-packaging-hormone-disruptor-effects",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.865360Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

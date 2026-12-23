@@ -1,0 +1,66 @@
+{
+  "paper_id": "openalex:W2110329598",
+  "claims": [
+    {
+      "id": "openalex:W2110329598:c1",
+      "paper_id": "openalex:W2110329598",
+      "text": "Low socioeconomic status (SES) participants performed worse than high SES participants on a test presented as a measure of intellectual ability.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2110329598:c2",
+      "paper_id": "openalex:W2110329598",
+      "text": "When the test was presented as nondiagnostic of intellectual ability, low SES participants' performances did not suffer.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2110329598:c3",
+      "paper_id": "openalex:W2110329598",
+      "text": "Stereotype threat is a possible explanation for the intellectual performance difference between students from low and high socioeconomic backgrounds.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2110329598:e1",
+      "claim_id": "openalex:W2110329598:c1",
+      "description": "When described as a measure of intellectual ability, low SES participants performed worse than high SES participants.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2110329598:e2",
+      "claim_id": "openalex:W2110329598:c2",
+      "description": "However, when the test was presented as nondiagnostic of intellectual ability, low SES participants' performances did not suffer, contesting claims of SES differences in intellectual ability.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2110329598:e3",
+      "claim_id": "openalex:W2110329598:c3",
+      "description": "The authors tested the stereotype threat hypothesis as a possible explanation for this difference, predicting that low SES students would experience apprehension about confirming a negative reputation that would impair performance on a stereotype-relevant test.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2110329598:m1",
+      "paper_id": "openalex:W2110329598",
+      "name": "Manipulation of test instructions to vary stereotype threat",
+      "description": "Participants from low and high SES backgrounds completed a stereotype-relevant intellectual test under either diagnostic (ability measure) or nondiagnostic instructions.",
+      "datasets": [],
+      "conditions": [
+        "test described as a measure of intellectual ability",
+        "test presented as nondiagnostic of intellectual ability"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.516586Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

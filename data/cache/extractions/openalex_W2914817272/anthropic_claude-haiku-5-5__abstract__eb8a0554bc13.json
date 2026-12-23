@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W2914817272",
+  "claims": [
+    {
+      "id": "openalex:W2914817272:c1",
+      "paper_id": "openalex:W2914817272",
+      "text": "Among the girls, there was no overall effect of stereotype threat on math performance",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914817272:c2",
+      "paper_id": "openalex:W2914817272",
+      "text": "Among the girls, there were no moderated stereotype threat effects for domain identification, gender identification, math anxiety, or test difficulty",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914817272:c3",
+      "paper_id": "openalex:W2914817272",
+      "text": "Most variance in math performance was explained by gender",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914817272:c4",
+      "paper_id": "openalex:W2914817272",
+      "text": "Most variance in math performance was explained by domain identification",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2914817272:c5",
+      "paper_id": "openalex:W2914817272",
+      "text": "Most variance in math performance was explained by math identification",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2914817272:e1",
+      "claim_id": "openalex:W2914817272:c1",
+      "description": "Among the girls, we found neither an overall effect of stereotype threat on math performance",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2914817272:e2",
+      "claim_id": "openalex:W2914817272:c2",
+      "description": "nor any moderated stereotype threat effects",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2914817272:e3",
+      "claim_id": "openalex:W2914817272:c3",
+      "description": "Most variance in math performance was explained by gender, domain identification, and math identification.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2914817272:e4",
+      "claim_id": "openalex:W2914817272:c4",
+      "description": "Most variance in math performance was explained by gender, domain identification, and math identification.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2914817272:e5",
+      "claim_id": "openalex:W2914817272:c5",
+      "description": "Most variance in math performance was explained by gender, domain identification, and math identification.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2914817272:m1",
+      "paper_id": "openalex:W2914817272",
+      "name": "Large-scale stereotype threat experiment registered replication",
+      "description": "Registered report replicating the gender stereotype threat effect on math tests in Dutch high school students, testing four theoretical moderators.",
+      "datasets": [
+        "Dutch high school students (N = 2064)"
+      ],
+      "conditions": [
+        "Female students analyzed for stereotype threat effect",
+        "Moderators: domain identification, gender identification, math anxiety, test difficulty",
+        "Population: age 13-14 Dutch high school students",
+        "Domain: mathematics"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2914817272:l1",
+      "paper_id": "openalex:W2914817272",
+      "text": "Results are limited to the studied population (Dutch high school students, age 13-14)",
+      "normalized_category": "population-generalizability",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2914817272:l2",
+      "paper_id": "openalex:W2914817272",
+      "text": "Results are limited to the studied domain (mathematics)",
+      "normalized_category": "domain-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.605560Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

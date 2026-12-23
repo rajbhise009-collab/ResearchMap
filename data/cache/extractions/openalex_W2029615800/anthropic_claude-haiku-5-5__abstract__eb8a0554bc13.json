@@ -1,0 +1,127 @@
+{
+  "paper_id": "openalex:W2029615800",
+  "claims": [
+    {
+      "id": "openalex:W2029615800:c1",
+      "paper_id": "openalex:W2029615800",
+      "text": "Increased serum uric acid levels had a positive relationship to cardiovascular mortality in men and women and in black and white persons.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2029615800:c2",
+      "paper_id": "openalex:W2029615800",
+      "text": "Ischemic heart disease mortality in men increased when serum uric acid was in the highest quartile (>416 micromol/L) compared with the lowest quartile (<321 micromol/L), risk ratio 1.77 (95% CI 1.08-3.98).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2029615800:c3",
+      "paper_id": "openalex:W2029615800",
+      "text": "Ischemic heart disease mortality in women increased when serum uric acid was in the highest quartile (>333 micromol/L) compared with the lowest quartile (<238 micromol/L), risk ratio 3.00 (95% CI 1.45-6.28).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2029615800:c4",
+      "paper_id": "openalex:W2029615800",
+      "text": "For each 59.48 micromol/L increase in serum uric acid, cardiovascular mortality hazard ratio was 1.09 (95% CI 1.02-1.18) in men and 1.26 (95% CI 1.16-1.36) in women.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2029615800:c5",
+      "paper_id": "openalex:W2029615800",
+      "text": "For each 59.48 micromol/L increase in serum uric acid, ischemic heart disease mortality hazard ratio was 1.17 (95% CI 1.06-1.28) in men and 1.30 (95% CI 1.17-1.45) in women.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2029615800:c6",
+      "paper_id": "openalex:W2029615800",
+      "text": "The association of uric acid with cardiovascular mortality was confirmed in all stratified subgroups except men using diuretics (n=79) and men with 1 or more cardiovascular risk factors (n=1140).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2029615800:c7",
+      "paper_id": "openalex:W2029615800",
+      "text": "Serum uric acid levels are independently and significantly associated with risk of cardiovascular mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2029615800:e1",
+      "claim_id": "openalex:W2029615800:c1",
+      "description": "Results report a positive relationship between increased serum uric acid and cardiovascular mortality in men and women and in black and white persons; 731 of 1593 deaths were cardiovascular over 16.4 years.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2029615800:e2",
+      "claim_id": "openalex:W2029615800:c2",
+      "description": "Men: highest vs lowest quartile IHD mortality risk ratio 1.77 (95% CI 1.08-3.98).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2029615800:e3",
+      "claim_id": "openalex:W2029615800:c3",
+      "description": "Women: highest vs lowest quartile IHD mortality risk ratio 3.00 (95% CI 1.45-6.28).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2029615800:e4",
+      "claim_id": "openalex:W2029615800:c4",
+      "description": "Cox regression adjusted for age, race, BMI, smoking, alcohol, cholesterol, hypertension and diabetes history, and diuretic use: HR men 1.09 (1.02-1.18), women 1.26 (1.16-1.36).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2029615800:e5",
+      "claim_id": "openalex:W2029615800:c5",
+      "description": "Cox regression adjusted for the same covariates: IHD mortality HR men 1.17 (1.06-1.28), women 1.30 (1.17-1.45).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2029615800:e6",
+      "claim_id": "openalex:W2029615800:c6",
+      "description": "Stratified analysis by cardiovascular risk status, diuretic use, and menopausal status reported significant association in subgroups except men using diuretics and men with 1 or more risk factors.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2029615800:e7",
+      "claim_id": "openalex:W2029615800:c7",
+      "description": "Authors conclude increased serum uric acid is independently and significantly associated with cardiovascular mortality after multivariable adjustment.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2029615800:m1",
+      "paper_id": "openalex:W2029615800",
+      "name": "NHANES I Epidemiologic Follow-up Study cohort analysis with Cox regression",
+      "description": "Population-based follow-up of NHANES I baseline serum uric acid measurements, analyzed by quartile comparisons and Cox regression for cardiovascular and ischemic heart disease mortality.",
+      "datasets": [
+        "NHANES I (1971-1975 baseline)",
+        "NHANES I Epidemiologic Follow-up Study (NHEFS)"
+      ],
+      "conditions": [
+        "Adults aged 25 to 74 years with baseline serum uric acid measurements (n=5926)",
+        "Mean follow-up 16.4 years",
+        "Adjusted for age, race, body mass index, smoking, alcohol, cholesterol, hypertension and diabetes history, and diuretic use",
+        "Stratified by cardiovascular risk status, diuretic use, and menopausal status"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.965678Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

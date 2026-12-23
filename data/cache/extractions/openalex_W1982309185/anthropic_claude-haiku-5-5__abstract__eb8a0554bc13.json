@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W1982309185",
+  "claims": [
+    {
+      "id": "openalex:W1982309185:c1",
+      "paper_id": "openalex:W1982309185",
+      "text": "Level of tobacco consumption at first examination predicted an increased risk of becoming a heavy and excessive drinker in a dose-dependent manner.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1982309185:c2",
+      "paper_id": "openalex:W1982309185",
+      "text": "Men who smoked more than 25 g of tobacco per day had adjusted odds ratio of 2.12 (95% CI 1.44-3.11) for becoming heavy drinkers compared to participants who had never smoked.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1982309185:c3",
+      "paper_id": "openalex:W1982309185",
+      "text": "Men who smoked more than 25 g of tobacco per day had adjusted odds ratio of 3.95 (95% CI 1.93-8.95) for becoming excessive drinkers compared to participants who had never smoked.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1982309185:c4",
+      "paper_id": "openalex:W1982309185",
+      "text": "Among women, adjusted odds ratio for becoming heavy drinkers was 1.76 (95% CI 1.02-3.04) for smokers compared to participants who had never smoked.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1982309185:c5",
+      "paper_id": "openalex:W1982309185",
+      "text": "Among women, adjusted odds ratio for becoming excessive drinkers was 2.21 (95% CI 1.00-4.58) for smokers compared to participants who had never smoked.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1982309185:c6",
+      "paper_id": "openalex:W1982309185",
+      "text": "Tobacco use is associated quantitatively with later risk of heavier drinking.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1982309185:e1",
+      "claim_id": "openalex:W1982309185:c1",
+      "description": "Pooled population-based long-term cohort studies in Copenhagen, Denmark (14,130 non- to moderate drinkers at baseline) reported a dose-dependent association between tobacco consumption at first examination and later heavy/excessive drinking.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1982309185:e2",
+      "claim_id": "openalex:W1982309185:c2",
+      "description": "Adjusted OR 2.12 (95% CI: 1.44-3.11) for men smoking more than 25 g tobacco per day, reported in FINDINGS.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1982309185:e3",
+      "claim_id": "openalex:W1982309185:c3",
+      "description": "Adjusted OR 3.95 (95% CI: 1.93-8.95) for men smoking more than 25 g tobacco per day, reported in FINDINGS.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1982309185:e4",
+      "claim_id": "openalex:W1982309185:c4",
+      "description": "Adjusted OR 1.76 (95% CI: 1.02-3.04) among women, reported in FINDINGS.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1982309185:e5",
+      "claim_id": "openalex:W1982309185:c5",
+      "description": "Adjusted OR 2.21 (95% CI: 1.00-4.58) among women, reported in FINDINGS.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1982309185:e6",
+      "claim_id": "openalex:W1982309185:c6",
+      "description": "Conclusion states tobacco use is associated quantitatively with later risk of heavier drinking.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1982309185:m1",
+      "paper_id": "openalex:W1982309185",
+      "name": "Pooled population-based long-term cohort analysis",
+      "description": "Prospective analysis of pooled population-based cohort studies with repeated assessments of smoking and alcohol habits, relating baseline smoking to later heavy and excessive drinking.",
+      "datasets": [
+        "Copenhagen population-based cohort studies, Denmark (14,130 participants)"
+      ],
+      "conditions": [
+        "Non- to moderate drinkers at baseline",
+        "Participants attending re-examination",
+        "Repeated assessments of smoking and alcohol habits"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.076890Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

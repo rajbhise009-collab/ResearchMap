@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W2001333137",
+  "claims": [
+    {
+      "id": "openalex:W2001333137:c1",
+      "paper_id": "openalex:W2001333137",
+      "text": "Long-term habitual coffee consumption shows no association with coronary heart disease risk in men after adjustment for age, smoking, and other CHD risk factors.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2001333137:c2",
+      "paper_id": "openalex:W2001333137",
+      "text": "In men, relative risks of CHD across cumulative coffee consumption categories ranged from 0.72 to 1.07 relative to the lowest category, with P for trend=0.41.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2001333137:c3",
+      "paper_id": "openalex:W2001333137",
+      "text": "In women, relative risks of CHD across cumulative coffee consumption categories ranged from 0.84 to 1.02 relative to the lowest category, with P for trend=0.08.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2001333137:c4",
+      "paper_id": "openalex:W2001333137",
+      "text": "No effect on CHD risk was found when the most recent coffee consumption was examined.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2001333137:c5",
+      "paper_id": "openalex:W2001333137",
+      "text": "Relative risks for quintiles of caffeine intake showed no association with CHD in men (P for trend=0.82) or women (P for trend=0.37).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2001333137:c6",
+      "paper_id": "openalex:W2001333137",
+      "text": "Stratification by smoking status, alcohol consumption, history of type 2 diabetes, and body mass index gave results similar to the main analysis.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2001333137:c7",
+      "paper_id": "openalex:W2001333137",
+      "text": "The data provide no evidence that coffee consumption increases the risk of CHD.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2001333137:e1",
+      "claim_id": "openalex:W2001333137:c1",
+      "description": "Among men, after adjustment for age, smoking, and other CHD risk factors, RRs across coffee categories were 1.0, 1.04, 1.02, 0.97, 1.07, and 0.72, with CIs including 1.0.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2001333137:e2",
+      "claim_id": "openalex:W2001333137:c2",
+      "description": "Men RRs: 1.0, 1.04 (0.91 to 1.17), 1.02 (0.91 to 1.15), 0.97 (0.86 to 1.11), 1.07 (0.88 to 1.31), 0.72 (0.49 to 1.07; P for trend=0.41).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2001333137:e3",
+      "claim_id": "openalex:W2001333137:c3",
+      "description": "Women RRs: 1.0, 0.97 (0.83 to 1.14), 1.02 (0.90 to 1.17), 0.84 (0.74 to 0.97), 0.99 (0.83 to 1.17), 0.87 (0.68 to 1.11; P for trend=0.08).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2001333137:e4",
+      "claim_id": "openalex:W2001333137:c4",
+      "description": "Abstract states: 'we found no effect when the most recent coffee consumption was examined.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2001333137:e5",
+      "claim_id": "openalex:W2001333137:c5",
+      "description": "Caffeine quintile RRs ranged 0.97 to 0.97 in men (P for trend=0.82) and 1.02 to 0.97 in women (P for trend=0.37).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2001333137:e6",
+      "claim_id": "openalex:W2001333137:c6",
+      "description": "Abstract states: 'Stratification by smoking status, alcohol consumption, history of type 2 diabetes mellitus, and body mass index gave similar results.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2001333137:e7",
+      "claim_id": "openalex:W2001333137:c7",
+      "description": "Conclusions: 'These data do not provide any evidence that coffee consumption increases the risk of CHD.'",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2001333137:m1",
+      "paper_id": "openalex:W2001333137",
+      "name": "Prospective cohort study of coffee consumption and CHD",
+      "description": "Repeated questionnaire assessment of habitual coffee intake in men and women without prior cardiovascular disease or cancer, followed for incident CHD through 2000 with relative risks estimated across consumption categories.",
+      "datasets": [
+        "Cohort of 44,005 men",
+        "Cohort of 84,488 women"
+      ],
+      "conditions": [
+        "Coffee assessed in 1986 for men and 1980 for women, then every 2 to 4 years",
+        "Follow-up through 2000",
+        "Adjustment for age, smoking, and other CHD risk factors"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.955413Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

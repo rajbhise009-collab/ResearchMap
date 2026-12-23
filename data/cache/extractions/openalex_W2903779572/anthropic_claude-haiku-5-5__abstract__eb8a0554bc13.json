@@ -1,0 +1,66 @@
+{
+  "paper_id": "openalex:W2903779572",
+  "claims": [
+    {
+      "id": "openalex:W2903779572:c1",
+      "paper_id": "openalex:W2903779572",
+      "text": "The arrangement that enables employees to work at home has a weak and positive relationship with better quality of work.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2903779572:c2",
+      "paper_id": "openalex:W2903779572",
+      "text": "The arrangement that allows employees to work at an agreed location has a significant relationship with speedy service delivery.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2903779572:c3",
+      "paper_id": "openalex:W2903779572",
+      "text": "Telecommuting has an impact on employee performance.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2903779572:e1",
+      "claim_id": "openalex:W2903779572:c1",
+      "description": "Survey research design analyzed with descriptive statistics and Spearman rank correlation coefficient; results indicated a weak and positive relationship between work-at-home arrangement and better quality of work.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2903779572:e2",
+      "claim_id": "openalex:W2903779572:c2",
+      "description": "Survey research design analyzed with descriptive statistics and Spearman rank correlation coefficient; results found a significant relationship between work-at-agreed-location arrangement and speedy service delivery.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2903779572:e3",
+      "claim_id": "openalex:W2903779572:c3",
+      "description": "Researcher concluded based on the findings that telecommuting has impact on employee performance.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2903779572:m1",
+      "paper_id": "openalex:W2903779572",
+      "name": "Survey research design with Spearman rank correlation",
+      "description": "A survey research design analyzed using descriptive statistics and Spearman rank correlation coefficient to examine telecommuting arrangements and employee performance.",
+      "datasets": [],
+      "conditions": [
+        "Work-at-home arrangement",
+        "Work at agreed location arrangement"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.366393Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

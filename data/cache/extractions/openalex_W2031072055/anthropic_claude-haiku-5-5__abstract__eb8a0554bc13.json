@@ -1,0 +1,73 @@
+{
+  "paper_id": "openalex:W2031072055",
+  "claims": [
+    {
+      "id": "openalex:W2031072055:c1",
+      "paper_id": "openalex:W2031072055",
+      "text": "Evidence of the effectiveness of interventions to increase patient engagement on health outcomes is not definitive.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2031072055:c2",
+      "paper_id": "openalex:W2031072055",
+      "text": "Ongoing and sustained patient engagement conflicts with cognitive limitations that are the hallmark of basic human nature.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2031072055:c3",
+      "paper_id": "openalex:W2031072055",
+      "text": "In some settings, choice architecture and associated strategies provide a clear alternative for improving behavior and decisions without relying on ongoing engagement.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2031072055:c4",
+      "paper_id": "openalex:W2031072055",
+      "text": "The use of choice architecture strategies is recommended when possible, including combining them with patient engagement strategies.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2031072055:e1",
+      "claim_id": "openalex:W2031072055:c1",
+      "description": "Paraphrase of the review of current research on patient engagement interventions, which the commentary characterizes as not yet definitive in showing effects on health outcomes.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2031072055:e2",
+      "claim_id": "openalex:W2031072055:c2",
+      "description": "Argument based on cognitive limitations of human nature, as stated in the commentary's reasoning for a tempered view of patient engagement.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2031072055:m1",
+      "paper_id": "openalex:W2031072055",
+      "name": "Narrative review and synthesis",
+      "description": "Reviews and synthesizes current research, including the authors' work on patients' use of prescription medications, to assess patient engagement and choice architecture.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2031072055:l1",
+      "paper_id": "openalex:W2031072055",
+      "text": "Evidence of the effectiveness of interventions to increase patient engagement on health outcomes is not definitive.",
+      "normalized_category": "inconclusive-effectiveness-evidence",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.505575Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

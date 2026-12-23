@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W1539819777",
+  "claims": [
+    {
+      "id": "openalex:W1539819777:c1",
+      "paper_id": "openalex:W1539819777",
+      "text": "Alcohol use increases the risk for many chronic health consequences (e.g., diseases).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1539819777:c2",
+      "paper_id": "openalex:W1539819777",
+      "text": "Alcohol use increases the risk for acute health consequences (e.g., traffic crashes).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1539819777:c3",
+      "paper_id": "openalex:W1539819777",
+      "text": "A certain pattern of regular light-to-moderate drinking may have beneficial effects on coronary heart disease.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1539819777:c4",
+      "paper_id": "openalex:W1539819777",
+      "text": "Broad summary measures that reflect alcohol's possible effects on morbidity, mortality, and disability may be more useful than measures of any one outcome alone.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1539819777:e1",
+      "claim_id": "openalex:W1539819777:c1",
+      "description": "Abstract: epidemiological research indicates that alcohol use increases the risk for many chronic health consequences (e.g., diseases).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1539819777:e2",
+      "claim_id": "openalex:W1539819777:c2",
+      "description": "Abstract: epidemiological research indicates that alcohol use increases the risk for acute consequences (e.g., traffic crashes).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1539819777:e3",
+      "claim_id": "openalex:W1539819777:c3",
+      "description": "Abstract: a certain pattern of regular light-to-moderate drinking may have beneficial effects on coronary heart disease.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W1539819777:e4",
+      "claim_id": "openalex:W1539819777:c4",
+      "description": "Abstract: broad summary measures that reflect alcohol's possible effects on morbidity, mortality, and disability may be more useful than measures of any one outcome alone.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1539819777:m1",
+      "paper_id": "openalex:W1539819777",
+      "name": "Epidemiological review of alcohol-related morbidity and mortality research",
+      "description": "Review of epidemiological studies examining how overall alcohol consumption and drinking patterns relate to morbidity and mortality.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1539819777:l1",
+      "paper_id": "openalex:W1539819777",
+      "text": "Several issues are relevant to the methodology of studies of alcohol-related morbidity and mortality, including the measurement of both alcohol consumption and the outcomes studied as well as study design.",
+      "normalized_category": "measurement-and-study-design-issues",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.052013Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

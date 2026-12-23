@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W2040620802",
+  "claims": [
+    {
+      "id": "openalex:W2040620802:c1",
+      "paper_id": "openalex:W2040620802",
+      "text": "Automatic Decision Support Systems are widely adopted for screening purposes in socially sensitive tasks, including access to credit, mortgage, insurance, labor market and other benefits.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2040620802:c2",
+      "paper_id": "openalex:W2040620802",
+      "text": "Automatic decision support systems can still be discriminating, resulting in unfair or unequal treatment of people.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2040620802:c3",
+      "paper_id": "openalex:W2040620802",
+      "text": "The paper presents a reference model for finding prima facie evidence of discrimination in automatic decision support systems, driven by key legal concepts.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2040620802:c4",
+      "paper_id": "openalex:W2040620802",
+      "text": "Frequent classification rules are extracted from the set of decisions taken by the decision support system over an input pool dataset.",
+      "type": "method",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2040620802:c5",
+      "paper_id": "openalex:W2040620802",
+      "text": "The paper presents LP2DD, an implementation integrating induction through data mining classification rule extraction and deduction through a computational logic implementation of analytical tools.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2040620802:e1",
+      "claim_id": "openalex:W2040620802:c1",
+      "description": "Abstract: Automatic Decision Support Systems (DSS) are widely adopted for screening purposes in socially sensitive tasks, including access to credit, mortgage, insurance, labor market and other benefits.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2040620802:e2",
+      "claim_id": "openalex:W2040620802:c2",
+      "description": "Abstract: automatic DSS can still be discriminating in the socially negative sense of resulting in unfair or unequal treatment of people.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2040620802:e3",
+      "claim_id": "openalex:W2040620802:c3",
+      "description": "Abstract: We present a reference model for finding (prima facie) evidence of discrimination in automatic DSS which is driven by a few key legal concepts.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2040620802:e4",
+      "claim_id": "openalex:W2040620802:c4",
+      "description": "Abstract: First, frequent classification rules are extracted from the set of decisions taken by the DSS over an input pool dataset.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2040620802:e5",
+      "claim_id": "openalex:W2040620802:c5",
+      "description": "Abstract: We present an implementation, called LP2DD, of the overall reference model integrating induction, through data mining classification rule extraction, and deduction, through a computational logic implementation of the analytical tools.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2040620802:m1",
+      "paper_id": "openalex:W2040620802",
+      "name": "LP2DD reference model",
+      "description": "A reference model integrating frequent classification rule extraction from DSS decisions with logic-based analysis driven by legal concepts to find prima facie evidence of discrimination.",
+      "datasets": [],
+      "conditions": [
+        "input pool dataset of DSS decisions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.657390Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

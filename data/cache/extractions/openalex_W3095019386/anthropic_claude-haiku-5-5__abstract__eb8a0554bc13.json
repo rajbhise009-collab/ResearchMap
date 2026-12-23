@@ -1,0 +1,62 @@
+{
+  "paper_id": "openalex:W3095019386",
+  "claims": [
+    {
+      "id": "openalex:W3095019386:c1",
+      "paper_id": "openalex:W3095019386",
+      "text": "Work-from-home affects employee job performance through work environment, job satisfaction and work motivation as mediating variables.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3095019386:c2",
+      "paper_id": "openalex:W3095019386",
+      "text": "Working from home led employees to experience greater enjoyment, satisfaction and motivation, thus enhancing job performance.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3095019386:e1",
+      "claim_id": "openalex:W3095019386:c1",
+      "description": "Structural equation modelling applied to online Likert-scale questionnaire responses from 330 respondents (of about 2720 contacted) in Indonesia.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3095019386:e2",
+      "claim_id": "openalex:W3095019386:c2",
+      "description": "The output revealed that working from home, employees experienced greater enjoyment, satisfaction and motivation thus enhancing job performance.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3095019386:m1",
+      "paper_id": "openalex:W3095019386",
+      "name": "Structural equation modelling on online questionnaire survey",
+      "description": "Online Likert-scale questionnaire distributed by email and social media to workers in Indonesia during COVID-19, analyzed with structural equation modelling.",
+      "datasets": [
+        "Online questionnaire responses from 330 Indonesian employees"
+      ],
+      "conditions": [
+        "COVID-19 crisis period",
+        "Indonesia"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3095019386:l1",
+      "paper_id": "openalex:W3095019386",
+      "text": "The validity of this research is constrained in scope to how these benefits are manifested in Indonesia.",
+      "normalized_category": "geographic-scope-restriction",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.375883Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

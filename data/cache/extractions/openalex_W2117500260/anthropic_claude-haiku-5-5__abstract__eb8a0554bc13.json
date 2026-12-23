@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2117500260",
+  "claims": [
+    {
+      "id": "openalex:W2117500260:c1",
+      "paper_id": "openalex:W2117500260",
+      "text": "Individuals with mild-to-moderate TBI showed greater anxiety, motivation, and dejection but reduced memory self-efficacy compared to healthy controls.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2117500260:c2",
+      "paper_id": "openalex:W2117500260",
+      "text": "The TBI heightened-threat group displayed lower scores on Initial Encoding (initial recall) than the TBI reduced-threat group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2117500260:c3",
+      "paper_id": "openalex:W2117500260",
+      "text": "The TBI heightened-threat group trended toward lower scores on Attention (working memory) than the TBI reduced-threat group.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2117500260:c4",
+      "paper_id": "openalex:W2117500260",
+      "text": "No effect of threat condition was found for Delayed Recall measures.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2117500260:c5",
+      "paper_id": "openalex:W2117500260",
+      "text": "Memory self-efficacy mediated the relation between threat condition and neuropsychological performance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2117500260:e1",
+      "claim_id": "openalex:W2117500260:c1",
+      "description": "Main effects included greater anxiety, motivation, and dejection but reduced memory self-efficacy for head-injured groups, compared to control groups.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2117500260:e2",
+      "claim_id": "openalex:W2117500260:c2",
+      "description": "On neuropsychological testing, the TBI-heightened-threat-group displayed lower scores on Initial Encoding (initial recall) compared to the TBI-reduced-threat-group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2117500260:e3",
+      "claim_id": "openalex:W2117500260:c3",
+      "description": "Trended toward displaying lower scores on Attention (working memory) compared to the TBI-reduced-threat-group.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2117500260:e4",
+      "claim_id": "openalex:W2117500260:c4",
+      "description": "No effect was found for Delayed Recall measures.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2117500260:e5",
+      "claim_id": "openalex:W2117500260:c5",
+      "description": "Memory self-efficacy mediated the relation between threat condition and neuropsychological performance, indicating a potential mechanism for the threat effect.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2117500260:m1",
+      "paper_id": "openalex:W2117500260",
+      "name": "2x2 between-participants stereotype threat design in TBI",
+      "description": "A 2 (injury: control, TBI) by 2 (threat: reduced, heightened) between-participants design with neuropsychological testing and self-efficacy measures.",
+      "datasets": [],
+      "conditions": [
+        "42 individuals with mild-to-moderate TBI",
+        "42 age-, gender-, and education-matched healthy adults",
+        "reduced threat condition",
+        "heightened threat condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.520930Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

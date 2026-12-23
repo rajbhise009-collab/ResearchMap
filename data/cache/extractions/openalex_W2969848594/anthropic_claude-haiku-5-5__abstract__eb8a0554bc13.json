@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2969848594",
+  "claims": [
+    {
+      "id": "openalex:W2969848594:c1",
+      "paper_id": "openalex:W2969848594",
+      "text": "Adolescents' T1 technology use did not predict later mental health symptoms.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2969848594:c2",
+      "paper_id": "openalex:W2969848594",
+      "text": "Adolescents' reported mental health was not worse on days when they reported spending more versus less time on technology.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2969848594:c3",
+      "paper_id": "openalex:W2969848594",
+      "text": "Little was found to support daily quadratic associations between technology use and adolescent mental health.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2969848594:c4",
+      "paper_id": "openalex:W2969848594",
+      "text": "Adolescents at higher risk for mental health problems showed no signs of increased risk for mental health problems on higher technology use days.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2969848594:c5",
+      "paper_id": "openalex:W2969848594",
+      "text": "Findings do not support the narrative that young adolescents' digital technology usage is associated with elevated mental health symptoms.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2969848594:e1",
+      "claim_id": "openalex:W2969848594:c1",
+      "description": "Adolescents completed a Time 1 assessment in 2015 (N=388); T1 technology use did not predict later mental health symptoms.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2969848594:e2",
+      "claim_id": "openalex:W2969848594:c2",
+      "description": "14-day EMA via mobile phone yielding 13,017 observations over 5270 study days; mental health not worse on higher technology use days.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2969848594:e3",
+      "claim_id": "openalex:W2969848594:c3",
+      "description": "EMA daily data showed little support for quadratic associations (worse mental health on low or excessive use days).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2969848594:e4",
+      "claim_id": "openalex:W2969848594:c4",
+      "description": "Higher-risk adolescents showed no increased mental health risk on higher technology use days.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2969848594:e5",
+      "claim_id": "openalex:W2969848594:c5",
+      "description": "Null findings from longitudinal and EMA designs across the study.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2969848594:m1",
+      "paper_id": "openalex:W2969848594",
+      "name": "Time 1 assessment plus 14-day ecological momentary assessment",
+      "description": "Longitudinal survey at T1 (2015) followed by a 14-day mobile-phone EMA (2016-2017) of technology use and mental health symptoms in young adolescents.",
+      "datasets": [
+        "Adolescent sample (N=388)"
+      ],
+      "conditions": [
+        "Early to mid-adolescence",
+        "Mobile phone EMA over 14 days"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.098743Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

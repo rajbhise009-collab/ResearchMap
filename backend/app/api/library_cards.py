@@ -70,7 +70,7 @@ def scorer_cards(slug: str) -> tuple[list[dict], dict, dict[str, str]]:
     from backend.app.ranking.assemble import build_evidence_cards
     from backend.app.reasoning.library_corpus import load_library_corpus
     from backend.app.reasoning import stable_holes
-    from backend.app.reasoning.run_library_scorers import confirmations_path
+    from backend.app.reasoning.run_library_scorers import confirmations_path, uncompared_papers
 
     run, skipped = scorer_plan(slug)
     rc = load_library_corpus(slug)
@@ -79,6 +79,7 @@ def scorer_cards(slug: str) -> tuple[list[dict], dict, dict[str, str]]:
         # method-transfer leads: the library's stable registry, listed leads only
         # (a new lead is a hidden candidate until it holds in a second run)
         scorer_fns={"structural_holes": lambda corpus, **_kw: stable_holes.listed_opportunities(slug, corpus)})
+    uncompared = uncompared_papers(slug, rc) if "orphaned_future_work" in run else {}
     out = []
     for c in cards:
         # A method-transfer lead is shown only after the confirmation step
@@ -88,6 +89,15 @@ def scorer_cards(slug: str) -> tuple[list[dict], dict, dict[str, str]]:
         d = c.model_dump(mode="json")
         d["slug"] = f"opp-{slug}-{_slugify(c.id.removeprefix('opp:'))}"
         d["library_papers"] = _library_papers(slug)
+        m = uncompared.get(c.id.removeprefix("opp:orphan:")) if c.scorer == "orphaned_future_work" else None
+        if m:
+            d["uncompared_papers"] = m
+            d["caveats"].insert(0, {"code": "newer_papers_not_compared", "label": "Newer papers not compared",
+                                    "detail": f"{m} later, topically near paper(s) have not been through the matcher."})
+            d["explanation"] = d["explanation"].replace(
+                "is unaddressed by any later corpus paper", "is unaddressed by any later paper compared with it").replace(
+                "none addresses it (two-stage matcher)",
+                f"none of those compared addresses it (two-stage matcher; {m} not compared yet)")
         d["consumer"] = language.consumer_card(d)
         if d["consumer"].get("verdict"):
             d["verdict"] = d["consumer"]["verdict"]

@@ -1,0 +1,92 @@
+{
+  "paper_id": "openalex:W3172781948",
+  "claims": [
+    {
+      "id": "openalex:W3172781948:c1",
+      "paper_id": "openalex:W3172781948",
+      "text": "Pretrial RAI datasets can contain numerous measurement biases and errors.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3172781948:c2",
+      "paper_id": "openalex:W3172781948",
+      "text": "Due to disparities in discretion and deployment, algorithmic fairness applied to RAI datasets is limited in making claims about real-world outcomes.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3172781948:c3",
+      "paper_id": "openalex:W3172781948",
+      "text": "RAI datasets are a poor fit for benchmarking under assumptions of ground truth and real-world impact.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3172781948:c4",
+      "paper_id": "openalex:W3172781948",
+      "text": "Conventional practices of simply replicating previous data experiments may implicitly inherit or edify normative positions without explicitly interrogating value-laden assumptions.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3172781948:c5",
+      "paper_id": "openalex:W3172781948",
+      "text": "Algorithmic fairness practices are misaligned for meaningful contribution in the context of criminal justice without context of interdisciplinary CJ research and of how RAIs operate upstream and downstream.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3172781948:e1",
+      "claim_id": "openalex:W3172781948:c1",
+      "description": "Abstract: \"we show that pretrial RAI datasets can contain numerous measurement biases and errors\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3172781948:e2",
+      "claim_id": "openalex:W3172781948:c2",
+      "description": "Abstract: \"due to disparities in discretion and deployment, algorithmic fairness applied to RAI datasets is limited in making claims about real-world outcomes\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3172781948:e3",
+      "claim_id": "openalex:W3172781948:c3",
+      "description": "Abstract: \"These reasons make the datasets a poor fit for benchmarking under assumptions of ground truth and real-world impact.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W3172781948:l1",
+      "paper_id": "openalex:W3172781948",
+      "text": "RAI datasets such as ProPublica's COMPAS dataset are a poor fit for benchmarking under assumptions of ground truth and real-world impact.",
+      "normalized_category": "dataset-unsuitable-for-benchmarking",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3172781948:l2",
+      "paper_id": "openalex:W3172781948",
+      "text": "Conventional practices of replicating previous data experiments may inherit or edify normative positions without interrogating value-laden assumptions.",
+      "normalized_category": "unexamined-normative-assumptions",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3172781948:f1",
+      "paper_id": "openalex:W3172781948",
+      "text": "Whether benchmarks for intrinsically socio-technical systems like the criminal justice system can exist in a beneficial and ethical way remains an open question.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:09.673729Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

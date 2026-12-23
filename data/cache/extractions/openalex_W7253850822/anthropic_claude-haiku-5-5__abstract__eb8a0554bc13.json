@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W7253850822",
+  "claims": [
+    {
+      "id": "openalex:W7253850822:c2",
+      "paper_id": "openalex:W7253850822",
+      "text": "All products (100%) in 2023 would receive at least two warnings for excessive nutrients.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253850822:c6",
+      "paper_id": "openalex:W7253850822",
+      "text": "Sodium content decreased by 20% in the period from 2018 to 2023 among the evaluated products.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253850822:c7",
+      "paper_id": "openalex:W7253850822",
+      "text": "No statistically significant differences were found for added sugars and saturated fats between 2018 and 2023.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253850822:c8",
+      "paper_id": "openalex:W7253850822",
+      "text": "The ANP is broader and more stringent than the BNP, leading to a greater number of products receiving FoPNL.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7253850822:e2",
+      "claim_id": "openalex:W7253850822:c2",
+      "description": "all products (100 %) would receive at least two warnings for excessive nutrients.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253850822:e6",
+      "claim_id": "openalex:W7253850822:c6",
+      "description": "reformulation for sodium decreased by 20 % in the period.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253850822:e7",
+      "claim_id": "openalex:W7253850822:c7",
+      "description": "no statistical differences for added sugars and saturated fats.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7253850822:e8",
+      "claim_id": "openalex:W7253850822:c8",
+      "description": "The ANP is broader and more stringent than the BNP, leading to a greater number of products with FoPNL.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7253850822:m1",
+      "paper_id": "openalex:W7253850822",
+      "name": "Longitudinal supermarket product survey with nutrient profile comparison",
+      "description": "Products with child-oriented marketing were collected from supermarkets in Belo Horizonte, Brazil in 2018 and 2023 and evaluated against BNP and ANP front-of-package labelling criteria.",
+      "datasets": [
+        "Child-oriented products from supermarkets in Belo Horizonte, Brazil (2018, n 194; 2023, n 275)"
+      ],
+      "conditions": [
+        "Eight categories: sandwich cookies, non-alcoholic beverages, jellies, corn snacks, cakes, dairy drinks, yoghurts, breakfast cereals",
+        "Pre-implementation (2018) and post-implementation (2023) periods of Brazilian FoPNL"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T14:08:28.749651Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

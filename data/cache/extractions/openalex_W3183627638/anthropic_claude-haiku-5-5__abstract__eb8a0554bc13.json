@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W3183627638",
+  "claims": [
+    {
+      "id": "openalex:W3183627638:c1",
+      "paper_id": "openalex:W3183627638",
+      "text": "There was no statistically significant relationship between student mindset gains and academic gains.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3183627638:c2",
+      "paper_id": "openalex:W3183627638",
+      "text": "There was a strong positive, statistically significant relationship between mindset gains and motivation gains.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3183627638:c3",
+      "paper_id": "openalex:W3183627638",
+      "text": "Motivation could be the linking factor between mindset and higher academic achievement.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3183627638:e1",
+      "claim_id": "openalex:W3183627638:c1",
+      "description": "Abstract: \"there was no statistically significant relationship between mindset gains and academic gains\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3183627638:e2",
+      "claim_id": "openalex:W3183627638:c2",
+      "description": "Abstract: \"there was a strong positive, statistically significant relationship between mindset gains and motivation gains\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3183627638:e3",
+      "claim_id": "openalex:W3183627638:c3",
+      "description": "Abstract: \"These results indicated that motivation could be the linking factor between mindset and higher academic achievement.\"",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3183627638:m1",
+      "paper_id": "openalex:W3183627638",
+      "name": "Eight-week student growth mindset study",
+      "description": "An eight-week study measuring student growth mindset alongside achievement and motivation gains, with gender and ethnicity compared across mindset types.",
+      "datasets": [
+        "95 students from four 7th grade social studies classes"
+      ],
+      "conditions": [
+        "suburban middle school in Georgia",
+        "predominantly white population",
+        "above-average socio-economic status"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.702281Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2086078777",
+  "claims": [
+    {
+      "id": "openalex:W2086078777:c1",
+      "paper_id": "openalex:W2086078777",
+      "text": "Mortality had a linear association with the percentage of predicted FVC (RR = 1.12, 95% CI 1.08-1.17, for a 10% decrement)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2086078777:c2",
+      "paper_id": "openalex:W2086078777",
+      "text": "Mortality had a significantly nonlinear association with the percentage of predicted DL(CO), with an adverse effect clearly evident for levels below 85% of predicted (RR = 1.24, 95% CI 1.12-1.37 for a 10% decrement)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2086078777:c3",
+      "paper_id": "openalex:W2086078777",
+      "text": "The relative hazard for percentage of predicted DL(CO) below 85% was not modified by sex, smoking status, or exclusion of subjects with clinical respiratory disease at initial examination",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2086078777:c4",
+      "paper_id": "openalex:W2086078777",
+      "text": "The association of percentage of predicted DL(CO) with mortality was present among 3,005 subjects with FEV1 above 90% of predicted",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2086078777:c5",
+      "paper_id": "openalex:W2086078777",
+      "text": "Pulmonary diffusing capacity below 85% of predicted is a significant predictor of all-cause mortality within the general US population independent of standard spirometry measures",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2086078777:c6",
+      "paper_id": "openalex:W2086078777",
+      "text": "Pulmonary diffusing capacity below 85% of predicted is a significant predictor of all-cause mortality even in the absence of apparent clinical respiratory disease",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2086078777:e1",
+      "claim_id": "openalex:W2086078777:c1",
+      "description": "Cox proportional hazard model including age, sex, race, smoking, blood pressure, cholesterol, alcohol, BMI, FVC and FEV1/FVC in 4,333 NHANES I subjects aged 25-74 years",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2086078777:e2",
+      "claim_id": "openalex:W2086078777:c2",
+      "description": "Cox proportional hazard model in NHANES I cohort; nonlinear association with DL(CO) below 85% of predicted",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2086078777:e3",
+      "claim_id": "openalex:W2086078777:c3",
+      "description": "Relative hazard for DL(CO) below 85% unchanged across sex, smoking status, and exclusion of subjects with clinical respiratory disease",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2086078777:e4",
+      "claim_id": "openalex:W2086078777:c4",
+      "description": "Association present among 3,005 subjects with FEV1 above 90% of predicted",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2086078777:e5",
+      "claim_id": "openalex:W2086078777:c5",
+      "description": "Association remains significant after adjustment for standard spirometry measures in general US population",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2086078777:e6",
+      "claim_id": "openalex:W2086078777:c6",
+      "description": "Association persists in the absence of apparent clinical respiratory disease at initial examination",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2086078777:m1",
+      "paper_id": "openalex:W2086078777",
+      "name": "Cox proportional hazard model of DL(CO) and all-cause mortality",
+      "description": "Cox proportional hazards regression relating percentage of predicted DL(CO) to all-cause mortality, adjusted for demographic, clinical, and spirometry covariates.",
+      "datasets": [
+        "First National Health and Nutrition Examination Survey (NHANES I) with mortality follow-up"
+      ],
+      "conditions": [
+        "Subjects aged 25-74 years at baseline (1971-1975)",
+        "4,333 subjects analyzed",
+        "Subgroups by sex, smoking status, clinical respiratory disease, and FEV1 above 90% of predicted"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.984223Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,49 @@
+{
+  "paper_id": "openalex:W4323308389",
+  "claims": [
+    {
+      "id": "openalex:W4323308389:c11",
+      "paper_id": "openalex:W4323308389",
+      "text": "Most of the processed and ultra-processed food substitution associations remained significant after additional adjustment for BMI, alcohol and dietary intake, and quality",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4323308389:c12",
+      "paper_id": "openalex:W4323308389",
+      "text": "Replacing processed and ultra-processed foods and drinks with an equal amount of minimally processed foods might reduce the risk of various cancer types",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4323308389:e3",
+      "claim_id": "openalex:W4323308389:c11",
+      "description": "Most of these associations remained significant when models were additionally adjusted for BMI, alcohol and dietary intake, and quality.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4323308389:m1",
+      "paper_id": "openalex:W4323308389",
+      "name": "Substitution analysis using Cox proportional hazard models in EPIC cohort",
+      "description": "Substitution analysis estimating cancer risk at 25 anatomical sites when 10% of processed or ultra-processed foods are replaced with 10% minimally processed foods, using NOVA classification and Cox proportional hazard models.",
+      "datasets": [
+        "European Prospective Investigation into Cancer and Nutrition (EPIC) cohort"
+      ],
+      "conditions": [
+        "Participants recruited 1991-2001 from 23 centres in ten European countries",
+        "Excluded prior cancer diagnosis, missing NOVA information, or top/bottom 1% energy intake to requirement ratio",
+        "Cancer ascertained via cancer registries and follow-up sources"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.933719Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

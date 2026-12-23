@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W2937287038",
+  "claims": [
+    {
+      "id": "openalex:W2937287038:c1",
+      "paper_id": "openalex:W2937287038",
+      "text": "Managers who are more ego depleted spend less cognitive effort processing employee voice.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2937287038:c2",
+      "paper_id": "openalex:W2937287038",
+      "text": "Managers under ego depletion tend to reject employee voice due to status quo bias and confirmation bias.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2937287038:c3",
+      "paper_id": "openalex:W2937287038",
+      "text": "The detrimental effect of ego depletion on voice endorsement is stronger when the voicing employee is perceived as having low expertise.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2937287038:e1",
+      "claim_id": "openalex:W2937287038:c1",
+      "description": "Supported by an experience sampling study of 62 managers over 10 days (Study 1) and an experiment with 198 managers (Study 2), as stated in the abstract.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2937287038:e2",
+      "claim_id": "openalex:W2937287038:c2",
+      "description": "Supported by the same two studies (experience sampling of 62 managers and experiment with 198 managers), as stated in the abstract.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2937287038:e3",
+      "claim_id": "openalex:W2937287038:c3",
+      "description": "Supported by the same two studies (experience sampling of 62 managers and experiment with 198 managers), as stated in the abstract.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2937287038:m1",
+      "paper_id": "openalex:W2937287038",
+      "name": "Experience sampling study",
+      "description": "Managers reported voice events they encountered at work over 10 days.",
+      "datasets": [
+        "Survey of 62 managers"
+      ],
+      "conditions": [
+        "Voice events encountered at work over 10 days"
+      ]
+    },
+    {
+      "id": "openalex:W2937287038:m2",
+      "paper_id": "openalex:W2937287038",
+      "name": "Experiment on manager voice endorsement",
+      "description": "An experiment with 198 managers testing the effect of ego depletion on voice endorsement.",
+      "datasets": [
+        "Experimental sample of 198 managers"
+      ],
+      "conditions": [
+        "Ego depletion condition",
+        "Employee expertise level"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:29.204320Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

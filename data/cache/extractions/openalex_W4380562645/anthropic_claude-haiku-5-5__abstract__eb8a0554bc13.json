@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W4380562645",
+  "claims": [
+    {
+      "id": "openalex:W4380562645:c1",
+      "paper_id": "openalex:W4380562645",
+      "text": "Moderate alcohol drinkers showed an increased risk of early-onset colorectal cancer compared with light drinkers (aHR 1.09, 95% CI 1.02 to 1.16)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380562645:c2",
+      "paper_id": "openalex:W4380562645",
+      "text": "Heavy alcohol drinkers showed an increased risk of early-onset colorectal cancer compared with light drinkers (aHR 1.20, 95% CI 1.11 to 1.29)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380562645:c3",
+      "paper_id": "openalex:W4380562645",
+      "text": "Positive dose-response significance was observed for early-onset distal colon and rectal cancers but not for proximal colon cancer",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380562645:c4",
+      "paper_id": "openalex:W4380562645",
+      "text": "Drinking frequency of 1-2 d/wk, 3-4 d/wk, and at least 5 d/wk was associated with a 7%, 14%, and 27% increased risk of early-onset colorectal cancer, respectively, compared with nondrinkers",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380562645:c5",
+      "paper_id": "openalex:W4380562645",
+      "text": "Excessive alcohol consumption increases the risk of colorectal cancer onset before age 50 years",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4380562645:e1",
+      "claim_id": "openalex:W4380562645:c1",
+      "description": "Moderate drinkers (10 to <30 g/d for men, 10 to <20 g/d for women) vs light drinkers: aHR 1.09 [95% CI 1.02 to 1.16] in 5,666,576 individuals aged 20-49 from Korean NHIS 2009-2019 using multivariate Cox models",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4380562645:e2",
+      "claim_id": "openalex:W4380562645:c2",
+      "description": "Heavy drinkers (>=30 g/d men, >=20 g/d women) vs light drinkers: aHR 1.20 [95% CI 1.11 to 1.29]",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4380562645:e3",
+      "claim_id": "openalex:W4380562645:c3",
+      "description": "Subgroup analysis by tumor location showed dose-response significance for distal colon and rectal cancers but not proximal colon cancer",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4380562645:e4",
+      "claim_id": "openalex:W4380562645:c4",
+      "description": "Dose-response by drinking frequency: 7%, 14%, and 27% increased risk for 1-2, 3-4, and >=5 d/wk compared with nondrinkers",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4380562645:m1",
+      "paper_id": "openalex:W4380562645",
+      "name": "Nationwide cohort study with multivariate Cox proportional hazards models",
+      "description": "Cohort analysis of Korean National Health Insurance Service data (2009-2019) estimating adjusted hazard ratios for early-onset CRC by alcohol consumption level, tumor location, and sex.",
+      "datasets": [
+        "Korean National Health Insurance Service database (2009-2019)"
+      ],
+      "conditions": [
+        "Individuals aged 20-49 years",
+        "Average daily alcohol consumption categories: nondrinker, light (reference), moderate, heavy, with sex-specific thresholds"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.293306Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

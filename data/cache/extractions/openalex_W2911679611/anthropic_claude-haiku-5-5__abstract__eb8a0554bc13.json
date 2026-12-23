@@ -1,0 +1,103 @@
+{
+  "paper_id": "openalex:W2911679611",
+  "claims": [
+    {
+      "id": "openalex:W2911679611:c1",
+      "paper_id": "openalex:W2911679611",
+      "text": "Gaze behavior in the depletion and control conditions differed statistically significantly.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2911679611:c2",
+      "paper_id": "openalex:W2911679611",
+      "text": "The actual difference in gaze behavior between the two conditions was small.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2911679611:c3",
+      "paper_id": "openalex:W2911679611",
+      "text": "The attention control video may not be an optimal measure of self-control.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2911679611:c4:s1",
+      "paper_id": "openalex:W2911679611",
+      "text": "and a control condition (n =",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": "openalex:W2911679611:c4"
+    },
+    {
+      "id": "openalex:W2911679611:c4:s2",
+      "paper_id": "openalex:W2911679611",
+      "text": "with the attention control video as the secondary task.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": "openalex:W2911679611:c4"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2911679611:e1",
+      "claim_id": "openalex:W2911679611:c1",
+      "description": "The results revealed that the gaze behavior in the two conditions differed statistically significantly.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2911679611:e2",
+      "claim_id": "openalex:W2911679611:c2",
+      "description": "however, the actual difference was small",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2911679611:e3",
+      "claim_id": "openalex:W2911679611:c3",
+      "description": "indicating that the attention control video may not be an optimal measure of self-control.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2911679611:e4",
+      "claim_id": "openalex:W2911679611:c4",
+      "description": "In the first task, self-control strength was temporarily depleted in the depletion condition (n = 56) but remained intact in the control condition (n = 56). The attention control video served as the secondary task.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2911679611:m1",
+      "paper_id": "openalex:W2911679611",
+      "name": "Preregistered eye-tracking ego depletion test with attention control video",
+      "description": "Participants were depleted or not in a first task, then performed the attention control video as a secondary task while gaze was recorded with an eye-tracking device.",
+      "datasets": [],
+      "conditions": [
+        "depletion condition (n = 56)",
+        "control condition (n = 56)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2911679611:l1",
+      "paper_id": "openalex:W2911679611",
+      "text": "The validity of the attention control video has never been tested.",
+      "normalized_category": "untested-measure-validity",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2911679611:l2",
+      "paper_id": "openalex:W2911679611",
+      "text": "The actual difference between conditions was small, so the attention control video may not be an optimal measure.",
+      "normalized_category": "small-effect-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.733110Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

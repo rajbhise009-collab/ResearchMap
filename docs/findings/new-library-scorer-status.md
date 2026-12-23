@@ -16,11 +16,16 @@ and produced zero".
 | library | papers | claims read | disagreement check | confirmed contradictions | persistent limitations | orphaned future work | structural holes |
 |:--|--:|--:|:--|--:|--:|:--|:--|
 | llm-calibration | 113 | 113 (100%) | 437 / 437 pairs | 0 (of 2 flagged) | 1 | 63 | 12 (2 substantive) |
-| diet-and-mortality | 112 | 112 (100%) | 181 / 181 pairs | 5 (of 10 flagged) | 2 | 9 | 0 (0 substantive) |
-| ml-fairness | 124 | 124 (100%) | 102 / 102 pairs | 0 | 1 | 71 | 8 (0 substantive) |
-| nudge-effectiveness | 52 | 52 (100%) | 28 / 28 pairs | 0 | 2 | 8 | 0 (0 substantive) |
-| social-media-teen-mental-health | 120 | 119 (99%) | 268 / 268 pairs | 2 (of 11 flagged) | 6 | 27 | 0 (0 substantive) |
-| ego-depletion | 68 | 68 (100%) | 289 / 289 pairs | 7 (of 23 flagged) | 0 | 2 | 0 (0 substantive) |
+| diet-and-mortality | 551 | 551 (100%) | 406 / 2761 pairs | 5 (of 78 flagged) | 9 | 9 | 0 (0 substantive) |
+| ml-fairness | 313 | 313 (100%) | 94 / 336 pairs | 0 | 3 | 71 | 6 (0 substantive) |
+| nudge-effectiveness | 393 | 393 (100%) | 132 / 676 pairs | 0 (of 32 flagged) | 2 | 8 | 0 (0 substantive) |
+| social-media-teen-mental-health | 737 | 736 (100%) | 748 / 3520 pairs | 2 (of 375 flagged) | 15 | 27 | 0 (0 substantive) |
+| ego-depletion | 395 | 395 (100%) | 204 / 1607 pairs | 7 (of 62 flagged) | 2 | 2 | 0 (0 substantive) |
+| growth-mindset | 535 | 535 (100%) | 625 / 2701 pairs | 0 (of 218 flagged) | 4 | skipped (budget) | 0 (0 substantive) |
+| stereotype-threat | 430 | 430 (100%) | 476 / 2103 pairs | 0 (of 228 flagged) | 0 | skipped (budget) | 0 (0 substantive) |
+| moderate-drinking-health | 555 | 555 (100%) | 775 / 4660 pairs | 0 (of 422 flagged) | 8 | skipped (budget) | 0 (0 substantive) |
+| ultra-processed-foods-health | 520 | 520 (100%) | 665 / 3651 pairs | 0 (of 281 flagged) | 4 | skipped (budget) | 0 (0 substantive) |
+| remote-work-productivity | 548 | 548 (100%) | 562 / 2306 pairs | 0 (of 324 flagged) | 2 | skipped (budget) | 0 (0 substantive) |
 <!-- /gen:scorer-status -->
 
 "Pairs" are shortlisted claim pairs. Diet and ML-fairness: cosine

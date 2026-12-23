@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W1964987962",
+  "claims": [
+    {
+      "id": "openalex:W1964987962:c1",
+      "paper_id": "openalex:W1964987962",
+      "text": "Crude heart failure rates per 1000 years of follow-up were 16.1 for no alcohol, 12.2 for 1 to 20 oz, and 9.2 for 21 to 70 oz consumed in the month prior to baseline.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964987962:c2",
+      "paper_id": "openalex:W1964987962",
+      "text": "After multivariable adjustment, the relative risk of heart failure for 1 to 20 oz of alcohol per month was 0.79 (95% CI, 0.60-1.02) relative to no alcohol.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964987962:c3",
+      "paper_id": "openalex:W1964987962",
+      "text": "After multivariable adjustment, the relative risk of heart failure for 21 to 70 oz of alcohol per month was 0.53 (95% CI, 0.32-0.88) relative to no alcohol (P for trend = .02).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964987962:c4",
+      "paper_id": "openalex:W1964987962",
+      "text": "Increasing levels of moderate alcohol consumption are associated with a decreasing risk of heart failure among older persons.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964987962:c5",
+      "paper_id": "openalex:W1964987962",
+      "text": "The association between moderate alcohol consumption and lower heart failure risk is independent of a number of confounding factors.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964987962:c6",
+      "paper_id": "openalex:W1964987962",
+      "text": "The association between moderate alcohol consumption and lower heart failure risk does not appear to be entirely mediated by a reduction in myocardial infarction risk.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1964987962:e1",
+      "claim_id": "openalex:W1964987962:c1",
+      "description": "Crude heart failure rates per 1000 years of follow-up: 16.1, 12.2, and 9.2 for no alcohol, 1 to 20 oz, and 21 to 70 oz, respectively (Results).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1964987962:e2",
+      "claim_id": "openalex:W1964987962:c2",
+      "description": "Adjusted relative risks: 1.00 (referent), 0.79 (95% CI, 0.60-1.02), and 0.53 (95% CI, 0.32-0.88) for no alcohol, 1 to 20 oz, and 21 to 70 oz (Results).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1964987962:e3",
+      "claim_id": "openalex:W1964987962:c3",
+      "description": "Adjusted relative risk for 21 to 70 oz of 0.53 (95% CI, 0.32-0.88), P for trend = .02 (Results).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W1964987962:e4",
+      "claim_id": "openalex:W1964987962:c4",
+      "description": "Conclusions state that increasing levels of moderate alcohol consumption are associated with decreasing heart failure risk among older persons; supported by the cohort results.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1964987962:e5",
+      "claim_id": "openalex:W1964987962:c5",
+      "description": "Association adjusted for age, sex, race, education, angina, history of MI and diabetes, MI during follow-up, hypertension, pulse pressure, body mass index, and current smoking (Results; Conclusions).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1964987962:e6",
+      "claim_id": "openalex:W1964987962:c6",
+      "description": "Conclusions: the association does not appear to be entirely mediated by a reduction in MI risk.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1964987962:m1",
+      "paper_id": "openalex:W1964987962",
+      "name": "Prospective population-based cohort study of alcohol consumption and incident heart failure",
+      "description": "Prospective cohort of 2235 noninstitutionalized elderly New Haven residents free of heart failure at baseline, followed 1982-1996 (maximum 14 years) with time to first heart failure event analyzed by pre-baseline alcohol intake category.",
+      "datasets": [
+        "Population-based sample of 2235 noninstitutionalized elderly persons residing in New Haven, Conn"
+      ],
+      "conditions": [
+        "Free of heart failure at baseline",
+        "Mean age 73.7 years; 41.2% male; 21.3% nonwhite",
+        "Persons consuming more than 70 oz of alcohol in the month prior to baseline excluded",
+        "Maximum follow-up 14 years (1982-1996)",
+        "Adjustment for age, sex, race, education, angina, history of MI and diabetes, MI during follow-up, hypertension, pulse pressure, body mass index, and current smoking"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.064331Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

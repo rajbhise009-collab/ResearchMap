@@ -1,0 +1,94 @@
+{
+  "paper_id": "openalex:W4220793719",
+  "claims": [
+    {
+      "id": "openalex:W4220793719:c1",
+      "paper_id": "openalex:W4220793719",
+      "text": "Traditional regulatory techniques alone are not effective in achieving behaviour change in environmental sustainability.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220793719:c2",
+      "paper_id": "openalex:W4220793719",
+      "text": "The effectiveness of nudges for environmental sustainability (green nudges) has been widely reported.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220793719:c3",
+      "paper_id": "openalex:W4220793719",
+      "text": "Nudges are conceptually distinguished from boosts.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220793719:c4",
+      "paper_id": "openalex:W4220793719",
+      "text": "The ethics of nudges are briefly explained.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4220793719:e1",
+      "claim_id": "openalex:W4220793719:c1",
+      "description": "Abstract: 'Recent years have shown that traditional regulatory techniques alone are not effective in achieving behaviour change in important fields such as environmental sustainability.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4220793719:e2",
+      "claim_id": "openalex:W4220793719:c2",
+      "description": "Abstract: 'The effectiveness of nudges for environmental sustainability (green nudges) has been widely reported, but the practical and ethical implications are still largely neglected by academic research.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4220793719:e3",
+      "claim_id": "openalex:W4220793719:c3",
+      "description": "Abstract: 'In this contribution, \"nudges\" are conceptually distinguished from \"boosts\" and their ethics are briefly explained.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4220793719:e4",
+      "claim_id": "openalex:W4220793719:c4",
+      "description": "Abstract: 'In this contribution, \"nudges\" are conceptually distinguished from \"boosts\" and their ethics are briefly explained.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4220793719:m1",
+      "paper_id": "openalex:W4220793719",
+      "name": "Conceptual analysis of academic literature",
+      "description": "The paper conceptually distinguishes nudges from boosts and briefly explains nudge ethics, analysed in light of European and US American academic literature.",
+      "datasets": [],
+      "conditions": [
+        "Restricted to European and US American academic literature"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4220793719:l1",
+      "paper_id": "openalex:W4220793719",
+      "text": "The practical and ethical implications of green nudges are still largely neglected by academic research.",
+      "normalized_category": "neglected-practical-ethical-implications",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W4220793719:l2",
+      "paper_id": "openalex:W4220793719",
+      "text": "The analysis is made in light of European and US American academic literature only.",
+      "normalized_category": "restricted-literature-scope",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.237729Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

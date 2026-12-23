@@ -1,0 +1,131 @@
+{
+  "paper_id": "openalex:W3215645559",
+  "claims": [
+    {
+      "id": "openalex:W3215645559:c1",
+      "paper_id": "openalex:W3215645559",
+      "text": "Developers and software consultants monitored for 114 days (3.5 million events) show different habits in working activity structure, working schedule, inactivity time and computer interaction.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3215645559:c2",
+      "paper_id": "openalex:W3215645559",
+      "text": "Remote workers organize their program over a longer period during the workday than in-house software developers.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3215645559:c3",
+      "paper_id": "openalex:W3215645559",
+      "text": "Remote workers spend less time on meetings than in-house software developers.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3215645559:c4",
+      "paper_id": "openalex:W3215645559",
+      "text": "Remote workers spend longer time on programming than in-house software developers.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3215645559:c5",
+      "paper_id": "openalex:W3215645559",
+      "text": "Both in-house and teleworking employees show highly fragmented work, switching windows after very short periods of activity.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3215645559:c6",
+      "paper_id": "openalex:W3215645559",
+      "text": "Highly fragmented work switching may have a potential negative impact on productivity, progress on tasks, and quality of output.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3215645559:c7",
+      "paper_id": "openalex:W3215645559",
+      "text": "A conceptual framework for workforce analytics with four knowledge-generation phases (collecting, processing, organizing, analyzing data) was developed.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3215645559:e1",
+      "claim_id": "openalex:W3215645559:c1",
+      "description": "Case study in an IT company monitoring developers and software consultants for 114 days, generating 3.5 million events; results showed different habits for consultants and developers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3215645559:e2",
+      "claim_id": "openalex:W3215645559:c2",
+      "description": "Comparison with previous research monitoring in-house software developers: remote workers organize their program for a longer period during the workday.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3215645559:e3",
+      "claim_id": "openalex:W3215645559:c3",
+      "description": "Comparison with previous research monitoring in-house software developers: remote workers spend less time on meetings.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3215645559:e4",
+      "claim_id": "openalex:W3215645559:c4",
+      "description": "Comparison with previous research monitoring in-house software developers: remote workers spend longer time on programming.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3215645559:e5",
+      "claim_id": "openalex:W3215645559:c5",
+      "description": "Both categories of employees (in-house and teleworkers) show highly fragmented work, switching windows after very short periods of activity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3215645559:e6",
+      "claim_id": "openalex:W3215645559:c6",
+      "description": "The paper states the fragmentation has a potential negative impact on productivity, progress on tasks, and quality of output; this is stated as potential, not measured.",
+      "strength": 0.3
+    },
+    {
+      "id": "openalex:W3215645559:e7",
+      "claim_id": "openalex:W3215645559:c7",
+      "description": "A conceptual framework for workforce analytics was developed, with tools and applications, and knowledge generation performed in four phases: collecting, processing, organizing, and analyzing data.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3215645559:m1",
+      "paper_id": "openalex:W3215645559",
+      "name": "Computer-interaction monitoring workforce analytics framework",
+      "description": "Conceptual framework and tools that monitor employees' computer-based activities and process them in four phases (collecting, processing, organizing, analyzing) to derive insights.",
+      "datasets": [
+        "Computer interaction events from employees of an IT company (3.5 million events over 114 days)"
+      ],
+      "conditions": [
+        "Teleworking employees (software consultants and developers)",
+        "In-house software developers from previous research for comparison"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W3215645559:f1",
+      "paper_id": "openalex:W3215645559",
+      "text": "The research results can be used in future employee productivity studies to answer why some employees are more productive than others.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.406877Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

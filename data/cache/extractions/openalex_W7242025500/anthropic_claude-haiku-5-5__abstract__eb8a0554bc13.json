@@ -1,0 +1,147 @@
+{
+  "paper_id": "openalex:W7242025500",
+  "claims": [
+    {
+      "id": "openalex:W7242025500:c1",
+      "paper_id": "openalex:W7242025500",
+      "text": "IT competence is positively and significantly associated with perceived productivity in hybrid work arrangements.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242025500:c2",
+      "paper_id": "openalex:W7242025500",
+      "text": "Technological adequacy shows a positive but non-significant association with perceived productivity in hybrid work.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242025500:c3",
+      "paper_id": "openalex:W7242025500",
+      "text": "Communication shows a positive but non-significant association with perceived productivity in hybrid work.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242025500:c4",
+      "paper_id": "openalex:W7242025500",
+      "text": "Employee engagement shows a positive but non-significant association with perceived productivity in hybrid work.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242025500:c5",
+      "paper_id": "openalex:W7242025500",
+      "text": "Perceived commuting stress is significantly associated with perceived productivity in hybrid work.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242025500:c6",
+      "paper_id": "openalex:W7242025500",
+      "text": "The association between perceived commuting stress and perceived productivity is in the opposite direction to that hypothesised, such that employees who experience commuting as stressful may evaluate hybrid work more positively.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242025500:c7",
+      "paper_id": "openalex:W7242025500",
+      "text": "Employees' individual digital capability may be more closely related to perceived productivity in hybrid work than the mere availability of technology or broader psychological work-related states.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7242025500:e1",
+      "claim_id": "openalex:W7242025500:c1",
+      "description": "Results show that IT competence is positively and significantly associated with perceived productivity (multiple linear regression, survey of 203 employees).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7242025500:e2",
+      "claim_id": "openalex:W7242025500:c2",
+      "description": "Technological adequacy shows positive but non-significant associations with perceived productivity.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7242025500:e3",
+      "claim_id": "openalex:W7242025500:c3",
+      "description": "Communication shows positive but non-significant associations with perceived productivity.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7242025500:e4",
+      "claim_id": "openalex:W7242025500:c4",
+      "description": "Employee engagement shows positive but non-significant associations with perceived productivity.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7242025500:e5",
+      "claim_id": "openalex:W7242025500:c5",
+      "description": "Perceived commuting stress is significantly associated with perceived productivity (multiple linear regression, survey of 203 employees).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7242025500:e6",
+      "claim_id": "openalex:W7242025500:c6",
+      "description": "Perceived commuting stress is significantly associated with perceived productivity but in the opposite direction to that hypothesised; employees who experience commuting as stressful may evaluate hybrid work more positively.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7242025500:e7",
+      "claim_id": "openalex:W7242025500:c7",
+      "description": "The findings suggest that individual digital capability may be more closely related to perceived productivity than availability of technology or broader psychological work-related states.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7242025500:m1",
+      "paper_id": "openalex:W7242025500",
+      "name": "Anonymous online survey with multiple linear regression",
+      "description": "An anonymous online survey of employees with hybrid work experience is analysed with multiple linear regression to test associations with perceived productivity.",
+      "datasets": [
+        "Anonymous online survey of 203 employees with hybrid work experience in Hungary"
+      ],
+      "conditions": [
+        "Employees with hybrid work experience",
+        "Hungarian context"
+      ]
+    },
+    {
+      "id": "openalex:W7242025500:m2",
+      "paper_id": "openalex:W7242025500",
+      "name": "Structured literature review with integrated conceptual framework",
+      "description": "A structured literature review is used to develop an integrated conceptual framework covering technological adequacy, IT competence, communication, employee engagement, and perceived commuting stress.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7242025500:l1",
+      "paper_id": "openalex:W7242025500",
+      "text": "The findings should be interpreted as subjective assessments of work experience rather than as evidence of a causal relationship.",
+      "normalized_category": "causal-inference",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242025500:l2",
+      "paper_id": "openalex:W7242025500",
+      "text": "Perceived productivity is a subjective assessment of work experience rather than an objective productivity measure.",
+      "normalized_category": "subjective-outcome-measure",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.521543Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

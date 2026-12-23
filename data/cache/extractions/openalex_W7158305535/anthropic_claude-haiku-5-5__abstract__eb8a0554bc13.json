@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W7158305535",
+  "claims": [
+    {
+      "id": "openalex:W7158305535:c1",
+      "paper_id": "openalex:W7158305535",
+      "text": "Each five-unit increase in M-MedDietScore was associated with 19% lower odds of MASLD identified by fatty liver index in multivariate adjusted Model 2.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7158305535:c2",
+      "paper_id": "openalex:W7158305535",
+      "text": "The inverse association between MedDiet adherence and MASLD was confirmed in the liver imaging sub-analysis.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7158305535:c3",
+      "paper_id": "openalex:W7158305535",
+      "text": "Higher MedDiet adherence was associated with lower hazard of hospitalisation due to liver-related, CVD, diabetes, respiratory and renal disease.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7158305535:c4",
+      "paper_id": "openalex:W7158305535",
+      "text": "Higher MedDiet adherence was associated with lower hazard of all-cause, CVD and extrahepatic cancer mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7158305535:e1",
+      "claim_id": "openalex:W7158305535:c1",
+      "description": "Each five-unit increase in M-MedDietScore associated with 19 % lower OR of MASLD as identified by FLI in a multivariate adjusted Model 2 (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7158305535:e2",
+      "claim_id": "openalex:W7158305535:c2",
+      "description": "Association confirmed in the imaging sub-analysis (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7158305535:e3",
+      "claim_id": "openalex:W7158305535:c3",
+      "description": "Higher adherence to the MedDiet was associated with lower HR of hospitalisation due to liver-related, CVD, diabetes, respiratory and renal disease (all P < 0.05) (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7158305535:e4",
+      "claim_id": "openalex:W7158305535:c4",
+      "description": "Higher MedDiet adherence associated with lower HR of all-cause, CVD and extrahepatic cancer mortality during median follow-up of 9.7 years with 5552 deaths (abstract).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7158305535:m1",
+      "paper_id": "openalex:W7158305535",
+      "name": "Longitudinal cohort analysis of MedDiet adherence with binary logistic and Cox proportional hazards regression",
+      "description": "Diet quality scored with the Modified-Mediterranean Diet Score, with MASLD assessed by fatty liver index and liver imaging subgroup, and hospitalisation and mortality from linked records.",
+      "datasets": [
+        "UK Biobank"
+      ],
+      "conditions": [
+        "At least one 24-hour dietary recall",
+        "Available sociodemographic and clinical data",
+        "Median follow-up of 9.7 years",
+        "Liver imaging subgroup"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.044730Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

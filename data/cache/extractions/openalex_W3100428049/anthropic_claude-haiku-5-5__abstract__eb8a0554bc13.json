@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W3100428049",
+  "claims": [
+    {
+      "id": "openalex:W3100428049:c1",
+      "paper_id": "openalex:W3100428049",
+      "text": "Work from home has a significant effect on superiors' support.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3100428049:c2",
+      "paper_id": "openalex:W3100428049",
+      "text": "Work from home has a significant effect on employee performance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3100428049:c3",
+      "paper_id": "openalex:W3100428049",
+      "text": "Superiors' support has no significant effect on employee performance.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3100428049:c4",
+      "paper_id": "openalex:W3100428049",
+      "text": "Superiors' support cannot mediate the relationship between work from home and employee performance.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3100428049:e1",
+      "claim_id": "openalex:W3100428049:c1",
+      "description": "Abstract: 'The results of this study indicate that work from home has a significant effect on superiors' support'; PLS-SEM hypothesis test with 60 respondents.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3100428049:e2",
+      "claim_id": "openalex:W3100428049:c2",
+      "description": "Abstract: 'work from home has a significant effect on employee performance'; PLS-SEM hypothesis test with 60 respondents.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3100428049:e3",
+      "claim_id": "openalex:W3100428049:c3",
+      "description": "Abstract: 'superiors' support has no significant effect on employee performance'; PLS-SEM hypothesis test with 60 respondents.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3100428049:e4",
+      "claim_id": "openalex:W3100428049:c4",
+      "description": "Abstract: 'superiors' support cannot mediate the relationship between work from home and employee performance'; PLS-SEM mediation hypothesis test with 60 respondents.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3100428049:m1",
+      "paper_id": "openalex:W3100428049",
+      "name": "Partial Least Squares Structural Equation Modeling (PLS-SEM)",
+      "description": "PLS-SEM is used to test direct and mediated effects of work from home and superiors' support on employee performance.",
+      "datasets": [
+        "Survey responses from 60 ASN employees of the Directorate of Highways, PJN 1 West Java, Ministry of Public Works and Public Housing"
+      ],
+      "conditions": [
+        "Employees implementing the Work From Home policy"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.377001Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

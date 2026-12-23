@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W4398782634",
+  "claims": [
+    {
+      "id": "openalex:W4398782634:c1",
+      "paper_id": "openalex:W4398782634",
+      "text": "The learning engagement score of medical students was 56.17 ± 13.01.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4398782634:c2",
+      "paper_id": "openalex:W4398782634",
+      "text": "The growth mindset score of medical students was 11.26 ± 3.37.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4398782634:c3",
+      "paper_id": "openalex:W4398782634",
+      "text": "Approach goal orientation played a partial mediating role between growth mindset and learning engagement in medical college students.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4398782634:c4",
+      "paper_id": "openalex:W4398782634",
+      "text": "Growth mindset can influence learning engagement through achievement goal orientation.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4398782634:e1",
+      "claim_id": "openalex:W4398782634:c1",
+      "description": "Abstract: 'The learning engagement score of medical students was (56.17 ± 13.01)'; correlational cross-sectional study with 279 valid questionnaires.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4398782634:e2",
+      "claim_id": "openalex:W4398782634:c2",
+      "description": "Abstract: 'growth mindset score was (11.26 ± 3.37)'; measured with the Mindsets Scale.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4398782634:e3",
+      "claim_id": "openalex:W4398782634:c3",
+      "description": "Abstract: 'The approach goal orientation played a partial mediating role between growth mindset and learning engagement'; mediation analysis in Mplus 7.0.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4398782634:e4",
+      "claim_id": "openalex:W4398782634:c4",
+      "description": "Abstract: 'Growth mindset can influence learning engagement through achievement goal orientation'; based on cross-sectional correlational data, so causal wording is an interpretation.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4398782634:m1",
+      "paper_id": "openalex:W4398782634",
+      "name": "Correlational cross-sectional online questionnaire with mediation analysis",
+      "description": "Online questionnaire study of 279 medical college students assessing growth mindset, achievement goal orientation, and learning engagement, analyzed with descriptive statistics, correlation, and mediation analysis.",
+      "datasets": [
+        "Responses from 279 valid questionnaires among medical college students (February to March 2024)"
+      ],
+      "conditions": [
+        "Measured with General information questionnaire, Mindsets Scale, Achievement Goal Orientation Scale, and Learning Engagement Scale",
+        "Analyzed with SPSS 27.0 and Mplus 7.0"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.763000Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

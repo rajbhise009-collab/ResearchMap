@@ -1,0 +1,136 @@
+{
+  "paper_id": "openalex:W2113116759",
+  "claims": [
+    {
+      "id": "openalex:W2113116759:c1",
+      "paper_id": "openalex:W2113116759",
+      "text": "CVD mortality in Poland declined 26% between 1990 and 1994.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113116759:c2",
+      "paper_id": "openalex:W2113116759",
+      "text": "The Polish CVD mortality decline was consistently attributed to diet changes, including reduced meat and animal fat consumption and increased vegetable oils and fresh fruit.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113116759:c3",
+      "paper_id": "openalex:W2113116759:c3",
+      "text": "In 27 MONICA populations, a model of 10-year coronary event rates improved in fit when a 4-year time lag was applied to coronary events.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113116759:c4",
+      "paper_id": "openalex:W2113116759",
+      "text": "Individual patients in therapeutic randomized trials often show mortality reductions within 1 or 2 years of blood pressure or cholesterol lowering.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113116759:c6",
+      "paper_id": "openalex:W2113116759",
+      "text": "Population-based CVD prevention is cost-saving.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113116759:c7",
+      "paper_id": "openalex:W2113116759",
+      "text": "Full UK implementation of the 4th Joint European Societies Taskforce recommendations might prevent about 700 deaths annually within 5 years.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113116759:c8",
+      "paper_id": "openalex:W2113116759",
+      "text": "Reversing cardiovascular disease following reductions in major risk factors does not necessarily require decades, and CVD mortality can change rapidly after risk factor change.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113116759:c9",
+      "paper_id": "openalex:W2113116759",
+      "text": "Dietary interventions in individuals typically achieve only modest and transient benefits.",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2113116759:e1",
+      "claim_id": "openalex:W2113116759:c1",
+      "description": "The subsequent 26% decrease in CVD deaths between 1990 and 1994 was one of the fastest declines ever observed.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2113116759:e2",
+      "claim_id": "openalex:W2113116759:c3",
+      "description": "The model of trends in 10-year coronary event rates against risk scores and single risk factors showed a mediocre fit, but this was improved with a 4-year time lag for coronary events.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2113116759:e4",
+      "claim_id": "openalex:W2113116759:c7",
+      "description": "If fully implemented in the UK, following the recommendations of the 4th Joint European Societies Taskforce on CVD prevention might prevent about 700 fewer deaths annually within 5 years.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W2113116759:l1",
+      "paper_id": "openalex:W2113116759",
+      "text": "The NICE economic model was based on conservative assumptions and probably seriously underestimates the true health benefits, and did not quantify benefits to existing CVD patients or reductions in other chronic diseases.",
+      "normalized_category": "conservative-model-assumptions",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2113116759:l2",
+      "paper_id": "openalex:W2113116759",
+      "text": "The earlier MONICA trend model without a time lag showed a mediocre fit to coronary event rates.",
+      "normalized_category": "model-fit-without-lag",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2113116759:l3",
+      "paper_id": "openalex:W2113116759",
+      "text": "Voluntary agreements with industry are slow and relatively ineffective.",
+      "normalized_category": "voluntary-agreements-ineffective",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2113116759:l4",
+      "paper_id": "openalex:W2113116759",
+      "text": "Dietary interventions in individuals typically achieve only modest and transient benefits.",
+      "normalized_category": "individual-intervention-durability",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2113116759:f1",
+      "paper_id": "openalex:W2113116759",
+      "text": "More research is needed on how to achieve population policy goals and how individuals make food choices.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2113116759:f2",
+      "paper_id": "openalex:W2113116759",
+      "text": "A better understanding of the dynamics of biological mechanisms linking diet and lifestyle to cardiovascular disease is needed.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:07.508488Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

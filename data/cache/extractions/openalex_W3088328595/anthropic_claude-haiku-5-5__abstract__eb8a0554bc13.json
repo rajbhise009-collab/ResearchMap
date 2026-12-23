@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W3088328595",
+  "claims": [
+    {
+      "id": "openalex:W3088328595:c1",
+      "paper_id": "openalex:W3088328595",
+      "text": "The average reduction in electricity consumption from the rebate is 4%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3088328595:c2",
+      "paper_id": "openalex:W3088328595",
+      "text": "The average reduction in electricity consumption from the nudge is not significantly different from zero.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3088328595:c3",
+      "paper_id": "openalex:W3088328595",
+      "text": "The nudge intervention's treatment effects generate greater heterogeneity among households.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3088328595:c4",
+      "paper_id": "openalex:W3088328595",
+      "text": "A causal forest method was applied to estimate heterogeneous treatment effects at the household level.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3088328595:e1",
+      "claim_id": "openalex:W3088328595:c1",
+      "description": "Abstract: 'the average reduction in electricity consumption from the rebate is 4%, whereas that from the nudge is not significantly different from zero.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3088328595:e2",
+      "claim_id": "openalex:W3088328595:c2",
+      "description": "Abstract: 'the average reduction in electricity consumption from the rebate is 4%, whereas that from the nudge is not significantly different from zero.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3088328595:e3",
+      "claim_id": "openalex:W3088328595:c3",
+      "description": "Abstract: 'we demonstrate that the nudge intervention's treatment effects generate greater heterogeneity among households.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3088328595:e4",
+      "claim_id": "openalex:W3088328595:c4",
+      "description": "Abstract: 'Applying a novel machine learning method for causal inference (causal forest) to estimate heterogeneous treatment effects at the household level.'",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3088328595:m1",
+      "paper_id": "openalex:W3088328595",
+      "name": "Causal forest",
+      "description": "Machine learning method for causal inference applied to estimate household-level heterogeneous treatment effects in a field experiment on electricity conservation.",
+      "datasets": [
+        "Field experiment household electricity consumption data (Japan)"
+      ],
+      "conditions": [
+        "Monetary incentive (rebate) treatment",
+        "Nonmonetary incentive (nudge) treatment"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.224269Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

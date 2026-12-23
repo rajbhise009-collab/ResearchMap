@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W2911823656",
+  "claims": [
+    {
+      "id": "openalex:W2911823656:c1",
+      "paper_id": "openalex:W2911823656",
+      "text": "A field experiment at 47 French companies' sites tested the effects of three nudges on employees' energy conservation.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2911823656:c2",
+      "paper_id": "openalex:W2911823656",
+      "text": "When implemented alone, the three nudges (moral appeal, social comparison, stickers) have no significant effects on energy consumption.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2911823656:c3",
+      "paper_id": "openalex:W2911823656",
+      "text": "When the moral appeal and social comparison nudges are combined with the stickers nudge, they become effective in affecting energy consumption.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2911823656:c4",
+      "paper_id": "openalex:W2911823656",
+      "text": "The results show complementarity among the three nudges.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2911823656:e1",
+      "claim_id": "openalex:W2911823656:c1",
+      "description": "Abstract: field experiment conducted at 47 French companies' sites; using a difference-in-difference methodology, the effects of three nudges on employees' energy conservation are tested.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2911823656:e2",
+      "claim_id": "openalex:W2911823656:c2",
+      "description": "Abstract: When implemented alone, the three nudges have no significant effects on energy consumption.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2911823656:e3",
+      "claim_id": "openalex:W2911823656:c3",
+      "description": "Abstract: when the moral appeal and social comparison nudges are combined with the stickers nudge, they become effective.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2911823656:e4",
+      "claim_id": "openalex:W2911823656:c4",
+      "description": "Abstract: Our results stress the complementarity of these nudges.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2911823656:m1",
+      "paper_id": "openalex:W2911823656",
+      "name": "Field experiment with difference-in-differences",
+      "description": "A field experiment at 47 French companies' sites using difference-in-differences to estimate the effects of moral appeal, social comparison, and stickers nudges on employee energy consumption.",
+      "datasets": [
+        "Employee energy consumption data from 47 French company sites"
+      ],
+      "conditions": [
+        "Moral appeal nudge",
+        "Social comparison nudge",
+        "Stickers nudge",
+        "Nudges implemented alone",
+        "Nudges implemented in combination"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.214975Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

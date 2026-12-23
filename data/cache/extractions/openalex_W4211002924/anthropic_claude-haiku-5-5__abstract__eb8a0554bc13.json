@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W4211002924",
+  "claims": [
+    {
+      "id": "openalex:W4211002924:c1",
+      "paper_id": "openalex:W4211002924",
+      "text": "In study 1 (N = 605), no evidence was found for automation bias when comparing adherence to an algorithmic prediction with an equivalent human-expert prediction.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4211002924:c2",
+      "paper_id": "openalex:W4211002924",
+      "text": "In study 2 (N = 904), the absence of automation bias found in study 1 was replicated.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4211002924:c3",
+      "paper_id": "openalex:W4211002924",
+      "text": "In study 2, participants showed a stronger propensity to adhere to advice aligned with group stereotypes (selective adherence).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4211002924:c4",
+      "paper_id": "openalex:W4211002924",
+      "text": "In study 2, there were no significant differences in selective adherence between algorithmic and human-expert advice.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4211002924:c5",
+      "paper_id": "openalex:W4211002924",
+      "text": "In study 3 (N = 1,345) with civil servants, patterns supporting the prior automation bias findings were observed.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4211002924:c6",
+      "paper_id": "openalex:W4211002924",
+      "text": "In study 3, no patterns of selective adherence were found.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4211002924:c7",
+      "paper_id": "openalex:W4211002924",
+      "text": "The authors suggest the absence of selective adherence in study 3 is driven by bureaucrats' enhanced awareness of discrimination and algorithmic biases after the childcare benefits scandal.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4211002924:e1",
+      "claim_id": "openalex:W4211002924:c1",
+      "description": "Abstract: 'In study 1 (N = 605), we test automation bias by exploring participants' adherence to an algorithmic prediction compared to an equivalent human-expert prediction. We do not find evidence for automation bias.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4211002924:e2",
+      "claim_id": "openalex:W4211002924:c2",
+      "description": "Abstract: 'In study 2 (N = 904), we replicate these findings, and also test selective adherence.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4211002924:e3",
+      "claim_id": "openalex:W4211002924:c3",
+      "description": "Abstract: 'We find a stronger propensity for adherence when the advice is aligned with group stereotypes, with no significant differences between algorithmic and human-expert advice.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4211002924:e4",
+      "claim_id": "openalex:W4211002924:c4",
+      "description": "Abstract: 'with no significant differences between algorithmic and human-expert advice.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4211002924:e5",
+      "claim_id": "openalex:W4211002924:c6",
+      "description": "Abstract: 'in our study 3, while supporting our prior findings as to automation bias, we do not find patterns of selective adherence.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4211002924:e6",
+      "claim_id": "openalex:W4211002924:c7",
+      "description": "Abstract: 'We suggest this is driven by bureaucrats' enhanced awareness of discrimination and algorithmic biases in the aftermath of the scandal.'",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4211002924:m1",
+      "paper_id": "openalex:W4211002924",
+      "name": "Three-study experimental design comparing algorithmic and human-expert advice",
+      "description": "Three experimental studies in the Netherlands test automation bias and selective adherence to algorithmic versus human-expert predictions across general participants and civil servants.",
+      "datasets": [],
+      "conditions": [
+        "Study 1: N = 605",
+        "Study 2: N = 904",
+        "Study 3: N = 1,345 civil servants conducted shortly after the childcare benefits scandal"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4211002924:l1",
+      "paper_id": "openalex:W4211002924",
+      "text": "Study 3 was conducted shortly after a major scandal involving public authorities' reliance on a discriminatory algorithm, which may have shaped civil servants' responses.",
+      "normalized_category": "confounding-by-scandal-timing",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.078639Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

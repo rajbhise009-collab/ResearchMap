@@ -1,0 +1,55 @@
+{
+  "paper_id": "openalex:W3044934059",
+  "claims": [
+    {
+      "id": "openalex:W3044934059:c2",
+      "paper_id": "openalex:W3044934059",
+      "text": "There was no association between second-trimester ultra-processed food consumption and gestational weight gain.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3044934059:c3",
+      "paper_id": "openalex:W3044934059",
+      "text": "Consumption of ultra-processed foods in the third gestational trimester is positively associated with average weekly gestational weight gain in that period.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3044934059:e2",
+      "claim_id": "openalex:W3044934059:c2",
+      "description": "There was no association between second-trimester UPF consumption and GWG.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3044934059:e3",
+      "claim_id": "openalex:W3044934059:c3",
+      "description": "Cohort study of 259 pregnant women in Botucatu, Brazil, with two 24-h dietary recalls per trimester; the association in the third trimester was positive in the regression model.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3044934059:m1",
+      "paper_id": "openalex:W3044934059",
+      "name": "Prospective cohort with repeated 24-h dietary recalls and NOVA food classification",
+      "description": "Pregnant women with regular obstetric risk had two 24-h dietary recalls per gestational trimester, foods classified by NOVA system, and UPF energy share regressed on weekly gestational weight gain using multiple linear regression.",
+      "datasets": [
+        "Pregnant women undergoing prenatal care in primary healthcare, Botucatu, Brazil (n=259)"
+      ],
+      "conditions": [
+        "Regular obstetric risk",
+        "Two non-consecutive 24-h recalls per trimester, differentiating weekday vs weekend/holiday",
+        "Outcome: average GWG in second and third trimesters (g/week)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.838068Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W4391363509",
+  "claims": [
+    {
+      "id": "openalex:W4391363509:c1",
+      "paper_id": "openalex:W4391363509",
+      "text": "Growth mindset had the strongest effect on science achievement for both immigrants and non-immigrants in all three countries (Australia, the UK, and the USA) in PISA 2018.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391363509:c2",
+      "paper_id": "openalex:W4391363509",
+      "text": "Resilience was positively related to science achievement for immigrant students in the USA.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391363509:c3",
+      "paper_id": "openalex:W4391363509",
+      "text": "Attitudes toward school were positively related to science achievement for immigrant students in Australia.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391363509:c4",
+      "paper_id": "openalex:W4391363509",
+      "text": "The mediating role of attitudes toward school between growth mindset, resilience, and science achievement could not be confirmed.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391363509:c5",
+      "paper_id": "openalex:W4391363509",
+      "text": "Self-theories such as growth mindset may affect immigrant groups differently in different countries.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4391363509:e1",
+      "claim_id": "openalex:W4391363509:c1",
+      "description": "Structural Equation Modeling analyses of secondary PISA 2018 data for Australia, the UK, and the USA; growth mindset had the strongest effect on science achievement for both immigrants and non-immigrants in all three countries.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4391363509:e2",
+      "claim_id": "openalex:W4391363509:c2",
+      "description": "Abstract reports resilience was positively related to science achievement for immigrants in the US based on SEM analyses of PISA 2018.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4391363509:e3",
+      "claim_id": "openalex:W4391363509:c3",
+      "description": "Abstract reports attitudes toward school were positively related to science achievement for immigrants in Australia based on SEM analyses of PISA 2018.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4391363509:e4",
+      "claim_id": "openalex:W4391363509:c4",
+      "description": "Abstract states the mediating role of attitudes toward school could not have been confirmed.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4391363509:m1",
+      "paper_id": "openalex:W4391363509",
+      "name": "Structural Equation Modeling of PISA 2018 secondary data",
+      "description": "Series of SEM analyses using PISA 2018 data to examine relationships between growth mindset, resilience, attitudes toward school, and science achievement among immigrant and non-immigrant students.",
+      "datasets": [
+        "PISA 2018 (Australia, UK, USA)"
+      ],
+      "conditions": [
+        "immigrant and non-immigrant students",
+        "three countries: Australia, the UK, the USA"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.753197Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

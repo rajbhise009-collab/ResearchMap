@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2166080678",
+  "claims": [
+    {
+      "id": "openalex:W2166080678:c1",
+      "paper_id": "openalex:W2166080678",
+      "text": "Isoenergetic substitution of vegetable protein for carbohydrate was associated with a 30% decrease in CHD mortality among women in the highest intake quintile (95% CI 0.49, 0.99).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2166080678:c2",
+      "paper_id": "openalex:W2166080678",
+      "text": "Substitution of vegetable for animal protein was associated with lower CHD mortality among women in the highest intake quintile (95% CI 0.51, 0.98).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2166080678:c3",
+      "paper_id": "openalex:W2166080678",
+      "text": "No association was observed with any outcome when animal protein was substituted for carbohydrate.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2166080678:c4",
+      "paper_id": "openalex:W2166080678",
+      "text": "CHD mortality was associated with red meats when substituted for carbohydrate foods (risk ratio 1.44, 95% CI 1.06, 1.94; per 1,000 kcal servings).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2166080678:c5",
+      "paper_id": "openalex:W2166080678,",
+      "text": "CHD mortality was associated with dairy products when substituted for carbohydrate foods (risk ratio 1.41, 95% CI 1.07, 1.86; per 1,000 kcal servings).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2166080678:c6",
+      "paper_id": "openalex:W2166080678",
+      "text": "Long-term adherence to high-protein diets, without discrimination toward protein source, may have potentially adverse health consequences.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2166080678:e1",
+      "claim_id": "openalex:W2166080678:c1",
+      "description": "Abstract: CHD mortality decreased by 30% from an isoenergetic substitution of vegetable protein for carbohydrate (95% CI: 0.49, 0.99) following multivariable adjustment.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2166080678:e2",
+      "claim_id": "openalex:W2166080678:c2",
+      "description": "Abstract: vegetable for animal protein substitution (95% CI: 0.51, 0.98) in the highest intake quintile, following multivariable adjustment.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2166080678:e3",
+      "claim_id": "openalex:W2166080678:c3",
+      "description": "Abstract: no association was observed with any outcome when animal protein was substituted for carbohydrate.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2166080678:e4",
+      "claim_id": "openalex:W2166080678:c4",
+      "description": "Abstract: CHD mortality was associated with red meats (risk ratio = 1.44, 95% CI: 1.06, 1.94) when substituted for servings per 1,000 kcal of carbohydrate foods.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2166080678:e5",
+      "claim_id": "openalex:W2166080678:c5",
+      "description": "Abstract: CHD mortality was associated with dairy products (risk ratio = 1.41, 95% CI: 1.07, 1.86) when substituted for servings per 1,000 kcal of carbohydrate foods.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2166080678:e6",
+      "claim_id": "openalex:W2166080678:c6",
+      "description": "Abstract conclusion: long-term adherence to high-protein diets without discrimination toward protein source may have potentially adverse health consequences.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2166080678:m1",
+      "paper_id": "openalex:W2166080678",
+      "name": "Nutrient density substitution models in a prospective cohort",
+      "description": "Simulated isoenergetic substitution models estimating risk ratios for total and type of dietary protein versus carbohydrate, and vegetable versus animal protein, in a 15-year prospective cohort.",
+      "datasets": [
+        "Prospective cohort of 29,017 postmenopausal Iowa women followed 15 years (cancer incidence and CHD, cancer, all-cause mortality)"
+      ],
+      "conditions": [
+        "Women without cancer, CHD, or diabetes at baseline (1986)",
+        "Mailed questionnaire dietary, lifestyle, and medical data",
+        "Multivariable adjustment"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.020424Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

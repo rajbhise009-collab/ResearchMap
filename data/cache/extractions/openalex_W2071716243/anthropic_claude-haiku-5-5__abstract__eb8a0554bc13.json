@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W2071716243",
+  "claims": [
+    {
+      "id": "openalex:W2071716243:c1",
+      "paper_id": "openalex:W2071716243",
+      "text": "Among women with type 2 diabetes, usual alcohol intake of 0.1 to 4.9 g/d was associated with a lower age-adjusted risk of nonfatal or fatal CHD compared with no alcohol intake (RR 0.74, 95% CI 0.56 to 0.98).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2071716243:c2",
+      "paper_id": "openalex:W2071716243",
+      "text": "Among women with type 2 diabetes, usual alcohol intake of 5 g/d or more was associated with a lower age-adjusted risk of nonfatal or fatal CHD compared with no alcohol intake (RR 0.48, 95% CI 0.32 to 0.72).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2071716243:c3",
+      "paper_id": "openalex:W2071716243",
+      "text": "The inverse association between alcohol intake and CHD risk remained significant after multivariate adjustment for other coronary risk factors, with RR 0.72 (95% CI 0.54 to 0.96) for 0.1 to 4.9 g/d and RR 0.45 (95% CI 0.29 to 0.68) for 5 g/d or more.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2071716243:c4",
+      "paper_id": "openalex:W2071716243",
+      "text": "Moderate alcohol consumption is associated with reduced CHD risk in women with diabetes and should not be routinely discouraged.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2071716243:e1",
+      "claim_id": "openalex:W2071716243:c1",
+      "description": "Age-adjusted RR for nonfatal or fatal CHD among diabetic women reporting usual intake of 0.1 to 4.9 g daily was 0.74 (95% CI 0.56 to 0.98) versus no intake; 295 CHD events over 39,092 person-years.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2071716243:e2",
+      "claim_id": "openalex:W2071716243:c2",
+      "description": "Age-adjusted RR among diabetic women reporting usual intake of 5 g/d or more was 0.48 (95% CI 0.32 to 0.72), P for trend <0.0001.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2071716243:e3",
+      "claim_id": "openalex:W2071716243:c3",
+      "description": "Multivariate analysis adjusting for other coronary risk factors: 0.1 to 4.9 g/d RR 0.72 (95% CI 0.54 to 0.96); 5 g/d or more RR 0.45 (0.29 to 0.68).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2071716243:e4",
+      "claim_id": "openalex:W2071716243:c4",
+      "description": "Conclusions state that potential risks must be considered, but the data suggest moderate alcohol consumption is associated with reduced CHD risk in women with diabetes.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2071716243:m1",
+      "paper_id": "openalex:W2071716243",
+      "name": "Prospective cohort analysis in the Nurses' Health Study",
+      "description": "Prospective association between usual alcohol intake and CHD risk among women reporting diabetes diagnosed at age 30 or older, analyzed with logistic regression odds ratios as relative risk estimates.",
+      "datasets": [
+        "Nurses' Health Study"
+      ],
+      "conditions": [
+        "Women with self-reported type 2 diabetes diagnosed at age >=30",
+        "Follow-up 1980 to 1994, 39,092 person-years",
+        "295 CHD events (194 nonfatal MI, 101 fatal CHD)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2071716243:l1",
+      "paper_id": "openalex:W2071716243",
+      "text": "Potential risks of alcohol consumption must be considered.",
+      "normalized_category": "alcohol-risk-tradeoff",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.138579Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

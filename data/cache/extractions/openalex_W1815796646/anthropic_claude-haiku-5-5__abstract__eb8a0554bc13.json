@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W1815796646",
+  "claims": [
+    {
+      "id": "openalex:W1815796646:c1",
+      "paper_id": "openalex:W1815796646",
+      "text": "The average dietary energy provided by processed and ultra-processed food products was 48.6% of the total energy consumed by the children.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1815796646:c2",
+      "paper_id": "openalex:W1815796646",
+      "text": "Among children in the highest tertile of energy from food products, energy, carbohydrate, total fat, saturated fat and sodium intake was higher than in the other tertiles.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1815796646:c3",
+      "paper_id": "openalex:W1815796646",
+      "text": "Among children in the highest tertile of energy from food products, protein intake was lower than in the other tertiles (p<0.05).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1815796646:c4",
+      "paper_id": "openalex:W1815796646",
+      "text": "Among children in the highest tertile of energy from food products, fiber intake was lower than in the other tertiles (p<0.05).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1815796646:c5",
+      "paper_id": "openalex:W1815796646",
+      "text": "Processed and ultra-processed food consumption suggests a risk for developing obesity and related diseases among schoolchildren of low socio-economic status.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1815796646:e1",
+      "claim_id": "openalex:W1815796646:c1",
+      "description": "Data from 307 children aged 7-8 in a randomized field trial in São Leopoldo, Brazil; two 24-hour dietary recalls were conducted and food products classified by degree of processing.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1815796646:e2",
+      "claim_id": "openalex:W1815796646:c2",
+      "description": "Tertile analysis of percentage of total dietary energy from food products, reporting p<0.05 differences in intake.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1815796646:e3",
+      "claim_id": "openalex:W1815796646:c3",
+      "description": "Tertile analysis of percentage of total dietary energy from food products, reporting p<0.05 differences in intake.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1815796646:e4",
+      "claim_id": "openalex:W1815796646:c4",
+      "description": "Tertile analysis of percentage of total dietary energy from food products, reporting p<0.05 differences in intake.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1815796646:m1",
+      "paper_id": "openalex:W1815796646",
+      "name": "Cross-sectional dietary intake analysis with food processing classification",
+      "description": "Cross-sectional study using two 24-hour dietary recalls in children, classifying foods by degree of processing and analyzing intake across tertiles of energy from processed products.",
+      "datasets": [
+        "Children aged 7-8 from a randomized field trial in São Leopoldo, Brazil (n=307)"
+      ],
+      "conditions": [
+        "Children of low socio-economic status",
+        "Schoolchildren"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.780498Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2804815760",
+  "claims": [
+    {
+      "id": "openalex:W2804815760:c1",
+      "paper_id": "openalex:W2804815760",
+      "text": "Empirical risk minimization amplifies representation disparity over time, which can make initially fair models unfair.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2804815760:c2",
+      "paper_id": "openalex:W2804815760",
+      "text": "The distributionally robust optimization approach controls the risk of the minority group at each time step.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2804815760:c3",
+      "paper_id": "openalex:W2804815760",
+      "text": "The distributionally robust optimization approach remains oblivious to the identity of the groups.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2804815760:c4",
+      "paper_id": "openalex:W2804815760",
+      "text": "Distributionally robust optimization prevents disparity amplification on examples where empirical risk minimization fails.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2804815760:c5",
+      "paper_id": "openalex:W2804815760",
+      "text": "Distributionally robust optimization shows improvements in minority group user satisfaction in a real-world text autocomplete task.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2804815760:e1",
+      "claim_id": "openalex:W2804815760:c1",
+      "description": "The paper states it first shows that the status quo of empirical risk minimization amplifies representation disparity over time, which can even make initially fair models unfair.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2804815760:e2",
+      "claim_id": "openalex:W2804815760:c2",
+      "description": "The paper states it proves that the approach controls the risk of the minority group at each time step, in the spirit of Rawlsian distributive justice.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2804815760:e3",
+      "claim_id": "openalex:W2804815760:c3",
+      "description": "The paper states this approach remains oblivious to the identity of the groups.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2804815760:e4",
+      "claim_id": "openalex:W2804815760:c4",
+      "description": "The paper states it demonstrates that DRO prevents disparity amplification on examples where ERM fails.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2804815760:e5",
+      "claim_id": "openalex:W2804815760:c5",
+      "description": "The paper states it shows improvements in minority group user satisfaction in a real-world text autocomplete task.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2804815760:m1",
+      "paper_id": "openalex:W2804815760",
+      "name": "Distributionally robust optimization for fair repeated loss minimization",
+      "description": "Minimizes worst-case risk over all distributions close to the empirical distribution, controlling minority group risk over time without group identity.",
+      "datasets": [
+        "real-world text autocomplete task"
+      ],
+      "conditions": [
+        "repeated loss minimization with user retention dynamics",
+        "group identity unknown"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.066420Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

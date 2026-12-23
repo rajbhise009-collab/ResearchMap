@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W4205290454",
+  "claims": [
+    {
+      "id": "openalex:W4205290454:c1",
+      "paper_id": "openalex:W4205290454",
+      "text": "Treated groups receiving social norms messages about influenza vaccination coverage have significantly greater vaccination intention than the control group.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4205290454:c2",
+      "paper_id": "openalex:W4205290454",
+      "text": "Treatment effects of coverage rate messages increase with the coverage rate up to a 75% level, consistent with a bandwagoning effect.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4205290454:c3",
+      "paper_id": "openalex:W4205290454",
+      "text": "For coverage rates above 75%, treatment effects remain positive but stop increasing and remain flat or decline.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4205290454:c4",
+      "paper_id": "openalex:W4205290454",
+      "text": "At higher coverage rates, free-riding behavior may partially crowd out bandwagoning effects of coverage rate messages.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4205290454:c5",
+      "paper_id": "openalex:W4205290454",
+      "text": "The effects of coverage rate messages are significantly heterogeneous depending on individual perceptions of infection risk and of coverage rates.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4205290454:c6",
+      "paper_id": "openalex:W4205290454",
+      "text": "The paper develops a theoretical framework capturing heterogeneity in vaccination behaviors under bandwagoning and free-riding effects.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4205290454:e1",
+      "claim_id": "openalex:W4205290454:c1",
+      "description": "Online experiment with N = 1365 UK adults randomly assigned to seven treatment groups or a control group; treated groups show significantly greater vaccination intention than control.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4205290454:e2",
+      "claim_id": "openalex:W4205290454:c2",
+      "description": "Treatment effects increase with coverage rate (varied between 10% and 95%) up to a 75% level.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4205290454:e3",
+      "claim_id": "openalex:W4205290454:c3",
+      "description": "For coverage rates above 75%, treatment effects, albeit still positive, stop increasing and remain flat (or even decline).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4205290454:e4",
+      "claim_id": "openalex:W4205290454:c4",
+      "description": "Results suggest that at higher coverage rates free-riding behavior may partially crowd out bandwagoning effects.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W4205290454:e5",
+      "claim_id": "openalex:W4205290454:c5",
+      "description": "Significant heterogeneity of effects depending on individual perceptions of risks of infection and of coverage rates.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4205290454:e6",
+      "claim_id": "openalex:W4205290454:c6",
+      "description": "Authors state they develop a theoretical framework to capture heterogeneity around vaccination behaviors.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4205290454:m1",
+      "paper_id": "openalex:W4205290454",
+      "name": "Online randomized controlled experiment on influenza vaccination intention",
+      "description": "N = 1365 UK adults randomly assigned to seven social-norm coverage-rate message groups (10% to 95%) or a no-message control, measuring four self-reported and behavioral vaccination intention outcomes.",
+      "datasets": [
+        "Online experiment sample of N = 1365 UK adults"
+      ],
+      "conditions": [
+        "Seven treatment groups with coverage rates between 10% and 95%",
+        "Control group with no message"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.533740Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

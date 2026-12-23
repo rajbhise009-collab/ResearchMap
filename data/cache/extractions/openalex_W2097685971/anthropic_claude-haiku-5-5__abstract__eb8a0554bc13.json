@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2097685971",
+  "claims": [
+    {
+      "id": "openalex:W2097685971:c1",
+      "paper_id": "openalex:W2097685971",
+      "text": "A prudent dietary pattern (high intakes of vegetables, fruit, legumes, fish, poultry, whole grains) was associated with a 28% lower risk of cardiovascular mortality when the highest quintile was compared with the lowest quintile.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097685971:c2",
+      "paper_id": "openalex:W2097685971",
+      "text": "A prudent dietary pattern was associated with a 17% lower risk of all-cause mortality when the highest quintile was compared with the lowest quintile.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097685971:c3",
+      "paper_id": "openalex:W2097685971",
+      "text": "A Western dietary pattern (high intakes of red meat, processed meat, refined grains, french fries, sweets/desserts) was associated with a 22% higher risk of cardiovascular disease mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097685971:c4",
+      "paper_id": "openalex:W2097685971",
+      "text": "A Western dietary pattern was associated with a 16% higher risk of cancer mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097685971:c5",
+      "paper_id": "openalex:W2097685971",
+      "text": "A Western dietary pattern was associated with a 21% higher risk of all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097685971:c6",
+      "paper_id": "openalex:W2097685971",
+      "text": "Greater adherence to the prudent pattern may reduce the risk of cardiovascular and total mortality among initially healthy women.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2097685971:e1",
+      "claim_id": "openalex:W2097685971:c1",
+      "description": "After multivariable adjustment, the prudent diet was associated with a 28% lower risk of cardiovascular mortality (95% CI, 13 to 40) when the highest quintile was compared with the lowest quintile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2097685971:e2",
+      "claim_id": "openalex:W2097685971:c2",
+      "description": "the prudent diet was associated with a 17% lower risk of all-cause mortality (95% CI, 10 to 24) when the highest quintile was compared with the lowest quintile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2097685971:e3",
+      "claim_id": "openalex:W2097685971:c3",
+      "description": "the Western pattern was associated with a higher risk of mortality from cardiovascular disease (22%; 95% CI, 1 to 48).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2097685971:e4",
+      "claim_id": "openalex:W2097685971:c4",
+      "description": "the Western pattern was associated with a higher risk of mortality from cancer (16%; 95% CI, 3 to 30).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2097685971:e5",
+      "claim_id": "openalex:W2097685971:c5",
+      "description": "the Western pattern was associated with a higher risk of all causes (21%; 95% CI, 12 to 32).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2097685971:e6",
+      "claim_id": "openalex:W2097685971:c6",
+      "description": "CONCLUSIONS: Greater adherence to the prudent pattern may reduce the risk of cardiovascular and total mortality, whereas greater adherence to the Western pattern may increase the risk among initially healthy women.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2097685971:m1",
+      "paper_id": "openalex:W2097685971",
+      "name": "Prospective cohort study with factor analysis of food frequency questionnaires",
+      "description": "Dietary patterns derived by factor analysis from validated food frequency questionnaires administered every 2 to 4 years, related to cause-specific mortality over 18 years of follow-up in women.",
+      "datasets": [
+        "Nurses' Health Study cohort (72,113 women)"
+      ],
+      "conditions": [
+        "Women free of myocardial infarction, angina, coronary artery surgery, stroke, diabetes mellitus, or cancer at baseline",
+        "Follow-up 1984 to 2002",
+        "Multivariable adjustment"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.988127Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

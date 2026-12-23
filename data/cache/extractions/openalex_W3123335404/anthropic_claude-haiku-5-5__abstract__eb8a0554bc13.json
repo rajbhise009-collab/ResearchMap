@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W3123335404",
+  "claims": [
+    {
+      "id": "openalex:W3123335404:c1",
+      "paper_id": "openalex:W3123335404",
+      "text": "Auditors experience an accumulation of ego depletion between workdays.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3123335404:c2",
+      "paper_id": "openalex:W3123335404",
+      "text": "Auditors begin workdays within busy season in a depleted state.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3123335404:c3",
+      "paper_id": "openalex:W3123335404",
+      "text": "The research contributes a theoretical mechanism linking busy season to auditors' judgment and decision-making quality.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3123335404:c4",
+      "paper_id": "openalex:W3123335404",
+      "text": "The study provides initial evidence of an accumulation effect of ego depletion, a more severe form of depletion than studied in prior literature.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3123335404:c5",
+      "paper_id": "openalex:W3123335404",
+      "text": "The study compares auditors' self-control resources at the onset of workdays within and outside busy season.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3123335404:e1",
+      "claim_id": "openalex:W3123335404:c1",
+      "description": "Abstract: \"I predict and find that auditors experience an accumulation of ego depletion\" (within-subjects quasi-experiment comparing onset-of-day self-control resources).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3123335404:e2",
+      "claim_id": "openalex:W3123335404:c2",
+      "description": "Abstract: \"and therefore begin workdays within busy season in a depleted state.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3123335404:e3",
+      "claim_id": "openalex:W3123335404:c5",
+      "description": "Abstract: \"Using a within-subjects quasi-experiment, I compare self-control resources at the onset of days within and outside of busy season to determine whether auditors experience a between-day accumulation of depletion.\"",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3123335404:m1",
+      "paper_id": "openalex:W3123335404",
+      "name": "Within-subjects quasi-experiment",
+      "description": "Compares auditors' self-control resources at the onset of workdays within versus outside busy season to test for between-day accumulation of ego depletion.",
+      "datasets": [],
+      "conditions": [
+        "Days within busy season",
+        "Days outside busy season"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.749761Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

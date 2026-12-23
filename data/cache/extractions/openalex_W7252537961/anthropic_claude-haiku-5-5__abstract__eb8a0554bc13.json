@@ -1,0 +1,163 @@
+{
+  "paper_id": "openalex:W7252537961",
+  "claims": [
+    {
+      "id": "openalex:W7252537961:c1",
+      "paper_id": "openalex:W7252537961",
+      "text": "Higher DI-GM scores were most consistently associated with favorable findings for obesity, metabolic syndrome, type 2 diabetes, metabolic dysfunction-associated steatotic liver disease, and hypertension.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252537961:c2",
+      "paper_id": "openalex:W7252537961",
+      "text": "Higher DI-GM scores were most consistently associated with favorable findings for cardiovascular disease and chronic kidney disease.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252537961:c3",
+      "paper_id": "openalex:W7252537961",
+      "text": "Higher DI-GM scores were most consistently associated with favorable findings for colorectal and other gastrointestinal cancers, irritable bowel syndrome, and constipation.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252537961:c4",
+      "paper_id": "openalex:W7252537961",
+      "text": "Higher DI-GM scores were most consistently associated with favorable findings for cognitive function, frailty, sarcopenia, and death.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252537961:c5",
+      "paper_id": "openalex:W7252537961",
+      "text": "The dietary index for gut microbiota (DI-GM) is a literature-derived 14-component score.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252537961:c6",
+      "paper_id": "openalex:W7252537961",
+      "text": "Of 174 unique records screened, 158 were included, of which 99 were charted into a 4-tier evidence map and 59 additional NHANES analyses were catalogued separately.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252537961:c7",
+      "paper_id": "openalex:W7252537961",
+      "text": "Most evidence on DI-GM derives from cross-sectional analyses of overlapping NHANES cycles.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252537961:c8",
+      "paper_id": "openalex:W7252537961",
+      "text": "Direct validation of DI-GM against measured gut microbiome composition remains limited to component-level findings.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252537961:c9",
+      "paper_id": "openalex:W7252537961",
+      "text": "DI-GM validation relies predominantly on reanalysis of a single data set.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252537961:c10",
+      "paper_id": "openalex:W7252537961",
+      "text": "The fixed set of 14 dietary variables in DI-GM does not capture the full complexity of diet-microbiome interactions.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252537961:c11",
+      "paper_id": "openalex:W7252537961",
+      "text": "DI-GM use should be restricted presently to research purposes and is not recommended for clinical settings or public health policy.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252537961:e1",
+      "claim_id": "openalex:W7252537961:c6",
+      "description": "Two reviewers independently screened records from PubMed and Europe PMC from inception through May 24, 2026; 174 unique records screened, 158 included, findings not pooled.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252537961:e2",
+      "claim_id": "openalex:W7252537961:c7",
+      "description": "Abstract states most evidence derives from cross-sectional analyses of overlapping NHANES cycles.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252537961:e3",
+      "claim_id": "openalex:W7252537961:c9",
+      "description": "Abstract states validation relies predominantly on reanalysis of a single data set.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252537961:m1",
+      "paper_id": "openalex:W7252537961",
+      "name": "Scoping review and critical appraisal",
+      "description": "Two independent reviewers screened PubMed and Europe PMC records from inception through May 24, 2026, and charted data with a piloted extraction form into a 4-tier evidence map.",
+      "datasets": [
+        "PubMed",
+        "Europe PubMed Central",
+        "NHANES"
+      ],
+      "conditions": [
+        "Records from inception through May 24, 2026",
+        "Findings not pooled"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252537961:l1",
+      "paper_id": "openalex:W7252537961",
+      "text": "Most evidence derives from cross-sectional analyses of overlapping NHANES cycles.",
+      "normalized_category": "cross-sectional-design",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7252537961:l2",
+      "paper_id": "openalex:W7252537961",
+      "text": "Direct validation against measured gut microbiome composition remains limited to component-level findings.",
+      "normalized_category": "limited-microbiome-validation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252537961:l3",
+      "paper_id": "openalex:W7252537961",
+      "text": "DI-GM is at an early stage of development; validation relies predominantly on reanalysis of a single data set.",
+      "normalized_category": "single-dataset-validation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252537961:l4",
+      "paper_id": "openalex:W7252537961",
+      "text": "Its fixed set of 14 dietary variables does not capture the full complexity of diet-microbiome interactions.",
+      "normalized_category": "fixed-variable-set",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.694242Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W4308417186",
+  "claims": [
+    {
+      "id": "openalex:W4308417186:c1",
+      "paper_id": "openalex:W4308417186",
+      "text": "Females were more likely to use social media than males.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4308417186:c2",
+      "paper_id": "openalex:W4308417186",
+      "text": "Females were more likely to report body image issues than males.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4308417186:c3",
+      "paper_id": "openalex:W4308417186",
+      "text": "Both sexes reported body image issues with increasing time spent on social media.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4308417186:c4",
+      "paper_id": "openalex:W4308417186",
+      "text": "Social media users across Pinterest, Reddit, Snapchat, TikTok, Twitter, and YouTube reported more body image issues than non-users.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4308417186:e1",
+      "claim_id": "openalex:W4308417186:c1",
+      "description": "Results showed females were more likely to use SM (p < 0.001) compared to males.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4308417186:e2",
+      "claim_id": "openalex:W4308417186:c2",
+      "description": "Results showed females were more likely to report BII (p < 0.001) compared to males.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4308417186:e3",
+      "claim_id": "openalex:W4308417186:c3",
+      "description": "While both sexes reported BII with increasing time spent on SM (p < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4308417186:e4",
+      "claim_id": "openalex:W4308417186:c4",
+      "description": "A diversity of platforms were associated with increased BII among SM users compared to non-users (p < 0.001): Pinterest, Reddit, Snapchat, TikTok, Twitter, and YouTube.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4308417186:m1",
+      "paper_id": "openalex:W4308417186",
+      "name": "School-administered adolescent social media and body image survey",
+      "description": "A survey co-developed with high school student leaders and administered by teachers to a sample of about 5,070 of 11,248 high school students in Caddo Parish Public School System.",
+      "datasets": [
+        "Caddo Parish Public School System high school student survey (n=5,070)"
+      ],
+      "conditions": [
+        "Self-report measures",
+        "Unvalidated instrument",
+        "Race not included as a study variable"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4308417186:l1",
+      "paper_id": "openalex:W4308417186",
+      "text": "The study design omits race as a variable.",
+      "normalized_category": "omitted-demographic-variable",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4308417186:l2",
+      "paper_id": "openalex:W4308417186",
+      "text": "The study relies on self-report data.",
+      "normalized_category": "self-report-measurement",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4308417186:l3",
+      "paper_id": "openalex:W4308417186",
+      "text": "The study uses an unvalidated instrument.",
+      "normalized_category": "unvalidated-instrument",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.171966Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W2006674698",
+  "claims": [
+    {
+      "id": "openalex:W2006674698:c1",
+      "paper_id": "openalex:W2006674698",
+      "text": "Participants engaging in a depleting task performed significantly better on a subsequent self-control task after receiving a glucose mouth rinse than after rinsing with a placebo (Studies 1 to 3).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006674698:c2",
+      "paper_id": "openalex:W2006674698",
+      "text": "The glucose mouth rinse had no effect on self-control in nondepleted participants (Studies 4 and 5).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006674698:c3",
+      "paper_id": "openalex:W2006674698",
+      "text": "Studies 4 and 5 replicated the findings that a glucose mouth rinse improves self-control after depletion.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006674698:c4",
+      "paper_id": "openalex:W2006674698",
+      "text": "Results are consistent with a neural rather than metabolic mechanism for the effect of glucose supplementation on self-control.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2006674698:e1",
+      "claim_id": "openalex:W2006674698:c1",
+      "description": "In Studies 1 to 3, participants engaging in a depleting task performed significantly better on a subsequent self-control task after receiving a glucose mouth rinse, as opposed to participants rinsing with a placebo.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2006674698:e2",
+      "claim_id": "openalex:W2006674698:c2",
+      "description": "Studies 4 and 5 ... demonstrated that the glucose mouth rinse had no effect on self-control in nondepleted participants.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2006674698:e3",
+      "claim_id": "openalex:W2006674698:c3",
+      "description": "Studies 4 and 5 replicated these findings.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2006674698:e4",
+      "claim_id": "openalex:W2006674698:c4",
+      "description": "Results are consistent with a neural rather than metabolic mechanism for the effect of glucose supplementation on self-control.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2006674698:m1",
+      "paper_id": "openalex:W2006674698",
+      "name": "Glucose mouth rinse versus artificially sweetened placebo rinse self-control paradigm",
+      "description": "Participants complete a depleting task, then rinse with a glucose or artificially sweetened placebo solution before a subsequent self-control task, across five experiments.",
+      "datasets": [],
+      "conditions": [
+        "depleted vs nondepleted participants",
+        "glucose mouth rinse vs artificially sweetened placebo rinse"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.680210Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

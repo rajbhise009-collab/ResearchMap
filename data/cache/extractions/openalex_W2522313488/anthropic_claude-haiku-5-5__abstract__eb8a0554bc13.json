@@ -1,0 +1,107 @@
+{
+  "paper_id": "openalex:W2522313488",
+  "claims": [
+    {
+      "id": "openalex:W2522313488:c1",
+      "paper_id": "openalex:W2522313488",
+      "text": "Levels of threat and task difficulty independently contribute to pupil response magnitude.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2522313488:c2",
+      "paper_id": "openalex:W2522313488",
+      "text": "Threat and task difficulty do not moderate one another in their effects on pupil response magnitude.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2522313488:c3",
+      "paper_id": "openalex:W2522313488",
+      "text": "The effects of difficulty and threat on pupil response are not moderated by resource depletion.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2522313488:c4",
+      "paper_id": "openalex:W2522313488",
+      "text": "Test-taking pupil responses are sensitive to testing conditions such as threat and difficulty.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2522313488:e1",
+      "claim_id": "openalex:W2522313488:c1",
+      "description": "Results indicated that levels of threat and task difficulty independently contribute to pupil response magnitude and they do not moderate one another.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2522313488:e2",
+      "claim_id": "openalex:W2522313488:c2",
+      "description": "Results indicated that levels of threat and task difficulty independently contribute to pupil response magnitude and they do not moderate one another.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2522313488:e3",
+      "claim_id": "openalex:W2522313488:c3",
+      "description": "Apparently, the effects of difficulty and threat are not moderated by resource depletion; however, this study lacked power to detect anything less than a strong depletion effect.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2522313488:e4",
+      "claim_id": "openalex:W2522313488:c4",
+      "description": "Results indicate that test-taking pupil responses are sensitive to testing conditions (e.g., threat and difficulty).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2522313488:m1",
+      "paper_id": "openalex:W2522313488",
+      "name": "2 X (2 X 3) mixed experimental design with working memory resource depletion manipulation and Tobii eye-tracker pupillometry",
+      "description": "Participants randomly assigned to depletion or nondepletion groups completed an inhibition task, then a 90-item factor-multiple judgment test varying difficulty (easy, difficult) and threat (safe, partially cued, fully cued) while pupil data were recorded at 60 Hz.",
+      "datasets": [],
+      "conditions": [
+        "resource depletion",
+        "nondepletion",
+        "easy difficulty",
+        "difficult difficulty",
+        "safe",
+        "partially cued threat",
+        "fully cued threat"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2522313488:l1",
+      "paper_id": "openalex:W2522313488",
+      "text": "This study lacked power to detect anything less than a strong depletion effect.",
+      "normalized_category": "insufficient-statistical-power",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2522313488:l2",
+      "paper_id": "openalex:W2522313488",
+      "text": "It remains unclear whether test-taking pupil responses are also sensitive to priming conditions such as resource depletion.",
+      "normalized_category": "unresolved-priming-sensitivity",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2522313488:f1",
+      "paper_id": "openalex:W2522313488",
+      "text": "Investigating whether test-taking pupil responses are sensitive to priming conditions such as resource depletion.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:02.710460Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

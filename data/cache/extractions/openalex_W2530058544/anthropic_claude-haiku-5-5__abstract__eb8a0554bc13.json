@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2530058544",
+  "claims": [
+    {
+      "id": "openalex:W2530058544:c1",
+      "paper_id": "openalex:W2530058544",
+      "text": "Children of parents with fixed mindsets have lower reading skills, even after controlling for the child's previous abilities and the parents' socioeconomic status.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2530058544:c2",
+      "paper_id": "openalex:W2530058544",
+      "text": "A reading intervention that told parents about the malleability of their child's reading abilities and how to praise effort increased the reading achievement of all participating children.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2530058544:c3",
+      "paper_id": "openalex:W2530058544",
+      "text": "The reading intervention increased the writing achievement of all participating children.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2530058544:c4",
+      "paper_id": "openalex:W2530058544",
+      "text": "The intervention increased achievement for immigrant children with non-Western backgrounds.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2530058544:c5",
+      "paper_id": "openalex:W2530058544",
+      "text": "The intervention increased achievement for children with low-educated mothers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2530058544:c6",
+      "paper_id": "openalex:W2530058544",
+      "text": "Intervention effects were larger for parents who had a fixed mindset before the intervention.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2530058544:e1",
+      "claim_id": "openalex:W2530058544:c1",
+      "description": "Children of parents with fixed mindsets have lower reading skills, after controlling for previous abilities and parents' socioeconomic status (abstract).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2530058544:e2",
+      "claim_id": "openalex:W2530058544:c2",
+      "description": "Large-scale randomized field trial (Nclassrooms = 72; Nchildren = 1,587) reporting increased reading achievement (abstract).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2530058544:e3",
+      "claim_id": "openalex:W2530058544:c3",
+      "description": "Randomized field trial (Nclassrooms = 72; Nchildren = 1,587) reporting increased writing achievement (abstract).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2530058544:e4",
+      "claim_id": "openalex:W2530058544:c4",
+      "description": "Abstract states the intervention increased achievements of all children, not least immigrant children with non-Western backgrounds.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2530058544:e5",
+      "claim_id": "openalex:W2530058544:c5",
+      "description": "Abstract states the intervention increased achievements of children with low-educated mothers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2530058544:e6",
+      "claim_id": "openalex:W2530058544:c6",
+      "description": "Abstract states effects were even bigger for parents who before the intervention had a fixed mindset.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2530058544:m1",
+      "paper_id": "openalex:W2530058544",
+      "name": "Large-scale randomized field trial of a growth mindset reading intervention",
+      "description": "Parents receiving a reading intervention were taught about the malleability of reading ability and to praise effort rather than performance, evaluated in a randomized field trial conducted by public authorities.",
+      "datasets": [
+        "Reading and writing achievement data from 1,587 children in 72 classrooms"
+      ],
+      "conditions": [
+        "Randomized field trial",
+        "Conducted by public authorities"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.629932Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

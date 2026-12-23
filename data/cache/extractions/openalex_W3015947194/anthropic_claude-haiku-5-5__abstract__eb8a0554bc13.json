@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W3015947194",
+  "claims": [
+    {
+      "id": "openalex:W3015947194:c1",
+      "paper_id": "openalex:W3015947194",
+      "text": "Students who experienced cyberbullying had a significantly higher risk of self-harm after adjusting for confounders (AOR = 2.97; 95% CI 1.32-6.71).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3015947194:c2",
+      "paper_id": "openalex:W3015947194",
+      "text": "Parental acceptance retained a significant association with self-harm and suicidal behavior (P < 0.05) in a multivariable logistic regression model.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3015947194:c3",
+      "paper_id": "openalex:W3015947194",
+      "text": "Parental concentration did not exhibit a significant association with self-harm and suicidal behavior in a multivariable logistic regression model.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3015947194:c4",
+      "paper_id": "openalex:W3015947194",
+      "text": "Suicidal ideation was associated with an interaction effect between cyberbullying and parental concentration (AOR = 0.37; 95% CI 0.15-0.94).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3015947194:c5",
+      "paper_id": "openalex:W3015947194",
+      "text": "Suicidal planning was associated with an interaction effect between cyberbullying and parental concentration (AOR = 0.23; 95% CI 0.06-0.87).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3015947194:c6",
+      "paper_id": "openalex:W3015947194",
+      "text": "Cyberbullying is associated with self-harm among young adolescents in developing countries.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3015947194:c7",
+      "paper_id": "openalex:W3015947194",
+      "text": "Parental acceptance, as a proxy of parental attitude, was positively related to severe mental health issues among adolescents.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3015947194:e1",
+      "claim_id": "openalex:W3015947194:c1",
+      "description": "A significantly higher risk of self-harm was detected among those who had experienced cyberbullying (AOR = 2.97; 95% CI, 1.32-6.71) after adjusting for gender, academic pressure, unhealthy behaviors, Internet device use, school bullying, and family living situation.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3015947194:e2",
+      "claim_id": "openalex:W3015947194:c2",
+      "description": "Parental acceptance retained a significant association with self-harm and suicidal behavior (P < 0.05) in multivariable logistic regression.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3015947194:e3",
+      "claim_id": "openalex:W3015947194:c3",
+      "description": "Parental concentration did not exhibit a significant association in a multivariable logistic regression model.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3015947194:e4",
+      "claim_id": "openalex:W3015947194:c4",
+      "description": "Suicidal ideation associated with interaction between cyberbullying and parental concentration (AOR = 0.37; 95% CI, 0.15-0.94).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3015947194:e5",
+      "claim_id": "openalex:W3015947194:c5",
+      "description": "Suicidal planning associated with interaction between cyberbullying and parental concentration (AOR = 0.23; 95% CI, 0.06-0.87).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3015947194:m1",
+      "paper_id": "openalex:W3015947194",
+      "name": "School-based cross-sectional survey with multivariable logistic regression",
+      "description": "Face-to-face structured questionnaire based on the Global School-based Student Health Survey administered to randomly selected grade 6 students in Hue City, Vietnam (2018), analyzed with univariate and multivariable logistic regression at 95% confidence.",
+      "datasets": [
+        "School-based survey of 648 grade 6 students in Hue City, Vietnam (2018)"
+      ],
+      "conditions": [
+        "Randomly selected grade 6 students (age 11)",
+        "Adjustment for gender, perceived academic pressure, unhealthy behaviors, Internet device use, school bullying, and family living situation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.108232Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

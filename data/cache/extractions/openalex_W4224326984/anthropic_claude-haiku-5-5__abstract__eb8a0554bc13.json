@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W4224326984",
+  "claims": [
+    {
+      "id": "openalex:W4224326984:c1",
+      "paper_id": "openalex:W4224326984",
+      "text": "More time spent on social media is significantly associated with a higher risk of depression symptoms in adolescents (OR = 1.60, 95%CI: 1.45 to 1.75).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224326984:c2",
+      "paper_id": "openalex:W4224326984",
+      "text": "The association between time spent on social media and depression is stronger for adolescent girls (OR = 1.72, 95%CI: 1.41 to 2.09) than for boys (OR = 1.20, 95%CI: 1.05 to 1.37).",
+      "type": "finding",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224326984:c3",
+      "paper_id": "openalex:W4224326984",
+      "text": "There is a linear dose-response association between time spent on social media and risk of depression in adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4224326984:c4",
+      "paper_id": "openalex:W4224326984",
+      "text": "The risk of depression increases by 13% (OR = 1.13, 95%CI: 1.09 to 1.17, p < 0.001) for each hour increase in adolescent social media use.",
+      "type": "finding",
+      "confidence": 0.94,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4224326984:e1",
+      "claim_id": "openalex:W4224326984:c1",
+      "description": "Twenty-one cross-sectional studies and five longitudinal studies including 55,340 participants were pooled; overall OR = 1.60 (95%CI 1.45 to 1.75) with high heterogeneity (I2 = 72.6%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4224326984:e2",
+      "claim_id": "openalex:W4224326984:c2",
+      "description": "Gender-stratified pooled ORs: girls OR = 1.72 (95%CI 1.41 to 2.09); boys OR = 1.20 (95%CI 1.05 to 1.37).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4224326984:e3",
+      "claim_id": "openalex:W4224326984:c3",
+      "description": "Five studies with seven reports included in dose-response analysis using generalized least squares trend estimation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4224326984:e4",
+      "claim_id": "openalex:W4224326984:c4",
+      "description": "Dose-response analysis: OR = 1.13 per hour of social media use (95%CI 1.09 to 1.17, p < 0.001).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4224326984:m1",
+      "paper_id": "openalex:W4224326984",
+      "name": "Dose-response meta-analysis with generalized least squares trend estimation",
+      "description": "Systematic search of Web of Science, PubMed, and PsycINFO through 9 January 2022, pooling odds ratios for time spent on social media and adolescent depression risk, with dose-response modeling.",
+      "datasets": [
+        "Web of Science",
+        "PubMed",
+        "PsycINFO"
+      ],
+      "conditions": [
+        "Studies of adolescents",
+        "Cross-sectional and longitudinal studies included",
+        "Total of 55,340 participants"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4224326984:l1",
+      "paper_id": "openalex:W4224326984",
+      "text": "Mixed findings in prior literature on the relationship between time spent on social media and adolescent depression; motivation, content, and engagement may be important contributing factors, so findings must be interpreted with caution.",
+      "normalized_category": "confounding-and-heterogeneity",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4224326984:l2",
+      "paper_id": "openalex:W4224326984",
+      "text": "High heterogeneity across included studies (Q(29) = 105.9, p < 0.001; I2 = 72.6%).",
+      "normalized_category": "heterogeneity",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4224326984:l3",
+      "paper_id": "openalex:W4224326984",
+      "text": "Evidence is predominantly cross-sectional (21 cross-sectional vs. 5 longitudinal studies), so the causal link between time spent on social media and depression is not established.",
+      "normalized_category": "cross-sectional-design",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4224326984:f1",
+      "paper_id": "openalex:W4224326984",
+      "text": "Randomized controlled studies to clarify the causal link between time spent on social media and depression.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4224326984:f2",
+      "paper_id": "openalex:W4224326984",
+      "text": "Investigation of other factors such as active vs. passive social media use, different types of engagement, and environments in which social media is used.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:05.238873Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,158 @@
+{
+  "paper_id": "openalex:W4413348638",
+  "claims": [
+    {
+      "id": "openalex:W4413348638:c1",
+      "paper_id": "openalex:W4413348638",
+      "text": "MoBa includes data on 94 834 mothers, 75 229 fathers, and 113 632 children recruited during pregnancy between 1999 and 2008.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413348638:c2",
+      "paper_id": "openalex:W4413348638",
+      "text": "Genotyped data are available for 225 667 MoBa participants, including approximately 30 000 full mother-father-child trios.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413348638:c3",
+      "paper_id": "openalex:W4413348638",
+      "text": "Recruitment concluded in 2008 after the goal of recruiting 100 000 pregnancies was achieved.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413348638:c4",
+      "paper_id": "openalex:W4413348638",
+      "text": "The initial parental inclusion rate in MoBa was 41%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413348638:c5",
+      "paper_id": "openalex:W4413348638",
+      "text": "Response rates on recent MoBa questionnaire data collections range from 77% for the first MoBa COVID-19 parent questionnaire to 20% for the ongoing young-adult-years questionnaires.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413348638:c6",
+      "paper_id": "openalex:W4413348638",
+      "text": "Of the original study participants, 99.3% are still participating in MoBa.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4413348638:e1",
+      "claim_id": "openalex:W4413348638:c1",
+      "description": "MoBa now contains data on 94 834 mothers, 75 220 fathers, and 113 632 adolescents and young adult offspring; abstract reports 75 229 fathers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4413348638:e2",
+      "claim_id": "openalex:W4413348638:c2",
+      "description": "Currently, genotype data on 225 667 individuals, including parents and children, are available.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4413348638:e3",
+      "claim_id": "openalex:W4413348638:c3",
+      "description": "In 2008, the goal of recruiting 100 000 pregnancies was achieved and recruitment concluded, with the last MoBa baby born in July 2009.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4413348638:e4",
+      "claim_id": "openalex:W4413348638:c4",
+      "description": "The initial parental inclusion rate of 41% provides the potential for nonresponse bias and may limit the generalizability of the findings.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4413348638:e5",
+      "claim_id": "openalex:W4413348638:c5",
+      "description": "The response rates on questionnaire data collections range from 77% for the first MoBa COVID-19 parent questionnaire to 20% for the ongoing young-adult-years questionnaires.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4413348638:e6",
+      "claim_id": "openalex:W4413348638:c6",
+      "description": "Of the original study participants, 99.3% are still participating in MoBa.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4413348638:m1",
+      "paper_id": "openalex:W4413348638",
+      "name": "MoBa population-based prospective pregnancy cohort with registry linkage",
+      "description": "Population-based cohort and biobank recruiting pregnant women and their partners and children, with longitudinal questionnaires, clinical sub-studies, biobanking, and linkage to national health registries.",
+      "datasets": [
+        "MoBa cohort",
+        "MoBaYoung (16-17)",
+        "Young adult (18-25)",
+        "MoBaCovid19",
+        "MoBa Brain Health"
+      ],
+      "conditions": [
+        "Recruited during pregnancy 1999-2008",
+        "Follow-up up to 25 years",
+        "Registry linkage with participant consent"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4413348638:l1",
+      "paper_id": "openalex:W4413348638",
+      "text": "The initial parental inclusion rate of 41% provides the potential for nonresponse bias and may limit the generalizability of the findings.",
+      "normalized_category": "nonresponse-bias",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4413348638:l2",
+      "paper_id": "openalex:W4413348638",
+      "text": "Self-reported data from questionnaires can suffer from recall bias and inaccuracies.",
+      "normalized_category": "self-report-recall-bias",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4413348638:l3",
+      "paper_id": "openalex:W4413348638",
+      "text": "Health registries are limited to people using the healthcare services.",
+      "normalized_category": "registry-coverage-limitation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4413348638:l4",
+      "paper_id": "openalex:W4413348638",
+      "text": "Clinical test data are not available for all MoBa participants, only for participants who have taken part in different sub-studies.",
+      "normalized_category": "incomplete-clinical-data",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4413348638:l5",
+      "paper_id": "openalex:W4413348638",
+      "text": "The complexity and variety of methodological designs necessary to disentangle causal factors could still leave residual confounding, complicating the establishment of definitive causation.",
+      "normalized_category": "residual-confounding",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4413348638:f1",
+      "paper_id": "openalex:W4413348638",
+      "text": "A new brain-imaging and psychomotor-functioning study will commence in 2025, aiming to recruit more than 3000 young adult participants to provide detailed data on brain functioning.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.213098Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

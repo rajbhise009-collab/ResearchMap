@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W4415564539",
+  "claims": [
+    {
+      "id": "openalex:W4415564539:c1",
+      "paper_id": "openalex:W4415564539",
+      "text": "Meta-analysis of 24 studies (68 effects) found a significant positive association between exposure to social network risk factors and various disorders in adolescents and young adults (aggregate r = 0.2173, 95% CI [0.1826, 0.2520], p ≤ 0.0001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415564539:c2",
+      "paper_id": "openalex:W4415564539",
+      "text": "The pooled effects show high heterogeneity (I2 = 99.66%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415564539:c3",
+      "paper_id": "openalex:W4415564539",
+      "text": "In contexts reported in the paper, 40% of adolescents who died by suicide had developed online identities focused on suicidal thoughts.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4415564539:c4",
+      "paper_id": "openalex:W4415564539",
+      "text": "The review synthesized publications from 2020 to 2024 from relevant databases following PRISMA guidelines, with meta-analysis conducted in R.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4415564539:e1",
+      "claim_id": "openalex:W4415564539:c1",
+      "description": "Abstract: meta-analysis (conducted in R software) of 24 studies, 68 effects verified a significant and positive association (aggregate correlation r = 0.2173, 95% CI [0.1826, 0.2520], p ≤ 0.0001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4415564539:e2",
+      "claim_id": "openalex:W4415564539:c2",
+      "description": "Abstract: the association was reported 'although with high heterogeneity (I2 = 99.66%)'.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4415564539:e3",
+      "claim_id": "openalex:W4415564539:c3",
+      "description": "Abstract: 'revealing data from contexts in which 40% of adolescents who died by suicide had developed online identities focused on suicidal thoughts'.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4415564539:e4",
+      "claim_id": "openalex:W4415564539:c4",
+      "description": "Abstract: 'Publications from 2020 to 2024 in highly relevant databases were reviewed following the PRISMA declaration guidelines'; meta-analysis 'conducted in R software'.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4415564539:m1",
+      "paper_id": "openalex:W4415564539",
+      "name": "PRISMA-guided systematic review and meta-analysis",
+      "description": "Systematic review of 2020–2024 publications from relevant databases, followed by a random or pooled meta-analysis of correlation effects conducted in R.",
+      "datasets": [
+        "24 included studies (68 effects) from relevant databases"
+      ],
+      "conditions": [
+        "Publications from 2020 to 2024",
+        "Adolescents and young adults",
+        "Following PRISMA guidelines"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4415564539:l1",
+      "paper_id": "openalex:W4415564539",
+      "text": "High heterogeneity across the included studies (I2 = 99.66%).",
+      "normalized_category": "high-heterogeneity",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.278580Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

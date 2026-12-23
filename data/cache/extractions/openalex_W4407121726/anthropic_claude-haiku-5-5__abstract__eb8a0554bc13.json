@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W4407121726",
+  "claims": [
+    {
+      "id": "openalex:W4407121726:c1",
+      "paper_id": "openalex:W4407121726",
+      "text": "Adolescents attending restrictive-policy schools showed no evidence of a difference in WEMWBS mental wellbeing compared with permissive-policy schools (adjusted mean difference -0.48, 95% CI -2.05 to 1.06, p = 0.62).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4407121726:c2",
+      "paper_id": "openalex:W4407121726",
+      "text": "Adolescents attending restrictive-policy schools had lower phone use during school time than those at permissive-policy schools (adjusted mean difference -0.67 h, 95% CI -0.92 to -0.43, p = 0.00024).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4407121726:c3",
+      "paper_id": "openalex:W4407121726",
+      "text": "Adolescents attending restrictive-policy schools had lower social media time during school time than those at permissive-policy schools (adjusted mean difference -0.54 h, 95% CI -0.74 to -0.36, p = 0.00018).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4407121726:c4",
+      "paper_id": "openalex:W4407121726",
+      "text": "No evidence of differences in phone or social media usage time between restrictive and permissive policy schools was found on weekdays or weekends.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4407121726:c5",
+      "paper_id": "openalex:W4407121726",
+      "text": "There is no evidence that restrictive school phone policies are associated with overall phone and social media use.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4407121726:c6",
+      "paper_id": "openalex:W4407121726",
+      "text": "There is no evidence that restrictive school phone policies are associated with better mental wellbeing in adolescents.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4407121726:e1",
+      "claim_id": "openalex:W4407121726:c1",
+      "description": "Mean WEMWBS score was 47 (SD = 9) with no evidence of a difference between groups (adjusted mean difference -0.48, 95% CI -2.05 to 1.06, p = 0.62).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4407121726:e2",
+      "claim_id": "openalex:W4407121726:c2",
+      "description": "Adolescents attending schools with restrictive, compared to permissive policies had lower phone (adjusted mean difference -0.67 h, 95% CI -0.92 to -0.43, p = 0.00024) ... during school time.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4407121726:e3",
+      "claim_id": "openalex:W4407121726:c3",
+      "description": "Adolescents attending schools with restrictive, compared to permissive policies had ... social media time (adjusted mean difference -0.54 h, 95% CI -0.74 to -0.36, p = 0.00018) during school time.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4407121726:e4",
+      "claim_id": "openalex:W4407121726:c4",
+      "description": "There was no evidence for differences when comparing usage time on weekdays or weekends.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4407121726:e5",
+      "claim_id": "openalex:W4407121726:c5",
+      "description": "Interpretation: There is no evidence that restrictive school policies are associated with overall phone and social media use or better mental wellbeing in adolescents.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4407121726:e6",
+      "claim_id": "openalex:W4407121726:c6",
+      "description": "Interpretation: There is no evidence that restrictive school policies are associated with overall phone and social media use or better mental wellbeing in adolescents.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4407121726:m1",
+      "paper_id": "openalex:W4407121726",
+      "name": "Cross-sectional observational study with mixed effects linear regression",
+      "description": "Cross-sectional study of 1227 adolescents (age 12-15) from 30 English secondary schools (20 restrictive, 10 permissive) using mixed effects linear regression to compare mental wellbeing (WEMWBS), phone use and social media use by school policy.",
+      "datasets": [],
+      "conditions": [
+        "30 English secondary schools",
+        "20 restrictive phone policy schools",
+        "10 permissive phone policy schools",
+        "participants aged 12-15"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.200751Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

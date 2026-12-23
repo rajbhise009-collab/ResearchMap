@@ -1,0 +1,134 @@
+{
+  "paper_id": "openalex:W7131279943",
+  "claims": [
+    {
+      "id": "openalex:W7131279943:c1",
+      "paper_id": "openalex:W7131279943",
+      "text": "K-means cluster analysis based on symptom criteria classified students into four ADHD-related groups: Combined, Inattentive, Hyperactive-Impulsive, and Low-symptom.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7131279943:c2",
+      "paper_id": "openalex:W7131279943",
+      "text": "A MANCOVA controlling for age and biological sex revealed significant differences among ADHD clusters on all six outcomes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7131279943:c3",
+      "paper_id": "openalex:W7131279943",
+      "text": "The Combined ADHD group reported the highest levels of maladaptive procrastination.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7131279943:c4",
+      "paper_id": "openalex:W7131279943",
+      "text": "The Combined ADHD group reported the highest levels of ego depletion.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7131279943:c5",
+      "paper_id": "openalex:W7131279943",
+      "text": "The Hyperactive-Impulsive group reported the highest adaptive procrastination scores.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7131279943:c6",
+      "paper_id": "openalex:W7131279943",
+      "text": "The Low-symptom group reported the highest adaptive procrastination scores.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7131279943:e1",
+      "claim_id": "openalex:W7131279943:c1",
+      "description": "Students were classified into four ADHD-related groups by k-means cluster analysis based on symptom criteria.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7131279943:e2",
+      "claim_id": "openalex:W7131279943:c2",
+      "description": "MANCOVA, controlling for age and biological sex, revealed significant differences among ADHD clusters on all outcomes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7131279943:e3",
+      "claim_id": "openalex:W7131279943:c3",
+      "description": "While the Combined group reported the highest levels of maladaptive procrastination and ego depletion, the Hyperactive-Impulsive and Low-symptom groups reported the highest adaptive procrastination scores.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7131279943:e4",
+      "claim_id": "openalex:W7131279943:c4",
+      "description": "While the Combined group reported the highest levels of maladaptive procrastination and ego depletion, the Hyperactive-Impulsive and Low-symptom groups reported the highest adaptive procrastination scores.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7131279943:e5",
+      "claim_id": "openalex:W7131279943:c5",
+      "description": "While the Combined group reported the highest levels of maladaptive procrastination and ego depletion, the Hyperactive-Impulsive and Low-symptom groups reported the highest adaptive procrastination scores.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7131279943:e6",
+      "claim_id": "openalex:W7131279943:c6",
+      "description": "While the Combined group reported the highest levels of maladaptive procrastination and ego depletion, the Hyperactive-Impulsive and Low-symptom groups reported the highest adaptive procrastination scores.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7131279943:m1",
+      "paper_id": "openalex:W7131279943",
+      "name": "Cross-sectional online questionnaire survey",
+      "description": "Hungarian college students completed online questionnaires including the Adult ADHD Self-Report Scale, Procrastination Scale, Higher Education Retention Scale, and Ego-Depletion Scale.",
+      "datasets": [
+        "Hungarian college student online survey (N=1,879)"
+      ],
+      "conditions": [
+        "Aged 18 to 35 years",
+        "University students in Hungary"
+      ]
+    },
+    {
+      "id": "openalex:W7131279943:m2",
+      "paper_id": "openalex:W7131279943",
+      "name": "K-means cluster analysis of ADHD symptom profiles",
+      "description": "Students were grouped into four ADHD-related clusters based on symptom criteria using k-means clustering.",
+      "datasets": [
+        "Hungarian college student online survey (N=1,879)"
+      ],
+      "conditions": [
+        "Clusters: Combined, Inattentive, Hyperactive-Impulsive, Low-symptom"
+      ]
+    },
+    {
+      "id": "openalex:W7131279943:m3",
+      "paper_id": "openalex:W7131279943",
+      "name": "Multivariate analysis of covariance (MANCOVA)",
+      "description": "Compared ADHD clusters across six self-regulatory outcomes while controlling for age and biological sex.",
+      "datasets": [
+        "Hungarian college student online survey (N=1,879)"
+      ],
+      "conditions": [
+        "Covariates: age and biological sex"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.771061Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

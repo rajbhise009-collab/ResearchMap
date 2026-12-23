@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W1968826482",
+  "claims": [
+    {
+      "id": "openalex:W1968826482:c1",
+      "paper_id": "openalex:W1968826482",
+      "text": "Moderate ethanol consumption increases fibrosis in response to carbon tetrachloride (CCl4) in mice",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1968826482:c2",
+      "paper_id": "openalex:W1968826482",
+      "text": "Ethanol increases the concentration of adenosine in the liver",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1968826482:c3",
+      "paper_id": "openalex:W1968826482",
+      "text": "Moderate ethanol did not affect CYP2E1 expression or activity, or plasma AST and ALT activity, indicating no increase in direct hepatotoxicity of CCl4",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1968826482:c4",
+      "paper_id": "openalex:W1968826482",
+      "text": "Ethanol feeding enhanced hepatic stellate cell (HSC) activation and exacerbated liver fibrosis upon CCl4 exposure",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1968826482:c5",
+      "paper_id": "openalex:W1968826482",
+      "text": "Ethanol exposure with CCl4 was associated with an increased sinusoidal angiogenic response in the liver",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1968826482:c6",
+      "paper_id": "openalex:W1968826482",
+      "text": "Treatment with an A2AR antagonist prevented the ethanol-induced exacerbation of liver fibrosis",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1968826482:c7",
+      "paper_id": "openalex:W1968826482",
+      "text": "Treatment with an A2AR antagonist reversed the ethanol-induced exacerbation of liver fibrosis",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1968826482:c8",
+      "paper_id": "openalex:W1968826482",
+      "text": "A2AR antagonism may be a potential pharmaceutical intervention to decrease hepatic fibrosis in response to ethanol",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1968826482:e1",
+      "claim_id": "openalex:W1968826482:c1",
+      "description": "Mouse model of moderate ethanol (2% vol/vol, 11% calories) with CCl4 exposure for 2 days, 2 weeks, or 5 weeks; ethanol exacerbated fibrosis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1968826482:e2",
+      "claim_id": "openalex:W1968826482:c2",
+      "description": "Abstract states ethanol increases hepatic adenosine concentration.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1968826482:e3",
+      "claim_id": "openalex:W1968826482:c3",
+      "description": "Neither CYP2E1 expression/activity nor plasma AST and ALT activity were affected by ethanol.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1968826482:e4",
+      "claim_id": "openalex:W1968826482:c4",
+      "description": "Ethanol feeding enhanced HSC activation and exacerbated liver fibrosis upon exposure to CCl4.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1968826482:e5",
+      "claim_id": "openalex:W1968826482:c5",
+      "description": "Increased sinusoidal angiogenic response associated with ethanol plus CCl4.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1968826482:e6",
+      "claim_id": "openalex:W1968826482:c6",
+      "description": "A2AR antagonist both prevented and reversed the ability of ethanol to exacerbate liver fibrosis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1968826482:e7",
+      "claim_id": "openalex:W1968826482:c7",
+      "description": "A2AR antagonist both prevented and reversed the ability of ethanol to exacerbate liver fibrosis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1968826482:e8",
+      "claim_id": "openalex:W1968826482:c8",
+      "description": "Conclusion states A2AR antagonism may be a potential pharmaceutical intervention.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1968826482:m1",
+      "paper_id": "openalex:W1968826482",
+      "name": "Moderate ethanol plus CCl4 mouse model with A2AR antagonist treatment",
+      "description": "Female C57BL/6J mice given 2% ethanol or pair-fed control diets for 2 days to 5 weeks, exposed to CCl4, and treated with an A2AR antagonist to test prevention and reversal of ethanol-exacerbated liver fibrosis.",
+      "datasets": [],
+      "conditions": [
+        "female C57BL/6J mice",
+        "2% vol/vol ethanol (11% calories)",
+        "pair-fed control diet",
+        "2 days, 2 weeks, or 5 weeks exposure",
+        "CCl4 exposure"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.067575Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

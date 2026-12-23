@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W2152375779",
+  "claims": [
+    {
+      "id": "openalex:W2152375779:c1",
+      "paper_id": "openalex:W2152375779",
+      "text": "A U-shaped association between alcohol consumption and the risk of anxiety and depression was found.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152375779:c2",
+      "paper_id": "openalex:W2152375779",
+      "text": "Abstention was related to increased odds for case-level anxiety (OR 1.34, 95% CI 1.19-1.52).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152375779:c3",
+      "paper_id": "openalex:W2152375779",
+      "text": "Abstention was related to increased odds for case-level depression (OR 1.52, 95% CI 1.30-1.77).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152375779:c4",
+      "paper_id": "openalex:W2152375779",
+      "text": "The association between abstention and anxiety and depression was accounted for partly by adjustments for socio-economic status, social network, somatic illness, age (depression only), gender (anxiety only) and 'sick-quitting'.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152375779:c5",
+      "paper_id": "openalex:W2152375779",
+      "text": "Participants who label themselves as abstainers differ significantly from those who report no usual alcohol consumption but do not label themselves as abstainers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152375779:c6",
+      "paper_id": "openalex:W2152375779",
+      "text": "The risk of case-level anxiety and depression is elevated in individuals with low alcohol consumption compared to those with moderate consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152375779:c7",
+      "paper_id": "openalex:W2152375779",
+      "text": "Individuals who label themselves as abstainers are at particularly increased risk of anxiety and depression.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2152375779:c8",
+      "paper_id": "openalex:W2152375779",
+      "text": "The increased risk of anxiety and depression cannot fully be explained by somatic illness, social activity or 'sick-quitting'.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2152375779:e1",
+      "claim_id": "openalex:W2152375779:c1",
+      "description": "Cross-sectional and prospective analysis of HUNT-2 data (n = 38 930) reporting a U-shaped association between alcohol consumption and anxiety and depression risk.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2152375779:e2",
+      "claim_id": "openalex:W2152375779:c2",
+      "description": "Abstention associated with case-level anxiety, OR 1.34, 95% CI 1.19-1.52.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2152375779:e3",
+      "claim_id": "openalex:W2152375779:c3",
+      "description": "Abstention associated with depression, OR 1.52, 95% CI 1.30-1.77.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2152375779:e4",
+      "claim_id": "openalex:W2152375779:c4",
+      "description": "Association was accounted for partly by adjustments for socio-economic status, social network, somatic illness, age, gender and 'sick-quitting'.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2152375779:e5",
+      "claim_id": "openalex:W2152375779:c5",
+      "description": "Significant differences found between self-labelled abstainers and non-labelled no-consumers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2152375779:e6",
+      "claim_id": "openalex:W2152375779:c6",
+      "description": "Conclusions state risk of case-level anxiety and depression is elevated in low consumers compared to moderate consumers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2152375779:e7",
+      "claim_id": "openalex:W2152375779:c7",
+      "description": "Conclusions state self-labelled abstainers are at particularly increased risk.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2152375779:e8",
+      "claim_id": "openalex:W2152375779:c8",
+      "description": "Conclusions state increased risk cannot fully be explained by somatic illness, social activity or 'sick-quitting'.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2152375779:m1",
+      "paper_id": "openalex:W2152375779",
+      "name": "Population-based cross-sectional and prospective survey analysis (HUNT-2)",
+      "description": "Analyzes self-reported alcohol consumption and Hospital Anxiety and Depression Rating Scale scores in the Nord-Trøndelag Health Survey to examine anxiety and depression among abstainers and low-level drinkers.",
+      "datasets": [
+        "Nord-Trøndelag Health Survey (HUNT-2)"
+      ],
+      "conditions": [
+        "Alcohol consumption measured by 2-week self-report",
+        "Anxiety and depression measured by HADS",
+        "Subsample n = 20 337 for sick-quitting analysis"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.225549Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

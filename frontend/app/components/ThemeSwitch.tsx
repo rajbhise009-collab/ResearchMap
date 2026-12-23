@@ -31,7 +31,7 @@ export default function ThemeSwitch() {
     return () => { window.removeEventListener("researchmap:theme", sync); mq.removeEventListener("change", sync); };
   }, []);
   return (
-    <button type="button" className="theme-switch" aria-pressed={dark} onClick={(e) => { wipe(e.currentTarget, toggleTheme); toast(currentTheme() === "dark" ? "Dark theme (map room)" : "Light theme (survey paper)", "info"); }}
+    <button type="button" className="theme-switch" aria-pressed={dark} onClick={(e) => { const next = currentTheme() === "dark" ? "Light theme" : "Dark theme"; wipe(e.currentTarget, toggleTheme); toast(next, "info"); }}
             aria-label={dark ? "Dark theme on. Switch to light" : "Light theme on. Switch to dark"}
             title={dark ? "Switch to the light theme" : "Switch to the dark theme"}>
       <span className="swap" aria-hidden="true">

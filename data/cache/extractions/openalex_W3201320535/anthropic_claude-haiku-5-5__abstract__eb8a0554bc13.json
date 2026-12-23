@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W3201320535",
+  "claims": [
+    {
+      "id": "openalex:W3201320535:c1",
+      "paper_id": "openalex:W3201320535",
+      "text": "Supportive communication with parents decreased early adolescents' FoMO directly.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3201320535:c2",
+      "paper_id": "openalex:W3201320535",
+      "text": "Supportive communication with parents prevented early adolescents from experiencing FoMO in response to following vloggers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3201320535:c3",
+      "paper_id": "openalex:W3201320535",
+      "text": "Higher levels of FoMO resulted in lower social well-being over time.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3201320535:e1",
+      "claim_id": "openalex:W3201320535:c1",
+      "description": "Findings of an autoregressive panel model from a national quota-based two-wave panel survey of early adolescents aged 10 to 14 (N=384) revealed that supportive communication with parents decreased FoMO directly.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3201320535:e2",
+      "claim_id": "openalex:W3201320535:c2",
+      "description": "Findings of an autoregressive panel model revealed that supportive communication with parents prevented FoMO in response to following vloggers, in a two-wave panel survey of early adolescents (N=384).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3201320535:e3",
+      "claim_id": "openalex:W3201320535:c3",
+      "description": "Findings of an autoregressive panel model showed higher FoMO led to lower social well-being over time in a two-wave panel survey of early adolescents (N=384).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3201320535:m1",
+      "paper_id": "openalex:W3201320535",
+      "name": "Two-wave national quota-based panel survey with autoregressive panel model",
+      "description": "A national quota-based two-wave panel survey of early adolescents aged 10 to 14 analyzed with an autoregressive panel model to examine parental communication, vlogger following, FoMO, and social well-being.",
+      "datasets": [
+        "National quota-based two-wave panel survey of early adolescents aged 10-14 (N=384)"
+      ],
+      "conditions": [
+        "Early adolescents aged 10 to 14",
+        "Two-wave panel design"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.146368Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

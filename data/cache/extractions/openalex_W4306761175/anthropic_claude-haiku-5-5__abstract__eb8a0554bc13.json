@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W4306761175",
+  "claims": [
+    {
+      "id": "openalex:W4306761175:c1",
+      "paper_id": "openalex:W4306761175",
+      "text": "Consumption of ultraprocessed products in children was 30.1% of energy in 2016 compared with 27.3% in 2006.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4306761175:c2",
+      "paper_id": "openalex:W4306761175",
+      "text": "Consumption of ultraprocessed products in adolescents was 28.3% of energy in 2016 compared with 23.0% in 2006.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4306761175:c3",
+      "paper_id": "openalex:W4306761175",
+      "text": "A higher contribution of ultraprocessed products was positively associated with excess weight in children in the lower tertile of socioeconomic status.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4306761175:c4",
+      "paper_id": "openalex:W4306761175",
+      "text": "A higher contribution of ultraprocessed products was positively associated with the double burden of malnutrition in children in the lower tertile of socioeconomic status.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4306761175:c5",
+      "paper_id": "openalex:W4306761175",
+      "text": "A higher contribution of ultraprocessed products was positively associated with the double burden of malnutrition in adolescents in the higher tertile of socioeconomic status.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4306761175:c6",
+      "paper_id": "openalex:W4306761175",
+      "text": "In a pseudo-panel of children born 1997 to 2001, ultraprocessed product intake was positively associated with the double burden of malnutrition in lower socioeconomic status.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4306761175:e1",
+      "claim_id": "openalex:W4306761175:c1",
+      "description": "RESULTS: The consumption of UPPs (% energy) was higher in 2016 (children 30.1% ...) than in 2006 (children 27.3% ...).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4306761175:e2",
+      "claim_id": "openalex:W4306761175:c2",
+      "description": "RESULTS: The consumption of UPPs (% energy) was higher in 2016 (... adolescents 28.3%) than in 2006 (... adolescents 23.0%).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4306761175:e3",
+      "claim_id": "openalex:W4306761175:c3",
+      "description": "RESULTS: The higher contribution of UPPs was positively associated with excess weight and the DBM in children's lower tertile of SES.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4306761175:e4",
+      "claim_id": "openalex:W4306761175:c4",
+      "description": "RESULTS: The higher contribution of UPPs was positively associated with excess weight and the DBM in children's lower tertile of SES.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4306761175:e5",
+      "claim_id": "openalex:W4306761175:c5",
+      "description": "RESULTS: ...and the DBM in higher tertile of SES in adolescents.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4306761175:e6",
+      "claim_id": "openalex:W4306761175:c6",
+      "description": "RESULTS: The pseudo-panel analysis shows the positive association between UPPs and DBM in lower SES.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4306761175:m1",
+      "paper_id": "openalex:W4306761175",
+      "name": "Cross-sectional logistic regression with pseudo-panel analysis of UPP intake and malnutrition",
+      "description": "Cross-sectional analyses of 2006 and 2016 Mexican National Health and Nutrition Surveys classify food frequency questionnaire items as NOVA ultraprocessed products and estimate associations with anemia, excess weight, and double burden of malnutrition via logistic regression, plus a pseudo-panel of children born 1997 to 2001.",
+      "datasets": [
+        "2006 Mexican National Health and Nutrition Survey",
+        "2016 Mexican National Health and Nutrition Survey"
+      ],
+      "conditions": [
+        "children and adolescents",
+        "socioeconomic status tertiles",
+        "NOVA classification of ultraprocessed products"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.915137Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

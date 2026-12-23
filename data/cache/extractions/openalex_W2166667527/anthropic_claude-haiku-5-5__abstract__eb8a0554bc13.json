@@ -1,0 +1,152 @@
+{
+  "paper_id": "openalex:W2166667527",
+  "claims": [
+    {
+      "id": "openalex:W2166667527:c1",
+      "paper_id": "openalex:W2166667527",
+      "text": "A 2-unit increase in Mediterranean diet score was associated with 37% (19%-51%) lower overall mortality in type 2 diabetic subjects.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2166667527:c2",
+      "paper_id": "openalex:W2166667527",
+      "text": "The Mediterranean diet score association with overall mortality remained unchanged when restricted to subjects on a hypoglycaemic diet or on antidiabetic drug treatment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2166667527:c4",
+      "paper_id": "openalex:W2166667527",
+      "text": "A Mediterranean diet-like pattern derived from principal factor analysis indicated a reduced risk of overall death (hazard ratio = 0.81; 0.62-1.07).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2166667527:c5",
+      "paper_id": "openalex:W2166667527",
+      "text": "The effect of the Mediterranean diet score on mortality was mainly contributed by moderate alcohol drinking (14.7% of the effect).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2166667527:c6",
+      "paper_id": "openalex:W2166667527",
+      "text": "The effect of the Mediterranean diet score on mortality was contributed by high intake of cereals (12.2%).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2166667527:c7",
+      "paper_id": "openalex:W2166667527",
+      "text": "The effect of the Mediterranean diet score on mortality was contributed by vegetables (5.8%).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2166667527:c8",
+      "paper_id": "openalex:W2166667527",
+      "text": "The effect of the Mediterranean diet score on mortality was contributed by reduced consumption of dairy products (13.4%).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2166667527:c9",
+      "paper_id": "openalex:W2166667527",
+      "text": "The effect of the Mediterranean diet score on mortality was contributed by reduced consumption of meat products (3.4%).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2166667527:c10",
+      "paper_id": "openalex:W2166667527",
+      "text": "The traditional Mediterranean diet was associated with reduced risk of both total and cardiovascular mortality in diabetic subjects, independently of the severity of the disease.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2166667527:e1",
+      "claim_id": "openalex:W2166667527:c1",
+      "description": "Prospective cohort of 1995 type 2 diabetic subjects from MOLI-SANI; 109 all-cause deaths over median 4.0 years follow-up; multivariable Cox models.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2166667527:e2",
+      "claim_id": "openalex:W2166667527:c2",
+      "description": "Results remained unchanged when restricted to those on hypoglycaemic diet or antidiabetic drug treatment.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2166667527:e4",
+      "claim_id": "openalex:W2166667527:c4",
+      "description": "Mediterranean diet-like pattern from principal factor analysis: hazard ratio = 0.81; 0.62-1.07.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2166667527:e5",
+      "claim_id": "openalex:W2166667527:c5",
+      "description": "Decomposition of the score effect: moderate alcohol drinking contributed 14.7% in the reduction of the effect.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2166667527:e6",
+      "claim_id": "openalex:W2166667527:c6",
+      "description": "Decomposition of the score effect: high intake of cereals contributed 12.2%.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2166667527:e7",
+      "claim_id": "openalex:W2166667527:c7",
+      "description": "Decomposition of the score effect: vegetables contributed 5.8%.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2166667527:e8",
+      "claim_id": "openalex:W2166667527:c8",
+      "description": "Decomposition of the score effect: reduced dairy consumption contributed 13.4%.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2166667527:e9",
+      "claim_id": "openalex:W2166667527:c9",
+      "description": "Decomposition of the score effect: reduced meat consumption contributed 3.4%.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2166667527:e10",
+      "claim_id": "openalex:W2166667527:c10",
+      "description": "Conclusions: traditional Mediterranean diet associated with reduced total and cardiovascular mortality in diabetic subjects independent of disease severity.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2166667527:m1",
+      "paper_id": "openalex:W2166667527",
+      "name": "Prospective cohort analysis with Greek Mediterranean diet score and multivariable Cox proportional hazard models",
+      "description": "Food intake recorded via EPIC food frequency questionnaire, adherence scored with the Greek Mediterranean diet score, and mortality associations estimated with multivariable Cox models in diabetic subjects of the MOLI-SANI cohort.",
+      "datasets": [
+        "MOLI-SANI study cohort (1995 type 2 diabetic subjects)"
+      ],
+      "conditions": [
+        "Type 2 diabetes",
+        "median 4.0 years follow-up"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.020898Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

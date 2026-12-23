@@ -1,0 +1,128 @@
+{
+  "paper_id": "openalex:W2155361516",
+  "claims": [
+    {
+      "id": "openalex:W2155361516:c1",
+      "paper_id": "openalex:W2155361516",
+      "text": "Self-reported moderate daily alcohol intake up to 40 g is associated with lower concentrations of CRP than non-drinking and heavy drinking",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2155361516:c2",
+      "paper_id": "openalex:W2155361516",
+      "text": "Self-reported moderate daily alcohol intake up to 40 g is associated with lower concentrations of fibrinogen than non-drinking and heavy drinking",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2155361516:c3",
+      "paper_id": "openalex:W2155361516",
+      "text": "Self-reported moderate daily alcohol intake up to 40 g is associated with lower plasma viscosity than non-drinking and heavy drinking",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2155361516:c4",
+      "paper_id": "openalex:W2155361516",
+      "text": "Self-reported moderate daily alcohol intake up to 40 g is associated with lower white blood cell count than non-drinking and heavy drinking",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2155361516:c5",
+      "paper_id": "openalex:W2155361516",
+      "text": "Moderate consumption of either wine or beer is associated with lower levels of systemic inflammatory markers in three European areas",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2155361516:c6",
+      "paper_id": "openalex:W2155361516",
+      "text": "The anti-inflammatory effects of beverages are suggested to be largely attributable to ethanol itself",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2155361516:e1",
+      "claim_id": "openalex:W2155361516:c1",
+      "description": "Adjusted means of CRP among alcohol intake categories in cross-sectional MONICA samples; association persisted after confounder adjustment",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2155361516:e2",
+      "claim_id": "openalex:W2155361516:c2",
+      "description": "Adjusted fibrinogen means by alcohol intake category; association persisted after confounder adjustment",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2155361516:e3",
+      "claim_id": "openalex:W2155361516:c3",
+      "description": "Adjusted plasma viscosity means by alcohol intake category; association persisted after confounder adjustment",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2155361516:e4",
+      "claim_id": "openalex:W2155361516:c4",
+      "description": "Adjusted WBC count means by alcohol intake category; association persisted after confounder adjustment",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2155361516:e5",
+      "claim_id": "openalex:W2155361516:c5",
+      "description": "Separate beer and wine analyses across Augsburg, Glasgow, and Lille MONICA samples",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W2155361516:e6",
+      "claim_id": "openalex:W2155361516:c6",
+      "description": "Authors conclude ethanol itself is largely responsible, based on beverage-independent associations; inferential rather than directly tested",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2155361516:m1",
+      "paper_id": "openalex:W2155361516",
+      "name": "Cross-sectional MONICA population sample analysis with multiple linear regression",
+      "description": "Adjusted means of inflammatory markers by alcohol intake category, separately for beer and wine, using multiple linear regression in three European MONICA samples.",
+      "datasets": [
+        "MONICA Augsburg 1994/95",
+        "MONICA Glasgow 1994/95",
+        "MONICA Lille 1994/95"
+      ],
+      "conditions": [
+        "Self-reported alcohol intake via standardized interview",
+        "Adjustment for potential confounders",
+        "Age ranges 25-74 years (Augsburg, Glasgow) and 35-64 years (Lille)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2155361516:l1",
+      "paper_id": "openalex:W2155361516",
+      "text": "Alcohol intake is self-reported via interview, which may introduce measurement error",
+      "normalized_category": "self-report-measurement-error",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2155361516:l2",
+      "paper_id": "openalex:W2155361516",
+      "text": "Cross-sectional design precludes causal inference about alcohol and inflammatory markers",
+      "normalized_category": "cross-sectional-design",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.232322Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

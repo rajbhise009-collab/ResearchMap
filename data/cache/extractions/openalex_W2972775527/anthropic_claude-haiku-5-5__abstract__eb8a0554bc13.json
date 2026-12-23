@@ -1,0 +1,55 @@
+{
+  "paper_id": "openalex:W2972775527",
+  "claims": [
+    {
+      "id": "openalex:W2972775527:c1",
+      "paper_id": "openalex:W2972775527",
+      "text": "Ego depletion increases the fraction of truth-tellers under time pressure.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2972775527:c2",
+      "paper_id": "openalex:W2972775527",
+      "text": "The effect of self-control on lying depends on the easiness of grasping the opportunity to lie and the amount of time available to decide.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2972775527:c3",
+      "paper_id": "openalex:W2972775527",
+      "text": "Participants' self-control resources were manipulated through an ego depletion task and participants could misreport the outcome of a dice roll with and without time pressure in an incentivized online experiment.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2972775527:e1",
+      "claim_id": "openalex:W2972775527:c1",
+      "description": "We find evidence that ego depletion increases the fraction of truth-tellers under time pressure.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2972775527:m1",
+      "paper_id": "openalex:W2972775527",
+      "name": "Incentivized online ego depletion and dice-roll misreporting experiment",
+      "description": "Participants' self-control resources are manipulated with an ego depletion task, then they may misreport a dice-roll outcome with and without time pressure.",
+      "datasets": [],
+      "conditions": [
+        "ego depletion manipulation",
+        "time pressure",
+        "no time pressure"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.742126Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

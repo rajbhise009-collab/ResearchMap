@@ -1,0 +1,89 @@
+{
+  "paper_id": "openalex:W2067754632",
+  "claims": [
+    {
+      "id": "openalex:W2067754632:c1",
+      "paper_id": "openalex:W2067754632",
+      "text": "When a shortened version of the Fundamentals of Engineering Exam is described as diagnostic of ability (high stereotype threat), women perform worse than men on the test.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2067754632:c2",
+      "paper_id": "openalex:W2067754632",
+      "text": "When stereotype threat is reduced by characterizing the test as non-diagnostic, women perform just as well as men.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2067754632:c3",
+      "paper_id": "openalex:W2067754632",
+      "text": "When stereotype threat is reduced by characterizing the test as not producing gender differences, women perform just as well as men.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2067754632:c4",
+      "paper_id": "openalex:W2067754632",
+      "text": "Stereotype threat interferes with women's performance on standardized math and engineering exams.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2067754632:e1",
+      "claim_id": "openalex:W2067754632:c1",
+      "description": "Abstract: when a shortened version of the Fundamental of Engineering Exam is described as a test that is diagnostic of ability (i.e., when stereotype threat is high) women perform worse than men on the test.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2067754632:e2",
+      "claim_id": "openalex:W2067754632:c2",
+      "description": "Abstract: when stereotype threat is reduced (by characterizing the test as non-diagnostic), women do just as well as men.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2067754632:e3",
+      "claim_id": "openalex:W2067754632:c3",
+      "description": "Abstract: when stereotype threat is reduced (by characterizing the test as not producing gender differences), women do just as well as men.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2067754632:e4",
+      "claim_id": "openalex:W2067754632:c4",
+      "description": "Abstract: recent research has demonstrated that stereotype threat interferes with women's performance on standardized math and engineering exams.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2067754632:m1",
+      "paper_id": "openalex:W2067754632",
+      "name": "Diagnostic vs. non-diagnostic shortened Fundamentals of Engineering Exam experimental manipulation",
+      "description": "Shortened FE exam administered with framing that manipulates stereotype threat (diagnostic of ability vs. non-diagnostic or no gender differences) to compare women's and men's performance.",
+      "datasets": [
+        "Shortened version of the Fundamentals of Engineering Exam"
+      ],
+      "conditions": [
+        "stereotype threat high (test described as diagnostic of ability)",
+        "stereotype threat reduced (test described as non-diagnostic or as not producing gender differences)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2067754632:f1",
+      "paper_id": "openalex:W2067754632",
+      "text": "Implications for improving the engineering education environment are discussed.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:12.497460Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W2140004648",
+  "claims": [
+    {
+      "id": "openalex:W2140004648:c1",
+      "paper_id": "openalex:W2140004648",
+      "text": "Higher screen time in preadolescent children and adolescents was significantly associated with a higher risk of depression (OR=1.12; 95% CI 1.03 to 1.22).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2140004648:c2",
+      "paper_id": "openalex:W2140004648",
+      "text": "Screen type, age, population and reference category acted as significant moderators of the association between screen time and depression.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2140004648:c3",
+      "paper_id": "openalex:W2140004648",
+      "text": "Compared with no screen time, there was a non-linear dose-response association of screen time with a decreasing risk of depression at screen time below 2 h/day.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2140004648:c4",
+      "paper_id": "openalex:W2140004648",
+      "text": "The lowest depression risk was observed at 1 h/day of screen time (OR=0.88; 95% CI 0.84 to 0.93) compared with the reference group with no screen time.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2140004648:e1",
+      "claim_id": "openalex:W2140004648:c1",
+      "description": "Overall, higher ST in preadolescent children and adolescents was significantly associated with a higher risk of depression (OR=1.12; 95% CI 1.03 to 1.22).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2140004648:e2",
+      "claim_id": "openalex:W2140004648:c2",
+      "description": "Screen type, age, population and reference category acted as significant moderators.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2140004648:e3",
+      "claim_id": "openalex:W2140004648:c3",
+      "description": "Compared with the reference group who had no ST, there was a non-linear dose-response association of ST with a decreasing risk of depression at ST<2 h/day.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2140004648:e4",
+      "claim_id": "openalex:W2140004648:c4",
+      "description": "with the lowest risk being observed for 1 h/day (OR=0.88; 95% CI 0.84 to 0.93).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2140004648:m1",
+      "paper_id": "openalex:W2140004648",
+      "name": "Systematic review and meta-analysis of observational studies (PRISMA)",
+      "description": "Pooled odds ratios of screen time and depression across observational studies, with dose-response estimated by generalised least squares trend estimation.",
+      "datasets": [
+        "PubMed",
+        "Web of Science",
+        "EBSCO"
+      ],
+      "conditions": [
+        "Searches run up to 6 May 2015",
+        "OR used as pooled measure of association",
+        "Dose-response estimated by generalised least squares trend estimation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.229025Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

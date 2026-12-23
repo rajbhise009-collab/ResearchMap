@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W2123122269",
+  "claims": [
+    {
+      "id": "openalex:W2123122269:c1",
+      "paper_id": "openalex:W2123122269",
+      "text": "Four genetic variants in alcohol metabolising genes were strongly related to lower IQ at age 8 in 4167 children.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2123122269:c2",
+      "paper_id": "openalex:W2123122269",
+      "text": "A risk allele score based on the 4 alcohol metabolism variants was related to lower IQ at age 8.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2123122269:c3",
+      "paper_id": "openalex:W2123122269",
+      "text": "The genetic effect on IQ was seen only among offspring of mothers who drank moderately (1-6 units per week) during pregnancy, with per allele effect -1.80 (95% CI -2.63 to -0.97), p=0.00002.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2123122269:c4",
+      "paper_id": "openalex:W2123122269",
+      "text": "There was no effect among children whose mothers abstained during pregnancy (0.16, 95% CI -1.05 to 1.36, p=0.80), with interaction p=0.009.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2123122269:c5",
+      "paper_id": "openalex:W2123122269",
+      "text": "A further genetic variant associated with maternal alcohol metabolism was associated with the child's IQ only among mothers who drank during pregnancy.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2123122269:e1",
+      "claim_id": "openalex:W2123122269:c1",
+      "description": "FINDINGS: four genetic variants in alcohol metabolising genes in 4167 children were strongly related to lower IQ at age 8.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2123122269:e2",
+      "claim_id": "openalex:W2123122269:c2",
+      "description": "FINDINGS: as was a risk allele score based on these 4 variants.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2123122269:e3",
+      "claim_id": "openalex:W2123122269:c3",
+      "description": "This effect was only seen amongst the offspring of mothers who were moderate drinkers (1-6 units alcohol per week during pregnancy (per allele effect estimates were -1.80 (95% CI= -2.63 to -0.97) p=0.00002.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2123122269:e4",
+      "claim_id": "openalex:W2123122269:c4",
+      "description": "with no effect among children whose mothers abstained during pregnancy (0.16 (95%CI= -1.05 to 1.36) p=0.80), p-value for interaction =0.009.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2123122269:e5",
+      "claim_id": "openalex:W2123122269:c5",
+      "description": "A further genetic variant associated with alcohol metabolism in mothers was associated with their child's IQ, but again only among mothers who drank during pregnancy.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2123122269:m1",
+      "paper_id": "openalex:W2123122269",
+      "name": "Genetic association analysis in a population-based birth cohort",
+      "description": "Tests whether maternal and child variants in alcohol metabolising genes relate to child IQ at age 8 (Wechsler Intelligence Scale), stratified by maternal drinking during pregnancy.",
+      "datasets": [
+        "Population-based birth cohort of pregnant women and their children (4167 children with IQ at age 8)"
+      ],
+      "conditions": [
+        "Moderate maternal alcohol intake (1-6 units per week) during pregnancy",
+        "Maternal abstinence during pregnancy"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2123122269:l1",
+      "paper_id": "openalex:W2123122269",
+      "text": "Observational studies of moderate maternal alcohol consumption in pregnancy have generated conflicting evidence, mainly reflecting problems of confounding.",
+      "normalized_category": "confounding-in-observational-studies",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.184332Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

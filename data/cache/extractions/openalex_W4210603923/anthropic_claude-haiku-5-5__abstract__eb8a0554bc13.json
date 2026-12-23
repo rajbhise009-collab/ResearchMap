@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W4210603923",
+  "claims": [
+    {
+      "id": "openalex:W4210603923:c1",
+      "paper_id": "openalex:W4210603923",
+      "text": "About two thirds of IT employees in a sample of 526 professionals reported increased productivity while working from home.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210603923:c2",
+      "paper_id": "openalex:W4210603923",
+      "text": "Organizational factors such as autonomy and empowerment, independence to employees, and a supportive environment were necessary for ensuring employee productivity during WFH.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210603923:c3",
+      "paper_id": "openalex:W4210603923",
+      "text": "Continued WFH over several months induced a sense of fatigue among employees.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4210603923:e1",
+      "claim_id": "openalex:W4210603923:c1",
+      "description": "The research showed that about two thirds of IT employees reported an increased productivity while at WFH, making effective use of the time saved from commuting, as well as to meet increased expectations.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4210603923:e2",
+      "claim_id": "openalex:W4210603923:c2",
+      "description": "The findings indicate that organizational factors, such as autonomy and empowerment, independence to employees, and a supportive environment were necessary for ensuring the productivity of employees, even during a WFH situation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4210603923:e3",
+      "claim_id": "openalex:W4210603923:c3",
+      "description": "We also find that continued WFH over several months had induced a sense of fatigue.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4210603923:m1",
+      "paper_id": "openalex:W4210603923",
+      "name": "Questionnaire survey of IT professionals with quantitative and qualitative analysis",
+      "description": "A questionnaire administered to 526 IT sector professionals working across the globe, analyzed quantitatively and through open-ended qualitative answers.",
+      "datasets": [
+        "Questionnaire responses from 526 IT sector professionals"
+      ],
+      "conditions": [
+        "Work from home during COVID-19 lockdown"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.417505Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

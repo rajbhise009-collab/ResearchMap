@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W2124495751",
+  "claims": [
+    {
+      "id": "openalex:W2124495751:c1",
+      "paper_id": "openalex:W2124495751",
+      "text": "The alcohol reduction intervention produced significantly greater reduction in average weekly self-reported alcohol intake than the control group at every assessment from 3 to 24 months.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2124495751:c2",
+      "paper_id": "openalex:W2124495751",
+      "text": "At the 6-month primary end point, the intervention group had a 1.2/0.7 mm Hg greater reduction in blood pressure than the control group, which was not statistically significant.",
+      "type": "negative",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2124495751:c3",
+      "paper_id": "openalex:W2124495751",
+      "text": "In the hypertensive stratum, the intervention-control difference in blood pressure reduction was 0.9/0.7 mm Hg, which was not statistically significant.",
+      "type": "negative",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2124495751:c4",
+      "paper_id": "openalex:W2124495751",
+      "text": "The 1.3 drinks per day average difference in self-reported alcohol intake between groups produced only small, nonsignificant effects on blood pressure.",
+      "type": "negative",
+      "confidence": 0.92,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2124495751:c5",
+      "paper_id": "openalex:W2124495751",
+      "text": "The results do not provide strong support for reducing alcohol consumption in nondependent moderate drinkers as a sole method for preventing or treating hypertension.",
+      "type": "finding",
+      "confidence": 0.88,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2124495751:e1",
+      "claim_id": "openalex:W2124495751:c1",
+      "description": "Reduction in average weekly self-reported alcohol intake was significantly greater (P<.001) at every assessment from 3 to 24 months in the intervention group vs the control group.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2124495751:e2",
+      "claim_id": "openalex:W2124495751:c2",
+      "description": "The intervention group had a 1.2/0.7-mm Hg greater reduction in blood pressure than the control group (for each, P = .17 and P = .18) for the 6-month primary end point.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2124495751:e3",
+      "claim_id": "openalex:W2124495751:c3",
+      "description": "For the hypertensive stratum the difference was 0.9/0.7 mm Hg (for each, P = .58 and P = .44).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2124495751:e4",
+      "claim_id": "openalex:W2124495751:c4",
+      "description": "The 1.3 drinks per day average difference between changes in self-reported alcohol intake produced only small nonsignificant effects on blood pressure.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2124495751:e5",
+      "claim_id": "openalex:W2124495751:c5",
+      "description": "The results from the Prevention and Treatment of Hypertension Study (PATHS) do not provide strong support for reducing alcohol consumption in nondependent moderate drinkers as a sole method for the prevention or treatment of hypertension.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2124495751:m1",
+      "paper_id": "openalex:W2124495751",
+      "name": "Randomized controlled trial of a cognitive-behavioral alcohol reduction intervention",
+      "description": "Outpatient veterans were randomly assigned to a cognitive-behavioral alcohol reduction program or a control observation group for 15 to 24 months, with blood pressure and self-reported alcohol intake assessed.",
+      "datasets": [
+        "Outpatient veterans enrolled in PATHS (n=641)"
+      ],
+      "conditions": [
+        "Average intake of 3 or more alcoholic drinks per day in the 6 months before entry",
+        "Diastolic blood pressure 80 to 99 mm Hg",
+        "Follow-up of 15 to 24 months",
+        "Intervention goal of 2 or fewer drinks daily or a 50% reduction in intake"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2124495751:l1",
+      "paper_id": "openalex:W2124495751",
+      "text": "The findings apply to nondependent moderate drinkers and do not support alcohol reduction as a sole method for hypertension prevention or treatment.",
+      "normalized_category": "population-scope-limitation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2124495751:l2",
+      "paper_id": "openalex:W2124495751",
+      "text": "The 1.3 drinks per day reduction produced only small, nonsignificant blood pressure effects, so the intervention's effect on blood pressure was limited.",
+      "normalized_category": "small-effect-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.185858Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

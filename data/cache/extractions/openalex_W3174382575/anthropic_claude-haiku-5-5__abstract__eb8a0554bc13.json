@@ -1,0 +1,56 @@
+{
+  "paper_id": "openalex:W3174382575",
+  "claims": [
+    {
+      "id": "openalex:W3174382575:c7",
+      "paper_id": "openalex:W3174382575",
+      "text": "Screen viewing during meals was directly associated with ultra-processed food consumption.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3174382575:c14",
+      "paper_id": "openalex:W3174382575",
+      "text": "Increased adherence to the Mediterranean diet would possibly result in lower ultra-processed food consumption.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3174382575:e7",
+      "claim_id": "openalex:W3174382575:c7",
+      "description": "Abstract RESULTS: screen view during meals was directly linked to UPF.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3174382575:e14",
+      "claim_id": "openalex:W3174382575:c14",
+      "description": "Abstract CONCLUSIONS: increased adherence to Mediterranean diet would possibly result in lower UPF consumption; hedged, not directly tested as an intervention in the abstract.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3174382575:m1",
+      "paper_id": "openalex:W3174382575",
+      "name": "Cross-sectional telephone-based dietary survey (INHES)",
+      "description": "Cross-sectional telephone survey using a 1-day 24-hour dietary recall, with ultra-processed food classified by the NOVA system and expressed as percent of total energy, analyzed with regression for socio-demographic, psychosocial and behavioural correlates.",
+      "datasets": [
+        "Italian Nutrition & Health Survey (INHES)"
+      ],
+      "conditions": [
+        "Italy, 2010-2013",
+        "9078 participants aged 5-97 years",
+        "1-d 24-h dietary recall",
+        "NOVA classification"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.871943Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

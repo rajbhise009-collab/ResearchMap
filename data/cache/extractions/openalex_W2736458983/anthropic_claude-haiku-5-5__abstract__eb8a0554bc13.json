@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W2736458983",
+  "claims": [
+    {
+      "id": "openalex:W2736458983:c1",
+      "paper_id": "openalex:W2736458983",
+      "text": "Negative age-based stereotype threat has a reliable effect on older adults' episodic memory performance (d = 0.373)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2736458983:c2",
+      "paper_id": "openalex:W2736458983",
+      "text": "Negative age-based stereotype threat has a reliable effect on older adults' working memory performance (d = 0.253)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2736458983:c3",
+      "paper_id": "openalex:W2736458983",
+      "text": "The age-based stereotype threat effect on episodic memory was significant only when blatant stereotype threat manipulations were used",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2736458983:c4",
+      "paper_id": "openalex:W2736458983",
+      "text": "The age-based stereotype threat effect on working memory was significant only when subtle stereotype threat manipulations were used",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2736458983:c5",
+      "paper_id": "openalex:W2736458983",
+      "text": "Within episodic memory, the stereotype threat effect reached significance for recall but not for cued-recall or recognition",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2736458983:c6",
+      "paper_id": "openalex:W2736458983",
+      "text": "Within episodic memory, the stereotype threat effect was significant for immediate but not delayed memory tests",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2736458983:c7",
+      "paper_id": "openalex:W2736458983",
+      "text": "Neither participant age nor education level moderated the association between stereotype threat and older adults' memory performance",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2736458983:e1",
+      "claim_id": "openalex:W2736458983:c1",
+      "description": "Meta-analysis of 23 episodic memory samples derived from 19 published and 4 unpublished articles reports d = 0.373",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2736458983:e2",
+      "claim_id": "openalex:W2736458983:c2",
+      "description": "Meta-analysis of 15 working memory samples reports d = 0.253",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2736458983:e3",
+      "claim_id": "openalex:W2736458983:c3",
+      "description": "Analyses show the age-based ST effect was only significant with blatant manipulations on episodic memory tasks",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2736458983:e4",
+      "claim_id": "openalex:W2736458983:c4",
+      "description": "Analyses show the age-based ST effect was only significant with subtle manipulations on working memory tasks",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2736458983:e5",
+      "claim_id": "openalex:W2736458983:c5",
+      "description": "Within episodic memory, ST effect reached significance only for recall, not cued-recall or recognition",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2736458983:e6",
+      "claim_id": "openalex:W2736458983:c6",
+      "description": "Within episodic memory, ST effect significant for immediate but not delayed tests",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2736458983:e7",
+      "claim_id": "openalex:W2736458983:c7",
+      "description": "Moderator analyses found neither age nor education level moderated the ST-memory association",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2736458983:m1",
+      "paper_id": "openalex:W2736458983",
+      "name": "Meta-analysis of stereotype threat effects on older adults' memory",
+      "description": "Two separate meta-analyses of episodic and working memory outcomes from 23 episodic and 15 working memory samples, with moderator analyses of ST manipulation type, task type and timing, participant age, and education.",
+      "datasets": [
+        "23 episodic memory samples from 19 published and 4 unpublished articles",
+        "15 working memory samples"
+      ],
+      "conditions": [
+        "Age-based stereotype threat manipulations (blatant vs subtle)",
+        "Episodic memory tasks (recall, cued-recall, recognition; immediate vs delayed)",
+        "Working memory tasks"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T14:08:21.837528Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

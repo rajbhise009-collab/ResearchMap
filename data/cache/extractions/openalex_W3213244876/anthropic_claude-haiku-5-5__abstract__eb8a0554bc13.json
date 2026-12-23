@@ -1,0 +1,92 @@
+{
+  "paper_id": "openalex:W3213244876",
+  "claims": [
+    {
+      "id": "openalex:W3213244876:c1",
+      "paper_id": "openalex:W3213244876",
+      "text": "Persuasive behavioral nudges driven by artificial intelligence increased statin adherence in general cardiology patients at 12 months.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3213244876:c2",
+      "paper_id": "openalex:W3213244876",
+      "text": "The statin proportion of days covered (PDC) was greater at 12 months in the nudge group (0.742±0.318) than in controls (0.639±0.358), P = 0.042.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3213244876:c3",
+      "paper_id": "openalex:W3213244876",
+      "text": "Adherent subjects (PDC ≥80%) were more concentrated in the nudge group (66.3%) than in controls (50.5%), P = 0.036.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3213244876:c4",
+      "paper_id": "openalex:W3213244876",
+      "text": "A composite of death, myocardial infarction, stroke, and revascularization was non-significantly different between nudge (6.7%) and control (10.8%) arms, P = 0.44.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3213244876:e1",
+      "claim_id": "openalex:W3213244876:c1",
+      "description": "In a 12-month parallel-group randomized controlled trial of 182 subjects, statin PDC was greater in the nudge group (0.742±0.318) than controls (0.639±0.358, P = 0.042).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3213244876:e2",
+      "claim_id": "openalex:W3213244876:c2",
+      "description": "Statin PDC at 12 months: nudge group 0.742±0.318 versus controls 0.639±0.358, P = 0.042.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3213244876:e3",
+      "claim_id": "openalex:W3213244876:c3",
+      "description": "Adherent subjects (PDC ≥80%): 66.3% in nudge group versus 50.5% in controls, P = 0.036.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3213244876:e4",
+      "claim_id": "openalex:W3213244876:c4",
+      "description": "Composite of death, MI, stroke, and revascularization: nudges 6.7% vs control 10.8%, P = 0.44.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3213244876:m1",
+      "paper_id": "openalex:W3213244876",
+      "name": "ENCOURAGE randomized controlled trial of AI-personalized behavioral nudges",
+      "description": "A 12-month parallel-group, unblinded RCT randomizing 182 cardiology patients 1:1 to control or machine-learning-personalized behavioral nudges for statin adherence, measured by PDC from claims data.",
+      "datasets": [
+        "SelectHealth claims data",
+        "psychographic assessment, demographics, social determinants, and Intermountain Mortality Risk Score"
+      ],
+      "conditions": [
+        "Adult patients in Intermountain Healthcare cardiology clinics",
+        "Indication for statins and SelectHealth insurance membership",
+        "Randomized 1:1 to control or nudges"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3213244876:l1",
+      "paper_id": "openalex:W3213244876",
+      "text": "The trial was unblinded.",
+      "normalized_category": "unblinded-design",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.232564Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

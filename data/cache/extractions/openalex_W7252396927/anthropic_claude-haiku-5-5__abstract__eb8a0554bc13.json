@@ -1,0 +1,128 @@
+{
+  "paper_id": "openalex:W7252396927",
+  "claims": [
+    {
+      "id": "openalex:W7252396927:c1",
+      "paper_id": "openalex:W7252396927",
+      "text": "Algorithmic transparency was positively associated with perceived algorithmic fairness (β = .683).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252396927:c2",
+      "paper_id": "openalex:W7252396927",
+      "text": "Perceived algorithmic fairness was positively associated with employee voice (β = .490).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252396927:c3",
+      "paper_id": "openalex:W7252396927",
+      "text": "Perceived algorithmic fairness was negatively associated with employee withdrawal (β = −.457).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252396927:c4",
+      "paper_id": "openalex:W7252396927",
+      "text": "Both indirect associations had confidence intervals excluding zero.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252396927:c5",
+      "paper_id": "openalex:W7252396927",
+      "text": "The direct associations remained statistically significant in the single-level model.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252396927:c6",
+      "paper_id": "openalex:W7252396927",
+      "text": "The exploratory observed-score cluster-adjusted regressions do not provide validated cluster-adjusted inference for the latent indirect effects.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252396927:c7",
+      "paper_id": "openalex:W7252396927",
+      "text": "Indirect associations were assessed using 5,000 individual-level bootstrap resamples.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252396927:e1",
+      "claim_id": "openalex:W7252396927:c1",
+      "description": "Algorithmic transparency was positively associated with perceived algorithmic fairness (β = .683) in the covariance-based SEM of 415 employees.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252396927:e2",
+      "claim_id": "openalex:W7252396927:c2",
+      "description": "Perceived fairness was positively associated with employee voice (β = .490).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252396927:e3",
+      "claim_id": "openalex:W7252396927:c3",
+      "description": "Perceived fairness was negatively associated with withdrawal (β = −.457).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252396927:e4",
+      "claim_id": "openalex:W7252396927:c4",
+      "description": "Both indirect associations had confidence intervals excluding zero, based on 5,000 individual-level bootstrap resamples.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7252396927:e5",
+      "claim_id": "openalex:W7252396927:c5",
+      "description": "Direct associations remained statistically significant in the single-level model.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252396927:m1",
+      "paper_id": "openalex:W7252396927",
+      "name": "Covariance-based structural equation modelling with robust estimation and bootstrap mediation testing",
+      "description": "Cross-sectional survey analysed with covariance-based SEM with robust estimation; indirect effects tested with 5,000 individual-level bootstrap resamples.",
+      "datasets": [
+        "Cross-sectional survey of 415 employees from 35 five-star hotels in Egypt"
+      ],
+      "conditions": [
+        "Purposive sample",
+        "Single-source cross-sectional design",
+        "Conventional hotel workplaces with algorithmic systems coexisting with human supervision"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252396927:l1",
+      "paper_id": "openalex:W7252396927",
+      "text": "The purposive, cross-sectional, single-source design limits causal and population-level inference.",
+      "normalized_category": "design-causal-and-population-inference",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252396927:l2",
+      "paper_id": "openalex:W7252396927",
+      "text": "Exploratory observed-score cluster-adjusted regressions used hotel labels aligned to response rows, but this linkage was not independently verifiable and does not provide validated cluster-adjusted inference for latent indirect effects.",
+      "normalized_category": "unverified-cluster-linkage-and-inference",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.095931Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

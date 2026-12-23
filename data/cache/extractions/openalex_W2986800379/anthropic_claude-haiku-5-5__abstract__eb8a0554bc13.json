@@ -1,0 +1,95 @@
+{
+  "paper_id": "openalex:W2986800379",
+  "claims": [
+    {
+      "id": "openalex:W2986800379:c1",
+      "paper_id": "openalex:W2986800379",
+      "text": "Group comparisons showed reduced cognitive performance for the experimental group (disappointed children) in terms of accuracy.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2986800379:c2",
+      "paper_id": "openalex:W2986800379",
+      "text": "Group comparisons showed reduced cognitive performance for the experimental group (disappointed children) in terms of speed.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2986800379:c3",
+      "paper_id": "openalex:W2986800379",
+      "text": "Only children who expressed appreciative positive emotions when receiving the unwanted gift showed impaired performance on the subsequent cognitive task.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2986800379:c4",
+      "paper_id": "openalex:W2986800379",
+      "text": "Children who expressed negative emotions or displayed no reaction toward the unwanted gift did not show impaired cognitive performance.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2986800379:c5",
+      "paper_id": "openalex:W2986800379",
+      "text": "Language plays a crucial role for self-regulation skills in kindergarten children.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2986800379:e1",
+      "claim_id": "openalex:W2986800379:c1",
+      "description": "Experimental (n = 74) vs. control (n = 74) group comparison reported reduced accuracy for the disappointed group on the executive function task.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2986800379:e2",
+      "claim_id": "openalex:W2986800379:c2",
+      "description": "Experimental vs. control group comparison reported reduced speed for the disappointed group on the executive function task.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2986800379:e3",
+      "claim_id": "openalex:W2986800379:c3",
+      "description": "Subsequent analyses within the experimental group revealed impairment only for children expressing appreciative positive emotions.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2986800379:e4",
+      "claim_id": "openalex:W2986800379:c4",
+      "description": "Children with negative emotional reactions or no reaction did not show impaired cognitive performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2986800379:e5",
+      "claim_id": "openalex:W2986800379:c5",
+      "description": "Abstract states results revealed the crucial role of language for self-regulation skills, without further detail in the provided text.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2986800379:m1",
+      "paper_id": "openalex:W2986800379",
+      "name": "Modified disappointing gift paradigm with subsequent executive function task",
+      "description": "Children were disappointed by receiving an unwanted gift, then solved a cognitive executive function task, compared against a non-disappointed control group.",
+      "datasets": [],
+      "conditions": [
+        "Kindergarten children (mean age 5 years, 6 months)",
+        "Experimental condition n = 74",
+        "Control condition n = 74"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.743516Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

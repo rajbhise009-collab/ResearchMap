@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2211868365",
+  "claims": [
+    {
+      "id": "openalex:W2211868365:c1",
+      "paper_id": "openalex:W2211868365",
+      "text": "Time pressure exerts a significant serial indirect effect on ego depletion via state anxiety and self-control effort.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2211868365:c2",
+      "paper_id": "openalex:W2211868365",
+      "text": "Emotional dissonance exerts a significant serial indirect effect on ego depletion via state anxiety and self-control effort.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2211868365:c3",
+      "paper_id": "openalex:W2211868365",
+      "text": "Planning and decision-making does not exert a significant serial indirect effect on ego depletion via state anxiety and self-control effort.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2211868365:c4",
+      "paper_id": "openalex:W2211868365",
+      "text": "All three regulatory job stressors have conditional serial indirect effects on ego depletion as a function of job autonomy.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2211868365:e1",
+      "claim_id": "openalex:W2211868365:c1",
+      "description": "Multilevel moderated serial mediation analyses revealed that time pressure and emotional dissonance exerted significant serial indirect effects on ego depletion via state anxiety and self-control effort (97 eldercare workers, 721 experience-sampling occasions).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2211868365:e2",
+      "claim_id": "openalex:W2211868365:c2",
+      "description": "Multilevel moderated serial mediation analyses revealed that time pressure and emotional dissonance exerted significant serial indirect effects on ego depletion via state anxiety and self-control effort (97 eldercare workers, 721 experience-sampling occasions).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2211868365:e3",
+      "claim_id": "openalex:W2211868365:c3",
+      "description": "Time pressure and emotional dissonance, but not planning and decision-making, exerted significant serial indirect effects on ego depletion via state anxiety and self-control effort.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2211868365:e4",
+      "claim_id": "openalex:W2211868365:c4",
+      "description": "Finally, we found conditional serial indirect effects of all three regulatory job stressors on ego depletion as a function of job autonomy.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2211868365:m1",
+      "paper_id": "openalex:W2211868365",
+      "name": "Experience sampling with multilevel moderated serial mediation analysis",
+      "description": "Within-person experience sampling of eldercare workers analyzed with multilevel moderated serial mediation models testing state anxiety and self-control effort as mediators and job autonomy as moderator.",
+      "datasets": [
+        "Experience sampling data from 97 eldercare workers (721 occasions)"
+      ],
+      "conditions": [
+        "Within-person, situational job stressors and job autonomy"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.699898Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

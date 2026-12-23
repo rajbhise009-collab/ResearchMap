@@ -1,0 +1,131 @@
+{
+  "paper_id": "openalex:W2171824408",
+  "claims": [
+    {
+      "id": "openalex:W2171824408:c1",
+      "paper_id": "openalex:W2171824408",
+      "text": "Increasing alcohol consumption was associated with an age-adjusted increase in HDL-C and apolipoprotein A1 (both P < 0.001) in women.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171824408:c2",
+      "paper_id": "openalex:W2171824408",
+      "text": "Increasing alcohol consumption was associated with a decline in body mass index, total cholesterol, TC/HDL-C ratio, LDL-C and apolipoprotein B (all P < 0.001) in women.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171824408:c3",
+      "paper_id": "openalex:W2171824408",
+      "text": "Alcohol consumption showed no trend with triglycerides (P = 0.06), lipoprotein (a) (P = 0.09) or fasting glucose (P = 0.14) in women.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171824408:c4",
+      "paper_id": "openalex:W2171824408",
+      "text": "Compared to non-drinkers, women consuming 1-7 units/week had a decrease in 10-year CHD risk with the greatest reduction in risk (OR = 0.79, 95% CI: 0.72-0.87).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171824408:c5",
+      "paper_id": "openalex:W2171824408",
+      "text": "Women consuming 15-21 units/week had an increased prevalence of hypertension (OR = 1.68, 95% CI: 1.14-2.46).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171824408:c6",
+      "paper_id": "openalex:W2171824408",
+      "text": "The relationships between alcohol intake and lipid and lipoprotein risk factors remained statistically significant after adjustment for possible confounders, except for LDL-C (P = 0.06).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171824408:c7",
+      "paper_id": "openalex:W2171824408",
+      "text": "Women should be advised to restrict alcohol consumption to 14 units/week or less to reduce CVD risk.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2171824408:e1",
+      "claim_id": "openalex:W2171824408:c1",
+      "description": "RESULTS: Increasing consumption was associated with an age-adjusted increase in high density lipoprotein cholesterol (HDL-C) and apolipoprotein A1 (both P < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2171824408:e2",
+      "claim_id": "openalex:W2171824408:c2",
+      "description": "RESULTS: a decline in body mass index, total cholesterol (TC), TC/HDL-C ratio, low density lipoprotein cholesterol (LDL-C) and apolipoprotein B (all P < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2171824408:e3",
+      "claim_id": "openalex:W2171824408:c3",
+      "description": "RESULTS: no trend in triglycerides (P = 0.06), lipoprotein (a) (P = 0.09) or fasting glucose (P = 0.14).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2171824408:e4",
+      "claim_id": "openalex:W2171824408:c4",
+      "description": "RESULTS: greatest reduction in risk in women consuming 1-7 units/week, odds ratio (OR) = 0.79, (95% CI: 0.72-0.87).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2171824408:e5",
+      "claim_id": "openalex:W2171824408:c5",
+      "description": "RESULTS: an increase in the prevalence of hypertension among those consuming 15-21 units/week, OR = 1.68, (95% CI: 1.14-2.46).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2171824408:e6",
+      "claim_id": "openalex:W2171824408:c6",
+      "description": "RESULTS: Except for LDL-C (P = 0.06) the relationships remained statistically significant after adjustment for possible confounders.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2171824408:e7",
+      "claim_id": "openalex:W2171824408:c7",
+      "description": "CONCLUSIONS: women should be advised to restrict their alcohol consumption to <= 14 units/week in terms of reduced risk of CVD.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2171824408:m1",
+      "paper_id": "openalex:W2171824408",
+      "name": "Cross-sectional screening study of CVD risk factors by self-reported alcohol intake",
+      "description": "Age-adjusted means of cardiovascular risk factors computed across five reported alcohol intake groups in female employees, with multivariable adjustment for confounders and derived 10-year CHD risk score and hypertension analysis.",
+      "datasets": [
+        "14077 female employees aged 30-64 years undergoing CVD risk factor screening"
+      ],
+      "conditions": [
+        "Reported alcohol intake in units/week: <1, 1-7, 8-14, 15-21, >=22"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2171824408:l1",
+      "paper_id": "openalex:W2171824408",
+      "text": "The study reports associations and does not establish causal effects of alcohol intake on CHD or hypertension.",
+      "normalized_category": "cross-sectional-causality",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.251787Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

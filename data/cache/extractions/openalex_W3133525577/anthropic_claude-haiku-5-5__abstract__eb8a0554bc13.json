@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W3133525577",
+  "claims": [
+    {
+      "id": "openalex:W3133525577:c1",
+      "paper_id": "openalex:W3133525577",
+      "text": "Mediterranean diet adherence was negatively associated with COVID-19 cases across 17 regions in Spain.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3133525577:c2",
+      "paper_id": "openalex:W3133525577",
+      "text": "Mediterranean diet adherence was negatively associated with COVID-19 related deaths across 17 regions in Spain.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3133525577:c3",
+      "paper_id": "openalex:W3133525577",
+      "text": "The negative association between Mediterranean diet adherence and COVID-19 cases and related deaths in Spain remained when adjusted for factors of well-being.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3133525577:c4",
+      "paper_id": "openalex:W3133525577",
+      "text": "Mediterranean diet adherence was negatively associated with COVID-19 related deaths across 23 countries when adjusted for factors of well-being and physical inactivity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3133525577:c5",
+      "paper_id": "openalex:W3133525577",
+      "text": "The anti-inflammatory properties of the Mediterranean diet, likely due to its polyphenol content, may be a biological basis for the observed associations.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3133525577:e1",
+      "claim_id": "openalex:W3133525577:c1",
+      "description": "Mediterranean diet adherence was negatively associated with both COVID-19 cases and related deaths across 17 regions in Spain.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3133525577:e2",
+      "claim_id": "openalex:W3133525577:c2",
+      "description": "Mediterranean diet adherence was negatively associated with both COVID-19 cases and related deaths across 17 regions in Spain.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3133525577:e3",
+      "claim_id": "openalex:W3133525577:c3",
+      "description": "We observed that Mediterranean diet adherence was negatively associated with both COVID-19 cases and related deaths across 17 regions in Spain and that the relationship remained when adjusted for factors of well-being.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3133525577:e4",
+      "claim_id": "openalex:W3133525577:c4",
+      "description": "We also observed a negative association between Mediterranean diet adherence and COVID-19 related deaths across 23 countries when adjusted for factors of well-being and physical inactivity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3133525577:e5",
+      "claim_id": "openalex:W3133525577:c5",
+      "description": "The anti-inflammatory properties of the Mediterranean diet - likely due to the polyphenol content of the diet - may be a biological basis to explain our findings.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3133525577:m1",
+      "paper_id": "openalex:W3133525577",
+      "name": "Ecological study design",
+      "description": "Ecological analysis of regional Mediterranean diet adherence against COVID-19 cases and related deaths across 17 regions in Spain and 23 OECD countries.",
+      "datasets": [
+        "Regional data from 17 regions in Spain",
+        "Country-level data from 23 OECD countries"
+      ],
+      "conditions": [
+        "Adjusted for factors of well-being",
+        "Adjusted for physical inactivity in the 23-country analysis"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3133525577:l1",
+      "paper_id": "openalex:W3133525577",
+      "text": "There are confounding factors unrelated to dietary factors driving COVID-19 cases and related deaths across the regions in Spain and the 23 countries examined.",
+      "normalized_category": "confounding-factors",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3133525577:l2",
+      "paper_id": "openalex:W3133525577",
+      "text": "The findings are based on an ecological study design and will need to be confirmed in cohort studies.",
+      "normalized_category": "ecological-study-design",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3133525577:f1",
+      "paper_id": "openalex:W3133525577",
+      "text": "Findings need to be confirmed and further explored in cohort studies.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:23.637845Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

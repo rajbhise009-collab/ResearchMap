@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W4220920673",
+  "claims": [
+    {
+      "id": "openalex:W4220920673:c1",
+      "paper_id": "openalex:W4220920673",
+      "text": "There is a negative correlation between growth mindset and academic dishonesty.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220920673:c2",
+      "paper_id": "openalex:W4220920673",
+      "text": "There is a negative correlation between Grit and academic dishonesty.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220920673:c3",
+      "paper_id": "openalex:W4220920673",
+      "text": "There is a positive correlation between growth mindset and Grit.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220920673:c4",
+      "paper_id": "openalex:W4220920673",
+      "text": "Grit mediates the association between growth mindset and academic dishonesty.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220920673:c5",
+      "paper_id": "openalex:W4220920673",
+      "text": "Growth mindset acts as a buffer against academic dishonesty.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4220920673:e1",
+      "claim_id": "openalex:W4220920673:c1",
+      "description": "Questionnaire data from 266 Indonesian students using academic dishonesty scale (α = 0.862) and growth mindset scale (α = 0.826); path analysis via multiple linear regression.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4220920673:e2",
+      "claim_id": "openalex:W4220920673:c2",
+      "description": "Questionnaire data from 266 Indonesian students using academic dishonesty scale (α = 0.862) and grit scale (α = 0.760); path analysis via multiple linear regression.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4220920673:e3",
+      "claim_id": "openalex:W4220920673:c3",
+      "description": "Questionnaire data from 266 Indonesian students using growth mindset scale (α = 0.826) and grit scale (α = 0.760); path analysis via multiple linear regression.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4220920673:e4",
+      "claim_id": "openalex:W4220920673:c4",
+      "description": "Path analysis reported that the growth mindset effect on academic dishonesty operates through Grit.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4220920673:e5",
+      "claim_id": "openalex:W4220920673:c5",
+      "description": "Conclusion states growth mindset acts as a buffer against academic dishonesty, based on the same survey-based path analysis.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4220920673:m1",
+      "paper_id": "openalex:W4220920673",
+      "name": "Questionnaire-based path analysis using multiple linear regression",
+      "description": "Three self-report scales (academic dishonesty, growth mindset, grit) administered to students and analyzed with path analysis via multiple linear regression.",
+      "datasets": [
+        "Questionnaire responses from 266 students (196 female, 70 male) at universities in Indonesia"
+      ],
+      "conditions": [
+        "Online learning during a global pandemic",
+        "Self-report scales with reported Cronbach's alpha: academic dishonesty 0.862, growth mindset 0.826, grit 0.760"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.715177Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

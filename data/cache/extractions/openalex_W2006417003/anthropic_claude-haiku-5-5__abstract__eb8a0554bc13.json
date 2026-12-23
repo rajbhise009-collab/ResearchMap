@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2006417003",
+  "claims": [
+    {
+      "id": "openalex:W2006417003:c1",
+      "paper_id": "openalex:W2006417003",
+      "text": "Moderate alcohol drinking leads to a significant earnings premium relative to abstention among full-time male workers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006417003:c2",
+      "paper_id": "openalex:W2006417003",
+      "text": "Moderate alcohol drinking leads to a significant earnings premium relative to heavy drinking among full-time male workers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006417003:c3",
+      "paper_id": "openalex:W2006417003",
+      "text": "The results are consistent with moderate drinking improving individuals' health.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006417003:c4",
+      "paper_id": "openalex:W2006417003",
+      "text": "The results are consistent with moderate drinking improving productivity and earnings through better health.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2006417003:e1",
+      "claim_id": "openalex:W2006417003:c1",
+      "description": "Abstract: \"It is found that moderate drinking leads to a significant earnings premium relative to abstention and heavy drinking.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2006417003:e2",
+      "claim_id": "openalex:W2006417003:c2",
+      "description": "Abstract: \"It is found that moderate drinking leads to a significant earnings premium relative to abstention and heavy drinking.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2006417003:e3",
+      "claim_id": "openalex:W2006417003:c3",
+      "description": "Abstract: \"The results are consistent with moderate drinking improving individual's health and hence productivity and earnings.\"",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2006417003:e4",
+      "claim_id": "openalex:W2006417003:c4",
+      "description": "Abstract: \"The results are consistent with moderate drinking improving individual's health and hence productivity and earnings.\"",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2006417003:m1",
+      "paper_id": "openalex:W2006417003",
+      "name": "Multinomial logit choice model with selection-bias correction in earnings equation",
+      "description": "A multinomial logit model of drinking status choice is used to correct for selection bias when estimating the earnings equation.",
+      "datasets": [
+        "Australian National Health Survey 1989-90"
+      ],
+      "conditions": [
+        "Full-time male workers"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.090780Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,142 @@
+{
+  "paper_id": "openalex:W4309483291",
+  "claims": [
+    {
+      "id": "openalex:W4309483291:c1",
+      "paper_id": "openalex:W4309483291",
+      "text": "A total of 28 mental health professional influencer accounts were identified on TikTok.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309483291:c2",
+      "paper_id": "openalex:W4309483291",
+      "text": "A total of 22 mental health professional influencer accounts were identified on Instagram.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309483291:c3",
+      "paper_id": "openalex:W4309483291",
+      "text": "The majority of influencer accounts on both TikTok and Instagram originated from the United States (n = 35).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309483291:c4",
+      "paper_id": "openalex:W4309483291",
+      "text": "12 of 22 (54.55%) Instagram influencer accounts included a disclaimer and crisis support information.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309483291:c5",
+      "paper_id": "openalex:W4309483291",
+      "text": "8 of 22 (36.36%) TikTok influencer accounts included a disclaimer and crisis support information.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309483291:c6",
+      "paper_id": "openalex:W4309483291",
+      "text": "33 of 140 (23.57%) TikTok posts enhanced the ability to recognise specific difficulties.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309483291:c7",
+      "paper_id": "openalex:W4309483291",
+      "text": "8 of 110 (7.27%) Instagram posts enhanced the ability to recognise specific difficulties.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309483291:c8",
+      "paper_id": "openalex:W4309483291",
+      "text": "Influencer accounts of mental health professionals are not subjected to any credibility checks.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4309483291:e1",
+      "claim_id": "openalex:W4309483291:c1",
+      "description": "Search of TikTok for mental health professional accounts with over 100,000 followers, after exclusions, yielded 28 accounts.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4309483291:e2",
+      "claim_id": "openalex:W4309483291:c2",
+      "description": "Search of Instagram for mental health professional accounts with over 100,000 followers, after exclusions, yielded 22 accounts.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4309483291:e3",
+      "claim_id": "openalex:W4309483291:c3",
+      "description": "Accounts were assessed for country of origin; majority originated from the United States (n = 35).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4309483291:e4",
+      "claim_id": "openalex:W4309483291:c4",
+      "description": "A greater number of accounts included disclaimer and crisis support information on Instagram (12/22, 54.55%) than on TikTok.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4309483291:e5",
+      "claim_id": "openalex:W4309483291:c5",
+      "description": "On TikTok, 8/22 (36.36%) accounts included disclaimer and crisis support information.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4309483291:e6",
+      "claim_id": "openalex:W4309483291:c6",
+      "description": "Content analysis of the five most recent posts per account found 33/140 TikTok posts addressed elements enhancing recognition of specific difficulties.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4309483291:e7",
+      "claim_id": "openalex:W4309483291:c7",
+      "description": "Content analysis found 8/110 Instagram posts enhanced the ability to recognise specific difficulties (7.27%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4309483291:e8",
+      "claim_id": "openalex:W4309483291:c8",
+      "description": "The conclusions state these accounts are not subjected to any credibility checks.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4309483291:m1",
+      "paper_id": "openalex:W4309483291",
+      "name": "Search-based identification and content analysis of mental health professional influencer accounts on Instagram and TikTok",
+      "description": "Influencer accounts were identified via platform search and the five most recent posts were coded by three reviewers for purpose and Jorm (2000) mental health literacy dimensions.",
+      "datasets": [
+        "Instagram influencer accounts",
+        "TikTok influencer accounts"
+      ],
+      "conditions": [
+        "Accounts with over 100,000 followers",
+        "English-language, public accounts with posts in the last year",
+        "Five most recent posts dating back from 15 November 2021",
+        "Three separate reviewers",
+        "Jorm (2000) mental health literacy dimensions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T14:08:15.681615Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

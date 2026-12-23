@@ -1,0 +1,77 @@
+{
+  "paper_id": "openalex:W2883354823",
+  "claims": [
+    {
+      "id": "openalex:W2883354823:c1",
+      "paper_id": "openalex:W2883354823",
+      "text": "The Supreme Nudge project uses a multi-disciplinary mixed methods approach integrating participatory action research, qualitative interviews, experimental pilot studies, and a randomized controlled trial in a real-life supermarket setting.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2883354823:c2",
+      "paper_id": "openalex:W2883354823",
+      "text": "Approximately 1000 low SES adults will be recruited across 8-12 supermarkets and randomised at supermarket level to a control condition, environmental nudges, nudges plus a tailored physical activity app, or pricing interventions with nudges and the app.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2883354823:c3",
+      "paper_id": "openalex:W2883354823",
+      "text": "Effects on dietary behaviours and physical activity will be evaluated at 3, 6 and 12 months, and effects on cardiometabolic health at 6 and 12 months.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2883354823:e1",
+      "claim_id": "openalex:W2883354823:c1",
+      "description": "METHODS: Supreme Nudge uses a multi-disciplinary and mixed methods approach, integrating participatory action research, qualitative interviews, experimental pilot studies, and a randomized controlled trial in a real-life (supermarket) setting.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2883354823:e2",
+      "claim_id": "openalex:W2883354823:c2",
+      "description": "Approximately 1000 low SES adults will be recruited across 8-12 supermarkets and randomised at supermarket level to receive 1) no intervention (control); 2) environmental nudges such as food product placement or promotion; 3) nudges and a tailored physical activity app; 4) pricing interventions, nudges, and the physical activity app.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2883354823:e3",
+      "claim_id": "openalex:W2883354823:c3",
+      "description": "The effects on dietary behaviours and physical activity will be evaluated at 3, 6 and 12 months, and on cardiometabolic health at 6 and 12 months.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2883354823:m1",
+      "paper_id": "openalex:W2883354823",
+      "name": "Supreme Nudge mixed-methods design",
+      "description": "Stepwise, theory-based design combining participatory action research, qualitative interviews, pilot studies, and a full-scale supermarket RCT.",
+      "datasets": [],
+      "conditions": [
+        "low SES adults",
+        "supermarket setting"
+      ]
+    },
+    {
+      "id": "openalex:W2883354823:m2",
+      "paper_id": "openalex:W2883354823",
+      "name": "Supermarket randomised controlled trial of pricing, nudging and physical activity app",
+      "description": "Cluster randomisation at supermarket level of pricing interventions, environmental nudges and a tailored mobile physical activity app, with outcomes at 3, 6 and 12 months.",
+      "datasets": [],
+      "conditions": [
+        "randomisation at supermarket level",
+        "approximately 1000 participants across 8-12 supermarkets"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.519913Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

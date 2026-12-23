@@ -1,0 +1,92 @@
+{
+  "paper_id": "openalex:W2337133379",
+  "claims": [
+    {
+      "id": "openalex:W2337133379:c1",
+      "paper_id": "openalex:W2337133379",
+      "text": "Fasting insulin concentrations at baseline were 18 percent higher in case patients than in controls (P<0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2337133379:c2",
+      "paper_id": "openalex:W2337133379",
+      "text": "Insulin concentration remained associated with ischemic heart disease after adjustment for systolic blood pressure, use of medications, and family history of ischemic heart disease (odds ratio 1.7 per 1 SD increase; 95% CI 1.3 to 2.4).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2337133379:c3",
+      "paper_id": "openalex:W2337133379",
+      "text": "Further adjustment for plasma triglyceride, apolipoprotein B, LDL cholesterol, and HDL cholesterol did not significantly diminish the association between insulin concentration and risk of ischemic heart disease (odds ratio 1.6; 95% CI 1.1 to 2.3).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2337133379:c4",
+      "paper_id": "openalex:W2337133379",
+      "text": "High fasting insulin concentrations appear to be an independent predictor of ischemic heart disease in men.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2337133379:e1",
+      "claim_id": "openalex:W2337133379:c1",
+      "description": "Fasting insulin concentrations at base line were 18 percent higher in the case patients than in the controls (P<0.001).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2337133379:e2",
+      "claim_id": "openalex:W2337133379:c2",
+      "description": "Logistic-regression analysis showed that the insulin concentration remained associated with ischemic heart disease (odds ratio 1.7 per 1 SD; 95% CI 1.3 to 2.4) after adjustment for systolic blood pressure, use of medications, and family history of ischemic heart disease.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2337133379:e3",
+      "claim_id": "openalex:W2337133379:c3",
+      "description": "Further multivariate adjustment for plasma triglyceride, apolipoprotein B, LDL cholesterol, and HDL cholesterol did not significantly diminish the association (odds ratio 1.6; 95% CI 1.1 to 2.3).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2337133379:e4",
+      "claim_id": "openalex:W2337133379:c4",
+      "description": "Conclusion stated in the abstract based on nested case-control analysis of 91 case patients and 105 controls.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2337133379:m1",
+      "paper_id": "openalex:W2337133379",
+      "name": "Nested case-control study with logistic regression",
+      "description": "Matched nested case-control study of men free of ischemic heart disease at baseline, comparing fasting plasma insulin and lipoproteins in incident cases and matched controls, using logistic regression with covariate adjustment.",
+      "datasets": [
+        "2103 men from suburbs of Quebec City, Canada, aged 45 to 76 years, baseline blood samples collected 1985"
+      ],
+      "conditions": [
+        "Follow-up 1985 to 1990",
+        "Matched on age, body-mass index, smoking habits, and alcohol consumption",
+        "Men with diabetes excluded",
+        "91 case patients and 105 controls analyzed"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2337133379:l1",
+      "paper_id": "openalex:W2337133379",
+      "text": "Analysis restricted to men; after excluding men with diabetes, analyzed subsets of 91 case patients and 105 controls.",
+      "normalized_category": "small-sample-and-restricted-population",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.028490Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W7253594478",
+  "claims": [
+    {
+      "id": "openalex:W7253594478:c1",
+      "paper_id": "openalex:W7253594478",
+      "text": "Two transaction-level protocols were designed for Gen-AI-assisted single-property residential appraisal: a Hallucination-Control Protocol and a Disparate-Impact-Detection Protocol.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253594478:c2",
+      "paper_id": "openalex:W7253594478",
+      "text": "The Hallucination-Control Protocol specifies six components intended to render Gen-AI-assisted valuation auditable.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253594478:c3",
+      "paper_id": "openalex:W7253594478",
+      "text": "The Disparate-Impact-Detection Protocol specifies five components intended to surface systematic undervaluation risks.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253594478:c4",
+      "paper_id": "openalex:W7253594478",
+      "text": "The two protocols were designed using a design science approach grounded in the 2024 Uniform Standards of Professional Appraisal Practice and federal data on appraisal outcomes.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253594478:c5",
+      "paper_id": "openalex:W7253594478",
+      "text": "The two protocols were internally validated only.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7253594478:e1",
+      "claim_id": "openalex:W7253594478:c1",
+      "description": "Abstract: \"this paper designed and internally validated two transaction-level protocols.\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253594478:e2",
+      "claim_id": "openalex:W7253594478:c5",
+      "description": "Abstract: \"The two protocols are preliminary design artefacts evaluated through internal validation only; external validation against real transaction data remains a research priority.\"",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7253594478:m1",
+      "paper_id": "openalex:W7253594478",
+      "name": "Design science approach grounded in USPAP and federal appraisal data",
+      "description": "Design science method that developed two transaction-level protocols for Gen-AI-assisted residential appraisal, grounded in the 2024 USPAP and federal data on appraisal outcomes.",
+      "datasets": [
+        "Federal data on appraisal outcomes"
+      ],
+      "conditions": [
+        "Internal validation only; no external validation against real transaction data"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7253594478:l1",
+      "paper_id": "openalex:W7253594478",
+      "text": "The two protocols are evaluated through internal validation only; external validation against real transaction data remains a research priority.",
+      "normalized_category": "no-external-validation",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7253594478:l2",
+      "paper_id": "openalex:W7253594478",
+      "text": "The protocols are preliminary design artefacts.",
+      "normalized_category": "preliminary-design-only",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7253594478:f1",
+      "paper_id": "openalex:W7253594478",
+      "text": "External validation of the protocols against real transaction data.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7253594478:f2",
+      "paper_id": "openalex:W7253594478",
+      "text": "Profession-specific adaptation and empirical evaluation of the residual-interrogation principle for other built environment professions confronting regulated AI-assisted decision-making.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:09.683394Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W4220763927",
+  "claims": [
+    {
+      "id": "openalex:W4220763927:c1",
+      "paper_id": "openalex:W4220763927",
+      "text": "Compared with the control, both active single-session interventions reduced three-month depressive symptoms (Cohen's d = 0.18)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220763927:c2",
+      "paper_id": "openalex:W4220763927",
+      "text": "Compared with the control, both active single-session interventions decreased post-intervention hopelessness (d = 0.16-0.28)",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220763927:c3",
+      "paper_id": "openalex:W4220763927",
+      "text": "Compared with the control, both active single-session interventions decreased three-month hopelessness (d = 0.16-0.28)",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220763927:c4",
+      "paper_id": "openalex:W4220763927",
+      "text": "Compared with the control, both active single-session interventions increased post-intervention agency (d = 0.15-0.31)",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220763927:c5",
+      "paper_id": "openalex:W4220763927",
+      "text": "Compared with the control, both active single-session interventions reduced three-month restrictive eating (d = 0.12-17)",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4220763927:e1",
+      "claim_id": "openalex:W4220763927:c1",
+      "description": "Compared with the control, both active SSIs reduced three-month depressive symptoms (Cohen's d = 0.18) in a randomized controlled trial with N = 2,452 adolescents aged 13-16.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220763927:e2",
+      "claim_id": "openalex:W4220763927:c2",
+      "description": "Compared with the control, both active SSIs decreased post-intervention and three-month hopelessness (d = 0.16-0.28).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4220763927:e3",
+      "claim_id": "openalex:W4220763927:c3",
+      "description": "Compared with the control, both active SSIs decreased post-intervention and three-month hopelessness (d = 0.16-0.28).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4220763927:e4",
+      "claim_id": "openalex:W4220763927:c4",
+      "description": "Compared with the control, both active SSIs increased post-intervention agency (d = 0.15-0.31).",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4220763927:e5",
+      "claim_id": "openalex:W4220763927:c5",
+      "description": "Compared with the control, both active SSIs reduced three-month restrictive eating (d = 0.12-17); the reported upper bound appears to be a typographical error in the abstract.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4220763927:m1",
+      "paper_id": "openalex:W4220763927",
+      "name": "Randomized controlled trial of online single-session interventions",
+      "description": "Adolescents with elevated depression symptoms recruited via social media were randomized to a behavioural activation SSI, a growth-mindset (malleability of traits) SSI, or a supportive control.",
+      "datasets": [
+        "Adolescents aged 13-16 from all 50 US states (N = 2,452)"
+      ],
+      "conditions": [
+        "Elevated depression symptoms",
+        "COVID-19 pandemic context",
+        "Free online delivery"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.160090Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

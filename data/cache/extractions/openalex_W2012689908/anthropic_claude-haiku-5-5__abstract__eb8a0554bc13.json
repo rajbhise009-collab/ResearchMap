@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2012689908",
+  "claims": [
+    {
+      "id": "openalex:W2012689908:c1",
+      "paper_id": "openalex:W2012689908",
+      "text": "Current smokers had reduced psychomotor speed compared with never smokers after adjustment for age, sex, education, alcohol consumption, and cardiovascular risk factors (beta = -0.159).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2012689908:c2",
+      "paper_id": "openalex:W2012689908",
+      "text": "Current smokers had reduced cognitive flexibility compared with never smokers after adjustment for age, sex, education, alcohol consumption, and cardiovascular risk factors (beta = -0.133).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2012689908:c3",
+      "paper_id": "openalex:W2012689908",
+      "text": "The effect of current smoking on cognitive performance was similar to that of being approximately 4 years older.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2012689908:c4",
+      "paper_id": "openalex:W2012689908",
+      "text": "Alcohol consumption was related to increased psychomotor speed.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2012689908:c5",
+      "paper_id": "openalex:W2012689908",
+      "text": "Alcohol consumption was related to better cognitive flexibility, especially among women who drank 1-4 alcoholic beverages a day.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2012689908:c6",
+      "paper_id": "openalex:W2012689908",
+      "text": "Actions to prevent cognitive decline can be taken in middle age.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2012689908:e1",
+      "claim_id": "openalex:W2012689908:c1",
+      "description": "Multiple linear regression in a population-based cohort of 1,927 subjects aged 45-70 years; beta = -0.159, 95% CI -0.071 to -0.244, p = 0.0003.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2012689908:e2",
+      "claim_id": "openalex:W2012689908:c2",
+      "description": "Multiple linear regression in the same cohort; beta = -0.133, 95% CI -0.035 to -0.230, p = 0.008.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2012689908:e3",
+      "claim_id": "openalex:W2012689908:c3",
+      "description": "Abstract states the smoking effect was similar to that of being approximately 4 years older.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2012689908:e4",
+      "claim_id": "openalex:W2012689908:c4",
+      "description": "Abstract reports alcohol consumption related to increased speed in the adjusted regression analyses.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2012689908:e5",
+      "claim_id": "openalex:W2012689908:c5",
+      "description": "Abstract reports alcohol consumption related to better flexibility, especially among women drinking 1-4 drinks per day.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2012689908:e6",
+      "claim_id": "openalex:W2012689908:c6",
+      "description": "Abstract concludes the finding suggests prevention actions can be taken in middle age.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2012689908:m1",
+      "paper_id": "openalex:W2012689908",
+      "name": "Population-based cohort cognitive assessment with multiple linear regression",
+      "description": "Cognitive battery administered 1995-2000 to a random population sample in the Netherlands, with risk factors assessed about 5 years earlier, analyzed by multiple linear regression with compound cognitive scores.",
+      "datasets": [
+        "Netherlands population-based cohort (n=1,927, aged 45-70)"
+      ],
+      "conditions": [
+        "Adjusted for age, sex, education, alcohol consumption, and cardiovascular risk factors",
+        "Cognitive score unit = one standard deviation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.094732Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

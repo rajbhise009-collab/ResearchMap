@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W4372354616",
+  "claims": [
+    {
+      "id": "openalex:W4372354616:c1",
+      "paper_id": "openalex:W4372354616",
+      "text": "A five-class model best fitted the joint developmental patterns of adolescent screen time (videogames, Internet surfing/chatting, TV/DVDs).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4372354616:c2",
+      "paper_id": "openalex:W4372354616",
+      "text": "A low-screen use trajectory class comprised 37.6% of the sample.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4372354616:c3",
+      "paper_id": "openalex:W4372354616",
+      "text": "An increasing chatting/surfing trajectory class comprised 24.0% of the sample.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4372354616:c4",
+      "paper_id": "openalex:W4372354616",
+      "text": "A moderate-screen use trajectory class comprised 18.6% of the sample.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4372354616:c5",
+      "paper_id": "openalex:W4372354616",
+      "text": "An early-adolescence screen use trajectory class comprised 9.9% of the sample.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4372354616:c6",
+      "paper_id": "openalex:W4372354616",
+      "text": "An increasing videogame and chatting/surfing trajectory class comprised 9.9% of the sample.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4372354616:c7",
+      "paper_id": "openalex:W4372354616",
+      "text": "After adjusting for baseline levels of outcomes, the screen-time trajectory groups differed in their associations with adulthood mental health and behavioral problems.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4372354616:e1",
+      "claim_id": "openalex:W4372354616:c1",
+      "description": "Results suggested that a five-class model best fitted the data, derived from a parallel-process latent class growth analysis of ages 11, 13, 15, and 17.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4372354616:e2",
+      "claim_id": "openalex:W4372354616:c2",
+      "description": "(1) low-screen use, 37.6%",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4372354616:e3",
+      "claim_id": "openalex:W4372354616:c3",
+      "description": "(2) increasing chatting/surfing, 24.0%",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4372354616:e4",
+      "claim_id": "openalex:W4372354616:c4",
+      "description": "(3) moderate-screen use, 18.6%",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4372354616:e5",
+      "claim_id": "openalex:W4372354616:c5",
+      "description": "(4) early-adolescence screen use, 9.9%",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4372354616:e6",
+      "claim_id": "openalex:W4372354616:c6",
+      "description": "(5) increasing videogame and chatting/surfing, 9.9%",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4372354616:e7",
+      "claim_id": "openalex:W4372354616:c7",
+      "description": "After adjusting for baseline levels of outcomes (primarily at age 11), the trajectory groups differed in their associations with adulthood outcomes of mental health and behavioral problems.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4372354616:m1",
+      "paper_id": "openalex:W4372354616",
+      "name": "Parallel-process latent class growth analysis",
+      "description": "Models joint developmental trajectories of multiple screen-time types across adolescence and links trajectory classes to early-adulthood mental health and behavioral outcomes.",
+      "datasets": [
+        "Zurich, Switzerland community-ascertained youth sample (n = 1521; 51.7% male)"
+      ],
+      "conditions": [
+        "Screen time measured at ages 11, 13, 15, and 17",
+        "Outcomes measured at age 20",
+        "Adjusted for baseline levels of outcomes (primarily at age 11)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4372354616:l1",
+      "paper_id": "openalex:W4372354616",
+      "text": "The directionality of the associations between screen-time trajectory groups and adulthood outcomes has not been tested.",
+      "normalized_category": "causal-directionality-untested",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4372354616:f1",
+      "paper_id": "openalex:W4372354616",
+      "text": "Test the directionality of the associations between screen-time patterns and adulthood mental health and behavioral outcomes.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.180857Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

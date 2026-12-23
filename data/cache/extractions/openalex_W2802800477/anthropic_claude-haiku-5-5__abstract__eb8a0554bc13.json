@@ -1,0 +1,63 @@
+{
+  "paper_id": "openalex:W2802800477",
+  "claims": [
+    {
+      "id": "openalex:W2802800477:c1",
+      "paper_id": "openalex:W2802800477",
+      "text": "A short mindfulness exercise was not able to compensate for the detrimental ego depletion effect on physical exercise performance (no interaction effect was found).",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2802800477:c2",
+      "paper_id": "openalex:W2802800477",
+      "text": "Ego depletion was manipulated via a transcription task.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2802800477:e1",
+      "claim_id": "openalex:W2802800477:c1",
+      "description": "We found no interaction effect, meaning that a short mindfulness exercise was not able to compensate for the detrimental ego depletion effect. (Plank exercise duration, relative difference between baseline and second trial, n=34 sport students.)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2802800477:e2",
+      "claim_id": "openalex:W2802800477:c2",
+      "description": "Ego depletion was manipulated via a well-established transcription task.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2802800477:m1",
+      "paper_id": "openalex:W2802800477",
+      "name": "Mixed between- and within-subjects design with ego depletion and mindfulness manipulations",
+      "description": "Participants completed a plank exercise at baseline and after a 4-min mindfulness audio exercise or audiobook control, in ego-depleted and non-depleted conditions, with measurements 7 days apart and counterbalanced order.",
+      "datasets": [
+        "sample of 34 sport students"
+      ],
+      "conditions": [
+        "ego depletion yes vs. no",
+        "mindfulness yes vs. no (audiobook control)",
+        "two measurement times, 7 days apart",
+        "counterbalanced order"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2802800477:f1",
+      "paper_id": "openalex:W2802800477",
+      "text": "Future studies should assess potential mechanisms to reveal the ego depletion effect on physical exercise performance.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:02.728219Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

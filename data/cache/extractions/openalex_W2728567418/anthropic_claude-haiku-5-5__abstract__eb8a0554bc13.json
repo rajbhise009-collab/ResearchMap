@@ -1,0 +1,45 @@
+{
+  "paper_id": "openalex:W2728567418",
+  "claims": [
+    {
+      "id": "openalex:W2728567418:c1",
+      "paper_id": "openalex:W2728567418",
+      "text": "The authors conduct an empirical analysis of racial disparity in language identification for tweets written in African-American English.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2728567418:c2",
+      "paper_id": "openalex:W2728567418",
+      "text": "Current NLP systems sometimes analyze the language of females and minorities more poorly than that of whites and males.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2728567418:e1",
+      "claim_id": "openalex:W2728567418:c1",
+      "description": "Abstract: \"We conduct an empirical analysis of racial disparity in language identification for tweets written in African-American English, and discuss implications of disparity in NLP.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2728567418:m1",
+      "paper_id": "openalex:W2728567418",
+      "name": "Empirical analysis of racial disparity in language identification",
+      "description": "Measures disparity in language identification quality on tweets written in African-American English.",
+      "datasets": [
+        "Tweets written in African-American English"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.659574Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

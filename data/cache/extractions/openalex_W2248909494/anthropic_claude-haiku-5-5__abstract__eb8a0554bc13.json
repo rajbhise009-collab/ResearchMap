@@ -1,0 +1,95 @@
+{
+  "paper_id": "openalex:W2248909494",
+  "claims": [
+    {
+      "id": "openalex:W2248909494:c1",
+      "paper_id": "openalex:W2248909494",
+      "text": "Savings in the bank account increase by 131 percent within 3 months when identical weekly payments are made into a bank account rather than in cash.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2248909494:c2",
+      "paper_id": "openalex:W2248909494",
+      "text": "The effect of account-based payment on savings is long lasting.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2248909494:c3",
+      "paper_id": "openalex:W2248909494",
+      "text": "Cash payments increase consumption.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2248909494:c4",
+      "paper_id": "openalex:W2248909494",
+      "text": "Once everyone is paid in cash again, the savings patterns no longer differ between previously treated and control groups.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2248909494:c5",
+      "paper_id": "openalex:W2248909494",
+      "text": "The findings are interpreted as a default effect.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2248909494:e1",
+      "claim_id": "openalex:W2248909494:c1",
+      "description": "Randomized experiment in India allocating identical weekly payments into a bank account (treated) or in cash (control); savings in the account increase by 131 percent within 3 months.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2248909494:e2",
+      "claim_id": "openalex:W2248909494:c2",
+      "description": "Abstract reports the effect is long lasting.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2248909494:e3",
+      "claim_id": "openalex:W2248909494:c3",
+      "description": "Abstract states the authors also show that cash payments increase consumption.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2248909494:e4",
+      "claim_id": "openalex:W2248909494:c4",
+      "description": "Abstract states that once everyone is paid in cash again, the savings patterns no longer differ.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2248909494:e5",
+      "claim_id": "openalex:W2248909494:c5",
+      "description": "Abstract states the findings are interpreted as a default effect.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2248909494:m1",
+      "paper_id": "openalex:W2248909494",
+      "name": "Randomized field experiment with account-based versus cash weekly payments",
+      "description": "Identical weekly payments are randomly allocated into a bank account (treated) or paid in cash (control) in rural India and savings and consumption are compared.",
+      "datasets": [],
+      "conditions": [
+        "rural India",
+        "identical weekly payments",
+        "randomized allocation to bank account or cash"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.204332Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

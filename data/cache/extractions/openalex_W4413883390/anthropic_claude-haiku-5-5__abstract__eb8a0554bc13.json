@@ -1,0 +1,135 @@
+{
+  "paper_id": "openalex:W4413883390",
+  "claims": [
+    {
+      "id": "openalex:W4413883390:c1",
+      "paper_id": "openalex:W4413883390",
+      "text": "The nudge intervention significantly reduced participants' meal-related CO2 emissions in the food-delivery simulation.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413883390:c2",
+      "paper_id": "openalex:W4413883390",
+      "text": "The boost intervention yielded considerably smaller and less consistent effects on meal-related CO2 emissions than the nudge.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413883390:c3",
+      "paper_id": "openalex:W4413883390",
+      "text": "Neither the nudge nor the boost intervention produced lasting effects in the follow-up survey, where choice architecture reverted to the control condition.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413883390:c4",
+      "paper_id": "openalex:W4413883390",
+      "text": "Higher consumer responsibility for sustainable consumption (CRSC) was associated with lower emissions.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413883390:c5",
+      "paper_id": "openalex:W4413883390",
+      "text": "Neither the nudge nor the boost elevated CRSC.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4413883390:c6",
+      "paper_id": "openalex:W4413883390",
+      "text": "The hypothesized mediating role of consumer responsibility for sustainable consumption was not supported.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4413883390:e1",
+      "claim_id": "openalex:W4413883390:c1",
+      "description": "Results show that the nudge intervention significantly reduced participants' meal-related CO2 emissions (mixed design experiment, 664 German consumers, 3 conditions).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4413883390:e2",
+      "claim_id": "openalex:W4413883390:c2",
+      "description": "The boost intervention yielded considerably smaller and less consistent effects.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4413883390:e3",
+      "claim_id": "openalex:W4413883390:c3",
+      "description": "Neither intervention produced lasting effects in the follow-up survey, where choice architecture reverted to the control condition.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4413883390:e4",
+      "claim_id": "openalex:W4413883390:c4",
+      "description": "While higher CRSC induced lower emissions, neither the nudge nor the boost elevated CRSC.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4413883390:e5",
+      "claim_id": "openalex:W4413883390:c5",
+      "description": "Neither the nudge nor the boost elevated CRSC; the hypothesized mediating role was not supported.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4413883390:e6",
+      "claim_id": "openalex:W4413883390:c6",
+      "description": "Thus the hypothesized mediating role of consumer responsibility was not supported.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4413883390:m1",
+      "paper_id": "openalex:W4413883390",
+      "name": "Mixed design nudge vs boost experiment in simulated food-delivery environment",
+      "description": "A two-wave survey experiment (intervention and follow-up) with nudge (default+), boost (information+), and control conditions, measuring estimated CO2 footprint of hypothetical meal choices and CRSC as a potential mediator.",
+      "datasets": [
+        "Survey data from 664 German consumers"
+      ],
+      "conditions": [
+        "Nudge (default+) condition",
+        "Boost (information+) condition",
+        "Control condition",
+        "Intervention wave",
+        "Follow-up wave"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4413883390:l1",
+      "paper_id": "openalex:W4413883390",
+      "text": "Neither intervention produced lasting effects in the follow-up survey, where choice architecture reverted to the control condition.",
+      "normalized_category": "durability-of-effects",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4413883390:l2",
+      "paper_id": "openalex:W4413883390",
+      "text": "Primary outcome is estimated CO2 footprint of hypothetical meal choices calculated from secondary emission data, not observed real purchases.",
+      "normalized_category": "hypothetical-choice-outcome",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4413883390:l3",
+      "paper_id": "openalex:W4413883390",
+      "text": "Nudges are subject to concerns regarding individuals' autonomy, transparency and the durability of behavioural change.",
+      "normalized_category": "nudge-autonomy-transparency-durability",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.552503Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

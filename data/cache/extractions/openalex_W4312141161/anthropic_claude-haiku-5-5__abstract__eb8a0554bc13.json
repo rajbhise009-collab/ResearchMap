@@ -1,0 +1,150 @@
+{
+  "paper_id": "openalex:W4312141161",
+  "claims": [
+    {
+      "id": "openalex:W4312141161:c1",
+      "paper_id": "openalex:W4312141161",
+      "text": "F19 successfully fermented bagasse in MRS medium, reaching 9.28 log CFU/mL in 24 h",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4312141161:c2",
+      "paper_id": "openalex:W4312141161",
+      "text": "F19 had low viability in hopped wort",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4312141161:c3",
+      "paper_id": "openalex:W4312141161",
+      "text": "F19 grew better in formulations without bagasse or juice",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4312141161:c4",
+      "paper_id": "openalex:W4312141161",
+      "text": "No difference between formulations was observed regarding sensory acceptability",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4312141161:c5",
+      "paper_id": "openalex:W4312141161",
+      "text": "HS-SPME/GC-MS revealed different flavors and aroma compounds across formulations",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4312141161:c6",
+      "paper_id": "openalex:W4312141161",
+      "text": "S. mombin, as juice or bagasse, threatened probiotic survival",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4312141161:c7",
+      "paper_id": "openalex:W4312141161",
+      "text": "Production of a potential probiotic sour beer with F19 and US-05 is feasible regarding probiotic viability",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4312141161:c8",
+      "paper_id": "openalex:W4312141161",
+      "text": "The moderate alcohol content achieved is important for bacterial survival and for developing a probiotic beer with health claims",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4312141161:e1",
+      "claim_id": "openalex:W4312141161:c1",
+      "description": "F19 was successful in fermenting bagasse in a MRS medium (9.28 log CFU/mL in 24 h)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4312141161:e2",
+      "claim_id": "openalex:W4312141161:c2",
+      "description": "had a low viability in hopped wort, growing better in formulations without bagasse or juice",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4312141161:e3",
+      "claim_id": "openalex:W4312141161:c3",
+      "description": "growing better in formulations without bagasse or juice",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4312141161:e4",
+      "claim_id": "openalex:W4312141161:c4",
+      "description": "No difference between formulations was observed regarding sensory acceptability",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4312141161:e5",
+      "claim_id": "openalex:W4312141161:c5",
+      "description": "the HS-SPME/GC-MS revealed different flavors and aroma compounds",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4312141161:e6",
+      "claim_id": "openalex:W4312141161:c6",
+      "description": "S. mombin, as juice or bagasse, threatened probiotic survival",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4312141161:e7",
+      "claim_id": "openalex:W4312141161:c7",
+      "description": "the production of a potential probiotic sour beer with F19 and US-05 is feasible regarding probiotic viability",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4312141161:e8",
+      "claim_id": "openalex:W4312141161:c8",
+      "description": "The moderate alcohol content achieved is important for bacterial survival and for the development of a probiotic beer with health claims",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4312141161:m1",
+      "paper_id": "openalex:W4312141161",
+      "name": "Sour beer fermentation with L. paracasei F19 and S. cerevisiae US-05",
+      "description": "Four sour-type beer formulations (control, bagasse, juice, juice and bagasse) fermented with F19 and US-05 using Spondias mombin, with viability assessed by pour-plating and PMA-qPCR.",
+      "datasets": [],
+      "conditions": [
+        "control",
+        "bagasse",
+        "juice",
+        "juice and bagasse",
+        "MRS medium",
+        "hopped wort"
+      ]
+    },
+    {
+      "id": "openalex:W4312141161:m2",
+      "paper_id": "openalex:W4312141161",
+      "name": "HS-SPME/GC-MS aroma and flavor analysis",
+      "description": "Headspace solid-phase microextraction coupled with gas chromatography-mass spectrometry used to profile aroma and flavor compounds during brewing.",
+      "datasets": [],
+      "conditions": [
+        "during brewery"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.290995Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

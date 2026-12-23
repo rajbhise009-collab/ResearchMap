@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W4387598249",
+  "claims": [
+    {
+      "id": "openalex:W4387598249:c1",
+      "paper_id": "openalex:W4387598249",
+      "text": "High (vs. low) intake of ultra-processed food is associated with increased risk of dementia (pooled relative risk 1.44, 95% CI 1.09-1.90, p = 0.02)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387598249:c2",
+      "paper_id": "openalex:W4387598249",
+      "text": "Moderate (vs. low) intake of ultra-processed food is not associated with dementia (relative risk 1.12, 95% CI 0.96-1.31, p = 0.13)",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387598249:c3",
+      "paper_id": "openalex:W4387598249",
+      "text": "Funnel plots demonstrate low risk of publication bias",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387598249:c4",
+      "paper_id": "openalex:W4387598249",
+      "text": "High ultra-processed food consumption is associated with dementia",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4387598249:e1",
+      "claim_id": "openalex:W4387598249:c1",
+      "description": "From 10 observational (8 longitudinal) studies analysing 867,316 individuals, high vs. low UPF intake was associated with increased dementia risk; pooled RR 1.44 (1.09-1.90) (p = 0.02), I2 = 97.0%",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4387598249:e2",
+      "claim_id": "openalex:W4387598249:c2",
+      "description": "Moderate vs. low UPF intake pooled RR 1.12 (0.96-1.31) (p = 0.13), I2 = 85.0%",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4387598249:e3",
+      "claim_id": "openalex:W4387598249:c3",
+      "description": "Funnel plots demonstrate low risk of publication bias",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4387598249:e4",
+      "claim_id": "openalex:W4387598249:c4",
+      "description": "Conclusion: high UPF consumption is associated with dementia; pooled analysis of 10 observational studies (867,316 individuals)",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4387598249:m1",
+      "paper_id": "openalex:W4387598249",
+      "name": "Systematic review and random-effects meta-analysis of observational studies",
+      "description": "Systematic review of Ovid Medline and Web of Science records through December 2022 with random-effects meta-analysis of UPF intake (NOVA-classified) and dementia risk, quality-assessed with Newcastle-Ottawa Scale and NutriGrade.",
+      "datasets": [
+        "Ovid Medline",
+        "Web of Science"
+      ],
+      "conditions": [
+        "Adults",
+        "UPF consumption classified by NOVA",
+        "Dementia defined by clearly stated diagnostic criteria",
+        "Studies adjusted for confounders"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4387598249:l1",
+      "paper_id": "openalex:W4387598249",
+      "text": "Pooled estimates show very high heterogeneity (I2 = 97.0% for high intake and 85.0% for moderate intake)",
+      "normalized_category": "heterogeneity-across-studies",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.956548Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

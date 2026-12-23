@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W4410012227",
+  "claims": [
+    {
+      "id": "openalex:W4410012227:c1",
+      "paper_id": "openalex:W4410012227",
+      "text": "Digital nudges to hold volatile assets significantly amplify retail investors' risk-taking behavior.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410012227:c2",
+      "paper_id": "openalex:W4410012227",
+      "text": "The risk-taking amplification from nudges is particularly pronounced in high-volatility environments.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410012227:c3",
+      "paper_id": "openalex:W4410012227",
+      "text": "The nudge effect is most pronounced among inexperienced traders with lower financial literacy.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410012227:c4",
+      "paper_id": "openalex:W4410012227",
+      "text": "A one standard deviation increase in financial literacy reduces the impact of nudges by 56%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410012227:c5",
+      "paper_id": "openalex:W4410012227",
+      "text": "The study uses a randomized online experiment in which 605 participants from four countries traded a virtual asset on an experimental gamified platform.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4410012227:e1",
+      "claim_id": "openalex:W4410012227:c1",
+      "description": "We find that nudges significantly amplify risk-taking, particularly in high-volatility environments.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4410012227:e2",
+      "claim_id": "openalex:W4410012227:c2",
+      "description": "We find that nudges significantly amplify risk-taking, particularly in high-volatility environments.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4410012227:e3",
+      "claim_id": "openalex:W4410012227:c3",
+      "description": "The effect is most pronounced among inexperienced traders with lower financial literacy.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4410012227:e4",
+      "claim_id": "openalex:W4410012227:c4",
+      "description": "with a one standard deviation increase in financial literacy reducing the impact by 56%.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4410012227:e5",
+      "claim_id": "openalex:W4410012227:c5",
+      "description": "We conduct a randomized online experiment... A sample of 605 participants from four countries traded a virtual asset on an experimental platform.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4410012227:m1",
+      "paper_id": "openalex:W4410012227",
+      "name": "Randomized online trading experiment with gamified platform",
+      "description": "Participants trade a virtual asset on an experimental platform in which digital nudges such as achievement badges and motivational prompts encourage holding decisions.",
+      "datasets": [
+        "Experimental trading data from 605 participants across four countries"
+      ],
+      "conditions": [
+        "Randomized assignment to nudge conditions",
+        "High- and low-volatility environments"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.259993Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

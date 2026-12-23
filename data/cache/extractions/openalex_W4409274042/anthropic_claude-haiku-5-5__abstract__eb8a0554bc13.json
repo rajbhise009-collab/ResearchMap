@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W4409274042",
+  "claims": [
+    {
+      "id": "openalex:W4409274042:c1",
+      "paper_id": "openalex:W4409274042",
+      "text": "Optimal work from home is positively correlated with job satisfaction, mediated by work-life balance and work stress.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409274042:c2",
+      "paper_id": "openalex:W4409274042",
+      "text": "Female job satisfaction depends necessarily on reducing work stress.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409274042:c3",
+      "paper_id": "openalex:W4409274042",
+      "text": "Male job satisfaction can be achieved through work stress and work-life balance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4409274042:e1",
+      "claim_id": "openalex:W4409274042:c1",
+      "description": "Abstract: Findings show a positive correlation between optimal work from home and satisfaction, mediated by work-life balance and work stress.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4409274042:e2",
+      "claim_id": "openalex:W4409274042:c2",
+      "description": "Abstract: Notably, the study unveils that female job satisfaction depends necessarily on reducing work stress.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4409274042:e3",
+      "claim_id": "openalex:W4409274042:c3",
+      "description": "Abstract: while males can achieve it through work stress and work-life balance.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4409274042:m1",
+      "paper_id": "openalex:W4409274042",
+      "name": "Statistical analysis of remote employee data with organizational support theory lens",
+      "description": "Data from remote employees were statistically analyzed to test hypotheses on work from home, satisfaction, work-life balance, stress, and gender.",
+      "datasets": [
+        "Data from 241 remote employees across four South American countries"
+      ],
+      "conditions": [
+        "Optimal work from home scenario",
+        "Remote work during and after the Covid-19 pandemic context"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.505676Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

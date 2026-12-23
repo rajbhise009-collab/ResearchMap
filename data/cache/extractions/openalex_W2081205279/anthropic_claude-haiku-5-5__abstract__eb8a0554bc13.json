@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W2081205279",
+  "claims": [
+    {
+      "id": "openalex:W2081205279:c1",
+      "paper_id": "openalex:W2081205279",
+      "text": "Student-athletes primed with their athlete identity had lower self-regard than those primed with their student identity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2081205279:c2",
+      "paper_id": "openalex:W2081205279",
+      "text": "Student-athletes primed with their athlete identity performed less well on a challenging math test than those primed with their student identity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2081205279:c3",
+      "paper_id": "openalex:W2081205279",
+      "text": "Participants who received no identity prime provided self-ratings similar to the athlete-prime condition but showed test performance similar to the student-prime condition.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2081205279:c4",
+      "paper_id": "openalex:W2081205279",
+      "text": "A second study provided further evidence that performing these two tasks elicited different identities among student-athletes.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2081205279:e1",
+      "claim_id": "openalex:W2081205279:c1",
+      "description": "Study 1: athlete-primed participants had lower self-regard than student-primed participants, consistent with stereotype threat research.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2081205279:e2",
+      "claim_id": "openalex:W2081205279:c2",
+      "description": "Study 1: athlete-primed participants performed less well on a challenging math test than student-primed participants.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2081205279:e3",
+      "claim_id": "openalex:W2081205279:c3",
+      "description": "Study 1: no-identity prime participants showed self-ratings like the athlete-prime group but test performance like the student-prime group, varying by task.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2081205279:e4",
+      "claim_id": "openalex:W2081205279:c4",
+      "description": "Study 2 provided further evidence that the two tasks elicited different identities among student-athletes.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2081205279:m1",
+      "paper_id": "openalex:W2081205279",
+      "name": "Identity priming experiment",
+      "description": "Student-athletes were primed with athlete identity, student identity, or no identity, then rated their self-regard and completed a challenging math test.",
+      "datasets": [],
+      "conditions": [
+        "athlete identity prime",
+        "student identity prime",
+        "no identity prime",
+        "challenging math test"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.502983Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

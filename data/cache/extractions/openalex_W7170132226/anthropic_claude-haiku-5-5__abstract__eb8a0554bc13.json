@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W7170132226",
+  "claims": [
+    {
+      "id": "openalex:W7170132226:c1",
+      "paper_id": "openalex:W7170132226",
+      "text": "Higher consumption of ultra-processed foods is significantly associated with an increased risk of frailty in older adults (pooled OR = 1.43, 95% CI [1.02, 2.005], p = .041).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7170132226:c2",
+      "paper_id": "openalex:W7170132226",
+      "text": "Narrative synthesis supports a positive association between ultra-processed food intake and frailty.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7170132226:c3",
+      "paper_id": "openalex:W7170132226",
+      "text": "Higher ultra-processed food consumption may increase frailty risk, potentially through inflammatory pathways.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7170132226:c4",
+      "paper_id": "openalex:W7170132226",
+      "text": "Ten observational studies involving 105,327 participants (six prospective and four cross-sectional) were included in the systematic review.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7170132226:c5",
+      "paper_id": "openalex:W7170132226",
+      "text": "Six studies, including 22,821 participants, were eligible for meta-analysis.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7170132226:e1",
+      "claim_id": "openalex:W7170132226:c1",
+      "description": "Meta-analysis showed that higher consumption of UPFs was significantly associated with an increased risk of frailty (pooled OR = 1.43, 95% confidence interval [1.02, 2.005], p = .041).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7170132226:e2",
+      "claim_id": "openalex:W7170132226:c2",
+      "description": "Narrative synthesis further supported a positive association between UPF intake and frailty.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7170132226:e3",
+      "claim_id": "openalex:W7170132226:c3",
+      "description": "Our findings suggest that higher consumption of UPFs may increase the risk of frailty, potentially through inflammatory pathways.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W7170132226:e4",
+      "claim_id": "openalex:W7170132226:c4",
+      "description": "Ten observational studies involving 105,327 participants, comprising six prospective and four cross-sectional studies, were included in the systematic review.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7170132226:e5",
+      "claim_id": "openalex:W7170132226:c5",
+      "description": "Of these, six studies were eligible for meta-analysis, including 22,821 participants.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7170132226:m1",
+      "paper_id": "openalex:W7170132226",
+      "name": "Systematic review and random-effects meta-analysis",
+      "description": "Systematic search of PubMed and Web of Science for observational studies on UPF intake and frailty, pooled with random-effects models.",
+      "datasets": [
+        "PubMed",
+        "Web of Science"
+      ],
+      "conditions": [
+        "Studies published up to January 2026",
+        "Observational studies in older adults",
+        "Six studies eligible for meta-analysis (22,821 participants)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7170132226:l1",
+      "paper_id": "openalex:W7170132226",
+      "text": "Given the high heterogeneity, the results should be interpreted with caution.",
+      "normalized_category": "high-heterogeneity",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.993876Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

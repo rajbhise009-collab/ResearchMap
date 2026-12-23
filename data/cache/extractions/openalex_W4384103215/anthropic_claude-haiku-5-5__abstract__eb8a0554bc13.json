@@ -1,0 +1,121 @@
+{
+  "paper_id": "openalex:W4384103215",
+  "claims": [
+    {
+      "id": "openalex:W4384103215:c1",
+      "paper_id": "openalex:W4384103215",
+      "text": "Coronary artery disease is one of the top contributors to mortality rates worldwide.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4384103215:c2",
+      "paper_id": "openalex:W4384103215",
+      "text": "In 2021, dietary risk was estimated to be attributed to 6.58 million cardiovascular deaths.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4384103215:c3",
+      "paper_id": "openalex:W4384103215",
+      "text": "Plant-based diets have been shown to reduce the risk of CAD by up to 29% when compared to non-vegetarian diets in a meta-analysis.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4384103215:c4",
+      "paper_id": "openalex:W4384103215",
+      "text": "The review summarizes the array of plant-based diets and compares them with conventional Western diets that include meat.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4384103215:c5",
+      "paper_id": "openalex:W4384103215",
+      "text": "Bioactive nutrients of plant-based diets may aid in preventing atherosclerosis and CAD events.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4384103215:c6",
+      "paper_id": "openalex:W4384103215",
+      "text": "A total of 162 pertinent articles published within the past decade were identified for qualitative synthesis.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4384103215:c7",
+      "paper_id": "openalex:W4384103215",
+      "text": "A total of 55 full-text, peer-reviewed English articles demonstrating effects of plant-based diets on CAD were included.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4384103215:c8",
+      "paper_id": "openalex:W4384103215",
+      "text": "Integrating plant foods and whole grains into daily eating habits increases intake of nutrient-rich foods while reducing processed food consumption.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4384103215:e1",
+      "claim_id": "openalex:W4384103215:c1",
+      "description": "Abstract: Coronary artery disease (CAD) ... is one of the top contributors to mortality rates worldwide.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4384103215:e2",
+      "claim_id": "openalex:W4384103215:c2",
+      "description": "Abstract: In 2021, dietary risk was estimated to be attributed to 6.58 million cardiovascular deaths.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4384103215:e3",
+      "claim_id": "openalex:W4384103215:c3",
+      "description": "Abstract: have been shown to reduce the risk of CAD by up to 29% when compared to non-vegetarian diets in a meta-analysis.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4384103215:e4",
+      "claim_id": "openalex:W4384103215:c6",
+      "description": "Abstract: A total of 162 pertinent articles published within the past decade were identified for qualitative synthesis.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4384103215:e5",
+      "claim_id": "openalex:W4384103215:c7",
+      "description": "Abstract: we included a total of 55 full-text, peer-reviewed articles that demonstrated the effects of plant-based diets on CAD and were written in English.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4384103215:m1",
+      "paper_id": "openalex:W4384103215",
+      "name": "Narrative review with PubMed search",
+      "description": "Detailed PubMed search using keywords plant-based diet, vegan diet, phytosterols, CAD, myocardial ischemia, and atherosclerosis, followed by qualitative synthesis of included English, peer-reviewed human studies.",
+      "datasets": [
+        "PubMed"
+      ],
+      "conditions": [
+        "Full-text, peer-reviewed articles in English",
+        "Effects of plant-based diets on CAD",
+        "Excluded animal, in vitro/molecular studies, editorials, letters, protocols, conference abstracts"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.040155Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

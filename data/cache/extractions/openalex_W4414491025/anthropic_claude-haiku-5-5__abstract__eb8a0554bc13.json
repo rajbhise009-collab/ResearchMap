@@ -1,0 +1,122 @@
+{
+  "paper_id": "openalex:W4414491025",
+  "claims": [
+    {
+      "id": "openalex:W4414491025:c1",
+      "paper_id": "openalex:W4414491025",
+      "text": "SMA is positively correlated with anxiety (summary r = 0.31, 95% CI 0.25-0.36, P < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414491025:c2",
+      "paper_id": "openalex:W4414491025",
+      "text": "SMA is positively correlated with depression (summary r = 0.31, 95% CI 0.27-0.34, P < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414491025:c3",
+      "paper_id": "openalex:W4414491025",
+      "text": "SMA is positively correlated with loneliness (summary r = 0.21, 95% CI 0.13-0.29, P < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414491025:c4",
+      "paper_id": "openalex:W4414491025",
+      "text": "SMA is positively correlated with fear of missing out (FoMO) (summary r = 0.41, 95% CI 0.36-0.45, P < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414491025:c5",
+      "paper_id": "openalex:W4414491025",
+      "text": "SMA is negatively correlated with self-esteem (summary r = -0.24, 95% CI -0.26 to -0.22, P < 0.001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414491025:c7",
+      "paper_id": "openalex:W4414491025",
+      "text": "Students with SMA are more likely to suffer from anxiety, depression and loneliness.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4414491025:e1",
+      "claim_id": "openalex:W4414491025:c1",
+      "description": "Anxiety: summary r = 0.31, 95% CI = 0.25-0.36, P < 0.001.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4414491025:e2",
+      "claim_id": "openalex:W4414491025:c2",
+      "description": "Depression: summary r = 0.31, 95% CI = 0.27-0.34, P < 0.001.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4414491025:e3",
+      "claim_id": "openalex:W4414491025:c3",
+      "description": "Loneliness: summary r = 0.21, 95% CI = 0.13-0.29, P < 0.001.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4414491025:e4",
+      "claim_id": "openalex:W4414491025:c4",
+      "description": "FoMO: summary r = 0.41, 95% CI = 0.36-0.45, P < 0.001.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4414491025:e5",
+      "claim_id": "openalex:W4414491025:c5",
+      "description": "Self-esteem: summary r = -0.24, 95% CI = -0.26 to -0.22, P < 0.001.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4414491025:e7",
+      "claim_id": "openalex:W4414491025:c7",
+      "description": "Conclusions state that these findings indicate students with SMA are more likely to suffer from anxiety, depression and loneliness; this is an interpretation of correlational pooled estimates.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4414491025:m1",
+      "paper_id": "openalex:W4414491025",
+      "name": "Systematic review and meta-analysis of pooled Pearson correlations",
+      "description": "Pooled Pearson's correlation coefficients between SMA and anxiety, depression, loneliness, FoMO and self-esteem were calculated in STATA using random or fixed effects models.",
+      "datasets": [
+        "PubMed",
+        "Embase",
+        "Web of Science",
+        "CNKI",
+        "CBM",
+        "VIP"
+      ],
+      "conditions": [
+        "Student populations",
+        "Search updated in April"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4414491025:f1",
+      "paper_id": "openalex:W4414491025",
+      "text": "Conducting larger prospective studies to verify the findings.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:05.275695Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

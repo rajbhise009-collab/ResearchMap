@@ -1,0 +1,123 @@
+{
+  "paper_id": "openalex:W4214602976",
+  "claims": [
+    {
+      "id": "openalex:W4214602976:c1",
+      "paper_id": "openalex:W4214602976",
+      "text": "Ultra-processed food consumption is associated with all-cause mortality in stable renal transplant recipients (HR per doubling of percentage of total food weight 2.13; 95% CI 1.46-3.10; P<0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214602976:c2",
+      "paper_id": "openalex:W4214602976",
+      "text": "The association between ultra-processed food consumption and all-cause mortality is independent of potential confounders and of overall dietary pattern quality as measured by the Mediterranean Diet Score or DASH score.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214602976:c3",
+      "paper_id": "openalex:W4214602976",
+      "text": "Sugar-sweetened beverages are associated with all-cause mortality among renal transplant recipients (HR 1.21; 95% CI 1.05-1.39; P=0.007).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214602976:c4",
+      "paper_id": "openalex:W4214602976",
+      "text": "Desserts are associated with all-cause mortality among renal transplant recipients (HR 1.24; 95% CI 1.02-1.49; P=0.03).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214602976:c5",
+      "paper_id": "openalex:W4214602976",
+      "text": "Processed meats are associated with all-cause mortality among renal transplant recipients (HR 1.87; 95% CI 1.22-2.86; P=0.004).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214602976:c6",
+      "paper_id": "openalex:W4214602976",
+      "text": "Mean ultra-processed food consumption in the cohort was 721 ± 341 g/d, comprising 28% of total food weight.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4214602976:c7",
+      "paper_id": "openalex:W4214602976",
+      "text": "A prospective cohort of 632 stable renal transplant recipients with a stable graft, assessed with a validated 177-item FFQ and NOVA classification, was used to study ultra-processed food intake and mortality.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4214602976:e1",
+      "claim_id": "openalex:W4214602976:c1",
+      "description": "In Cox regression analyses, ultra-processed foods were associated with all-cause mortality (HR per doubling of percentage of total weight: 2.13; 95% CI: 1.46, 3.10; P < 0.001) during median follow-up of 5.4 y among 129 deaths.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4214602976:e2",
+      "claim_id": "openalex:W4214602976:c2",
+      "description": "This association was independent from the quality of the overall dietary pattern, expressed by the Mediterranean Diet Score (MDS) or Dietary Approaches to Stop Hypertension (DASH) score.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4214602976:e3",
+      "claim_id": "openalex:W4214602976:c3",
+      "description": "Sugar-sweetened beverages (HR: 1.21; 95% CI: 1.05, 1.39; P = 0.007) were associated with all-cause mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4214602976:e4",
+      "claim_id": "openalex:W4214602976:c4",
+      "description": "Desserts (HR: 1.24; 95% CI: 1.02, 1.49; P = 0.03) were associated with all-cause mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4214602976:e5",
+      "claim_id": "openalex:W4214602976:c5",
+      "description": "Processed meats (HR: 1.87; 95% CI: 1.22, 2.86; P = 0.004) were associated with all-cause mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4214602976:e6",
+      "claim_id": "openalex:W4214602976:c6",
+      "description": "Mean ± SD consumption of ultra-processed foods was 721 ± 341 g/d (28% of total weight of food intake).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4214602976:e7",
+      "claim_id": "openalex:W4214602976:c7",
+      "description": "We conducted a prospective cohort study in adult RTRs with a stable graft. Dietary intake was assessed using a validated 177-item FFQ. Food items were categorized according to the NOVA classification system.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4214602976:m1",
+      "paper_id": "openalex:W4214602976",
+      "name": "Prospective cohort study with FFQ and NOVA classification",
+      "description": "Adult stable renal transplant recipients completed a validated 177-item FFQ, food items were classified by NOVA, and Cox regression related ultra-processed food share to all-cause mortality.",
+      "datasets": [],
+      "conditions": [
+        "Adult renal transplant recipients with stable graft",
+        "Median follow-up 5.4 years",
+        "Ultra-processed food proportion of total daily food weight"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.895612Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

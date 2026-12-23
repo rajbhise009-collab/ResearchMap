@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2124314242",
+  "claims": [
+    {
+      "id": "openalex:W2124314242:c1",
+      "paper_id": "openalex:W2124314242",
+      "text": "Girls perform better relative to boys on math for some gender primes (stereotype reactance) in NAEP field data.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2124314242:c2",
+      "paper_id": "openalex:W2124314242",
+      "text": "Girls perform no worse relative to boys than students receiving no prime for other gender primes in NAEP field data.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2124314242:c3",
+      "paper_id": "openalex:W2124314242",
+      "text": "Stereotype priming effects are relevant outside of lab settings.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2124314242:c4",
+      "paper_id": "openalex:W2124314242",
+      "text": "Stereotype priming effects depend on the exact phrasing of the primes.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2124314242:e1",
+      "claim_id": "openalex:W2124314242:c1",
+      "description": "Students were randomly assigned test blocks, some with gender prime questions; girls performed better relative to boys for some primes (stereotype reactance).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2124314242:e2",
+      "claim_id": "openalex:W2124314242:c2",
+      "description": "Comparing the gender gap in math scores of students receiving primes to those who do not, girls performed no worse for others.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2124314242:e3",
+      "claim_id": "openalex:W2124314242:c3",
+      "description": "Natural field experiment using NAEP, a large representative assessment of U.S. children, suggests priming effects are relevant outside lab settings.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2124314242:e4",
+      "claim_id": "openalex:W2124314242:c4",
+      "description": "Effects appear to depend on exact phrasing of primes, consistent with a companion lab experiment and other lab studies.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2124314242:m1",
+      "paper_id": "openalex:W2124314242",
+      "name": "Natural field experiment using NAEP random test-block assignment",
+      "description": "Exploits a design quirk in NAEP where students are randomly assigned test blocks, some containing gender prime questions, and compares gender gaps in math scores between primed and unprimed students.",
+      "datasets": [
+        "National Assessment of Educational Progress (NAEP)"
+      ],
+      "conditions": [
+        "Random assignment of test blocks with gender primes versus without primes"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.524453Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

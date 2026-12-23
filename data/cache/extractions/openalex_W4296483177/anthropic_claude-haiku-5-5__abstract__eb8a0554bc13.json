@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W4296483177",
+  "claims": [
+    {
+      "id": "openalex:W4296483177:c1",
+      "paper_id": "openalex:W4296483177",
+      "text": "Growth mindset has no significant indirect effect on adolescents' mental health through grit.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4296483177:c2",
+      "paper_id": "openalex:W4296483177",
+      "text": "Growth mindset has a significant indirect effect on adolescents' mental health through coping strategies.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4296483177:c3",
+      "paper_id": "openalex:W4296483177",
+      "text": "Grit and coping strategies play chain mediating roles between growth mindset and adolescents' mental health.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4296483177:e1",
+      "claim_id": "openalex:W4296483177:c1",
+      "description": "Results showed that growth mindset has no significant indirect effect on mental health through grit but has a significant indirect effect on mental health through coping strategies.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4296483177:e2",
+      "claim_id": "openalex:W4296483177:c2",
+      "description": "Results showed that growth mindset has a significant indirect effect on mental health through coping strategies.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4296483177:e3",
+      "claim_id": "openalex:W4296483177:c3",
+      "description": "Results of chain mediation analysis showed that grit and coping strategies play chain mediating roles between growth mindset and adolescents' mental health.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4296483177:m1",
+      "paper_id": "openalex:W4296483177",
+      "name": "Chain mediation analysis with self-report questionnaires",
+      "description": "Cross-sectional survey of 1564 Chinese high school students using SQ-20, Growth Mindset Scale, Short Grit Scale, and Coping Style Scale, analyzed with chain mediation.",
+      "datasets": [
+        "Survey responses from 1564 high school students in three Chinese high schools"
+      ],
+      "conditions": [
+        "COVID-19 epidemic period",
+        "Adolescents aged around 17 years (M = 17.02)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.726234Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,54 @@
+{
+  "paper_id": "openalex:W2761351788",
+  "claims": [
+    {
+      "id": "openalex:W2761351788:c3",
+      "paper_id": "openalex:W2761351788",
+      "text": "Exploratory factor analysis identified two dietary patterns: an 'ultra-processed' pattern and a 'minimally processed/processed' pattern.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2761351788:e3",
+      "claim_id": "openalex:W2761351788:c3",
+      "description": "Patterns of intakes of these food groups were examined using exploratory factor analysis; two dietary patterns were identified.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2761351788:m1",
+      "paper_id": "openalex:W2761351788",
+      "name": "NOVA-based food grouping with exploratory factor analysis",
+      "description": "Food items from an FFQ were categorized into twenty-five NOVA-based groups, energy contributions were estimated, and patterns were derived by exploratory factor analysis.",
+      "datasets": [
+        "FFQ dietary survey of Lebanese adults (n 302)"
+      ],
+      "conditions": [
+        "Cross-sectional survey",
+        "Greater Beirut area, Lebanon",
+        "Adults aged 18 years or older with no prior chronic disease"
+      ]
+    },
+    {
+      "id": "openalex:W2761351788:m2",
+      "paper_id": "openalex:W2761351788",
+      "name": "Multivariate logistic regression of dietary patterns and cardiometabolic risk",
+      "description": "Multivariate logistic regression evaluated associations between derived dietary patterns and cardiometabolic risk factors including metabolic syndrome, hyperglycaemia and low HDL cholesterol.",
+      "datasets": [
+        "Biochemical, anthropometric and blood pressure measurements from the Lebanese adult sample (n 302)"
+      ],
+      "conditions": [
+        "Cross-sectional survey",
+        "Greater Beirut area, Lebanon"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.798321Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

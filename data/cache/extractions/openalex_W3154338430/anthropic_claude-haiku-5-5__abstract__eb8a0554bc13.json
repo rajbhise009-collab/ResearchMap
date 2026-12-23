@@ -1,0 +1,116 @@
+{
+  "paper_id": "openalex:W3154338430",
+  "claims": [
+    {
+      "id": "openalex:W3154338430:c1",
+      "paper_id": "openalex:W3154338430",
+      "text": "On average, workers report being as productive during lockdown as at the beginning of the year, before the pandemic.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3154338430:c2",
+      "paper_id": "openalex:W3154338430",
+      "text": "Average self-reported productivity masks substantial differences across sectors, by working from home intensities, and by worker characteristics.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3154338430:c3",
+      "paper_id": "openalex:W3154338430",
+      "text": "Workers in industries and occupations characterized as suitable for home work according to objective measures report higher productivity on average.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3154338430:c4",
+      "paper_id": "openalex:W3154338430",
+      "text": "Workers who have increased their intensity of working from home substantially report productivity increases.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3154338430:c5",
+      "paper_id": "openalex:W3154338430",
+      "text": "Workers who previously always worked from home report productivity declines.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3154338430:c6",
+      "paper_id": "openalex:W3154338430",
+      "text": "Women and workers in low-paying jobs suffer the worst average declines in productivity.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3154338430:c7",
+      "paper_id": "openalex:W3154338430",
+      "text": "Declines in productivity are strongly associated with declines in mental well-being.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3154338430:c8",
+      "paper_id": "openalex:W3154338430",
+      "text": "Using stated reasons for productivity declines, the paper provides evidence of a causal effect from productivity to well-being.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3154338430:e1",
+      "claim_id": "openalex:W3154338430:c1",
+      "description": "Abstract: survey data from the UK; on average workers report being as productive as at the beginning of the year, before the pandemic.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3154338430:e2",
+      "claim_id": "openalex:W3154338430:c7",
+      "description": "Abstract: declines in productivity are strongly associated with declines in mental well-being.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3154338430:e3",
+      "claim_id": "openalex:W3154338430:c8",
+      "description": "Abstract: using stated reasons for productivity declines, provides evidence of a causal effect from productivity to well-being.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3154338430:m1",
+      "paper_id": "openalex:W3154338430",
+      "name": "Self-reported productivity survey of home workers during lockdown",
+      "description": "Analysis of UK survey data on self-reported productivity of home workers during lockdown, compared with pre-pandemic levels.",
+      "datasets": [
+        "UK survey data on home workers"
+      ],
+      "conditions": [
+        "During UK lockdown",
+        "Compared with beginning of the year, before the pandemic"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3154338430:l1",
+      "paper_id": "openalex:W3154338430",
+      "text": "Productivity measures are self-reported rather than objectively measured.",
+      "normalized_category": "self-report-measurement",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.388209Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

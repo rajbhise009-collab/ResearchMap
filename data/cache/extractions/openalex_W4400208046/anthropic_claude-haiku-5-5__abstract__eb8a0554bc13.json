@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W4400208046",
+  "claims": [
+    {
+      "id": "openalex:W4400208046:c1",
+      "paper_id": "openalex:W4400208046",
+      "text": "Remote work has a significant positive relationship with team effectiveness in high-tech enterprises in Jordan.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400208046:c2",
+      "paper_id": "openalex:W4400208046",
+      "text": "Knowledge management practices improve under telework conditions.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400208046:c3",
+      "paper_id": "openalex:W4400208046",
+      "text": "Effective knowledge management practices contribute to increased team efficiency and productivity in remote settings.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400208046:c4",
+      "paper_id": "openalex:W4400208046",
+      "text": "The reported relationships are statistically significant (p = 0.000).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4400208046:e1",
+      "claim_id": "openalex:W4400208046:c1",
+      "description": "The results show a significant positive relationship between remote work and team effectiveness, based on survey data from 254 participants analyzed with SmartPLS4.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4400208046:e2",
+      "claim_id": "openalex:W4400208046:c2",
+      "description": "The results show an improvement in knowledge management practices under telework conditions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4400208046:e3",
+      "claim_id": "openalex:W4400208046:c3",
+      "description": "The importance of effective knowledge management practices is realized in remote settings, primarily through increased team efficiency and productivity.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4400208046:e4",
+      "claim_id": "openalex:W4400208046:c4",
+      "description": "These results are statistically significant (p = 0.000).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4400208046:m1",
+      "paper_id": "openalex:W4400208046",
+      "name": "Quantitative structured questionnaire survey with SmartPLS4 analysis",
+      "description": "A quantitative survey of 254 remote-working employees in Jordanian high-tech firms, analyzed with SmartPLS4 to test the framework and hypotheses with knowledge management as a mediator.",
+      "datasets": [
+        "Survey responses from 254 employees in Jordanian high-tech firms"
+      ],
+      "conditions": [
+        "Participants had personal experience with remote work arrangements"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.490671Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

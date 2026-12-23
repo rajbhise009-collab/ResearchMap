@@ -1,0 +1,157 @@
+{
+  "paper_id": "openalex:W2942523341",
+  "claims": [
+    {
+      "id": "openalex:W2942523341:c2",
+      "paper_id": "openalex:W2942523341",
+      "text": "The highest tertile of energy contribution from ultra-processed foods was positively associated with obesity (estimate 3.06, interval 1.27-3.37 as reported).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2942523341:c3",
+      "paper_id": "openalex:W2942523341",
+      "text": "No association was found between food intake by processing level during pregnancy and overweight.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2942523341:c4",
+      "paper_id": "openalex:W2942523341",
+      "text": "No association was found between food intake by processing level during pregnancy and gestational diabetes mellitus.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2942523341:c5",
+      "paper_id": "openalex:W2942523341",
+      "text": "32.1% of participants were overweight.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2942523341:c6",
+      "paper_id": "openalex:W2942523341",
+      "text": "24.6% of participants were obese.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2942523341:c7",
+      "paper_id": "openalex:W2942523341",
+      "text": "17.7% of women were diagnosed with gestational diabetes mellitus.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2942523341:c8",
+      "paper_id": "openalex:W2942523341",
+      "text": "The study was a cross-sectional study conducted among 785 adult women in singleton pregnancies in Brazil.",
+      "type": "method",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2942523341:c9",
+      "paper_id": "openalex:W2942523341",
+      "text": "The findings suggest a role of food processing in obesity but not in gestational diabetes mellitus.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2942523341:e2",
+      "claim_id": "openalex:W2942523341:c2",
+      "description": "Moreover, a positive association between the highest tertile of %E from ultra-processed food intake [3.06 (1.27-3.37)] and obesity was observed.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2942523341:e3",
+      "claim_id": "openalex:W2942523341:c3",
+      "description": "No association between food intake (considering the nature, extent, and purpose of food processing) during pregnancy and overweight or gestational diabetes mellitus was found.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2942523341:e4",
+      "claim_id": "openalex:W2942523341:c4",
+      "description": "No association between food intake (considering the nature, extent, and purpose of food processing) during pregnancy and overweight or gestational diabetes mellitus was found.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2942523341:e5",
+      "claim_id": "openalex:W2942523341:c5",
+      "description": "In total, 32.1% participants were overweight, 24.6% were obese, and 17.7% of women were diagnosed with gestational diabetes mellitus.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2942523341:e6",
+      "claim_id": "openalex:W2942523341:c6",
+      "description": "In total, 32.1% participants were overweight, 24.6% were obese, and 17.7% of women were diagnosed with gestational diabetes mellitus.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2942523341:e7",
+      "claim_id": "openalex:W2942523341:c7",
+      "description": "In total, 32.1% participants were overweight, 24.6% were obese, and 17.7% of women were diagnosed with gestational diabetes mellitus.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2942523341:e8",
+      "claim_id": "openalex:W2942523341:c8",
+      "description": "This is a cross-sectional study conducted among 785 adult women in singleton pregnancies (between 24th and 39th weeks of gestation) in Brazil.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2942523341:e9",
+      "claim_id": "openalex:W2942523341:c9",
+      "description": "The findings suggest a role of food processing in obesity but not in gestational diabetes mellitus.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2942523341:m1",
+      "paper_id": "openalex:W2942523341",
+      "name": "Multiple Source Method with two 24-hour dietary recalls",
+      "description": "Usual food intake was estimated using the Multiple Source Method from two 24-hour dietary recalls.",
+      "datasets": [
+        "785 adult women in singleton pregnancies in Brazil"
+      ],
+      "conditions": [
+        "pregnancy between 24th and 39th weeks of gestation"
+      ]
+    },
+    {
+      "id": "openalex:W2942523341:m2",
+      "paper_id": "openalex:W2942523341",
+      "name": "Adjusted multinomial and logistic regression",
+      "description": "Adjusted multinomial logistic regression assessed energy contribution from processing-level food groups against overweight and obesity, and adjusted logistic regression assessed gestational diabetes mellitus, using WHO GDM criteria and Atalah criteria for excess weight.",
+      "datasets": [
+        "785 adult women in singleton pregnancies in Brazil"
+      ],
+      "conditions": [
+        "WHO criteria for gestational diabetes mellitus",
+        "Atalah criteria for excess weight"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2942523341:f1",
+      "paper_id": "openalex:W2942523341",
+      "text": "Further research is warranted to provide robust evidence on the relationship between processed foods in obesity and gestational diabetes mellitus.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.815064Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

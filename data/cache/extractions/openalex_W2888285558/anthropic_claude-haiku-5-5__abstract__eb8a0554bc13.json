@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W2888285558",
+  "claims": [
+    {
+      "id": "openalex:W2888285558:c1",
+      "paper_id": "openalex:W2888285558",
+      "text": "Among patients with NAFLD, drinking 0.5-1.5 drinks per day is associated with decreased risk of all-cause mortality compared with not drinking (HR = 0.59, 95% CI 0.40-0.85, P = 0.005 in age, sex, and smoking adjusted model)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2888285558:c2",
+      "paper_id": "openalex:W2888285558",
+      "text": "Among patients with NAFLD, drinking 0.5-1.5 drinks per day remains associated with decreased all-cause mortality after further adjustment (HR = 0.64, 95% CI 0.42-0.97, P = 0.035)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2888285558:c3",
+      "paper_id": "openalex:W2888285558",
+      "text": "Drinking 1.5 or more drinks per day shows a non-significant trend toward increased mortality in the initial adjusted model (HR = 1.16, 95% CI 0.99-1.36, P = 0.119)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2888285558:c4",
+      "paper_id": "openalex:W2888285558",
+      "text": "Among patients with NAFLD, drinking 1.5 or more drinks per day is associated with increased mortality after further adjustment (HR = 1.45, 95% CI 1.01-2.10, P = 0.047)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2888285558:e1",
+      "claim_id": "openalex:W2888285558:c1",
+      "description": "In a Cox model adjusted for age, sex, and smoking history, drinking 0.5-1.5 drinks per day decreased the risk of overall mortality by 41% (HR = 0.59, 95% CI 0.40-0.85, P = 0.005) compared with not drinking.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2888285558:e2",
+      "claim_id": "openalex:W2888285558:c2",
+      "description": "After further adjustment for race, physical activity, education level, diabetes, and fiber and polyunsaturated fatty acid intake, drinking 0.5-1.5 drinks per day continued to show a significant protective effect (HR = 0.64, 95% CI 0.42-0.97, P = 0.035).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2888285558:e3",
+      "claim_id": "openalex:W2888285558:c3",
+      "description": "Drinking ≥1.5 drinks per day showed a trend toward harm (HR = 1.16, 95% CI 0.99-1.36, P = 0.119).",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2888285558:e4",
+      "claim_id": "openalex:W2888285558:c4",
+      "description": "After further adjustment, drinking ≥1.5 drinks per day showed a significant harmful effect on mortality (HR = 1.45, 95% CI 1.01-2.10, P = 0.047).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2888285558:m1",
+      "paper_id": "openalex:W2888285558",
+      "name": "Multivariate Cox proportional hazards survival analysis of alcohol consumption in NHANES-linked NAFLD cohort",
+      "description": "Participants from NHANES 1988-2010 with NAFLD identified by the Hepatic Steatosis Index were followed via National Death Index linkage and analyzed with multivariate Cox models relating alcohol intake to all-cause mortality.",
+      "datasets": [
+        "National Health and Nutrition Examination Survey (NHANES) 1988-2010",
+        "National Death Index"
+      ],
+      "conditions": [
+        "NAFLD defined by Hepatic Steatosis Index",
+        "Exclusion of significant alcohol use, viral hepatitis, or increased transferrin saturation",
+        "4,568 participants analyzed",
+        "Adjusted for age, sex, smoking history; further adjusted for race, physical activity, education, diabetes, fiber and polyunsaturated fatty acid intake"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.033648Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

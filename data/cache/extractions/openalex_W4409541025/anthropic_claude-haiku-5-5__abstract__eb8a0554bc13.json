@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W4409541025",
+  "claims": [
+    {
+      "id": "openalex:W4409541025:c1",
+      "paper_id": "openalex:W4409541025",
+      "text": "The review found concerning associations between prolonged exposure to screens or internet and self-harm in adolescents.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409541025:c2",
+      "paper_id": "openalex:W4409541025",
+      "text": "The review found concerning associations between prolonged exposure to screens or internet and suicidal behavior in adolescents.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409541025:c3",
+      "paper_id": "openalex:W4409541025",
+      "text": "The review screened 1645 identified studies across seven databases and included 18 studies meeting eligibility criteria.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4409541025:e1",
+      "claim_id": "openalex:W4409541025:c1",
+      "description": "FINDINGS: The results revealed concerning associations between prolonged exposure and behaviors such as self-harm and suicidal behavior.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4409541025:e2",
+      "claim_id": "openalex:W4409541025:c2",
+      "description": "FINDINGS: The results revealed concerning associations between prolonged exposure and behaviors such as self-harm and suicidal behavior.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4409541025:e3",
+      "claim_id": "openalex:W4409541025:c3",
+      "description": "METHODS: Integrative literature review; Initially, 1645 studies were found; after reviewing their titles and abstracts, 18 studies met the eligibility criteria.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4409541025:m1",
+      "paper_id": "openalex:W4409541025",
+      "name": "Integrative literature review with PICOT-structured question",
+      "description": "Integrative review of literature on adolescent screen time, self-harm, and suicidal behavior during the COVID-19 pandemic, screening titles and abstracts from seven databases.",
+      "datasets": [
+        "Embase",
+        "LILACS",
+        "PubMed",
+        "Scopus",
+        "Cinahl",
+        "Web of Science",
+        "Google Scholar"
+      ],
+      "conditions": [
+        "Population: adolescents",
+        "Intervention: intensive screen and internet time",
+        "Outcome: suicidal behavior and self-harm",
+        "Timeframe: pandemic period"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.266596Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

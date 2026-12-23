@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W4211164253",
+  "claims": [
+    {
+      "id": "openalex:W4211164253:c1",
+      "paper_id": "openalex:W4211164253",
+      "text": "NOVA classification yields a UPF availability contribution of 10.2% of total available amount in Portuguese 2000 DAFNE data.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4211164253:c2",
+      "paper_id": "openalex:W4211164253",
+      "text": "UNC classification yields a UPF availability contribution of 15.2% of total available amount in Portuguese 2000 DAFNE data.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4211164253:c3",
+      "paper_id": "openalex:W4211164253",
+      "text": "IFPRI classification yields a UPF availability contribution of 16.7% of total available amount in Portuguese 2000 DAFNE data.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4211164253:c4",
+      "paper_id": "openalex:W4211164253",
+      "text": "IFIC classification yields a UPF availability contribution of 17.7% of total available amount in Portuguese 2000 DAFNE data.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4211164253:c5",
+      "paper_id": "openalex:W4211164253",
+      "text": "IARC classification yields a UPF availability contribution of 47.4% of total available amount in Portuguese 2000 DAFNE data.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4211164253:c6",
+      "paper_id": "openalex:W4211164253",
+      "text": "The highest classification discrepancy ranges occur for alcoholic beverages (97.4%), milk/milk products (94.2%), sugar/sugar products (90.1%), added lipids (74.9%), and cereals/cereal products (71.3%).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4211164253:c7",
+      "paper_id": "openalex:W4211164253",
+      "text": "Inconsistencies among food classification systems are large, and the estimated contribution of highly/ultra-processed food shows high discrepancies across systems.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4211164253:e1",
+      "claim_id": "openalex:W4211164253:c1",
+      "description": "Results of UPF availability contributions: NOVA 10.2%.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4211164253:e2",
+      "claim_id": "openalex:W4211164253:c2",
+      "description": "Results of UPF availability contributions: UNC 15.2%.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4211164253:e3",
+      "claim_id": "openalex:W4211164253:c3",
+      "description": "Results of UPF availability contributions: IFPRI 16.7%.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4211164253:e4",
+      "claim_id": "openalex:W4211164253:c4",
+      "description": "Results of UPF availability contributions: IFIC 17.7%.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4211164253:e5",
+      "claim_id": "openalex:W4211164253:c5",
+      "description": "Results of UPF availability contributions: IARC 47.4%.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4211164253:e6",
+      "claim_id": "openalex:W4211164253:c6",
+      "description": "The highest discrepancy ranges were from alcoholic beverages (97.4%), milk/milk products (94.2%), sugar/sugar products (90.1%), added lipids (74.9%), and cereals/cereal products (71.3%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4211164253:e7",
+      "claim_id": "openalex:W4211164253:c7",
+      "description": "Inconsistencies among classifications were huge and the contribution from highly/UPF presented high discrepancies. Caution must be taken when comparing and interpreting such data.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4211164253:m1",
+      "paper_id": "openalex:W4211164253",
+      "name": "Comparison of five food classification systems for ultra-processed food contribution",
+      "description": "Portuguese 2000 DAFNE-AnemosSoft food availability data (556 food/beverage items) were classified under five systems (NOVA, UNC, IFPRI, IFIC, IARC) and UPF contributions and discrepancy ranges were compared.",
+      "datasets": [
+        "Portuguese DAFNE-AnemosSoft food availability data, year 2000"
+      ],
+      "conditions": [
+        "556 food/beverage items",
+        "percentage of total available amount"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.894567Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,114 @@
+{
+  "paper_id": "openalex:W3135504907",
+  "claims": [
+    {
+      "id": "openalex:W3135504907:c1",
+      "paper_id": "openalex:W3135504907",
+      "text": "Higher maternal diet quality during pregnancy (PDQI) is associated with a small decrease in child ADHD symptom score at age 8 (-0.28 per SD, -3.3%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3135504907:c2",
+      "paper_id": "openalex:W3135504907",
+      "text": "A one SD increase in maternal PDQI score is associated with a relative risk of ADHD diagnosis of 0.87 (CI 0.79 to 0.97).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3135504907:c3",
+      "paper_id": "openalex:W3135504907",
+      "text": "Higher maternal ultra-processed food consumption (UPFI) is associated with a small increase in child ADHD symptom score (+0.25 per SD, +3.0%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3135504907:c4",
+      "paper_id": "openalex:W3135504907",
+      "text": "No reliable change in risk of ADHD diagnosis was found for maternal UPFI.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3135504907:c5",
+      "paper_id": "openalex:W3135504907",
+      "text": "No reliable associations were found between child diet quality (CDQI) and either ADHD symptoms or ADHD diagnosis.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3135504907:e1",
+      "claim_id": "openalex:W3135504907:c1",
+      "description": "For one SD increase in maternal diet index scores, change in mean ADHD symptom score of -0.28 (-3.3%) (CI: -0.41, -0.14) for PDQI scores.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3135504907:e2",
+      "claim_id": "openalex:W3135504907:c2",
+      "description": "A one SD increase in PDQI score was associated with a relative risk of ADHD diagnosis of 0.87 (CI: 0.79, 0.97).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3135504907:e3",
+      "claim_id": "openalex:W3135504907:c3",
+      "description": "For one SD increase in UPFI scores, change in mean ADHD symptom score of 0.25 (+3.0%) (CI: 0.13, 0.38).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3135504907:e4",
+      "claim_id": "openalex:W3135504907:c4",
+      "description": "No reliable change in risk of ADHD diagnosis for the UPFI was reported in the results.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3135504907:e5",
+      "claim_id": "openalex:W3135504907:c5",
+      "description": "We found no reliable associations with either outcomes for the CDQI, and we found no associations between child diet quality and either outcome.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3135504907:m1",
+      "paper_id": "openalex:W3135504907",
+      "name": "Prospective cohort analysis of maternal and child diet quality indices and ADHD outcomes in MoBa",
+      "description": "Associations of maternal PDQI and UPFI at mid-gestation and child CDQI at age 3 with ADHD symptoms (age 8) and registry-based ADHD diagnoses were estimated in the Norwegian Mother, Father and Child Cohort Study.",
+      "datasets": [
+        "Norwegian Mother, Father and Child Cohort Study (MoBa)",
+        "Norwegian Patient Registry"
+      ],
+      "conditions": [
+        "maternal diet quality at mid-gestation (PDQI, UPFI)",
+        "child diet quality at age 3 (CDQI)",
+        "ADHD symptoms at age 8 (Parent Rating Scale for Disruptive Behaviour Disorders)",
+        "ADHD diagnosis from Norwegian Patient Registry"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3135504907:l1",
+      "paper_id": "openalex:W3135504907",
+      "text": "No causal inferences should be made based on these results, due to potential unmeasured confounding.",
+      "normalized_category": "unmeasured-confounding",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3135504907:l2",
+      "paper_id": "openalex:W3135504907",
+      "text": "Findings are more robust for ADHD diagnosis than for the ADHD symptom score outcome, and the symptom-score associations are small.",
+      "normalized_category": "weak-effect-size-and-robustness",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.864545Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

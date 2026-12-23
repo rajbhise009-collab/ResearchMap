@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W1999380087",
+  "claims": [
+    {
+      "id": "openalex:W1999380087:c1",
+      "paper_id": "openalex:W1999380087",
+      "text": "Discrimination discovery can be performed through data mining over datasets of historical decision records.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1999380087:c2",
+      "paper_id": "openalex:W1999380087",
+      "text": "Direct and indirect discrimination are formalized by modelling protected-by-law groups and discriminatory contexts in a classification rule based syntax.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1999380087:c3",
+      "paper_id": "openalex:W1999380087",
+      "text": "The degree of burden over protected-by-law groups is formalized by an extension of the lift measure of a classification rule.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1999380087:c4",
+      "paper_id": "openalex:W1999380087",
+      "text": "Two inference models are proposed for combining extracted classification rules with background knowledge for indirect discrimination discovery.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1999380087:c5",
+      "paper_id": "openalex:W1999380087",
+      "text": "Automatic procedures are provided for implementing the proposed inference models.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1999380087:c6",
+      "paper_id": "openalex:W1999380087",
+      "text": "An empirical assessment of the results is provided on the German credit dataset and on the PKDD Discovery Challenge 1999 financial dataset.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1999380087:e1",
+      "claim_id": "openalex:W1999380087:c6",
+      "description": "Empirical assessment provided on the German credit dataset and the PKDD Discovery Challenge 1999 financial dataset.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1999380087:m1",
+      "paper_id": "openalex:W1999380087",
+      "name": "Inference models for indirect discrimination discovery",
+      "description": "Two inference models combine extracted classification rules with background knowledge (e.g., census data) to unveil contexts of indirect discriminatory decisions.",
+      "datasets": [
+        "German credit dataset",
+        "PKDD Discovery Challenge 1999 financial dataset"
+      ],
+      "conditions": [
+        "Indirect discrimination requires background knowledge as further input"
+      ]
+    },
+    {
+      "id": "openalex:W1999380087:m2",
+      "paper_id": "openalex:W1999380087",
+      "name": "Direct discrimination discovery via classification rule mining",
+      "description": "Classification rules extracted from the dataset are directly mined for discriminatory contexts, using an extension of the lift measure.",
+      "datasets": [
+        "German credit dataset",
+        "PKDD Discovery Challenge 1999 financial dataset"
+      ],
+      "conditions": [
+        "Applies to direct discrimination with protected-by-law groups identified in the data"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.657049Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

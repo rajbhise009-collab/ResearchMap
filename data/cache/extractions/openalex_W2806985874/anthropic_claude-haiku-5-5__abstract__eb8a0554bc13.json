@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W2806985874",
+  "claims": [
+    {
+      "id": "openalex:W2806985874:c1",
+      "paper_id": "openalex:W2806985874",
+      "text": "Overall, the proportion of foods classified as compliant by the HSR, MTL and MCNE models was similar to the PAHO model.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2806985874:c2",
+      "paper_id": "openalex:W2806985874",
+      "text": "The NPSC, the MNS and the CWO-2016 classified a higher amount of foods as compliant than the PAHO model.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2806985874:c3",
+      "paper_id": "openalex:W2806985874",
+      "text": "Larger differences between NPS classification were observed across food categories.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2806985874:c4",
+      "paper_id": "openalex:W2806985874",
+      "text": "Models developed with the involvement of food manufacturers are more permissive than those based on scientific evidence.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2806985874:e1",
+      "claim_id": "openalex:W2806985874:c1",
+      "description": "Overall, the proportion of foods classified as compliant by the HSR, MTL and MCNE models was similar to the PAHO model.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2806985874:e2",
+      "claim_id": "openalex:W2806985874:c2",
+      "description": "In contrast, the NPSC, the MNS and the CWO-2016 classified a higher amount of foods as compliant.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2806985874:e3",
+      "claim_id": "openalex:W2806985874:c3",
+      "description": "Larger differences between NPS classification were observed across food categories.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2806985874:e4",
+      "claim_id": "openalex:W2806985874:c4",
+      "description": "Results support the notion that models developed with the involvement of food manufacturers are more permissive than those based on scientific evidence.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2806985874:m1",
+      "paper_id": "openalex:W2806985874",
+      "name": "Comparative classification of Mexican market foods across seven nutrient profiling systems",
+      "description": "A sample of 2544 foods and beverages was classified as compliant or non-compliant by seven NPS using PAHO model as reference.",
+      "datasets": [
+        "Sample of 2544 foods and beverages available in the Mexican market"
+      ],
+      "conditions": [
+        "PAHO model used as reference",
+        "Classification as compliant or non-compliant"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.806733Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

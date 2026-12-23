@@ -1,0 +1,91 @@
+{
+  "paper_id": "openalex:W2153863682",
+  "claims": [
+    {
+      "id": "openalex:W2153863682:c1",
+      "paper_id": "openalex:W2153863682",
+      "text": "Ingestion of an average of one ounce of absolute alcohol daily before pregnancy was associated with an average decrease in infant birth weight of 91 grams.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153863682:c2",
+      "paper_id": "openalex:W2153863682",
+      "text": "Ingestion of an average of one ounce of absolute alcohol daily in late pregnancy was associated with an average decrease in infant birth weight of 160 grams.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153863682:c3",
+      "paper_id": "openalex:W2153863682",
+      "text": "Maternal alcohol consumption was significantly related to infant birth weight (p less than or equal to .01) in two of the three estimated periods.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2153863682:c4",
+      "paper_id": "openalex:W2153863682",
+      "text": "The association between maternal alcohol use and birth weight was independent of the other variables in the regression equation, and in particular of tobacco use.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2153863682:e1",
+      "claim_id": "openalex:W2153863682:c1",
+      "description": "Ingestion of an average of one ounce of absolute alcohol daily before pregnancy was associated with an average decrease in birth weight of 91 grams.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153863682:e2",
+      "claim_id": "openalex:W2153863682:c2",
+      "description": "The same amount ingested in late pregnancy was associated with a decrease of 160 grams.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153863682:e3",
+      "claim_id": "openalex:W2153863682:c3",
+      "description": "The regression of birth weight on these variables revealed a significant relationship (p less than or equal to .01) with alcohol consumption in two of the periods.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2153863682:e4",
+      "claim_id": "openalex:W2153863682:c4",
+      "description": "The associations were independent of the other variables entered into the equation, and in particular, of tobacco use.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2153863682:m1",
+      "paper_id": "openalex:W2153863682",
+      "name": "Prospective cohort study with multiple linear regression",
+      "description": "Alcohol consumption before, early, and late pregnancy was estimated in 263 HMO members and regressed against infant birth weight, controlling for smoking via sample selection.",
+      "datasets": [
+        "263 paying members of a health maintenance organization who delivered single live children"
+      ],
+      "conditions": [
+        "Alcohol consumption estimated in three periods: before pregnancy, early pregnancy, late pregnancy",
+        "Sample selected so smokers were similarly represented among light and heavier drinkers",
+        "Covariates: maternal age, height, parity, daily cigarettes, gestational age, sex of child"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2153863682:l1",
+      "paper_id": "openalex:W2153863682",
+      "text": "Maternal alcohol use and smoking are strongly related to infant birth weight and to each other, so smoking had to be controlled through sample selection.",
+      "normalized_category": "confounding-by-smoking",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.229736Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

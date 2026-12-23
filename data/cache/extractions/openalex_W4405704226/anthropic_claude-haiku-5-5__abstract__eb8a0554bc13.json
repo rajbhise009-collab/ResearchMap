@@ -1,0 +1,133 @@
+{
+  "paper_id": "openalex:W4405704226",
+  "claims": [
+    {
+      "id": "openalex:W4405704226:c1",
+      "paper_id": "openalex:W4405704226",
+      "text": "A test meal composed only of ultra-processed foods (UPF) was associated with a faster intake rate than a matched meal without UPF (07:52 ± 3:00 vs. 11:07 ± 03:16 min).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4405704226:c2",
+      "paper_id": "openalex:W4405704226",
+      "text": "The UPF test meal was associated with less chewing and fewer bites than the non-UPF matched meal.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4405704226:c3",
+      "paper_id": "openalex:W4405704226",
+      "text": "Capacity to eat was greater after the UPF meal (39.68 ± 22.69 vs. 23.95 ± 18.92 mm).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4405704226:c4",
+      "paper_id": "openalex:W4405704226",
+      "text": "No differences in metabolic outcomes were observed between the UPF and non-UPF test meals.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4405704226:c5",
+      "paper_id": "openalex:W4405704226",
+      "text": "In an exploratory analysis adjusted for sex, leptin levels decreased more after the test meal in the control group.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4405704226:c6",
+      "paper_id": "openalex:W4405704226",
+      "text": "The high similarity between the two meals, despite differing NOVA classification, may explain the marginal effects on capacity to eat.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4405704226:e1",
+      "claim_id": "openalex:W4405704226:c1",
+      "description": "Results: faster intake rate after the UPF meal (07:52 ± 3:00 vs. 11:07 ± 03:16 min).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4405704226:e2",
+      "claim_id": "openalex:W4405704226:c2",
+      "description": "Results: with less chewing and bites after the UPF meal.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4405704226:e3",
+      "claim_id": "openalex:W4405704226:c3",
+      "description": "Results: greater capacity to eat after the UPF meal (39.68 ± 22.69 vs. 23.95 ± 18.92 mm); Conclusions describe only marginal effects.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4405704226:e4",
+      "claim_id": "openalex:W4405704226:c4",
+      "description": "Results: without observed differences in the metabolic outcomes.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4405704226:e5",
+      "claim_id": "openalex:W4405704226:c5",
+      "description": "Results: in an exploratory analysis, after adjusting by sex, leptin levels showed a greater decrease after the test meal in the control group.",
+      "strength": 0.3
+    },
+    {
+      "id": "openalex:W4405704226:e6",
+      "claim_id": "openalex:W4405704226:c6",
+      "description": "Conclusions: the high similarity between meals, despite differences according to the NOVA classification, may explain these results.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4405704226:m1",
+      "paper_id": "openalex:W4405704226",
+      "name": "Parallel randomized trial comparing UPF and matched non-UPF test meals",
+      "description": "Adults with obesity ate one of two breakfast test meals, matched for energy density, macronutrients, sodium, and fiber but differing in NOVA classification, after a 12-hour fast, and intake rate, appetite, satiety hormones, energy expenditure, and autonomic function were measured.",
+      "datasets": [],
+      "conditions": [
+        "adults with obesity",
+        "12-hour fast",
+        "breakfast test meal",
+        "matched energy density, macronutrients, sodium, and fiber",
+        "mixed analysis of variance"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4405704226:l1",
+      "paper_id": "openalex:W4405704226",
+      "text": "As the study was small (42 participants), the findings require further investigation.",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4405704226:l2",
+      "paper_id": "openalex:W4405704226",
+      "text": "The high similarity between the two meals may explain the marginal effects on capacity to eat, suggesting the design may have limited detectable differences.",
+      "normalized_category": "low-meal-contrast-design",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4405704226:f1",
+      "paper_id": "openalex:W4405704226",
+      "text": "The findings require further investigation.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.985330Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

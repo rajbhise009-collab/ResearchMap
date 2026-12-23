@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W4318026981",
+  "claims": [
+    {
+      "id": "openalex:W4318026981:c1",
+      "paper_id": "openalex:W4318026981",
+      "text": "Gender stereotype threat instructions led to worse performance during practice for boys in the stereotype threat group relative to the stereotype lift and control groups.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4318026981:c2",
+      "paper_id": "openalex:W4318026981",
+      "text": "Gender stereotype threat instructions led to worse performance during retention (next day) for boys in the stereotype threat group relative to the stereotype lift and control groups.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4318026981:c3",
+      "paper_id": "openalex:W4318026981",
+      "text": "The stereotype lift and control groups did not differ in performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4318026981:c4",
+      "paper_id": "openalex:W4318026981",
+      "text": "Gender stereotype threat can undermine motor performance and learning in boys.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4318026981:e1",
+      "claim_id": "openalex:W4318026981:c1",
+      "description": "The results demonstrated worse performance during practice and retention (next day) for the ST group relative to the SL and control groups.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4318026981:e2",
+      "claim_id": "openalex:W4318026981:c2",
+      "description": "The results demonstrated worse performance during practice and retention (next day) for the ST group relative to the SL and control groups.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4318026981:e3",
+      "claim_id": "openalex:W4318026981:c3",
+      "description": "The SL and control groups did not differ.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4318026981:e4",
+      "claim_id": "openalex:W4318026981:c4",
+      "description": "The findings indicate that gender stereotype threat can undermine motor performance and learning in boys.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4318026981:m1",
+      "paper_id": "openalex:W4318026981",
+      "name": "Gender stereotype manipulation with classical ballet pirouette task",
+      "description": "Eleven-year-old boys were randomly assigned to stereotype threat, stereotype lift, or control instruction groups and practiced a ballet pirouette, with retention tested the next day.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat instructions",
+        "stereotype lift instructions",
+        "no stereotype instructions (control)",
+        "practice and next-day retention"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.642997Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

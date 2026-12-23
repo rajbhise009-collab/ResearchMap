@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W1920543736",
+  "claims": [
+    {
+      "id": "openalex:W1920543736:c1",
+      "paper_id": "openalex:W1920543736",
+      "text": "Ethanol consumption shows a U-shaped relationship with coronary heart disease mortality for male nonsmokers",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1920543736:c2",
+      "paper_id": "openalex:W1920543736",
+      "text": "Ethanol consumption shows a U-shaped relationship with coronary heart disease mortality for male heavy smokers",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1920543736:c3",
+      "paper_id": "openalex:W1920543736",
+      "text": "No ethanol effects were found for female nonsmokers",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1920543736:c4",
+      "paper_id": "openalex:W1920543736",
+      "text": "The age-adjusted data suggest a U-shaped curve for female smokers, although this was not confirmed by the Cox analysis",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1920543736:c5",
+      "paper_id": "openalex:W1920543736",
+      "text": "Alcohol consumption showed similar effects on all-cause mortality as on coronary heart disease mortality, except that the reduction in mortality for males was much less",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1920543736:c6",
+      "paper_id": "openalex:W1920543736",
+      "text": "Beer, wine, and spirits, each modeled quadratically, all showed strong U-shaped curves for male coronary heart disease mortality in both nonsmokers and heavy smokers",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1920543736:c7",
+      "paper_id": "openalex:W1920543736",
+      "text": "In nonsmokers, beer and wine show greater reductions in coronary heart disease mortality than spirits",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1920543736:e1",
+      "claim_id": "openalex:W1920543736:c1",
+      "description": "Strong U-shaped relationship for male nonsmokers in raw age-adjusted data and in Cox regression with quadratic ethanol term",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1920543736:e2",
+      "claim_id": "openalex:W1920543736:c2",
+      "description": "Strong U-shaped relationship for male heavy smokers in raw age-adjusted data and in Cox regression with quadratic ethanol term",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1920543736:e3",
+      "claim_id": "openalex:W1920543736:c3",
+      "description": "No ethanol effects were found for female nonsmokers",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1920543736:e4",
+      "claim_id": "openalex:W1920543736:c4",
+      "description": "Age-adjusted data suggest a U-shape curve for female smokers, although this was not confirmed by the Cox analysis",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W1920543736:e5",
+      "claim_id": "openalex:W1920543736:c5",
+      "description": "Separate analyses relating alcohol consumption to all-cause mortality showed similar effects except the mortality reduction for males was much less",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1920543736:e6",
+      "claim_id": "openalex:W1920543736:c6",
+      "description": "Beer, wine, and spirits were modeled quadratically in Cox analyses and all showed strong U-shaped curves for both nonsmokers and heavy smokers",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1920543736:e7",
+      "claim_id": "openalex:W1920543736:c7",
+      "description": "In nonsmokers, beer and wine show greater reductions in coronary heart disease mortality than spirits",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1920543736:m1",
+      "paper_id": "openalex:W1920543736",
+      "name": "Framingham Heart Study cohort analysis with Cox regression",
+      "description": "Prospective analysis of ethanol and alcohol consumption versus coronary heart disease and all-cause mortality over 24 years of follow-up, using age-adjusted data and Cox regression with quadratic ethanol terms.",
+      "datasets": [
+        "Original Framingham Heart Study cohort (1948), exam 2: 2,106 males and 2,639 females"
+      ],
+      "conditions": [
+        "24-year follow-up from exam 2",
+        "Stratified by smoking status (nonsmokers and heavy smokers)",
+        "Beverage-specific analysis (beer, wine, spirits) for male CHD mortality"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.945175Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

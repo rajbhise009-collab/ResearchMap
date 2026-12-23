@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W2897733648",
+  "claims": [
+    {
+      "id": "openalex:W2897733648:c1",
+      "paper_id": "openalex:W2897733648",
+      "text": "The combination of the standard voucher with an SMS reminder increased the probability of reporting modern contraceptive use by 25 percentage points (95% CI 6 pp to 44 pp) compared with the control group by nearly 6 months after EDD.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2897733648:c2",
+      "paper_id": "openalex:W2897733648",
+      "text": "Estimated impacts in the other treatment arms were not statistically significantly different from the control group.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2897733648:c3",
+      "paper_id": "openalex:W2897733648",
+      "text": "Reducing financial barriers to postpartum contraception alone may not be enough to encourage take-up.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2897733648:c4",
+      "paper_id": "openalex:W2897733648",
+      "text": "A randomised controlled experiment enrolled 686 pregnant women attending antenatal care in two private maternity hospitals in Nairobi, Kenya.",
+      "type": "method",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2897733648:e1",
+      "claim_id": "openalex:W2897733648:c1",
+      "description": "By nearly 6 months after EDD, we find that the combination of the standard voucher with an SMS reminder increased the probability of reporting utilisation of a modern contraceptive method by 25 percentage points (pp) (95% CI 6 pp to 44 pp) compared with the control group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2897733648:e2",
+      "claim_id": "openalex:W2897733648:c2",
+      "description": "Estimated impacts in other treatment arms were not statistically significantly different from the control group.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2897733648:e3",
+      "claim_id": "openalex:W2897733648:c3",
+      "description": "Conclusions: Reducing financial barriers to postpartum contraception alone may not be enough to encourage take-up.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2897733648:e4",
+      "claim_id": "openalex:W2897733648:c4",
+      "description": "686 pregnant women attending antenatal care in two private maternity hospitals in Nairobi, Kenya, were enrolled in the study.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2897733648:m1",
+      "paper_id": "openalex:W2897733648",
+      "name": "Randomised controlled experiment with vouchers and SMS reminders",
+      "description": "Pregnant women were randomised to a control group, standard or deadline vouchers for free modern contraception, or these vouchers with and without an SMS reminder, and modern contraceptive use was measured at about 3 and 6 months after expected delivery date.",
+      "datasets": [
+        "Trial data from 686 pregnant women attending antenatal care in two private maternity hospitals in Nairobi, Kenya"
+      ],
+      "conditions": [
+        "Postpartum period",
+        "Private maternity hospitals in Nairobi, Kenya",
+        "Free modern contraception vouchers",
+        "SMS reminder nudges"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.520899Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

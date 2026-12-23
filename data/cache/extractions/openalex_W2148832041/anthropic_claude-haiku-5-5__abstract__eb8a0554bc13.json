@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W2148832041",
+  "claims": [
+    {
+      "id": "openalex:W2148832041:c1",
+      "paper_id": "openalex:W2148832041",
+      "text": "None of the examined food groups were associated with risk of fatal stomach cancer after controlling for other risk factors, except for an unexpected increased risk with vegetable consumption in women (RR = 1.25; 95% CI 0.99-1.58; highest vs lowest tertile, P = 0.06 for trend).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2148832041:c2",
+      "paper_id": "openalex:W2148832041",
+      "text": "A high overall plant food intake was associated with reduced risk of fatal stomach cancer in men (RR = 0.79; 95% CI 0.67-0.93; highest vs lowest tertile, P = 0.003 for trend).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2148832041:c3",
+      "paper_id": "openalex:W2148832041",
+      "text": "A high overall plant food intake was not associated with reduced risk of fatal stomach cancer in women (RR = 1.18; 95% CI 0.93-1.50; P = 0.16 for trend).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2148832041:c4",
+      "paper_id": "openalex:W2148832041",
+      "text": "Liver consumption greater than twice per week was associated with increased risk of fatal stomach cancer in women (RR = 1.96; 95% CI 1.09-3.53) compared with nonconsumers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2148832041:c5",
+      "paper_id": "openalex:W2148832041",
+      "text": "Liver consumption greater than twice per week was associated with increased risk of fatal stomach cancer in men (RR = 1.63; 95% CI 1.02-2.62) compared with nonconsumers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2148832041:c6",
+      "paper_id": "openalex:W2148832041",
+      "text": "Plant foods play a modest role in reducing the risk of fatal stomach cancer in men but not in women.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2148832041:e1",
+      "claim_id": "openalex:W2148832041:c1",
+      "description": "Vegetable consumption in women: RR = 1.25; 95% CI 0.99-1.58; P = 0.06 for trend; among 439 stomach cancer deaths in women.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2148832041:e2",
+      "claim_id": "openalex:W2148832041:c2",
+      "description": "Plant food intake in men: RR = 0.79; 95% CI 0.67-0.93; P = 0.003 for trend; 910 stomach cancer deaths in men.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2148832041:e3",
+      "claim_id": "openalex:W2148832041:c3",
+      "description": "Plant food intake in women: RR = 1.18; 95% CI 0.93-1.50; P = 0.16 for trend.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2148832041:e4",
+      "claim_id": "openalex:W2148832041:c4",
+      "description": "Liver consumption in women: RR = 1.96; 95% CI 1.09-3.53 vs nonconsumers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2148832041:e5",
+      "claim_id": "openalex:W2148832041:c5",
+      "description": "Liver consumption in men: RR = 1.63; 95% CI 1.02-2.62 vs nonconsumers.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2148832041:m1",
+      "paper_id": "openalex:W2148832041",
+      "name": "Prospective cohort analysis of diet and stomach cancer mortality (Cancer Prevention Study II)",
+      "description": "Prospective cohort study following 1.2 million US men and women for 14 years, relating food group intake at 1982 baseline to fatal stomach cancer risk with multivariable adjustment.",
+      "datasets": [
+        "Cancer Prevention Study (CPS) II cohort"
+      ],
+      "conditions": [
+        "Exclusion of prevalent cancers, inadequate diet information, and recent weight loss at baseline",
+        "14 years of follow-up",
+        "Stratified by sex; tertile analysis"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2148832041:l1",
+      "paper_id": "openalex:W2148832041",
+      "text": "Prospective studies of diet and stomach cancer have been less consistent than case-control studies, motivating this work.",
+      "normalized_category": "inconsistent-prior-evidence",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.012853Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

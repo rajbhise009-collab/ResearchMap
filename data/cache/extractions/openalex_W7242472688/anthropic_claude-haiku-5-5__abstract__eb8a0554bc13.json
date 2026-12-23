@@ -1,0 +1,125 @@
+{
+  "paper_id": "openalex:W7242472688",
+  "claims": [
+    {
+      "id": "openalex:W7242472688:c1",
+      "paper_id": "openalex:W7242472688",
+      "text": "T1 problematic social media use was positively associated with T2 rumination (β = 0.07, p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242472688:c2",
+      "paper_id": "openalex:W7242472688",
+      "text": "T1 problematic social media use was positively associated with T2 loneliness (β = 0.09, p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242472688:c3",
+      "paper_id": "openalex:W7242472688",
+      "text": "T2 rumination was positively associated with T3 social anxiety (β = 0.12, p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242472688:c4",
+      "paper_id": "openalex:W7242472688",
+      "text": "T2 loneliness was positively associated with T3 social anxiety (β = 0.14, p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242472688:c5",
+      "paper_id": "openalex:W7242472688",
+      "text": "The indirect effect of T1 problematic social media use on T3 social anxiety through rumination was significant (effect = 0.009, 95% CI [0.005, 0.014]).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242472688:c6",
+      "paper_id": "openalex:W7242472688",
+      "text": "The indirect effect of T1 problematic social media use on T3 social anxiety through loneliness was significant (effect = 0.012, 95% CI [0.008, 0.017]).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7242472688:c7",
+      "paper_id": "openalex:W7242472688",
+      "text": "The direct association between T1 problematic social media use and T3 social anxiety was not significant.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7242472688:e1",
+      "claim_id": "openalex:W7242472688:c1",
+      "description": "Results: T1 PSMU was positively associated with T2 rumination (β = 0.07, p <0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242472688:e2",
+      "claim_id": "openalex:W7242472688:c2",
+      "description": "Results: T1 PSMU was positively associated with T2 ... loneliness (β = 0.09, p <0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242472688:e3",
+      "claim_id": "openalex:W7242472688:c3",
+      "description": "Results: T2 rumination (β = 0.12, p <0.001) ... positively associated with T3 SA.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242472688:e4",
+      "claim_id": "openalex:W7242472688:c4",
+      "description": "Results: T2 ... loneliness (β = 0.14, p <0.001) ... positively associated with T3 SA.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242472688:e5",
+      "claim_id": "openalex:W7242472688:c5",
+      "description": "Significant indirect effects were observed through rumination (effect = 0.009, 95% CI [0.005, 0.014]).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242472688:e6",
+      "claim_id": "openalex:W7242472688:c6",
+      "description": "Significant indirect effects were observed through ... loneliness (effect = 0.012, 95% CI [0.008, 0.017]).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7242472688:e7",
+      "claim_id": "openalex:W7242472688:c7",
+      "description": "whereas the direct association between T1 PSMU and T3 SA was not significant.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7242472688:m1",
+      "paper_id": "openalex:W7242472688",
+      "name": "Three-wave longitudinal parallel mediation analysis",
+      "description": "Parallel mediation tested across three waves (six-month intervals) with PSMU at T1, rumination and loneliness at T1 and T2, and social anxiety at T1 and T3, controlling for baseline variables and demographics.",
+      "datasets": [
+        "Survey data from 5,614 first-year college students at four universities in Zhejiang Province, China"
+      ],
+      "conditions": [
+        "Baseline rumination, loneliness, and SA controlled",
+        "Demographic covariates controlled",
+        "Sensitivity analyses conducted"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.306069Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

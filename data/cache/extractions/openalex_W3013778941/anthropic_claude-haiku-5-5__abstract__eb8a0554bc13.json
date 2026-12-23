@@ -1,0 +1,87 @@
+{
+  "paper_id": "openalex:W3013778941",
+  "claims": [
+    {
+      "id": "openalex:W3013778941:c1",
+      "paper_id": "openalex:W3013778941",
+      "text": "Static or single-step analyses do not give a complete picture of the long-term consequences of an ML-based decision system.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3013778941:c2",
+      "paper_id": "openalex:W3013778941",
+      "text": "Simulation is a key tool for studying the fairness of algorithms.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3013778941:c3",
+      "paper_id": "openalex:W3013778941",
+      "text": "The authors provide an extensible open-source software framework for implementing fairness-focused simulation studies.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3013778941:c4",
+      "paper_id": "openalex:W3013778941",
+      "text": "Analyzing learning agents interacting with dynamical systems in simulation extends previous work on fair decision making.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3013778941:e1",
+      "claim_id": "openalex:W3013778941:c1",
+      "description": "By analyzing how learning agents interact with these systems in simulation, we are able to extend previous work, showing that static or single-step analyses do not give a complete picture of the long-term consequences of an ML-based decision system.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3013778941:e2",
+      "claim_id": "openalex:W3013778941:c2",
+      "description": "To address this structural difficulty in the field, we advocate for the use of simulation as a key tool in studying the fairness of algorithms.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3013778941:e3",
+      "claim_id": "openalex:W3013778941:c3",
+      "description": "We provide an extensible open-source software framework for implementing fairness-focused simulation studies and further reproducible research, available at https://github.com/google/ml-fairness-gym.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3013778941:e4",
+      "claim_id": "openalex:W3013778941:c4",
+      "description": "By analyzing how learning agents interact with these systems in simulation, we are able to extend previous work.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3013778941:m1",
+      "paper_id": "openalex:W3013778941",
+      "name": "Simulation-based fairness analysis of learning agents in dynamical systems",
+      "description": "Learning agents are simulated interacting with three toy dynamical decision systems to examine long-term fairness consequences beyond static analyses.",
+      "datasets": [],
+      "conditions": [
+        "Three toy examples of dynamical systems: bank loans, college admissions, allocation of attention"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3013778941:l1",
+      "paper_id": "openalex:W3013778941",
+      "text": "The analysis explores only three toy examples of dynamical systems.",
+      "normalized_category": "limited-scope-toy-simulations",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.671155Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

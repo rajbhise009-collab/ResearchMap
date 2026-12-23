@@ -1,0 +1,190 @@
+{
+  "paper_id": "openalex:W2588069705",
+  "claims": [
+    {
+      "id": "openalex:W2588069705:c3",
+      "paper_id": "openalex:W2588069705",
+      "text": "Applying the p-uniform method with the method-of-the-moments estimator yields d = 0.64 for the Hagger et al. dataset and d = 0.66 for the Carter et al. dataset",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588069705:c4",
+      "paper_id": "openalex:W2588069705",
+      "text": "The p-uniform method with the minimal Kolmogorov-Smirnov estimator yields d = 0.65 for the Hagger et al. dataset and d = 0.66 for the Carter et al. dataset",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588069705:c5",
+      "paper_id": "openalex:W2588069705",
+      "text": "Carter and McCullough (2014) trim-and-fill correction on the Hagger et al. dataset yields d = 0.48",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588069705:c6",
+      "paper_id": "openalex:W2588069705",
+      "text": "The Registered Replication Report pooled effect size is not statistically different from zero for the specific experimental paradigm and protocol used",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588069705:c7",
+      "paper_id": "openalex:W2588069705",
+      "text": "The Registered Replication Report random-effects model yields tau2 = 0.02 and I2 = 36.08",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588069705:c8",
+      "paper_id": "openalex:W2588069705",
+      "text": "The Carter et al. dataset has a specific variance (tau2 = 0.16; I2 = 71.6) substantially larger than that of the Hagger et al. dataset (tau2 = 0.04; I2 = 34.7)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588069705:c10",
+      "paper_id": "openalex:W2588069705",
+      "text": "The p-uniform method applies only to statistically significant primary studies, under the assumption that conditional publication probability within significant studies is independent of the p-value",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588069705:c11",
+      "paper_id": "openalex:W2588069705",
+      "text": "For the specific RRR paradigm the ego-depletion effect is very small and practically irrelevant",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2588069705:c12",
+      "paper_id": "openalex:W2588069705",
+      "text": "The p-uniform estimate for the Carter et al. dataset (0.66) is substantially higher than the traditional random-effects estimate (0.43) for the same dataset",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2588069705:e3",
+      "claim_id": "openalex:W2588069705:c3",
+      "description": "The method-of-the-moments provides the values d = 0.64 and d = 0.66 for the Hagger et al. and the Carter et al. datasets, respectively (figure 1).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2588069705:e4",
+      "claim_id": "openalex:W2588069705:c4",
+      "description": "The Kolmogorov-Smirnov method yields very similar values: d = 0.65 and d = 0.66.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2588069705:e5",
+      "claim_id": "openalex:W2588069705:c5",
+      "description": "Their corrected estimates for Hagger et al.'s dataset are d = 0.48 (trim-and-fill) and d = -0.10 or d = 0.25 (with the two regression procedures).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2588069705:e6",
+      "claim_id": "openalex:W2588069705:c6",
+      "description": "The conclusion after summarizing the results of 23 independent replications is that the ES is not statistically different from zero for the specific experimental paradigm chosen and the set of conditions in the protocol.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2588069705:e7",
+      "claim_id": "openalex:W2588069705:c7",
+      "description": "When the dataset was synthetized with a traditional random effects model, the specific variance was smaller than in the two meta-analyses (tau2 = 0.02; I2 = 36.08).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2588069705:e8",
+      "claim_id": "openalex:W2588069705:c8",
+      "description": "In Carter et al.'s dataset... the specific variance is much higher (tau2 = 0.16; I2 = 71.6) than in Hagger et al.'s dataset (tau2 = 0.04; I2 = 34.7).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2588069705:e10",
+      "claim_id": "openalex:W2588069705:c10",
+      "description": "A statistical model of the significant p-values under such an assumption (p-curve) is used to model the data... The only assumption is that within the statistically significant studies, the conditional probability of being published is independent of the p-value.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2588069705:e11",
+      "claim_id": "openalex:W2588069705:c11",
+      "description": "The results of this RRR allow us to state with greater confidence that, at least for the experimental paradigm chosen, the ego-depletion effect is very small, practically irrelevant.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2588069705:e12",
+      "claim_id": "openalex:W2588069705:c12",
+      "description": "In datasets with high publication bias... In that dataset the p-uniform method applied to the significant studies yielded an ES estimate considerably higher than the traditional method with the complete dataset... the ES of 0.43 with the traditional method increases to 0.66.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2588069705:m1",
+      "paper_id": "openalex:W2588069705",
+      "name": "p-uniform meta-analysis re-analysis",
+      "description": "Re-analysis of two ego-depletion meta-analytic datasets using only significant primary studies, estimated by method-of-the-moments and minimal Kolmogorov-Smirnov p-uniform tests.",
+      "datasets": [
+        "Hagger et al. (2010) ego-depletion dataset",
+        "Carter et al. (2015) ego-depletion dataset"
+      ],
+      "conditions": [
+        "Non-significant studies excluded",
+        "Studies with significant interaction but non-significant simple effect excluded",
+        "Extreme values truncated at d = 1.5"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2588069705:l1",
+      "paper_id": "openalex:W2588069705",
+      "text": "The p-uniform method performs less well when the average p-value of significant studies is high (0.025 to 0.050) and when the database shows high heterogeneity (I2 > 50), as the paper notes for this method.",
+      "normalized_category": "method-sensitivity-to-heterogeneity-and-pvalue",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2588069705:l2",
+      "paper_id": "openalex:W2588069705",
+      "text": "The authors note that the p-uniform estimate for the Carter et al. dataset may be biased upward by excluding studies, and the difference from the traditional estimate may reflect heterogeneity rather than an inclusion-criteria artifact.",
+      "normalized_category": "unresolved-cause-of-estimate-divergence",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2588069705:l3",
+      "paper_id": "openalex:W2588069705",
+      "text": "The RRR conclusions can only be generalized to studies done with the specific protocol of the RRR, and several uncontrolled sources of variability remain.",
+      "normalized_category": "limited-generalizability-of-rrr-protocol",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2588069705:l4",
+      "paper_id": "openalex:W2588069705",
+      "text": "Regression-based publication bias corrections are not robust with heterogeneous datasets, and the funnel-plot asymmetries used by Carter and McCullough may stem from factors other than publication bias.",
+      "normalized_category": "unreliable-publication-bias-correction",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2588069705:f1",
+      "paper_id": "openalex:W2588069705",
+      "text": "Intensive efforts focused on specific but varied experimental paradigms under RRR initiatives, combined with fair procedures for analyzing spontaneously arising laboratory databases.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:02.714574Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

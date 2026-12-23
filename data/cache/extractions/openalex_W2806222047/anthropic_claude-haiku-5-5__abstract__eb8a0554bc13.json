@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W2806222047",
+  "claims": [
+    {
+      "id": "openalex:W2806222047:c1",
+      "paper_id": "openalex:W2806222047",
+      "text": "Empirical evidence is mounting that artificial intelligence applications threaten to discriminate against legally protected groups.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2806222047:c2",
+      "paper_id": "openalex:W2806222047",
+      "text": "The existing categories of EU anti-discrimination law do not provide an easy fit for algorithmic decision making.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2806222047:c3",
+      "paper_id": "openalex:W2806222047",
+      "text": "Victims cannot prove their case of algorithmic discrimination without access to the data and the algorithmic models.",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2806222047:c4",
+      "paper_id": "openalex:W2806222047",
+      "text": "Combining concepts of anti-discrimination law with algorithmic audits and data protection impact assessments can unlock the algorithmic black box.",
+      "type": "method",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2806222047:e1",
+      "claim_id": "openalex:W2806222047:c1",
+      "description": "Abstract: 'Empirical evidence is mounting that artificial intelligence applications threaten to discriminate against legally protected groups.' Drawing on a growing computer science literature on algorithmic fairness.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2806222047:e2",
+      "claim_id": "openalex:W2806222047:c4",
+      "description": "Abstract: 'It shows how the concepts of anti-discrimination law may be combined with algorithmic audits and data protection impact assessments in an effort to unlock the algorithmic black box.'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2806222047:m1",
+      "paper_id": "openalex:W2806222047",
+      "name": "Integrated anti-discrimination and data protection framework",
+      "description": "Proposes combining EU anti-discrimination law concepts with algorithmic audits and data protection impact assessments to enforce fairness in algorithmic decision making.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2806222047:l1",
+      "paper_id": "openalex:W2806222047",
+      "text": "The existing categories of EU anti-discrimination law do not provide an easy fit for algorithmic decision making.",
+      "normalized_category": "legal-category-mismatch",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2806222047:l2",
+      "paper_id": "openalex:W2806222047",
+      "text": "Victims won't be able to prove their case without access to the data and the algorithmic models.",
+      "normalized_category": "evidentiary-access-barrier",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.663180Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,129 @@
+{
+  "paper_id": "openalex:W3094998440",
+  "claims": [
+    {
+      "id": "openalex:W3094998440:c1",
+      "paper_id": "openalex:W3094998440",
+      "text": "The caloric contribution of minimally processed or unprocessed foods (G1) is inversely associated with diastolic blood pressure (DBP) in adjusted linear regression analyses.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3094998440:c2",
+      "paper_id": "openalex:W3094998440",
+      "text": "For each 10% increase in energy intake from minimally processed foods, DBP decreases by 0.96 mmHg (β -0.10; 95% CI -0.19 to -0.01; r2 = 0.20).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3094998440:c3",
+      "paper_id": "openalex:W3094998440",
+      "text": "The caloric contribution of food groups is not associated with body mass index (BMI).",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3094998440:c4",
+      "paper_id": "openalex:W3094998440",
+      "text": "The caloric contribution of food groups is not associated with waist circumference (WC).",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3094998440:c5",
+      "paper_id": "openalex:W3094998440",
+      "text": "The caloric contribution of food groups is not associated with waist-to-height ratio (WHtR).",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3094998440:c6",
+      "paper_id": "openalex:W3094998440",
+      "text": "The caloric contribution of food groups is not associated with systolic blood pressure (SBP).",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3094998440:c7",
+      "paper_id": "openalex:W3094998440",
+      "text": "Children aged 7-10 years in the study had an average energy consumption of 1762.76 kcal/day.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3094998440:c8",
+      "paper_id": "openalex:W3094998440",
+      "text": "Average energy consumption was split into 45.42% from G1, 10.88% from G2, and 43.70% from G3.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3094998440:c9",
+      "paper_id": "openalex:W3094998440",
+      "text": "Increasing consumption of minimally processed foods (G1) could be a strategy for the prevention and treatment of hypertension in schoolchildren.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3094998440:e1",
+      "claim_id": "openalex:W3094998440:c1",
+      "description": "Adjusted linear regression analyses identified that the caloric contribution of G1 was inversely associated with DBP.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3094998440:e2",
+      "claim_id": "openalex:W3094998440:c2",
+      "description": "Each 10% increase in the energy intake of minimally processed foods was associated with a reduction of 0.96 mmHg in DBP (β:-0.10; 95% CI:-0.19 to -0.01; r2 = 0.20).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3094998440:e3",
+      "claim_id": "openalex:W3094998440:c3",
+      "description": "There was no association between the caloric contribution of food groups and BMI, WC, WHtR, and SBP.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3094998440:e4",
+      "claim_id": "openalex:W3094998440:c7",
+      "description": "The average energy consumption was 1762.76 kcal/day.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3094998440:e5",
+      "claim_id": "openalex:W3094998440:c8",
+      "description": "The average energy consumption was split into 45.42%, 10.88%, and 43.70%, provided by G1, G2, and G3, respectively.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3094998440:m1",
+      "paper_id": "openalex:W3094998440",
+      "name": "Cross-sectional study with dietary recall and linear regression",
+      "description": "Cross-sectional study of 164 children aged 7-10 years using three 24-h dietary recalls to classify food by degree of processing (G1, G2, G3) and adjusted linear regression to relate food consumption to BMI, WC, WHtR, DBP, and SBP.",
+      "datasets": [
+        "164 children aged 7-10 years"
+      ],
+      "conditions": [
+        "Three 24-h dietary recalls",
+        "Food classified as unprocessed or minimally processed (G1), culinary ingredients and processed food (G2), or ultra-processed food (G3)",
+        "Adjusted linear regression analyses"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.852854Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

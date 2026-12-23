@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W3161881567",
+  "claims": [
+    {
+      "id": "openalex:W3161881567:c1",
+      "paper_id": "openalex:W3161881567",
+      "text": "Excessive use of social networking sites (SNS) was positively related to online compulsive buying behaviour among Chinese young adults.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3161881567:c2",
+      "paper_id": "openalex:W3161881567",
+      "text": "Excessive use of social networking sites (SNS) was positively related to financial anxiety among Chinese young adults.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3161881567:c3",
+      "paper_id": "openalex:W3161881567",
+      "text": "Online compulsive buying mediated the positive relationship between excessive use of SNS and financial anxiety.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3161881567:e1",
+      "claim_id": "openalex:W3161881567:c1",
+      "description": "Covariance based-structural equation modelling on a sample of 539 SNS users and active online shoppers reported a positive relationship between excessive SNS use and online compulsive buying behaviour.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3161881567:e2",
+      "claim_id": "openalex:W3161881567:c2",
+      "description": "Covariance based-structural equation modelling on a sample of 539 SNS users and active online shoppers reported a positive relationship between excessive SNS use and financial anxiety.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3161881567:e3",
+      "claim_id": "openalex:W3161881567:c3",
+      "description": "The proposed mediation model, tested with structural equation modelling on 539 respondents, showed online compulsive buying mediating the SNS-financial anxiety relationship.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3161881567:m1",
+      "paper_id": "openalex:W3161881567",
+      "name": "Online survey with covariance-based structural equation modelling",
+      "description": "Online questionnaire measuring excessive SNS use, online compulsive buying and financial well-being, analysed with CB-SEM to test a mediation model.",
+      "datasets": [
+        "Online survey sample of 539 SNS users and active online shoppers (Chinese young adults, M age 20.32 years)"
+      ],
+      "conditions": [
+        "Chinese young adults",
+        "Self-reported survey measures"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.133677Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

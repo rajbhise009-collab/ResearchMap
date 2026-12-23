@@ -1,0 +1,54 @@
+{
+  "paper_id": "openalex:W2906304219",
+  "claims": [
+    {
+      "id": "openalex:W2906304219:c1",
+      "paper_id": "openalex:W2906304219",
+      "text": "Ego depleted police officers intended to use force earlier than controls.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2906304219:c2",
+      "paper_id": "openalex:W2906304219",
+      "text": "Circumstances that produce ego depletion could lead to inappropriate use of force by reducing self-control.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2906304219:e1",
+      "claim_id": "openalex:W2906304219:c1",
+      "description": "Results showed that ego depleted officers intended to use force earlier than controls; 200 German police recruits randomly assigned to experimental or control group; ego depletion manipulated using the crossing task; time to resort to force measured in a video-based scenario exercise.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2906304219:e2",
+      "claim_id": "openalex:W2906304219:c2",
+      "description": "The authors state this indicates that circumstances producing ego depletion could lead to inappropriate use of force by reducing self-control, based on the experimental result.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2906304219:m1",
+      "paper_id": "openalex:W2906304219",
+      "name": "Ego depletion manipulation with video-based police scenario exercise",
+      "description": "Randomly assigned German police recruits underwent a crossing-task ego depletion manipulation, then indicated the time they would take to use force against a provocative citizen in a video scenario.",
+      "datasets": [
+        "200 German police recruits"
+      ],
+      "conditions": [
+        "experimental group (ego depletion via crossing task)",
+        "control group"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.732859Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

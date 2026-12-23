@@ -1,0 +1,71 @@
+{
+  "paper_id": "openalex:W4306168427",
+  "claims": [
+    {
+      "id": "openalex:W4306168427:c1",
+      "paper_id": "openalex:W4306168427",
+      "text": "Ultra-processed food consumption at 23-25 years of age is associated with increased fat mass measures and decreased lean mass percentage at 37-39 years of age in Brazilian women.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4306168427:c2",
+      "paper_id": "openalex:W4306168427",
+      "text": "The mean daily ultra-processed food consumption in the cohort was 35.8% of total daily intake (813.3 g).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4306168427:c3",
+      "paper_id": "openalex:W4306168427",
+      "text": "The association between ultra-processed food consumption and body composition outcomes was observed only in women.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4306168427:e1",
+      "claim_id": "openalex:W4306168427:c1",
+      "description": "Results: There was an association between ultra-processed food consumption and increase in body mass index, body fat percentage, fat mass index, android fat and gynoid fat and decrease in lean mass percentage, only in women.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4306168427:e2",
+      "claim_id": "openalex:W4306168427:c2",
+      "description": "Results: The mean daily ultra-processed food consumption in grams was 35.8% (813.3 g).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4306168427:e3",
+      "claim_id": "openalex:W4306168427:c3",
+      "description": "Results: There was an association between ultra-processed food consumption and increase in body mass index, body fat percentage, fat mass index, android fat and gynoid fat and decrease in lean mass percentage, only in women.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4306168427:m1",
+      "paper_id": "openalex:W4306168427",
+      "name": "1978/1979 birth cohort linear regression analysis of ultra-processed food intake and body composition",
+      "description": "Linear regression models estimated effects of NOVA-classified ultra-processed food consumption (g/day), assessed by food frequency questionnaire, on body composition measures obtained by air displacement plethysmography and DXA.",
+      "datasets": [
+        "1978/1979 birth cohort, Ribeirão Preto, São Paulo, Brazil (1,021 participants for fat mass; 815 for lean mass and fat distribution)"
+      ],
+      "conditions": [
+        "Ages 23-25 exposure and 37-39 outcome",
+        "Food frequency questionnaire dietary assessment",
+        "Air displacement plethysmography for fat mass",
+        "Dual energy X-ray absorptiometry for lean mass and fat distribution",
+        "Marginal plots used to visualize interactions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.914765Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

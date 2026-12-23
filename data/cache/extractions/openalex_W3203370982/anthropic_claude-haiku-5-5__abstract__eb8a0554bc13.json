@@ -1,0 +1,153 @@
+{
+  "paper_id": "openalex:W3203370982",
+  "claims": [
+    {
+      "id": "openalex:W3203370982:c1",
+      "paper_id": "openalex:W3203370982",
+      "text": "Median ultra-processed food consumption in the Portuguese sample was 257 g/d",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3203370982:c4",
+      "paper_id": "openalex:W3203370982",
+      "text": "Adolescents had the highest ultra-processed food consumption (490 g/d)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3203370982:c5",
+      "paper_id": "openalex:W3203370982",
+      "text": "Younger age was positively associated with ultra-processed food consumption compared to adults",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3203370982:c6",
+      "paper_id": "openalex:W3203370982",
+      "text": "A lower educational level was associated with lower ultra-processed food consumption",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3203370982:c7",
+      "paper_id": "openalex:W3203370982",
+      "text": "Married males/couples had lower ultra-processed food consumption than singles",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3203370982:c8",
+      "paper_id": "openalex:W3203370982",
+      "text": "Female current and former smokers had higher ultra-processed food consumption than never smokers",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3203370982:c9",
+      "paper_id": "openalex:W3203370982",
+      "text": "Main ultra-processed food sources were yoghurts, soft drinks and cold meats/sausages, differing by sex, age and education level",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3203370982:c10",
+      "paper_id": "openalex:W3203370982",
+      "text": "Yoghurts containing additives were the main contributors to ultra-processed food consumption in children and adult females across all education levels (about 20%)",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3203370982:c14",
+      "paper_id": "openalex:W3203370982",
+      "text": "Males, younger age groups, higher education, children with less-educated parents, married/couple males and smoking females were positively associated with ultra-processed food consumption",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3203370982:e1",
+      "claim_id": "openalex:W3203370982:c1",
+      "description": "Median UPF consumption was 257 g/d (abstract)",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3203370982:e4",
+      "claim_id": "openalex:W3203370982:c4",
+      "description": "Adolescents were those with higher consumption (490 g/d) (abstract)",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3203370982:e5",
+      "claim_id": "openalex:W3203370982:c5",
+      "description": "Compared to adults, younger ages were positively associated with UPF consumption (abstract, linear regression)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3203370982:e6",
+      "claim_id": "openalex:W3203370982:c6",
+      "description": "A lower educational level was associated with lower UPF consumption (abstract, linear regression)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3203370982:e7",
+      "claim_id": "openalex:W3203370982:c7",
+      "description": "Lower UPF consumption was observed in married males/couples compared to singles (abstract, linear regression)",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3203370982:e8",
+      "claim_id": "openalex:W3203370982:c8",
+      "description": "Female current/former smokers were associated with higher UPF consumption vs never smokers (abstract, linear regression)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3203370982:e9",
+      "claim_id": "openalex:W3203370982:c9",
+      "description": "Main UPF sources were yoghurts, soft drinks and cold meats/sausages differing strongly by sex, age and education level (abstract)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3203370982:e10",
+      "claim_id": "openalex:W3203370982:c10",
+      "description": "Yoghurts containing additives were the main contributors in children and adult females from all education (~20 %) (abstract)",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3203370982:e14",
+      "claim_id": "openalex:W3203370982:c14",
+      "description": "Concluding abstract sentence lists higher education and other factors as positively associated, which conflicts with the reported lower consumption at lower education (abstract)",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3203370982:m1",
+      "paper_id": "openalex:W3203370982",
+      "name": "Cross-sectional analysis of National Food, Nutrition and Physical Activity Survey data with NOVA-based UPF classification and linear regression",
+      "description": "Dietary intake from two 1-day food diaries or 24 h recalls was classified by NOVA and related to sociodemographic factors using linear regression.",
+      "datasets": [
+        "National Food, Nutrition and Physical Activity Survey (IAN-AF) 2015-2016"
+      ],
+      "conditions": [
+        "Participants aged 3-84 years",
+        "n=5005",
+        "Portugal"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.883502Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

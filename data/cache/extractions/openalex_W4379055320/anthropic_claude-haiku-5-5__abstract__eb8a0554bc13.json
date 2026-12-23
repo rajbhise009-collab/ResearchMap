@@ -1,0 +1,127 @@
+{
+  "paper_id": "openalex:W4379055320",
+  "claims": [
+    {
+      "id": "openalex:W4379055320:c1",
+      "paper_id": "openalex:W4379055320",
+      "text": "Substantial agreement among the reviewed prospective studies associates UPF consumption with incident general and abdominal obesity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4379055320:c2",
+      "paper_id": "openalex:W4379055320",
+      "text": "Evidence on UPF consumption and cardiometabolic risk is more limited than evidence on obesity.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4379055320:c3",
+      "paper_id": "openalex:W4379055320",
+      "text": "Most reviewed studies reported that UPF consumption is associated with an increased risk of hypertension.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4379055320:c4",
+      "paper_id": "openalex:W4379055320",
+      "text": "Most reviewed studies reported that UPF consumption is associated with an increased risk of diabetes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4379055320:c5",
+      "paper_id": "openalex:W4379055320",
+      "text": "Most reviewed studies reported that UPF consumption is associated with an increased risk of dyslipidemia.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4379055320:c6",
+      "paper_id": "openalex:W4379055320",
+      "text": "The review identified seventeen prospective studies investigating UPF consumption and incident obesity or cardiometabolic risk factors.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4379055320:e1",
+      "claim_id": "openalex:W4379055320:c1",
+      "description": "Eight included studies evaluated incidence of general and abdominal obesity; the abstract reports substantial agreement that UPF consumption is associated with incident risk of general and abdominal obesity.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4379055320:e2",
+      "claim_id": "openalex:W4379055320:c2",
+      "description": "The abstract states that the evidence on cardiometabolic risk was more limited.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4379055320:e3",
+      "claim_id": "openalex:W4379055320:c3",
+      "description": "The abstract states that most studies reported UPF consumption as associated with an increased risk of hypertension, diabetes, and dyslipidemia.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4379055320:e4",
+      "claim_id": "openalex:W4379055320:c4",
+      "description": "Four included studies evaluated the incidence of diabetes; the abstract reports most studies found an increased risk associated with UPF consumption.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4379055320:e5",
+      "claim_id": "openalex:W4379055320:c5",
+      "description": "Two included studies evaluated the incidence of dyslipidemia; the abstract reports most studies found an increased risk associated with UPF consumption.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4379055320:e6",
+      "claim_id": "openalex:W4379055320:c6",
+      "description": "The abstract states that a systematic review of prospective studies from PubMed and Web of Science selected seventeen studies.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4379055320:m1",
+      "paper_id": "openalex:W4379055320",
+      "name": "Systematic review of prospective cohort studies",
+      "description": "Systematic review of prospective studies from PubMed and Web of Science on UPF consumption and incidence of obesity and cardiometabolic risk factors, with quality assessed by the JBI Critical Appraisal Checklist for cohort studies.",
+      "datasets": [
+        "PubMed",
+        "Web of Science"
+      ],
+      "conditions": [
+        "Prospective studies only",
+        "Incident obesity or cardiometabolic risk factors as outcomes",
+        "Quality assessed with JBI Critical Appraisal Checklist for cohort studies"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4379055320:l1",
+      "paper_id": "openalex:W4379055320",
+      "text": "More limited was the evidence on cardiometabolic risk, and only one study evaluated incident metabolic syndrome.",
+      "normalized_category": "limited-cardiometabolic-evidence",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4379055320:f1",
+      "paper_id": "openalex:W4379055320",
+      "text": "Further longitudinal studies considering diet quality and changes over time are needed.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.943471Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

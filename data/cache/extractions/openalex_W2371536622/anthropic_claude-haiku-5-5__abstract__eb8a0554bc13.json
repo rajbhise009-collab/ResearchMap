@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2371536622",
+  "claims": [
+    {
+      "id": "openalex:W2371536622:c1",
+      "paper_id": "openalex:W2371536622",
+      "text": "Placing the targeted food at the front of the category line increased its uptake relative to the back placement (0.337 vs 0.231 average uptake proportion).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2371536622:c2",
+      "paper_id": "openalex:W2371536622",
+      "text": "Front placement of the targeted food had an odds ratio of 1.688 (95% CI 1.088 to 2.523) for selection relative to back placement.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2371536622:c3",
+      "paper_id": "openalex:W2371536622",
+      "text": "Presenting the targeted food unboxed versus boxed was associated with uptake of 0.224 versus 0.356 average uptake proportion, with the boxed condition showing higher uptake.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2371536622:c4",
+      "paper_id": "openalex:W2371536622",
+      "text": "Boxed packaging of the targeted food had an odds ratio of 1.923 (95% CI 1.237 to 2.991) for selection relative to unboxed presentation.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2371536622:c5",
+      "paper_id": "openalex:W2371536622",
+      "text": "Nudges increased uptake of the targeted food in the food pantry.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2371536622:c6",
+      "paper_id": "openalex:W2371536622",
+      "text": "The nudge findings hold when controlling for a potential confounder.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2371536622:e1",
+      "claim_id": "openalex:W2371536622:c1",
+      "description": "Average uptake proportion for back treatment was 0.231 (95% CI 0.179 to 0.29, n=205) and for front treatment 0.337 (95% CI 0.272 to 0.406, n=238).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2371536622:e2",
+      "claim_id": "openalex:W2371536622:c2",
+      "description": "Odds ratio of 1.688, 95% CI 1.088 to 2.523, for front versus back placement.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2371536622:e3",
+      "claim_id": "openalex:W2371536622:c3",
+      "description": "Average uptake for unboxed treatment was 0.224 (95% CI 0.174 to 0.280, n=255) and for boxed 0.356 (95% CI 0.288 to 0.429, n=188).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2371536622:e4",
+      "claim_id": "openalex:W2371536622:c4",
+      "description": "Odds ratio of 1.923, 95% CI 1.237 to 2.991, for boxed versus unboxed presentation.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2371536622:e5",
+      "claim_id": "openalex:W2371536622:c5",
+      "description": "Conclusions state that nudges increased uptake of the targeted food, based on the randomized controlled trial in a New York State food pantry.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2371536622:e6",
+      "claim_id": "openalex:W2371536622:c6",
+      "description": "Abstract states the findings also hold when controlling for a potential confounder.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2371536622:m1",
+      "paper_id": "openalex:W2371536622",
+      "name": "Randomized controlled trial of display nudges in a client-choice food pantry",
+      "description": "Manipulated placement order (front vs back of category line) and packaging (boxed vs unboxed) of a targeted product and measured binary choice uptake.",
+      "datasets": [
+        "New York State food pantry client selections (October/November 2014)"
+      ],
+      "conditions": [
+        "Placement order: front vs back",
+        "Packaging: original box vs unboxed"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.204936Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,99 @@
+{
+  "paper_id": "openalex:W4403319958",
+  "claims": [
+    {
+      "id": "openalex:W4403319958:c1",
+      "paper_id": "openalex:W4403319958",
+      "text": "Receipt of any electronically delivered intervention letter increased influenza vaccination uptake compared with usual care (39.6% vs 27.9%; difference 11.7 percentage points).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403319958:c2",
+      "paper_id": "openalex:W4403319958",
+      "text": "A repeated letter sent 10 days after the initial letter produced the largest effect among the intervention letters (41.8% vs 27.9%; difference 13.9 percentage points).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403319958:c3",
+      "paper_id": "openalex:W4403319958",
+      "text": "A letter emphasizing potential cardiovascular benefits of vaccination increased influenza vaccination uptake compared with usual care (39.8% vs 27.9%; difference 11.9 percentage points).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403319958:c4",
+      "paper_id": "openalex:W4403319958",
+      "text": "Each individual letter type significantly increased influenza vaccination compared with usual care.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403319958:c5",
+      "paper_id": "openalex:W4403319958",
+      "text": "Vaccination rates were improved across major subgroups.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4403319958:c6",
+      "paper_id": "openalex:W4403319958",
+      "text": "The study was conducted as a nationwide pragmatic registry-based randomized clinical implementation trial in which all trial data were sourced from nationwide administrative health registries.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4403319958:e1",
+      "claim_id": "openalex:W4403319958:c1",
+      "description": "Any intervention letter: 39.6% vs usual care 27.9%; difference 11.7 percentage points; 99.29% CI 11.2-12.2; P < .001.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4403319958:e2",
+      "claim_id": "openalex:W4403319958:c2",
+      "description": "Repeated letter: 41.8% vs usual care 27.9%; difference 13.9 percentage points; 99.29% CI 13.1-14.7; P < .001.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4403319958:e3",
+      "claim_id": "openalex:W4403319958:c3",
+      "description": "Cardiovascular gain letter: 39.8% vs usual care 27.9%; difference 11.9 percentage points; 99.29% CI 11.1-12.7; P < .001.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4403319958:e4",
+      "claim_id": "openalex:W4403319958:c4",
+      "description": "Each individual letter type significantly increased influenza vaccination with P < .001 reported for each comparison in the abstract.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4403319958:m1",
+      "paper_id": "openalex:W4403319958",
+      "name": "Nationwide pragmatic registry-based randomized clinical implementation trial",
+      "description": "Randomized (2.45:1:1:1:1:1:1) trial of no letter (usual care) versus six behaviorally informed electronic letters, with outcomes assessed from administrative health registries.",
+      "datasets": [
+        "Nationwide Danish administrative health registries"
+      ],
+      "conditions": [
+        "Danish citizens aged 18 to 64 years eligible for free influenza vaccination due to preexisting chronic disease",
+        "Randomized to usual care or one of six behaviorally informed electronic letters",
+        "Primary outcome: receipt of influenza vaccination on or before January 1, 2024"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.250231Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

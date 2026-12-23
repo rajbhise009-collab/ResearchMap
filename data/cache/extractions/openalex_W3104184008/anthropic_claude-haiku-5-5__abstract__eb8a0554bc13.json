@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W3104184008",
+  "claims": [
+    {
+      "id": "openalex:W3104184008:c1",
+      "paper_id": "openalex:W3104184008",
+      "text": "The growth mindset intervention replicated its effects on the behavioral challenge-seeking task.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3104184008:c2",
+      "paper_id": "openalex:W3104184008",
+      "text": "The growth mindset intervention increased advanced math course-enrollment rates.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3104184008:c3",
+      "paper_id": "openalex:W3104184008",
+      "text": "Treated students took advanced math at a higher rate.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3104184008:c4",
+      "paper_id": "openalex:W3104184008",
+      "text": "Treated students passed advanced math at a higher rate.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3104184008:c5",
+      "paper_id": "openalex:W3104184008",
+      "text": "The U-say experiment provided direct evidence that school policies governing when and how students opt in to advanced math determine whether students profit from a growth mindset intervention.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3104184008:e1",
+      "claim_id": "openalex:W3104184008:c1",
+      "description": "Abstract reports the growth mindset intervention replicated effects on the behavioral challenge-seeking task (sample size given as N = 6,541 in abstract fragment).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3104184008:e2",
+      "claim_id": "openalex:W3104184008:c2",
+      "description": "Abstract reports increased advanced math course-enrollment rates under the growth mindset intervention.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3104184008:e3",
+      "claim_id": "openalex:W3104184008:c3",
+      "description": "Abstract states treated students took advanced math at a higher rate.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3104184008:e4",
+      "claim_id": "openalex:W3104184008:c4",
+      "description": "Abstract states treated students subsequently passed advanced math at a higher rate.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3104184008:e5",
+      "claim_id": "openalex:W3104184008:c5",
+      "description": "Abstract describes the U-say experiment as providing the first direct evidence that a structural factor, school policies on opting in to advanced math, affords students the possibility of profiting from a growth mindset intervention or not.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3104184008:m1",
+      "paper_id": "openalex:W3104184008",
+      "name": "Growth mindset intervention",
+      "description": "A growth mindset intervention administered to students, assessed on a behavioral challenge-seeking task and advanced math course enrollment.",
+      "datasets": [],
+      "conditions": [
+        "treated vs. control students",
+        "two countries"
+      ]
+    },
+    {
+      "id": "openalex:W3104184008:m2",
+      "paper_id": "openalex:W3104184008",
+      "name": "U-say experiment",
+      "description": "An experiment examining how school opt-in policies for advanced math moderate the effect of a growth mindset intervention.",
+      "datasets": [],
+      "conditions": [
+        "school policies governing opt-in to advanced math"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.685144Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

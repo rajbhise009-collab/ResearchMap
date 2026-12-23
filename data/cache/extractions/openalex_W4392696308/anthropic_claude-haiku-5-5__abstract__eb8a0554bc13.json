@@ -1,0 +1,63 @@
+{
+  "paper_id": "openalex:W4392696308",
+  "claims": [
+    {
+      "id": "openalex:W4392696308:c1",
+      "paper_id": "openalex:W4392696308",
+      "text": "Employees perceived their managers as exhibiting more transformational leadership behaviors following the leadership development intervention.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392696308:c2",
+      "paper_id": "openalex:W4392696308",
+      "text": "Goal-oriented development dialogues mediated the treatment effect on transformational leadership behavior.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4392696308:c3",
+      "paper_id": "openalex:W4392696308",
+      "text": "The authors propose a leadership development model with just-in-time implementation nudges that target goal-oriented development dialogues.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4392696308:e1",
+      "claim_id": "openalex:W4392696308:c1",
+      "description": "Field experiment with 226 Danish public managers and their 4,442 employees; employees rated managers as showing more transformational leadership following the intervention (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4392696308:e2",
+      "claim_id": "openalex:W4392696308:c2",
+      "description": "The abstract reports that the dialogues mediated the treatment effect on transformational leadership behavior (abstract).",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4392696308:m1",
+      "paper_id": "openalex:W4392696308",
+      "name": "Field experiment on leadership training with just-in-time implementation nudges",
+      "description": "A field experiment in which Danish public managers received classroom leadership training combined with just-in-time implementation nudges targeting goal-oriented development dialogues, with effects assessed via employee ratings.",
+      "datasets": [
+        "Employee ratings from 4,442 employees of 226 Danish public managers"
+      ],
+      "conditions": [
+        "Treatment: classroom leadership training plus just-in-time implementation nudges",
+        "Outcome: employee-perceived transformational leadership behavior",
+        "Mediator: goal-oriented development dialogues"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.548110Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

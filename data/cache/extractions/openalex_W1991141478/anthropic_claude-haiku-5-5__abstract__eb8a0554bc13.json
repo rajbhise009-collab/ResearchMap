@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W1991141478",
+  "claims": [
+    {
+      "id": "openalex:W1991141478:c1",
+      "paper_id": "openalex:W1991141478",
+      "text": "Stricker & Ward (2004) reported no significant effects of question timing (demographics asked before versus after testing) on stereotype threat.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1991141478:c2",
+      "paper_id": "openalex:W1991141478",
+      "text": "Stricker & Ward's conservative criterion for evidence led them to overlook significant stereotype threat effects.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1991141478:c3",
+      "paper_id": "openalex:W1991141478",
+      "text": "Women benefited substantially on the AP Calculus test when demographics were asked after testing rather than before.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1991141478:c4",
+      "paper_id": "openalex:W1991141478",
+      "text": "Women benefited on the CPT-Reading test when demographics were asked after testing rather than before.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1991141478:c5",
+      "paper_id": "openalex:W1991141478",
+      "text": "Asking demographics after testing rather than before could increase the number of U.S. women receiving AP Calculus AB credit by more than 4,700 every year.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1991141478:e1",
+      "claim_id": "openalex:W1991141478:c1",
+      "description": "Stricker & Ward (2004) examined stereotype threat with a national sample of students taking an AP Calculus exam and a smaller CPT sample and reported no significant effects of question timing.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1991141478:e2",
+      "claim_id": "openalex:W1991141478:c2",
+      "description": "We reanalyze their findings, and argue that their conservative criterion for evidence led them to overlook significant stereotype threat effects with real practical implications.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1991141478:e3",
+      "claim_id": "openalex:W1991141478:c3",
+      "description": "Women benefited substantially on the Calculus test, and on the CPT-Reading when demographics were asked after testing rather than before.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1991141478:e4",
+      "claim_id": "openalex:W1991141478:c4",
+      "description": "Women benefited substantially on the Calculus test, and on the CPT-Reading when demographics were asked after testing rather than before.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1991141478:e5",
+      "claim_id": "openalex:W1991141478:c5",
+      "description": "This simple, small, and inexpensive change could increase U.S. women receiving AP Calculus AB credit by more than 4,700 every year.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1991141478:m1",
+      "paper_id": "openalex:W1991141478",
+      "name": "Reanalysis of Stricker & Ward (2004) stereotype threat data",
+      "description": "Reanalyzes data from Stricker & Ward on whether asking gender/demographics before or after a test changes stereotype threat effects, using a less conservative evidence criterion.",
+      "datasets": [
+        "National sample of students taking the AP Calculus exam",
+        "Smaller sample taking Computerized Placement Tests (CPT)"
+      ],
+      "conditions": [
+        "Demographics asked before testing (traditional)",
+        "Demographics asked after testing"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.465206Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

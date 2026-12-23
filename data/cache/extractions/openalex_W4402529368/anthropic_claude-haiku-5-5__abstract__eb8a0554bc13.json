@@ -1,0 +1,92 @@
+{
+  "paper_id": "openalex:W4402529368",
+  "claims": [
+    {
+      "id": "openalex:W4402529368:c1",
+      "paper_id": "openalex:W4402529368",
+      "text": "Participants gained 1.1 kg more weight during the UPF period than during the non-UPF period (95% CI 0.2 to 2.0; P = .021).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402529368:c2",
+      "paper_id": "openalex:W4402529368",
+      "text": "Participants consumed 813.5 kcal more per day during the UPF period than during the non-UPF period (95% CI 342.4 to 1284.7; P = .0041).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402529368:c3",
+      "paper_id": "openalex:W4402529368",
+      "text": "The number of chews per calorie was significantly lower during the UPF period (P = .016).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402529368:c4",
+      "paper_id": "openalex:W4402529368",
+      "text": "Consumption of UPFs causes significant weight gain.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402529368:c5",
+      "paper_id": "openalex:W4402529368",
+      "text": "Medical nutritional therapy focused on reducing UPF consumption could be an effective strategy for preventing obesity.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4402529368:e1",
+      "claim_id": "openalex:W4402529368:c1",
+      "description": "Randomized open-label crossover study of nine overweight/obese Japanese male participants; weight change difference between UPF and non-UPF periods reported as primary outcome.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4402529368:e2",
+      "claim_id": "openalex:W4402529368:c2",
+      "description": "Average daily energy intake was a prespecified secondary outcome; meals were designed to be matched for total energy and macronutrients.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4402529368:e3",
+      "claim_id": "openalex:W4402529368:c3",
+      "description": "Chewing frequency was assessed as a prespecified secondary outcome; number of chews per calorie significantly lower in the UPF period (P = .016).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4402529368:e4",
+      "claim_id": "openalex:W4402529368:c4",
+      "description": "Causal wording in the conclusions, based on the within-participant crossover weight gain result (1.1 kg, P = .021) in nine participants.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4402529368:m1",
+      "paper_id": "openalex:W4402529368",
+      "name": "Randomized open-label crossover dietary study",
+      "description": "Overweight/obese Japanese men were randomly assigned 1:1 to start with UPF or non-UPF diets for 1 week, followed by a 2-week washout and crossover to the alternate diet for 1 week.",
+      "datasets": [
+        "Nine overweight/obese Japanese male participants recruited at University of Tokyo Hospital"
+      ],
+      "conditions": [
+        "1-week UPF or non-UPF diet period",
+        "2-week washout period",
+        "Meals matched for total energy and macronutrients",
+        "Participants with diabetes, hypertension, or other regular-hospital medical conditions excluded"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.978901Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

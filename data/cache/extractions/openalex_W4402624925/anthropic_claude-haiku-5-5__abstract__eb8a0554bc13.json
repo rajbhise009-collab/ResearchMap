@@ -1,0 +1,131 @@
+{
+  "paper_id": "openalex:W4402624925",
+  "claims": [
+    {
+      "id": "openalex:W4402624925:c1",
+      "paper_id": "openalex:W4402624925",
+      "text": "Menu repositioning (choice-architecture intervention ordering lowest carbon-impact restaurants and dishes first) reduced the average meal carbon footprint by 0.3 kg CO2e per order (12%).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402624925:c2",
+      "paper_id": "openalex:W4402624925",
+      "text": "The reduction in average meal carbon footprint from menu repositioning was driven by a 5.6 percentage point (13%) reduction in high-carbon meal choices.",
+      "type": "finding",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402624925:c3",
+      "paper_id": "openalex:W4402624925",
+      "text": "A sign-posted meat tax and a carbon-footprint label did not significantly reduce the average meal carbon footprint.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402624925:c4",
+      "paper_id": "openalex:W4402624925",
+      "text": "Menu repositioning resulted in the average meal order having greater nutritional value.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402624925:c5",
+      "paper_id": "openalex:W4402624925",
+      "text": "Menu repositioning resulted in the average meal order having fewer calories.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402624925:c6",
+      "paper_id": "openalex:W4402624925",
+      "text": "Menu repositioning significantly increased self-reported satisfaction with the meal choice.",
+      "type": "finding",
+      "confidence": 0.92,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402624925:c7",
+      "paper_id": "openalex:W4402624925",
+      "text": "Back-of-the-envelope calculations estimate a return on investment of £1.28 to £3.85 per metric ton of avoided CO2 emissions for menu repositioning at scale, depending on implementation costs.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4402624925:e1",
+      "claim_id": "openalex:W4402624925:c1",
+      "description": "Results show that only the choice-architecture nudge significantly reduced the average meal carbon footprint-by 0.3 kg/CO2e per order (12%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4402624925:e2",
+      "claim_id": "openalex:W4402624925:c2",
+      "description": "driven by a 5.6 percentage point (13%) reduction in high-carbon meal choices",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4402624925:e3",
+      "claim_id": "openalex:W4402624925:c3",
+      "description": "Results show that only the choice-architecture nudge significantly reduced the average meal carbon footprint",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4402624925:e4",
+      "claim_id": "openalex:W4402624925:c4",
+      "description": "Menu repositioning resulted in the average meal order having greater nutritional value and fewer calories",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4402624925:e5",
+      "claim_id": "openalex:W4402624925:c5",
+      "description": "Menu repositioning resulted in the average meal order having greater nutritional value and fewer calories",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4402624925:e6",
+      "claim_id": "openalex:W4402624925:c6",
+      "description": "whilst significantly increasing self-reported satisfaction with the meal choice",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4402624925:e7",
+      "claim_id": "openalex:W4402624925:c7",
+      "description": "Simple back-of-the-envelope calculations suggest that menu repositioning would be a highly cost-effective policy instrument if implemented at scale, with the return on investment expected to be in the range of £1.28 to £3.85 per metric ton of avoided CO2 emissions, depending on implementation costs.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4402624925:m1",
+      "paper_id": "openalex:W4402624925",
+      "name": "Incentive-compatible online randomized controlled trial on a mock food-delivery platform",
+      "description": "Participants (n=4,008) choose meals on an interactive web platform mimicking online food-delivery apps, randomized across a meat tax, a carbon-footprint label, and a choice-architecture menu reordering treatment.",
+      "datasets": [],
+      "conditions": [
+        "sign-posted meat tax",
+        "carbon-footprint label",
+        "choice-architecture menu reordering by lowest carbon impact"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4402624925:l1",
+      "paper_id": "openalex:W4402624925",
+      "text": "The cost-effectiveness estimate rests on simple back-of-the-envelope calculations and depends on implementation costs.",
+      "normalized_category": "simplified-cost-estimate",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.249731Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,55 @@
+{
+  "paper_id": "openalex:W2615877743",
+  "claims": [
+    {
+      "id": "openalex:W2615877743:c1",
+      "paper_id": "openalex:W2615877743",
+      "text": "Service-members who received a message emphasizing a low contribution rate were more likely to participate in a savings plan than service-members whose message emphasized a high contribution rate or no rate at all.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2615877743:c2",
+      "paper_id": "openalex:W2615877743",
+      "text": "Messages emphasizing high savings rates may increase the amount that savings plan participants save while reducing the total number of plan participants.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2615877743:c3",
+      "paper_id": "openalex:W2615877743",
+      "text": "A field experiment with US military service-members was designed to increase retirement savings.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2615877743:e1",
+      "claim_id": "openalex:W2615877743:c1",
+      "description": "Abstract reports that service-members receiving a low contribution rate message were more likely to participate in a savings plan than those receiving a high contribution rate message or no rate message.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2615877743:m1",
+      "paper_id": "openalex:W2615877743",
+      "name": "Field experiment on retirement contribution rate messaging",
+      "description": "A field experiment randomly assigned US military service-members to savings messages that emphasized a low contribution rate, a high contribution rate, or no rate.",
+      "datasets": [],
+      "conditions": [
+        "low contribution rate message",
+        "high contribution rate message",
+        "no rate message"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.514796Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

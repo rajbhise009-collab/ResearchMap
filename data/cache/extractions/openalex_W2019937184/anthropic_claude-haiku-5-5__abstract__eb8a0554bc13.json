@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W2019937184",
+  "claims": [
+    {
+      "id": "openalex:W2019937184:c1",
+      "paper_id": "openalex:W2019937184",
+      "text": "Heavy drinkers consuming 3 or more go per day of sake (69 g ethanol/day) showed an increased risk of HCC compared with hospital controls (adjusted OR 13.5; 95% CI 3.3-54.3).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2019937184:c2",
+      "paper_id": "openalex:W2019937184",
+      "text": "Heavy drinkers consuming 3 or more go per day of sake showed an increased risk of HCC compared with chronic liver disease patients (adjusted OR 7.0; 95% CI 2.5-19.2).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2019937184:c3",
+      "paper_id": "openalex:W2019937184",
+      "text": "The overall HCC risk was not elevated among light to moderate drinkers consuming fewer than 3 go per day.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2019937184:c4",
+      "paper_id": "openalex:W2019937184",
+      "text": "Light to moderate drinking was associated with an increased HCC risk among individuals with ALDH2*1/*2 (adjusted OR 4.5 or 2.0).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2019937184:c5",
+      "paper_id": "openalex:W2019937184",
+      "text": "Light to moderate drinking was not associated with increased HCC risk among individuals with ALDH2*1/*1 (adjusted OR 0.8 or 1.0; p interaction = 0.03 or 0.13).",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2019937184:c6",
+      "paper_id": "openalex:W2019937184",
+      "text": "The ALDH2 gene-alcohol interaction on HCC risk was not observed for heavy drinking.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2019937184:c7",
+      "paper_id": "openalex:W2019937184",
+      "text": "Among light to moderate drinkers, the combination of ALDH2*1/*2 and ADH2*2/*2 was associated with the highest HCC risk.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2019937184:c8",
+      "paper_id": "openalex:W2019937184",
+      "text": "The ALDH2 polymorphism may modify HCC risk among light to moderate drinkers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2019937184:e1",
+      "claim_id": "openalex:W2019937184:c1",
+      "description": "Multiple logistic regression of 209 HCC cases vs 275 hospital controls; adjusted OR 13.5, 95% CI 3.3-54.3 for heavy sake drinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2019937184:e2",
+      "claim_id": "openalex:W2019937184:c2",
+      "description": "Multiple logistic regression of 209 HCC cases vs 381 CLD patients; adjusted OR 7.0, 95% CI 2.5-19.2 for heavy sake drinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2019937184:e3",
+      "claim_id": "openalex:W2019937184:c3",
+      "description": "Abstract reports overall risk not elevated among light to moderate drinkers (<3 go/day).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2019937184:e4",
+      "claim_id": "openalex:W2019937184:c4",
+      "description": "Stratified analysis by ALDH2 genotype: adjusted OR 4.5 or 2.0 among ALDH2*1/*2 carriers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2019937184:e5",
+      "claim_id": "openalex:W2019937184:c5",
+      "description": "Stratified analysis: adjusted OR 0.8 or 1.0 among ALDH2*1/*1; p interaction 0.03 or 0.13.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2019937184:e6",
+      "claim_id": "openalex:W2019937184:c6",
+      "description": "Abstract states the gene-alcohol interaction was not observed for heavy drinking.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2019937184:e7",
+      "claim_id": "openalex:W2019937184:c7",
+      "description": "Abstract reports ALDH2*1/*2 plus ADH2*2/*2 combination revealed the highest risk among light to moderate drinkers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2019937184:e8",
+      "claim_id": "openalex:W2019937184:c8",
+      "description": "Authors conclude the ALDH2 polymorphism may modify HCC risk among light to moderate drinkers.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2019937184:m1",
+      "paper_id": "openalex:W2019937184",
+      "name": "Case-control study with duplex PCR genotyping of ADH2 and ALDH2 and multiple logistic regression",
+      "description": "Case-control design genotyping ADH2 and ALDH2 by duplex PCR with confronting two-pair primers, analyzed by multiple logistic regression for gene-alcohol interaction on HCC risk.",
+      "datasets": [
+        "209 newly diagnosed HCC cases",
+        "275 hospital controls",
+        "381 chronic liver disease patients"
+      ],
+      "conditions": [
+        "Japanese population",
+        "Stratified by alcohol intake (heavy vs light to moderate, go per day of sake)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.099738Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

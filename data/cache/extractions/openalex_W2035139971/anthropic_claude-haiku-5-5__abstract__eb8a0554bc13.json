@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2035139971",
+  "claims": [
+    {
+      "id": "openalex:W2035139971:c1",
+      "paper_id": "openalex:W2035139971",
+      "text": "Men deficient in 25(OH)D (<=15 ng/mL) were at increased risk for myocardial infarction compared with men sufficient in 25(OH)D (>=30 ng/mL) (RR 2.42; 95% CI 1.53-3.84; P<.001 for trend) after adjustment for matched variables",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2035139971:c2",
+      "paper_id": "openalex:W2035139971",
+      "text": "The association between deficient 25(OH)D and myocardial infarction remained significant after additional adjustment for family history, body mass index, alcohol consumption, physical activity, diabetes, hypertension, ethnicity, region, marine omega-3 intake, lipid levels, and triglycerides (RR 2.09; 95% CI 1.24-3.54; P=.02 for trend)",
+      "type": "finding",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2035139971:c3",
+      "paper_id": "openalex:W2035139971",
+      "text": "Men with intermediate 25(OH)D levels of 22.6-29.9 ng/mL were at elevated risk of myocardial infarction relative to men with sufficient levels (RR 1.60; 95% CI 1.10-2.32)",
+      "type": "finding",
+      "confidence": 0.92,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2035139971:c4",
+      "paper_id": "openalex:W2035139971",
+      "text": "Men with 25(OH)D levels of 15.0-22.5 ng/mL were at elevated risk of myocardial infarction relative to men with sufficient levels (RR 1.43; 95% CI 0.96-2.13)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2035139971:c5",
+      "paper_id": "openalex:W2035139971",
+      "text": "Low levels of 25(OH)D are associated with higher risk of myocardial infarction in a graded manner",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2035139971:e1",
+      "claim_id": "openalex:W2035139971:c1",
+      "description": "Nested case-control study of 18,225 men in the Health Professionals Follow-up Study with 454 cases and 900 risk-set-sampled controls; RR 2.42 (95% CI 1.53-3.84) for deficient vs sufficient 25(OH)D",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2035139971:e2",
+      "claim_id": "openalex:W2035139971:c2",
+      "description": "Multivariable-adjusted RR 2.09 (95% CI 1.24-3.54; P=.02 for trend) after additional covariate adjustment",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2035139971:e3",
+      "claim_id": "openalex:W2035139971:c3",
+      "description": "RR 1.60 (95% CI 1.10-2.32) for 22.6-29.9 ng/mL versus sufficient levels",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W2035139971:e4",
+      "claim_id": "openalex:W2035139971:c4",
+      "description": "RR 1.43 (95% CI 0.96-2.13) for 15.0-22.5 ng/mL versus sufficient levels; confidence interval includes 1",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2035139971:e5",
+      "claim_id": "openalex:W2035139971:c5",
+      "description": "Graded association across 25(OH)D categories reported in abstract conclusion",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2035139971:m1",
+      "paper_id": "openalex:W2035139971",
+      "name": "Nested case-control study with risk set sampling",
+      "description": "Prospective nested case-control analysis of plasma 25(OH)D and coronary heart disease/MI risk among men in the Health Professionals Follow-up Study.",
+      "datasets": [
+        "Health Professionals Follow-up Study"
+      ],
+      "conditions": [
+        "Men aged 40-75 years free of diagnosed cardiovascular disease at blood collection",
+        "10 years of follow-up",
+        "Controls selected 2:1 and matched for age, date of blood collection, and smoking status"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.968571Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

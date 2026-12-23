@@ -1,0 +1,86 @@
+{
+  "paper_id": "openalex:W3132050044",
+  "claims": [
+    {
+      "id": "openalex:W3132050044:c1",
+      "paper_id": "openalex:W3132050044",
+      "text": "There is some evidence that nudging can be a useful method to encourage behaviour change amongst consumers.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3132050044:c2",
+      "paper_id": "openalex:W3132050044",
+      "text": "Nudge-based approaches have relatively small effect sizes.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3132050044:c3",
+      "paper_id": "openalex:W3132050044",
+      "text": "The effectiveness of nudges may be context-specific.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3132050044:c4",
+      "paper_id": "openalex:W3132050044",
+      "text": "Nudge theory has theoretical uses in a food retail environment and can serve as a tool for retailers to mitigate challenges presented by other approaches such as reformulation.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3132050044:e1",
+      "claim_id": "openalex:W3132050044:c1",
+      "description": "Abstract: 'There is some evidence to suggest that nudging can be a useful method to encourage behaviour change amongst consumers'.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W3132050044:e2",
+      "claim_id": "openalex:W3132050044:c2",
+      "description": "Abstract: 'These approaches are best utilised in parallel with more established methods, such as reformulation and information campaigns, due to their relatively small effect sizes.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3132050044:e3",
+      "claim_id": "openalex:W3132050044:c3",
+      "description": "Abstract: 'although they may be context-specific'.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3132050044:m1",
+      "paper_id": "openalex:W3132050044",
+      "name": "Theoretical exploration of nudge theory in food retail",
+      "description": "Narrative, theory-based discussion of how choice architecture and nudging could be applied by food retailers, and of their potential pitfalls.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3132050044:l1",
+      "paper_id": "openalex:W3132050044",
+      "text": "Nudges may be context-specific and have relatively small effect sizes, so they are best used in parallel with established methods.",
+      "normalized_category": "context-dependence-small-effects",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3132050044:l2",
+      "paper_id": "openalex:W3132050044",
+      "text": "Nudges carry potential pitfalls and ethical implications concerning their enforcement.",
+      "normalized_category": "ethical-concerns",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.529094Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

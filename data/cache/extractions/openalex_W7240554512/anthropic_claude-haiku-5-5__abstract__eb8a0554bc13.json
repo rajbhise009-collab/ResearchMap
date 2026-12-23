@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W7240554512",
+  "claims": [
+    {
+      "id": "openalex:W7240554512:c1",
+      "paper_id": "openalex:W7240554512",
+      "text": "FoMO was positively associated with social media addiction (SMA).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240554512:c2",
+      "paper_id": "openalex:W7240554512",
+      "text": "Neither FoMO nor SMA was significantly associated with digital well-being (DW).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240554512:c3",
+      "paper_id": "openalex:W7240554512",
+      "text": "The indirect effect of FoMO on DW through SMA was not significant (B = -0.011, 95% bootstrap CI [-0.050, 0.032]).",
+      "type": "negative",
+      "confidence": 0.93,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240554512:c4",
+      "paper_id": "openalex:W7240554512",
+      "text": "The model explained less than 1% of the variance in DW (R2 = .009).",
+      "type": "finding",
+      "confidence": 0.94,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240554512:c5",
+      "paper_id": "openalex:W7240554512",
+      "text": "The hypothesis of a negative association between SMA and DW was not supported.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7240554512:e1",
+      "claim_id": "openalex:W7240554512:c1",
+      "description": "FoMO was positively associated with SMA (B = 0.276, p < .001), from regression-based path analysis with 436 university students.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7240554512:e2",
+      "claim_id": "openalex:W7240554512:c2",
+      "description": "Neither FoMO nor SMA was significantly associated with DW in the PROCESS Model 4 analysis.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7240554512:e3",
+      "claim_id": "openalex:W7240554512:c3",
+      "description": "Indirect effect via 5,000 percentile bootstrap samples: B = -0.011, 95% bootstrap CI [-0.050, 0.032].",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7240554512:e4",
+      "claim_id": "openalex:W7240554512:c4",
+      "description": "The model explained less than 1% of the variance in DW (R2 = .009).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7240554512:e5",
+      "claim_id": "openalex:W7240554512:c5",
+      "description": "The hypotheses concerning the negative association between SMA and DW and the mediating role of SMA were not supported.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7240554512:m1",
+      "paper_id": "openalex:W7240554512",
+      "name": "Simple mediation model with regression-based path analysis (Hayes PROCESS Model 4)",
+      "description": "Tests whether SMA mediates the FoMO-DW association using observed composite scores, with percentile bootstrap indirect-effect estimation.",
+      "datasets": [
+        "Cross-sectional survey data from 436 university students"
+      ],
+      "conditions": [
+        "Cross-sectional survey design",
+        "Convenience sampling",
+        "Covariates: gender and daily social media use time",
+        "5,000 percentile bootstrap samples"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7240554512:l1",
+      "paper_id": "openalex:W7240554512",
+      "text": "The present model explains less than 1% of the variance in digital well-being, so DW appears to depend largely on factors not captured in the model.",
+      "normalized_category": "low-explanatory-power",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.301058Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,77 @@
+{
+  "paper_id": "openalex:W2776059192",
+  "claims": [
+    {
+      "id": "openalex:W2776059192:c1",
+      "paper_id": "openalex:W2776059192",
+      "text": "Negative age-based metastereotypes correlate positively with age-based stereotype threat among older workers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2776059192:c2",
+      "paper_id": "openalex:W2776059192",
+      "text": "Age-awareness HRM practices (training for older workers) reinforced age-based stereotype threat.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2776059192:c3",
+      "paper_id": "openalex:W2776059192",
+      "text": "General HRM practices (recognition and respect) impaired age-based stereotype threat.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2776059192:c4",
+      "paper_id": "openalex:W2776059192",
+      "text": "To be effective, HRM practices should emphasize positive social identities older workers share with their colleagues rather than giving older workers special treatment that may reinforce stigmatization.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2776059192:e1",
+      "claim_id": "openalex:W2776059192:c1",
+      "description": "Survey of older workers (n = 469) from 14 manufacturing companies indicated that negative age-based metastereotypes correlate positively with stereotype threat.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2776059192:e2",
+      "claim_id": "openalex:W2776059192:c2",
+      "description": "Moderation results showed that age-awareness HRM practices (training for older workers) reinforced age-based stereotype threat.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2776059192:e3",
+      "claim_id": "openalex:W2776059192:c3",
+      "description": "Moderation results showed that general HRM practices (recognition and respect) impaired age-based stereotype threat.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2776059192:m1",
+      "paper_id": "openalex:W2776059192",
+      "name": "Two-wave cross-sectional survey with moderation analysis",
+      "description": "Two-wave cross-sectional survey of older workers examining effects of age-based metastereotypes on stereotype threat and organizational disidentification, with HRM practices as moderator.",
+      "datasets": [
+        "Survey of older workers (n = 469) from 14 manufacturing companies"
+      ],
+      "conditions": [
+        "Negative age-based metastereotypes",
+        "Age-awareness HRM practices",
+        "General HRM practices (recognition and respect)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.593957Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

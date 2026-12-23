@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2066004477",
+  "claims": [
+    {
+      "id": "openalex:W2066004477:c1",
+      "paper_id": "openalex:W2066004477",
+      "text": "Premenopausal women with an intake of more than 27 drinks per week had a relative risk of breast cancer of 3.49 (95% CI 1.36-8.99) compared with light drinkers (p = 0.011)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2066004477:c2",
+      "paper_id": "openalex:W2066004477",
+      "text": "There were no differences in breast cancer risk in premenopausal women in the lower alcohol-intake categories",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2066004477:c3",
+      "paper_id": "openalex:W2066004477",
+      "text": "The increased breast cancer risk among premenopausal women is independent of the type of alcohol consumed",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2066004477:c4",
+      "paper_id": "openalex:W2066004477",
+      "text": "Postmenopausal women older than 70 years who had an intake of more than six drinks per week of spirits had a relative risk of breast cancer of 2.43 (95% CI 1.41-4.20) compared with women consuming less than one drink of spirits per week (p = 0.0014)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2066004477:c5",
+      "paper_id": "openalex:W2066004477",
+      "text": "Total alcohol intake of more than 27 drinks per week increases breast cancer risk in premenopausal women",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2066004477:c6",
+      "paper_id": "openalex:W2066004477",
+      "text": "An intake of spirits of more than six drinks per week increases breast cancer risk among postmenopausal women",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2066004477:e1",
+      "claim_id": "openalex:W2066004477:c1",
+      "description": "Premenopausal women who had an intake of more than 27 drinks per week had a relative risk of breast cancer of 3.49 (95% confidence limits, 1.36-8.99) compared with light drinkers (p = 0.011)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2066004477:e2",
+      "claim_id": "openalex:W2066004477:c2",
+      "description": "There were no differences in risk in the lower-intake categories",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2066004477:e3",
+      "claim_id": "openalex:W2066004477:c3",
+      "description": "The increased risk of breast cancer among premenopausal women was independent of the type of alcohol",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2066004477:e4",
+      "claim_id": "openalex:W2066004477:c4",
+      "description": "Postmenopausal women older than 70 years of age who had an intake of more than six drinks per week of spirits had a relative risk of breast cancer of 2.43 (95% confidence limits, 1.41-4.20) compared with women who consumed less than one drink of spirits per week (p = 0.0014)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2066004477:e5",
+      "claim_id": "openalex:W2066004477:c5",
+      "description": "Total alcohol intake of more than 27 drinks per week increases breast cancer risk in premenopausal women independently of the type of alcohol",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2066004477:e6",
+      "claim_id": "openalex:W2066004477:c6",
+      "description": "Among postmenopausal women, an intake of spirits of more than six drinks per week increases breast cancer risk",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2066004477:m1",
+      "paper_id": "openalex:W2066004477",
+      "name": "Prospective population-based cohort study of alcohol intake and breast cancer risk",
+      "description": "Prospective cohort of 13,074 women aged 20 to 91 years examining breast cancer risk by total alcohol intake and beverage type, stratified by menopausal status and age (under or over 70).",
+      "datasets": [
+        "Prospective population-based cohort of 13,074 women"
+      ],
+      "conditions": [
+        "Premenopausal vs postmenopausal status",
+        "Postmenopausal age younger than 70 vs 70 or older",
+        "Beer, wine, or spirits intake"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.136659Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

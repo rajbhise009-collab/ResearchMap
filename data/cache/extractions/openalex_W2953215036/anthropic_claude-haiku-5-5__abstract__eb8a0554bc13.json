@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2953215036",
+  "claims": [
+    {
+      "id": "openalex:W2953215036:c1",
+      "paper_id": "openalex:W2953215036",
+      "text": "Putting performance changes over repeated trials displayed a quadratic curve.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2953215036:c2",
+      "paper_id": "openalex:W2953215036",
+      "text": "Ego depletion exerted a negative effect on early golf putting performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2953215036:c3",
+      "paper_id": "openalex:W2953215036",
+      "text": "State anxiety exerted a negative effect on early golf putting performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2953215036:c4",
+      "paper_id": "openalex:W2953215036",
+      "text": "Ego depletion and state anxiety did not exert negative effects on late golf putting performance.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2953215036:c5",
+      "paper_id": "openalex:W2953215036",
+      "text": "The interaction effect between ego depletion and state anxiety on putting performance was nonsignificant.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2953215036:e1",
+      "claim_id": "openalex:W2953215036:c1",
+      "description": "Putting performance changes over repeated trials displayed a quadratic curve.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2953215036:e2",
+      "claim_id": "openalex:W2953215036:c2",
+      "description": "Both ego depletion and state anxiety exerted negative effects on early, but not late, putting performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2953215036:e3",
+      "claim_id": "openalex:W2953215036:c3",
+      "description": "Both ego depletion and state anxiety exerted negative effects on early, but not late, putting performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2953215036:e4",
+      "claim_id": "openalex:W2953215036:c4",
+      "description": "Both ego depletion and state anxiety exerted negative effects on early, but not late, putting performance.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2953215036:e5",
+      "claim_id": "openalex:W2953215036:c5",
+      "description": "Contrary to previous findings, the interaction effect between ego depletion and state anxiety on performance was nonsignificant.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2953215036:m1",
+      "paper_id": "openalex:W2953215036",
+      "name": "Hierarchical linear model analysis of golf putting performance under ego depletion",
+      "description": "Randomly assigned female college students with no prior putting experience to an ego-depletion or control group and modeled repeated-trial putting performance with a hierarchical linear model.",
+      "datasets": [
+        "51 female college students with no previous golf putting experience"
+      ],
+      "conditions": [
+        "Ego-depletion (experimental, n = 26) versus non-ego-depletion (control, n = 25) random assignment",
+        "Repeated putting trials",
+        "State anxiety measured as a covariate"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.739572Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W1964391686",
+  "claims": [
+    {
+      "id": "openalex:W1964391686:c1",
+      "paper_id": "openalex:W1964391686",
+      "text": "Ecstasy users primed that ecstasy did not cause cognitive deficits performed better than the other three groups on the delayed portion of the prose recall task from the Rivermead Behavioural Memory Test battery.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964391686:c2",
+      "paper_id": "openalex:W1964391686",
+      "text": "There were no other statistically significant differences between any of the groups on any of the other cognitive tests used.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964391686:c3",
+      "paper_id": "openalex:W1964391686",
+      "text": "Stereotype threat exists in ecstasy users.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964391686:c4",
+      "paper_id": "openalex:W1964391686",
+      "text": "Stereotype threat may be influencing the performance of ecstasy users in experiments designed to identify cognitive deficits.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1964391686:c5",
+      "paper_id": "openalex:W1964391686",
+      "text": "Experimenters should be careful how they conduct experiments and discuss results with the media to prevent stereotype threat effects in future studies.",
+      "type": "method",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1964391686:e1",
+      "claim_id": "openalex:W1964391686:c1",
+      "description": "Ecstasy users that had been primed that ecstasy did not cause cognitive deficits performed better than the other three groups on the delayed portion of the prose recall task from the Rivermead Behavioural Memory Test battery.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W1964391686:e2",
+      "claim_id": "openalex:W1964391686:c2",
+      "description": "There were no other statistically significant differences between any of the groups on any of the other cognitive tests used.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1964391686:e3",
+      "claim_id": "openalex:W1964391686:c3",
+      "description": "This suggests stereotype threat exists in ecstasy users and may be influencing their performance in experiments designed to identify cognitive deficits.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W1964391686:e4",
+      "claim_id": "openalex:W1964391686:c4",
+      "description": "This suggests stereotype threat exists in ecstasy users and may be influencing their performance in experiments designed to identify cognitive deficits.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W1964391686:e5",
+      "claim_id": "openalex:W1964391686:c5",
+      "description": "In order to prevent this occurring in future studies, experimenters must be careful how they conduct their experiments and discuss their results with the media.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1964391686:m1",
+      "paper_id": "openalex:W1964391686",
+      "name": "Stereotype threat priming with long-term ecstasy effects information",
+      "description": "Ecstasy and non-ecstasy polysubstance misusers were primed with information stating either that ecstasy caused memory loss or that it did not, then tested on a variety of cognitive tests.",
+      "datasets": [
+        "Rivermead Behavioural Memory Test battery"
+      ],
+      "conditions": [
+        "ecstasy users versus non-ecstasy polysubstance misusers",
+        "primed with memory-loss information versus primed with no-deficit information"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.451713Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

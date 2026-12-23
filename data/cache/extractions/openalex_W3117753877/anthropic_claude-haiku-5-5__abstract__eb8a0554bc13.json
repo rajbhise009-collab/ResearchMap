@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W3117753877",
+  "claims": [
+    {
+      "id": "openalex:W3117753877:c1",
+      "paper_id": "openalex:W3117753877",
+      "text": "Leadership has an impact on employee performance during work from home.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3117753877:c2",
+      "paper_id": "openalex:W3117753877",
+      "text": "Work environment has an impact on employee performance during work from home.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3117753877:c3",
+      "paper_id": "openalex:W3117753877",
+      "text": "Organizational support has no impact on employee performance during work from home.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3117753877:e1",
+      "claim_id": "openalex:W3117753877:c1",
+      "description": "The result of the research showed that leadership and work environment have impact on employee performance (PLS-SEM analysis of 128 government employees, census sampling).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3117753877:e2",
+      "claim_id": "openalex:W3117753877:c2",
+      "description": "The result of the research showed that leadership and work environment have impact on employee performance (PLS-SEM analysis of 128 government employees, census sampling).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3117753877:e3",
+      "claim_id": "openalex:W3117753877:c3",
+      "description": "The research showed that organizational support has no impact on employee performance.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3117753877:m1",
+      "paper_id": "openalex:W3117753877",
+      "name": "PLS-SEM with census sampling",
+      "description": "Census sampling of all 128 NPPA government employees working mostly at home, analyzed with PLS-SEM using primary and secondary data.",
+      "datasets": [
+        "primary data",
+        "secondary data"
+      ],
+      "conditions": [
+        "census sampling of all population members",
+        "128 NPPA government employees",
+        "employees working mostly at home during the Covid-19 pandemic in Indonesia"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.379497Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

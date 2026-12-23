@@ -1,0 +1,42 @@
+{
+  "paper_id": "openalex:W3096502765",
+  "claims": [
+    {
+      "id": "openalex:W3096502765:c6",
+      "paper_id": "openalex:W3096502765",
+      "text": "Usual dietary intake was assessed with a validated FFQ and each item was categorised by the NOVA food processing classification.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3096502765:e6",
+      "claim_id": "openalex:W3096502765:c6",
+      "description": "We assessed baseline usual dietary intake using a validated FFQ, and each item was categorised according to NOVA, a degree of food processing classification system.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3096502765:m1",
+      "paper_id": "openalex:W3096502765",
+      "name": "Prospective cohort analysis of UPF intake and incident hypertension",
+      "description": "Incidence rate ratios for hypertension across extreme categories of total, liquid, and solid UPF and UPF subgroups, using baseline FFQ intake classified by NOVA.",
+      "datasets": [
+        "Mexican Teachers' Cohort"
+      ],
+      "conditions": [
+        "Women aged >=25 years at baseline",
+        "Disease-free at baseline",
+        "Median follow-up of 2.2 years",
+        "3752 incident hypertension cases"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.853713Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

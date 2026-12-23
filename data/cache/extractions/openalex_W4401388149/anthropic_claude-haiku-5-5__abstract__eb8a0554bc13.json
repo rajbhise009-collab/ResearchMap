@@ -1,0 +1,137 @@
+{
+  "paper_id": "openalex:W4401388149",
+  "claims": [
+    {
+      "id": "openalex:W4401388149:c1",
+      "paper_id": "openalex:W4401388149",
+      "text": "Higher satisfaction with home office factors is significantly associated with increased productivity",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401388149:c2",
+      "paper_id": "openalex:W4401388149",
+      "text": "Higher satisfaction with home office factors is significantly associated with decreased burnout tendency",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401388149:c3",
+      "paper_id": "openalex:W4401388149",
+      "text": "More ventilation during working hours is associated with increased productivity",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401388149:c4",
+      "paper_id": "openalex:W4401388149",
+      "text": "More ventilation during working hours is associated with increased willingness to continue WFH",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401388149:c5",
+      "paper_id": "openalex:W4401388149",
+      "text": "More ventilation during working hours is associated with increased burnout resilience",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401388149:c6",
+      "paper_id": "openalex:W4401388149",
+      "text": "The effect of ventilation on productivity, willingness to continue WFH, and burnout resilience is fully mediated by satisfaction with the home office",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401388149:c7",
+      "paper_id": "openalex:W4401388149",
+      "text": "Individual differences in WFH productivity are explained by heterogeneity in the physical home office environment",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401388149:c8",
+      "paper_id": "openalex:W4401388149",
+      "text": "Air-quality-improving behavior is associated with higher home office satisfaction",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4401388149:e1",
+      "claim_id": "openalex:W4401388149:c1",
+      "description": "Logistic regressions and structural equation models on survey of over 1,000 Dutch WFH individuals: higher satisfaction with home office factors significantly associated with increased productivity.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4401388149:e2",
+      "claim_id": "openalex:W4401388149:c2",
+      "description": "Survey-based models: higher satisfaction with home office factors significantly associated with decreased burnout tendency.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4401388149:e3",
+      "claim_id": "openalex:W4401388149:c3",
+      "description": "Abstract reports more ventilation during working hours associated with increased productivity among surveyed WFH employees.",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W4401388149:e4",
+      "claim_id": "openalex:W4401388149:c4",
+      "description": "Abstract reports more ventilation associated with increased willingness to continue WFH.",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W4401388149:e5",
+      "claim_id": "openalex:W4401388149:c5",
+      "description": "Abstract reports more ventilation associated with increased burnout resilience.",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W4401388149:e6",
+      "claim_id": "openalex:W4401388149:c6",
+      "description": "Abstract states the ventilation effect is fully mediated by satisfaction with the home office, from structural equation modelling.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4401388149:e7",
+      "claim_id": "openalex:W4401388149:c7",
+      "description": "Abstract reports individual differences in WFH productivity explained by heterogeneity in the physical home office environment.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4401388149:e8",
+      "claim_id": "openalex:W4401388149:c8",
+      "description": "Abstract reports air-quality-improving behavior associated with higher home office satisfaction.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4401388149:m1",
+      "paper_id": "openalex:W4401388149",
+      "name": "Survey with logistic regression and structural equation modeling",
+      "description": "Surveyed over 1,000 Dutch WFH individuals on home office characteristics and perceived WFH performance, then fit logistic regressions and structural equation models.",
+      "datasets": [
+        "Survey of over 1,000 Dutch WFH individuals"
+      ],
+      "conditions": [
+        "Self-reported productivity, burnout tendency, and willingness to continue WFH"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.493178Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

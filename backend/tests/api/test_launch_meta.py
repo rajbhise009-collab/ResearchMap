@@ -44,6 +44,11 @@ def test_descriptions_and_titles_carry_no_verdict_words():
         desc = (_meta(h, "description") or "").lower()
         if "/findings/" in str(p):
             continue  # working notes discuss audit verdicts by name
+        own = re.search(r'<h1[^>]*><span data-from-paper="">([^<]*)</span></h1>', h) if p.parent.parent.name == "paper" else None
+        if own:   # a paper's own title is its words, not ours; everything we wrote around it is still checked
+            own, shown = own.group(1).lower(), title.split("…")[0].strip()
+            desc = desc.replace(own, " ")
+            title = title.replace(shown, " ") if shown and own.startswith(shown) else title.replace(own, " ")
         for w in VERDICT_WORDS:
             assert not re.search(rf"\b{w}\b", title + " " + desc), (p, w)
 

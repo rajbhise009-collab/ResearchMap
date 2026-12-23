@@ -1,0 +1,174 @@
+{
+  "paper_id": "openalex:W2006662956",
+  "claims": [
+    {
+      "id": "openalex:W2006662956:c1",
+      "paper_id": "openalex:W2006662956",
+      "text": "There is a statistically significant relationship between per capita alcohol consumption and mortality from liver cirrhosis and other alcohol-related diseases in all countries studied.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006662956:c2",
+      "paper_id": "openalex:W2006662956",
+      "text": "In about half the countries studied, there is a significant relationship between consumption and mortality from accidents and homicide.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006662956:c3",
+      "paper_id": "openalex:W2006662956",
+      "text": "In about half the countries studied, there is a significant relationship between consumption and all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006662956:c4",
+      "paper_id": "openalex:W2006662956",
+      "text": "A link between alcohol and suicide was found in all regions except mid- and southern Europe.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006662956:c5",
+      "paper_id": "openalex:W2006662956",
+      "text": "There is no systematic link between consumption and ischaemic heart disease mortality.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006662956:c6",
+      "paper_id": "openalex:W2006662956",
+      "text": "A 1-litre increase in per capita consumption is associated with a stronger effect in northern Europe and Canada than in mid- and southern Europe.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006662956:c7",
+      "paper_id": "openalex:W2006662956",
+      "text": "There is little evidence for a cardioprotective effect of alcohol at the population level.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006662956:c8",
+      "paper_id": "openalex:W2006662956",
+      "text": "Research during the past decade has strengthened the notion of a relationship between population drinking and alcohol-related harm.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006662956:c9",
+      "paper_id": "openalex:W2006662956",
+      "text": "The marked regional variation in the magnitude of the drinking-harm relationship suggests that drinking patterns modify the impact of alcohol.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2006662956:e1",
+      "claim_id": "openalex:W2006662956:c1",
+      "description": "Abstract: statistically significant relationship between per capita consumption and mortality from liver cirrhosis and other alcohol-related diseases in all countries.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2006662956:e2",
+      "claim_id": "openalex:W2006662956:c2",
+      "description": "Abstract: in about half the countries, significant relationship between consumption and accident and homicide mortality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2006662956:e3",
+      "claim_id": "openalex:W2006662956:c3",
+      "description": "Abstract: in about half the countries, significant relationship between consumption and all-cause mortality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2006662956:e4",
+      "claim_id": "openalex:W2006662956:c4",
+      "description": "Abstract: a link between alcohol and suicide found in all regions except mid- and southern Europe.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2006662956:e5",
+      "claim_id": "openalex:W2006662956:c5",
+      "description": "Abstract: there was no systematic link between consumption and IHD mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2006662956:e6",
+      "claim_id": "openalex:W2006662956:c6",
+      "description": "Abstract: overall, a 1-litre increase in per capita consumption was associated with a stronger effect in northern Europe and Canada than in mid- and southern Europe.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2006662956:e7",
+      "claim_id": "openalex:W2006662956:c7",
+      "description": "Abstract: by and large, there was little evidence for any cardioprotective effect at the population level.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2006662956:e8",
+      "claim_id": "openalex:W2006662956:c8",
+      "description": "Abstract: research during the past decade has strengthened the notion of a relationship between population drinking and alcohol-related harm.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2006662956:e9",
+      "claim_id": "openalex:W2006662956:c9",
+      "description": "Abstract: marked regional variation in the magnitude of this relationship suggests the importance of drinking patterns for modifying the impact of alcohol.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2006662956:m1",
+      "paper_id": "openalex:W2006662956",
+      "name": "Literature review of time-series ARIMA studies",
+      "description": "Review of mainly post-1994 international journal articles (Medline search to February 2005) whose dominant method is autoregressive integrated moving average (ARIMA) time-series analysis of consumption and mortality.",
+      "datasets": [
+        "Per capita alcohol consumption and mortality time series for EU member states (14 countries as of 1995), Canada and the United States"
+      ],
+      "conditions": [
+        "Study period in most cases the post-war period",
+        "Scanty evidence for Eastern Europe"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2006662956:l1",
+      "paper_id": "openalex:W2006662956",
+      "text": "The review is based primarily on articles published in international journals after 1994 to February 2005, identified via Medline.",
+      "normalized_category": "search-scope-restriction",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2006662956:l2",
+      "paper_id": "openalex:W2006662956",
+      "text": "For Eastern Europe there was only scanty evidence.",
+      "normalized_category": "geographic-evidence-gap",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2006662956:f1",
+      "paper_id": "openalex:W2006662956",
+      "text": "Reconcile the finding of little population-level cardioprotective effect with observational studies, most of which suggest a protective effect of moderate drinking.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.091144Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

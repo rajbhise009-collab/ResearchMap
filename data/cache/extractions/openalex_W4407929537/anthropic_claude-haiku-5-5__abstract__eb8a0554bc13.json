@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W4407929537",
+  "claims": [
+    {
+      "id": "openalex:W4407929537:c1",
+      "paper_id": "openalex:W4407929537",
+      "text": "The optimal joint SPAN combination (sleep 7.2-8.0 h/day, MVPA 42-103 min/day, DQS 57.5-72.5) was associated with an HR of 0.36 (95% CI 0.26-0.50) for all-cause mortality relative to the lowest-tertile combined referent group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4407929537:c2",
+      "paper_id": "openalex:W4407929537",
+      "text": "A theoretical minimum combined increase of 15 min/day sleep, 1.6 min/day MVPA, and 5 DQS points was associated with 10% lower all-cause mortality risk (HR 0.90; 95% CI 0.88-0.93) relative to the 5th-percentile referent.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4407929537:c3",
+      "paper_id": "openalex:W4407929537",
+      "text": "Combined increases of 75 min/day sleep, 12.5 min/day MVPA, and 25 DQS points were associated with 50% lower all-cause mortality risk (HR 0.50; 95% CI 0.44-0.58).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4407929537:e1",
+      "claim_id": "openalex:W4407929537:c1",
+      "description": "Compared to the referent group of combined SPAN exposure (lowest tertiles for all three), the optimal SPAN combination involving moderate sleep duration (7.2-8.0 h/day), high MVPA (42-103 min/day), and a DQS between 57.5 and 72.5 was associated with an HR of 0.36 (95% CI: 0.26-0.50).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4407929537:e2",
+      "claim_id": "openalex:W4407929537:c2",
+      "description": "A theoretical minimum combined increase of 15 min/day of sleep, 1.6 min/day MVPA, and 5 DQS points was associated with 10% lower all-cause mortality risk (0.90; 0.88-0.93).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4407929537:e3",
+      "claim_id": "openalex:W4407929537:c3",
+      "description": "Combined increases of 75 min/day of sleep, 12.5 min/day MVPA, and 25 DQS points were associated with 50% lower all-cause mortality risk (0.50; 0.44-0.58).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4407929537:m1",
+      "paper_id": "openalex:W4407929537",
+      "name": "Cox proportional hazards analysis of joint SPAN tertile combinations and incremental dose-response in UK Biobank",
+      "description": "Prospective cohort analysis using Cox proportional hazards models to estimate all-cause mortality hazard ratios across 27 joint tertile combinations of sleep, MVPA, and diet quality, plus combined incremental dose-response changes relative to the 5th percentile.",
+      "datasets": [
+        "UK Biobank"
+      ],
+      "conditions": [
+        "7 days of wearable tracking for sleep and MVPA",
+        "self-reported dietary data scored by a 10-item diet quality score",
+        "8.1-year median follow-up",
+        "59,078 participants"
+      ]
+    },
+    {
+      "id": "openalex:W4407929537:m2",
+      "paper_id": "openalex:W4407929537",
+      "name": "Machine learning based wearable sleep and MVPA schema",
+      "description": "Wearable-measured sleep (hours/day) and moderate to vigorous physical activity (mins/day) were derived using a machine learning based schema.",
+      "datasets": [
+        "UK Biobank wearable tracker data"
+      ],
+      "conditions": [
+        "7-day wearable tracker wear period"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.670170Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

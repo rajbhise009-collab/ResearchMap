@@ -1,0 +1,133 @@
+{
+  "paper_id": "openalex:W3144146433",
+  "claims": [
+    {
+      "id": "openalex:W3144146433:c1",
+      "paper_id": "openalex:W3144146433",
+      "text": "The utility value intervention (UVI) led to a consistent improvement in student achievement in a general chemistry course.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3144146433:c2",
+      "paper_id": "openalex:W3144146433",
+      "text": "Among students who begin the course with lower attitudes toward chemistry, the UVI led to an improvement in students' emotional satisfaction.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3144146433:c3",
+      "paper_id": "openalex:W3144146433",
+      "text": "Among students who begin the course with lower attitudes toward chemistry, the UVI led to an improvement in students' utility value.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3144146433:c4",
+      "paper_id": "openalex:W3144146433",
+      "text": "The UVI's improvement in academic performance was also observed with a group of students underrepresented in the sciences.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3144146433:c5",
+      "paper_id": "openalex:W3144146433",
+      "text": "The growth mindset intervention (GMI) improved academic performance relative to a comparison group.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3144146433:c6",
+      "paper_id": "openalex:W3144146433",
+      "text": "The GMI's improvement in academic performance was not to the extent observed with the UVI.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3144146433:c7",
+      "paper_id": "openalex:W3144146433",
+      "text": "The UVI's improvement in academic performance among underrepresented students did not reach statistical significance.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3144146433:e1",
+      "claim_id": "openalex:W3144146433:c1",
+      "description": "Abstract: 'The results show that the UVI led to a consistent improvement in student achievement.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3144146433:e2",
+      "claim_id": "openalex:W3144146433:c2",
+      "description": "Abstract: 'among students who begin the course with lower attitudes toward chemistry, the UVI led to an improvement in students' emotional satisfaction and utility value.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3144146433:e3",
+      "claim_id": "openalex:W3144146433:c3",
+      "description": "Abstract: 'among students who begin the course with lower attitudes toward chemistry, the UVI led to an improvement in students' emotional satisfaction and utility value.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3144146433:e4",
+      "claim_id": "openalex:W3144146433:c4",
+      "description": "Abstract: 'The UVI's improvement in academic performance was also observed with a group of students who have been underrepresented in the sciences.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3144146433:e5",
+      "claim_id": "openalex:W3144146433:c5",
+      "description": "Abstract: 'The GMI improved academic performance relative to a comparison group but not to the extent observed with the UVI.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3144146433:e6",
+      "claim_id": "openalex:W3144146433:c6",
+      "description": "Abstract: 'The GMI improved academic performance relative to a comparison group but not to the extent observed with the UVI.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3144146433:e7",
+      "claim_id": "openalex:W3144146433:c7",
+      "description": "Abstract: 'although a smaller sample size prevented finding statistical significance.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3144146433:m1",
+      "paper_id": "openalex:W3144146433",
+      "name": "Growth mindset intervention (GMI) and utility value intervention (UVI) delivered via three prompts in homework",
+      "description": "Two social-psychological interventions were implemented by posting three prompts incorporated into homework assignments in a large-enrollment general chemistry course.",
+      "datasets": [
+        "General chemistry course students (large class size)"
+      ],
+      "conditions": [
+        "Comparison group for GMI",
+        "Students with lower initial attitudes toward chemistry",
+        "Students underrepresented in the sciences"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3144146433:l1",
+      "paper_id": "openalex:W3144146433",
+      "text": "The UVI's improvement in academic performance for underrepresented students was not statistically significant due to a smaller sample size.",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.694141Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

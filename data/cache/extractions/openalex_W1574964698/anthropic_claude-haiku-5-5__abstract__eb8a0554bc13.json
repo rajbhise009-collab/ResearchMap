@@ -1,0 +1,148 @@
+{
+  "paper_id": "openalex:W1574964698",
+  "claims": [
+    {
+      "id": "openalex:W1574964698:c1",
+      "paper_id": "openalex:W1574964698",
+      "text": "In observational studies, moderate drinking is associated with a reduced risk of more than twenty different diseases and health problems.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1574964698:c2",
+      "paper_id": "openalex:W1574964698",
+      "text": "It would be premature to conclude that there is a causal relationship between moderate drinking and reduced health risk.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1574964698:c3",
+      "paper_id": "openalex:W1574964698",
+      "text": "The lack of dose-response relationships is a reason for questioning the causal association of moderate drinking with reduced health risk.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1574964698:c4",
+      "paper_id": "openalex:W1574964698",
+      "text": "The characteristics and lifestyles of today's abstainers and moderate drinkers are a reason for questioning the causal association of moderate drinking with reduced health risk.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1574964698:c5",
+      "paper_id": "openalex:W1574964698",
+      "text": "The lack of plausible biological mechanisms is a reason for questioning the causal association of moderate drinking with reduced health risk.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1574964698:c6",
+      "paper_id": "openalex:W1574964698",
+      "text": "Problems in the classification of drinking groups are a reason for questioning the causal association of moderate drinking with reduced health risk.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1574964698:c7",
+      "paper_id": "openalex:W1574964698",
+      "text": "The general limitations of observational studies are a reason for questioning the causal association of moderate drinking with reduced health risk.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1574964698:c8",
+      "paper_id": "openalex:W1574964698",
+      "text": "The evidence for the harmful effects of alcohol is stronger than the evidence for beneficial effects.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1574964698:e1",
+      "claim_id": "openalex:W1574964698:c1",
+      "description": "Abstract BACKGROUND: In observational studies, moderate drinking is associated with a reduced risk of more than twenty different diseases and health problems.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1574964698:e2",
+      "claim_id": "openalex:W1574964698:c2",
+      "description": "Abstract BACKGROUND: However, it would be premature to conclude that there is a causal relationship.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1574964698:e3",
+      "claim_id": "openalex:W1574964698:c3",
+      "description": "Abstract FINDINGS: reasons for questioning the causal association include the lack of dose-response relationships.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1574964698:e4",
+      "claim_id": "openalex:W1574964698:c4",
+      "description": "Abstract FINDINGS: reasons for questioning the causal association include the characteristics and lifestyles of today's abstainers and moderate drinkers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1574964698:e5",
+      "claim_id": "openalex:W1574964698:c5",
+      "description": "Abstract FINDINGS: reasons for questioning the causal association include the lack of plausible biological mechanisms.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1574964698:e6",
+      "claim_id": "openalex:W1574964698:c6",
+      "description": "Abstract FINDINGS: reasons for questioning the causal association include the problems in the classification of drinking groups.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1574964698:e7",
+      "claim_id": "openalex:W1574964698:c7",
+      "description": "Abstract FINDINGS: reasons for questioning the causal association include the general limitations of observational studies.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1574964698:e8",
+      "claim_id": "openalex:W1574964698:c8",
+      "description": "Abstract CONCLUSIONS: The evidence for the harmful effects of alcohol is undoubtedly stronger than the evidence for beneficial effects.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1574964698:m1",
+      "paper_id": "openalex:W1574964698",
+      "name": "Critical review of observational evidence",
+      "description": "The paper critically reviews the evidence for associations between moderate drinking and reduced health risk.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1574964698:l1",
+      "paper_id": "openalex:W1574964698",
+      "text": "The general limitations of observational studies, which weaken causal inference about moderate drinking and health.",
+      "normalized_category": "observational-study-design",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W1574964698:l2",
+      "paper_id": "openalex:W1574964698",
+      "text": "Problems in the classification of drinking groups (abstainers versus moderate drinkers) in the studies reviewed.",
+      "normalized_category": "exposure-classification-error",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.054240Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

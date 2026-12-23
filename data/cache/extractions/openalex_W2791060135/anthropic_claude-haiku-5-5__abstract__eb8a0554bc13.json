@@ -1,0 +1,114 @@
+{
+  "paper_id": "openalex:W2791060135",
+  "claims": [
+    {
+      "id": "openalex:W2791060135:c1",
+      "paper_id": "openalex:W2791060135",
+      "text": "Much of the global burden of malnutrition, particularly shifts towards increased overweight and obesity, is driven by dietary changes described as the nutrition transition.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2791060135:c2",
+      "paper_id": "openalex:W2791060135",
+      "text": "The nutrition transition appears to be driven by shifts in diets towards more ultraprocessed foods high in sugar, fat, and salt, low in fibre, and less nutrient dense.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2791060135:c3",
+      "paper_id": "openalex:W2791060135",
+      "text": "Little is known about actual food consumption in many populations.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2791060135:c4",
+      "paper_id": "openalex:W2791060135",
+      "text": "Standard dietary instruments used for measuring diets in low-income and middle-income countries are inadequate for assessing changing diets in the context of the nutrition transition.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2791060135:c5",
+      "paper_id": "openalex:W2791060135",
+      "text": "Standard dietary instruments do not provide appropriate response categories for consumption of ultraprocessed food products.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2791060135:c6",
+      "paper_id": "openalex:W2791060135",
+      "text": "There is a need for a validated, standardised food frequency questionnaire designed to measure changing dietary patterns with appropriate provision for highly processed food types.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2791060135:c7",
+      "paper_id": "openalex:W2791060135",
+      "text": "When implementing such questionnaires, food source should be considered, including foods eaten outside the home as well as in the home.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2791060135:e1",
+      "claim_id": "openalex:W2791060135:c2",
+      "description": "Abstract states the nutrition transition appears to be driven by shifts toward ultraprocessed foods high in sugar, fat, salt, low in fibre and less nutrient dense, but little is known about actual food consumption in many populations.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2791060135:e2",
+      "claim_id": "openalex:W2791060135:c4",
+      "description": "Abstract states standard instruments used for measuring diets in low-income and middle-income countries are inadequate for assessing changing diets in the context of the nutrition transition, as they do not provide appropriate provision for categories of ultraprocessed food consumption.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2791060135:e3",
+      "claim_id": "openalex:W2791060135:c6",
+      "description": "Abstract states there is a need for a validated standardised food frequency questionnaire designed to measure changing dietary patterns with appropriate provision for highly processed food types.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W2791060135:l1",
+      "paper_id": "openalex:W2791060135",
+      "text": "Standard instruments used for measuring diets in low-income and middle-income countries are inadequate for assessing changing diets in the context of the nutrition transition, as they do not provide appropriate provision in response to categories for consumption of ultraprocessed food products.",
+      "normalized_category": "inadequate-dietary-measurement-instruments",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2791060135:l2",
+      "paper_id": "openalex:W2791060135",
+      "text": "Little is known about actual food consumption in many populations.",
+      "normalized_category": "limited-data-on-actual-food-consumption",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2791060135:f1",
+      "paper_id": "openalex:W2791060135",
+      "text": "Develop and validate a standardised food frequency questionnaire designed to measure changing dietary patterns with appropriate provision for highly processed food types.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2791060135:f2",
+      "paper_id": "openalex:W2791060135",
+      "text": "Consider food source and capture foods eaten outside the home as well as in the home when implementing such questionnaires.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.803391Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

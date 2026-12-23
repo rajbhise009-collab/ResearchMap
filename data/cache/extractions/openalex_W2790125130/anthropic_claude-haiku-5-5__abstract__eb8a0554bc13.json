@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W2790125130",
+  "claims": [
+    {
+      "id": "openalex:W2790125130:c1",
+      "paper_id": "openalex:W2790125130",
+      "text": "Forty percent of Brazilian schoolchildren reported daily consumption of at least one group of ultra-processed foods (39.7%; 95%CI 39.2-40.3).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790125130:c2",
+      "paper_id": "openalex:W2790125130",
+      "text": "68.1% of schoolchildren reported more than 2 hours/day of sedentary behavior (95%CI 67.7-68.7).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790125130:c3",
+      "paper_id": "openalex:W2790125130",
+      "text": "Among schoolchildren with more than 2 hours/day of sedentary behavior, daily UPF consumption prevalence was 42.8% (95%CI 42.1-43.6%), higher than 29.8% (95%CI 29.0-30.5%) among those without sedentary behavior.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2790125130:c4",
+      "paper_id": "openalex:W2790125130",
+      "text": "Longer time spent in sedentary behavior was associated with higher prevalence of UPF consumption (p-value for linear trend < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2790125130:e1",
+      "claim_id": "openalex:W2790125130:c1",
+      "description": "Forty percent of the schoolchildren reported daily consumption of at least one group of UPF (39.7%; 95%CI: 39.2-40.3).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2790125130:e2",
+      "claim_id": "openalex:W2790125130:c2",
+      "description": "68.1% (95%CI: 67.7-68.7) reported > 2 hours/day of sedentary behavior.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2790125130:e3",
+      "claim_id": "openalex:W2790125130:c3",
+      "description": "Among schoolchildren with sedentary behavior > 2 hours/day, prevalence of daily consumption of UPF was 42.8% (95%CI: 42.1-43.6%), higher than among those without sedentary behavior (29.8%; 95%CI: 29.0-30.5%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2790125130:e4",
+      "claim_id": "openalex:W2790125130:c4",
+      "description": "Longer time spent in sedentary behavior was associated with higher prevalence of consumption of UPF (p-value for linear trend < 0.001).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2790125130:m1",
+      "paper_id": "openalex:W2790125130",
+      "name": "Cross-sectional analysis of PeNSE 2015 with prevalence ratios",
+      "description": "Cross-sectional study estimating prevalence, prevalence ratios and 95% CIs for the association between daily sedentary time and daily UPF consumption among Brazilian adolescents.",
+      "datasets": [
+        "Pesquisa Nacional de Saúde do Escolar (PeNSE) 2015"
+      ],
+      "conditions": [
+        "Adjusted for gender, age, skin color, maternal schooling, household assets index, major geographic region, and school administrative jurisdiction (public vs private)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.802395Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

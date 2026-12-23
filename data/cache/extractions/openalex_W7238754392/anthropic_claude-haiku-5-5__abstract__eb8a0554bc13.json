@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W7238754392",
+  "claims": [
+    {
+      "id": "openalex:W7238754392:c1",
+      "paper_id": "openalex:W7238754392",
+      "text": "Instructing young adults to limit social media use to 30 min or 60 min a day did not enhance well-being compared with young adults using it as usual.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238754392:c2",
+      "paper_id": "openalex:W7238754392",
+      "text": "Across three studies testing heterogeneity in study instructions and individual differences, no evidence of impact on well-being was found over 3 weeks.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238754392:c3",
+      "paper_id": "openalex:W7238754392",
+      "text": "Low adherence to time limits was a key problem in the interventions.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7238754392:c4",
+      "paper_id": "openalex:W7238754392",
+      "text": "In a fourth study with daily reminders, close to 95% of participants still failed to adhere to social media time limits.",
+      "type": "finding",
+      "confidence": 0.92,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7238754392:e1",
+      "claim_id": "openalex:W7238754392:c1",
+      "description": "Abstract: replication of a highly cited study; instructing young adults to limit social media use to 30 or 60 min a day did not enhance well-being compared with usual use.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7238754392:e2",
+      "claim_id": "openalex:W7238754392:c2",
+      "description": "Abstract: three studies tested limiting social media to real-life acquaintances, online anonymity, and student status; found no evidence of impact on well-being over 3 weeks.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7238754392:e3",
+      "claim_id": "openalex:W7238754392:c3",
+      "description": "Abstract: a key problem was low adherence to time limits.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7238754392:e4",
+      "claim_id": "openalex:W7238754392:c4",
+      "description": "Abstract: in a fourth study, daily reminders were added, but close to 95% of participants still failed to adhere to time limits.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7238754392:m1",
+      "paper_id": "openalex:W7238754392",
+      "name": "Social media time-limitation intervention with replication design",
+      "description": "Young adults were instructed to limit social media use to 30 or 60 minutes daily and compared with usual-use controls over 3 weeks, across four studies, with a fourth study adding daily reminders.",
+      "datasets": [],
+      "conditions": [
+        "30 min/day limit",
+        "60 min/day limit",
+        "usual use control",
+        "real-life acquaintances limit instruction",
+        "online anonymity",
+        "student status",
+        "daily reminders (study 4)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7238754392:l1",
+      "paper_id": "openalex:W7238754392",
+      "text": "Low adherence to social media time limits was observed, with close to 95% of participants in study four still failing to adhere even with daily reminders.",
+      "normalized_category": "low-adherence-to-intervention",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.297815Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

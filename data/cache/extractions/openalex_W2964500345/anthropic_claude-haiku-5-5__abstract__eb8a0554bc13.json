@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W2964500345",
+  "claims": [
+    {
+      "id": "openalex:W2964500345:c1",
+      "paper_id": "openalex:W2964500345",
+      "text": "Ultra-processed foods contributed to 65% of total energy intake in the diet of US children aged 2 to 19 years.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964500345:c2",
+      "paper_id": "openalex:W2964500345",
+      "text": "Ultra-processed foods contributed to 92% of energy from added sugars in the diet of US children.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964500345:c3",
+      "paper_id": "openalex:W2964500345",
+      "text": "The mean percent energy provided by added sugars in the observed period was 14.3%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964500345:c4",
+      "paper_id": "openalex:W2964500345",
+      "text": "70.9% of individuals had diets exceeding the recommended limit of added sugar (<10% of total energy intake).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964500345:c5",
+      "paper_id": "openalex:W2964500345",
+      "text": "18.4% of the population had diets surpassing twice the recommended added sugar level (20% of total energy intake).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964500345:c6",
+      "paper_id": "openalex:W2964500345",
+      "text": "A 5.5 percentage point increase in the dietary share of ultra-processed foods was associated with a 1 percentage point increase in the dietary content of added sugars.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964500345:c7",
+      "paper_id": "openalex:W2964500345",
+      "text": "Associations between ultra-processed food consumption and added sugar content were stronger among younger children.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964500345:c8",
+      "paper_id": "openalex:W2964500345",
+      "text": "Public health efforts to reduce added sugars in the diet of US children must put greater emphasis on decreasing consumption of ultra-processed foods.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2964500345:e1",
+      "claim_id": "openalex:W2964500345:c1",
+      "description": "Ultra-processed foods contributed to 65% of total energy intake and to 92% of energy from added sugars in the diet of US children.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2964500345:e2",
+      "claim_id": "openalex:W2964500345:c2",
+      "description": "Ultra-processed foods contributed to 65% of total energy intake and to 92% of energy from added sugars in the diet of US children.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2964500345:e3",
+      "claim_id": "openalex:W2964500345:c3",
+      "description": "The mean percent energy provided by added sugars in the observed period was 14.3%.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2964500345:e4",
+      "claim_id": "openalex:W2964500345:c4",
+      "description": "Most individuals (70.9%) had diets exceeding the recommended limit of added sugar (<10% of total energy intake).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2964500345:e5",
+      "claim_id": "openalex:W2964500345:c5",
+      "description": "18.4% of the population had diets surpassing twice the recommended level (20% of total energy intake).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2964500345:e6",
+      "claim_id": "openalex:W2964500345:c6",
+      "description": "A 5.5% point increase in the dietary share of ultra-processed foods determined a 1 percentage point increase in the dietary content of added sugars, estimated with Gaussian and Poisson regressions.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2964500345:e7",
+      "claim_id": "openalex:W2964500345:c7",
+      "description": "with stronger adjusted associations among younger children.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2964500345:e8",
+      "claim_id": "openalex:W2964500345:c8",
+      "description": "CONCLUSIONS: Public health efforts to reduce added sugars in the diet of US children must put greater emphasis on decreasing the consumption of ultra-processed foods.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2964500345:m1",
+      "paper_id": "openalex:W2964500345",
+      "name": "NOVA food classification with Gaussian and Poisson regression",
+      "description": "Food items were classified by the NOVA system and the association between ultra-processed food share of energy and added sugar content was estimated with Gaussian and Poisson regressions.",
+      "datasets": [
+        "NHANES 2009-2014"
+      ],
+      "conditions": [
+        "US children aged 2 to 19 years",
+        "added sugar threshold of 10% of total energy intake",
+        "twice-threshold of 20% of total energy intake"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.821611Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

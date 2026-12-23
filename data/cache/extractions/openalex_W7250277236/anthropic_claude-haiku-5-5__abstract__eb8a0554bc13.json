@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W7250277236",
+  "claims": [
+    {
+      "id": "openalex:W7250277236:c1",
+      "paper_id": "openalex:W7250277236",
+      "text": "The proposed method effectively reduces stereotypical biases in recommendations.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250277236:c2",
+      "paper_id": "openalex:W7250277236",
+      "text": "The proposed method maintains high recommendation quality while reducing stereotypical biases.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250277236:c3",
+      "paper_id": "openalex:W7250277236",
+      "text": "The paper introduces a temporal, category-aware fairness constraint for recommendation systems.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250277236:c4",
+      "paper_id": "openalex:W7250277236",
+      "text": "The method integrates fairness objectives into reinforcement-learning-based recommenders to enable explicit long-term control over exposure patterns across sensitive user groups and item categories.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250277236:e1",
+      "claim_id": "openalex:W7250277236:c1",
+      "description": "Abstract: \"Our results show that the proposed method effectively reduces stereotypical biases while maintaining high recommendation quality.\" Evaluated across ML100K, ML1M, and a curated genre-enhanced LastFM1K dataset.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7250277236:e2",
+      "claim_id": "openalex:W7250277236:c2",
+      "description": "Abstract: \"Our results show that the proposed method effectively reduces stereotypical biases while maintaining high recommendation quality.\" No numeric values given in the abstract.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W7250277236:e3",
+      "claim_id": "openalex:W7250277236:c3",
+      "description": "Abstract: \"In this work, we introduce a temporal, category-aware fairness constraint designed to mitigate bias as it emerges and evolves throughout the recommendation trajectory.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250277236:e4",
+      "claim_id": "openalex:W7250277236:c4",
+      "description": "Abstract: \"Our method integrates fairness objectives into reinforcement-learning-based recommenders, enabling explicit long-term control over exposure patterns across both sensitive user groups and item categories.\"",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250277236:m1",
+      "paper_id": "openalex:W7250277236",
+      "name": "Temporal category-aware fairness constraint with reinforcement-learning-based recommenders",
+      "description": "Fairness objectives are integrated into RL-based recommenders to control exposure patterns over time across sensitive user groups and item categories.",
+      "datasets": [
+        "ML100K",
+        "ML1M",
+        "genre-enhanced LastFM1K"
+      ],
+      "conditions": [
+        "evaluated across several recommendation models"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7250277236:l1",
+      "paper_id": "openalex:W7250277236",
+      "text": "Existing temporal fairness methods tend to address either consumer-side or provider-side fairness and can overlook bias in certain item categories, making their fairness schemes too shallow.",
+      "normalized_category": "prior-method-one-sided-fairness",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7250277236:l2",
+      "paper_id": "openalex:W7250277236",
+      "text": "Most research on fair recommendation systems relies on static fairness solutions such as regularization or re-ranking.",
+      "normalized_category": "static-fairness-solutions",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.091632Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

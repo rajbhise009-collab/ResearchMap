@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W2950888501",
+  "claims": [
+    {
+      "id": "openalex:W2950888501:c1",
+      "paper_id": "openalex:W2950888501",
+      "text": "NLP models propagate gender bias found in text corpora.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2950888501:c2",
+      "paper_id": "openalex:W2950888501",
+      "text": "NLP models may even amplify gender bias found in text corpora.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2950888501:c3",
+      "paper_id": "openalex:W2950888501",
+      "text": "Methods to mitigate gender bias in NLP are relatively nascent.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2950888501:e1",
+      "claim_id": "openalex:W2950888501:c1",
+      "description": "Abstract: NLP models 'propagate and may even amplify gender bias found in text corpora.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2950888501:e2",
+      "claim_id": "openalex:W2950888501:c2",
+      "description": "Abstract: NLP models 'may even amplify gender bias found in text corpora.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2950888501:e3",
+      "claim_id": "openalex:W2950888501:c3",
+      "description": "Abstract: 'While the study of bias in artificial intelligence is not new, methods to mitigate gender bias in NLP are relatively nascent.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W2950888501:l1",
+      "paper_id": "openalex:W2950888501",
+      "text": "Existing gender debiasing methods have drawbacks.",
+      "normalized_category": "existing-debiasing-method-drawbacks",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2950888501:f1",
+      "paper_id": "openalex:W2950888501",
+      "text": "Future studies for recognizing and mitigating gender bias in NLP.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.070531Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

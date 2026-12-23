@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W4410034374",
+  "claims": [
+    {
+      "id": "openalex:W4410034374:c1",
+      "paper_id": "openalex:W4410034374",
+      "text": "Growth mindset indirectly predicts psychological well-being among primary school students through grit and academic self-efficacy.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410034374:c2",
+      "paper_id": "openalex:W4410034374",
+      "text": "Grit alone acts as an individual mediator between growth mindset and psychological well-being.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410034374:c3",
+      "paper_id": "openalex:W4410034374",
+      "text": "Academic self-efficacy alone acts as an individual mediator between growth mindset and psychological well-being.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410034374:c4",
+      "paper_id": "openalex:W4410034374",
+      "text": "Grit and academic self-efficacy act as serial mediators in the pathway from growth mindset to psychological well-being.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4410034374:c5",
+      "paper_id": "openalex:W4410034374",
+      "text": "The serial mediation pathway fully bridges the connection between growth mindset and psychological well-being.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4410034374:e1",
+      "claim_id": "openalex:W4410034374:c1",
+      "description": "Serial mediation analysis with Hayes' PROCESS macro (Model 6, V4.0) on a sample of 301 students reported indirect effects of growth mindset on psychological well-being through grit and academic self-efficacy.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4410034374:e2",
+      "claim_id": "openalex:W4410034374:c4",
+      "description": "Results indicated that both constructs served as individual mediators and acted as serial mediators in the pathway from growth mindset to psychological well-being.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4410034374:e3",
+      "claim_id": "openalex:W4410034374:c5",
+      "description": "Abstract states the serial mediation pathway fully bridges the connection between growth mindset and psychological well-being.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4410034374:m1",
+      "paper_id": "openalex:W4410034374",
+      "name": "Serial mediation analysis with Hayes' PROCESS macro (Model 6, V4.0)",
+      "description": "Cross-sectional questionnaire survey of primary school students analyzed with serial mediation modeling in SPSS 26.0.",
+      "datasets": [
+        "Questionnaire data from 301 primary school students in Northeast China"
+      ],
+      "conditions": [
+        "Convenience sampling from a single primary school",
+        "Validated questionnaires"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.786951Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

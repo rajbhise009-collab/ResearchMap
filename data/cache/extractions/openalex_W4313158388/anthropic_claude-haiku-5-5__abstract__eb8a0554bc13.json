@@ -1,0 +1,79 @@
+{
+  "paper_id": "openalex:W4313158388",
+  "claims": [
+    {
+      "id": "openalex:W4313158388:c1",
+      "paper_id": "openalex:W4313158388",
+      "text": "Chinese secondary vocational students primed with high socioeconomic status scored significantly higher in learning engagement measurements than those primed with low socioeconomic status.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4313158388:c2",
+      "paper_id": "openalex:W4313158388",
+      "text": "Psychological needs satisfaction mediates the positive relationship between socioeconomic status and learning engagement.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4313158388:c3",
+      "paper_id": "openalex:W4313158388",
+      "text": "Growth mindset moderates the positive relationship between socioeconomic status and learning engagement.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4313158388:e1",
+      "claim_id": "openalex:W4313158388:c1",
+      "description": "Study 1 manipulated perceived relative socioeconomic rank among 280 secondary vocational students and found higher learning engagement scores in the high-SES prime condition.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4313158388:e2",
+      "claim_id": "openalex:W4313158388:c2",
+      "description": "Study 2 with 1,146 secondary vocational students found psychological needs satisfaction mediated the SES-learning engagement relationship.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4313158388:e3",
+      "claim_id": "openalex:W4313158388:c3",
+      "description": "Study 2 with 1,146 secondary vocational students found growth mindset moderated the SES-learning engagement relationship.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4313158388:m1",
+      "paper_id": "openalex:W4313158388",
+      "name": "SES priming experiment",
+      "description": "Study 1 manipulated students' perceptions of their relative socioeconomic rank and measured learning engagement.",
+      "datasets": [
+        "280 secondary vocational students in China"
+      ],
+      "conditions": [
+        "high vs. low socioeconomic status prime"
+      ]
+    },
+    {
+      "id": "openalex:W4313158388:m2",
+      "paper_id": "openalex:W4313158388",
+      "name": "Questionnaire-based mediation and moderation analysis",
+      "description": "Study 2 used questionnaires measuring SES, growth mindset, psychological needs satisfaction, and learning engagement to test mediation and moderation.",
+      "datasets": [
+        "1,146 secondary vocational students (686 boys, 460 girls) in China"
+      ],
+      "conditions": [
+        "self-reported questionnaire measures"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.731500Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

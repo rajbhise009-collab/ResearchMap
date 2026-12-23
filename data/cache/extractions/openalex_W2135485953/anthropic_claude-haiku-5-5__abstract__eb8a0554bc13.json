@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W2135485953",
+  "claims": [
+    {
+      "id": "openalex:W2135485953:c1",
+      "paper_id": "openalex:W2135485953",
+      "text": "Age-based stereotype threat (ABST) has a significant small-to-medium effect on older people's performance (d = .28).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2135485953:c2",
+      "paper_id": "openalex:W2135485953",
+      "text": "Older adults are more vulnerable to ABST when stereotype-based rather than fact-based manipulations are used (d = .52).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2135485953:c3",
+      "paper_id": "openalex:W2135485953",
+      "text": "The ABST effect is larger when performance is tested using cognitive measures (d = .36).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2135485953:c4",
+      "paper_id": "openalex:W2135485953",
+      "text": "The ABST effect occurs reliably when the dependent variable is measured proximally to the manipulation.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2135485953:e1",
+      "claim_id": "openalex:W2135485953:c1",
+      "description": "Meta-analysis of 82 effect sizes (N = 3882) from 22 published and 10 unpublished articles revealed a significant small-to-medium effect of ABST (d = .28).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2135485953:e2",
+      "claim_id": "openalex:W2135485953:c2",
+      "description": "Moderator analysis: stereotype-based rather than fact-based manipulations yielded d = .52.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2135485953:e3",
+      "claim_id": "openalex:W2135485953:c3",
+      "description": "Moderator analysis: cognitive measures yielded d = .36.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2135485953:e4",
+      "claim_id": "openalex:W2135485953:c4",
+      "description": "Abstract states the effect occurs reliably when the dependent variable is measured proximally to the manipulation; no numeric value given in abstract.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2135485953:m1",
+      "paper_id": "openalex:W2135485953",
+      "name": "Review and meta-analysis of age-based stereotype threat",
+      "description": "Meta-analysis of 22 published and 10 unpublished articles comprising 82 effect sizes (N = 3882, Mage = 69.5) examining ABST effects on older people's performance, with moderator analyses.",
+      "datasets": [
+        "22 published and 10 unpublished articles (82 effect sizes, N = 3882)"
+      ],
+      "conditions": [
+        "stereotype-based vs fact-based manipulations",
+        "cognitive vs physical performance measures",
+        "proximal vs distal dependent variable measurement"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2135485953:f1",
+      "paper_id": "openalex:W2135485953",
+      "text": "Areas for future research (unspecified in abstract), including theoretical and methodological issues raised by the review.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:12.538037Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W2719476503",
+  "claims": [
+    {
+      "id": "openalex:W2719476503:c1",
+      "paper_id": "openalex:W2719476503",
+      "text": "In independent evaluation, depleted participants preferred the evil product over the good product, whereas non-depleted participants preferred the good product over the evil product.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2719476503:c2",
+      "paper_id": "openalex:W2719476503",
+      "text": "In joint evaluation, preference for the good product was higher than for the evil product regardless of self-regulatory resource depletion status.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2719476503:c3",
+      "paper_id": "openalex:W2719476503",
+      "text": "In a choice task under joint evaluation, depleted participants selected the evil product at a higher rate than the good product.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2719476503:c4",
+      "paper_id": "openalex:W2719476503",
+      "text": "In a rating task under joint evaluation, depleted participants still showed a higher selection rate (converted from ratings) for the good product than for the evil product.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2719476503:c5",
+      "paper_id": "openalex:W2719476503",
+      "text": "Basing choices on a rating task under joint evaluation substantially reduced the negative effect of self-regulatory resource depletion.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2719476503:e1",
+      "claim_id": "openalex:W2719476503:c1",
+      "description": "Experiment 1 analysis showed that under independent evaluation, preferences for good and evil products differed by depletion status.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2719476503:e2",
+      "claim_id": "openalex:W2719476503:c2",
+      "description": "Experiment 1 found that under joint evaluation the good product was preferred over the evil product irrespective of depletion.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2719476503:e3",
+      "claim_id": "openalex:W2719476503:c3",
+      "description": "Experiment 2 choice task: depleted participants chose the evil product more often than the good product.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2719476503:e4",
+      "claim_id": "openalex:W2719476503:c4",
+      "description": "Experiment 2 rating task: depleted respondents' selection proportion (ratings converted to choices) remained higher for the good product.",
+      "strength": 0.65
+    },
+    {
+      "id": "openalex:W2719476503:e5",
+      "claim_id": "openalex:W2719476503:c5",
+      "description": "Experiment 3 tested whether making choices based on ratings under joint evaluation reduced the depletion effect and found the effect was greatly diminished.",
+      "strength": 0.65
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2719476503:m1",
+      "paper_id": "openalex:W2719476503",
+      "name": "Experiment 1: depletion by evaluation mode",
+      "description": "Depleted and non-depleted groups rated good and evil products under independent or joint evaluation.",
+      "datasets": [],
+      "conditions": [
+        "self-regulatory resource depletion vs non-depletion",
+        "independent vs joint evaluation",
+        "rating task"
+      ]
+    },
+    {
+      "id": "openalex:W2719476503:m2",
+      "paper_id": "openalex:W2719476503",
+      "name": "Experiment 2: choice vs rating task",
+      "description": "Under joint evaluation, participants completed either a choice between two alternatives or a preference rating of two alternatives.",
+      "datasets": [],
+      "conditions": [
+        "choice task vs rating task",
+        "joint evaluation",
+        "resource depletion"
+      ]
+    },
+    {
+      "id": "openalex:W2719476503:m3",
+      "paper_id": "openalex:W2719476503",
+      "name": "Experiment 3: rating-based choice under joint evaluation",
+      "description": "Participants under joint evaluation rated the products and then made a choice based on those ratings to test whether depletion effects are reduced.",
+      "datasets": [],
+      "conditions": [
+        "joint evaluation",
+        "rating-based choice",
+        "resource depletion"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.719082Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

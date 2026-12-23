@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2155904162",
+  "claims": [
+    {
+      "id": "openalex:W2155904162:c1",
+      "paper_id": "openalex:W2155904162",
+      "text": "Decreasing carbohydrate intake by one decile was associated with a 6% increase in total mortality (95% CI: 0-12%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2155904162:c2",
+      "paper_id": "openalex:W2155904162",
+      "text": "Increasing protein intake by one decile was associated with a 2% increase in total mortality (95% CI: -1 to 5%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2155904162:c3",
+      "paper_id": "openalex:W2155904162",
+      "text": "Among women aged 40-49 at enrolment, decreasing carbohydrate intake by one decile was associated with a 13% increase in cardiovascular mortality (95% CI: -4 to 32%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2155904162:c4",
+      "paper_id": "openalex:W2155904162",
+      "text": "Among women aged 40-49 at enrolment, increasing protein intake by one decile was associated with a 16% increase in cardiovascular mortality (95% CI: 5-29%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2155904162:c5",
+      "paper_id": "openalex:W2155904162",
+      "text": "A low carbohydrate, high protein diet was associated with increased total mortality among women.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2155904162:c6",
+      "paper_id": "openalex:W2155904162",
+      "text": "A low carbohydrate, high protein diet was associated with increased cardiovascular mortality among women.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2155904162:e1",
+      "claim_id": "openalex:W2155904162:c1",
+      "description": "RESULTS: Decreasing carbohydrate or increasing protein intake by one decile were associated with increase in total mortality by 6% (95% CI: 0-12%) and 2% (95% CI: -1 to 5%), respectively.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2155904162:e2",
+      "claim_id": "openalex:W2155904162:c2",
+      "description": "RESULTS: Decreasing carbohydrate or increasing protein intake by one decile were associated with increase in total mortality by 6% (95% CI: 0-12%) and 2% (95% CI: -1 to 5%), respectively.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2155904162:e3",
+      "claim_id": "openalex:W2155904162:c3",
+      "description": "For cardiovascular mortality, amongst women 40-49 years old at enrolment, the corresponding increases were, respectively, 13% (95% CI: -4 to 32%) and 16% (95% CI: 5-29%).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2155904162:e4",
+      "claim_id": "openalex:W2155904162:c4",
+      "description": "For cardiovascular mortality, amongst women 40-49 years old at enrolment, the corresponding increases were, respectively, 13% (95% CI: -4 to 32%) and 16% (95% CI: 5-29%).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2155904162:e5",
+      "claim_id": "openalex:W2155904162:c5",
+      "description": "CONCLUSIONS: A diet characterized by low carbohydrate and high protein intake was associated with increased total and particularly cardiovascular mortality amongst women.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2155904162:e6",
+      "claim_id": "openalex:W2155904162:c6",
+      "description": "CONCLUSIONS: A diet characterized by low carbohydrate and high protein intake was associated with increased total and particularly cardiovascular mortality amongst women.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2155904162:m1",
+      "paper_id": "openalex:W2155904162",
+      "name": "Prospective cohort study with Cox proportional hazards models",
+      "description": "Women's Lifestyle and Health cohort followed for mortality via national registry linkage, with Cox models controlling for energy intake, saturated fat intake and nondietary covariates.",
+      "datasets": [
+        "Women's Lifestyle and Health cohort (Sweden)"
+      ],
+      "conditions": [
+        "42,237 women aged 30-49 at baseline",
+        "Random-sample volunteers from the Uppsala Health Care Region",
+        "Follow-up 1991-2003 (about 12 years) via national registries"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.016431Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

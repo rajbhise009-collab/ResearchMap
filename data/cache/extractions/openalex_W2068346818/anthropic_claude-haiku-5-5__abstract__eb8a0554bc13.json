@@ -1,0 +1,134 @@
+{
+  "paper_id": "openalex:W2068346818",
+  "claims": [
+    {
+      "id": "openalex:W2068346818:c1",
+      "paper_id": "openalex:W2068346818",
+      "text": "Women aged 75 years or older who drank 11-29 g of alcohol per day had higher trochanteric bone mineral density than nonusers (p = 0.0017)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2068346818:c2",
+      "paper_id": "openalex:W2068346818",
+      "text": "Women drinking 1-10 g/day or more than 30 g/day did not have increased bone mineral density levels",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2068346818:c3",
+      "paper_id": "openalex:W2068346818",
+      "text": "The association between alcohol intake and bone mineral density was unrelated to estrogen replacement therapy use, dietary calcium intake, current smoking status, usual physical activity, educational attainment, household monthly income, and general health status",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2068346818:c4",
+      "paper_id": "openalex:W2068346818",
+      "text": "Alcohol intake was not associated with bone mineral density at the femoral neck",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2068346818:c5",
+      "paper_id": "openalex:W2068346818",
+      "text": "Total body bone mineral density was lower in subjects with alcohol intakes greater than 30 g/day (p = 0.047)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2068346818:c6",
+      "paper_id": "openalex:W2068346818",
+      "text": "Moderate drinking is associated with an increase in trochanteric bone mineral density in elderly ambulatory women",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2068346818:c7",
+      "paper_id": "openalex:W2068346818",
+      "text": "Higher alcohol intakes may have detrimental effects on bone mass",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2068346818:e1",
+      "claim_id": "openalex:W2068346818:c1",
+      "description": "Compared with nonusers, women who drank 11-29 g of alcohol per day had higher bone mineral density values at the trochanteric site (p = 0.0017).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2068346818:e2",
+      "claim_id": "openalex:W2068346818:c2",
+      "description": "Neither 1-10 g/day nor >30 g/day users had increased bone mineral density levels.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2068346818:e3",
+      "claim_id": "openalex:W2068346818:c3",
+      "description": "These results were unrelated to estrogen replacement therapy use, dietary calcium intake, current smoking status, usual physical activity, educational attainment, household monthly income, and general health status.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2068346818:e4",
+      "claim_id": "openalex:W2068346818:c4",
+      "description": "Alcohol intake was not associated with bone mineral density at the femoral neck.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2068346818:e5",
+      "claim_id": "openalex:W2068346818:c5",
+      "description": "Total body bone mineral density was lower in subjects with alcohol intakes >30 g/day (p = 0.047).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2068346818:e6",
+      "claim_id": "openalex:W2068346818:c6",
+      "description": "Data suggest that moderate drinking (e.g., 1-3 glasses of wine per day) is associated with an increase in trochanteric bone mineral density in elderly ambulatory women.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2068346818:e7",
+      "claim_id": "openalex:W2068346818:c7",
+      "description": "However, higher intakes may have detrimental effects on bone mass.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2068346818:m1",
+      "paper_id": "openalex:W2068346818",
+      "name": "EPIDOS cross-sectional analysis of alcohol intake and bone mineral density",
+      "description": "Self-questionnaire assessment of current alcohol intake in 7,598 ambulatory women aged 75+ with dual-photon X-ray absorptiometry BMD measurements adjusted for age, weight, and height (Z score).",
+      "datasets": [
+        "EPIDOS study cohort (7,598 ambulatory women, five centers in France, 1992-1994)"
+      ],
+      "conditions": [
+        "Women aged 75 years or older",
+        "Ambulatory",
+        "Alcohol intake categories: nonusers, 1-10, 11-29, >30 g/day",
+        "Adjusted for estrogen replacement therapy, dietary calcium, smoking, physical activity, education, income, general health"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2068346818:l1",
+      "paper_id": "openalex:W2068346818",
+      "text": "Alcohol intake was assessed using a self-questionnaire, which may be subject to recall or reporting bias",
+      "normalized_category": "self-reported-exposure-measurement",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.137044Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

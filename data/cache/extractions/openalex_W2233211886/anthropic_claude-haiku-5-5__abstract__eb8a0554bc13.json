@@ -1,0 +1,117 @@
+{
+  "paper_id": "openalex:W2233211886",
+  "claims": [
+    {
+      "id": "openalex:W2233211886:c1",
+      "paper_id": "openalex:W2233211886",
+      "text": "In Experiment 1, stereotype threat did not facilitate undergraduate women's performance on solve questions.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2233211886:c2",
+      "paper_id": "openalex:W2233211886",
+      "text": "In Experiment 1, stereotype threat debilitated undergraduate women's performance on comparison questions.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2233211886:c3",
+      "paper_id": "openalex:W2233211886",
+      "text": "In Experiment 2, stereotype threat augmented girls' performance on solve questions.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2233211886:c4",
+      "paper_id": "openalex:W2233211886",
+      "text": "In Experiment 2, stereotype threat debilitated girls' performance on comparison questions.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2233211886:c5",
+      "paper_id": "openalex:W2233211886",
+      "text": "The manipulation that produced stereotype threat in girls lifted boys' performance in Experiment 2.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2233211886:c6",
+      "paper_id": "openalex:W2233211886",
+      "text": "The mere effort account posits that stereotype threat facilitates a prepotent solve response, augmenting solve-type performance while decreasing comparison-type performance.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2233211886:e1",
+      "claim_id": "openalex:W2233211886:c1",
+      "description": "ST did not facilitate performance on solve questions, but it debilitated performance on comparison questions (Experiment 1, undergraduate women, practice statistics exam).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2233211886:e2",
+      "claim_id": "openalex:W2233211886:c2",
+      "description": "ST debilitated performance on comparison questions (Experiment 1, practice statistics exam).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2233211886:e3",
+      "claim_id": "openalex:W2233211886:c3",
+      "description": "ST augmented girls' performance on solve questions (Experiment 2, middle and high school math practice exam).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2233211886:e4",
+      "claim_id": "openalex:W2233211886:c4",
+      "description": "ST debilitated girls' performance on comparison questions (Experiment 2, math practice exam).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2233211886:e5",
+      "claim_id": "openalex:W2233211886:c5",
+      "description": "The manipulation that produced stereotype threat in girls lifted boys' performance (Experiment 2).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2233211886:m1",
+      "paper_id": "openalex:W2233211886",
+      "name": "Experiment 1: stereotype threat practice statistics exam",
+      "description": "Undergraduate women completed a practice statistics exam under a stereotype threat manipulation, with solve and comparison questions analyzed separately.",
+      "datasets": [
+        "undergraduate women practice statistics exam"
+      ],
+      "conditions": [
+        "stereotype threat",
+        "control"
+      ]
+    },
+    {
+      "id": "openalex:W2233211886:m2",
+      "paper_id": "openalex:W2233211886",
+      "name": "Experiment 2: stereotype threat math practice exam",
+      "description": "Middle and high school girls and boys completed a math practice exam under a stereotype threat manipulation, with solve and comparison questions analyzed separately.",
+      "datasets": [
+        "middle and high school students math practice exam"
+      ],
+      "conditions": [
+        "stereotype threat",
+        "control"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.561551Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

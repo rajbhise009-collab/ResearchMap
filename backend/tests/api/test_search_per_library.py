@@ -24,6 +24,8 @@ import pytest
 
 from backend.app.api.search_index import search
 
+from backend.app.api.search_index import load as load_index  # whole index: large ones ship in slices
+
 REPO = Path(__file__).resolve().parents[3]
 DATA = REPO / "frontend" / "public" / "data"
 
@@ -115,12 +117,10 @@ ML_FAIRNESS = [
     ("equal opportunity",                     "in_domain"),
     ("alcohol",                               "out_of_domain"),
     ("red meat",                              "out_of_domain"),
-    # Borderline, exactly: since weekly run 2026-12-09-2 two ML fairness papers
-    # (AI in courts, healthcare foundation models) mention hallucination in
-    # passing. Every word is understood but only two papers use it, below the
-    # rare-term bypass's floor of 3 papers (SPECIFIC_MIN_DOCS), so the library
-    # holds a thin scatter on it: borderline, not in_domain and not refused.
-    ("hallucination",                         "borderline"),
+    # In domain since the bulk grow of 2026-12-22: three papers now use the word (one is about hallucination control in
+    # AI-assisted lending, one measures hallucination rates in legal tasks), which meets the rare-term bypass's floor
+    # of 3 papers (SPECIFIC_MIN_DOCS). With two papers it read as borderline.
+    ("hallucination",                         "in_domain"),
     # In the library through the rare-term bypass, with the term genuinely in
     # 3+ papers: recidivism in 6 (Dressel & Farid; Chouldechova; ...),
     # redlining in exactly 3 (Pedreschi et al.; Kamiran & Calders; Veale &
@@ -159,7 +159,7 @@ def _load(slug: str) -> dict | None:
     p = INDEX_PATHS[slug]
     if not p.exists():
         return None
-    return json.loads(p.read_text())
+    return load_index(p)
 
 
 pytestmark = pytest.mark.skipif(

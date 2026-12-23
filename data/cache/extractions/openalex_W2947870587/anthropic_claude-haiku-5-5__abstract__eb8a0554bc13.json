@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W2947870587",
+  "claims": [
+    {
+      "id": "openalex:W2947870587:c1",
+      "paper_id": "openalex:W2947870587",
+      "text": "Fully adjusted risk of incident frailty increases across quartiles of percentage of total energy intake from ultra-processed foods, from 0.04 in the lowest to 0.11 in the highest quartile",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2947870587:c2",
+      "paper_id": "openalex:W2947870587",
+      "text": "Results for ultra-processed food consumption expressed as grams per day per body weight were similar to the energy-percentage results",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2947870587:c3",
+      "paper_id": "openalex:W2947870587",
+      "text": "Highest versus lowest tertile of consumption of yogurts and fermented milks is significantly related to incident frailty",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2947870587:c4",
+      "paper_id": "openalex:W2947870587",
+      "text": "Highest versus lowest tertile of consumption of cakes and pastries is significantly related to incident frailty",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2947870587:c5",
+      "paper_id": "openalex:W2947870587",
+      "text": "Highest versus lowest tertile of consumption of nonalcoholic beverages (instant coffee and cocoa, packaged juices, and other nonalcoholic drinks excluding soft drinks) is significantly related to incident frailty",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2947870587:c6",
+      "paper_id": "openalex:W2947870587",
+      "text": "132 cases of frailty were identified during a mean follow-up of 3.5 years",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2947870587:c7",
+      "paper_id": "openalex:W2947870587",
+      "text": "Substituting unprocessed or minimally processed foods for ultra-processed foods would play an important role in the prevention of age-related frailty",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2947870587:e1",
+      "claim_id": "openalex:W2947870587:c1",
+      "description": "Fully adjusted risks across increasing quartiles of percentage of total energy from ultra-processed foods: 0.04 (0.02-0.05), 0.05 (0.03-0.07), 0.09 (0.07-0.12), and 0.11 (0.08-0.14), from logistic regression in a prospective cohort of 1,822 adults aged 60 or older",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2947870587:e2",
+      "claim_id": "openalex:W2947870587:c2",
+      "description": "Abstract states results were similar when food consumption was expressed as gram per day/body weight",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2947870587:e3",
+      "claim_id": "openalex:W2947870587:c3",
+      "description": "Abstract reports highest versus lowest tertiles of yogurts and fermented milks were significantly related to incident frailty",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2947870587:e4",
+      "claim_id": "openalex:W2947870587:c4",
+      "description": "Abstract reports highest versus lowest tertiles of cakes and pastries were significantly related to incident frailty",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2947870587:e5",
+      "claim_id": "openalex:W2947870587:c5",
+      "description": "Abstract reports highest versus lowest tertiles of nonalcoholic beverages were significantly related to incident frailty",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2947870587:e6",
+      "claim_id": "openalex:W2947870587:c6",
+      "description": "Abstract states 132 cases of frailty were identified after a mean follow-up of 3.5 years",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2947870587:e7",
+      "claim_id": "openalex:W2947870587:c7",
+      "description": "Conclusions state substitution of unprocessed or minimally processed foods would play an important role in prevention; this is a stated conclusion and was not directly tested in the abstract",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2947870587:m1",
+      "paper_id": "openalex:W2947870587",
+      "name": "Prospective cohort with NOVA-based ultra-processed food classification and Fried's frailty criteria",
+      "description": "Baseline validated computerized face-to-face dietary history classified by NOVA, with incident frailty ascertained by Fried's criteria at 2012 follow-up and analyzed by logistic regression adjusted for confounders.",
+      "datasets": [
+        "Community-dwelling older adult cohort in Spain (n=1,822, aged at least 60, recruited 2008-2010)"
+      ],
+      "conditions": [
+        "Baseline recruitment 2008-2010",
+        "Mean follow-up 3.5 years",
+        "Incident frailty ascertained in 2012 using Fried's criteria",
+        "Logistic regression adjusted for main potential confounders"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.818565Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

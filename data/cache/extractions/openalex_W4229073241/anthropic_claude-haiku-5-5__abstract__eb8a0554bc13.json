@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W4229073241",
+  "claims": [
+    {
+      "id": "openalex:W4229073241:c1",
+      "paper_id": "openalex:W4229073241",
+      "text": "Mediation analysis showed that the paths from teleworking to perceived performance via autonomy were significant for working from home.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4229073241:c2",
+      "paper_id": "openalex:W4229073241",
+      "text": "Mediation analysis showed that the paths from teleworking to perceived performance via work-life balance satisfaction were significant for working from home.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4229073241:c3",
+      "paper_id": "openalex:W4229073241",
+      "text": "Findings on the effects of teleworking are inconclusive.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4229073241:e1",
+      "claim_id": "openalex:W4229073241:c1",
+      "description": "Mediation analysis showed that the paths from teleworking to performance via autonomy and work-life balance satisfaction were significant for working from home (SEM in AMOS, two-step approach, N = 873, Dutch public sector organization).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4229073241:e2",
+      "claim_id": "openalex:W4229073241:c2",
+      "description": "Mediation analysis showed that the paths from teleworking to performance via autonomy and work-life balance satisfaction were significant for working from home (SEM in AMOS, two-step approach, N = 873, Dutch public sector organization).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4229073241:e3",
+      "claim_id": "openalex:W4229073241:c3",
+      "description": "So far, findings are inconclusive regarding the effects of teleworking and few studies have examined its use by employees.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4229073241:m1",
+      "paper_id": "openalex:W4229073241",
+      "name": "Structural equation modeling with two-step approach",
+      "description": "SEM in AMOS using a two-step approach with mediation analysis, grounded in COR theory, to test how time spent working from home and elsewhere relates to perceived performance.",
+      "datasets": [
+        "Survey of employees in a Dutch public sector organization (N = 873), pre-COVID-19"
+      ],
+      "conditions": [
+        "Pre-COVID-19 context",
+        "Dutch public sector organization"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4229073241:l1",
+      "paper_id": "openalex:W4229073241",
+      "text": "Findings on teleworking effects are inconclusive across prior studies.",
+      "normalized_category": "inconsistent-prior-findings",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W4229073241:l2",
+      "paper_id": "openalex:W4229073241",
+      "text": "Few studies have examined teleworking use by employees.",
+      "normalized_category": "limited-prior-research",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.424210Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

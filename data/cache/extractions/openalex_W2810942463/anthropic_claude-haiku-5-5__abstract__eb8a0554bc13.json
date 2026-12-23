@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W2810942463",
+  "claims": [
+    {
+      "id": "openalex:W2810942463:c1",
+      "paper_id": "openalex:W2810942463",
+      "text": "Behaviourally informed BI reminder SMS messages increased HIV self-sampling kit return rates (odds ratio 1.13; 95% CI 1.04-1.23; P = 0.003)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2810942463:c2",
+      "paper_id": "openalex:W2810942463",
+      "text": "The primer SMS message had no detectable effect on kit return",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2810942463:c3",
+      "paper_id": "openalex:W2810942463",
+      "text": "There was no evidence of an interaction between the primer and BI reminder interventions",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2810942463:c4",
+      "paper_id": "openalex:W2810942463",
+      "text": "Participants aged 65 years or older were almost 2.5 times more likely to return the kit than those aged 25-34 years",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2810942463:c5",
+      "paper_id": "openalex:W2810942463",
+      "text": "Men who have sex with men were 1.5-4.5 times more likely to return the kit compared with other sexual behaviour and gender identity groups",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2810942463:c6",
+      "paper_id": "openalex:W2810942463",
+      "text": "Non-African black clients were 25% less likely to return the kit compared with other ethnicities",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2810942463:c7",
+      "paper_id": "openalex:W2810942463",
+      "text": "Those who received the primer and BI reminders had a return rate 4% higher than those who received standard messages",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2810942463:c8",
+      "paper_id": "openalex:W2810942463",
+      "text": "Adding BI to reminder messages improved kit return rates at no additional cost",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2810942463:e1",
+      "claim_id": "openalex:W2810942463:c1",
+      "description": "2x2 factorial randomized controlled trial with 8999 analysed individuals; logistic regression reported OR 1.13 (95% CI 1.04-1.23; P = 0.003) for BI reminders",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2810942463:e2",
+      "claim_id": "openalex:W2810942463:c2",
+      "description": "No evidence for an effect of the primer in logistic regression analysis of the factorial trial",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2810942463:e3",
+      "claim_id": "openalex:W2810942463:c3",
+      "description": "No evidence for an interaction between the two interventions in the factorial design",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2810942463:e4",
+      "claim_id": "openalex:W2810942463:c4",
+      "description": "Odds of kit return increased with age; those aged 65 or older almost 2.5 times more likely to return than those aged 25-34",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2810942463:e5",
+      "claim_id": "openalex:W2810942463:c5",
+      "description": "Secondary sociodemographic analysis: MSM 1.5-4.5 times more likely to return kit compared with other groups",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2810942463:e6",
+      "claim_id": "openalex:W2810942463:c6",
+      "description": "Secondary sociodemographic analysis: non-African black clients 25% less likely to return kit compared with other ethnicities",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2810942463:e7",
+      "claim_id": "openalex:W2810942463:c7",
+      "description": "Combined primer and BI reminder group had a return rate 4% higher than standard messages group",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2810942463:e8",
+      "claim_id": "openalex:W2810942463:c8",
+      "description": "Conclusion states adding BI to reminder messages was successful in improving return rates at no additional cost",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2810942463:m1",
+      "paper_id": "openalex:W2810942463",
+      "name": "2x2 factorial randomized controlled SMS trial",
+      "description": "Randomized trial of primer and behavioural insights reminder SMS combinations among individuals ordering HIV self-sampling kits online, analysed by logistic regression.",
+      "datasets": [
+        "Individuals who ordered a self-sampling kit from www.freetesting.hiv (n=9585; n=8999 analysed)"
+      ],
+      "conditions": [
+        "Received all messages (analysis restricted)",
+        "Four arms: standard reminders (control), primer plus standard reminders, BI reminders without primer, primer plus BI reminders"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.519574Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

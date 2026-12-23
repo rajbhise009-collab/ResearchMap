@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W2955570233",
+  "claims": [
+    {
+      "id": "openalex:W2955570233:c1",
+      "paper_id": "openalex:W2955570233",
+      "text": "Ego depletion did not have a significant effect on risk taking in any of the three studies (total n = 1,716).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2955570233:c2",
+      "paper_id": "openalex:W2955570233",
+      "text": "The findings cast further doubt on the ability of ego-depletion manipulations to affect actual behavior in experimental settings.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2955570233:c3",
+      "paper_id": "openalex:W2955570233",
+      "text": "Ego depletion was induced using the letter 'e' task (Studies 1 and 3) and the Stroop task (Study 2).",
+      "type": "method",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2955570233:c4",
+      "paper_id": "openalex:W2955570233",
+      "text": "Risk taking was measured using a series of standard, incentivized economic decision-making tasks assessing risk preferences in the gain domain, risk preferences in the loss domain, and loss aversion.",
+      "type": "method",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2955570233:e1",
+      "claim_id": "openalex:W2955570233:c1",
+      "description": "Abstract: \"None of the studies revealed a significant effect of ego depletion on risk taking.\"",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2955570233:e2",
+      "claim_id": "openalex:W2955570233:c2",
+      "description": "Abstract: \"Our findings cast further doubts about the ability of ego-depletion manipulations to affect actual behavior in experimental settings.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2955570233:e3",
+      "claim_id": "openalex:W2955570233:c3",
+      "description": "Abstract: \"Ego depletion was induced using two of the most common manipulations from previous literature: the letter 'e' task (Studies 1 and 3) and the Stroop task (Study 2).\"",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2955570233:e4",
+      "claim_id": "openalex:W2955570233:c4",
+      "description": "Abstract: \"Risk taking was measured using a series of standard, incentivized economic decision-making tasks assessing risk preferences in the gain domain, risk preferences in the loss domain, and loss aversion.\"",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2955570233:m1",
+      "paper_id": "openalex:W2955570233",
+      "name": "Incentivized economic decision-making tasks",
+      "description": "Risk taking measured with standard incentivized economic tasks covering gain-domain risk preferences, loss-domain risk preferences, and loss aversion.",
+      "datasets": [],
+      "conditions": [
+        "ego depletion manipulation"
+      ]
+    },
+    {
+      "id": "openalex:W2955570233:m2",
+      "paper_id": "openalex:W2955570233",
+      "name": "Ego depletion induction via letter 'e' task and Stroop task",
+      "description": "Ego depletion induced with the letter 'e' task (Studies 1 and 3) or the Stroop task (Study 2) across three studies totaling n = 1,716.",
+      "datasets": [],
+      "conditions": [
+        "letter 'e' task",
+        "Stroop task"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.740409Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

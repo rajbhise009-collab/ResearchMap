@@ -101,9 +101,11 @@ def explain(slug: str, card: dict) -> dict:
     lab, why = label(fa, fb)
     rows = []
     for k in SHOWN:
-        cell = lambda f: ({"value": (f or {}).get(k, {}).get("value", "not reported"),
-                           "source_sentence": (f or {}).get(k, {}).get("source_sentence", "not reported")}
-                          if f else {"value": "not extracted", "source_sentence": None})
+        cell = lambda f: (({"value": "not verified", "source_sentence": None}
+                           if (f or {}).get(k, {}).get("status") == "not verified" else
+                           {"value": (f or {}).get(k, {}).get("value", "not reported"),
+                            "source_sentence": (f or {}).get(k, {}).get("source_sentence", "not reported")})
+                          if f else {"value": "not yet extracted", "source_sentence": None})
         rows.append({"field": k.replace("_", " "), "a": cell(fa), "b": cell(fb),
                      "compared": k in COMPARED})
     verdict = card.get("verdict") or (card.get("consumer") or {}).get("verdict")

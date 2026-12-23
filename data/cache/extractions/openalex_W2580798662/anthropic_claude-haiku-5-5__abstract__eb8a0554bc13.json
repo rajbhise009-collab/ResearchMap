@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2580798662",
+  "claims": [
+    {
+      "id": "openalex:W2580798662:c1",
+      "paper_id": "openalex:W2580798662",
+      "text": "The authors reanalyze the multilab preregistered ego-depletion study of Hagger and Chatzisarantis (2016) as if its data were obtained under the research program-strategy.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2580798662:c2",
+      "paper_id": "openalex:W2580798662",
+      "text": "The reanalysis corroborates the absence of a medium-sized ego-depletion effect (d = .50 under α = β = .05).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2580798662:c3",
+      "paper_id": "openalex:W2580798662",
+      "text": "The reanalysis corroborates the absence of a small-sized ego-depletion effect (d = .20 under α = β = .01).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2580798662:c4",
+      "paper_id": "openalex:W2580798662",
+      "text": "A smaller ego-depletion effect of d = .04 can be tested under similar conditions, with this value determined by maximum likelihood estimation.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2580798662:c5",
+      "paper_id": "openalex:W2580798662",
+      "text": "The research program-strategy is compared to a standard meta-analytic integration.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2580798662:e1",
+      "claim_id": "openalex:W2580798662:c1",
+      "description": "We reanalyze the recent multilab preregistered study on ego-depletion by Hagger and Chatzisarantis (2016) as if their data were obtained under the research program-strategy (Witte & Zenker, 2016a, 2016b).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2580798662:e2",
+      "claim_id": "openalex:W2580798662:c2",
+      "description": "Our reanalysis more directly corroborates the absence of a medium-sized, or a small-sized, ego-depletion effect (d = .50 under α = β = .05; d = .20 under α = β = .01).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2580798662:e3",
+      "claim_id": "openalex:W2580798662:c3",
+      "description": "Our reanalysis more directly corroborates the absence of a medium-sized, or a small-sized, ego-depletion effect (d = .50 under α = β = .05; d = .20 under α = β = .01).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2580798662:e4",
+      "claim_id": "openalex:W2580798662:c4",
+      "description": "We explain how a smaller ego-depletion effect of d = .04 can be tested under similar conditions, having determined this value by maximum likelihood estimation.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2580798662:e5",
+      "claim_id": "openalex:W2580798662:c5",
+      "description": "We compare the research program-strategy to a standard meta-analytic integration.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2580798662:m1",
+      "paper_id": "openalex:W2580798662",
+      "name": "Research program-strategy reanalysis",
+      "description": "Reanalysis of a multilab preregistered ego-depletion replication using the research program-strategy of Witte and Zenker, compared against standard meta-analytic integration.",
+      "datasets": [
+        "Multilab preregistered ego-depletion replication data (Hagger & Chatzisarantis, 2016)"
+      ],
+      "conditions": [
+        "α = β = .05 (d = .50)",
+        "α = β = .01 (d = .20)",
+        "Smaller effect d = .04 determined by maximum likelihood estimation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.713969Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

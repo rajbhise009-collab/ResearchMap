@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W3122688619",
+  "claims": [
+    {
+      "id": "openalex:W3122688619:c1",
+      "paper_id": "openalex:W3122688619",
+      "text": "Across terciles of percentage of total energy intake from ultra-processed food, the fully adjusted odds ratio of renal function decline was 1.56 (95% CI 1.02-2.38) for the second tercile.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3122688619:c2",
+      "paper_id": "openalex:W3122688619",
+      "text": "Across terciles of percentage of total energy intake from ultra-processed food, the fully adjusted odds ratio of renal function decline was 1.74 (95% CI 1.14-2.66) for the highest tercile.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3122688619:c3",
+      "paper_id": "openalex:W3122688619",
+      "text": "The p-trend across terciles of ultra-processed food energy intake for renal function decline was 0.026.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3122688619:c4",
+      "paper_id": "openalex:W3122688619",
+      "text": "High ultra-processed food consumption is independently associated with an increase higher than 50% in the risk of renal function decline in Spanish older adults.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3122688619:e1",
+      "claim_id": "openalex:W3122688619:c1",
+      "description": "The fully adjusted odds ratios (95% CI) of renal function decline across terciles of percentage of total energy intake from UPF were 1.56 (1.02-2.38) for the second tercile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3122688619:e2",
+      "claim_id": "openalex:W3122688619:c2",
+      "description": "The fully adjusted odds ratios (95% CI) of renal function decline across terciles of percentage of total energy intake from UPF were 1.74 (1.14-2.66) for the highest tercile.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3122688619:e3",
+      "claim_id": "openalex:W3122688619:c3",
+      "description": "p-trend was 0.026.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3122688619:e4",
+      "claim_id": "openalex:W3122688619:c4",
+      "description": "High UPF consumption is independently associated with an increase higher than 50% in the risk of renal function decline in Spanish older adults.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3122688619:m1",
+      "paper_id": "openalex:W3122688619",
+      "name": "Prospective cohort study with logistic regression",
+      "description": "Prospective cohort of 1312 community-dwelling adults aged 60 and older, with UPF identified by NOVA classification from a baseline validated dietary history and renal decline defined by SCr increase or eGFR decrease beyond that expected for age, analyzed by logistic regression adjusted for confounders.",
+      "datasets": [
+        "Spanish community-dwelling older adult cohort (n=1312, recruited 2008-2010, followed to December 2015)"
+      ],
+      "conditions": [
+        "Baseline validated dietary history",
+        "Follow-up SCr and eGFR measurements",
+        "Fully adjusted logistic regression for potential confounders"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.859471Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

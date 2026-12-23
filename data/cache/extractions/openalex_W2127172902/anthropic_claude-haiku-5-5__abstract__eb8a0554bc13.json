@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W2127172902",
+  "claims": [
+    {
+      "id": "openalex:W2127172902:c1",
+      "paper_id": "openalex:W2127172902",
+      "text": "Among women, a U-shaped relationship between total alcohol intake and incident depression risk was found.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127172902:c2",
+      "paper_id": "openalex:W2127172902",
+      "text": "Moderate alcohol intake (5-15 g/day) was associated with lower risk of incident depression.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127172902:c3",
+      "paper_id": "openalex:W2127172902",
+      "text": "No association with incident depression was apparent for higher intakes of alcohol.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127172902:c4",
+      "paper_id": "openalex:W2127172902",
+      "text": "No association with incident depression was apparent for any specific type of alcoholic beverage.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2127172902:c5",
+      "paper_id": "openalex:W2127172902",
+      "text": "Moderate alcohol intake might protect against depression among women.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2127172902:e1",
+      "claim_id": "openalex:W2127172902:c1",
+      "description": "Only among women, an U-shaped relationship between total alcohol intake and depression risk was found (P=0.01).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2127172902:e2",
+      "claim_id": "openalex:W2127172902:c2",
+      "description": "Moderate alcohol intake (5-15 g/day) was associated with lower risk (Hazard Ratio: 0.62; 95% Confidence Interval: 0.43-0.89).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2127172902:e3",
+      "claim_id": "openalex:W2127172902:c3",
+      "description": "No association was apparent for higher intakes of alcohol or for any specific type of alcoholic beverage.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2127172902:e4",
+      "claim_id": "openalex:W2127172902:c4",
+      "description": "No association was apparent for higher intakes of alcohol or for any specific type of alcoholic beverage.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2127172902:e5",
+      "claim_id": "openalex:W2127172902:c5",
+      "description": "CONCLUSIONS: Moderate alcohol intake might protect against depression among women. Further confirmatory studies are needed.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2127172902:m1",
+      "paper_id": "openalex:W2127172902",
+      "name": "Prospective cohort analysis with Cox regression and restricted cubic splines",
+      "description": "Longitudinal analysis of incident depression in university graduates of the Spanish SUN Project, with alcohol intake assessed by a 136-item food-frequency questionnaire at baseline.",
+      "datasets": [
+        "SUN Project (Spanish prospective epidemiological cohort)"
+      ],
+      "conditions": [
+        "13,619 university graduates (mean age 38 years, 42% men)",
+        "recruited 1999-2008, biennial follow-up 2001-2010",
+        "82,926 person-years",
+        "incident depression defined by physician diagnosis and/or new antidepressant use"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2127172902:f1",
+      "paper_id": "openalex:W2127172902",
+      "text": "Further confirmatory studies are needed.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:22.189427Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

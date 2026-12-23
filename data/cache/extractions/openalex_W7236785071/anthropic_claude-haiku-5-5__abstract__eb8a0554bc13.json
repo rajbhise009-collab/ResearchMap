@@ -1,0 +1,77 @@
+{
+  "paper_id": "openalex:W7236785071",
+  "claims": [
+    {
+      "id": "openalex:W7236785071:c1",
+      "paper_id": "openalex:W7236785071",
+      "text": "Employee vigour exhibits diminishing returns: when employee vigour is very high, its benefits level off and it no longer reduces emotional exhaustion or boosts affective organisational commitment meaningfully.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7236785071:c2",
+      "paper_id": "openalex:W7236785071",
+      "text": "When leader vigour is low, employees with very high vigour feel more emotional exhaustion, which reduces their affective organisational commitment.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7236785071:c3",
+      "paper_id": "openalex:W7236785071",
+      "text": "Extremely high employee vigour may become depleting rather than beneficial because it impairs self-regulatory capacity and limits recovery.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7236785071:c4",
+      "paper_id": "openalex:W7236785071",
+      "text": "Although vigour is generally beneficial, extremely high levels may become depleting.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7236785071:e1",
+      "claim_id": "openalex:W7236785071:c1",
+      "description": "Curvilinear moderated mediation model tested with a three-wave, cross-level survey of 752 human services employees nested within 117 leaders; results show benefits of high vigour level off.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7236785071:e2",
+      "claim_id": "openalex:W7236785071:c2",
+      "description": "Results show that when leader vigour is low, employees with very high vigour actually feel more exhausted, which reduces affective organisational commitment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7236785071:e3",
+      "claim_id": "openalex:W7236785071:c4",
+      "description": "Overall conclusion of the paper: vigour is generally beneficial, but extremely high levels may become depleting.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7236785071:m1",
+      "paper_id": "openalex:W7236785071",
+      "name": "Curvilinear moderated mediation model with three-wave cross-level survey",
+      "description": "Three-wave, cross-level survey of employees nested within leaders testing curvilinear moderated mediation of employee vigour effects on affective commitment via emotional exhaustion.",
+      "datasets": [
+        "Survey of 752 human services employees nested within 117 leaders"
+      ],
+      "conditions": [
+        "Three-wave survey design",
+        "Cross-level nesting of employees within leaders",
+        "Leader vigour as moderator"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.772815Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

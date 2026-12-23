@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W3198754951",
+  "claims": [
+    {
+      "id": "openalex:W3198754951:c1",
+      "paper_id": "openalex:W3198754951",
+      "text": "WFH positively impacts overall productivity of banking employees in the Greater Jakarta Area.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3198754951:c2",
+      "paper_id": "openalex:W3198754951",
+      "text": "Job satisfaction is a mediating variable between WFH and productivity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3198754951:c3",
+      "paper_id": "openalex:W3198754951",
+      "text": "WFH has a negative impact on work life balance (WLB).",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3198754951:e1",
+      "claim_id": "openalex:W3198754951:c1",
+      "description": "Findings revealed ... WFH positively impacts overall productivity (questionnaires with 234 respondents in banking industry, Greater Jakarta Area).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3198754951:e2",
+      "claim_id": "openalex:W3198754951:c2",
+      "description": "Findings revealed how job satisfaction is a mediating variable between WFH and Productivity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3198754951:e3",
+      "claim_id": "openalex:W3198754951:c3",
+      "description": "Results also showed that WFH has a negative impact on WLB, contrary to the authors' predictions.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3198754951:m1",
+      "paper_id": "openalex:W3198754951",
+      "name": "Questionnaire survey",
+      "description": "Questionnaires administered to 234 banking employees with WFH experience during COVID-19 to test direct and mediated effects of WFH on productivity via WLB and job satisfaction.",
+      "datasets": [
+        "Survey responses from 234 respondents in banking industry, Greater Jakarta Area"
+      ],
+      "conditions": [
+        "Respondents had experience with the WFH program due to COVID-19 pandemic",
+        "Banking industry located in the Greater Jakarta Area"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W3198754951:f1",
+      "paper_id": "openalex:W3198754951",
+      "text": "Extend the proposed model by considering additional variables that might affect productivity in WFH arrangements.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W3198754951:f2",
+      "paper_id": "openalex:W3198754951",
+      "text": "Implement the proposed model in other industries.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.400681Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

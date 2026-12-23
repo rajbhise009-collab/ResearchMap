@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W2034886692",
+  "claims": [
+    {
+      "id": "openalex:W2034886692:c1",
+      "paper_id": "openalex:W2034886692",
+      "text": "High vegetable intake is associated with reduced odds of mild cognitive impairment (MCI), adjusted for confounders.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2034886692:c2",
+      "paper_id": "openalex:W2034886692",
+      "text": "A high ratio of mono- plus polyunsaturated fatty acids to saturated fatty acids is associated with reduced odds of mild cognitive impairment (MCI), adjusted for confounders.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2034886692:c3",
+      "paper_id": "openalex:W2034886692",
+      "text": "A high Mediterranean diet (MeDi) score is associated with a reduced hazard of incident MCI or dementia (non-significant in the reported result).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2034886692:e1",
+      "claim_id": "openalex:W2034886692:c1",
+      "description": "The odds ratio of MCI was reduced for high vegetable intake [0.66 (95% CI = 0.44-0.99), p = 0.05] ... adjusted for confounders.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2034886692:e2",
+      "claim_id": "openalex:W2034886692:c2",
+      "description": "The odds ratio of MCI was reduced for high mono- plus polyunsaturated fatty acid to saturated fatty acid ratio [0.52 (95% CI = 0.33-0.81), p = 0.007], adjusted for confounders.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2034886692:e3",
+      "claim_id": "openalex:W2034886692:c3",
+      "description": "The risk of incident MCI or dementia was reduced in subjects with a high MeDi score [hazard ratio = 0.75 (95% CI = 0.46-1.21), p = 0.24].",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2034886692:m1",
+      "paper_id": "openalex:W2034886692",
+      "name": "Mediterranean diet score and food frequency questionnaire association analysis with MCI",
+      "description": "Participants were clinically evaluated for MCI and dementia and completed a 128-item food frequency questionnaire, with associations of MeDi components and MeDi score assessed against MCI.",
+      "datasets": [
+        "Study population of 1,233 nondemented persons aged 70-89 years (163 with MCI)"
+      ],
+      "conditions": [
+        "Participants aged 70-89 years",
+        "Nondemented at baseline",
+        "Adjusted for confounders"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.116666Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

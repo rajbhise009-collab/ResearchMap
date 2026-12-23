@@ -1,0 +1,149 @@
+{
+  "paper_id": "openalex:W2125530272",
+  "claims": [
+    {
+      "id": "openalex:W2125530272:c1",
+      "paper_id": "openalex:W2125530272",
+      "text": "Warm (vs. cool) temperatures deplete resources.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2125530272:c2",
+      "paper_id": "openalex:W2125530272",
+      "text": "Warm (vs. cool) temperatures increase System 1 processing.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2125530272:c3",
+      "paper_id": "openalex:W2125530272",
+      "text": "Warm (vs. cool) temperatures influence performance on complex choice tasks.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2125530272:c4",
+      "paper_id": "openalex:W2125530272",
+      "text": "People are less likely to make difficult gambles in warmer temperatures.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2125530272:c5",
+      "paper_id": "openalex:W2125530272",
+      "text": "Warm temperatures lower cognitive performance for nondepleted people.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2125530272:c6",
+      "paper_id": "openalex:W2125530272",
+      "text": "Warm temperatures do not affect the performance of depleted people.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2125530272:c7",
+      "paper_id": "openalex:W2125530272",
+      "text": "Warm temperatures decrease willingness to make a difficult product choice.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2125530272:c8",
+      "paper_id": "openalex:W2125530272",
+      "text": "Warm temperatures hamper performance on complex tasks because of increased reliance on System 1 (heuristic) processing.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2125530272:e1",
+      "claim_id": "openalex:W2125530272:c1",
+      "description": "Study 2 implicates resource depletion as the underlying process; Study 3 shows warm temperatures are depleting.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2125530272:e2",
+      "claim_id": "openalex:W2125530272:c2",
+      "description": "Study 4 juxtaposes depletion and temperature and reports increased reliance on System 1 processing under warm temperatures.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2125530272:e3",
+      "claim_id": "openalex:W2125530272:c3",
+      "description": "Across five studies, warm temperatures influence performance on complex choice tasks.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2125530272:e4",
+      "claim_id": "openalex:W2125530272:c4",
+      "description": "Real-world lottery data (pilot study) and a lab experiment (Study 1) show people are less likely to make difficult gambles in warmer temperatures.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2125530272:e5",
+      "claim_id": "openalex:W2125530272:c5",
+      "description": "Study 2: warm temperatures lower cognitive performance for nondepleted people.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2125530272:e6",
+      "claim_id": "openalex:W2125530272:c6",
+      "description": "Study 2: warm temperatures do not affect the performance of depleted people.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2125530272:e7",
+      "claim_id": "openalex:W2125530272:c7",
+      "description": "Study 3 shows warm temperatures decrease willingness to make a difficult product choice, moderated by task complexity.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2125530272:e8",
+      "claim_id": "openalex:W2125530272:c8",
+      "description": "Study 4 reveals warm temperatures hamper performance on complex tasks due to increased System 1 (heuristic) reliance.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2125530272:m1",
+      "paper_id": "openalex:W2125530272",
+      "name": "Real-world lottery data analysis",
+      "description": "Pilot study analyzing real-world lottery gamble choices across temperatures.",
+      "datasets": [
+        "Real-world lottery data"
+      ],
+      "conditions": [
+        "Warm vs. cool temperatures"
+      ]
+    },
+    {
+      "id": "openalex:W2125530272:m2",
+      "paper_id": "openalex:W2125530272",
+      "name": "Lab experiments on temperature, depletion, and choice complexity",
+      "description": "Five studies manipulating temperature and resource depletion to measure complex choice and cognitive performance.",
+      "datasets": [],
+      "conditions": [
+        "Warm vs. cool temperatures",
+        "Depleted vs. nondepleted participants",
+        "Task complexity"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.692976Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,146 @@
+{
+  "paper_id": "openalex:W2108791220",
+  "claims": [
+    {
+      "id": "openalex:W2108791220:c1",
+      "paper_id": "openalex:W2108791220",
+      "text": "In the Sydney Diet Heart Study, substituting dietary linoleic acid for saturated fats increased all-cause mortality (17.6% vs 11.8%, hazard ratio 1.62, 95% CI 1.00 to 2.64, P=0.05).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108791220:c2",
+      "paper_id": "openalex:W2108791220",
+      "text": "In the Sydney Diet Heart Study, substituting dietary linoleic acid for saturated fats increased cardiovascular disease mortality (17.2% vs 11.0%, hazard ratio 1.70, 95% CI 1.03 to 2.80, P=0.04).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108791220:c3",
+      "paper_id": "openalex:W2108791220",
+      "text": "In the Sydney Diet Heart Study, substituting dietary linoleic acid for saturated fats increased coronary heart disease mortality (16.3% vs 10.1%, hazard ratio 1.74, 95% CI 1.04 to 2.92, P=0.04).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108791220:c4",
+      "paper_id": "openalex:W2108791220",
+      "text": "In an updated meta-analysis of linoleic acid intervention trials including the recovered data, there was a non-significant trend toward increased coronary heart disease death (hazard ratio 1.33, 0.99 to 1.79; P=0.06).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108791220:c5",
+      "paper_id": "openalex:W2108791220",
+      "text": "In an updated meta-analysis of linoleic acid intervention trials including the recovered data, there was a non-significant trend toward increased cardiovascular disease death (hazard ratio 1.27, 0.98 to 1.65; P=0.07).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108791220:c6",
+      "paper_id": "openalex:W2108791220",
+      "text": "The updated meta-analysis of linoleic acid intervention trials showed no evidence of cardiovascular benefit.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2108791220:c7",
+      "paper_id": "openalex:W2108791220",
+      "text": "Clinical benefits of omega 6 linoleic acid have not been established.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2108791220:e1",
+      "claim_id": "openalex:W2108791220:c1",
+      "description": "RESULTS: The intervention group (n=221) had higher rates of death than controls (n=237) (all cause 17.6% v 11.8%, hazard ratio 1.62 (95% confidence interval 1.00 to 2.64), P=0.05).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2108791220:e2",
+      "claim_id": "openalex:W2108791220:c2",
+      "description": "cardiovascular disease 17.2% v 11.0%, 1.70 (1.03 to 2.80), P=0.04",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2108791220:e3",
+      "claim_id": "openalex:W2108791220:c3",
+      "description": "coronary heart disease 16.3% v 10.1%, 1.74 (1.04 to 2.92), P=0.04",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2108791220:e4",
+      "claim_id": "openalex:W2108791220:c4",
+      "description": "Inclusion of these recovered data in an updated meta-analysis ... showed non-significant trends toward increased risks of death from coronary heart disease (hazard ratio 1.33 (0.99 to 1.79); P=0.06)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2108791220:e5",
+      "claim_id": "openalex:W2108791220:c5",
+      "description": "cardiovascular disease (1.27 (0.98 to 1.65); P=0.07)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2108791220:e6",
+      "claim_id": "openalex:W2108791220:c6",
+      "description": "An updated meta-analysis of linoleic acid intervention trials showed no evidence of cardiovascular benefit.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2108791220:m1",
+      "paper_id": "openalex:W2108791220",
+      "name": "Sydney Diet Heart Study recovered-data evaluation",
+      "description": "Intention-to-treat survival analysis of a single-blinded parallel-group RCT of replacing saturated fat with safflower-oil linoleic acid in men with recent coronary events.",
+      "datasets": [
+        "Sydney Diet Heart Study (458 men aged 30-59, 1966-73)"
+      ],
+      "conditions": [
+        "Secondary prevention of coronary heart disease",
+        "Intervention: safflower oil / safflower oil polyunsaturated margarine replacing saturated fats",
+        "Control: no specific dietary instruction"
+      ]
+    },
+    {
+      "id": "openalex:W2108791220:m2",
+      "paper_id": "openalex:W2108791220",
+      "name": "Updated meta-analysis of linoleic acid intervention trials",
+      "description": "Meta-analysis of linoleic acid intervention trials including previously missing recovered data from the Sydney Diet Heart Study.",
+      "datasets": [
+        "Linoleic acid intervention trials including Sydney Diet Heart Study recovered data"
+      ],
+      "conditions": [
+        "Inclusion of recovered data"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2108791220:l1",
+      "paper_id": "openalex:W2108791220",
+      "text": "Previously missing data from the Sydney Diet Heart Study had to be recovered before inclusion, and the meta-analysis trends did not reach statistical significance.",
+      "normalized_category": "missing-data-and-nonsignificance",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2108791220:l2",
+      "paper_id": "openalex:W2108791220",
+      "text": "Clinical benefits of the most abundant polyunsaturated fatty acid, omega 6 linoleic acid, have not been established, motivating the present evaluation of existing dietary guidance.",
+      "normalized_category": "unestablished-clinical-benefit",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.995497Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

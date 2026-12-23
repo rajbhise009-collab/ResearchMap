@@ -1,0 +1,75 @@
+{
+  "paper_id": "openalex:W2147602035",
+  "claims": [
+    {
+      "id": "openalex:W2147602035:c1",
+      "paper_id": "openalex:W2147602035",
+      "text": "Stereotype threat significantly impaired older adults' working memory performance when remembering led to gains.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147602035:c2",
+      "paper_id": "openalex:W2147602035",
+      "text": "Stereotype threat significantly improved older adults' working memory performance when forgetting led to losses.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147602035:c3",
+      "paper_id": "openalex:W2147602035",
+      "text": "Results were consistent only with the regulatory-fit account of stereotype threat, not the executive-control-interference account.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2147602035:e1",
+      "claim_id": "openalex:W2147602035:c1",
+      "description": "Abstract: 'Although stereotype threat significantly impaired older adults' working memory performance when remembering led to gains, it significantly improved performance when forgetting led to losses.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2147602035:e2",
+      "claim_id": "openalex:W2147602035:c2",
+      "description": "Abstract: 'it significantly improved performance when forgetting led to losses.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2147602035:e3",
+      "claim_id": "openalex:W2147602035:c3",
+      "description": "Abstract: 'Results were consistent only with the regulatory-fit account.' The executive-control-interference account predicted impaired performance under threat in all conditions, which was not supported.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2147602035:m1",
+      "paper_id": "openalex:W2147602035",
+      "name": "Stereotype threat working memory experiments with monetary incentive manipulation",
+      "description": "Two experiments in which older adults completed a working memory test either under or not under stereotype threat about age-related memory declines, with monetary incentives framed as gains for recall or losses for forgetting.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat about age-related memory decline versus no threat",
+        "gains framing (recall leads to gains)",
+        "losses framing (forgetting leads to losses)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2147602035:l1",
+      "paper_id": "openalex:W2147602035",
+      "text": "The mechanisms underlying the stereotype threat phenomenon on older adults' memory are unclear.",
+      "normalized_category": "unclear-mechanism",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.545941Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

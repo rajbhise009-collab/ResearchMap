@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W2154171356",
+  "claims": [
+    {
+      "id": "openalex:W2154171356:c1",
+      "paper_id": "openalex:W2154171356",
+      "text": "A 7.5 g/day increase in alcohol consumption over 4 years was associated with lower diabetes risk among initial nondrinkers (HR 0.78; 95% CI 0.60-1.00).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154171356:c2",
+      "paper_id": "openalex:W2154171356",
+      "text": "A 7.5 g/day increase in alcohol consumption over 4 years was associated with lower diabetes risk among drinkers initially consuming <15 g/day (HR 0.89; 95% CI 0.83-0.96).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154171356:c3",
+      "paper_id": "openalex:W2154171356",
+      "text": "A 7.5 g/day increase in alcohol consumption over 4 years was not associated with diabetes risk among men initially drinking ≥15 g/day (HR 0.99; 95% CI 0.95-1.02; P(interaction) < 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154171356:c4",
+      "paper_id": "openalex:W2154171356",
+      "text": "Light drinkers who increased their intake to moderate levels (5.0-29.9 g/day) had a significantly lower risk of type 2 diabetes compared with stable light drinkers (0-4.9 g/day) (HR 0.75; 95% CI 0.62-0.90).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154171356:c5",
+      "paper_id": "openalex:W2154171356",
+      "text": "Increases in alcohol consumption over time were associated with a more favorable metabolic profile, including levels of total adiponectin and hemoglobin A1c, among abstainers and light drinkers who modestly increased intake.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154171356:c6",
+      "paper_id": "openalex:W2154171356",
+      "text": "Increases in alcohol consumption over time were associated with lower risk of type 2 diabetes among initially rare and light drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2154171356:e1",
+      "claim_id": "openalex:W2154171356:c1",
+      "description": "Among initial nondrinkers, multivariable HR 0.78; 95% CI: 0.60-1.00 for a 7.5 g/day increase over 4 years.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2154171356:e2",
+      "claim_id": "openalex:W2154171356:c2",
+      "description": "Among drinkers initially consuming <15 g/day, HR 0.89; 95% CI: 0.83-0.96.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2154171356:e3",
+      "claim_id": "openalex:W2154171356:c3",
+      "description": "Among men initially drinking ≥15 g/day, HR 0.99; 95% CI: 0.95-1.02; P(interaction) < 0.01.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2154171356:e4",
+      "claim_id": "openalex:W2154171356:c4",
+      "description": "Light drinkers increasing to 5.0-29.9 g/day vs stable light drinkers (0-4.9 g/day): HR 0.75; 95% CI: 0.62-0.90.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2154171356:e5",
+      "claim_id": "openalex:W2154171356:c5",
+      "description": "A similar pattern was observed for total adiponectin and hemoglobin A1c, with a better metabolic profile among abstainers and light drinkers who modestly increased intake.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2154171356:e6",
+      "claim_id": "openalex:W2154171356:c6",
+      "description": "Conclusions state increases in alcohol consumption were associated with lower risk among initially rare and light drinkers; 1,905 cases over 428,497 person-years in 38,031 men.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2154171356:m1",
+      "paper_id": "openalex:W2154171356",
+      "name": "Prospective cohort analysis of 4-year changes in alcohol consumption and type 2 diabetes incidence",
+      "description": "Men from the Health Professionals Follow-Up Study free of diabetes or cancer in 1990 were followed prospectively, with alcohol intake from food frequency questionnaires updated every 4 years and multivariable hazard ratios estimated.",
+      "datasets": [
+        "Health Professionals Follow-Up Study"
+      ],
+      "conditions": [
+        "men free of diagnosed diabetes or cancer in 1990",
+        "alcohol intake updated every 4 years via food frequency questionnaire"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.231151Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

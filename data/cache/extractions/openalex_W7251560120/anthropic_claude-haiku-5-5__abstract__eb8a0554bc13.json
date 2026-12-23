@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W7251560120",
+  "claims": [
+    {
+      "id": "openalex:W7251560120:c1",
+      "paper_id": "openalex:W7251560120",
+      "text": "Participants in the experimental group experienced significant reductions in perceived stress after the two-week screen-time reduction intervention, unlike the control group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251560120:c2",
+      "paper_id": "openalex:W7251560120",
+      "text": "Participants in the experimental group experienced significant reductions in negative affect after the intervention, unlike the control group.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251560120:c3",
+      "paper_id": "openalex:W7251560120",
+      "text": "Participants in the experimental group showed covariate-adjusted improvements in positive affect after the intervention.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251560120:c4",
+      "paper_id": "openalex:W7251560120",
+      "text": "Participants in the experimental group showed covariate-adjusted improvements in attentional performance after the intervention.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251560120:c5",
+      "paper_id": "openalex:W7251560120",
+      "text": "Improvements in attentional functioning partially mediated the relationship between screen-time reduction and perceived stress.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251560120:c6",
+      "paper_id": "openalex:W7251560120",
+      "text": "A purposeful and temporary reduction of non-academic screen time can improve psychological well-being.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7251560120:e1",
+      "claim_id": "openalex:W7251560120:c1",
+      "description": "Experimental group experienced significant reductions in perceived stress (PSS-10), unlike control group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7251560120:e2",
+      "claim_id": "openalex:W7251560120:c2",
+      "description": "Experimental group experienced significant reductions in negative affect (PANAS), unlike control group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7251560120:e3",
+      "claim_id": "openalex:W7251560120:c3",
+      "description": "Covariate-adjusted improvements in positive affect reported in experimental group (PANAS).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7251560120:e4",
+      "claim_id": "openalex:W7251560120:c4",
+      "description": "Covariate-adjusted improvements in attentional performance reported in experimental group (Attention Network Test).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7251560120:e5",
+      "claim_id": "openalex:W7251560120:c5",
+      "description": "Mediation analysis revealed partial mediation by improvements in attentional functioning.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7251560120:e6",
+      "claim_id": "openalex:W7251560120:c6",
+      "description": "Results indicated that purposeful, temporary reduction of non-academic screen time can improve psychological well-being.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7251560120:m1",
+      "paper_id": "openalex:W7251560120",
+      "name": "Randomized controlled trial of structured Digital Detox",
+      "description": "Randomized assignment of 80 university students to a 50% non-academic screen-time reduction group for two weeks or a control group maintaining routine, with pre/post measures of stress, affect, and attention.",
+      "datasets": [
+        "Undergraduate students at Prince Sattam bin Abdulaziz University (n=80)"
+      ],
+      "conditions": [
+        "50% reduction of non-academic screen time for two weeks (experimental)",
+        "Maintained daily digital routine (control)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.221471Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

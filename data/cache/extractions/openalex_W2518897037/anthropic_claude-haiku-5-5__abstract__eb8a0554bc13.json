@@ -1,0 +1,61 @@
+{
+  "paper_id": "openalex:W2518897037",
+  "claims": [
+    {
+      "id": "openalex:W2518897037:c1",
+      "paper_id": "openalex:W2518897037",
+      "text": "Activation of worry was associated with poorer performance on a standardized intelligence test when self-control capacity was depleted.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2518897037:c2",
+      "paper_id": "openalex:W2518897037",
+      "text": "Activation of worry had no effect on intelligence test performance when self-control capacity was intact.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2518897037:c3",
+      "paper_id": "openalex:W2518897037",
+      "text": "Worry may play a causal role in the anxiety-performance relationship, but only when its regulation by self-control is momentarily hindered.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2518897037:e1",
+      "claim_id": "openalex:W2518897037:c1",
+      "description": "After manipulations of self-control capacity and worry activation, 70 undergraduates completed a standardized intelligence test; as expected, worry activation was associated with poorer performance when self-control capacity was depleted.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2518897037:e2",
+      "claim_id": "openalex:W2518897037:c2",
+      "description": "Worry activation had no effect on performance when self-control capacity was intact (same 70-undergraduate design).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2518897037:m1",
+      "paper_id": "openalex:W2518897037",
+      "name": "Worry activation and ego depletion manipulation with standardized intelligence test",
+      "description": "Experimental manipulation of self-control capacity (depleted vs. intact) and worry activation, followed by a standardized intelligence test completed by 70 undergraduates.",
+      "datasets": [],
+      "conditions": [
+        "ego depletion (self-control capacity depleted)",
+        "intact self-control capacity",
+        "worry activation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.709859Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

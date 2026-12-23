@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2609639720",
+  "claims": [
+    {
+      "id": "openalex:W2609639720:c1",
+      "paper_id": "openalex:W2609639720",
+      "text": "A prudent dietary pattern is significantly associated with decreased risk of all-cause mortality in Japanese adults (HR 0.82, 95% CI 0.77 to 0.86, highest vs lowest quartile).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2609639720:c2",
+      "paper_id": "openalex:W2609639720",
+      "text": "A prudent dietary pattern is significantly associated with decreased risk of cardiovascular disease mortality in Japanese adults (HR 0.72, 95% CI 0.64 to 0.79, highest vs lowest quartile).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2609639720:c3",
+      "paper_id": "openalex:W2609639720",
+      "text": "A Westernized dietary pattern is inversely associated with risk of all-cause mortality in Japanese adults.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2609639720:c4",
+      "paper_id": "openalex:W2609639720",
+      "text": "A Westernized dietary pattern is inversely associated with risk of cancer mortality in Japanese adults.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2609639720:c5",
+      "paper_id": "openalex:W2609639720",
+      "text": "A Westernized dietary pattern is inversely associated with risk of cardiovascular disease mortality in Japanese adults.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2609639720:c6",
+      "paper_id": "openalex:W2609639720",
+      "text": "A traditional Japanese dietary pattern is not associated with all-cause, cancer, or cardiovascular disease mortality.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2609639720:e1",
+      "claim_id": "openalex:W2609639720:c1",
+      "description": "The multivariable-adjusted hazard ratio of all-cause mortality for the highest vs lowest quartile of the prudent dietary pattern score was 0.82 (0.77 to 0.86), P for trend <0.001.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2609639720:e2",
+      "claim_id": "openalex:W2609639720:c2",
+      "description": "The multivariable-adjusted hazard ratio of cardiovascular disease mortality for the highest vs lowest quartile of the prudent dietary pattern score was 0.72 (0.64 to 0.79), P for trend <0.001.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2609639720:e3",
+      "claim_id": "openalex:W2609639720:c3",
+      "description": "A Westernized dietary pattern, characterized by high intake of meat, processed meat, bread, and dairy products, was also inversely associated with risk of all-cause, cancer, and cardiovascular disease mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2609639720:e4",
+      "claim_id": "openalex:W2609639720:c4",
+      "description": "A Westernized dietary pattern, characterized by high intake of meat, processed meat, bread, and dairy products, was also inversely associated with risk of all-cause, cancer, and cardiovascular disease mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2609639720:e5",
+      "claim_id": "openalex:W2609639720:c5",
+      "description": "A Westernized dietary pattern, characterized by high intake of meat, processed meat, bread, and dairy products, was also inversely associated with risk of all-cause, cancer, and cardiovascular disease mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2609639720:e6",
+      "claim_id": "openalex:W2609639720:c6",
+      "description": "A traditional Japanese dietary pattern was not associated with these risks.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2609639720:m1",
+      "paper_id": "openalex:W2609639720",
+      "name": "Prospective cohort with principal component analysis of food frequency data and Cox proportional hazards regression",
+      "description": "Dietary patterns were derived by principal component analysis of 134 food and beverage items from a food frequency questionnaire and related to mortality using Cox proportional hazard regression.",
+      "datasets": [
+        "Japan Public Health Center-based Prospective Study (JPHC), second survey (1995-1998)"
+      ],
+      "conditions": [
+        "36,737 men and 44,983 women aged 45-74 years",
+        "no history of serious disease at baseline",
+        "deaths followed to December 2012"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.611436Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

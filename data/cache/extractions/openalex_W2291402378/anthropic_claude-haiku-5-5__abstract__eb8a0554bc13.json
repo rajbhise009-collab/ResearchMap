@@ -1,0 +1,48 @@
+{
+  "paper_id": "openalex:W2291402378",
+  "claims": [
+    {
+      "id": "openalex:W2291402378:c1",
+      "paper_id": "openalex:W2291402378",
+      "text": "Aggression was highest for ego-depleted participants who were provoked.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2291402378:c2",
+      "paper_id": "openalex:W2291402378",
+      "text": "Participants were randomly assigned to high or low ego-depletion by memorizing a short or long number prior to the first ticket exchange.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2291402378:e1",
+      "claim_id": "openalex:W2291402378:c1",
+      "description": "Results showed that aggression was highest for ego depleted participants who were provoked.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2291402378:m1",
+      "paper_id": "openalex:W2291402378",
+      "name": "Ego-depletion ticket-exchange aggression experiment",
+      "description": "Participants were randomly assigned to high or low ego-depletion via number memorization, then provoked or not by a partner taking extra raffle tickets, with aggression measured across three ticket exchanges.",
+      "datasets": [],
+      "conditions": [
+        "high ego-depletion",
+        "low ego-depletion",
+        "provocation",
+        "no provocation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.703685Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

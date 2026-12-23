@@ -1,0 +1,99 @@
+{
+  "paper_id": "openalex:W4315706235",
+  "claims": [
+    {
+      "id": "openalex:W4315706235:c1",
+      "paper_id": "openalex:W4315706235",
+      "text": "Behavioral nudges to clinicians, triggered by a machine learning algorithm, increased serious illness conversation rates for all patients (adjusted odds ratio 2.09, 95% CI 1.53-2.87; P < .001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4315706235:c2",
+      "paper_id": "openalex:W4315706235",
+      "text": "The intervention decreased end-of-life systemic therapy (7.5% vs 10.4%; adjusted odds ratio 0.25, 95% CI 0.11-0.57; P = .001) relative to controls.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4315706235:c3",
+      "paper_id": "openalex:W4315706235",
+      "text": "The intervention had no effect on hospice enrollment or length of stay, inpatient death, or end-of-life ICU use.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4315706235:c4",
+      "paper_id": "openalex:W4315706235",
+      "text": "Unadjusted serious illness conversion rates among high-risk patient encounters were 3.4% in the control period and 13.5% in the intervention period.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4315706235:c5",
+      "paper_id": "openalex:W4315706235",
+      "text": "Machine learning and behavioral nudges can lead to long-lasting improvements in cancer care delivery.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4315706235:e1",
+      "claim_id": "openalex:W4315706235:c1",
+      "description": "In adjusted analyses, the intervention was associated with increased SICs for all patients (adjusted odds ratio, 2.09 [95% CI, 1.53-2.87]; P < .001) relative to controls.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4315706235:e2",
+      "claim_id": "openalex:W4315706235:c2",
+      "description": "Decreased end-of-life systemic therapy (7.5% [72 of 957 patients] vs 10.4% [24 of 231 patients]; adjusted odds ratio, 0.25 [95% CI, 0.11-0.57]; P = .001).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4315706235:e3",
+      "claim_id": "openalex:W4315706235:c3",
+      "description": "There was no effect on hospice enrollment or length of stay, inpatient death, or end-of-life ICU use.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4315706235:e4",
+      "claim_id": "openalex:W4315706235:c4",
+      "description": "Among high-risk patient encounters, the unadjusted SIC rates were 3.4% (59 of 1754 encounters) in the control period and 13.5% (510 of 3765 encounters) in the intervention period.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4315706235:m1",
+      "paper_id": "openalex:W4315706235",
+      "name": "Stepped-wedge randomized clinical trial of machine learning-triggered behavioral nudges",
+      "description": "Prespecified 40-week stepped-wedge randomized trial in which clinicians received weekly peer-comparison emails, weekly high-risk patient lists, and opt-out text message prompts for serious illness conversations.",
+      "datasets": [
+        "Electronic health record data from 20,506 patients with cancer (41,021 encounters) at 9 medical oncology clinics"
+      ],
+      "conditions": [
+        "Patients at high risk of 180-day mortality identified by a validated EHR machine learning algorithm",
+        "Intervention rollout 16 weeks followed by 24 weeks of follow-up",
+        "Intention-to-treat analysis adjusted for clinic and wedge fixed effects, clustered at oncologist level"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4315706235:l1",
+      "paper_id": "openalex:W4315706235",
+      "text": "Intervention effects on end-of-life outcomes other than systemic therapy were null, and the study followed patients for a limited 24-week period.",
+      "normalized_category": "short-follow-up-window",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.243634Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

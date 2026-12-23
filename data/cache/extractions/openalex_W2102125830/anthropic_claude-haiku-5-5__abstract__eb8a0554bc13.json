@@ -1,0 +1,141 @@
+{
+  "paper_id": "openalex:W2102125830",
+  "claims": [
+    {
+      "id": "openalex:W2102125830:c1",
+      "paper_id": "openalex:W2102125830",
+      "text": "Taxing principal sources of dietary saturated fat is unlikely to reduce cardiovascular disease or cancer mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2102125830:c2",
+      "paper_id": "openalex:W2102125830",
+      "text": "Taxing 'less healthy' foods (defined by the WXYfm nutrient profiling model) could increase CVD and cancer deaths by 35-1300 yearly.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2102125830:c3",
+      "paper_id": "openalex:W2102125830",
+      "text": "Taxing 'less healthy' foods and subsidising fruits and vegetables by 17.5% could avert up to 2900 CVD and cancer deaths yearly.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2102125830:c4",
+      "paper_id": "openalex:W2102125830",
+      "text": "Taxing 'less healthy' foods and using all tax revenue to subsidize fruits and vegetables could avert up to 6400 CVD and cancer deaths yearly.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2102125830:c5",
+      "paper_id": "openalex:W2102125830",
+      "text": "Few obesity-related CVD deaths are averted by any of the four regimens.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2102125830:c6",
+      "paper_id": "openalex:W2102125830",
+      "text": "All four regimens would be economically regressive.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2102125830:c7",
+      "paper_id": "openalex:W2102125830",
+      "text": "Positive health effects will not necessarily be greater in lower-income groups, where the need for dietary improvement is higher.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2102125830:c8",
+      "paper_id": "openalex:W2102125830",
+      "text": "A targeted food tax combined with an appropriate subsidy on fruits and vegetables could reduce deaths from CVD and cancer.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2102125830:e1",
+      "claim_id": "openalex:W2102125830:c1",
+      "description": "RESULTS (i): Taxing principal sources of dietary saturated fat is unlikely to reduce cardiovascular disease (CVD) or cancer mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2102125830:e2",
+      "claim_id": "openalex:W2102125830:c2",
+      "description": "RESULTS (ii): Taxing 'less healthy' foods (defined by the WXYfm nutrient profiling model) could increase CVD and cancer deaths by 35-1300 yearly.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2102125830:e3",
+      "claim_id": "openalex:W2102125830:c3",
+      "description": "RESULTS (iii): Taxing 'less healthy' foods and subsidising fruits and vegetables by 17.5% could avert up to 2900 CVD and cancer deaths yearly.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2102125830:e4",
+      "claim_id": "openalex:W2102125830:c4",
+      "description": "RESULTS (iv): Taxing 'less healthy' foods and using all tax revenue to subsidize fruits and vegetables could avert up to 6400 CVD and cancer deaths yearly.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2102125830:e5",
+      "claim_id": "openalex:W2102125830:c5",
+      "description": "RESULTS: Few obesity-related CVD deaths are averted by any of the regimens.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2102125830:e6",
+      "claim_id": "openalex:W2102125830:c6",
+      "description": "RESULTS: All four regimens would be economically regressive.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2102125830:e7",
+      "claim_id": "openalex:W2102125830:c7",
+      "description": "RESULTS: All four regimens would be economically regressive and positive health effects will not necessarily be greater in lower-income groups where the need for dietary improvement is higher.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2102125830:e8",
+      "claim_id": "openalex:W2102125830:c8",
+      "description": "CONCLUSIONS: A targeted food tax combined with the appropriate subsidy on fruits and vegetables could reduce deaths from CVD and cancer.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2102125830:m1",
+      "paper_id": "openalex:W2102125830",
+      "name": "Targeted food tax-subsidy demand and mortality model",
+      "description": "A model based on consumption data and demand elasticity predicts changes in demand, expenditure, nutrition, and CVD and cancer mortality under four food taxation-subsidy regimens.",
+      "datasets": [
+        "Expenditure and Food Survey",
+        "National Food Survey 1988-2000 (price elasticity estimates)",
+        "Previous meta-analyses on fat, salt, fruit and vegetable intake and CVD/cancer mortality"
+      ],
+      "conditions": [
+        "UK",
+        "Four food taxation-subsidy regimens",
+        "Income-group stratification"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.990879Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

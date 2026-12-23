@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W7225816060",
+  "claims": [
+    {
+      "id": "openalex:W7225816060:c1",
+      "paper_id": "openalex:W7225816060",
+      "text": "In the final model, the highest alcohol consumers (at least 240 g/week) had a hazard ratio of 2.0 for all-cause mortality relative to occasional drinkers (95% CI 1.07-3.75).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225816060:c2",
+      "paper_id": "openalex:W7225816060",
+      "text": "There was no evidence that low alcohol consumption (20 to less than 60 g/week) influenced all-cause mortality risk (HR=0.84; 95% CI 0.59-1.19).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225816060:c3",
+      "paper_id": "openalex:W7225816060",
+      "text": "There was no evidence that moderate alcohol consumption (60 to less than 120 g/week) influenced all-cause mortality risk (HR=1.17; 95% CI 0.76-1.81).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225816060:c4",
+      "paper_id": "openalex:W7225816060",
+      "text": "Abstainers had increased all-cause mortality after adjustment for age and sex (HR=1.38; 95% CI 1.02-1.86).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225816060:c5",
+      "paper_id": "openalex:W7225816060",
+      "text": "The increased mortality among abstainers was attenuated and non-significant after further adjustments.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225816060:c6",
+      "paper_id": "openalex:W7225816060",
+      "text": "During a mean follow-up of 19.2 years, 301 deaths occurred.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225816060:c7",
+      "paper_id": "openalex:W7225816060",
+      "text": "The findings are consistent with current recommendations limiting alcohol consumption to no more than 10 standard drinks per week.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225816060:c8",
+      "paper_id": "openalex:W7225816060",
+      "text": "The study provides no evidence for a protective effect of moderate drinking on mortality.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7225816060:e1",
+      "claim_id": "openalex:W7225816060:c1",
+      "description": "Highest consumers had a HR of 2.0 for mortality (95% CI 1.07-3.75) in the final model, with occasional drinkers as reference.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7225816060:e2",
+      "claim_id": "openalex:W7225816060:c2",
+      "description": "Low consumption showed HR=0.84; 95% CI 0.59-1.19.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7225816060:e3",
+      "claim_id": "openalex:W7225816060:c3",
+      "description": "Moderate consumption showed HR=1.17; 95% CI 0.76-1.81.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7225816060:e4",
+      "claim_id": "openalex:W7225816060:c4",
+      "description": "Abstainers after adjustment for age and sex: HR=1.38; 95% CI 1.02-1.86.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7225816060:e5",
+      "claim_id": "openalex:W7225816060:c5",
+      "description": "Abstainer HR was attenuated and non-significant after further adjustments for demographic, lifestyle, socioeconomic and cardiometabolic risk factors.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7225816060:e6",
+      "claim_id": "openalex:W7225816060:c6",
+      "description": "301 deaths occurred during a mean follow-up of 19.2 years in a sample of 2,816 participants.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7225816060:e7",
+      "claim_id": "openalex:W7225816060:c7",
+      "description": "Conclusion states findings are consistent with current recommendations limiting consumption to no more than 10 standard drinks per week.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7225816060:e8",
+      "claim_id": "openalex:W7225816060:c8",
+      "description": "Conclusion states no evidence for a protective effect of moderate drinking on mortality.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7225816060:m1",
+      "paper_id": "openalex:W7225816060",
+      "name": "Multivariable Cox regression of self-reported alcohol consumption and all-cause mortality",
+      "description": "Cox proportional hazards models estimating hazard ratios for all-cause mortality by weekly ethanol intake category, with occasional drinkers as reference.",
+      "datasets": [
+        "Random sample of 2,816 participants aged 30-75 years from two Swedish communities, recruited 2002-2005 (participation rate 76%), followed through 31 December 2022"
+      ],
+      "conditions": [
+        "Exposure categorised as abstainers, occasional (<20 g/week), low (20 to <60 g/week), moderate (60 to <120 g/week), high (120 to <240 g/week), and highest (at least 240 g/week) consumption",
+        "Adjusted for demographic, lifestyle, socioeconomic and cardiometabolic risk factors"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.300698Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

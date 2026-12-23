@@ -1,0 +1,49 @@
+{
+  "paper_id": "openalex:W2897978524",
+  "claims": [
+    {
+      "id": "openalex:W2897978524:c1",
+      "paper_id": "openalex:W2897978524",
+      "text": "The fundamental science of fairness in machine learning is still in a nascent state.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2897978524:c2",
+      "paper_id": "openalex:W2897978524",
+      "text": "The report summarizes the findings of a CCC visioning workshop held in March 2018.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2897978524:e1",
+      "claim_id": "openalex:W2897978524:c1",
+      "description": "Abstract: 'the fundamental science of fairness in machine learning is still in a nascent state.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2897978524:e2",
+      "claim_id": "openalex:W2897978524:c2",
+      "description": "Abstract: 'In March 2018, we convened a group of experts as part of a CCC visioning workshop to assess the state of the field... This report summarizes the findings of that workshop.'",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2897978524:m1",
+      "paper_id": "openalex:W2897978524",
+      "name": "CCC visioning workshop",
+      "description": "A group of experts was convened in March 2018 to assess the state of algorithmic fairness research and distill promising research directions.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.067881Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -88,3 +88,7 @@ resources/icon/wrap.html
 
 # Per-library claim-embedding caches ARE committed (~8 MB): the scorers
 # need every claim's vector and re-embedding would cost money.
+# Haiku A/B request plan (holds full paper text; rebuilt by tools/qa/haiku_ab.py)
+data/qa/haiku/ab_plan.json
+data/bulk/
+data/qa/test3/plan.json

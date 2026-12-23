@@ -1,0 +1,60 @@
+{
+  "paper_id": "openalex:W2534994603",
+  "claims": [
+    {
+      "id": "openalex:W2534994603:c1",
+      "paper_id": "openalex:W2534994603",
+      "text": "People who faced better defaults in the past are more likely to follow defaults than people who faced random defaults.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2534994603:c2",
+      "paper_id": "openalex:W2534994603",
+      "text": "Following good past defaults hurts later performance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2534994603:c3",
+      "paper_id": "openalex:W2534994603",
+      "text": "The default bias can be reinforced by providing good defaults.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2534994603:e1",
+      "claim_id": "openalex:W2534994603:c1",
+      "description": "Abstract: 'We show that people who faced better defaults in the past are more likely to follow defaults than people who faced random defaults, hurting their later performance.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2534994603:e2",
+      "claim_id": "openalex:W2534994603:c3",
+      "description": "Abstract: 'we explore experimentally whether the default bias can be reinforced by providing good defaults.'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2534994603:m1",
+      "paper_id": "openalex:W2534994603",
+      "name": "Experimental default-setting manipulation",
+      "description": "Experiment in which participants face good versus random defaults in earlier decisions and their later default-following behavior is measured.",
+      "datasets": [],
+      "conditions": [
+        "good defaults in past decisions",
+        "random defaults in past decisions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.206030Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

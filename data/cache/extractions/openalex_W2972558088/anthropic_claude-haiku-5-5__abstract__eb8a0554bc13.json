@@ -1,0 +1,132 @@
+{
+  "paper_id": "openalex:W2972558088",
+  "claims": [
+    {
+      "id": "openalex:W2972558088:c1",
+      "paper_id": "openalex:W2972558088",
+      "text": "Participants revealed a preference for about two remote working days per week.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2972558088:c2",
+      "paper_id": "openalex:W2972558088",
+      "text": "No significant differences were observed in the uptake of remote working days between men, women, parents, nonparents, fathers, and mothers.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2972558088:c3",
+      "paper_id": "openalex:W2972558088",
+      "text": "Mothers reported meaningfully reduced family-work conflict during remote working weeks.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2972558088:c4",
+      "paper_id": "openalex:W2972558088",
+      "text": "Fathers did not report reduced family-work conflict during remote working weeks.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2972558088:c5",
+      "paper_id": "openalex:W2972558088",
+      "text": "Remote working generally increased job performance.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2972558088:c6",
+      "paper_id": "openalex:W2972558088",
+      "text": "The effect of remote working on job performance was greatest for mothers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2972558088:c7",
+      "paper_id": "openalex:W2972558088",
+      "text": "The coordination costs of remote working, with respect to coworker helping and job interdependence, did not appear prohibitive.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2972558088:e1",
+      "claim_id": "openalex:W2972558088:c1",
+      "description": "The 187 participants in the four-week randomized field experiment (748 person-week observations) revealed a preference for about two remote working days per week.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2972558088:e2",
+      "claim_id": "openalex:W2972558088:c2",
+      "description": "I observed no significant differences in the uptake of remote working days between men, women, parents, nonparents, fathers, and mothers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2972558088:e3",
+      "claim_id": "openalex:W2972558088:c3",
+      "description": "Mothers reported meaningfully reduced family-work conflict during remote working weeks, but fathers did not.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2972558088:e4",
+      "claim_id": "openalex:W2972558088:c4",
+      "description": "Mothers reported meaningfully reduced family-work conflict during remote working weeks, but fathers did not.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2972558088:e5",
+      "claim_id": "openalex:W2972558088:c5",
+      "description": "Remote working generally increased job performance, but the effect was greatest for mothers.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2972558088:e6",
+      "claim_id": "openalex:W2972558088:c6",
+      "description": "Remote working generally increased job performance, but the effect was greatest for mothers.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2972558088:e7",
+      "claim_id": "openalex:W2972558088:c7",
+      "description": "The coordination costs of remote working, with respect to coworker helping and job interdependence, did not appear prohibitive.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2972558088:m1",
+      "paper_id": "openalex:W2972558088",
+      "name": "Randomized field experiment with within-subjects repeated crossover design",
+      "description": "A four-week randomized field experiment comparing remote and in-office working weeks using a within-subjects analysis from a repeated crossover design, supplemented by interviews.",
+      "datasets": [
+        "187 participants, 748 person-week observations"
+      ],
+      "conditions": [
+        "Discretionary remote working",
+        "Four-week duration"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2972558088:l1",
+      "paper_id": "openalex:W2972558088",
+      "text": "Interviews with participants were used to contextualize findings; the abstract does not report further own-work limitations explicitly.",
+      "normalized_category": "sample-context-dependence",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.368303Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

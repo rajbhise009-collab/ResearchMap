@@ -1,0 +1,86 @@
+{
+  "paper_id": "openalex:W2417357950",
+  "claims": [
+    {
+      "id": "openalex:W2417357950:c1",
+      "paper_id": "openalex:W2417357950",
+      "text": "Adoption of telecommuting has been slower than initially predicted due to many mitigating factors (Pyöriä, 2011).",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2417357950:c2",
+      "paper_id": "openalex:W2417357950",
+      "text": "Human Capital Theory suggests that direct experience improves employee productivity, leading to increased capital value.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2417357950:c3",
+      "paper_id": "openalex:W2417357950",
+      "text": "The study uses non-experimental quantitative evidence from 406 usable survey responses from United States based employees, collected via a web-based distribution method.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2417357950:c4",
+      "paper_id": "openalex:W2417357950",
+      "text": "Teleworking experience has an effect on employee success in terms of satisfaction, performance, and productivity.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2417357950:e1",
+      "claim_id": "openalex:W2417357950:c3",
+      "description": "A web-based distribution method has been used to gather responses from a wide variety of United States based employees across multiple industries, age groups, and an even mix of genders; evidence comes from a total of 406 usable survey responses.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2417357950:e2",
+      "claim_id": "openalex:W2417357950:c4",
+      "description": "The finding provides insight into the effect of teleworking experience on employee success.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2417357950:m1",
+      "paper_id": "openalex:W2417357950",
+      "name": "Web-based quantitative employee survey",
+      "description": "Non-experimental quantitative survey of 406 usable responses from US-based teleworkers, analyzed under Human Capital Theory, using a previously used research instrument for measuring success.",
+      "datasets": [
+        "Web-based survey responses from US employees (n=406 usable)"
+      ],
+      "conditions": [
+        "Non-experimental design",
+        "United States based employees",
+        "Multiple industries, age groups, and an even mix of genders"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2417357950:l1",
+      "paper_id": "openalex:W2417357950",
+      "text": "Evidence is non-experimental and the sample is limited to United States based employees.",
+      "normalized_category": "non-experimental-us-only-sample",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2417357950:f1",
+      "paper_id": "openalex:W2417357950",
+      "text": "Gender and technology factors, which were aggregated in this study, may be of interest for future study.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.362934Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

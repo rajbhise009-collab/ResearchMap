@@ -1,0 +1,136 @@
+{
+  "paper_id": "openalex:W3037464142",
+  "claims": [
+    {
+      "id": "openalex:W3037464142:c1",
+      "paper_id": "openalex:W3037464142",
+      "text": "Chronic alcohol drinking is associated with widespread increased mean diffusivity in brain gray matter in humans.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3037464142:c2",
+      "paper_id": "openalex:W3037464142",
+      "text": "Chronic alcohol drinking is associated with widespread increased mean diffusivity in brain gray matter in rats.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3037464142:c3",
+      "paper_id": "openalex:W3037464142",
+      "text": "Increased mean diffusivity in rats appears soon after drinking initiation.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3037464142:c4",
+      "paper_id": "openalex:W3037464142",
+      "text": "Increased mean diffusivity persists into early abstinence in both humans and rats.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3037464142:c5",
+      "paper_id": "openalex:W3037464142",
+      "text": "The diffusivity alterations are associated with a robust decrease in extracellular space tortuosity.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3037464142:c6",
+      "paper_id": "openalex:W3037464142",
+      "text": "The decrease in extracellular space tortuosity is explained by a microglial reaction.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3037464142:c7",
+      "paper_id": "openalex:W3037464142",
+      "text": "Mathematical modeling of the diffusivity changes indicates an increased spatial reach of extrasynaptically released transmitters such as dopamine.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3037464142:e1",
+      "claim_id": "openalex:W3037464142:c1",
+      "description": "Abstract: \"we demonstrate widespread increased mean diffusivity in the brain gray matter of chronically drinking humans and rats\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3037464142:e2",
+      "claim_id": "openalex:W3037464142:c2",
+      "description": "Abstract: \"we demonstrate widespread increased mean diffusivity in the brain gray matter of chronically drinking humans and rats\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3037464142:e3",
+      "claim_id": "openalex:W3037464142:c3",
+      "description": "Abstract: \"These alterations appear soon after drinking initiation in rats\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3037464142:e4",
+      "claim_id": "openalex:W3037464142:c4",
+      "description": "Abstract: \"persist into early abstinence in both species\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3037464142:e5",
+      "claim_id": "openalex:W3037464142:c5",
+      "description": "Abstract: \"are associated with a robust decrease in extracellular space tortuosity explained by a microglial reaction\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3037464142:e6",
+      "claim_id": "openalex:W3037464142:c6",
+      "description": "Abstract: \"explained by a microglial reaction\"",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W3037464142:e7",
+      "claim_id": "openalex:W3037464142:c7",
+      "description": "Abstract: \"Mathematical modeling of the diffusivity changes unveils an increased spatial reach of extrasynaptically released transmitters like dopamine\"",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3037464142:m1",
+      "paper_id": "openalex:W3037464142",
+      "name": "Translational diffusivity imaging study of chronic drinking",
+      "description": "Mean diffusivity measured in brain gray matter of chronically drinking humans and rats, across drinking initiation and early abstinence.",
+      "datasets": [
+        "humans (chronic drinkers)",
+        "rats (chronic drinking model)"
+      ],
+      "conditions": [
+        "chronic alcohol consumption",
+        "early abstinence",
+        "drinking initiation in rats"
+      ]
+    },
+    {
+      "id": "openalex:W3037464142:m2",
+      "paper_id": "openalex:W3037464142",
+      "name": "Mathematical modeling of diffusivity changes",
+      "description": "Mathematical model used to relate diffusivity changes to extracellular space geometry and transmitter diffusion reach.",
+      "datasets": [],
+      "conditions": [
+        "diffusivity changes from imaging data"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.282163Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

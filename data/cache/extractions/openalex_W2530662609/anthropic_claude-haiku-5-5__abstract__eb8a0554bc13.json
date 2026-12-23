@@ -1,0 +1,119 @@
+{
+  "paper_id": "openalex:W2530662609",
+  "claims": [
+    {
+      "id": "openalex:W2530662609:c1",
+      "paper_id": "openalex:W2530662609",
+      "text": "An unhealthy dietary pattern was associated with depressive symptomatology in males (OR = 1.18; 95% CI [1.07, 1.32])",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2530662609:c2",
+      "paper_id": "openalex:W2530662609",
+      "text": "Physical activity guideline attainment was associated with depressive symptomatology in males (OR = 0.91; 95% CI [0.85, 0.97])",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2530662609:c3",
+      "paper_id": "openalex:W2530662609",
+      "text": "Screen time guideline attainment was associated with depression in females (OR = 0.95; 95% CI [0.91, 0.98])",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2530662609:c4",
+      "paper_id": "openalex:W2530662609",
+      "text": "No association was observed between healthy diet pattern and Moods and Feelings Questionnaire-Short Form score",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2530662609:c5",
+      "paper_id": "openalex:W2530662609",
+      "text": "The regression model accounted for 5.22% of Moods and Feelings Questionnaire-Short Form score variance",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2530662609:c6",
+      "paper_id": "openalex:W2530662609",
+      "text": "Overall effect sizes were generally small",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2530662609:e1",
+      "claim_id": "openalex:W2530662609:c1",
+      "description": "Increased scores on an unhealthy dietary pattern (odds ratio = 1.18; 95% confidence interval = [1.07, 1.32]) were associated with depressive symptomatology in males.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2530662609:e2",
+      "claim_id": "openalex:W2530662609:c2",
+      "description": "Physical activity guideline attainment (0.91; [0.85, 0.97]) was associated with depressive symptomatology in males.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2530662609:e3",
+      "claim_id": "openalex:W2530662609:c3",
+      "description": "Screen time guideline attainment (0.95; [0.91, 0.98]) was associated with depression in females.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2530662609:e4",
+      "claim_id": "openalex:W2530662609:c4",
+      "description": "No association was observed between healthy diet pattern and Moods and Feelings Questionnaire-Short Form.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2530662609:e5",
+      "claim_id": "openalex:W2530662609:c5",
+      "description": "Overall, the regression model accounted for 5.22% of Moods and Feelings Questionnaire-Short Form variance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2530662609:e6",
+      "claim_id": "openalex:W2530662609:c6",
+      "description": "Overall, effect sizes were generally small.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2530662609:m1",
+      "paper_id": "openalex:W2530662609",
+      "name": "Gender-stratified hierarchical regression with nested regression variance partitioning",
+      "description": "Cross-sectional hierarchical regression stratified by gender with dichotomised MFQ-SF outcome, followed by nested regressions to estimate variance attributable to each significant predictor.",
+      "datasets": [
+        "Cross-sectional sample of 3295 year 8 and 10 students from 23 schools in 18 Victorian communities"
+      ],
+      "conditions": [
+        "Opt-out consent recruitment (70.4% participation rate)",
+        "Supervised self-report questionnaire",
+        "Covariates: hours of sleep, age, socio-economic status, measured anthropometry"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2530662609:l1",
+      "paper_id": "openalex:W2530662609",
+      "text": "Reverse causality cannot be refuted at this stage",
+      "normalized_category": "reverse-causality",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.079011Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

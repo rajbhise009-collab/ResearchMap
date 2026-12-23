@@ -1,0 +1,71 @@
+{
+  "paper_id": "openalex:W2733546038",
+  "claims": [
+    {
+      "id": "openalex:W2733546038:c1",
+      "paper_id": "openalex:W2733546038",
+      "text": "Provocation of participants (negative feedback from an ostensible other participant) played a key role in predicting aggressive behavior.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2733546038:c2",
+      "paper_id": "openalex:W2733546038",
+      "text": "Ego-depletion did not significantly impact the prediction of aggressive behavior.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2733546038:e1",
+      "claim_id": "openalex:W2733546038:c1",
+      "description": "Abstract: 'Analyses indicated that the provocation of participants played a key role in predicting aggressive behavior, but Ego-Depletion did not significantly impact this prediction.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2733546038:e2",
+      "claim_id": "openalex:W2733546038:c2",
+      "description": "Abstract: 'Analyses indicated that the provocation of participants played a key role in predicting aggressive behavior, but Ego-Depletion did not significantly impact this prediction.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2733546038:m1",
+      "paper_id": "openalex:W2733546038",
+      "name": "E-Crossing task as ego-depletion manipulation",
+      "description": "An E-Crossing task was used to manipulate participants' levels of inhibition (ego-depletion).",
+      "datasets": [],
+      "conditions": [
+        "Participants: 96 students from Illinois Wesleyan University"
+      ]
+    },
+    {
+      "id": "openalex:W2733546038:m2",
+      "paper_id": "openalex:W2733546038",
+      "name": "Negative feedback provocation",
+      "description": "Negative feedback from an ostensible other participant was used to provoke participants and manipulate instigation.",
+      "datasets": [],
+      "conditions": [
+        "Participants: 96 students from Illinois Wesleyan University"
+      ]
+    },
+    {
+      "id": "openalex:W2733546038:m3",
+      "paper_id": "openalex:W2733546038",
+      "name": "Buss-Perry Aggression Questionnaire as dispositional measure",
+      "description": "Dispositional aggressiveness was measured with the Buss-Perry Aggression Questionnaire and used as the impellance factor.",
+      "datasets": [],
+      "conditions": [
+        "Participants: 96 students from Illinois Wesleyan University"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.720276Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

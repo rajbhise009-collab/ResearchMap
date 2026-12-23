@@ -1,0 +1,155 @@
+{
+  "paper_id": "openalex:W7239859590",
+  "claims": [
+    {
+      "id": "openalex:W7239859590:c1",
+      "paper_id": "openalex:W7239859590",
+      "text": "The Mediterranean diet is consistently associated with a lower risk of cardiovascular disease.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239859590:c2",
+      "paper_id": "openalex:W7239859590",
+      "text": "The Mediterranean diet is consistently associated with a lower risk of type 2 diabetes.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239859590:c3",
+      "paper_id": "openalex:W7239859590",
+      "text": "The Mediterranean diet is consistently associated with a lower risk of metabolic syndrome and premature mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239859590:c4",
+      "paper_id": "openalex:W7239859590",
+      "text": "Red wine is a distinctive source of phenolic compounds, including flavan-3-ols, anthocyanins, flavonols, phenolic acids, stilbenes, and tannins.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239859590:c5",
+      "paper_id": "openalex:W7239859590",
+      "text": "Concentrations of wine (poly)phenols are influenced by grape variety, environmental conditions, viticultural practices, vinification, and aging.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239859590:c6",
+      "paper_id": "openalex:W7239859590",
+      "text": "The systemic bioavailability of wine phenolic compounds is limited.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239859590:c7",
+      "paper_id": "openalex:W7239859590",
+      "text": "Extensive biotransformation by the gut microbiota produces metabolites that contribute substantially to the biological effects of wine phenolic compounds.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239859590:c8",
+      "paper_id": "openalex:W7239859590",
+      "text": "Current evidence indicates that wine phenols may modulate oxidative stress, inflammation, endothelial function, glucose and lipid metabolism, platelet activation, and gut microbial ecology.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239859590:c9",
+      "paper_id": "openalex:W7239859590",
+      "text": "When consumed with meals, wine phenols may influence postprandial processes in the gastrointestinal tract.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239859590:c10",
+      "paper_id": "openalex:W7239859590",
+      "text": "Interpretation of the health evidence for wine phenols is complicated by the simultaneous presence of ethanol.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239859590:c11",
+      "paper_id": "openalex:W7239859590",
+      "text": "These findings should not be interpreted as a recommendation for non-drinkers to initiate alcohol consumption, as there is currently no clinical indication to do so.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7239859590:e1",
+      "claim_id": "openalex:W7239859590:c1",
+      "description": "Abstract: 'The Mediterranean diet is consistently associated with a lower risk of cardiovascular disease, type 2 diabetes, metabolic syndrome, and premature mortality.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7239859590:e2",
+      "claim_id": "openalex:W7239859590:c6",
+      "description": "Abstract: 'Although the systemic bioavailability of wine phenolic compounds is limited, extensive biotransformation by the gut microbiota produces metabolites that contribute substantially to their biological effects.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7239859590:e3",
+      "claim_id": "openalex:W7239859590:c10",
+      "description": "Abstract: 'However, interpretation of the health evidence is complicated by the simultaneous presence of ethanol and the broader dietary and lifestyle context in which wine is consumed.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7239859590:m1",
+      "paper_id": "openalex:W7239859590",
+      "name": "Critical narrative review",
+      "description": "Critical review of the composition, determinants, bioavailability, metabolism, and biological activities of wine (poly)phenols in the context of the Mediterranean diet.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7239859590:l1",
+      "paper_id": "openalex:W7239859590",
+      "text": "Interpretation of health evidence is complicated by the simultaneous presence of ethanol in wine.",
+      "normalized_category": "confounding-by-ethanol",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7239859590:l2",
+      "paper_id": "openalex:W7239859590",
+      "text": "Interpretation of health evidence is complicated by the broader dietary and lifestyle context in which wine is consumed.",
+      "normalized_category": "confounding-by-lifestyle-context",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7239859590:f1",
+      "paper_id": "openalex:W7239859590",
+      "text": "Disentangle the effects of (poly)phenols from those of ethanol.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7239859590:f2",
+      "paper_id": "openalex:W7239859590",
+      "text": "Clarify the contribution of (poly)phenols to the health effects associated with the Mediterranean dietary pattern.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:00.048032Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

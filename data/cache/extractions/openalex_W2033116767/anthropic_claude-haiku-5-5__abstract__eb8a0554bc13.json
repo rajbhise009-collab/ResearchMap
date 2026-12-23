@@ -1,0 +1,80 @@
+{
+  "paper_id": "openalex:W2033116767",
+  "claims": [
+    {
+      "id": "openalex:W2033116767:c1",
+      "paper_id": "openalex:W2033116767",
+      "text": "Stereotype threat prevents perceptual learning, defined as an increasing rate of search for a target Chinese character in a display of such characters.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2033116767:c2",
+      "paper_id": "openalex:W2033116767",
+      "text": "Search rate increased across a session of training for a control group of women but not for women under stereotype threat.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2033116767:c3",
+      "paper_id": "openalex:W2033116767",
+      "text": "For women not trained under stereotype threat, the presence of a trained target on one square slowed responding in a color saturation task, indicating learning of an attention response to targets.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2033116767:c4",
+      "paper_id": "openalex:W2033116767",
+      "text": "Women trained under stereotype threat showed no slowing from a trained target, indicating they had not learned such an attention response.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2033116767:e1",
+      "claim_id": "openalex:W2033116767:c1",
+      "description": "Search rate increased across a session of training for a control group of women, but not women under ST.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2033116767:e2",
+      "claim_id": "openalex:W2033116767:c2",
+      "description": "Search rate increased across a session of training for a control group of women, but not women under ST.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2033116767:e3",
+      "claim_id": "openalex:W2033116767:c3",
+      "description": "For women not trained under ST, the presence of a trained target on one square slowed responding, indicating that training had caused the learning of an attention response to targets.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2033116767:e4",
+      "claim_id": "openalex:W2033116767:c4",
+      "description": "Women trained under ST showed no slowing, indicating that they had not learned such an attention response.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2033116767:m1",
+      "paper_id": "openalex:W2033116767",
+      "name": "Chinese character visual search training with popout probe",
+      "description": "Women were trained on a visual search task for a target Chinese character under control or stereotype threat conditions, then tested with a color saturation judgment task with task-irrelevant characters superimposed.",
+      "datasets": [],
+      "conditions": [
+        "control group",
+        "stereotype threat"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.484368Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

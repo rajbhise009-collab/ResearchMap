@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W4210918689",
+  "claims": [
+    {
+      "id": "openalex:W4210918689:c1",
+      "paper_id": "openalex:W4210918689",
+      "text": "The calculated global warming potential per square metre of wall construction ranged from 234.16 to 283.46 kg CO2 eq for the 20-year time span",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210918689:c2",
+      "paper_id": "openalex:W4210918689",
+      "text": "The calculated global warming potential per square metre of wall construction ranged from 213.02 to 255.20 kg CO2 eq for the 100-year time span",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210918689:c3",
+      "paper_id": "openalex:W4210918689",
+      "text": "The calculated global warming potential per square metre of wall construction ranged from 190.40 to 229.90 kg CO2 eq for the 500-year time span",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210918689:c4",
+      "paper_id": "openalex:W4210918689",
+      "text": "The average water consumption of the wall structures was 3.97 m3",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210918689:c5",
+      "paper_id": "openalex:W4210918689",
+      "text": "The abiotic depletion of the wall structures was 1.41 kg Sb eq per square metre",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210918689:c6",
+      "paper_id": "openalex:W4210918689",
+      "text": "The lowest environmental impact in all evaluated environmental categories was found for a structure with 300 mm aerated concrete, graphite expanded polystyrene thermal insulation, and silicone outdoor plaster",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210918689:c7",
+      "paper_id": "openalex:W4210918689",
+      "text": "Using a suitable material composition of the wall structure can achieve up to a 20% reduction in greenhouse gas emissions while maintaining the same thermal parameters",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4210918689:e1",
+      "claim_id": "openalex:W4210918689:c1",
+      "description": "Abstract: global warming potentials ranged from 234.16 to 283.46 kg CO2 eq for the 20-year time span, evaluated via LCA cradle-to-gate boundaries.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4210918689:e2",
+      "claim_id": "openalex:W4210918689:c2",
+      "description": "Abstract: global warming potentials ranged from 213.02 to 255.20 kg CO2 eq for the 100-year time span.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4210918689:e3",
+      "claim_id": "openalex:W4210918689:c3",
+      "description": "Abstract: global warming potentials ranged from 190.40 to 229.90 kg CO2 eq for the 500-year time span.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4210918689:e4",
+      "claim_id": "openalex:W4210918689:c4",
+      "description": "Abstract: average water consumption was identified as 3.97 m3.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4210918689:e5",
+      "claim_id": "openalex:W4210918689:c5",
+      "description": "Abstract: abiotic depletion was identified as 1.41 kg Sb eq per square metre of the wall structure.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4210918689:e6",
+      "claim_id": "openalex:W4210918689:c6",
+      "description": "Abstract: lowest environmental impact in all environmental categories evaluated was found for 300 mm aerated concrete with graphite polystyrene insulation and silicone outdoor plaster.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4210918689:e7",
+      "claim_id": "openalex:W4210918689:c7",
+      "description": "Abstract: up to a 20% reduction in greenhouse gas emissions can be achieved using a suitable material composition while maintaining the same thermal parameters.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4210918689:m1",
+      "paper_id": "openalex:W4210918689",
+      "name": "Life cycle assessment (LCA) of wall structures",
+      "description": "Cradle-to-gate LCA of aerated concrete block wall structures with different thermal insulation and plaster options, assessing global warming potential over 20, 100, and 500-year spans plus water and abiotic depletion indicators.",
+      "datasets": [],
+      "conditions": [
+        "cradle to gate system boundaries",
+        "wall thickness 300 to 375 mm",
+        "insulation: expanded polystyrene with graphite or rock wool",
+        "variable interior and exterior plaster"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:29.206198Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

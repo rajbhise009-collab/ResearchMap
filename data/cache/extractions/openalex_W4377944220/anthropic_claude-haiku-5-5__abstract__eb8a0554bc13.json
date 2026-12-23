@@ -1,0 +1,77 @@
+{
+  "paper_id": "openalex:W4377944220",
+  "claims": [
+    {
+      "id": "openalex:W4377944220:c1",
+      "paper_id": "openalex:W4377944220",
+      "text": "Participants with major reductions in their UPF consumption reduced their environmental impact by -0.6 kg of CO2eq and -5.3 MJ of energy over 2 years.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4377944220:c2",
+      "paper_id": "openalex:W4377944220",
+      "text": "Water use was the only environmental factor that increased as the percentage of UPF was reduced.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4377944220:c3",
+      "paper_id": "openalex:W4377944220",
+      "text": "Low consumption of ultra-processed foods may contribute to environmental sustainability.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4377944220:c4",
+      "paper_id": "openalex:W4377944220",
+      "text": "The processing level of consumed food should be considered for environmental protection as well as nutritional advice.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4377944220:e1",
+      "claim_id": "openalex:W4377944220:c1",
+      "description": "RESULTS: Participants with major reductions in their UPF consumption reduced their impact by -0.6 kg of CO2eq and -5.3 MJ of energy.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4377944220:e2",
+      "claim_id": "openalex:W4377944220:c2",
+      "description": "RESULTS: Water use was the only factor that increased as the percentage of UPF was reduced.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4377944220:e3",
+      "claim_id": "openalex:W4377944220:c3",
+      "description": "CONCLUSIONS: Low consumption of ultra-processed foods may contribute to environmental sustainability.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4377944220:m1",
+      "paper_id": "openalex:W4377944220",
+      "name": "2-year longitudinal dietary intervention cohort with NOVA-based UPF classification and life-cycle environmental impact calculation",
+      "description": "Food intake from a validated 143-item FFQ was classified by NOVA and mapped to Agribalyse 3.0.1 impact indicators, with changes in UPF consumption analyzed via General Linear Models.",
+      "datasets": [
+        "Southern European cohort of 5879 adults aged 55-75 with metabolic syndrome (ISRCTN89898870)"
+      ],
+      "conditions": [
+        "2-year follow-up after dietary intervention",
+        "Validated 143-item food frequency questionnaire",
+        "Agribalyse 3.0.1 environmental impact database"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.942252Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,151 @@
+{
+  "paper_id": "openalex:W2073310236",
+  "claims": [
+    {
+      "id": "openalex:W2073310236:c1",
+      "paper_id": "openalex:W2073310236",
+      "text": "Mentally ill outpatients had a higher prevalence of smoking compared with a community sample.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2073310236:c2",
+      "paper_id": "openalex:W2073310236",
+      "text": "Mentally ill outpatients had a higher prevalence of overweight and obesity compared with a community sample.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2073310236:c3",
+      "paper_id": "openalex:W2073310236",
+      "text": "Mentally ill outpatients had a higher prevalence of lack of moderate exercise compared with a community sample.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2073310236:c4",
+      "paper_id": "openalex:W2073310236",
+      "text": "Mentally ill outpatients had a higher prevalence of harmful levels of alcohol consumption compared with a community sample.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2073310236:c5",
+      "paper_id": "openalex:W2073310236",
+      "text": "Mentally ill outpatients had a higher prevalence of high salt intake compared with a community sample.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2073310236:c6",
+      "paper_id": "openalex:W2073310236",
+      "text": "No differences were found between mentally ill outpatients and the community sample on hypertension.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2073310236:c7",
+      "paper_id": "openalex:W2073310236",
+      "text": "Men with mental illness, but not women, were less likely to undertake cholesterol screening.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2073310236:c8",
+      "paper_id": "openalex:W2073310236",
+      "text": "Psychiatric outpatients have a high prevalence of cardiovascular risk factors, which may account for the higher rate of cardiovascular mortality among the mentally ill.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2073310236:e1",
+      "claim_id": "openalex:W2073310236:c1",
+      "description": "Cross-sectional survey of 234 outpatients at a Melbourne community mental health clinic; compared with a community sample, the mentally ill had a higher prevalence of smoking.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2073310236:e2",
+      "claim_id": "openalex:W2073310236:c2",
+      "description": "Compared with a community sample, the mentally ill had a higher prevalence of overweight and obesity (body mass index assessed).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2073310236:e3",
+      "claim_id": "openalex:W2073310236:c3",
+      "description": "Compared with a community sample, the mentally ill had a higher prevalence of lack of moderate exercise.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2073310236:e4",
+      "claim_id": "openalex:W2073310236:c4",
+      "description": "Compared with a community sample, the mentally ill had a higher prevalence of harmful levels of alcohol consumption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2073310236:e5",
+      "claim_id": "openalex:W2073310236:c5",
+      "description": "Compared with a community sample, the mentally ill had a higher prevalence of harmful salt intake.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2073310236:e6",
+      "claim_id": "openalex:W2073310236:c6",
+      "description": "No differences were found on hypertension between the mentally ill and the community sample.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2073310236:e7",
+      "claim_id": "openalex:W2073310236:c7",
+      "description": "Men, but not women, with mental illness were less likely to undertake cholesterol screening.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2073310236:e8",
+      "claim_id": "openalex:W2073310236:c8",
+      "description": "Conclusions state psychiatric outpatients have a high prevalence of cardiovascular risk factors which may account for higher cardiovascular mortality among the mentally ill; this is framed as a possible explanation rather than tested.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2073310236:m1",
+      "paper_id": "openalex:W2073310236",
+      "name": "Cross-sectional survey of cardiovascular risk factors",
+      "description": "Cross-sectional survey of outpatients at a community mental health clinic measuring prevalence of cardiovascular risk factors compared with a community sample.",
+      "datasets": [
+        "234 outpatients attending a community mental health clinic in the North-western Health Care Network, Melbourne, Australia",
+        "Community sample (comparison)"
+      ],
+      "conditions": [
+        "Smoking",
+        "Alcohol consumption",
+        "Body mass index",
+        "Hypertension",
+        "Salt intake",
+        "Exercise",
+        "History of hypercholesterolemia"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2073310236:f1",
+      "paper_id": "openalex:W2073310236",
+      "text": "Further research is needed to trial and evaluate interventions to effectively modify cardiovascular risk factors in people with mental illness.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:50:59.979715Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

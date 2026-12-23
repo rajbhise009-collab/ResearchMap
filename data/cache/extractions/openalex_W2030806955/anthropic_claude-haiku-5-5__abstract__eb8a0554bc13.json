@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W2030806955",
+  "claims": [
+    {
+      "id": "openalex:W2030806955:c1",
+      "paper_id": "openalex:W2030806955",
+      "text": "No significant relationship was found between alcohol consumption and thromboembolic stroke.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030806955:c2",
+      "paper_id": "openalex:W2030806955",
+      "text": "Compared with nondrinkers, the risk of hemorrhagic stroke more than doubled for light drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030806955:c3",
+      "paper_id": "openalex:W2030806955",
+      "text": "Compared with nondrinkers, the risk of hemorrhagic stroke nearly tripled for heavy drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030806955:c4",
+      "paper_id": "openalex:W2030806955",
+      "text": "The associations between alcohol and hemorrhagic stroke are statistically significant.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030806955:c5",
+      "paper_id": "openalex:W2030806955",
+      "text": "The associations between alcohol and hemorrhagic stroke are independent of hypertensive status and other risk factors.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2030806955:c6",
+      "paper_id": "openalex:W2030806955",
+      "text": "Alcohol has a greater effect on subarachnoid-origin hemorrhagic strokes, conferring a threefold to fourfold increased risk for moderate and heavy drinkers compared with nondrinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2030806955:e1",
+      "claim_id": "openalex:W2030806955:c1",
+      "description": "No significant relationships were noted between alcohol and thromboembolic stroke.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2030806955:e2",
+      "claim_id": "openalex:W2030806955:c2",
+      "description": "When compared with nondrinkers, however, the risk of hemorrhagic stroke more than doubled for light drinkers.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2030806955:e3",
+      "claim_id": "openalex:W2030806955:c3",
+      "description": "...nearly tripled for those considered to be heavy drinkers.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2030806955:e4",
+      "claim_id": "openalex:W2030806955:c4",
+      "description": "These findings are statistically significant and independent of hypertensive status and other risk factors.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2030806955:e5",
+      "claim_id": "openalex:W2030806955:c5",
+      "description": "These findings are statistically significant and independent of hypertensive status and other risk factors.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2030806955:e6",
+      "claim_id": "openalex:W2030806955:c6",
+      "description": "Alcohol has a greater effect on hemorrhagic strokes that are subarachnoid in origin, conferring a threefold to fourfold increased risk for moderate and heavy drinkers compared with nondrinkers.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2030806955:m1",
+      "paper_id": "openalex:W2030806955",
+      "name": "Honolulu Heart Program prospective cohort study",
+      "description": "Prospective cohort of 8,006 men followed since 1965 for cardiovascular disease and stroke outcomes, comparing drinkers with nondrinkers over 12 years of follow-up.",
+      "datasets": [
+        "Honolulu Heart Program cohort (8,006 men)"
+      ],
+      "conditions": [
+        "Subjects free of stroke at study entry",
+        "Classified as nondrinkers (2,916) or drinkers (4,962)",
+        "12 years of follow-up",
+        "Adjustment for hypertensive status and other risk factors"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.114016Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

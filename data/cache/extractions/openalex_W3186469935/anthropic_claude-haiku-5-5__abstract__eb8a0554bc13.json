@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W3186469935",
+  "claims": [
+    {
+      "id": "openalex:W3186469935:c1",
+      "paper_id": "openalex:W3186469935",
+      "text": "Emoji labels encouraging healthy snacks moderately promote healthy snacking among children",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3186469935:c2",
+      "paper_id": "openalex:W3186469935",
+      "text": "Observing a peer eating the unhealthy snack has a very large adverse effect on children's healthy snack choice",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3186469935:c3",
+      "paper_id": "openalex:W3186469935",
+      "text": "Observing a healthy peer has an insignificant effect on children's snack choice",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3186469935:c4",
+      "paper_id": "openalex:W3186469935",
+      "text": "The nutrition video independently improves healthy snack choices among children",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3186469935:c5",
+      "paper_id": "openalex:W3186469935",
+      "text": "The nutrition video does not aid the emoji nudge",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3186469935:c6",
+      "paper_id": "openalex:W3186469935",
+      "text": "The nutrition video cannot counter the strong negative peer effect",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3186469935:e1",
+      "claim_id": "openalex:W3186469935:c1",
+      "description": "While emoji labels moderately promote healthy snacking, the adverse effect of observing a peer eating the unhealthy snack is very large.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3186469935:e2",
+      "claim_id": "openalex:W3186469935:c2",
+      "description": "the adverse effect of observing a peer eating the unhealthy snack is very large.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3186469935:e3",
+      "claim_id": "openalex:W3186469935:c3",
+      "description": "The effect associated with observing a healthy peer is insignificant.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3186469935:e4",
+      "claim_id": "openalex:W3186469935:c4",
+      "description": "The video independently improves healthy choices but does not aid the emoji nudge and cannot counter the strong negative peer effect.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3186469935:e5",
+      "claim_id": "openalex:W3186469935:c5",
+      "description": "The video ... does not aid the emoji nudge.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3186469935:e6",
+      "claim_id": "openalex:W3186469935:c6",
+      "description": "The video ... cannot counter the strong negative peer effect.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3186469935:m1",
+      "paper_id": "openalex:W3186469935",
+      "name": "Snack choice experiment with cross-randomized emoji labels, peer observation, and nutrition video",
+      "description": "Children in Indonesia participated in a snack choice experiment with randomized emoji labels, observed healthy or unhealthy peer snacking, and cross-randomized nutrition video exposure.",
+      "datasets": [
+        "Children's snack choice data collected in Indonesia"
+      ],
+      "conditions": [
+        "Low- and middle-income country setting",
+        "Cross-randomized blocks for nutrition video"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.532107Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

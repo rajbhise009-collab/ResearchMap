@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W2114131723",
+  "claims": [
+    {
+      "id": "openalex:W2114131723:c1",
+      "paper_id": "openalex:W2114131723",
+      "text": "Ego-depleted students chose to work on easy problems throughout the mathematics exercise.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2114131723:c2",
+      "paper_id": "openalex:W2114131723",
+      "text": "Control group students began at a moderate difficulty level and then progressed to more difficult items.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2114131723:c3",
+      "paper_id": "openalex:W2114131723",
+      "text": "Ego depletion did not markedly affect error rate after the first trial.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2114131723:c4",
+      "paper_id": "openalex:W2114131723",
+      "text": "Depletion effects can be evident in students' academic application through encouraging students to undertake easier options.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2114131723:e1",
+      "claim_id": "openalex:W2114131723:c1",
+      "description": "Ego-depleted students chose to work on easy problems throughout.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2114131723:e2",
+      "claim_id": "openalex:W2114131723:c2",
+      "description": "Control group students began by working at a moderate difficulty level and then progressed to work on more difficult items.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2114131723:e3",
+      "claim_id": "openalex:W2114131723:c3",
+      "description": "Ego depletion did not markedly affect error rate after the first trial.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2114131723:e4",
+      "claim_id": "openalex:W2114131723:c4",
+      "description": "Depletion effects can be evident in students' academic application through encouraging students to undertake easier options.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2114131723:m1",
+      "paper_id": "openalex:W2114131723",
+      "name": "Ego depletion experiment with online primary school mathematics exercise",
+      "description": "Primary school students (aged 10-14) were assigned to a control group or an ego depletion group, where depletion was induced by a three-minute resistance-to-distraction task before an online mathematics exercise of 40 computational trials with self-selected difficulty.",
+      "datasets": [
+        "online mathematics exercise (40 computational trials)"
+      ],
+      "conditions": [
+        "control group (n=72)",
+        "ego depletion group (n=80)",
+        "students aged 10-14 years",
+        "three-minute resistance-to-distraction depletion task"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.691206Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

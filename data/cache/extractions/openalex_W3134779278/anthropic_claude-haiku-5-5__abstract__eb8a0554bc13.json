@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W3134779278",
+  "claims": [
+    {
+      "id": "openalex:W3134779278:c1",
+      "paper_id": "openalex:W3134779278",
+      "text": "Customers save more energy when a personalized goal and feedback are provided",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3134779278:c2",
+      "paper_id": "openalex:W3134779278",
+      "text": "Underestimating customers reduced energy consumption only under the goal-setting with feedback treatment",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3134779278:c3",
+      "paper_id": "openalex:W3134779278",
+      "text": "Overestimating customers reduced energy consumption even under the goal-setting without feedback condition",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3134779278:c4",
+      "paper_id": "openalex:W3134779278",
+      "text": "The underlying mechanism is updating biased beliefs toward goal achievement",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3134779278:c5",
+      "paper_id": "openalex:W3134779278",
+      "text": "Personalized nudges lead to heterogeneous behavioral responses",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3134779278:e1",
+      "claim_id": "openalex:W3134779278:c1",
+      "description": "Field experiment with a leading smart metering company in South Korea merging daily energy consumption with a pre-experiment survey",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3134779278:e2",
+      "claim_id": "openalex:W3134779278:c2",
+      "description": "Abstract reports underestimating customers reduced energy consumption only under goal-setting with feedback treatment",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3134779278:e3",
+      "claim_id": "openalex:W3134779278:c3",
+      "description": "Abstract reports overestimating customers reduced energy consumption even under goal-setting without feedback condition",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3134779278:e4",
+      "claim_id": "openalex:W3134779278:c4",
+      "description": "Abstract states the underlying mechanism is suggested as updating biased beliefs toward goal achievement",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W3134779278:e5",
+      "claim_id": "openalex:W3134779278:c5",
+      "description": "Abstract states results demonstrate personalized nudges lead to heterogeneous behavioral responses by misperception type",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3134779278:m1",
+      "paper_id": "openalex:W3134779278",
+      "name": "Field experiment with personalized goal-setting and feedback digital nudges",
+      "description": "Field experiment with a smart metering company in South Korea testing personalized goal-setting and feedback nudges across customers grouped by misperception of past electricity usage.",
+      "datasets": [
+        "Daily energy consumption data from smart metering company customers",
+        "Pre-experiment customer survey"
+      ],
+      "conditions": [
+        "Goal-setting with feedback",
+        "Goal-setting without feedback",
+        "Underestimating vs overestimating customers"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.529546Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

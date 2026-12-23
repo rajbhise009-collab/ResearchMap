@@ -1,0 +1,155 @@
+{
+  "paper_id": "openalex:W7250193889",
+  "claims": [
+    {
+      "id": "openalex:W7250193889:c1",
+      "paper_id": "openalex:W7250193889",
+      "text": "Automated sentiment and tone scores can be repeatable.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250193889:c2",
+      "paper_id": "openalex:W7250193889",
+      "text": "The published evidence for the validity of automated sentiment and tone scores as predictors of job performance is limited.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250193889:c3",
+      "paper_id": "openalex:W7250193889",
+      "text": "The inference from sentiment or vocal tone to job-relevant traits is theoretically weak.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250193889:c4",
+      "paper_id": "openalex:W7250193889",
+      "text": "Plausible group disparities arise at each stage of interview-analysis pipelines, from speech recognition errors to bias in lexicons and language models to training labels that encode past decisions.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250193889:c5",
+      "paper_id": "openalex:W7250193889",
+      "text": "Formal fairness criteria cannot all be satisfied at once.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250193889:c6",
+      "paper_id": "openalex:W7250193889",
+      "text": "Evidence on subgroup performance in commercial interview-analysis tools is rarely public.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250193889:c7",
+      "paper_id": "openalex:W7250193889",
+      "text": "Sentiment and tone scores should not be used as stand-alone screening criteria without independent construct validation, local criterion evidence, subgroup error analysis and meaningful human oversight.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250193889:c8",
+      "paper_id": "openalex:W7250193889",
+      "text": "The paper proposes a six-stage audit protocol for sentiment and tone scoring in automated hiring.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250193889:e1",
+      "claim_id": "openalex:W7250193889:c1",
+      "description": "Abstract Findings: 'Automated scores can be repeatable, but the published evidence for their validity as predictors of job performance is limited.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7250193889:e2",
+      "claim_id": "openalex:W7250193889:c2",
+      "description": "Abstract Findings: 'the published evidence for their validity as predictors of job performance is limited.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250193889:e3",
+      "claim_id": "openalex:W7250193889:c3",
+      "description": "Abstract Findings: 'the inference from sentiment or vocal tone to job-relevant traits is theoretically weak.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250193889:e4",
+      "claim_id": "openalex:W7250193889:c4",
+      "description": "Abstract Findings: 'Plausible group disparities arise at each stage, from speech recognition errors to bias in lexicons and language models, to training labels that encode past decisions.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250193889:e5",
+      "claim_id": "openalex:W7250193889:c5",
+      "description": "Abstract Findings: 'Formal fairness criteria cannot all be satisfied at once.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250193889:e6",
+      "claim_id": "openalex:W7250193889:c6",
+      "description": "Abstract Findings: 'evidence on subgroup performance in commercial tools is rarely public.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7250193889:e7",
+      "claim_id": "openalex:W7250193889:c7",
+      "description": "Abstract Conclusions: 'Sentiment and tone scores should not be used as stand-alone screening criteria without independent construct validation, local criterion evidence, subgroup error analysis and meaningful human oversight.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7250193889:e8",
+      "claim_id": "openalex:W7250193889:c8",
+      "description": "Abstract Conclusions: 'The paper proposes a six-stage audit protocol, role-specific recommendations for vendors, employers, regulators and researchers, and a research agenda.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250193889:m1",
+      "paper_id": "openalex:W7250193889",
+      "name": "Critical review with psychometric and fairness framework",
+      "description": "Critical review applying personnel-selection psychology, algorithmic fairness, NLP bias research and law as lenses to describe interview-analysis pipelines, map bias sources, and review fairness criteria and regulation.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7250193889:l1",
+      "paper_id": "openalex:W7250193889",
+      "text": "The published evidence for the validity of sentiment and tone scores as predictors of job performance is limited.",
+      "normalized_category": "limited-validity-evidence",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7250193889:l2",
+      "paper_id": "openalex:W7250193889",
+      "text": "Evidence on subgroup performance in commercial tools is rarely public.",
+      "normalized_category": "limited-public-subgroup-evidence",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7250193889:f1",
+      "paper_id": "openalex:W7250193889",
+      "text": "A research agenda emphasising multilingual and cross-cultural validation of sentiment and tone scoring.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.088968Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,66 @@
+{
+  "paper_id": "openalex:W2912150761",
+  "claims": [
+    {
+      "id": "openalex:W2912150761:c1",
+      "paper_id": "openalex:W2912150761",
+      "text": "Previous studies using self-report measures of emotional processing, mostly focused on alexithymia, have produced inconsistent and contradictory results regarding the link between emotion processing deficits and medically unexplained physical symptoms (MUS).",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2912150761:c2",
+      "paper_id": "openalex:W2912150761",
+      "text": "MUS is correlated with the inability to regulate negative emotions in an experimental analysis of emotion processing.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2912150761:c3",
+      "paper_id": "openalex:W2912150761",
+      "text": "Participants with high levels of self-reported MUS showed unexpected self-regulatory tendencies.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2912150761:e1",
+      "claim_id": "openalex:W2912150761:c1",
+      "description": "Abstract: studies using self-report measures, mostly focusing on alexithymia, have produced inconsistent and contradictory results.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2912150761:e2",
+      "claim_id": "openalex:W2912150761:c2",
+      "description": "Abstract: participants with high or low self-reported MUS watched emotion-evoking videos under instructions to allow or suppress reactions, then performed an anagram task; experimental analysis revealed MUS correlated with inability to regulate negative emotions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2912150761:e3",
+      "claim_id": "openalex:W2912150761:c3",
+      "description": "Abstract: unexpected self-regulatory tendencies of participants with high symptom levels were discussed.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2912150761:m1",
+      "paper_id": "openalex:W2912150761",
+      "name": "Emotion-evoking video regulation with anagram-based ego depletion task",
+      "description": "Participants with high or low self-reported MUS watched emotion-evoking videos under allow or suppress instructions, then performed an anagram task measuring effort and perseverance.",
+      "datasets": [],
+      "conditions": [
+        "high vs low self-reported MUS",
+        "allow vs suppress emotional reactions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.733824Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

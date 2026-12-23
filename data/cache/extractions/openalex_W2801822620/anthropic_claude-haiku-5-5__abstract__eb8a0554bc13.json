@@ -1,0 +1,132 @@
+{
+  "paper_id": "openalex:W2801822620",
+  "claims": [
+    {
+      "id": "openalex:W2801822620:c1",
+      "paper_id": "openalex:W2801822620",
+      "text": "The study carried out a six-week randomized controlled trial (N = 128) comparing autonomy-supportive messages with messages containing social norms.",
+      "type": "method",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2801822620:c2",
+      "paper_id": "openalex:W2801822620",
+      "text": "There were no significant differences in intrinsic motivation between autonomy-supportive and social norm message frames.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2801822620:c3",
+      "paper_id": "openalex:W2801822620",
+      "text": "There were no significant differences in participation in sustainable behaviors between autonomy-supportive and social norm message frames.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2801822620:c4",
+      "paper_id": "openalex:W2801822620",
+      "text": "There were no significant differences in well-being between autonomy-supportive and social norm message frames.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2801822620:c5",
+      "paper_id": "openalex:W2801822620",
+      "text": "Moderate-to-strong relationships were observed between intrinsic motivation, engagement in sustainable behaviors, and well-being.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2801822620:c6",
+      "paper_id": "openalex:W2801822620",
+      "text": "The specific intervention was not effective at inducing behavior change.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2801822620:c7",
+      "paper_id": "openalex:W2801822620",
+      "text": "Effective risk policies should leverage intrinsic motivation to act sustainably.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2801822620:e1",
+      "claim_id": "openalex:W2801822620:c1",
+      "description": "We carried out a six-week randomized controlled trial (N = 128) to compare effects between autonomy-supportive messages and messages that contained social norms.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2801822620:e2",
+      "claim_id": "openalex:W2801822620:c2",
+      "description": "There were no significant differences in intrinsic motivation, participation in sustainable behaviors, or well-being for those frames.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2801822620:e3",
+      "claim_id": "openalex:W2801822620:c3",
+      "description": "There were no significant differences in intrinsic motivation, participation in sustainable behaviors, or well-being for those frames.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2801822620:e4",
+      "claim_id": "openalex:W2801822620:c4",
+      "description": "There were no significant differences in intrinsic motivation, participation in sustainable behaviors, or well-being for those frames.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2801822620:e5",
+      "claim_id": "openalex:W2801822620:c5",
+      "description": "Yet we observed moderate-to-strong relationships between these variables.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2801822620:e6",
+      "claim_id": "openalex:W2801822620:c6",
+      "description": "While this indicates the specific intervention was not effective at inducing change, it is clear that effective risk policies should leverage intrinsic motivation to act sustainably.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2801822620:e7",
+      "claim_id": "openalex:W2801822620:c7",
+      "description": "It is clear that effective risk policies should leverage intrinsic motivation to act sustainably.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2801822620:m1",
+      "paper_id": "openalex:W2801822620",
+      "name": "Six-week randomized controlled trial of message framing",
+      "description": "A randomized controlled trial comparing autonomy-supportive and social norm messages on sustainable behavior, intrinsic motivation, and well-being.",
+      "datasets": [],
+      "conditions": [
+        "six-week duration",
+        "N = 128 participants",
+        "autonomy-supportive vs social norm message frames",
+        "outcomes: electricity consumption limitation, local goods purchasing, intrinsic motivation, well-being"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2801822620:l1",
+      "paper_id": "openalex:W2801822620",
+      "text": "The specific intervention was not effective at inducing change, as no significant differences were found between the message frames.",
+      "normalized_category": "null-intervention-effect",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.518010Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

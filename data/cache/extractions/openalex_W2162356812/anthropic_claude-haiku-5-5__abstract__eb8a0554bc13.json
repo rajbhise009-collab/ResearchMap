@@ -1,0 +1,113 @@
+{
+  "paper_id": "openalex:W2162356812",
+  "claims": [
+    {
+      "id": "openalex:W2162356812:c1",
+      "paper_id": "openalex:W2162356812",
+      "text": "Women who generated shared academic characteristics between men and women predicted higher scores for themselves on a math test compared to the baseline condition.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162356812:c2",
+      "paper_id": "openalex:W2162356812",
+      "text": "Women who generated shared academic characteristics predicted higher math test scores than women who generated shared non-academic characteristics or shared physical characteristics.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162356812:c3",
+      "paper_id": "openalex:W2162356812",
+      "text": "No effects were found for male participants' performance expectancies on an English test.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162356812:c4",
+      "paper_id": "openalex:W2162356812",
+      "text": "Women who first completed the shared academic characteristics task expressed higher performance expectancies on a math test than participants in all other conditions.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162356812:c5",
+      "paper_id": "openalex:W2162356812",
+      "text": "Women who first completed the shared academic characteristics task showed greater accuracy in math performance than participants in all other conditions.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2162356812:c6",
+      "paper_id": "openalex:W2162356812",
+      "text": "Performance expectancies partially mediate the relation between the task and math performance.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2162356812:e1",
+      "claim_id": "openalex:W2162356812:c1",
+      "description": "Abstract: women who generated shared academic characteristics predicted higher scores for themselves on a math test compared to the baseline and those who generated shared non-academic or shared physical characteristics.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2162356812:e2",
+      "claim_id": "openalex:W2162356812:c2",
+      "description": "Abstract: women who generated shared academic characteristics predicted higher scores than those who generated shared non-academic characteristics or shared physical characteristics.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2162356812:e3",
+      "claim_id": "openalex:W2162356812:c3",
+      "description": "Abstract: no effects were found for male participants' performance expectancies on an English test.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2162356812:e4",
+      "claim_id": "openalex:W2162356812:c4",
+      "description": "Abstract: women completing a math test who first completed the shared academic characteristics task expressed higher performance expectancies than participants in all other conditions.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2162356812:e5",
+      "claim_id": "openalex:W2162356812:c5",
+      "description": "Abstract: the same women showed greater accuracy in math performance than participants in all other conditions.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2162356812:e6",
+      "claim_id": "openalex:W2162356812:c6",
+      "description": "Abstract: a partially mediating role of performance expectancies in relation to task and math performance was also found.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2162356812:m1",
+      "paper_id": "openalex:W2162356812",
+      "name": "Shared characteristics generation task",
+      "description": "Participants generated characteristics shared between men and women in academic, non-academic, or physical categories before completing a math or English test, with performance expectancies and performance measured.",
+      "datasets": [
+        "math test",
+        "English test"
+      ],
+      "conditions": [
+        "baseline",
+        "shared academic characteristics",
+        "shared non-academic characteristics",
+        "shared physical characteristics"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.554894Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

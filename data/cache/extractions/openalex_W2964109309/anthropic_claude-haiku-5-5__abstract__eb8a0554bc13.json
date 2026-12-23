@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W2964109309",
+  "claims": [
+    {
+      "id": "openalex:W2964109309:c1",
+      "paper_id": "openalex:W2964109309",
+      "text": "The accessibility nudge that placed fruits at the front counter significantly increased the sales of fresh fruits.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964109309:c2",
+      "paper_id": "openalex:W2964109309",
+      "text": "The impact of the salience nudge (healthy bread rolls presented to be more visually attractive) was limited.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964109309:c3",
+      "paper_id": "openalex:W2964109309",
+      "text": "Sales of yoghurt shakes remained consistently low over the seven-week period, so the impact of the social proof nudge remained unexamined.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964109309:c4",
+      "paper_id": "openalex:W2964109309",
+      "text": "Disclosing the purpose of the nudges did not interfere with their effects.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2964109309:c5",
+      "paper_id": "openalex:W2964109309",
+      "text": "Nudging is an effective strategy for healthy food promotion.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2964109309:e1",
+      "claim_id": "openalex:W2964109309:c1",
+      "description": "Results: The accessibility nudge significantly increased the sales of the fresh fruits.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2964109309:e2",
+      "claim_id": "openalex:W2964109309:c2",
+      "description": "Results: The impact of the salience nudge was limited presumably due to existing preferences or habits that typically facilitate bread purchases.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2964109309:e3",
+      "claim_id": "openalex:W2964109309:c3",
+      "description": "Results: As the sales of the yoghurt shakes remained consistently low over the seven-week period the impact of the social proof nudge remained unexamined.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2964109309:e4",
+      "claim_id": "openalex:W2964109309:c4",
+      "description": "Results: Critically, disclosing the purpose of the nudges did not interfere with effects.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2964109309:e5",
+      "claim_id": "openalex:W2964109309:c5",
+      "description": "Conclusions: Current findings suggest nudging as an effective strategy for healthy food promotion.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2964109309:m1",
+      "paper_id": "openalex:W2964109309",
+      "name": "Field experiment with three nudges at a take-away food vendor",
+      "description": "Three types of nudges (accessibility, salience, social proof) were implemented at a take-away vendor and sales of targeted healthy products were measured over seven weeks, with a disclosure message tested alongside.",
+      "datasets": [
+        "Take-away food vendor sales data"
+      ],
+      "conditions": [
+        "Seven-week field period",
+        "Disclosure message included versus nudges alone"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2964109309:l1",
+      "paper_id": "openalex:W2964109309",
+      "text": "The social proof nudge's impact remained unexamined because yoghurt shake sales stayed consistently low.",
+      "normalized_category": "low-uptake-of-nudged-product",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.218068Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W4406758908",
+  "claims": [
+    {
+      "id": "openalex:W4406758908:c1",
+      "paper_id": "openalex:W4406758908",
+      "text": "Behaviorally-informed emails reduce estimated 60-day delinquencies by 0.42 percentage points.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406758908:c2",
+      "paper_id": "openalex:W4406758908",
+      "text": "Reminders boost the efficacy of behaviorally-informed emails by 0.57 percentage points.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406758908:c3",
+      "paper_id": "openalex:W4406758908",
+      "text": "Describing potential savings in percentage terms reduces estimated delinquencies by 0.14 percentage points, more than describing them in dollar terms.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406758908:c4",
+      "paper_id": "openalex:W4406758908",
+      "text": "Encouraging two actions repeatedly across two emails reduces estimated delinquencies by 0.05 percentage points, marginally more than encouraging one action at a time.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406758908:c5",
+      "paper_id": "openalex:W4406758908",
+      "text": "If scaled to all 13 million borrowers in the experiment, the best-performing intervention would have averted approximately 79,800 60-day delinquencies.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4406758908:e1",
+      "claim_id": "openalex:W4406758908:c1",
+      "description": "Abstract: in a 13-million-person field experiment, behaviorally-informed emails reduced estimated 60-d delinquencies by 0.42 pp.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4406758908:e2",
+      "claim_id": "openalex:W4406758908:c2",
+      "description": "Abstract: reminders boosted the efficacy of such emails by 0.57 pp.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4406758908:e3",
+      "claim_id": "openalex:W4406758908:c3",
+      "description": "Abstract: describing potential savings in percentage terms reduced estimated delinquencies by 0.14 pp versus dollar framing.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4406758908:e4",
+      "claim_id": "openalex:W4406758908:c4",
+      "description": "Abstract: encouraging two actions repeatedly across two emails was marginally more effective than one action at a time, reducing estimated delinquencies by 0.05 pp.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4406758908:e5",
+      "claim_id": "openalex:W4406758908:c5",
+      "description": "Abstract: if scaled to all 13-million borrowers, the best-performing intervention would have averted approximately 79,800 60-d delinquencies.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4406758908:m1",
+      "paper_id": "openalex:W4406758908",
+      "name": "Large-scale randomized field experiment with email interventions",
+      "description": "Borrowers who missed a loan payment received email interventions varying behavioral framing, reminders, percentage vs. dollar framing, and number of recommended actions.",
+      "datasets": [
+        "U.S. Department of Education student loan borrower records"
+      ],
+      "conditions": [
+        "Borrowers after a missed loan payment",
+        "Approximately 13 million participants",
+        "Outcome measured as estimated 60-day delinquency"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.255410Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

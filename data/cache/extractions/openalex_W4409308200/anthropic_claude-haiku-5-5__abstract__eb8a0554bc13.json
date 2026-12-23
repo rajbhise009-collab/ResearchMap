@@ -1,0 +1,137 @@
+{
+  "paper_id": "openalex:W4409308200",
+  "claims": [
+    {
+      "id": "openalex:W4409308200:c1",
+      "paper_id": "openalex:W4409308200",
+      "text": "Individual antioxidants including vitamin C are inversely associated with all-cause mortality in patients with cardiovascular disease",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409308200:c2",
+      "paper_id": "openalex:W4409308200",
+      "text": "Individual antioxidants including vitamin E are inversely associated with all-cause mortality in patients with cardiovascular disease",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409308200:c3",
+      "paper_id": "openalex:W4409308200",
+      "text": "Individual antioxidants including vitamin C are inversely associated with cardiovascular-cause mortality in patients with cardiovascular disease",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409308200:c4",
+      "paper_id": "openalex:W4409308200",
+      "text": "Individual antioxidants including vitamin E are inversely associated with cardiovascular-cause mortality in patients with cardiovascular disease",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409308200:c5",
+      "paper_id": "openalex:W4409308200",
+      "text": "Participants in the third tertile of CDAI had a fully adjusted HR for all-cause mortality of 0.62 (95% CI: 0.46, 0.85) compared to the first tertile",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409308200:c7",
+      "paper_id": "openalex:W4409308200",
+      "text": "CDAI is linearly related to all-cause mortality in patients with cardiovascular disease",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409308200:c8",
+      "paper_id": "openalex:W4409308200",
+      "text": "CDAI has a non-linear, inverted L-shaped relationship with cardiovascular-cause mortality in patients with cardiovascular disease",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409308200:c9",
+      "paper_id": "openalex:W4409308200",
+      "text": "Higher levels of dietary antioxidants are associated with reduced risk of both all-cause and cardiovascular-cause mortality in patients with CVD",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4409308200:e1",
+      "claim_id": "openalex:W4409308200:c1",
+      "description": "Individual antioxidants, including vitamin C and vitamin E, were inversely associated with both all-cause and CVD-cause mortality in patients with CVD.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4409308200:e2",
+      "claim_id": "openalex:W4409308200:c2",
+      "description": "Individual antioxidants, including vitamin C and vitamin E, were inversely associated with both all-cause and CVD-cause mortality in patients with CVD.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4409308200:e3",
+      "claim_id": "openalex:W4409308200:c3",
+      "description": "Individual antioxidants, including vitamin C and vitamin E, were inversely associated with both all-cause and CVD-cause mortality in patients with CVD.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4409308200:e4",
+      "claim_id": "openalex:W4409308200:c4",
+      "description": "Individual antioxidants, including vitamin C and vitamin E, were inversely associated with both all-cause and CVD-cause mortality in patients with CVD.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4409308200:e5",
+      "claim_id": "openalex:W4409308200:c5",
+      "description": "As for CDAI, compared to participants in the first tertile (T1) of CDAI, the fully adjusted HR for all-cause mortality in the third tertile (T3) was 0.62 (95% CI: 0.46, 0.85).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4409308200:e7",
+      "claim_id": "openalex:W4409308200:c7",
+      "description": "RCS analysis revealed a linear relationship between CDAI and all-cause mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4409308200:e8",
+      "claim_id": "openalex:W4409308200:c8",
+      "description": "A non-linear, inverted L-shaped relationship was observed for CVD mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4409308200:e9",
+      "claim_id": "openalex:W4409308200:c9",
+      "description": "Higher levels of dietary antioxidants are associated with a reduced risk of both all-cause and cardiovascular-cause mortality in patients with CVD.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4409308200:m1",
+      "paper_id": "openalex:W4409308200",
+      "name": "Cox proportional hazards analysis with restricted cubic splines in NHANES 2001-2010",
+      "description": "Cox proportional hazards models estimated hazard ratios for individual antioxidants and CDAI tertiles against all-cause and CVD mortality, with restricted cubic splines to assess nonlinearity.",
+      "datasets": [
+        "National Health and Nutrition Examination Survey (NHANES) 2001-2010"
+      ],
+      "conditions": [
+        "Participants with cardiovascular disease (n=1,395)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.043184Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

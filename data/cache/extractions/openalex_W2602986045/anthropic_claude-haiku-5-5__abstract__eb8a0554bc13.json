@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2602986045",
+  "claims": [
+    {
+      "id": "openalex:W2602986045:c1",
+      "paper_id": "openalex:W2602986045",
+      "text": "Stereotype threat reduces older people's cognitive performance in prior studies",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2602986045:c2",
+      "paper_id": "openalex:W2602986045",
+      "text": "Only participants who expressed moderate or high fear of Alzheimer's Disease underperformed on executive tasks in the stereotype threat condition compared to the positive condition",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2602986045:c3",
+      "paper_id": "openalex:W2602986045",
+      "text": "In the stereotype threat condition, participants' performance on executive tasks was more impaired relative to normative data than in the positive condition",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2602986045:c4",
+      "paper_id": "openalex:W2602986045",
+      "text": "Stereotype threat had no effect on memory performance",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2602986045:c5",
+      "paper_id": "openalex:W2602986045",
+      "text": "Stereotype threat had no effect on attention performance",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2602986045:c6",
+      "paper_id": "openalex:W2602986045",
+      "text": "Stereotype threat can cause older people to perform at pathological levels on executive tasks",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2602986045:e1",
+      "claim_id": "openalex:W2602986045:c2",
+      "description": "Regression-based path analyses showed that only participants who expressed moderate or high fear of AD underperformed on executive tasks in the ST condition compared to the positive condition (72 neurologically normal participants aged 59 to 70)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2602986045:e2",
+      "claim_id": "openalex:W2602986045:c3",
+      "description": "In the ST condition, executive task performance was more impaired relative to normative data than in the positive condition",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2602986045:e3",
+      "claim_id": "openalex:W2602986045:c4",
+      "description": "ST had no effect on memory and attention performance",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2602986045:e4",
+      "claim_id": "openalex:W2602986045:c6",
+      "description": "Results showed ST can cause older people to perform at pathological levels on executive tasks",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2602986045:m1",
+      "paper_id": "openalex:W2602986045",
+      "name": "Stereotype threat experimental manipulation with neuropsychological testing",
+      "description": "Seventy-two neurologically normal participants aged 59 to 70 (MMSE > 26) completed neuropsychological tasks under either a stereotype threat or positive condition, analyzed with regression-based path analyses including dementia worry as moderator.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat condition",
+        "positive condition (negative stereotypes invalidated)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.585112Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

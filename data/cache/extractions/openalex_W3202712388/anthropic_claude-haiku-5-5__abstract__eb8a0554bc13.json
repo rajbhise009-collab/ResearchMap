@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W3202712388",
+  "claims": [
+    {
+      "id": "openalex:W3202712388:c1",
+      "paper_id": "openalex:W3202712388",
+      "text": "Consumption of ultra-processed foods represented up to 80% of total caloric intake in the US and Canada.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3202712388:c2",
+      "paper_id": "openalex:W3202712388",
+      "text": "Confectionery is among the most consumed ultra-processed food items.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3202712388:c3",
+      "paper_id": "openalex:W3202712388",
+      "text": "Sugar-sweetened beverages are among the most consumed ultra-processed food items.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3202712388:c4",
+      "paper_id": "openalex:W3202712388",
+      "text": "An inverse linear relation between ultra-processed foods and less-processed foods was evident.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3202712388:c5",
+      "paper_id": "openalex:W3202712388",
+      "text": "Increased ultra-processed food intake correlated with an increase in free sugars, total fats, and saturated fats.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3202712388:c6",
+      "paper_id": "openalex:W3202712388",
+      "text": "Increased ultra-processed food intake correlated with a decrease in fiber, protein, potassium, zinc, and magnesium.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3202712388:c7",
+      "paper_id": "openalex:W3202712388",
+      "text": "Increased ultra-processed food intake correlated with a decrease in vitamins A, C, D, E, B12, and niacin.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3202712388:c8",
+      "paper_id": "openalex:W3202712388",
+      "text": "Increased ultra-processed food consumption negatively affects the nutritional quality of diets.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3202712388:e1",
+      "claim_id": "openalex:W3202712388:c1",
+      "description": "Abstract: 'Consumption of UPFs represented up to 80% of total caloric intake in the US and Canada.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3202712388:e2",
+      "claim_id": "openalex:W3202712388:c2",
+      "description": "Abstract: 'with confectionery and sugar-sweetened beverages being the most consumed items.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3202712388:e3",
+      "claim_id": "openalex:W3202712388:c3",
+      "description": "Abstract: 'with confectionery and sugar-sweetened beverages being the most consumed items.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3202712388:e4",
+      "claim_id": "openalex:W3202712388:c4",
+      "description": "Abstract: 'When considered in relation to other food groups, an inverse linear relation between UPFs and less-processed foods was evident.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3202712388:e5",
+      "claim_id": "openalex:W3202712388:c5",
+      "description": "Abstract: 'Increased UPF intake correlated with an increase in free sugars, total fats, and saturated fats.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3202712388:e6",
+      "claim_id": "openalex:W3202712388:c6",
+      "description": "Abstract: 'as well as a decrease in fiber, protein, potassium, zinc, and magnesium.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3202712388:e7",
+      "claim_id": "openalex:W3202712388:c7",
+      "description": "Abstract: 'and vitamins A, C, D, E, B12, and niacin.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3202712388:e8",
+      "claim_id": "openalex:W3202712388:c8",
+      "description": "Abstract: 'In conclusion, the data indicate that increased UPF consumption negatively affects the nutritional quality of diets.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3202712388:m1",
+      "paper_id": "openalex:W3202712388",
+      "name": "Quantitative meta-analysis with ordinary least squares linear regression",
+      "description": "Systematic search of databases for nationally representative surveys reporting NOVA-classified food and nutrient composition, with OLS regression on aggregated extracted data modelling UPF association with other dietary variables.",
+      "datasets": [
+        "Nationally representative dietary surveys (US and Canada)"
+      ],
+      "conditions": [
+        "Studies published prior to July 2021",
+        "Studies providing dietary/nutrient composition of foods categorized by NOVA classification"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.883004Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

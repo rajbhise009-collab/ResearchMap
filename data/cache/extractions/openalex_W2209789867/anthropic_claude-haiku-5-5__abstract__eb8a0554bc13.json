@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W2209789867",
+  "claims": [
+    {
+      "id": "openalex:W2209789867:c1",
+      "paper_id": "openalex:W2209789867",
+      "text": "Statistical significance using MANOVA was observed on student satisfaction with school for girls in single-gender classrooms compared with coeducational classrooms.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2209789867:c2",
+      "paper_id": "openalex:W2209789867",
+      "text": "Descriptive statistics from single-gender participants indicated a high degree of satisfaction with the single-gender program.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2209789867:c3",
+      "paper_id": "openalex:W2209789867",
+      "text": "Participation in single-gender programs can produce higher levels of student satisfaction with school (as explored in this study).",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2209789867:e1",
+      "claim_id": "openalex:W2209789867:c1",
+      "description": "Girls in single-gender classrooms were compared to those in coeducational classrooms on academic attitudes and student satisfaction with school; MANOVA showed significance on student satisfaction with school.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2209789867:e2",
+      "claim_id": "openalex:W2209789867:c2",
+      "description": "Descriptive statistical data from single-gender participants indicated a high degree of satisfaction with the single-gender program.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2209789867:e3",
+      "claim_id": "openalex:W2209789867:c3",
+      "description": "Results showed that participation in single-gender programs can produce higher levels of student satisfaction with school (as explored in this study).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2209789867:m1",
+      "paper_id": "openalex:W2209789867",
+      "name": "Comparison of single-gender and coeducational sixth-grade classrooms with MANOVA",
+      "description": "Compared girls in single-gender classrooms to girls in coeducational classrooms on academic attitudes and student satisfaction with school over a 3-year period using MANOVA and descriptive statistics.",
+      "datasets": [],
+      "conditions": [
+        "sixth-grade females",
+        "single-gender versus coeducational classrooms",
+        "3-year period",
+        "109 participants"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2209789867:l1",
+      "paper_id": "openalex:W2209789867",
+      "text": "Overall, the research on the effectiveness of single-gender education is inconclusive.",
+      "normalized_category": "inconclusive-prior-evidence",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2209789867:l2",
+      "paper_id": "openalex:W2209789867",
+      "text": "Findings are reported only as explored in this study, limited to academic attitudes and student satisfaction with school as outcome variables.",
+      "normalized_category": "limited-outcome-scope",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.623149Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

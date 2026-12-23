@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W4386498796",
+  "claims": [
+    {
+      "id": "openalex:W4386498796:c1",
+      "paper_id": "openalex:W4386498796",
+      "text": "A transcriptomics screen identified Ppp1Ca, encoding PP1A, as a potassium-upregulated gene in the kidney",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386498796:c2",
+      "paper_id": "openalex:W4386498796",
+      "text": "Ppp1r1a, the negative regulator of PP1A, is a potassium-suppressed gene in the kidney",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386498796:c3",
+      "paper_id": "openalex:W4386498796",
+      "text": "PP1A directly binds to and dephosphorylates NCC when extracellular potassium is elevated",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386498796:c4",
+      "paper_id": "openalex:W4386498796",
+      "text": "PP1A dephosphorylated NCC directly in a potassium-regulated manner in mice with constitutively active SPAK",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386498796:c5",
+      "paper_id": "openalex:W4386498796",
+      "text": "Prior adaptation to a high-potassium diet was required to maximally dephosphorylate NCC and lower blood pressure in constitutively active SPAK mice",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386498796:c6",
+      "paper_id": "openalex:W4386498796",
+      "text": "High-potassium diet adaptation was associated with potassium-dependent suppression of Ppp1r1a and dephosphorylation of inhibitory subunit 1 (I1)",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386498796:c7",
+      "paper_id": "openalex:W4386498796",
+      "text": "Potassium-dependent activation of PP1A and inhibition of I1 drove NCC dephosphorylation, providing a mechanism by which high dietary K+ lowers blood pressure",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4386498796:e1",
+      "claim_id": "openalex:W4386498796:c1",
+      "description": "A transcriptomics screen identified Ppp1Ca, encoding PP1A, as a potassium-upregulated gene, and its negative regulator Ppp1r1a, as a potassium-suppressed gene in the kidney.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4386498796:e2",
+      "claim_id": "openalex:W4386498796:c2",
+      "description": "A transcriptomics screen identified Ppp1Ca, encoding PP1A, as a potassium-upregulated gene, and its negative regulator Ppp1r1a, as a potassium-suppressed gene in the kidney.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4386498796:e3",
+      "claim_id": "openalex:W4386498796:c3",
+      "description": "PP1A directly binds to and dephosphorylates NCC when extracellular potassium is elevated.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4386498796:e4",
+      "claim_id": "openalex:W4386498796:c4",
+      "description": "Using mice genetically engineered to constitutively activate the NCC-regulatory kinase SPAK, we confirmed that PP1A dephosphorylated NCC directly in a potassium-regulated manner.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4386498796:e5",
+      "claim_id": "openalex:W4386498796:c5",
+      "description": "Prior adaptation to a high-potassium diet was required to maximally dephosphorylate NCC and lower BP in constitutively active SPAK mice.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4386498796:e6",
+      "claim_id": "openalex:W4386498796:c6",
+      "description": "This was associated with potassium-dependent suppression of Ppp1r1a and dephosphorylation of its cognate protein, inhibitory subunit 1 (I1).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4386498796:e7",
+      "claim_id": "openalex:W4386498796:c7",
+      "description": "In conclusion, potassium-dependent activation of PP1A and inhibition of I1 drove NCC dephosphorylation, providing a mechanism to explain how high dietary K+ lowers BP.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4386498796:m1",
+      "paper_id": "openalex:W4386498796",
+      "name": "Transcriptomics screen of kidney gene expression under varying dietary potassium",
+      "description": "Screen identifying potassium-regulated genes including Ppp1Ca and Ppp1r1a in the kidney.",
+      "datasets": [],
+      "conditions": [
+        "low vs high dietary potassium"
+      ]
+    },
+    {
+      "id": "openalex:W4386498796:m2",
+      "paper_id": "openalex:W4386498796",
+      "name": "Constitutively active SPAK knock-in mouse model",
+      "description": "Mice engineered to constitutively activate SPAK to eliminate the WNK/SPAK kinase cascade effects, used to test potassium-regulated NCC dephosphorylation and blood pressure.",
+      "datasets": [],
+      "conditions": [
+        "high-potassium diet adaptation",
+        "extracellular potassium elevation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W4386498796:f1",
+      "paper_id": "openalex:W4386498796",
+      "text": "Shifting signaling of PP1A in favor of activation of WNK/SPAK may provide an improved therapeutic approach for treating salt-sensitive hypertension.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.951874Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

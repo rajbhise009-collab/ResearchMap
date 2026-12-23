@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W4288086187",
+  "claims": [
+    {
+      "id": "openalex:W4288086187:c1",
+      "paper_id": "openalex:W4288086187",
+      "text": "Users are more likely to interact with a consent notice shown in the lower (left) part of the screen.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4288086187:c2",
+      "paper_id": "openalex:W4288086187",
+      "text": "Given a binary choice, more users are willing to accept tracking than under mechanisms that require allowing cookie use for each category or company individually.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4288086187:c3",
+      "paper_id": "openalex:W4288086187",
+      "text": "The widespread practice of nudging has a large effect on the choices users make.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4288086187:c4",
+      "paper_id": "openalex:W4288086187",
+      "text": "Seemingly small implementation decisions can substantially impact whether and how people interact with consent notices.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4288086187:c5",
+      "paper_id": "openalex:W4288086187",
+      "text": "Regulation should not only require consent but also provide clear requirements or guidance on how consent has to be obtained so that users can make free and informed choices.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4288086187:c6",
+      "paper_id": "openalex:W4288086187",
+      "text": "The authors conduct three experiments with more than 80,000 unique users on a German website to investigate the influence of notice position, type of choice, and content framing on consent.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4288086187:e1",
+      "claim_id": "openalex:W4288086187:c1",
+      "description": "Abstract: \"We find that users are more likely to interact with a notice shown in the lower (left) part of the screen.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4288086187:e2",
+      "claim_id": "openalex:W4288086187:c2",
+      "description": "Abstract: \"Given a binary choice, more users are willing to accept tracking compared to mechanisms that require them to allow cookie use for each category or company individually.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4288086187:e3",
+      "claim_id": "openalex:W4288086187:c3",
+      "description": "Abstract: \"We also show that the wide-spread practice of nudging has a large effect on the choices users make.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4288086187:e4",
+      "claim_id": "openalex:W4288086187:c4",
+      "description": "Abstract: \"Our experiments show that seemingly small implementation decisions can substantially impact whether and how people interact with consent notices.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4288086187:e5",
+      "claim_id": "openalex:W4288086187:c6",
+      "description": "Abstract: \"conduct three experiments with more than 80,000 unique users on a German website\"",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4288086187:m1",
+      "paper_id": "openalex:W4288086187",
+      "name": "Three field experiments on GDPR cookie consent notices",
+      "description": "Field experiments on a German website varying notice position, type of choice, and content framing, measuring user consent interactions.",
+      "datasets": [
+        "German website visitors (more than 80,000 unique users)"
+      ],
+      "conditions": [
+        "notice position",
+        "type of choice",
+        "content framing (nudging)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T14:08:17.844165Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

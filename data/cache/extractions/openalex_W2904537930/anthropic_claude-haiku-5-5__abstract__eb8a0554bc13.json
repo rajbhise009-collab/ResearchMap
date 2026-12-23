@@ -1,0 +1,85 @@
+{
+  "paper_id": "openalex:W2904537930",
+  "claims": [
+    {
+      "id": "openalex:W2904537930:c1",
+      "paper_id": "openalex:W2904537930",
+      "text": "Scores on the mathematics test were higher at the end of the 10-week period for both the intervention and control groups.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2904537930:c2",
+      "paper_id": "openalex:W2904537930",
+      "text": "There were no significant differences in mathematics test scores between the mindset intervention group and the control group.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2904537930:c3",
+      "paper_id": "openalex:W2904537930",
+      "text": "The online mindset intervention had no effect on students' mindset.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2904537930:c4",
+      "paper_id": "openalex:W2904537930",
+      "text": "There was no significant relation between mindset and scores on the mathematics test.",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2904537930:e1",
+      "claim_id": "openalex:W2904537930:c1",
+      "description": "Results showed that at the end of this period, the scores on the mathematics test were higher for both groups.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2904537930:e2",
+      "claim_id": "openalex:W2904537930:c2",
+      "description": "Results showed that at the end of this period... there were no significant differences between groups.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2904537930:e3",
+      "claim_id": "openalex:W2904537930:c3",
+      "description": "Furthermore, there was no effect of the intervention on the mindset of the students.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2904537930:e4",
+      "claim_id": "openalex:W2904537930:c4",
+      "description": "there was no significant relation between mindset and scores on mathematics.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2904537930:m1",
+      "paper_id": "openalex:W2904537930",
+      "name": "Online mindset intervention with pretest/posttest control-group comparison",
+      "description": "Students in secondary vocational education took part in a 10-week online mindset intervention and were compared with a control group on mindset and mathematics pretest and posttest scores.",
+      "datasets": [
+        "Mathematics test scores",
+        "Mindset questionnaire scores"
+      ],
+      "conditions": [
+        "Secondary vocational education and training",
+        "Mathematics course",
+        "n = 55 students",
+        "10-week period"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.652708Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

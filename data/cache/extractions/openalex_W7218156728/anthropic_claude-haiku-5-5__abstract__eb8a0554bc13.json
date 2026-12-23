@@ -1,0 +1,106 @@
+{
+  "paper_id": "openalex:W7218156728",
+  "claims": [
+    {
+      "id": "openalex:W7218156728:c1",
+      "paper_id": "openalex:W7218156728",
+      "text": "A large effect size was found for the improvement in persistence scores from before to after the growth mindset training intervention.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7218156728:c2",
+      "paper_id": "openalex:W7218156728",
+      "text": "The first hypothesis, that persistence scores would increase from before to after the intervention, was confirmed.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7218156728:c3",
+      "paper_id": "openalex:W7218156728",
+      "text": "Growth mindset training is an effective treatment for increasing persistence.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7218156728:c4",
+      "paper_id": "openalex:W7218156728",
+      "text": "The study used a one-group pretest-posttest experimental design in which one class with low average persistence completed six group-format sessions.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7218156728:e1",
+      "claim_id": "openalex:W7218156728:c1",
+      "description": "A large effect size was found for improvement and this confirms the first hypothesis that there will be an increase in the level of persistence score from before the intervention and after the intervention.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7218156728:e2",
+      "claim_id": "openalex:W7218156728:c2",
+      "description": "This confirms the first hypothesis that there will be an increase in the level of persistence score from before the intervention and after the intervention.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7218156728:e3",
+      "claim_id": "openalex:W7218156728:c3",
+      "description": "This study shows that growth mindset training is an effective treatment for increasing persistence, supported by the large effect size found for pretest-posttest improvement.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7218156728:e4",
+      "claim_id": "openalex:W7218156728:c4",
+      "description": "This intervention was explained session by session with an experimental design with a one-group pretest-posttest design. One class with a low persistence average participated in six sessions in a group format.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7218156728:m1",
+      "paper_id": "openalex:W7218156728",
+      "name": "Growth mindset training with one-group pretest-posttest design",
+      "description": "A six-session group-format growth mindset training intervention evaluated by comparing pretest and posttest persistence scores in a single class.",
+      "datasets": [
+        "Pretest and posttest persistence scores (persistence, persistence, and adversity) from one class with low persistence average"
+      ],
+      "conditions": [
+        "One-group pretest-posttest design",
+        "Six sessions",
+        "Group format",
+        "No randomized control group"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7218156728:l1",
+      "paper_id": "openalex:W7218156728",
+      "text": "The sample size was small.",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7218156728:l2",
+      "paper_id": "openalex:W7218156728",
+      "text": "This was an uncontrolled study.",
+      "normalized_category": "no-control-group",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7218156728:f1",
+      "paper_id": "openalex:W7218156728",
+      "text": "Test this intervention in trials using randomized control groups with follow-up assessments.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:15.798547Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

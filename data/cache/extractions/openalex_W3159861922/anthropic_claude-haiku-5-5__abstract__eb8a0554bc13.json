@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W3159861922",
+  "claims": [
+    {
+      "id": "openalex:W3159861922:c1",
+      "paper_id": "openalex:W3159861922",
+      "text": "A more pronounced growth mindset is associated with better math scores among students in four disadvantaged private schools in Depok, Indonesia.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3159861922:c2",
+      "paper_id": "openalex:W3159861922",
+      "text": "Delayed gratification has no significant effect on learning outcomes when estimated using Interval Censored Regression (ICR).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3159861922:c3",
+      "paper_id": "openalex:W3159861922",
+      "text": "Delayed gratification has some statistical significance on learning outcomes when estimated using Ordinary Least Square (OLS) regression.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3159861922:c4",
+      "paper_id": "openalex:W3159861922",
+      "text": "The effect of delayed gratification on academic achievement is inconclusive.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3159861922:c5",
+      "paper_id": "openalex:W3159861922",
+      "text": "Satisfactory teaching practices do not necessarily lead to better math scores.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3159861922:c6",
+      "paper_id": "openalex:W3159861922",
+      "text": "Poor infrastructure may not be the sole determinant of learning outcomes.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3159861922:c7",
+      "paper_id": "openalex:W3159861922",
+      "text": "Future education policy design must consider aspects of human behavior to more optimally benefit students.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3159861922:e1",
+      "claim_id": "openalex:W3159861922:c1",
+      "description": "Controlling for various student characteristics, estimations show a more pronounced growth mindset is associated with better math scores; growth mindset measured with a questionnaire based on Dweck's Implicit Theory of Intelligence.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3159861922:e2",
+      "claim_id": "openalex:W3159861922:c2",
+      "description": "Delayed gratification measured using a Convex Time Budget (CTB) questionnaire has no significant effect when estimated with Interval Censored Regression.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3159861922:e3",
+      "claim_id": "openalex:W3159861922:c3",
+      "description": "Delayed gratification has some statistical significance when an Ordinary Least Square (OLS) regression is used.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3159861922:e4",
+      "claim_id": "openalex:W3159861922:c4",
+      "description": "Results show mixed effects of delayed gratification across ICR and OLS estimations, which the authors attribute possibly to factors such as developmental stage of students.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3159861922:e5",
+      "claim_id": "openalex:W3159861922:c5",
+      "description": "Authors report that satisfactory teaching practices do not necessarily lead to better math scores.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3159861922:m1",
+      "paper_id": "openalex:W3159861922",
+      "name": "Field survey with self-administered math test and questionnaires",
+      "description": "Field survey of four highly disadvantaged private schools in Depok, West Java, using a self-administered mathematics test, a growth mindset questionnaire based on Dweck's Implicit Theory of Intelligence, and a Convex Time Budget questionnaire for delayed gratification.",
+      "datasets": [
+        "Field survey data from four private schools in Depok, West Java, Indonesia"
+      ],
+      "conditions": [
+        "Controls for various student characteristics",
+        "Estimated with Interval Censored Regression (ICR) and Ordinary Least Square (OLS) regression"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3159861922:l1",
+      "paper_id": "openalex:W3159861922",
+      "text": "Delayed gratification shows mixed effects on learning outcomes depending on estimator (no significant effect under ICR, some significance under OLS), so the ability to resist temptation has inconclusive effects.",
+      "normalized_category": "estimator-sensitivity",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.696460Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

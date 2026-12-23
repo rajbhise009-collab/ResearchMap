@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W2154847232",
+  "claims": [
+    {
+      "id": "openalex:W2154847232:c1",
+      "paper_id": "openalex:W2154847232",
+      "text": "Alcohol consumption up to 24 g/d in the past year was associated with fewer ischemic strokes compared with never drinking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154847232:c2",
+      "paper_id": "openalex:W2154847232",
+      "text": "Consumption of less than 12 g/d in the past year was associated with reduced odds of ischemic stroke (OR 0.57, 95% CI 0.38 to 0.86) relative to never drinking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154847232:c3",
+      "paper_id": "openalex:W2154847232",
+      "text": "Consumption of 12 to 24 g/d in the past year was associated with reduced odds of ischemic stroke (OR 0.38, 95% CI 0.17 to 0.86) relative to never drinking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154847232:c4",
+      "paper_id": "openalex:W2154847232",
+      "text": "Consumption greater than 24 g/d in the past year was not associated with reduced odds of ischemic stroke (OR 0.95, 95% CI 0.43 to 2.10) relative to never drinking.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154847232:c5",
+      "paper_id": "openalex:W2154847232",
+      "text": "Wine consumption in the previous year was associated with a protective effect against ischemic stroke at consumption below 12 g/wk (OR 0.58, 95% CI 0.35 to 0.97).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2154847232:c6",
+      "paper_id": "openalex:W2154847232",
+      "text": "Light to moderate alcohol consumption appears to be associated with a reduced risk of ischemic stroke in young women.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2154847232:e1",
+      "claim_id": "openalex:W2154847232:c1",
+      "description": "Alcohol consumption, up to 24 g/d, in the past year was associated with fewer ischemic strokes in comparison to never drinking.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2154847232:e2",
+      "claim_id": "openalex:W2154847232:c2",
+      "description": "<12 g/d: OR 0.57, 95% CI 0.38 to 0.86 in comparison to never drinking.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2154847232:e3",
+      "claim_id": "openalex:W2154847232:c3",
+      "description": "12 to 24 g/d: OR 0.38, 95% CI 0.17 to 0.86 in comparison to never drinking.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2154847232:e4",
+      "claim_id": "openalex:W2154847232:c4",
+      "description": ">24 g/d: OR 0.95, 95% CI 0.43 to 2.10 in comparison to never drinking.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2154847232:e5",
+      "claim_id": "openalex:W2154847232:c5",
+      "description": "Analyses of beverage type indicated a protective effect for wine consumption in the previous year (<12 g/wk: OR 0.58, 95% CI 0.35 to 0.97).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2154847232:e6",
+      "claim_id": "openalex:W2154847232:c6",
+      "description": "CONCLUSIONS: Light to moderate alcohol consumption appears to be associated with a reduced risk of ischemic stroke in young women.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2154847232:m1",
+      "paper_id": "openalex:W2154847232",
+      "name": "Population-based case-control study with logistic regression (Stroke Prevention in Young Women Study)",
+      "description": "Population-based case-control study of 224 young women with first cerebral infarction and 392 random-digit-dialed controls, interviewed on alcohol consumption and beverage type, with ORs from logistic regression adjusted for age, race, education, and smoking.",
+      "datasets": [
+        "Stroke Prevention in Young Women Study"
+      ],
+      "conditions": [
+        "Case patients aged 15 to 44 years with first cerebral infarction",
+        "Control subjects frequency matched by age and region",
+        "Never drinkers as referent",
+        "Alcohol consumption in past year, week, and day"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.231940Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

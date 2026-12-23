@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W7223330894",
+  "claims": [
+    {
+      "id": "openalex:W7223330894:c1",
+      "paper_id": "openalex:W7223330894",
+      "text": "The paper proposes a transparent evaluation framework integrating data preparation, temporal validation, calibrated prediction, risk-based test selection, and continuous monitoring.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7223330894:c2",
+      "paper_id": "openalex:W7223330894",
+      "text": "Test effectiveness must be distinguished from model discrimination when evaluating defect prediction.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7223330894:c3",
+      "paper_id": "openalex:W7223330894",
+      "text": "Machine learning should supplement rather than replace automated tests.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7223330894:c4",
+      "paper_id": "openalex:W7223330894",
+      "text": "Deployment claims for defect prediction models require prospective, project-specific evidence.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [],
+  "methodologies": [
+    {
+      "id": "openalex:W7223330894:m1",
+      "paper_id": "openalex:W7223330894",
+      "name": "Transparent defect-prediction evaluation framework",
+      "description": "A conceptual framework integrating data preparation, temporal validation, calibrated prediction, risk-based test selection, and continuous monitoring, with emphasis on precision-recall analysis, operational cost, data leakage prevention, and human oversight.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7223330894:l1",
+      "paper_id": "openalex:W7223330894",
+      "text": "Incomplete defect labels.",
+      "normalized_category": "incomplete-defect-labels",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7223330894:l2",
+      "paper_id": "openalex:W7223330894",
+      "text": "Shifting development practices.",
+      "normalized_category": "shifting-development-practices",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7223330894:l3",
+      "paper_id": "openalex:W7223330894",
+      "text": "Class imbalance.",
+      "normalized_category": "class-imbalance",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7223330894:l4",
+      "paper_id": "openalex:W7223330894",
+      "text": "Uncertain cross-project transferability.",
+      "normalized_category": "cross-project-transferability",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.676374Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

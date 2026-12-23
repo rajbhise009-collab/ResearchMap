@@ -34,6 +34,13 @@ from backend.app.api import export as llm_cal_export  # noqa: E402
 DEFAULT_ROOT = REPO_ROOT / "frontend" / "public" / "data"
 
 
+def _site_dir(lib_dir) -> str:
+    """The directory's URL path under frontend/public ("/data/library/<slug>")."""
+    from pathlib import Path
+    parts = Path(lib_dir).resolve().parts
+    return "/" + "/".join(parts[parts.index("public") + 1:]) if "public" in parts else ""
+
+
 def _slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", (text or "").lower()).strip("-")
 
@@ -188,6 +195,8 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
     paper_dir = lib_dir / "paper"
     paper_dir.mkdir(exist_ok=True)
     _keep = {f"{e['wid']}.json" for e in entries}
+    from backend.app.quality.gate import withheld_for
+    _withheld = withheld_for(REPO_ROOT / "data" / "domains" / slug / "withheld.jsonl")
     for e in entries:
         pid = f"openalex:{e['wid']}"
         ext = ext_by_pid.get(pid)
@@ -204,6 +213,8 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
             "study_design": paper_meta.study_design(slug, e["wid"]),
             # Records merged into this one (docs/merge-policy.md provenance).
             "merged_from": e.get("merged_from", []),
+            # values the validation gate withheld (docs/decisions.md 2026-12-20): shown as "not verified"
+            "not_verified": _withheld.get(pid, []),
             "claims": [c.model_dump() for c in (ext.claims or [])] if ext else [],
             "limitations": [l.model_dump() for l in (ext.limitations or [])] if ext else [],
             "future_work": [f.model_dump() for f in (ext.future_work or [])] if ext else [],
@@ -479,7 +490,8 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
         if _p.exists():
             _paper_details_for_idx.append(json.loads(_p.read_text()))
     idx = _build_real_idx(_opp_cards_for_idx, _paper_details_for_idx)
-    (lib_dir / "search-index.json").write_text(json.dumps(idx))
+    from backend.app.api.search_index import write_index
+    write_index(lib_dir, idx, site_dir=_site_dir(lib_dir))
 
     # language.json — copy the shared translation layer so the frontend
     # loads the same shape from any library.

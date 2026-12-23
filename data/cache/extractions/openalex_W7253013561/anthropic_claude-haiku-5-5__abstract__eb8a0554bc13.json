@@ -1,0 +1,160 @@
+{
+  "paper_id": "openalex:W7253013561",
+  "claims": [
+    {
+      "id": "openalex:W7253013561:c1",
+      "paper_id": "openalex:W7253013561",
+      "text": "Obesity prevalence among senior high school students in the Kamonji Community Health Center area of Palu City was 26.3%.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253013561:c2",
+      "paper_id": "openalex:W7253013561",
+      "text": "Obesity prevalence ranged from 23.5% to 40.0% across the four schools.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253013561:c3",
+      "paper_id": "openalex:W7253013561",
+      "text": "At MA Alkhairaat, high ultra-processed food consumption showed the strongest association with obesity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253013561:c4",
+      "paper_id": "openalex:W7253013561",
+      "text": "At MA Alkhairaat, high ultra-processed food consumption was associated with obesity (AOR = 6.85; 95% CI: 2.29–20.51).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253013561:c5",
+      "paper_id": "openalex:W7253013561",
+      "text": "At MA Alkhairaat, high physical activity was associated with obesity in a direction contrary to energy balance theory.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253013561:c6",
+      "paper_id": "openalex:W7253013561",
+      "text": "At MA Alkhairaat, low sedentary behavior was associated with obesity in a direction contrary to energy balance theory.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253013561:c7",
+      "paper_id": "openalex:W7253013561",
+      "text": "In the other three schools, associations between the studied factors and obesity were mostly non-significant.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7253013561:e1",
+      "claim_id": "openalex:W7253013561:c1",
+      "description": "Obesity prevalence was 26.3% (23.5–40.0% across schools).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7253013561:e2",
+      "claim_id": "openalex:W7253013561:c2",
+      "description": "Obesity prevalence was 26.3% (23.5–40.0% across schools).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7253013561:e3",
+      "claim_id": "openalex:W7253013561:c3",
+      "description": "At MA Alkhairaat (n = 157), high UPF consumption showed the strongest association with obesity.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253013561:e4",
+      "claim_id": "openalex:W7253013561:c4",
+      "description": "At MA Alkhairaat (n = 157), high UPF consumption showed the strongest association with obesity (AOR = 6.85; 95% CI: 2.29–20.51).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7253013561:e5",
+      "claim_id": "openalex:W7253013561:c5",
+      "description": "High physical activity and low sedentary behavior were also associated with obesity, but in directions contrary to energy balance theory, likely reflecting reverse causation or reporting bias.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7253013561:e6",
+      "claim_id": "openalex:W7253013561:c6",
+      "description": "High physical activity and low sedentary behavior were also associated with obesity, but in directions contrary to energy balance theory, likely reflecting reverse causation or reporting bias.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7253013561:e7",
+      "claim_id": "openalex:W7253013561:c7",
+      "description": "In the other three schools, associations were mostly non-significant.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7253013561:m1",
+      "paper_id": "openalex:W7253013561",
+      "name": "School-based cross-sectional study with school-specific multiple logistic regression",
+      "description": "Cross-sectional survey of 243 students from four schools selected by proportionate stratified random sampling, analyzed with chi-square/Fisher's exact tests and school-specific multiple logistic regression.",
+      "datasets": [
+        "Senior high school students in the Kamonji Community Health Center area, Palu City (n = 243, four schools)"
+      ],
+      "conditions": [
+        "Obesity defined as BMI-for-age > +2 SD"
+      ]
+    },
+    {
+      "id": "openalex:W7253013561:m2",
+      "paper_id": "openalex:W7253013561",
+      "name": "Self-reported dietary, activity, and sedentary behavior instruments",
+      "description": "Diet and lifestyle exposures were measured with a NOVA-based SQ-FFQ, 2x24-hour food recall, PAQ-A, and ASAQ.",
+      "datasets": [
+        "Senior high school student survey responses"
+      ],
+      "conditions": [
+        "NOVA-based SQ-FFQ for UPF consumption",
+        "2x24-hour food recall for energy intake",
+        "PAQ-A for physical activity",
+        "ASAQ for sedentary behavior"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7253013561:l1",
+      "paper_id": "openalex:W7253013561",
+      "text": "Physical activity and sedentary behavior findings run contrary to energy balance theory, likely reflecting reverse causation or reporting bias.",
+      "normalized_category": "reverse-causation-and-reporting-bias",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7253013561:l2",
+      "paper_id": "openalex:W7253013561",
+      "text": "Other behavioral factors require confirmation using objective measures and longitudinal designs.",
+      "normalized_category": "self-report-and-cross-sectional-design",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7253013561:f1",
+      "paper_id": "openalex:W7253013561",
+      "text": "Confirm the associations of other behavioral factors with obesity using objective measures and longitudinal designs.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:26.030845Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

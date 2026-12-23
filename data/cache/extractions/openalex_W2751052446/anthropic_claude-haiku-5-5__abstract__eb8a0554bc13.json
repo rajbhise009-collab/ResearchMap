@@ -1,0 +1,55 @@
+{
+  "paper_id": "openalex:W2751052446",
+  "claims": [
+    {
+      "id": "openalex:W2751052446:c8",
+      "paper_id": "openalex:W2751052446",
+      "text": "The IMPACT Food Policy model was used to estimate the reduction in CVD deaths up to 2030 under three scenarios of reduced saturated fat, trans-fat, salt and added sugar from ultra-processed foods and processed culinary ingredients.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2751052446:c9",
+      "paper_id": "openalex:W2751052446",
+      "text": "Substantial potential exists for reducing the CVD burden through overall improvements of the Brazilian diet.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2751052446:e8",
+      "claim_id": "openalex:W2751052446:c8",
+      "description": "We estimated the energy and nutrient profile of foods then used the IMPACT Food Policy model to estimate the reduction in deaths from CVD up to 2030 in three scenarios.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2751052446:e9",
+      "claim_id": "openalex:W2751052446:c9",
+      "description": "CONCLUSIONS: Substantial potential exists for reducing the CVD burden through overall improvements of the Brazilian diet.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2751052446:m1",
+      "paper_id": "openalex:W2751052446",
+      "name": "IMPACT Food Policy model cardiovascular modelling",
+      "description": "Modelling study estimating CVD deaths avoided by 2030 under three scenarios of reduced saturated fat, trans-fat, salt and added sugar in ultra-processed foods and processed culinary ingredients, with foods categorized by the NOVA classification.",
+      "datasets": [
+        "Brazilian Household Budget Survey 2008/2009"
+      ],
+      "conditions": [
+        "Scenario A: 25% reduction of the four nutrients in ultra-processed foods and processed culinary ingredients",
+        "Scenario B: 50% reduction of the four nutrients in ultra-processed foods and processed culinary ingredients",
+        "Scenario C: 75% reduction in ultra-processed foods and 50% reduction in processed culinary ingredients"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.797488Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

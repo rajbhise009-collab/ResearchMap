@@ -1,0 +1,123 @@
+{
+  "paper_id": "openalex:W7138928793",
+  "claims": [
+    {
+      "id": "openalex:W7138928793:c1",
+      "paper_id": "openalex:W7138928793",
+      "text": "In the postpolicy period (2018 to 2023), schoolwide mobile phone bans were not associated with meaningful changes in depressive symptoms (β 0.65, 95% CI 0.01 to 1.30).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7138928793:c2",
+      "paper_id": "openalex:W7138928793",
+      "text": "In the postpolicy period (2018 to 2023), schoolwide mobile phone bans were not associated with meaningful changes in anxiety (β 0.21, 95% CI -0.08 to 0.50).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7138928793:c3",
+      "paper_id": "openalex:W7138928793",
+      "text": "In the postpolicy period (2018 to 2023), schoolwide mobile phone bans were not associated with meaningful changes in hostility (β 0.23, 95% CI -0.12 to 0.59).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7138928793:c4",
+      "paper_id": "openalex:W7138928793",
+      "text": "In the postpolicy period (2018 to 2023), schoolwide mobile phone bans were not associated with meaningful changes in mental well-being (β -0.52, 95% CI -1.08 to 0.03).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7138928793:c5",
+      "paper_id": "openalex:W7138928793",
+      "text": "Results were similar in gender-stratified analyses.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7138928793:c6",
+      "paper_id": "openalex:W7138928793",
+      "text": "Results for the secondary outcomes were similar to the main findings.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7138928793:c7",
+      "paper_id": "openalex:W7138928793",
+      "text": "Sensitivity analyses examining timing of implementation and more stringent phone restriction criteria were consistent with the main findings.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7138928793:c8",
+      "paper_id": "openalex:W7138928793",
+      "text": "School phone bans implemented in isolation may be insufficient to improve adolescent mental health at the population level.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7138928793:e1",
+      "claim_id": "openalex:W7138928793:c1",
+      "description": "Difference-in-differences analysis of 70 schools across 3 waves of the Youth in Iceland survey (23 938 observations); depressive symptoms β 0.65 [95% CI 0.01-1.30].",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7138928793:e2",
+      "claim_id": "openalex:W7138928793:c2",
+      "description": "Anxiety β 0.21 [95% CI -0.08 to 0.50] in the difference-in-differences analysis.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7138928793:e3",
+      "claim_id": "openalex:W7138928793:c3",
+      "description": "Hostility β 0.23 [95% CI -0.12 to 0.59] in the difference-in-differences analysis.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7138928793:e4",
+      "claim_id": "openalex:W7138928793:c4",
+      "description": "Mental well-being β -0.52 [95% CI -1.08 to 0.03] in the difference-in-differences analysis.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7138928793:e5",
+      "claim_id": "openalex:W7138928793:c7",
+      "description": "Sensitivity analyses on timing of implementation and more stringent phone restriction criteria reported as consistent with main findings.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7138928793:m1",
+      "paper_id": "openalex:W7138928793",
+      "name": "Difference-in-differences analysis of repeated cross-sectional surveys",
+      "description": "Compares changes in adolescent mental health and social/behavioral outcomes between schools that adopted schoolwide phone bans and those that did not, across three survey waves.",
+      "datasets": [
+        "Youth in Iceland school survey (2016, 2018, 2023 waves)"
+      ],
+      "conditions": [
+        "Schoolwide mobile phone bans prohibiting student phone use during school hours",
+        "70 schools, 22 of which implemented a ban between 2018 and 2023",
+        "Adolescents aged 13 to 15 years",
+        "Gender-stratified analyses",
+        "Sensitivity analyses on implementation timing and stringency of phone restrictions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.284784Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W2025768469",
+  "claims": [
+    {
+      "id": "openalex:W2025768469:c1",
+      "paper_id": "openalex:W2025768469",
+      "text": "Hyperuricemia (serum uric acid >7 mg/dl) is associated with all-cause mortality (HR 1.16, P<0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2025768469:c2",
+      "paper_id": "openalex:W2025768469",
+      "text": "Hyperuricemia is associated with total cardiovascular disease mortality (HR 1.39, P<0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2025768469:c3",
+      "paper_id": "openalex:W2025768469",
+      "text": "Hyperuricemia is associated with ischemic stroke mortality (HR 1.35, P=0.02).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2025768469:c4",
+      "paper_id": "openalex:W2025768469",
+      "text": "The cardiovascular risk association of hyperuricemia remains significant in patients with hypertension (HR 1.44, P<0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2025768469:c5",
+      "paper_id": "openalex:W2025768469",
+      "text": "The cardiovascular risk association of hyperuricemia remains significant in patients with diabetes (HR 1.64, P<0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2025768469:c6",
+      "paper_id": "openalex:W2025768469",
+      "text": "In a low metabolic risk subgroup, hyperuricemia is associated with all-cause mortality (HR 1.24, P=0.02).",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2025768469:c7",
+      "paper_id": "openalex:W2025768469",
+      "text": "In a low metabolic risk subgroup, the association of hyperuricemia with total cardiovascular morbidity was not statistically significant (HR 1.48, P=0.16).",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2025768469:c8",
+      "paper_id": "openalex:W2025768469",
+      "text": "Hyperuricemia is an independent risk factor for mortality from all causes, total CVD, and ischemic stroke in the Taiwanese general population.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2025768469:e1",
+      "claim_id": "openalex:W2025768469:c1",
+      "description": "HRs were 1.16 (P < 0.001) for all-cause mortality in all patients, from Cox regression adjusted for age, sex, BMI, cholesterol, triglycerides, diabetes, hypertension, smoking, and alcohol.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2025768469:e2",
+      "claim_id": "openalex:W2025768469:c2",
+      "description": "HR 1.39 (P < 0.001) for total CVD in all patients.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2025768469:e3",
+      "claim_id": "openalex:W2025768469:c3",
+      "description": "HR 1.35 (P = 0.02) for ischemic stroke in all patients.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2025768469:e4",
+      "claim_id": "openalex:W2025768469:c4",
+      "description": "HR 1.44 (P < 0.001) in the hypertension subgroup.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2025768469:e5",
+      "claim_id": "openalex:W2025768469:c5",
+      "description": "HR 1.64 (P < 0.001) in the diabetes subgroup.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2025768469:e6",
+      "claim_id": "openalex:W2025768469:c6",
+      "description": "HR 1.24 (P = 0.02) for all-cause mortality in the low metabolic risk subgroup.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2025768469:e7",
+      "claim_id": "openalex:W2025768469:c7",
+      "description": "HR 1.48 (P = 0.16) for total cardiovascular morbidity in the low metabolic risk subgroup.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2025768469:e8",
+      "claim_id": "openalex:W2025768469:c8",
+      "description": "Conclusion: hyperuricemia was an independent risk factor of mortality from all causes, total CVD, and ischemic stroke in the Taiwanese general population, high-risk groups, and potentially low-risk groups.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2025768469:m1",
+      "paper_id": "openalex:W2025768469",
+      "name": "Prospective cohort study with Cox regression",
+      "description": "Prospective cohort of adults aged 35 and older followed for mortality, with Cox regression comparing outcomes by serum uric acid level.",
+      "datasets": [
+        "MJ Health Screening Centers (Taiwan) cohort of 41,879 men and 48,514 women"
+      ],
+      "conditions": [
+        "Mean follow-up 8.2 years",
+        "Hyperuricemia defined as serum uric acid >7 mg/dl",
+        "Adjusted for age, sex, BMI, cholesterol, triglycerides, diabetes, hypertension, heavy smoking, frequent alcohol consumption"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.964900Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

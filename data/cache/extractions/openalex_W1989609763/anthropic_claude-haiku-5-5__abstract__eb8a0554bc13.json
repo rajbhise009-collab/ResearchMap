@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W1989609763",
+  "claims": [
+    {
+      "id": "openalex:W1989609763:c1",
+      "paper_id": "openalex:W1989609763",
+      "text": "Stereotype threat is hypothesized to cause minority students to underperform academically due to unconscious fears of living up to negative group stereotypes.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989609763:c2",
+      "paper_id": "openalex:W1989609763",
+      "text": "Using data from the National Longitudinal Survey of Freshmen (nearly 4,000 students at twenty-eight institutions), scales measuring stereotype threat predict grades.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989609763:c3",
+      "paper_id": "openalex:W1989609763",
+      "text": "A clear process of disidentification in response to minority stereotyping is uncovered.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1989609763:c4",
+      "paper_id": "openalex:W1989609763",
+      "text": "Disidentification, along with other theoretically specified mechanisms, undermines the grade performance of minorities.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1989609763:e1",
+      "claim_id": "openalex:W1989609763:c2",
+      "description": "Scales are constructed from a large representative population of college students in the National Longitudinal Survey of Freshmen and used to predict grades.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1989609763:e2",
+      "claim_id": "openalex:W1989609763:c3",
+      "description": "We uncover a clear process of disidentification in response to minority stereotyping.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1989609763:e3",
+      "claim_id": "openalex:W1989609763:c4",
+      "description": "Show how it, along with other theoretically specified mechanisms, undermines the grade performance of minorities.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1989609763:m1",
+      "paper_id": "openalex:W1989609763",
+      "name": "Scale-based stereotype threat analysis on National Longitudinal Survey of Freshmen",
+      "description": "Constructs scales measuring stereotype threat and uses them to predict grades in a large representative college freshman sample.",
+      "datasets": [
+        "National Longitudinal Survey of Freshmen"
+      ],
+      "conditions": [
+        "nearly 4,000 students",
+        "twenty-eight academic institutions"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1989609763:l1",
+      "paper_id": "openalex:W1989609763",
+      "text": "Prior stereotype threat evidence comes mostly from small experimental studies of selected undergraduate subjects at a few universities.",
+      "normalized_category": "small-selected-samples",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.464168Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2169859718",
+  "claims": [
+    {
+      "id": "openalex:W2169859718:c1",
+      "paper_id": "openalex:W2169859718",
+      "text": "Higher sodium intake was associated with increased all-cause mortality (HR 1.20; 95% CI 1.03-1.41 per 1000 mg/d)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2169859718:c2",
+      "paper_id": "openalex:W2169859718",
+      "text": "Higher potassium intake was associated with lower all-cause mortality risk (HR 0.80; 95% CI 0.67-0.94 per 1000 mg/d)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2169859718:c3",
+      "paper_id": "openalex:W2169859718",
+      "text": "The highest versus lowest quartile of sodium-potassium ratio was associated with increased all-cause mortality (HR 1.46; 95% CI 1.27-1.67)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2169859718:c4",
+      "paper_id": "openalex:W2169859718",
+      "text": "The highest versus lowest quartile of sodium-potassium ratio was associated with increased CVD mortality (HR 1.46; 95% CI 1.11-1.92)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2169859718:c5",
+      "paper_id": "openalex:W2169859718",
+      "text": "The highest versus lowest quartile of sodium-potassium ratio was associated with increased IHD mortality (HR 2.15; 95% CI 1.48-3.12)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2169859718:c6",
+      "paper_id": "openalex:W2169859718",
+      "text": "The associations between sodium, potassium, and mortality did not differ significantly by sex, race/ethnicity, body mass index, hypertension status, education levels, or physical activity",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2169859718:e1",
+      "claim_id": "openalex:W2169859718:c1",
+      "description": "After multivariable adjustment, higher sodium intake was associated with increased all-cause mortality (HR, 1.20; 95% CI, 1.03-1.41 per 1000 mg/d)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2169859718:e2",
+      "claim_id": "openalex:W2169859718:c2",
+      "description": "Higher potassium intake was associated with lower mortality risk (HR, 0.80; 95% CI, 0.67-0.94 per 1000 mg/d)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2169859718:e3",
+      "claim_id": "openalex:W2169859718:c3",
+      "description": "For sodium-potassium ratio, the adjusted HR comparing the highest quartile with the lowest quartile was HR, 1.46 (95% CI, 1.27-1.67) for all-cause mortality",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2169859718:e4",
+      "claim_id": "openalex:W2169859718:c4",
+      "description": "For sodium-potassium ratio, the adjusted HR comparing the highest quartile with the lowest quartile was HR, 1.46 (95% CI, 1.11-1.92) for CVD mortality",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2169859718:e5",
+      "claim_id": "openalex:W2169859718:c5",
+      "description": "For sodium-potassium ratio, the adjusted HR comparing the highest quartile with the lowest quartile was HR, 2.15 (95% CI, 1.48-3.12) for IHD mortality",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2169859718:e6",
+      "claim_id": "openalex:W2169859718:c6",
+      "description": "These findings did not differ significantly by sex, race/ethnicity, body mass index, hypertension status, education levels, or physical activity",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2169859718:m1",
+      "paper_id": "openalex:W2169859718",
+      "name": "Prospective cohort analysis of NHANES III Linked Mortality File",
+      "description": "Multivariable survival analysis relating estimated usual sodium and potassium intake and their ratio to all-cause, CVD, and IHD mortality in a nationally representative US adult sample.",
+      "datasets": [
+        "Third National Health and Nutrition Examination Survey (NHANES III) Linked Mortality File (1988-2006)"
+      ],
+      "conditions": [
+        "12,267 US adults",
+        "mean follow-up 14.8 years",
+        "2270 total deaths including 825 CVD and 443 IHD deaths"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.022927Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

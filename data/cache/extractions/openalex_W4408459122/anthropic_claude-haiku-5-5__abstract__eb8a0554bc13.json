@@ -1,0 +1,150 @@
+{
+  "paper_id": "openalex:W4408459122",
+  "claims": [
+    {
+      "id": "openalex:W4408459122:c1",
+      "paper_id": "openalex:W4408459122",
+      "text": "Higher adherence to a healthy plant-based diet index is associated with lower IBD incidence in the UK Biobank (HR 0.75, 95% CI 0.60-0.94, extreme quintiles).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408459122:c2",
+      "paper_id": "openalex:W4408459122",
+      "text": "Higher alignment to an unhealthy plant-based diet index is associated with increased IBD incidence in the UK Biobank (HR 1.48, 95% CI 1.21-1.82, extreme quintiles).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408459122:c3",
+      "paper_id": "openalex:W4408459122",
+      "text": "Among individuals with established IBD, healthy plant-based diet index is inversely associated with need for IBD-related surgery (HR 0.50, 95% CI 0.30-0.83).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408459122:c4",
+      "paper_id": "openalex:W4408459122",
+      "text": "Among individuals with established IBD, unhealthy plant-based diet index is positively associated with need for IBD-related surgery (HR 2.12, 95% CI 1.30-3.44).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408459122:c5",
+      "paper_id": "openalex:W4408459122",
+      "text": "Plant-based diet indexes were not significantly associated with risk of cardiovascular disease, diabetes mellitus, or mortality in the UK Biobank.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408459122:c6",
+      "paper_id": "openalex:W4408459122",
+      "text": "In the EPIC study, healthy plant-based diet index is associated with lower incident IBD (HR 0.71, 95% CI 0.59-0.85).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408459122:c7",
+      "paper_id": "openalex:W4408459122",
+      "text": "In the EPIC study, unhealthy plant-based diet index is associated with higher incident IBD (HR 1.54, 95% CI 1.30-1.84).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4408459122:c8",
+      "paper_id": "openalex:W4408459122",
+      "text": "The composition of a plant-based diet may be an important determinant of the risk of developing IBD and of disease course after diagnosis.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4408459122:e1",
+      "claim_id": "openalex:W4408459122:c1",
+      "description": "In the UKB (925 incident IBD, median follow-up 11.6 years), higher adherence to healthy PDI was associated with a lower IBD risk (HR 0.75, 95% CI 0.60-0.94).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4408459122:e2",
+      "claim_id": "openalex:W4408459122:c2",
+      "description": "Higher alignment to an unhealthy PDI associated with an increased risk (HR 1.48, 95% CI 1.21-1.82) when comparing extreme quintiles of PDIs.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4408459122:e3",
+      "claim_id": "openalex:W4408459122:c3",
+      "description": "Among individuals with established IBD, healthy PDI was inversely associated (HR 0.50, 95% CI 0.30-0.83) with need for IBD-related surgery.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4408459122:e4",
+      "claim_id": "openalex:W4408459122:c4",
+      "description": "Among individuals with established IBD, unhealthy PDI was positively associated (HR 2.12, 95% CI 1.30-3.44) with need for IBD-related surgery.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4408459122:e5",
+      "claim_id": "openalex:W4408459122:c5",
+      "description": "We did not observe significant associations between PDIs and risk of cardiovascular disease, diabetes mellitus or mortality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4408459122:e6",
+      "claim_id": "openalex:W4408459122:c6",
+      "description": "In the EPIC study (548 incident IBD, median follow-up 14.5 years), the HR of incident IBD for healthy PDI was 0.71 (95% CI 0.59-0.85).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4408459122:e7",
+      "claim_id": "openalex:W4408459122:c7",
+      "description": "In the EPIC study, the HR of incident IBD for unhealthy PDI was 1.54 (95% CI 1.30-1.84).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4408459122:m1",
+      "paper_id": "openalex:W4408459122",
+      "name": "Plant-based diet index (PDI) prospective cohort analysis with Cox regression",
+      "description": "Healthy and unhealthy plant-based diet indexes were related to incident IBD and IBD prognosis outcomes using Cox regression hazard ratios.",
+      "datasets": [
+        "UK Biobank (2009-2022, 187,888 participants)",
+        "EPIC cohort (1991-2010, 341,539 individuals across eight European countries)"
+      ],
+      "conditions": [
+        "Diet assessed by 24-h dietary recalls in UK Biobank",
+        "Diet assessed by food frequency questionnaires in EPIC",
+        "Participants free of IBD at baseline",
+        "Extreme quintile comparison of PDIs"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4408459122:l1",
+      "paper_id": "openalex:W4408459122",
+      "text": "Mechanistic pathways linking plant-based diets and IBD incidence and prognosis remain unexplored; further research is needed.",
+      "normalized_category": "mechanistic-unknown",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4408459122:f1",
+      "paper_id": "openalex:W4408459122",
+      "text": "Explore the mechanistic pathways linking plant-based diets and IBD incidence and prognosis.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:23.672401Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

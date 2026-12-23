@@ -1,0 +1,95 @@
+{
+  "paper_id": "openalex:W3081249378",
+  "claims": [
+    {
+      "id": "openalex:W3081249378:c1",
+      "paper_id": "openalex:W3081249378",
+      "text": "Two surveys were distributed to developers weeks apart, yielding 3,634 responses that answered all required questions.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3081249378:c2",
+      "paper_id": "openalex:W3081249378",
+      "text": "The analysis combined thematic qualitative analysis with statistical quantitative analysis.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3081249378:c3",
+      "paper_id": "openalex:W3081249378",
+      "text": "Developers' experiences of working from home during the COVID-19 pandemic show a dichotomy, where the same factors are a benefit for some developers and a challenge for others.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3081249378:c4",
+      "paper_id": "openalex:W3081249378",
+      "text": "Being close to family members was a benefit for some developers working from home.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3081249378:c5",
+      "paper_id": "openalex:W3081249378",
+      "text": "For other developers, family members sharing their working space and interrupting their focus was a challenge.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3081249378:e1",
+      "claim_id": "openalex:W3081249378:c1",
+      "description": "\"we distributed two surveys (with a combined total of 3,634 responses that answered all required questions) weeks apart\"",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3081249378:e2",
+      "claim_id": "openalex:W3081249378:c2",
+      "description": "\"From our thematic qualitative analysis and statistical quantitative analysis\"",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3081249378:e3",
+      "claim_id": "openalex:W3081249378:c3",
+      "description": "\"there is a dichotomy of developer experiences influenced by many different factors (that for some are a benefit, while for others a challenge)\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3081249378:e4",
+      "claim_id": "openalex:W3081249378:c4",
+      "description": "\"a benefit for some was being close to family members\"",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3081249378:e5",
+      "claim_id": "openalex:W3081249378:c5",
+      "description": "\"for others having family members share their working space and interrupting their focus, was a challenge\"",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3081249378:m1",
+      "paper_id": "openalex:W3081249378",
+      "name": "Two-wave developer survey with mixed-methods analysis",
+      "description": "Two surveys distributed weeks apart to software developers, analyzed with thematic qualitative and statistical quantitative methods.",
+      "datasets": [
+        "Survey responses from 3,634 developers across two surveys"
+      ],
+      "conditions": [
+        "Developers who shifted to working from home during the COVID-19 pandemic"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.371066Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

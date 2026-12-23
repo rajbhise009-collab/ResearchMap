@@ -1,0 +1,56 @@
+{
+  "paper_id": "openalex:W3047934674",
+  "claims": [
+    {
+      "id": "openalex:W3047934674:c3",
+      "paper_id": "openalex:W3047934674",
+      "text": "Hypertension incidence in the cohort was 152 per 1000 person-years.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3047934674:e3",
+      "claim_id": "openalex:W3047934674:c3",
+      "description": "Incidence of hypertension was high (152/1000 person-years; n 113, 193/1000 person-years in males and n 257, 138/1000 person-years in females).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3047934674:m1",
+      "paper_id": "openalex:W3047934674",
+      "name": "Longitudinal cohort study with Poisson regression",
+      "description": "Prospective cohort of 1221 non-hypertensive university graduates in Minas Gerais, Brazil, followed for 2 years, with food consumption classified by NOVA groups and adjusted relative risks estimated by Poisson regression with robust variances.",
+      "datasets": [
+        "CUME Project cohort (Universities of Minas Gerais)"
+      ],
+      "conditions": [
+        "Participants classified as non-hypertensive at baseline",
+        "Hypertension defined by ACC/AHA criteria",
+        "Monitored for 2 years"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3047934674:l1",
+      "paper_id": "openalex:W3047934674",
+      "text": "Additional longitudinal studies are needed to confirm the results.",
+      "normalized_category": "need-for-confirmation-in-further-studies",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3047934674:f1",
+      "paper_id": "openalex:W3047934674",
+      "text": "Additional longitudinal studies are needed to confirm the results.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.840185Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

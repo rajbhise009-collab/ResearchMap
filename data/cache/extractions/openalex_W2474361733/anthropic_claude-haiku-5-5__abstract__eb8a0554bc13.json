@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2474361733",
+  "claims": [
+    {
+      "id": "openalex:W2474361733:c1",
+      "paper_id": "openalex:W2474361733",
+      "text": "Presenting information on a company website that exploits heuristics such as availability or loss aversion enhanced young adults' risk awareness to some degree.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2474361733:c2",
+      "paper_id": "openalex:W2474361733",
+      "text": "Presenting informational nudges that exploit availability or loss aversion was associated with a corresponding increase in insurance preferences to some degree.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2474361733:c3",
+      "paper_id": "openalex:W2474361733",
+      "text": "The informational nudges did not motivate participants to investigate the issues any further.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2474361733:c4",
+      "paper_id": "openalex:W2474361733",
+      "text": "An online survey (n = 1003) assessed the main barriers preventing young Swiss adults from participating in private insurance provision.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2474361733:c5",
+      "paper_id": "openalex:W2474361733",
+      "text": "Four informational nudges were developed based on the pre-study results and tested for effects on risk awareness and insurance choices using an online experiment (n = 240).",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2474361733:e1",
+      "claim_id": "openalex:W2474361733:c1",
+      "description": "Abstract: 'enhanced risk awareness and a corresponding increase in insurance preferences were observed to some degree' after presenting information exploiting availability or loss aversion heuristics.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2474361733:e2",
+      "claim_id": "openalex:W2474361733:c2",
+      "description": "Abstract: 'enhanced risk awareness and a corresponding increase in insurance preferences were observed to some degree.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2474361733:e3",
+      "claim_id": "openalex:W2474361733:c3",
+      "description": "Abstract: 'the informational nudges did not motivate the participants to investigate the issues any further.'",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2474361733:m1",
+      "paper_id": "openalex:W2474361733",
+      "name": "Pre-study online survey",
+      "description": "Online survey of young Swiss adults to identify barriers to participating in private insurance provision.",
+      "datasets": [
+        "Online survey responses from young Swiss adults (n = 1003)"
+      ],
+      "conditions": [
+        "Conducted in collaboration with an insurance company"
+      ]
+    },
+    {
+      "id": "openalex:W2474361733:m2",
+      "paper_id": "openalex:W2474361733",
+      "name": "Online informational nudging experiment",
+      "description": "Online experiment testing four informational nudges that exploit availability and loss aversion heuristics on risk awareness and insurance choices.",
+      "datasets": [
+        "Online experiment participants (n = 240) among young adults"
+      ],
+      "conditions": [
+        "Information presented on a company website",
+        "Nudges developed from pre-study barriers"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2474361733:l1",
+      "paper_id": "openalex:W2474361733",
+      "text": "Effects of the informational nudges on risk awareness and insurance preferences were observed only to some degree.",
+      "normalized_category": "modest-effect-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2474361733:f1",
+      "paper_id": "openalex:W2474361733",
+      "text": "Future research is needed to better understand the interplay between automatic and deliberate processes activated by informational nudges.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:07.512867Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

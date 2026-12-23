@@ -1,0 +1,86 @@
+{
+  "paper_id": "openalex:W4285498409",
+  "claims": [
+    {
+      "id": "openalex:W4285498409:c1",
+      "paper_id": "openalex:W4285498409",
+      "text": "The burden-weighted relative risk curves for alcohol use varied by region and age.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4285498409:c4",
+      "paper_id": "openalex:W4285498409",
+      "text": "Among individuals aged 40 years and older, the burden-weighted relative risk curve was J-shaped for all regions.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4285498409:c9",
+      "paper_id": "openalex:W4285498409",
+      "text": "There is strong evidence to support recommendations on alcohol consumption varying by age and location.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4285498409:c10",
+      "paper_id": "openalex:W4285498409",
+      "text": "Stronger interventions, particularly those tailored towards younger individuals, are needed to reduce the substantial global health loss attributable to alcohol.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4285498409:e1",
+      "claim_id": "openalex:W4285498409:c1",
+      "description": "FINDINGS: The burden-weighted relative risk curves for alcohol use varied by region and age.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4285498409:e4",
+      "claim_id": "openalex:W4285498409:c4",
+      "description": "Among individuals aged 40 years and older, the burden-weighted relative risk curve was J-shaped for all regions.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4285498409:e9",
+      "claim_id": "openalex:W4285498409:c9",
+      "description": "INTERPRETATION: There is strong evidence to support recommendations on alcohol consumption varying by age and location.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4285498409:e10",
+      "claim_id": "openalex:W4285498409:c10",
+      "description": "Stronger interventions, particularly those tailored towards younger individuals, are needed to reduce the substantial global health loss attributable to alcohol.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4285498409:m1",
+      "paper_id": "openalex:W4285498409",
+      "name": "Burden-weighted dose-response relative risk curve modelling with TMREL and NDE estimation",
+      "description": "Constructs burden-weighted dose-response relative risk curves across 22 health outcomes to estimate the theoretical minimum risk exposure level and non-drinker equivalence using GBD 2020 disease rates.",
+      "datasets": [
+        "Global Burden of Diseases, Injuries, and Risk Factors Study (GBD) 2020"
+      ],
+      "conditions": [
+        "21 regions",
+        "204 countries and territories",
+        "5-year age groups",
+        "sex",
+        "years 1990-2020",
+        "individuals aged 15-95 years and older"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.290527Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

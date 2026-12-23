@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W4220935676",
+  "claims": [
+    {
+      "id": "openalex:W4220935676:c1",
+      "paper_id": "openalex:W4220935676",
+      "text": "A 45- to 70-min online empathic-mindset exercise reduced suspension rates for middle school students.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220935676:c2",
+      "paper_id": "openalex:W4220935676",
+      "text": "The empathic-mindset exercise reduced suspension rates especially for Black and Hispanic students.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220935676:c3",
+      "paper_id": "openalex:W4220935676",
+      "text": "The empathic-mindset exercise cut the racial disparity in suspension over the school year from 10.6 to 5.9 percentage points, a 45% reduction.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220935676:c4",
+      "paper_id": "openalex:W4220935676",
+      "text": "Significant reductions in suspensions were also observed for other groups of concern.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220935676:c5",
+      "paper_id": "openalex:W4220935676",
+      "text": "Reductions in suspensions persisted through the next year when students interacted with different teachers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4220935676:c6",
+      "paper_id": "openalex:W4220935676",
+      "text": "Empathic treatment with even one teacher in a critical period can improve students' trajectories through school.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4220935676:e1",
+      "claim_id": "openalex:W4220935676:c1",
+      "description": "Active placebo-controlled, longitudinal field experiment (Nteachers = 66, Nstudents = 5822); preregistered analyses.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220935676:e2",
+      "claim_id": "openalex:W4220935676:c2",
+      "description": "In preregistered analyses, the exercise reduced suspension rates especially for Black and Hispanic students.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220935676:e3",
+      "claim_id": "openalex:W4220935676:c3",
+      "description": "Racial disparity over the school year reduced from 10.6 to 5.9 percentage points, a 45% reduction.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4220935676:e4",
+      "claim_id": "openalex:W4220935676:c4",
+      "description": "Significant reductions were also observed for other groups of concern (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4220935676:e5",
+      "claim_id": "openalex:W4220935676:c5",
+      "description": "Reductions persisted through the next year when students interacted with different teachers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4220935676:e6",
+      "claim_id": "openalex:W4220935676:c6",
+      "description": "Authors suggest that empathic treatment with even one teacher in a critical period can improve students' trajectories; interpretive conclusion from the persistence results.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4220935676:m1",
+      "paper_id": "openalex:W4220935676",
+      "name": "Active placebo-controlled longitudinal field experiment",
+      "description": "Teachers were assigned to a 45- to 70-minute online empathic-mindset exercise or an active placebo, with students followed across school years.",
+      "datasets": [
+        "Middle school student suspension records (Nstudents = 5822)"
+      ],
+      "conditions": [
+        "Nteachers = 66",
+        "Active placebo control",
+        "Preregistered analyses",
+        "Longitudinal follow-up into the next school year with different teachers"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.715534Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

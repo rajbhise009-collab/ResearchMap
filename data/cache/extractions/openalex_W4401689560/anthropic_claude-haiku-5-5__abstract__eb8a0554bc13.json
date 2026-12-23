@@ -1,0 +1,115 @@
+{
+  "paper_id": "openalex:W4401689560",
+  "claims": [
+    {
+      "id": "openalex:W4401689560:c1",
+      "paper_id": "openalex:W4401689560",
+      "text": "Medium- and long-run dynamics undermine the effect of automatic enrollment and default savings-rate auto-escalation on retirement savings.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401689560:c2",
+      "paper_id": "openalex:W4401689560",
+      "text": "Employees frequently leave firms, often before matching contributions from their employer have fully vested.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401689560:c3",
+      "paper_id": "openalex:W4401689560",
+      "text": "A large percentage of 401(k) balances are withdrawn upon employment separation.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401689560:c4",
+      "paper_id": "openalex:W4401689560",
+      "text": "Many employees opt out of auto-escalation.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401689560:c5",
+      "paper_id": "openalex:W4401689560",
+      "text": "Steady-state saving rates increase by 0.6% of income due to automatic enrollment.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401689560:c6",
+      "paper_id": "openalex:W4401689560",
+      "text": "Steady-state saving rates increase by 0.3% of income due to default auto-escalation.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401689560:c7",
+      "paper_id": "openalex:W4401689560",
+      "text": "Only 40% of those with an auto-escalation default escalate on their first escalation date.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4401689560:c8",
+      "paper_id": "openalex:W4401689560",
+      "text": "More employees opt out of auto-escalation later.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4401689560:e1",
+      "claim_id": "openalex:W4401689560:c1",
+      "description": "Analysis of nine 401(k) plans incorporating employee departures, withdrawals at separation, and opt-outs of auto-escalation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4401689560:e2",
+      "claim_id": "openalex:W4401689560:c5",
+      "description": "Steady-state saving rates increase by 0.6% of income due to automatic enrollment (abstract).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4401689560:e3",
+      "claim_id": "openalex:W4401689560:c6",
+      "description": "Steady-state saving rates increase by 0.3% of income due to default autoescalation (abstract).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4401689560:e4",
+      "claim_id": "openalex:W4401689560:c7",
+      "description": "Only 40% of those with an auto-escalation default escalate on their first escalation date (abstract).",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4401689560:m1",
+      "paper_id": "openalex:W4401689560",
+      "name": "Steady-state analysis of 401(k) plan savings dynamics",
+      "description": "Analysis of nine 401(k) plans incorporating employee turnover, vesting, balance withdrawals at separation, and auto-escalation opt-outs to estimate steady-state effects of automatic enrollment and default auto-escalation.",
+      "datasets": [
+        "nine 401(k) plans"
+      ],
+      "conditions": [
+        "employee turnover before vesting of employer matching contributions",
+        "withdrawal of balances upon employment separation",
+        "opt-out from auto-escalation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.549466Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

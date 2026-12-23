@@ -117,8 +117,8 @@ def main(argv: list[str]) -> int:
                 bad = [q for q, r in on_lib.items() if pg.locator(f".mark-list li[data-mark='{q}']").count()
                        and shapes(pg.locator(f".mark-list li[data-mark='{q}']")) != [SHAPE.get(r["verdict"], "circle-dash")]]
                 rec(not bad, tag + "mark list: every disagreement row has the glyph of its own status", str(bad[:3]))
-                rail = pg.locator(".mark-counts li", has_text="Not yet checked")
-                rec(rail.count() == 1 and shapes(rail) == ["circle-dash"], tag + "library page: 'Not yet checked' count in the marks list")
+                rail = pg.locator(".lmap-toolbar .tg-label", has_text="Not yet checked")   # the counts are on the map's toolbar (2026-12-22)
+                rec(rail.count() == 1 and shapes(rail) == ["circle-dash"], tag + "library page: 'Not yet checked' count above the map")
                 if scheme == "light":
                     # the tooltip opens on hover and carries the word
                     mark.hover(force=True)

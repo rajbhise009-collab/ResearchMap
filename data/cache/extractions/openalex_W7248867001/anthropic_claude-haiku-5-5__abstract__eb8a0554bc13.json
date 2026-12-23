@@ -1,0 +1,78 @@
+{
+  "paper_id": "openalex:W7248867001",
+  "claims": [
+    {
+      "id": "openalex:W7248867001:c1",
+      "paper_id": "openalex:W7248867001",
+      "text": "On the built-in benchmark dataset, Disparate Impact rose from 0.76 to 0.91.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7248867001:c2",
+      "paper_id": "openalex:W7248867001",
+      "text": "Accuracy changed by less than one percent after applying bias mitigation on the built-in benchmark dataset.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7248867001:c3",
+      "paper_id": "openalex:W7248867001",
+      "text": "Machine-learning models can pick up unfair patterns contained in historical records even when the protected attribute is removed and only correlated proxy features remain.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7248867001:c4",
+      "paper_id": "openalex:W7248867001",
+      "text": "EthicalAI Bias Mitigation is a web application that takes a user from a raw CSV file to a corrected and documented model in one guided workflow.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7248867001:e1",
+      "claim_id": "openalex:W7248867001:c1",
+      "description": "On the built-in benchmark dataset, Disparate Impact rose from 0.76 to 0.91 while accuracy changed by less than one percent.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7248867001:e2",
+      "claim_id": "openalex:W7248867001:c2",
+      "description": "On the built-in benchmark dataset, Disparate Impact rose from 0.76 to 0.91 while accuracy changed by less than one percent.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7248867001:m1",
+      "paper_id": "openalex:W7248867001",
+      "name": "EthicalAI Bias Mitigation workflow",
+      "description": "A web application that trains a classifier, measures fairness metrics, generates plain-English explanations via Google Gemini API with a local rule-based fallback, applies Reweighing or Threshold Calibration, and re-measures on the same test split.",
+      "datasets": [
+        "built-in benchmark dataset"
+      ],
+      "conditions": [
+        "same test split used for before and after measurement",
+        "Google Gemini API with local rule-based fallback"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7248867001:l1",
+      "paper_id": "openalex:W7248867001",
+      "text": "This comes from one benchmark and should be read as an initial finding, not as a general claim.",
+      "normalized_category": "single-benchmark-evaluation",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.088284Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

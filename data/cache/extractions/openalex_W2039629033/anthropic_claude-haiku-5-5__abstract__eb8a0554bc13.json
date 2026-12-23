@@ -1,0 +1,66 @@
+{
+  "paper_id": "openalex:W2039629033",
+  "claims": [
+    {
+      "id": "openalex:W2039629033:c1",
+      "paper_id": "openalex:W2039629033",
+      "text": "Participants who exercised high initial self-control and then received a persistent exemplar prime showed higher handgrip persistence than participants who received a neutral prime.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2039629033:c2",
+      "paper_id": "openalex:W2039629033",
+      "text": "Under conditions of low initial self-control, a persistent person prime resulted in lower handgrip performance than a neutral prime.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2039629033:c3",
+      "paper_id": "openalex:W2039629033",
+      "text": "The effect of a person exemplar prime on a subsequent self-control task depended on initial self-control demands.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2039629033:e1",
+      "claim_id": "openalex:W2039629033:c1",
+      "description": "Participants who exercised high initial self-control and were then presented with a persistent exemplar prime showed assimilation; their handgrip persistence was higher than that of participants who received a neutral prime.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2039629033:e2",
+      "claim_id": "openalex:W2039629033:c2",
+      "description": "Under conditions of low initial self-control the opposite pattern was found: a persistent person prime resulted in contrast and lower handgrip performance compared to a neutral prime.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2039629033:e3",
+      "claim_id": "openalex:W2039629033:c3",
+      "description": "Experiment crossing initial self-control demands (difficult vs easy labyrinths) with exemplar prime (persistent vs neutral) and measuring handgrip persistence.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2039629033:m1",
+      "paper_id": "openalex:W2039629033",
+      "name": "Exemplar priming ego depletion experiment",
+      "description": "Participants completed difficult or easy labyrinths, then received a persistent person exemplar or neutral prime, and their handgrip persistence was measured.",
+      "datasets": [],
+      "conditions": [
+        "initial self-control demand: high (extremely difficult labyrinths) vs low (easy labyrinths)",
+        "prime: persistent person exemplar vs neutral"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:29.193585Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

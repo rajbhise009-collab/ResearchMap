@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W4400214045",
+  "claims": [
+    {
+      "id": "openalex:W4400214045:c1",
+      "paper_id": "openalex:W4400214045",
+      "text": "Mindset and resilience have a significant positive relationship (r=0.372; p<0.05).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400214045:c2",
+      "paper_id": "openalex:W4400214045",
+      "text": "The relationship between mindset and resilience is relatively low.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400214045:c3",
+      "paper_id": "openalex:W4400214045",
+      "text": "Mindset determines resilience by 13.8% (r²=0.138).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400214045:c4",
+      "paper_id": "openalex:W4400214045",
+      "text": "Male students have higher resilience than female students (Mdifference=3.478; p<0.05).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400214045:c5",
+      "paper_id": "openalex:W4400214045",
+      "text": "The more students have a growth mindset, the higher their resilience.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4400214045:c6",
+      "paper_id": "openalex:W4400214045",
+      "text": "The study sample comprised 190 twelfth-grade students from SMAN 5 Surakarta selected by simple random sampling in October 2023.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4400214045:e1",
+      "claim_id": "openalex:W4400214045:c1",
+      "description": "Pearson's correlation shows a significant positive relationship between mindset and resilience (r=0.372; p<0.05).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4400214045:e2",
+      "claim_id": "openalex:W4400214045:c2",
+      "description": "The abstract states that the relationship that occurs is relatively low (r=0.372).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4400214045:e3",
+      "claim_id": "openalex:W4400214045:c3",
+      "description": "Mindset determines resilience by 13.8% (r²=0.138).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4400214045:e4",
+      "claim_id": "openalex:W4400214045:c4",
+      "description": "The findings revealed that male students have higher resilience than female students (Mdifference=3.478; p<0.05).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4400214045:e5",
+      "claim_id": "openalex:W4400214045:c5",
+      "description": "The conclusion states that the more students have a growth mindset, the higher their resilience.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4400214045:e6",
+      "claim_id": "openalex:W4400214045:c6",
+      "description": "This study was conducted with 190 students from 12th grade in SMAN 5 Surakarta, obtained through simple random sampling in October 2023 (196 collected, 190 retained).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4400214045:m1",
+      "paper_id": "openalex:W4400214045",
+      "name": "Correlational study with Pearson correlation and independent samples t-test",
+      "description": "Cross-sectional correlational design using Resilience Scale (r=0.902) and Mindset Scale (r=0.801), analyzed with assumption tests, Pearson's correlation, descriptive statistics, and independent samples t-test.",
+      "datasets": [
+        "12th grade students at SMAN 5 Surakarta (n=190 after exclusion from 196 collected)"
+      ],
+      "conditions": [
+        "simple random sampling",
+        "data collected October 2023",
+        "data met normality and linearity assumptions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.765819Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

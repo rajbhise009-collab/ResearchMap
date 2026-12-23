@@ -1,0 +1,145 @@
+{
+  "paper_id": "openalex:W3164725177",
+  "claims": [
+    {
+      "id": "openalex:W3164725177:c1",
+      "paper_id": "openalex:W3164725177",
+      "text": "The prevalence of depression among Indonesian employees working from home during COVID-19 was 18.4%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164725177:c2",
+      "paper_id": "openalex:W3164725177",
+      "text": "The prevalence of anxiety among Indonesian employees working from home during COVID-19 was 46.4%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164725177:c3",
+      "paper_id": "openalex:W3164725177",
+      "text": "The prevalence of stress among Indonesian employees working from home during COVID-19 was 13.1%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164725177:c4",
+      "paper_id": "openalex:W3164725177",
+      "text": "Gender, age, education level, job experience, marital status, number of children, and nature of the organization were associated with employees' psychological health.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164725177:c5",
+      "paper_id": "openalex:W3164725177",
+      "text": "Gender, age, education level, job experience, marital status, number of children, and nature of the organization were not associated with employees' productivity.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164725177:c6",
+      "paper_id": "openalex:W3164725177",
+      "text": "Workspace availability influenced both psychological well-being and productivity.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164725177:c7",
+      "paper_id": "openalex:W3164725177",
+      "text": "The path model showed a negative correlation between WFH employees' psychological well-being and productivity.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3164725177:e1",
+      "claim_id": "openalex:W3164725177:c1",
+      "description": "Findings: The prevalence of depression was 18.4% (DASS-21, n=472 valid responses in Indonesia).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3164725177:e2",
+      "claim_id": "openalex:W3164725177:c2",
+      "description": "Findings: anxiety 46.4% (DASS-21, n=472 valid responses in Indonesia).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3164725177:e3",
+      "claim_id": "openalex:W3164725177:c3",
+      "description": "Findings: stress 13.1% (DASS-21, n=472 valid responses in Indonesia).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3164725177:e4",
+      "claim_id": "openalex:W3164725177:c4",
+      "description": "Findings: gender, age, education level, job experiences, marital status, number of children and nature of the organization were associated with the employees' psychological health.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3164725177:e5",
+      "claim_id": "openalex:W3164725177:c5",
+      "description": "Findings: those same characteristics were associated with psychological health but not with their productivity.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3164725177:e6",
+      "claim_id": "openalex:W3164725177:c6",
+      "description": "Findings: the workspace availability influenced both outcomes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3164725177:e7",
+      "claim_id": "openalex:W3164725177:c7",
+      "description": "Findings: the study path model showed the negative correlation between WFH employees' psychological well-being and productivity (IWPQ and DASS-21, structural equation modeling).",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3164725177:m1",
+      "paper_id": "openalex:W3164725177",
+      "name": "Cross-sectional online questionnaire survey with non-parametric tests and structural equation modeling",
+      "description": "Cross-sectional online questionnaires administered DASS-21 and IWPQ to Indonesian WFH employees, analyzed with non-parametric tests and SEM.",
+      "datasets": [
+        "472 valid online questionnaire responses from employees in Indonesia"
+      ],
+      "conditions": [
+        "Work from home during the COVID-19 crisis",
+        "Indonesia"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3164725177:l1",
+      "paper_id": "openalex:W3164725177",
+      "text": "Representativeness and generalizability of the sample are issues that need to be addressed by further studies.",
+      "normalized_category": "sample-representativeness-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3164725177:f1",
+      "paper_id": "openalex:W3164725177",
+      "text": "Further studies need to address representativeness and generalizability issues.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W3164725177:f2",
+      "paper_id": "openalex:W3164725177",
+      "text": "Future studies should incorporate potential stressors.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.391449Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

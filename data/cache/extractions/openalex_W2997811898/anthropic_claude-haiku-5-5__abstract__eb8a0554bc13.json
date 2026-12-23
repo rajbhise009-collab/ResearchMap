@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W2997811898",
+  "claims": [
+    {
+      "id": "openalex:W2997811898:c1",
+      "paper_id": "openalex:W2997811898",
+      "text": "Alcohol has a hormetic physiological behavior that results in either increased or decreased cardiovascular risk depending on amount consumed, drinking frequency, pattern of consumption, outcomes under study, or type of alcoholic beverage consumed.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2997811898:c2",
+      "paper_id": "openalex:W2997811898",
+      "text": "New evidence associates low and moderate alcohol consumption with decreased risk of cardiovascular disease.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2997811898:c3",
+      "paper_id": "openalex:W2997811898",
+      "text": "The cardiovascular benefits of low-moderate alcohol consumption may have been overestimated.",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2997811898:e1",
+      "claim_id": "openalex:W2997811898:c1",
+      "description": "Abstract: 'Alcohol has a hormetic physiological behavior that results in either increased or decreased cardiovascular risk depending on the amount consumed, drinking frequency, pattern of consumption, and the outcomes under study or even the type of alcoholic beverage consumed.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2997811898:e2",
+      "claim_id": "openalex:W2997811898:c2",
+      "description": "Abstract: 'Besides new evidence associating low and moderate alcohol consumption with decreased risk of cardiovascular disease...'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2997811898:e3",
+      "claim_id": "openalex:W2997811898:c3",
+      "description": "Abstract: 'This is why the cardiovascular benefits of low-moderate alcohol consumption are being questioned and perhaps might have been overestimated.'",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W2997811898:l1",
+      "paper_id": "openalex:W2997811898",
+      "text": "Epidemiological studies on alcohol and cardiovascular disease are of associative nature and carry several limitations.",
+      "normalized_category": "observational-associative-evidence",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2997811898:f1",
+      "paper_id": "openalex:W2997811898",
+      "text": "Several questions remain unanswered regarding the concrete amount of safe consumption, the type of alcoholic beverage, and age-, sex-, and genetic/ethnical-specific differences in alcohol consumption.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T14:08:26.044848Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

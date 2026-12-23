@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W2778670458",
+  "claims": [
+    {
+      "id": "openalex:W2778670458:c1",
+      "paper_id": "openalex:W2778670458",
+      "text": "ProPublica's report failed to show that the COMPAS risk assessment tool itself is racially biased.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2778670458:c2",
+      "paper_id": "openalex:W2778670458",
+      "text": "ProPublica's report was based on faulty statistics and data analysis.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2778670458:c3",
+      "paper_id": "openalex:W2778670458",
+      "text": "ProPublica's results contradict several comprehensive existing studies.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2778670458:c4",
+      "paper_id": "openalex:W2778670458",
+      "text": "Several comprehensive existing studies conclude that actuarial risk can be predicted free of racial and/or gender bias.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2778670458:e1",
+      "claim_id": "openalex:W2778670458:c1",
+      "description": "The authors state that the report failed to show that the COMPAS itself is racially biased, and that a correct analysis of the underlying data sharply undermines ProPublica's approach.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2778670458:e2",
+      "claim_id": "openalex:W2778670458:c3",
+      "description": "The authors state that ProPublica's results contradict several comprehensive existing studies concluding that actuarial risk can be predicted free of racial and/or gender bias.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2778670458:e3",
+      "claim_id": "openalex:W2778670458:c4",
+      "description": "The authors state that several comprehensive existing studies conclude that actuarial risk can be predicted free of racial and/or gender bias.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W2778670458:l1",
+      "paper_id": "openalex:W2778670458",
+      "text": "ProPublica's results rely on faulty statistics and data analysis.",
+      "normalized_category": "flawed-statistical-analysis",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.064049Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

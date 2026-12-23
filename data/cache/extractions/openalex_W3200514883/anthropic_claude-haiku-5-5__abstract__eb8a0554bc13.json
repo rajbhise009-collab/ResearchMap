@@ -1,0 +1,123 @@
+{
+  "paper_id": "openalex:W3200514883",
+  "claims": [
+    {
+      "id": "openalex:W3200514883:c1",
+      "paper_id": "openalex:W3200514883",
+      "text": "At stage 1, 205 food items were compiled from the NHS and HPFS food frequency questionnaires",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3200514883:c2",
+      "paper_id": "openalex:W3200514883",
+      "text": "At stage 1, 315 food items were compiled from the GUTS food frequency questionnaires",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3200514883:c3",
+      "paper_id": "openalex:W3200514883",
+      "text": "Over 70 % of food items from all cohorts were assigned to a NOVA group after stage 2",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3200514883:c8",
+      "paper_id": "openalex:W3200514883",
+      "text": "Remaining uncategorised products were assigned to a non-ultra-processed group for primary categorisation and flagged for sensitivity analyses",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3200514883:c9",
+      "paper_id": "openalex:W3200514883",
+      "text": "Food items were categorised into the four NOVA groups using a four-stage approach",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3200514883:e1",
+      "claim_id": "openalex:W3200514883:c1",
+      "description": "At stage 1, 205 and 315 food items were compiled from the NHS and HPFS, and the GUTS FFQs, respectively.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3200514883:e2",
+      "claim_id": "openalex:W3200514883:c2",
+      "description": "At stage 1, 205 and 315 food items were compiled from the NHS and HPFS, and the GUTS FFQs, respectively.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3200514883:e3",
+      "claim_id": "openalex:W3200514883:c3",
+      "description": "Over 70 % of food items from all cohorts were assigned to a NOVA group after stage 2.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3200514883:e8",
+      "claim_id": "openalex:W3200514883:c8",
+      "description": "The remaining products were assigned to a non-ultra-processed food group (primary categorisation) and flagged for sensitivity analyses.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3200514883:e9",
+      "claim_id": "openalex:W3200514883:c9",
+      "description": "The four-stage approach included: (i) creation of a complete food list; (ii) assignment to NOVA group by three researchers; (iii) consensus checking and shortlisting; (iv) expert discussions and additional resources to finalise categorisation.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3200514883:m1",
+      "paper_id": "openalex:W3200514883",
+      "name": "Four-stage NOVA food categorisation approach",
+      "description": "Food items from FFQs are classified into NOVA processing groups via food list creation, three-researcher assignment, consensus checking, and expert and resource-based finalisation.",
+      "datasets": [
+        "Nurses' Health Study I",
+        "Nurses' Health Study II",
+        "Health Professionals Follow-up Study",
+        "Growing Up Today Study I",
+        "Growing Up Today Study II"
+      ],
+      "conditions": [
+        "Semi-quantitative food frequency questionnaires",
+        "Three researchers assigned NOVA groups",
+        "Consensus review and shortlisting of discordant items",
+        "Expert discussion, research dietitians, cohort documents, and online grocery store scans used for final categorisation"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3200514883:l1",
+      "paper_id": "openalex:W3200514883",
+      "text": "Future work is needed to validate this approach.",
+      "normalized_category": "unvalidated-approach",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3200514883:f1",
+      "paper_id": "openalex:W3200514883",
+      "text": "Validate the NOVA-based food categorisation approach.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W3200514883:f2",
+      "paper_id": "openalex:W3200514883",
+      "text": "Document and discuss alternative approaches for food categorisation.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.880949Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

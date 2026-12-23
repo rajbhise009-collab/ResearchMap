@@ -1,0 +1,81 @@
+{
+  "paper_id": "openalex:W3007653687",
+  "claims": [
+    {
+      "id": "openalex:W3007653687:c1",
+      "paper_id": "openalex:W3007653687",
+      "text": "The path coefficient from grit to academic self-efficacy was lower in the group of students who gave up on mathematics than in the group who did not.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3007653687:c2",
+      "paper_id": "openalex:W3007653687",
+      "text": "In the group who did not give up on mathematics, all variables were significantly related to each other.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3007653687:c3",
+      "paper_id": "openalex:W3007653687",
+      "text": "Growth mindset of the group who gave up on mathematics did not have a significant effect on grit.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3007653687:c4",
+      "paper_id": "openalex:W3007653687",
+      "text": "Students who gave up on mathematics should have a habit of succeeding in mathematics learning and experience of direct and indirect success to improve academic self-efficacy.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3007653687:e1",
+      "claim_id": "openalex:W3007653687:c1",
+      "description": "Multi-group analysis of SEM with 458 general high school students found a significant difference between groups in the path from grit to academic self-efficacy.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3007653687:e2",
+      "claim_id": "openalex:W3007653687:c2",
+      "description": "Multi-group SEM analysis with bootstrapping on data from 458 students reported significant relationships among all variables in the group that did not give up on mathematics.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3007653687:e3",
+      "claim_id": "openalex:W3007653687:c3",
+      "description": "Multi-group analysis showed growth mindset did not have a significant effect on grit in the group that gave up on mathematics.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3007653687:e4",
+      "claim_id": "openalex:W3007653687:c4",
+      "description": "The authors suggest based on their results that such students need habits and experiences of success in mathematics learning.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3007653687:m1",
+      "paper_id": "openalex:W3007653687",
+      "name": "SEM with bootstrapping and multi-group analysis",
+      "description": "Structural equation modeling with bootstrapping and multi-group analysis to test paths among growth mindset, grit, and academic self-efficacy by math-disengagement group.",
+      "datasets": [
+        "Survey data from 458 general high school students"
+      ],
+      "conditions": [
+        "Groups split by whether students gave up on mathematics or not"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.667587Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,153 @@
+{
+  "paper_id": "openalex:W3038703562",
+  "claims": [
+    {
+      "id": "openalex:W3038703562:c1",
+      "paper_id": "openalex:W3038703562",
+      "text": "Of 43 studies reviewed, 37 found dietary UPF exposure associated with at least one adverse health outcome.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3038703562:c2",
+      "paper_id": "openalex:W3038703562",
+      "text": "Among adults, UPF exposure was associated with overweight and obesity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3038703562:c3",
+      "paper_id": "openalex:W3038703562",
+      "text": "Among adults, UPF exposure was associated with cardio-metabolic risks.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3038703562:c4",
+      "paper_id": "openalex:W3038703562",
+      "text": "Among adults, UPF exposure was associated with cancer, type-2 diabetes and cardiovascular diseases.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3038703562:c5",
+      "paper_id": "openalex:W3038703562",
+      "text": "Among adults, UPF exposure was associated with irritable bowel syndrome, depression and frailty conditions.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3038703562:c6",
+      "paper_id": "openalex:W3038703562",
+      "text": "Among adults, UPF exposure was associated with all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3038703562:c7",
+      "paper_id": "openalex:W3038703562",
+      "text": "Among children and adolescents, UPF exposure was associated with cardio-metabolic risks.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3038703562:c8",
+      "paper_id": "openalex:W3038703562",
+      "text": "Among children and adolescents, UPF exposure was associated with asthma.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3038703562:c9",
+      "paper_id": "openalex:W3038703562",
+      "text": "No study reported an association between UPF and beneficial health outcomes.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3038703562:c10",
+      "paper_id": "openalex:W3038703562",
+      "text": "Most findings were derived from observational studies.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3038703562:c11",
+      "paper_id": "openalex:W3038703562",
+      "text": "Evidence of plausible biological mechanisms to increase confidence in the veracity of observed UPF associations is steadily evolving.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3038703562:c12",
+      "paper_id": "openalex:W3038703562",
+      "text": "There is a considerable body of evidence supporting the use of UPFs as a scientific concept to assess the healthiness of foods within the context of dietary patterns.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3038703562:e1",
+      "claim_id": "openalex:W3038703562:c1",
+      "description": "Abstract: Of 43 studies reviewed, 37 found dietary UPF exposure associated with at least one adverse health outcome.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3038703562:e2",
+      "claim_id": "openalex:W3038703562:c9",
+      "description": "Abstract: No study reported an association between UPF and beneficial health outcomes.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3038703562:e3",
+      "claim_id": "openalex:W3038703562:c10",
+      "description": "Abstract: Most findings were derived from observational studies.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3038703562:m1",
+      "paper_id": "openalex:W3038703562",
+      "name": "Systematic narrative review of UPF and health outcome studies",
+      "description": "A systematic literature search and quality appraisal of 43 studies on healthy participants examining UPF consumption and health outcomes.",
+      "datasets": [],
+      "conditions": [
+        "healthy participants",
+        "diverse study types, populations, health outcomes and dietary assessments"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3038703562:l1",
+      "paper_id": "openalex:W3038703562",
+      "text": "Most findings were derived from observational studies, so associations may not establish causation.",
+      "normalized_category": "observational-study-design",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3038703562:l2",
+      "paper_id": "openalex:W3038703562",
+      "text": "Evidence of plausible biological mechanisms supporting the observed associations is still steadily evolving.",
+      "normalized_category": "unclear-biological-mechanism",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.836697Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

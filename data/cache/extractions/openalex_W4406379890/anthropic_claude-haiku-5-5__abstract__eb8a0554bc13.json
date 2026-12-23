@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W4406379890",
+  "claims": [
+    {
+      "id": "openalex:W4406379890:c1",
+      "paper_id": "openalex:W4406379890",
+      "text": "Consuming up to 4 cups of tea per day was significantly associated with lower all-cause mortality compared with never drinking tea among CKD patients at stages 1-2",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406379890:c2",
+      "paper_id": "openalex:W4406379890",
+      "text": "The association between tea consumption and CVD mortality did not reach statistical significance",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406379890:c3",
+      "paper_id": "openalex:W4406379890",
+      "text": "Consuming up to three to five cups of tea per day was associated with mitigated risks of all-cause mortality, particularly in early CKD stages",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406379890:c4",
+      "paper_id": "openalex:W4406379890",
+      "text": "A 1 cup per day higher intake of oxidized tea was associated with a 10% lower risk of all-cause mortality in CKD stage 1-2",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406379890:c5",
+      "paper_id": "openalex:W4406379890",
+      "text": "Replacing 1 cup of green tea with 1 cup of oxidized tea per day was associated with an 8% lower risk of all-cause mortality in CKD stage 1-2",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406379890:c6",
+      "paper_id": "openalex:W4406379890",
+      "text": "Replacing 1 cup of green tea with 1 cup of oxidized tea per day was associated with an 11% lower risk of CVD mortality in CKD stage 1-2",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406379890:c7",
+      "paper_id": "openalex:W4406379890",
+      "text": "Tea consumption showed protective effects on all-cause mortality in the CKD population, with benefits observed for both cup quantity and types of tea consumed",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4406379890:e1",
+      "claim_id": "openalex:W4406379890:c1",
+      "description": "Up to 4 cups/day vs never drinking tea, CKD stages 1-2: HR = 0.89; 95% CI 0.79, 0.99; p = 0.04 (Cox regression, multivariable adjusted)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4406379890:e2",
+      "claim_id": "openalex:W4406379890:c2",
+      "description": "Abstract states the association between tea consumption and CVD mortality did not reach statistical significance",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4406379890:e3",
+      "claim_id": "openalex:W4406379890:c3",
+      "description": "Dose-response effect observed with restricted cubic spline analysis; non-linear p > 0.05, with effects more prominent in early CKD stages",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4406379890:e4",
+      "claim_id": "openalex:W4406379890:c4",
+      "description": "Each 1 cup/day higher oxidized tea intake, CKD stage 1-2: HR = 0.90; 95% CI 0.82, 0.99; p = 0.03",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4406379890:e5",
+      "claim_id": "openalex:W4406379890:c5",
+      "description": "Replacing 1 cup green tea with 1 cup oxidized tea per day, CKD stage 1-2: HR = 0.92; 95% CI 0.86, 0.98; p = 0.01 for all-cause mortality",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4406379890:e6",
+      "claim_id": "openalex:W4406379890:c6",
+      "description": "Replacing 1 cup green tea with 1 cup oxidized tea per day, CKD stage 1-2: HR = 0.89; 95% CI 0.80, 1.00; p < 0.05 for CVD mortality",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4406379890:e7",
+      "claim_id": "openalex:W4406379890:c7",
+      "description": "Conclusion statement in abstract summarizing cup-quantity and tea-type findings in CKD population",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4406379890:m1",
+      "paper_id": "openalex:W4406379890",
+      "name": "Cox and restricted cubic spline regression cohort analysis of tea consumption and mortality",
+      "description": "Cox proportional hazards and restricted cubic spline regression examined linear and nonlinear associations of tea consumption with all-cause and CVD mortality, with substitution, subgroup, and sensitivity analyses.",
+      "datasets": [
+        "NHANES 1999-2018"
+      ],
+      "conditions": [
+        "Adults with chronic kidney disease",
+        "Excluded extreme dietary habits, pregnancy, or non-CKD conditions",
+        "Reference group: individuals without tea consumption record",
+        "Adjusted for demographics, lifestyle, diet, and clinical covariates"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.668271Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

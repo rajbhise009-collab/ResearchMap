@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2767473262",
+  "claims": [
+    {
+      "id": "openalex:W2767473262:c1",
+      "paper_id": "openalex:W2767473262",
+      "text": "Participants in the ego-depletion condition demonstrated greater insight problem-solving accuracy than participants in the non-depleting control condition.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2767473262:c2",
+      "paper_id": "openalex:W2767473262",
+      "text": "Priming theories of willpower did not impact the observed effect of ego depletion on insight problem solving.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2767473262:c3",
+      "paper_id": "openalex:W2767473262",
+      "text": "Attendant decreases in executive control may foster insightful thinking.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2767473262:e1",
+      "claim_id": "openalex:W2767473262:c1",
+      "description": "In two experiments, participants completed an ego-depletion manipulation or a non-depleting control condition followed by an insight problem-solving task (matchstick arithmetic); depleting-condition participants showed greater insight accuracy.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2767473262:e2",
+      "claim_id": "openalex:W2767473262:c2",
+      "description": "Priming theories of willpower did not impact these results.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2767473262:e3",
+      "claim_id": "openalex:W2767473262:c3",
+      "description": "Although ego depletion is widely regarded as a state of impairment, attendant decreases in executive control may foster insightful thinking.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2767473262:m1",
+      "paper_id": "openalex:W2767473262",
+      "name": "Ego-depletion manipulation with insight problem-solving task",
+      "description": "Participants completed an ego-depletion manipulation or non-depleting control, then solved matchstick arithmetic insight problems; accuracy was compared between conditions.",
+      "datasets": [
+        "matchstick arithmetic insight problems"
+      ],
+      "conditions": [
+        "ego-depletion (depleting) condition",
+        "non-depleting control condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.722973Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,92 @@
+{
+  "paper_id": "openalex:W2778434186",
+  "claims": [
+    {
+      "id": "openalex:W2778434186:c1",
+      "paper_id": "openalex:W2778434186",
+      "text": "A core ethical debate about using regression in actuarial risk assessments is one of purpose rather than simply bias or accuracy.",
+      "type": "theoretical",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2778434186:c2",
+      "paper_id": "openalex:W2778434186",
+      "text": "If machine learning is operationalized merely to predict individual future crime, it becomes difficult to break cycles of criminalization driven by the iatrogenic effects of the criminal justice system.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2778434186:c3",
+      "paper_id": "openalex:W2778434186",
+      "text": "Machine learning should not be used for prediction but rather to surface covariates that are fed into a causal model for understanding the social, structural and psychological drivers of crime.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2778434186:c4",
+      "paper_id": "openalex:W2778434186",
+      "text": "An alternative application of machine learning and causal inference shifts from predicting risk scores to risk mitigation.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2778434186:e1",
+      "claim_id": "openalex:W2778434186:c1",
+      "description": "Abstract: 'We argue that a core ethical debate surrounding the use of regression in risk assessments is not simply one of bias or accuracy. Rather, it's one of purpose.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2778434186:e2",
+      "claim_id": "openalex:W2778434186:c2",
+      "description": "Abstract: 'If machine learning is operationalized merely in the service of predicting individual future crime, then it becomes difficult to break cycles of criminalization that are driven by the iatrogenic effects of the criminal justice system itself.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2778434186:e3",
+      "claim_id": "openalex:W2778434186:c3",
+      "description": "Abstract: 'We posit that machine learning should not be used for prediction, but rather to surface covariates that are fed into a causal model for understanding the social, structural and psychological drivers of crime.'",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2778434186:e4",
+      "claim_id": "openalex:W2778434186:c4",
+      "description": "Abstract: 'We propose an alternative application of machine learning and causal inference away from predicting risk scores to risk mitigation.'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2778434186:m1",
+      "paper_id": "openalex:W2778434186",
+      "name": "Machine learning to surface covariates for causal modeling",
+      "description": "Proposes using machine learning to identify covariates that feed a causal model of social, structural and psychological drivers of crime, rather than predicting individual risk scores.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2778434186:l1",
+      "paper_id": "openalex:W2778434186",
+      "text": "Actuarial risk assessments may reproduce existing patterns of discrimination and historical biases reflected in the data used to build them.",
+      "normalized_category": "discriminatory-bias-in-training-data",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2778434186:l2",
+      "paper_id": "openalex:W2778434186",
+      "text": "The use of variables acting as proxies for legally protected characteristics such as race and gender is contested.",
+      "normalized_category": "proxy-variable-discrimination",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.660461Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,103 @@
+{
+  "paper_id": "openalex:W7250399539",
+  "claims": [
+    {
+      "id": "openalex:W7250399539:c1",
+      "paper_id": "openalex:W7250399539",
+      "text": "Current evidence does not establish a universal oxidative mechanism linking ultra-processed foods to adverse health outcomes.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250399539:c2",
+      "paper_id": "openalex:W7250399539",
+      "text": "Current evidence does not demonstrate that vegetable oils reverse UPF-related neurocognitive harm in children and adolescents.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250399539:c3",
+      "paper_id": "openalex:W7250399539",
+      "text": "Dietary fat substitution in school meals can be framed as an environmental-economic policy problem.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250399539:c4",
+      "paper_id": "openalex:W7250399539",
+      "text": "Established dietary guidance supports replacing saturated fatty acids with unsaturated fats.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250399539:c5",
+      "paper_id": "openalex:W7250399539",
+      "text": "Claims of pediatric neuroprotection from replacing fats with vegetable oils are unproven.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250399539:c6",
+      "paper_id": "openalex:W7250399539",
+      "text": "A cost-consequence framework can compare feasible school-meal reformulation scenarios across nutritional, financial, environmental, and distributional dimensions.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250399539:e1",
+      "claim_id": "openalex:W7250399539:c1",
+      "description": "Abstract: current evidence does not establish a universal oxidative mechanism or demonstrate that vegetable oils reverse UPF-related neurocognitive harm in children and adolescents.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7250399539:e2",
+      "claim_id": "openalex:W7250399539:c2",
+      "description": "Abstract: current evidence does not ... demonstrate that vegetable oils reverse UPF-related neurocognitive harm in children and adolescents.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7250399539:e3",
+      "claim_id": "openalex:W7250399539:c5",
+      "description": "Abstract: the article distinguishes established dietary guidance on replacing saturated fatty acids with unsaturated fats from unproven claims of pediatric neuroprotection.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7250399539:e4",
+      "claim_id": "openalex:W7250399539:c6",
+      "description": "Abstract: proposes a cost-consequence framework for comparing feasible school-meal reformulation scenarios across nutritional, financial, environmental, and distributional dimensions.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250399539:m1",
+      "paper_id": "openalex:W7250399539",
+      "name": "Cost-consequence framework for school-meal reformulation",
+      "description": "A proposed framework that compares feasible school-meal fat-substitution scenarios across nutritional, financial, environmental, and distributional dimensions.",
+      "datasets": [],
+      "conditions": [
+        "school-meal reformulation scenarios"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7250399539:l1",
+      "paper_id": "openalex:W7250399539",
+      "text": "Current evidence does not establish a universal oxidative mechanism for UPF-related harm or demonstrate that vegetable oils reverse UPF-related neurocognitive harm in children and adolescents.",
+      "normalized_category": "insufficient-mechanistic-and-intervention-evidence",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:26.020183Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

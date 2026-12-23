@@ -1,0 +1,109 @@
+{
+  "paper_id": "openalex:W2912245074",
+  "claims": [
+    {
+      "id": "openalex:W2912245074:c1",
+      "paper_id": "openalex:W2912245074",
+      "text": "Ultra-processed food and drink products represented 15.9% of total energy daily intake in the Colombian diet in 2005.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2912245074:c2",
+      "paper_id": "openalex:W2912245074",
+      "text": "Minimally processed food represented 63.3% of total energy daily intake.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2912245074:c3",
+      "paper_id": "openalex:W2912245074",
+      "text": "Processed culinary ingredients represented 15.8% of total energy daily intake.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2912245074:c4",
+      "paper_id": "openalex:W2912245074",
+      "text": "Processed food represented 4.9% of total energy daily intake.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2912245074:c5",
+      "paper_id": "openalex:W2912245074",
+      "text": "Non-ultra-processed food items had a healthier nutrient profile than ultra-processed items in terms of contribution to total calories from protein, carbohydrates, total fat, saturated fat, free sugar, fiber and energy density.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2912245074:c6",
+      "paper_id": "openalex:W2912245074",
+      "text": "Ultra-processed food products have a less healthy nutrient profile than non-ultra-processed ones.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2912245074:e1",
+      "claim_id": "openalex:W2912245074:c1",
+      "description": "RESULTS: Ultra-processed food and drink products represented 15.9% of the total energy daily intake.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2912245074:e2",
+      "claim_id": "openalex:W2912245074:c2",
+      "description": "RESULTS: compared to 63.3% from minimally processed food.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2912245074:e3",
+      "claim_id": "openalex:W2912245074:c3",
+      "description": "RESULTS: 15.8% from processed culinary ingredients.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2912245074:e4",
+      "claim_id": "openalex:W2912245074:c4",
+      "description": "RESULTS: 4.9% from processed food.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2912245074:e5",
+      "claim_id": "openalex:W2912245074:c5",
+      "description": "RESULTS: Non-ultra-processed food items had a healthier nutritional profile compared to ultra-processed items in terms of contribution to total calories from protein, carbohydrates, total fat, saturated fat, free sugar, fiber and energy density.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2912245074:e6",
+      "claim_id": "openalex:W2912245074:c6",
+      "description": "CONCLUSIONS: Ultra-processed food products have a less healthy nutrient profile than non-ultra-processed ones.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2912245074:m1",
+      "paper_id": "openalex:W2912245074",
+      "name": "NOVA-based classification of 24-hour dietary records",
+      "description": "Food consumption from 24-hour dietary records was classified into four NOVA groups by extent and purpose of processing and nutrient contributions were compared.",
+      "datasets": [
+        "24-hour dietary records from 38,643 men and women (Colombia, 2005)"
+      ],
+      "conditions": [
+        "Colombian diet in 2005"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.812195Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

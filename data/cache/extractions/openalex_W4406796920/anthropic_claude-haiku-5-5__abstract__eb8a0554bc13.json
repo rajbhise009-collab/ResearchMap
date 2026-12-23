@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W4406796920",
+  "claims": [
+    {
+      "id": "openalex:W4406796920:c1",
+      "paper_id": "openalex:W4406796920",
+      "text": "Social media addiction contributes directly to heightened negative emotions in adolescent athletes.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406796920:c2",
+      "paper_id": "openalex:W4406796920",
+      "text": "Physical appearance comparisons mediate the influence of social media addiction on negative emotions in adolescent athletes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406796920:c3",
+      "paper_id": "openalex:W4406796920",
+      "text": "Sleep quality mediates the influence of social media addiction on negative emotions in adolescent athletes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4406796920:c4",
+      "paper_id": "openalex:W4406796920",
+      "text": "The study surveyed 362 adolescent athletes aged 14-21 participating in various sports events at training facilities in Guangdong and Hunan.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4406796920:e1",
+      "claim_id": "openalex:W4406796920:c1",
+      "description": "Abstract: descriptive statistics, correlation analysis, and path analysis were used; findings suggest social media addiction contributes directly to heightened negative emotions (measured with DASS-21).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4406796920:e2",
+      "claim_id": "openalex:W4406796920:c2",
+      "description": "Abstract: physical appearance comparisons (Body Appearance Comparison Scale) were identified as mediating factors that intensify the influence of social media addiction on negative emotions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4406796920:e3",
+      "claim_id": "openalex:W4406796920:c3",
+      "description": "Abstract: sleep quality (Pittsburgh Sleep Quality Index) was identified as a mediating factor that intensifies the influence of social media addiction on negative emotions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4406796920:e4",
+      "claim_id": "openalex:W4406796920:c4",
+      "description": "Abstract: sample of 362 adolescent athletes (aged 14-21) participating in various sports events at training facilities in Guangdong and Hunan.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4406796920:m1",
+      "paper_id": "openalex:W4406796920",
+      "name": "Survey-based path analysis with correlation and descriptive statistics",
+      "description": "Cross-sectional questionnaire study using descriptive statistics, correlation analysis, and path analysis to test direct and mediated effects of social media addiction on negative emotions.",
+      "datasets": [
+        "Survey responses from 362 adolescent athletes aged 14-21 in Guangdong and Hunan"
+      ],
+      "conditions": [
+        "Measured with Social Media Addiction Scale",
+        "Body Appearance Comparison Scale",
+        "Pittsburgh Sleep Quality Index (PSQI)",
+        "Depression, Anxiety, and Stress Scale (DASS-21)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.199524Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

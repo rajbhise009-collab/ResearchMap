@@ -1,0 +1,108 @@
+{
+  "paper_id": "openalex:W4386982786",
+  "claims": [
+    {
+      "id": "openalex:W4386982786:c1",
+      "paper_id": "openalex:W4386982786",
+      "text": "Working from home increases the time men spend on household chores.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386982786:c2",
+      "paper_id": "openalex:W4386982786",
+      "text": "Working from home increases the time men spend with family.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386982786:c3",
+      "paper_id": "openalex:W4386982786",
+      "text": "Working from home increases the fraction of men who consider life more important than work.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386982786:c4",
+      "paper_id": "openalex:W4386982786",
+      "text": "Working from home decreases commuting time.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386982786:c5",
+      "paper_id": "openalex:W4386982786",
+      "text": "Working from home does not reduce working hours.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4386982786:c6",
+      "paper_id": "openalex:W4386982786",
+      "text": "Working from home does not reduce self-perceived productivity.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4386982786:e1",
+      "claim_id": "openalex:W4386982786:c1",
+      "description": "Abstract: WFH increases the time that men spend on household chores and with family.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4386982786:e2",
+      "claim_id": "openalex:W4386982786:c2",
+      "description": "Abstract: WFH increases the time that men spend on household chores and with family.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4386982786:e3",
+      "claim_id": "openalex:W4386982786:c3",
+      "description": "Abstract: WFH increases the fraction of men who consider life more important than work.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4386982786:e4",
+      "claim_id": "openalex:W4386982786:c4",
+      "description": "Abstract: Although WFH decreases their commuting time, the paper reports this effect.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4386982786:e5",
+      "claim_id": "openalex:W4386982786:c5",
+      "description": "Abstract: we find no evidence that WFH reduces working hours.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4386982786:e6",
+      "claim_id": "openalex:W4386982786:c6",
+      "description": "Abstract: we find no evidence that WFH reduces self-perceived productivity.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4386982786:m1",
+      "paper_id": "openalex:W4386982786",
+      "name": "First-difference instrumental variable estimator",
+      "description": "Estimates the effect of WFH using a first-difference IV approach, with the individual-level degree to which one can work from home as the instrument for the endogenous WFH decision.",
+      "datasets": [],
+      "conditions": [
+        "WFH is an endogenous decision",
+        "Instrument is the individual-level degree to which one can work from home"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.475227Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

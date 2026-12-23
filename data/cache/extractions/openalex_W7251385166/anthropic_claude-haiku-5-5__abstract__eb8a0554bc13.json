@@ -1,0 +1,169 @@
+{
+  "paper_id": "openalex:W7251385166",
+  "claims": [
+    {
+      "id": "openalex:W7251385166:c1",
+      "paper_id": "openalex:W7251385166",
+      "text": "A two-day hybrid work schedule did not harm measured developer performance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251385166:c2",
+      "paper_id": "openalex:W7251385166",
+      "text": "A two-day hybrid work schedule reduced developer turnover.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251385166:c3",
+      "paper_id": "openalex:W7251385166",
+      "text": "Full-time remote work reduced communication between groups.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251385166:c4",
+      "paper_id": "openalex:W7251385166",
+      "text": "Full-time remote work shifted inter-group communication towards asynchronous channels.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251385166:c5",
+      "paper_id": "openalex:W7251385166",
+      "text": "Pair programming appears to improve code quality on complex tasks.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251385166:c6",
+      "paper_id": "openalex:W7251385166",
+      "text": "Pair programming appears to increase speed on simpler tasks.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251385166:c7",
+      "paper_id": "openalex:W7251385166",
+      "text": "Pair programming carries a cost of higher effort.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251385166:c8",
+      "paper_id": "openalex:W7251385166",
+      "text": "Evidence on remote pair programming is limited.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7251385166:c9",
+      "paper_id": "openalex:W7251385166",
+      "text": "The paper proposes a conceptual model of developer productivity under remote, hybrid, pairing and communication factors.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7251385166:e1",
+      "claim_id": "openalex:W7251385166:c1",
+      "description": "Abstract: evidence suggests a two-day hybrid schedule did not harm measured performance and reduced turnover.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7251385166:e2",
+      "claim_id": "openalex:W7251385166:c2",
+      "description": "Abstract: evidence suggests a two-day hybrid schedule did not harm measured performance and reduced turnover.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7251385166:e3",
+      "claim_id": "openalex:W7251385166:c3",
+      "description": "Abstract: full-time remote work reduced communication between groups and shifted it towards asynchronous channels.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7251385166:e4",
+      "claim_id": "openalex:W7251385166:c4",
+      "description": "Abstract: full-time remote work reduced communication between groups and shifted it towards asynchronous channels.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7251385166:e5",
+      "claim_id": "openalex:W7251385166:c5",
+      "description": "Abstract: pair programming appears to improve quality on complex tasks and speed on simpler ones, at the cost of more effort.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7251385166:e6",
+      "claim_id": "openalex:W7251385166:c6",
+      "description": "Abstract: pair programming appears to improve quality on complex tasks and speed on simpler ones, at the cost of more effort.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7251385166:e7",
+      "claim_id": "openalex:W7251385166:c7",
+      "description": "Abstract: pair programming appears to improve quality on complex tasks and speed on simpler ones, at the cost of more effort.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7251385166:e8",
+      "claim_id": "openalex:W7251385166:c8",
+      "description": "Abstract: evidence on remote pairing is limited.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7251385166:m1",
+      "paper_id": "openalex:W7251385166",
+      "name": "Narrative review using the SPACE framework",
+      "description": "Narrative review of 13 selected sources, including an RCT, a natural experiment, developer surveys, a meta-analysis and case studies, analysed through the five SPACE dimensions.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7251385166:l1",
+      "paper_id": "openalex:W7251385166",
+      "text": "The review is narrative and draws on a selected set of 13 sources.",
+      "normalized_category": "narrative-review-selected-sources",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7251385166:l2",
+      "paper_id": "openalex:W7251385166",
+      "text": "Evidence on remote pair programming is limited.",
+      "normalized_category": "limited-evidence-remote-pairing",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7251385166:f1",
+      "paper_id": "openalex:W7251385166",
+      "text": "Design future empirical research to test the paper's testable propositions.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7251385166:f2",
+      "paper_id": "openalex:W7251385166",
+      "text": "Examine AI coding assistants as an emerging factor in developer productivity.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.526322Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -97,7 +97,7 @@ LOG: list[str] = []
 
 def redact(text: str) -> str:
     text = str(text)
-    for k in ("OPENALEX_API_KEY", "GEMINI_API_KEY", "GH_TOKEN", "GITHUB_TOKEN"):
+    for k in ("OPENALEX_API_KEY", "GEMINI_API_KEY", "RESEARCHMAP_ANTHROPIC_KEY", "GH_TOKEN", "GITHUB_TOKEN"):
         v = os.environ.get(k)
         if v and len(v) > 4:
             text = text.replace(v, "***")
@@ -110,7 +110,8 @@ def say(msg: str) -> None:
     print(msg, flush=True)
 
 
-SECRET_ENV = ("GEMINI_API_KEY", "OPENALEX_API_KEY", "ANTHROPIC_API_KEY", "SEMANTIC_SCHOLAR_API_KEY",
+SECRET_ENV = ("GEMINI_API_KEY", "OPENALEX_API_KEY", "ANTHROPIC_API_KEY", "RESEARCHMAP_ANTHROPIC_KEY",
+              "SEMANTIC_SCHOLAR_API_KEY",
               "GH_TOKEN", "GITHUB_TOKEN")
 
 
@@ -259,6 +260,12 @@ def ledger_inr() -> tuple[float, float]:
     from backend.app.extraction.spend_ledger import SpendLedger
     s = SpendLedger.load().snapshot()
     return s["cumulative_inr"], s["cap_inr"]
+
+
+def anthropic_inr() -> float:
+    """Total on the Anthropic ledger (a separate account; Haiku reads new papers)."""
+    from backend.app.extraction import anthropic_money as M
+    return M.spent_usd() * M.FX_USD_TO_INR
 
 
 def regenerate() -> None:
@@ -665,7 +672,8 @@ def issue_body(date, status, *, p1, p2, diff, spent, ledger, budget, gate_res, b
                  + (f" — {r['note']}" if r.get("note") else ""))
     if not p2:
         L.append("- nothing")
-    L += ["", f"Lifetime ledger: ₹{ledger[0]:.2f}.", ""]
+    L += ["", f"Lifetime ledger: ₹{ledger[0]:.2f} (Gemini), ₹{anthropic_inr():.2f} (Anthropic, billed when a batch "
+          "is collected).", ""]
     flagged = [(s_, h, slug) for slug, d in (diff or {}).items() for s_, h in d["new_flagged"]]
     if diff:
         L += ["## New on the site", ""]
@@ -1003,6 +1011,7 @@ def main() -> int:
             return 3
         _reset_rest()          # the preflight build must not leave the tree dirty
         l0 = ledger_inr()
+        a0 = anthropic_inr()
         manual, run_budget, build_queued = run_controls()
         mode, target = run_options()
         settings = gplan.load()
@@ -1054,6 +1063,9 @@ def main() -> int:
             collected[slug] = r
         # Phase 1b: budget-gated follow-on checks, in the FAIR order (owed work
         # first, then the library served longest ago); skipped steps are owed
+        if cl.haiku and mode == "batch":
+            from backend.app.grow import haiku
+            budget.held = min(haiku.reserve_inr(target), budget.weekly_inr)
         for slug in core.fair_order(list(collected), "followon"):
             r = collected[slug]
             try:
@@ -1071,6 +1083,7 @@ def main() -> int:
             if r["followon"].get("money_refused"):
                 note = "Budget exhausted: " + BUDGET_EXHAUSTED_ACTION
                 budget = core.Budget(0.0)          # nothing new for the rest of this run
+        budget.held = 0.0
         p1.extend(collected[s_] for s_ in collected)
         checkpoint(date, "collected and checked")
         # Libraries being built by the workflow: finish them (already paid for)
@@ -1236,7 +1249,7 @@ def main() -> int:
     changelog(date, [f"{s_}: {n} papers added" for s_, n in added.items()]
               + [f"new library {b['slug']}: {b['status']}" for b in builds]
               + diff_lines(diff)
-              + [f"spend recorded ₹{l1[0] - l0[0]:.2f}; remaining ₹{mstat['remaining_inr']:.2f}"])
+              + [f"spend recorded ₹{l1[0] - l0[0]:.2f} (Gemini), ₹{anthropic_inr() - a0:.2f} (Anthropic); Gemini remaining ₹{mstat['remaining_inr']:.2f}"])
     fingerprint(date, None, l1, diff)
     gate_res = gates()
     fingerprint(date, gate_res, l1, diff)
@@ -1457,6 +1470,9 @@ def run_options() -> tuple[str, int]:
             if not t.isdigit() or not 0 <= int(t) <= 500:
                 raise GrowStop(f"invalid target_papers {t!r}", "Use a whole number from 0 to 500 (nothing was spent).")
             target = int(t)
+    if mode == "sync" and (os.environ.get("EXTRACTION_PROVIDER") or "").strip().lower() == "anthropic":
+        raise GrowStop("mode sync is not available with the anthropic provider",
+                       "Use mode batch, or provider gemini (nothing was spent).")
     return mode, target
 
 

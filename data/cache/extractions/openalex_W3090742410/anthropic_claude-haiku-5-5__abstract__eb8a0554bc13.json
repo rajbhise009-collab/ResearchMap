@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W3090742410",
+  "claims": [
+    {
+      "id": "openalex:W3090742410:c1",
+      "paper_id": "openalex:W3090742410",
+      "text": "Every 5% increase in calories from ultraprocessed foods was associated with 0.14 points lower Cardiovascular Health (CVH) score (P < 0.001) in US adults.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3090742410:c2",
+      "paper_id": "openalex:W3090742410",
+      "text": "Comparing quartiles 2, 3, and 4 with quartile 1 of ultraprocessed food intake, the adjusted odds ratios for inadequate CVH were 1.40 (95% CI: 1.23, 1.60), 1.82 (1.45, 2.29), and 2.57 (1.79, 3.70), respectively.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3090742410:c3",
+      "paper_id": "openalex:W3090742410",
+      "text": "A graded inverse association between percentage of calories from ultraprocessed foods and cardiovascular health was observed.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3090742410:c4",
+      "paper_id": "openalex:W3090742410",
+      "text": "Usual percentage of calories from ultraprocessed foods represented more than half of total calorie intake in US adults (mean 55.4%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3090742410:c5",
+      "paper_id": "openalex:W3090742410",
+      "text": "The weighted prevalence of inadequate, average, and optimum cardiovascular health was 8.0%, 51.7%, and 40.3%, respectively.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3090742410:c6",
+      "paper_id": "openalex:W3090742410",
+      "text": "The association between ultraprocessed food intake and cardiovascular health was largely consistent across subgroups.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3090742410:e1",
+      "claim_id": "openalex:W3090742410:c1",
+      "description": "Multivariable linear regression adjusted for age, sex, race and Hispanic origin, education, and poverty; NHANES 2011-2016 with 11,246 adults aged 20 or older.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3090742410:e2",
+      "claim_id": "openalex:W3090742410:c2",
+      "description": "Multinomial logistic regression adjusted for age, sex, race and Hispanic origin, education, and poverty, comparing UPF intake quartiles.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3090742410:e3",
+      "claim_id": "openalex:W3090742410:c3",
+      "description": "Graded pattern of odds ratios across UPF intake quartiles 2, 3, and 4 relative to quartile 1 in cross-sectional NHANES data.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3090742410:e4",
+      "claim_id": "openalex:W3090742410:c4",
+      "description": "Usual intake estimated using National Cancer Institute methods; midpoints of quartiles ranged from 40.4% to 70.5%.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3090742410:e5",
+      "claim_id": "openalex:W3090742410:c5",
+      "description": "Weighted prevalence estimates from NHANES 2011-2016 using CVH categories based on Life's Simple 7 metrics.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3090742410:e6",
+      "claim_id": "openalex:W3090742410:c6",
+      "description": "Paper states the pattern of association was largely consistent across subgroups; no subgroup values given in abstract.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3090742410:m1",
+      "paper_id": "openalex:W3090742410",
+      "name": "Cross-sectional analysis of NHANES 2011-2016 with NOVA-based UPF classification and multivariable regression",
+      "description": "Cross-sectional study of 11,246 US adults relating usual percentage of calories from NOVA-classified ultraprocessed foods to Life's Simple 7 cardiovascular health scores using linear and multinomial logistic regression.",
+      "datasets": [
+        "NHANES 2011-2016"
+      ],
+      "conditions": [
+        "US adults aged 20 years or older",
+        "Usual intake estimated with National Cancer Institute methods",
+        "Adjusted for age, sex, race and Hispanic origin, education, and poverty"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.850994Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

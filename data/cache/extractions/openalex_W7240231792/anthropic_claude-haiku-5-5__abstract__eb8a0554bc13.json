@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W7240231792",
+  "claims": [
+    {
+      "id": "openalex:W7240231792:c1",
+      "paper_id": "openalex:W7240231792",
+      "text": "Adolescents in the sports participant + low smartphone screen time group completed more 20 m shuttle run laps than the non-sports participant + high screen time reference group (β = 10.6; 95% CI: 5.7, 15.5; p < .001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240231792:c2",
+      "paper_id": "openalex:W7240231792",
+      "text": "Adolescents in the sports participant + low smartphone screen time group had higher estimated VO2max than the reference group (β = 3.1 mL kg-1 min-1; 95% CI: 1.4, 4.8; p < .001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7240231792:c3",
+      "paper_id": "openalex:W7240231792",
+      "text": "No significant differences in cardiorespiratory fitness outcomes were observed for the other groups compared with the reference group (p > .05).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7240231792:e1",
+      "claim_id": "openalex:W7240231792:c1",
+      "description": "Compared with the reference group, adolescents in the sports participant + low ST group completed more laps (β = 10.6; 95% CI: 5.7, 15.5; p < .001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7240231792:e2",
+      "claim_id": "openalex:W7240231792:c2",
+      "description": "Adolescents in the sports participant + low ST group exhibited higher VO2max (β = 3.1 mLkg-1min-1; 95% CI: 1.4, 4.8; p < .001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7240231792:e3",
+      "claim_id": "openalex:W7240231792:c3",
+      "description": "No significant differences were observed for the other groups (p > .05).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7240231792:m1",
+      "paper_id": "openalex:W7240231792",
+      "name": "Cross-sectional analysis with generalized linear models of sports participation and smartphone screen time against shuttle run performance and estimated VO2max",
+      "description": "An analytical cross-sectional study used generalized linear models to estimate regression coefficients and 95% CIs for four joint sports participation and smartphone screen time groups, with the non-sports + high screen time group as reference.",
+      "datasets": [
+        "155 adolescents (aged 16.5 ± 1.2 years) from a federal public school in Paraíba, Brazil"
+      ],
+      "conditions": [
+        "Sports participation: sports activities at least twice weekly for ≥ 3 months (Habitual Physical Activity Questionnaire for Adolescents)",
+        "Smartphone screen time low (< 7 hours/day) or high (≥ 7 hours/day) measured with Digital Wellbeing",
+        "CRF assessed by 20 m shuttle run laps and VO2max from a validated prediction equation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.300073Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

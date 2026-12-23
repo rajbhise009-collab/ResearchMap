@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W4306843340",
+  "claims": [
+    {
+      "id": "openalex:W4306843340:c1",
+      "paper_id": "openalex:W4306843340",
+      "text": "Alexithymia is related to self-regulation processes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4306843340:c2",
+      "paper_id": "openalex:W4306843340",
+      "text": "Alexithymia exacerbates effects of ego-depletion.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4306843340:c3",
+      "paper_id": "openalex:W4306843340",
+      "text": "In Study 1, ego-depletion effects of a handgrip task on pain tolerance were increased by alexithymia.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4306843340:c4",
+      "paper_id": "openalex:W4306843340",
+      "text": "In Study 2, an emotion suppression task showed stronger effects of ego-depletion on a Stroop task in participants high rather than low in alexithymia.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4306843340:c5",
+      "paper_id": "openalex:W4306843340",
+      "text": "In Study 2, the stronger ego-depletion effect in high-alexithymia participants occurred only after suppression of emotions induced by negative pictures and not positive pictures.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4306843340:e1",
+      "claim_id": "openalex:W4306843340:c1",
+      "description": "The abstract states that the current studies provide evidence that alexithymia is also related to self-regulation processes.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4306843340:e2",
+      "claim_id": "openalex:W4306843340:c2",
+      "description": "The abstract states that alexithymia exacerbates effects of ego-depletion, a state where self-regulation resources are reduced due to previous acts of self-regulation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4306843340:e3",
+      "claim_id": "openalex:W4306843340:c3",
+      "description": "Study 1: ego-depletion effects of a handgrip task on pain tolerance were increased by alexithymia.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4306843340:e4",
+      "claim_id": "openalex:W4306843340:c4",
+      "description": "Study 2: an emotion suppression task showed stronger effects of ego-depletion on a Stroop task in participants high rather than low in alexithymia.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4306843340:e5",
+      "claim_id": "openalex:W4306843340:c5",
+      "description": "Study 2: the effect appeared only after suppression of emotions induced by negative and not positive pictures.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4306843340:m1",
+      "paper_id": "openalex:W4306843340",
+      "name": "Handgrip ego-depletion paradigm with pain tolerance outcome (Study 1)",
+      "description": "Ego-depletion is induced with a handgrip task and its effect on pain tolerance is compared across alexithymia levels.",
+      "datasets": [],
+      "conditions": [
+        "high vs. low alexithymia"
+      ]
+    },
+    {
+      "id": "openalex:W4306843340:m2",
+      "paper_id": "openalex:W4306843340",
+      "name": "Emotion suppression followed by Stroop task (Study 2)",
+      "description": "Participants suppress emotions induced by negative or positive pictures, then complete a Stroop task, with results compared across alexithymia levels.",
+      "datasets": [],
+      "conditions": [
+        "high vs. low alexithymia",
+        "negative vs. positive picture-induced emotion"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.760397Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

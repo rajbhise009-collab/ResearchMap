@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W2802009071",
+  "claims": [
+    {
+      "id": "openalex:W2802009071:c1",
+      "paper_id": "openalex:W2802009071",
+      "text": "Less screen time (below group median of 5.3 h/day) was associated with reporting fewer symptoms of depression, anxiety, low self-esteem, and life dissatisfaction among Icelandic adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2802009071:c2",
+      "paper_id": "openalex:W2802009071",
+      "text": "More frequent vigorous physical activity (≥4x/week) was associated with reporting fewer symptoms of depression, anxiety, low self-esteem, and life dissatisfaction among Icelandic adolescents.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2802009071:c3",
+      "paper_id": "openalex:W2802009071",
+      "text": "No significant associations were observed between objectively measured physical activity (accelerometer) and mental health outcomes.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2802009071:c4",
+      "paper_id": "openalex:W2802009071",
+      "text": "Adolescents reporting both less screen time and more frequent vigorous physical activity had the lowest risk of reporting symptoms of depression, anxiety, low self-esteem, and life dissatisfaction.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2802009071:c5",
+      "paper_id": "openalex:W2802009071",
+      "text": "The results suggest a synergistic relationship between screen time and vigorous physical activity on mental health outcomes.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2802009071:e1",
+      "claim_id": "openalex:W2802009071:c1",
+      "description": "Less screen time (below the group median of 5.3 h/day) was each associated with reporting fewer symptoms of depression, anxiety, low self-esteem, and life dissatisfaction; cross-sectional Poisson regression, n=315 tenth-grade students.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2802009071:e2",
+      "claim_id": "openalex:W2802009071:c2",
+      "description": "More frequent vigorous physical activity (≥4x/week) was each associated with reporting fewer symptoms of depression, anxiety, low self-esteem, and life dissatisfaction; cross-sectional Poisson regression, n=315.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2802009071:e3",
+      "claim_id": "openalex:W2802009071:c3",
+      "description": "Total physical activity measured over one week with wrist-worn accelerometers showed no significant association with mental health outcomes.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2802009071:e4",
+      "claim_id": "openalex:W2802009071:c4",
+      "description": "Interactive regression analysis showed the group with both less screen time and more frequent vigorous physical activity had the lowest risk of reporting symptoms.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2802009071:e5",
+      "claim_id": "openalex:W2802009071:c5",
+      "description": "Authors state the combination suggests a synergistic relationship; the study is cross-sectional and the synergy is inferred from interaction results.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2802009071:m1",
+      "paper_id": "openalex:W2802009071",
+      "name": "Cross-sectional survey with accelerometry and DXA among Icelandic tenth-grade students",
+      "description": "Questionnaire, one-week wrist-worn accelerometry, and DXA body composition were combined and analyzed with Poisson regression adjusting for gender, body fat percentage and maternal education.",
+      "datasets": [
+        "Icelandic tenth-grade students (n=315) from six elementary schools in metropolitan Reykjavík, collected spring 2015"
+      ],
+      "conditions": [
+        "Cross-sectional design",
+        "Self-reported screen time and vigorous physical activity",
+        "Objective accelerometer-measured physical activity",
+        "Adjustment for gender, body fat percentage, maternal education"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2802009071:l1",
+      "paper_id": "openalex:W2802009071",
+      "text": "The study is cross-sectional, so associations cannot establish temporal or causal relationships between screen time, physical activity and mental health.",
+      "normalized_category": "cross-sectional-design",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2802009071:l2",
+      "paper_id": "openalex:W2802009071",
+      "text": "Screen time and vigorous physical activity were self-reported via questionnaire, which may introduce reporting bias.",
+      "normalized_category": "self-report-measurement",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2802009071:l3",
+      "paper_id": "openalex:W2802009071",
+      "text": "Sample was drawn from six elementary schools in metropolitan Reykjavík at a single time point, limiting generalizability.",
+      "normalized_category": "sample-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.089235Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

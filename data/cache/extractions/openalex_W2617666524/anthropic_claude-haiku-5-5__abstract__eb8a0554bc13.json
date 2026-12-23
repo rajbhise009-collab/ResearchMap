@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W2617666524",
+  "claims": [
+    {
+      "id": "openalex:W2617666524:c1",
+      "paper_id": "openalex:W2617666524",
+      "text": "Past research has suggested that individuals higher in neuroticism display poorer self-control.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2617666524:c2",
+      "paper_id": "openalex:W2617666524",
+      "text": "Emotional regulation task had no significant effect on state self-control.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2617666524:c3",
+      "paper_id": "openalex:W2617666524",
+      "text": "Neuroticism had no significant effect on state self-control.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2617666524:e1",
+      "claim_id": "openalex:W2617666524:c1",
+      "description": "Past research has suggested that those who are higher in the personality trait neuroticism display poorer self-control.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2617666524:e2",
+      "claim_id": "openalex:W2617666524:c2",
+      "description": "Results revealed no significant effect of emotional regulation on state self-control (n = 84 participants).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2617666524:e3",
+      "claim_id": "openalex:W2617666524:c3",
+      "description": "Results revealed no significant effect of neuroticism on state self-control (n = 84 participants).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2617666524:m1",
+      "paper_id": "openalex:W2617666524",
+      "name": "Emotional regulation task with trait and state self-control measures",
+      "description": "Participants (n = 84) completed trait self-control measures, engaged in an emotional regulation task, and then completed measures of state self-control, affect, and rumination.",
+      "datasets": [],
+      "conditions": [
+        "emotional regulation task",
+        "trait self-control measured before task",
+        "state self-control, affect, and rumination measured after task"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.717863Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

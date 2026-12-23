@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2004713605",
+  "claims": [
+    {
+      "id": "openalex:W2004713605:c1",
+      "paper_id": "openalex:W2004713605",
+      "text": "Daily moderate red wine consumption (270 ml) did not significantly change body weight, body fat percentage, or skinfold thickness in healthy free-living males (p > 0.05).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2004713605:c2",
+      "paper_id": "openalex:W2004713605",
+      "text": "Daily moderate red wine consumption did not significantly change resting metabolic rate, respiratory quotient, caloric intake, or dietary macronutrient content (p > 0.05).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2004713605:c3",
+      "paper_id": "openalex:W2004713605:",
+      "text": "Daily moderate red wine consumption did not significantly change fasting insulin or glucose concentrations (p > 0.05).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2004713605:c4",
+      "paper_id": "openalex:W2004713605",
+      "text": "Over a 6-week period, adding two glasses of red wine to the evening meal does not appear to influence any measured variable that may adversely affect body weight or promote obesity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2004713605:c5",
+      "paper_id": "openalex:W2004713605",
+      "text": "The study used a 12-week free-living crossover trial in which subjects drank red wine daily for 6 weeks and then abstained for 6 weeks, or the reverse order.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2004713605:e1",
+      "claim_id": "openalex:W2004713605:c1",
+      "description": "Whether wine was imbibed or not, no significant differences (p > 0.05) were demonstrated for body weight, body fat percentage, or skinfold thickness.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2004713605:e2",
+      "claim_id": "openalex:W2004713605:c2",
+      "description": "Whether wine was imbibed or not, no significant differences (p > 0.05) were demonstrated for resting metabolic rate, respiratory quotient, caloric intake, or dietary macronutrient content.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2004713605:e3",
+      "claim_id": "openalex:W2004713605:c3",
+      "description": "Whether wine was imbibed or not, no significant differences (p > 0.05) were demonstrated for fasting insulin or glucose concentrations.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2004713605:e4",
+      "claim_id": "openalex:W2004713605:c4",
+      "description": "CONCLUSIONS: In free-living subjects over a 6-week period, the addition of two glasses of red wine to the evening meal does not appear to influence any measured variable which may adversely affect body weight or promote the development of obesity during this time period.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2004713605:e5",
+      "claim_id": "openalex:W2004713605:c5",
+      "description": "Fourteen male subjects (mean age = 32.1 years) participated in a 12-week, free-living, crossover trial in which they either drank red wine (270 ml; 13% v/v ethanol) daily for 6 weeks and then abstained for the next 6 weeks or vice-versa.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2004713605:m1",
+      "paper_id": "openalex:W2004713605",
+      "name": "Free-living 12-week crossover trial of daily red wine consumption",
+      "description": "Male subjects drank 270 ml red wine daily for 6 weeks or abstained, in a crossover design with the order of conditions counterbalanced across the 12 weeks.",
+      "datasets": [],
+      "conditions": [
+        "270 ml red wine (13% v/v ethanol) daily for 6 weeks",
+        "abstention for 6 weeks",
+        "free-living conditions",
+        "healthy male subjects, mean age 32.1 years, n=14"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2004713605:l1",
+      "paper_id": "openalex:W2004713605",
+      "text": "The sample was small, consisting of only 14 male subjects.",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2004713605:l2",
+      "paper_id": "openalex:W2004713605",
+      "text": "The wine exposure lasted only 6 weeks, so conclusions are limited to that time period.",
+      "normalized_category": "short-study-duration",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.087637Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

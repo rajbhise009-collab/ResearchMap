@@ -1,0 +1,142 @@
+{
+  "paper_id": "openalex:W2109490082",
+  "claims": [
+    {
+      "id": "openalex:W2109490082:c1",
+      "paper_id": "openalex:W2109490082",
+      "text": "Approximately 33 000 deaths per year would be avoided if UK dietary recommendations were met.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2109490082:c2",
+      "paper_id": "openalex:W2109490082",
+      "text": "The modelled reduction in deaths for coronary heart disease was 20 800 (95% credible interval 17 845-24 069).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2109490082:c3",
+      "paper_id": "openalex:W2109490082",
+      "text": "The modelled reduction in deaths for stroke was 5876 (3856-7364).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2109490082:c4",
+      "paper_id": "openalex:W2109490082",
+      "text": "The modelled reduction in deaths for cancer was 6481 (4487-8353).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2109490082:c5",
+      "paper_id": "openalex:W2109490082",
+      "text": "Over 15 000 of the avoided deaths would be due to increased consumption of fruit and vegetables.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2109490082:c6",
+      "paper_id": "openalex:W2109490082",
+      "text": "Achieving UK dietary recommendations for fruit and vegetable consumption (five portions a day) would result in substantial health benefits.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2109490082:c7",
+      "paper_id": "openalex:W2109490082",
+      "text": "Health benefits equivalent to those of fruit and vegetable recommendations would be achieved if salt intakes were lowered to 3.5 g per day.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2109490082:c8",
+      "paper_id": "openalex:W2109490082",
+      "text": "Health benefits equivalent to those of fruit and vegetable recommendations would be achieved if saturated fat intakes were lowered to 3% of total energy.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2109490082:c9",
+      "paper_id": "openalex:W2109490082",
+      "text": "The developed model estimates the impact of population-level dietary changes.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2109490082:e1",
+      "claim_id": "openalex:W2109490082:c1",
+      "description": "RESULTS: Approximately 33 000 deaths per year would be avoided if UK dietary recommendations were met.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2109490082:e2",
+      "claim_id": "openalex:W2109490082:c2",
+      "description": "The modelled reduction in deaths for coronary heart disease was 20 800 (95% credible interval 17 845-24 069).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2109490082:e3",
+      "claim_id": "openalex:W2109490082:c3",
+      "description": "for stroke 5876 (3856-7364)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2109490082:e4",
+      "claim_id": "openalex:W2109490082:c4",
+      "description": "for cancer 6481 (4487-8353)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2109490082:e5",
+      "claim_id": "openalex:W2109490082:c5",
+      "description": "Over 15 000 of the avoided deaths would be due to increased consumption of fruit and vegetables.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2109490082:e6",
+      "claim_id": "openalex:W2109490082:c9",
+      "description": "A model was built linking consumption of food components with biological risk factors and subsequent mortality from coronary heart disease, stroke and cancer, using meta-analyses and Monte Carlo sensitivity analysis.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2109490082:m1",
+      "paper_id": "openalex:W2109490082",
+      "name": "Dietary-risk mortality model with meta-analysis inputs and Monte Carlo sensitivity analysis",
+      "description": "Model linking food component consumption to blood pressure, serum cholesterol, obesity and mortality from coronary heart disease, stroke and cancer, parameterised by meta-analyses of relative risks and tested by Monte Carlo simulation.",
+      "datasets": [
+        "Meta-analyses of individual-level studies",
+        "Country-specific UK nutrient intake estimates"
+      ],
+      "conditions": [
+        "Comparison of current intake against UK dietary recommendations"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2109490082:l1",
+      "paper_id": "openalex:W2109490082",
+      "text": "The sensitivity of the model to the results from the meta-analyses was assessed only with Monte Carlo simulations, so uncertainty depends on the meta-analytic inputs.",
+      "normalized_category": "input-data-uncertainty",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.996349Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

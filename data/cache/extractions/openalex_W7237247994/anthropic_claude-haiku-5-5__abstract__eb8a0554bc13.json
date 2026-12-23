@@ -1,0 +1,110 @@
+{
+  "paper_id": "openalex:W7237247994",
+  "claims": [
+    {
+      "id": "openalex:W7237247994:c1",
+      "paper_id": "openalex:W7237247994",
+      "text": "Men were predominantly frequent drinkers, whereas women were more likely to abstain.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7237247994:c2",
+      "paper_id": "openalex:W7237247994",
+      "text": "Female abstention correlated with lower social integration.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7237247994:c3",
+      "paper_id": "openalex:W7237247994",
+      "text": "In fully adjusted models, introducing social connectedness attenuated the main effect of alcohol on cognitive scores by 10–17% in both genders.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7237247994:c4",
+      "paper_id": "openalex:W7237247994",
+      "text": "For women, social connectedness buffered age-related cognitive decline.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7237247994:c5",
+      "paper_id": "openalex:W7237247994",
+      "text": "The protective effect of social connectedness for women was magnified among moderate and frequent drinkers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7237247994:c6",
+      "paper_id": "openalex:W7237247994",
+      "text": "In men, alcohol and social connectedness operated independently.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7237247994:e1",
+      "claim_id": "openalex:W7237247994:c1",
+      "description": "Men were predominantly frequent drinkers, whereas women were more likely to abstain.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7237247994:e2",
+      "claim_id": "openalex:W7237247994:c2",
+      "description": "Female abstention correlated with lower social integration.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7237247994:e3",
+      "claim_id": "openalex:W7237247994:c3",
+      "description": "In fully adjusted models, introducing social connectedness attenuated the main effect of alcohol on cognitive scores by 10–17% in both genders, consistent with partial confounding by social factors.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7237247994:e4",
+      "claim_id": "openalex:W7237247994:c4",
+      "description": "For women, social connectedness buffered age-related cognitive decline, using gender-stratified linear mixed models on SHARE longitudinal data.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7237247994:e5",
+      "claim_id": "openalex:W7237247994:c5",
+      "description": "This protective effect was magnified among moderate and frequent drinkers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7237247994:e6",
+      "claim_id": "openalex:W7237247994:c6",
+      "description": "In men, alcohol and social connectedness operated independently.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7237247994:m1",
+      "paper_id": "openalex:W7237247994",
+      "name": "Gender-stratified linear mixed models on SHARE longitudinal data",
+      "description": "Longitudinal analysis of cognitive trajectories among older adults in 19 European countries over about four waves across eight years, stratified by gender.",
+      "datasets": [
+        "Survey of Health, Ageing and Retirement in Europe (SHARE)"
+      ],
+      "conditions": [
+        "older adults in 19 countries",
+        "average of four waves over eight years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.302384Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

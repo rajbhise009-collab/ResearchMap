@@ -1,0 +1,48 @@
+{
+  "paper_id": "openalex:W3095881895",
+  "claims": [
+    {
+      "id": "openalex:W3095881895:c1",
+      "paper_id": "openalex:W3095881895",
+      "text": "A survey of 110 respondents using Likert scales found that a majority of respondents agreed working from home has more advantages than disadvantages.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3095881895:c2",
+      "paper_id": "openalex:W3095881895",
+      "text": "Working from home has been studied previously only theoretically, without thorough investigation of employees' feelings or views.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3095881895:e1",
+      "claim_id": "openalex:W3095881895:c1",
+      "description": "Findings revealed that a majority of the respondents agreed that working from home has more advantages than the disadvantages; instrument was a Google Form survey using Likert scales answered by 110 respondents.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3095881895:m1",
+      "paper_id": "openalex:W3095881895",
+      "name": "Likert-scale online survey",
+      "description": "Quantitative survey of employees delivered via Google Form, examining family values, performance, isolation, and work-life balance under working from home.",
+      "datasets": [
+        "Survey responses from 110 employees"
+      ],
+      "conditions": [
+        "Post-COVID-19 pandemic context",
+        "Employee self-reported perspectives"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.376147Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

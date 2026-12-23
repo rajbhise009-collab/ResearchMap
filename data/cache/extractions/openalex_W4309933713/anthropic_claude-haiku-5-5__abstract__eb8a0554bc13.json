@@ -1,0 +1,77 @@
+{
+  "paper_id": "openalex:W4309933713",
+  "claims": [
+    {
+      "id": "openalex:W4309933713:c1",
+      "paper_id": "openalex:W4309933713",
+      "text": "In Study 1, self-leadership had a positive indirect effect on employees' work role performance through psychological empowerment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309933713:c2",
+      "paper_id": "openalex:W4309933713",
+      "text": "In Study 2, a cross-lagged two-wave design provided support for the indirect effect of self-leadership on work role performance through psychological empowerment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4309933713:c3",
+      "paper_id": "openalex:W4309933713",
+      "text": "In Study 2, the moderating role of supervisor close monitoring received only partial support.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4309933713:e1",
+      "claim_id": "openalex:W4309933713:c1",
+      "description": "Abstract: \"In Study 1, results showed that self-leadership had a positive indirect effect on employees' work role performance through psychological empowerment.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4309933713:e2",
+      "claim_id": "openalex:W4309933713:c2",
+      "description": "Abstract: \"In Study 2, the cross-lagged two-wave design provided support for this indirect effect while demonstrating partial support for the moderating role of supervisor close monitoring.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4309933713:e3",
+      "claim_id": "openalex:W4309933713:c3",
+      "description": "Abstract: \"In Study 2, the cross-lagged two-wave design provided support for this indirect effect while demonstrating partial support for the moderating role of supervisor close monitoring.\"",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4309933713:m1",
+      "paper_id": "openalex:W4309933713",
+      "name": "Two-study design testing a mediated moderation model",
+      "description": "Study 1 tests the mediating role of psychological empowerment in self-leadership effects on work role performance; Study 2 uses a cross-lagged two-wave design with employee-supervisor dyads to test the indirect effect and the moderating role of supervisor close monitoring.",
+      "datasets": [
+        "White-collar employees from a broad range of jobs and companies in Turkey (Study 1)",
+        "Employee-supervisor dyads working in small and medium-sized firms in Turkey (Study 2)"
+      ],
+      "conditions": [
+        "Remote work settings",
+        "Cross-lagged two-wave design (Study 2)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4309933713:l1",
+      "paper_id": "openalex:W4309933713",
+      "text": "Study 2 provided only partial support for the moderating role of supervisor close monitoring.",
+      "normalized_category": "partial-moderation-support",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.450718Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

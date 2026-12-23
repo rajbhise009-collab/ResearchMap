@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W7223500699",
+  "claims": [
+    {
+      "id": "openalex:W7223500699:c1",
+      "paper_id": "openalex:W7223500699",
+      "text": "Packed lunches were more prevalent in England (48%) than in Scotland (3%).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7223500699:c7",
+      "paper_id": "openalex:W7223500699",
+      "text": "Serving size was associated with consumption such that for every 100 kcal served, 60 kcal (95% CI 56 to 69) were consumed.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7223500699:c8",
+      "paper_id": "openalex:W7223500699",
+      "text": "Higher HFSS food provision resulted in increased consumption.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7223500699:c9",
+      "paper_id": "openalex:W7223500699",
+      "text": "Higher non-core food provision resulted in increased consumption.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7223500699:e1",
+      "claim_id": "openalex:W7223500699:c1",
+      "description": "Results: Packed lunches were more prevalent in England (48 %) than Scotland (3 %).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7223500699:e7",
+      "claim_id": "openalex:W7223500699:c7",
+      "description": "Results: for every 100 kcal served, 60 kcal (56, 69) were consumed.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7223500699:e8",
+      "claim_id": "openalex:W7223500699:c8",
+      "description": "Results: Higher HFSS and non-core food provision resulted in increased consumption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7223500699:e9",
+      "claim_id": "openalex:W7223500699:c9",
+      "description": "Results: Higher HFSS and non-core food provision resulted in increased consumption.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7223500699:m1",
+      "paper_id": "openalex:W7223500699",
+      "name": "Food photography analysis with multivariable mixed-effects linear regression",
+      "description": "Lunches were analysed from food photographs to compute energy served and consumed and % energy from HFSS, UPF and non-core foods, with mixed-effects regression adjusting for age, standardised BMI and deprivation.",
+      "datasets": [
+        "Food photographs of lunches from 532 children aged 2-4 years across fifty-two ECEC settings in England and Scotland"
+      ],
+      "conditions": [
+        "Packed versus ECEC-provided lunch",
+        "Adjustment for age, standardised BMI and deprivation"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.996555Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

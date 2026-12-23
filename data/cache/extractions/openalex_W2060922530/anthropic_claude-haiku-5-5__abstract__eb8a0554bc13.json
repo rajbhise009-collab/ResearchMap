@@ -1,0 +1,57 @@
+{
+  "paper_id": "openalex:W2060922530",
+  "claims": [
+    {
+      "id": "openalex:W2060922530:c1",
+      "paper_id": "openalex:W2060922530",
+      "text": "Prior exercise of self-control affected only the implementation stage of self-control, not the recognition stage.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2060922530:c2",
+      "paper_id": "openalex:W2060922530",
+      "text": "Self-control can be increased by an intervention designed to boost implementation rather than recognition of the need to control one's responses.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2060922530:e1",
+      "claim_id": "openalex:W2060922530:c1",
+      "description": "Results from both an fMRI experiment and an intervention experiment indicated that only the implementation stage was affected (abstract).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2060922530:e2",
+      "claim_id": "openalex:W2060922530:c2",
+      "description": "The authors demonstrate that an implementation-focused intervention increased self-control, as opposed to an intervention targeting recognition of the need to control (abstract).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2060922530:m1",
+      "paper_id": "openalex:W2060922530",
+      "name": "fMRI experiment on self-control stages",
+      "description": "A functional magnetic resonance imaging experiment examining whether recognition or implementation stages of self-control are affected by prior self-control exercise.",
+      "datasets": [],
+      "conditions": []
+    },
+    {
+      "id": "openalex:W2060922530:m2",
+      "paper_id": "openalex:W2060922530",
+      "name": "Implementation-boosting intervention experiment",
+      "description": "An intervention experiment designed to boost implementation rather than recognition of the need to control responses, testing whether self-control can be increased.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.685103Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

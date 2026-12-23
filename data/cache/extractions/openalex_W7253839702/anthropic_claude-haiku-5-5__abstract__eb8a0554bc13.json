@@ -1,0 +1,141 @@
+{
+  "paper_id": "openalex:W7253839702",
+  "claims": [
+    {
+      "id": "openalex:W7253839702:c1",
+      "paper_id": "openalex:W7253839702",
+      "text": "In the adjusted additive model, the joint test of activity-category effects on smartphone dependency was not significant (p = 0.328).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253839702:c2",
+      "paper_id": "openalex:W7253839702",
+      "text": "The three activity-category-by-depressive-symptom interaction terms jointly indicated variation across depressive symptom levels (F[3,161] = 3.36, p = 0.020), adding 0.012 to weighted R².",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253839702:c3",
+      "paper_id": "openalex:W7253839702",
+      "text": "At a depressive symptom score of 13, the adjusted difference for 1–2 occasions versus none of past-year cultural activity was 1.45 smartphone score points (95% CI 0.36–2.54).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253839702:c4",
+      "paper_id": "openalex:W7253839702",
+      "text": "At a depressive symptom score of 13, the adjusted difference for 3–4 occasions versus none of past-year cultural activity was 2.00 smartphone score points (95% CI 0.69–3.31).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253839702:c5",
+      "paper_id": "openalex:W7253839702",
+      "text": "Confidence intervals for all activity-category contrasts at depressive symptom scores of 18 and 20 included zero.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253839702:c6",
+      "paper_id": "openalex:W7253839702",
+      "text": "Exploratory domain-level associations between cultural activity and smartphone dependency differed in direction.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7253839702:e1",
+      "claim_id": "openalex:W7253839702:c1",
+      "description": "Joint activity-category p value of 0.328 in the adjusted additive model.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253839702:e2",
+      "claim_id": "openalex:W7253839702:c2",
+      "description": "The interaction test indicated variation across depressive symptom levels (F[3,161] = 3.36, p = 0.020), adding 0.012 to weighted R².",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253839702:e3",
+      "claim_id": "openalex:W7253839702:c3",
+      "description": "At depressive symptom score 13, adjusted differences for 1–2 and 3–4 occasions versus none were 1.45 (95% CI 0.36–2.54) and 2.00 (0.69–3.31) points.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253839702:e4",
+      "claim_id": "openalex:W7253839702:c4",
+      "description": "At depressive symptom score 13, adjusted differences for 1–2 and 3–4 occasions versus none were 1.45 (95% CI 0.36–2.54) and 2.00 (0.69–3.31) points.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253839702:e5",
+      "claim_id": "openalex:W7253839702:c5",
+      "description": "Confidence intervals for all contrasts at scores of 18 and 20 included zero.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253839702:e6",
+      "claim_id": "openalex:W7253839702:c6",
+      "description": "Exploratory domain associations differed in direction.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7253839702:m1",
+      "paper_id": "openalex:W7253839702",
+      "name": "Weighted linear models with school-clustered standard errors and activity-by-depression interaction terms",
+      "description": "Cross-sectional weighted linear regression of smartphone dependency on past-year cultural activity category, depressive symptoms modeled continuously, adjusted for demographic and socioeconomic characteristics.",
+      "datasets": [
+        "Korean Children and Youth Panel Survey (KCYPS) 2018 middle-school cohort, 2024 seventh wave"
+      ],
+      "conditions": [
+        "Analytical sample of 2,070 participants from 162 original sampling schools",
+        "Activity categories: none, 1–2, 3–4, or ≥5 occasions",
+        "Outcome: 15-item smartphone-dependency total plus four exploratory domain scores",
+        "Sensitivity analyses reported"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7253839702:l1",
+      "paper_id": "openalex:W7253839702",
+      "text": "The contribution is descriptive and hypothesis-generating, and the observed differences are modest.",
+      "normalized_category": "descriptive-hypothesis-generating-scope",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7253839702:l2",
+      "paper_id": "openalex:W7253839702",
+      "text": "Domain-level outcome analyses are exploratory and their associations differed in direction.",
+      "normalized_category": "exploratory-outcomes",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7253839702:l3",
+      "paper_id": "openalex:W7253839702",
+      "text": "Differences were not supported by confidence intervals at depressive symptom scores of 18 and 20, and the additive model joint activity-category test was not significant.",
+      "normalized_category": "depression-dependent-effect-not-robust",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7253839702:f1",
+      "paper_id": "openalex:W7253839702",
+      "text": "Evaluate specific cultural activities as interventions using prospective assessment and clinically anchored outcomes.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:05.324620Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

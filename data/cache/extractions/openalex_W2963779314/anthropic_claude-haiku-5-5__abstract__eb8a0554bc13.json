@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W2963779314",
+  "claims": [
+    {
+      "id": "openalex:W2963779314:c1",
+      "paper_id": "openalex:W2963779314",
+      "text": "The paper proposes handling multiple goals on multiple datasets by training with dataset constraints.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2963779314:c2",
+      "paper_id": "openalex:W2963779314",
+      "text": "The paper uses the ramp penalty to quantify costs in the constrained formulation.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2963779314:c3",
+      "paper_id": "openalex:W2963779314",
+      "text": "The paper presents an efficient algorithm that approximately optimizes the resulting non-convex constrained optimization problem.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2963779314:e1",
+      "claim_id": "openalex:W2963779314:c1",
+      "description": "Abstract: 'In this paper we propose handling multiple goals on multiple datasets by training with dataset constraints'.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2963779314:e2",
+      "claim_id": "openalex:W2963779314:c2",
+      "description": "Abstract: 'using the ramp penalty to accurately quantify costs'.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2963779314:e3",
+      "claim_id": "openalex:W2963779314:c3",
+      "description": "Abstract: 'present an efficient algorithm to approximately optimize the resulting non-convex constrained optimization problem'.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2963779314:m1",
+      "paper_id": "openalex:W2963779314",
+      "name": "Dataset-constrained training with ramp penalty",
+      "description": "Trains a classifier with dataset constraints encoding multiple real-world goals, using a ramp penalty to quantify costs and an approximate algorithm for the resulting non-convex constrained problem.",
+      "datasets": [
+        "benchmark datasets",
+        "real-world industry datasets"
+      ],
+      "conditions": [
+        "multiple goals defined on multiple datasets",
+        "non-convex constrained optimization"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.669400Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

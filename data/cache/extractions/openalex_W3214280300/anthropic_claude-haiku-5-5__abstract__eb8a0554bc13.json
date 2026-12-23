@@ -1,0 +1,99 @@
+{
+  "paper_id": "openalex:W3214280300",
+  "claims": [
+    {
+      "id": "openalex:W3214280300:c1",
+      "paper_id": "openalex:W3214280300",
+      "text": "The observed gender gap in financial literacy is robust in nonnumerical financial contexts.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3214280300:c2",
+      "paper_id": "openalex:W3214280300",
+      "text": "The observed gender gap in financial literacy cannot be attributed to a difference in displayed confidence.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3214280300:c3",
+      "paper_id": "openalex:W3214280300",
+      "text": "Mediation analysis showed a significant indirect effect of gender on financial literacy through financial anxiety.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3214280300:c4",
+      "paper_id": "openalex:W3214280300",
+      "text": "A stereotype threat for women in the financial domain contributes to the observed gender gap in financial literacy.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3214280300:e1",
+      "claim_id": "openalex:W3214280300:c1",
+      "description": "Large-scale online data collection (n = 1989) including a financial vocabulary survey and a salience-manipulation experiment; the abstract reports the gap is robust in nonnumerical financial contexts.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3214280300:e2",
+      "claim_id": "openalex:W3214280300:c2",
+      "description": "Online data collection (n = 1989) assessing displayed confidence; the abstract reports the gap cannot be attributed to a difference in displayed confidence.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3214280300:e3",
+      "claim_id": "openalex:W3214280300:c3",
+      "description": "Mediation analysis reporting a significant indirect effect of gender on financial literacy through financial anxiety.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3214280300:m1",
+      "paper_id": "openalex:W3214280300",
+      "name": "Swedish Standardized Scholastic Aptitude Test reading comprehension analysis",
+      "description": "Compares gender differences in reading comprehension on finance-related versus other topics using SweSAT data.",
+      "datasets": [
+        "Swedish Standardized Scholastic Aptitude Test (n = 40,662)"
+      ],
+      "conditions": [
+        "Reading passages about finance-related topics versus other topics"
+      ]
+    },
+    {
+      "id": "openalex:W3214280300:m2",
+      "paper_id": "openalex:W3214280300",
+      "name": "Large-scale online survey and salience experiment",
+      "description": "Online survey on financial vocabulary and an experiment manipulating the salience of financial content when assessing financial literacy.",
+      "datasets": [
+        "Online sample (n = 1989)"
+      ],
+      "conditions": [
+        "Varied salience of financial content across experimental conditions"
+      ]
+    },
+    {
+      "id": "openalex:W3214280300:m3",
+      "paper_id": "openalex:W3214280300",
+      "name": "Mediation analysis of financial anxiety",
+      "description": "Mediation analysis testing financial anxiety as a mediator of the gender effect on financial literacy.",
+      "datasets": [
+        "Online sample (n = 1989)"
+      ],
+      "conditions": [
+        "Gender as predictor, financial anxiety as mediator, financial literacy as outcome"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.634603Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

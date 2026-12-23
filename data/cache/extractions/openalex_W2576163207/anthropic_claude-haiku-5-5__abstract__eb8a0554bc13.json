@@ -1,0 +1,148 @@
+{
+  "paper_id": "openalex:W2576163207",
+  "claims": [
+    {
+      "id": "openalex:W2576163207:c1",
+      "paper_id": "openalex:W2576163207",
+      "text": "The Stroop task effectively depleted participants' self-control resources.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2576163207:c2",
+      "paper_id": "openalex:W2576163207",
+      "text": "In the dictator-game task, the high depletion group assigned fewer tokens to others than the low depletion group.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2576163207:c3",
+      "paper_id": "openalex:W2576163207",
+      "text": "The interaction between action-control orientation and group was significant (F(1,54) = 4.51, p = 0.038, η2 = 0.077), indicating a regulation effect.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2576163207:c4",
+      "paper_id": "openalex:W2576163207",
+      "text": "Under high depletion, participants with positive moral emotions assigned more tokens to others than participants with negative moral emotions.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2576163207:c5",
+      "paper_id": "openalex:W2576163207",
+      "text": "Under high depletion, participants with positive moral emotions assigned more tokens to others than the neutral emotion group (p < 0.01).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2576163207:c6",
+      "paper_id": "openalex:W2576163207",
+      "text": "The negative moral emotion group and the neutral emotion group did not differ significantly (p = 0.102), although the negative group assigned a higher average number of tokens.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2576163207:c7",
+      "paper_id": "openalex:W2576163207",
+      "text": "Inducing moral emotions can compensate for ego depletion in altruistic behavior.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2576163207:e1",
+      "claim_id": "openalex:W2576163207:c1",
+      "description": "Experiment 1 reports that the depletion of self-control resources caused by the Stroop task was effective.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2576163207:e2",
+      "claim_id": "openalex:W2576163207:c2",
+      "description": "Experiment 1 reports that the average number of tokens assigned to others by the high depletion group was less than that of the low depletion group.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2576163207:e3",
+      "claim_id": "openalex:W2576163207:c3",
+      "description": "Experiment 2 reports F(1,54) = 4.51, p = 0.038 < 0.05, η2 = 0.077 for the interaction of the two main effects.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2576163207:e4",
+      "claim_id": "openalex:W2576163207:c4",
+      "description": "Experiment 3 reports a significant difference between positive and negative moral emotion groups in token allocation under high depletion (reported as p = 0.29 < 0.05).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2576163207:e5",
+      "claim_id": "openalex:W2576163207:c5",
+      "description": "Experiment 3 reports a very significant difference (p < 0.01) between positive moral emotion and neutral emotion groups under high depletion.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2576163207:e6",
+      "claim_id": "openalex:W2576163207:c6",
+      "description": "Experiment 3 reports no significant difference between negative and neutral emotion groups (p = 0.102 > 0.05), with the negative group giving a higher average amount of tokens.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2576163207:e7",
+      "claim_id": "openalex:W2576163207:c7",
+      "description": "Experiment 3 results showing positive moral emotions increased token allocation under high depletion are summarized by the authors as achieving compensation for ego depletion.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2576163207:m1",
+      "paper_id": "openalex:W2576163207",
+      "name": "Dual-task paradigm with Stroop depletion and dictator game",
+      "description": "Participants complete a Stroop task to deplete self-control resources, then allocate tokens in a dictator game, with affect measured by PANAS.",
+      "datasets": [],
+      "conditions": [
+        "high ego depletion",
+        "low ego depletion"
+      ]
+    },
+    {
+      "id": "openalex:W2576163207:m2",
+      "paper_id": "openalex:W2576163207",
+      "name": "Action-control orientation moderation design",
+      "description": "Participants are classified by action-control orientation (revised Chinese control action scale) to test its moderation of the depletion and altruism relationship.",
+      "datasets": [],
+      "conditions": [
+        "action-orientation",
+        "state-orientation",
+        "high ego depletion",
+        "low ego depletion"
+      ]
+    },
+    {
+      "id": "openalex:W2576163207:m3",
+      "paper_id": "openalex:W2576163207",
+      "name": "Behavioral memory paradigm with moral emotion induction",
+      "description": "Participants under high depletion are induced into positive, negative, or neutral moral emotion and then allocate tokens to others.",
+      "datasets": [],
+      "conditions": [
+        "positive moral emotion",
+        "negative moral emotion",
+        "neutral emotion",
+        "high ego depletion"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.713053Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

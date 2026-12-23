@@ -1,0 +1,95 @@
+{
+  "paper_id": "openalex:W2027358064",
+  "claims": [
+    {
+      "id": "openalex:W2027358064:c1",
+      "paper_id": "openalex:W2027358064",
+      "text": "A direct association exists between alcohol consumption and plasma level of t-PA antigen.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2027358064:c2",
+      "paper_id": "openalex:W2027358064",
+      "text": "Mean plasma t-PA antigen levels were 10.9, 9.7, 9.1, and 8.1 ng/mL for daily, weekly, monthly, and rare or never drinkers, respectively.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2027358064:c3",
+      "paper_id": "openalex:W2027358064",
+      "text": "The association between alcohol consumption and t-PA antigen level was not materially changed after adjustment for total cholesterol, HDL cholesterol, or nonlipid cardiovascular risk factors.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2027358064:c4",
+      "paper_id": "openalex:W2027358064",
+      "text": "The positive association between moderate alcohol intake and plasma t-PA antigen is independent of HDL cholesterol.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2027358064:c5",
+      "paper_id": "openalex:W2027358064",
+      "text": "Changes in fibrinolytic potential may be an important mechanism by which moderate alcohol consumption decreases risk of heart disease.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2027358064:e1",
+      "claim_id": "openalex:W2027358064:c1",
+      "description": "RESULTS: A direct association was found between alcohol consumption and plasma level of t-PA antigen (P trend = .0002).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2027358064:e2",
+      "claim_id": "openalex:W2027358064:c2",
+      "description": "Mean plasma levels of t-PA antigen for daily, weekly, monthly, and rare or never drinkers were 10.9, 9.7, 9.1, and 8.1 ng/mL, respectively.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2027358064:e3",
+      "claim_id": "openalex:W2027358064:c3",
+      "description": "The relation between alcohol consumption and t-PA antigen level was not materially changed in analyses that adjusted for total cholesterol and HDL cholesterol or nonlipid cardiovascular risk factors including age, body mass index, parental history of coronary heart disease, exercise frequency, and systolic and diastolic blood pressure.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2027358064:e4",
+      "claim_id": "openalex:W2027358064:c4",
+      "description": "CONCLUSIONS: These data indicate a positive association between moderate alcohol intake and plasma level of endogenous t-PA antigen that is independent of high-density lipoprotein cholesterol.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2027358064:e5",
+      "claim_id": "openalex:W2027358064:c5",
+      "description": "This finding supports the hypothesis that changes in fibrinolytic potential may be an important mechanism whereby moderate alcohol consumption decreases risk of heart disease.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2027358064:m1",
+      "paper_id": "openalex:W2027358064",
+      "name": "Cross-sectional survey of self-reported alcohol consumption and plasma t-PA antigen",
+      "description": "Self-reported alcohol consumption was surveyed and related to plasma t-PA antigen concentration, controlling for lipid and nonlipid cardiac risk factors.",
+      "datasets": [
+        "Physicians' Health Study"
+      ],
+      "conditions": [
+        "631 apparently healthy male physicians aged 40 to 84 years with no history of myocardial infarction, stroke, or transient cerebral ischemia"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.103944Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

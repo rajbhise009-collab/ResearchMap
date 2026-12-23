@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W3158927529",
+  "claims": [
+    {
+      "id": "openalex:W3158927529:c1",
+      "paper_id": "openalex:W3158927529",
+      "text": "Working from home has a negative effect on productivity during the pandemic period.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3158927529:c2",
+      "paper_id": "openalex:W3158927529",
+      "text": "A questionnaire was administered to employees from three private companies in Bihor county.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3158927529:c3",
+      "paper_id": "openalex:W3158927529",
+      "text": "The study identified the main benefits and challenges of working from home.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3158927529:c4",
+      "paper_id": "openalex:W3158927529",
+      "text": "The study identified ways to improve productivity when working from home.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3158927529:e1",
+      "claim_id": "openalex:W3158927529:c1",
+      "description": "The final results indicate a negative effect of working from home on productivity.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3158927529:e2",
+      "claim_id": "openalex:W3158927529:c2",
+      "description": "For this purpose, a questionnaire was administered to the employees from three private companies in Bihor county.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3158927529:m1",
+      "paper_id": "openalex:W3158927529",
+      "name": "Employee questionnaire survey",
+      "description": "A questionnaire administered to employees of three private companies in Bihor county to assess productivity when working from home during the pandemic.",
+      "datasets": [
+        "Questionnaire responses from employees of three private companies in Bihor county"
+      ],
+      "conditions": [
+        "Employees forced to work from home full-time during the coronavirus pandemic"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.389266Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

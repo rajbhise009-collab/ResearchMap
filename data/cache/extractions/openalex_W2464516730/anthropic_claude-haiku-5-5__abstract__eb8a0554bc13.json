@@ -1,0 +1,153 @@
+{
+  "paper_id": "openalex:W2464516730",
+  "claims": [
+    {
+      "id": "openalex:W2464516730:c1",
+      "paper_id": "openalex:W2464516730",
+      "text": "The peer-review method of science publication has remained relatively unchanged since 1752.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2464516730:c2",
+      "paper_id": "openalex:W2464516730",
+      "text": "A mix of poorly aligned incentives, individual biases, and an incomplete peer-review process has led to a file-drawer problem.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2464516730:c3",
+      "paper_id": "openalex:W2464516730",
+      "text": "A mix of poorly aligned incentives, individual biases, and an incomplete peer-review process has led to p-hacking.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2464516730:c4",
+      "paper_id": "openalex:W2464516730",
+      "text": "The incentive structure of academic publishing results in a positive-results bias where only statistically significant effects are published.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2464516730:c5",
+      "paper_id": "openalex:W2464516730",
+      "text": "A large percentage of published positive-results findings fail to replicate.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2464516730:c6",
+      "paper_id": "openalex:W2464516730",
+      "text": "Replication attempts of the ego depletion effect failed to find a statistically significant effect.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2464516730:c7",
+      "paper_id": "openalex:W2464516730",
+      "text": "Elsevier made over $25 billion in 2015 from academic publishing.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2464516730:c8",
+      "paper_id": "openalex:W2464516730",
+      "text": "The author proposes a single database where every experiment is published regardless of result.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2464516730:c9",
+      "paper_id": "openalex:W2464516730",
+      "text": "Peer review in the proposed system should focus on whether methods and analyses were appropriate and data support the conclusions, rather than on novelty or interest.",
+      "type": "method",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2464516730:c10",
+      "paper_id": "openalex:W2464516730",
+      "text": "Because all data would be published, there is no incentive to obfuscate results or p-hack.",
+      "type": "theoretical",
+      "confidence": 0.4,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2464516730:e1",
+      "claim_id": "openalex:W2464516730:c1",
+      "description": "Peer-review has involved scientists submitting work to be reviewed by a small sample of peers since 1752, with the underlying structure relatively unchanged (citing Spier, 2002).",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2464516730:e2",
+      "claim_id": "openalex:W2464516730:c4",
+      "description": "Author argues the structure of incentives results in a positive-results bias where only statistically significant effects are published (citing Open Science Collaboration, 2015; Begley & Ioannidis, 2015).",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2464516730:e3",
+      "claim_id": "openalex:W2464516730:c5",
+      "description": "Large percentage of positive-results findings failing to replicate (citing Open Science Collaboration, 2015; Begley & Ioannidis, 2015).",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2464516730:e4",
+      "claim_id": "openalex:W2464516730:c6",
+      "description": "Recent extensive replication attempts of ego depletion failed to find a statistically significant effect (Hagger et al., 2016; Lurquin et al., 2016).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2464516730:e5",
+      "claim_id": "openalex:W2464516730:c7",
+      "description": "Elsevier making over $25 billion in 2015 by privatizing and restricting access to publicly funded research (Schmitt, 2016).",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2464516730:m1",
+      "paper_id": "openalex:W2464516730",
+      "name": "Single database publication of all experiments with focused peer review",
+      "description": "Proposed system in which every experiment is published regardless of result and peer review evaluates methodological soundness rather than interest or novelty.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2464516730:l1",
+      "paper_id": "openalex:W2464516730",
+      "text": "How to implement the proposed change is still an open question, and the article is a first attempt rather than a tested solution.",
+      "normalized_category": "implementation-unspecified",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2464516730:l2",
+      "paper_id": "openalex:W2464516730",
+      "text": "Existing peer-review and publication processes are rigid, inefficient, and incentive-misaligned, motivating change.",
+      "normalized_category": "incentive-misalignment",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2464516730:f1",
+      "paper_id": "openalex:W2464516730",
+      "text": "Work toward implementing a new publication system and solving the problems it would introduce.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:02.708500Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,143 @@
+{
+  "paper_id": "openalex:W2339611533",
+  "claims": [
+    {
+      "id": "openalex:W2339611533:c1",
+      "paper_id": "openalex:W2339611533",
+      "text": "Observational data suggest that moderate alcohol consumption is associated with reduced all-cause mortality compared with abstinence or heavy drinking.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2339611533:c2",
+      "paper_id": "openalex:W2339611533",
+      "text": "Alcohol consumption reduces cardiovascular disease risk primarily by increasing production of high-density lipoprotein cholesterol.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2339611533:c3",
+      "paper_id": "openalex:W2339611533",
+      "text": "Alcohol consumption possibly reduces cardiovascular disease risk by increasing plasminogen, tissue plasminogen activator, and endothelial function.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2339611533:c4",
+      "paper_id": "openalex:W2339611533",
+      "text": "Alcohol consumption may reduce cardiovascular disease risk by decreasing platelet aggregability, fibrinogen, and lipoprotein(a).",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2339611533:c5",
+      "paper_id": "openalex:W2339611533",
+      "text": "Red wine consumption is not associated with reduced all-cause mortality in European countries.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2339611533:c6",
+      "paper_id": "openalex:W2339611533",
+      "text": "American studies have found no relationship between the type of alcohol consumed and cardiovascular risk.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2339611533:c7",
+      "paper_id": "openalex:W2339611533",
+      "text": "Alcohol appears to be more cardioprotective when consumed with meals.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2339611533:c8",
+      "paper_id": "openalex:W2339611533",
+      "text": "Alcohol appears to be more cardioprotective when consumed in moderation daily as opposed to binge drinking.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2339611533:c9",
+      "paper_id": "openalex:W2339611533",
+      "text": "It is not absolutely clear that alcohol reduces cardiovascular risk, because no randomized controlled trials have been performed.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2339611533:c10",
+      "paper_id": "openalex:W2339611533",
+      "text": "Alcohol remains the number three cause of preventable premature death in the United States.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2339611533:e1",
+      "claim_id": "openalex:W2339611533:c1",
+      "description": "Observational data suggest that moderate alcohol consumption is associated with reduced all-cause mortality compared with that associated with either abstinence or heavy drinking.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2339611533:e2",
+      "claim_id": "openalex:W2339611533:c2",
+      "description": "Alcohol consumption reduces cardiovascular disease risk primarily by increasing production of high-density lipoprotein cholesterol.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2339611533:e3",
+      "claim_id": "openalex:W2339611533:c5",
+      "description": "However, red wine consumption is not associated with reduced all-cause mortality in European countries.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2339611533:e4",
+      "claim_id": "openalex:W2339611533:c6",
+      "description": "American studies have found no relationship between the type of alcohol consumed and cardiovascular risk.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2339611533:e5",
+      "claim_id": "openalex:W2339611533:c9",
+      "description": "Despite the wealth of observational data, it is not absolutely clear that alcohol reduces cardiovascular risk, because no randomized controlled trials have been performed.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2339611533:e6",
+      "claim_id": "openalex:W2339611533:c10",
+      "description": "Alcohol remains the number three cause of preventable premature death in this country.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W2339611533:l1",
+      "paper_id": "openalex:W2339611533",
+      "text": "No randomized controlled trials have been performed, so it is not absolutely clear that alcohol reduces cardiovascular risk.",
+      "normalized_category": "no-randomized-controlled-trials",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2339611533:l2",
+      "paper_id": "openalex:W2339611533",
+      "text": "The risk of alcohol habituation, abuse, and adverse effects must be considered in any patient counseling.",
+      "normalized_category": "habituation-and-abuse-risk",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.261165Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

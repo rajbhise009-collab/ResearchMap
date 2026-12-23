@@ -1,0 +1,126 @@
+{
+  "paper_id": "openalex:W3210894689",
+  "claims": [
+    {
+      "id": "openalex:W3210894689:c1",
+      "paper_id": "openalex:W3210894689",
+      "text": "Nudges increased handwashing with soap (HWWS) rates by 17.3 percentage points (95% CI 4.2 to 30.4) in treatment schools relative to the control group mean of 11.7%.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3210894689:c2",
+      "paper_id": "openalex:W3210894689",
+      "text": "The effect of nudges on handwashing with soap was comparable across gender and age groups.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3210894689:c3",
+      "paper_id": "openalex:W3210894689",
+      "text": "Access to functioning handwashing facilities with soap increased by 36% (+20.2 pp, 95% CI 10.9 to 29.4).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3210894689:c4",
+      "paper_id": "openalex:W3210894689",
+      "text": "Mediation analysis suggests nudges led students to wash hands with soap in classrooms that already had soap.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3210894689:c5",
+      "paper_id": "openalex:W3210894689",
+      "text": "Mediation analysis suggests nudges led teachers to provide soap where it was not already available.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3210894689:c6",
+      "paper_id": "openalex:W3210894689",
+      "text": "Behavioral nudges costing less than $70 per school can lead to significant increases in HWWS among students 4 months post-intervention.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3210894689:c7",
+      "paper_id": "openalex:W3210894689",
+      "text": "Half of 132 eligible schools were randomly assigned to receive school-based nudges and half to a control group in a cluster randomized controlled trial.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3210894689:e1",
+      "claim_id": "openalex:W3210894689:c1",
+      "description": "Handwashing with soap measured by direct observation after toilet use among grades 1-6 students, comparing treatment and control schools at four months.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3210894689:e2",
+      "claim_id": "openalex:W3210894689:c2",
+      "description": "Abstract reports the effect size was comparable across gender and age groups.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3210894689:e3",
+      "claim_id": "openalex:W3210894689:c3",
+      "description": "Abstract reports soap availability outcome: access to functioning handwashing facilities with soap increased by 36% (+20.2 pp).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W3210894689:e4",
+      "claim_id": "openalex:W3210894689:c4",
+      "description": "Mediation analysis reported in the abstract, suggesting the program nudged students in classrooms that already had soap.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3210894689:e5",
+      "claim_id": "openalex:W3210894689:c5",
+      "description": "Mediation analysis reported in the abstract, suggesting the program nudged teachers to provide soap where it was not already available.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3210894689:e6",
+      "claim_id": "openalex:W3210894689:c6",
+      "description": "Abstract states nudges costing less than $70 per school led to significant increases in HWWS four months after implementation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3210894689:e7",
+      "claim_id": "openalex:W3210894689:c7",
+      "description": "Abstract describes the first fully powered cluster randomized controlled trial in the Philippines with 132 eligible schools, half assigned to nudges and half to control.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3210894689:m1",
+      "paper_id": "openalex:W3210894689",
+      "name": "Cluster randomized controlled trial of school-based behavioral nudges",
+      "description": "Schools were randomly assigned to receive contextual cues and visible reminders promoting handwashing or to a control group, and handwashing with soap was measured by direct observation four months after implementation.",
+      "datasets": [
+        "Direct observation of handwashing with soap among grades 1-6 students in 132 eligible primary schools in the Philippines"
+      ],
+      "conditions": [
+        "Painted footpath from toilet to handwashing station (contextual cue)",
+        "Posters and eye stickers (visible reminders)",
+        "Control schools",
+        "Four-month post-intervention follow-up"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.232082Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

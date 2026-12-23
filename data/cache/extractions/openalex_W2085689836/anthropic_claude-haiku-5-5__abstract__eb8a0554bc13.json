@@ -1,0 +1,132 @@
+{
+  "paper_id": "openalex:W2085689836",
+  "claims": [
+    {
+      "id": "openalex:W2085689836:c1",
+      "paper_id": "openalex:W2085689836",
+      "text": "Participants reporting higher levels of unfairness are more likely to experience an incident coronary event (HR 1.55, 95% CI 1.11 to 2.17) after adjustment for age, gender, employment grade, established coronary risk factors and other work-related psychosocial characteristics.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085689836:c2",
+      "paper_id": "openalex:W2085689836",
+      "text": "Unfairness is associated with poor physical functioning at follow-up (OR 1.46, 95% CI 1.20 to 1.77), controlling for all other factors and health functioning at baseline.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085689836:c3",
+      "paper_id": "openalex:W2085689836",
+      "text": "Unfairness is associated with poor mental functioning at follow-up (OR 1.54, 95% CI 1.19 to 1.99), controlling for all other factors and health functioning at baseline.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085689836:c4",
+      "paper_id": "openalex:W2085689836",
+      "text": "Low employment grade is strongly associated with unfairness.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085689836:c5",
+      "paper_id": "openalex:W2085689836",
+      "text": "Unfairness is an independent predictor of increased coronary events.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2085689836:c6",
+      "paper_id": "openalex:W2085689836",
+      "text": "Unfairness is an independent predictor of impaired health functioning.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2085689836:e1",
+      "claim_id": "openalex:W2085689836:c1",
+      "description": "Participants reporting higher levels of unfairness are more likely to experience an incident coronary event (HR 1.55, 95% CI 1.11 to 2.17), after adjustment for age, gender, employment grade, established coronary risk factors and other work-related psychosocial characteristics.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2085689836:e2",
+      "claim_id": "openalex:W2085689836:c2",
+      "description": "Unfairness is also associated with poor physical (OR 1.46, 95% CI 1.20 to 1.77) ... functioning at follow-up, controlling for all other factors and health functioning at baseline.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2085689836:e3",
+      "claim_id": "openalex:W2085689836:c3",
+      "description": "Unfairness is also associated with poor ... mental (OR 1.54, 95% CI 1.19 to 1.99) functioning at follow-up, controlling for all other factors and health functioning at baseline.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2085689836:e4",
+      "claim_id": "openalex:W2085689836:c4",
+      "description": "RESULTS: Low employment grade is strongly associated with unfairness.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2085689836:e5",
+      "claim_id": "openalex:W2085689836:c5",
+      "description": "CONCLUSIONS: Unfairness is an independent predictor of increased coronary events and impaired health functioning.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2085689836:e6",
+      "claim_id": "openalex:W2085689836:c6",
+      "description": "CONCLUSIONS: Unfairness is an independent predictor of increased coronary events and impaired health functioning.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2085689836:m1",
+      "paper_id": "openalex:W2085689836",
+      "name": "Prospective cohort analysis of unfairness and incident coronary events and health functioning (Whitehall II)",
+      "description": "Baseline measures of unfairness, sociodemographics, coronary risk factors and psychosocial work characteristics were related to incident coronary events and health functioning over an average 10.9-year follow-up.",
+      "datasets": [
+        "Whitehall II Study (5726 men and 2572 women, civil service departments in London)"
+      ],
+      "conditions": [
+        "Average follow-up of 10.9 years",
+        "Adjustment for age, gender, employment grade, established coronary risk factors and other psychosocial work characteristics",
+        "Outcomes: incident fatal CHD, non-fatal MI and angina (528 events) and health functioning"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2085689836:l1",
+      "paper_id": "openalex:W2085689836",
+      "text": "Further research is needed to disentangle the effects of unfairness from other psychosocial constructs.",
+      "normalized_category": "confounding-by-other-psychosocial-constructs",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2085689836:f1",
+      "paper_id": "openalex:W2085689836",
+      "text": "Disentangle the effects of unfairness from other psychosocial constructs.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W2085689836:f2",
+      "paper_id": "openalex:W2085689836",
+      "text": "Investigate the societal, relational and biological mechanisms that may underlie the associations of unfairness with health and heart disease.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:50:59.983863Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

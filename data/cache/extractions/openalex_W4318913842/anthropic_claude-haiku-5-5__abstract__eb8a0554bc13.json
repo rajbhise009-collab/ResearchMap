@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W4318913842",
+  "claims": [
+    {
+      "id": "openalex:W4318913842:c1",
+      "paper_id": "openalex:W4318913842",
+      "text": "Lack of room/space for concentration is associated with work functioning impairment among workers working from home.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4318913842:c2",
+      "paper_id": "openalex:W4318913842",
+      "text": "Lack of enough light is associated with work functioning impairment among workers working from home.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4318913842:c3",
+      "paper_id": "openalex:W4318913842",
+      "text": "Lack of enough foot space is associated with work functioning impairment among workers working from home.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4318913842:c4",
+      "paper_id": "openalex:W4318913842",
+      "text": "Inadequate temperature and humidity is associated with work functioning impairment among workers working from home.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4318913842:c5",
+      "paper_id": "openalex:W4318913842",
+      "text": "Use of a sitting table is associated with work functioning impairment among workers working from home.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4318913842:e1",
+      "claim_id": "openalex:W4318913842:c1",
+      "description": "Abstract RESULTS: Lack of room/space for concentration ... were associated with work functioning impairment (1-year prospective cohort, 2530 Japanese workers, multilevel logistic regression nested in prefecture).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4318913842:e2",
+      "claim_id": "openalex:W4318913842:c2",
+      "description": "Abstract RESULTS: lack of enough light and foot space ... were associated with work functioning impairment (multilevel logistic regression nested in prefecture).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4318913842:e3",
+      "claim_id": "openalex:W4318913842:c3",
+      "description": "Abstract RESULTS: lack of enough light and foot space ... were associated with work functioning impairment (multilevel logistic regression nested in prefecture).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4318913842:e4",
+      "claim_id": "openalex:W4318913842:c4",
+      "description": "Abstract RESULTS: inadequate temperature and humidity ... were associated with work functioning impairment (multilevel logistic regression nested in prefecture).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4318913842:e5",
+      "claim_id": "openalex:W4318913842:c5",
+      "description": "Abstract RESULTS: use of a sitting table ... was associated with work functioning impairment (multilevel logistic regression nested in prefecture).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4318913842:m1",
+      "paper_id": "openalex:W4318913842",
+      "name": "1-year prospective cohort with multilevel logistic regression",
+      "description": "Prospective cohort of Japanese workers who worked from home, assessing subjective WFH environment factors and work functioning impairment, analyzed with multilevel logistic regression nested in prefecture of residence.",
+      "datasets": [
+        "Nationwide Japanese WFH worker prospective cohort (n=2530)"
+      ],
+      "conditions": [
+        "Workers who worked from home",
+        "Binary subjective environment assessments based on existing guidelines",
+        "Work Functioning Impairment Scale"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.455605Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

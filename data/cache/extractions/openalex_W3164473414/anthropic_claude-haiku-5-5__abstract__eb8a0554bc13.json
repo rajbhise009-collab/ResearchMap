@@ -1,0 +1,107 @@
+{
+  "paper_id": "openalex:W3164473414",
+  "claims": [
+    {
+      "id": "openalex:W3164473414:c1",
+      "paper_id": "openalex:W3164473414",
+      "text": "Intensified telecommuting has a negative relationship with employees' work-life balance.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164473414:c2",
+      "paper_id": "openalex:W3164473414",
+      "text": "Telecommuting intensity is not significantly correlated with employees' job performance.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164473414:c3",
+      "paper_id": "openalex:W3164473414",
+      "text": "There is no significant difference in the percentage of work done at home versus at the office.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164473414:c4",
+      "paper_id": "openalex:W3164473414",
+      "text": "There is no significant difference in the amount of time spent finishing a job at home versus at the office.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3164473414:c5",
+      "paper_id": "openalex:W3164473414",
+      "text": "Confirmatory factor analysis indicates that existing frameworks on job performance and work-life balance remain applicable in the context of COVID-19.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3164473414:e1",
+      "claim_id": "openalex:W3164473414:c1",
+      "description": "The result of this study provides evidence that intensified telecommuting has a negative relationship with employees' WLB; longer time spent in telecommuting decreases the work-life balance of employees.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3164473414:e2",
+      "claim_id": "openalex:W3164473414:c2",
+      "description": "On the other hand, telecommuting intensity is not significantly correlated with employees' JP.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3164473414:e3",
+      "claim_id": "openalex:W3164473414:c3",
+      "description": "Supporting the second finding that there is no significant difference in the percentage of work done at home and at the office.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3164473414:e4",
+      "claim_id": "openalex:W3164473414:c4",
+      "description": "Supporting the second finding that there is no significant difference in the amount of time spent to finish a job at home and at the office.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3164473414:e5",
+      "claim_id": "openalex:W3164473414:c5",
+      "description": "Lastly, CFA generated that the frameworks on JP and WLB were still applicable in the context of COVID-19.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3164473414:m1",
+      "paper_id": "openalex:W3164473414",
+      "name": "Stratified random sampling survey of telecommuting employees",
+      "description": "A total of 396 telecommuting employees from three BPO companies in the Philippines were sampled using stratified random sampling.",
+      "datasets": [
+        "Survey responses from 396 telecommuting employees at three BPO companies in the Philippines"
+      ],
+      "conditions": [
+        "COVID-19 pandemic telecommuting arrangement"
+      ]
+    },
+    {
+      "id": "openalex:W3164473414:m2",
+      "paper_id": "openalex:W3164473414",
+      "name": "Pearson correlation, T-test, and confirmatory factor analysis",
+      "description": "Pearson correlation, T-test, and CFA were used to analyze telecommuting intensity, job performance, work-life balance, and office-versus-home productivity.",
+      "datasets": [
+        "Survey responses from 396 telecommuting employees at three BPO companies in the Philippines"
+      ],
+      "conditions": [
+        "COVID-19 pandemic telecommuting arrangement"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.390752Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

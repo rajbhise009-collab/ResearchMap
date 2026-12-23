@@ -1,0 +1,95 @@
+{
+  "paper_id": "openalex:W2946862582",
+  "claims": [
+    {
+      "id": "openalex:W2946862582:c1",
+      "paper_id": "openalex:W2946862582",
+      "text": "After the experiments, there was no significant difference between the emotional suppression/prayer group and the control group in self-control performance.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2946862582:c2",
+      "paper_id": "openalex:W2946862582",
+      "text": "Both groups reported similar levels of negative mood after the experiments.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2946862582:c3",
+      "paper_id": "openalex:W2946862582",
+      "text": "Participants who first suppressed their emotions and then prayed had greater positive mood compared to the control group.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2946862582:c4",
+      "paper_id": "openalex:W2946862582",
+      "text": "Individuals who combined emotional suppression and prayer while exposed to negative emotions showed higher positive mood, with more vigor, calmness and happiness, compared to those who behaved naturally.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2946862582:e1",
+      "claim_id": "openalex:W2946862582:c1",
+      "description": "Results did not show any significant difference between the two groups in self-control performance (stroop task); sample of 32 students randomly assigned to two groups.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2946862582:e2",
+      "claim_id": "openalex:W2946862582:c2",
+      "description": "Both groups reported similar levels of negative mood on the BRUMS-32 after the experiments.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2946862582:e3",
+      "claim_id": "openalex:W2946862582:c3",
+      "description": "Those who first suppressed emotions and then prayed had greater positive mood compared to the control group.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2946862582:e4",
+      "claim_id": "openalex:W2946862582:c4",
+      "description": "Conclusion reports higher positive mood, vigor, calmness and happiness for the suppression-plus-prayer group versus those who behaved naturally.",
+      "strength": 0.55
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2946862582:m1",
+      "paper_id": "openalex:W2946862582",
+      "name": "Emotional suppression followed by brief personal prayer experiment",
+      "description": "Experimental study in which participants watched negative clips while suppressing emotions or watching naturally, then either engaged in personal prayer or did nothing, with mood (BRUMS-32) and Stroop task performance measured before and after.",
+      "datasets": [
+        "Negative video clips",
+        "GHQ-12",
+        "Religious Attitude Scale-Revised (RAS-R)",
+        "BRUMS-32",
+        "Stroop task"
+      ],
+      "conditions": [
+        "Non-clinical student sample (n=32)",
+        "Multi-stage cluster sampling",
+        "Random assignment to experiment or control group"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2946862582:l1",
+      "paper_id": "openalex:W2946862582",
+      "text": "Small sample size of 32 students.",
+      "normalized_category": "small-sample-size",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.738382Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,79 @@
+{
+  "paper_id": "openalex:W4378516665",
+  "claims": [
+    {
+      "id": "openalex:W4378516665:c1",
+      "paper_id": "openalex:W4378516665",
+      "text": "Ultra-processed food (UPF) consumption is associated with non-alcoholic fatty liver disease (NAFLD) in adults.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4378516665:c2",
+      "paper_id": "openalex:W4378516665",
+      "text": "The association between UPF consumption and NAFLD shows a dose-response effect.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4378516665:c5",
+      "paper_id": "openalex:W4378516665",
+      "text": "Funnel plots indicate a low risk of publication bias.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4378516665:c6",
+      "paper_id": "openalex:W4378516665",
+      "text": "The authors performed a systematic review and random-effects meta-analysis of 9 studies including 60,961 adults, registered in PROSPERO (CRD42022368763).",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4378516665:e1",
+      "claim_id": "openalex:W4378516665:c1",
+      "description": "Abstract: 'Consumption of UPF is associated with NAFLD with a dose-response effect'; 'Both moderate and high intake of UPF significantly increased the risk of NAFLD.'",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4378516665:e2",
+      "claim_id": "openalex:W4378516665:c2",
+      "description": "Abstract: 'Consumption of UPF is associated with NAFLD with a dose-response effect.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4378516665:e5",
+      "claim_id": "openalex:W4378516665:c5",
+      "description": "Abstract: 'Funnel plots demonstrate low risk of publication bias.'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4378516665:m1",
+      "paper_id": "openalex:W4378516665",
+      "name": "Systematic review and random-effects meta-analysis of UPF intake and NAFLD",
+      "description": "Searched Ovid Medline and Web of Science from inception to December 2022, pooling studies that assessed UPF by the NOVA classification and NAFLD by steatosis scores, imaging, or biopsy.",
+      "datasets": [
+        "9 included studies (3 cross-sectional, 3 case-control, 3 cohort) analysing 60,961 individuals"
+      ],
+      "conditions": [
+        "Adults",
+        "UPF classified by NOVA food classification system",
+        "NAFLD determined by surrogate steatosis scores, imaging, or liver biopsy",
+        "Study quality assessed with Newcastle Ottawa Scale",
+        "Evidence credibility assessed with NutriGrade"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.942707Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

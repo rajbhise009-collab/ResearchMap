@@ -1,0 +1,55 @@
+{
+  "paper_id": "openalex:W2604139468",
+  "claims": [
+    {
+      "id": "openalex:W2604139468:c1",
+      "paper_id": "openalex:W2604139468",
+      "text": "Secondary school students with temporarily depleted self-control strength performed significantly worse in a knowledge retrieval test than students with temporarily available self-control strength.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2604139468:c2",
+      "paper_id": "openalex:W2604139468",
+      "text": "Depleted self-control strength may negatively affect academic performance and hinder a successful academic career.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2604139468:e1",
+      "claim_id": "openalex:W2604139468:c1",
+      "description": "The results supported our assumptions, as students with depleted self-control strength performed significantly worse in the knowledge retrieval task compared to students whose self-control strength had not been temporarily depleted (n = 53 depleted vs. n = 56 available).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2604139468:e2",
+      "claim_id": "openalex:W2604139468:c2",
+      "description": "The authors state that the results suggest depleted self-control strength may negatively affect academic performance; this is an interpretive extrapolation from the knowledge retrieval result.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2604139468:m1",
+      "paper_id": "openalex:W2604139468",
+      "name": "Ego depletion manipulation followed by knowledge retrieval test",
+      "description": "Self-control strength was manipulated, students memorised names and functions of the human eye, then recalled as many as possible after a one-minute distraction task.",
+      "datasets": [
+        "Secondary school students (depleted n = 53; available n = 56)"
+      ],
+      "conditions": [
+        "Temporarily depleted self-control strength",
+        "Temporarily available self-control strength",
+        "One-minute distraction task before recall"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.716152Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

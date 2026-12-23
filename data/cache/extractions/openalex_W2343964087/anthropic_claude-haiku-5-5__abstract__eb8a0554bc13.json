@@ -1,0 +1,157 @@
+{
+  "paper_id": "openalex:W2343964087",
+  "claims": [
+    {
+      "id": "openalex:W2343964087:c1",
+      "paper_id": "openalex:W2343964087",
+      "text": "Alcohol consumption affects breast cancer risk through the alteration in hormone levels and the associated biological pathways",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2343964087:c2",
+      "paper_id": "openalex:W2343964087",
+      "text": "Alcohol consumption affects breast cancer risk through the metabolism of ethanol resulting in carcinogens",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2343964087:c3",
+      "paper_id": "openalex:W2343964087",
+      "text": "Alcohol consumption affects breast cancer risk through the inhibition of the one carbon metabolism pathway",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2343964087:c4",
+      "paper_id": "openalex:W2343964087",
+      "text": "The systematic review found 15 meta-analyses on the risk relationship between alcohol consumption and the risk of breast cancer",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2343964087:c5",
+      "paper_id": "openalex:W2343964087",
+      "text": "All but 2 of the 15 meta-analyses showed a dose-response relationship between alcohol consumption and the risk of breast cancer",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2343964087:c6",
+      "paper_id": "openalex:W2343964087",
+      "text": "An estimated 144,000 (95% CI: 88,000 to 200,000) breast cancer cases globally in 2012 were attributable to alcohol",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2343964087:c7",
+      "paper_id": "openalex:W2343964087",
+      "text": "An estimated 38,000 (95% CI: 2,400 to 53,000) breast cancer deaths globally in 2012 were attributable to alcohol",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2343964087:c8",
+      "paper_id": "openalex:W2343964087",
+      "text": "18.8% of alcohol-attributable breast cancer cases affected women who were light alcohol consumers",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2343964087:c9",
+      "paper_id": "openalex:W2343964087",
+      "text": "17.5% of alcohol-attributable breast cancer deaths affected women who were light alcohol consumers",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2343964087:c10",
+      "paper_id": "openalex:W2343964087",
+      "text": "All levels of evidence showed a risk relationship between alcohol consumption and the risk of breast cancer, even at low levels of consumption",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2343964087:e1",
+      "claim_id": "openalex:W2343964087:c4",
+      "description": "Systematic review of meta-analyses on alcohol consumption and breast cancer risk identified 15 meta-analyses.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2343964087:e2",
+      "claim_id": "openalex:W2343964087:c5",
+      "description": "All but 2 of these analyses showed a dose-response relationship between alcohol consumption and the risk of breast cancer.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2343964087:e3",
+      "claim_id": "openalex:W2343964087:c6",
+      "description": "Burden estimated by Population-Attributable Fraction methodology using GISAH alcohol data and GLOBOCAN incidence data.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2343964087:e4",
+      "claim_id": "openalex:W2343964087:c7",
+      "description": "Burden estimated by Population-Attributable Fraction methodology using GISAH alcohol data and GLOBOCAN mortality data.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2343964087:e5",
+      "claim_id": "openalex:W2343964087:c8",
+      "description": "Attributable burden estimated by Population-Attributable Fraction methodology for light drinkers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2343964087:e6",
+      "claim_id": "openalex:W2343964087:c9",
+      "description": "Attributable burden estimated by Population-Attributable Fraction methodology for light drinkers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2343964087:e7",
+      "claim_id": "openalex:W2343964087:c10",
+      "description": "Summary of meta-analyses reporting risk relationship even at low consumption levels.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2343964087:m1",
+      "paper_id": "openalex:W2343964087",
+      "name": "Population-Attributable Fraction methodology",
+      "description": "Estimates alcohol-attributable breast cancer incidence and mortality using GISAH alcohol consumption data and GLOBOCAN cancer data.",
+      "datasets": [
+        "Global Information System on Alcohol and Health (GISAH)",
+        "GLOBOCAN database"
+      ],
+      "conditions": [
+        "Global estimates for 2012",
+        "Focus on light drinking"
+      ]
+    },
+    {
+      "id": "openalex:W2343964087:m2",
+      "paper_id": "openalex:W2343964087",
+      "name": "Systematic search of meta-analyses",
+      "description": "Searched and summarized meta-analyses evaluating the alcohol consumption and breast cancer risk relationship.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.262869Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

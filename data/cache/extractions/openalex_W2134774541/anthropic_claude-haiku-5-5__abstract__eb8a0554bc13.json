@@ -1,0 +1,99 @@
+{
+  "paper_id": "openalex:W2134774541",
+  "claims": [
+    {
+      "id": "openalex:W2134774541:c2",
+      "paper_id": "openalex:W2134774541",
+      "text": "Adjusted hazard ratio for fetal death in the first trimester was 2.82 (95% CI 2.27-3.49) for women reporting 4 or more drinks per week during pregnancy.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134774541:c4",
+      "paper_id": "openalex:W2134774541",
+      "text": "Adjusted hazard ratio for fetal death during pregnancy weeks 13-16 was 1.73 (95% CI 1.24-2.41) for women reporting 4 or more drinks per week.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134774541:c5",
+      "paper_id": "openalex:W2134774541",
+      "text": "No increased risk of fetal death was found after 16 weeks of pregnancy.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134774541:c6",
+      "paper_id": "openalex:W2134774541",
+      "text": "Even low amounts of alcohol consumption during early pregnancy increased the risk of spontaneous abortion substantially.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134774541:c7",
+      "paper_id": "openalex:W2134774541",
+      "text": "The fetus is particularly susceptible to alcohol exposure early in pregnancy.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2134774541:e2",
+      "claim_id": "openalex:W2134774541:c2",
+      "description": "RESULTS: The adjusted hazard ratios for fetal death in first trimester were 1.66 [95% CI 1.43-1.92] and 2.82 (95% CI 2.27-3.49) for women who reported 2-3.5 drinks per week and 4 or more drinks per week, respectively.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2134774541:e4",
+      "claim_id": "openalex:W2134774541:c4",
+      "description": "RESULTS: 1.57 (95% CI 1.30-1.90) and 1.73 (95% CI 1.24-2.41) for fetal death during pregnancy weeks 13-16 for 2-3.5 and 4 or more drinks per week, respectively.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2134774541:e5",
+      "claim_id": "openalex:W2134774541:c5",
+      "description": "RESULTS: No increased risk was found for fetal death after 16 weeks of pregnancy.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2134774541:e6",
+      "claim_id": "openalex:W2134774541:c6",
+      "description": "CONCLUSIONS: Even low amounts of alcohol consumption during early pregnancy increased the risk of spontaneous abortion substantially.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2134774541:e7",
+      "claim_id": "openalex:W2134774541:c7",
+      "description": "CONCLUSIONS: The results indicate that the fetus is particularly susceptible to alcohol exposure early in pregnancy.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2134774541:m1",
+      "paper_id": "openalex:W2134774541",
+      "name": "Cox regression cohort analysis within the Danish National Birth Cohort",
+      "description": "Cohort study using Cox regression with varying gestational age at recruitment and time-dependent covariates, with pregnancy outcomes obtained via register linkage.",
+      "datasets": [
+        "Danish National Birth Cohort",
+        "Civil Registration System",
+        "National Discharge Registry"
+      ],
+      "conditions": [
+        "Alcohol intake self-reported by computer-assisted telephone interview in first trimester",
+        "Varying gestational age at recruitment",
+        "Time-dependent co-variables including smoking, coffee drinking, occupational status and reproductive history"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.200504Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

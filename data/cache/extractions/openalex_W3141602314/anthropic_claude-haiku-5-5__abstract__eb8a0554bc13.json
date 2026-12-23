@@ -1,0 +1,107 @@
+{
+  "paper_id": "openalex:W3141602314",
+  "claims": [
+    {
+      "id": "openalex:W3141602314:c1",
+      "paper_id": "openalex:W3141602314",
+      "text": "A variety of common disparity measures are generally unidentifiable when protected class membership is unobserved and only proxy-based auxiliary data are available.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3141602314:c2",
+      "paper_id": "openalex:W3141602314",
+      "text": "The paper provides exact characterizations of the tightest possible set of all true disparities consistent with the data and possibly additional assumptions.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3141602314:c3",
+      "paper_id": "openalex:W3141602314",
+      "text": "The paper provides optimization-based algorithms for computing and visualizing the sets of consistent true disparities.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3141602314:c4",
+      "paper_id": "openalex:W3141602314",
+      "text": "The paper provides statistical tools to assess sampling uncertainty in disparity bounds.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3141602314:c5",
+      "paper_id": "openalex:W3141602314",
+      "text": "The approach is demonstrated in two case studies with real data: mortgage lending and personalized medicine dosing.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3141602314:e1",
+      "claim_id": "openalex:W3141602314:c1",
+      "description": "We show that even with such data, a variety of common disparity measures are generally unidentifiable, providing a new perspective on the documented biases of popular proxy-based methods.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3141602314:e2",
+      "claim_id": "openalex:W3141602314:c2",
+      "description": "We provide exact characterizations of the tightest possible set of all possible true disparities that are consistent with the data (and possibly additional assumptions).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3141602314:e3",
+      "claim_id": "openalex:W3141602314:c3",
+      "description": "We further provide optimization-based algorithms for computing and visualizing these sets.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3141602314:e4",
+      "claim_id": "openalex:W3141602314:c4",
+      "description": "We further provide ... statistical tools to assess sampling uncertainty.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3141602314:e5",
+      "claim_id": "openalex:W3141602314:c5",
+      "description": "We demonstrate this in two case studies with real data: mortgage lending and personalized medicine dosing.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3141602314:m1",
+      "paper_id": "openalex:W3141602314",
+      "name": "Partial identification of disparity measures using auxiliary data and proxy-based protected class prediction",
+      "description": "Constructs models predicting protected class from proxy variables (surname, geolocation) using auxiliary data such as U.S. census, and computes sets of true disparities consistent with the data via optimization.",
+      "datasets": [
+        "U.S. census auxiliary data",
+        "mortgage lending data",
+        "personalized medicine dosing data"
+      ],
+      "conditions": [
+        "protected class unobserved in the data",
+        "auxiliary data set available",
+        "optional additional assumptions"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3141602314:l1",
+      "paper_id": "openalex:W3141602314",
+      "text": "Popular proxy-based methods for predicting protected class have documented biases.",
+      "normalized_category": "proxy-method-bias",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.673415Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

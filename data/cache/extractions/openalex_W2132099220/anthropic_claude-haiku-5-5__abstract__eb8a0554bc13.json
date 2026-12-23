@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W2132099220",
+  "claims": [
+    {
+      "id": "openalex:W2132099220:c1",
+      "paper_id": "openalex:W2132099220",
+      "text": "Stereotype threat potentiated hitting the ball with positive racket acceleration in novices, leading to poorer performance of stigmatized females.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2132099220:c2",
+      "paper_id": "openalex:W2132099220",
+      "text": "When the threat manipulation was delivered after acquiring some skill (negative racket acceleration), stigmatized females performed better.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2132099220:c3",
+      "paper_id": "openalex:W2132099220",
+      "text": "The findings are consistent with the mere effort account, which argues that stereotype threat potentiates the most likely response on the given task.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2132099220:e1",
+      "claim_id": "openalex:W2132099220:c1",
+      "description": "Results showed that for novices, stereotype threat potentiated hitting the ball with positive racket acceleration, leading to poorer performance of stigmatized females.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2132099220:e2",
+      "claim_id": "openalex:W2132099220:c2",
+      "description": "However, when the threat manipulation was delivered after having acquired some skill, reflected by negative racket acceleration, the stigmatized females performed better.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2132099220:e3",
+      "claim_id": "openalex:W2132099220:c3",
+      "description": "These findings are consistent with the mere effort account that argues that stereotype threat potentiates the most likely response on the given task.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2132099220:m1",
+      "paper_id": "openalex:W2132099220",
+      "name": "Rhythmic ball bouncing task under stereotype threat manipulation",
+      "description": "Novices and skilled participants perform a rhythmic ball-bouncing task under stereotype threat manipulation, with racket acceleration at ball-racket impact used to quantify motor control.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat present",
+        "stereotype threat delivered before skill acquisition",
+        "stereotype threat delivered after skill acquisition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.528827Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

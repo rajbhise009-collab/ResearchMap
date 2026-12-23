@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W4225997567",
+  "claims": [
+    {
+      "id": "openalex:W4225997567:c1",
+      "paper_id": "openalex:W4225997567",
+      "text": "Employees who work from home full-time or on certain days of the week have better general task performance perception compared to those who work only from the workplace.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4225997567:c2",
+      "paper_id": "openalex:W4225997567",
+      "text": "The work location has not been found to affect job satisfaction significantly.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4225997567:e1",
+      "claim_id": "openalex:W4225997567:c1",
+      "description": "The results show that the employees who work from home full-time or on certain days of the week have better general task performance perception compared to those who work only from the workplace (path analysis with SEM, n=421 call center agents).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4225997567:e2",
+      "claim_id": "openalex:W4225997567:c2",
+      "description": "The work location has not been found to affect job satisfaction significantly (path analysis with SEM, n=421 call center agents).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4225997567:m1",
+      "paper_id": "openalex:W4225997567",
+      "name": "Path analysis with Structural Equation Modeling (SEM)",
+      "description": "Survey data from call center agents were analyzed with path analysis via SEM to compare task performance perception and job satisfaction between remote and workplace-based employees.",
+      "datasets": [
+        "Call center agent survey data (n=421) from a single call center"
+      ],
+      "conditions": [
+        "Single call center",
+        "Call center agents only",
+        "Post-COVID-19 pandemic remote working"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4225997567:l1",
+      "paper_id": "openalex:W4225997567",
+      "text": "The study sample is limited to one call center, so results may not generalize beyond that organization.",
+      "normalized_category": "single-site-sample",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W4225997567:l2",
+      "paper_id": "openalex:W4225997567",
+      "text": "The study sample is limited to call center agents, so position-related factors were controlled by restricting the sample rather than generalizing to other roles.",
+      "normalized_category": "single-occupation-sample",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.422395Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

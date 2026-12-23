@@ -1,0 +1,70 @@
+{
+  "paper_id": "openalex:W2121070541",
+  "claims": [
+    {
+      "id": "openalex:W2121070541:c1",
+      "paper_id": "openalex:W2121070541",
+      "text": "Among lean men (BMI <=22.0 kg/m2), heavy alcohol drinking (>=50.1 ml/day) was associated with an increased risk of type 2 diabetes (RR 2.48, 95% CI 1.31-4.71, vs nondrinkers).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2121070541:c2",
+      "paper_id": "openalex:W2121070541",
+      "text": "Among men with BMI >=22.1 kg/m2, daily moderate drinking (29.1-50.0 ml/day) was associated with a decreased risk of type 2 diabetes (RR 0.58, 95% CI 0.39-0.87, vs nondrinkers).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2121070541:c3",
+      "paper_id": "openalex:W2121070541",
+      "text": "The relationship between daily alcohol consumption and type 2 diabetes risk was paradoxical and differed by BMI category among Japanese men.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2121070541:e1",
+      "claim_id": "openalex:W2121070541:c1",
+      "description": "Men who consumed >=50.1 ml/day of alcohol had a relative risk (RR) of 2.48 (95% CI 1.31-4.71) compared with nondrinkers after adjusting for age, BMI, regular physical exercise, parental history of diabetes, smoking habits, and FPG level.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2121070541:e2",
+      "claim_id": "openalex:W2121070541:c2",
+      "description": "Daily moderate drinkers had a multiple adjusted RR of 0.58 (0.39-0.87) compared with nondrinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2121070541:e3",
+      "claim_id": "openalex:W2121070541:c3",
+      "description": "Results: the relationship between daily alcohol consumption and the risk of type 2 diabetes among lean men and among men with a higher BMI was paradoxical.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2121070541:m1",
+      "paper_id": "openalex:W2121070541",
+      "name": "Osaka Health Survey prospective cohort",
+      "description": "Prospective cohort of 6,362 Japanese men aged 35-61 years followed for incident type 2 diabetes, with alcohol intake from questionnaires and multivariable-adjusted relative risks.",
+      "datasets": [
+        "Osaka Health Survey"
+      ],
+      "conditions": [
+        "Men aged 35-61 years without diabetes, impaired fasting glucose, hypertension, or liver cirrhosis at entry",
+        "62,016 person-years of follow-up",
+        "456 incident type 2 diabetes cases",
+        "Type 2 diabetes defined as FPG >=126 mg/dl or physician diagnosis"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.181362Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

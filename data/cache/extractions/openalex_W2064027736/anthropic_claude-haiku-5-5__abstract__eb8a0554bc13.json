@@ -1,0 +1,65 @@
+{
+  "paper_id": "openalex:W2064027736",
+  "claims": [
+    {
+      "id": "openalex:W2064027736:c1",
+      "paper_id": "openalex:W2064027736",
+      "text": "Anxiety partially mediates the relationship between race and academic performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2064027736:c2",
+      "paper_id": "openalex:W2064027736",
+      "text": "Anxiety partially explains sex differences in math achievement, although the effect sizes are very small.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2064027736:c3",
+      "paper_id": "openalex:W2064027736",
+      "text": "The results provide general support for Steele's stereotype-threat hypothesis.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2064027736:e1",
+      "claim_id": "openalex:W2064027736:c1",
+      "description": "Partial mediation was observed, with anxiety explaining significant portions of the racial differences in academic performance in a nationally representative sample of high school seniors.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2064027736:e2",
+      "claim_id": "openalex:W2064027736:c2",
+      "description": "Anxiety also partially explained sex differences in math achievement, although the effect sizes were very small.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2064027736:e3",
+      "claim_id": "openalex:W2064027736:c3",
+      "description": "These results provide general support for Steele's stereotype-threat hypothesis.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2064027736:m1",
+      "paper_id": "openalex:W2064027736",
+      "name": "Mediation analysis of anxiety on race and sex achievement differences",
+      "description": "Tests whether anxiety partially mediates racial differences in academic performance and sex differences in math performance using a nationally representative sample of high school seniors.",
+      "datasets": [
+        "nationally representative sample of high school seniors"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.496463Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,254 @@
+{
+  "paper_id": "openalex:W7250396598",
+  "claims": [
+    {
+      "id": "openalex:W7250396598:c1",
+      "paper_id": "openalex:W7250396598",
+      "text": "The unmitigated chest radiograph classifier had an accuracy of 64.0% and an AUC of 0.692.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250396598:c2",
+      "paper_id": "openalex:W7250396598",
+      "text": "The unmitigated model showed no disparity by sex.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250396598:c3",
+      "paper_id": "openalex:W7250396598",
+      "text": "The unmitigated model showed a demographic parity difference of 48.0 percentage points by ethnicity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250396598:c4",
+      "paper_id": "openalex:W7250396598",
+      "text": "The unmitigated model had a sensitivity of 83.6% for Black patients and 38.9% for White patients.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250396598:c5",
+      "paper_id": "openalex:W7250396598",
+      "text": "COVID-19 prevalence differed by ethnicity, ranging from 38.4% to 69.0%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250396598:c6",
+      "paper_id": "openalex:W7250396598",
+      "text": "The model widened the ethnicity-related prevalence gap 1.57-fold.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250396598:c7",
+      "paper_id": "openalex:W7250396598",
+      "text": "Removing the ethnicity input halved the ethnicity disparity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250396598:c8",
+      "paper_id": "openalex:W7250396598",
+      "text": "Removing the ethnicity input raised the sensitivity for White patients to about 50% without a significant loss of AUC.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250396598:c9",
+      "paper_id": "openalex:W7250396598",
+      "text": "Image features still encoded sex and ethnicity (probe AUC 0.69-0.74).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250396598:c10",
+      "paper_id": "openalex:W7250396598",
+      "text": "Mitigation significantly reduced the ethnicity disparity in all seven Fairlearn configurations and in seven of twelve AIF360 configurations.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250396598:c11",
+      "paper_id": "openalex:W7250396598",
+      "text": "No mitigation configuration raised the worst-group sensitivity.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250396598:c12",
+      "paper_id": "openalex:W7250396598",
+      "text": "The largest disparity reductions came from levelling down, with sensitivity falling to 26-35% or accuracy falling to near chance.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250396598:c13",
+      "paper_id": "openalex:W7250396598",
+      "text": "Correlation Remover, Reweighing, and Reject Option Classification gave the best trade-off among the evaluated configurations.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250396598:c14",
+      "paper_id": "openalex:W7250396598",
+      "text": "Every sequential mitigation configuration was either indistinguishable from one of its components or worse.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7250396598:c15",
+      "paper_id": "openalex:W7250396598",
+      "text": "Fairlearn and AIF360 produced identical predictions when configured identically.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7250396598:e1",
+      "claim_id": "openalex:W7250396598:c1",
+      "description": "The unmitigated model (accuracy 64.0%, AUC 0.692) showed no disparity by sex but a large one by ethnicity.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250396598:e2",
+      "claim_id": "openalex:W7250396598:c2",
+      "description": "The unmitigated model (accuracy 64.0%, AUC 0.692) showed no disparity by sex but a large one by ethnicity.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250396598:e3",
+      "claim_id": "openalex:W7250396598:c3",
+      "description": "A demographic parity difference of 48.0 percentage points, with sensitivities of 83.6% for Black and 38.9% for White patients.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250396598:e4",
+      "claim_id": "openalex:W7250396598:c4",
+      "description": "Sensitivities of 83.6% for Black and 38.9% for White patients.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250396598:e5",
+      "claim_id": "openalex:W7250396598:c5",
+      "description": "COVID-19 prevalence differed by ethnicity (38.4-69.0%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250396598:e6",
+      "claim_id": "openalex:W7250396598:c6",
+      "description": "The model widened this gap 1.57-fold.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250396598:e7",
+      "claim_id": "openalex:W7250396598:c7",
+      "description": "Removing the ethnicity input halved the disparity.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250396598:e8",
+      "claim_id": "openalex:W7250396598:c8",
+      "description": "Raised the sensitivity of White patients to about 50% without a significant loss of AUC.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250396598:e9",
+      "claim_id": "openalex:W7250396598:c9",
+      "description": "Although the image features still encoded sex and ethnicity (probe AUC 0.69-0.74).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250396598:e10",
+      "claim_id": "openalex:W7250396598:c10",
+      "description": "Mitigation reduced the ethnicity disparity significantly in all seven Fairlearn and seven of twelve AIF360 configurations.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250396598:e11",
+      "claim_id": "openalex:W7250396598:c11",
+      "description": "None of the mitigation configurations raised the worst-group sensitivity.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250396598:e12",
+      "claim_id": "openalex:W7250396598:c12",
+      "description": "The largest reductions came from levelling down, with sensitivity falling to 26-35% or accuracy to near chance.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250396598:e13",
+      "claim_id": "openalex:W7250396598:c13",
+      "description": "The Correlation Remover, Reweighing, and Reject Option Classification gave the best trade-off.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7250396598:e14",
+      "claim_id": "openalex:W7250396598:c14",
+      "description": "Every sequential configuration was either indistinguishable from one of its components or worse.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7250396598:e15",
+      "claim_id": "openalex:W7250396598:c15",
+      "description": "The two libraries produced identical predictions when configured identically.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7250396598:m1",
+      "paper_id": "openalex:W7250396598",
+      "name": "Single-stage and sequential bias mitigation audit of a COVID-19 chest radiograph classifier",
+      "description": "Audit of fairness across sex, race, and ethnicity for a COVID-19 vs non-COVID-19 radiograph classifier using 19 mitigation configurations in Fairlearn and AIF360 plus input ablations.",
+      "datasets": [
+        "MIDRC open data commons (5999 radiographs of 5095 patients)"
+      ],
+      "conditions": [
+        "Patient-grouped folds",
+        "Five random seeds",
+        "Preprocessing fitted within training folds",
+        "Bootstrap confidence intervals",
+        "Direction-specific Holm-corrected tests"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7250396598:l1",
+      "paper_id": "openalex:W7250396598",
+      "text": "The unmitigated classifier has modest performance (accuracy 64.0%, AUC 0.692).",
+      "normalized_category": "modest-model-performance",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7250396598:l2",
+      "paper_id": "openalex:W7250396598",
+      "text": "Mitigation methods did not raise worst-group sensitivity, and the largest disparity reductions came from levelling down.",
+      "normalized_category": "mitigation-levelling-down",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.093244Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,156 @@
+{
+  "paper_id": "openalex:W4210442994",
+  "claims": [
+    {
+      "id": "openalex:W4210442994:c1",
+      "paper_id": "openalex:W4210442994",
+      "text": "Each increase in MIND diet score was associated with a 16% reduction in CVD incidence (HR 0.84; 95% CI 0.74 to 0.96).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210442994:c2",
+      "paper_id": "openalex:W4210442994",
+      "text": "Classifying MIND diet score into tertiles showed an inverse association with CVD incidence (HR 0.68; 95% CI 0.47 to 0.97).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210442994:c3",
+      "paper_id": "openalex:W4210442994",
+      "text": "Each increase in whole grain consumption was associated with a 60% reduction in CVD risk.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210442994:c4",
+      "paper_id": "openalex:W4210442994",
+      "text": "Each increase in green leafy vegetable consumption was associated with a 45% reduction in CVD risk.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210442994:c5",
+      "paper_id": "openalex:W4210442994",
+      "text": "Each increase in bean consumption was associated with a 65% reduction in CVD risk.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210442994:c6",
+      "paper_id": "openalex:W4210442994",
+      "text": "Higher adherence to the MIND diet was associated with a lower risk of cardiovascular events.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210442994:c7",
+      "paper_id": "openalex:W4210442994",
+      "text": "A total of 200 CVD occurrences (159 CHD, 21 stroke, 20 CVD fatalities) were documented over the 10.6-year follow-up.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210442994:c8",
+      "paper_id": "openalex:W4210442994",
+      "text": "The study followed 2863 CVD-free adults for 10.6 years to examine the link between MIND diet adherence and CVD risk.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4210442994:e1",
+      "claim_id": "openalex:W4210442994:c1",
+      "description": "Our results indicated each increase in MIND diet score reduced the incidence of CVD by 16% (HR: 0.84; 95% CI: 0.74 to 0.96).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4210442994:e2",
+      "claim_id": "openalex:W4210442994:c2",
+      "description": "We also detected an inverse association relationship between the MIND diet and the incidence of CVD after classifying the MIND diet score into tertiles as well (HR: 0.68; 95% CI: 0.47 to 0.97).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4210442994:e3",
+      "claim_id": "openalex:W4210442994:c3",
+      "description": "Each increase in whole grains, green leafy vegetables, and beans reduced the risk of CVD by 60%, 45%, and 65%, respectively.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4210442994:e4",
+      "claim_id": "openalex:W4210442994:c4",
+      "description": "Each increase in whole grains, green leafy vegetables, and beans reduced the risk of CVD by 60%, 45%, and 65%, respectively.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4210442994:e5",
+      "claim_id": "openalex:W4210442994:c5",
+      "description": "Each increase in whole grains, green leafy vegetables, and beans reduced the risk of CVD by 60%, 45%, and 65%, respectively.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4210442994:e6",
+      "claim_id": "openalex:W4210442994:c6",
+      "description": "Our findings revealed that the higher adherence to the MIND was associated with a lower risk of cardiovascular events.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4210442994:e7",
+      "claim_id": "openalex:W4210442994:c7",
+      "description": "A total of 200 CVD occurrences (159 CHD, 21 stroke, and 20 CVD fatalities) were documented throughout the 10.6-year follow-up period.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4210442994:e8",
+      "claim_id": "openalex:W4210442994:c8",
+      "description": "There were 2863 participants in this research cohort who were free of CVD and were followed-up for 10.6 years.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4210442994:m1",
+      "paper_id": "openalex:W4210442994",
+      "name": "Prospective cohort study with MIND diet score",
+      "description": "MIND diet adherence was measured with a validated food frequency questionnaire and related to incident CHD, stroke, and CVD mortality over 10.6 years of follow-up in CVD-free adults.",
+      "datasets": [
+        "Research cohort of 2863 CVD-free adults"
+      ],
+      "conditions": [
+        "CVD-free at baseline",
+        "10.6-year follow-up",
+        "Outcomes: coronary heart disease, stroke, CVD-related mortality",
+        "Diet assessed by validated FFQ",
+        "Analysis by continuous score and tertiles"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4210442994:l1",
+      "paper_id": "openalex:W4210442994",
+      "text": "More well-designed cohort studies are needed before conclusive conclusions can be formed.",
+      "normalized_category": "insufficient-study-design-evidence",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4210442994:f1",
+      "paper_id": "openalex:W4210442994",
+      "text": "More well-designed cohort studies are needed to reach conclusive results on MIND diet adherence and CVD.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:23.648118Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

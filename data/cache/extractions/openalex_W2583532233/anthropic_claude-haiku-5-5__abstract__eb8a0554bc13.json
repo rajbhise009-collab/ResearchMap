@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2583532233",
+  "claims": [
+    {
+      "id": "openalex:W2583532233:c1",
+      "paper_id": "openalex:W2583532233",
+      "text": "Beliefs in intelligence as fixed and inherited increased among pupils who spent two or three years at the Natural Science Program.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2583532233:c2",
+      "paper_id": "openalex:W2583532233",
+      "text": "Pupils at the Natural Science Program showed a stronger focus on performance avoidance goal orientation compared with other academic program pupils.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2583532233:c3",
+      "paper_id": "openalex:W2583532233",
+      "text": "Pupils at the Natural Science Program showed a stronger focus on performance approach goal orientation compared with other academic program pupils.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2583532233:e1",
+      "claim_id": "openalex:W2583532233:c1",
+      "description": "The investigation showed that beliefs in intelligence as fixed and inherited increased among pupils who spent two or three years at the Natural Science Program (3 x 3 between-subject ANOVA, n=845).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2583532233:e2",
+      "claim_id": "openalex:W2583532233:c2",
+      "description": "The investigation showed a stronger focus on both performance avoidance and performance approach goal orientations compared with other academic program pupils (3 x 3 between-subject ANOVA, n=845).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2583532233:e3",
+      "claim_id": "openalex:W2583532233:c3",
+      "description": "The investigation showed a stronger focus on both performance avoidance and performance approach goal orientations compared with other academic program pupils (3 x 3 between-subject ANOVA, n=845).",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2583532233:m1",
+      "paper_id": "openalex:W2583532233",
+      "name": "3 x 3 between-subject ANOVA",
+      "description": "Between-subject ANOVA examining the influence of upper-secondary study programs on implicit theories of intelligence and achievement goals among 845 Swedish upper-secondary students.",
+      "datasets": [
+        "Survey data from 845 upper-secondary students in one Swedish school"
+      ],
+      "conditions": [
+        "Exposure to Natural Science Program versus other academic programs",
+        "Duration of exposure of two or three years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.631550Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

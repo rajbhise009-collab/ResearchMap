@@ -1,0 +1,139 @@
+{
+  "paper_id": "openalex:W2158685553",
+  "claims": [
+    {
+      "id": "openalex:W2158685553:c1",
+      "paper_id": "openalex:W2158685553",
+      "text": "Using current abstainers as the reference group leads to systematic bias in studies of alcohol and ischemic heart disease.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2158685553:c2",
+      "paper_id": "openalex:W2158685553",
+      "text": "The relationship between average alcohol consumption and IHD risk relative to lifetime abstainers is J-shaped.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2158685553:c3",
+      "paper_id": "openalex:W2158685553",
+      "text": "Women experience slightly stronger beneficial associations with alcohol consumption and a quicker upturn to a detrimental effect at lower average consumption levels than men.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2158685553:c4",
+      "paper_id": "openalex:W2158685553",
+      "text": "There is no evidence that chronic or episodic heavy drinking confers a beneficial effect on IHD risk.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2158685553:c5",
+      "paper_id": "openalex:W2158685553",
+      "text": "People with alcohol use disorder have an elevated risk of IHD of 1.5- to 2-fold.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2158685553:c6",
+      "paper_id": "openalex:W2158685553",
+      "text": "Drinkers with average intake of <30 g/day and no episodic heavy drinking had the lowest IHD risk (relative risk = 0.64, 95% CI 0.53 to 0.71).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2158685553:c7",
+      "paper_id": "openalex:W2158685553",
+      "text": "Drinkers with episodic heavy drinking occasions had an IHD risk similar to lifetime abstainers (relative risk = 1.12, 95% CI 0.91 to 1.37).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2158685553:c8",
+      "paper_id": "openalex:W2158685553",
+      "text": "Epidemiological evidence for a beneficial effect of low alcohol consumption without heavy drinking episodes is strong and corroborated by experimental evidence.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2158685553:c9",
+      "paper_id": "openalex:W2158685553",
+      "text": "Average alcohol consumption is not sufficient to describe the risk relation between alcohol consumption and IHD.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2158685553:c10",
+      "paper_id": "openalex:W2158685553",
+      "text": "Alcohol policy should try to reduce heavy drinking patterns.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2158685553:e1",
+      "claim_id": "openalex:W2158685553:c6",
+      "description": "Results from the quantitative meta-analysis showed drinkers with average intake of <30 g/day and no episodic heavy drinking had the lowest IHD risk (relative risk = 0.64, 95% CI 0.53 to 0.71).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2158685553:e2",
+      "claim_id": "openalex:W2158685553:c7",
+      "description": "Drinkers with episodic heavy drinking occasions had a risk similar to lifetime abstainers (relative risk = 1.12, 95% CI 0.91 to 1.37).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2158685553:e3",
+      "claim_id": "openalex:W2158685553:c5",
+      "description": "People with alcohol use disorder have an elevated risk of IHD (1.5- to 2-fold).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2158685553:e4",
+      "claim_id": "openalex:W2158685553:c8",
+      "description": "Epidemiological evidence for a beneficial effect of low alcohol consumption without heavy drinking episodes is strong, corroborated by experimental evidence.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2158685553:m1",
+      "paper_id": "openalex:W2158685553",
+      "name": "Systematic literature search with narrative review of meta-analyses",
+      "description": "Systematic search up to August 2014 following PRISMA guidelines to identify meta-analyses and observational studies on alcohol drinking patterns and IHD risk relative to lifetime abstainers, summarized in a narrative review.",
+      "datasets": [],
+      "conditions": [
+        "Comparison to lifetime abstainers"
+      ]
+    },
+    {
+      "id": "openalex:W2158685553:m2",
+      "paper_id": "openalex:W2158685553",
+      "name": "Meta-analysis of episodic heavy drinking among on-average moderate drinkers",
+      "description": "Quantitative meta-analysis examining the IHD risk associated with episodic heavy drinking occasions among on-average moderate drinkers.",
+      "datasets": [],
+      "conditions": [
+        "On-average moderate drinkers",
+        "Average intake <30 g/day",
+        "Episodic heavy drinking occasions"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.235404Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

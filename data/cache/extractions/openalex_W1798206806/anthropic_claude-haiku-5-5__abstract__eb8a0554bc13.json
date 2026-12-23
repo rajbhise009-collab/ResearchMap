@@ -1,0 +1,75 @@
+{
+  "paper_id": "openalex:W1798206806",
+  "claims": [
+    {
+      "id": "openalex:W1798206806:c1",
+      "paper_id": "openalex:W1798206806",
+      "text": "Moderate, habitual drinking is associated with increased heart rate variability relative to nonhabitual drinkers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1798206806:c2",
+      "paper_id": "openalex:W1798206806",
+      "text": "The association between drinking group and heart rate variability may be specific to males.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1798206806:c3",
+      "paper_id": "openalex:W1798206806",
+      "text": "Heart rate variability is a candidate mechanism underlying the relationship between alcohol consumption and health outcomes reported in epidemiological literature.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1798206806:e1",
+      "claim_id": "openalex:W1798206806:c1",
+      "description": "HRV and drinking habits were assessed in 47 volunteers; results supported hypotheses suggesting that moderate, habitual drinking increases HRV.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1798206806:e2",
+      "claim_id": "openalex:W1798206806:c2",
+      "description": "Although not supported by a significant interaction between drinking group and sex, planned follow-up analysis revealed that these findings may be specific to males.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W1798206806:e3",
+      "claim_id": "openalex:W1798206806:c3",
+      "description": "Results highlight HRV as a candidate mechanism for the findings reported in the epidemiological literature.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1798206806:m1",
+      "paper_id": "openalex:W1798206806",
+      "name": "Heart rate variability and drinking habit assessment in volunteers",
+      "description": "HRV and drinking habits were measured in 47 volunteers and compared across moderate habitual and nonhabitual drinking groups, including a drinking group by sex analysis.",
+      "datasets": [],
+      "conditions": [
+        "moderate habitual drinkers",
+        "nonhabitual drinkers",
+        "young adults"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W1798206806:l1",
+      "paper_id": "openalex:W1798206806",
+      "text": "The drinking group by sex interaction was not statistically significant, so the sex-specific finding is only tentative.",
+      "normalized_category": "non-significant-interaction",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.057414Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

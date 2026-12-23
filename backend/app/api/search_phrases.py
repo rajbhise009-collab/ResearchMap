@@ -30,7 +30,8 @@ REFUSE = ["melanoma treatment", "volcano eruption forecasting", "camera calibrat
 
 def _idx(lib):
     d = DATA if lib["snapshot_path"] == "/data" else DATA / lib["snapshot_path"].removeprefix("/data/")
-    return json.loads((d / "search-index.json").read_text())
+    from backend.app.api.search_index import load
+    return load(d / "search-index.json")
 
 
 INDEX = {l["slug"]: _idx(l) for l in LIBS}

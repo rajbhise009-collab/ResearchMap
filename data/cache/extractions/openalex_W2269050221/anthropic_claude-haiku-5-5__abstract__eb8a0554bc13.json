@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W2269050221",
+  "claims": [
+    {
+      "id": "openalex:W2269050221:c1",
+      "paper_id": "openalex:W2269050221",
+      "text": "Moderate alcohol consumption was weakly protective for cardiovascular disease",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2269050221:c2",
+      "paper_id": "openalex:W2269050221",
+      "text": "Cigarette smoking was strongly and significantly associated with cardiovascular disease mortality",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2269050221:c3",
+      "paper_id": "openalex:W2269050221",
+      "text": "LDL cholesterol was positively related to cardiovascular disease mortality",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2269050221:c4",
+      "paper_id": "openalex:W2269050221",
+      "text": "HDL cholesterol was inversely related to cardiovascular disease mortality",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2269050221:c5",
+      "paper_id": "openalex:W2269050221",
+      "text": "The effect of alcohol consumption on cardiovascular disease mortality was independent of an LDL cholesterol pathway",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2269050221:c6",
+      "paper_id": "openalex:W2269050221",
+      "text": "The effect of alcohol consumption on cardiovascular disease mortality was only partially mediated by an HDL cholesterol pathway",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2269050221:c7",
+      "paper_id": "openalex:W2269050221",
+      "text": "The effect of cigarette smoking on cardiovascular disease mortality was independent of both the HDL cholesterol and LDL cholesterol pathways",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2269050221:e1",
+      "claim_id": "openalex:W2269050221:c1",
+      "description": "Abstract: Moderate alcohol consumption was weakly protective for cardiovascular disease in a prospective study of 7,481 men and women followed for an average of 8.5 years.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2269050221:e2",
+      "claim_id": "openalex:W2269050221:c2",
+      "description": "Abstract: cigarette smoking was strongly and significantly associated with cardiovascular disease mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2269050221:e3",
+      "claim_id": "openalex:W2269050221:c3",
+      "description": "Abstract: As expected, LDL cholesterol was positively related to cardiovascular disease mortality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2269050221:e4",
+      "claim_id": "openalex:W2269050221:c4",
+      "description": "Abstract: As expected, HDL cholesterol was inversely related to cardiovascular disease mortality.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2269050221:e5",
+      "claim_id": "openalex:W2269050221:c5",
+      "description": "Abstract: Multivariable analysis excluding and including HDL and LDL cholesterol as covariates indicated that the alcohol effect was independent of an LDL cholesterol pathway.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2269050221:e6",
+      "claim_id": "openalex:W2269050221:c6",
+      "description": "Abstract: Multivariable analysis indicated that the alcohol effect was only partially mediated by an HDL cholesterol pathway.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2269050221:e7",
+      "claim_id": "openalex:W2269050221:c7",
+      "description": "Abstract: Multivariable analysis indicated that the effect of cigarette smoking was independent of both the HDL and LDL cholesterol pathways.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2269050221:m1",
+      "paper_id": "openalex:W2269050221",
+      "name": "Prospective cohort study with multivariable analysis of cardiovascular mortality",
+      "description": "Prospective study of 7,481 men and women in 10 North American populations, with multivariable models that alternately excluded and included HDL and LDL cholesterol as covariates.",
+      "datasets": [
+        "Lipid Research Clinics Follow-up Study"
+      ],
+      "conditions": [
+        "Participants initially seen in 1972-1976",
+        "Average follow-up of 8.5 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.255880Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

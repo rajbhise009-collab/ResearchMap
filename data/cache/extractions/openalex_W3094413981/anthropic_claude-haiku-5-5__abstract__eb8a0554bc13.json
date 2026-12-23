@@ -1,0 +1,56 @@
+{
+  "paper_id": "openalex:W3094413981",
+  "claims": [
+    {
+      "id": "openalex:W3094413981:c1",
+      "paper_id": "openalex:W3094413981",
+      "text": "Work from home has a significant positive effect on lecturer productivity partially at Politeknik Negeri Ambon.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3094413981:e1",
+      "claim_id": "openalex:W3094413981:c1",
+      "description": "Result: The results of this study show that work from home variable have a significant positive effect on the lecturer productivity partially (linear regression, SPSS 21.0, 37 lecturers, census sampling).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3094413981:m1",
+      "paper_id": "openalex:W3094413981",
+      "name": "Quantitative descriptive survey with linear regression",
+      "description": "Questionnaire-based quantitative study of all 37 lecturers using census sampling and linear regression analysis in SPSS 21.0.",
+      "datasets": [
+        "Questionnaire responses from lecturers at Politeknik Negeri Ambon"
+      ],
+      "conditions": [
+        "Census sampling of all 37 lecturers",
+        "Nonprobability sampling",
+        "Data collected virtually via questionnaire"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3094413981:l1",
+      "paper_id": "openalex:W3094413981",
+      "text": "Constraints of respondents who were asked for data virtually.",
+      "normalized_category": "virtual-data-collection-constraints",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3094413981:l2",
+      "paper_id": "openalex:W3094413981",
+      "text": "Limited scope of the research.",
+      "normalized_category": "limited-scope",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.375286Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,95 @@
+{
+  "paper_id": "openalex:W3151441264",
+  "claims": [
+    {
+      "id": "openalex:W3151441264:c1",
+      "paper_id": "openalex:W3151441264",
+      "text": "When people are depleted, self-benefit messages are more effective than other-benefit messages in generating charitable support.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3151441264:c2",
+      "paper_id": "openalex:W3151441264",
+      "text": "When people are not depleted, the opposite pattern is observed, with other-benefit messages outperforming self-benefit messages in generating charitable support.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3151441264:c3",
+      "paper_id": "openalex:W3151441264",
+      "text": "Depleted individuals perceive self-benefit messages as more appealing than other-benefit messages.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3151441264:c4",
+      "paper_id": "openalex:W3151441264",
+      "text": "Generosity among depleted people is self-seeking.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3151441264:c5",
+      "paper_id": "openalex:W3151441264",
+      "text": "Charities can maximize donations by advertising other-benefit messages in the morning and then self-benefit messages in the evening, given that depletion occurs naturally over the course of the day.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3151441264:e1",
+      "claim_id": "openalex:W3151441264:c1",
+      "description": "Abstract: three experiments compare time donation intent and actual monetary donations of depleted individuals exposed to self-benefit versus other-benefit messages; the results show self-benefit messages are more effective when people are depleted.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3151441264:e2",
+      "claim_id": "openalex:W3151441264:c2",
+      "description": "Abstract: when people are not depleted, the opposite pattern is observed.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3151441264:e3",
+      "claim_id": "openalex:W3151441264:c3",
+      "description": "Abstract: as a processing mechanism, the authors show depleted individuals perceive self-benefit messages as more appealing than other-benefit messages.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3151441264:e4",
+      "claim_id": "openalex:W3151441264:c4",
+      "description": "Abstract: the authors conclude that generosity among depleted people is self-seeking.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W3151441264:e5",
+      "claim_id": "openalex:W3151441264:c5",
+      "description": "Abstract: the research demonstrates that charities can maximize donations by advertising other-benefit messages in the morning and self-benefit messages in the evening, given that depletion occurs naturally over the day.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3151441264:m1",
+      "paper_id": "openalex:W3151441264",
+      "name": "Three-experiment ego depletion and charitable message appeal design",
+      "description": "Three experiments manipulate ego depletion and message type (self-benefit vs other-benefit) and measure time donation intent and actual monetary donations.",
+      "datasets": [],
+      "conditions": [
+        "depleted vs non-depleted participants",
+        "self-benefit vs other-benefit charitable message",
+        "outcomes: time donation intent and actual monetary donations"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.751267Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

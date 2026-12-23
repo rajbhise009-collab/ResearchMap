@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W3127430755",
+  "claims": [
+    {
+      "id": "openalex:W3127430755:c1",
+      "paper_id": "openalex:W3127430755",
+      "text": "The study uses an exploratory qualitative approach with an online survey strategy to include voices of faculty members from different countries.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127430755:c2",
+      "paper_id": "openalex:W3127430755",
+      "text": "Obligatory remote working during the COVID-19 pandemic has positive effects on faculty members' work-life balance, well-being and productivity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3127430755:c3",
+      "paper_id": "openalex:W3127430755",
+      "text": "Obligatory remote working during the COVID-19 pandemic has negative effects on faculty members' work-life balance, well-being and productivity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3127430755:e1",
+      "claim_id": "openalex:W3127430755:c1",
+      "description": "Abstract: \"The study is exploratory and uses a qualitative approach using an online survey strategy to include voices of faculty members from different countries.\"",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3127430755:e2",
+      "claim_id": "openalex:W3127430755:c2",
+      "description": "Abstract: \"the results of this study indicate both positive and negative effects of obligatory remote working on faculty members' work-life balance, well-being and productivity\" (positive effects).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3127430755:e3",
+      "claim_id": "openalex:W3127430755:c3",
+      "description": "Abstract: \"the results of this study indicate both positive and negative effects of obligatory remote working on faculty members' work-life balance, well-being and productivity\" (negative effects).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3127430755:m1",
+      "paper_id": "openalex:W3127430755",
+      "name": "Exploratory qualitative online survey",
+      "description": "An exploratory qualitative study using an online survey to collect faculty members' views from different countries on remote working during COVID-19.",
+      "datasets": [
+        "Online survey responses from faculty members in higher education institutions across multiple countries"
+      ],
+      "conditions": [
+        "Obligatory remote working during the COVID-19 pandemic"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.383297Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

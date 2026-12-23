@@ -1,0 +1,102 @@
+{
+  "paper_id": "openalex:W2980688251",
+  "claims": [
+    {
+      "id": "openalex:W2980688251:c1",
+      "paper_id": "openalex:W2980688251",
+      "text": "Fairness GAN generates a dataset that is plausibly similar to a given multimedia dataset but is more fair with respect to protected attributes in decision making.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2980688251:c2",
+      "paper_id": "openalex:W2980688251",
+      "text": "The paper proposes a novel auxiliary classifier GAN that strives for demographic parity or equality of opportunity.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2980688251:c3",
+      "paper_id": "openalex:W2980688251",
+      "text": "The paper shows empirical results on several datasets, including CelebA, Quick, Draw!, and a dataset of soccer player images and the offenses for which they were called.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2980688251:c4",
+      "paper_id": "openalex:W2980688251",
+      "text": "The proposed formulation can absorb unlabeled data.",
+      "type": "method",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2980688251:c5",
+      "paper_id": "openalex:W2980688251",
+      "text": "The paper augments the soccer dataset with the larger CelebA dataset using unlabeled data.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2980688251:c6",
+      "paper_id": "openalex:W2980688251",
+      "text": "The methodology tends to improve demographic parity and equality of opportunity.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2980688251:c7",
+      "paper_id": "openalex:W2980688251",
+      "text": "The methodology generates plausible images.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2980688251:e1",
+      "claim_id": "openalex:W2980688251:c3",
+      "description": "Abstract: \"show empirical results on several datasets, including the CelebFaces Attributes (CelebA) dataset, the Quick, Draw! dataset, and a dataset of soccer player images and the offenses for which they were called.\" No numeric results are given in the abstract.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2980688251:e2",
+      "claim_id": "openalex:W2980688251:c6",
+      "description": "Abstract: \"The methodology tends to improve demographic parity and equality of opportunity while generating plausible images.\" No numeric results are given in the abstract.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2980688251:e3",
+      "claim_id": "openalex:W2980688251:c7",
+      "description": "Abstract: \"while generating plausible images.\" No numeric results are given in the abstract.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2980688251:m1",
+      "paper_id": "openalex:W2980688251",
+      "name": "Fairness GAN (auxiliary classifier GAN)",
+      "description": "A generative adversarial network that generates datasets with fairness properties with respect to protected attributes, targeting demographic parity or equality of opportunity.",
+      "datasets": [
+        "CelebFaces Attributes (CelebA)",
+        "Quick, Draw!",
+        "Soccer player images and called offenses"
+      ],
+      "conditions": [
+        "Demographic parity",
+        "Equality of opportunity"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.073118Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

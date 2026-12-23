@@ -1,0 +1,138 @@
+{
+  "paper_id": "openalex:W2171892355",
+  "claims": [
+    {
+      "id": "openalex:W2171892355:c1",
+      "paper_id": "openalex:W2171892355",
+      "text": "The highest ACS Nutrition and Physical Activity Cancer Prevention Guidelines score compared with the lowest was associated with a 17% lower risk of any cancer (HR 0.83; 95% CI 0.75-0.92)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171892355:c2",
+      "paper_id": "openalex:W2171892355",
+      "text": "The highest ACS guidelines score compared with the lowest was associated with a 22% lower risk of breast cancer (HR 0.78; 95% CI 0.67-0.92)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171892355:c3",
+      "paper_id": "openalex:W2171892355",
+      "text": "The highest ACS guidelines score compared with the lowest was associated with a 52% lower risk of colorectal cancer (HR 0.48; 95% CI 0.32-0.73)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171892355:c4",
+      "paper_id": "openalex:W2171892355",
+      "text": "The highest ACS guidelines score compared with the lowest was associated with a 27% lower risk of all-cause mortality",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171892355:c5",
+      "paper_id": "openalex:W2171892355",
+      "text": "The highest ACS guidelines score compared with the lowest was associated with a 20% lower risk of cancer-specific mortality (HR 0.80; 95% CI 0.71-0.90)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171892355:c6",
+      "paper_id": "openalex:W2171892355",
+      "text": "Associations with lower cancer incidence and mortality were generally strongest among Asian, black, and Hispanic women and weakest among non-Hispanic whites",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171892355:c7",
+      "paper_id": "openalex:W2171892355",
+      "text": "Behaviors concordant with the ACS Nutrition and Physical Activity Cancer Prevention Guidelines were associated with lower risk of total, breast, and colorectal cancers in postmenopausal women",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2171892355:c8",
+      "paper_id": "openalex:W2171892355",
+      "text": "Behaviors concordant with the ACS Nutrition and Physical Activity Cancer Prevention Guidelines were associated with lower cancer-specific mortality in postmenopausal women",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2171892355:e1",
+      "claim_id": "openalex:W2171892355:c1",
+      "description": "Cohort of 65,838 postmenopausal women in the WHI Observational Study; mean follow-up 12.6 years; 8,632 incident cancers identified; HR 0.83 (95% CI 0.75-0.92) for highest vs lowest ACS score",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2171892355:e2",
+      "claim_id": "openalex:W2171892355:c2",
+      "description": "Highest vs lowest ACS score: breast cancer HR 0.78 (95% CI 0.67-0.92) in the WHI Observational Study cohort",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2171892355:e3",
+      "claim_id": "openalex:W2171892355:c3",
+      "description": "Highest vs lowest ACS score: colorectal cancer HR 0.48 (95% CI 0.32-0.73) in the WHI Observational Study cohort",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2171892355:e4",
+      "claim_id": "openalex:W2171892355:c4",
+      "description": "Highest vs lowest ACS score associated with 27% lower all-cause mortality in the WHI Observational Study cohort of 65,838 women; 2,356 cancer deaths identified",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2171892355:e5",
+      "claim_id": "openalex:W2171892355:c5",
+      "description": "Highest vs lowest ACS score: cancer-specific mortality HR 0.80 (95% CI 0.71-0.90)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2171892355:e6",
+      "claim_id": "openalex:W2171892355:c6",
+      "description": "Subgroup analysis by race/ethnicity in the WHI cohort reported strongest associations among Asian, black, and Hispanic women and weakest among non-Hispanic whites",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2171892355:e7",
+      "claim_id": "openalex:W2171892355:c7",
+      "description": "Summary of associations of concordant behaviors with total, breast, and colorectal cancer risk in WHI postmenopausal women",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2171892355:e8",
+      "claim_id": "openalex:W2171892355:c8",
+      "description": "Summary of association of concordant behaviors with lower cancer-specific mortality in WHI postmenopausal women",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2171892355:m1",
+      "paper_id": "openalex:W2171892355",
+      "name": "ACS Nutrition and Physical Activity Cancer Prevention Guidelines score",
+      "description": "Composite 0-8 point score from diet, physical activity, body mass index (current and at age 18), and alcohol consumption, related to incident cancer and mortality in a prospective cohort.",
+      "datasets": [
+        "Women's Health Initiative Observational Study"
+      ],
+      "conditions": [
+        "postmenopausal women",
+        "mean follow-up 12.6 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.023922Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

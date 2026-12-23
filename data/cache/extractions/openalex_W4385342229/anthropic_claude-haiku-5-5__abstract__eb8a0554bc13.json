@@ -1,0 +1,143 @@
+{
+  "paper_id": "openalex:W4385342229",
+  "claims": [
+    {
+      "id": "openalex:W4385342229:c1",
+      "paper_id": "openalex:W4385342229",
+      "text": "Higher adherence to the Mediterranean Diet is associated with reduced risk of overall mortality in the general population.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4385342229:c2",
+      "paper_id": "openalex:W4385342229",
+      "text": "Higher adherence to the Mediterranean Diet is associated with reduced risk of overall mortality in patients with previous cardiovascular disease.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4385342229:c3",
+      "paper_id": "openalex:W4385342229",
+      "text": "Following the Mediterranean Diet likely decreases the risk of heart attacks.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4385342229:c4",
+      "paper_id": "openalex:W4385342229",
+      "text": "Following the Mediterranean Diet likely decreases the risk of various types of coronary artery disease.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4385342229:c5",
+      "paper_id": "openalex:W4385342229",
+      "text": "Following the Mediterranean Diet likely decreases the risk of stroke.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4385342229:c6",
+      "paper_id": "openalex:W4385342229",
+      "text": "Following the Mediterranean Diet likely decreases the risk of cardiovascular mortality.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4385342229:c7",
+      "paper_id": "openalex:W4385342229",
+      "text": "Some studies identified differences in the benefits of the Mediterranean Diet between men and women.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4385342229:e1",
+      "claim_id": "openalex:W4385342229:c1",
+      "description": "Findings from the 24 included studies consistently demonstrate that higher adherence to the MD is associated with a reduced risk of overall mortality in the general population.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4385342229:e2",
+      "claim_id": "openalex:W4385342229:c2",
+      "description": "Findings from the 24 included studies consistently demonstrate reduced overall mortality with higher MD adherence in patients with previous CVDs.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4385342229:e3",
+      "claim_id": "openalex:W4385342229:c3",
+      "description": "Evidence suggests that following this dietary pattern likely decreases the risk of CVDs such as heart attacks.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4385342229:e4",
+      "claim_id": "openalex:W4385342229:c4",
+      "description": "Evidence suggests that following this dietary pattern likely decreases the risk of various types of coronary artery disease.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4385342229:e5",
+      "claim_id": "openalex:W4385342229:c5",
+      "description": "Evidence suggests that following this dietary pattern likely decreases the risk of stroke.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4385342229:e6",
+      "claim_id": "openalex:W4385342229:c6",
+      "description": "Evidence suggests that following this dietary pattern likely decreases the risk of cardiovascular mortality.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4385342229:e7",
+      "claim_id": "openalex:W4385342229:c7",
+      "description": "While some studies have identified differences in the benefits of the MD between men and women, these disparities may be attributed to lower event rates and a generally lower cardiovascular risk profile in women.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4385342229:m1",
+      "paper_id": "openalex:W4385342229",
+      "name": "Systematic review",
+      "description": "Updated systematic review of studies examining Mediterranean Diet adherence and mortality and cardiovascular disease outcomes, including sex-stratified considerations.",
+      "datasets": [],
+      "conditions": [
+        "24 studies met inclusion criteria after selection process",
+        "General population and patients with prior CVD"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4385342229:l1",
+      "paper_id": "openalex:W4385342229",
+      "text": "Observed sex-related differences in outcomes may be attributed to lower event rates and a generally lower cardiovascular risk profile in women, so variations should be interpreted in that context.",
+      "normalized_category": "sex-differences-low-event-rates",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4385342229:f1",
+      "paper_id": "openalex:W4385342229",
+      "text": "Further research is needed to explore the specific mechanisms underlying the protective effects of the Mediterranean Diet.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W4385342229:f2",
+      "paper_id": "openalex:W4385342229",
+      "text": "Further research is needed to better understand the role of gender-related differences in the outcomes of the Mediterranean Diet.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:23.660224Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,83 @@
+{
+  "paper_id": "openalex:W4393218830",
+  "claims": [
+    {
+      "id": "openalex:W4393218830:c1",
+      "paper_id": "openalex:W4393218830",
+      "text": "Value-based leadership has a significant positive impact on the intrinsic work motivation of Chinese lecturers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4393218830:c2",
+      "paper_id": "openalex:W4393218830",
+      "text": "Growth mindset has a significant positive impact on the intrinsic work motivation of Chinese lecturers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4393218830:c3",
+      "paper_id": "openalex:W4393218830",
+      "text": "The effect of value-based leadership on intrinsic work motivation is significantly stronger for younger lecturers (Millennials) than for older lecturers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4393218830:c4",
+      "paper_id": "openalex:W4393218830",
+      "text": "The effect of growth mindset on intrinsic work motivation does not differ significantly between younger and older lecturer groups.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4393218830:e1",
+      "claim_id": "openalex:W4393218830:c1",
+      "description": "Cross-sectional survey of 518 lecturers from Chinese universities analysed with SEM-PLS; results showed significant positive effect of value-based leadership on both younger and older lecturers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4393218830:e2",
+      "claim_id": "openalex:W4393218830:c2",
+      "description": "Cross-sectional survey of 518 lecturers analysed with SEM-PLS; results showed growth mindset had a significant positive impact on both younger and older lecturers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4393218830:e3",
+      "claim_id": "openalex:W4393218830:c3",
+      "description": "Multigroup analysis using age as categorical moderator showed the value-based leadership effect was significantly stronger for younger lecturers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4393218830:e4",
+      "claim_id": "openalex:W4393218830:c4",
+      "description": "Multigroup analysis showed the growth mindset effect did not differ significantly between younger and older groups.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4393218830:m1",
+      "paper_id": "openalex:W4393218830",
+      "name": "SEM-PLS multigroup analysis with age as categorical moderator",
+      "description": "Cross-sectional survey of 518 Chinese lecturers analysed with structural equation modelling using partial least squares to compare Millennial and older lecturer groups.",
+      "datasets": [
+        "Survey data from 518 lecturers at various Chinese universities"
+      ],
+      "conditions": [
+        "Cross-sectional design",
+        "Age used as categorical moderator (younger vs older, Millennials vs predecessors)",
+        "Chinese higher education settings"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.759477Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

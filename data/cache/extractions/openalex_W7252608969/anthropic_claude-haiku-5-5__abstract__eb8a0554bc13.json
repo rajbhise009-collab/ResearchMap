@@ -1,0 +1,206 @@
+{
+  "paper_id": "openalex:W7252608969",
+  "claims": [
+    {
+      "id": "openalex:W7252608969:c1",
+      "paper_id": "openalex:W7252608969",
+      "text": "Machine learning models for resume screening learn from past HR decisions and inherit their bias.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252608969:c2",
+      "paper_id": "openalex:W7252608969",
+      "text": "Excluding gender and age from the data does not protect against bias because proxy features remain in the application form.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252608969:c3",
+      "paper_id": "openalex:W7252608969",
+      "text": "All four studied common classification methods reproduce a significant part of the gender and age discrimination present in past decisions.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252608969:c4",
+      "paper_id": "openalex:W7252608969",
+      "text": "The discrimination is reproduced through the employment gap, the military service record, and the year of graduation.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252608969:c5",
+      "paper_id": "openalex:W7252608969",
+      "text": "A three-test procedure can detect such discriminatory features without requiring access to the model's internals.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252608969:c6",
+      "paper_id": "openalex:W7252608969",
+      "text": "The test thresholds were calibrated on unbiased data and yield a false alarm rate of about two percent.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252608969:c7",
+      "paper_id": "openalex:W7252608969",
+      "text": "Removing the identified features together with reweighting the training sample eliminates the gender gap.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252608969:c8",
+      "paper_id": "openalex:W7252608969",
+      "text": "Removing the identified features together with reweighting the training sample increases the share of genuinely strong candidates among those selected.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252608969:c9",
+      "paper_id": "openalex:W7252608969",
+      "text": "Age discrimination is only partially eliminated by the mitigation, because age is linked to the tenure needed to evaluate a candidate.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252608969:c10",
+      "paper_id": "openalex:W7252608969",
+      "text": "The conclusions hold under changes of the synthetic generator parameters and for an alternative data generator.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252608969:e1",
+      "claim_id": "openalex:W7252608969:c1",
+      "description": "Abstract: models for resume screening learn from past HR decisions and inherit their bias.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252608969:e2",
+      "claim_id": "openalex:W7252608969:c2",
+      "description": "Abstract: excluding gender and age does not protect against this, because proxy features remain in the application form.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252608969:e3",
+      "claim_id": "openalex:W7252608969:c3",
+      "description": "Abstract: all four methods reproduce a significant part of the discrimination on the synthetic model.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7252608969:e4",
+      "claim_id": "openalex:W7252608969:c4",
+      "description": "Abstract: discrimination is reproduced through the employment gap, military service record, and year of graduation.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7252608969:e5",
+      "claim_id": "openalex:W7252608969:c5",
+      "description": "Abstract: a three-test procedure for detecting such features is proposed, which does not require access to the model's internals.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252608969:e6",
+      "claim_id": "openalex:W7252608969:c6",
+      "description": "Abstract: thresholds calibrated on unbiased data; false alarm rate about two percent.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7252608969:e7",
+      "claim_id": "openalex:W7252608969:c7",
+      "description": "Abstract: removing identified features with reweighting eliminates the gender gap.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7252608969:e8",
+      "claim_id": "openalex:W7252608969:c8",
+      "description": "Abstract: the same intervention increases the share of genuinely strong candidates among those selected.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252608969:e9",
+      "claim_id": "openalex:W7252608969:c9",
+      "description": "Abstract: age discrimination is only partially eliminated, since age is linked to necessary tenure.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7252608969:e10",
+      "claim_id": "openalex:W7252608969:c10",
+      "description": "Abstract: conclusions hold under changes of generator parameters and for an alternative generator.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252608969:m1",
+      "paper_id": "openalex:W7252608969",
+      "name": "Synthetic HR data model with known true qualification",
+      "description": "A synthetic HR dataset is generated where true candidate qualification is known and past decisions contain prescribed gender and age discrimination.",
+      "datasets": [
+        "synthetic HR data"
+      ],
+      "conditions": [
+        "prescribed gender and age discrimination in past decisions",
+        "alternative generator tested",
+        "generator parameters varied"
+      ]
+    },
+    {
+      "id": "openalex:W7252608969:m2",
+      "paper_id": "openalex:W7252608969",
+      "name": "Three-test discriminatory feature detection procedure",
+      "description": "A procedure of three checks identifies features that reproduce discrimination without access to model internals, with thresholds calibrated on unbiased data.",
+      "datasets": [
+        "unbiased data for threshold calibration"
+      ],
+      "conditions": [
+        "no access to model internals"
+      ]
+    },
+    {
+      "id": "openalex:W7252608969:m3",
+      "paper_id": "openalex:W7252608969",
+      "name": "Feature removal with training sample reweighting",
+      "description": "Identified proxy features are removed and the training sample is reweighted to reduce discrimination.",
+      "datasets": [
+        "synthetic HR data"
+      ],
+      "conditions": [
+        "applied to identified proxy features"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252608969:l1",
+      "paper_id": "openalex:W7252608969",
+      "text": "Age discrimination is only partially eliminated by the proposed mitigation because age is linked to tenure needed to evaluate candidates.",
+      "normalized_category": "partial-age-discrimination-removal",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252608969:l2",
+      "paper_id": "openalex:W7252608969",
+      "text": "Excluding gender and age from the data does not protect against discrimination because proxy features remain.",
+      "normalized_category": "proxy-feature-leakage",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.099571Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

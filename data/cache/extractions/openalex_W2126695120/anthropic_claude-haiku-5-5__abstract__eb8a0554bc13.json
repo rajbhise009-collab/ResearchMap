@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W2126695120",
+  "claims": [
+    {
+      "id": "openalex:W2126695120:c1",
+      "paper_id": "openalex:W2126695120",
+      "text": "Asthma was associated with a 1.22-fold (95% CI: 1.14, 1.31) increased hazard of coronary heart disease among women.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2126695120:c2",
+      "paper_id": "openalex:W2126695120",
+      "text": "The association between asthma and coronary heart disease among women was seen both in never and in ever smoking women.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2126695120:c3",
+      "paper_id": "openalex:W2126695120",
+      "text": "The association between asthma and coronary heart disease among women was seen in younger and older women.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2126695120:c4",
+      "paper_id": "openalex:W2126695120",
+      "text": "Asthma was not associated with coronary heart disease among men (multivariate-adjusted hazard ratio = 0.99; 95% CI: 0.93, 1.05).",
+      "type": "negative",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2126695120:c5",
+      "paper_id": "openalex:W2126695120",
+      "text": "Asthma was independently associated with a modest but statistically significant increased hazard of coronary heart disease among women.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2126695120:e1",
+      "claim_id": "openalex:W2126695120:c1",
+      "description": "Cohort of 81,573 women; asthma associated with 1.22-fold (95% CI: 1.14, 1.31) increased hazard of CHD after multivariable adjustment over median 27-year follow-up.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2126695120:e2",
+      "claim_id": "openalex:W2126695120:c2",
+      "description": "Association reported as seen both in never and in ever smoking women.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2126695120:e3",
+      "claim_id": "openalex:W2126695120:c3",
+      "description": "Association reported as seen in both younger and older women.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2126695120:e4",
+      "claim_id": "openalex:W2126695120:c4",
+      "description": "Among 70,047 men, multivariate-adjusted hazard ratio = 0.99 (95% CI: 0.93, 1.05).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2126695120:e5",
+      "claim_id": "openalex:W2126695120:c5",
+      "description": "Conclusion states asthma was independently associated with a modest but statistically significant increased hazard of CHD among women.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2126695120:m1",
+      "paper_id": "openalex:W2126695120",
+      "name": "Prospective cohort study in managed care population",
+      "description": "Cohort of men and women enrolled in a Northern California managed care organization, with asthma ascertained by baseline self-report and interim hospitalization, and multivariable-adjusted hazard ratios for combined non-fatal or fatal CHD.",
+      "datasets": [
+        "Northern California managed care organization cohort (70,047 men; 81,573 women, aged 18-85, enrolled 1964-1973)"
+      ],
+      "conditions": [
+        "Asthma ascertained by self-report at baseline and/or interim hospitalization",
+        "Median follow-up of 27 years",
+        "Adjustment for age, race/ethnicity, education, smoking, alcohol, BMI, total cholesterol, white blood cell count, hypertension, diabetes, occupational exposures"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2126695120:l1",
+      "paper_id": "openalex:W2126695120",
+      "text": "Findings are described by the authors as preliminary epidemiological findings requiring confirmation.",
+      "normalized_category": "needs-replication",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2126695120:f1",
+      "paper_id": "openalex:W2126695120",
+      "text": "Further studies are warranted to confirm or refute these preliminary epidemiological findings.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:00.002212Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

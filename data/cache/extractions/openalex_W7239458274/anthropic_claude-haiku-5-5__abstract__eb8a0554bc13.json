@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W7239458274",
+  "claims": [
+    {
+      "id": "openalex:W7239458274:c1",
+      "paper_id": "openalex:W7239458274",
+      "text": "Remote working intensity indirectly affects job engagement.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239458274:c2",
+      "paper_id": "openalex:W7239458274",
+      "text": "Remote working intensity directly influences job performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239458274:c3",
+      "paper_id": "openalex:W7239458274",
+      "text": "Remote working intensity indirectly influences job performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239458274:c4",
+      "paper_id": "openalex:W7239458274",
+      "text": "Job crafting serves as a mediating factor in the effects of remote working intensity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7239458274:e1",
+      "claim_id": "openalex:W7239458274:c1",
+      "description": "Quantitative survey of 320 valid responses from higher education staff (120 Taiwan, 103 Japan, 97 United Kingdom), collected via snowball sampling; abstract reports indirect effect on job engagement.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7239458274:e2",
+      "claim_id": "openalex:W7239458274:c2",
+      "description": "Same survey sample of 320 responses; abstract reports direct influence of remote working intensity on job performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7239458274:e3",
+      "claim_id": "openalex:W7239458274:c3",
+      "description": "Same survey sample of 320 responses; abstract reports indirect influence on job performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7239458274:e4",
+      "claim_id": "openalex:W7239458274:c4",
+      "description": "Same survey sample of 320 responses; abstract reports job crafting as the mediating mechanism.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7239458274:m1",
+      "paper_id": "openalex:W7239458274",
+      "name": "Quantitative survey with snowball sampling",
+      "description": "Cross-national survey of higher education staff analysing remote working intensity, job crafting, job engagement and job performance.",
+      "datasets": [
+        "Survey responses (n=320): Taiwan 120, Japan 103, United Kingdom 97"
+      ],
+      "conditions": [
+        "Higher education sector",
+        "Taiwan, Japan and United Kingdom",
+        "Snowball sampling"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7239458274:l1",
+      "paper_id": "openalex:W7239458274",
+      "text": "The use of snowball sampling may limit the generalisability of the results due to potential sample bias.",
+      "normalized_category": "sampling-bias",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7239458274:l2",
+      "paper_id": "openalex:W7239458274",
+      "text": "The study focuses on only three countries (Taiwan, Japan and the UK), limiting generalisability across national contexts.",
+      "normalized_category": "limited-geographic-scope",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7239458274:f1",
+      "paper_id": "openalex:W7239458274",
+      "text": "Future research across broader national contexts to enhance generalisability.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:29.519185Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

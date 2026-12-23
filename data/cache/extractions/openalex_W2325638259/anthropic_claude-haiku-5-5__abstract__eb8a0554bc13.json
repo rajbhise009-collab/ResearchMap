@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2325638259",
+  "claims": [
+    {
+      "id": "openalex:W2325638259:c1",
+      "paper_id": "openalex:W2325638259",
+      "text": "Performing a basic 6 minute imagery session involving moderately-intense aerobic exercise does not deplete self-control resources when compared to attention-placebo and quiet rest control groups.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2325638259:c2",
+      "paper_id": "openalex:W2325638259",
+      "text": "All participants' endurance performances declined over time (p < .05).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2325638259:c3",
+      "paper_id": "openalex:W2325638259",
+      "text": "No between-group differences were found on endurance performances (p > .05).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2325638259:c4",
+      "paper_id": "openalex:W2325638259",
+      "text": "No between-group differences were found on Wisconsin Card Sort Test scores (p > .05).",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2325638259:e1",
+      "claim_id": "openalex:W2325638259:c1",
+      "description": "Imagery, attention-placebo, and quiet rest control groups (N = 37) showed no between-group differences on endurance or WCST outcomes (p > .05).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2325638259:e2",
+      "claim_id": "openalex:W2325638259:c2",
+      "description": "Endurance performance on two isometric 30% handgrip trials declined over time across all participants (p < .05).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2325638259:e3",
+      "claim_id": "openalex:W2325638259:c3",
+      "description": "Between-group comparison of endurance performance showed no significant differences (p > .05).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2325638259:e4",
+      "claim_id": "openalex:W2325638259:c4",
+      "description": "Between-group comparison of Wisconsin Card Sort Test scores showed no significant differences (p > .05).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2325638259:m1",
+      "paper_id": "openalex:W2325638259",
+      "name": "Randomized three-group imagery aftereffects design with isometric handgrip endurance and Wisconsin Card Sort Test",
+      "description": "Sedentary undergraduates were randomly assigned to imagery, attention-placebo, or quiet rest control conditions, performed two 30% maximum handgrip endurance trials separated by the manipulation, and then completed the Wisconsin Card Sort Test.",
+      "datasets": [],
+      "conditions": [
+        "imagery condition (n = 15)",
+        "attention-placebo condition (n = 13)",
+        "quiet rest control (n = 9)",
+        "sedentary undergraduates (N = 37)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2325638259:l1",
+      "paper_id": "openalex:W2325638259",
+      "text": "The unanticipated decline in endurance performance observed within the control conditions suggests further research is needed to understand the relationship between mental imagery and self-control depletion effects.",
+      "normalized_category": "unexpected-control-group-decline",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2325638259:f1",
+      "paper_id": "openalex:W2325638259",
+      "text": "Future research is needed to better understand the relationship between mental imagery and self-control depletion effects, particularly the unanticipated endurance decline in control conditions.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:02.703996Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

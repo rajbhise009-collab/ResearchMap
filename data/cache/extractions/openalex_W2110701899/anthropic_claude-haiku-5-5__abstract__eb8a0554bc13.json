@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W2110701899",
+  "claims": [
+    {
+      "id": "openalex:W2110701899:c1",
+      "paper_id": "openalex:W2110701899",
+      "text": "Consumption of white bread rolls did not differ according to shape.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2110701899:c2",
+      "paper_id": "openalex:W2110701899",
+      "text": "Presenting fun-shaped whole wheat bread rolls almost doubled consumption of whole wheat bread.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2110701899:c3",
+      "paper_id": "openalex:W2110701899",
+      "text": "The increase in whole wheat bread consumption from fun-shaped rolls was particularly pronounced when the simultaneously presented white bread rolls had a regular shape.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2110701899:c4",
+      "paper_id": "openalex:W2110701899",
+      "text": "About 76% of bread consumption consisted of white bread rolls.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2110701899:c5",
+      "paper_id": "openalex:W2110701899",
+      "text": "Slight increases in perceived pleasure and taste are associated with the observed effects.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2110701899:e1",
+      "claim_id": "openalex:W2110701899:c1",
+      "description": "Results of the field experiment showed ... Consumption of white bread rolls did not differ according to shape (all P-values > 0.18).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2110701899:e2",
+      "claim_id": "openalex:W2110701899:c2",
+      "description": "Presenting fun-shaped whole wheat bread rolls almost doubled consumption of whole wheat bread (P = 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2110701899:e3",
+      "claim_id": "openalex:W2110701899:c3",
+      "description": "particularly when the simultaneously presented white bread rolls had a regular shape (interaction P = 0.02).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2110701899:e4",
+      "claim_id": "openalex:W2110701899:c4",
+      "description": "about 76% of bread consumption consisted of white bread rolls.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2110701899:e5",
+      "claim_id": "openalex:W2110701899:c5",
+      "description": "Survey results suggest that slight increases in perceived pleasure and taste are associated with these effects.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2110701899:m1",
+      "paper_id": "openalex:W2110701899",
+      "name": "Between-subjects nudging field experiment with fun-shaped bread rolls",
+      "description": "Children at twelve Dutch primary schools (school as unit of condition assignment) chose from white and whole wheat bread rolls varying in regular versus fun shape at breakfast, with class-level consumption counts and a child survey.",
+      "datasets": [
+        "class-level bread roll counts before and after breakfast",
+        "child survey responses (N = 1113)"
+      ],
+      "conditions": [
+        "white vs whole wheat bread rolls",
+        "regular vs fun shape",
+        "twelve primary schools in the Netherlands"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W2110701899:f1",
+      "paper_id": "openalex:W2110701899",
+      "text": "Examine how improving the visual appeal of healthy foods may lead to sustained behaviour changes.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:07.507391Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

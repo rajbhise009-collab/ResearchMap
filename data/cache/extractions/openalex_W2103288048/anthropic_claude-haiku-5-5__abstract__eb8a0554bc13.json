@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2103288048",
+  "claims": [
+    {
+      "id": "openalex:W2103288048:c2",
+      "paper_id": "openalex:W2103288048",
+      "text": "Alcohol consumption is associated with a dose-dependent reduction in risk of development of overt Graves' hyperthyroidism.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103288048:c7",
+      "paper_id": "openalex:W2103288048",
+      "text": "Similar results were found for maximum previous alcohol consumption during a calendar year.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103288048:c8",
+      "paper_id": "openalex:W2103288048",
+      "text": "No interaction was found between alcohol consumption and type of alcohol consumed (wine vs beer), smoking habit, age, gender, or region of inhabitancy.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103288048:c9",
+      "paper_id": "openalex:W2103288048",
+      "text": "Moderate alcohol consumption is associated with a considerable reduction in the risk of Graves' disease with hyperthyroidism, irrespective of age and gender.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103288048:c10",
+      "paper_id": "openalex:W2103288048",
+      "text": "Autoimmune thyroid disease seems to be much more dependent on environmental factors than hitherto anticipated.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2103288048:c11",
+      "paper_id": "openalex:W2103288048",
+      "text": "A population-based case-control study in a Danish population identified 272 Graves' hyperthyroidism cases and 1088 age-gender-region-matched controls, analysed with conditional multivariate Cox regression.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2103288048:e2",
+      "claim_id": "openalex:W2103288048:c2",
+      "description": "In a multivariate regression model, alcohol consumption was associated with a dose-dependent reduction in risk for development of overt Graves' hyperthyroidism.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2103288048:e7",
+      "claim_id": "openalex:W2103288048:c7",
+      "description": "Similar results were found for maximum previous alcohol consumption during a calendar year.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2103288048:e8",
+      "claim_id": "openalex:W2103288048:c8",
+      "description": "No interaction was found with the type of alcohol consumed (wine vs beer), smoking habit, age, gender or region of inhabitancy.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2103288048:e9",
+      "claim_id": "openalex:W2103288048:c9",
+      "description": "Conclusions: Moderate alcohol consumption is associated with a considerable reduction in the risk of Graves' disease with hyperthyroidism--irrespective of age and gender.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2103288048:e10",
+      "claim_id": "openalex:W2103288048:c10",
+      "description": "Conclusions: Autoimmune thyroid disease seems to be much more dependent on environmental factors than hitherto anticipated.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2103288048:e11",
+      "claim_id": "openalex:W2103288048:c11",
+      "description": "This is a population-based, case-control study. In a well-defined Danish population (2,027,208 person-years of observation), 272 patients with Graves' hyperthyroidism were studied, with four age-gender-region-matched controls per patient (n = 1088).",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2103288048:m1",
+      "paper_id": "openalex:W2103288048",
+      "name": "Population-based case-control study with conditional multivariate Cox regression",
+      "description": "Prospectively identified new overt thyroid dysfunction cases in a Danish population and analysed alcohol intake association with Graves' hyperthyroidism using conditional multivariate Cox regression.",
+      "datasets": [
+        "Danish population (2,027,208 person-years of observation)",
+        "272 Graves' hyperthyroidism patients"
+      ],
+      "conditions": [
+        "Four age-gender-region-matched controls with normal thyroid function per case (n = 1088)",
+        "Alcohol intake measured as current and previous consumption"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.163503Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,145 @@
+{
+  "paper_id": "openalex:W2984265948",
+  "claims": [
+    {
+      "id": "openalex:W2984265948:c1",
+      "paper_id": "openalex:W2984265948",
+      "text": "Forty-four percent of all products displayed at least one nutrition claim.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2984265948:c2",
+      "paper_id": "openalex:W2984265948",
+      "text": "Ten percent of all products displayed at least one health claim.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2984265948:c3",
+      "paper_id": "openalex:W2984265948",
+      "text": "Twenty-three percent of all products displayed at least one marketing strategy on the front of package.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2984265948:c4",
+      "paper_id": "openalex:W2984265948",
+      "text": "Ten percent of products lacked a nutrition facts panel.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2984265948:c5",
+      "paper_id": "openalex:W2984265948",
+      "text": "Sodium was the least reported critical nutrient.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2984265948:c6",
+      "paper_id": "openalex:W2984265948",
+      "text": "Energy and critical nutrients were significantly highest in products that did not include any nutrition or health claim.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2984265948:c7",
+      "paper_id": "openalex:W2984265948",
+      "text": "Energy and critical nutrients were significantly highest in products that included at least one marketing strategy.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2984265948:c8",
+      "paper_id": "openalex:W2984265948",
+      "text": "Regulations are needed to restrict claims and marketing on ultra-processed food packages to generate healthier food environments.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2984265948:e1",
+      "claim_id": "openalex:W2984265948:c1",
+      "description": "Forty-four percent and 10% of all products displayed at least one nutrition or at least one health claim, respectively.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2984265948:e2",
+      "claim_id": "openalex:W2984265948:c2",
+      "description": "Forty-four percent and 10% of all products displayed at least one nutrition or at least one health claim, respectively.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2984265948:e3",
+      "claim_id": "openalex:W2984265948:c3",
+      "description": "23% displayed at least one MS.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2984265948:e4",
+      "claim_id": "openalex:W2984265948:c4",
+      "description": "Ten percent of products lacked a nutrition facts panel.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2984265948:e5",
+      "claim_id": "openalex:W2984265948:c5",
+      "description": "Sodium was the least reported critical nutrient.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2984265948:e6",
+      "claim_id": "openalex:W2984265948:c6",
+      "description": "Energy and critical nutrients were significantly highest in products that did not include any nutrition or health claim and in products that included at least one MS.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2984265948:e7",
+      "claim_id": "openalex:W2984265948:c7",
+      "description": "Energy and critical nutrients were significantly highest in products that did not include any nutrition or health claim and in products that included at least one MS.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2984265948:e8",
+      "claim_id": "openalex:W2984265948:c8",
+      "description": "In conclusion, regulations are needed to restrict claims and marketing on ultra-processed food packages to generate healthier food environments.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2984265948:m1",
+      "paper_id": "openalex:W2984265948",
+      "name": "Photograph-based nutritional profile analysis of front-of-package claims and marketing strategies",
+      "description": "Analysis of 2423 photographs of ultra-processed snack products from seven food groups to compare nutritional content by presence of FoP claims and marketing strategies.",
+      "datasets": [
+        "2423 photographs of seven snack food groups sold in a Costa Rican hypermarket chain in 2015"
+      ],
+      "conditions": [
+        "Products sold in one hypermarket chain in Costa Rica in 2015"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2984265948:l1",
+      "paper_id": "openalex:W2984265948",
+      "text": "Data were limited to products sold in one of the most widespread hypermarket chains in Costa Rica in 2015.",
+      "normalized_category": "single-retailer-sample",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.825854Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

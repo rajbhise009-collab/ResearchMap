@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2163502938",
+  "claims": [
+    {
+      "id": "openalex:W2163502938:c1",
+      "paper_id": "openalex:W2163502938",
+      "text": "IAR behaviors are positively related to ego-depletion because goal-directed behaviors demand self-regulatory processes",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2163502938:c2",
+      "paper_id": "openalex:W2163502938",
+      "text": "The use of affect-improving strategies benefits from a source of resource-recovery because it initiates positive feedback from targets",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2163502938:c3",
+      "paper_id": "openalex:W2163502938",
+      "text": "In a lab study, interpersonal affect-improving IAR had a depleting effect on a subsequent self-regulation task",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2163502938:c4",
+      "paper_id": "openalex:W2163502938",
+      "text": "In a longitudinal field study of healthcare workers, interpersonal affect-worsening IAR was positively associated with depletion as indicated by emotional exhaustion",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2163502938:c5",
+      "paper_id": "openalex:W2163502938",
+      "text": "In the field study, interpersonal affect-improving IAR was associated with depletion only after controlling for positive feedback from clients",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2163502938:e1",
+      "claim_id": "openalex:W2163502938:c3",
+      "description": "Experimental dual-task paradigm with pairs of friends in the UK showed a depleting effect of interpersonal affect-improving IAR on a subsequent self-regulation task.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2163502938:e2",
+      "claim_id": "openalex:W2163502938:c4",
+      "description": "Longitudinal field study of healthcare workers in Spain: affect-worsening IAR positively associated with emotional exhaustion.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2163502938:e3",
+      "claim_id": "openalex:W2163502938:c5",
+      "description": "Longitudinal field study: affect-improving IAR was only associated with depletion after controlling for effect of positive feedback from clients.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2163502938:m1",
+      "paper_id": "openalex:W2163502938",
+      "name": "Lab experimental dual-task paradigm",
+      "description": "Experimental dual-task design testing depletion effects of affect-improving IAR on a subsequent self-regulation task in pairs of friends.",
+      "datasets": [
+        "Sample of pairs of friends in the UK"
+      ],
+      "conditions": [
+        "Experimental manipulation of interpersonal affect-improving IAR",
+        "Subsequent self-regulation task"
+      ]
+    },
+    {
+      "id": "openalex:W2163502938:m2",
+      "paper_id": "openalex:W2163502938",
+      "name": "Longitudinal field study",
+      "description": "Longitudinal field study measuring IAR types, emotional exhaustion, and positive client feedback among healthcare workers.",
+      "datasets": [
+        "Sample of healthcare workers in Spain"
+      ],
+      "conditions": [
+        "Longitudinal design",
+        "Control for positive feedback from clients"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.696948Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

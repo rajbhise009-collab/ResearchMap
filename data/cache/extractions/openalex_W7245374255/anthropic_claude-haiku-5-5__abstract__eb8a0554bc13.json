@@ -1,0 +1,118 @@
+{
+  "paper_id": "openalex:W7245374255",
+  "claims": [
+    {
+      "id": "openalex:W7245374255:c1",
+      "paper_id": "openalex:W7245374255",
+      "text": "Social media addiction is a significant positive predictor of body dissatisfaction among English-speaking adults.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7245374255:c2",
+      "paper_id": "openalex:W7245374255",
+      "text": "Adverse childhood experiences are a significant positive predictor of body dissatisfaction among English-speaking adults.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7245374255:c3",
+      "paper_id": "openalex:W7245374255",
+      "text": "Cognitive reappraisal is not a significant predictor of body dissatisfaction.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7245374255:c4",
+      "paper_id": "openalex:W7245374255",
+      "text": "Expressive suppression is not a significant predictor of body dissatisfaction.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7245374255:c5",
+      "paper_id": "openalex:W7245374255",
+      "text": "The study used a quantitative, cross-sectional, correlational survey design informed by emotion regulation theory.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7245374255:c6",
+      "paper_id": "openalex:W7245374255",
+      "text": "Hierarchical multiple regression was used to analyze the survey data.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7245374255:e1",
+      "claim_id": "openalex:W7245374255:c1",
+      "description": "Social media addiction and adverse childhood experiences were significant positive predictors, as reported in the abstract's hierarchical multiple regression results.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7245374255:e2",
+      "claim_id": "openalex:W7245374255:c2",
+      "description": "Social media addiction and adverse childhood experiences were significant positive predictors, as reported in the abstract's hierarchical multiple regression results.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7245374255:e3",
+      "claim_id": "openalex:W7245374255:c3",
+      "description": "Cognitive reappraisal and expressive suppression were not significant predictors, as reported in the abstract.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7245374255:e4",
+      "claim_id": "openalex:W7245374255:c4",
+      "description": "Cognitive reappraisal and expressive suppression were not significant predictors, as reported in the abstract.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7245374255:e5",
+      "claim_id": "openalex:W7245374255:c5",
+      "description": "The study used a quantitative, cross-sectional, correlational survey design informed by emotion regulation theory, with SurveyMonkey used to administer an online survey.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7245374255:e6",
+      "claim_id": "openalex:W7245374255:c6",
+      "description": "Hierarchical multiple regression was used to analyze the data.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7245374255:m1",
+      "paper_id": "openalex:W7245374255",
+      "name": "Hierarchical multiple regression on cross-sectional online survey data",
+      "description": "A quantitative, cross-sectional, correlational survey administered via SurveyMonkey, analyzed with hierarchical multiple regression to predict body dissatisfaction.",
+      "datasets": [
+        "Online survey responses from English-speaking adults aged 18 years and older living in the United States"
+      ],
+      "conditions": [
+        "Participants met all inclusion criteria",
+        "Cross-sectional correlational design informed by emotion regulation theory"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7245374255:l1",
+      "paper_id": "openalex:W7245374255",
+      "text": "No prior studies have examined the relative strength of adverse childhood experiences, social media addiction, and emotion regulation in predicting body dissatisfaction among English-speaking adults aged 18 and older in the United States.",
+      "normalized_category": "unexamined-predictor-combination",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.310652Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

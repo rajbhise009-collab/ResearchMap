@@ -1,0 +1,77 @@
+{
+  "paper_id": "openalex:W4211086434",
+  "claims": [
+    {
+      "id": "openalex:W4211086434:c1",
+      "paper_id": "openalex:W4211086434",
+      "text": "Stereotype threat induced via social media predicted lower leadership aspirations for women.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4211086434:c2",
+      "paper_id": "openalex:W4211086434",
+      "text": "The effect of stereotype threat on women's leadership aspirations was mediated by reduced leadership self-efficacy.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4211086434:c3",
+      "paper_id": "openalex:W4211086434",
+      "text": "State mindfulness moderated the mediated relationship, such that stereotype threat effects on leadership self-efficacy and leadership aspirations were stronger for women higher in state mindfulness.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4211086434:e1",
+      "claim_id": "openalex:W4211086434:c1",
+      "description": "Study 2 (n = 144) was an experimental study in which participants were randomly assigned to stereotype threat or control conditions; findings state stereotype threat induced via social media predicted lower leadership aspirations for women.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4211086434:e2",
+      "claim_id": "openalex:W4211086434:c2",
+      "description": "Findings state stereotype threat induced via social media predicted lower leadership aspirations for women, which was mediated by reduced leadership self-efficacy, as expected.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4211086434:e3",
+      "claim_id": "openalex:W4211086434:c3",
+      "description": "Findings state state mindfulness moderated this mediated relationship in an unexpected way; stereotype threat effects on leadership self-efficacy and leadership aspirations were stronger for women higher in state mindfulness.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4211086434:m1",
+      "paper_id": "openalex:W4211086434",
+      "name": "Study 1 pilot study of stereotype threat materials",
+      "description": "A pilot study (n = 53) testing materials intended to induce stereotype threat via social media.",
+      "datasets": [],
+      "conditions": [
+        "n = 53"
+      ]
+    },
+    {
+      "id": "openalex:W4211086434:m2",
+      "paper_id": "openalex:W4211086434",
+      "name": "Study 2 randomized experiment with fictional Facebook timeline",
+      "description": "Participants (n = 144) were randomly assigned to stereotype threat or control conditions, with stereotype threat implicitly induced via a fictional Facebook timeline incorporating gendered images.",
+      "datasets": [],
+      "conditions": [
+        "n = 144",
+        "random assignment to stereotype threat or control",
+        "stereotype threat implicitly induced via fictional Facebook timeline with gendered images"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.635903Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

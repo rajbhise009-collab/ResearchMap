@@ -1,0 +1,53 @@
+{
+  "paper_id": "openalex:W4235197618",
+  "claims": [
+    {
+      "id": "openalex:W4235197618:c1",
+      "paper_id": "openalex:W4235197618",
+      "text": "The chapter evaluates the impact of automatic enrollment over a horizon of up to four years in three different companies.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4235197618:c2",
+      "paper_id": "openalex:W4235197618",
+      "text": "The analysis uses data extending to four years after automatic enrollment was adopted in a second company.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4235197618:c3",
+      "paper_id": "openalex:W4235197618",
+      "text": "The analysis uses data extending to three years after automatic enrollment was adopted in a third company.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [],
+  "methodologies": [
+    {
+      "id": "openalex:W4235197618:m1",
+      "paper_id": "openalex:W4235197618",
+      "name": "Multi-company automatic enrollment impact analysis",
+      "description": "Longitudinal analysis of 401(k) savings behavior across three companies with automatic enrollment programs that differ in default contribution rate and default fund type.",
+      "datasets": [
+        "Vanguard report",
+        "Profit Sharing/401(k) Council of America survey data",
+        "Company 401(k) plan data from three companies"
+      ],
+      "conditions": [
+        "Default contribution rate of 2 percent with stable value default fund",
+        "Default contribution rate of 3 percent with stable value default fund",
+        "Default contribution rate of 3 percent with money market default fund",
+        "Horizons of up to four years after adoption"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.238628Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

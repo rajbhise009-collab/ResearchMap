@@ -1,0 +1,157 @@
+{
+  "paper_id": "openalex:W4389866432",
+  "claims": [
+    {
+      "id": "openalex:W4389866432:c1",
+      "paper_id": "openalex:W4389866432",
+      "text": "High UPF intake is associated with increased risk of developing diabetes (RR 37%)",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4389866432:c2",
+      "paper_id": "openalex:W4389866432",
+      "text": "High UPF intake is associated with increased risk of developing hypertension (RR 32%)",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4389866432:c3",
+      "paper_id": "openalex:W4389866432",
+      "text": "High UPF intake is associated with increased risk of hypertriglyceridemia (RR 47%)",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4389866432:c4",
+      "paper_id": "openalex:W4389866432",
+      "text": "High UPF intake is associated with increased risk of low HDL cholesterol concentration (RR 43%)",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4389866432:c5",
+      "paper_id": "openalex:W4389866432",
+      "text": "High UPF intake is associated with increased risk of obesity (RR 32%)",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4389866432:c6",
+      "paper_id": "openalex:W4389866432",
+      "text": "The magnitude of UPF-associated risk varies significantly depending on the methodology used to assess UPF intake, with a difference of more than 50% between methods",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4389866432:c7",
+      "paper_id": "openalex:W4389866432",
+      "text": "No significant differences in results were observed based on the level of UPF intake",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4389866432:c8",
+      "paper_id": "openalex:W4389866432",
+      "text": "The quality of evidence for the UPF-health associations was not satisfying according to the NutriGrade scoring system",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4389866432:e1",
+      "claim_id": "openalex:W4389866432:c1",
+      "description": "Consistently positive association between high UPF intake and increased risk of developing diabetes (37%) in random-effects meta-analysis of prospective cohorts (7 reports)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4389866432:e2",
+      "claim_id": "openalex:W4389866432:c2",
+      "description": "Consistently positive association between high UPF intake and increased risk of hypertension (32%) in random-effects meta-analysis (5 reports)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4389866432:e3",
+      "claim_id": "openalex:W4389866432:c3",
+      "description": "Consistently positive association with hypertriglyceridemia (47%) in random-effects meta-analysis (3 dyslipidemia reports)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4389866432:e4",
+      "claim_id": "openalex:W4389866432:c4",
+      "description": "Consistently positive association with low HDL cholesterol concentration (43%) in random-effects meta-analysis (3 dyslipidemia reports)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4389866432:e5",
+      "claim_id": "openalex:W4389866432:c5",
+      "description": "Consistently positive association between high UPF intake and increased risk of obesity (32%) in random-effects meta-analysis (13 reports)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4389866432:e6",
+      "claim_id": "openalex:W4389866432:c6",
+      "description": "These risks varied significantly depending on the methodology used to assess UPF consumption, with a difference of more than 50% between the methods",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4389866432:e7",
+      "claim_id": "openalex:W4389866432:c7",
+      "description": "Based on the level of intake, we did not observe significant differences in the results",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4389866432:e8",
+      "claim_id": "openalex:W4389866432:c8",
+      "description": "A consistently positive association was observed even if the quality of evidence was not satisfying",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4389866432:m1",
+      "paper_id": "openalex:W4389866432",
+      "name": "Systematic review and random-effects meta-analysis of prospective cohort studies",
+      "description": "Pooled summary relative ratios with 95% CIs comparing highest versus lowest UPF consumption categories, graded with NutriGrade.",
+      "datasets": [
+        "PubMed/MEDLINE",
+        "ISI Web of Science",
+        "Scopus"
+      ],
+      "conditions": [
+        "Prospective cohort studies in humans",
+        "Highest vs lowest UPF consumption categories",
+        "Literature search through 1 April 2023",
+        "25 included reports (7 diabetes, 5 hypertension, 3 dyslipidemia, 13 obesity)"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4389866432:l1",
+      "paper_id": "openalex:W4389866432",
+      "text": "The quality of evidence across included studies was not satisfying (NutriGrade)",
+      "normalized_category": "low-quality-evidence-base",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W4389866432:l2",
+      "paper_id": "openalex:W4389866432",
+      "text": "Risk estimates depend substantially on the UPF intake assessment methodology, so caution is needed when interpreting and extrapolating results",
+      "normalized_category": "measurement-methodology-sensitivity",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.963641Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,120 @@
+{
+  "paper_id": "openalex:W2794249441",
+  "claims": [
+    {
+      "id": "openalex:W2794249441:c1",
+      "paper_id": "openalex:W2794249441",
+      "text": "There is a significant negative dose-response association between alcohol intake in midlife and performance on the Mini Mental State Examination (MMSE).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2794249441:c2",
+      "paper_id": "openalex:W2794249441",
+      "text": "There is a significant negative dose-response association between midlife alcohol intake and performance on tests of episodic memory.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2794249441:c3",
+      "paper_id": "openalex:W2794249441",
+      "text": "The association between alcohol intake and semantic memory was not significant.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2794249441:c4",
+      "paper_id": "openalex:W2794249441",
+      "text": "The association between alcohol intake and spatial ability was not significant.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2794249441:c5",
+      "paper_id": "openalex:W2794249441",
+      "text": "Alcohol intake was related to lower cognitive performance in a dose-response manner, even at low levels.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2794249441:c6",
+      "paper_id": "openalex:W2794249441",
+      "text": "Light alcohol intake may not protect cognitive function.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2794249441:c7",
+      "paper_id": "openalex:W2794249441",
+      "text": "The observed benefits of moderate alcohol intake for cognitive function reported by other studies might be solely due to comparisons to an inappropriate control group biased towards poor health.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2794249441:e1",
+      "claim_id": "openalex:W2794249441:c1",
+      "description": "Longitudinal growth curve analysis of 486 Swedish Twin Registry participants, with midlife alcohol intake (1967) related to later MMSE scores over five occasions at 2-year intervals.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2794249441:e2",
+      "claim_id": "openalex:W2794249441:c2",
+      "description": "Growth curve models adjusted for background variables showed higher midlife intake related to lower episodic memory test performance in old age.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2794249441:e3",
+      "claim_id": "openalex:W2794249441:c3",
+      "description": "Semantic memory associations with alcohol intake were reported as not significant in the growth curve analysis.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2794249441:e4",
+      "claim_id": "openalex:W2794249441:c4",
+      "description": "Spatial ability associations with alcohol intake were reported as not significant in the growth curve analysis.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2794249441:e5",
+      "claim_id": "openalex:W2794249441:c6",
+      "description": "Conclusion stated by the authors based on the dose-response findings and the bias argument regarding non-drinker control groups.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2794249441:m1",
+      "paper_id": "openalex:W2794249441",
+      "name": "Dose-response growth curve analysis excluding non-drinkers",
+      "description": "Alcohol intake-cognition dose-response association estimated across all levels of intake, excluding non-drinkers, using growth curve models adjusted for background variables.",
+      "datasets": [
+        "Swedish Twin Registry survey (1967) linked to longitudinal cognitive aging study (N = 486)"
+      ],
+      "conditions": [
+        "Five occasions at 2-year intervals",
+        "Outcomes: MMSE, episodic memory, semantic memory, spatial ability"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2794249441:l1",
+      "paper_id": "openalex:W2794249441",
+      "text": "Previous studies comparing moderate drinkers to non-drinking control groups are biased because non-drinkers are often former drinkers or abstainers due to health issues, so they may not be a suitable control group.",
+      "normalized_category": "control-group-selection-bias",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.272788Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

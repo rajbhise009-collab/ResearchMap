@@ -1,0 +1,95 @@
+{
+  "paper_id": "openalex:W4297154300",
+  "claims": [
+    {
+      "id": "openalex:W4297154300:c1",
+      "paper_id": "openalex:W4297154300",
+      "text": "Previous telework-specific experience has a positive impact on willingness to telework.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4297154300:c2",
+      "paper_id": "openalex:W4297154300",
+      "text": "Previous telework-specific experience has a positive impact on self-reported productivity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4297154300:c3",
+      "paper_id": "openalex:W4297154300",
+      "text": "Frequency of telework has a positive impact on willingness to telework.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4297154300:c4",
+      "paper_id": "openalex:W4297154300",
+      "text": "Frequency of telework has a positive impact on self-reported productivity.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4297154300:c5",
+      "paper_id": "openalex:W4297154300",
+      "text": "A \"time after time\" effect shows the relevance of telework-specific experience and frequency for the development of telework.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4297154300:e1",
+      "claim_id": "openalex:W4297154300:c1",
+      "description": "Two linear regression models fitted on a 2021 dataset of 542 professionals with telework experience; findings support a positive impact of previous telework-specific experience on willingness to telework.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4297154300:e2",
+      "claim_id": "openalex:W4297154300:c2",
+      "description": "Two linear regression models fitted on a 2021 dataset of 542 professionals; findings support a positive impact of previous telework-specific experience on self-reported productivity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4297154300:e3",
+      "claim_id": "openalex:W4297154300:c3",
+      "description": "Two linear regression models fitted on a 2021 dataset of 542 professionals; findings support a positive impact of telework frequency on willingness to telework.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4297154300:e4",
+      "claim_id": "openalex:W4297154300:c4",
+      "description": "Two linear regression models fitted on a 2021 dataset of 542 professionals; findings support a positive impact of telework frequency on self-reported productivity.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4297154300:e5",
+      "claim_id": "openalex:W4297154300:c5",
+      "description": "The authors identified a \"time after time\" effect based on the relevance of telework-specific experience and frequency.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4297154300:m1",
+      "paper_id": "openalex:W4297154300",
+      "name": "Linear regression models on telework survey data",
+      "description": "Two linear regression models with willingness to telework and self-reported productivity as dependent variables, fitted on a 2021 survey of professionals.",
+      "datasets": [
+        "2021 dataset of 542 professionals with previous or current home-based telework experience"
+      ],
+      "conditions": [
+        "Pandemic-induced remote work context"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.441314Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W2018948334",
+  "claims": [
+    {
+      "id": "openalex:W2018948334:c1",
+      "paper_id": "openalex:W2018948334",
+      "text": "In men, consuming alcohol more than once a week was associated with an adjusted hazard ratio of 0.52 (95% CI 0.39-0.69) for dying from coronary heart disease compared with never or rarely drinking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2018948334:c2",
+      "paper_id": "openalex:W2018948334",
+      "text": "In men, the hazard ratio for coronary heart disease death changed only slightly, to 0.55 (95% CI 0.41-0.73), after adding serum HDL cholesterol to the regression model.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2018948334:c3",
+      "paper_id": "openalex:W2018948334",
+      "text": "In women, the hazard ratio for coronary heart disease death for frequent versus never or rare alcohol intake was 0.62 (95% CI 0.32-1.23) before adjustment for serum HDL cholesterol.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2018948334:c4",
+      "paper_id": "openalex:W2018948334",
+      "text": "In women, the hazard ratio for coronary heart disease death was 0.68 (95% CI 0.34-1.34) after adjustment for serum HDL cholesterol.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2018948334:c5",
+      "paper_id": "openalex:W2018948334",
+      "text": "Serum HDL cholesterol is not an important intermediate variable in the possible causal pathway between moderate alcohol intake and coronary heart disease.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2018948334:e1",
+      "claim_id": "openalex:W2018948334:c1",
+      "description": "Adjusted hazard ratio for men dying from CHD with alcohol more than once a week vs never or rarely was 0.52 (0.39-0.69) in the CONOR cohort of 149,729 participants.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2018948334:e2",
+      "claim_id": "openalex:W2018948334:c2",
+      "description": "After the regression model included serum HDL cholesterol, the men's hazard ratio changed to 0.55 (0.41-0.73).",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W2018948334:e3",
+      "claim_id": "openalex:W2018948334:c3",
+      "description": "Corresponding women's hazard ratio before HDL adjustment was 0.62 (0.32-1.23).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2018948334:e4",
+      "claim_id": "openalex:W2018948334:c4",
+      "description": "Corresponding women's hazard ratio after HDL adjustment was 0.68 (0.34-1.34).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2018948334:e5",
+      "claim_id": "openalex:W2018948334:c5",
+      "description": "Conclusion drawn from the small change in hazard ratios after adjustment for serum HDL cholesterol in men and women.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2018948334:m1",
+      "paper_id": "openalex:W2018948334",
+      "name": "Cox regression in a population-based cohort with registry linkage",
+      "description": "Cox regression analysis of alcohol intake and coronary heart disease mortality in the Cohort of Norway (CONOR), adjusted for confounders and serum HDL cholesterol.",
+      "datasets": [
+        "Cohort of Norway (CONOR) study"
+      ],
+      "conditions": [
+        "149,729 adult participants recruited 1994-2003",
+        "Follow-up via linkage to the Cause of Death Registry until 2006",
+        "Alcohol intake assessed by questionnaire at recruitment",
+        "Serum HDL cholesterol measured at recruitment"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.099330Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

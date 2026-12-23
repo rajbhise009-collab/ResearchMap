@@ -1,0 +1,144 @@
+{
+  "paper_id": "openalex:W7225171603",
+  "claims": [
+    {
+      "id": "openalex:W7225171603:c1",
+      "paper_id": "openalex:W7225171603",
+      "text": "Governance maturity index is highly correlated with responsible adoption index (r = 0.72)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225171603:c2",
+      "paper_id": "openalex:W7225171603",
+      "text": "Data protection practices are the most embedded AI ethics governance practices (3.83 on a 1-5 extent-of-embedding scale)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225171603:c3",
+      "paper_id": "openalex:W7225171603",
+      "text": "Risk assessment practices are the second most embedded AI ethics governance practices (3.48 on a 1-5 extent-of-embedding scale)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225171603:c4",
+      "paper_id": "openalex:W7225171603",
+      "text": "Transparency practices are only partially embedded (2.88 on a 1-5 extent-of-embedding scale)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225171603:c5",
+      "paper_id": "openalex:W7225171603",
+      "text": "Fairness auditing practices are only partially embedded (2.78 on a 1-5 extent-of-embedding scale)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225171603:c6",
+      "paper_id": "openalex:W7225171603",
+      "text": "Stakeholder engagement practices are only partially embedded (2.51 on a 1-5 extent-of-embedding scale)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225171603:c7",
+      "paper_id": "openalex:W7225171603",
+      "text": "Leadership commitment and employee awareness are important in the relationship between governance maturity and responsible adoption beyond maturity alone (R² = 0.62)",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225171603:c8",
+      "paper_id": "openalex:W7225171603",
+      "text": "A practice-to-outcome gap exists and is greatest in smaller companies and in the public sector",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7225171603:e1",
+      "claim_id": "openalex:W7225171603:c1",
+      "description": "Governance maturity index correlated with composite responsible adoption index, r = 0.72, across 120 organizations (abstract)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7225171603:e2",
+      "claim_id": "openalex:W7225171603:c2",
+      "description": "Data protection practices rated 3.83 on a 1-5 scale for extent of embedding (abstract)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7225171603:e3",
+      "claim_id": "openalex:W7225171603:c3",
+      "description": "Risk assessment practices rated 3.48 on a 1-5 scale for extent of embedding (abstract)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7225171603:e4",
+      "claim_id": "openalex:W7225171603:c4",
+      "description": "Transparency rated 2.88 on a 1-5 scale for extent of embedding (abstract)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7225171603:e5",
+      "claim_id": "openalex:W7225171603:c5",
+      "description": "Fairness auditing rated 2.78 on a 1-5 scale for extent of embedding (abstract)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7225171603:e6",
+      "claim_id": "openalex:W7225171603:c6",
+      "description": "Stakeholder engagement rated 2.51 on a 1-5 scale for extent of embedding (abstract)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7225171603:e7",
+      "claim_id": "openalex:W7225171603:c7",
+      "description": "Leadership commitment and employee awareness are important in the relationship beyond maturity, R² = 0.62 (abstract)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7225171603:e8",
+      "claim_id": "openalex:W7225171603:c8",
+      "description": "Results suggest a practice-to-outcome gap, greatest in smaller companies and the public sector (abstract)",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7225171603:m1",
+      "paper_id": "openalex:W7225171603",
+      "name": "Governance maturity index aggregation and correlation analysis",
+      "description": "Eight AI ethics governance practices rated for depth of implementation were aggregated into a maturity index and correlated with responsible adoption index, leadership commitment, and employee ethics awareness.",
+      "datasets": [
+        "Analytical sample of 120 organizations from financial services, healthcare, technology, and the public sector"
+      ],
+      "conditions": [
+        "Eight governance practices rated on a 1-5 scale for extent of embedding"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W7225171603:f1",
+      "paper_id": "openalex:W7225171603",
+      "text": "Recommendations for future priorities and research directions (specific content not given in abstract)",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.085115Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

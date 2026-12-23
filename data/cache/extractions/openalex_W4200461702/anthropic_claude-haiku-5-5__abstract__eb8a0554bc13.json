@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W4200461702",
+  "claims": [
+    {
+      "id": "openalex:W4200461702:c1",
+      "paper_id": "openalex:W4200461702",
+      "text": "Mice fed a UPF diet during the postnatal period showed unfavorable morphological bone parameters as evaluated by micro-CT.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200461702:c2",
+      "paper_id": "openalex:W4200461702",
+      "text": "Mice fed a UPF diet showed inferior mechanical performance of the femora as evaluated by three-point bending tests.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200461702:c3",
+      "paper_id": "openalex:W4200461702",
+      "text": "Growth-plate histology suggested a modification of the growth pattern in mice fed a UPF diet.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200461702:c4",
+      "paper_id": "openalex:W4200461702",
+      "text": "Accumulation of adipose tissue within the bone marrow was significantly higher in the group fed a UPF diet.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200461702:c5",
+      "paper_id": "openalex:W4200461702",
+      "text": "Consumption of a UPF diet during the postnatal developmental period alters the gut microbiome.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4200461702:c6",
+      "paper_id": "openalex:W4200461702",
+      "text": "Micronutrient supplementation improved the UPF-associated bone and marrow phenotypes only partially.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4200461702:e1",
+      "claim_id": "openalex:W4200461702:c1",
+      "description": "Mice fed UPF diet presented unfavorable morphological parameters, evaluated by micro-CT.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4200461702:e2",
+      "claim_id": "openalex:W4200461702:c2",
+      "description": "Alongside inferior mechanical performance of the femora, evaluated by three-point bending tests.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4200461702:e3",
+      "claim_id": "openalex:W4200461702:c3",
+      "description": "Growth-plate histology evaluation suggested a modification of the growth pattern.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4200461702:e4",
+      "claim_id": "openalex:W4200461702:c4",
+      "description": "Accumulation of adipose tissue within the bone marrow was significantly higher in the group fed UPF diet.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4200461702:e5",
+      "claim_id": "openalex:W4200461702:c5",
+      "description": "Microbiome 16SrRNA sequencing was used to explore the connection between diets, gut microbial community and skeletal development.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4200461702:e6",
+      "claim_id": "openalex:W4200461702:c6",
+      "description": "Micronutrients improved these phenotypes only partially.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4200461702:m1",
+      "paper_id": "openalex:W4200461702",
+      "name": "Mouse dietary intervention with micro-CT, three-point bending, growth-plate histology, and 16S rRNA sequencing",
+      "description": "Young female mice were fed regular chow, UPF diet, UPF diet with calcium, or UPF diet with a multivitamin and mineral complex, and skeletal and gut microbiome outcomes were assessed.",
+      "datasets": [],
+      "conditions": [
+        "young female mice",
+        "postnatal developmental period",
+        "regular chow diet",
+        "UPF diet",
+        "UPF diet supplemented with calcium",
+        "UPF diet supplemented with multivitamin and mineral complex"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.890011Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

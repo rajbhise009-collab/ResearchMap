@@ -1,0 +1,86 @@
+{
+  "paper_id": "openalex:W2253407806",
+  "claims": [
+    {
+      "id": "openalex:W2253407806:c1",
+      "paper_id": "openalex:W2253407806",
+      "text": "Utility companies achieved an average reduction of 2.5 percent in home energy use through an energy conservation nudge that provides feedback on energy consumption compared with neighbors.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2253407806:c2",
+      "paper_id": "openalex:W2253407806",
+      "text": "The study used a 2 (valence of electricity consumption) by 2 (comparison subject) experimental design with a control group, with 1,000 respondents reporting behavioral intentions in a scenario-based experiment.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2253407806:c3",
+      "paper_id": "openalex:W2253407806",
+      "text": "Behavioral intentions toward electricity conservation were pronounced when the nudge was provided, regardless of the valence of electricity consumption and the comparison subject.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2253407806:c4",
+      "paper_id": "openalex:W2253407806",
+      "text": "An ANCOVA with energy conscious level as a covariate confirmed the effectiveness of the nudge on electricity conservation.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2253407806:c5",
+      "paper_id": "openalex:W2253407806",
+      "text": "Hotels can achieve guest-driven electricity efficiency when an appropriately designed nudge is supplied to guests.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2253407806:e1",
+      "claim_id": "openalex:W2253407806:c3",
+      "description": "Results of a one-way ANOVA revealed that behavioral intentions toward electricity conservation were pronounced when the nudge was provided (regardless of the valence of electricity consumption and the comparison subject).",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2253407806:e2",
+      "claim_id": "openalex:W2253407806:c4",
+      "description": "Results of an ANCOVA with an energy conscious level as a covariate confirmed the effectiveness of the nudge on electricity conservation.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2253407806:e3",
+      "claim_id": "openalex:W2253407806:c5",
+      "description": "The results indicate that hotels can achieve guest-driven electricity efficiency when an appropriately designed nudge is supplied to guests.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2253407806:m1",
+      "paper_id": "openalex:W2253407806",
+      "name": "Scenario-based 2x2 experimental design with control group",
+      "description": "A scenario-based experiment crossing electricity consumption valence and comparison subject, with a control group, analyzed by one-way ANOVA and ANCOVA.",
+      "datasets": [
+        "Scenario-based survey responses from 1,000 respondents"
+      ],
+      "conditions": [
+        "Valence of electricity consumption",
+        "Comparison subject",
+        "Control group",
+        "Energy conscious level as covariate"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.511800Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

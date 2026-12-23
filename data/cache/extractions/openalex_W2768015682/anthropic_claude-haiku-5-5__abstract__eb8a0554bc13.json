@@ -1,0 +1,51 @@
+{
+  "paper_id": "openalex:W2768015682",
+  "claims": [
+    {
+      "id": "openalex:W2768015682:c1",
+      "paper_id": "openalex:W2768015682",
+      "text": "The impact of the current nature, purpose and extent of food processing on human well-being, health and disease needs to be better understood.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2768015682:c2",
+      "paper_id": "openalex:W2768015682",
+      "text": "A prior critical appraisal of ultra-processing contains inaccurate statements about the NOVA classification.",
+      "type": "negative",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2768015682:e1",
+      "claim_id": "openalex:W2768015682:c2",
+      "description": "In this commentary, we correct inaccurate statements made about NOVA in the 'appraisal,' rebut points raised, and discuss the larger issue of scientific responsibility for publishing opposing views on controversial topics.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2768015682:m1",
+      "paper_id": "openalex:W2768015682",
+      "name": "NOVA classification of food processing",
+      "description": "A food classification scheme in which ultra-processed foods form one category, discussed in the commentary as a framework for understanding food processing and health.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2768015682:l1",
+      "paper_id": "openalex:W2768015682",
+      "text": "The 'critical appraisal' of ultra-processing published in another journal contains inaccurate statements about NOVA.",
+      "normalized_category": "inaccurate-characterization-of-prior-framework",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:25.799868Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,157 @@
+{
+  "paper_id": "openalex:W7252420127",
+  "claims": [
+    {
+      "id": "openalex:W7252420127:c1",
+      "paper_id": "openalex:W7252420127",
+      "text": "Every assessed subgroup in the SNF risk model deployment audit was certified fair or indeterminate, with no subgroup flagged as unfair during deployment.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252420127:c2",
+      "paper_id": "openalex:W7252420127",
+      "text": "On held-out test-batch data available immediately after training, no subgroup was flagged as unfair.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252420127:c3",
+      "paper_id": "openalex:W7252420127",
+      "text": "Indeterminate fairness results reflect wide confidence intervals arising from limited events.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252420127:c4",
+      "paper_id": "openalex:W7252420127",
+      "text": "Conditional on the clients audited and the statistical fairness framework specified, no evidence of unfairness was found in the Saiva AI training pipeline or its live deployments.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252420127:c5",
+      "paper_id": "openalex:W7252420127",
+      "text": "Recall disparities across subgroups cluster near zero.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252420127:c6",
+      "paper_id": "openalex:W7252420127",
+      "text": "The fairness audit evaluates each trained model on its live deployment data using the Cherian and Candès (2024) statistical fairness framework to certify equal opportunity (recall) across gender, race, and Area Deprivation Index.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252420127:c7",
+      "paper_id": "openalex:W7252420127",
+      "text": "SNF fairness audits must stratify by stay-type, because pooled audits conflate model behavior with stay-type composition and combine short- and long-stay patients whose ADI must be calculated from different addresses.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252420127:e1",
+      "claim_id": "openalex:W7252420127:c1",
+      "description": "Abstract: every assessed subgroup is certified fair or indeterminate, with no subgroup flagged as unfair during deployment.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252420127:e2",
+      "claim_id": "openalex:W7252420127:c2",
+      "description": "Abstract: the test-batch results match, with no subgroup flagged as unfair.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252420127:e3",
+      "claim_id": "openalex:W7252420127:c3",
+      "description": "Abstract: indeterminate results reflect wide confidence intervals from limited events.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252420127:e4",
+      "claim_id": "openalex:W7252420127:c4",
+      "description": "Abstract: conditional on the clients audited and the statistical fairness framework specified, no evidence of unfairness in the Saiva AI training pipeline or its live deployments.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252420127:e5",
+      "claim_id": "openalex:W7252420127:c5",
+      "description": "Abstract: recall disparities cluster near zero.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7252420127:e6",
+      "claim_id": "openalex:W7252420127:c6",
+      "description": "Abstract: develops a fairness audit that evaluates each trained model on its live deployment data using the Cherian and Candès (2024) framework.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252420127:e7",
+      "claim_id": "openalex:W7252420127:c7",
+      "description": "Abstract: authors argue SNF fairness audits must stratify by stay-type as pooled audits conflate model behavior with stay-type composition.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252420127:m1",
+      "paper_id": "openalex:W7252420127",
+      "name": "Stratified fairness audit using Cherian and Candès (2024) framework",
+      "description": "Audits trained SNF risk models on live deployment data and held-out test batches, certifying equal opportunity (recall) across gender, race, and Area Deprivation Index subgroups.",
+      "datasets": [
+        "live deployment data",
+        "held-out test-batch data"
+      ],
+      "conditions": [
+        "gender",
+        "race",
+        "Area Deprivation Index",
+        "equal opportunity (recall)",
+        "clients audited"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252420127:l1",
+      "paper_id": "openalex:W7252420127",
+      "text": "Fairness results are conditional on the clients audited and the statistical fairness framework specified.",
+      "normalized_category": "conditional-scope-of-audit",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252420127:l2",
+      "paper_id": "openalex:W7252420127",
+      "text": "Indeterminate results reflect wide confidence intervals from limited events, so some subgroups could not be assessed definitively.",
+      "normalized_category": "limited-events-wide-confidence-intervals",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252420127:l3",
+      "paper_id": "openalex:W7252420127",
+      "text": "Live deployment data takes time to accumulate, so the audit relies on held-out test-batch data available immediately after training.",
+      "normalized_category": "delayed-availability-of-deployment-data",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252420127:l4",
+      "paper_id": "openalex:W7252420127",
+      "text": "Pooled fairness audits conflate model behavior with stay-type composition and combine short- and long-stay patients whose ADI must be calculated from different addresses.",
+      "normalized_category": "pooled-audits-conflate-stay-type",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T16:00:33.096323Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,77 @@
+{
+  "paper_id": "openalex:W2113749511",
+  "claims": [
+    {
+      "id": "openalex:W2113749511:c1",
+      "paper_id": "openalex:W2113749511",
+      "text": "The Seven Countries Study found that the population of Crete, Greece had very low rates of coronary heart disease despite a high fat intake.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113749511:c2",
+      "paper_id": "openalex:W2113749511",
+      "text": "The Seven Countries Study found that the population of Crete had low rates of certain types of cancer.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113749511:c3",
+      "paper_id": "openalex:W2113749511",
+      "text": "The population of Crete had a long life expectancy.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2113749511:c4",
+      "paper_id": "openalex:W2113749511",
+      "text": "The traditional dietary patterns of Crete, much of the rest of Greece, and southern Italy in the early 1960s were considered largely responsible for the good health observed in these regions.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2113749511:e1",
+      "claim_id": "openalex:W2113749511:c1",
+      "description": "Abstract: 'The study showed that, despite a high fat intake, the population of the island of Crete in Greece had very low rates of coronary heart disease and certain types of cancer and had a long life expectancy.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2113749511:e2",
+      "claim_id": "openalex:W2113749511:c2",
+      "description": "Abstract: 'the population of the island of Crete in Greece had very low rates of coronary heart disease and certain types of cancer'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2113749511:e3",
+      "claim_id": "openalex:W2113749511:c3",
+      "description": "Abstract: 'had a long life expectancy'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2113749511:e4",
+      "claim_id": "openalex:W2113749511:c4",
+      "description": "Abstract: 'The traditional dietary patterns typical of Crete, much of the rest of Greece, and southern Italy in the early 1960s were considered to be largely responsible for the good health observed in these regions.'",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2113749511:m1",
+      "paper_id": "openalex:W2113749511",
+      "name": "Seven Countries Study",
+      "description": "Multi-country epidemiological study initiated by Ancel Keys in the 1950s that compared diet and health outcomes across populations, including Crete.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:50:59.997500Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

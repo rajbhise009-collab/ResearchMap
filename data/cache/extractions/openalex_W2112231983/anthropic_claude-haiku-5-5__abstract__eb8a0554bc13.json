@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W2112231983",
+  "claims": [
+    {
+      "id": "openalex:W2112231983:c1",
+      "paper_id": "openalex:W2112231983",
+      "text": "Smokers were at greater risk for developing colds than nonsmokers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2112231983:c2",
+      "paper_id": "openalex:W2112231983",
+      "text": "Smokers were more likely to develop infections following viral exposure.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2112231983:c3",
+      "paper_id": "openalex:W2112231983",
+      "text": "Smokers were more likely to develop illness following infection.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2112231983:c4",
+      "paper_id": "openalex:W2112231983",
+      "text": "Greater numbers of alcoholic drinks (up to three or four per day) were associated with decreased risk for developing colds.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2112231983:c5",
+      "paper_id": "openalex:W2112231983",
+      "text": "Drinking was associated with decreased illness following infection.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2112231983:c6",
+      "paper_id": "openalex:W2112231983",
+      "text": "The benefits of drinking occurred only among nonsmokers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2112231983:c7",
+      "paper_id": "openalex:W2112231983",
+      "text": "Alcohol consumption did not influence risk of clinical illness for smokers.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2112231983:c8",
+      "paper_id": "openalex:W2112231983",
+      "text": "Moderate alcohol consumption was associated with decreased risk for colds among nonsmokers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2112231983:c9",
+      "paper_id": "openalex:W2112231983",
+      "text": "Susceptibility to colds was increased by smoking.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2112231983:e1",
+      "claim_id": "openalex:W2112231983:c1",
+      "description": "Prospective study of 391 subjects intentionally exposed to one of five respiratory viruses and 26 given saline; smokers at greater risk for developing colds than nonsmokers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2112231983:e2",
+      "claim_id": "openalex:W2112231983:c4",
+      "description": "Greater numbers of alcoholic drinks (up to three or four per day) were associated with decreased risk for developing colds.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2112231983:e3",
+      "claim_id": "openalex:W2112231983:c6",
+      "description": "However, the benefits of drinking occurred only among nonsmokers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2112231983:e4",
+      "claim_id": "openalex:W2112231983:c9",
+      "description": "Susceptibility to colds was increased by smoking.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2112231983:m1",
+      "paper_id": "openalex:W2112231983",
+      "name": "Prospective intentional viral exposure study",
+      "description": "Subjects were intentionally exposed to one of five respiratory viruses or given saline, and clinical colds were verified by virus isolation or virus-specific antibody titer increase, with analyses controlling for demographics, body weight, virus, and environmental, immunological and psychological factors.",
+      "datasets": [
+        "391 subjects exposed to one of five respiratory viruses",
+        "26 subjects given saline"
+      ],
+      "conditions": [
+        "Intentional exposure to one of five respiratory viruses",
+        "Saline control",
+        "Control for demographics, body weight, virus, environmental, immunological and psychological factors"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.173287Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

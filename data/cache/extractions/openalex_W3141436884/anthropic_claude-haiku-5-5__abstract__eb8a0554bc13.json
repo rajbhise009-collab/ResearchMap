@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W3141436884",
+  "claims": [
+    {
+      "id": "openalex:W3141436884:c1",
+      "paper_id": "openalex:W3141436884",
+      "text": "Default rules in Medicare Part D have large, persistent effects on enrollment of low-income beneficiaries.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3141436884:c2",
+      "paper_id": "openalex:W3141436884",
+      "text": "Default rules in Medicare Part D have large, persistent effects on drug utilization of low-income beneficiaries.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3141436884:c3",
+      "paper_id": "openalex:W3141436884",
+      "text": "The welfare and optimal policy implications of default effects depend on the sensitivity of passivity to the value of the default option.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3141436884:c4",
+      "paper_id": "openalex:W3141436884",
+      "text": "Using random assignment to default options, beneficiary passivity is extremely insensitive, even when enrolling in the default option would result in substantial drug consumption losses.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3141436884:c5",
+      "paper_id": "openalex:W3141436884",
+      "text": "Variation in active choice is suggested to be driven by random transitory shocks rather than the inherent attentiveness of some beneficiaries.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3141436884:e1",
+      "claim_id": "openalex:W3141436884:c1",
+      "description": "We show in two natural experiments that default rules in Medicare Part D have large, persistent effects on enrollment and drug utilization of low-income beneficiaries.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3141436884:e2",
+      "claim_id": "openalex:W3141436884:c2",
+      "description": "We show in two natural experiments that default rules in Medicare Part D have large, persistent effects on enrollment and drug utilization of low-income beneficiaries.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3141436884:e3",
+      "claim_id": "openalex:W3141436884:c3",
+      "description": "The implications of this phenomenon for welfare and optimal policy depend on the sensitivity of passivity to the value of the default option.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3141436884:e4",
+      "claim_id": "openalex:W3141436884:c4",
+      "description": "Using random assignment to default options, we show that beneficiary passivity is extremely insensitive, even when enrolling in the default option would result in substantial drug consumption losses.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W3141436884:e5",
+      "claim_id": "openalex:W3141436884:c5",
+      "description": "A third natural experiment suggests that variation in active choice is driven by random transitory shocks rather than the inherent attentiveness of some beneficiaries.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3141436884:m1",
+      "paper_id": "openalex:W3141436884",
+      "name": "Natural experiments with random assignment to default options",
+      "description": "Two natural experiments on Medicare Part D default rules plus a third natural experiment on active choice variation, using random assignment to default options.",
+      "datasets": [],
+      "conditions": [
+        "Low-income beneficiaries in Medicare Part D"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:26.227888Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

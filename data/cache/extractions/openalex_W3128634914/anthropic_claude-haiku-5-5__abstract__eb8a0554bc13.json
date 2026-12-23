@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W3128634914",
+  "claims": [
+    {
+      "id": "openalex:W3128634914:c1",
+      "paper_id": "openalex:W3128634914",
+      "text": "All variables (PA, ST, HRQoL) during COVID-19 were predicted by the respective levels before COVID-19, independent of gender and age.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128634914:c2",
+      "paper_id": "openalex:W3128634914",
+      "text": "Before-COVID-19 screen time negatively influenced during-COVID-19 physical activity.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128634914:c3",
+      "paper_id": "openalex:W3128634914",
+      "text": "HRQoL before COVID-19 was positively associated with during-COVID-19 physical activity in children younger than 10 years and in females.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128634914:c4",
+      "paper_id": "openalex:W3128634914",
+      "text": "HRQoL before COVID-19 was not positively associated with during-COVID-19 physical activity in adolescents and boys.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128634914:c5",
+      "paper_id": "openalex:W3128634914",
+      "text": "Health policy may be advised to focus on a general reduction in screen time instead of physical activity enhancement to ensure high physical activity levels.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3128634914:e1",
+      "claim_id": "openalex:W3128634914:c1",
+      "description": "Results showed all variables during COVID-19 were predicted by the respective levels before COVID-19, independent of gender and age (path prediction model, MoMo N = 1711).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3128634914:e2",
+      "claim_id": "openalex:W3128634914:c2",
+      "description": "Cross-lags revealed a negative influence of before COVID-19 ST on during COVID-19 PA; age- and gender-independent.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3128634914:e3",
+      "claim_id": "openalex:W3128634914:c3",
+      "description": "HRQoL before COVID-19 was positively associated with during COVID-19 PA in children younger than 10 years and females.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3128634914:e4",
+      "claim_id": "openalex:W3128634914:c4",
+      "description": "HRQoL before COVID-19 was not positively associated with during COVID-19 PA in adolescents and boys.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W3128634914:e5",
+      "claim_id": "openalex:W3128634914:c5",
+      "description": "As age- and gender-independent negative influence of before COVID-19 ST on during COVID-19 PA has been detected, health policy may be advised to focus on a general reduction in ST instead of PA enhancement.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3128634914:m1",
+      "paper_id": "openalex:W3128634914",
+      "name": "Path prediction model (cross-lagged panel analysis) of self-reported PA, ST and HRQoL before and during COVID-19",
+      "description": "Self-reported physical activity, screen time and HRQoL measured before and during COVID-19 in the Motorik-Modul Study were linked through a path prediction model.",
+      "datasets": [
+        "Motorik-Modul Study (MoMo) (N = 1711)"
+      ],
+      "conditions": [
+        "Before COVID-19 vs. during COVID-19 pandemic",
+        "Stratified by gender and age (children under 10 vs. adolescents)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.125269Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

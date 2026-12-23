@@ -1,0 +1,77 @@
+{
+  "paper_id": "openalex:W2990881513",
+  "claims": [
+    {
+      "id": "openalex:W2990881513:c1",
+      "paper_id": "openalex:W2990881513",
+      "text": "A framework combining multi-objective optimization and Pareto fronts allows exploration of fairness-performance trade-offs in algorithmic fairness.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2990881513:c2",
+      "paper_id": "openalex:W2990881513",
+      "text": "The framework enables systematic comparison of different algorithmic techniques for increasing fairness.",
+      "type": "method",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2990881513:c3",
+      "paper_id": "openalex:W2990881513",
+      "text": "A case study compares several fairness metrics and different algorithmic techniques and provides insight into trade-offs found between metrics.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2990881513:c4",
+      "paper_id": "openalex:W2990881513",
+      "text": "The framework can be used to find a 'best' level of fairness for a given scenario.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2990881513:e1",
+      "claim_id": "openalex:W2990881513:c1",
+      "description": "Abstract: 'Using a combination of multi-objective optimization and Pareto fronts, the framework allows for the exploration of fairness-performance trade-offs.'",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2990881513:e2",
+      "claim_id": "openalex:W2990881513:c2",
+      "description": "Abstract: 'enables the systematic comparison of different algorithmic techniques to increase fairness.'",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2990881513:e3",
+      "claim_id": "openalex:W2990881513:c3",
+      "description": "Abstract: 'A case study compares several fairness metrics and different algorithmic techniques, provides insight into trade-offs found between metrics.'",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W2990881513:e4",
+      "claim_id": "openalex:W2990881513:c4",
+      "description": "Abstract: 'shows how the framework can be leveraged to find a best level of fairness for a given scenario.'",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2990881513:m1",
+      "paper_id": "openalex:W2990881513",
+      "name": "Algorithmic fairness trade-off exploration framework",
+      "description": "A framework using multi-objective optimization and Pareto fronts to explore fairness-performance trade-offs and compare algorithmic fairness techniques, illustrated with a case study.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.670566Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

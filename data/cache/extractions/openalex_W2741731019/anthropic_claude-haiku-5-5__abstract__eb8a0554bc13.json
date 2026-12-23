@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W2741731019",
+  "claims": [
+    {
+      "id": "openalex:W2741731019:c1",
+      "paper_id": "openalex:W2741731019",
+      "text": "Two distinct latent profiles emerged, corresponding to a growth mindset profile and an all moderate profile.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2741731019:c2",
+      "paper_id": "openalex:W2741731019",
+      "text": "The growth mindset profile evinced more adaptive outcomes compared to the all moderate alternative.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2741731019:c3",
+      "paper_id": "openalex:W2741731019",
+      "text": "No latent profile with a distinct fixed theory of ability was found, including when data were forced to conform to such a model.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2741731019:c4",
+      "paper_id": "openalex:W2741731019",
+      "text": "The findings did not completely confirm or disconfirm the growth mindset as inoculation hypothesis.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2741731019:e1",
+      "claim_id": "openalex:W2741731019:c1",
+      "description": "Two distinct patterns emerged, which corresponded to a growth mindset profile, and an all moderate profile (Grade 6 n = 504; Grade 10 n = 354).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2741731019:e2",
+      "claim_id": "openalex:W2741731019:c2",
+      "description": "Evidence that the growth mindset profile evinced more adaptive outcomes compared to the all moderate alternative.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2741731019:e3",
+      "claim_id": "openalex:W2741731019:c3",
+      "description": "There was no evidence of any profiles with a distinct fixed theory of ability, even when data were forced to conform to such a model.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2741731019:e4",
+      "claim_id": "openalex:W2741731019:c4",
+      "description": "Findings did not completely confirm or disconfirm the inoculation hypothesis; a more nuanced conclusion should be drawn.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2741731019:m1",
+      "paper_id": "openalex:W2741731019",
+      "name": "Latent profile analysis",
+      "description": "Series of latent profile analytical approaches applied to student motivation and self-efficacy data to test the growth mindset as inoculation hypothesis.",
+      "datasets": [
+        "Grade 6 students from a middle school (n = 504)",
+        "Grade 10 students from two high schools (n = 354), Southeastern United States"
+      ],
+      "conditions": [
+        "Forced fit to a fixed-theory-of-ability model was also tested"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.635631Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

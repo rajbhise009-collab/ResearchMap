@@ -1,0 +1,92 @@
+{
+  "paper_id": "openalex:W4205367441",
+  "claims": [
+    {
+      "id": "openalex:W4205367441:c1",
+      "paper_id": "openalex:W4205367441",
+      "text": "Work from home has a significant effect on employee performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4205367441:c2",
+      "paper_id": "openalex:W4205367441",
+      "text": "Work discipline has a significant effect on employee performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4205367441:c3",
+      "paper_id": "openalex:W4205367441",
+      "text": "Work-life balance has a significant effect on employee performance.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4205367441:c4",
+      "paper_id": "openalex:W4205367441",
+      "text": "Some employees lack discipline in carrying out their work at home.",
+      "type": "negative",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4205367441:e1",
+      "claim_id": "openalex:W4205367441:c1",
+      "description": "The analysis results show that work from home, work discipline, and work-life balance significantly affect employee performance (SEM analysis, n=311 employees).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4205367441:e2",
+      "claim_id": "openalex:W4205367441:c2",
+      "description": "The analysis results show that work from home, work discipline, and work-life balance significantly affect employee performance (SEM analysis, n=311 employees).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4205367441:e3",
+      "claim_id": "openalex:W4205367441:c3",
+      "description": "The analysis results show that work from home, work discipline, and work-life balance significantly affect employee performance (SEM analysis, n=311 employees).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4205367441:e4",
+      "claim_id": "openalex:W4205367441:c4",
+      "description": "In particular, some employees lack discipline in carrying out their work at home.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4205367441:m1",
+      "paper_id": "openalex:W4205367441",
+      "name": "Structural Equation Modeling survey study",
+      "description": "Questionnaire-based Likert survey of 311 employees at the Central Financial and Development Supervision Agency in Jakarta, analyzed with SEM in AMOS 22 with work-life balance as a mediating variable.",
+      "datasets": [
+        "Questionnaire responses from 311 employees of the Central Financial and Development Supervision Agency in Jakarta"
+      ],
+      "conditions": [
+        "COVID-19 quarantine period",
+        "Work from home",
+        "Google Form indirect return of questionnaires",
+        "Sample selected via Slovin formula"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4205367441:l1",
+      "paper_id": "openalex:W4205367441",
+      "text": "The study is conducted on a single organization's employees in Jakarta, during the COVID-19 period.",
+      "normalized_category": "single-organization-sample",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.413478Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

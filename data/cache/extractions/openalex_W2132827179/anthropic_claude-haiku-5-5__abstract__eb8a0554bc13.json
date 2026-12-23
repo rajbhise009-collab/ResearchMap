@@ -1,0 +1,104 @@
+{
+  "paper_id": "openalex:W2132827179",
+  "claims": [
+    {
+      "id": "openalex:W2132827179:c1",
+      "paper_id": "openalex:W2132827179",
+      "text": "J-shaped relations were found between total alcohol intake and mortality at various levels of wine intake.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2132827179:c2",
+      "paper_id": "openalex:W2132827179",
+      "text": "Compared with nondrinkers, light drinkers who avoided wine had a relative risk for death from all causes of 0.90 (95% CI, 0.82 to 0.99).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2132827179:c4",
+      "paper_id": "openalex:W2132827179",
+      "text": "Heavy drinkers who avoided wine were at higher risk for death from all causes than heavy drinkers who included wine in their alcohol intake.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2132827179:c5",
+      "paper_id": "openalex:W2132827179",
+      "text": "Wine drinkers had significantly lower mortality from coronary heart disease than non-wine drinkers (P = 0.007).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2132827179:c6",
+      "paper_id": "openalex:W2132827179",
+      "text": "Wine drinkers had significantly lower mortality from cancer than non-wine drinkers (P = 0.004).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2132827179:c7",
+      "paper_id": "openalex:W2132827179",
+      "text": "Wine intake may have a beneficial effect on all-cause mortality that is additive to that of alcohol.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2132827179:e1",
+      "claim_id": "openalex:W2132827179:c2",
+      "description": "Results: light drinkers who avoided wine had a relative risk for death from all causes of 0.90 (95% CI, 0.82 to 0.99) compared with nondrinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2132827179:e3",
+      "claim_id": "openalex:W2132827179:c4",
+      "description": "Results: heavy drinkers who avoided wine were at higher risk for death from all causes than heavy drinkers who included wine.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2132827179:e4",
+      "claim_id": "openalex:W2132827179:c5",
+      "description": "Results: wine drinkers had significantly lower mortality from both coronary heart disease and cancer than non-wine drinkers (P = 0.007 for CHD).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2132827179:e5",
+      "claim_id": "openalex:W2132827179:c6",
+      "description": "Results: wine drinkers had significantly lower mortality from both coronary heart disease and cancer than non-wine drinkers (P = 0.004 for cancer).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2132827179:e6",
+      "claim_id": "openalex:W2132827179:c7",
+      "description": "Conclusion: wine intake may have a beneficial effect on all-cause mortality additive to alcohol, possibly attributable to reduced death from coronary heart disease and cancer.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2132827179:m1",
+      "paper_id": "openalex:W2132827179",
+      "name": "Pooled cohort analysis of beer, wine, and spirits intake and mortality",
+      "description": "Pooled analysis of Copenhagen cohort studies relating baseline intake of beer, wine, and spirits to time to death from all causes, coronary heart disease, and cancer, adjusting for smoking, education, physical activity, and body mass index.",
+      "datasets": [
+        "Copenhagen cohort studies (13,064 men and 11,459 women, aged 20 to 98 years)"
+      ],
+      "conditions": [
+        "Baseline measurement of beer, wine, and spirits intake, smoking, education, physical activity, and BMI",
+        "Follow-up of 257,859 person-years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.197385Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

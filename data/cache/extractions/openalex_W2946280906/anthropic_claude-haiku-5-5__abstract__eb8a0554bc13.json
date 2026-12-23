@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W2946280906",
+  "claims": [
+    {
+      "id": "openalex:W2946280906:c1",
+      "paper_id": "openalex:W2946280906",
+      "text": "The paper proposes general schemes for fair regression under statistical parity, requiring the prediction to be statistically independent of the protected attribute.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2946280906:c2",
+      "paper_id": "openalex:W2946280906",
+      "text": "The paper proposes general schemes for fair regression under bounded group loss, requiring the prediction error restricted to any protected group to remain below a pre-determined level.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2946280906:c3",
+      "paper_id": "openalex:W2946280906",
+      "text": "The proposed schemes are applicable to arbitrary Lipschitz-continuous losses, encompassing least-squares regression, logistic regression, and quantile regression.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2946280906:c4",
+      "paper_id": "openalex:W2946280906",
+      "text": "The proposed schemes only require access to standard risk minimization algorithms while providing theoretical guarantees on the optimality and fairness of the obtained solutions.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2946280906:c5",
+      "paper_id": "openalex:W2946280906",
+      "text": "The schemes empirically uncover fairness-accuracy frontiers on several standard datasets.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2946280906:e1",
+      "claim_id": "openalex:W2946280906:c5",
+      "description": "Abstract: 'we empirically demonstrate their ability to uncover fairness--accuracy frontiers on several standard datasets.'",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2946280906:e2",
+      "claim_id": "openalex:W2946280906:c3",
+      "description": "Abstract: 'our schemes are applicable to arbitrary Lipschitz-continuous losses, and so they encompass least-squares regression, logistic regression, quantile regression, and many other tasks.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2946280906:e3",
+      "claim_id": "openalex:W2946280906:c4",
+      "description": "Abstract: 'Our schemes only require access to standard risk minimization algorithms ... while providing theoretical guarantees on the optimality and fairness of the obtained solutions.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2946280906:m1",
+      "paper_id": "openalex:W2946280906",
+      "name": "Reduction-based fair regression schemes",
+      "description": "General schemes that reduce fair regression under statistical parity or bounded group loss to standard risk minimization (classification or least-squares regression) subroutines.",
+      "datasets": [],
+      "conditions": [
+        "Arbitrary Lipschitz-continuous losses",
+        "Access to standard risk minimization algorithms"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2946280906:l1",
+      "paper_id": "openalex:W2946280906",
+      "text": "The paper only studies two notions of fairness: statistical parity and bounded group loss.",
+      "normalized_category": "limited-fairness-notions",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.666682Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,101 @@
+{
+  "paper_id": "openalex:W4402425312",
+  "claims": [
+    {
+      "id": "openalex:W4402425312:c1",
+      "paper_id": "openalex:W4402425312",
+      "text": "Students' mindsets showed a tendency to shift from fixed mindset to growth mindset after growth mindset instruction.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402425312:c2",
+      "paper_id": "openalex:W4402425312",
+      "text": "Growth mindset-based instruction elicited productive student learning behaviors during the experiment.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402425312:c3",
+      "paper_id": "openalex:W4402425312",
+      "text": "Oral communication post-test scores were significantly higher than pre-test scores at the 0.01 significance level.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402425312:c4",
+      "paper_id": "openalex:W4402425312",
+      "text": "The effect size of growth mindset-based instruction on oral communication achievement, measured by Hedges' g, was 1.31, considered large.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4402425312:c5",
+      "paper_id": "openalex:W4402425312",
+      "text": "Students expressed positive attitudes toward their growth mindset-based learning experiences, as recorded in their logs.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4402425312:e1",
+      "claim_id": "openalex:W4402425312:c1",
+      "description": "Mindset test questionnaire administered before and after the experiment; study findings revealed a tendency of mindsets shifting from fixed to growth.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4402425312:e2",
+      "claim_id": "openalex:W4402425312:c2",
+      "description": "Students' behavior checklists and the lecturer's observation form exhibited productive learning behaviors during the experiment.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4402425312:e3",
+      "claim_id": "openalex:W4402425312:c3",
+      "description": "Paired sample t-test comparing oral communication pre-test and post-test scores yielded a statistically significant difference at the 0.01 level.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4402425312:e4",
+      "claim_id": "openalex:W4402425312:c4",
+      "description": "Hedges' g effect sizes calculated for the pre-test and post-test scores yielded a value of 1.31, described as large.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4402425312:e5",
+      "claim_id": "openalex:W4402425312:c5",
+      "description": "Positive attitudes perceived from the records in students' logs.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4402425312:m1",
+      "paper_id": "openalex:W4402425312",
+      "name": "Growth mindset-based instruction with mixed-methods pre/post evaluation",
+      "description": "Eight-week weekly growth mindset-based instruction in an English Discovery Course, evaluated with mindset questionnaires, oral communication pre/post tests (paired t-test, Hedges' g), and qualitative behavior checklists, observation forms, and student logs.",
+      "datasets": [
+        "mindset test questionnaire",
+        "oral communication pre-test and post-test scores",
+        "students' learning behavior checklist",
+        "lecturer's observation form",
+        "students' logs"
+      ],
+      "conditions": [
+        "42 English-majored undergraduate students",
+        "English Discovery Course at Prince of Songkla University, Surat Thani Campus, first semester 2022",
+        "instruction delivered once a week for eight weeks"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.770077Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

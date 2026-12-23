@@ -1,0 +1,105 @@
+{
+  "paper_id": "openalex:W2147095815",
+  "claims": [
+    {
+      "id": "openalex:W2147095815:c1",
+      "paper_id": "openalex:W2147095815",
+      "text": "Younger workers who received an informational flyer about the 401(k) plan were significantly more likely to begin contributing to the plan than control-group peers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147095815:c2",
+      "paper_id": "openalex:W2147095815",
+      "text": "Many workers do not participate in their employers' supplemental retirement savings programs.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147095815:c3",
+      "paper_id": "openalex:W2147095815",
+      "text": "Many nonparticipating workers choose not to contribute because they have other financial priorities.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147095815:c4",
+      "paper_id": "openalex:W2147095815",
+      "text": "Some nonparticipants lack the financial literacy to appreciate the benefit of contributing.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147095815:c5",
+      "paper_id": "openalex:W2147095815",
+      "text": "Simple informational interventions can nudge workers to participate in retirement saving plans.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147095815:c6",
+      "paper_id": "openalex:W2147095815",
+      "text": "Simple informational interventions can enhance individual well-being and retirement income security.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2147095815:e1",
+      "claim_id": "openalex:W2147095815:c1",
+      "description": "Field experiment in which a randomized subset of newly hired workers at a large financial institution received a flyer; younger workers receiving the flyer were significantly more likely to begin contributing relative to the control group.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2147095815:e2",
+      "claim_id": "openalex:W2147095815:c3",
+      "description": "From a survey of new hires, many workers choose not to contribute because they have other financial priorities.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2147095815:e3",
+      "claim_id": "openalex:W2147095815:c4",
+      "description": "From a survey of new hires, some nonparticipants lack the financial literacy to appreciate the benefit.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2147095815:m1",
+      "paper_id": "openalex:W2147095815",
+      "name": "Randomized field experiment with informational flyer",
+      "description": "Randomized subset of newly hired workers at a large financial institution received a flyer about the 401(k) plan and the value of compounding contributions, compared with a control group.",
+      "datasets": [
+        "New hires at a large financial institution"
+      ],
+      "conditions": [
+        "Randomized assignment to flyer or control",
+        "Newly hired workers",
+        "Younger workers analyzed separately"
+      ]
+    },
+    {
+      "id": "openalex:W2147095815:m2",
+      "paper_id": "openalex:W2147095815",
+      "name": "Survey of new hires",
+      "description": "Survey of new hires used to identify reasons for nonparticipation in the 401(k) plan, including other financial priorities and financial literacy.",
+      "datasets": [
+        "Survey responses from new hires at a large financial institution"
+      ],
+      "conditions": [
+        "Applied to nonparticipants"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.510138Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

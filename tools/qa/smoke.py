@@ -148,7 +148,12 @@ def run(p, base, engine, mobile, axe):
         pg.goto(f"{base}/gaps/?lib={slug}")
         settle(pg)
         cards = pg.locator(".results-list > *").count()
-        rec(cards > 0, f"{tag} {slug} /gaps lists results", str(cards))
+        if FACTS.get(slug, {}).get("results_total", 0) == 0:     # e.g. every flag still awaits review: it must say so
+            said = pg.locator(".empty-h").first.inner_text() if pg.locator(".empty-h").count() else ""
+            rec(cards == 0 and said == "No results in this library yet", f"{tag} {slug} /gaps says it has no results yet",
+                f"{cards} cards, {said!r}")
+        else:
+            rec(cards > 0, f"{tag} {slug} /gaps lists results", str(cards))
         first = _first_gap(lib)
         if first:
             pg.goto(f"{base}/gap/{first['slug']}/")

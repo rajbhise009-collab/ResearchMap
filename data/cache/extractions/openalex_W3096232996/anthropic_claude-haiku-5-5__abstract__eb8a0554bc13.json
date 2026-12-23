@@ -1,0 +1,87 @@
+{
+  "paper_id": "openalex:W3096232996",
+  "claims": [
+    {
+      "id": "openalex:W3096232996:c1",
+      "paper_id": "openalex:W3096232996",
+      "text": "No effect of ego depletion on insight problem solving could be found.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3096232996:c2",
+      "paper_id": "openalex:W3096232996",
+      "text": "Insight problems positively correlated with analytical problems.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3096232996:c3",
+      "paper_id": "openalex:W3096232996",
+      "text": "The DeCaro and Van Stockum ego depletion manipulation and matchstick problem were administered to a total of 316 people across two studies.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3096232996:e1",
+      "claim_id": "openalex:W3096232996:c1",
+      "description": "The key result was that no effect of ego depletion could be found.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3096232996:e2",
+      "claim_id": "openalex:W3096232996:c2",
+      "description": "In contrast, insight problems positively correlated with analytical problems, suggesting that insight benefits from systematic thinking.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3096232996:e3",
+      "claim_id": "openalex:W3096232996:c3",
+      "description": "In the two present studies, the DeCaro and Van Stockum ego depletion manipulation and their matchstick problem were administered to a total of 316 people.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3096232996:m1",
+      "paper_id": "openalex:W3096232996",
+      "name": "Replication of DeCaro and Van Stockum ego depletion and insight paradigm",
+      "description": "Two replication studies applied the ego depletion manipulation and single matchstick arithmetic insight problem alongside other insight problems, subjective insight ratings, analytical problems, and executive control tests.",
+      "datasets": [
+        "single matchstick arithmetic problem",
+        "other insight problems",
+        "analytical problems",
+        "executive control tests",
+        "subjective insight ratings"
+      ],
+      "conditions": [
+        "ego depletion manipulation following intensive self-control",
+        "total sample of 316 participants across two studies"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3096232996:l1",
+      "paper_id": "openalex:W3096232996",
+      "text": "Experiment 1 of the prior DeCaro and Van Stockum study involved a low sample and non-standard problem application.",
+      "normalized_category": "small-sample-nonstandard-application",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W3096232996:l2",
+      "paper_id": "openalex:W3096232996",
+      "text": "Experiment 2 of the prior DeCaro and Van Stockum study yielded a surprisingly low solution rate.",
+      "normalized_category": "low-solution-rate",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.749119Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

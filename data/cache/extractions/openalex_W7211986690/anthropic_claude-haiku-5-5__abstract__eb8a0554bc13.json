@@ -1,0 +1,167 @@
+{
+  "paper_id": "openalex:W7211986690",
+  "claims": [
+    {
+      "id": "openalex:W7211986690:c1",
+      "paper_id": "openalex:W7211986690",
+      "text": "In Study 1 with women university students, values affirmation improved leadership task performance relative to a control condition.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7211986690:c2",
+      "paper_id": "openalex:W7211986690",
+      "text": "In Study 1, the values affirmation effect on leadership task performance was present only among individuals with prior leadership experience.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7211986690:c3",
+      "paper_id": "openalex:W7211986690",
+      "text": "In Study 1, the role model intervention showed no significant effects.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7211986690:c4",
+      "paper_id": "openalex:W7211986690",
+      "text": "In Study 2 with working adults, both stereotype threat interventions increased leadership self-efficacy relative to control.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7211986690:c5",
+      "paper_id": "openalex:W7211986690",
+      "text": "In Study 2, neither intervention reliably improved leadership aspirations.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7211986690:c6",
+      "paper_id": "openalex:W7211986690",
+      "text": "In Study 2, neither intervention reliably reduced reluctance to lead.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7211986690:c7",
+      "paper_id": "openalex:W7211986690",
+      "text": "In Study 2, neither intervention operated through reductions in stereotype threat.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7211986690:c8",
+      "paper_id": "openalex:W7211986690",
+      "text": "Gender identification predicted leadership outcomes directly.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7211986690:c9",
+      "paper_id": "openalex:W7211986690",
+      "text": "Gender identification did not consistently moderate intervention effectiveness.",
+      "type": "negative",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7211986690:e1",
+      "claim_id": "openalex:W7211986690:c1",
+      "description": "Abstract: In Study 1 (women university students), values affirmation improved leadership task performance relative to a control condition, but only among individuals with prior leadership experience.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7211986690:e2",
+      "claim_id": "openalex:W7211986690:c2",
+      "description": "Abstract: values affirmation improved leadership task performance relative to a control condition, but only among individuals with prior leadership experience.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7211986690:e3",
+      "claim_id": "openalex:W7211986690:c3",
+      "description": "Abstract: the role model intervention showed no significant effects.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7211986690:e4",
+      "claim_id": "openalex:W7211986690:c4",
+      "description": "Abstract: In Study 2 (working adults), both interventions increased leadership self-efficacy relative to control.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7211986690:e5",
+      "claim_id": "openalex:W7211986690:c5",
+      "description": "Abstract: neither reliably improved leadership aspirations or reduced reluctance to lead.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7211986690:e6",
+      "claim_id": "openalex:W7211986690:c6",
+      "description": "Abstract: neither reliably improved leadership aspirations or reduced reluctance to lead.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7211986690:e7",
+      "claim_id": "openalex:W7211986690:c7",
+      "description": "Abstract: neither operated through reductions in stereotype threat itself.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7211986690:e8",
+      "claim_id": "openalex:W7211986690:c8",
+      "description": "Abstract: Gender identification predicted leadership outcomes directly but did not consistently moderate intervention effectiveness.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7211986690:e9",
+      "claim_id": "openalex:W7211986690:c9",
+      "description": "Abstract: Gender identification ... did not consistently moderate intervention effectiveness.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7211986690:m1",
+      "paper_id": "openalex:W7211986690",
+      "name": "Values affirmation intervention",
+      "description": "Resilience-based values affirmation tested against control in leadership outcome experiments.",
+      "datasets": [
+        "Study 1: women university students",
+        "Study 2: working adults (men and women)"
+      ],
+      "conditions": [
+        "control condition",
+        "prior leadership experience (moderator)",
+        "gender identification (moderator)"
+      ]
+    },
+    {
+      "id": "openalex:W7211986690:m2",
+      "paper_id": "openalex:W7211986690",
+      "name": "Belief-based role model intervention",
+      "description": "Belief-based role model intervention tested against control in two randomized experiments.",
+      "datasets": [
+        "Study 1: women university students",
+        "Study 2: working adults (men and women)"
+      ],
+      "conditions": [
+        "control condition"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.648460Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

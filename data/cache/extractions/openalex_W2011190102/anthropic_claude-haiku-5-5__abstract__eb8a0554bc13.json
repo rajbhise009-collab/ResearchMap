@@ -1,0 +1,98 @@
+{
+  "paper_id": "openalex:W2011190102",
+  "claims": [
+    {
+      "id": "openalex:W2011190102:c1",
+      "paper_id": "openalex:W2011190102",
+      "text": "Past work has shown that female role models are effective buffers against stereotype threat.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2011190102:c2",
+      "paper_id": "openalex:W2011190102",
+      "text": "Female role models should avoid expressing doubt about their math abilities, otherwise they may cease to buffer women from stereotype threat.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2011190102:c3",
+      "paper_id": "openalex:W2011190102",
+      "text": "Doubtful ingroup role models hurt women's math performance under stereotype threat.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2011190102:c4",
+      "paper_id": "openalex:W2011190102",
+      "text": "Doubtful ingroup role models helped men's math performance under stereotype threat.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2011190102:c5",
+      "paper_id": "openalex:W2011190102",
+      "text": "Outgroup role models' expressed doubt had no differential effect on math performance.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2011190102:c6",
+      "paper_id": "openalex:W2011190102",
+      "text": "Expressions of doubt take on a different meaning when expressed by a female rather than a male role model.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2011190102:e1",
+      "claim_id": "openalex:W2011190102:c3",
+      "description": "Abstract: doubtful ingroup role models hurt women, but helped men's performance; participants took a math exam under stereotype threat conditions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2011190102:e2",
+      "claim_id": "openalex:W2011190102:c4",
+      "description": "Abstract: doubtful ingroup role models hurt women, but helped men's performance; participants took a math exam under stereotype threat conditions.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2011190102:e3",
+      "claim_id": "openalex:W2011190102:c5",
+      "description": "Abstract: outgroup role models' expressed doubt had no differential effect on performance.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2011190102:e4",
+      "claim_id": "openalex:W2011190102:c6",
+      "description": "Abstract: we also show that expressions of doubt take on a different meaning when expressed by a female rather than a male role model (no effect size reported in abstract).",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2011190102:m1",
+      "paper_id": "openalex:W2011190102",
+      "name": "Role model exposure with math exam under stereotype threat",
+      "description": "Men and women were exposed to an outgroup or ingroup role model who either expressed doubt or did not, then took a math exam under stereotype threat conditions.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat",
+        "ingroup vs outgroup role model",
+        "doubt expressed vs not expressed",
+        "participant gender (men vs women)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.475667Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

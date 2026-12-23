@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W2097454301",
+  "claims": [
+    {
+      "id": "openalex:W2097454301:c1",
+      "paper_id": "openalex:W2097454301",
+      "text": "Stereotype threat harms mathematical problems that rely heavily on working memory resources, especially phonological aspects of working memory.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097454301:c2",
+      "paper_id": "openalex:W2097454301",
+      "text": "Stereotype threat effects can be alleviated by heavily practicing once-susceptible math problems so that they are retrieved directly from long-term memory rather than computed via a working-memory-intensive algorithm.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2097454301:c3",
+      "paper_id": "openalex:W2097454301",
+      "text": "Stereotype threat spills over onto subsequent tasks unrelated to the stereotype when those tasks depend on the same cognitive resources that stereotype threat uses.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2097454301:e1",
+      "claim_id": "openalex:W2097454301:c1",
+      "description": "Authors demonstrate across 5 experiments using mathematical problem solving as a test bed that stereotype threat harms working-memory-dependent problems, especially phonological aspects.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2097454301:e2",
+      "claim_id": "openalex:W2097454301:c2",
+      "description": "Authors show alleviation by heavily practicing once-susceptible math problems such that they are retrieved from long-term memory rather than computed via working memory.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2097454301:e3",
+      "claim_id": "openalex:W2097454301:c3",
+      "description": "Authors show stereotype threat spills over onto subsequent unrelated tasks dependent on the same cognitive resources.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2097454301:m1",
+      "paper_id": "openalex:W2097454301",
+      "name": "Mathematical problem solving as a stereotype threat test bed across 5 experiments",
+      "description": "Experiments manipulate stereotype threat and measure math performance on problems differing in working memory demands, practice level, and subsequent unrelated tasks.",
+      "datasets": [],
+      "conditions": [
+        "stereotype threat induction",
+        "working-memory-intensive math problems",
+        "heavily practiced math problems retrieved from long-term memory",
+        "subsequent tasks sharing cognitive resources"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.509323Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,158 @@
+{
+  "paper_id": "openalex:W7239743143",
+  "claims": [
+    {
+      "id": "openalex:W7239743143:c1",
+      "paper_id": "openalex:W7239743143",
+      "text": "TabFM achieved the highest mean CMES (0.8811), followed by TabDPT (0.8796), TabICL (0.8775), TabPFN (0.8756), XGBoost (0.8650), and Logistic Regression (0.8549).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239743143:c2",
+      "paper_id": "openalex:W7239743143",
+      "text": "The Friedman test indicated significant differences among models (Kendall's W = 0.498).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239743143:c3",
+      "paper_id": "openalex:W7239743143",
+      "text": "Post-hoc comparisons revealed no statistically significant differences among the four TFMs after Holm correction.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239743143:c4",
+      "paper_id": "openalex:W7239743143",
+      "text": "TFMs generally demonstrated stronger discrimination than conventional baselines.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239743143:c5",
+      "paper_id": "openalex:W7239743143",
+      "text": "TFMs generally demonstrated stronger probabilistic calibration than conventional baselines.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239743143:c6",
+      "paper_id": "openalex:W7239743143",
+      "text": "TabFM achieved the highest mean Area Under the Receiver Operating Characteristic (0.9327).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239743143:c7",
+      "paper_id": "openalex:W7239743143",
+      "text": "TabFM achieved the lowest expected calibration error (0.0674).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239743143:c8",
+      "paper_id": "openalex:W7239743143",
+      "text": "Logistic Regression exhibited the greatest stability under feature perturbations.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7239743143:c9",
+      "paper_id": "openalex:W7239743143",
+      "text": "Fairness performance varied substantially across datasets and models.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7239743143:e1",
+      "claim_id": "openalex:W7239743143:c1",
+      "description": "Google TabFM achieved the highest mean CMES (0.8811), followed closely by TabDPT (0.8796), TabICL (0.8775), TabPFN (0.8756), XGBoost (0.8650), and Logistic Regression (0.8549).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7239743143:e2",
+      "claim_id": "openalex:W7239743143:c2",
+      "description": "The Friedman test indicated significant differences among models; Kendall's W = 0.498.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7239743143:e3",
+      "claim_id": "openalex:W7239743143:c3",
+      "description": "However, post-hoc comparisons revealed no statistically significant differences among the four TFMs after Holm correction.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7239743143:e4",
+      "claim_id": "openalex:W7239743143:c6",
+      "description": "TabFM achieving the highest mean Area Under the Receiver Operating Characteristic (0.9327).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7239743143:e5",
+      "claim_id": "openalex:W7239743143:c7",
+      "description": "TabFM achieving the lowest expected calibration error (0.0674).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7239743143:e6",
+      "claim_id": "openalex:W7239743143:c8",
+      "description": "Conversely, Logistic Regression exhibited the greatest stability under feature perturbations, while fairness performance varied substantially across datasets and models.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7239743143:m1",
+      "paper_id": "openalex:W7239743143",
+      "name": "Multidimensional TFM benchmark on WHO-aligned healthcare classification datasets",
+      "description": "Compares four tabular foundation models (TabFM, TabPFN, TabDPT, TabICL) against Logistic Regression and XGBoost using five-fold stratified cross-validation and 20 metrics spanning discrimination, sex-based fairness, calibration, and Gaussian perturbation robustness, summarized by a composite CMES.",
+      "datasets": [
+        "ten WHO-aligned healthcare classification datasets"
+      ],
+      "conditions": [
+        "identical five-fold stratified cross-validation partitions",
+        "standardized preprocessing",
+        "balanced-scale and natural-prevalence dataset variants",
+        "Gaussian feature perturbations"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7239743143:l1",
+      "paper_id": "openalex:W7239743143",
+      "text": "Multidimensional, dataset-specific evaluation and external validation remain essential before clinical implementation.",
+      "normalized_category": "external-validation-needed",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7239743143:l2",
+      "paper_id": "openalex:W7239743143",
+      "text": "No model performed best across every dimension, and differences between foundation models were relatively small.",
+      "normalized_category": "no-dominant-model-small-differences",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7239743143:f1",
+      "paper_id": "openalex:W7239743143",
+      "text": "Future research using the publicly released analysis codes and benchmark dataset variants.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T16:00:33.086240Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,94 @@
+{
+  "paper_id": "openalex:W2796160738",
+  "claims": [
+    {
+      "id": "openalex:W2796160738:c1",
+      "paper_id": "openalex:W2796160738",
+      "text": "Meta-analyses can quantitatively characterize the full body of work done in the field of interest.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2796160738:c2",
+      "paper_id": "openalex:W2796160738",
+      "text": "Preregistered replications can be immune to bias.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2796160738:c3",
+      "paper_id": "openalex:W2796160738",
+      "text": "The paper illustrates a principled approach for combining information from meta-analysis with information from subsequently conducted high-quality replications, using the experimental literature on ego depletion as a case study.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2796160738:c4",
+      "paper_id": "openalex:W2796160738",
+      "text": "The approach compels researchers to explicate their beliefs in meta-analytic conclusions and to defend the basis for those beliefs when controversy arises.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2796160738:c5",
+      "paper_id": "openalex:W2796160738",
+      "text": "The approach encourages consideration of practical significance.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2796160738:c6",
+      "paper_id": "openalex:W2796160738",
+      "text": "The approach facilitates planning replications by specifying the sample sizes necessary to have a reasonable chance of changing the minds of other researchers.",
+      "type": "method",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2796160738:e1",
+      "claim_id": "openalex:W2796160738:c3",
+      "description": "Abstract: 'Using the experimental literature on ego depletion as a case study, we illustrate a principled approach to combining information from meta-analysis with information from subsequently conducted high-quality replications.'",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2796160738:m1",
+      "paper_id": "openalex:W2796160738",
+      "name": "Principled combination of meta-analysis with high-quality replications",
+      "description": "Combines bias-corrected meta-analytic conclusions with subsequently conducted high-quality replications to explicate beliefs, consider practical significance, and plan replication sample sizes.",
+      "datasets": [
+        "Experimental literature on ego depletion"
+      ],
+      "conditions": [
+        "Applied after a meta-analysis when high-quality replications are subsequently conducted"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2796160738:l1",
+      "paper_id": "openalex:W2796160738",
+      "text": "Decisions about which meta-analytic estimates to interpret tend to be controversial.",
+      "normalized_category": "contested-meta-analytic-interpretation",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2796160738:l2",
+      "paper_id": "openalex:W2796160738",
+      "text": "Replications can be discounted for failing to address important methodological heterogeneity.",
+      "normalized_category": "unaddressed-methodological-heterogeneity",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:02.726937Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

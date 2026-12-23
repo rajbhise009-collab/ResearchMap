@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W4391939617",
+  "claims": [
+    {
+      "id": "openalex:W4391939617:c1",
+      "paper_id": "openalex:W4391939617",
+      "text": "GMSVL had a positive predictive relationship with SRCvoc among 259 Chinese university students, as measured by structural equation modeling.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391939617:c2",
+      "paper_id": "openalex:W4391939617",
+      "text": "SRCvoc positively predicted vocabulary knowledge among the same sample, as measured by structural equation modeling.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4391939617:c3",
+      "paper_id": "openalex:W4391939617",
+      "text": "Growth mindset in vocabulary learning can lead to improved self-regulation in the learning process.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4391939617:e1",
+      "claim_id": "openalex:W4391939617:c1",
+      "description": "Using structural equation modeling (SEM), the study found that GMSVL had a positive predictive relationship with SRCvoc.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4391939617:e2",
+      "claim_id": "openalex:W4391939617:c2",
+      "description": "Using SEM, the study found that SRCvoc positively predicted vocabulary knowledge, measured by the Vocabulary Size Test for breadth and a collocation test for depth.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4391939617:e3",
+      "claim_id": "openalex:W4391939617:c3",
+      "description": "The results indicate that having a growth mindset in vocabulary learning can lead to improved self-regulation in the learning process, thus enhancing vocabulary acquisition.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4391939617:m1",
+      "paper_id": "openalex:W4391939617",
+      "name": "Questionnaire and vocabulary test survey with structural equation modeling",
+      "description": "Participants completed questionnaires measuring growth mindset (GMSVL) and self-regulated capacity (SRCvoc), and took the Vocabulary Size Test and a collocation test; relationships were analyzed with SEM.",
+      "datasets": [
+        "Sample of 259 Chinese university students"
+      ],
+      "conditions": [
+        "Questionnaire measures of GMSVL and SRCvoc",
+        "Vocabulary Size Test for breadth",
+        "Collocation test for depth"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.755513Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

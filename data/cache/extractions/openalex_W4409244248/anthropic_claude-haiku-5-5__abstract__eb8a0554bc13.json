@@ -1,0 +1,93 @@
+{
+  "paper_id": "openalex:W4409244248",
+  "claims": [
+    {
+      "id": "openalex:W4409244248:c1",
+      "paper_id": "openalex:W4409244248",
+      "text": "Prof. Ancel Keys' intuition on dietary determinants of coronary heart disease was derived from several pilot studies conducted in various countries.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409244248:c2",
+      "paper_id": "openalex:W4409244248",
+      "text": "The Mediterranean Diet is characterized by a large intake of bread, cereals, vegetables, fruit, and olive oil, with a small intake of meat, milk, dairy, and sugar products.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409244248:c3",
+      "paper_id": "openalex:W4409244248",
+      "text": "The Seven Countries Study was conducted across 16 cohorts of middle-aged men in seven countries (USA, Finland, the Netherlands, Italy, former Yugoslavia, Greece, and Japan).",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409244248:c4",
+      "paper_id": "openalex:W4409244248",
+      "text": "Analyses by Keys on data from the first 15 years of follow-up indicated that low intake of saturated fatty acids, usually derived from animal foods, was associated with lower occurrence of and mortality from coronary heart disease.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409244248:c5",
+      "paper_id": "openalex:W4409244248",
+      "text": "Longer-term analyses by Seven Countries Study collaborators found that cohorts with a Mediterranean Diet had a lower risk and death rate from coronary heart disease.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4409244248:c6",
+      "paper_id": "openalex:W4409244248",
+      "text": "In populations consuming an unhealthy diet, the reverse pattern of higher coronary heart disease risk and death rate was observed.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4409244248:e1",
+      "claim_id": "openalex:W4409244248:c3",
+      "description": "The SCS was conducted across 16 cohorts of middle-aged men in seven countries, with assessments of usual eating habits, repeated medical examinations, and long-term follow-up.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4409244248:e2",
+      "claim_id": "openalex:W4409244248:c4",
+      "description": "Analyses by Keys on the data from the first 15 years of follow-up indicated that low intake of saturated fatty acids was associated with the lower occurrence of and mortality from CHD.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4409244248:e3",
+      "claim_id": "openalex:W4409244248:c5",
+      "description": "Further analyses by collaborators of the SCS, over a longer follow-up period, included the use of food groups and dietary scores, confirming that cohorts with a Mediterranean Diet had a lower risk and death rate from CHD.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4409244248:m1",
+      "paper_id": "openalex:W4409244248",
+      "name": "Seven Countries Study",
+      "description": "Multi-country prospective epidemiological cohort study of middle-aged men across 16 cohorts in seven countries, assessing usual diet, repeated medical examinations, and long-term follow-up.",
+      "datasets": [
+        "Seven Countries Study cohorts (USA, Finland, the Netherlands, Italy, former Yugoslavia, Greece, Japan)"
+      ],
+      "conditions": [
+        "middle-aged men",
+        "long-term follow-up",
+        "usual eating habits assessment"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.673877Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

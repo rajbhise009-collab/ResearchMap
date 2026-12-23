@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W2134167946",
+  "claims": [
+    {
+      "id": "openalex:W2134167946:c1",
+      "paper_id": "openalex:W2134167946",
+      "text": "Greater adherence to the a posteriori plant-based dietary pattern is associated with lower all-cause mortality in older Europeans.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134167946:c2",
+      "paper_id": "openalex:W2134167946",
+      "text": "A one standard deviation increment in the plant-based diet score is associated with a statistically significant 14% reduction in overall mortality (95% CI 5-23%).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134167946:c3",
+      "paper_id": "openalex:W2134167946",
+      "text": "In country-specific analyses, the association between the plant-based diet score and survival is stronger in Greece, Spain, Denmark and The Netherlands.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134167946:c4",
+      "paper_id": "openalex:W2134167946",
+      "text": "In country-specific analyses, the association between the plant-based diet score and survival is absent in the UK and Germany.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134167946:c5",
+      "paper_id": "openalex:W2134167946",
+      "text": "The plant-based dietary score is moderately positively correlated with the Modified Mediterranean Diet Score.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2134167946:c6",
+      "paper_id": "openalex:W2134167946",
+      "text": "The Modified Mediterranean Diet Score, constructed a priori, was shown to be beneficial for survival in the same EPIC-Elderly cohort.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2134167946:e1",
+      "claim_id": "openalex:W2134167946:c1",
+      "description": "RESULTS: An increase in the score which measures the adherence to the plant-based diet was associated with a lower overall mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2134167946:e2",
+      "claim_id": "openalex:W2134167946:c2",
+      "description": "A one standard deviation increment corresponding to a statistically significant reduction of 14% (95% confidence interval 5-23%).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2134167946:e3",
+      "claim_id": "openalex:W2134167946:c3",
+      "description": "In country-specific analyses the apparent association was stronger in Greece, Spain, Denmark and The Netherlands.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2134167946:e4",
+      "claim_id": "openalex:W2134167946:c4",
+      "description": "In country-specific analyses the apparent association was ... absent in the UK and Germany.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2134167946:e5",
+      "claim_id": "openalex:W2134167946:c5",
+      "description": "This dietary score is moderately positively correlated with the Modified Mediterranean Diet Score that has been constructed a priori.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2134167946:e6",
+      "claim_id": "openalex:W2134167946:c6",
+      "description": "The Modified Mediterranean Diet Score that has been constructed a priori and was also shown to be beneficial for the survival of the same EPIC-Elderly cohort.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2134167946:m1",
+      "paper_id": "openalex:W2134167946",
+      "name": "Cox regression analysis of a posteriori plant-based dietary pattern score",
+      "description": "Cox regression of all-cause mortality on an a posteriori derived plant-based dietary pattern score, controlling for known risk factors, in a multi-centre cohort.",
+      "datasets": [
+        "EPIC-Elderly cohort (74,607 participants aged 60 or older)"
+      ],
+      "conditions": [
+        "Aged 60 years or older at enrolment",
+        "No previous coronary heart disease, stroke or cancer",
+        "Complete dietary intake and confounder information",
+        "Known survival status as of December 2003"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.007543Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

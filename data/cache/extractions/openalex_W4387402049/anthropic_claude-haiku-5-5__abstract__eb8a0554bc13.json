@@ -1,0 +1,66 @@
+{
+  "paper_id": "openalex:W4387402049",
+  "claims": [
+    {
+      "id": "openalex:W4387402049:c1",
+      "paper_id": "openalex:W4387402049",
+      "text": "Growth mindset peers increased adolescents' learning outcomes compared with neutral peers.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387402049:c2",
+      "paper_id": "openalex:W4387402049",
+      "text": "Social comparison dampened adolescents' learning outcomes.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4387402049:c3",
+      "paper_id": "openalex:W4387402049",
+      "text": "No interactions between peer growth mindset and social comparison were found.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4387402049:e1",
+      "claim_id": "openalex:W4387402049:c1",
+      "description": "Multivariate between-group comparison revealed growth mindset peers increased adolescents' learning outcomes (abstract; N = 120 adolescents).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4387402049:e2",
+      "claim_id": "openalex:W4387402049:c2",
+      "description": "Multivariate between-group comparison revealed social comparison dampened outcomes (abstract; N = 120 adolescents).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4387402049:e3",
+      "claim_id": "openalex:W4387402049:c3",
+      "description": "No interactions between peer growth mindset and social comparison were found (abstract).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4387402049:m1",
+      "paper_id": "openalex:W4387402049",
+      "name": "Peer avatar growth mindset experimental study",
+      "description": "Adolescents created avatars, heard growth mindset or neutral statements from purported peer avatars, then completed online self-report surveys, problem-solving tasks, and received leaderboard feedback on performance.",
+      "datasets": [],
+      "conditions": [
+        "growth mindset vs neutral peer statements",
+        "social comparison via virtual leaderboard feedback"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.748763Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

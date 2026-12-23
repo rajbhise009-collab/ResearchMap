@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W7225237717",
+  "claims": [
+    {
+      "id": "openalex:W7225237717:c1",
+      "paper_id": "openalex:W7225237717",
+      "text": "Perceived supervisor support is directly associated with increased perceived productivity among teleworkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225237717:c2",
+      "paper_id": "openalex:W7225237717",
+      "text": "Perceived supervisor support is directly associated with increased life satisfaction among teleworkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225237717:c3",
+      "paper_id": "openalex:W7225237717",
+      "text": "The link between supervisor support and telework voluntariness was marginal.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225237717:c4",
+      "paper_id": "openalex:W7225237717",
+      "text": "Supervisor support is significantly negatively related to telework involuntariness.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225237717:c5",
+      "paper_id": "openalex:W7225237717",
+      "text": "Voluntariness in telework is linked to higher perceived productivity.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225237717:c6",
+      "paper_id": "openalex:W7225237717",
+      "text": "Voluntariness in telework is linked to higher life satisfaction.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225237717:c7",
+      "paper_id": "openalex:W7225237717",
+      "text": "Involuntariness in telework is linked to lower perceived productivity.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7225237717:c8",
+      "paper_id": "openalex:W7225237717",
+      "text": "Involuntariness in telework is linked to lower life satisfaction.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7225237717:e1",
+      "claim_id": "openalex:W7225237717:c1",
+      "description": "Findings state supervisor support was directly associated with increased productivity in a parallel mediation model (PROCESS Model 4, n=316 teleworkers in Portugal).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7225237717:e2",
+      "claim_id": "openalex:W7225237717:c2",
+      "description": "Findings state supervisor support was directly associated with increased life satisfaction in the parallel mediation model.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7225237717:e3",
+      "claim_id": "openalex:W7225237717:c3",
+      "description": "Findings state the link between supervisor support and voluntariness was marginal.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W7225237717:e4",
+      "claim_id": "openalex:W7225237717:c4",
+      "description": "Findings report a significant negative relationship between supervisor support and telework involuntariness.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7225237717:e5",
+      "claim_id": "openalex:W7225237717:c5",
+      "description": "Findings state voluntariness in telework was linked to higher perceived productivity, as expected.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7225237717:e6",
+      "claim_id": "openalex:W7225237717:c6",
+      "description": "Findings state voluntariness in telework was linked to higher life satisfaction, as expected.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7225237717:e7",
+      "claim_id": "openalex:W7225237717:c7",
+      "description": "Findings state involuntariness in telework was linked to lower perceived productivity, as expected.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7225237717:e8",
+      "claim_id": "openalex:W7225237717:c8",
+      "description": "Findings state involuntariness in telework was linked to lower life satisfaction, as expected.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7225237717:m1",
+      "paper_id": "openalex:W7225237717",
+      "name": "Cross-sectional survey with parallel mediation model (Hayes PROCESS Model 4)",
+      "description": "A cross-sectional survey of 316 teleworkers in Portugal tested a parallel mediation model of supervisor support, voluntariness, and involuntariness on productivity and life satisfaction.",
+      "datasets": [
+        "Survey responses from 316 teleworkers in Portugal"
+      ],
+      "conditions": [
+        "Cross-sectional design",
+        "Hayes PROCESS macro Model 4",
+        "5,000 bootstrapped samples",
+        "Bias-corrected confidence intervals"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.515808Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

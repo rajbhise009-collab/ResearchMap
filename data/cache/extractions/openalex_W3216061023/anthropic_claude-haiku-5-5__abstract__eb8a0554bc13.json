@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W3216061023",
+  "claims": [
+    {
+      "id": "openalex:W3216061023:c1",
+      "paper_id": "openalex:W3216061023",
+      "text": "Increased work from home was associated with low back pain among Japanese desk workers during the COVID-19 pandemic.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3216061023:c2",
+      "paper_id": "openalex:W3216061023",
+      "text": "Desk workers with increased working from home were more likely to have low back pain (OR 2.00, 95% CI 1.36-2.93).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3216061023:c3",
+      "paper_id": "openalex:W3216061023",
+      "text": "Among 4227 desk workers without low back pain before the pandemic, 31.3% had an increased chance of working from home and 4.1% had low back pain.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3216061023:e1",
+      "claim_id": "openalex:W3216061023:c1",
+      "description": "In this large-scale study, increased work from home was associated with LBP among desk workers during the COVID-19 pandemic.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3216061023:e2",
+      "claim_id": "openalex:W3216061023:c2",
+      "description": "Desk workers with increased working from home were more likely to have LBP (OR: 2.00 (95% CI, 1.36-2.93)), from multivariable logistic regression adjusted for socioeconomic covariates.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3216061023:e3",
+      "claim_id": "openalex:W3216061023:c3",
+      "description": "During the COVID-19 pandemic, 31.3% of desk workers with an increased chance of working from home, and 4.1% had LBP.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3216061023:m1",
+      "paper_id": "openalex:W3216061023",
+      "name": "Cross-sectional online survey with multivariable logistic regression",
+      "description": "Analyzed Japan COVID-19 and Society Internet Survey 2020 data from desk workers without prior LBP, estimating odds ratios for LBP adjusted for socioeconomic covariates.",
+      "datasets": [
+        "Japan COVID-19 and Society Internet Survey 2020"
+      ],
+      "conditions": [
+        "Survey conducted August to September 2020",
+        "4227 desk workers without LBP before the pandemic, out of 25,482 respondents"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.407515Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,53 @@
+{
+  "paper_id": "openalex:W2955801878",
+  "claims": [
+    {
+      "id": "openalex:W2955801878:c1",
+      "paper_id": "openalex:W2955801878",
+      "text": "Influenza vaccine coverage among front-line hospital staff was 43% in each of the four reminder groups (standard, descriptive norms, injunctive norms, combination).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2955801878:c4",
+      "paper_id": "openalex:W2955801878",
+      "text": "There was no statistically significant interaction between descriptive and injunctive norms on influenza vaccine uptake.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2955801878:e1",
+      "claim_id": "openalex:W2955801878:c1",
+      "description": "Vaccine coverage was 43% (812/1885) in the standard letter group, 43% (818/1885) in the descriptive norms group, 43% (814/1885) in the injunctive norms group and 43% (812/1885) in the combination group.",
+      "strength": 0.95
+    },
+    {
+      "id": "openalex:W2955801878:e4",
+      "claim_id": "openalex:W2955801878:c4",
+      "description": "There were no statistically significant effects of either norm or the interaction.",
+      "strength": 0.85
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2955801878:m1",
+      "paper_id": "openalex:W2955801878",
+      "name": "Individually randomised factorial controlled trial of social norm reminder letters",
+      "description": "Front-line staff were individually randomised to one of four reminder letter types (standard, descriptive norms, injunctive norms, combination) and vaccination uptake was measured on-site.",
+      "datasets": [],
+      "conditions": [
+        "Large acute care hospital in England",
+        "n=7540 front-line staff randomly allocated",
+        "Outcome: proportion vaccinated on-site"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.522451Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

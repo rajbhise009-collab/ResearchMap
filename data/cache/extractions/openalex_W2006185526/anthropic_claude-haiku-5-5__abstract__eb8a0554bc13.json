@@ -1,0 +1,141 @@
+{
+  "paper_id": "openalex:W2006185526",
+  "claims": [
+    {
+      "id": "openalex:W2006185526:c1",
+      "paper_id": "openalex:W2006185526",
+      "text": "Heavy alcohol intake is associated with an increased risk of ischemic stroke (odds ratio 4.45; 95% CI 1.09 to 18.1)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006185526:c2",
+      "paper_id": "openalex:W2006185526",
+      "text": "Light-to-moderate alcohol drinkers showed a non-significant tendency toward reduced stroke risk (odds ratio 0.54; 95% CI 0.28 to 1.05)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006185526:c3",
+      "paper_id": "openalex:W2006185526",
+      "text": "Regular light-to-moderate drinking showed a significant inverse association with stroke (odds ratio 0.12; 95% CI 0.02 to 0.65)",
+      "type": "finding",
+      "confidence": 0.92,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006185526:c4",
+      "paper_id": "openalex:W2006185526",
+      "text": "An irregular pattern of alcohol consumption attenuated the inverse association between light-to-moderate drinking and stroke",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006185526:c5",
+      "paper_id": "openalex:W2006185526",
+      "text": "Arterial hypertension, coronary heart disease, and history of snoring were significant independent risk factors for stroke",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006185526:c6",
+      "paper_id": "openalex:W2006185526",
+      "text": "Age, diabetes mellitus, smoking, and body mass index were not significant independent risk factors for stroke",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2006185526:c7",
+      "paper_id": "openalex:W2006185526",
+      "text": "Heavy drinking is an independent risk factor for ischemic stroke",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2006185526:e1",
+      "claim_id": "openalex:W2006185526:c1",
+      "description": "RESULTS: Heavy alcohol intake associated with an increased risk of stroke (odds ratio, 4.45; 95% confidence interval, 1.09 to 18.1)",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2006185526:e2",
+      "claim_id": "openalex:W2006185526:c2",
+      "description": "RESULTS: the risk tended to be reduced in light-to-moderate drinkers (odds ratio, 0.54; 95% confidence interval, 0.28 to 1.05)",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2006185526:e3",
+      "claim_id": "openalex:W2006185526:c3",
+      "description": "Accounting for the pattern of alcohol intake in addition to the average weekly amount in grams, regular light-to-moderate drinking showed a significant inverse association with stroke (odds ratio, 0.12; 95% confidence interval, 0.02 to 0.65)",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2006185526:e4",
+      "claim_id": "openalex:W2006185526:c4",
+      "description": "an irregular pattern of consumption attenuated this association",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2006185526:e5",
+      "claim_id": "openalex:W2006185526:c5",
+      "description": "Based on the same multivariate analyses, other significant independent risk factors for stroke were arterial hypertension, coronary heart disease, and history of snoring",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2006185526:e6",
+      "claim_id": "openalex:W2006185526:c6",
+      "description": "the contributions of age, diabetes mellitus, smoking, and body mass index proved to be nonsignificant",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2006185526:e7",
+      "claim_id": "openalex:W2006185526:c7",
+      "description": "This study also supports the role of heavy drinking as an independent risk factor for ischemic stroke.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2006185526:m1",
+      "paper_id": "openalex:W2006185526",
+      "name": "Case-control study with structured questionnaire and multiple stepwise logistic regression",
+      "description": "156 ischemic stroke patients and 153 controls in young or middle-aged men were assessed for alcohol pattern and weekly intake, with multivariable logistic regression adjusting for confounders.",
+      "datasets": [
+        "156 patients with ischemic stroke",
+        "153 control subjects"
+      ],
+      "conditions": [
+        "young or middle-aged men",
+        "alcohol intake categorized as nondrinking, light-to-moderate (up to 150 g/wk), moderate (150-300 g/wk), heavy (>300 g/wk)",
+        "regular vs irregular drinking pattern"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2006185526:l1",
+      "paper_id": "openalex:W2006185526",
+      "text": "Wide confidence intervals for several estimates (e.g., heavy drinking 1.09 to 18.1; regular light-to-moderate drinking 0.02 to 0.65) indicate imprecision",
+      "normalized_category": "small-sample-imprecision",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W2006185526:l2",
+      "paper_id": "openalex:W2006185526",
+      "text": "Light-to-moderate drinking association did not reach significance in the primary estimate (odds ratio 0.54; 95% CI 0.28 to 1.05)",
+      "normalized_category": "non-significant-primary-estimate",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.089904Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

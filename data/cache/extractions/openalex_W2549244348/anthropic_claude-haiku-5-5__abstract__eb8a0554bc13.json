@@ -1,0 +1,90 @@
+{
+  "paper_id": "openalex:W2549244348",
+  "claims": [
+    {
+      "id": "openalex:W2549244348:c1",
+      "paper_id": "openalex:W2549244348",
+      "text": "Numerous investigations have replicated the ego depletion effect across multiple domains.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2549244348:c2",
+      "paper_id": "openalex:W2549244348",
+      "text": "Recent regression analyses strongly suggest that the effect size for ego depletion is substantially smaller than originally computed.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2549244348:c3",
+      "paper_id": "openalex:W2549244348",
+      "text": "The strength model of self-control has been criticized as having evolved into an over-reaching and unfalsifiable theory.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2549244348:c4",
+      "paper_id": "openalex:W2549244348",
+      "text": "The strength model should be subsumed under a more comprehensive theory of self-control that integrates motivation, learning, and self-efficacy.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2549244348:e1",
+      "claim_id": "openalex:W2549244348:c1",
+      "description": "Abstract: Numerous investigations have replicated this effect across multiple domains and have also examined the influence of variables that moderate ego depletion.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2549244348:e2",
+      "claim_id": "openalex:W2549244348:c2",
+      "description": "Abstract: However, recent regression analyses have strongly suggested that the effect size for ego depletion is substantially smaller than was originally computed.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2549244348:e3",
+      "claim_id": "openalex:W2549244348:c3",
+      "description": "Abstract: the strength model has come under criticism that it has evolved into an over-reaching and unfalsifiable theory.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2549244348:e4",
+      "claim_id": "openalex:W2549244348:c4",
+      "description": "Abstract: the strength model has come under criticism that it ... should be subsumed under a more comprehensive theory of self-control that integrates traditional influences on self-control, including motivation, learning, and self-efficacy.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [],
+  "limitations": [
+    {
+      "id": "openalex:W2549244348:l1",
+      "paper_id": "openalex:W2549244348",
+      "text": "Recent regression analyses suggest the ego depletion effect size is substantially smaller than originally computed.",
+      "normalized_category": "effect-size-overestimation",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W2549244348:l2",
+      "paper_id": "openalex:W2549244348",
+      "text": "The strength model has evolved into an over-reaching and unfalsifiable theory.",
+      "normalized_category": "unfalsifiability",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W2549244348:f1",
+      "paper_id": "openalex:W2549244348",
+      "text": "Subsume the strength model under a more comprehensive theory of self-control that integrates motivation, learning, and self-efficacy.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:02.712375Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

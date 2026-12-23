@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W2928949847",
+  "claims": [
+    {
+      "id": "openalex:W2928949847:c1",
+      "paper_id": "openalex:W2928949847",
+      "text": "Growth mindset has a positive effect on school well-being among senior high school students.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2928949847:c2",
+      "paper_id": "openalex:W2928949847",
+      "text": "Growth mindset has a positive effect on grit.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2928949847:c3",
+      "paper_id": "openalex:W2928949847",
+      "text": "Grit mediates the effect of growth mindset on school well-being.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2928949847:e1",
+      "claim_id": "openalex:W2928949847:c1",
+      "description": "Abstract reports a positive effect of growth mindset on school well-being from a quantitative study of grade 12 students (n=418) using School Well-Being, Mindset, and Grit scales.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2928949847:e2",
+      "claim_id": "openalex:W2928949847:c2",
+      "description": "Abstract reports a positive effect of growth mindset on grit in the same quantitative study (n=418).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2928949847:e3",
+      "claim_id": "openalex:W2928949847:c3",
+      "description": "Abstract states the effect of growth mindset on school well-being was mediated by grit (mediation confirmed).",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2928949847:m1",
+      "paper_id": "openalex:W2928949847",
+      "name": "Quantitative questionnaire survey with mediation analysis",
+      "description": "Three questionnaires (School Well-Being Scale, Mindset Scale, Grit Scale for Children and Adult) administered to students to test growth mindset, grit, and school well-being relations.",
+      "datasets": [
+        "Grade 12 students from high public and private schools in Purbalingga, Central Java (n=418)"
+      ],
+      "conditions": [
+        "School Well-Being Scale: 32 items, alpha=0.853",
+        "Mindset Scale: 20 items, alpha=0.804",
+        "Grit Scale for Children and Adult: 12 items, alpha=0.774"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.655053Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

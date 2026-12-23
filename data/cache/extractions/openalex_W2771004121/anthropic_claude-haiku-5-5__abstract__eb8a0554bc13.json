@@ -1,0 +1,89 @@
+{
+  "paper_id": "openalex:W2771004121",
+  "claims": [
+    {
+      "id": "openalex:W2771004121:c1",
+      "paper_id": "openalex:W2771004121",
+      "text": "Multicalibration guarantees accurate (calibrated) predictions for every subpopulation that can be identified within a specified class of computations.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2771004121:c2",
+      "paper_id": "openalex:W2771004121",
+      "text": "The class of computations used to define multicalibration can be quite rich and can contain many overlapping subgroups of a protected group.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2771004121:c3",
+      "paper_id": "openalex:W2771004121",
+      "text": "In many settings, the strong notion of protection from discrimination provided by multicalibration is attainable.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2771004121:c4",
+      "paper_id": "openalex:W2771004121",
+      "text": "In many settings, multicalibration is aligned with the goal of obtaining accurate predictions.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2771004121:c5",
+      "paper_id": "openalex:W2771004121",
+      "text": "The paper presents new algorithms for learning a multicalibrated predictor.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2771004121:c6",
+      "paper_id": "openalex:W2771004121",
+      "text": "The paper studies the computational complexity of learning a multicalibrated predictor.",
+      "type": "theoretical",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2771004121:c7",
+      "paper_id": "openalex:W2771004121",
+      "text": "The paper draws connections between multicalibration and computational learning models such as agnostic learning.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2771004121:e1",
+      "claim_id": "openalex:W2771004121:c3",
+      "description": "Abstract: We show that in many settings this strong notion of protection from discrimination is both attainable and aligned with the goal of obtaining accurate predictions.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W2771004121:e2",
+      "claim_id": "openalex:W2771004121:c4",
+      "description": "Abstract: We show that in many settings this strong notion of protection from discrimination is both attainable and aligned with the goal of obtaining accurate predictions.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2771004121:m1",
+      "paper_id": "openalex:W2771004121",
+      "name": "Multicalibration",
+      "description": "A fairness measure and learning framework that targets calibrated predictions for every subpopulation identifiable within a specified class of computations.",
+      "datasets": [],
+      "conditions": []
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:09.660139Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

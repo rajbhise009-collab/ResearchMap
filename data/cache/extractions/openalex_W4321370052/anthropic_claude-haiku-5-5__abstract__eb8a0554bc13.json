@@ -1,0 +1,92 @@
+{
+  "paper_id": "openalex:W4321370052",
+  "claims": [
+    {
+      "id": "openalex:W4321370052:c1:s1",
+      "paper_id": "openalex:W4321370052",
+      "text": "in the SMS intervention group compared with 26.2% (79 of",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": "openalex:W4321370052:c1"
+    },
+    {
+      "id": "openalex:W4321370052:c1:s2",
+      "paper_id": "openalex:W4321370052",
+      "text": "in the control group",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": "openalex:W4321370052:c1"
+    },
+    {
+      "id": "openalex:W4321370052:c2",
+      "paper_id": "openalex:W4321370052",
+      "text": "The SMS reminder nudge to parents was associated with higher influenza vaccination uptake (adjusted odds ratio 1.79; 95% CI 1.27-2.55; P = .001) compared with clinician nudges alone",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4321370052:c3",
+      "paper_id": "openalex:W4321370052",
+      "text": "Time to influenza vaccine receipt was significantly lower among SMS participants (adjusted hazard ratio 1.67; 95% CI 1.25-2.22; P < .001)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4321370052:c4",
+      "paper_id": "openalex:W4321370052",
+      "text": "Among participants randomly assigned by June 15, a greater proportion in the SMS group were vaccinated during the optimal delivery period April to June 30 (40.0% vs 25.4%; aOR 1.97; 95% CI 1.28-3.06; P = .002)",
+      "type": "finding",
+      "confidence": 0.92,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4321370052:e1",
+      "claim_id": "openalex:W4321370052:c1",
+      "description": "Influenza vaccination was 38.6% (113 of 293) in the SMS intervention group compared with 26.2% (79 of 302) in the control group.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4321370052:e2",
+      "claim_id": "openalex:W4321370052:c2",
+      "description": "Adjusted odds ratio 1.79; 95% CI, 1.27-2.55; P = .001 for primary outcome of influenza vaccination.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W4321370052:e3",
+      "claim_id": "openalex:W4321370052:c3",
+      "description": "Time to vaccine receipt was significantly lower among SMS participants (adjusted hazard ratio, 1.67; 95% CI, 1.25-2.22; P < .001).",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4321370052:e4",
+      "claim_id": "openalex:W4321370052:c4",
+      "description": "SMS group: 40.0% [76 of 190] vs 25.4% [50 of 197]; aOR, 1.97; 95% CI, 1.28-3.06; P = .002.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4321370052:m1",
+      "paper_id": "openalex:W4321370052",
+      "name": "Flutext-4U randomized clinical trial",
+      "description": "Parallel 1:1 randomized trial comparing an additional parent SMS reminder nudge against clinician nudges alone, stratified by age group, to increase influenza vaccination in children with special risk medical conditions.",
+      "datasets": [
+        "Children and adolescents aged 6 months to under 18 years with SRMCs and a subspecialist outpatient appointment at a tertiary pediatric hospital in Adelaide, South Australia"
+      ],
+      "conditions": [
+        "Control: clinician nudges (hospital vaccine availability, ease of access, subspecialist recommendation)",
+        "Intervention: control conditions plus SMS reminder nudge to parents",
+        "Randomization stratified by age group (<5 years, 5-14 years, >14 to <18 years)",
+        "Enrollment April 15 to September 30, 2021; outcome confirmed by Australian Immunisation Register"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.541100Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

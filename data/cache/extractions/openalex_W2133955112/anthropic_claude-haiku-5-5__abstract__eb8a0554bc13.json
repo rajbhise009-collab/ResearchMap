@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W2133955112",
+  "claims": [
+    {
+      "id": "openalex:W2133955112:c1",
+      "paper_id": "openalex:W2133955112",
+      "text": "The association between all-cause mortality and alcohol consumption among middle-aged Japanese men was J-shaped.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2133955112:c2",
+      "paper_id": "openalex:W2133955112",
+      "text": "Men consuming 1-149 g/week of alcohol had the lowest all-cause mortality risk (RR = 0.64, 95% CI 0.46-0.88) after adjustment for confounders.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2133955112:c3",
+      "paper_id": "openalex:W2133955112",
+      "text": "Men consuming 450 g/week or more of alcohol had the highest all-cause mortality risk (RR = 1.32, 95% CI 1.00-1.74) after adjustment for confounders.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2133955112:c4",
+      "paper_id": "openalex:W2133955112",
+      "text": "The association between alcohol consumption and all-cause mortality did not change after excluding deaths in the first 2 years of follow-up.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2133955112:c5",
+      "paper_id": "openalex:W2133955112",
+      "text": "The association between alcohol consumption and mortality was modified by smoking, with beneficial effects of moderate drinking largely limited to nonsmokers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2133955112:c6",
+      "paper_id": "openalex:W2133955112",
+      "text": "The risk of cancer death showed a similar trend to all-cause mortality but increased more among heavy drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2133955112:c7",
+      "paper_id": "openalex:W2133955112",
+      "text": "Moderate drinkers had healthier background characteristics than either nondrinkers or heavy drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2133955112:c8",
+      "paper_id": "openalex:W2133955112",
+      "text": "Moderate alcohol consumption was associated with the lowest risks of all-cause and cancer mortality, especially among nonsmokers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2133955112:e1",
+      "claim_id": "openalex:W2133955112:c1",
+      "description": "Association between all-cause mortality and alcohol consumption was J-shaped among 19,231 men aged 40-59 followed 1990-1996 with 548 deaths.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2133955112:e2",
+      "claim_id": "openalex:W2133955112:c2",
+      "description": "Lowest risk observed for men consuming 1-149 g/week (RR = 0.64, 95% CI 0.46, 0.88), after adjustment for possible confounders.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2133955112:e3",
+      "claim_id": "openalex:W2133955112:c3",
+      "description": "Highest risk seen for men consuming 450 g/week or more (RR = 1.32, 95% CI 1.00, 1.74), after adjustment for possible confounders.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2133955112:e4",
+      "claim_id": "openalex:W2133955112:c4",
+      "description": "The association did not change after excluding deaths that occurred in the first 2 years of follow-up.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2133955112:e5",
+      "claim_id": "openalex:W2133955112:c5",
+      "description": "The association was modified by smoking, and beneficial effects of moderate drinking were largely limited to nonsmokers.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2133955112:e6",
+      "claim_id": "openalex:W2133955112:c6",
+      "description": "The risk of cancer death showed a similar trend, but increased more in heavy drinkers.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2133955112:e7",
+      "claim_id": "openalex:W2133955112:c7",
+      "description": "The background characteristics of moderate drinkers were healthier than either nondrinkers or heavy drinkers.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2133955112:e8",
+      "claim_id": "openalex:W2133955112:c8",
+      "description": "The authors conclude that moderate alcohol consumption was associated with the lowest risks of all-cause and cancer mortality, especially among nonsmokers.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2133955112:m1",
+      "paper_id": "openalex:W2133955112",
+      "name": "JPHC prospective cohort analysis",
+      "description": "Population-based prospective study in four public health center areas with seven-year follow-up of alcohol intake and mortality.",
+      "datasets": [
+        "JPHC Study Cohort I"
+      ],
+      "conditions": [
+        "Men aged 40-59 years",
+        "Excluded subjects with self-reported serious diseases at baseline",
+        "Followed 1990-1996",
+        "Adjusted for possible confounders"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.198895Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

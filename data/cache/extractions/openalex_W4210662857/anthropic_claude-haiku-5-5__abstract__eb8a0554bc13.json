@@ -1,0 +1,82 @@
+{
+  "paper_id": "openalex:W4210662857",
+  "claims": [
+    {
+      "id": "openalex:W4210662857:c1",
+      "paper_id": "openalex:W4210662857",
+      "text": "When adolescents used the smartphone frequently and for a longer period, they also reported higher levels of well-being.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210662857:c2",
+      "paper_id": "openalex:W4210662857",
+      "text": "Well-being positively predicted subsequent duration of smartphone use.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210662857:c3",
+      "paper_id": "openalex:W4210662857",
+      "text": "Usage patterns and system dynamics showed heterogeneity, with many subjects showing reciprocal effects close to zero.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4210662857:c4",
+      "paper_id": "openalex:W4210662857",
+      "text": "Changes in well-being tend to persist longer than changes in the frequency and duration of smartphone use.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4210662857:e1",
+      "claim_id": "openalex:W4210662857:c1",
+      "description": "Results revealed that (i) when participants used the smartphone frequently and for a longer period, they also reported higher levels of well-being.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4210662857:e2",
+      "claim_id": "openalex:W4210662857:c2",
+      "description": "Results revealed that (ii) well-being positively predicted subsequent duration of smartphone use.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W4210662857:e3",
+      "claim_id": "openalex:W4210662857:c3",
+      "description": "Usage patterns and system dynamics showed heterogeneity, with many subjects showing reciprocal effects close to zero (iii).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W4210662857:e4",
+      "claim_id": "openalex:W4210662857:c4",
+      "description": "Finally, (iv) changes in well-being tend to persist longer than changes in the frequency and duration of smartphone use.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4210662857:m1",
+      "paper_id": "openalex:W4210662857",
+      "name": "Hierarchical Bayesian Continuous Time Dynamic Models",
+      "description": "Hierarchical Bayesian CTDM used to estimate reciprocal dynamics between smartphone use (trace-data frequency and duration) and well-being over 45 consecutive days.",
+      "datasets": [
+        "Trace data of smartphone use and repeated well-being assessments from 82 adolescents (2548 assessments)"
+      ],
+      "conditions": [
+        "45 consecutive days of data collection",
+        "Adolescent participants (Mage = 13.47, SD = 1.62, 54% female)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.156767Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

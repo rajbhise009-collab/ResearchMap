@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W4288925147",
+  "claims": [
+    {
+      "id": "openalex:W4288925147:c1",
+      "paper_id": "openalex:W4288925147",
+      "text": "Motivation explains differences in student engagement in an online proctored formative statistics exam.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4288925147:c2",
+      "paper_id": "openalex:W4288925147",
+      "text": "Perceived ability to participate does not explain differences in student engagement.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4288925147:c3",
+      "paper_id": "openalex:W4288925147",
+      "text": "Tailored nudging based on students' motivation and perceived ability did not improve observed engagement in a randomized field experiment.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4288925147:c4",
+      "paper_id": "openalex:W4288925147",
+      "text": "Targeted nudges were not more effective than plain (untargeted) nudges.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4288925147:c5",
+      "paper_id": "openalex:W4288925147",
+      "text": "Prior performance on a similar educational activity can distinguish between students' responsiveness to nudges.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4288925147:e1",
+      "claim_id": "openalex:W4288925147:c1",
+      "description": "First, the results point out that motivation explains differences in engagement as indicated by student responsiveness and participation, whereas the perceived ability to participate does not.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4288925147:e2",
+      "claim_id": "openalex:W4288925147:c2",
+      "description": "...whereas the perceived ability to participate does not [explain differences in engagement].",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4288925147:e3",
+      "claim_id": "openalex:W4288925147:c3",
+      "description": "Second, the results from the randomized field experiment indicate that tailored nudging did not improve observed engagement.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4288925147:e4",
+      "claim_id": "openalex:W4288925147:c4",
+      "description": "Targeted nudges were not more effective than plain nudges, but the potential of other motivational nudges and how to increase perceived performance are discussed.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W4288925147:e5",
+      "claim_id": "openalex:W4288925147:c5",
+      "description": "...prior performance on a similar educational activity can effectively distinguish between students' responsiveness.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4288925147:m1",
+      "paper_id": "openalex:W4288925147",
+      "name": "Randomized field experiment with tailored digital nudges",
+      "description": "Students received six consecutive emails over three weeks, with nudges tailored to motivation and perceived ability levels, based on the Fogg Behaviour Model.",
+      "datasets": [
+        "Participation data from an online proctored formative statistics exam"
+      ],
+      "conditions": [
+        "579 first-year university students",
+        "Six emails over three weeks",
+        "Randomized assignment to tailored vs. plain nudges"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4288925147:l1",
+      "paper_id": "openalex:W4288925147",
+      "text": "The perceived ability measure may not capture ability effectively; the authors note alternatives are needed for capturing perceived ability more effectively.",
+      "normalized_category": "perceived-ability-measurement",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4288925147:f1",
+      "paper_id": "openalex:W4288925147",
+      "text": "Explore other motivational nudges and ways to increase students' perceived performance.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:26.239507Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,95 @@
+{
+  "paper_id": "openalex:W3128637998",
+  "claims": [
+    {
+      "id": "openalex:W3128637998:c1",
+      "paper_id": "openalex:W3128637998",
+      "text": "Growth mindset benefits on academic achievement are heterogeneous across meta-analytic studies.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128637998:c2",
+      "paper_id": "openalex:W3128637998",
+      "text": "Weaker growth mindset effects on achievement are found in societies with stronger social complexity beliefs.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128637998:c3",
+      "paper_id": "openalex:W3128637998",
+      "text": "Societies believing there are multiple solutions to problems have social norms that obstruct growth mindset effects on achievement.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128637998:c4",
+      "paper_id": "openalex:W3128637998",
+      "text": "No moderating effects on growth mindset effects were found for social axioms other than social complexity.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3128637998:c5",
+      "paper_id": "openalex:W3128637998",
+      "text": "Relevant cultural-level normative beliefs should be considered to better assess the relevance of the growth mindset construct.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3128637998:e1",
+      "claim_id": "openalex:W3128637998:c1",
+      "description": "Abstract notes that meta-analytic studies show the benefits of growth mindset on academic achievement are heterogenous.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3128637998:e2",
+      "claim_id": "openalex:W3128637998:c2",
+      "description": "Multilevel SEM with random slopes using data from 273,074 students nested within 39 countries/territories; weaker growth mindset effects in societies with stronger social complexity beliefs.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3128637998:e3",
+      "claim_id": "openalex:W3128637998:c3",
+      "description": "Results state societies believing there are multiple solutions to problems have social norms that obstruct the growth mindset effects on achievement.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3128637998:e4",
+      "claim_id": "openalex:W3128637998:c4",
+      "description": "Results state no moderating effects were found with other social axioms.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W3128637998:e5",
+      "claim_id": "openalex:W3128637998:c5",
+      "description": "Conclusion states relevant cultural-level normative beliefs should be considered to better assess the growth mindset construct.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3128637998:m1",
+      "paper_id": "openalex:W3128637998",
+      "name": "Multilevel SEM with random slopes",
+      "description": "Multilevel structural equation modeling with random slopes testing society-level social axioms as moderators of growth mindset effects on achievement.",
+      "datasets": [
+        "273,074 students nested within 39 countries/territories"
+      ],
+      "conditions": [
+        "society-level social axioms: social complexity, fate control, reward for application"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.691039Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

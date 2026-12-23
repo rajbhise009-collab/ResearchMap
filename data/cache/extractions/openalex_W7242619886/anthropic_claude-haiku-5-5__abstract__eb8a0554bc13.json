@@ -1,0 +1,64 @@
+{
+  "paper_id": "openalex:W7242619886",
+  "claims": [
+    {
+      "id": "openalex:W7242619886:c4",
+      "paper_id": "openalex:W7242619886",
+      "text": "No English-language-specific meta-analysis of growth mindset and failure attitudes was found.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7242619886:e4",
+      "claim_id": "openalex:W7242619886:c4",
+      "description": "Abstract states that no English-specific meta-analysis was found.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7242619886:m1",
+      "paper_id": "openalex:W7242619886",
+      "name": "Meta-analytic review of growth mindset meta-analyses",
+      "description": "Reviews and synthesizes existing meta-analyses on mindset and failure attitudes in students, with focus on English language learning.",
+      "datasets": [
+        "Sisk et al. (2018): 273 effects, N = 365,915; 43 intervention effects, N = 57,155",
+        "Macnamara and Burgoyne (2023): 6 studies, N = 13,571"
+      ],
+      "conditions": [
+        "Student attitudes toward failure and growth mindset",
+        "English language learning context",
+        "Correlational evidence"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7242619886:l1",
+      "paper_id": "openalex:W7242619886",
+      "text": "The results are correlational.",
+      "normalized_category": "correlational-evidence",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242619886:l2",
+      "paper_id": "openalex:W7242619886",
+      "text": "No Uzbekistan data is available.",
+      "normalized_category": "no-local-context-data",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7242619886:l3",
+      "paper_id": "openalex:W7242619886",
+      "text": "No English-language-specific meta-analysis was found.",
+      "normalized_category": "missing-domain-specific-meta-analysis",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.807633Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,207 @@
+{
+  "paper_id": "openalex:W7253728666",
+  "claims": [
+    {
+      "id": "openalex:W7253728666:c1",
+      "paper_id": "openalex:W7253728666",
+      "text": "Random Forest provided the strongest overall descriptive metric profile (F1 = 0.873, Brier = 0.075, FN = 27) among the evaluated models on the test set",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253728666:c2",
+      "paper_id": "openalex:W7253728666",
+      "text": "Random Forest shared the highest rounded AUC-ROC estimate with XGBoost (0.958)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253728666:c3",
+      "paper_id": "openalex:W7253728666",
+      "text": "After Holm correction, no pairwise DeLong or McNemar comparison was statistically significant",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253728666:c4",
+      "paper_id": "openalex:W7253728666",
+      "text": "MDI and SHAP feature importance for Random Forest agreed on the three leading features",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253728666:c5",
+      "paper_id": "openalex:W7253728666",
+      "text": "The largest within-RF importance gap between MDI and SHAP was 3.13 percentage points",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253728666:c6",
+      "paper_id": "openalex:W7253728666",
+      "text": "Calibration-selected scholarship thresholds did not generalize to test data",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253728666:c7",
+      "paper_id": "openalex:W7253728666",
+      "text": "The scholarship precision gap increased from 0.250 on calibration data to 0.355 on test data",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253728666:c8",
+      "paper_id": "openalex:W7253728666",
+      "text": "Scholarship recall remained 0.962 on test data under calibration-selected thresholds",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253728666:c9",
+      "paper_id": "openalex:W7253728666",
+      "text": "The findings support Random Forest as the descriptive benchmark",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7253728666:c10",
+      "paper_id": "openalex:W7253728666",
+      "text": "Automatic subgroup threshold deployment is not supported by the findings",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7253728666:e1",
+      "claim_id": "openalex:W7253728666:c1",
+      "description": "RF provided the strongest overall descriptive metric profile (F1 = 0.873, Brier = 0.075, FN = 27) on the untouched test set.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253728666:e2",
+      "claim_id": "openalex:W7253728666:c2",
+      "description": "RF shared the highest rounded AUC-ROC estimate with XGBoost (0.958).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253728666:e3",
+      "claim_id": "openalex:W7253728666:c3",
+      "description": "After Holm correction, no pairwise DeLong or McNemar comparison was statistically significant.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253728666:e4",
+      "claim_id": "openalex:W7253728666:c4",
+      "description": "MDI and SHAP RF agreed on the three leading features.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W7253728666:e5",
+      "claim_id": "openalex:W7253728666:c5",
+      "description": "The largest within-RF importance gap of 3.13 percentage points.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7253728666:e6",
+      "claim_id": "openalex:W7253728666:c6",
+      "description": "Calibration-selected scholarship thresholds did not generalize: the scholarship precision gap increased from 0.250 to 0.355 on test data.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W7253728666:e7",
+      "claim_id": "openalex:W7253728666:c7",
+      "description": "The scholarship precision gap increased from 0.250 to 0.355 on test data while recall remained 0.962.",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7253728666:e8",
+      "claim_id": "openalex:W7253728666:c8",
+      "description": "Recall remained 0.962 while the precision gap increased on test data.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7253728666:e9",
+      "claim_id": "openalex:W7253728666:c9",
+      "description": "The findings support RF as the descriptive benchmark but reject automatic subgroup threshold deployment.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7253728666:e10",
+      "claim_id": "openalex:W7253728666:c10",
+      "description": "The findings reject automatic subgroup threshold deployment.",
+      "strength": 0.8
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7253728666:m1",
+      "paper_id": "openalex:W7253728666",
+      "name": "Leakage-controlled retrospective evaluation with SHAP explanations, fairness audits, and statistical tests",
+      "description": "Models (LR, RF, XGBoost) tuned by nested cross-validation on training data, subgroup thresholds selected on calibration data, and metrics, SHAP, fairness audits, McNemar and DeLong tests computed on the untouched test set.",
+      "datasets": [
+        "UCI Students' Dropout and Academic Success dataset"
+      ],
+      "conditions": [
+        "Enrolled records excluded; 3,630 students split into training (n = 2,323), calibration (n = 581), and test (n = 726)",
+        "Seven predictors derived from administrative curricular-unit records as institutional proxies, not LMS clickstream data"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7253728666:l1",
+      "paper_id": "openalex:W7253728666",
+      "text": "Seven predictors are institutional proxies derived from administrative curricular-unit records, not observed LMS clickstream behavior",
+      "normalized_category": "proxy-features-not-temporal-behavior",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7253728666:l2",
+      "paper_id": "openalex:W7253728666",
+      "text": "Calibration-selected scholarship thresholds did not generalize, with the precision gap widening on test data",
+      "normalized_category": "threshold-generalization-failure",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7253728666:l3",
+      "paper_id": "openalex:W7253728666",
+      "text": "Prospective validation, human review, and authentic temporally available data remain necessary",
+      "normalized_category": "lack-of-prospective-validation",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7253728666:f1",
+      "paper_id": "openalex:W7253728666",
+      "text": "Prospective validation of the models",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7253728666:f2",
+      "paper_id": "openalex:W7253728666",
+      "text": "Human review of model outputs before deployment",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7253728666:f3",
+      "paper_id": "openalex:W7253728666",
+      "text": "Use of authentic temporally available data",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:09.683771Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

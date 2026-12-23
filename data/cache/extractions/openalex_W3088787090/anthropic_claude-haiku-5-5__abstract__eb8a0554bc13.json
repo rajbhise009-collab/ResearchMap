@@ -1,0 +1,84 @@
+{
+  "paper_id": "openalex:W3088787090",
+  "claims": [
+    {
+      "id": "openalex:W3088787090:c1",
+      "paper_id": "openalex:W3088787090",
+      "text": "Spawning Potential Surveys combine a new form of length-based assessment with communication strategies informed by behavior change, nudge and diffusion theories, initiated with citizen science programs.",
+      "type": "method",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3088787090:c2",
+      "paper_id": "openalex:W3088787090",
+      "text": "The project coordinated Fiji-based NGOs to collect data needed to assess approximately 90% of the Fijian reef fish catch.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3088787090:c3",
+      "paper_id": "openalex:W3088787090",
+      "text": "The project built broad societal consensus supporting the coastal fisheries reform process initiated by the Ministry of Fisheries.",
+      "type": "finding",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3088787090:c4",
+      "paper_id": "openalex:W3088787090",
+      "text": "Globally, fisheries assessment approaches developed for industrial fisheries are failing small-scale data-poor fisheries.",
+      "type": "theoretical",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3088787090:e1",
+      "claim_id": "openalex:W3088787090:c2",
+      "description": "Our project successfully coordinated Fiji-based NGOs to work with the Ministry of Fisheries, communities, provincial government and supply chains, to collect the data needed to assess ~90% of the Fijian reef fish catch.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3088787090:e2",
+      "claim_id": "openalex:W3088787090:c3",
+      "description": "Project built a broad consensus in society to support the ongoing reform process that has now been initiated by the Ministry.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W3088787090:e3",
+      "claim_id": "openalex:W3088787090:c4",
+      "description": "Approaches to fisheries assessment and management that were developed for industrial fisheries, are failing small-scale data-poor fisheries.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3088787090:m1",
+      "paper_id": "openalex:W3088787090",
+      "name": "Spawning Potential Surveys (SPS)",
+      "description": "A multi-disciplinary approach combining a new length-based assessment with behavior-change communication strategies and citizen science in Fijian coastal fisheries.",
+      "datasets": [
+        "Fijian reef fish catch data"
+      ],
+      "conditions": [
+        "Small-scale data-poor coastal fisheries in Fiji",
+        "Citizen science data collection with NGOs, Ministry of Fisheries, communities and supply chains"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3088787090:l1",
+      "paper_id": "openalex:W3088787090",
+      "text": "Existing fisheries assessment and management approaches developed for industrial fisheries are failing small-scale data-poor fisheries.",
+      "normalized_category": "inapplicable-industrial-methods",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.526456Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

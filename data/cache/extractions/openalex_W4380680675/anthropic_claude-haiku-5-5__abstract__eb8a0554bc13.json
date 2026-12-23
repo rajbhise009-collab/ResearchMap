@@ -1,0 +1,140 @@
+{
+  "paper_id": "openalex:W4380680675",
+  "claims": [
+    {
+      "id": "openalex:W4380680675:c1",
+      "paper_id": "openalex:W4380680675",
+      "text": "48% of adolescents used social media for 3 h or more per day",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380680675:c2",
+      "paper_id": "openalex:W4380680675",
+      "text": "43.7% of adolescents had moderate to severe psychological distress",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380680675:c3",
+      "paper_id": "openalex:W4380680675",
+      "text": "Prevalence of moderate to severe psychological distress was higher among females (54%) than males (31%)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380680675:c4",
+      "paper_id": "openalex:W4380680675",
+      "text": "After adjustment for covariates, heavy social media use (≥3 h/day) was associated with increased odds of severe psychological distress (OR 2.01; 95% CI 1.59-2.55)",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380680675:c5",
+      "paper_id": "openalex:W4380680675",
+      "text": "The association of social media use with psychological distress was modified by age (p < 0.05)",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380680675:c6",
+      "paper_id": "openalex:W4380680675",
+      "text": "The association of social media use with psychological distress was not modified by sex or parental support",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4380680675:c7",
+      "paper_id": "openalex:W4380680675",
+      "text": "The association between social media use and psychological distress was stronger among younger adolescents",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4380680675:e1",
+      "claim_id": "openalex:W4380680675:c1",
+      "description": "Results: Our results showed that 48% of adolescents used social media for 3 h or more per day",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4380680675:e2",
+      "claim_id": "openalex:W4380680675:c2",
+      "description": "43.7% had moderate to severe psychological distress",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4380680675:e3",
+      "claim_id": "openalex:W4380680675:c3",
+      "description": "with a higher prevalence among females (54%) than males (31%)",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4380680675:e4",
+      "claim_id": "openalex:W4380680675:c4",
+      "description": "After adjustment for relevant covariates, heavy social media use (≥3 h/day) was associated with increased odds of severe psychological distress [odds ratio (OR): 2.01; 95% confidence interval (CI):1.59-2.55]",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4380680675:e5",
+      "claim_id": "openalex:W4380680675:c5",
+      "description": "The association of social media use with psychological distress was modified by age (p < 0.05) but not sex or parental support",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4380680675:e6",
+      "claim_id": "openalex:W4380680675:c6",
+      "description": "The association of social media use with psychological distress was modified by age (p < 0.05) but not sex or parental support",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W4380680675:e7",
+      "claim_id": "openalex:W4380680675:c7",
+      "description": "The association was stronger among younger adolescents.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4380680675:m1",
+      "paper_id": "openalex:W4380680675",
+      "name": "Cross-sectional analysis of 2019 Ontario Student Drug Use and Health Survey data",
+      "description": "Cross-sectional analysis of a representative sample of Ontario middle and high school students assessing social media use, psychological distress, and moderation by sex, age, and parental support.",
+      "datasets": [
+        "2019 Ontario Student Drug Use and Health Survey"
+      ],
+      "conditions": [
+        "Representative sample of middle and high school students in Ontario, Canada",
+        "6,822 students analyzed",
+        "Adjusted for relevant covariates"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W4380680675:l1",
+      "paper_id": "openalex:W4380680675",
+      "text": "Cross-sectional analyses were used; longitudinal studies are recommended to better determine the strength and direction of the association",
+      "normalized_category": "cross-sectional-design",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W4380680675:f1",
+      "paper_id": "openalex:W4380680675",
+      "text": "Longitudinal studies to examine in more depth the role of sex, age, and parental support in the association between social media use and psychological distress",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.182910Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

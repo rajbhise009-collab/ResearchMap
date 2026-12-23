@@ -1,0 +1,62 @@
+{
+  "paper_id": "openalex:W3014103375",
+  "claims": [
+    {
+      "id": "openalex:W3014103375:c6",
+      "paper_id": "openalex:W3014103375",
+      "text": "Consumption of ultra-processed foods increased significantly over time in children from a low-income community.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3014103375:c7",
+      "paper_id": "openalex:W3014103375",
+      "text": "Consumption of ultra-processed foods was associated with higher blood lipid levels in children from a low-income community.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3014103375:e6",
+      "claim_id": "openalex:W3014103375:c6",
+      "description": "Based on our data, consumption of UPF increased significantly over time in children from a low-income community.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3014103375:e7",
+      "claim_id": "openalex:W3014103375:c7",
+      "description": "Consumption of UPF was associated with higher blood lipid levels in children from a low-income community.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3014103375:m1",
+      "paper_id": "openalex:W3014103375",
+      "name": "Longitudinal follow-up of a randomised field trial with 24-h dietary recalls and NOVA classification",
+      "description": "Follow-up of a randomised field trial in Porto Alegre children, using two 24-h dietary recalls at ages 3 and 6 classified by NOVA, with lipid profiling at age 6 and linear regression analysis.",
+      "datasets": [
+        "Randomised field trial cohort of children (n 308) from Porto Alegre, Brazil"
+      ],
+      "conditions": [
+        "Dietary intake assessed by two 24-h recalls at 3 and 6 years",
+        "Blood lipid profile measured at age 6 years",
+        "Linear regression models with tertile and dose-response analyses"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W3014103375:f1",
+      "paper_id": "openalex:W3014103375",
+      "text": "Need for effective strategies to minimise consumption of ultra-processed foods in early life.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:25.831911Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

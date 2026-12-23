@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W3036600303",
+  "claims": [
+    {
+      "id": "openalex:W3036600303:c1",
+      "paper_id": "openalex:W3036600303",
+      "text": "There is a significant negative relationship between cyberbullying victimization and mental health in adolescents.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3036600303:c2",
+      "paper_id": "openalex:W3036600303",
+      "text": "Adolescents with lower experience as cyberbullying victims have positive mental health.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3036600303:c3",
+      "paper_id": "openalex:W3036600303",
+      "text": "Adolescents with higher experience as cyberbullying victims have negative mental health.",
+      "type": "finding",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3036600303:e1",
+      "claim_id": "openalex:W3036600303:c1",
+      "description": "Abstract reports that the result showed a negative significant correlation between cyberbullying victimization and mental health in adolescents (n=209, ages 16-18). No correlation coefficient is given in the abstract.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3036600303:e2",
+      "claim_id": "openalex:W3036600303:c2",
+      "description": "Abstract states that adolescents with less experience as cyberbullying victims would have positive mental health. No numeric result is given in the abstract.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W3036600303:e3",
+      "claim_id": "openalex:W3036600303:c3",
+      "description": "Abstract states that adolescents with more experience as cyberbullying victims have negative mental health. No numeric result is given in the abstract.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3036600303:m1",
+      "paper_id": "openalex:W3036600303",
+      "name": "Correlational study of cyberbullying victimization and adolescent mental health",
+      "description": "Correlational study examining the relationship between cyberbullying victimization and mental health in adolescents using purposive sampling.",
+      "datasets": [
+        "209 adolescents (102 male, 107 female) aged 16-18 years"
+      ],
+      "conditions": [
+        "Purposive sampling",
+        "Participants aged 16-18 years"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:29.111381Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

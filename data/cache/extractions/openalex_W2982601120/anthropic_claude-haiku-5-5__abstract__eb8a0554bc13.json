@@ -1,0 +1,73 @@
+{
+  "paper_id": "openalex:W2982601120",
+  "claims": [
+    {
+      "id": "openalex:W2982601120:c1",
+      "paper_id": "openalex:W2982601120",
+      "text": "Global prevalence of obesity nearly doubled between 1980 and 2008 according to the World Health Organization.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2982601120:c2",
+      "paper_id": "openalex:W2982601120",
+      "text": "In the first China Chronic Disease and Risk Factor Surveillance (2004), the prevalence of general obesity (BMI ≥30 kg/m2) among Chinese adults was 3.3%.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2982601120:c3",
+      "paper_id": "openalex:W2982601120",
+      "text": "In the first China Chronic Disease and Risk Factor Surveillance (2004), 25.9% of participants were considered to have abdominal obesity based on the criteria at that time.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2982601120:e1",
+      "claim_id": "openalex:W2982601120:c1",
+      "description": "Background: 'According to the World Health Organization, the global prevalence of obesity nearly doubled between 1980 and 2008.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2982601120:e2",
+      "claim_id": "openalex:W2982601120:c2",
+      "description": "Background: 'Data from the first China Chronic Disease and Risk Factor Surveillance (CCDRFS) in 2004 indicate that the prevalence of general obesity (defined as a body mass index [BMI] ≥30 kg/m2) among adults was 3.3%.'",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2982601120:e3",
+      "claim_id": "openalex:W2982601120:c3",
+      "description": "Background: '25.9% of participants were considered to have abdominal obesity on the basis of criteria at that time.'",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2982601120:m1",
+      "paper_id": "openalex:W2982601120",
+      "name": "2013–2014 National Chronic Disease and Risk Factor Surveillance geographic analysis",
+      "description": "Nationwide survey-based analysis of geographic variation in adult obesity prevalence in China, as indicated by the title; methods are not described in the provided text.",
+      "datasets": [
+        "2013–2014 National Chronic Disease and Risk Factor Surveillance (China)"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2982601120:l1",
+      "paper_id": "openalex:W2982601120",
+      "text": "Most national efforts in China have focused on childhood obesity, rather than adult obesity.",
+      "normalized_category": "population-focus-gap",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-20T19:22:23.627280Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,88 @@
+{
+  "paper_id": "openalex:W7241975271",
+  "claims": [
+    {
+      "id": "openalex:W7241975271:c1",
+      "paper_id": "openalex:W7241975271",
+      "text": "A bibliometric analysis of 161 Scopus-indexed articles on social media use and adolescent mental health published between 2020 and 2025 was conducted.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241975271:c2",
+      "paper_id": "openalex:W7241975271",
+      "text": "Scholarly attention to psychiatric research on social media and adolescent mental health increased during and after the COVID-19 pandemic.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241975271:c3",
+      "paper_id": "openalex:W7241975271",
+      "text": "The United States, the United Kingdom, and Australia emerged as the leading contributors to this research field.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7241975271:c4",
+      "paper_id": "openalex:W7241975271",
+      "text": "Keyword co-occurrence and thematic analyses revealed four major research clusters: digital social pressure, gender-related vulnerabilities, identity formation, and mental health outcomes including anxiety, depression, psychological distress, and self-harm.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7241975271:e1",
+      "claim_id": "openalex:W7241975271:c1",
+      "description": "Abstract: \"Using data extracted from the Scopus database, a total of 161 articles were analyzed.\"",
+      "strength": 0.9
+    },
+    {
+      "id": "openalex:W7241975271:e2",
+      "claim_id": "openalex:W7241975271:c2",
+      "description": "Abstract: \"Findings indicate increased scholarly attention during and after the COVID-19 pandemic.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7241975271:e3",
+      "claim_id": "openalex:W7241975271:c3",
+      "description": "Abstract: \"with the United States, the United Kingdom, and Australia emerging as the leading contributors to the field.\"",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7241975271:e4",
+      "claim_id": "openalex:W7241975271:c4",
+      "description": "Abstract: \"Keyword co-occurrence and thematic analyses revealed four major research clusters: digital social pressure, gender-related vulnerabilities, identity formation, and mental health outcomes, including anxiety, depression, psychological distress, and self-harm.\"",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7241975271:m1",
+      "paper_id": "openalex:W7241975271",
+      "name": "Bibliometric analysis using VOSviewer and RStudio",
+      "description": "Co-authorship network analysis, keyword co-occurrence mapping, and thematic structure identification applied to Scopus article data.",
+      "datasets": [
+        "Scopus database (161 articles, 2020-2025)"
+      ],
+      "conditions": [
+        "Articles on social media use and adolescent mental health published 2020-2025"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [
+    {
+      "id": "openalex:W7241975271:f1",
+      "paper_id": "openalex:W7241975271",
+      "text": "Global, cross-cultural collaboration is needed to inform evidence-based psychiatric interventions and public mental health strategies targeting youth in digital ecosystems.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:05.303242Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

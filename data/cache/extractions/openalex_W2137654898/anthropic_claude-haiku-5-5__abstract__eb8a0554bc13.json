@@ -1,0 +1,96 @@
+{
+  "paper_id": "openalex:W2137654898",
+  "claims": [
+    {
+      "id": "openalex:W2137654898:c1",
+      "paper_id": "openalex:W2137654898",
+      "text": "For males and females, no association was found between birth factors or childhood factors and a lifetime diagnosis of alcohol disorders at age 21 years.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2137654898:c2",
+      "paper_id": "openalex:W2137654898",
+      "text": "Externalizing symptoms at age 14 years were significantly associated with alcohol problems.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2137654898:c3",
+      "paper_id": "openalex:W2137654898",
+      "text": "Maternal factors at age 14 years were significantly associated with alcohol problems.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2137654898:c4",
+      "paper_id": "openalex:W2137654898",
+      "text": "For youth aged 14 years, maternal moderate alcohol consumption accounted for the highest percentage of attributable risk among those exposed.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2137654898:c5",
+      "paper_id": "openalex:W2137654898",
+      "text": "Exposure to maternal drinking in adolescence is a strong risk factor for the development of alcohol problems in early adulthood.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2137654898:e1",
+      "claim_id": "openalex:W2137654898:c1",
+      "description": "For males and females, no association was found between either birth factors or childhood factors and a lifetime diagnosis of alcohol disorders at age 21 years.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2137654898:e2",
+      "claim_id": "openalex:W2137654898:c2",
+      "description": "Externalizing symptoms and maternal factors at age 14 years were significantly associated with alcohol problems.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2137654898:e3",
+      "claim_id": "openalex:W2137654898:c3",
+      "description": "Externalizing symptoms and maternal factors at age 14 years were significantly associated with alcohol problems.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2137654898:e4",
+      "claim_id": "openalex:W2137654898:c4",
+      "description": "For youth aged 14 years, maternal moderate alcohol consumption accounted for the highest percentage of attributable risk among those exposed.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2137654898:e5",
+      "claim_id": "openalex:W2137654898:c5",
+      "description": "Results show that exposure to maternal drinking in adolescence is a strong risk factor for the development of alcohol problems in early adulthood.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2137654898:m1",
+      "paper_id": "openalex:W2137654898",
+      "name": "Logistic regression with inverse probability weighting",
+      "description": "Series of logistic regression models with inverse probability weighting used to explore pathways from adolescence to early adulthood problem drinking.",
+      "datasets": [
+        "Mater University Study of Pregnancy and its outcomes (MUSP) birth cohort, Brisbane, Australia"
+      ],
+      "conditions": [
+        "Prenatal, 6 months, 5, 14, and 21 years data collection",
+        "Sample of 2,551 mothers and children"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.204829Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

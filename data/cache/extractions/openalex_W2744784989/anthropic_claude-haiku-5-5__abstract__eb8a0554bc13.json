@@ -1,0 +1,129 @@
+{
+  "paper_id": "openalex:W2744784989",
+  "claims": [
+    {
+      "id": "openalex:W2744784989:c1",
+      "paper_id": "openalex:W2744784989",
+      "text": "Reanalysis of the Nguyen and Ryan (2008) stereotype threat meta-analysis data indicated small study effects, with larger effect sizes for less precise studies than for more precise studies.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2744784989:c2",
+      "paper_id": "openalex:W2744784989",
+      "text": "Four methods adjusting the Nguyen and Ryan (2008) meta-analytic effect size for potential publication bias produced divergent estimates.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2744784989:c3",
+      "paper_id": "openalex:W2744784989",
+      "text": "One publication-bias adjustment produced essentially no change in the estimated stereotype threat effect size.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2744784989:c4",
+      "paper_id": "openalex:W2744784989",
+      "text": "One publication-bias adjustment reduced the estimated stereotype threat effect size by 50%.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2744784989:c5",
+      "paper_id": "openalex:W2744784989",
+      "text": "One publication-bias adjustment reduced the estimated stereotype threat effect size to near zero.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2744784989:c6",
+      "paper_id": "openalex:W2744784989",
+      "text": "The detected small study effects might be due to unexplored moderators instead of publication bias.",
+      "type": "theoretical",
+      "confidence": 0.75,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2744784989:c7",
+      "paper_id": "openalex:W2744784989",
+      "text": "Caution is warranted both for citing Nguyen and Ryan (2008) as evidence of a meaningful stereotype threat effect and for claiming that the stereotype threat effect is negligible based on these adjustments.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2744784989:e1",
+      "claim_id": "openalex:W2744784989:c1",
+      "description": "Reanalysis of data from the Nguyen and Ryan (2008) stereotype threat meta-analysis indicated the presence of small study effects in which the effect size for less precise studies was larger than the effect size for more precise studies.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2744784989:e2",
+      "claim_id": "openalex:W2744784989:c2",
+      "description": "Four methods to adjust the meta-analysis effect size for potential publication bias produced divergent estimates.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2744784989:e3",
+      "claim_id": "openalex:W2744784989:c3",
+      "description": "Four methods to adjust the meta-analysis effect size for potential publication bias produced divergent estimates, from essentially no change.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2744784989:e4",
+      "claim_id": "openalex:W2744784989:c4",
+      "description": "Four methods to adjust the meta-analysis effect size for potential publication bias produced divergent estimates, to a 50% decrease.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2744784989:e5",
+      "claim_id": "openalex:W2744784989:c5",
+      "description": "Four methods to adjust the meta-analysis effect size for potential publication bias produced divergent estimates, to a reduction of the estimated effect size to near zero.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2744784989:e6",
+      "claim_id": "openalex:W2744784989:c6",
+      "description": "Caution is warranted... given that the detected small study effects might be due to unexplored moderators instead of publication bias.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2744784989:e7",
+      "claim_id": "openalex:W2744784989:c7",
+      "description": "Caution is therefore warranted both for citing Nguyen and Ryan (2008) as evidence of a meaningful stereotype threat effect and for claiming that the stereotype threat effect size is negligible based on these adjustments.",
+      "strength": 0.75
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2744784989:m1",
+      "paper_id": "openalex:W2744784989",
+      "name": "Reanalysis of Nguyen and Ryan (2008) meta-analysis with publication bias adjustment",
+      "description": "Reanalyzes the Nguyen and Ryan (2008) stereotype threat meta-analysis data to test small study effects and applies four methods to adjust the effect size for potential publication bias.",
+      "datasets": [
+        "Nguyen and Ryan (2008) stereotype threat meta-analysis data"
+      ],
+      "conditions": []
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2744784989:l1",
+      "paper_id": "openalex:W2744784989",
+      "text": "The detected small study effects might be due to unexplored moderators instead of publication bias, so the bias adjustments cannot clearly attribute the effect-size changes to publication bias.",
+      "normalized_category": "confounding-moderators-unexplored",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.591940Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

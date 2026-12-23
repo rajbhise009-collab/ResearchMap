@@ -1,0 +1,133 @@
+{
+  "paper_id": "openalex:W2147620766",
+  "claims": [
+    {
+      "id": "openalex:W2147620766:c1",
+      "paper_id": "openalex:W2147620766",
+      "text": "Biological markers of alcohol consumption showed a clear monotonic dose-response relationship with self-reported alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147620766:c2",
+      "paper_id": "openalex:W2147620766",
+      "text": "Prevalence of pre-existing diseases was highest among heavy drinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147620766:c3",
+      "paper_id": "openalex:W2147620766",
+      "text": "No major differences in prevalence of pre-existing diseases were observed between abstainers and men who consumed 1-49 g of alcohol per day.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147620766:c4",
+      "paper_id": "openalex:W2147620766",
+      "text": "Mortality was 2.8 times higher (95% CI 1.5-5.4) among non-drinkers than among men who consumed 1-49 g of alcohol per day after control for potential confounders in multivariable analyses.",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147620766:c5",
+      "paper_id": "openalex:W2147620766",
+      "text": "Mortality was strongly increased among heavy drinkers.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147620766:c6",
+      "paper_id": "openalex:W2147620766",
+      "text": "Exclusion of non-drinkers with pre-existing diseases did not change the U-shaped association between alcohol consumption and all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2147620766:c7",
+      "paper_id": "openalex:W2147620766",
+      "text": "The U-shaped association between alcohol consumption and all-cause mortality is unlikely to be explained by misreporting, confounding or pre-existing disease.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2147620766:e1",
+      "claim_id": "openalex:W2147620766:c1",
+      "description": "RESULTS: There was a clear monotonic dose-response relationship of biological markers with self-reported alcohol consumption.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2147620766:e2",
+      "claim_id": "openalex:W2147620766:c2",
+      "description": "Prevalence of pre-existing diseases was highest among heavy drinkers, while no major differences were observed between abstainers and men who consumed 1-49 g of alcohol per day.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2147620766:e3",
+      "claim_id": "openalex:W2147620766:c3",
+      "description": "No major differences were observed between abstainers and men who consumed 1-49 g of alcohol per day.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2147620766:e4",
+      "claim_id": "openalex:W2147620766:c4",
+      "description": "Mortality was 2.8 times higher (95% CI: 1.5-5.4) among non-drinkers than among men who consumed 1-49 g of alcohol per day after control for potential confounders in multivariable analyses. Overall, 172 men died during follow-up.",
+      "strength": 0.85
+    },
+    {
+      "id": "openalex:W2147620766:e5",
+      "claim_id": "openalex:W2147620766:c5",
+      "description": "Strongly increased mortality was also found among heavy drinkers.",
+      "strength": 0.75
+    },
+    {
+      "id": "openalex:W2147620766:e6",
+      "claim_id": "openalex:W2147620766:c6",
+      "description": "Exclusion of non-drinkers with pre-existing diseases did not change the U-shaped association.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2147620766:e7",
+      "claim_id": "openalex:W2147620766:c7",
+      "description": "CONCLUSIONS: We found a strong U-shaped association between alcohol consumption and all-cause mortality which is unlikely to be explained by misreporting, confounding or pre-existing disease.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2147620766:m1",
+      "paper_id": "openalex:W2147620766",
+      "name": "Prospective occupational cohort study with biological markers and mortality follow-up",
+      "description": "Cohort of construction workers examined at occupational health centres, comparing abstainers with alcohol users on biomarkers, pre-existing diseases and covariates, followed for all-cause mortality until 1994.",
+      "datasets": [
+        "Cohort of 8043 male construction workers aged 25-64 years examined at six centres in South West Germany, 1986-1988"
+      ],
+      "conditions": [
+        "Follow-up for all-cause mortality until 1994",
+        "Multivariable analysis controlling for potential confounders",
+        "Sensitivity analysis excluding non-drinkers with pre-existing diseases"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2147620766:l1",
+      "paper_id": "openalex:W2147620766",
+      "text": "It has been argued that higher mortality among abstainers than among moderate drinkers might result from misreporting of alcohol consumption, confounding, or inclusion of ex-drinkers or individuals with pre-existing diseases among abstainers.",
+      "normalized_category": "measurement-and-confounding-bias-in-prior-studies",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.220389Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

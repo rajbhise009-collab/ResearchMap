@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W3120904543",
+  "claims": [
+    {
+      "id": "openalex:W3120904543:c1",
+      "paper_id": "openalex:W3120904543",
+      "text": "Placing a vegetarian option instead of a meat option at the top of a menu decreases the share of meat dishes sold by 11%.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3120904543:c2",
+      "paper_id": "openalex:W3120904543",
+      "text": "The menu-primacy nudge translates to a 6% decrease of daily emissions due to food sales.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3120904543:c3",
+      "paper_id": "openalex:W3120904543",
+      "text": "The result is most likely driven by non-students responding to the nudge.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3120904543:e1",
+      "claim_id": "openalex:W3120904543:c1",
+      "description": "Field experiment conducted at a university cafeteria comparing menu orderings; abstract reports an 11% decrease in meat dish share.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3120904543:e2",
+      "claim_id": "openalex:W3120904543:c2",
+      "description": "Abstract reports a 6% decrease of daily emissions due to food sales derived from the menu nudge result.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3120904543:e3",
+      "claim_id": "openalex:W3120904543:c3",
+      "description": "Abstract states that using data on payment method, the result is most likely driven by non-students responding to the nudge.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3120904543:m1",
+      "paper_id": "openalex:W3120904543",
+      "name": "Menu-primacy field experiment",
+      "description": "Field experiment at a university cafeteria varying whether a vegetarian or meat option is placed at the top of the menu, measuring share of meat dishes sold.",
+      "datasets": [
+        "University cafeteria lunch sales data",
+        "Payment method data"
+      ],
+      "conditions": [
+        "Vegetarian option placed at top of menu versus meat option at top"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:07.526758Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

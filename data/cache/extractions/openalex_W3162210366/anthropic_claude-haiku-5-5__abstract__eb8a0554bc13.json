@@ -1,0 +1,89 @@
+{
+  "paper_id": "openalex:W3162210366",
+  "claims": [
+    {
+      "id": "openalex:W3162210366:c1",
+      "paper_id": "openalex:W3162210366",
+      "text": "A growth mindset intervention produced a main effect on student mindset right after intervention delivery.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3162210366:c2",
+      "paper_id": "openalex:W3162210366",
+      "text": "The effect of the growth mindset intervention on student mindset disappeared 2 weeks after the intervention.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3162210366:c3",
+      "paper_id": "openalex:W3162210366",
+      "text": "Links exist between growth mindset, effort attribution, mastery goals, proactive coping, stress and academic achievement.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3162210366:e1",
+      "claim_id": "openalex:W3162210366:c1",
+      "description": "Results showed a main effect of the intervention on student mindset right after the intervention delivery, in a longitudinal study spanning over 1 month.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3162210366:e2",
+      "claim_id": "openalex:W3162210366:c2",
+      "description": "The intervention effect on mindset was disappearing 2 weeks after the intervention delivery.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W3162210366:e3",
+      "claim_id": "openalex:W3162210366:c3",
+      "description": "Results showed links between growth mindset, effort attribution, mastery goals, proactive coping, stress and academic achievement.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3162210366:m1",
+      "paper_id": "openalex:W3162210366",
+      "name": "Growth mindset intervention with longitudinal study",
+      "description": "A growth mindset intervention delivered to first-year university students with a longitudinal design spanning over one month, combined with a model linking well-being and achievement variables.",
+      "datasets": [],
+      "conditions": [
+        "first-year university students",
+        "transition to higher education",
+        "longitudinal design spanning over 1 month"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W3162210366:l1",
+      "paper_id": "openalex:W3162210366",
+      "text": "Methodological points are discussed to improve both the intervention and the hypothesised model.",
+      "normalized_category": "methodological-design-issues",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W3162210366:l2",
+      "paper_id": "openalex:W3162210366",
+      "text": "The intervention effect on student mindset disappeared 2 weeks after delivery.",
+      "normalized_category": "effect-decay-over-time",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W3162210366:f1",
+      "paper_id": "openalex:W3162210366",
+      "text": "Theoretical and methodological points are discussed to improve both the intervention and the hypothesised model.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:51:15.697263Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

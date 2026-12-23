@@ -1,0 +1,69 @@
+{
+  "paper_id": "openalex:W2948013267",
+  "claims": [
+    {
+      "id": "openalex:W2948013267:c1",
+      "paper_id": "openalex:W2948013267",
+      "text": "Participants in the stereotype threat group were significantly less able to delay initiating smoking than the control group (hazard ratio = 0.504, P = 0.010, 95% CI 0.30-0.85), after controlling for baseline latency to smoke.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2948013267:c2",
+      "paper_id": "openalex:W2948013267",
+      "text": "The difference in delay time at the point where 50% of each group had smoked was 3 minutes.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2948013267:c3",
+      "paper_id": "openalex:W2948013267",
+      "text": "Messages that elicit negative stereotypes of smokers operated as 'smoking-promoting messages' in the controlled laboratory investigation.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2948013267:e1",
+      "claim_id": "openalex:W2948013267:c1",
+      "description": "Cox proportional hazard models revealed that participants in the stereotype threat group were significantly less able to delay initiating smoking compared to the control group (hazard ratio = 0.504, P = 0.010, 95% confidence interval = 0.30, 0.85), after controlling for baseline latency to smoke.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2948013267:e2",
+      "claim_id": "openalex:W2948013267:c2",
+      "description": "FINDINGS: The difference in delay time during the experimental session at the point where 50% of each group had smoked was 3 minutes.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2948013267:e3",
+      "claim_id": "openalex:W2948013267:c3",
+      "description": "CONCLUSIONS: Messages that elicit negative stereotypes of smokers operated as 'smoking-promoting messages' in the context of our controlled laboratory investigation.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2948013267:m1",
+      "paper_id": "openalex:W2948013267",
+      "name": "Double-blind randomized controlled trial with smoking lapse task",
+      "description": "Participants completed two smoking lapse tasks, one at baseline and one post-intervention/control, after receiving either a stereotype threat message or a neutral control message.",
+      "datasets": [
+        "Community sample of non-treatment-seeking daily smokers (n = 77)"
+      ],
+      "conditions": [
+        "Stereotype threat message (n = 39)",
+        "Neutral/control message (n = 38)",
+        "Experimental psychopharmacology laboratory setting in the western United States"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:12.608636Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

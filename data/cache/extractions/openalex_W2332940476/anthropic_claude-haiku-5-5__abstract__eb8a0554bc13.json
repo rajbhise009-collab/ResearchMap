@@ -1,0 +1,112 @@
+{
+  "paper_id": "openalex:W2332940476",
+  "claims": [
+    {
+      "id": "openalex:W2332940476:c1",
+      "paper_id": "openalex:W2332940476",
+      "text": "Two post-diagnostic dietary patterns were identified among 926 men with nonmetastatic prostate cancer: a Prudent pattern and a Western pattern.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2332940476:c2",
+      "paper_id": "openalex:W2332940476",
+      "text": "The Western dietary pattern was significantly related to a higher risk of prostate cancer-specific and all-cause mortality.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2332940476:c3",
+      "paper_id": "openalex:W2332940476",
+      "text": "Comparing the highest versus lowest quartile of the Western pattern, the hazard ratio for prostate cancer-specific mortality was 2.53 (95% CI, 1.00-6.42; Ptrend = 0.02).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2332940476:c4",
+      "paper_id": "openalex:W2332940476",
+      "text": "Comparing the highest versus lowest quartile of the Western pattern, the hazard ratio for all-cause mortality was 1.67 (95% CI, 1.16-2.42; Ptrend = 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2332940476:c5",
+      "paper_id": "openalex:W2332940476",
+      "text": "The Prudent dietary pattern was associated with significantly lower all-cause mortality (HR Quartile 4 vs. Quartile 1: 0.64; 95% CI, 0.44-0.93; Ptrend = 0.02).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2332940476:c6",
+      "paper_id": "openalex:W2332940476",
+      "text": "The relationship between the Prudent pattern and prostate cancer-specific mortality was inverse but not statistically significant.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2332940476:e1",
+      "claim_id": "openalex:W2332940476:c1",
+      "description": "Two post-diagnostic dietary patterns were identified: a Prudent pattern, characterized by higher intake of vegetables, fruits, fish, legumes, and whole grains; and a Western pattern, characterized by higher intake of processed and red meats, high-fat dairy and refined grains.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2332940476:e2",
+      "claim_id": "openalex:W2332940476:c2",
+      "description": "The Western pattern was significantly related to a higher risk of prostate cancer-specific and all-cause mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2332940476:e3",
+      "claim_id": "openalex:W2332940476:c3",
+      "description": "HRs were 2.53 (95% CI, 1.00-6.42; Ptrend = 0.02) for prostate cancer-specific mortality, comparing highest versus lowest quartile of the Western pattern; Cox regression with multivariable adjustment.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2332940476:e4",
+      "claim_id": "openalex:W2332940476:c4",
+      "description": "HRs were 1.67 (95% CI, 1.16-2.42; Ptrend = 0.01) for all-cause mortality, comparing highest versus lowest quartile of the Western pattern; Cox regression with multivariable adjustment.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2332940476:e5",
+      "claim_id": "openalex:W2332940476:c5",
+      "description": "HR Quartile 4 vs. Quartile 1: 0.64; 95% CI, 0.44-0.93; Ptrend = 0.02 for all-cause mortality.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2332940476:e6",
+      "claim_id": "openalex:W2332940476:c6",
+      "description": "The relationship with prostate cancer-specific mortality was inverse but not statistically significant.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2332940476:m1",
+      "paper_id": "openalex:W2332940476",
+      "name": "Post-diagnostic dietary pattern analysis with Cox regression mortality follow-up",
+      "description": "Men from the Physicians' Health Study completed diet questionnaires after prostate cancer diagnosis, dietary patterns were derived, and multivariable Cox regression estimated mortality hazard ratios.",
+      "datasets": [
+        "Physicians' Health Study"
+      ],
+      "conditions": [
+        "nonmetastatic prostate cancer",
+        "median 5.1 years post-diagnostic diet questionnaires",
+        "median 9.9 years mortality follow-up",
+        "8,093 person-years of follow-up, 333 deaths"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:00.028136Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

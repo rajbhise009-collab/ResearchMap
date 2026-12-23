@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W1995811312",
+  "claims": [
+    {
+      "id": "openalex:W1995811312:c1",
+      "paper_id": "openalex:W1995811312",
+      "text": "Moderate alcohol intake increases fibrosis progression in HCV-infected patients who have not received antiviral therapy.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1995811312:c2",
+      "paper_id": "openalex:W1995811312",
+      "text": "Patients whose liver fibrosis deteriorated had higher total alcohol consumption and higher drinking frequency between biopsies.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1995811312:c3",
+      "paper_id": "openalex:W1995811312",
+      "text": "The degree of fibrosis progression was greater in patients whose total alcohol intake and drinking frequency were above the group median.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1995811312:c4",
+      "paper_id": "openalex:W1995811312",
+      "text": "In multiple logistic regression, drinking frequency was independently associated with fibrosis progression.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1995811312:c5",
+      "paper_id": "openalex:W1995811312",
+      "text": "In multiple logistic regression, time between biopsies was independently associated with fibrosis progression.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1995811312:c6",
+      "paper_id": "openalex:W1995811312",
+      "text": "Occasional alcohol use is probably less harmful than daily drinking for HCV-infected patients with low or moderate alcohol consumption.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W1995811312:c7",
+      "paper_id": "openalex:W1995811312",
+      "text": "The study analysed 78 HCV-infected patients with moderate alcohol consumption retrospectively, using two liver biopsies per patient.",
+      "type": "method",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W1995811312:e1",
+      "claim_id": "openalex:W1995811312:c1",
+      "description": "Even moderate alcohol intake seems to increase fibrosis progression in HCV-infected patients (abstract conclusion).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W1995811312:e2",
+      "claim_id": "openalex:W1995811312:c2",
+      "description": "The patients whose liver fibrosis had deteriorated had a higher total alcohol consumption and higher drinking frequency between the biopsies.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1995811312:e3",
+      "claim_id": "openalex:W1995811312:c3",
+      "description": "The degree of fibrosis progression was greater in patients with a total alcohol intake and drinking frequency above the median level for the group.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1995811312:e4",
+      "claim_id": "openalex:W1995811312:c4",
+      "description": "A multiple logistic regression analysis showed that drinking frequency and time between biopsies were independently associated with fibrosis progression.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1995811312:e5",
+      "claim_id": "openalex:W1995811312:c5",
+      "description": "A multiple logistic regression analysis showed that drinking frequency and time between biopsies were independently associated with fibrosis progression.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W1995811312:e6",
+      "claim_id": "openalex:W1995811312:c6",
+      "description": "If total abstention is not achieved, occasional use of alcohol is probably less harmful than daily drinking for patients with low or moderate alcohol consumption.",
+      "strength": 0.4
+    },
+    {
+      "id": "openalex:W1995811312:e7",
+      "claim_id": "openalex:W1995811312:c7",
+      "description": "A group of 78 patients with HCV infection and moderate alcohol consumption were analysed retrospectively; all had undergone two liver biopsies with a median of 6.3 years between them.",
+      "strength": 0.9
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W1995811312:m1",
+      "paper_id": "openalex:W1995811312",
+      "name": "Retrospective paired-biopsy cohort analysis with multiple logistic regression",
+      "description": "Retrospectively analysed 78 HCV-infected patients with two liver biopsies and recorded lifetime drinking history to relate alcohol intake and drinking frequency to fibrosis progression.",
+      "datasets": [
+        "78 HCV-infected patients with two liver biopsies (median 6.3 years apart)"
+      ],
+      "conditions": [
+        "untreated, no antiviral therapy",
+        "moderate alcohol consumption (daily intake mostly below 40 g ethanol)"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.084494Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

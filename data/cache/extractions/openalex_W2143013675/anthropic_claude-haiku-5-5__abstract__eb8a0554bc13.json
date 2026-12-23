@@ -1,0 +1,97 @@
+{
+  "paper_id": "openalex:W2143013675",
+  "claims": [
+    {
+      "id": "openalex:W2143013675:c1",
+      "paper_id": "openalex:W2143013675",
+      "text": "Women who drank at least 7 oz/week of alcohol had higher bone densities at most sites than women in the lightest intake category (<1 oz/week), with 7.7% average difference across all sites (4.2-13.0% range).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2143013675:c2",
+      "paper_id": "openalex:W2143013675",
+      "text": "Men who were heavy drinkers (>=14 oz/week) had higher bone densities than light drinkers, with a 3.9% average difference across all sites.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2143013675:c3",
+      "paper_id": "openalex:W2143013675",
+      "text": "Lesser amounts of alcohol intake did not affect bone density.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2143013675:c4",
+      "paper_id": "openalex:W2143013675",
+      "text": "Alcohol intake of at least 7 oz/week is associated with high bone density in postmenopausal women.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2143013675:c5",
+      "paper_id": "openalex:W2143013675",
+      "text": "The association in postmenopausal women may be possibly related to augmentation of endogenous estrogen levels by alcohol.",
+      "type": "theoretical",
+      "confidence": 0.5,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2143013675:e1",
+      "claim_id": "openalex:W2143013675:c1",
+      "description": "Women who drank at least 7 oz (206.99 ml)/week had higher bone densities at most sites (4.2-13.0% range with 7.7% average differences across all sites) than women in the lightest category of intake (< 1 oz/week).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2143013675:e2",
+      "claim_id": "openalex:W2143013675:c2",
+      "description": "Men who were heavy drinkers (> or = 14 oz/week) also had higher bone densities than light drinkers, but the difference was less than in women (3.9% average across all sites).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2143013675:e3",
+      "claim_id": "openalex:W2143013675:c3",
+      "description": "Lesser amounts of intake did not affect bone density.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2143013675:e4",
+      "claim_id": "openalex:W2143013675:c4",
+      "description": "The authors conclude that alcohol intake of at least 7 oz/week is associated with high bone density in postmenopausal women.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2143013675:e5",
+      "claim_id": "openalex:W2143013675:c5",
+      "description": "An effect possibly related to the augmentation of endogenous estrogen levels by alcohol.",
+      "strength": 0.3
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2143013675:m1",
+      "paper_id": "openalex:W2143013675",
+      "name": "Framingham Heart Study cross-sectional bone density association analysis",
+      "description": "Cross-sectional analysis of alcohol intake (averaged over examinations 12-20) and bone mineral density at radius, proximal femur and spine, adjusted for age, weight, height, smoking, and estrogen-related factors in women.",
+      "datasets": [
+        "Framingham Heart Study Cohort (n=1,154, examination 20)"
+      ],
+      "conditions": [
+        "Subjects aged 68 to 96 years",
+        "Biennial examination 20 (1988-1989)",
+        "Alcohol intake averaged from examinations 12-20"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.214744Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

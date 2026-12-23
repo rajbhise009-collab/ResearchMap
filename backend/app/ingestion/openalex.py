@@ -178,6 +178,7 @@ class OpenAlexClient(LitSource):
         sort: str | None = None,
         limit: int,
         per_page: int = 50,
+        select: str | None = None,
     ) -> Iterator[dict]:
         """Yield RAW OpenAlex Work records (not normalized Paper objects)
         for a filter query. Snowball traversal needs raw fields
@@ -199,6 +200,8 @@ class OpenAlexClient(LitSource):
             }
             if sort:
                 params["sort"] = sort
+            if select:
+                params["select"] = select
             payload = self._request(path="/works", params=params,
                                      endpoint_label="works.list")
             body = payload.get("body") or {}

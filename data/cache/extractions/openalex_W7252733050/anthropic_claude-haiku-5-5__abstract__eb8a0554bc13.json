@@ -1,0 +1,124 @@
+{
+  "paper_id": "openalex:W7252733050",
+  "claims": [
+    {
+      "id": "openalex:W7252733050:c1",
+      "paper_id": "openalex:W7252733050",
+      "text": "Social media fatigue was negatively associated with digital self-control (β = −.604, p < .001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252733050:c2",
+      "paper_id": "openalex:W7252733050",
+      "text": "Social media fatigue was negatively associated with mental well-being (β = −.212, p = .004).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252733050:c3",
+      "paper_id": "openalex:W7252733050",
+      "text": "Digital self-control was positively associated with mental well-being (β = .809, p < .001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252733050:c4",
+      "paper_id": "openalex:W7252733050",
+      "text": "The indirect effect of social media fatigue on mental well-being through digital self-control was significant (β = −.489, p < .001).",
+      "type": "finding",
+      "confidence": 0.95,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252733050:c5",
+      "paper_id": "openalex:W7252733050",
+      "text": "Digital self-control partially mediates the relationship between social media fatigue and mental well-being.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252733050:e1",
+      "claim_id": "openalex:W7252733050:c1",
+      "description": "PLS-SEM results in a cross-sectional survey of 153 social media users aged 17–29: social media fatigue negatively associated with digital self-control (β = −.604, p < .001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252733050:e2",
+      "claim_id": "openalex:W7252733050:c2",
+      "description": "PLS-SEM results in a cross-sectional survey of 153 social media users aged 17–29: social media fatigue negatively associated with mental well-being (β = −.212, p = .004).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252733050:e3",
+      "claim_id": "openalex:W7252733050:c3",
+      "description": "PLS-SEM results in a cross-sectional survey of 153 social media users aged 17–29: digital self-control positively associated with mental well-being (β = .809, p < .001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252733050:e4",
+      "claim_id": "openalex:W7252733050:c4",
+      "description": "PLS-SEM results in a cross-sectional survey of 153 social media users aged 17–29: indirect effect via digital self-control significant (β = −.489, p < .001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252733050:e5",
+      "claim_id": "openalex:W7252733050:c5",
+      "description": "The paper reports the indirect effect as significant alongside a significant direct effect, indicating partial mediation.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252733050:m1",
+      "paper_id": "openalex:W7252733050",
+      "name": "Cross-sectional survey with partial least squares structural equation modeling (PLS-SEM)",
+      "description": "A 2026 cross-sectional survey analyzed with PLS-SEM in SmartPLS 4 to test digital self-control as a mediator between social media fatigue and mental well-being.",
+      "datasets": [
+        "Survey responses from 153 Indonesian social media users aged 17–29"
+      ],
+      "conditions": [
+        "Approximately 4–5 hours per day of social media use",
+        "Reported social media fatigue, boredom, or feeling overwhelmed by social media use"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252733050:l1",
+      "paper_id": "openalex:W7252733050",
+      "text": "Longitudinal research is needed to establish causal relationships; the cross-sectional design does not establish causality.",
+      "normalized_category": "cross-sectional-design-causal-inference",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252733050:l2",
+      "paper_id": "openalex:W7252733050",
+      "text": "Platform-specific research is needed to examine the conditions under which these associations occur; the study does not address platform-specific differences.",
+      "normalized_category": "platform-specificity-not-examined",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7252733050:f1",
+      "paper_id": "openalex:W7252733050",
+      "text": "Longitudinal research to establish causal relationships between social media fatigue, digital self-control, and mental well-being.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7252733050:f2",
+      "paper_id": "openalex:W7252733050",
+      "text": "Platform-specific research examining the conditions under which these associations occur.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-20T19:22:29.228381Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

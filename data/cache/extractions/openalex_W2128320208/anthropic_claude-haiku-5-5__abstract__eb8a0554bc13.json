@@ -1,0 +1,67 @@
+{
+  "paper_id": "openalex:W2128320208",
+  "claims": [
+    {
+      "id": "openalex:W2128320208:c1",
+      "paper_id": "openalex:W2128320208",
+      "text": "Moderate alcohol consumption seems to confer cardiovascular protective effects in patients with documented CVD and even in healthy subjects.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2128320208:c2",
+      "paper_id": "openalex:W2128320208",
+      "text": "Heavy or binge alcohol consumption unquestionably leads to increased morbidity and mortality.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2128320208:c3",
+      "paper_id": "openalex:W2128320208",
+      "text": "Wine and beer, especially red wine, seem to confer greater cardiovascular protection than spirits, attributed to their polyphenolic content.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2128320208:e1",
+      "claim_id": "openalex:W2128320208:c1",
+      "description": "Systematic review of human clinical studies and meta-analyses on moderate alcohol consumption and CVD from 2000 to 2012, with moderate alcohol, especially polyphenol-rich beverages such as wine and beer, seeming to confer protection.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2128320208:e2",
+      "claim_id": "openalex:W2128320208:c2",
+      "description": "Results section states heavy or binge alcohol consumption unquestionably leads to increased morbidity and mortality.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2128320208:e3",
+      "claim_id": "openalex:W2128320208:c3",
+      "description": "Conclusions state wine and beer (especially red wine) seem to confer greater cardiovascular protection than spirits because of their polyphenolic content.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2128320208:m1",
+      "paper_id": "openalex:W2128320208",
+      "name": "Systematic review of human clinical studies and meta-analyses",
+      "description": "Systematic revision of human clinical studies and meta-analyses on moderate alcohol consumption and cardiovascular disease published 2000 to 2012, analyzing effects of different alcoholic beverage types.",
+      "datasets": [],
+      "conditions": [
+        "Human clinical studies",
+        "Meta-analyses",
+        "Published 2000-2012"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.191075Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

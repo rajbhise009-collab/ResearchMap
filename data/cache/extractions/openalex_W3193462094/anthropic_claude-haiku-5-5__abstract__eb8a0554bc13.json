@@ -1,0 +1,68 @@
+{
+  "paper_id": "openalex:W3193462094",
+  "claims": [
+    {
+      "id": "openalex:W3193462094:c1",
+      "paper_id": "openalex:W3193462094",
+      "text": "Work-life balance affects work productivity among employees working from home in Jakarta, Indonesia.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193462094:c2",
+      "paper_id": "openalex:W3193462094",
+      "text": "Work-related stress affects work productivity among employees working from home in Jakarta, Indonesia.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3193462094:c3",
+      "paper_id": "openalex:W3193462094",
+      "text": "Working from home does not affect work productivity among the 135 employees sampled.",
+      "type": "negative",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3193462094:e1",
+      "claim_id": "openalex:W3193462094:c1",
+      "description": "The results of this study indicate that work-life balance and work-related stress affect work productivity (sample of 135 employees analyzed with LISREL 8.5).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3193462094:e2",
+      "claim_id": "openalex:W3193462094:c2",
+      "description": "The results of this study indicate that work-life balance and work-related stress affect work productivity (sample of 135 employees analyzed with LISREL 8.5).",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W3193462094:e3",
+      "claim_id": "openalex:W3193462094:c3",
+      "description": "Meanwhile, working from home does not affect work productivity.",
+      "strength": 0.6
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3193462094:m1",
+      "paper_id": "openalex:W3193462094",
+      "name": "Quantitative survey with structural equation modeling (LISREL 8.5)",
+      "description": "Quantitative study of 135 employees working from home during the COVID-19 pandemic, analyzed with LISREL 8.5 to assess effects of work-life balance, work-related stress, and working from home on work productivity.",
+      "datasets": [
+        "Survey sample of 135 employees in Jakarta, Indonesia"
+      ],
+      "conditions": [
+        "Long-period working from home during COVID-19 pandemic",
+        "Jakarta, Indonesia"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.398776Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

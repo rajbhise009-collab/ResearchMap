@@ -1,0 +1,86 @@
+{
+  "paper_id": "openalex:W4414036162",
+  "claims": [
+    {
+      "id": "openalex:W4414036162:c1",
+      "paper_id": "openalex:W4414036162",
+      "text": "Students in the growth mindset treatment group showed statistically significant improvements in mathematics achievement scores compared to the control group (p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414036162:c2",
+      "paper_id": "openalex:W4414036162",
+      "text": "Students in the growth mindset treatment group showed more positive attitudes toward mathematics compared to the control group (p < 0.01).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414036162:c3",
+      "paper_id": "openalex:W4414036162",
+      "text": "Incorporating growth mindset strategies into mathematics instruction can enhance student performance among middle school students.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W4414036162:c4",
+      "paper_id": "openalex:W4414036162",
+      "text": "Incorporating growth mindset strategies into mathematics instruction can foster positive mathematical attitudes among middle school students.",
+      "type": "finding",
+      "confidence": 0.6,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W4414036162:e1",
+      "claim_id": "openalex:W4414036162:c1",
+      "description": "Results indicated statistically significant improvements in mathematics achievement scores (p < 0.001) for students in the treatment group compared to the control group; 100 seventh-grade students, n=50 per group, over 12 weeks.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4414036162:e2",
+      "claim_id": "openalex:W4414036162:c2",
+      "description": "Results indicated more positive attitudes toward mathematics (p < 0.01) for students in the treatment group compared to the control group, measured with SAMI.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W4414036162:e3",
+      "claim_id": "openalex:W4414036162:c3",
+      "description": "The findings suggest that incorporating growth mindset strategies into mathematics instruction can enhance student performance.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W4414036162:e4",
+      "claim_id": "openalex:W4414036162:c4",
+      "description": "The findings suggest that incorporating growth mindset strategies can foster positive mathematical attitudes among middle school students.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W4414036162:m1",
+      "paper_id": "openalex:W4414036162",
+      "name": "Quasi-experimental pre/post comparison of growth mindset instruction",
+      "description": "Quantitative quasi-experimental design comparing a growth mindset strategies treatment group with a traditional instruction control group over 12 weeks using pre- and post-assessments.",
+      "datasets": [
+        "Mathematics achievement pre- and post-assessments",
+        "Student Attitudes toward Mathematics Inventory (SAMI)",
+        "Mindset Assessment Profile (MAP)"
+      ],
+      "conditions": [
+        "100 seventh-grade students from two rural Macon, Georgia middle schools",
+        "Treatment group n=50",
+        "Control group n=50",
+        "12-week duration"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:15.791352Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

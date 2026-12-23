@@ -1,0 +1,179 @@
+{
+  "paper_id": "openalex:W7252025066",
+  "claims": [
+    {
+      "id": "openalex:W7252025066:c1",
+      "paper_id": "openalex:W7252025066",
+      "text": "The adjusted exercise-PSMU coefficient was -0.135 (HC3 95% CI -0.168 to -0.103).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252025066:c2",
+      "paper_id": "openalex:W7252025066",
+      "text": "After inclusion of the intermediate variables, the exercise-PSMU coefficient remained negative (-0.098; 95% CI -0.128 to -0.068).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252025066:c3",
+      "paper_id": "openalex:W7252025066",
+      "text": "The total indirect estimate was -0.0377 (95% percentile bootstrap CI -0.0509 to -0.0246).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252025066:c4",
+      "paper_id": "openalex:W7252025066",
+      "text": "The exercise-stress-PSMU indirect interval included zero.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252025066:c5",
+      "paper_id": "openalex:W7252025066",
+      "text": "The item-based anxiety and PSMU totals correlated at r = 0.350.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252025066:c6",
+      "paper_id": "openalex:W7252025066",
+      "text": "A two-factor anxiety/PSMU measurement model improved on a single-factor model.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252025066:c7",
+      "paper_id": "openalex:W7252025066",
+      "text": "The RMSEA of the two-factor anxiety/PSMU measurement model remained poor.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7252025066:c8",
+      "paper_id": "openalex:W7252025066",
+      "text": "More frequent self-reported physical exercise was modestly associated with lower PSMU scores.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7252025066:e1",
+      "claim_id": "openalex:W7252025066:c1",
+      "description": "Adjusted exercise-PSMU coefficient was -0.135 (HC3 95% CI -0.168 to -0.103) in a regression with HC3 standard errors among 4,077 students.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252025066:e2",
+      "claim_id": "openalex:W7252025066:c2",
+      "description": "After inclusion of the intermediate variables, the coefficient remained negative (-0.098; -0.128 to -0.068).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252025066:e3",
+      "claim_id": "openalex:W7252025066:c3",
+      "description": "The total indirect estimate was -0.0377 (95% percentile bootstrap CI -0.0509 to -0.0246) using 5,000 participant-level bootstrap resamples.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252025066:e4",
+      "claim_id": "openalex:W7252025066:c4",
+      "description": "The exercise-stress-PSMU interval included zero; the other specified intervals excluded zero but represented small associations.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252025066:e5",
+      "claim_id": "openalex:W7252025066:c5",
+      "description": "The item-based anxiety and PSMU totals correlated at r = 0.350.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7252025066:e6",
+      "claim_id": "openalex:W7252025066:c6",
+      "description": "A two-factor anxiety/PSMU measurement model improved on a single-factor model in joint confirmatory factor analysis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252025066:e7",
+      "claim_id": "openalex:W7252025066:c7",
+      "description": "Although the two-factor model improved on the single-factor model, its RMSEA remained poor.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7252025066:e8",
+      "claim_id": "openalex:W7252025066:c8",
+      "description": "More frequent self-reported physical exercise was modestly associated with lower PSMU scores; adjusted coefficient -0.135.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7252025066:m1",
+      "paper_id": "openalex:W7252025066",
+      "name": "PROCESS Model 81 regression with HC3 standard errors and bootstrap indirect effects",
+      "description": "Regression equations corresponding to PROCESS Model 81 with HC3 standard errors and 5,000 participant-level bootstrap resamples for indirect associations.",
+      "datasets": [
+        "Cross-sectional convenience sample of 4,077 students from universities in four Chinese provinces"
+      ],
+      "conditions": [
+        "Six demographic covariates included",
+        "Parental education and year of study represented categorically"
+      ]
+    },
+    {
+      "id": "openalex:W7252025066:m2",
+      "paper_id": "openalex:W7252025066",
+      "name": "Joint confirmatory factor analysis of anxiety and PSMU",
+      "description": "Joint confirmatory factor analysis comparing a two-factor anxiety/PSMU measurement model against a single-factor model.",
+      "datasets": [
+        "Cross-sectional convenience sample of 4,077 students from universities in four Chinese provinces"
+      ],
+      "conditions": [
+        "Item-level score checks and reliability estimates reported"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7252025066:l1",
+      "paper_id": "openalex:W7252025066",
+      "text": "The cross-sectional design precludes causal or intervention conclusions.",
+      "normalized_category": "cross-sectional-design",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252025066:l2",
+      "paper_id": "openalex:W7252025066",
+      "text": "Brief measures were used.",
+      "normalized_category": "brief-measures",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252025066:l3",
+      "paper_id": "openalex:W7252025066",
+      "text": "Clustering was unresolved.",
+      "normalized_category": "unresolved-clustering",
+      "source_scope": "this_work"
+    },
+    {
+      "id": "openalex:W7252025066:l4",
+      "paper_id": "openalex:W7252025066",
+      "text": "The measurement model showed poor fit (RMSEA remained poor) despite improving on a single-factor model.",
+      "normalized_category": "measurement-model-fit",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:51:05.319299Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

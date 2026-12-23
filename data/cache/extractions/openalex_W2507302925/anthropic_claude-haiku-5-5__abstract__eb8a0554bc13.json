@@ -1,0 +1,76 @@
+{
+  "paper_id": "openalex:W2507302925",
+  "claims": [
+    {
+      "id": "openalex:W2507302925:c1",
+      "paper_id": "openalex:W2507302925",
+      "text": "Telecommuting employees at Ctrip were more productive than non-telecommuting employees.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2507302925:c2",
+      "paper_id": "openalex:W2507302925",
+      "text": "Telecommuting employees at Ctrip were less likely to leave their jobs.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2507302925:c3",
+      "paper_id": "openalex:W2507302925",
+      "text": "Telecommuting saved Ctrip $1900 per employee in costs over the nine months of the survey.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2507302925:e1",
+      "claim_id": "openalex:W2507302925:c1",
+      "description": "Bloom's research on the Chinese Internet travel agency Ctrip found that telecommuting employees were both more productive and less likely to leave their jobs.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2507302925:e2",
+      "claim_id": "openalex:W2507302925:c2",
+      "description": "Bloom's research on the Chinese Internet travel agency Ctrip found that telecommuting employees were both more productive and less likely to leave their jobs.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W2507302925:e3",
+      "claim_id": "openalex:W2507302925:c3",
+      "description": "Bloom states that telecommuting saved Ctrip $1900 per employee in costs for the nine months of the survey.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2507302925:m1",
+      "paper_id": "openalex:W2507302925",
+      "name": "Ctrip telecommuting field study",
+      "description": "Study of telecommuting versus office work among Ctrip employees measuring productivity, attrition, and cost savings over a nine-month period.",
+      "datasets": [
+        "Ctrip call center employee survey data"
+      ],
+      "conditions": [
+        "nine-month survey period",
+        "call center employees performing work easily done at home"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W2507302925:l1",
+      "paper_id": "openalex:W2507302925",
+      "text": "The study involved call center employees, work that can be easily done at home, so results may not generalize to other types of work.",
+      "normalized_category": "sample-scope-generalizability",
+      "source_scope": "this_work"
+    }
+  ],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.363221Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

@@ -1,0 +1,193 @@
+{
+  "paper_id": "openalex:W7249676695",
+  "claims": [
+    {
+      "id": "openalex:W7249676695:c1",
+      "paper_id": "openalex:W7249676695",
+      "text": "Five randomised trials have compared diets differing in UPF content or tested UPF restriction.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249676695:c2",
+      "paper_id": "openalex:W7249676695",
+      "text": "None of the nine Bradford Hill viewpoints met the review's regulatory causal inference threshold.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249676695:c3",
+      "paper_id": "openalex:W7249676695",
+      "text": "Seven of the nine Bradford Hill viewpoints partially met the threshold.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249676695:c4",
+      "paper_id": "openalex:W7249676695",
+      "text": "The biological gradient viewpoint did not meet the threshold.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249676695:c5",
+      "paper_id": "openalex:W7249676695",
+      "text": "Experimental evidence for disease endpoints did not meet the threshold.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249676695:c6",
+      "paper_id": "openalex:W7249676695",
+      "text": "None of the five randomised trials assessed incident disease.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249676695:c7",
+      "paper_id": "openalex:W7249676695",
+      "text": "The two largest randomised trials did not isolate processing classification from nutritional composition.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249676695:c8",
+      "paper_id": "openalex:W7249676695",
+      "text": "E-value analyses indicate that several key observational associations are sensitive to modest residual confounding.",
+      "type": "finding",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249676695:c9",
+      "paper_id": "openalex:W7249676695",
+      "text": "The evidence is compatible with UPF intake acting partly as a marker of socioeconomic circumstances and dietary quality rather than as an independently causal processing exposure.",
+      "type": "theoretical",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W7249676695:c10",
+      "paper_id": "openalex:W7249676695",
+      "text": "The evidence does not yet provide a secure basis for Nova-specific statutory dietary guidance.",
+      "type": "negative",
+      "confidence": 0.85,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W7249676695:e1",
+      "claim_id": "openalex:W7249676695:c1",
+      "description": "Five randomised trials have compared diets differing in UPF content or tested UPF restriction.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7249676695:e2",
+      "claim_id": "openalex:W7249676695:c2",
+      "description": "None of nine viewpoints met this threshold; seven partially met it, whereas biological gradient and experimental evidence for disease endpoints did not.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W7249676695:e3",
+      "claim_id": "openalex:W7249676695:c6",
+      "description": "None assessed incident disease.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7249676695:e4",
+      "claim_id": "openalex:W7249676695:c7",
+      "description": "the two largest did not isolate processing classification from nutritional composition.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7249676695:e5",
+      "claim_id": "openalex:W7249676695:c8",
+      "description": "E-value analyses indicate that several key observational associations are sensitive to modest residual confounding.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W7249676695:e6",
+      "claim_id": "openalex:W7249676695:c9",
+      "description": "Collectively, the evidence remains compatible with UPF intake acting partly as a marker of socioeconomic circumstances and dietary quality, rather than as an independently causal processing exposure.",
+      "strength": 0.6
+    },
+    {
+      "id": "openalex:W7249676695:e7",
+      "claim_id": "openalex:W7249676695:c10",
+      "description": "The evidence does not yet provide a secure basis for Nova-specific statutory dietary guidance.",
+      "strength": 0.7
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W7249676695:m1",
+      "paper_id": "openalex:W7249676695",
+      "name": "Critical methodological review against Bradford Hill viewpoints",
+      "description": "Evaluates Nova-UPF causal claims by weighting observational, mechanistic, and experimental evidence by outcome against nine Bradford Hill viewpoints and five regulatory benchmarks.",
+      "datasets": [],
+      "conditions": [
+        "Research published from 2010 to August 2026",
+        "Evidence weighted by outcome from incident disease to intermediate markers and short-term energy intake or body weight changes"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "openalex:W7249676695:l1",
+      "paper_id": "openalex:W7249676695",
+      "text": "Several key observational associations are sensitive to modest residual confounding.",
+      "normalized_category": "residual-confounding",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7249676695:l2",
+      "paper_id": "openalex:W7249676695",
+      "text": "The two largest randomised trials did not isolate processing classification from nutritional composition.",
+      "normalized_category": "exposure-confounded-with-nutrient-composition",
+      "source_scope": "prior_work"
+    },
+    {
+      "id": "openalex:W7249676695:l3",
+      "paper_id": "openalex:W7249676695",
+      "text": "None of the five randomised trials assessed incident disease.",
+      "normalized_category": "no-incident-disease-endpoints",
+      "source_scope": "prior_work"
+    }
+  ],
+  "future_work": [
+    {
+      "id": "openalex:W7249676695:f1",
+      "paper_id": "openalex:W7249676695",
+      "text": "Reliable exposure classification.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7249676695:f2",
+      "paper_id": "openalex:W7249676695",
+      "text": "Substitution-aware dose-response analyses.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7249676695:f3",
+      "paper_id": "openalex:W7249676695",
+      "text": "Direct measurement of proposed mechanisms.",
+      "addressed_by": null
+    },
+    {
+      "id": "openalex:W7249676695:f4",
+      "paper_id": "openalex:W7249676695",
+      "text": "Nutrient-matched interventions with verified exposure contrasts.",
+      "addressed_by": null
+    }
+  ],
+  "extracted_at": "2026-12-22T13:52:26.011086Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

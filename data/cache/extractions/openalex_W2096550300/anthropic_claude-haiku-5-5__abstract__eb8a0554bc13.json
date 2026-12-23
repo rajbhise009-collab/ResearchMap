@@ -1,0 +1,111 @@
+{
+  "paper_id": "openalex:W2096550300",
+  "claims": [
+    {
+      "id": "openalex:W2096550300:c1",
+      "paper_id": "openalex:W2096550300",
+      "text": "Among men, neuropsychological test scores were not associated with alcohol consumption in either univariate or multivariate analysis.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2096550300:c2",
+      "paper_id": "openalex:W2096550300",
+      "text": "Among men, the proportion of high cognitive performers did not vary by alcohol consumption.",
+      "type": "negative",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2096550300:c3",
+      "paper_id": "openalex:W2096550300",
+      "text": "Among women, significant positive associations between alcohol consumption and cognitive performance were observed for most tests in multivariate analysis.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2096550300:c4",
+      "paper_id": "openalex:W2096550300",
+      "text": "For the Mini-Mental State Examination, the adjusted mean score for female nondrinkers was 27.5 and for the heaviest female drinkers was 28.2 (p < 0.001).",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2096550300:c5",
+      "paper_id": "openalex:W2096550300",
+      "text": "The odds ratio for being a high cognitive performer was 2.5 (95% CI 1.1-5.7) for women who usually consumed two or more drinks per day compared with nondrinkers.",
+      "type": "finding",
+      "confidence": 0.9,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W2096550300:c6",
+      "paper_id": "openalex:W2096550300",
+      "text": "Among women, moderate alcohol consumption may have a beneficial effect on cognitive function.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W2096550300:e1",
+      "claim_id": "openalex:W2096550300:c1",
+      "description": "Among men, neuropsychological test scores were not associated with alcohol consumption in either univariate or multivariate analysis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2096550300:e2",
+      "claim_id": "openalex:W2096550300:c2",
+      "description": "Among men, nor did the proportion of high cognitive performers vary by alcohol consumption.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2096550300:e3",
+      "claim_id": "openalex:W2096550300:c3",
+      "description": "In contrast, among women, significant positive associations between alcohol consumption and cognitive performance were observed for most tests in multivariate analysis.",
+      "strength": 0.7
+    },
+    {
+      "id": "openalex:W2096550300:e4",
+      "claim_id": "openalex:W2096550300:c4",
+      "description": "For example, for the Mini-Mental State Examination, the adjusted mean score for female nondrinkers was 27.5 and that for the heaviest drinkers 28.2 (p < 0.001).",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2096550300:e5",
+      "claim_id": "openalex:W2096550300:c5",
+      "description": "The odds ratio for being a high cognitive performer was 2.5 (95% confidence interval 1.1-5.7) for women who usually consumed two or more drinks per day in comparison with nondrinkers.",
+      "strength": 0.8
+    },
+    {
+      "id": "openalex:W2096550300:e6",
+      "claim_id": "openalex:W2096550300:c6",
+      "description": "These findings suggest that, among women, moderate alcohol consumption may have a beneficial effect on cognitive function.",
+      "strength": 0.5
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W2096550300:m1",
+      "paper_id": "openalex:W2096550300",
+      "name": "Multiple linear regression with odds ratios for high cognitive performers",
+      "description": "Sex-stratified multiple linear regression relating neuropsychological test scores and baseline alcohol intake, with odds ratios for top-10% cognitive performance, within the EVA cohort.",
+      "datasets": [
+        "Epidemiology of Vascular Aging (EVA) Study, 1,389 subjects aged 59-71 years (574 men, 815 women) recruited from electoral rolls of Nantes, France"
+      ],
+      "conditions": [
+        "Controlled for age, education, income, depressive symptoms, and smoking status",
+        "Baseline examination between June 1991 and June 1993",
+        "Analyses conducted separately for men and women"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:22.157160Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}

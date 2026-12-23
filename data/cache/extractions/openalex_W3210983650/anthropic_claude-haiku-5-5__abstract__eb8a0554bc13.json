@@ -1,0 +1,61 @@
+{
+  "paper_id": "openalex:W3210983650",
+  "claims": [
+    {
+      "id": "openalex:W3210983650:c1",
+      "paper_id": "openalex:W3210983650",
+      "text": "There is a significant relationship between HR practices (training, performance appraisal, career planning, employee participation, job definition, compensation, and selection) and faculty performance during WFH settings.",
+      "type": "finding",
+      "confidence": 0.8,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3210983650:c2",
+      "paper_id": "openalex:W3210983650",
+      "text": "There is a strong positive relationship between HR practices and faculty performance.",
+      "type": "finding",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    },
+    {
+      "id": "openalex:W3210983650:c3",
+      "paper_id": "openalex:W3210983650",
+      "text": "The study is based on reinforcement theory.",
+      "type": "theoretical",
+      "confidence": 0.7,
+      "source_sentence_id": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "openalex:W3210983650:e1",
+      "claim_id": "openalex:W3210983650:c1",
+      "description": "Abstract states that based on reinforcement theory, the article proves a significant relationship between HR practices and faculty performance.",
+      "strength": 0.5
+    },
+    {
+      "id": "openalex:W3210983650:e2",
+      "claim_id": "openalex:W3210983650:c2",
+      "description": "Abstract states the article proves a strong positive relationship between the two variables; no coefficient reported in the provided text.",
+      "strength": 0.4
+    }
+  ],
+  "methodologies": [
+    {
+      "id": "openalex:W3210983650:m1",
+      "paper_id": "openalex:W3210983650",
+      "name": "Survey of faculty in higher education institutions in Sialkot, Pakistan",
+      "description": "Examines the impact of work-from-home HR practices on faculty performance during COVID-19 lockdown, grounded in reinforcement theory.",
+      "datasets": [
+        "Faculty members of higher education institutions in Sialkot, Pakistan"
+      ],
+      "conditions": [
+        "Work-from-home settings during COVID-19 lockdown"
+      ]
+    }
+  ],
+  "limitations": [],
+  "future_work": [],
+  "extracted_at": "2026-12-22T13:52:29.405262Z",
+  "extractor": "anthropic:claude-haiku-5-5"
+}
