@@ -4,7 +4,7 @@
   "abstract_only": 378,
   "n_extractions": 393,
   "extraction_coverage_note": "Claims read from 393 of 393 papers.",
-  "zero_finding_note": "Zero here means none were found among the claim pairs checked so far. It does not mean none exist.",
+  "zero_finding_note": null,
   "disagreement_check_note": "The disagreement check has covered 158 of the 393 papers read. Claim pairs involving the other 235 are still pending (544 pairs not yet checked).",
   "audit_doubts": [],
   "disagreement_check": {
@@ -284,18 +284,18 @@
     },
     "n_future_work_items": 152
   },
-  "n_confirmed_contradictions": 0,
+  "n_confirmed_contradictions": 6,
   "raw_flagged_contradictions": 32,
   "contradiction_audit": {
     "raw_flagged": 32,
-    "genuine": 0,
-    "artifact": 0,
-    "duplicate": 0,
-    "unaudited": 32,
-    "confirmed": 0
+    "genuine": 6,
+    "artifact": 24,
+    "duplicate": 2,
+    "unaudited": 0,
+    "confirmed": 6
   },
   "scorer_yields": {
-    "unresolved_contradictions": 0,
+    "unresolved_contradictions": 6,
     "persistent_limitations": 2,
     "orphaned_future_work": 8,
     "structural_holes": 0,

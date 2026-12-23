@@ -112,9 +112,9 @@ def diet_audit() -> str:
 
 
 def _audit(slug: str) -> dict:
-    """The audit the dated finding describes: verdicts added later carry their own date and are left out."""
+    """The audit the dated finding describes: the verdicts of 2026-12-23 and later are left out."""
     a = _j(DATA / "domains" / slug / "reasoning" / "contradiction_audit.json")
-    return {**a, "verdicts": [v for v in a["verdicts"] if "date" not in v]}
+    return {**a, "verdicts": [v for v in a["verdicts"] if v.get("date", "") < "2026-12-23"]}
 
 
 def ego_audit_summary() -> str:

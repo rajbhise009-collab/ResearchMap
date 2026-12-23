@@ -5,7 +5,7 @@ import path from "path";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getLibraries, readFromLibrary } from "../../../lib/data";
-import { getRecord, getRecords, longDate, plain, statusOf, STATUS } from "../../../lib/records";
+import { getRecord, getRecords, hasShareImage, longDate, plain, statusOf, STATUS } from "../../../lib/records";
 import { pageMeta, clip, clipTitle } from "../../../lib/meta";
 import { absUrl } from "../../../lib/site";
 import StatusLine from "../../components/StatusLine";
@@ -37,8 +37,8 @@ export function generateMetadata({ params }: { params: { id: string } }): Metada
     description: clip(`${KIND_LABEL[r.kind] ?? r.kind} in the ${lib?.name ?? r.library} library: status, dated history `
       + "and the papers behind it. A starting point to check against the papers, not a verdict.", 158),
     path: `/q/${r.qid}/`, librarySlug: r.library,
-    // a flag nobody has reviewed yet shares its library's image (tools/og/make_record_images.py)
-    ...(r.kind === "disagreement" && r.verdict === "unaudited" ? {} : { image: `/og/q/${r.qid}.jpg` }),
+    // a disagreement not found to be real shares its library's image, unless it already had its own (tools/og/make_record_images.py)
+    ...(r.kind === "disagreement" && r.verdict !== "genuine" && !hasShareImage(r.qid) ? {} : { image: `/og/q/${r.qid}.jpg` }),
   });
 }
 

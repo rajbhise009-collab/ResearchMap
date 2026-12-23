@@ -2,6 +2,13 @@
 
 One entry per weekly growth run (newest first).
 
+## 2026-12-23
+
+- All 1,981 disagreements that were pending review now have a verdict, read by AI (Claude), not by a person: 202 real, 1,667 set aside, 112 duplicates. Every page is kept, with its verdict and reason.
+- Pages no longer say "checked by a person" for audits done by AI.
+- The citation date is the day the reader opens the page.
+
+
 ## 2026-12-22
 
 - diet-and-mortality: results shown 16 -> 23 (+7 new, -0 no longer shown); 68 flagged disagreements (not yet checked)

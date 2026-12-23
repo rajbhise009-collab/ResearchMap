@@ -256,16 +256,16 @@ starting table, not a prediction claim.
 | library | predictor score | predictor label | raw flagged | audited genuine | claims-read coverage | pairs checked | confounds |
 |:--|--:|:--|--:|--:|:--|:--|:--|
 | llm-calibration | 0.818 | high | 2 | 0 | 113 / 113 (100%) | 437 / 437 | own shortlist settings (0.78, cap 10); both flags set aside as regime conflation |
-| diet-and-mortality | 0.44 | moderate | 78 | 5 | 551 / 551 (100%) | 406 / 2761 | audited by AI during the build (Claude), not by a person or an expert |
+| diet-and-mortality | 0.44 | moderate | 78 | 23 | 551 / 551 (100%) | 406 / 2761 | audited by AI during the build (Claude), not by a person or an expert |
 | ml-fairness | 0.667 | high | 0 | 0 | 313 / 313 (100%) | 94 / 336 | zero not explained (see multi-domain.md §2, hypotheses untested) |
-| nudge-effectiveness | 0.504 | moderate | 32 | 0 | 393 / 393 (100%) | 132 / 676 | built 2026-10 or later; one AI audit during the build (Claude), not experts |
-| social-media-teen-mental-health | 0.833 | high | 375 | 2 | 736 / 737 (100%) | 748 / 3520 | 22% full text; the rubric does not enforce the adolescent population (blind audit 87% in/out, 67% exact); the disagreement audit was by AI during the build, not experts |
-| ego-depletion | 0.5 | moderate | 62 | 7 | 395 / 395 (100%) | 204 / 1607 | built 2026-10 or later; one AI audit during the build (Claude), not experts |
-| growth-mindset | 0.465 | moderate | 218 | 0 | 535 / 535 (100%) | 625 / 2701 | built 2026-10 or later; one AI audit during the build (Claude), not experts |
-| stereotype-threat | 0.585 | moderate | 228 | 0 | 430 / 430 (100%) | 476 / 2103 | built 2026-10 or later; one AI audit during the build (Claude), not experts |
-| moderate-drinking-health | 0.577 | moderate | 422 | 0 | 555 / 555 (100%) | 775 / 4660 | built 2026-10 or later; one AI audit during the build (Claude), not experts |
-| ultra-processed-foods-health | 0.72 | high | 281 | 0 | 520 / 520 (100%) | 665 / 3651 | built 2026-10 or later; one AI audit during the build (Claude), not experts |
-| remote-work-productivity | 0.741 | high | 324 | 0 | 548 / 548 (100%) | 562 / 2306 | built 2026-10 or later; one AI audit during the build (Claude), not experts |
+| nudge-effectiveness | 0.504 | moderate | 32 | 6 | 393 / 393 (100%) | 132 / 676 | built 2026-10 or later; one AI audit during the build (Claude), not experts |
+| social-media-teen-mental-health | 0.833 | high | 375 | 25 | 736 / 737 (100%) | 748 / 3520 | 22% full text; the rubric does not enforce the adolescent population (blind audit 87% in/out, 67% exact); the disagreement audit was by AI during the build, not experts |
+| ego-depletion | 0.5 | moderate | 62 | 14 | 395 / 395 (100%) | 204 / 1607 | built 2026-10 or later; one AI audit during the build (Claude), not experts |
+| growth-mindset | 0.465 | moderate | 218 | 20 | 535 / 535 (100%) | 625 / 2701 | built 2026-10 or later; one AI audit during the build (Claude), not experts |
+| stereotype-threat | 0.585 | moderate | 228 | 32 | 430 / 430 (100%) | 476 / 2103 | built 2026-10 or later; one AI audit during the build (Claude), not experts |
+| moderate-drinking-health | 0.577 | moderate | 422 | 32 | 555 / 555 (100%) | 775 / 4660 | built 2026-10 or later; one AI audit during the build (Claude), not experts |
+| ultra-processed-foods-health | 0.72 | high | 281 | 21 | 520 / 520 (100%) | 665 / 3651 | built 2026-10 or later; one AI audit during the build (Claude), not experts |
+| remote-work-productivity | 0.741 | high | 324 | 43 | 548 / 548 (100%) | 562 / 2306 | built 2026-10 or later; one AI audit during the build (Claude), not experts |
 <!-- /gen:measured -->
 
 Two of three predictions miss, now without coverage confounding:

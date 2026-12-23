@@ -108,8 +108,8 @@ export default function AccuracyPage() {
         <h2 id="audits">Are the disagreements real?<span className="h2-sub">Audits so far, all by AI</span></h2>
         <p><strong>Disagreements.</strong> Of {au.audited} disagreements the code flagged and an AI
           audited during the build, {au.by_verdict.genuine ?? 0} were real conflicts ({pct(au.genuine_share)}). The others were
-          set aside: {au.by_verdict.artifact ?? 0} compared different measures, {au.by_verdict.duplicate ?? 0} restated the same finding.
-          {" "}These audits were done by Claude in build sessions, against the abstracts. No person and no expert has reviewed them, so none is labelled Researcher-reviewed.</p>
+          set aside: {au.by_verdict.artifact ?? 0} compared different things or had compatible results, {au.by_verdict.duplicate ?? 0} restated the same finding.
+          {" "}These audits were done by Claude in build sessions. The conflicts counted as real were checked against both abstracts; most of the others were set aside from the claims and titles alone. No person and no expert has reviewed them, so none is labelled Researcher-reviewed.</p>
         <p><strong>Method-transfer leads.</strong> A language model read {mt.checked} leads the code proposed:
           {" "}{mt.by_verdict.substantive ?? 0} looked worth a look ({pct(mt.worth_a_look_share)}), {mt.by_verdict.not_addressing ?? 0} did not.
           The similarity shortlist alone is a weak signal, which is why every lead is checked before it is shown.</p>

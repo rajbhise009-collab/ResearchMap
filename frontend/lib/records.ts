@@ -39,6 +39,10 @@ export function getRecords(): RecordSummary[] {
 export function getRecord(qid: string): QuestionRecord {
   return readJson<QuestionRecord>(`questions/${qid}.json`, null as unknown as QuestionRecord);
 }
+/** The records that have a share image of their own (tools/og/make_record_images.py). */
+export function hasShareImage(qid: string): boolean {
+  return fs.existsSync(path.join(process.cwd(), "public", "og", "q", `${qid}.jpg`));
+}
 export function recordForResult(slug: string): string | null {
   const m = readJson<Record<string, string>>("questions/by-result.json", {});
   return m[`/gap/${slug}/`] ?? null;
