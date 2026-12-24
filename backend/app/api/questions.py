@@ -82,9 +82,20 @@ def _full_title(consumer: dict) -> dict:
     return {"title_full": f} if f and f != consumer.get("headline") else {}
 
 
+TITLE_FIELDS = ("title", "title_full", "title_by", "paper_words")
+
+
 def _written_title(consumer: dict) -> dict:
     """Who wrote the title and the sentence it was written from, where the title is not the paper's own words."""
     return {k: consumer[k] for k in ("title_by", "paper_words") if consumer.get(k)}
+
+
+def _left(prev: dict, page: dict | None) -> dict:
+    """The state of a record that left the lists: as it last was, with the written title its kept page shows."""
+    if not (page or {}).get("title_by"):
+        return {**prev, "listed": False}
+    old = {k: v for k, v in prev.items() if k not in TITLE_FIELDS}
+    return {**old, **{k: page[k] for k in TITLE_FIELDS if page.get(k)}, "listed": False}
 
 
 def _papers(card: dict) -> list[str]:
@@ -337,7 +348,7 @@ def update(*, d: Path | None = None, today: str | None = None, backfill_from_git
             continue
         for e in diff_events(today, prev, now, source="weekly update"):
             new_events.append({"qid": r["qid"], **e})
-        r["state"] = {**now, "listed": True} if now else ({**prev, "listed": False} if prev else retired.get(a))
+        r["state"] = {**now, "listed": True} if now else (_left(prev, retired.get(a)) if prev else retired.get(a))
     anchors = {a: r["state"] for a, r in reg["records"].items() if r.get("state")}
     extra = [{**{k: v for k, v in e.items() if k != "anchor"}, "qid": qid(e["anchor"])}
              for e in _retired_events(anchors) + _paper_events(anchors)]

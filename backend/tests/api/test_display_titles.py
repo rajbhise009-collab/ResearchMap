@@ -103,6 +103,10 @@ def test_the_exporter_uses_the_titles_and_the_weekly_run_writes_neither_file():
 def test_the_record_carries_who_wrote_the_title_and_the_papers_words():
     con = {"headline": "Is it so?", "title_by": "ai", "paper_words": "Study it."}
     assert Q._written_title(con) == {"title_by": "ai", "paper_words": "Study it."} and Q._written_title({}) == {}
+    prev = {"title": "Study it.", "title_full": "Study it, all.", "verdict": None, "listed": True}
+    assert Q._left(prev, None) == {**prev, "listed": False} == Q._left(prev, {"title": "x"})
+    assert Q._left(prev, {"title": "Is it so?", "title_by": "ai", "paper_words": "Study it.", "listed": False}) == {
+        "title": "Is it so?", "title_by": "ai", "paper_words": "Study it.", "verdict": None, "listed": False}
     a = {"library": "lib", "kind": "open question", "slug": "s", "title": "Study it.", "papers": ["W1"], "verdict": None}
     # a new title alone is no event: the record is the same question
     assert Q.diff_events("d", {**a, "listed": True}, {**a, "title": "Is it so?", "title_by": "ai"}, source="x") == []

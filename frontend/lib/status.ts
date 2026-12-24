@@ -15,7 +15,7 @@ export const STATUS: Record<StatusKey, { word: string; shape: GlyphShape; explai
                  explain: "Set aside means an AI found that both findings can hold at the same time, or that the pair repeats another one. It is not counted." },
   unchecked: { word: "Not yet checked", shape: "circle-dash", explain: "Flagged by code; not checked yet, by AI or by a person." },
   limit: { word: "Recurring limit", shape: "triangle", explain: "Several independent teams report the same wall." },
-  "study-note": { word: "Study-specific note", shape: "dash", explain: "The authors’ own to-do for their one study or tool, not a question the wider field could take up. Not counted as an open question." },
+  "study-note": { word: "Study-specific note", shape: "dash", explain: "A study-specific note is the authors’ own to-do for their one study or tool, not a question the wider field could take up. Not counted as an open question." },
   gone: { word: "No longer listed", shape: "dash", explain: "It left the library's results; its history stays here." },
 };
 
