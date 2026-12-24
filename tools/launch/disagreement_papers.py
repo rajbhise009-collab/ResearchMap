@@ -117,6 +117,23 @@ def _candidates(rec: dict) -> list[str]:
     return urls + [u for u in dict.fromkeys(pages) if u and u not in urls]
 
 
+def public_only(request) -> None:
+    """httpx request hook, run on every request and every redirect hop: only http(s) to a public address."""
+    import ipaddress
+    import socket
+
+    import httpx
+    host = request.url.host
+    if request.url.scheme not in ("http", "https") or not host:
+        raise httpx.UnsupportedProtocol(f"refused address: {request.url.scheme}", request=request)
+    try:
+        found = {i[4][0].split("%")[0] for i in socket.getaddrinfo(host, None)}
+    except OSError as ex:
+        raise httpx.ConnectError(f"no such host: {host}", request=request) from ex
+    if not found or any(not ipaddress.ip_address(a).is_global for a in found):
+        raise httpx.ConnectError(f"refused: {host} is not a public address", request=request)
+
+
 def _from_url(url: str, client) -> str | None:
     """Text of a PDF at url, or of the PDF a landing page names in its citation_pdf_url tag."""
     from urllib.parse import urljoin
@@ -186,6 +203,7 @@ def fetch() -> dict:
                 recs[r["id"].rsplit("/", 1)[-1]] = r
     free = [w for w in P if ((recs.get(w) or {}).get("open_access") or {}).get("is_oa")]
     with httpx.Client(timeout=httpx.Timeout(40, connect=10), follow_redirects=True,
+                      event_hooks={"request": [public_only]},
                       headers={"User-Agent": "Mozilla/5.0 (compatible; paper-reader/1.0)",
                                "Accept": "application/pdf,text/html;q=0.9,*/*;q=0.8"}) as c:
         with cf.ThreadPoolExecutor(12) as x:
@@ -229,9 +247,31 @@ def done(r: dict) -> bool:
     return True
 
 
+def in_tokens(r: dict) -> int:
+    """The API's own count when we have it (r["tokens"], set before anything is sent), else an estimate from the length."""
+    return r.get("tokens") or int(len(r["prompt"]) / CHARS_PER_TOKEN) + 700
+
+
 def cost_usd(r: dict, pad: float = PAD_OUT) -> float:
     from backend.app.extraction import anthropic_money as M
-    return M.request_cost_usd(int(len(r["prompt"]) / CHARS_PER_TOKEN) + 700, int(OUT_TOKENS[r["src"]] * pad))
+    return M.request_cost_usd(in_tokens(r), int(OUT_TOKENS[r["src"]] * pad))
+
+
+def count_tokens(reqs: list[dict], sdk, schema: dict) -> None:
+    """Real input sizes from the free token counter. A full text over the limit is cut to fit, so none reaches the 5x price step."""
+    from backend.app.extraction import anthropic_client as A
+
+    def one(r: dict) -> None:
+        for _ in range(4):
+            r["tokens"] = int(sdk.messages.count_tokens(**A.count_params(r["prompt"], schema)).input_tokens)
+            if r["tokens"] <= A.CHUNK_LIMIT_TOKENS:
+                return
+            keep = int(len(r["text"]) * 0.95 * A.CHUNK_LIMIT_TOKENS / r["tokens"])
+            r["prompt"] = r["prompt"].replace(r["text"], r["text"][:keep])
+            r["text"] = r["text"][:keep]
+        raise SystemExit(f"{r['wid']}: still over {A.CHUNK_LIMIT_TOKENS} tokens after cutting; nothing was sent")
+    with cf.ThreadPoolExecutor(6) as x:
+        list(x.map(one, reqs))
 
 
 def stage_spent() -> float:
@@ -308,6 +348,10 @@ def pay(cap: float, run: str, wait: bool = True) -> dict:
             raise SystemExit(f"The answer format was refused, nothing was sent: {bad}")
         st["preflight"] = True
         save()
+    if left:
+        print(f"Counting the real size of {len(left)} papers (free)...", flush=True)
+        count_tokens(left, hb._client(), hb._schema)
+        print(f"Counted: at most about ${sum(map(cost_usd, left)):.2f} for what is left.", flush=True)
     while left:
         batch, room = [], min(cap - stage_spent(), M.remaining_usd())
         for r in left[:SLICE]:

@@ -25,6 +25,7 @@ def world(monkeypatch, tmp_path):
     monkeypatch.setattr(A, "preflight_formats", lambda c, s: {k: (None, None) for k in s})
     w = {"sent": [], "running": False, "fail": set(), "reqs": [], "out": 1000}
     monkeypatch.setattr(D, "requests", lambda: w["reqs"])
+    monkeypatch.setattr(D, "count_tokens", lambda reqs, sdk, schema: [r.update(tokens=2000) for r in reqs])
     ans = {f: {"value": "not reported", "source_sentence": "not reported"} for f in v3.FIELDS}
     ans["sample_size"] = {"value": 40, "source_sentence": "We randomly assigned 40 adults to two groups."}
 
@@ -104,3 +105,37 @@ def test_references_are_dropped_but_the_paper_is_kept():
     body = "Results. " * 500
     assert D.trim_references(body + "\nReferences\nSmith 1999. " * 1 + "x " * 300).strip() == body.strip()
     assert D.trim_references("Intro\nReferences\n" + body) == "Intro\nReferences\n" + body
+
+
+def test_real_sizes_are_counted_and_a_long_paper_is_cut_below_the_price_step():
+    class Sdk:
+        class messages:  # noqa: N801
+            @staticmethod
+            def count_tokens(**p):
+                return type("C", (), {"input_tokens": len(p["messages"][0]["content"])})()   # one token a character: dense text
+    r = {"wid": "W1", "text": "x" * 250_000, "prompt": "head " + "x" * 250_000, "src": "fulltext"}
+    D.count_tokens([r], Sdk, {"type": "object"})
+    assert r["tokens"] <= A.CHUNK_LIMIT_TOKENS and r["prompt"] == "head " + r["text"]
+
+
+@pytest.mark.parametrize("url", ["http://127.0.0.1/x.pdf", "http://169.254.169.254/latest", "http://[::1]/", "http://10.0.0.5/a", "file:///etc/hosts"])
+def test_only_public_addresses_are_opened(url):
+    import httpx
+    with pytest.raises(httpx.TransportError):
+        D.public_only(httpx.Request("GET", url))
+
+
+def test_a_redirect_to_a_private_address_is_refused():
+    import httpx
+    import socket
+    from unittest import mock
+    seen = []
+
+    def serve(req):
+        seen.append(req.url.host)
+        return httpx.Response(302, headers={"location": "http://127.0.0.1/secret"})
+    real = socket.getaddrinfo
+    with mock.patch("socket.getaddrinfo", lambda h, *a, **k: [(0, 0, 0, "", ("93.184.215.14", 0))] if h == "paper.test" else real(h, *a, **k)):
+        with httpx.Client(transport=httpx.MockTransport(serve), follow_redirects=True, event_hooks={"request": [D.public_only]}) as c:
+            assert D._from_url("http://paper.test/a.pdf", c) is None
+    assert seen == ["paper.test"]
