@@ -104,6 +104,8 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
   const dateOf = (d?: string | null) => longDate(d ?? null);
   const word = statusWord(status, r.verdict);
   const checked = [...r.history].reverse().find((e) => /hand|checked|audit/i.test(e.event + " " + e.detail));
+  // the day of the check itself, not the day the site was next rebuilt
+  const checkedOn = r.checked_against && r.label?.name === "Machine-checked" ? r.label.since ?? checked?.date : checked?.date;
   const bibPapers = rows.map((p) => ({ wid: p.wid, paper_id: `openalex:${p.wid}`, title: p.title, year: p.year, doi: p.doi, venue: p.venue ?? null }));
   const moreFromLib = getRecords().filter((x) => x.library === r.library && x.kind === r.kind && x.status === "listed" && x.qid !== r.qid)
     .sort((a, b) => Number(b.verdict === "genuine") - Number(a.verdict === "genuine") || b.events - a.events || a.qid.localeCompare(b.qid)).slice(0, 3);
@@ -127,7 +129,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
           <h1 className={isOpen && !r.title_by ? "rec-title lit-title" : "rec-title"}>{plain(r.title)}</h1>
           <TitleBy by={r.title_by} />
           <p className="sr-only">{KIND_LABEL[r.kind] ?? r.kind} · {lib.name}. {STATUS[status].explain}</p>
-          {A && B && <FaceOff a={{ paper: A.p, text: A.t }} b={{ paper: B.p, text: B.t }} />}
+          {A && B && <FaceOff a={{ paper: A.p, text: A.t }} b={{ paper: B.p, text: B.t }} against={r.checked_against} />}
           {!isDis && <PaperWords words={r.paper_words ? plain(r.paper_words) : null} source={isOpen ? src : null}
                                  items={r.paper_words ? [] : said.slice(0, 2).map((e) => ({ text: plain(e.text), paper: paperInfo(lib, e.wid) }))}
                                  more={r.paper_words ? 0 : Math.max(0, said.length - 2)} />}
@@ -135,7 +137,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
           <p className="rec-status">
             <StatusLine status={status} word={word} />
             <span className="muted">
-              {isDis && r.verdict && r.verdict !== "unaudited" ? ` checked by AI ${r.checked_against && CHECKED[r.checked_against] ? CHECKED[r.checked_against].replace("AI-checked ", "") : "during the build"}${checked?.date ? ` on ${dateOf(checked.date)}` : ""}`
+              {isDis && r.verdict && r.verdict !== "unaudited" ? ` checked by AI ${r.checked_against && CHECKED[r.checked_against] ? CHECKED[r.checked_against].replace("AI-checked ", "") : "during the build"}${checkedOn ? ` on ${dateOf(checkedOn)}` : ""}`
                 : status === "study-note" ? " the authors’ own to-do for their one study; not counted as an open question"
                 : status === "open" ? " no later paper here was found to take it up"
                 : status === "unchecked" ? " flagged by code; not checked by AI or a person" : ""}

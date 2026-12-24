@@ -8,7 +8,9 @@ import { bareDoi, doiUrl } from "../../lib/doi";
 
 export interface FaceSide { paper: PaperInfo; text: string }
 
-export default function FaceOff({ a, b, label = "The two claims" }: { a: FaceSide; b: FaceSide; label?: string }) {
+export default function FaceOff({ a, b, label = "The two claims", against }: { a: FaceSide; b: FaceSide; label?: string; against?: string }) {
+  // a claim taken from the summary, whose pair was later checked against the full text: say both
+  const later = against?.startsWith("full text") && !(a.paper.fullText && b.paper.fullText);
   return (
     <section className="face-panel" aria-label={label}>
       <div className="face">
@@ -31,7 +33,7 @@ export default function FaceOff({ a, b, label = "The two claims" }: { a: FaceSid
             d="M13 0 L13 50 L6 62 L20 76 L6 90 L20 104 L6 118 L20 132 L6 146 L20 160 L6 174 L20 188 L6 202 L13 214 L13 300" />
         </svg>
       </div>
-      <p className="small muted face-foot">Claims as extracted from each paper, not word for word.</p>
+      <p className="small muted face-foot">Claims as extracted from each paper, not word for word.{later ? " “Summary only” is where the claim came from; the later AI check also read full text." : ""}</p>
     </section>
   );
 }

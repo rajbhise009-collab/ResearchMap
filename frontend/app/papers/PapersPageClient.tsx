@@ -90,7 +90,15 @@ export default function PapersPageClient({ lang, first, total, abstractOnly, lib
   const count = rows ? shown.length : total;            // before the lists are read, only the unfiltered total is known
   const papersIn = rows ? rows.length : lib ? lib.n_papers : total;
   const onlySummary = lib ? lib.n_summary : abstractOnly;
-  const short = new Map(libs.map((l) => [l.slug, l.short_name]));
+  // drawn again only when the results change, not on every letter typed: the letter shows at once, the list follows
+  const lines = useMemo(() => {
+    const short = new Map(libs.map((l) => [l.slug, l.short_name]));
+    return shown.slice(0, limit).map((p) => (
+      <PaperLine key={p.wid} note={false} p={p} lib={lib ? lib.slug : p.libs[0]} where={all ? p.libs.map((s) => short.get(s) ?? s).join(", ") : undefined}>
+        <DevKV title="" data={p as any} />
+      </PaperLine>
+    ));
+  }, [shown, limit, lib, all, libs]);
 
   const pickLibrary = (s: string) => {
     remember("lib", s, "");
@@ -167,11 +175,7 @@ export default function PapersPageClient({ lang, first, total, abstractOnly, lib
           {waiting && !all && <LoadingCards label="Loading the paper list…" count={4} />}
           {rows && shown.length === 0 && <p role="status" className="muted">No paper in this list matches. Clear the filter or the words above.</p>}
           <div className="paper-lines" aria-busy={waiting || undefined}>
-            {shown.slice(0, limit).map((p) => (
-              <PaperLine key={p.wid} note={false} p={p} lib={lib ? lib.slug : p.libs[0]} where={all ? p.libs.map((s) => short.get(s) ?? s).join(", ") : undefined}>
-                <DevKV title="" data={p as any} />
-              </PaperLine>
-            ))}
+            {lines}
           </div>
           {ready && !failed && (all || rows) && count > limit && (
             <p><button type="button" className="cta" disabled={waiting} onClick={() => { setMore(true); setLimit((x) => x + FIRST_ROWS); }}>

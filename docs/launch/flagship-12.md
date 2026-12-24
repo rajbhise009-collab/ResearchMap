@@ -7,7 +7,7 @@ Written 24 December 2026 by Claude (AI). **No person has checked these yet.** Be
 - "Copied from" says whether the passage is from the paper's full text or its abstract. The words in bold were matched to the source by code; PDF text can have small spacing faults.
 - "Could not download" means OpenAlex lists a free copy but our tool could not fetch it, so we read only the abstract.
 
-## 1. Does more screen time go with lower well-being in young people?
+## 1. How strongly, if at all, is screen time tied to lower well-being?
 
 Record: https://research-map.com/q/QQLCY23K/ · library: social-media-teen-mental-health
 
