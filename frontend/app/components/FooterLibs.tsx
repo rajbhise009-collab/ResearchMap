@@ -1,9 +1,9 @@
 "use client";
 // The footer's libraries, and its fine print.
 //
-// Always in view: each library's name and paper count, any "if you are struggling" line, and where the papers come from.
-// One tap away, in full and in the page's HTML: each library's own note, the sources and privacy. (The not-advice and care
-// notes also stand open on the library, question and paper pages they belong to.)
+// Always in view: each library's name and paper count, and where the papers come from.
+// One tap away, in full and in the page's HTML: each library's own not-advice note, the sources and privacy. The "if you
+// are struggling" lines are not here: they stand on the health libraries and their records (LibraryNote.tsx).
 // Pages that show no library's results (About, Method, Accuracy, Privacy, Terms, Contact) leave the library notes out.
 // Decided from the address, which is known when the page is built, so the HTML never changes after load.
 
@@ -11,7 +11,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-export interface FooterLibItem { slug: string; name: string; n_papers: number; rest: string; support: string }
+export interface FooterLibItem { slug: string; name: string; n_papers: number; rest: string }
 
 // Only real, statically known routes: a not-found page is prerendered once but shown at any address, so the address the
 // browser has (/gap/no-such-gap) never equals the one it was built for, and choosing a variant from it would make the
@@ -33,7 +33,6 @@ export default function FooterLibs({ label, intro, items, sources, children }: {
       <section className="foot-libs-now">
         <h2 className="foot-h">{label}</h2>
         <ul className="foot-sources-list foot-libs-compact">{items.map((lib) => <li key={lib.slug}>{name(lib)}</li>)}</ul>
-        {!compact && items.filter((l) => l.support).map((l) => <p key={l.slug} className="foot-support">{l.support}</p>)}
         <p className="foot-srcline">Paper data from {sources.slice(0, -1).join(", ")} and {sources[sources.length - 1]}.</p>
       </section>
       <details className="foot-more">

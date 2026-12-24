@@ -12,6 +12,7 @@ import { statusForResult } from "../../../lib/status";
 import { Strength, Caveats, Tag } from "../../components/plain";
 import { DevKV, DevJSON } from "../../components/DevMode";
 import GapSidebar from "./GapSidebar";
+import LibraryNote from "../../components/LibraryNote";
 import { useLibraryData, LibrarySwitchNotice, type InitialLibraryData } from "../../components/useLibraryData";
 import NotFoundBody from "../../components/NotFoundBody";
 import { GapExport } from "../../components/CiteExport";
@@ -215,11 +216,7 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
             </div>
           )}
         </header>
-        {res.library.not_advice_note && (
-          <p className="not-advice" role="note">
-            <strong>Note:</strong> {res.library.not_advice_note}
-          </p>
-        )}
+        <LibraryNote note={res.library.not_advice_note} />
 
         {contradictionPair && (
           <section id="disagreement" className="block">

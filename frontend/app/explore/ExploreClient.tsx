@@ -31,7 +31,9 @@ export default function ExploreClient({ cov }: { cov: Coverage }) {
   const [libP, setLib] = useHashParam("lib");
   const libs = useMemo(() => cov.libraries.filter((l) => !libP || l.slug === libP), [cov, libP]);
   const [sel, setSel] = useState<Sel>(null);
-  const shown = libs.reduce((s, l) => s + l.papers, 0);
+  // A paper in two libraries is one paper: the whole site is counted in different papers, as on every other page.
+  const all = libs.length === cov.libraries.length;
+  const shown = all ? cov.totals.papers : libs.reduce((s, l) => s + l.papers, 0);
   const cols = view === "kinds" ? KIND_COLS.map((k) => k.id as string) : cov.categories;
 
   const selLib = sel ? cov.libraries.find((l) => l.slug === sel.lib) : null;
@@ -96,8 +98,9 @@ export default function ExploreClient({ cov }: { cov: Coverage }) {
             {cov.libraries.map((l) => <option key={l.slug} value={l.slug}>{l.name}</option>)}
           </Select>
         </label>
-        <p className="explore-scope small" aria-live="polite"><strong className="mono">{shown.toLocaleString("en")}</strong> papers in
-          {" "}{libs.length === 1 ? "one library" : `${libs.length} libraries`}; only these are counted.</p>
+        <p className="explore-scope small" aria-live="polite"><strong className="mono">{shown.toLocaleString("en")}</strong> {all ? "different papers" : "papers"} in
+          {" "}{libs.length === 1 ? "one library" : `${libs.length} libraries`}; only these are counted.{all && cov.totals.shared > 0
+            ? ` ${cov.totals.shared} of them are in more than one library, so the rows below add up to ${(shown + cov.totals.shared).toLocaleString("en")}.` : ""}</p>
       </div>
       <Workspace title="Details" hasSelection={!!sel} onClose={() => setSel(null)} inspector={inspector}>
         <div className="cov-wrap">

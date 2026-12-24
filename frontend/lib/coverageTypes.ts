@@ -6,7 +6,7 @@ export interface CovLibrary {
   flagged: number;                         // disagreements flagged by code but not yet audited (not counted as real)
   limits: Record<string, CovPaper[]>;     // limitation category -> the papers that report it
 }
-export interface Coverage { libraries: CovLibrary[]; categories: string[]; totals: { papers: number; fullText: number } }
+export interface Coverage { libraries: CovLibrary[]; categories: string[]; totals: { papers: number; shared: number; fullText: number } }   // papers: different papers; shared: listed in a second library as well
 
 /** "small-sample-size" -> "Small sample size" */
 export const catLabel = (c: string) => { const s = c.replace(/[-_]+/g, " ").trim(); return s.charAt(0).toUpperCase() + s.slice(1); };

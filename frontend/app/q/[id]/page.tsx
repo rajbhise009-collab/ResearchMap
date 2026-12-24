@@ -15,6 +15,7 @@ import { paperInfo, readCard, followUpCheck, plural, latestEvents } from "../../
 import FaceOff from "../../components/FaceOff";
 import EvidenceTrail from "../../components/EvidenceTrail";
 import RecordActions from "../../components/RecordActions";
+import LibraryNote from "../../components/LibraryNote";
 import RailToggle from "../../components/RailToggle";
 import { LabelBadgeView } from "../../components/LabelBadge";
 import { getTerrain } from "../../../lib/terrainServer";
@@ -131,7 +132,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
           <p className="record-meta-line small muted">Record <strong>{r.qid}</strong> · {KIND_LABEL[r.kind] ?? r.kind} · {lib.name}</p>
           <RecordActions qid={r.qid} title={plain(r.title)} papers={bibPapers} />
           <p className="rail-toggle-row"><RailToggle /></p>
-          {lib.not_advice_note && <p className="not-advice" role="note"><strong>Note:</strong> {lib.not_advice_note}</p>}
+          <LibraryNote note={lib.not_advice_note} />
           {r.result_path
             ? <p className="small"><Link prefetch={false} href={r.result_path}>See the full evidence on the result page</Link></p>
             : <p className="small muted">This result left the library before result pages were kept (7 December 2026); this record keeps its history.</p>}

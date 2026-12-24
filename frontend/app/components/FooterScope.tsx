@@ -1,11 +1,11 @@
 "use client";
-// Footer "Currently shown: N papers on <library>. Not a comprehensive …"
+// The footer's scope line: how many papers, of which part of the site.
 //
-// What the static HTML says is always true, so nothing flashes the wrong library:
-//  - on a library's own page: THAT library's count and name (known from the address at build time);
-//  - everywhere else: the whole collection ("N papers in M libraries"), because which library is shown there
-//    (a ?lib= or a remembered choice) is only known in the browser.
-// After hydration, away from a library page, the line follows the active library (?lib= or the remembered choice).
+// It always matches the page it stands on, in the static HTML too:
+//  - on a library's own pages (/library/<slug>/, /papers/<slug>/): that library's count and name, known from the address;
+//  - on the pages that show whichever library was chosen (/library/, /gaps/, /matrix/): the chosen library, once the
+//    browser knows it;
+//  - everywhere else: the whole site ("N papers in M libraries"), whatever library was looked at before.
 //
 // The prefix/suffix strings come from the language pack; the numbers come from the library list the layout passes
 // in (read from the data files at build time).
@@ -24,11 +24,12 @@ export default function FooterScope({ prefix, suffix, libs, total }: {
 }) {
   const manifest = useLibraries();
   const chosen = useCurrentLibrary(manifest);
-  const onPage = (usePathname() || "").toLowerCase().match(/^\/library\/([^/]+)\//)?.[1];
-  const pageLib = onPage ? libs.find((l) => l.slug === onPage) : undefined;
-  const current = pageLib ?? chosen;
+  const path = (usePathname() || "/").toLowerCase();
+  const slug = path.match(/^\/(?:library|papers)\/([^/]+)/)?.[1];
+  const follows = /^\/(library|gaps|matrix)\/?$/.test(path);
+  const current = slug ? libs.find((l) => l.slug === slug) : follows ? chosen : null;
   if (!current) {
-    return <>{`${prefix}: ${total.toLocaleString("en")} papers in ${libs.length} libraries. ${suffix}`}</>;
+    return <>{`The whole site: ${total.toLocaleString("en")} papers in ${libs.length} libraries. ${suffix}`}</>;
   }
   return <>{`${prefix}: ${current.n_papers} papers on ${current.name.toLowerCase()}. ${suffix}`}</>;
 }
