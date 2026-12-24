@@ -5,7 +5,7 @@ import path from "path";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getLibraries, readFromLibrary } from "../../../lib/data";
-import { getRecord, getRecords, hasShareImage, longDate, plain, statusOf, STATUS } from "../../../lib/records";
+import { getRecord, getRecords, hasShareImage, longDate, plain, statusOf, STATUS, type QuestionRecord } from "../../../lib/records";
 import { pageMeta, clip, clipTitle } from "../../../lib/meta";
 import { absUrl } from "../../../lib/site";
 import StatusLine from "../../components/StatusLine";
@@ -13,6 +13,8 @@ import { BibtexButtons } from "../../components/CiteExport";
 import { evidenceFor } from "../../../lib/evidence";
 import { paperInfo, readCard, followUpCheck, plural, latestEvents } from "../../../lib/survey";
 import FaceOff from "../../components/FaceOff";
+import PaperWords, { TitleBy } from "../../components/PaperWords";
+import { CheckLink } from "../../components/CheckLink";
 import EvidenceTrail from "../../components/EvidenceTrail";
 import RecordActions from "../../components/RecordActions";
 import LibraryNote from "../../components/LibraryNote";
@@ -58,11 +60,18 @@ function readOptional<T>(rel: string): T | null {
   const f = path.join(process.cwd(), "public", "data", rel);
   return fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")) as T) : null;
 }
-const show = (v: unknown) => (Array.isArray(v) ? (v.length ? v.join(", ") : "none named")
+// Written by track B's and the lead's steps when they have run; absent until then.
+type Extra = { title_by?: "ai"; paper_words?: string; checked_against?: "full text" | "abstracts" | "full text of one paper" };
+const CHECKED: Record<string, string> = { "full text": "AI-checked against full text", abstracts: "AI-checked against abstracts",
+  "full text of one paper": "AI-checked against the full text of one paper" };
+type Cell = "none yet" | "not reported" | "value";
+const cellState = (v: unknown): Cell => (v === "not yet extracted" ? "none yet"
+  : v == null || v === "null" || v === "not reported" || (Array.isArray(v) && !v.length) ? "not reported" : "value");
+const show = (v: unknown) => (cellState(v) === "not reported" && !Array.isArray(v) ? "not reported" : Array.isArray(v) ? (v.length ? v.join(", ") : "none named")
   : typeof v === "number" ? v.toLocaleString("en") : String(v));
 
 export default function QuestionRecordPage({ params }: { params: { id: string } }) {
-  const r = getRecord(params.id);
+  const r = getRecord(params.id) as QuestionRecord & Extra;
   const lib = getLibraries().libraries.find((l) => l.slug === r.library)!;
   const papers = readFromLibrary<{ items: PaperRow[] }>(lib, "papers.json").items;
   const byWid = new Map(papers.map((p) => [p.wid.toUpperCase(), p]));
@@ -97,6 +106,13 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
   const bibPapers = rows.map((p) => ({ wid: p.wid, paper_id: `openalex:${p.wid}`, title: p.title, year: p.year, doi: p.doi, venue: p.venue ?? null }));
   const moreFromLib = getRecords().filter((x) => x.library === r.library && x.kind === r.kind && x.status === "listed" && x.qid !== r.qid)
     .sort((a, b) => b.events - a.events || a.qid.localeCompare(b.qid)).slice(0, 3);
+  // the papers' words first: the original sentence where the title is a plain one, else (a limit) what each paper said
+  const said = isDis || isOpen ? [] : [...new Map(evidence.map((e) => [e.wid, e])).values()];
+  const rowsOf = explainer?.rows ?? [];
+  const aNone = rowsOf.length > 0 && rowsOf.every((x) => cellState(x.a.value) === "none yet");
+  const bNone = rowsOf.length > 0 && rowsOf.every((x) => cellState(x.b.value) === "none yet");
+  const filled = rowsOf.filter((x) => cellState(x.a.value) === "value" || cellState(x.b.value) === "value");
+  const blank = rowsOf.filter((x) => !filled.includes(x)).map((x) => x.field);
   const kindWord = isDis ? "Disagreements" : isOpen ? "Open questions" : "Recurring limits";
   return (
     <article className="rec">
@@ -107,20 +123,23 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
       </nav>
       <div className="rec-grid">
         <div className="rec-main">
+          <h1 className={isOpen && !r.title_by ? "rec-title lit-title" : "rec-title"}>{plain(r.title)}</h1>
+          <TitleBy by={r.title_by} />
+          <p className="sr-only">{KIND_LABEL[r.kind] ?? r.kind} · {lib.name}. {STATUS[status].explain}</p>
+          {A && B && <FaceOff a={{ paper: A.p, text: A.t }} b={{ paper: B.p, text: B.t }} />}
+          {!isDis && <PaperWords words={r.paper_words ? plain(r.paper_words) : null} source={isOpen ? src : null}
+                                 items={r.paper_words ? [] : said.slice(0, 2).map((e) => ({ text: plain(e.text), paper: paperInfo(lib, e.wid) }))}
+                                 more={r.paper_words ? 0 : Math.max(0, said.length - 2)} />}
+          <LibraryNote note={lib.not_advice_note} />
           <p className="rec-status">
             <StatusLine status={status} />
             <span className="muted">
-              {isDis && r.verdict && r.verdict !== "unaudited" ? ` audited by AI against the abstracts during the build${checked?.date ? ` on ${dateOf(checked.date)}` : ""}`
+              {isDis && r.verdict && r.verdict !== "unaudited" ? ` checked by AI during the build${checked?.date ? ` on ${dateOf(checked.date)}` : ""}`
                 : isOpen ? " no later paper here was found to take it up"
-                : status === "unchecked" ? " flagged by code; not audited yet" : ""}
+                : status === "unchecked" ? " flagged by code; not checked by AI or a person" : ""}
             </span>
           </p>
-          {isOpen
-            ? <><p className="small muted rec-kind">Future-work item, as extracted{sinceYear ? ` from a ${sinceYear} paper` : ""}</p>
-                <h1 className="rec-title lit-title">{plain(r.title)}</h1></>
-            : <h1 className="rec-title">{plain(r.title)}</h1>}
           {r.title_full && <p className="rec-title-full small muted">Full title: {plain(r.title_full)}</p>}
-          <p className="sr-only">{KIND_LABEL[r.kind] ?? r.kind} · {lib.name}. {STATUS[status].explain}</p>
           <dl className="facts">
             {isOpen && sinceYear && <div><dt>Asked in</dt><dd>{sinceYear}</dd></div>}
             <div><dt>First seen</dt><dd>{dateOf(r.first_seen)}</dd></div>
@@ -132,7 +151,6 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
           <p className="record-meta-line small muted">Record <strong>{r.qid}</strong> · {KIND_LABEL[r.kind] ?? r.kind} · {lib.name}</p>
           <RecordActions qid={r.qid} title={plain(r.title)} papers={bibPapers} />
           <p className="rail-toggle-row"><RailToggle /></p>
-          <LibraryNote note={lib.not_advice_note} />
           {r.result_path
             ? <p className="small"><Link prefetch={false} href={r.result_path}>See the full evidence on the result page</Link></p>
             : <p className="small muted">This result left the library before result pages were kept (7 December 2026); this record keeps its history.</p>}
@@ -145,15 +163,13 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
                 <LabelBadgeView name={r.label.name} definition={r.label.why} since={r.label.since ?? null}
                                 pending={r.label.pending_since ?? null} pendingNote="Queued for a person to audit; not yet read by a person." />
               </dd></div>}
-              {isDis && r.verdict && r.verdict !== "unaudited" && explainer?.note &&
-                <div><dt>Audit (AI, during the build)</dt><dd>{r.verdict}. {explainer.note}</dd></div>}
+              {r.checked_against && CHECKED[r.checked_against] && <div><dt>Checked against</dt><dd>{CHECKED[r.checked_against]}</dd></div>}
               {r.status === "no longer listed" && last && <div><dt>Left the results</dt><dd>{last.detail}</dd></div>}
             </dl>
+            <p><CheckLink id={r.qid} /></p>
             <p className="small muted">The label says how far the record has been checked; the dated history on the right lists every
               change to it. This record is not independently validated yet: that needs the retrospective test, which has not been run.</p>
           </section>
-
-          {A && B && <FaceOff a={{ paper: A.p, text: A.t }} b={{ paper: B.p, text: B.t }} />}
 
           {isOpen && (
             <section className="followup" aria-labelledby="fu-h">
@@ -176,18 +192,20 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
             <section className="block explainer" aria-labelledby="explain">
               <h2 id="explain">How the two studies differ</h2>
               <p className="small muted">Read from each paper by code. Hover or focus a value to see the sentence it came from.</p>
-              {explainer.rows.every((row) => row.a.value === "not yet extracted" && row.b.value === "not yet extracted") ? (
+              {filled.length === 0 ? (
                 <p className="small">The two studies&apos; designs (population, design, follow-up, measurement, outcome) have not
                   been extracted yet; that step is waiting. Until then the code cannot compare them, so the label says
                   so instead of guessing.</p>
-              ) : (
+              ) : (<>
               <div className="table-scroll">
                 <table className="data-table cmp">
                   <caption className="sr-only">Study design, field by field (each value with the sentence it came from)</caption>
                   <thead><tr><th scope="col">Compared</th><th scope="col">Paper A{A ? `, ${A.p.year}` : ""}</th><th scope="col">Paper B{B ? `, ${B.p.year}` : ""}</th></tr></thead>
-                  <tbody>{explainer.rows.map((row) => (
+                  <tbody>{filled.map((row, i) => (
                     <tr key={row.field}><th scope="row">{row.field}{row.compared ? "" : " (shown, not compared)"}</th>
-                      {[row.a, row.b].map((c, k) => (
+                      {[row.a, row.b].map((c, k) => (k ? bNone : aNone)
+                        ? (i === 0 && <td key={k} rowSpan={filled.length} className="cmp-none muted">Not extracted yet for this paper.</td>)
+                        : (
                         <td key={k} tabIndex={c.source_sentence && c.source_sentence !== "not reported" ? 0 : undefined}>
                           <span data-from-paper="">{show(c.value)}</span>
                           {c.source_sentence && c.source_sentence !== "not reported"
@@ -196,16 +214,17 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
                   ))}</tbody>
                 </table>
               </div>
-              )}
+              {blank.length > 0 && <p className="small muted">No value for either paper: {blank.join(", ")}.</p>}
+              </>)}
               <div className="verdicts">
-                <div className="verdict"><p className="small muted">The audit (AI, during the build)</p>
+                <div className="verdict"><p className="small muted">The AI check result</p>
                   <p><StatusLine status={status} /></p>
-                  <p className="small">{explainer.audit_verdict ? `AI audit during the build: ${explainer.audit_verdict}. ` : "Not audited yet. "}{explainer.note}</p></div>
+                  <p className="small">{explainer.audit_verdict ? "Checked by AI during the build. " : "Not checked yet. "}{explainer.note}</p></div>
                 <div className="verdict"><p className="small muted">The code label</p>
                   <p><strong>{explainer.label}</strong></p>
                   <p className="small">Rule: {explainer.label_rule}.</p></div>
               </div>
-              <p className="small muted">The two verdicts are never merged. The label says what the code could compare; the audit says whether the claims truly conflict.</p>
+              <p className="small muted">The two are never merged. The label says what the code could compare; the AI check says whether the claims truly conflict.</p>
             </section>
           )}
 
@@ -290,7 +309,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
                       it.input_source && it.input_source !== "unknown" ? `read from the ${it.input_source}` : null,
                       it.model && it.model !== "unknown" && !it.model.startsWith("none") ? `model ${it.model.replace(/^gemini:/, "")}` : null,
                       it.prompt_version && !["unknown", "not applicable"].includes(it.prompt_version) ? `prompt version ${it.prompt_version}` : null,
-                      it.audit === "human-audited" ? "checked by a person" : it.audit === "ai-audited" ? "audited by AI, not by a person" : "not checked by a person",
+                      it.audit === "human-audited" ? "checked by a person" : it.audit === "ai-audited" ? "checked by AI, not by a person" : "not checked by a person",
                       `record version ${it.version}`,
                     ].filter(Boolean).join(" · ")}</dd>
                   </div>
@@ -300,7 +319,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
               <dl className="kv">
                 <dt>Made by</dt><dd>Deterministic code, from claims a language model extracted from the papers</dd>
                 <dt>Papers</dt><dd>{rows.map((p) => p.doi ? p.doi.replace(/^https?:\/\/doi\.org\//, "doi:") : p.wid).join("; ")}</dd>
-                <dt>Checked by a person</dt><dd>{isDis && r.verdict && r.verdict !== "unaudited" ? "no; audited by AI" : "no"}</dd>
+                <dt>Checked by a person</dt><dd>{isDis && r.verdict && r.verdict !== "unaudited" ? "no; checked by AI" : "no"}</dd>
               </dl>
             )}
             {rows.some((p) => p.input_source !== "fulltext") && (

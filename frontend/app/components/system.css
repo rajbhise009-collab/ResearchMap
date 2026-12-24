@@ -979,8 +979,11 @@ html, body { overflow-x: clip; }
 .detail-top { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-bottom: var(--s-3); }
 .detail-top > * { margin-block: 0; }
 /* on a phone the line above already names the library */
-@media (max-width: 620px) { .detail-top:has(.lib-switch-notice) + .detail-head .result-head > .small.muted:last-child { display: none; } }
-.detail-head + .not-advice { margin: 0 0 var(--s-6); }
+@media (max-width: 620px) { .detail-top:has(.lib-switch-notice) ~ .detail-about .result-head > .small.muted:last-child { display: none; } }
+.detail-grid > div > .not-advice { margin: 0 0 var(--s-5); }
+.detail-about { margin-bottom: var(--s-6); }
+.detail-head .title-by { margin: 8px 0 0; }
+.detail-top + .detail-head { margin-bottom: var(--s-5); }
 
 /* ---- cards in one row are one height ---- */
 .next-steps ul, .keep-grid, .card-grid { align-items: stretch; }

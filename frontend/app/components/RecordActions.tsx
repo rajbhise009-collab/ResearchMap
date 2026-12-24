@@ -29,7 +29,7 @@ export default function RecordActions({ qid, title, papers }: { qid: string; tit
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 15V3m0 0L8 7m4-4 4 4M5 12v7h14v-7" /></svg>Share
       </button>
       <button type="button" className="btn" onClick={() => { toast("Opening the print dialog"); setTimeout(() => window.print(), 60); }}>
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z" /></svg>Print as a brief
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z" /></svg>Print<span className="act-long"> as a brief</span>
       </button>
       <span className="small muted" role="status" aria-live="polite">{msg}</span>
     </div>
