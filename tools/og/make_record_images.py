@@ -17,6 +17,7 @@ import hashlib
 import json
 import re
 import sys
+from functools import partial
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -41,7 +42,8 @@ def status_words() -> dict[str, str]:
     missing = {"open", "real", "less-sure", "set-aside", "unchecked", "limit", "gone"} - set(words)
     if missing:
         raise ValueError(f"no status word for {sorted(missing)} in frontend/lib/status.ts")
-    return words
+    dup = re.search(r'verdict === "duplicate" \? "([^"]+)"', src)      # a pair that repeats another one has its own words
+    return {**words, "duplicate": dup.group(1) if dup else words["set-aside"]}
 
 
 def plain(s: str) -> str:
@@ -78,7 +80,8 @@ def what(r: dict, libs: dict, terrains: dict, words: dict[str, str]) -> dict:
         st = "limit"
     else:
         st = "open"
-    word = words["less-sure" if st == "set-aside" and r["verdict"] == "artifact" and re.match("less sure:", r["title"], re.I) else st]   # as lib/pairTitle.ts isLessSure
+    less_sure = r.get("verdict") == "artifact" and re.match(r"less sure:|possible disagreement \(less sure\)", r["title"], re.I)   # as lib/pairTitle.ts isLessSure
+    word = words["less-sure" if st == "set-aside" and less_sure else "duplicate" if st == "set-aside" and r["verdict"] == "duplicate" else st]
     note = {"set-aside": SET_ASIDE_NOTE, "unchecked": UNCHECKED_NOTE}.get(st, NOTE.get(r["kind"], NOTE["open question"]))
     tr = terrains.get(r["library"])
     mark = next((m for m in (tr or {}).get("marks", []) if m["id"] == r["qid"]), None)
@@ -115,21 +118,27 @@ def main(argv: list[str]) -> int:
         h = hashlib.sha1(json.dumps([w, t, site, drawn_by()], sort_keys=True).encode()).hexdigest()[:16]
         new[r["qid"]] = h
         if old.get(r["qid"]) != h or not (OUT / f"{r['qid']}.jpg").exists():
-            jobs.append((OUT / f"{r['qid']}.jpg", card(t, site, w["eyebrow"], w["title"], w["lines"], w["note"],
-                                                       terrain=terrains.get(r["library"]), lit=w["lit"], kind=w["kind"],
-                                                       status=w["status"], url=f"research-map.com/q/{r['qid']}/")))
+            draw = partial(card, t, site, w["eyebrow"], lines=w["lines"], note=w["note"], terrain=terrains.get(r["library"]),
+                           lit=w["lit"], kind=w["kind"], status=w["status"], url=f"research-map.com/q/{r['qid']}/")
+            # the second card is for a title too long for any image: it names the record instead of cutting the title
+            jobs.append((OUT / f"{r['qid']}.jpg", draw(title=w["title"]), draw(title=f"Question record {r['qid']}")))
     if jobs:
         with sync_playwright() as p:
             br = p.chromium.launch(channel="chrome", headless=True)
             pg = br.new_page(viewport={"width": 1200, "height": 630}, device_scale_factor=1)
-            for path, doc in jobs:
+            for path, doc, unnamed in jobs:
                 pg.set_content(doc)
                 pg.wait_for_timeout(80)
-                fit_title(pg)
+                try:
+                    fit_title(pg)
+                except ValueError as e:               # one long title must not stop a weekly run
+                    print(f"{path.name}: {e}; the image names the record instead")
+                    pg.set_content(unnamed)
+                    pg.wait_for_timeout(80)
                 pg.screenshot(path=str(path), type="jpeg", quality=82)
             br.close()
     mp.write_text(json.dumps(dict(sorted(new.items())), indent=1) + "\n")
-    bad = [p.name for p, _ in jobs if p.stat().st_size >= MAX_BYTES]
+    bad = [p.name for p, *_ in jobs if p.stat().st_size >= MAX_BYTES]
     print(f"record share images: {len(jobs)} rendered, {len(new) - len(jobs)} up to date"
           + (f"; over {MAX_BYTES // 1000} KB: {bad}" if bad else ""))
     return 1 if bad else 0

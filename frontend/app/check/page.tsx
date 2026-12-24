@@ -13,8 +13,8 @@ export const metadata = pageMeta({
 });
 
 const STEPS: Array<[string, string]> = [
-  ["Open both papers", "The record links to each one. If a paper is behind a paywall, read its abstract, and say so in your report."],
-  ["Find each quoted sentence", "The record shows the claim as an AI wrote it down, with the closest sentence from the paper. Search the paper for that sentence. Does the paper really say what the claim says?"],
+  ["Open both papers", "The record gives a doi link to each paper, where we have one; the paper’s own page here has its details. If a paper is behind a paywall, read its abstract, and say so in your report."],
+  ["Find each quoted sentence", "The record shows the claim as an AI wrote it down, with the closest sentence from the paper’s abstract. Find that sentence in the paper. Does the paper really say what the claim says?"],
   ["Compare who was studied", "Look at the age, the country, the health and the number of people, or the kind of data if no people were studied."],
   ["Compare what was measured", "Two papers can use one word for different things. Look at how each one measured it, and what it was compared with."],
   ["Compare over how long", "An effect after an hour and an effect after ten years are different results."],

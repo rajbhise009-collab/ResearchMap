@@ -41,7 +41,9 @@ def test_status_words_are_the_sites_own_and_never_overstate():
     say = lambda verdict, title="A question": _what({**r, "status": "listed", "verdict": verdict, "title": title})  # noqa: E731
     assert say("genuine")["status"] == ("real", words["real"])
     assert say("artifact")["status"] == ("set-aside", words["set-aside"])
-    assert say("artifact", "Less sure: two papers may disagree")["status"] == ("set-aside", words["less-sure"])
+    for title in ("Less sure: two papers may disagree", "Possible disagreement (less sure): two papers may disagree"):
+        assert say("artifact", title)["status"] == ("set-aside", words["less-sure"])
+    assert say("duplicate")["status"] == ("set-aside", words["duplicate"])
     assert say("unaudited")["status"] == say(None)["status"] == ("unchecked", words["unchecked"])
     plain = {**r, "status": "listed", "library": "none"}          # no library note: the kind's own note shows
     for v in ("artifact", "duplicate", "unaudited"):

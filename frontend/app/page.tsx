@@ -148,7 +148,7 @@ export default function Landing() {
             </svg>
           </div>
           <div className="fs-foot">
-            <p className="small muted">Claims as an AI extracted them. {spec.citesBoth ? `${plural(spec.citesBoth, "later paper")} cite${spec.citesBoth === 1 ? "s" : ""} both. ` : ""}The site does not pick a side.</p>
+            <p className="small muted">{(specRec as { title_by?: string } | null)?.title_by === "ai" ? "Title written by AI. " : ""}Claims as an AI extracted them. {spec.citesBoth ? `${plural(spec.citesBoth, "later paper")} cite${spec.citesBoth === 1 ? "s" : ""} both. ` : ""}The site does not pick a side.</p>
             <Link prefetch={false} className="btn btn-dark" href={`/q/${spec.qid}/`}>Open the full record</Link>
           </div>
         </section>
