@@ -9,7 +9,7 @@ export interface ConsumerCard {
   /** the whole title, only where `headline` was cut at a word boundary (shown on hover and on the record page) */
   headline_full?: string;
   headline_is_quoted: boolean;
-  /** "ai": the headline is a plain title written by AI (data/titles/); `paper_words` is the sentence it was written from */
+  /** "ai": the headline is a plain title written by AI (data/titles/); `paper_words` is the next step, as extracted, that it was written from */
   title_by?: "ai";
   paper_words?: string;
   /** what the AI check of a disagreement read, where recorded */

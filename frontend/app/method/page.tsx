@@ -113,7 +113,8 @@ export default function Method() {
           both findings can hold at the same time, or the pair repeats another one. A &ldquo;study-specific note&rdquo; is
           the authors&apos; own to-do for their one study, not a question for the field.</li>
         <li><strong>Titles.</strong> An open question&apos;s title is a plain question written by AI (Claude, in a build
-          session) from the paper&apos;s own sentence, which is shown beneath it as &ldquo;In the paper&apos;s words&rdquo;.
+          session) from the next step as our extraction recorded it, read with the paper&apos;s title. That text is shown beneath as
+          &ldquo;In the paper&apos;s words&rdquo;; it keeps close to the paper, but is not always word for word.
           A likely disagreement&apos;s title is the question the two papers answer differently; it names no winner. Each
           title is used only while the text it was written from is unchanged. A result without one keeps the
           paper&apos;s words, or a line made by code.</li>

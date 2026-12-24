@@ -24,7 +24,7 @@ export interface RecordSummary {
   result_path: string | null; events: number;
 }
 export interface QuestionRecord extends Omit<RecordSummary, "events"> {
-  /** the paper's own sentence an open question's title was written from */
+  /** the next step, as extracted from the paper, that an open question's title was written from */
   paper_words?: string;
   result_slug: string; paper_ids: string[]; history: HistoryEvent[];
   label?: { name: string; why: string; since?: string; pending_since?: string };
