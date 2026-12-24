@@ -1,8 +1,9 @@
 "use client";
 // The landing query box and what happens after it.
 //
-// A search box implies "ask me anything", but there is exactly one library
-// behind it. The answer to a question the library can't cover is never a
+// A search box implies "ask me anything", but there are only the libraries
+// behind it: all of them at once by default (lib/searchFields.ts), or the one
+// named in the address (?lib=) or picked under the box. The answer to a question the library can't cover is never a
 // weak match dressed up as an answer — it's a plain statement that the
 // subject is absent, what IS here instead, and what building the missing
 // library would actually cost.
@@ -20,13 +21,16 @@ import { preloadSlices, withSlices } from "../../lib/slices";
 import { useDev, DevKV, DevJSON } from "./DevMode";
 import { asset } from "../../lib/basePath";
 import { PaperResult } from "./ResultCard";
+import { fieldCards, gapDocs, paperDocs, searchFields, warmFields, type FieldLib, type FieldResult } from "../../lib/searchFields";
 import dynamic from "next/dynamic";
 const SearchResults = dynamic(() => import("./SearchResults"), { ssr: false, loading: () => <ResultsSkeleton /> });
+const FieldResults = dynamic(() => import("./FieldResults"), { ssr: false, loading: () => <ResultsSkeleton /> });
+import { Select } from "./Controls";
 import { requestMailto } from "./RequestLink";
-import { storageGet, typingInField, LIBRARY_KEY } from "../../lib/storage";
-import { LIBRARY_EVENT, heroLibrary } from "../../lib/activeLibrary";
+import { storageGet, storageSet, typingInField, LIBRARY_KEY } from "../../lib/storage";
+import { LIBRARY_EVENT } from "../../lib/activeLibrary";
 import { cleanQuery, echoQuery, MAX_QUERY } from "../../lib/query";
-import { examplesFor, tryHintFor } from "../../lib/examples";
+import { examplesFor, tryHintFor, EXAMPLES_BY_LIBRARY } from "../../lib/examples";
 import { SEARCH_LABEL, SEARCH_BUTTON, SEARCH_HOW } from "../../lib/searchCopy";
 import { handOffQuery, takeHandedOffQuery, HANDOFF_EVENT } from "../../lib/handoff";
 import { takeLinkQuery } from "../../lib/shareLink";
@@ -38,6 +42,9 @@ import { getLibraries, takeEarlyQuery, takeIndexPrefetch } from "../../lib/prefe
 const OTHER_LIBS_SHOWN = 3;
 import { adviceLike, distress, HELPLINE_URL, panelBlocked, selfHarm } from "../../lib/safety";
 
+/** With every library searched: one example each from three fields, all covered by their own library (lib/examples.ts). */
+const FIELD_EXAMPLES = [EXAMPLES_BY_LIBRARY["diet-and-mortality"][0], EXAMPLES_BY_LIBRARY["social-media-teen-mental-health"][1],
+  EXAMPLES_BY_LIBRARY["llm-calibration"][0]];
 const DEBOUNCE_MS = 200;
 // How long after the last keystroke do the "borderline"/"out of domain"
 // banners become visible. The reader must not see a refusal flash during
@@ -83,9 +90,15 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
   const [activeLib, setActiveLib] = useState<
     { slug: string; name: string; blurb?: string; not_advice_note?: string | null;
       health_adjacent?: boolean } | null>(null);
-  // Until the active library is known, show no examples (never another
-  // library's questions for a moment).
-  const examples = examplesFor(activeLib?.slug);
+  // Every library at once: `libs` is the list to search (null until known, or when one library is chosen).
+  const [libs, setLibs] = useState<FieldLib[] | null>(null);
+  const [allLibraries, setAllLibraries] = useState<FieldLib[]>([]);
+  const [fields, setFields] = useState<FieldResult | null>(null);
+  const seq = useRef(0), done = useRef(0);              // the newest search over all fields wins; the last one finished
+  const submitted = useRef<string | null>(null);        // words sent with Enter or an example: not searched again as typing
+  const ready = !!index || !!libs;
+  // Until it is known what is searched, show no examples (never another library's questions for a moment).
+  const examples = libs ? FIELD_EXAMPLES : examplesFor(activeLib?.slug);
   const tryHint = tryHintFor(activeLib?.slug);
 
   // The home page's library pills (and any deep link) change the library after load: search the one that is shown.
@@ -94,11 +107,17 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
   const searched = useRef<string | null>(null);
   useEffect(() => {
     const on = (e: Event) => {
-      const next = (e as CustomEvent<{ slug: string }>).detail?.slug;
-      if (next && next !== searched.current) { forced.current = next; setLibTick((t) => t + 1); }
+      const next = (e as CustomEvent<{ slug: string | null }>).detail?.slug;      // null: all fields
+      if (next !== undefined && next !== searched.current) { forced.current = next; setLibTick((t) => t + 1); }
+    };
+    // Back or Forward to another scope of this same page
+    const pop = () => {
+      const next = new URLSearchParams(window.location.search).get("lib");
+      if (next !== searched.current) { forced.current = next; setLibTick((t) => t + 1); }
     };
     window.addEventListener(LIBRARY_EVENT, on);
-    return () => window.removeEventListener(LIBRARY_EVENT, on);
+    window.addEventListener("popstate", pop);
+    return () => { window.removeEventListener(LIBRARY_EVENT, on); window.removeEventListener("popstate", pop); };
   }, []);
 
   // Preload the index so the first keystroke is already answered.
@@ -117,9 +136,18 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
         if (manifest) {
           allLibs = manifest.libraries || [];
           const requested = new URLSearchParams(window.location.search).get("lib");
-          const remembered = storageGet(LIBRARY_KEY);
-          const slug = forced.current || requested || remembered || heroLibrary() || manifest.default_slug;
-          const lib = allLibs.find((l) => l.slug === slug) || allLibs[0];
+          const asked = allLibs.find((l) => l.slug === (forced.current || requested));
+          if (live) {
+            // the library looked at last comes first in the list to pick from; it does not narrow the search
+            const last = storageGet(LIBRARY_KEY);
+            setAllLibraries([...allLibs].sort((a, b) => Number(b.slug === last) - Number(a.slug === last)) as FieldLib[]);
+          }
+          if (!asked && allLibs.length > 1) {
+            searched.current = null;
+            if (live) { setActiveLib(null); setLibs(allLibs as FieldLib[]); }
+            return;                                     // the word lists load when the box is used (warmFields)
+          }
+          const lib = asked || allLibs[0];
           if (lib) {
             snapshotPath = lib.snapshot_path;
             activeSlug = lib.slug;
@@ -153,24 +181,10 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
         if (oj) {
           // Only results count: set-aside and not-yet-checked items live on
           // /gaps in their own sections, never in search.
-          setLiveGaps((oj.items || []).filter((o: any) => {
-            const v = o.verdict ?? o.consumer?.verdict ?? null;
-            return v === null || v === "genuine";
-          }).map((o: any) => ({
-            slug: o.slug, consumer: o.consumer,
-            dev: { rank: o.rank ?? 0, gap_type: o.gap_type ?? "" },
-          })));
+          setLiveGaps(gapDocs(oj));
         }
         if (pj) {
-          setLivePapers((pj.items || []).map((p: any) => ({
-            wid: p.wid, title: p.title ?? p.wid,
-            year: p.year, abstract_only: p.abstract_only,
-            domain_centrality: p.domain_centrality,
-            doi: p.doi ?? null, venue: p.venue ?? null,
-            authors: p.authors ?? null, n_authors: p.n_authors ?? null, is_oa: p.is_oa ?? null, excerpt: p.excerpt ?? null,
-            dev: { year: p.year, abstract_only: p.abstract_only ?? null,
-                    domain_centrality: p.domain_centrality ?? "" },
-          })));
+          setLivePapers(paperDocs(pj));
         }
         setIndex(j);
         preloadSlices(j);
@@ -183,7 +197,7 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
           allLibs.filter((l) => l.slug !== activeSlug);
       }
     };
-    if (libTick > 0) { setIndex(null); setLiveGaps(null); setLivePapers(null); setIndexError(false); }
+    if (libTick > 0) { seq.current += 1; submitted.current = null; setLibs(null); setFields(null); setResult(null); setIndex(null); setLiveGaps(null); setLivePapers(null); setIndexError(false); }
     loadAll();
     return () => { live = false; };
   }, [libTick]);
@@ -245,8 +259,30 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
   // misspelt words the search corrected (lib/spell.ts), shown above the results; null when the query ran as typed
   const [corrected, setCorrected] = useState<Correction | null>(null);
 
+  /** Search every library; the result is dropped if a newer search has started. */
+  const runFields = useCallback((text: string, opts: Parameters<typeof search>[3], then: () => void) => {
+    const mine = ++seq.current;
+    searchFields(libs ?? [], text, opts, () => seq.current === mine).then(async (f) => {
+      if (!f) return;
+      // the first cards' data comes with the result, so the cards are drawn once, whole
+      await Promise.all(f.groups.slice(0, 4).map((g) => fieldCards(g.lib))).catch(() => undefined);
+      if (seq.current !== mine) return;
+      done.current = mine;
+      setIndexError(false); setFields(f); setCommitted(text); setAsking(false); then();
+    }).catch(() => { if (seq.current === mine) { setAsking(false); setIndexError(true); } });
+  }, [libs]);
+
   const run = useCallback((text: string) => {
     if (!text.trim()) return;
+    if (libs) {
+      submitted.current = text;
+      setAsking(true);
+      runFields(text, { expandTrailing: true }, () => {
+        setBannerAllowed(true);
+        requestAnimationFrame(() => resultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }));
+      });
+      return;
+    }
     if (!index) { setPending(text); return; }
     // Enter / Ask expands a trailing prefix to its best completion so
     // "alc" + Enter behaves like "alcohol" + Enter — the verdict reads
@@ -258,7 +294,7 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
       setBannerAllowed(true);
       requestAnimationFrame(() => resultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }));
     });
-  }, [index]);
+  }, [index, libs, runFields]);
 
   // Debounced live search: as-you-type once the query settles.
   // - Under MIN_TYPEAHEAD_CHARS: no results, no banner (neutral state).
@@ -271,15 +307,20 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
   // the debounce fired a re-run that cancelled the 700 ms banner timer
   // and left bannerAllowed stuck at false forever.
   useEffect(() => {
-    if (!index) { setAsking(false); return; }
+    if (!index && !libs) { setAsking(false); return; }
+    if (libs) {
+      if (submitted.current === q) { setAsking(done.current !== seq.current); return; }
+      submitted.current = null;
+      seq.current += 1;                                 // whatever was being searched is for older words
+    }
     const trimmed = q.trim();
     if (!trimmed) {
-      setResult(null); setCommitted(""); setAsking(false);
+      setResult(null); setFields(null); setCommitted(""); setAsking(false);
       setBannerAllowed(false);
       return;
     }
     if (trimmed.length < MIN_TYPEAHEAD_CHARS) {
-      setResult(null); setAsking(false);
+      setResult(null); setFields(null); setAsking(false);
       setBannerAllowed(false);
       return;
     }
@@ -291,6 +332,7 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
       // retrieves the alcohol gaps mid-typing. The verdict is still
       // computed from complete tokens only; a half-typed trailing word
       // produces verdict "typing" rather than out_of_domain.
+      if (!index) { runFields(q, { prefixLast: true }, () => {}); return; }
       cancelSlices = withSlices(index, () => forgivingSearch(index, q, 24, { prefixLast: true }), (f) => {
         setResult(f.result); setCorrected(f.corrected);
         setCommitted(q);
@@ -301,11 +343,11 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
     return () => {
       clearTimeout(t); clearTimeout(banner); cancelSlices(); setAsking(false);
     };
-  }, [q, index]);
+  }, [q, index, libs, runFields]);
 
   useEffect(() => {
-    if (index && pending) { const t = pending; setPending(null); run(t); }
-  }, [index, pending, run]);
+    if (ready && pending) { const t = pending; setPending(null); run(t); }
+  }, [ready, pending, run]);
 
   // Anything typed before the app took over the page is kept: a submitted
   // question is queued (it runs when the index is ready); unsubmitted text
@@ -316,6 +358,14 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
     if (early.trim()) { setQ(early); setPending(early); }
     else if (typed.trim()) setQ(typed);
   }, []);
+
+  /** Search one library, or every one (""): the choice is in the address, so a copied link opens the same scope. */
+  const pickScope = (slug: string) => {
+    const u = new URL(window.location.href);
+    if (slug) { storageSet(LIBRARY_KEY, slug); u.searchParams.set("lib", slug); } else u.searchParams.delete("lib");
+    window.history.pushState(window.history.state, "", u.pathname + u.search + u.hash);
+    window.dispatchEvent(new CustomEvent(LIBRARY_EVENT, { detail: { slug: slug || null } }));
+  };
 
   const onSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -375,11 +425,13 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
   const showResults = result
     && result.verdict !== "out_of_domain"
     && result.verdict !== "empty";
-  const isTyping = result?.verdict === "typing" || !!result?.typing;
+  const isTyping = fields ? fields.verdict === "typing" : result?.verdict === "typing" || !!result?.typing;
   // Warm the results view as soon as the search index is here, so search still answers if the connection drops.
   useEffect(() => { if (index) void import("./SearchResults"); }, [index]);
+  const warm = () => { if (libs) { warmFields(libs); void import("./FieldResults"); } };
   // The home page's map room gives way to the results on paper (survey.css, html[data-searching]).
-  const searching = hero && !!result && result.verdict !== "empty" && !isTyping;
+  const verdict = fields ? fields.verdict : result?.verdict;
+  const searching = hero && !!verdict && verdict !== "empty" && !isTyping;
   useEffect(() => {
     document.documentElement.toggleAttribute("data-searching", searching);
     return () => document.documentElement.removeAttribute("data-searching");
@@ -392,13 +444,14 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
   return (
     <>
       <form className="ask" onSubmit={onSubmit} role="search"
-            data-ready={index ? "" : undefined}>
+            data-ready={ready ? "" : undefined}>
         <label className="ask-box ctl-search ctl-search-sheet" htmlFor="ask-input">
           <SearchIcon className="ask-icon" />
           <input
             id="ask-input"
             className="ctl-bare"
             ref={inputRef}
+            onFocus={warm}
             value={q}
             onChange={(e) => setQ(cleanQuery(e.target.value))}
             maxLength={MAX_QUERY}
@@ -416,7 +469,7 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
         {emptyHint && <p className="small muted ask-empty" role="status">Type a question, then press Check it.</p>}
         {indexError ? (
           <div className="load-error ask-error" role="alert">
-            <p><strong>Search couldn&rsquo;t load this library.</strong> The connection may have
+            <p><strong>Search couldn&rsquo;t load {libs ? "the libraries" : "this library"}.</strong> The connection may have
               dropped, or the site was updated while this page was open.</p>
             <button type="button" className="cta" onClick={() => window.location.reload()}>
               Reload the page
@@ -424,13 +477,21 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
           </div>
         ) : (
           <p className="ask-hint" aria-live="polite">
-            {!index
+            {!ready
               ? (<><span className="swatch" aria-hidden /> {S.searching}{" "}
                   You can start typing.</>)
               : (<>{SEARCH_HOW}{tryHint ? ` ${tryHint}` : ""}<span className="kbd-only"> Press <kbd className="inline-kbd">{mac ? "\u2318" : "Ctrl"}</kbd>{" "}<kbd className="inline-kbd">K</kbd> on any page to search.</span></>)}
           </p>
         )}
 
+        {allLibraries.length > 1 && (
+          <label className="ask-scope">Search in{" "}
+            <Select value={libs ? "" : activeLib?.slug ?? ""} onChange={(e) => pickScope(e.target.value)}>
+              <option value="">All fields ({allLibraries.length} libraries)</option>
+              {allLibraries.map((l) => <option key={l.slug} value={l.slug}>{l.name}</option>)}
+            </Select>
+          </label>
+        )}
         {!indexError && (
           <div className="examples">
             {examples.length > 0 && <span className="label">{hero ? "Try" : "Examples"}</span>}
@@ -447,7 +508,7 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
       {/* data-lib: the library is known (on phones the library card waits
           for it, so it is never pushed down once shown). */}
       <div ref={resultsRef} className="ask-results"
-           data-lib={activeLib ? "" : undefined}>
+           data-lib={activeLib || libs ? "" : undefined}>
         {result && (
           <DevKV title={lang.dev.search_heading} data={{
             query: committed,
@@ -463,9 +524,9 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
           }} />
         )}
 
-        {((asking && !result) || pending) && <ResultsSkeleton />}
+        {((asking && !result && !fields) || pending) && <ResultsSkeleton />}
 
-        {result?.verdict === "empty" && (
+        {verdict === "empty" && (
           <EmptyHelp title={S.no_results.label}
                      body="Try naming the thing you want to know about."
                      covers={activeLib} examples={examples}
@@ -488,6 +549,24 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
               If you are in immediate danger, contact your local emergency number.
             </p>
           </div>
+        )}
+
+        {!distressed && fields?.verdict === "out_of_domain" && bannerAllowed && (
+          <OutOfDomain lang={lang} query={committed} activeLibrary={null} searchedAll={allLibraries} />
+        )}
+        {!distressed && fields && fields.groups.length > 0 && (
+          <>
+            {fields.groups[0].corrected && (
+              <p className="spell-note small" role="note">
+                Showing results for <strong>{fields.groups[0].corrected.words.map(([, b]) => b).join(", ")}</strong>; you typed{" "}
+                <em>{fields.groups[0].corrected.words.map(([a]) => a).join(", ")}</em>.
+              </p>
+            )}
+            {bannerAllowed && fields.verdict === "borderline" && (
+              <div className="caveat"><span className="cav-label">{S.borderline.label}</span>{S.borderline.note}</div>
+            )}
+            <FieldResults found={fields} query={fields.groups[0].corrected?.to ?? committed} lang={lang} onScope={pickScope} />
+          </>
         )}
 
         {!distressed && result?.verdict === "out_of_domain" && bannerAllowed && (
@@ -629,7 +708,7 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
           details and safety note are in the library card; results repeat
           the note at their top. */}
       {!hero && <section className="hero-intro" aria-labelledby="what-youll-find"
-               hidden={!!result || distressed}>
+               hidden={!!result || !!fields || distressed}>
         <h2 id="what-youll-find" className="intro-h">What you&rsquo;ll find</h2>
         <ul className="kinds-list">
           {Object.values(lang.kinds).map((k) => (
@@ -714,8 +793,10 @@ function SearchIcon({ className }: { className?: string }) {
  *  /api/*). On a static host with no backend, we fall back to the copy
  *  from the translation layer — same headline, no live diagnostic.
  */
-function OutOfDomain({ lang, query, activeLibrary }: {
+function OutOfDomain({ lang, query, activeLibrary, searchedAll }: {
   lang: LanguagePack; query: string;
+  /** Every library was searched and none covers it. */
+  searchedAll?: FieldLib[];
   activeLibrary: { slug: string; name: string; blurb?: string } | null;
 }) {
   const blocked = panelBlocked(query);
@@ -732,6 +813,7 @@ function OutOfDomain({ lang, query, activeLibrary }: {
 
   // Fetch the other libraries so the OOD panel can list switch links.
   useEffect(() => {
+    if (searchedAll) return;                            // none of the others matches either
     let live = true;
     getLibraries()
       .then((m) => {
@@ -748,7 +830,7 @@ function OutOfDomain({ lang, query, activeLibrary }: {
       })
       .catch(() => {});
     return () => { live = false; };
-  }, [activeLibrary]);
+  }, [activeLibrary, searchedAll]);
 
   // Prefer the active library's own copy. Falls back to the LLM-cal-
   // tuned language-pack strings when we don't yet know the library
@@ -756,6 +838,7 @@ function OutOfDomain({ lang, query, activeLibrary }: {
   const covers = activeLibrary?.blurb || lang.ui.library_covers;
   const summary = activeLibrary
     ? `Right now this library holds papers on ${activeLibrary.name.toLowerCase()}: ${activeLibrary.blurb || ""}`
+    : searchedAll ? `Right now there are ${searchedAll.length} libraries: ${searchedAll.map((l) => l.name).join("; ")}.`
     : lang.ui.library_summary;
 
   // Lazily fetch when the user opens the panel. Aborts if the panel
@@ -786,7 +869,7 @@ function OutOfDomain({ lang, query, activeLibrary }: {
         <div className="nom-copy">
           <p className="nom-kicker">{S.label}</p>
           <h3 className="nom-h"><bdi>{echoQuery(query)}</bdi> isn&rsquo;t on the map yet</h3>
-          <p>No paper in {activeLibrary ? `the ${activeLibrary.name} library` : "this library"} matches it, so nothing is guessed.
+          <p>{searchedAll ? `None of the ${searchedAll.length} libraries covers it` : `No paper in ${activeLibrary ? `the ${activeLibrary.name} library` : "this library"} matches it`}, so nothing is guessed.
             Weak matches from unrelated libraries are never shown.</p>
           <a className="btn btn-primary" href={requestMailto("search results", query)}>Ask for this field</a>
           <p className="small muted">Opens an email draft with your topic filled in. Your search itself was never sent.</p>

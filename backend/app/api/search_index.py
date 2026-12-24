@@ -668,7 +668,8 @@ def search(index: dict[str, Any], query: str, limit: int = 20,
             "trailing_prefix": best_prefix}
 
 
-SLICE_ABOVE_BYTES = 1_000_000     # a library index whose doc weights exceed this is written in slices
+SLICE_ABOVE_BYTES = 300_000       # a library index whose doc weights exceed this is written in slices (search covers
+                                  # every library at once, so each one's first piece must be small)
 SLICE_TARGET_BYTES = 120_000      # aim per slice file
 
 
