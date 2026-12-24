@@ -287,7 +287,9 @@ def regenerate() -> None:
     facts = {l["slug"]: l for l in json.loads((DATA / "site-facts.json").read_text())["libraries"]}
     mp = FE / "public" / "og" / "manifest.json"
     og = json.loads(mp.read_text()) if mp.exists() else {}
-    stale = (og.get("total_papers") != sum(l["papers"] for l in facts.values())
+    drawn_by = hashlib.sha1((ROOT / "tools" / "og" / "make_og_images.py").read_bytes()).hexdigest()[:16]
+    stale = (og.get("drawn_by") != drawn_by      # new wording or layout
+             or og.get("total_papers") != sum(l["papers"] for l in facts.values())
              or any((og.get("libraries") or {}).get(s, {}).get(k) != f[k]
                     for s, f in facts.items() for k in ("papers", "claims_read", "built")))
     if stale and not browser_ok():

@@ -13,6 +13,7 @@ frontend/public/data/site-facts.json; the name from site.config.json.
 """
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import re
@@ -25,6 +26,27 @@ ROOT = Path(__file__).resolve().parents[2]
 FE = ROOT / "frontend"
 OUT = FE / "public" / "og"
 MAX_BYTES = 150_000
+LEAD = "See where the research disagrees, and why."     # the home page's own lead (frontend/app/page.tsx)
+SMALLEST_TITLE = 24                                      # px; still readable when a feed shows the card at half size
+
+
+def drawn_by() -> str:
+    """Changes when this file does, so a new wording or layout is redrawn by the next regeneration."""
+    return hashlib.sha1(Path(__file__).read_bytes()).hexdigest()[:16]
+
+
+def fit_title(pg) -> int:
+    """Make the title smaller until the whole card fits: a title is never cut. Returns the size used; raises if even
+    the smallest size does not fit, so a card with hidden words is never written."""
+    size = pg.evaluate("""min => {
+        const box = document.querySelector('.txt'), t = document.querySelector('.title');
+        const over = () => box.scrollHeight > box.clientHeight || t.scrollWidth > t.clientWidth;
+        let s = parseFloat(getComputedStyle(t).fontSize);
+        while (over() && s > min) { s -= 1; t.style.fontSize = s + 'px'; }
+        return over() ? 0 : s; }""", SMALLEST_TITLE)
+    if not size:
+        raise ValueError(f"title does not fit at {SMALLEST_TITLE}px: {pg.inner_text('.title')!r}")
+    return int(size)
 
 
 def tokens() -> dict:
@@ -176,7 +198,7 @@ def main() -> int:
         (FE / "public" / l["snapshot_path"].strip("/") / "papers.json").read_text())["items"]})
     jobs.append((OUT / "default.png", card(
         t, site, f"{len(facts)} libraries · {distinct:,} papers",
-        "Understand the evidence. Uncover what the research misses.",
+        LEAD,
         [", ".join(l["name"] for l in facts)],
         "Results come only from the papers in the selected library. A starting point, not a verdict.",
         url="research-map.com")))   # no terrain backdrop: the default card lists every library name and must stay under the size limit as libraries are added
@@ -189,6 +211,7 @@ def main() -> int:
         for path, doc in jobs:
             pg.set_content(doc)
             pg.wait_for_timeout(150)
+            fit_title(pg)
             pg.screenshot(path=str(path), type="png")
         for path, size in icons:
             ip = br.new_page(viewport={"width": size, "height": size}, device_scale_factor=1)
@@ -202,7 +225,7 @@ def main() -> int:
     # What each image says, so the consistency check can compare it with the
     # current data (frontend/scripts/consistency.mjs).
     (OUT / "manifest.json").write_text(json.dumps({
-        "site_name": site,
+        "site_name": site, "drawn_by": drawn_by(),
         "libraries": {l["slug"]: {"papers": l["papers"], "claims_read": l["claims_read"],
                                   "built": l["built"]} for l in facts},
         "total_papers": total, "n_libraries": len(facts),
